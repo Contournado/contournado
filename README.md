@@ -1,6 +1,6 @@
 # Contournado
 
-Free contour lines for the United States, one state at a time, in formats any project can use as they are:
+Free contour lines for the United States and Canada, one state or province at a time, in formats any project can use as they are:
 vector tiles for web and phone maps, a GeoPackage for GIS, and the elevation they were made from.
 Website: https://contournado.com
 
@@ -29,11 +29,21 @@ cut exactly at the block's edge, so neighbouring blocks end their lines at the s
 touches a block uses the same block. The vector tiles are cut on the web map tile grid, not along the state line:
 tiles on a state line are in both states' files and are identical in both, so either can be drawn, or both together.
 
+## Countries
+
+Each country has its own folder: `united_states_of_america/`, `canada/`, and more to come. In it:
+
+- `country.json`: where the country's outlines come from, the credit its elevation sources need, how its large areas
+  are cut into pieces, and the order its areas are built in (`rank` orders the countries).
+- `released/`: the description (`.json`) of every state, province or piece in the release.
+
+Canada's provinces are built after the United States: Yukon, the Northwest Territories and Nunavut come later.
+
 ## Building
 
     docker build -t contournado-tools -f docker/Dockerfile .
     docker run --rm -u "$(id -u):$(id -g)" -v "$PWD:/work" contournado-tools python3 -I tools/build.py us-vt
-    python3 tools/queue.py [--ship]          # every state in turn, going on where it stopped
+    python3 tools/build_all.py [--ship]          # every state in turn, going on where it stopped
 
 The image holds tippecanoe, pmtiles, GDAL and `tools/contours.cpp`. A state such as Vermont takes a few minutes.
 `tools/ship.py` adds a built state to the release and removes it locally (it needs the GitHub CLI, signed in).
@@ -44,7 +54,8 @@ The image holds tippecanoe, pmtiles, GDAL and `tools/contours.cpp`. A state such
   commercial use included, with credit: *Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn
   elevation data (USGS 3DEP)*. See DATA-LICENSE.md.
 - **The elevation files:** Mapterhorn's tiles, unchanged; in the United States from the USGS 3D Elevation Program,
-  public domain. Sources: https://mapterhorn.com/attribution/
+  public domain. In Canada from Natural Resources Canada (Open Government Licence - Canada) and Copernicus GLO-30,
+  which need credit too (see DATA-LICENSE.md). Sources: https://mapterhorn.com/attribution/
 - **The code** (the build tools): GNU General Public License, version 3 (LICENSE).
 
 State outlines come from the U.S. Census Bureau's cartographic boundaries (public domain).

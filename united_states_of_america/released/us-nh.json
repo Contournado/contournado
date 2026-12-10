@@ -1,0 +1,67 @@
+{
+ "code": "us-nh",
+ "name": "New Hampshire",
+ "bounds": [
+  -72.55725,
+  42.69699,
+  -70.61062,
+  45.30548
+ ],
+ "made": "2026-12-10",
+ "files": [
+  {
+   "name": "us-nh-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 70942710,
+   "sha256": "707b82b20350a3c5863ed1af62cd973f6747d3a12ad0edebb739445cbe44c8a2"
+  },
+  {
+   "name": "us-nh-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 101064848,
+   "sha256": "8a303402097fb2489153ea8cb582accba90971db7de4fc92c5e8edbbb2f795a1"
+  },
+  {
+   "name": "us-nh-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 95724590,
+   "sha256": "1a405da113d0d0846e2790f917b71d5810898c4222ff4affcfe93d99a5ee8670"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the state outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States)."
+}

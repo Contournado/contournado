@@ -1,0 +1,67 @@
+{
+ "code": "us-ri",
+ "name": "Rhode Island",
+ "bounds": [
+  -71.86277,
+  41.14634,
+  -71.12057,
+  42.0188
+ ],
+ "made": "2026-12-10",
+ "files": [
+  {
+   "name": "us-ri-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 3765754,
+   "sha256": "0cd91e3f1032ebb45c0d4ea40f40e85aeee0af6f563f78d370dc5c29b7d8f7f3"
+  },
+  {
+   "name": "us-ri-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 5479498,
+   "sha256": "1423584f1106fb2772d1cd29e95ba2bdf0ad3a1197a302056738063c829f0dcc"
+  },
+  {
+   "name": "us-ri-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 13490517,
+   "sha256": "6ba9b56dacec54846252afec1884608a0ae5ffd21169fd6f9292cb97f3f728c1"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the state outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States)."
+}

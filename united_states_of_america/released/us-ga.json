@@ -1,0 +1,67 @@
+{
+ "code": "us-ga",
+ "name": "Georgia",
+ "bounds": [
+  -85.60516,
+  30.35785,
+  -80.84038,
+  35.00124
+ ],
+ "made": "2026-12-10",
+ "files": [
+  {
+   "name": "us-ga-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 186823179,
+   "sha256": "d5d659d37fe3d9b3e5fb356c74a5e4c66794947c1236b2f2966f363ebec31060"
+  },
+  {
+   "name": "us-ga-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 296949360,
+   "sha256": "9a9bd6e32ed97762783c993b58f71445808a8d95ca26a6545f6598c3ba01b4a7"
+  },
+  {
+   "name": "us-ga-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 277493864,
+   "sha256": "63018e4395356434d1f437d6e26f9f565c880655b309755ef1c1aefb40bb5d88"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the state outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States)."
+}

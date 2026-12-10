@@ -1,40 +1,54 @@
 #!/usr/bin/env python3
 """Build every state in turn, in the contournado-tools image; run on the host from the top of the repository:
 
-    python3 tools/queue.py [--ship] [--from us-xx] [--only us-aa,us-bb]
+    python3 tools/build_all.py [--ship] [--from us-xx] [--only us-aa,us-bb]
 
-A state already built (out/<code>.json, or its pieces) or shipped (shipped/<code>.json) is passed over, so the queue
+A state already built (waiting in out/) or shipped (work/done.txt) is passed over, so the queue
 goes on where it stopped. It stops at the first state that fails, and when less than MIN_FREE_GB is free.
 With --ship each state is sent to the release as soon as it is built (tools/ship.py) and its files removed here.
 """
-import os, shutil, subprocess, sys, time
+import glob, json, os, shutil, subprocess, sys, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ORDER = ("vt nh me ma ri ct ny nj pa de md dc va wv nc sc ga fl al ms tn ky oh in mi il wi mn ia mo ar la tx ok ks ne sd nd "
-         "mt wy co nm az ut nv id or wa ca hi pr").split()
-STATES = ["us-" + c for c in ORDER]
-PIECED = {"us-ca": ["north", "south"], "us-mt": ["west", "east"], "us-tx": ["north", "south", "west"]}
 MIN_FREE_GB = float(os.environ.get("MIN_FREE_GB", "12"))
 DOCKER = os.environ.get("DOCKER", "sudo -n docker").split()
+DONE = os.path.join(ROOT, "work", "done.txt")
 
 
 def say(*a):
     print(time.strftime("%Y-%m-%d %H:%M:%S"), *a, flush=True)
 
 
-def codes(c):
-    return [c + "-" + p for p in PIECED[c]] if c in PIECED else [c]
+def order():
+    """Every country folder's areas: countries by "rank", areas in their "order"; "later" ones are left out."""
+    found = [json.load(open(f)) for f in glob.glob(os.path.join(ROOT, "*", "country.json"))]
+    out = []
+    for c in sorted(found, key=lambda c: (c.get("rank", 99), c["name"])):        # countries by their "rank"
+        out += [c["prefix"] + "-" + a for a in c["order"]]
+    return out
 
 
 def done(c):
-    """Built (waiting in out/) or shipped, every piece of it."""
-    return all(os.path.exists(os.path.join(ROOT, "out", x, x + ".json")) or os.path.exists(os.path.join(ROOT, "shipped", x + ".json")) for x in codes(c))
+    """Built and shipped (work/done.txt), or built and waiting in out/."""
+    if os.path.isfile(DONE) and c in open(DONE).read().split():
+        return True
+    return any(m["code"] == c or m.get("part_of", {}).get("code") == c for m in built())
+
+
+def built():
+    out = []
+    for d in glob.glob(os.path.join(ROOT, "out", "*", "*.json")):
+        try:
+            out.append(json.load(open(d)))
+        except ValueError:
+            pass
+    return out
 
 
 def main():
     a = sys.argv[1:]
     ship = "--ship" in a
-    todo = STATES
+    todo = order()
     if "--only" in a:
         todo = a[a.index("--only") + 1].split(",")
     if "--from" in a:
@@ -54,10 +68,13 @@ def main():
             say("stopping: %s failed (%d)" % (c, rc))
             return 1
         if ship:
-            for x in codes(c):
-                if subprocess.run([sys.executable, os.path.join(ROOT, "tools", "ship.py"), x]).returncode != 0:
-                    say("stopping: shipping %s failed; its files are kept" % x)
-                    return 1
+            for m in built():
+                if m["code"] == c or m.get("part_of", {}).get("code") == c:
+                    if subprocess.run([sys.executable, os.path.join(ROOT, "tools", "ship.py"), m["code"]]).returncode != 0:
+                        say("stopping: shipping %s failed; its files are kept" % m["code"])
+                        return 1
+            with open(DONE, "a") as fh:
+                fh.write(c + "\n")
     say("queue finished")
     return 0
 

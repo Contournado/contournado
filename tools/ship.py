@@ -5,7 +5,7 @@
 
 Each file is uploaded to the release (REPO, tag TAG; made if missing), then GitHub's copy is checked against the
 file's size and SHA-256. Only when every file checks is states.json (the list of every state shipped) uploaded again,
-the state's .json kept in shipped/, and out/<code>/ removed. Anything that fails leaves the files where they are.
+the state's .json kept in <country folder>/released/, and out/<code>/ removed. Anything that fails leaves the files where they are.
 Needs the GitHub CLI (gh), signed in with the right to write to REPO.
 """
 import glob, json, os, shutil, subprocess, sys, tempfile, time
@@ -49,7 +49,15 @@ def main(code):
         gh("release", "create", TAG, "--repo", REPO, "--title", "Contour lines", "--notes", NOTES, "--latest")
     files = [os.path.join(folder, f["name"]) for f in meta["files"]] + [meta_path]
     say("uploading", code, "(%.0f MB)" % (sum(os.path.getsize(p) for p in files) / 1e6))
-    gh("release", "upload", TAG, "--repo", REPO, "--clobber", *files, capture=False)
+    for p in files:                       # one at a time, tried again after a pause: GitHub answers 500 now and then
+        for attempt in range(4):
+            r = gh("release", "upload", TAG, "--repo", REPO, "--clobber", p, check=False)
+            if r.returncode == 0:
+                break
+            say("  %s: upload failed (%s), trying again" % (os.path.basename(p), (r.stderr or "").strip()[:80]))
+            time.sleep(30 * (attempt + 1))
+        else:
+            raise SystemExit("%s: upload failed four times; the files are kept" % os.path.basename(p))
     have = assets()
     import hashlib
     for p in files:
@@ -64,10 +72,12 @@ def main(code):
             raise SystemExit("%s: GitHub's copy does not match; the files are kept" % os.path.basename(p))
     say("checked: GitHub's copies match")
 
-    os.makedirs(os.path.join(ROOT, "shipped"), exist_ok=True)
-    shutil.copyfile(meta_path, os.path.join(ROOT, "shipped", code + ".json"))
+    folder_of = {json.load(open(f))["prefix"]: os.path.dirname(f) for f in glob.glob(os.path.join(ROOT, "*", "country.json"))}
+    released = os.path.join(folder_of[code.split("-")[0]], "released")
+    os.makedirs(released, exist_ok=True)
+    shutil.copyfile(meta_path, os.path.join(released, code + ".json"))      # the record of what is in the release
     rows = []
-    for p in sorted(glob.glob(os.path.join(ROOT, "shipped", "*.json"))):
+    for p in sorted(glob.glob(os.path.join(ROOT, "*", "released", "*.json"))):
         m = json.load(open(p))
         rows.append({k: m[k] for k in ("code", "name", "bounds", "made", "files", "part_of") if k in m})
     tmp = tempfile.mkdtemp()

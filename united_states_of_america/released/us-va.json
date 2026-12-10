@@ -1,0 +1,67 @@
+{
+ "code": "us-va",
+ "name": "Virginia",
+ "bounds": [
+  -83.67539,
+  36.54074,
+  -75.24247,
+  39.46601
+ ],
+ "made": "2026-12-10",
+ "files": [
+  {
+   "name": "us-va-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 324902571,
+   "sha256": "c77a2b82bd817eab7de8007d8a05811e3841abb8742a2aa52578b5d8f850b798"
+  },
+  {
+   "name": "us-va-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 503041827,
+   "sha256": "445f174ffda89739a6fa0de4b87eec1ef53eaeb91f4336441031240c0196b07c"
+  },
+  {
+   "name": "us-va-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 315621139,
+   "sha256": "b0ebf743c048ecf5b828156dddb5a9d5e31481c1f382ceedc5d0d6e9cf654d69"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the state outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States)."
+}

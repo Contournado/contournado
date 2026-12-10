@@ -1,0 +1,67 @@
+{
+ "code": "us-al",
+ "name": "Alabama",
+ "bounds": [
+  -88.47323,
+  30.22333,
+  -84.88908,
+  35.00803
+ ],
+ "made": "2026-12-10",
+ "files": [
+  {
+   "name": "us-al-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 222359753,
+   "sha256": "33e07a3fa68204faddd02bfdd9162558952302c8daaabe4d87a747801604c7a9"
+  },
+  {
+   "name": "us-al-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 361566604,
+   "sha256": "15594f16f82f7f7d6ef02e557dda59cd6c3cbba198b7f9555476cea53d85bea3"
+  },
+  {
+   "name": "us-al-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 288940550,
+   "sha256": "1d88ff580004d488a0b7d7063ac2455fe3f28957fd193e49443c8e4caf9185a7"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the state outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States)."
+}

@@ -126,7 +126,11 @@ int main(int argc, char **argv)
         }
         for (int x = 0; x < W; x++) {
             const uint8_t *p = &row[(size_t)x * 3];
-            raw[(size_t)y * W + x] = (p[0] | p[1] | p[2]) ? p[0] * 256.0f + p[1] + p[2] / 256.0f - 32768.0f : NAN;
+            const float v = p[0] * 256.0f + p[1] + p[2] / 256.0f - 32768.0f;
+            // no data where the tile is black, or where the value cannot be ground: below the lowest land (the Dead
+            // Sea shore is -430 m) or above the highest (Everest is 8,849 m). Such spikes are faults in a source, and
+            // one of them would otherwise ring itself with thousands of lines.
+            raw[(size_t)y * W + x] = (p[0] | p[1] | p[2]) && v > -500.0f && v < 9000.0f ? v : NAN;
         }
     }
     fclose(f);

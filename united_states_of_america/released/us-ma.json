@@ -1,0 +1,67 @@
+{
+ "code": "us-ma",
+ "name": "Massachusetts",
+ "bounds": [
+  -73.50814,
+  41.23796,
+  -69.92839,
+  42.88659
+ ],
+ "made": "2026-12-10",
+ "files": [
+  {
+   "name": "us-ma-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 38949317,
+   "sha256": "8db32d7fbc0960dddf43da43ccf12474d81999c75ec6698259c1d4f54f78611b"
+  },
+  {
+   "name": "us-ma-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 57989733,
+   "sha256": "ba3828350a15eae01a768c94519348557d29024ed8bbb8b2c40c08ccefe6a750"
+  },
+  {
+   "name": "us-ma-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 69562917,
+   "sha256": "d9b1ede372dbdf14cffbeddd04d3c4f9481de8bcba6d8a177bef2389aaca8c07"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the state outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States)."
+}

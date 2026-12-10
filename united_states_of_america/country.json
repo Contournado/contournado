@@ -1,0 +1,173 @@
+{
+ "rank": 1,
+ "name": "United States of America",
+ "prefix": "us",
+ "areas": "states",
+ "outline": {
+  "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+  "zip": true,
+  "code_field": "STUSPS",
+  "name_field": "NAME",
+  "codes": {},
+  "credit": {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain"
+  }
+ },
+ "sources": [
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  }
+ ],
+ "license_note": "Elevation: as its sources (public domain in the United States).",
+ "order": [
+  "vt",
+  "nh",
+  "me",
+  "ma",
+  "ri",
+  "ct",
+  "ny",
+  "nj",
+  "pa",
+  "de",
+  "md",
+  "dc",
+  "va",
+  "wv",
+  "nc",
+  "sc",
+  "ga",
+  "fl",
+  "al",
+  "ms",
+  "tn",
+  "ky",
+  "oh",
+  "in",
+  "mi",
+  "il",
+  "wi",
+  "mn",
+  "ia",
+  "mo",
+  "ar",
+  "la",
+  "tx",
+  "ok",
+  "ks",
+  "ne",
+  "sd",
+  "nd",
+  "mt",
+  "wy",
+  "co",
+  "nm",
+  "az",
+  "ut",
+  "nv",
+  "id",
+  "or",
+  "wa",
+  "ca",
+  "hi",
+  "pr"
+ ],
+ "later": [
+  "ak"
+ ],
+ "pieces": {
+  "ca": [
+   [
+    "north",
+    "Northern California",
+    [
+     [
+      -180,
+      36.0,
+      180,
+      90
+     ]
+    ]
+   ],
+   [
+    "south",
+    "Southern California",
+    [
+     [
+      -180,
+      -90,
+      180,
+      36.0
+     ]
+    ]
+   ]
+  ],
+  "mt": [
+   [
+    "west",
+    "Western Montana",
+    [
+     [
+      -180,
+      -90,
+      -110.0,
+      90
+     ]
+    ]
+   ],
+   [
+    "east",
+    "Eastern Montana",
+    [
+     [
+      -110.0,
+      -90,
+      180,
+      90
+     ]
+    ]
+   ]
+  ],
+  "tx": [
+   [
+    "north",
+    "North Texas and the Panhandle",
+    [
+     [
+      -180,
+      32.0,
+      180,
+      90
+     ]
+    ]
+   ],
+   [
+    "south",
+    "South and East Texas",
+    [
+     [
+      -99.0,
+      -90,
+      180,
+      32.0
+     ]
+    ]
+   ],
+   [
+    "west",
+    "West Texas",
+    [
+     [
+      -180,
+      -90,
+      -99.0,
+      32.0
+     ]
+    ]
+   ]
+  ]
+ }
+}

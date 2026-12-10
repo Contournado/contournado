@@ -24,10 +24,9 @@ from PIL import Image
 
 ogr.UseExceptions()
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-WORK = os.path.join(ROOT, "work")
-OUT = os.path.join(ROOT, "out")
+WORK = os.environ.get("CONTOURNADO_WORK") or os.path.join(ROOT, "work")
+OUT = os.environ.get("CONTOURNADO_OUT") or os.path.join(ROOT, "out")
 MAPTERHORN = "https://download.mapterhorn.com/planet.pmtiles"
-STATES_URL = "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip"
 FT = 0.3048
 INTERVAL_FT = 20
 BLOCK = 10      # zoom of a block
@@ -37,6 +36,26 @@ PER = 1 << (DEM - BLOCK)   # elevation tiles per block side
 MINZOOM, MAXZOOM = 9, 14
 TOLERANCE = 0.25           # px of the elevation tiles (about 3.5 m at 45 degrees)
 WORKERS = int(os.environ.get("WORKERS", "10"))
+
+
+# every country has its folder (united_states_of_america/, canada/, ...) with country.json: where its outlines come
+# from, the credit its elevation needs, how its large areas are cut, and the order they are built in
+def countries():
+    out = {}
+    for d in sorted(os.listdir(ROOT)):
+        f = os.path.join(ROOT, d, "country.json")
+        if os.path.isfile(f):
+            c = json.load(open(f))
+            c["folder"] = d
+            out[c["prefix"]] = c
+    return out
+
+
+def country(code):
+    c = countries().get(code.split("-")[0])
+    if not c:
+        raise SystemExit("no country folder for " + code)
+    return c
 
 
 def say(*a):
@@ -181,18 +200,25 @@ def fetch(url, path):
 
 
 def outline(code):
-    """The state's outline (EPSG:4326 geometry) from the Census cartographic boundaries."""
-    src = os.path.join(WORK, "src", "states.gpkg")
+    """The outline (EPSG:4326 geometry) and name of a state, province or territory, from its country's outline source."""
+    c = country(code)
+    o = c["outline"]
+    src = os.path.join(WORK, "src", c["folder"] + ".gpkg")
     if not os.path.exists(src):
-        z = fetch(STATES_URL, os.path.join(WORK, "src", os.path.basename(STATES_URL)))
-        subprocess.run(["ogr2ogr", "-f", "GPKG", "-t_srs", "EPSG:4326", "-nln", "states", src, "/vsizip/" + z], check=True)
-    ds = ogr.Open(src)
-    lyr = ds.GetLayer("states")
-    lyr.SetAttributeFilter("STUSPS = '%s'" % code.split("-")[1].upper())
+        got = fetch(o["url"], os.path.join(WORK, "src", c["folder"], os.path.basename(o["url"])))
+        cmd = ["ogr2ogr", "--config", "OGR_GEOJSON_MAX_OBJ_SIZE", "0", "-f", "GPKG", "-t_srs", "EPSG:4326", "-nln", "areas"]
+        if o.get("simplify"):
+            cmd += ["-simplify", str(o["simplify"])]
+        subprocess.run(cmd + [src[:-5] + ".part.gpkg", ("/vsizip/" + got) if o.get("zip") else got], check=True)
+        os.replace(src[:-5] + ".part.gpkg", src)
+    short = code.split("-")[1]
+    ds = ogr.Open(src)                       # kept while the layer is used (GDAL frees the layer with it)
+    lyr = ds.GetLayer("areas")
+    lyr.SetAttributeFilter("%s = '%s'" % (o["code_field"], (o.get("codes") or {}).get(short, short.upper()).replace("'", "")))
     f = lyr.GetNextFeature()
     if not f:
-        raise SystemExit("no state " + code)
-    return f.GetGeometryRef().Clone(), f.GetField("NAME")
+        raise SystemExit("no area " + code)
+    return f.GetGeometryRef().Clone(), f.GetField(o["name_field"])
 
 
 def write_geojson(geom, path):
@@ -263,21 +289,59 @@ def run(cmd):
     subprocess.run(cmd, check=True)
 
 
-# Large states are cut into pieces along simple lines (on the tile grid, like states: tiles on a cut are in both).
-# (code suffix, name, west, south, east, north): the part of the state inside the box.
-PIECES = {
-    "us-ca": [("north", "Northern California", -180, 36.0, 180, 90), ("south", "Southern California", -180, -90, 180, 36.0)],
-    "us-mt": [("west", "Western Montana", -180, -90, -110.0, 90), ("east", "Eastern Montana", -110.0, -90, 180, 90)],
-    "us-tx": [("north", "North Texas and the Panhandle", -180, 32.0, 180, 90), ("south", "South and East Texas", -99.0, -90, 180, 32.0),
-              ("west", "West Texas", -180, -90, -99.0, 32.0)],
-}
+# Large areas are cut into pieces along simple lines, listed in their country's country.json under "pieces":
+# {"tx": [[suffix, name, [[west, south, east, north], ...]], ...]}: the part inside any of the boxes. The pieces are
+# cut on the tile grid, like states: tiles on a cut are in both.
+W, E, S, N = -180, 180, -90, 90
 LIMIT = 1.95e9          # a release file may be at most 2 GB
+MAX_BLOCKS = int(os.environ.get("MAX_BLOCKS", "450"))   # a piece of more blocks than this is cut again (about 1 GB a file)
+
+
+def halves(geom):
+    """A piece cut in two across its longer side, at the middle of its blocks: (first, second), north or west first."""
+    t = sorted(tiles_touching(geom, BLOCK))
+    w, e, s, n = geom.GetEnvelope()
+    if (e - w) * math.cos(math.radians((s + n) / 2)) >= (n - s):
+        xs = sorted(x for x, _ in t)
+        cut = tile_box(BLOCK, xs[len(xs) // 2], 0)[0]
+        return geom.Intersection(box_geom(W, S, cut, N)), geom.Intersection(box_geom(cut, S, E, N))
+    ys = sorted(y for _, y in t)
+    cut = tile_box(BLOCK, 0, ys[len(ys) // 2])[3]
+    return geom.Intersection(box_geom(W, cut, E, N)), geom.Intersection(box_geom(W, S, E, cut))
 
 
 def pieces(code, geom, name):
-    if code not in PIECES:
-        return [(code, name, geom)]
-    return [(code + "-" + suf, title, geom.Intersection(box_geom(w, s, e, n))) for suf, title, w, s, e, n in PIECES[code]]
+    """(code, name, geometry) of each piece: the listed ones, each cut again in numbered halves while too large."""
+    out = []
+    listed = country(code).get("pieces", {}).get(code.split("-")[1]) or [("", name, None)]
+    for suf, title, boxes in listed:
+        g = geom
+        if boxes:
+            u = ogr.Geometry(ogr.wkbMultiPolygon)
+            for b in boxes:
+                u.AddGeometry(box_geom(*b))
+            g = geom.Intersection(u.UnionCascaded())
+        if g is None or g.IsEmpty():
+            continue
+        parts, todo = [], [g]
+        while todo:
+            p = todo.pop(0)
+            if len(tiles_touching(p, BLOCK)) > MAX_BLOCKS:
+                todo[:0] = [h for h in halves(p) if h and not h.IsEmpty()]
+            else:
+                parts.append(p)
+        base = code + ("-" + suf if suf else "")
+        if len(parts) == 1:
+            out.append((base, title, parts[0]))
+        else:
+            out += [("%s-%d" % (base, k), "%s, part %d" % (title, k), p) for k, p in enumerate(parts, 1)]
+    return out
+
+
+def sources(code):
+    c = country(code)
+    return ([{"name": "Mapterhorn", "url": "https://mapterhorn.com/", "note": "elevation tiles, %s; every source: https://mapterhorn.com/attribution/" % MAPTERHORN}]
+            + c.get("sources", []) + [dict(c["outline"]["credit"], url=c["outline"]["url"], note="the outline")])
 
 
 def gpkg_zip(path_zip, lines, clip):
@@ -339,13 +403,18 @@ def build(code, elevation=True):
     say(len(blocks), "blocks")
 
     # elevation for those blocks and the tiles around them, cut once from Mapterhorn
-    xs = [b[0] for b in blocks]; ys = [b[1] for b in blocks]
-    w, _, _, n = tile_box(DEM, min(xs) * PER - 1, min(ys) * PER - 1)
-    _, s, e, _ = tile_box(DEM, (max(xs) + 1) * PER, (max(ys) + 1) * PER)
     elev = os.path.join(WORK, "elev", code + ".pmtiles")
     if not os.path.exists(elev):
         say("elevation from Mapterhorn")
-        run(["pmtiles", "extract", MAPTERHORN, elev + ".part.pmtiles", "--bbox=%.6f,%.6f,%.6f,%.6f" % (w, s, e, n), "--maxzoom=%d" % DEM])
+        area = ogr.Geometry(ogr.wkbMultiPolygon)
+        for bx, by in blocks:
+            w, _, _, n = tile_box(DEM, bx * PER - 1, by * PER - 1)
+            _, s_, e, _ = tile_box(DEM, bx * PER + PER, by * PER + PER)
+            area.AddGeometry(box_geom(w, s_, e, n))
+        os.makedirs(os.path.join(WORK, "tmp", code), exist_ok=True)
+        rgn = os.path.join(WORK, "tmp", code, "blocks.geojson")
+        write_geojson(area.UnionCascaded(), rgn)
+        run(["pmtiles", "extract", MAPTERHORN, elev + ".part.pmtiles", "--region=" + rgn, "--maxzoom=%d" % DEM])
         os.replace(elev + ".part.pmtiles", elev)
 
     todo = [b for b in blocks if not os.path.exists(block_file(*b))]
@@ -376,7 +445,9 @@ def build(code, elevation=True):
         raise SystemExit("tippecanoe failed for " + code)
 
     made = []
-    for pcode, pname, pgeom in pieces(code, geom, name):
+    cut = pieces(code, geom, name)
+    say("pieces:", ", ".join(c for c, _, _ in cut))
+    for pcode, pname, pgeom in cut:
         out = os.path.join(OUT, pcode)
         os.makedirs(out, exist_ok=True)
         say(pcode, pname)
@@ -409,12 +480,9 @@ def build(code, elevation=True):
                          "fields": {"ele": "feet", "ele_m": "meters", "idx": "true on every fifth line (multiples of 100 ft)"},
                          "zooms": {"500 ft lines": MINZOOM, "100 ft lines": 11, "20 ft lines": 13, "max": MAXZOOM},
                          "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"},
-            "sources": [{"name": "Mapterhorn", "url": "https://mapterhorn.com/", "note": "elevation tiles, %s" % MAPTERHORN},
-                        {"name": "USGS 3D Elevation Program (3DEP)", "license": "Public domain (U.S. Government work)",
-                         "note": "the elevation data Mapterhorn uses in the United States"},
-                        {"name": "U.S. Census Bureau cartographic boundaries 2024", "license": "Public domain", "url": STATES_URL,
-                         "note": "the state outline"}],
-            "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States).",
+            "sources": sources(code),
+            "license": ("Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). "
+                        + country(code).get("license_note", "Elevation: as its sources.")),
         }
         if pcode != code:
             manifest["part_of"] = {"code": code, "name": name}
@@ -426,7 +494,7 @@ def build(code, elevation=True):
             raise SystemExit("%s: over 2 GB, needs cutting into pieces: %s" % (pcode, ", ".join(big)))
         made.append(pcode)
 
-    # the work of this state: its elevation and tiles go; blocks stay for neighbours (tools/queue.py clears them)
+    # the work of this state: its elevation and tiles go; blocks stay for neighbours (tools/build_all.py clears them)
     shutil.rmtree(tmp, ignore_errors=True)
     os.remove(elev)
     return made

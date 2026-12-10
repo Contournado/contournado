@@ -1,0 +1,330 @@
+{
+ "rank": 2,
+ "name": "Canada",
+ "prefix": "ca",
+ "areas": "provinces and territories",
+ "outline": {
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CAN/ADM1/geoBoundaries-CAN-ADM1.geojson",
+  "zip": false,
+  "simplify": 0.0002,
+  "code_field": "shapeISO",
+  "name_field": "shapeName",
+  "codes": {
+   "nl": "CA-NL",
+   "pe": "CA-PE",
+   "ns": "CA-NS",
+   "nb": "CA-NB",
+   "qc": "CA-QB",
+   "on": "CA-ON",
+   "mb": "CA-MB",
+   "sk": "CA-SK",
+   "ab": "CA-AB",
+   "bc": "CA-BC",
+   "yt": "CA-YT",
+   "nt": "CA-NT",
+   "nu": "CA-NU"
+  },
+  "credit": {
+   "name": "Statistics Canada provinces and territories (2023), through geoBoundaries",
+   "license": "Open Government Licence - Canada"
+  }
+ },
+ "sources": [
+  {
+   "name": "Natural Resources Canada, Canada DTM (HRDEM)",
+   "license": "Open Government Licence - Canada",
+   "note": "2 m elevation where Mapterhorn has it; contains information licensed under the Open Government Licence - Canada"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  }
+ ],
+ "license_note": "Credit also the elevation sources listed (Natural Resources Canada; Copernicus). Elevation: as its sources.",
+ "order": [
+  "nb",
+  "ns",
+  "pe",
+  "nl",
+  "qc",
+  "on",
+  "mb",
+  "sk",
+  "ab",
+  "bc"
+ ],
+ "later": [
+  "yt",
+  "nt",
+  "nu"
+ ],
+ "pieces": {
+  "nl": [
+   [
+    "newfoundland",
+    "Newfoundland",
+    [
+     [
+      -180,
+      -90,
+      -56.3,
+      51.35
+     ],
+     [
+      -56.3,
+      -90,
+      180,
+      52.0
+     ]
+    ]
+   ],
+   [
+    "labrador",
+    "Labrador",
+    [
+     [
+      -180,
+      51.35,
+      -56.3,
+      90
+     ],
+     [
+      -56.3,
+      52.0,
+      180,
+      90
+     ]
+    ]
+   ]
+  ],
+  "qc": [
+   [
+    "south",
+    "Southern Quebec",
+    [
+     [
+      -180,
+      -90,
+      180,
+      48.5
+     ]
+    ]
+   ],
+   [
+    "central",
+    "Central Quebec",
+    [
+     [
+      -180,
+      48.5,
+      180,
+      52.5
+     ]
+    ]
+   ],
+   [
+    "north",
+    "Northern Quebec",
+    [
+     [
+      -180,
+      52.5,
+      180,
+      56.0
+     ]
+    ]
+   ],
+   [
+    "nunavik",
+    "Nunavik",
+    [
+     [
+      -180,
+      56.0,
+      180,
+      90
+     ]
+    ]
+   ]
+  ],
+  "on": [
+   [
+    "south",
+    "Southern Ontario",
+    [
+     [
+      -180,
+      -90,
+      180,
+      47.5
+     ]
+    ]
+   ],
+   [
+    "northeast",
+    "Northeastern Ontario",
+    [
+     [
+      -86.0,
+      47.5,
+      180,
+      90
+     ]
+    ]
+   ],
+   [
+    "northwest",
+    "Northwestern Ontario",
+    [
+     [
+      -180,
+      47.5,
+      -86.0,
+      90
+     ]
+    ]
+   ]
+  ],
+  "mb": [
+   [
+    "south",
+    "Southern Manitoba",
+    [
+     [
+      -180,
+      -90,
+      180,
+      55.0
+     ]
+    ]
+   ],
+   [
+    "north",
+    "Northern Manitoba",
+    [
+     [
+      -180,
+      55.0,
+      180,
+      90
+     ]
+    ]
+   ]
+  ],
+  "sk": [
+   [
+    "south",
+    "Southern Saskatchewan",
+    [
+     [
+      -180,
+      -90,
+      180,
+      55.0
+     ]
+    ]
+   ],
+   [
+    "north",
+    "Northern Saskatchewan",
+    [
+     [
+      -180,
+      55.0,
+      180,
+      90
+     ]
+    ]
+   ]
+  ],
+  "ab": [
+   [
+    "south",
+    "Southern Alberta",
+    [
+     [
+      -180,
+      -90,
+      180,
+      52.0
+     ]
+    ]
+   ],
+   [
+    "central",
+    "Central Alberta",
+    [
+     [
+      -180,
+      52.0,
+      180,
+      56.0
+     ]
+    ]
+   ],
+   [
+    "north",
+    "Northern Alberta",
+    [
+     [
+      -180,
+      56.0,
+      180,
+      90
+     ]
+    ]
+   ]
+  ],
+  "bc": [
+   [
+    "southwest",
+    "Southwestern British Columbia",
+    [
+     [
+      -180,
+      -90,
+      -122.0,
+      52.0
+     ]
+    ]
+   ],
+   [
+    "southeast",
+    "Southeastern British Columbia",
+    [
+     [
+      -122.0,
+      -90,
+      180,
+      52.0
+     ]
+    ]
+   ],
+   [
+    "central",
+    "Central British Columbia",
+    [
+     [
+      -180,
+      52.0,
+      180,
+      56.0
+     ]
+    ]
+   ],
+   [
+    "north",
+    "Northern British Columbia",
+    [
+     [
+      -180,
+      56.0,
+      180,
+      90
+     ]
+    ]
+   ]
+  ]
+ }
+}
