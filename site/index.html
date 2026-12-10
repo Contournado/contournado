@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contournado: free contour lines for the United States</title>
+<meta name="description" content="Free contour lines for the United States, by state: vector tiles for web and phone maps, GeoPackages for GIS, and the elevation they were made from. CC BY 4.0.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f6f1e9'/%3E%3Cg fill='none' stroke='%238a5a35' stroke-width='2'%3E%3Cpath d='M4 24c5-9 9-14 12-14s7 5 12 14'/%3E%3Cpath d='M9 24c3-5 5-8 7-8s4 3 7 8'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+  :root { --bg: #f6f1e9; --ink: #2b2620; --soft: #6b6157; --line: #d9cfc2; --brown: #8a5a35; --card: #fffdf9; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1c1915; --ink: #ece4d8; --soft: #a99d8f; --line: #3b342c; --brown: #d29b6b; --card: #24201b; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { padding: 4.5em 1.2em 3.5em; text-align: center; border-bottom: 1px solid var(--line); position: relative; overflow: hidden; }
+  header svg.bg { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.35; pointer-events: none; }
+  header > * { position: relative; }
+  h1 { font-size: 3em; margin: 0; letter-spacing: -0.02em; color: var(--brown); }
+  .tag { font-size: 1.25em; margin: 0.4em auto 1.4em; max-width: 34em; }
+  .btn { display: inline-block; padding: 0.65em 1.3em; border-radius: 8px; background: var(--brown); color: var(--bg); text-decoration: none; font-weight: 600; margin: 0.2em; }
+  .btn.alt { background: transparent; color: var(--brown); border: 1.5px solid var(--brown); }
+  main { max-width: 52em; margin: 0 auto; padding: 1em 1.2em 4em; }
+  h2 { margin-top: 2.2em; font-size: 1.45em; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(14em, 1fr)); gap: 1em; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1em 1.1em; }
+  .card h3 { margin: 0 0 0.3em; font-size: 1.05em; }
+  .card p { margin: 0; color: var(--soft); font-size: 0.95em; }
+  code { font-size: 0.9em; background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 0.05em 0.3em; }
+  pre { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1em; overflow-x: auto; font-size: 0.85em; line-height: 1.45; }
+  pre code { border: 0; padding: 0; background: none; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95em; }
+  td, th { text-align: left; padding: 0.45em 0.6em; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .credit { background: var(--card); border-left: 4px solid var(--brown); padding: 0.8em 1em; border-radius: 0 8px 8px 0; }
+  a { color: var(--brown); }
+  footer { border-top: 1px solid var(--line); text-align: center; color: var(--soft); font-size: 0.9em; padding: 2em 1em; }
+</style>
+</head>
+<body>
+<header>
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>Contournado</h1>
+  <p class="tag">Free contour lines for the United States, one state at a time, ready for any map: web, phone, GIS or print.</p>
+  <a class="btn" href="https://github.com/Contournado/contournado/releases/tag/v1">Download states</a>
+  <a class="btn alt" href="https://github.com/Contournado/contournado">How it's built</a>
+</header>
+<main>
+  <h2>What it is</h2>
+  <p>Contournado is a dataset of contour lines for the United States: a line every 20 feet, every 100 feet marked as an index line, made from the USGS 3D Elevation Program's terrain data. Each state comes as ready-to-use files:</p>
+  <div class="cards">
+    <div class="card"><h3>Vector tiles</h3><p><code>-contours.pmtiles</code>: for MapLibre and other web and phone maps. Lines stay sharp at any zoom and lie over any base map.</p></div>
+    <div class="card"><h3>GeoPackage</h3><p><code>-contours.gpkg.zip</code>: the same lines for QGIS, GDAL and other GIS tools, clipped to the state.</p></div>
+    <div class="card"><h3>Elevation</h3><p><code>-elevation.pmtiles</code>: the terrain they were made from, for hillshading, 3D terrain or lines at your own spacing.</p></div>
+  </div>
+  <p>The lines hold only their heights (in feet and meters), no names or labels, so they lie over OpenStreetMap, aerial imagery or nothing at all without repeating anything. Neighbouring states meet without seams: the tiles along a state line are the same in both states' files, so any set of states can be used together.</p>
+
+  <h2>Why it exists</h2>
+  <p>Contour lines are one of the most useful things on a map for anyone on foot, on a trail, or planning where water runs and radio signals reach. Yet good ones are surprisingly hard to get:</p>
+  <ul>
+    <li>Official USGS contour files cover only part of the country, in squares that don't always join.</li>
+    <li>The contours in online map services can be viewed but not downloaded and kept, so they're gone when the connection is.</li>
+    <li>Complete commercial sets cost money and can't be shared.</li>
+    <li>Scanned topo maps go blurry when you zoom in.</li>
+  </ul>
+  <p>Contournado fills that gap: complete, free, downloadable, made to work offline and to be built into other projects. It was made for <a href="https://meshfu.com">MeshFu</a>, an off-grid mesh radio messaging server, whose maps need to work with no internet, and is published on its own so anyone can use it.</p>
+
+  <h2>Free to use, with credit</h2>
+  <p>The contour lines are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 (CC BY 4.0)</a>. Use them for anything, commercial products and closed apps included, changed or as they are, as long as you give credit, for example:</p>
+  <p class="credit">Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)</p>
+  <p>The elevation files are <a href="https://mapterhorn.com/">Mapterhorn</a>'s tiles, unchanged; in the United States their data comes from the USGS 3D Elevation Program and is in the public domain. The build tools are open source under the GNU GPL, version 3.</p>
+
+  <h2>Using it</h2>
+  <p>On a web map with <a href="https://maplibre.org/">MapLibre</a> and the <a href="https://github.com/protomaps/PMTiles">PMTiles</a> plugin, host the file anywhere that serves byte ranges, then:</p>
+<pre><code>map.addSource('contours', { type: 'vector', url: 'pmtiles://https://example.org/us-vt-contours.pmtiles' })
+map.addLayer({ id: 'contours', type: 'line', source: 'contours', 'source-layer': 'contours',
+  paint: { 'line-color': '#a0826a', 'line-opacity': 0.6,
+           'line-width': ['case', ['get', 'idx'], 1, 0.5] } })
+map.addLayer({ id: 'contour-heights', type: 'symbol', source: 'contours', 'source-layer': 'contours',
+  filter: ['get', 'idx'], minzoom: 13,
+  layout: { 'symbol-placement': 'line', 'text-field': ['to-string', ['get', 'ele']], 'text-size': 10 },
+  paint: { 'text-color': '#8a6a50', 'text-halo-color': '#fff', 'text-halo-width': 1.2 } })</code></pre>
+  <p>In QGIS, unzip the GeoPackage and drag it in. In <a href="https://meshfu.com">MeshFu</a>, turn on the Contour lines plugin and download the states you need.</p>
+  <table>
+    <tr><th>Field</th><th>Meaning</th></tr>
+    <tr><td><code>ele</code></td><td>Height in feet (a multiple of 20)</td></tr>
+    <tr><td><code>ele_m</code></td><td>Height in meters, to a tenth</td></tr>
+    <tr><td><code>idx</code></td><td>True on index lines, every 100 feet</td></tr>
+  </table>
+  <p>In the vector tiles, 500 ft lines appear from zoom 9, 100 ft lines from zoom 11, and every line from zoom 13; the tiles go to zoom 14 and stay sharp beyond. Large states come in pieces: northern and southern California, western and eastern Montana, and three parts of Texas.</p>
+
+  <h2>Thanks</h2>
+  <p>Contournado stands on open work: <a href="https://mapterhorn.com/">Mapterhorn</a>'s terrain tiles, the <a href="https://www.usgs.gov/3d-elevation-program">USGS 3D Elevation Program</a>, the U.S. Census Bureau's state outlines, and the open-source <a href="https://github.com/felt/tippecanoe">tippecanoe</a>, <a href="https://github.com/protomaps/go-pmtiles">PMTiles</a> and <a href="https://gdal.org/">GDAL</a>.</p>
+</main>
+<footer>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="https://github.com/Contournado/contournado">GitHub</a></footer>
+</body>
+</html>

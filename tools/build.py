@@ -15,7 +15,7 @@ them. The vector tiles of a state are made from the blocks under it and a ring o
 dropped for crowding, so a tile on a state line comes out the same in both states' files. The files are cut on the
 tile grid, not along the state line: tiles on the line are in both.
 """
-import gzip, hashlib, json, math, os, struct, subprocess, sys, time, urllib.request, zipfile
+import gzip, hashlib, json, math, os, shutil, struct, subprocess, sys, time, urllib.request, zipfile
 from concurrent.futures import ProcessPoolExecutor
 from io import BytesIO
 
@@ -36,7 +36,7 @@ PX = 512
 PER = 1 << (DEM - BLOCK)   # elevation tiles per block side
 MINZOOM, MAXZOOM = 9, 14
 TOLERANCE = 0.25           # px of the elevation tiles (about 3.5 m at 45 degrees)
-WORKERS = int(os.environ.get("WORKERS", "6"))
+WORKERS = int(os.environ.get("WORKERS", "10"))
 
 
 def say(*a):
@@ -263,11 +263,69 @@ def run(cmd):
     subprocess.run(cmd, check=True)
 
 
-def build(code):
+# Large states are cut into pieces along simple lines (on the tile grid, like states: tiles on a cut are in both).
+# (code suffix, name, west, south, east, north): the part of the state inside the box.
+PIECES = {
+    "us-ca": [("north", "Northern California", -180, 36.0, 180, 90), ("south", "Southern California", -180, -90, 180, 36.0)],
+    "us-mt": [("west", "Western Montana", -180, -90, -110.0, 90), ("east", "Eastern Montana", -110.0, -90, 180, 90)],
+    "us-tx": [("north", "North Texas and the Panhandle", -180, 32.0, 180, 90), ("south", "South and East Texas", -99.0, -90, 180, 32.0),
+              ("west", "West Texas", -180, -90, -99.0, 32.0)],
+}
+LIMIT = 1.95e9          # a release file may be at most 2 GB
+
+
+def pieces(code, geom, name):
+    if code not in PIECES:
+        return [(code, name, geom)]
+    return [(code + "-" + suf, title, geom.Intersection(box_geom(w, s, e, n))) for suf, title, w, s, e, n in PIECES[code]]
+
+
+def gpkg_zip(path_zip, lines, clip):
+    """The lines inside clip (a polygon) as a zipped GeoPackage. lines: (block box geometry, iterator of (feet, pts))."""
+    import zipfile
+    srs = osr.SpatialReference(); srs.ImportFromEPSG(4326); srs.SetAxisMappingStrategy(osr.OAMS_TRADITIONAL_GIS_ORDER)
+    gp = path_zip[:-4]
+    if os.path.exists(gp):
+        os.remove(gp)
+    ds = ogr.GetDriverByName("GPKG").CreateDataSource(gp)
+    lyr = ds.CreateLayer("contours", srs, ogr.wkbMultiLineString, ["SPATIAL_INDEX=YES"])
+    for fname, ftype in (("ele", ogr.OFTInteger), ("ele_m", ogr.OFTReal), ("idx", ogr.OFTInteger)):
+        lyr.CreateField(ogr.FieldDefn(fname, ftype))
+    defn = lyr.GetLayerDefn()
+    count = 0
+    lyr.StartTransaction()
+    for bbox, rows in lines:
+        if not bbox.Intersects(clip):
+            continue
+        whole = bbox.Within(clip)
+        part = None if whole else clip.Intersection(bbox)          # the state within this block, once per block
+        for feet, pts in rows:
+            g = ogr.Geometry(ogr.wkbLineString)
+            for x, y in pts:
+                g.AddPoint_2D(x, y)
+            if not whole:
+                g = g.Intersection(part)
+                if g is None or g.IsEmpty() or g.GetGeometryType() not in (ogr.wkbLineString, ogr.wkbMultiLineString):
+                    continue
+            f = ogr.Feature(defn)
+            f.SetField("ele", feet); f.SetField("ele_m", round(feet * FT, 1)); f.SetField("idx", 1 if feet % 100 == 0 else 0)
+            f.SetGeometryDirectly(ogr.ForceToMultiLineString(g))
+            lyr.CreateFeature(f)
+            count += 1
+            if count % 50000 == 0:
+                lyr.CommitTransaction(); lyr.StartTransaction()
+    lyr.CommitTransaction()
+    ds = None
+    with zipfile.ZipFile(path_zip + ".part", "w", zipfile.ZIP_DEFLATED, compresslevel=6) as z:
+        z.write(gp, os.path.basename(gp))
+    os.replace(path_zip + ".part", path_zip)
+    os.remove(gp)
+    return count
+
+
+def build(code, elevation=True):
     geom, name = outline(code)
-    out = os.path.join(OUT, code)
     tmp = os.path.join(WORK, "tmp", code)
-    os.makedirs(out, exist_ok=True)
     os.makedirs(tmp, exist_ok=True)
     os.makedirs(os.path.join(WORK, "blocks"), exist_ok=True)
     os.makedirs(os.path.join(WORK, "elev"), exist_ok=True)
@@ -278,8 +336,7 @@ def build(code):
     k = 1 << (BLOCK - MINZOOM)
     core = {(x * k + i, y * k + j) for x, y in tiles_touching(geom, MINZOOM) for i in range(k) for j in range(k)}
     blocks = sorted({(x + dx, y + dy) for x, y in core for dx in (-1, 0, 1) for dy in (-1, 0, 1)}, key=lambda b: (b[1], b[0]))
-    touching = tiles_touching(geom, BLOCK)
-    say(len(blocks), "blocks,", len(touching), "touching the state")
+    say(len(blocks), "blocks")
 
     # elevation for those blocks and the tiles around them, cut once from Mapterhorn
     xs = [b[0] for b in blocks]; ys = [b[1] for b in blocks]
@@ -296,91 +353,107 @@ def build(code):
     t0 = time.time()
     with ProcessPoolExecutor(WORKERS) as pool:
         for i, _ in enumerate(pool.map(make_block, [(elev, bx, by) for bx, by in todo]), 1):
-            if i % 10 == 0 or i == len(todo):
+            if i % 25 == 0 or i == len(todo):
                 say("  %d/%d blocks, %.0f s" % (i, len(todo), time.time() - t0))
 
-    # the lines: one file for the vector tiles (every block), the GeoPackage (blocks touching the state)
-    say("lines")
-    lines_path = os.path.join(tmp, "lines.geojsonl")
-    srs = osr.SpatialReference(); srs.ImportFromEPSG(4326); srs.SetAxisMappingStrategy(osr.OAMS_TRADITIONAL_GIS_ORDER)
-    gpkg = os.path.join(out, code + "-contours.gpkg")
-    for p in (gpkg, gpkg + ".part"):
-        if os.path.exists(p):
-            os.remove(p)
-    ds = ogr.GetDriverByName("GPKG").CreateDataSource(gpkg + ".part")
-    lyr = ds.CreateLayer("contours", srs, ogr.wkbLineString, ["SPATIAL_INDEX=YES"])
-    for fname, ftype in (("ele", ogr.OFTInteger), ("ele_m", ogr.OFTReal), ("idx", ogr.OFTInteger)):
-        lyr.CreateField(ogr.FieldDefn(fname, ftype))
-    defn = lyr.GetLayerDefn()
-    count = 0
-    lyr.StartTransaction()
-    with open(lines_path, "w") as fh:
-        for bx, by in blocks:
-            keep = (bx, by) in touching
-            for feet, pts in read_block(block_file(bx, by)):
-                props = {"ele": feet, "ele_m": round(feet * FT, 1), "idx": feet % 100 == 0}
-                fh.write(json.dumps({"type": "Feature", "tippecanoe": {"minzoom": minzoom(feet)}, "properties": props,
-                                     "geometry": {"type": "LineString", "coordinates": [[round(x, 7), round(y, 7)] for x, y in pts]}},
-                                    separators=(",", ":")) + "\n")
-                if keep:
-                    g = ogr.Geometry(ogr.wkbLineString)
-                    for x, y in pts:
-                        g.AddPoint_2D(x, y)
-                    f = ogr.Feature(defn)
-                    f.SetField("ele", feet); f.SetField("ele_m", props["ele_m"]); f.SetField("idx", 1 if props["idx"] else 0)
-                    f.SetGeometryDirectly(g)
-                    lyr.CreateFeature(f)
-                    count += 1
-    lyr.CommitTransaction()
-    ds = None
-    os.replace(gpkg + ".part", gpkg)
-    say(count, "lines in the GeoPackage")
-
+    # the vector tiles of every block, the lines streamed to tippecanoe
     say("vector tiles")
     every = os.path.join(tmp, "every.pmtiles")
     if os.path.exists(every):
         os.remove(every)
-    run(["tippecanoe", "-q", "-f", "-o", every, "-l", "contours", "-Z%d" % MINZOOM, "-z%d" % MAXZOOM,
-         "--no-feature-limit", "--no-tile-size-limit", "--no-tile-stats", "-n", "Contournado contours",
-         "-A", "Contours: Contournado (CC0), from Mapterhorn elevation (USGS 3DEP)", lines_path])
-    region = os.path.join(tmp, "outline.geojson")
-    write_geojson(geom, region)
-    contours = os.path.join(out, code + "-contours.pmtiles")
-    run(["pmtiles", "extract", every, contours, "--region=" + region])
+    tc = subprocess.Popen(["tippecanoe", "-q", "-f", "-o", every, "-t", tmp, "-l", "contours", "-Z%d" % MINZOOM, "-z%d" % MAXZOOM,
+                           "--no-feature-limit", "--no-tile-size-limit", "--no-tile-stats", "-n", "Contournado contours",
+                           "-A", "Contours: Contournado (CC BY 4.0), from Mapterhorn elevation (USGS 3DEP)"], stdin=subprocess.PIPE)
+    for bx, by in blocks:
+        buf = []
+        for feet, pts in read_block(block_file(bx, by)):
+            buf.append(json.dumps({"type": "Feature", "tippecanoe": {"minzoom": minzoom(feet)}, "properties": {"ele": feet, "ele_m": round(feet * FT, 1), "idx": feet % 100 == 0},
+                                   "geometry": {"type": "LineString", "coordinates": [[round(x, 7), round(y, 7)] for x, y in pts]}}, separators=(",", ":")))
+        if buf:
+            tc.stdin.write(("\n".join(buf) + "\n").encode())
+    tc.stdin.close()
+    if tc.wait() != 0:
+        raise SystemExit("tippecanoe failed for " + code)
 
-    say("elevation for the state")
-    margin = os.path.join(tmp, "margin.geojson")
-    write_geojson(geom.Buffer(0.1), margin)
-    elevation = os.path.join(out, code + "-elevation.pmtiles")
-    run(["pmtiles", "extract", elev, elevation, "--region=" + margin])
+    made = []
+    for pcode, pname, pgeom in pieces(code, geom, name):
+        out = os.path.join(OUT, pcode)
+        os.makedirs(out, exist_ok=True)
+        say(pcode, pname)
+        region = os.path.join(tmp, pcode + "-outline.geojson")
+        write_geojson(pgeom, region)
+        contours = os.path.join(out, pcode + "-contours.pmtiles")
+        run(["pmtiles", "extract", every, contours, "--region=" + region])
 
-    files = []
-    for p, what in ((contours, "contour lines, vector tiles"), (gpkg, "contour lines, GeoPackage"), (elevation, "elevation, Terrarium")):
-        files.append({"name": os.path.basename(p), "what": what, "bytes": os.path.getsize(p), "sha256": sha(p)})
-    w, e, s, n = geom.GetEnvelope()
-    manifest = {
-        "code": code, "name": name, "bounds": [round(w, 5), round(s, 5), round(e, 5), round(n, 5)],
-        "made": time.strftime("%Y-%m-%d"), "files": files,
-        "contours": {"interval_ft": INTERVAL_FT, "index_every_ft": 100, "layer": "contours",
-                     "fields": {"ele": "feet", "ele_m": "meters", "idx": "true on every fifth line (multiples of 100 ft)"},
-                     "zooms": {"500 ft lines": MINZOOM, "100 ft lines": 11, "20 ft lines": 13, "max": MAXZOOM},
-                     "blocks": "zoom-%d tiles; the GeoPackage holds every block touching the state" % BLOCK},
-        "sources": [{"name": "Mapterhorn", "url": "https://mapterhorn.com/", "note": "elevation tiles, %s" % MAPTERHORN},
-                    {"name": "USGS 3D Elevation Program (3DEP)", "license": "Public domain (U.S. Government work)",
-                     "note": "the elevation data Mapterhorn uses in the United States"},
-                    {"name": "U.S. Census Bureau cartographic boundaries 2024", "license": "Public domain", "url": STATES_URL,
-                     "note": "the state outline, used only to choose tiles"}],
-        "license": "Contour lines: CC0 1.0. Elevation: as its sources (public domain in the United States).",
-    }
-    with open(os.path.join(out, code + ".json"), "w") as fh:
-        json.dump(manifest, fh, indent=1)
-    for f in files:
-        say("  %s %.1f MB" % (f["name"], f["bytes"] / 1e6))
+        say("  GeoPackage")
+        touching = tiles_touching(pgeom, BLOCK)
+        lines = ((box_geom(*tile_box(BLOCK, bx, by)), read_block(block_file(bx, by))) for bx, by in blocks if (bx, by) in touching)
+        gpkg = os.path.join(out, pcode + "-contours.gpkg.zip")
+        count = gpkg_zip(gpkg, lines, pgeom)
+        say("  %d lines" % count)
+
+        files = [(contours, "contour lines, vector tiles"), (gpkg, "contour lines, GeoPackage (zipped)")]
+        if elevation:
+            margin = os.path.join(tmp, pcode + "-margin.geojson")
+            write_geojson(pgeom.Buffer(0.1), margin)
+            el = os.path.join(out, pcode + "-elevation.pmtiles")
+            run(["pmtiles", "extract", elev, el, "--region=" + margin])
+            files.append((el, "elevation, Terrarium"))
+        rows = [{"name": os.path.basename(p), "what": what, "bytes": os.path.getsize(p), "sha256": sha(p)} for p, what in files]
+        big = [r["name"] for r in rows if r["bytes"] > LIMIT]
+        w, e, s, n = pgeom.GetEnvelope()
+        manifest = {
+            "code": pcode, "name": pname, "bounds": [round(w, 5), round(s, 5), round(e, 5), round(n, 5)],
+            "made": time.strftime("%Y-%m-%d"), "files": rows,
+            "contours": {"interval_ft": INTERVAL_FT, "index_every_ft": 100, "layer": "contours",
+                         "fields": {"ele": "feet", "ele_m": "meters", "idx": "true on every fifth line (multiples of 100 ft)"},
+                         "zooms": {"500 ft lines": MINZOOM, "100 ft lines": 11, "20 ft lines": 13, "max": MAXZOOM},
+                         "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"},
+            "sources": [{"name": "Mapterhorn", "url": "https://mapterhorn.com/", "note": "elevation tiles, %s" % MAPTERHORN},
+                        {"name": "USGS 3D Elevation Program (3DEP)", "license": "Public domain (U.S. Government work)",
+                         "note": "the elevation data Mapterhorn uses in the United States"},
+                        {"name": "U.S. Census Bureau cartographic boundaries 2024", "license": "Public domain", "url": STATES_URL,
+                         "note": "the state outline"}],
+            "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States).",
+        }
+        if pcode != code:
+            manifest["part_of"] = {"code": code, "name": name}
+        with open(os.path.join(out, pcode + ".json"), "w") as fh:
+            json.dump(manifest, fh, indent=1)
+        for r in rows:
+            say("  %s %.1f MB" % (r["name"], r["bytes"] / 1e6))
+        if big:
+            raise SystemExit("%s: over 2 GB, needs cutting into pieces: %s" % (pcode, ", ".join(big)))
+        made.append(pcode)
+
+    # the work of this state: its elevation and tiles go; blocks stay for neighbours (tools/queue.py clears them)
+    shutil.rmtree(tmp, ignore_errors=True)
+    os.remove(elev)
+    return made
 
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:
         print(__doc__)
         sys.exit(2)
-    for c in sys.argv[1:]:
+    args = sys.argv[1:]
+    nxt = []
+    if args and args[0].startswith("--next="):          # the states built next: blocks none of them needs are cleared
+        nxt = [c for c in args.pop(0)[7:].split(",") if c]
+    for c in args:
         build(c.lower())
+    if nxt is not None and "--next=" in " ".join(sys.argv):
+        keep = set()
+        for c in nxt:
+            g, _ = outline(c)
+            k = 1 << (BLOCK - MINZOOM)
+            core = {(x * k + i, y * k + j) for x, y in tiles_touching(g, MINZOOM) for i in range(k) for j in range(k)}
+            keep |= {(x + dx, y + dy) for x, y in core for dx in (-1, 0, 1) for dy in (-1, 0, 1)}
+        folder = os.path.join(WORK, "blocks")
+        gone = 0
+        for f in os.listdir(folder):
+            if f.endswith(".bin"):
+                _, bx, by = map(int, f[:-4].split("-"))
+                if (bx, by) not in keep:
+                    os.remove(os.path.join(folder, f)); gone += 1
+        say("cleared %d blocks no state next needs" % gone)
