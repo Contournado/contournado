@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contournado: free contour lines for the United States</title>
-<meta name="description" content="Free contour lines for the United States, by state: vector tiles for web and phone maps, GeoPackages for GIS, and the elevation they were made from. CC BY 4.0.">
+<title>Contournado: free contour lines, starting with North America</title>
+<meta name="description" content="An expanding, free dataset of contour lines, starting with North America and growing outward, by state and province: vector tiles for web and phone maps, GeoPackages for GIS, and the elevation they were made from. CC BY 4.0.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f6f1e9'/%3E%3Cg fill='none' stroke='%238a5a35' stroke-width='2'%3E%3Cpath d='M4 24c5-9 9-14 12-14s7 5 12 14'/%3E%3Cpath d='M9 24c3-5 5-8 7-8s4 3 7 8'/%3E%3C/g%3E%3C/svg%3E">
 <style>
   :root { --bg: #f6f1e9; --ink: #2b2620; --soft: #6b6157; --line: #d9cfc2; --brown: #8a5a35; --card: #fffdf9; }
@@ -42,13 +42,13 @@
     <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
     <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
   <h1>Contournado</h1>
-  <p class="tag">Free contour lines for the United States, one state at a time, ready for any map: web, phone, GIS or print.</p>
-  <a class="btn" href="https://github.com/Contournado/contournado/releases/tag/v1">Download states</a>
+  <p class="tag">An expanding, free dataset of contour lines, starting with North America and growing outward. One state or province at a time, ready for any map: web, phone, GIS or print.</p>
+  <a class="btn" href="https://github.com/Contournado/contournado/releases/tag/v1">Download</a>
   <a class="btn alt" href="https://github.com/Contournado/contournado">How it's built</a>
 </header>
 <main>
   <h2>What it is</h2>
-  <p>Contournado is a dataset of contour lines for the United States: a line every 20 feet, every 100 feet marked as an index line, made from the USGS 3D Elevation Program's terrain data. Each state comes as ready-to-use files:</p>
+  <p>Contournado is an expanding dataset of contour lines: a line every 20 feet, every 100 feet marked as an index line. It starts with North America (the United States, made from the USGS 3D Elevation Program's terrain data, then Canada's provinces, from Natural Resources Canada and Copernicus data) and grows outward from there, region by region. Each state or province comes as ready-to-use files:</p>
   <div class="cards">
     <div class="card"><h3>Vector tiles</h3><p><code>-contours.pmtiles</code>: for MapLibre and other web and phone maps. Lines stay sharp at any zoom and lie over any base map.</p></div>
     <div class="card"><h3>GeoPackage</h3><p><code>-contours.gpkg.zip</code>: the same lines for QGIS, GDAL and other GIS tools, clipped to the state.</p></div>
@@ -69,7 +69,7 @@
   <h2>Free to use, with credit</h2>
   <p>The contour lines are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 (CC BY 4.0)</a>. Use them for anything, commercial products and closed apps included, changed or as they are, as long as you give credit, for example:</p>
   <p class="credit">Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)</p>
-  <p>The elevation files are <a href="https://mapterhorn.com/">Mapterhorn</a>'s tiles, unchanged; in the United States their data comes from the USGS 3D Elevation Program and is in the public domain. The build tools are open source under the GNU GPL, version 3.</p>
+  <p>The elevation files are <a href="https://mapterhorn.com/">Mapterhorn</a>'s tiles, unchanged; in the United States their data comes from the USGS 3D Elevation Program and is in the public domain; in Canada from Natural Resources Canada (Open Government Licence – Canada) and Copernicus GLO-30, which ask to be credited too (each file's description lists its sources). The build tools are open source under the GNU GPL, version 3.</p>
 
   <h2>Using it</h2>
   <p>On a web map with <a href="https://maplibre.org/">MapLibre</a> and the <a href="https://github.com/protomaps/PMTiles">PMTiles</a> plugin, host the file anywhere that serves byte ranges, then:</p>

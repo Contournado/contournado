@@ -1,7 +1,8 @@
 # Contournado
 
-Free contour lines for the United States and Canada, one state or province at a time, in formats any project can use as they are:
-vector tiles for web and phone maps, a GeoPackage for GIS, and the elevation they were made from.
+An expanding, free dataset of contour lines, starting with North America (the United States, then Canada) and growing
+outward from there. One state or province at a time, in formats any project can use as they are: vector tiles for web
+and phone maps, a GeoPackage for GIS, and the elevation they were made from.
 Website: https://contournado.com
 
 ## What a state holds
