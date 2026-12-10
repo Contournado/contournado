@@ -13,7 +13,7 @@ import glob, json, os, shutil, subprocess, sys, tempfile, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = os.environ.get("CONTOURNADO_REPO", "Contournado/contournado")
 TAG = os.environ.get("CONTOURNADO_TAG", "v1")
-NOTES = ("Contour lines for the United States, by state. Each state has its vector tiles (-contours.pmtiles), a "
+NOTES = ("An expanding dataset of contour lines, starting with North America and growing outward, by state and province. Each state has its vector tiles (-contours.pmtiles), a "
          "GeoPackage (-contours.gpkg.zip), the elevation they were made from (-elevation.pmtiles) and a description "
          "(.json); states.json lists them all. States are added as they are built.\n\nContour lines: CC BY 4.0, credit "
          "\"Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)\". "
