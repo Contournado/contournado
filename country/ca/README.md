@@ -7,7 +7,7 @@ over 100 MB in a repository.
 - The web page: https://contournado.com/country/ca/
 - For programs: [ca.json](https://github.com/Contournado/contournado/releases/download/ca-v1/ca.json), every area and file with its size and SHA-256
 
-5 provinces and territories, 15.9 GB in all, updated 2026-12-11, in alphabetical order (large ones come in pieces):
+5 provinces and territories, 17.2 GB in all, updated 2026-12-11, in alphabetical order (large ones come in pieces):
 
 | Area | Vector tiles | GeoPackage | Elevation | Made |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@ over 100 MB in a repository.
 | Nunavik, part 2 (`ca-qc-nunavik-2`) | [ca-qc-nunavik-2-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-qc-nunavik-2-contours.pmtiles) (212 MB) | [ca-qc-nunavik-2-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-qc-nunavik-2-contours.gpkg.zip) (306 MB) | [ca-qc-nunavik-2-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-qc-nunavik-2-elevation.pmtiles) (392 MB) | 2026-12-11 |
 | Nunavik, part 3 (`ca-qc-nunavik-3`) | [ca-qc-nunavik-3-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-qc-nunavik-3-contours.pmtiles) (193 MB) | [ca-qc-nunavik-3-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-qc-nunavik-3-contours.gpkg.zip) (253 MB) | [ca-qc-nunavik-3-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-qc-nunavik-3-elevation.pmtiles) (390 MB) | 2026-12-11 |
 | Nunavik, part 4 (`ca-qc-nunavik-4`) | [ca-qc-nunavik-4-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-qc-nunavik-4-contours.pmtiles) (227 MB) | [ca-qc-nunavik-4-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-qc-nunavik-4-contours.gpkg.zip) (311 MB) | [ca-qc-nunavik-4-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-qc-nunavik-4-elevation.pmtiles) (467 MB) | 2026-12-11 |
+| Southern Quebec, part 1 (`ca-qc-south-1`) | [ca-qc-south-1-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-qc-south-1-contours.pmtiles) (311 MB) | [ca-qc-south-1-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-qc-south-1-contours.gpkg.zip) (481 MB) | [ca-qc-south-1-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-qc-south-1-elevation.pmtiles) (500 MB) | 2026-12-11 |
 | Southern Quebec, part 2 (`ca-qc-south-2`) | [ca-qc-south-2-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-qc-south-2-contours.pmtiles) (304 MB) | [ca-qc-south-2-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-qc-south-2-contours.gpkg.zip) (449 MB) | [ca-qc-south-2-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-qc-south-2-elevation.pmtiles) (459 MB) | 2026-12-11 |
 
 Contour lines: CC BY 4.0, with credit: *Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data*. The elevation files keep their sources' terms,
