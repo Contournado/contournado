@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Make the website's country pages from what is released:
+"""Make the website's country pages and the country folders' READMEs from what is released:
 
     python3 tools/site.py
 
@@ -93,16 +93,84 @@ def page(c, style):
        "rows": "\n    ".join(rows)}
 
 
+CREDIT = "Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data"
+
+
+def md(s):
+    """Text for a Markdown table cell."""
+    return str(s).replace("|", "\\|").replace("\n", " ")
+
+
+def readme(c):
+    """country/<cc>/README.md: what GitHub shows under the folder's files."""
+    n, total, made = summary(c)
+    tag, cc = c["release"], c["prefix"]
+    rows = []
+    for r in c["rows"]:
+        cells = []
+        for k, _ in KINDS:
+            f = next((f for f in r.get("files", []) if f["name"].endswith(k)), None)
+            cells.append("[%s](%s) (%s)" % (f["name"], link(tag, f["name"]), size(f.get("bytes", 0))) if f else "")
+        rows.append("| %s (`%s`) | %s | %s |" % (md(r["name"]), md(r["code"]), " | ".join(cells), md(r.get("made", ""))))
+    return """# Contour lines: %(name)s
+
+The data files are downloads from this country's GitHub release, not files in this folder: GitHub does not keep files
+over 100 MB in a repository.
+
+- All the files: release [%(tag)s](https://github.com/%(repo)s/releases/tag/%(tag)s)
+- The web page: https://contournado.com/country/%(cc)s/
+- For programs: [%(cc)s.json](%(list)s), every area and file with its size and SHA-256
+
+%(count)d %(areas)s, %(total)s in all, updated %(made)s, in alphabetical order (large ones come in pieces):
+
+| Area | Vector tiles | GeoPackage | Elevation | Made |
+|---|---|---|---|---|
+%(rows)s
+
+Contour lines: CC BY 4.0, with credit: *%(credit)s*. The elevation files keep their sources' terms,
+listed in each area's description (`.json`) and in [DATA-LICENSE.md](../../DATA-LICENSE.md).
+
+In this folder: `country.json` (where the outlines come from, how large areas are cut, the order they are built in, and
+the release) and `released/` (the description of every area in the release). This file is made by `tools/site.py`.
+""" % {"name": c["name"], "tag": tag, "repo": REPO, "cc": cc, "list": link(tag, cc + ".json"), "count": n,
+       "areas": c.get("areas", "areas"), "total": size(total), "made": made, "rows": "\n".join(rows), "credit": CREDIT}
+
+
+def index_readme(every):
+    """country/README.md: the countries, each with its folder, release and page."""
+    rows = []
+    for c in every:
+        n, total, made = summary(c)
+        rows.append("| [%s](%s/) | %s | %d %s | %s | [%s](https://github.com/%s/releases/tag/%s) | https://contournado.com/country/%s/ |"
+                    % (c["prefix"], c["prefix"], md(c["name"]), n, md(c.get("areas", "areas")), size(total), c["release"], REPO,
+                       c["release"], c["prefix"]))
+    return """# Countries
+
+Each country has a folder named by its two-letter code, and its own release of contour lines. The files are downloads
+from the release (GitHub does not keep files over 100 MB in a repository); each folder's README links every one.
+
+| Folder | Country | Areas | Size | Release | Web page |
+|---|---|---|---|---|---|
+%s
+
+For programs: the catalog [countries.json](https://github.com/%s/releases/download/catalog/countries.json) lists every
+country and where its own list is. This file is made by `tools/site.py`.
+""" % ("\n".join(rows), REPO)
+
+
 def main():
     front = os.path.join(SITE, "index.html")
     text = open(front, encoding="utf-8").read()
     style = re.search(r"<style>(.*?)</style>", text, re.S).group(1)
     cards = []
-    for c in countries():
+    every = countries()
+    for c in every:
         d = os.path.join(SITE, "country", c["prefix"])
         os.makedirs(d, exist_ok=True)
         with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as fh:
             fh.write(page(c, style))
+        with open(os.path.join(ROOT, "country", c["prefix"], "README.md"), "w", encoding="utf-8") as fh:
+            fh.write(readme(c))
         n, total, made = summary(c)
         cards.append('<a class="card" href="country/%s/"><h3>%s</h3><p>%d %s · %s · updated %s</p></a>'
                      % (E(c["prefix"]), E(c["name"]), n, E(c.get("areas", "areas")), size(total), E(made)))
@@ -115,6 +183,8 @@ def main():
         text = text.replace("<main>\n", "<main>\n  " + block + "\n", 1)
     with open(front, "w", encoding="utf-8") as fh:
         fh.write(text)
+    with open(os.path.join(ROOT, "country", "README.md"), "w", encoding="utf-8") as fh:
+        fh.write(index_readme(every))
     print("site: %d countries" % len(cards))
 
 

@@ -13,8 +13,10 @@ SHA-256. Only when every file checks:
     size, SHA-256 and url;
   - the catalog, countries.json in the release "catalog", is published again: every country, with its release, its
     list's url, how many areas it has and their size;
-  - the website's pages are made again (tools/site.py; commit and push site/ to publish them);
-  - out/<code>/ is removed.
+  - the website's pages and the country folders' READMEs are made again (tools/site.py);
+  - out/<code>/ is removed;
+  - the country's folder (country/<cc>/: its README and released/), country/README.md and site/ are committed and
+    pushed, nothing else.
 
 Anything that fails leaves the files where they are. The first release, us-v1 (once v1), also holds states.json, the
 list MeshFu 0.99.1.1 and older read through releases/latest; it is frozen and not changed here.
@@ -179,6 +181,30 @@ def main(code):
     publish_lists(cc)
     shutil.rmtree(folder)
     say("shipped", code, "to", tag, "and removed it here")
+    publish_pages(cc, code, c["name"])
+
+
+def publish_pages(cc, code, name):
+    """Commit and push what shipping changed in the repository: the country's folder (its README and released/) and
+    the website (site/), nothing else. A failure here is said; the area is shipped all the same."""
+    paths = [os.path.join("country", cc), os.path.join("country", "README.md"), "site"]
+    git = lambda *a: subprocess.run(["git", "-C", ROOT, *a], capture_output=True, text=True)
+    git("add", "--", *paths)
+    if git("diff", "--cached", "--quiet", "--", *paths).returncode == 0:
+        return
+    r = git("-c", "user.name=arugulax", "-c", "user.email=arugulax@users.noreply.github.com", "commit", "-q",
+            "-m", "%s: %s shipped; the country's README and web page made again" % (name, code), "--", *paths)
+    if r.returncode != 0:
+        say("  the pages were not committed:", (r.stderr or r.stdout).strip()[:200])
+        return
+    for attempt in range(3):
+        r = git("push", "-q", "origin", "HEAD:main")
+        if r.returncode == 0:
+            say("  README and web page pushed")
+            return
+        git("pull", "-q", "--rebase", "origin", "main")
+        time.sleep(10)
+    say("  the pages were committed but not pushed:", (r.stderr or "").strip()[:200])
 
 
 if __name__ == "__main__":

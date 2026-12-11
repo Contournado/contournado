@@ -1,0 +1,12 @@
+# Countries
+
+Each country has a folder named by its two-letter code, and its own release of contour lines. The files are downloads
+from the release (GitHub does not keep files over 100 MB in a repository); each folder's README links every one.
+
+| Folder | Country | Areas | Size | Release | Web page |
+|---|---|---|---|---|---|
+| [ca](ca/) | Canada | 3 provinces and territories | 855 MB | [ca-v1](https://github.com/Contournado/contournado/releases/tag/ca-v1) | https://contournado.com/country/ca/ |
+| [us](us/) | United States of America | 51 states and territories | 61.8 GB | [us-v1](https://github.com/Contournado/contournado/releases/tag/us-v1) | https://contournado.com/country/us/ |
+
+For programs: the catalog [countries.json](https://github.com/Contournado/contournado/releases/download/catalog/countries.json) lists every
+country and where its own list is. This file is made by `tools/site.py`.
