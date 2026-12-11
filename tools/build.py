@@ -38,12 +38,16 @@ TOLERANCE = 0.25           # px of the elevation tiles (about 3.5 m at 45 degree
 WORKERS = int(os.environ.get("WORKERS", "10"))
 
 
-# every country has its folder (united_states_of_america/, canada/, ...) with country.json: where its outlines come
-# from, the credit its elevation needs, how its large areas are cut, and the order they are built in
+# every country has its folder, country/<two-letter code>/ (country/us/, country/ca/, ...), with country.json: where its
+# outlines come from, the credit its elevation needs, how its large areas are cut, the order they are built in, and
+# the release its files go to
+COUNTRIES = os.path.join(ROOT, "country")
+
+
 def countries():
     out = {}
-    for d in sorted(os.listdir(ROOT)):
-        f = os.path.join(ROOT, d, "country.json")
+    for d in sorted(os.listdir(COUNTRIES)) if os.path.isdir(COUNTRIES) else []:
+        f = os.path.join(COUNTRIES, d, "country.json")
         if os.path.isfile(f):
             c = json.load(open(f))
             c["folder"] = d

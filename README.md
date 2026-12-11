@@ -7,8 +7,13 @@ Website: https://contournado.com
 
 ## What a state holds
 
-The files of every state are in the release [**Contour lines**](https://github.com/Contournado/contournado/releases/tag/v1),
-with `states.json` listing them all.
+Each country has its own release, named by its two-letter code: [**United States**](https://github.com/Contournado/contournado/releases/tag/us-v1)
+(`us-v1`) and [**Canada**](https://github.com/Contournado/contournado/releases/tag/ca-v1) (`ca-v1`). Each holds the files of
+its states, provinces or territories and its own list (`us.json`, `ca.json`: every area, every file with its size,
+SHA-256 and url). The catalog, [`countries.json`](https://github.com/Contournado/contournado/releases/download/catalog/countries.json)
+in the release `catalog`, lists every country and where its list is. The website has a page per country:
+https://contournado.com/country/us/ and https://contournado.com/country/ca/. (`us-v1` also keeps `states.json`, the
+first list, as it was, for programs that still read it.)
 
 | File | What |
 |---|---|
@@ -32,10 +37,10 @@ tiles on a state line are in both states' files and are identical in both, so ei
 
 ## Countries
 
-Each country has its own folder: `united_states_of_america/`, `canada/`, and more to come. In it:
+Each country has its own folder, named by its two-letter code: `country/us/`, `country/ca/`, and more to come. In it:
 
 - `country.json`: where the country's outlines come from, the credit its elevation sources need, how its large areas
-  are cut into pieces, and the order its areas are built in (`rank` orders the countries).
+  are cut into pieces, the order its areas are built in (`rank` orders the countries) and its release (`release`).
 - `released/`: the description (`.json`) of every state, province or piece in the release.
 
 Canada's provinces are built after the United States: Yukon, the Northwest Territories and Nunavut come later.
@@ -47,7 +52,8 @@ Canada's provinces are built after the United States: Yukon, the Northwest Terri
     python3 tools/build_all.py [--ship]          # every state in turn, going on where it stopped
 
 The image holds tippecanoe, pmtiles, GDAL and `tools/contours.cpp`. A state such as Vermont takes a few minutes.
-`tools/ship.py` adds a built state to the release and removes it locally (it needs the GitHub CLI, signed in).
+`tools/ship.py` adds a built area to its country's release, publishes the country's list and the catalog again,
+remakes the website's pages (`tools/site.py`) and removes the area locally (it needs the GitHub CLI, signed in).
 
 ## License
 

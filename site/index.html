@@ -24,6 +24,7 @@
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1em 1.1em; }
   .card h3 { margin: 0 0 0.3em; font-size: 1.05em; }
   .card p { margin: 0; color: var(--soft); font-size: 0.95em; }
+  a.card { display: block; text-decoration: none; color: inherit; } a.card h3 { color: var(--brown); } a.card:hover { border-color: var(--brown); }
   code { font-size: 0.9em; background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 0.05em 0.3em; }
   pre { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1em; overflow-x: auto; font-size: 0.85em; line-height: 1.45; }
   pre code { border: 0; padding: 0; background: none; }
@@ -43,10 +44,18 @@
     <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
   <h1>Contournado</h1>
   <p class="tag">An expanding, free dataset of contour lines, starting with North America and growing outward. One state or province at a time, ready for any map: web, phone, GIS or print.</p>
-  <a class="btn" href="https://github.com/Contournado/contournado/releases/tag/v1">Download</a>
+  <a class="btn" href="#download">Download</a>
   <a class="btn alt" href="https://github.com/Contournado/contournado">How it's built</a>
 </header>
 <main>
+  <!-- countries -->
+  <h2 id="download">Download</h2>
+  <p>Choose a country, then its state, province or territory. Programs can read the same from the catalog, <a href="https://github.com/Contournado/contournado/releases/download/catalog/countries.json">countries.json</a>, and each country's own list.</p>
+  <div class="cards">
+    <a class="card" href="country/ca/"><h3>Canada</h3><p>3 provinces and territories · 855 MB · updated 2026-12-11</p></a>
+    <a class="card" href="country/us/"><h3>United States of America</h3><p>51 states and territories · 61.8 GB · updated 2026-12-11</p></a>
+  </div>
+  <!-- /countries -->
   <h2>What it is</h2>
   <p>Contournado is an expanding dataset of contour lines: a line every 20 feet, every 100 feet marked as an index line. It starts with North America (the United States, made from the USGS 3D Elevation Program's terrain data, then Canada's provinces, from Natural Resources Canada and Copernicus data) and grows outward from there, region by region. Each state or province comes as ready-to-use files:</p>
   <div class="cards">
@@ -81,7 +90,7 @@ map.addLayer({ id: 'contour-heights', type: 'symbol', source: 'contours', 'sourc
   filter: ['get', 'idx'], minzoom: 13,
   layout: { 'symbol-placement': 'line', 'text-field': ['to-string', ['get', 'ele']], 'text-size': 10 },
   paint: { 'text-color': '#8a6a50', 'text-halo-color': '#fff', 'text-halo-width': 1.2 } })</code></pre>
-  <p>In QGIS, unzip the GeoPackage and drag it in. In <a href="https://meshfu.com">MeshFu</a>, turn on the Contour lines plugin and download the states you need.</p>
+  <p>In QGIS, unzip the GeoPackage and drag it in. In <a href="https://meshfu.com">MeshFu</a>, turn on the Contour lines plugin and download the datasets you need.</p>
   <table>
     <tr><th>Field</th><th>Meaning</th></tr>
     <tr><td><code>ele</code></td><td>Height in feet (a multiple of 20)</td></tr>

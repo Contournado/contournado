@@ -1,41 +1,158 @@
 #!/usr/bin/env python3
-"""Send a built state (out/<code>/) to the release and remove it here:
+"""Send a built area (out/<code>/) to its country's release and remove it here:
 
-    python3 tools/ship.py us-vt
+    python3 tools/ship.py ca-nl-newfoundland
+    python3 tools/ship.py --lists ca              (only publish the country's list and the catalog again)
 
-Each file is uploaded to the release (REPO, tag TAG; made if missing), then GitHub's copy is checked against the
-file's size and SHA-256. Only when every file checks is states.json (the list of every state shipped) uploaded again,
-the state's .json kept in <country folder>/released/, and out/<code>/ removed. Anything that fails leaves the files where they are.
+Every country has its own release, named in country/<cc>/country.json under "release" (us-v1, ca-v1, ...;
+CONTOURNADO_TAG overrides it). Each file is uploaded there, then GitHub's copy is checked against the file's size and
+SHA-256. Only when every file checks:
+
+  - the area's .json is kept in country/<cc>/released/ (the record of what is in the release);
+  - the country's list, <cc>.json in its release, is published again: every area of the country, each file with its
+    size, SHA-256 and url;
+  - the catalog, countries.json in the release "catalog", is published again: every country, with its release, its
+    list's url, how many areas it has and their size;
+  - the website's pages are made again (tools/site.py; commit and push site/ to publish them);
+  - out/<code>/ is removed.
+
+Anything that fails leaves the files where they are. The first release, us-v1 (once v1), also holds states.json, the
+list MeshFu 0.99.1.1 and older read through releases/latest; it is frozen and not changed here.
 Needs the GitHub CLI (gh), signed in with the right to write to REPO.
 """
-import glob, json, os, shutil, subprocess, sys, tempfile, time
+import glob, hashlib, json, os, shutil, subprocess, sys, tempfile, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = os.environ.get("CONTOURNADO_REPO", "Contournado/contournado")
-TAG = os.environ.get("CONTOURNADO_TAG", "v1")
-NOTES = ("An expanding dataset of contour lines, starting with North America and growing outward, by state and province. Each state has its vector tiles (-contours.pmtiles), a "
-         "GeoPackage (-contours.gpkg.zip), the elevation they were made from (-elevation.pmtiles) and a description "
-         "(.json); states.json lists them all. States are added as they are built.\n\nContour lines: CC BY 4.0, credit "
-         "\"Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)\". "
-         "Elevation: Mapterhorn's tiles, from USGS 3DEP (public domain) in the United States.")
+CATALOG = "catalog"
+LICENSE = "Contour lines: CC BY 4.0; elevation: as its sources"
+CREDIT = "Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data"
 
 
 def say(*a):
     print(time.strftime("%Y-%m-%d %H:%M:%S"), *a, flush=True)
 
 
-def gh(*args, check=True, capture=True):
-    r = subprocess.run(["gh", *args], capture_output=capture, text=True)
+def gh(*args, check=True):
+    r = subprocess.run(["gh", *args], capture_output=True, text=True)
     if check and r.returncode != 0:
         raise SystemExit("gh %s failed: %s" % (" ".join(args[:3]), (r.stderr or "")[-300:]))
     return r
 
 
-def assets():
-    r = gh("api", "repos/%s/releases/tags/%s" % (REPO, TAG), check=False)
+def countries():
+    """{cc: country.json, with "folder" (its path)}, from country/<cc>/."""
+    out = {}
+    for f in sorted(glob.glob(os.path.join(ROOT, "country", "*", "country.json"))):
+        c = json.load(open(f))
+        c["folder"] = os.path.dirname(f)
+        out[c["prefix"]] = c
+    return out
+
+
+def tag_of(c):
+    return os.environ.get("CONTOURNADO_TAG") or c["release"]
+
+
+def url(tag, name):
+    return "https://github.com/%s/releases/download/%s/%s" % (REPO, tag, name)
+
+
+def assets(tag):
+    r = gh("api", "repos/%s/releases/tags/%s" % (REPO, tag), check=False)
     if r.returncode != 0:
         return None
     return {a["name"]: a for a in json.loads(r.stdout)["assets"]}
+
+
+def release(tag, title, notes):
+    """Make the release if it is missing. Never marked latest: us-v1 stays latest for MeshFu 0.99.1.1's states.json."""
+    if assets(tag) is None:
+        say("making the release", tag)
+        gh("release", "create", tag, "--repo", REPO, "--title", title, "--notes", notes, "--latest=false")
+
+
+def upload(tag, path):
+    for attempt in range(4):                     # GitHub answers 500 now and then: tried again after a pause
+        r = gh("release", "upload", tag, "--repo", REPO, "--clobber", path, check=False)
+        if r.returncode == 0:
+            return
+        say("  %s: upload failed (%s), trying again" % (os.path.basename(path), (r.stderr or "").strip()[:80]))
+        time.sleep(30 * (attempt + 1))
+    raise SystemExit("%s: upload failed four times; the files are kept" % os.path.basename(path))
+
+
+def sha(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def check(tag, paths, want=None):
+    """GitHub's copies match the files' sizes and SHA-256 (want: {name: sha256} known already)."""
+    have = assets(tag) or {}
+    for p in paths:
+        name = os.path.basename(p)
+        a, digest = have.get(name), (want or {}).get(name) or sha(p)
+        if not a or a["size"] != os.path.getsize(p) or (a.get("digest") and a["digest"] != "sha256:" + digest):
+            raise SystemExit("%s: GitHub's copy does not match; the files are kept" % name)
+
+
+def areas(c):
+    """The country's released areas, each file with its url, in alphabetical order."""
+    rows = []
+    for p in glob.glob(os.path.join(c["folder"], "released", "*.json")):
+        m = json.load(open(p))
+        row = {k: m[k] for k in ("code", "name", "bounds", "made", "files", "part_of") if k in m}
+        row["files"] = [dict(f, url=url(tag_of(c), f["name"])) for f in row.get("files", [])]
+        rows.append(row)
+    return sorted(rows, key=lambda r: (((r.get("part_of") or {}).get("name") or r["name"]).lower(), r["name"].lower(), r["code"]))
+
+
+def notes(c):
+    return ("Contour lines of %s, one file set for each of its %s (large ones in pieces): vector tiles (-contours.pmtiles), a "
+            "GeoPackage (-contours.gpkg.zip), the elevation they were made from (-elevation.pmtiles) and a description "
+            "(.json). %s.json lists them all; the catalog (https://github.com/%s/releases/tag/%s) lists every country. "
+            "Areas are added as they are built.\n\nContour lines: CC BY 4.0, credit \"%s\". Elevation: as its sources, "
+            "listed in each description." % (c["name"], c.get("areas", "areas"), c["prefix"], REPO, CATALOG, CREDIT))
+
+
+def publish_lists(cc):
+    """The country's list in its release, then the catalog of every country."""
+    every = countries()
+    c = every[cc]
+    tmp = tempfile.mkdtemp()
+    try:
+        rows = areas(c)
+        lst = os.path.join(tmp, cc + ".json")
+        with open(lst, "w") as fh:
+            json.dump({"made": time.strftime("%Y-%m-%d"), "country": cc, "name": c["name"], "areas_are": c.get("areas", ""),
+                       "release": tag_of(c), "license": LICENSE, "download": url(tag_of(c), ""), "areas": rows}, fh, indent=1)
+        release(tag_of(c), "Contour lines: " + c["name"], notes(c))
+        upload(tag_of(c), lst)
+        entries = []
+        for code, k in sorted(every.items(), key=lambda kv: kv[1]["name"].lower()):
+            got = areas(k)
+            if not got:
+                continue
+            entries.append({"code": code, "name": k["name"], "release": tag_of(k), "catalog": code + ".json",
+                            "url": url(tag_of(k), code + ".json"), "areas": k.get("areas", ""), "count": len(got),
+                            "bytes": sum(f.get("bytes", 0) for r in got for f in r["files"]),
+                            "made": max((r.get("made", "") for r in got), default="")})
+        cat = os.path.join(tmp, "countries.json")
+        with open(cat, "w") as fh:
+            json.dump(entries, fh, indent=1)
+        release(CATALOG, "Catalog", "Every country's list of contour lines: countries.json, and in each country's release "
+                "its own list (<code>.json) with every area and file. Contour lines: CC BY 4.0, credit \"%s\"." % CREDIT)
+        upload(CATALOG, cat)
+        check(CATALOG, [cat])
+        check(tag_of(c), [lst])
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    subprocess.run([sys.executable, os.path.join(ROOT, "tools", "site.py")], check=False)
+    say("lists published:", cc + ".json", "and countries.json")
 
 
 def main(code):
@@ -44,57 +161,31 @@ def main(code):
     if not os.path.isfile(meta_path):
         raise SystemExit("%s is not built (no %s)" % (code, meta_path))
     meta = json.load(open(meta_path))
-    if assets() is None:
-        say("making the release", TAG)
-        gh("release", "create", TAG, "--repo", REPO, "--title", "Contour lines", "--notes", NOTES, "--latest")
+    cc = code.split("-")[0]
+    c = countries().get(cc)
+    if not c:
+        raise SystemExit("no folder country/%s/" % cc)
+    tag = tag_of(c)
+    release(tag, "Contour lines: " + c["name"], notes(c))
     files = [os.path.join(folder, f["name"]) for f in meta["files"]] + [meta_path]
-    say("uploading", code, "(%.0f MB)" % (sum(os.path.getsize(p) for p in files) / 1e6))
-    for p in files:                       # one at a time, tried again after a pause: GitHub answers 500 now and then
-        for attempt in range(4):
-            r = gh("release", "upload", TAG, "--repo", REPO, "--clobber", p, check=False)
-            if r.returncode == 0:
-                break
-            say("  %s: upload failed (%s), trying again" % (os.path.basename(p), (r.stderr or "").strip()[:80]))
-            time.sleep(30 * (attempt + 1))
-        else:
-            raise SystemExit("%s: upload failed four times; the files are kept" % os.path.basename(p))
-    have = assets()
-    import hashlib
+    say("uploading", code, "to", tag, "(%.0f MB)" % (sum(os.path.getsize(p) for p in files) / 1e6))
     for p in files:
-        a = have.get(os.path.basename(p))
-        want = None
-        for f in meta["files"]:
-            if f["name"] == os.path.basename(p):
-                want = f["sha256"]
-        if want is None:
-            h = hashlib.sha256(open(p, "rb").read()); want = h.hexdigest()
-        if not a or a["size"] != os.path.getsize(p) or (a.get("digest") and a["digest"] != "sha256:" + want):
-            raise SystemExit("%s: GitHub's copy does not match; the files are kept" % os.path.basename(p))
+        upload(tag, p)
+    check(tag, files, {f["name"]: f["sha256"] for f in meta["files"]})
     say("checked: GitHub's copies match")
-
-    folder_of = {json.load(open(f))["prefix"]: os.path.dirname(f) for f in glob.glob(os.path.join(ROOT, "*", "country.json"))}
-    released = os.path.join(folder_of[code.split("-")[0]], "released")
+    released = os.path.join(c["folder"], "released")
     os.makedirs(released, exist_ok=True)
-    shutil.copyfile(meta_path, os.path.join(released, code + ".json"))      # the record of what is in the release
-    rows = []
-    for p in sorted(glob.glob(os.path.join(ROOT, "*", "released", "*.json"))):
-        m = json.load(open(p))
-        rows.append({k: m[k] for k in ("code", "name", "bounds", "made", "files", "part_of") if k in m})
-    tmp = tempfile.mkdtemp()
-    try:
-        lst = os.path.join(tmp, "states.json")
-        with open(lst, "w") as fh:
-            json.dump({"made": time.strftime("%Y-%m-%d"), "release": TAG, "license": "Contour lines: CC BY 4.0; elevation: as its sources",
-                       "download": "https://github.com/%s/releases/download/%s/" % (REPO, TAG), "states": rows}, fh, indent=1)
-        gh("release", "upload", TAG, "--repo", REPO, "--clobber", lst)
-    finally:
-        shutil.rmtree(tmp, ignore_errors=True)
+    shutil.copyfile(meta_path, os.path.join(released, code + ".json"))
+    publish_lists(cc)
     shutil.rmtree(folder)
-    say("shipped", code, "and removed it here;", len(rows), "in the release")
+    say("shipped", code, "to", tag, "and removed it here")
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
+    if len(sys.argv) == 3 and sys.argv[1] == "--lists":
+        publish_lists(sys.argv[2])
+    elif len(sys.argv) == 2 and not sys.argv[1].startswith("-"):
+        main(sys.argv[1])
+    else:
         print(__doc__)
         sys.exit(2)
-    main(sys.argv[1])

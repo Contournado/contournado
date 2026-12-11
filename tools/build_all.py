@@ -5,7 +5,8 @@
 
 A state already built (waiting in out/) or shipped (work/done.txt) is passed over, so the queue
 goes on where it stopped. It stops at the first state that fails, and when less than MIN_FREE_GB is free.
-With --ship each state is sent to the release as soon as it is built (tools/ship.py) and its files removed here.
+With --ship each area is sent to its country's release as soon as it is built (tools/ship.py) and its files removed
+here.
 """
 import glob, json, os, shutil, subprocess, sys, time
 
@@ -21,7 +22,7 @@ def say(*a):
 
 def order():
     """Every country folder's areas: countries by "rank", areas in their "order"; "later" ones are left out."""
-    found = [json.load(open(f)) for f in glob.glob(os.path.join(ROOT, "*", "country.json"))]
+    found = [json.load(open(f)) for f in glob.glob(os.path.join(ROOT, "country", "*", "country.json"))]
     out = []
     for c in sorted(found, key=lambda c: (c.get("rank", 99), c["name"])):        # countries by their "rank"
         out += [c["prefix"] + "-" + a for a in c["order"]]
