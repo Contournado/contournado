@@ -5,7 +5,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 
 | Folder | Country | Areas | Size | Release | Web page |
 |---|---|---|---|---|---|
-| [ca](ca/) | Canada | 5 provinces and territories | 13.6 GB | [ca-v1](https://github.com/Contournado/contournado/releases/tag/ca-v1) | https://contournado.com/country/ca/ |
+| [ca](ca/) | Canada | 5 provinces and territories | 14.7 GB | [ca-v1](https://github.com/Contournado/contournado/releases/tag/ca-v1) | https://contournado.com/country/ca/ |
 | [us](us/) | United States of America | 51 states and territories | 61.8 GB | [us-v1](https://github.com/Contournado/contournado/releases/tag/us-v1) | https://contournado.com/country/us/ |
 
 For programs: the catalog [countries.json](https://github.com/Contournado/contournado/releases/download/catalog/countries.json) lists every
