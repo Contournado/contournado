@@ -1,0 +1,76 @@
+{
+ "code": "ca-mb-north-1",
+ "name": "Northern Manitoba, part 1",
+ "bounds": [
+  -102.00761,
+  55.0,
+  -97.38281,
+  60.0
+ ],
+ "made": "2026-12-11",
+ "files": [
+  {
+   "name": "ca-mb-north-1-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 193189572,
+   "sha256": "ec18431acf8eb238ab8e20f147fc176340b9d4b40f1f20f12fab3943b3dbcdf2"
+  },
+  {
+   "name": "ca-mb-north-1-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 275290432,
+   "sha256": "732803928e529a54a2f9275debaa4a82483d8fd634ac0cb069892865c01f1068"
+  },
+  {
+   "name": "ca-mb-north-1-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 484959218,
+   "sha256": "c14a73647d82b920dff95885f92747e368024ff9a7e5df963c3497061a4270de"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Natural Resources Canada, Canada DTM (HRDEM)",
+   "license": "Open Government Licence - Canada",
+   "note": "2 m elevation where Mapterhorn has it; contains information licensed under the Open Government Licence - Canada"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Statistics Canada provinces and territories (2023), through geoBoundaries",
+   "license": "Open Government Licence - Canada",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CAN/ADM1/geoBoundaries-CAN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed (Natural Resources Canada; Copernicus). Elevation: as its sources.",
+ "part_of": {
+  "code": "ca-mb",
+  "name": "Manitoba"
+ }
+}

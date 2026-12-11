@@ -7,10 +7,11 @@ over 100 MB in a repository.
 - The web page: https://contournado.com/country/ca/
 - For programs: [ca.json](https://github.com/Contournado/contournado/releases/download/ca-v1/ca.json), every area and file with its size and SHA-256
 
-7 provinces and territories, 24.9 GB in all, updated 2026-12-11, in alphabetical order (large ones come in pieces):
+7 provinces and territories, 25.8 GB in all, updated 2026-12-11, in alphabetical order (large ones come in pieces):
 
 | Area | Vector tiles | GeoPackage | Elevation | Made |
 |---|---|---|---|---|
+| Northern Manitoba, part 1 (`ca-mb-north-1`) | [ca-mb-north-1-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-mb-north-1-contours.pmtiles) (193 MB) | [ca-mb-north-1-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-mb-north-1-contours.gpkg.zip) (275 MB) | [ca-mb-north-1-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-mb-north-1-elevation.pmtiles) (485 MB) | 2026-12-11 |
 | Northern Manitoba, part 2 (`ca-mb-north-2`) | [ca-mb-north-2-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-mb-north-2-contours.pmtiles) (121 MB) | [ca-mb-north-2-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-mb-north-2-contours.gpkg.zip) (175 MB) | [ca-mb-north-2-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-mb-north-2-elevation.pmtiles) (372 MB) | 2026-12-11 |
 | Southern Manitoba, part 1 (`ca-mb-south-1`) | [ca-mb-south-1-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-mb-south-1-contours.pmtiles) (122 MB) | [ca-mb-south-1-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-mb-south-1-contours.gpkg.zip) (188 MB) | [ca-mb-south-1-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-mb-south-1-elevation.pmtiles) (345 MB) | 2026-12-11 |
 | Southern Manitoba, part 2 (`ca-mb-south-2`) | [ca-mb-south-2-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-mb-south-2-contours.pmtiles) (138 MB) | [ca-mb-south-2-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-mb-south-2-contours.gpkg.zip) (216 MB) | [ca-mb-south-2-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-mb-south-2-elevation.pmtiles) (365 MB) | 2026-12-11 |
