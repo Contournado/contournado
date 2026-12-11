@@ -1,0 +1,76 @@
+{
+ "code": "ca-qc-south-2",
+ "name": "Southern Quebec, part 2",
+ "bounds": [
+  -73.47656,
+  45.0038,
+  -61.38977,
+  48.5
+ ],
+ "made": "2026-12-11",
+ "files": [
+  {
+   "name": "ca-qc-south-2-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 304268307,
+   "sha256": "a784f270d74395c53e54928ffa4d38cdd8773c34d0104652bb25cedcb4243e5d"
+  },
+  {
+   "name": "ca-qc-south-2-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 448614857,
+   "sha256": "157747c80443896084b16837192ee107f25106591eac6bf35774898122268527"
+  },
+  {
+   "name": "ca-qc-south-2-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 458504700,
+   "sha256": "0a40e1c0f98ad03c076f15e67d5ab524148bc71cc9b9bbe2e60f3bad7b4f772a"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Natural Resources Canada, Canada DTM (HRDEM)",
+   "license": "Open Government Licence - Canada",
+   "note": "2 m elevation where Mapterhorn has it; contains information licensed under the Open Government Licence - Canada"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Statistics Canada provinces and territories (2023), through geoBoundaries",
+   "license": "Open Government Licence - Canada",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CAN/ADM1/geoBoundaries-CAN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed (Natural Resources Canada; Copernicus). Elevation: as its sources.",
+ "part_of": {
+  "code": "ca-qc",
+  "name": "Quebec"
+ }
+}
