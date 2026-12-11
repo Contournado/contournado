@@ -1,0 +1,76 @@
+{
+ "code": "ca-on-northwest-4",
+ "name": "Northwestern Ontario, part 4",
+ "bounds": [
+  -90.70312,
+  47.98551,
+  -86.0,
+  52.05249
+ ],
+ "made": "2026-12-11",
+ "files": [
+  {
+   "name": "ca-on-northwest-4-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 195594726,
+   "sha256": "1abbfdb52c6b81298ab92a3b02db78d36b8af18be7896016c15385ba82296397"
+  },
+  {
+   "name": "ca-on-northwest-4-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 306292865,
+   "sha256": "d198c9f9aeab7e4b2311800a406b35a2e3ac929fc1590c743ab18ce88809b73c"
+  },
+  {
+   "name": "ca-on-northwest-4-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 364565713,
+   "sha256": "1d458855f6862bf192bd2325f6dc0c22b0ff5461152960dd9b6526f30252b1f1"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Natural Resources Canada, Canada DTM (HRDEM)",
+   "license": "Open Government Licence - Canada",
+   "note": "2 m elevation where Mapterhorn has it; contains information licensed under the Open Government Licence - Canada"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Statistics Canada provinces and territories (2023), through geoBoundaries",
+   "license": "Open Government Licence - Canada",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CAN/ADM1/geoBoundaries-CAN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed (Natural Resources Canada; Copernicus). Elevation: as its sources.",
+ "part_of": {
+  "code": "ca-on",
+  "name": "Ontario"
+ }
+}
