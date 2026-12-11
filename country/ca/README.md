@@ -7,7 +7,7 @@ over 100 MB in a repository.
 - The web page: https://contournado.com/country/ca/
 - For programs: [ca.json](https://github.com/Contournado/contournado/releases/download/ca-v1/ca.json), every area and file with its size and SHA-256
 
-4 provinces and territories, 4.4 GB in all, updated 2026-12-11, in alphabetical order (large ones come in pieces):
+5 provinces and territories, 5.4 GB in all, updated 2026-12-11, in alphabetical order (large ones come in pieces):
 
 | Area | Vector tiles | GeoPackage | Elevation | Made |
 |---|---|---|---|---|
@@ -17,6 +17,7 @@ over 100 MB in a repository.
 | Newfoundland (`ca-nl-newfoundland`) | [ca-nl-newfoundland-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-nl-newfoundland-contours.pmtiles) (238 MB) | [ca-nl-newfoundland-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-nl-newfoundland-contours.gpkg.zip) (357 MB) | [ca-nl-newfoundland-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-nl-newfoundland-elevation.pmtiles) (279 MB) | 2026-12-11 |
 | Nova Scotia (`ca-ns`) | [ca-ns-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-ns-contours.pmtiles) (90 MB) | [ca-ns-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-ns-contours.gpkg.zip) (140 MB) | [ca-ns-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-ns-elevation.pmtiles) (132 MB) | 2026-12-11 |
 | Prince Edward Island (`ca-pe`) | [ca-pe-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-pe-contours.pmtiles) (5 MB) | [ca-pe-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-pe-contours.gpkg.zip) (7 MB) | [ca-pe-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-pe-elevation.pmtiles) (13 MB) | 2026-12-11 |
+| Nunavik, part 4 (`ca-qc-nunavik-4`) | [ca-qc-nunavik-4-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-qc-nunavik-4-contours.pmtiles) (227 MB) | [ca-qc-nunavik-4-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-qc-nunavik-4-contours.gpkg.zip) (311 MB) | [ca-qc-nunavik-4-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-qc-nunavik-4-elevation.pmtiles) (467 MB) | 2026-12-11 |
 
 Contour lines: CC BY 4.0, with credit: *Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data*. The elevation files keep their sources' terms,
 listed in each area's description (`.json`) and in [DATA-LICENSE.md](../../DATA-LICENSE.md).
