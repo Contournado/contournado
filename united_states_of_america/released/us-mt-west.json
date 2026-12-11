@@ -1,0 +1,71 @@
+{
+ "code": "us-mt-west",
+ "name": "Western Montana",
+ "bounds": [
+  -116.04915,
+  44.35796,
+  -110.0,
+  49.00139
+ ],
+ "made": "2026-12-10",
+ "files": [
+  {
+   "name": "us-mt-west-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 840309219,
+   "sha256": "af2c61b4e24c8c3765aac5d5912444a30b71a4ecbb4b57fc17d53c8c7d42b778"
+  },
+  {
+   "name": "us-mt-west-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 1214926526,
+   "sha256": "a224887cb3e5426c4c5b95560c52ece0d97ca9ec68453ec76da4c01425dc0d80"
+  },
+  {
+   "name": "us-mt-west-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 604488979,
+   "sha256": "a8d36713ff7f7afd12f997c688c4670e3a089de5dad6d741dc5705b266154179"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States).",
+ "part_of": {
+  "code": "us-mt",
+  "name": "Montana"
+ }
+}

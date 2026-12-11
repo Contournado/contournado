@@ -1,0 +1,67 @@
+{
+ "code": "us-hi",
+ "name": "Hawaii",
+ "bounds": [
+  -178.3347,
+  18.91036,
+  -154.80678,
+  28.40212
+ ],
+ "made": "2026-12-11",
+ "files": [
+  {
+   "name": "us-hi-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 49635164,
+   "sha256": "da923ad801f2e6e4ab450b57051075a76258fed77eea5eebd13c9e5140e1099a"
+  },
+  {
+   "name": "us-hi-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 77764187,
+   "sha256": "41a569913153412c43368b78482fa02beeb61ae1b2094e60fb93658c4ce07541"
+  },
+  {
+   "name": "us-hi-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 31278674,
+   "sha256": "beab25e90e4aeefd06e6f32e641b203c97f356ca31ff9cf36bab0b24b887fe2b"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States)."
+}

@@ -1,0 +1,67 @@
+{
+ "code": "us-az",
+ "name": "Arizona",
+ "bounds": [
+  -114.81651,
+  31.33218,
+  -109.04522,
+  37.00426
+ ],
+ "made": "2026-12-10",
+ "files": [
+  {
+   "name": "us-az-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 807268332,
+   "sha256": "26b854579f8457da40d459438e32397727b28ebecd1f7aaf56ed74bb20a475a4"
+  },
+  {
+   "name": "us-az-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 1291584261,
+   "sha256": "b8c142a4d22ea538b0e502e048385a4403c649e833cc8e3b8cc741884c229a20"
+  },
+  {
+   "name": "us-az-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 648871396,
+   "sha256": "90e0d644e4851cbf10b5c6461c4f2ea825f7ad8c431cfb4bf424bb5b404e9c5a"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States)."
+}

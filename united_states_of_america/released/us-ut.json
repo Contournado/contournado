@@ -1,0 +1,67 @@
+{
+ "code": "us-ut",
+ "name": "Utah",
+ "bounds": [
+  -114.05296,
+  36.99797,
+  -109.04106,
+  42.0017
+ ],
+ "made": "2026-12-11",
+ "files": [
+  {
+   "name": "us-ut-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 803189374,
+   "sha256": "2dada69832897f29e6af5c0e65aebfcfb23bce3b74a9b027aafe99f118099541"
+  },
+  {
+   "name": "us-ut-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 1261786958,
+   "sha256": "24b9c737c1969e348750e2f6612441f4b9539f76c1ba6131b98340cc3657a130"
+  },
+  {
+   "name": "us-ut-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 584492770,
+   "sha256": "215189421fb2b3c705bef61822673719a8edf28f7b8ff6f88d82164c6355779c"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States)."
+}

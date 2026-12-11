@@ -1,0 +1,71 @@
+{
+ "code": "us-ca-north",
+ "name": "Northern California",
+ "bounds": [
+  -124.40959,
+  36.0,
+  -115.89302,
+  42.00948
+ ],
+ "made": "2026-12-11",
+ "files": [
+  {
+   "name": "us-ca-north-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 1151944782,
+   "sha256": "0d29db0673e58b5fc612b6c574435c96ee90e67bb66bf93daa4512c0ce36bc7c"
+  },
+  {
+   "name": "us-ca-north-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 1826239123,
+   "sha256": "26581f732ce7085270529653a1ef1ed4eb228fece0bb25cb6b534cc2c97278a7"
+  },
+  {
+   "name": "us-ca-north-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 654134331,
+   "sha256": "5922219be520d9594bc7218185be0f948da7af03a08cae418f61449f8a7bbc05"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States).",
+ "part_of": {
+  "code": "us-ca",
+  "name": "California"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "code": "us-tx-south",
+ "name": "South and East Texas",
+ "bounds": [
+  -99.0,
+  25.83738,
+  -93.50829,
+  32.0
+ ],
+ "made": "2026-12-10",
+ "files": [
+  {
+   "name": "us-tx-south-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 123245036,
+   "sha256": "a4275118c2a263ba0c82755109cbea85517482e78a634708c36c12c54a1fd990"
+  },
+  {
+   "name": "us-tx-south-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 189319263,
+   "sha256": "8e9ddd89ebe888fd6d35d6a4906bdf4b48106862449214cf731d3ef34c255ceb"
+  },
+  {
+   "name": "us-tx-south-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 273201340,
+   "sha256": "ac0bec240e5cf373e0fe3f68e06d916d41f83bc61f40665a1672476d914193a2"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States).",
+ "part_of": {
+  "code": "us-tx",
+  "name": "Texas"
+ }
+}

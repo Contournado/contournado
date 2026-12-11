@@ -1,0 +1,67 @@
+{
+ "code": "us-id",
+ "name": "Idaho",
+ "bounds": [
+  -117.24303,
+  41.98821,
+  -111.04356,
+  49.00091
+ ],
+ "made": "2026-12-11",
+ "files": [
+  {
+   "name": "us-id-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 1083331787,
+   "sha256": "b6008b791530fed99c97ed217ab898b63fad39adf494e409723e4247d1dc8ffc"
+  },
+  {
+   "name": "us-id-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 1620577257,
+   "sha256": "464a483e756eb4e8b8efeceb5f3578cc6bf9706d64421b9d34f3cb909ff20618"
+  },
+  {
+   "name": "us-id-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 710576157,
+   "sha256": "b97c0ff2f51c5d71dcf36987125434b4379d74688ee27f3aef9410583bddc245"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States)."
+}

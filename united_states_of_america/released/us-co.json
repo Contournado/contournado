@@ -1,0 +1,67 @@
+{
+ "code": "us-co",
+ "name": "Colorado",
+ "bounds": [
+  -109.06025,
+  36.99243,
+  -102.04152,
+  41.00344
+ ],
+ "made": "2026-12-10",
+ "files": [
+  {
+   "name": "us-co-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 790042381,
+   "sha256": "f53c1772e043eadd724ff5e15003567c2c098b55925638670895761504178912"
+  },
+  {
+   "name": "us-co-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 1203354823,
+   "sha256": "5a8cb653b82043faab9141b05cf42bf74dfce4826cf0366d98f007bb0e8ae5ed"
+  },
+  {
+   "name": "us-co-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 624261437,
+   "sha256": "3cb39e026b099ca8141b1b9ad9cb3bf9b0854138e89fa2388967d0a9ac323de1"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States)."
+}

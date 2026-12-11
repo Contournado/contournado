@@ -1,0 +1,67 @@
+{
+ "code": "us-ar",
+ "name": "Arkansas",
+ "bounds": [
+  -94.61792,
+  33.00429,
+  -89.641,
+  36.4996
+ ],
+ "made": "2026-12-10",
+ "files": [
+  {
+   "name": "us-ar-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 188797354,
+   "sha256": "01fc209f37b9560a836285bafcf5cc53679c5fcd8a515a4122e653504f80df66"
+  },
+  {
+   "name": "us-ar-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 291077651,
+   "sha256": "87552edb2e3a408025586dc278c4e5e4b9e9c2ca49122e9a7e098406e4435fb7"
+  },
+  {
+   "name": "us-ar-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 253070604,
+   "sha256": "6710cdbd3ca531849d1238fbb5941cefec83c39c578473778dce7cdac89e72c8"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States)."
+}

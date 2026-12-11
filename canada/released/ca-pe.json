@@ -1,0 +1,72 @@
+{
+ "code": "ca-pe",
+ "name": "Prince Edward Island",
+ "bounds": [
+  -64.41357,
+  45.94812,
+  -61.97077,
+  47.05893
+ ],
+ "made": "2026-12-11",
+ "files": [
+  {
+   "name": "ca-pe-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 4586357,
+   "sha256": "213dbe78469149576cb96c56bf93c3a303ea6c3095a346e0a44b5d9721d3e9cf"
+  },
+  {
+   "name": "ca-pe-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 6781288,
+   "sha256": "05c5b8601692d9376d4522c48a0b5dc57e2dadce33dd57ebcbfa229864e88abc"
+  },
+  {
+   "name": "ca-pe-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 12731855,
+   "sha256": "617fe8ef72a59ad0449ed38bb190c8760bcde10d154ff6f24bd17e164ed09a6c"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Natural Resources Canada, Canada DTM (HRDEM)",
+   "license": "Open Government Licence - Canada",
+   "note": "2 m elevation where Mapterhorn has it; contains information licensed under the Open Government Licence - Canada"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Statistics Canada provinces and territories (2023), through geoBoundaries",
+   "license": "Open Government Licence - Canada",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CAN/ADM1/geoBoundaries-CAN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed (Natural Resources Canada; Copernicus). Elevation: as its sources."
+}

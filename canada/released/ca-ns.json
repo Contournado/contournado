@@ -1,0 +1,72 @@
+{
+ "code": "ca-ns",
+ "name": "Nova Scotia",
+ "bounds": [
+  -66.39541,
+  43.38778,
+  -59.66117,
+  47.22774
+ ],
+ "made": "2026-12-11",
+ "files": [
+  {
+   "name": "ca-ns-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 89873478,
+   "sha256": "8a6dcef5163e1ced32a29337bf0065c221460b9457e95abf0be9c0faa5e19da1"
+  },
+  {
+   "name": "ca-ns-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 139855008,
+   "sha256": "9c0ff46c5611583fdd8cd105bce3d9d9d5a418aabefe044c49f0da3402d90a46"
+  },
+  {
+   "name": "ca-ns-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 131842008,
+   "sha256": "37ba0305875b0f42a93b89e4602835e9fde295d96704feebb5d7d8698f4a8776"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Natural Resources Canada, Canada DTM (HRDEM)",
+   "license": "Open Government Licence - Canada",
+   "note": "2 m elevation where Mapterhorn has it; contains information licensed under the Open Government Licence - Canada"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Statistics Canada provinces and territories (2023), through geoBoundaries",
+   "license": "Open Government Licence - Canada",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CAN/ADM1/geoBoundaries-CAN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed (Natural Resources Canada; Copernicus). Elevation: as its sources."
+}

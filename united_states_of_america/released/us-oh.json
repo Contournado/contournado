@@ -1,0 +1,67 @@
+{
+ "code": "us-oh",
+ "name": "Ohio",
+ "bounds": [
+  -84.82016,
+  38.4032,
+  -80.51869,
+  41.97716
+ ],
+ "made": "2026-12-10",
+ "files": [
+  {
+   "name": "us-oh-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 174019068,
+   "sha256": "8a560c750e9a284d6e1315c1aec7df658828f4ab5fff9e66bbb16d210ba978ae"
+  },
+  {
+   "name": "us-oh-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 271097825,
+   "sha256": "85961604002ff7639da0e577ef3015b162f65000a1a1d60c0041c654e6550a2c"
+  },
+  {
+   "name": "us-oh-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 249846328,
+   "sha256": "15a134477a6f6cf1557c0eacc8ebff7f4373e87188cf2ebba476ac8739235eef"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States)."
+}

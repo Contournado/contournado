@@ -1,0 +1,67 @@
+{
+ "code": "us-wy",
+ "name": "Wyoming",
+ "bounds": [
+  -111.05456,
+  40.99475,
+  -104.05216,
+  45.00581
+ ],
+ "made": "2026-12-10",
+ "files": [
+  {
+   "name": "us-wy-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 730066676,
+   "sha256": "419a2198138b130ebe2b1247f8a2e0535068bd98710ba2cc8e332fc1534b63d7"
+  },
+  {
+   "name": "us-wy-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 1136556356,
+   "sha256": "4b6b073257bbd3953a61969efcfe4dcecd906e92980db2d8ea58265938b0bd10"
+  },
+  {
+   "name": "us-wy-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 726760242,
+   "sha256": "d324444efcfe4fab87d5821e4597405e937ffcf8bb98efad1620161f07ba8ccc"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States)."
+}

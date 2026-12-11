@@ -1,0 +1,67 @@
+{
+ "code": "us-pr",
+ "name": "Puerto Rico",
+ "bounds": [
+  -67.9454,
+  17.88328,
+  -65.22108,
+  18.51602
+ ],
+ "made": "2026-12-11",
+ "files": [
+  {
+   "name": "us-pr-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 41489508,
+   "sha256": "9ffa68b638bd9ee5059c693bcf29481cc62198fbf3a5ed56c8846a40ad65dbbc"
+  },
+  {
+   "name": "us-pr-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 71843329,
+   "sha256": "01712b0e90a83dbb3eb9d657d0400713bea5805f5727f370c8c50982000baf0a"
+  },
+  {
+   "name": "us-pr-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 20641737,
+   "sha256": "0fce5518a46ceb4d815401d529e29271229dfb876d81ce66a9edb6ea0c1dee03"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States)."
+}
