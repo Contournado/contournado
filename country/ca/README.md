@@ -7,10 +7,11 @@ over 100 MB in a repository.
 - The web page: https://contournado.com/country/ca/
 - For programs: [ca.json](https://github.com/Contournado/contournado/releases/download/ca-v1/ca.json), every area and file with its size and SHA-256
 
-9 provinces and territories, 32.7 GB in all, updated 2026-12-11, in alphabetical order (large ones come in pieces):
+9 provinces and territories, 33.7 GB in all, updated 2026-12-11, in alphabetical order (large ones come in pieces):
 
 | Area | Vector tiles | GeoPackage | Elevation | Made |
 |---|---|---|---|---|
+| Central Alberta, part 2 (`ca-ab-central-2`) | [ca-ab-central-2-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-ab-central-2-contours.pmtiles) (204 MB) | [ca-ab-central-2-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-ab-central-2-contours.gpkg.zip) (317 MB) | [ca-ab-central-2-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-ab-central-2-elevation.pmtiles) (456 MB) | 2026-12-11 |
 | Northern Alberta, part 1 (`ca-ab-north-1`) | [ca-ab-north-1-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-ab-north-1-contours.pmtiles) (243 MB) | [ca-ab-north-1-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-ab-north-1-contours.gpkg.zip) (375 MB) | [ca-ab-north-1-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-ab-north-1-elevation.pmtiles) (508 MB) | 2026-12-11 |
 | Northern Alberta, part 2 (`ca-ab-north-2`) | [ca-ab-north-2-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-ab-north-2-contours.pmtiles) (186 MB) | [ca-ab-north-2-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-ab-north-2-contours.gpkg.zip) (282 MB) | [ca-ab-north-2-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-ab-north-2-elevation.pmtiles) (429 MB) | 2026-12-11 |
 | Southern Alberta (`ca-ab-south`) | [ca-ab-south-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-ab-south-contours.pmtiles) (289 MB) | [ca-ab-south-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-ab-south-contours.gpkg.zip) (396 MB) | [ca-ab-south-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ca-v1/ca-ab-south-elevation.pmtiles) (414 MB) | 2026-12-11 |
