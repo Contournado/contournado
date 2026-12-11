@@ -1,0 +1,76 @@
+{
+ "code": "ca-sk-north-2",
+ "name": "Northern Saskatchewan, part 2",
+ "bounds": [
+  -110.00581,
+  55.0,
+  -101.88527,
+  57.70415
+ ],
+ "made": "2026-12-11",
+ "files": [
+  {
+   "name": "ca-sk-north-2-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 231665750,
+   "sha256": "3834768f0b102b7747aab8197096653495d06c3a51068420eb41d49ddc93dfdf"
+  },
+  {
+   "name": "ca-sk-north-2-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 343804898,
+   "sha256": "4566f1d8bd1645dde584e51c081f37b320545b01ef653b41b2119e0f0f2a984b"
+  },
+  {
+   "name": "ca-sk-north-2-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 449293287,
+   "sha256": "98b335936181761e747a80730c822904f1e42a8fd309df6c4d88961b7413137c"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Natural Resources Canada, Canada DTM (HRDEM)",
+   "license": "Open Government Licence - Canada",
+   "note": "2 m elevation where Mapterhorn has it; contains information licensed under the Open Government Licence - Canada"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Statistics Canada provinces and territories (2023), through geoBoundaries",
+   "license": "Open Government Licence - Canada",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CAN/ADM1/geoBoundaries-CAN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed (Natural Resources Canada; Copernicus). Elevation: as its sources.",
+ "part_of": {
+  "code": "ca-sk",
+  "name": "Saskatchewan"
+ }
+}
