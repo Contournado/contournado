@@ -174,6 +174,18 @@ def box_geom(w, s, e, n):
     return p
 
 
+def margin_area(touching, z=BLOCK, pad=0.1):
+    """Where the elevation file reaches: the tiles an area touches, each widened by pad degrees, merged. It covers all
+    of the area buffered by pad (every point near the area is near a tile the area touches) and costs little however
+    ragged the outline is; buffering the outline itself took more than 10 GB for Newfoundland's coast (19,194 parts,
+    347,000 points) and was stopped by the kernel."""
+    m = ogr.Geometry(ogr.wkbMultiPolygon)
+    for x, y in touching:
+        w, s, e, n = tile_box(z, x, y)
+        m.AddGeometry(box_geom(w - pad, s - pad, e + pad, n + pad))
+    return m.UnionCascaded()
+
+
 def tiles_touching(geom, z):
     w, e, s, n = geom.GetEnvelope()
     x0, y0 = lonlat_to_tile(z, w, n)
@@ -466,7 +478,7 @@ def build(code, elevation=True):
         files = [(contours, "contour lines, vector tiles"), (gpkg, "contour lines, GeoPackage (zipped)")]
         if elevation:
             margin = os.path.join(tmp, pcode + "-margin.geojson")
-            write_geojson(pgeom.Buffer(0.1), margin)
+            write_geojson(margin_area(touching), margin)
             el = os.path.join(out, pcode + "-elevation.pmtiles")
             run(["pmtiles", "extract", elev, el, "--region=" + margin])
             files.append((el, "elevation, Terrarium"))
