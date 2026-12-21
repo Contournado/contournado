@@ -65,6 +65,15 @@
   </div>
   <p>The lines hold only their heights (in feet and meters), no names or labels, so they lie over OpenStreetMap, aerial imagery or nothing at all without repeating anything. Neighboring districts meet without seams: the tiles along a shared border are the same in both districts' files, so any set of districts can be used together.</p>
 
+  <h2 id="hillshade">Hillshade (preview)</h2>
+  <p>Alongside the contour lines, Contournado makes shaded relief: light falling across the land from the northwest, as transparent tiles that lie over any map. Shadows are black and highlights white, each as strong as the slope; flat ground is fully clear, so the map underneath shows through unchanged. Each administrative district gets its own files, cut the same way as its contour lines, from zoom 1 to zoom 15 (about 3.5 meters a pixel at zoom 15). It is made from the same Mapterhorn elevation; in the United States the deepest zooms come from USGS 3D Elevation Program lidar.</p>
+  <div class="cards">
+    <div class="card"><h3>WebP tiles</h3><p><code>-hillshade.pmtiles</code>: lossless WebP with transparency, for MapLibre, QGIS and other current tools.</p></div>
+    <div class="card"><h3>PNG tiles</h3><p><code>-hillshade.mbtiles</code>: the same tiles as PNG, for offline phone apps and older tools.</p></div>
+    <div class="card"><h3>Manifest</h3><p><code>-hillshade.json</code>: sizes, checksums and how the shading was made, for each piece.</p></div>
+  </div>
+  <p>Districts are added as they are made: the Northeast first, then the rest of the United States, then Canada. Download them from the <a href="https://github.com/Contournado/contournado/releases/tag/us-hillshade-v1">United States hillshade release</a>; programs can read the list of pieces from <a href="https://github.com/Contournado/contournado/releases/download/us-hillshade-v1/us-hillshade.json">us-hillshade.json</a>. The hillshade is CC BY 4.0, like the contour lines.</p>
+
   <h2>Why it exists</h2>
   <p>Contour lines are one of the most useful things on a map for anyone on foot, on a trail, or planning where water runs and radio signals reach. Yet good ones are surprisingly hard to get:</p>
   <ul>
