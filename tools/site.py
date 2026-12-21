@@ -174,7 +174,7 @@ def main():
         n, total, made = summary(c)
         cards.append('<a class="card" href="country/%s/"><h3>%s</h3><p>%d %s · %s · updated %s</p></a>'
                      % (E(c["prefix"]), E(c["name"]), n, E(c.get("areas", "areas")), size(total), E(made)))
-    block = ('<!-- countries -->\n  <h2 id="download">Download</h2>\n  <p>Choose a country, then its state, province or territory. '
+    block = ('<!-- countries -->\n  <h2 id="download">Download</h2>\n  <p>Choose a country, then its administrative district. '
              'Programs can read the same from the catalog, <a href="https://github.com/%s/releases/download/catalog/countries.json">countries.json</a>, '
              'and each country\'s own list.</p>\n  <div class="cards">\n    %s\n  </div>\n  <!-- /countries -->' % (REPO, "\n    ".join(cards)))
     if "<!-- countries -->" in text:

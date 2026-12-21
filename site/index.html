@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contournado: free contour lines, starting with North America</title>
-<meta name="description" content="An expanding, free dataset of contour lines, starting with North America and growing outward, by state and province: vector tiles for web and phone maps, GeoPackages for GIS, and the elevation they were made from. CC BY 4.0.">
+<meta name="description" content="An expanding, free dataset of contour lines, starting with North America and growing outward, by administrative district (state, province, etc.): vector tiles for web and phone maps, GeoPackages for GIS, and the elevation they were made from. CC BY 4.0.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f6f1e9'/%3E%3Cg fill='none' stroke='%238a5a35' stroke-width='2'%3E%3Cpath d='M4 24c5-9 9-14 12-14s7 5 12 14'/%3E%3Cpath d='M9 24c3-5 5-8 7-8s4 3 7 8'/%3E%3C/g%3E%3C/svg%3E">
 <style>
   :root { --bg: #f6f1e9; --ink: #2b2620; --soft: #6b6157; --line: #d9cfc2; --brown: #8a5a35; --card: #fffdf9; }
@@ -43,27 +43,27 @@
     <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
     <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
   <h1>Contournado</h1>
-  <p class="tag">An expanding, free dataset of contour lines, starting with North America and growing outward. One state or province at a time, ready for any map: web, phone, GIS or print.</p>
+  <p class="tag">An expanding, free dataset of contour lines, starting with North America and growing outward. One administrative district (state, province, etc.) at a time, ready for any map: web, phone, GIS or print.</p>
   <a class="btn" href="#download">Download</a>
   <a class="btn alt" href="https://github.com/Contournado/contournado">How it's built</a>
 </header>
 <main>
   <!-- countries -->
   <h2 id="download">Download</h2>
-  <p>Choose a country, then its state, province or territory. Programs can read the same from the catalog, <a href="https://github.com/Contournado/contournado/releases/download/catalog/countries.json">countries.json</a>, and each country's own list.</p>
+  <p>Choose a country, then its administrative district. Programs can read the same from the catalog, <a href="https://github.com/Contournado/contournado/releases/download/catalog/countries.json">countries.json</a>, and each country's own list.</p>
   <div class="cards">
     <a class="card" href="country/ca/"><h3>Canada</h3><p>9 provinces and territories · 35.4 GB · updated 2026-12-11</p></a>
     <a class="card" href="country/us/"><h3>United States of America</h3><p>51 states and territories · 61.8 GB · updated 2026-12-11</p></a>
   </div>
   <!-- /countries -->
   <h2>What it is</h2>
-  <p>Contournado is an expanding dataset of contour lines: a line every 20 feet, every 100 feet marked as an index line. It starts with North America (the United States, made from the USGS 3D Elevation Program's terrain data, then Canada's provinces, from Natural Resources Canada and Copernicus data) and grows outward from there, region by region. Each state or province comes as ready-to-use files:</p>
+  <p>Contournado is an expanding dataset of contour lines: a line every 20 feet, every 100 feet marked as an index line. It starts with North America (the United States, made from the USGS 3D Elevation Program's terrain data, then Canada's provinces, from Natural Resources Canada and Copernicus data) and grows outward from there, region by region. Each administrative district comes as ready-to-use files:</p>
   <div class="cards">
     <div class="card"><h3>Vector tiles</h3><p><code>-contours.pmtiles</code>: for MapLibre and other web and phone maps. Lines stay sharp at any zoom and lie over any base map.</p></div>
-    <div class="card"><h3>GeoPackage</h3><p><code>-contours.gpkg.zip</code>: the same lines for QGIS, GDAL and other GIS tools, clipped to the state.</p></div>
+    <div class="card"><h3>GeoPackage</h3><p><code>-contours.gpkg.zip</code>: the same lines for QGIS, GDAL and other GIS tools, clipped to the district.</p></div>
     <div class="card"><h3>Elevation</h3><p><code>-elevation.pmtiles</code>: the terrain they were made from, for hillshading, 3D terrain or lines at your own spacing.</p></div>
   </div>
-  <p>The lines hold only their heights (in feet and meters), no names or labels, so they lie over OpenStreetMap, aerial imagery or nothing at all without repeating anything. Neighbouring states meet without seams: the tiles along a state line are the same in both states' files, so any set of states can be used together.</p>
+  <p>The lines hold only their heights (in feet and meters), no names or labels, so they lie over OpenStreetMap, aerial imagery or nothing at all without repeating anything. Neighboring districts meet without seams: the tiles along a shared border are the same in both districts' files, so any set of districts can be used together.</p>
 
   <h2>Why it exists</h2>
   <p>Contour lines are one of the most useful things on a map for anyone on foot, on a trail, or planning where water runs and radio signals reach. Yet good ones are surprisingly hard to get:</p>
@@ -97,7 +97,7 @@ map.addLayer({ id: 'contour-heights', type: 'symbol', source: 'contours', 'sourc
     <tr><td><code>ele_m</code></td><td>Height in meters, to a tenth</td></tr>
     <tr><td><code>idx</code></td><td>True on index lines, every 100 feet</td></tr>
   </table>
-  <p>In the vector tiles, 500 ft lines appear from zoom 9, 100 ft lines from zoom 11, and every line from zoom 13; the tiles go to zoom 14 and stay sharp beyond. Large states come in pieces: northern and southern California, western and eastern Montana, and three parts of Texas.</p>
+  <p>In the vector tiles, 500 ft lines appear from zoom 9, 100 ft lines from zoom 11, and every line from zoom 13; the tiles go to zoom 14 and stay sharp beyond. Large districts come in pieces: northern and southern California, western and eastern Montana, and three parts of Texas.</p>
 
   <h2>Thanks</h2>
   <p>Contournado stands on open work: <a href="https://mapterhorn.com/">Mapterhorn</a>'s terrain tiles, the <a href="https://www.usgs.gov/3d-elevation-program">USGS 3D Elevation Program</a>, the U.S. Census Bureau's state outlines, and the open-source <a href="https://github.com/felt/tippecanoe">tippecanoe</a>, <a href="https://github.com/protomaps/go-pmtiles">PMTiles</a> and <a href="https://gdal.org/">GDAL</a>.</p>
