@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Contournado: a project of Incognati</title>
+<meta name="description" content="Contournado is a project of Incognati, which makes useful tools for navigation through space, time, and what we know.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f6f1e9'/%3E%3Cg fill='none' stroke='%238a5a35' stroke-width='2'%3E%3Cpath d='M4 24c5-9 9-14 12-14s7 5 12 14'/%3E%3Cpath d='M9 24c3-5 5-8 7-8s4 3 7 8'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+  :root { --bg: #f6f1e9; --ink: #2b2620; --soft: #6b6157; --line: #d9cfc2; --brown: #8a5a35; --card: #fffdf9; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1c1915; --ink: #ece4d8; --soft: #a99d8f; --line: #3b342c; --brown: #d29b6b; --card: #24201b; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  header { padding: 4.5em 1.2em 3.5em; text-align: center; border-bottom: 1px solid var(--line); position: relative; overflow: hidden; }
+  header svg.bg { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.35; pointer-events: none; }
+  header > * { position: relative; }
+  h1 { font-size: 3em; margin: 0; letter-spacing: -0.02em; color: var(--brown); }
+  .tag { font-size: 1.25em; margin: 0.4em auto 1.4em; max-width: 34em; }
+  .btn { display: inline-block; padding: 0.65em 1.3em; border-radius: 8px; background: var(--brown); color: var(--bg); text-decoration: none; font-weight: 600; margin: 0.2em; }
+  .btn.alt { background: transparent; color: var(--brown); border: 1.5px solid var(--brown); }
+  main { max-width: 52em; margin: 0 auto; padding: 1em 1.2em 4em; }
+  h2 { margin-top: 2.2em; font-size: 1.45em; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(14em, 1fr)); gap: 1em; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1em 1.1em; }
+  .card h3 { margin: 0 0 0.3em; font-size: 1.05em; }
+  .card p { margin: 0; color: var(--soft); font-size: 0.95em; }
+  a.card { display: block; text-decoration: none; color: inherit; } a.card h3 { color: var(--brown); } a.card:hover { border-color: var(--brown); }
+  code { font-size: 0.9em; background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 0.05em 0.3em; }
+  pre { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1em; overflow-x: auto; font-size: 0.85em; line-height: 1.45; }
+  pre code { border: 0; padding: 0; background: none; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.95em; }
+  td, th { text-align: left; padding: 0.45em 0.6em; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .credit { background: var(--card); border-left: 4px solid var(--brown); padding: 0.8em 1em; border-radius: 0 8px 8px 0; }
+  a { color: var(--brown); }
+  footer { border-top: 1px solid var(--line); text-align: center; color: var(--soft); font-size: 0.9em; padding: 2em 1em; }
+</style>
+</head>
+<body>
+<header style="padding: 2.5em 1.2em 2em;">
+  <h1>About</h1>
+  <p class="tag"><a href="../">Contournado</a> is a project of <strong>Incognati</strong>.</p>
+</header>
+<main>
+  <p>Incognati makes useful tools for navigation, through space, time, and what we know. Some help you find your way across the land: contour lines, shaded relief, and radios that keep people in touch where there's no cell signal. Others help you find your way through ideas. And some turn the instrument around, toward how we think. They're tools for metacognition: noticing what we assume, how sure we really are, and when to look again. All of them start from the same questions: where am I, and how do I know?</p>
+  <p>The tools share a few habits:</p>
+  <ul>
+    <li><strong>Free to use.</strong> Data and code are openly licensed.</li>
+    <li><strong>Built to work offline.</strong> On your own device, with no account and no connection needed once you have them.</li>
+    <li><strong>Open about their sources.</strong> Every dataset says where it came from, and every guide shows its working.</li>
+    <li><strong>Made to be built on.</strong> Standard formats, so other projects can use them.</li>
+  </ul>
+  <h2>The projects</h2>
+  <div class="cards">
+    <a class="card" href="https://contournado.com/"><h3>Contournado</h3><p>Free contour lines and hillshade, by administrative district.</p></a>
+    <a class="card" href="https://counterbind.com/"><h3>Counterbind</h3><p>An off-grid mesh radio messaging server.</p></a>
+    <a class="card" href="https://jinxmesh.com/"><h3>JinxMesh</h3><p>Keyboard-first firmware for mesh radio handhelds.</p></a>
+    <a class="card" href="https://incognati.com/"><h3>Incognati</h3><p>Navigation instruments for ideas.</p></a>
+  </div>
+</main>
+<footer>
+  <p>Contournado is free. If it helps you, you can support it:</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img height="36" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Support this project at ko-fi.com"></a></p>
+  <p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="https://github.com/Contournado/contournado">GitHub</a></p>
+</footer>
+</body>
+</html>
