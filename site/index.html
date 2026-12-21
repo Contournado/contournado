@@ -82,7 +82,7 @@
     <li>Complete commercial sets cost money and can't be shared.</li>
     <li>Scanned topo maps go blurry when you zoom in.</li>
   </ul>
-  <p>Contournado fills that gap: complete, free, downloadable, made to work offline and to be built into other projects. It was made for <a href="https://meshfu.com">MeshFu</a>, an off-grid mesh radio messaging server, whose maps need to work with no internet, and is published on its own so anyone can use it.</p>
+  <p>Contournado fills that gap: complete, free, downloadable, made to work offline and to be built into other projects. It was made for <a href="https://counterbind.com/">Counterbind</a>, an off-grid mesh radio messaging server, whose maps need to work with no internet, and is published on its own so anyone can use it.</p>
 
   <h2>Free to use, with credit</h2>
   <p>The contour lines are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 (CC BY 4.0)</a>. Use them for anything, commercial products and closed apps included, changed or as they are, as long as you give credit, for example:</p>
@@ -99,7 +99,7 @@ map.addLayer({ id: 'contour-heights', type: 'symbol', source: 'contours', 'sourc
   filter: ['get', 'idx'], minzoom: 13,
   layout: { 'symbol-placement': 'line', 'text-field': ['to-string', ['get', 'ele']], 'text-size': 10 },
   paint: { 'text-color': '#8a6a50', 'text-halo-color': '#fff', 'text-halo-width': 1.2 } })</code></pre>
-  <p>In QGIS, unzip the GeoPackage and drag it in. In <a href="https://meshfu.com">MeshFu</a>, turn on the Contour lines plugin and download the datasets you need.</p>
+  <p>In QGIS, unzip the GeoPackage and drag it in. In <a href="https://counterbind.com/">Counterbind</a>, turn on the Contour lines plugin and download the datasets you need.</p>
   <table>
     <tr><th>Field</th><th>Meaning</th></tr>
     <tr><td><code>ele</code></td><td>Height in feet (a multiple of 20)</td></tr>

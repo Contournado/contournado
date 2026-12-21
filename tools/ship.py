@@ -19,7 +19,7 @@ SHA-256. Only when every file checks:
     pushed, nothing else.
 
 Anything that fails leaves the files where they are. The first release, us-v1 (once v1), also holds states.json, the
-list MeshFu 0.99.1.1 and older read through releases/latest; it is frozen and not changed here.
+list Counterbind (then named MeshFu) 0.99.1.1 and older read through releases/latest; it is frozen and not changed here.
 Needs the GitHub CLI (gh), signed in with the right to write to REPO.
 """
 import glob, hashlib, json, os, shutil, subprocess, sys, tempfile, time
@@ -68,7 +68,7 @@ def assets(tag):
 
 
 def release(tag, title, notes):
-    """Make the release if it is missing. Never marked latest: us-v1 stays latest for MeshFu 0.99.1.1's states.json."""
+    """Make the release if it is missing. Never marked latest: us-v1 stays latest for Counterbind (then named MeshFu) 0.99.1.1's states.json."""
     if assets(tag) is None:
         say("making the release", tag)
         gh("release", "create", tag, "--repo", REPO, "--title", title, "--notes", notes, "--latest=false")
