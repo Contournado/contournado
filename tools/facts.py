@@ -2,7 +2,7 @@
 """The statistics on a district's web page, and its map. Inside the tools image (docker/Dockerfile):
 
     facts.py ways us [vt,nh]     roads, trails, tracks, streams, railways, and named peaks, from OpenStreetMap
-    facts.py terrain us-vt ...   highest, lowest, and mean elevation of a part, and its peaks' heights, from the
+    facts.py terrain us-vt ...   highest, lowest, and mean elevation of a part, and its highest places, from the
                                  elevation file of the part (out/<part>/ or its release)
     facts.py area us [vt,nh]     everything together: country/<cc>/facts/<code>.json and site/img/map/<code>.jpg
 
@@ -14,7 +14,7 @@
 What is taken from Wikidata is checked against the map: a capital must lie in the district, and the highest and the
 lowest point must agree with the measured elevation; what does not agree is left out.
 """
-import glob, json, math, os, re, subprocess, sys, time, unicodedata, urllib.parse
+import csv, glob, io, json, math, os, re, subprocess, sys, time, unicodedata, urllib.parse, zipfile
 from concurrent.futures import ProcessPoolExecutor
 from io import BytesIO
 
@@ -31,6 +31,7 @@ SPARQL = "https://query.wikidata.org/sparql"
 SUBDIVISIONS = "https://www.geoboundaries.org/api/current/gbOpen/%s/ADM2/"
 RELEASE = "https://github.com/Contournado/contournado/releases/download/%s/%s"
 WAYS = ("roads", "trails", "tracks", "streams", "rail")
+TOPS = 6000                # of the highest squares of a part, how many are kept to find the summits in
 AGREE = 15                 # meters a height may differ from the measured one, and 1.5% more
 
 
@@ -137,7 +138,7 @@ _open = {}
 
 
 def tile_stats(args):
-    path, x, y, wkb, peaks = args
+    path, x, y, wkb = args
     if path not in _open:
         _open.clear()
         _open[path] = B.PMTiles(path)
@@ -162,27 +163,30 @@ def tile_stats(args):
     else:
         inside = np.ones(a.shape, bool)
     at = lambda i: [round(w + (i % n + 0.5) * (e - w) / n, 5), round(nn + (i // n + 0.5) * (s - nn) / n, 5)]
-    tops = []
-    for lon, lat, name, ele in peaks:
-        i, j = int((lon - w) / (e - w) * n), int((nn - lat) / (nn - s) * n)
-        tops.append([round(float(a[max(0, j - 3):j + 4, max(0, i - 3):i + 4].max()), 1), lon, lat, name, ele])
     if not inside.any():
-        return None, tops
+        return None
     # a pixel standing alone more than 30 m over or under all its neighbors is an error in the source, not ground
     p = np.pad(a, 1, mode="edge")
     around = np.stack([p[1 + dy:n + 1 + dy, 1 + dx:n + 1 + dx] for dy in (-1, 0, 1) for dx in (-1, 0, 1) if dx or dy])
     good = inside & (a < around.max(0) + 30) & (a > around.min(0) - 30)
     if not good.any():
-        return None, tops
+        return None
     hi = np.where(good, a, -1e9)
     # how much ground there is at each half meter, from the lowest up: the lowest ground is read from it, see lowest()
     km2 = (40075.0167 * math.cos(math.radians((s + nn) / 2)) / (1 << B.DEM) / n) ** 2
     v, count = np.unique(np.floor(a[good] * 2).astype(np.int32), return_counts=True)
     enough = int(np.searchsorted(np.cumsum(count) * km2, 3)) + 1
     low = [[int(k), round(float(c) * km2, 5)] for k, c in zip(v[:enough], count[:enough])]
+    # the highest place in each square of 16 x 16 pixels (about 200 m)
+    q = n // 16
+    sq = hi[:q * 16, :q * 16].reshape(q, 16, q, 16).transpose(0, 2, 1, 3).reshape(q * q, 256)
+    k = sq.argmax(1)
+    r, c = np.arange(q * q) // q * 16 + k // 16, np.arange(q * q) % q * 16 + k % 16
+    tops = np.stack([sq.max(1), w + (c + 0.5) * (e - w) / n, nn + (r + 0.5) * (s - nn) / n], 1)
+    tops = tops[tops[:, 0] > -1e8]
     area = math.cos(math.radians((s + nn) / 2)) ** 2
     return ([round(float(hi.max()), 2)] + at(int(hi.argmax())), low,
-            float(a[good].sum(dtype=np.float64)) * area, int(good.sum()) * area), tops
+            float(a[good].sum(dtype=np.float64)) * area, int(good.sum()) * area, tops)
 
 
 def terrain(part):
@@ -198,9 +202,6 @@ def terrain(part):
         path = got = cache("tmp", name)
         subprocess.run(["curl", "-sfL", "--retry", "5", "-A", "map-tools/1.0", "-o", path, RELEASE % (B.country(code)["release"], name)], check=True)
     geom = dict((p, g) for p, _, g in B.pieces(code, *B.outline(code)))[part]
-    peaks = {}
-    for p in (load(cache("ways", code + ".json")) or {"peaks": []})["peaks"]:
-        peaks.setdefault(B.lonlat_to_tile(B.DEM, p[0], p[1]), []).append(p)
     jobs = []
 
     def down(g, z, x, y):
@@ -213,24 +214,26 @@ def terrain(part):
             if g is not None and g.IsEmpty():
                 return
         if z == B.DEM:
-            jobs.append((path, x, y, bytes(g.ExportToWkb()) if g is not None else None, peaks.get((x, y), [])))
+            jobs.append((path, x, y, bytes(g.ExportToWkb()) if g is not None else None))
             return
         for d in range(4):
             down(g, z + 1, 2 * x + d % 2, 2 * y + d // 2)
     for x, y in sorted(B.tiles_touching(geom, 6)):
         down(geom, 6, x, y)
-    hi, low, total, area, tops = [-1e9], {}, 0, 0, []
+    hi, low, total, area, tops = [-1e9], {}, 0, 0, np.zeros((0, 3))
     with ProcessPoolExecutor(B.WORKERS) as pool:
         for r in pool.map(tile_stats, jobs, chunksize=16):
             if r is None:
                 continue
-            tops += r[1]
-            if r[0]:
-                hi, total, area = max(hi, r[0][0]), total + r[0][2], area + r[0][3]
-                for k, km2 in r[0][1]:
-                    low[k] = low.get(k, 0) + km2
-    tops.sort(key=lambda t: -t[0])
-    save(done, {"high": hi, "low": sorted([k, round(v, 5)] for k, v in low.items())[:4000], "sum": total, "weight": area, "peaks": tops[:60]})
+            hi, total, area = max(hi, r[0]), total + r[2], area + r[3]
+            for k, km2 in r[1]:
+                low[k] = low.get(k, 0) + km2
+            tops = np.concatenate([tops, r[4]])
+            if len(tops) > 60000:
+                tops = tops[np.argsort(-tops[:, 0], kind="stable")[:TOPS]]
+    tops = tops[np.argsort(-tops[:, 0], kind="stable")[:TOPS]]
+    save(done, {"high": hi, "low": sorted([k, round(v, 5)] for k, v in low.items())[:4000], "sum": total, "weight": area,
+                "tops": [[round(float(h), 1), round(float(a), 5), round(float(b), 5)] for h, a, b in tops]})
     if got:
         os.remove(got)
     B.say("terrain", part, len(jobs), "tiles, %.0f s" % (time.time() - t0))
@@ -368,6 +371,73 @@ def subdivisions(cc, c, geoms):
     return {k: [[kind, sorted(set(v), key=str.lower)]] for k, v in out.items() if len(set(v)) > 1}
 
 
+def town(name):
+    """A Census Bureau name without its kind: "Victory town" is Victory."""
+    name = re.sub(r" \(balance\)$", "", name)
+    return re.sub(r" (city and borough|unified government|consolidated government|metropolitan government|metro government|urban county|charter township|city|town|village|borough|township|municipality|plantation|corporation|comunidad|zona urbana)$", "", name)
+
+
+# the states whose towns or townships are municipalities (elsewhere a township is a part of a county)
+TOWN_STATES = {"CT", "ME", "MA", "MI", "MN", "NH", "NJ", "NY", "PA", "RI", "VT", "WI"}
+# Statistics Canada's kinds of census subdivision that are not municipalities: reserves, treaty lands, and land without a municipality
+NOT_TOWNS = {"IRI", "S-É", "SÉ", "IGD", "TC", "TK", "TI", "TAL", "NL", "TWL", "NO", "SNO", "SC", "RDA", "RG", "SET", "SM-", "FD", "IM"}
+
+
+def municipalities(cc):
+    """{code: {"population", "year", "towns": [(people, name, [lon, lat])]}}, from the national statistics office; towns
+    from the smallest, none empty. Only for countries whose office lists every municipality."""
+    path = cache("towns", cc + ".json")
+    out = load(path)
+    if out is not None:
+        return out
+    out = {}
+    if cc == "us":
+        census = "https://www2.census.gov/"
+        year = 2025
+        est = B.fetch(census + "programs-surveys/popest/datasets/2020-%d/cities/totals/sub-est%d.csv" % (year, year), cache("census", "sub-est.csv"))
+        where, usps = {}, {}
+        for k in ("place", "cousubs"):
+            z = zipfile.ZipFile(B.fetch(census + "geo/docs/maps-data/data/gazetteer/%d_Gazetteer/%d_Gaz_%s_national.zip" % (year, year, k), cache("census", k + ".zip")))
+            for r in csv.DictReader(io.TextIOWrapper(z.open(z.namelist()[0]), "utf-8-sig"), delimiter="|"):
+                r = {a.strip(): (b or "").strip() for a, b in r.items() if a}
+                where[r["GEOID"]] = [float(r["INTPTLONG"]), float(r["INTPTLAT"])]
+                usps[r["GEOID"][:2]] = r["USPS"]
+        for r in csv.DictReader(open(est, encoding="latin-1")):
+            st = usps[r["STATE"]]
+            o = out.setdefault("us-" + st.lower(), {"year": year, "towns": []})
+            n = int(r["POPESTIMATE%d" % year])
+            if r["SUMLEV"] == "040":
+                o["population"] = n
+            if r["FUNCSTAT"] != "A" or n < 1 or not (r["SUMLEV"] == "162" or r["SUMLEV"] == "061" and st in TOWN_STATES):
+                continue
+            at = where.get(r["STATE"] + r["PLACE"] if r["SUMLEV"] == "162" else r["STATE"] + r["COUNTY"] + r["COUSUB"])
+            if at:
+                o["towns"].append((n, town(r["NAME"]), at))
+    elif cc == "ca":
+        z = zipfile.ZipFile(B.fetch("https://www150.statcan.gc.ca/n1/tbl/csv/98100002-eng.zip", cache("statcan", "pop.zip")))
+        people = {}
+        for r in csv.DictReader(io.TextIOWrapper(z.open("98100002.csv"), "utf-8-sig")):
+            v = next(v for k, v in r.items() if "Population, 2021" in k)
+            people[r["DGUID"]] = int(v) if v.isdigit() else 0
+        shp = B.fetch("https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lcsd000b21a_e.zip", cache("statcan", "csd.zip"))
+        ds = ogr.Open("/vsizip/" + shp)
+        lyr = ds.GetLayer(0)
+        to = osr.CoordinateTransformation(lyr.GetSpatialRef(), srs())
+        sgc = {"10": "nl", "11": "pe", "12": "ns", "13": "nb", "24": "qc", "35": "on", "46": "mb", "47": "sk", "48": "ab", "59": "bc", "60": "yt", "61": "nt", "62": "nu"}
+        for f in lyr:
+            code, n = "ca-" + sgc[f.GetField("PRUID")], people.get(f.GetField("DGUID"), 0)
+            o = out.setdefault(code, {"year": 2021, "towns": [], "population": people.get("2021A0002" + f.GetField("PRUID"), 0)})
+            if n > 0 and f.GetField("CSDTYPE") not in NOT_TOWNS:
+                g = f.GetGeometryRef()
+                p = (g if g.IsValid() else g.MakeValid()).PointOnSurface()
+                p.Transform(to)
+                o["towns"].append((n, f.GetField("CSDNAME"), [round(p.GetX(), 5), round(p.GetY(), 5)]))
+    for o in out.values():
+        o["towns"].sort(key=lambda t: (t[0], t[1]))
+    save(path, out)
+    return out
+
+
 def simple(cc):
     """The simplified outlines of a country: [(code, name, geometry)], kept as a file."""
     path = cache("simple", cc + ".json")
@@ -418,8 +488,8 @@ SHADES = ((0, (222, 229, 205)), (0.18, (236, 232, 205)), (0.4, (232, 214, 178)),
 PAPER, INK, BROWN = (246, 241, 233), (58, 48, 40), (122, 74, 36)
 
 
-def draw_map(code, geom, stats, capital, imperial):
-    """site/img/map/<code>.jpg, 1200 x 630: the district's relief with contour lines, its capital, and its highest point."""
+def draw_map(code, geom, hi, lo, places, imperial):
+    """site/img/map/<code>.jpg, 1200 x 630: the district's relief with contour lines, and places: [(what, name, (lon, lat))]."""
     W, H, SS = 1200, 630, 2
     w, e, s, n = geom.GetEnvelope()
     if e - w > 180:                              # across the 180th meridian: the larger side of it
@@ -472,7 +542,6 @@ def draw_map(code, geom, stats, capital, imperial):
                 walk(g.GetGeometryRef(i))
     walk(geom)
     m = np.asarray(mask) > 127
-    lo, hi = stats["low"][0], stats["high"][0]
     t = np.clip((ele - lo) / max(hi - lo, 1), 0, 1) ** 0.75
     rgb = np.stack([np.interp(t, [x[0] for x in SHADES], [x[1][i] for x in SHADES]) for i in range(3)], -1)
     # shade from the northwest, stronger where the land is flat so that it still shows
@@ -500,13 +569,23 @@ def draw_map(code, geom, stats, capital, imperial):
     font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 20 * SS)
     small = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 14 * SS)
     note = "contournado.com · lines every %s %s" % (format(step, ","), "ft" if imperial else "m")
+    have = " ".join(what for what, _, _ in places)
+    missing = [w for w in ("capital", "largest municipality", "smallest municipality") if w not in have and "only" not in have]
+    for i, w in enumerate(reversed(missing)):
+        draw.text((14 * SS, H * SS - (12 + 20 * i) * SS), "%s: information not available" % (w[:1].upper() + w[1:]), font=small, fill=INK, anchor="ls", stroke_width=2 * SS, stroke_fill=PAPER)
     draw.text((W * SS - 14 * SS, H * SS - 12 * SS), note, font=small, fill=INK, anchor="rs", stroke_width=2 * SS, stroke_fill=PAPER)
     covered = np.pad(m.astype(np.int32).cumsum(0).cumsum(1), ((1, 0), (1, 0)))
-    places = [(capital[0], capital[1])] if capital else []
-    if stats.get("high_name"):
-        places.append((stats["high_name"], stats["high"][1:]))
+    # one place can be two things: Boston is a capital and the largest
+    merged = []
+    for what, name, at in places:
+        same = next((q for q in merged if q[1] and plain(q[1]) == plain(name) and math.hypot(q[2][0] - at[0], q[2][1] - at[1]) < 0.3), None)
+        if same:
+            same[0].append(what)
+        else:
+            merged.append(([what], name, at))
+    places = [((name or "Highest point", " and ".join(what) if name else ""), at) for what, name, at in merged]
     dots = [((X(at[0]) - ox) * scale * SS, (Y(at[1]) - oy) * scale * SS) for _, at in places]
-    taken = [(W * SS - 30 * SS - draw.textlength(note, font=small), H * SS - 40 * SS, W * SS, H * SS)]
+    taken = [(W * SS - 30 * SS - draw.textlength(note, font=small), H * SS - 40 * SS, W * SS, H * SS)] + ([(0, H * SS - (22 + 20 * len(missing)) * SS, 420 * SS, H * SS)] if missing else [])
     arrows = []
 
     def crosses(a, b):
@@ -514,7 +593,8 @@ def draw_map(code, geom, stats, capital, imperial):
         return side(*a, b[0]) * side(*a, b[1]) < 0 and side(*b, a[0]) * side(*b, a[1]) < 0
 
     for (text, _), (x, y) in zip(places, dots):
-        tw, th, gap = draw.textlength(text, font=font), 26 * SS, 14 * SS
+        name, what = text
+        tw, th, gap = max(draw.textlength(name, font=font), draw.textlength(what, font=small)), (44 if what else 26) * SS, 12 * SS
         best = None
         for ly in range(12 * SS, int(H * SS - th - 12 * SS), 14 * SS):
             for lx in range(14 * SS, int(W * SS - tw - 14 * SS), 14 * SS):
@@ -526,7 +606,7 @@ def draw_map(code, geom, stats, capital, imperial):
                 a0, b0, a1, b1 = (int(max(0, v)) for v in box)
                 a1, b1 = min(a1, W * SS), min(b1, H * SS)
                 over = (covered[b1, a1] - covered[b0, a1] - covered[b1, a0] + covered[b0, a0]) / ((a1 - a0) * (b1 - b0))
-                start = (lx - 8 * SS if x < lx else lx + tw + 8 * SS if x > lx + tw else x, ly + th / 2 if x < lx or x > lx + tw else ly + th + 4 * SS if y > ly else ly - 4 * SS)
+                start = (lx - 8 * SS if x < lx else lx + tw + 8 * SS if x > lx + tw else x, ly + 13 * SS if x < lx or x > lx + tw else ly + th + 4 * SS if y > ly else ly - 4 * SS)
                 far = math.hypot(start[0] - x, start[1] - y)
                 if far < 45 * SS or any(crosses((start, (x, y)), o) for o in arrows):
                     continue
@@ -545,7 +625,9 @@ def draw_map(code, geom, stats, capital, imperial):
             draw.line([start, back], fill=PAPER, width=5 * SS)
             draw.polygon(head, fill=INK, outline=PAPER, width=SS)
             draw.line([start, back], fill=INK, width=2 * SS)
-            draw.text((lx, ly), text, font=font, fill=INK, stroke_width=2 * SS, stroke_fill=PAPER)
+            # the lines of a name to the left of its dot end at the arrow
+            for t, fnt, dy in ((name, font, 0), (what, small, 25 * SS)):
+                draw.text((lx + tw - draw.textlength(t, font=fnt) if x > lx + tw else lx, ly + dy), t, font=fnt, fill=INK, stroke_width=2 * SS, stroke_fill=PAPER)
         r = 5.5 * SS
         draw.ellipse((x - r - 2 * SS, y - r - 2 * SS, x + r + 2 * SS, y + r + 2 * SS), fill=PAPER)
         draw.ellipse((x - r, y - r, x + r, y + r), fill=INK)
@@ -555,6 +637,28 @@ def draw_map(code, geom, stats, capital, imperial):
 
 
 # ---------- everything together ----------
+
+def meters(a, b):
+    return math.hypot((a[0] - b[0]) * math.cos(math.radians(a[1])), a[1] - b[1]) * 111195
+
+
+def summits(parts, peaks, many=10, apart=1000):
+    """The highest points, none with higher ground of the district within a kilometer, each with the name of the peak that
+    OpenStreetMap has there, if any."""
+    tops = np.array(sorted((t for p in parts for t in p["tops"]), key=lambda t: -t[0]))
+    # below the height where a part's list ends, higher ground could be missing from it
+    end = max((p["tops"][-1][0] for p in parts if len(p["tops"]) >= TOPS), default=-1e9)
+    out = []
+    for i, (h, lon, lat) in enumerate(tops):
+        if h < end or len(out) == many:
+            break
+        d = np.hypot((tops[:i, 1] - lon) * math.cos(math.radians(lat)), tops[:i, 2] - lat) * 111195
+        if (d < apart).any():
+            continue
+        near = min(((meters((lon, lat), p), p[2]) for p in peaks if abs(p[1] - lat) < 0.005), default=(1e9, None))
+        out.append({"name": near[1] if near[0] < 400 else None, "m": float(h), "at": [float(lon), float(lat)]})
+    return out
+
 
 def lowest(parts, km2, named):
     """The height of the lowest ground: the first height with some ground at it or under it. A hole in the source (a lake
@@ -584,6 +688,7 @@ def area(cc, only):
     codes = codes_of(cc, only)
     wiki = wikidata(cc)
     subs = subdivisions(cc, c, {k: g for k, _, g in simple(cc)})
+    offices = municipalities(cc)
     left = []
     for code in codes:
         geom, name = B.outline(code)
@@ -615,17 +720,20 @@ def area(cc, only):
         if pops and pops[-1][1] > 0:
             f["population"], f["population_year"] = pops[-1][1], pops[-1][0][:4]
             f["density_km2"] = round(pops[-1][1] / km2, 2)
+        office = offices.get(code) or {}
+        if office.get("population"):
+            f["population"], f["population_year"] = office["population"], str(office["year"])
+            f["density_km2"] = round(office["population"] / km2, 2)
+        towns = office.get("towns", [])
+        if towns:
+            least = [t for t in towns if t[0] == towns[0][0]]
+            f["towns"] = {"count": len(towns), "year": office["year"], "largest": towns[-1], "smallest": least[0], "as_small": [t[1] for t in least[1:]]}
         if subs.get(code):
             f["subdivisions"] = subs[code]
         hi = max(x["high"] for x in t)
         lo = [lowest(t, km2, o.get("low", ()))]
         f["mean_m"] = round(sum(x["sum"] for x in t) / sum(x["weight"] for x in t), 1)
-        # the peaks inside the district, by measured height; one named twice is kept once
-        peaks, seen = [], set()
-        for p in sorted((p for x in t for p in x["peaks"]), key=lambda p: -p[0]):
-            if p[3].lower() not in seen and p[0] <= hi[0] + AGREE:
-                seen.add(p[3].lower())
-                peaks.append({"name": p[3], "m": p[0], "at": [round(p[1], 5), round(p[2], 5)]})
+        tops = summits(t, osm["peaks"] if osm else [])
         for key, v in (("high", hi), ("low", lo)):
             named = [x for x in o.get(key, ()) if agrees(x[1], v[0]) or (key == "low" and x[1] in (None, 0) and -25 < v[0] < 5 and re.search(r"Ocean|Sea|Gulf|Bay|Sound|Channel|Strait", x[0]))]
             d = {"m": round(v[0], 1)}
@@ -636,19 +744,28 @@ def area(cc, only):
                 d["name"] = named[0][0]
                 d["m"] = named[0][1] if named[0][1] is not None else 0
                 d["from"] = "wikidata"
-            elif key == "high" and peaks and peaks[0]["m"] >= v[0] - 3 and math.hypot((peaks[0]["at"][0] - v[1]) * math.cos(math.radians(v[2])), peaks[0]["at"][1] - v[2]) < 0.01:
-                d["name"] = peaks[0]["name"]
+            elif key == "high" and tops and tops[0]["name"]:
+                d["name"] = tops[0]["name"]
             f[key] = d
         if osm:
             f["km"], f["osm_date"], f["named_peaks"] = osm["km"], osm["date"], len({p[2].lower() for p in osm["peaks"]})
-        f["peaks"] = peaks[:10]
+        if tops and f["high"].get("name"):
+            tops[0]["name"], tops[0]["m"] = f["high"]["name"], f["high"]["m"]
+        f["summits"] = tops
         w, e, s, n = geom.GetEnvelope()
         mid = (s + n) / 2
         if e - w < 180:
             f["extent_km"] = [round((n - s) * 111.2, 1), round((e - w) * 111.32 * math.cos(math.radians(mid)), 1)]
         f["bounds"] = [round(v, 4) for v in (w, s, e, n)]
         f["neighbors"] = neighbors(cc, code, geom.Simplify(0.005).Buffer(0))
-        draw_map(code, geom, {"high": hi, "low": lo, "high_name": f["high"].get("name")}, caps[0] if "capital" in f else None, not c.get("interval_m") and cc == "us")
+        places = [("capital", *caps[0])] if "capital" in f else []
+        if "towns" in f:
+            t = f["towns"]
+            places.append(("largest municipality" if t["count"] > 1 else "only municipality", t["largest"][1], t["largest"][2]))
+            if t["count"] > 1:
+                places.append(("smallest municipality", t["smallest"][1], t["smallest"][2]))
+        places.append(("highest point", f["high"].get("name") or "", hi[1:]))
+        draw_map(code, geom, hi[0], lo[0], places, not c.get("interval_m") and cc == "us")
         sample(cc, c, code, geom, pieces, f, caps[0] if "capital" in f else None)
         save(os.path.join(B.COUNTRIES, cc, "facts", code + ".json"), f, indent=1)
         B.say("area", code, name)
@@ -659,7 +776,7 @@ def area(cc, only):
 def sample(cc, c, code, geom, parts, f, capital):
     """site/data/<code>.pmtiles: the released contour tiles of a small place, for the live map: around the highest point,
     or, when that is on the border, the highest named peak or the capital that is not."""
-    spots = [(f["high"].get("name"), f["high"]["at"])] + [(p["name"], p["at"]) for p in f["peaks"]] + ([capital] if capital else [])
+    spots = [(f["high"].get("name"), f["high"]["at"])] + [(p["name"], p["at"]) for p in f["summits"]] + ([capital] if capital else [])
     clear = [x for x in spots if geom.Contains(B.box_geom(x[1][0] - 0.06, x[1][1] - 0.045, x[1][0] + 0.06, x[1][1] + 0.045))]
     name, (lon, lat) = (clear or spots)[0]
     pt = ogr.Geometry(ogr.wkbPoint)

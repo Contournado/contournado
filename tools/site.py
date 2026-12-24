@@ -308,36 +308,67 @@ SINGULAR = {"counties": "county", "parishes": "parish", "municipios": "municipio
             "municipalities": "municipality", "independent cities": "independent city", "planning regions": "planning region", "census divisions": "census division"}
 
 
-def fact_rows(f):
+NONE = "Information not available"
+
+
+def references(f, c):
+    """[(key, HTML)]: where the figures of a district come from, in the order they are numbered."""
+    cc, o = c["prefix"], c.get("outline", {}).get("credit", {})
+    a = lambda url, text: '<a href="%s" rel="noopener">%s</a>' % (E(url), E(text))
+    geob = "https://www.geoboundaries.org/"
+    out = [("wikidata", "Wikidata, %s. CC0." % a("https://www.wikidata.org/wiki/" + f["wikidata"], "%s (%s)" % (f["name"], f["wikidata"])))] if f.get("wikidata") else []
+    if f.get("towns") or cc in ("us", "ca"):
+        out.append(("people", {"us": "U.S. Census Bureau, %s. Public domain." % a("https://www.census.gov/programs-surveys/popest.html", "Population Estimates Program, July 1, 2025"),
+                               "ca": "Statistics Canada, %s. Statistics Canada Open Licence." % a("https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000201", "2021 Census of Population, table 98-10-0002-01")}.get(cc, "")))
+    out.append(("outline", "U.S. Census Bureau, %s. Public domain." % a("https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html", "Cartographic Boundary Files, 2024") if cc == "us"
+                else "%s. %s." % (a(o.get("url") or geob, o.get("name", "geoBoundaries").rstrip(".")), E(str(o.get("license", "")).rstrip(".")))))
+    if cc != "us" and f.get("subdivisions"):
+        out.append(("subs", "geoBoundaries, %s." % a(geob, "second-level divisions (ADM2)")))
+    out.append(("height", "Measured from the elevation data in this download: %s." % a("https://mapterhorn.com/attribution", "Mapterhorn and its sources")))
+    if f.get("km"):
+        out.append(("osm", "© %s, data of %s. Open Database License." % (a("https://www.openstreetmap.org/copyright", "OpenStreetMap contributors"), E(f["osm_date"]))))
+    return [x for x in out if x[1]]
+
+
+def fact_rows(f, c):
+    number = {k: i for i, (k, _) in enumerate(references(f, c), 1)}
     rows = []
-    add = lambda a, b: rows.append('<tr><th scope="row">%s</th><td>%s</td></tr>' % (a, b))
-    if f.get("capital"):
-        add("Capital" if len(f["capital"]) == 1 else "Capitals", E(words(f["capital"])))
-    for kind, names in f.get("subdivisions", []):
-        add("Subdivisions" if kind == f["subdivisions"][0][0] else "", "%s %s" % (num(len(names)), E(SINGULAR.get(kind, kind) if len(names) == 1 else kind)))
-    if f.get("population"):
-        year = " (%s)" % f["population_year"] if f.get("population_year") else ""
-        add("Population", num(f["population"]) + year)
-        d = f["density_km2"]
-        add("Population density", two(few(d * KM2) + " per sq mi", few(d) + " per km²"))
-    add("Land area" if "land_km2" in f else "Area", square(f["area_km2"]))
+
+    def add(label, value, *keys):
+        marks = "".join('<sup><a href="#ref-%d">[%d]</a></sup>' % (number[k], number[k]) for k in keys if k in number) if value else ""
+        rows.append('<tr><th scope="row">%s</th><td>%s%s</td></tr>' % (label, value or '<span class="none">%s</span>' % NONE, marks))
+
+    caps, t, k = f.get("capital"), f.get("towns"), f.get("km") or {}
+    add("Capital" if not caps or len(caps) == 1 else "Capitals", E(words(caps)) if caps else "", "wikidata")
+    add("Subdivisions", E(words(["%s %s" % (num(len(n)), SINGULAR.get(kind, kind) if len(n) == 1 else kind) for kind, n in f["subdivisions"]])) if f.get("subdivisions") else "",
+        "outline" if c["prefix"] == "us" else "subs")
+    office = "people" if "people" in number else "wikidata"
+    add("Municipalities", num(t["count"]) if t else "", office)
+    add("Largest municipality", "%s, %s people" % (E(t["largest"][1]), num(t["largest"][0])) if t else "", office)
+    if t and t["count"] > 1:
+        more = t.get("as_small", [])
+        people = "%s %s" % (num(t["smallest"][0]), "person" if t["smallest"][0] == 1 else "people")
+        add("Smallest municipality" if not more else "Smallest municipalities",
+            E(words([t["smallest"][1]] + more)) + ", " + people + (" each" if more else "") if len(more) < 4 else "%d with %s each" % (len(more) + 1, people), office)
+    elif not t:
+        add("Smallest municipality", "")
+    add("Population", num(f["population"]) + (" (%s)" % f["population_year"] if f.get("population_year") else "") if f.get("population") else "", office)
+    d = f.get("density_km2")
+    add("Population density", two(few(d * KM2) + " per sq mi", few(d) + " per km²") if d else "", office, "outline")
+    add("Land area" if "land_km2" in f else "Area", square(f["area_km2"]), "outline")
     if f.get("water_km2"):
-        add("Water area", square(f["water_km2"]))
+        add("Water area", square(f["water_km2"]), "outline")
     for key, label in (("high", "Highest point"), ("low", "Lowest point")):
         d = f[key]
-        add(label, (E(d["name"]) + ", " if d.get("name") else "") + height(d["m"]) + (" · " + place_link(d["at"]) if key == "high" and d.get("at") else ""))
-    add("Mean elevation", height(f["mean_m"]))
+        add(label, (E(d["name"]) + ", " if d.get("name") else "") + height(d["m"]) + (" · " + place_link(d["at"]) if key == "high" and d.get("at") else ""),
+            *(["wikidata"] if d.get("from") else ["osm"] if d.get("name") else []), "height")
+    add("Mean elevation", height(f["mean_m"]), "height")
     if f.get("extent_km"):
         ns, ew = f["extent_km"]
-        add("Extent", two("%s mi north to south, %s mi west to east" % (num(ns / MI), num(ew / MI)), "%s km north to south, %s km west to east" % (num(ns), num(ew))))
-    if f.get("km"):
-        k = f["km"]
-        named = lambda what: two("Documented miles of " + what, "Documented kilometers of " + what)
-        for key, what in (("roads", "roads"), ("trails", "trails"), ("tracks", "farm and forest tracks"), ("streams", "rivers and streams"), ("rail", "railways")):
-            if k.get(key, 0) >= 1:
-                add(named(what), two(num(k[key] / MI), num(k[key])))
-        if f.get("named_peaks"):
-            add("Named peaks", num(f["named_peaks"]))
+        add("Extent", two("%s mi north to south, %s mi west to east" % (num(ns / MI), num(ew / MI)), "%s km north to south, %s km west to east" % (num(ns), num(ew))), "outline")
+    for key, what in (("roads", "roads"), ("trails", "trails"), ("tracks", "farm and forest tracks"), ("streams", "rivers and streams"), ("rail", "railways")):
+        add(two("Documented miles of " + what, "Documented kilometers of " + what), two(num(k[key] / MI), num(k[key])) if k else "", "osm")
+    add("Named peaks", num(f["named_peaks"]) if k else "", "osm")
     return "\n    ".join(rows)
 
 
@@ -357,7 +388,11 @@ def district_page(c, code, d, all_, every, style):
     desc = "Free contour lines for %s, %s: vector tiles, GeoPackage, and elevation, %s. Highest point: %s%s. Area, roads, trails, and peaks." % (
         name, p["short"], size(total), hi["name"] + ", " if hi.get("name") else "", ft(hi["m"]))
     img = "%s/img/map/%s.jpg" % (BASE, code)
-    alt = "Relief map of %s with contour lines%s%s." % (name, ", showing " + words([x for x in (f.get("capital") or [])[:1] + ([hi["name"]] if hi.get("name") else [])]) if f.get("capital") or hi.get("name") else "", "")
+    shown = ["the capital, " + f["capital"][0]] if f.get("capital") else []
+    if f.get("towns"):
+        shown += ["the largest municipality, " + f["towns"]["largest"][1], "the smallest, " + f["towns"]["smallest"][1]]
+    shown.append("the highest point" + (", " + hi["name"] if hi.get("name") else ""))
+    alt = "Relief map of %s with contour lines, showing %s." % (name, "; ".join(shown[:-1]) + ("; and " if len(shown) > 1 else "") + shown[-1])
     # prose, so that the page can be read and not only looked things up in
     say = ["%s is %s of %s" % (E(name), ("a " if p["by"][0] not in "aeiou" else "an ") + p["by"] if " or " not in p["by"] else "part", E(p["of"]))]
     near = [n for n in f.get("neighbors", [])]
@@ -380,25 +415,32 @@ def district_page(c, code, d, all_, every, style):
     for r in rows:
         by = {k: next((x for x in r.get("files", []) if x["name"].endswith(k)), None) for k, _ in KINDS}
         table.append("<tr><td>%s</td>%s</tr>" % (E(r["name"]), "".join('<td><a href="%s">%s</a></td>' % (E(link(tag, x["name"])), size(x.get("bytes", 0))) if x else "<td></td>" for x in by.values())))
+    refs = '<h2 id="references">References</h2>\n  <ol class="refs">\n    %s\n  </ol>' % "\n    ".join('<li id="ref-%d">%s</li>' % (i, h) for i, (_, h) in enumerate(references(f, c), 1))
+    ref = {k: '<sup><a href="#ref-%d">[%d]</a></sup>' % (i, i) for i, (k, _) in enumerate(references(f, c), 1)}
     peaks = ""
-    if len(f.get("peaks", [])) >= 3:
-        peaks = '<h2>Highest named peaks</h2>\n  <div class="scroll"><table>\n    <tr><th>Peak</th><th>Height</th><th>Where</th></tr>\n    %s\n  </table></div>\n  <p class="note">Heights are measured from the elevation data, so they can differ by a few feet or meters from surveyed ones.</p>' % "\n    ".join(
-            "<tr><td>%s</td><td>%s</td><td>%s</td></tr>" % (E(x["name"]), two(num((hi["m"] if x["name"] == hi.get("name") else x["m"]) / FT) + " ft", num(hi["m"] if x["name"] == hi.get("name") else x["m"]) + " m"), place_link(x["at"])) for x in f["peaks"])
-    subs = "".join("<h2>%s of %s</h2>\n  <p>%s.</p>\n  " % (E(kind[:1].upper() + kind[1:]), E(name), E(words(names))) for kind, names in f.get("subdivisions", []) if len(names) <= 260)
+    if f.get("summits"):
+        n = len(f["summits"])
+        peaks = """<h2>Highest %s</h2>
+  <div class="scroll"><table>
+    <tr><th></th><th>Name</th><th>Height above sea level</th><th>Coordinates</th></tr>
+    %s
+  </table></div>
+  <p class="note">Each is at least 1 kilometer (0.6 mile) from any higher ground in %s. Heights are measured from the elevation data, so they can differ a little from surveyed ones.%s Names: OpenStreetMap%s and Wikidata.%s</p>""" % (
+            "%d points" % n if n > 1 else "point",
+            "\n    ".join("<tr><td>%d</td><td>%s</td><td>%s</td><td>%s</td></tr>" % (i, E(x["name"]) if x.get("name") else '<span class="none">No name documented</span>',
+                                                                                  two(num(x["m"] / FT) + " ft", num(x["m"]) + " m"), place_link(x["at"])) for i, x in enumerate(f["summits"], 1)),
+            E(name), ref.get("height", ""), ref.get("osm", ""), ref.get("wikidata", ""))
+    subs = "".join("<h2>%s of %s</h2>\n  <p>%s.%s</p>\n  " % (E(kind[:1].upper() + kind[1:]), E(name), E(words(names)), ref.get("outline" if cc == "us" else "subs", "")) for kind, names in f.get("subdivisions", []) if len(names) <= 260)
     live = ""
     if f.get("sample") and os.path.exists(os.path.join(SITE, "data", code + ".pmtiles")):
         at = f["sample"]
         live = """<h2>See the contour lines</h2>
   <p>The released contour lines%s, live: zoom in for every line. The download covers all of %s like this.</p>
   <div id="live" data-at="%s,%s" data-tiles="/data/%s.pmtiles">Loading the map…</div>""" % (" around " + E(at["name"]) if at.get("name") else "", E(name), at["at"][0], at["at"][1], code)
-    sources = ["Contour lines and heights: Contournado, from <a href=\"https://mapterhorn.com/attribution\">Mapterhorn</a> elevation data"]
-    if f.get("wikidata"):
-        sources.append('capital, population, and named high and low points: <a href="https://www.wikidata.org/wiki/%s">Wikidata</a>' % E(f["wikidata"]))
-    if f.get("km"):
-        sources.append('roads, trails, tracks, rivers, railways, and peaks: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, %s' % E(f["osm_date"]))
-    sources.append("outline and subdivisions: " + ("U.S. Census Bureau" if cc == "us" else '<a href="https://www.geoboundaries.org/">geoBoundaries</a>'))
     counted = ("  <p class=\"note\">Documented roads, trails, and tracks are the ones mapped in OpenStreetMap. Roads run from motorways to residential streets, with a divided highway counted once; "
                "driveways and service roads are not counted. Trails are paths, footpaths, bridleways, and cycleways, not sidewalks.</p>\n") if f.get("km") else ""
+    if f.get("towns"):
+        counted += '  <p class="note">Municipalities are the ones with a government of their own and at least one resident, by population in %s.</p>\n' % f["towns"]["year"]
     org, where = {"@id": ORG_ID}, {"@type": "AdministrativeArea", "name": name, "containedInPlace": {"@type": "Country", "name": c["name"]},
                                    "geo": {"@type": "GeoShape", "box": "%s %s %s %s" % (f["bounds"][1], f["bounds"][0], f["bounds"][3], f["bounds"][2])}}
     if f.get("wikidata"):
@@ -458,7 +500,8 @@ def district_page(c, code, d, all_, every, style):
   .units { display: inline-flex; border: 1.5px solid var(--brown); border-radius: 8px; overflow: hidden; margin: 0.6em 0; }
   .units button { font: inherit; padding: 0.35em 0.9em; border: 0; background: transparent; color: var(--brown); cursor: pointer; }
   .units button[aria-pressed="true"] { background: var(--brown); color: var(--bg); }
-  .facts th { text-align: left; font-weight: 600; width: 45%%; } .note { color: var(--soft); font-size: 0.9em; }
+  .facts th { text-align: left; font-weight: 600; width: 45%%; } .note, .refs { color: var(--soft); font-size: 0.9em; } .none { color: var(--soft); }
+  sup { font-size: 0.7em; line-height: 0; margin-left: 0.15em; } sup a { text-decoration: none; }
   #live { height: 26em; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: grid; place-items: center; background: var(--card); color: var(--soft); }
   #live.maplibregl-map { display: block; color: #222; }
 </style>
@@ -487,14 +530,15 @@ def district_page(c, code, d, all_, every, style):
   <p>Vector tiles (PMTiles) are for web maps and apps, the GeoPackage is for QGIS and other GIS programs, and the elevation file is what the lines were made from. See <a href="../../../examples/">examples of the layers over common maps</a>. Made %(made)s.</p>
   %(peaks)s
   %(subs)s<p>We believe fundamental information about the Earth should be free. If Contournado has been useful to you, please support the work with a donation on <a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener">Ko-fi</a>.</p>
-  <p class="note">%(sources)s. The contour lines are CC BY 4.0, with credit: <em>%(credit)s</em>.</p>
+  %(refs)s
+  <p class="note">The contour lines are CC BY 4.0, with credit: <em>%(credit)s</em>.</p>
 </main>
 <footer><p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="/about/">About</a> · <a href="https://github.com/%(repo)s">GitHub</a></p></footer>
 <script src="/district.js" defer></script>
 </body>
 </html>
-""" % {"country": E(p["short"]), "name": E(name), "total": size(total), "code": code, "alt": E(alt), "say": " ".join(say), "facts": fact_rows(f), "counted": counted,
-       "live": live, "table": "\n    ".join(table), "made": E(made), "peaks": peaks, "subs": subs, "sources": "; ".join(sources), "credit": CREDIT, "repo": REPO}
+""" % {"country": E(p["short"]), "name": E(name), "total": size(total), "code": code, "alt": E(alt), "say": " ".join(say), "facts": fact_rows(f, c), "counted": counted,
+       "live": live, "table": "\n    ".join(table), "made": E(made), "peaks": peaks, "subs": subs, "refs": refs, "credit": CREDIT, "repo": REPO}
 
 
 CREDIT = "Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data"
