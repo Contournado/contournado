@@ -84,7 +84,7 @@
     canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr);
     radius = Math.min(width, height) / 2 - 6;
     const css = getComputedStyle(document.documentElement), v = n => css.getPropertyValue(n).trim();
-    colors = { sea: v('--card'), line: v('--line'), page: v('--bg') };
+    colors = { sea: v('--card'), page: v('--bg') };
     hatch = TONES.map(tone => {
       const t = document.createElement('canvas'), n = Math.round(6 * dpr);
       t.width = t.height = n;
@@ -112,7 +112,7 @@
 
   // the outline of a country as it is seen now, or null when none of it is
   function outline(l) {
-    const out = new Path2D(), R = radius * zoom, X = width / 2, Y = height / 2, [a, b, c] = view;
+    const area = new Path2D(), border = new Path2D(), R = radius * zoom, X = width / 2, Y = height / 2, [a, b, c] = view;
     let any = false;
     for (const p of l.pieces) {
       if (dot(c, p.middle) < -Math.sin(Math.min(Math.PI / 2, p.reach))) continue;                                  // behind the globe
@@ -123,15 +123,23 @@
       if (!front) continue;
       any = true;
       for (const r of p.rings) {
-        for (let i = 0; i < r.length; i += 3) {
+        // the border is drawn only where it is in sight, not along the edge of the globe
+        const n = r.length;
+        let before = c[0] * r[n - 3] + c[1] * r[n - 2] + c[2] * r[n - 1] >= 0, first = null, pen = false;
+        for (let i = 0; i < n; i += 3) {
           let x = a[0] * r[i] + a[1] * r[i + 1] + a[2] * r[i + 2], y = b[0] * r[i] + b[1] * r[i + 1] + b[2] * r[i + 2];
-          if (c[0] * r[i] + c[1] * r[i + 1] + c[2] * r[i + 2] < 0) { const k = Math.hypot(x, y) || 1; x /= k; y /= k; }
-          if (i) out.lineTo(X + x * R, Y - y * R); else out.moveTo(X + x * R, Y - y * R);
+          const now = c[0] * r[i] + c[1] * r[i + 1] + c[2] * r[i + 2] >= 0;
+          if (!now) { const k = Math.hypot(x, y) || 1; x /= k; y /= k; }
+          x = X + x * R; y = Y - y * R;
+          if (i) area.lineTo(x, y); else { area.moveTo(x, y); first = [x, y, now]; }
+          if (now && before && pen) border.lineTo(x, y); else border.moveTo(x, y);
+          pen = true; before = now;
         }
-        out.closePath();
+        area.closePath();
+        if (before && first[2]) border.lineTo(first[0], first[1]);
       }
     }
-    return any ? out : null;
+    return any ? { area, border } : null;
   }
 
   function paint(now) {
@@ -147,19 +155,19 @@
     ctx.clearRect(0, 0, width, height);
     ctx.lineJoin = 'round';
     ctx.beginPath(); ctx.arc(width / 2, height / 2, R, 0, 7); ctx.fillStyle = colors.sea; ctx.fill();
+    ctx.save(); ctx.clip();                         // nothing reaches over the edge
     ctx.lineWidth = 0.7; ctx.strokeStyle = colors.page;
     const fill = l => { ctx.fillStyle = l === over ? LIT : l.done ? TONES[l.tone] : hatch[l.tone]; };
     for (const l of lands) {
       l.path = outline(l);
-      if (l.path) { fill(l); ctx.fill(l.path, 'evenodd'); ctx.stroke(l.path); }
+      if (l.path) { fill(l); ctx.fill(l.path.area, 'evenodd'); ctx.stroke(l.path.border); }
     }
     ctx.lineWidth = 1.2;
     for (const l of lands) {
       if (!small(l) || !onFront(l)) continue;
       ctx.beginPath(); ctx.arc(...spot(l.at), 4, 0, 7); fill(l); ctx.fill(); ctx.stroke();
     }
-    ctx.lineWidth = 1; ctx.strokeStyle = colors.line;
-    ctx.beginPath(); ctx.arc(width / 2, height / 2, R, 0, 7); ctx.stroke();
+    ctx.restore();
   }
 
   // ---------- which country is at a point ----------
@@ -172,7 +180,7 @@
     }
     if (best || Math.hypot(p[0] - width / 2, p[1] - height / 2) > radius * zoom) return best;
     // the last one drawn is the one on top
-    for (let i = lands.length - 1; i >= 0; i--) if (lands[i].path && ctx.isPointInPath(lands[i].path, p[0] * dpr, p[1] * dpr, 'evenodd')) return lands[i];
+    for (let i = lands.length - 1; i >= 0; i--) if (lands[i].path && ctx.isPointInPath(lands[i].path.area, p[0] * dpr, p[1] * dpr, 'evenodd')) return lands[i];
     return null;
   }
 
