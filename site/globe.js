@@ -1,12 +1,16 @@
 // The globe on the front page: it turns slowly until it is touched, turns any way it is dragged, and leads to the same pages
-// as the flat map. Names, links, and colors come from the flat map, which stays when this cannot run. Drawn with d3-geo.
+// as the flat map. Names, links, and colors come from the flat map, which stays when this cannot run.
+//
+// Every point is kept as a vector from the middle of the Earth. The view is a matrix: its rows are the right, the top, and the
+// front of the picture. A point behind the edge of the globe is moved out to the edge, which closes the outline of a country
+// that is partly behind it; that holds for any outline less than a quarter of the way around, and none is larger.
 (function () {
   const world = document.querySelector('.world'), canvas = document.getElementById('globe'), where = document.getElementById('where');
   if (!world || !canvas || !canvas.getContext) return;
   const say = where.textContent, ctx = canvas.getContext('2d'), DEG = Math.PI / 180;
   const TONES = ['#8a5a35', '#b07a3c', '#76753f', '#a4553a', '#5d7558', '#9c8650'], LIT = '#d08a4e';
   const still = matchMedia('(prefers-reduced-motion: reduce)');
-  let projection = null, lands = [], zoom = 1, over = null, spinning = !still.matches, seen = true, inside = false, queued = false, last = 0;
+  let view = null, lands = [], zoom = 1, over = null, spinning = !still.matches, seen = true, inside = false, queued = false, last = 0;
   let width = 0, height = 0, dpr = 1, radius = 1, colors = {}, hatch = [];
 
   // ---------- the switch between the two maps ----------
@@ -26,39 +30,60 @@
   function start() {
     if (started) return;
     started = true;
-    const script = url => new Promise((done, failed) => {
-      const e = document.createElement('script');
-      e.src = url; e.onload = done; e.onerror = failed;
-      document.head.append(e);
-    });
-    Promise.all([fetch('/img/globe.json').then(r => { if (!r.ok) throw r.status; return r.json(); }),
-      script('/lib/d3-array.min.js').then(() => script('/lib/d3-geo.min.js'))]).then(([shapes]) => ready(shapes))
+    fetch('/img/globe.json').then(r => { if (!r.ok) throw r.status; return r.json(); }).then(ready)
       .catch(() => { started = false; choose('flat'); });
   }
 
+  const vector = (lon, lat) => [Math.cos(lon * DEG) * Math.cos(lat * DEG), Math.sin(lon * DEG) * Math.cos(lat * DEG), Math.sin(lat * DEG)];
+  const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+  const angle = (a, b) => Math.acos(Math.max(-1, Math.min(1, dot(a, b))));
+
+  // an outline as one row of numbers, x y z x y z; a long side gets points along it, so that it follows the parallel
   function ring(text) {
-    const n = text.match(/-?\d+/g).map(Number), out = [];
+    const n = text.match(/-?\d+/g).map(Number), at = [], out = [];
     let x = 0, y = 0;
-    for (let i = 0; i < n.length; i += 2) out.push([(x += n[i]) / 100, (y += n[i + 1]) / 100]);
-    out.push(out[0]);
-    return out;
+    for (let i = 0; i < n.length; i += 2) at.push([(x += n[i]) / 100, (y += n[i + 1]) / 100]);
+    at.forEach((a, i) => {
+      const b = at[(i + 1) % at.length], round = Math.abs(b[0] - a[0]) > 180 ? 360 * Math.sign(b[0] - a[0]) : 0;
+      const parts = Math.max(1, Math.ceil(Math.max(Math.abs(b[0] - round - a[0]), Math.abs(b[1] - a[1])) / 1.5));
+      for (let k = 0; k < parts; k++) out.push(...vector(a[0] + (b[0] - round - a[0]) * k / parts, a[1] + (b[1] - a[1]) * k / parts));
+    });
+    return Float64Array.from(out);
   }
 
+  // a piece of land: its rings, the middle of it, and how far from there its farthest point is
+  function piece(rings) {
+    const r = rings.map(ring), m = [0, 0, 0];
+    for (let i = 0; i < r[0].length; i++) m[i % 3] += r[0][i];
+    const long = Math.hypot(...m), middle = m.map(v => v / long);
+    let reach = 0;
+    for (let i = 0; i < r[0].length; i += 3) reach = Math.max(reach, angle(middle, [r[0][i], r[0][i + 1], r[0][i + 2]]));
+    return { rings: r, middle, reach };
+  }
+
+  const GRID = [];
   function ready(shapes) {
     lands = [...world.querySelectorAll('svg a')].map(a => {
       const s = shapes[a.dataset.cc], kind = a.getAttribute('class');
-      const shape = { type: 'MultiPolygon', coordinates: s.s.map(p => p.map(ring)) };
-      return { href: a.getAttribute('href'), name: a.getAttribute('aria-label'), done: kind[0] === 'c', tone: +kind[1], shape, at: s.at, wide: s.wide, bounds: d3.geoBounds(shape),
-        reach: shape.coordinates.reduce((m, q) => q[0].reduce((n, v) => Math.max(n, d3.geoDistance(v, s.at)), m), 0) };
+      return { href: a.getAttribute('href'), name: a.getAttribute('aria-label'), done: kind[0] === 'c', tone: +kind[1], pieces: s.s.map(piece), at: vector(...s.at), wide: s.wide, path: null };
     });
-    projection = d3.geoOrthographic().clipAngle(90).precision(0).rotate([40, -30, 0]);
+    const line = (f, from, to) => { const o = []; for (let v = from; v <= to; v += 2) o.push(...f(v)); GRID.push(Float64Array.from(o)); };
+    for (let lon = -180; lon < 180; lon += 10) line(v => vector(lon, v), lon % 90 ? -80 : -90, lon % 90 ? 80 : 90);
+    for (let lat = -80; lat <= 80; lat += 10) line(v => vector(v, lat), -180, 180);
+    view = facing(-40, 30);
     size();
     canvas.classList.add('ready');
   }
 
+  // the view with this place in the middle and north up
+  function facing(lon, lat) {
+    const e = vector(lon + 90, 0), f = vector(lon, lat);
+    return [e, [f[1] * e[2] - f[2] * e[1], f[2] * e[0] - f[0] * e[2], f[0] * e[1] - f[1] * e[0]], f];
+  }
+
   // ---------- drawing ----------
   function size() {
-    if (!projection || !world.classList.contains('round')) return;
+    if (!view || !world.classList.contains('round')) return;
     width = canvas.clientWidth; height = canvas.clientHeight; dpr = Math.min(2, window.devicePixelRatio || 1);
     canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr);
     radius = Math.min(width, height) / 2 - 6;
@@ -78,7 +103,6 @@
       p.setTransform(new DOMMatrix().scale(1 / dpr));
       return p;
     });
-    projection.translate([width / 2, height / 2]);
     draw();
   }
 
@@ -87,59 +111,84 @@
   }
 
   const small = l => l.wide * DEG * radius * zoom < 9;
-  const facing = l => d3.geoDistance(projection.invert([width / 2, height / 2]), l.at) < 1.5;
+  const onFront = l => dot(view[2], l.at) > 0.07;
+  const spot = v => [width / 2 + dot(view[0], v) * radius * zoom, height / 2 - dot(view[1], v) * radius * zoom];
+
+  // the outline of a country as it is seen now, or null when none of it is
+  function outline(l) {
+    const out = new Path2D(), R = radius * zoom, X = width / 2, Y = height / 2, [a, b, c] = view;
+    let any = false;
+    for (const p of l.pieces) {
+      if (dot(c, p.middle) < -Math.sin(Math.min(Math.PI / 2, p.reach))) continue;                                  // behind the globe
+      const m = spot(p.middle), far = p.reach * R + 4;
+      if (m[0] < -far || m[0] > width + far || m[1] < -far || m[1] > height + far) continue;                        // outside the picture
+      let front = false;
+      for (const r of p.rings) for (let i = 0; i < r.length && !front; i += 3) front = c[0] * r[i] + c[1] * r[i + 1] + c[2] * r[i + 2] > 0;
+      if (!front) continue;
+      any = true;
+      for (const r of p.rings) {
+        for (let i = 0; i < r.length; i += 3) {
+          let x = a[0] * r[i] + a[1] * r[i + 1] + a[2] * r[i + 2], y = b[0] * r[i] + b[1] * r[i + 1] + b[2] * r[i + 2];
+          if (c[0] * r[i] + c[1] * r[i + 1] + c[2] * r[i + 2] < 0) { const k = Math.hypot(x, y) || 1; x /= k; y /= k; }
+          if (i) out.lineTo(X + x * R, Y - y * R); else out.moveTo(X + x * R, Y - y * R);
+        }
+        out.closePath();
+      }
+    }
+    return any ? out : null;
+  }
 
   function paint(now) {
     queued = false;
-    if (!projection || !world.classList.contains('round')) return;
+    if (!view || !world.classList.contains('round')) return;
     if (spinning && seen && !inside) {
-      const r = projection.rotate(), step = Math.min(100, now - last);
-      projection.rotate([r[0] + step * 0.005, r[1], r[2]]);
+      turnEast(Math.min(100, now - last) * 0.005);
       draw();
     }
     last = now;
-    projection.scale(radius * zoom);
-    const path = d3.geoPath(projection, ctx);
+    const R = radius * zoom, [a, b, c] = view;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, width, height);
     ctx.lineJoin = 'round';
-    ctx.beginPath(); path({ type: 'Sphere' }); ctx.fillStyle = colors.sea; ctx.fill();
+    ctx.beginPath(); ctx.arc(width / 2, height / 2, R, 0, 7); ctx.fillStyle = colors.sea; ctx.fill();
     ctx.lineWidth = 0.5; ctx.strokeStyle = colors.line;
-    ctx.beginPath(); path(GRID || (GRID = d3.geoGraticule10())); ctx.stroke();
+    ctx.beginPath();
+    for (const g of GRID) {
+      let on = false;
+      for (let i = 0; i < g.length; i += 3) {
+        if (c[0] * g[i] + c[1] * g[i + 1] + c[2] * g[i + 2] < 0) { on = false; continue; }
+        const x = width / 2 + (a[0] * g[i] + a[1] * g[i + 1] + a[2] * g[i + 2]) * R, y = height / 2 - (b[0] * g[i] + b[1] * g[i + 1] + b[2] * g[i + 2]) * R;
+        if (on) ctx.lineTo(x, y); else ctx.moveTo(x, y);
+        on = true;
+      }
+    }
+    ctx.stroke();
     ctx.lineWidth = 0.7; ctx.strokeStyle = colors.page;
     const fill = l => { ctx.fillStyle = l === over ? LIT : l.done ? TONES[l.tone] : hatch[l.tone]; };
-    const center = projection.invert([width / 2, height / 2]);
     for (const l of lands) {
-      if (d3.geoDistance(center, l.at) > Math.PI / 2 + l.reach) continue;          // all of it is on the far side
-      ctx.beginPath(); path(l.shape); fill(l); ctx.fill(); ctx.stroke();
+      l.path = outline(l);
+      if (l.path) { fill(l); ctx.fill(l.path, 'evenodd'); ctx.stroke(l.path); }
     }
     ctx.lineWidth = 1.2;
     for (const l of lands) {
-      if (!small(l) || !facing(l)) continue;
-      const [x, y] = projection(l.at);
-      ctx.beginPath(); ctx.arc(x, y, 4, 0, 7); fill(l); ctx.fill(); ctx.stroke();
+      if (!small(l) || !onFront(l)) continue;
+      ctx.beginPath(); ctx.arc(...spot(l.at), 4, 0, 7); fill(l); ctx.fill(); ctx.stroke();
     }
     ctx.lineWidth = 1; ctx.strokeStyle = colors.line;
-    ctx.beginPath(); path({ type: 'Sphere' }); ctx.stroke();
+    ctx.beginPath(); ctx.arc(width / 2, height / 2, R, 0, 7); ctx.stroke();
   }
-  let GRID = null;
 
   // ---------- which country is at a point ----------
   function find(p, reach) {
     let best = null, near = reach;
     for (const l of lands) {
-      if (!small(l) || !facing(l)) continue;
-      const q = projection(l.at), d = Math.hypot(q[0] - p[0], q[1] - p[1]);
+      if (!small(l) || !onFront(l)) continue;
+      const q = spot(l.at), d = Math.hypot(q[0] - p[0], q[1] - p[1]);
       if (d < near) { near = d; best = l; }
     }
     if (best || Math.hypot(p[0] - width / 2, p[1] - height / 2) > radius * zoom) return best;
-    const g = projection.invert(p);
     // the last one drawn is the one on top
-    for (let i = lands.length - 1; i >= 0; i--) {
-      const b = lands[i].bounds, lon = g[0];
-      const within = g[1] >= b[0][1] - 1 && g[1] <= b[1][1] + 1 && (b[0][0] <= b[1][0] ? lon >= b[0][0] - 1 && lon <= b[1][0] + 1 : lon >= b[0][0] - 1 || lon <= b[1][0] + 1);
-      if (within && d3.geoContains(lands[i].shape, g)) return lands[i];
-    }
+    for (let i = lands.length - 1; i >= 0; i--) if (lands[i].path && ctx.isPointInPath(lands[i].path, p[0] * dpr, p[1] * dpr, 'evenodd')) return lands[i];
     return null;
   }
 
@@ -151,26 +200,29 @@
     draw();
   }
 
-  // ---------- turning: the place that was taken hold of stays under the pointer (quaternions) ----------
-  const onSphere = ([l, p]) => [Math.cos(l * DEG) * Math.cos(p * DEG), Math.sin(l * DEG) * Math.cos(p * DEG), Math.sin(p * DEG)];
-  function fromAngles([l, p, g]) {
-    const sl = Math.sin(l * DEG / 2), cl = Math.cos(l * DEG / 2), sp = Math.sin(p * DEG / 2), cp = Math.cos(p * DEG / 2), sg = Math.sin(g * DEG / 2), cg = Math.cos(g * DEG / 2);
-    return [cl * cp * cg + sl * sp * sg, sl * cp * cg - cl * sp * sg, cl * sp * cg + sl * cp * sg, cl * cp * sg - sl * sp * cg];
+  // ---------- turning: the place that was taken hold of stays under the pointer ----------
+  function square(m) {                              // small errors add up over many turns: exact right angles again
+    const unit = v => { const n = Math.hypot(...v); return v.map(x => x / n); };
+    const f = unit(m[2]), k = dot(m[0], f), e = unit(m[0].map((v, i) => v - k * f[i]));
+    return [e, [f[1] * e[2] - f[2] * e[1], f[2] * e[0] - f[0] * e[2], f[0] * e[1] - f[1] * e[0]], f];
   }
-  const toAngles = ([a, b, c, d]) => [Math.atan2(2 * (a * b + c * d), 1 - 2 * (b * b + c * c)) / DEG,
-    Math.asin(Math.max(-1, Math.min(1, 2 * (a * c - d * b)))) / DEG, Math.atan2(2 * (a * d + b * c), 1 - 2 * (c * c + d * d)) / DEG];
-  const times = ([a, b, c, d], [e, f, g, h]) => [a * e - b * f - c * g - d * h, a * f + b * e + c * h - d * g, a * g - b * h + c * e + d * f, a * h + b * g - c * f + d * e];
-  function between(v, w) {
-    const x = [v[1] * w[2] - v[2] * w[1], v[2] * w[0] - v[0] * w[2], v[0] * w[1] - v[1] * w[0]], n = Math.hypot(...x);
-    if (!n) return [1, 0, 0, 0];
-    const t = Math.acos(Math.max(-1, Math.min(1, v[0] * w[0] + v[1] * w[1] + v[2] * w[2]))) / 2, s = Math.sin(t) / n;
-    return [Math.cos(t), x[2] * s, -x[1] * s, x[0] * s];
+  // the view m, turned in the picture by an angle around an axis of the picture
+  function turned(m, [x, y, z], t) {
+    const c = Math.cos(t), s = Math.sin(t), d = 1 - c;
+    const r = [[c + x * x * d, x * y * d - z * s, x * z * d + y * s], [y * x * d + z * s, c + y * y * d, y * z * d - x * s], [z * x * d - y * s, z * y * d + x * s, c + z * z * d]];
+    return square(r.map(q => [0, 1, 2].map(i => q[0] * m[0][i] + q[1] * m[1][i] + q[2] * m[2][i])));
   }
-  // the place at a point; beyond the edge of the globe, the place on the edge nearest to it
+  function turnEast(degrees) { view = turned(view, [view[0][2], view[1][2], view[2][2]], degrees * DEG); }
+  // where a point of the picture is on the globe, seen from the front; beyond the edge, the place on the edge nearest to it
   function place(p) {
-    const dx = p[0] - width / 2, dy = p[1] - height / 2, d = Math.hypot(dx, dy), most = radius * zoom * 0.995;
-    const k = d > most ? most / d : 1;
-    return onSphere(projection.invert([width / 2 + dx * k, height / 2 + dy * k]));
+    let x = (p[0] - width / 2) / (radius * zoom), y = (height / 2 - p[1]) / (radius * zoom);
+    const d = Math.hypot(x, y), k = d > 0.995 ? 0.995 / d : 1;
+    x *= k; y *= k;
+    return [x, y, Math.sqrt(1 - x * x - y * y)];
+  }
+  function dragged(m, from, to) {
+    const x = [from[1] * to[2] - from[2] * to[1], from[2] * to[0] - from[0] * to[2], from[0] * to[1] - from[1] * to[0]], n = Math.hypot(...x);
+    return n < 1e-9 ? m : turned(m, x.map(v => v / n), Math.atan2(n, dot(from, to)));
   }
 
   const point = e => { const b = canvas.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top]; };
@@ -183,11 +235,11 @@
   }
   function take() {
     const p = [...held.values()];
-    grip = p.length ? { turn: projection.rotate(), at: place(middle()), apart: p.length > 1 ? Math.hypot(p[0][0] - p[1][0], p[0][1] - p[1][1]) : 0, zoom } : null;
+    grip = p.length ? { turn: view, at: place(middle()), apart: p.length > 1 ? Math.hypot(p[0][0] - p[1][0], p[0][1] - p[1][1]) : 0, zoom } : null;
   }
 
   canvas.addEventListener('pointerdown', e => {
-    if (!projection || (e.pointerType === 'mouse' && e.button !== 0)) return;
+    if (!view || (e.pointerType === 'mouse' && e.button !== 0)) return;
     if (!held.size) moved = 0;
     held.set(e.pointerId, point(e));
     canvas.setPointerCapture(e.pointerId);
@@ -195,7 +247,7 @@
     take();
   });
   canvas.addEventListener('pointermove', e => {
-    if (!projection) return;
+    if (!view) return;
     const p = point(e);
     if (!held.has(e.pointerId)) {
       inside = true;
@@ -212,8 +264,7 @@
       const q = [...held.values()];
       setZoom(grip.zoom * Math.hypot(q[0][0] - q[1][0], q[0][1] - q[1][1]) / grip.apart);
     }
-    projection.rotate(grip.turn);
-    projection.rotate(toAngles(times(fromAngles(grip.turn), between(grip.at, place(middle())))));
+    view = dragged(grip.turn, grip.at, place(middle()));
     draw();
   });
   function release(e) {
@@ -232,31 +283,30 @@
   // ---------- zoom, and the globe upright again ----------
   function setZoom(z) {
     zoom = Math.max(1, Math.min(12, z));
-    if (projection) projection.scale(radius * zoom);
     draw();
   }
   function upright() {
-    const c = projection.invert([width / 2, height / 2]);
-    projection.rotate([-c[0], -c[1], 0]);
+    const f = view[2], lat = Math.asin(Math.max(-1, Math.min(1, f[2]))) / DEG;
+    // right over a pole every way is up: the picture stays as it is turned
+    view = Math.abs(lat) > 89.9 ? view : facing(Math.atan2(f[1], f[0]) / DEG, lat);
     draw();
   }
   const acts = { in: () => setZoom(zoom * 1.6), out: () => setZoom(zoom / 1.6), up: upright };
-  world.querySelectorAll('[data-globe]').forEach(b => b.addEventListener('click', () => { if (projection) { spinning = false; acts[b.dataset.globe](); } }));
+  world.querySelectorAll('[data-globe]').forEach(b => b.addEventListener('click', () => { if (view) { spinning = false; acts[b.dataset.globe](); } }));
   // the wheel scrolls the page; with Ctrl, or as a pinch on a trackpad, it zooms the globe
   canvas.addEventListener('wheel', e => {
-    if (!e.ctrlKey || !projection) return;
+    if (!e.ctrlKey || !view) return;
     e.preventDefault();
     spinning = false;
     setZoom(zoom * Math.exp(-e.deltaY * 0.01));
   }, { passive: false });
   canvas.addEventListener('keydown', e => {
-    const turn = { ArrowLeft: [10, 0], ArrowRight: [-10, 0], ArrowUp: [0, -10], ArrowDown: [0, 10] }[e.key];
-    if (!projection || !(turn || e.key === '+' || e.key === '=' || e.key === '-')) return;
+    const turn = { ArrowLeft: [10, 0], ArrowRight: [-10, 0], ArrowUp: [0, 10], ArrowDown: [0, -10] }[e.key];
+    if (!view || !(turn || e.key === '+' || e.key === '=' || e.key === '-')) return;
     e.preventDefault();
     spinning = false;
     if (!turn) return setZoom(e.key === '-' ? zoom / 1.6 : zoom * 1.6);
-    const r = projection.rotate();
-    projection.rotate([r[0] + turn[0] / zoom, Math.max(-90, Math.min(90, r[1] + turn[1] / zoom)), r[2]]);
+    if (turn[0]) turnEast(turn[0] / zoom); else view = turned(view, [1, 0, 0], turn[1] / zoom * DEG);
     draw();
   });
 

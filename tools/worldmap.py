@@ -78,11 +78,11 @@ def path(g):
 
 def rings(g):
     """The outline for the globe, in hundredths of a degree, each point as the step from the one before: finer where the
-    country is small. The outer rings go clockwise, as d3-geo has them."""
+    country is small."""
     parts = [g.GetGeometryRef(i) for i in range(g.GetGeometryCount())]
     span = lambda p: (lambda e: max(e[1] - e[0], e[3] - e[2]))(p.GetEnvelope())
     big = max(map(span, parts))
-    g = W.polygons(g.SimplifyPreserveTopology(max(0.004, min(0.1, big / 60))))
+    g = W.polygons(g.SimplifyPreserveTopology(max(0.004, min(0.06, big / 60))))
     out = []
     for i in range(g.GetGeometryCount()):
         p = g.GetGeometryRef(i)
