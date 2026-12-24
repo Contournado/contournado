@@ -9,6 +9,8 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [ad](ad/) | Andorra | the whole country | 36 MB | [ad-v1](https://github.com/Contournado/contournado/releases/tag/ad-v1) | https://contournado.com/country/ad/ |
 | [at](at/) | Austria | 9 districts | 2.4 GB | [at-v1](https://github.com/Contournado/contournado/releases/tag/at-v1) | https://contournado.com/country/at/ |
 | [by](by/) | Belarus | 7 districts | 1.6 GB | [by-v1](https://github.com/Contournado/contournado/releases/tag/by-v1) | https://contournado.com/country/by/ |
+| [be](be/) | Belgium | 3 districts | 238 MB | [be-v1](https://github.com/Contournado/contournado/releases/tag/be-v1) | https://contournado.com/country/be/ |
+| [ba](ba/) | Bosnia and Herzegovina | 3 districts | 829 MB | [ba-v1](https://github.com/Contournado/contournado/releases/tag/ba-v1) | https://contournado.com/country/ba/ |
 | [ca](ca/) | Canada | 9 provinces and territories | 35.4 GB | [ca-v1](https://github.com/Contournado/contournado/releases/tag/ca-v1) | https://contournado.com/country/ca/ |
 | [us](us/) | United States of America | 51 states and territories | 61.8 GB | [us-v1](https://github.com/Contournado/contournado/releases/tag/us-v1) | https://contournado.com/country/us/ |
 
