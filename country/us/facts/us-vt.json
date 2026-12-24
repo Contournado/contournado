@@ -1,0 +1,175 @@
+{
+ "code": "us-vt",
+ "name": "Vermont",
+ "wikidata": "Q16551",
+ "capital": [
+  "Montpelier"
+ ],
+ "land_km2": 23872.6,
+ "water_km2": 1030.6,
+ "area_km2": 23872.6,
+ "population": 643077,
+ "population_year": "2020",
+ "density_km2": 26.94,
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Addison",
+    "Bennington",
+    "Caledonia",
+    "Chittenden",
+    "Essex",
+    "Franklin",
+    "Grand Isle",
+    "Lamoille",
+    "Orange",
+    "Orleans",
+    "Rutland",
+    "Washington",
+    "Windham",
+    "Windsor"
+   ]
+  ]
+ ],
+ "mean_m": 367.7,
+ "high": {
+  "m": 1339.69,
+  "at": [
+   -72.81438,
+   44.54393
+  ],
+  "name": "Mount Mansfield",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 28.0,
+  "name": "Lake Champlain",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 27485.9,
+  "trails": 6468.9,
+  "tracks": 5101.3,
+  "streams": 13751.6,
+  "rail": 925.5
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 1043,
+ "peaks": [
+  {
+   "name": "Mount Mansfield",
+   "m": 1338.5,
+   "at": [
+    -72.81431,
+    44.54395
+   ]
+  },
+  {
+   "name": "Killington Peak",
+   "m": 1287.0,
+   "at": [
+    -72.82015,
+    43.60455
+   ]
+  },
+  {
+   "name": "Lower Lip",
+   "m": 1254.5,
+   "at": [
+    -72.81679,
+    44.5386
+   ]
+  },
+  {
+   "name": "Adams Apple",
+   "m": 1250.5,
+   "at": [
+    -72.81035,
+    44.54657
+   ]
+  },
+  {
+   "name": "Mount Ellen",
+   "m": 1243.5,
+   "at": [
+    -72.92887,
+    44.16013
+   ]
+  },
+  {
+   "name": "Camels Hump",
+   "m": 1241.0,
+   "at": [
+    -72.88632,
+    44.31956
+   ]
+  },
+  {
+   "name": "The Nose",
+   "m": 1237.5,
+   "at": [
+    -72.8151,
+    44.52617
+   ]
+  },
+  {
+   "name": "Cutts Peak",
+   "m": 1225.5,
+   "at": [
+    -72.92797,
+    44.15373
+   ]
+  },
+  {
+   "name": "Mount Abraham",
+   "m": 1223.0,
+   "at": [
+    -72.93619,
+    44.1204
+   ]
+  },
+  {
+   "name": "Upper Lip",
+   "m": 1210.5,
+   "at": [
+    -72.81719,
+    44.53419
+   ]
+  }
+ ],
+ "extent_km": [
+  254.6,
+  158.3
+ ],
+ "bounds": [
+  -73.4377,
+  42.7269,
+  -71.4646,
+  45.0167
+ ],
+ "neighbors": [
+  [
+   "us-ma",
+   "Massachusetts",
+   "us"
+  ],
+  [
+   "us-nh",
+   "New Hampshire",
+   "us"
+  ],
+  [
+   "us-ny",
+   "New York",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Mansfield",
+  "at": [
+   -72.81438,
+   44.54393
+  ]
+ }
+}

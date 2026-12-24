@@ -11,7 +11,7 @@ ARG PMTILES_SHA256_ARM64=f8bd47e7ea866863489cad588fbaf2f31f42e5821f7a03f009b3769
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
         build-essential git ca-certificates curl libsqlite3-dev zlib1g-dev \
-        python3 python3-pil gdal-bin python3-gdal \
+        python3 python3-pil python3-numpy gdal-bin python3-gdal \
     && rm -rf /var/lib/apt/lists/*
 
 RUN git clone --depth 1 --branch "$TIPPECANOE" https://github.com/felt/tippecanoe /tmp/tippecanoe \
@@ -25,5 +25,10 @@ RUN set -e; arch="$(dpkg --print-architecture)"; \
 
 COPY tools/contours.cpp /usr/local/src/contours.cpp
 RUN g++ -O2 -std=c++17 -o /usr/local/bin/contours /usr/local/src/contours.cpp
+
+# last, so that a change here leaves the rest of the image as it is
+RUN apt-get update && apt-get install -y --no-install-recommends libosmium2-dev fonts-dejavu-core && rm -rf /var/lib/apt/lists/*
+COPY tools/ways.cpp /usr/local/src/ways.cpp
+RUN g++ -O2 -std=c++17 -o /usr/local/bin/ways /usr/local/src/ways.cpp -lz -lbz2 -lexpat -lpthread
 
 WORKDIR /work
