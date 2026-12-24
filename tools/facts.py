@@ -438,18 +438,33 @@ def municipalities(cc):
     return out
 
 
+def coarse(g):
+    """An outline simplified for finding neighbors: its 400 largest pieces (Nunavut has 62,542 islands)."""
+    ps = [g.GetGeometryRef(i) for i in range(g.GetGeometryCount())] if g.GetGeometryName() in ("MULTIPOLYGON", "GEOMETRYCOLLECTION") else [g]
+    ps = sorted((p for p in ps if p.GetGeometryName() == "POLYGON"), key=lambda p: -p.GetArea())[:400]
+    m = ogr.Geometry(ogr.wkbMultiPolygon)
+    for p in ps:
+        q = p.Simplify(0.005)
+        q = q.Buffer(0) if q is not None and not q.IsEmpty() else p
+        for x in ([q.GetGeometryRef(i) for i in range(q.GetGeometryCount())] if q.GetGeometryName() == "MULTIPOLYGON" else [q]):
+            m.AddGeometry(x)
+    return m.UnionCascaded()
+
+
 def simple(cc):
     """The simplified outlines of a country: [(code, name, geometry)], kept as a file."""
     path = cache("simple", cc + ".json")
     d = load(path)
     if d is None:
         c, d = B.country(cc), []
+        o = c["outline"]
+        ds = ogr.Open(os.path.join(B.WORK, "src", cc + ".gpkg"))
+        have = {f.GetField(o["code_field"]): f for f in ds.GetLayer("areas")}
         for code in codes_of(cc, None):
-            try:
-                g, name = B.outline(code)
-            except SystemExit:
-                continue
-            d.append([code, name, g.Simplify(0.005).Buffer(0).ExportToWkt()])
+            short = code.split("-", 1)[1]
+            f = have.get((o.get("codes") or {}).get(short, short.upper()))
+            if f:
+                d.append([code, (c.get("names") or {}).get(short) or f.GetField(o["name_field"]), coarse(f.GetGeometryRef()).ExportToWkt()])
         save(path, d)
     return [(a, b, ogr.CreateGeometryFromWkt(g)) for a, b, g in d]
 
@@ -757,7 +772,7 @@ def area(cc, only):
         if e - w < 180:
             f["extent_km"] = [round((n - s) * 111.2, 1), round((e - w) * 111.32 * math.cos(math.radians(mid)), 1)]
         f["bounds"] = [round(v, 4) for v in (w, s, e, n)]
-        f["neighbors"] = neighbors(cc, code, geom.Simplify(0.005).Buffer(0))
+        f["neighbors"] = neighbors(cc, code, coarse(geom))
         places = [("capital", *caps[0])] if "capital" in f else []
         if "towns" in f:
             t = f["towns"]

@@ -259,6 +259,23 @@ def fetch(url, path):
     return path
 
 
+def simplify(path, by):
+    """Simplify the outlines of a GeoPackage, island by island: as one shape, Nunavut's 62,542 took more than 40 minutes,
+    this way 20 seconds."""
+    ds = ogr.Open(path, 1)
+    lyr = ds.GetLayer("areas")
+    lyr.StartTransaction()
+    for f in lyr:
+        g, m = f.GetGeometryRef(), ogr.Geometry(ogr.wkbMultiPolygon)
+        for p in ([g.GetGeometryRef(i) for i in range(g.GetGeometryCount())] if g.GetGeometryName() == "MULTIPOLYGON" else [g]):
+            q = p.SimplifyPreserveTopology(by)
+            if q is not None and not q.IsEmpty():
+                m.AddGeometry(q)
+        f.SetGeometry(m)
+        lyr.SetFeature(f)
+    lyr.CommitTransaction()
+
+
 def outline(code):
     """The outline (EPSG:4326 geometry) and name of a state, province or territory, from its country's outline source."""
     c = country(code)
@@ -269,9 +286,9 @@ def outline(code):
             raise SystemExit("%s is missing: make it with %s" % (src, o["made_by"]))
         got = fetch(o["url"], os.path.join(WORK, "src", c["folder"], os.path.basename(o["url"])))
         cmd = ["ogr2ogr", "--config", "OGR_GEOJSON_MAX_OBJ_SIZE", "0", "-f", "GPKG", "-t_srs", "EPSG:4326", "-nln", "areas"]
-        if o.get("simplify"):
-            cmd += ["-simplify", str(o["simplify"])]
         subprocess.run(cmd + [src[:-5] + ".part.gpkg", ("/vsizip/" + got) if o.get("zip") else got], check=True)
+        if o.get("simplify"):
+            simplify(src[:-5] + ".part.gpkg", o["simplify"])
         os.replace(src[:-5] + ".part.gpkg", src)
     short = code.split("-")[1]
     ds = ogr.Open(src)                       # kept while the layer is used (GDAL frees the layer with it)

@@ -322,6 +322,8 @@ def references(f, c):
                                "ca": "Statistics Canada, %s. Statistics Canada Open Licence." % a("https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000201", "2021 Census of Population, table 98-10-0002-01")}.get(cc, "")))
     out.append(("outline", "U.S. Census Bureau, %s. Public domain." % a("https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html", "Cartographic Boundary Files, 2024") if cc == "us"
                 else "%s. %s." % (a(o.get("url") or geob, o.get("name", "geoBoundaries").rstrip(".")), E(str(o.get("license", "")).rstrip(".")))))
+    if cc == "us" and any(n[2] != cc for n in f.get("neighbors", [])):
+        out.append(("geob", "geoBoundaries, %s." % a(geob, "outlines of the neighboring countries' districts")))
     if cc != "us" and f.get("subdivisions"):
         out.append(("subs", "geoBoundaries, %s." % a(geob, "second-level divisions (ADM2)")))
     out.append(("height", "Measured from the elevation data in this download: %s." % a("https://mapterhorn.com/attribution", "Mapterhorn and its sources")))
@@ -330,7 +332,32 @@ def references(f, c):
     return [x for x in out if x[1]]
 
 
-def fact_rows(f, c):
+_names = {}
+
+
+def country_name(cc):
+    if cc not in _names:
+        _names[cc] = PLACES.get(cc, {}).get("short") or json.load(open(os.path.join(ROOT, "country", cc, "country.json"), encoding="utf-8"))["name"]
+    return _names[cc]
+
+
+def borders(f, cc, all_):
+    """(districts of the same country, [(country, its districts)]) that a district borders on land, as links where they
+    have a page; a country without districts of its own here stands alone."""
+    home, abroad = [], {}
+    for code, name, other in f.get("neighbors", []):
+        t = (all_.get(other) or {}).get(code)
+        label = '<a href="/country/%s/%s/">%s</a>' % (E(other), t["slug"], E(name)) if t else E(name)
+        if other == cc:
+            home.append(label)
+        else:
+            v = abroad.setdefault(E(country_name(other)), [])
+            if not code.endswith("-all"):
+                v.append(label)
+    return home, sorted(abroad.items())
+
+
+def fact_rows(f, c, all_):
     number = {k: i for i, (k, _) in enumerate(references(f, c), 1)}
     rows = []
 
@@ -342,6 +369,10 @@ def fact_rows(f, c):
     add("Capital" if not caps or len(caps) == 1 else "Capitals", E(words(caps)) if caps else "", "wikidata")
     add("Subdivisions", E(words(["%s %s" % (num(len(n)), SINGULAR.get(kind, kind) if len(n) == 1 else kind) for kind, n in f["subdivisions"]])) if f.get("subdivisions") else "",
         "outline" if c["prefix"] == "us" else "subs")
+    home, abroad = borders(f, c["prefix"], all_)
+    ref_borders = ["outline"] + (["geob"] if "geob" in number else [])
+    add("Borders within " + ("the " if PLACES.get(c["prefix"], {}).get("the") else "") + E(place(c)["short"]), words(home) if home else "None", "outline")
+    add("Borders with other countries", "; ".join("%s (%s)" % (k, words(v)) if v else k for k, v in abroad) if abroad else "None", *ref_borders)
     office = "people" if "people" in number else "wikidata"
     add("Municipalities", num(t["count"]) if t else "", office)
     add("Largest municipality", "%s, %s people" % (E(t["largest"][1]), num(t["largest"][0])) if t else "", office)
@@ -395,14 +426,12 @@ def district_page(c, code, d, all_, every, style):
     alt = "Relief map of %s with contour lines, showing %s." % (name, "; ".join(shown[:-1]) + ("; and " if len(shown) > 1 else "") + shown[-1])
     # prose, so that the page can be read and not only looked things up in
     say = ["%s is %s of %s" % (E(name), ("a " if p["by"][0] not in "aeiou" else "an ") + p["by"] if " or " not in p["by"] else "part", E(p["of"]))]
-    near = [n for n in f.get("neighbors", [])]
-    if near:
-        def one(n):
-            t = (all_.get(n[2]) or {}).get(n[0])
-            label = E(n[1])
-            return '<a href="../../%s/%s/">%s</a>' % (E(n[2]), t["slug"], label) if t else label
-        say[0] += ", bordering " + words([one(n) for n in near])
     say[0] += "."
+    home, abroad = borders(f, cc, all_)
+    if home or abroad:
+        out = words(["%s (%s)" % (k, words(v)) if v else k for k, v in abroad]) if abroad else ""
+        text = "It borders " + (words(home) + (", and also " if out else "") if home else "") + out
+        say.append(text + ".")
     if hi.get("name"):
         say.append("Its land rises from %s%s to %s at %s." % (height(f["low"]["m"]), " at " + E(f["low"]["name"]) if f["low"].get("name") else "", height(hi["m"]), E(hi["name"])))
     else:
@@ -537,7 +566,7 @@ def district_page(c, code, d, all_, every, style):
 <script src="/district.js" defer></script>
 </body>
 </html>
-""" % {"country": E(p["short"]), "name": E(name), "total": size(total), "code": code, "alt": E(alt), "say": " ".join(say), "facts": fact_rows(f, c), "counted": counted,
+""" % {"country": E(p["short"]), "name": E(name), "total": size(total), "code": code, "alt": E(alt), "say": " ".join(say), "facts": fact_rows(f, c, all_), "counted": counted,
        "live": live, "table": "\n    ".join(table), "made": E(made), "peaks": peaks, "subs": subs, "refs": refs, "credit": CREDIT, "repo": REPO}
 
 
