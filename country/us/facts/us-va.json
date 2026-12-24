@@ -1,0 +1,335 @@
+{
+ "code": "us-va",
+ "name": "Virginia",
+ "wikidata": "Q1370",
+ "capital": [
+  "Richmond"
+ ],
+ "land_km2": 102256.3,
+ "water_km2": 8529.9,
+ "area_km2": 102256.3,
+ "population": 8880107,
+ "population_year": "2025",
+ "density_km2": 86.84,
+ "towns": {
+  "count": 227,
+  "year": 2025,
+  "largest": [
+   453737,
+   "Virginia Beach",
+   [
+    -76.029142,
+    36.779525
+   ]
+  ],
+  "smallest": [
+   62,
+   "Clinchport",
+   [
+    -82.74416,
+    36.680024
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Accomack",
+    "Albemarle",
+    "Alleghany",
+    "Amelia",
+    "Amherst",
+    "Appomattox",
+    "Arlington",
+    "Augusta",
+    "Bath",
+    "Bedford",
+    "Bland",
+    "Botetourt",
+    "Brunswick",
+    "Buchanan",
+    "Buckingham",
+    "Campbell",
+    "Caroline",
+    "Carroll",
+    "Charles City",
+    "Charlotte",
+    "Chesterfield",
+    "Clarke",
+    "Craig",
+    "Culpeper",
+    "Cumberland",
+    "Dickenson",
+    "Dinwiddie",
+    "Essex",
+    "Fairfax",
+    "Fauquier",
+    "Floyd",
+    "Fluvanna",
+    "Franklin",
+    "Frederick",
+    "Giles",
+    "Gloucester",
+    "Goochland",
+    "Grayson",
+    "Greene",
+    "Greensville",
+    "Halifax",
+    "Hanover",
+    "Henrico",
+    "Henry",
+    "Highland",
+    "Isle of Wight",
+    "James City",
+    "King and Queen",
+    "King George",
+    "King William",
+    "Lancaster",
+    "Lee",
+    "Loudoun",
+    "Louisa",
+    "Lunenburg",
+    "Madison",
+    "Mathews",
+    "Mecklenburg",
+    "Middlesex",
+    "Montgomery",
+    "Nelson",
+    "New Kent",
+    "Northampton",
+    "Northumberland",
+    "Nottoway",
+    "Orange",
+    "Page",
+    "Patrick",
+    "Pittsylvania",
+    "Powhatan",
+    "Prince Edward",
+    "Prince George",
+    "Prince William",
+    "Pulaski",
+    "Rappahannock",
+    "Richmond",
+    "Roanoke",
+    "Rockbridge",
+    "Rockingham",
+    "Russell",
+    "Scott",
+    "Shenandoah",
+    "Smyth",
+    "Southampton",
+    "Spotsylvania",
+    "Stafford",
+    "Surry",
+    "Sussex",
+    "Tazewell",
+    "Warren",
+    "Washington",
+    "Westmoreland",
+    "Wise",
+    "Wythe",
+    "York"
+   ]
+  ],
+  [
+   "independent cities",
+   [
+    "Alexandria",
+    "Bristol",
+    "Buena Vista",
+    "Charlottesville",
+    "Chesapeake",
+    "Colonial Heights",
+    "Covington",
+    "Danville",
+    "Emporia",
+    "Fairfax",
+    "Falls Church",
+    "Franklin",
+    "Fredericksburg",
+    "Galax",
+    "Hampton",
+    "Harrisonburg",
+    "Hopewell",
+    "Lexington",
+    "Lynchburg",
+    "Manassas",
+    "Manassas Park",
+    "Martinsville",
+    "Newport News",
+    "Norfolk",
+    "Norton",
+    "Petersburg",
+    "Poquoson",
+    "Portsmouth",
+    "Radford",
+    "Richmond",
+    "Roanoke",
+    "Salem",
+    "Staunton",
+    "Suffolk",
+    "Virginia Beach",
+    "Waynesboro",
+    "Williamsburg",
+    "Winchester"
+   ]
+  ]
+ ],
+ "mean_m": 300.4,
+ "high": {
+  "m": 1746.2,
+  "at": [
+   -81.54508,
+   36.65981
+  ],
+  "name": "Mount Rogers",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 159892.1,
+  "trails": 18374.1,
+  "tracks": 59673.8,
+  "streams": 87031.0,
+  "rail": 6386.5
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 1430,
+ "summits": [
+  {
+   "name": "Mount Rogers",
+   "m": 1746.2,
+   "at": [
+    -81.54508,
+    36.65981
+   ]
+  },
+  {
+   "name": "Whitetop Mountain",
+   "m": 1686.0,
+   "at": [
+    -81.60516,
+    36.63887
+   ]
+  },
+  {
+   "name": "Pine Mountain",
+   "m": 1684.0,
+   "at": [
+    -81.52139,
+    36.65705
+   ]
+  },
+  {
+   "name": "Little Pinnacle",
+   "m": 1551.0,
+   "at": [
+    -81.50474,
+    36.62716
+   ]
+  },
+  {
+   "name": null,
+   "m": 1517.0,
+   "at": [
+    -81.57065,
+    36.65499
+   ]
+  },
+  {
+   "name": "Stone Mountain",
+   "m": 1505.0,
+   "at": [
+    -81.4747,
+    36.67138
+   ]
+  },
+  {
+   "name": "Bluff Mountain",
+   "m": 1485.0,
+   "at": [
+    -81.58044,
+    36.62578
+   ]
+  },
+  {
+   "name": null,
+   "m": 1457.5,
+   "at": [
+    -81.48877,
+    36.65457
+   ]
+  },
+  {
+   "name": "Garden Mountain",
+   "m": 1437.0,
+   "at": [
+    -81.41376,
+    37.0814
+   ]
+  },
+  {
+   "name": "Beartown Mountain",
+   "m": 1428.5,
+   "at": [
+    -81.89612,
+    36.92731
+   ]
+  }
+ ],
+ "extent_km": [
+  325.3,
+  739.7
+ ],
+ "bounds": [
+  -83.6754,
+  36.5407,
+  -75.2425,
+  39.466
+ ],
+ "neighbors": [
+  [
+   "us-dc",
+   "District of Columbia",
+   "us"
+  ],
+  [
+   "us-ky",
+   "Kentucky",
+   "us"
+  ],
+  [
+   "us-md",
+   "Maryland",
+   "us"
+  ],
+  [
+   "us-nc",
+   "North Carolina",
+   "us"
+  ],
+  [
+   "us-tn",
+   "Tennessee",
+   "us"
+  ],
+  [
+   "us-wv",
+   "West Virginia",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Rogers",
+  "at": [
+   -81.54508,
+   36.65981
+  ]
+ }
+}

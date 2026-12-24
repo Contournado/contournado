@@ -1,0 +1,221 @@
+{
+ "code": "us-wa",
+ "name": "Washington",
+ "wikidata": "Q1223",
+ "capital": [
+  "Olympia"
+ ],
+ "land_km2": 172118.8,
+ "water_km2": 12549.1,
+ "area_km2": 172118.8,
+ "population": 8001020,
+ "population_year": "2025",
+ "density_km2": 46.49,
+ "towns": {
+  "count": 281,
+  "year": 2025,
+  "largest": [
+   784777,
+   "Seattle",
+   [
+    -122.351538,
+    47.619335
+   ]
+  ],
+  "smallest": [
+   45,
+   "Krupp",
+   [
+    -118.988702,
+    47.41052
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Adams",
+    "Asotin",
+    "Benton",
+    "Chelan",
+    "Clallam",
+    "Clark",
+    "Columbia",
+    "Cowlitz",
+    "Douglas",
+    "Ferry",
+    "Franklin",
+    "Garfield",
+    "Grant",
+    "Grays Harbor",
+    "Island",
+    "Jefferson",
+    "King",
+    "Kitsap",
+    "Kittitas",
+    "Klickitat",
+    "Lewis",
+    "Lincoln",
+    "Mason",
+    "Okanogan",
+    "Pacific",
+    "Pend Oreille",
+    "Pierce",
+    "San Juan",
+    "Skagit",
+    "Skamania",
+    "Snohomish",
+    "Spokane",
+    "Stevens",
+    "Thurston",
+    "Wahkiakum",
+    "Walla Walla",
+    "Whatcom",
+    "Whitman",
+    "Yakima"
+   ]
+  ]
+ ],
+ "mean_m": 693.6,
+ "high": {
+  "m": 4392.47,
+  "at": [
+   -121.76053,
+   46.85285
+  ],
+  "name": "Mount Rainier",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Pacific Ocean",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 153086.5,
+  "trails": 34348.1,
+  "tracks": 82741.3,
+  "streams": 177391.1,
+  "rail": 5344.4
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 2921,
+ "summits": [
+  {
+   "name": "Mount Rainier",
+   "m": 4392.47,
+   "at": [
+    -121.76053,
+    46.85285
+   ]
+  },
+  {
+   "name": "Liberty Cap",
+   "m": 4300.0,
+   "at": [
+    -121.77478,
+    46.86295
+   ]
+  },
+  {
+   "name": "Mount Adams",
+   "m": 3741.5,
+   "at": [
+    -121.49085,
+    46.20246
+   ]
+  },
+  {
+   "name": "Little Tahoma",
+   "m": 3377.0,
+   "at": [
+    -121.71178,
+    46.84944
+   ]
+  },
+  {
+   "name": "Mount Baker",
+   "m": 3283.5,
+   "at": [
+    -121.82061,
+    48.77638
+   ]
+  },
+  {
+   "name": "Glacier Peak",
+   "m": 3212.5,
+   "at": [
+    -121.11302,
+    48.11184
+   ]
+  },
+  {
+   "name": "Bonanza Peak",
+   "m": 2892.0,
+   "at": [
+    -120.86617,
+    48.23822
+   ]
+  },
+  {
+   "name": "Colfax Peak",
+   "m": 2876.5,
+   "at": [
+    -121.84396,
+    48.77163
+   ]
+  },
+  {
+   "name": "Mount Stuart",
+   "m": 2863.5,
+   "at": [
+    -120.90222,
+    47.47515
+   ]
+  },
+  {
+   "name": "Mount Fernow",
+   "m": 2814.0,
+   "at": [
+    -120.80747,
+    48.16248
+   ]
+  }
+ ],
+ "extent_km": [
+  384.6,
+  592.7
+ ],
+ "bounds": [
+  -124.7631,
+  45.5435,
+  -116.916,
+  49.0025
+ ],
+ "neighbors": [
+  [
+   "us-id",
+   "Idaho",
+   "us"
+  ],
+  [
+   "us-or",
+   "Oregon",
+   "us"
+  ],
+  [
+   "ca-bc",
+   "British Columbia",
+   "ca"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Rainier",
+  "at": [
+   -121.76053,
+   46.85285
+  ]
+ }
+}

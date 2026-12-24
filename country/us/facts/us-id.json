@@ -1,0 +1,246 @@
+{
+ "code": "us-id",
+ "name": "Idaho",
+ "wikidata": "Q1221",
+ "capital": [
+  "Boise"
+ ],
+ "land_km2": 214050.5,
+ "water_km2": 2391.0,
+ "area_km2": 214050.5,
+ "population": 2029733,
+ "population_year": "2025",
+ "density_km2": 9.48,
+ "towns": {
+  "count": 198,
+  "year": 2025,
+  "largest": [
+   238429,
+   "Boise City",
+   [
+    -116.231596,
+    43.59805
+   ]
+  ],
+  "smallest": [
+   1,
+   "Warm River",
+   [
+    -111.320995,
+    44.120958
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Ada",
+    "Adams",
+    "Bannock",
+    "Bear Lake",
+    "Benewah",
+    "Bingham",
+    "Blaine",
+    "Boise",
+    "Bonner",
+    "Bonneville",
+    "Boundary",
+    "Butte",
+    "Camas",
+    "Canyon",
+    "Caribou",
+    "Cassia",
+    "Clark",
+    "Clearwater",
+    "Custer",
+    "Elmore",
+    "Franklin",
+    "Fremont",
+    "Gem",
+    "Gooding",
+    "Idaho",
+    "Jefferson",
+    "Jerome",
+    "Kootenai",
+    "Latah",
+    "Lemhi",
+    "Lewis",
+    "Lincoln",
+    "Madison",
+    "Minidoka",
+    "Nez Perce",
+    "Oneida",
+    "Owyhee",
+    "Payette",
+    "Power",
+    "Shoshone",
+    "Teton",
+    "Twin Falls",
+    "Valley",
+    "Washington"
+   ]
+  ]
+ ],
+ "mean_m": 1595.0,
+ "high": {
+  "m": 3859.38,
+  "at": [
+   -113.78102,
+   44.13731
+  ],
+  "name": "Borah Peak",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 216.41,
+  "name": "Snake River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 111748.9,
+  "trails": 25705.5,
+  "tracks": 97016.6,
+  "streams": 39497.3,
+  "rail": 2936.3
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 2478,
+ "summits": [
+  {
+   "name": "Borah Peak",
+   "m": 3859.38,
+   "at": [
+    -113.78102,
+    44.13731
+   ]
+  },
+  {
+   "name": "Leatherman Peak",
+   "m": 3725.5,
+   "at": [
+    -113.73296,
+    44.0821
+   ]
+  },
+  {
+   "name": "Diamond Peak",
+   "m": 3717.0,
+   "at": [
+    -113.0827,
+    44.1415
+   ]
+  },
+  {
+   "name": "Mount Church",
+   "m": 3713.0,
+   "at": [
+    -113.71339,
+    44.06606
+   ]
+  },
+  {
+   "name": "Mount Breitenbach",
+   "m": 3699.5,
+   "at": [
+    -113.67322,
+    44.06519
+   ]
+  },
+  {
+   "name": "Lost River Mountain",
+   "m": 3679.5,
+   "at": [
+    -113.65468,
+    44.04212
+   ]
+  },
+  {
+   "name": "Mount Idaho",
+   "m": 3679.0,
+   "at": [
+    -113.77707,
+    44.10564
+   ]
+  },
+  {
+   "name": null,
+   "m": 3653.0,
+   "at": [
+    -113.68815,
+    44.07062
+   ]
+  },
+  {
+   "name": "USGS Peak",
+   "m": 3649.5,
+   "at": [
+    -113.5819,
+    44.01324
+   ]
+  },
+  {
+   "name": null,
+   "m": 3649.0,
+   "at": [
+    -113.7721,
+    44.09442
+   ]
+  }
+ ],
+ "extent_km": [
+  779.8,
+  483.8
+ ],
+ "bounds": [
+  -117.243,
+  41.9882,
+  -111.0436,
+  49.0009
+ ],
+ "neighbors": [
+  [
+   "us-mt",
+   "Montana",
+   "us"
+  ],
+  [
+   "us-nv",
+   "Nevada",
+   "us"
+  ],
+  [
+   "us-or",
+   "Oregon",
+   "us"
+  ],
+  [
+   "us-ut",
+   "Utah",
+   "us"
+  ],
+  [
+   "us-wa",
+   "Washington",
+   "us"
+  ],
+  [
+   "us-wy",
+   "Wyoming",
+   "us"
+  ],
+  [
+   "ca-bc",
+   "British Columbia",
+   "ca"
+  ]
+ ],
+ "sample": {
+  "name": "Borah Peak",
+  "at": [
+   -113.78102,
+   44.13731
+  ]
+ }
+}

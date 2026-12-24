@@ -1,0 +1,198 @@
+{
+ "code": "us-me",
+ "name": "Maine",
+ "wikidata": "Q724",
+ "capital": [
+  "Augusta"
+ ],
+ "land_km2": 79888.4,
+ "water_km2": 11745.1,
+ "area_km2": 79888.4,
+ "population": 1414874,
+ "population_year": "2025",
+ "density_km2": 17.71,
+ "towns": {
+  "count": 482,
+  "year": 2025,
+  "largest": [
+   69911,
+   "Portland",
+   [
+    -70.185305,
+    43.633157
+   ]
+  ],
+  "smallest": [
+   4,
+   "Glenwood",
+   [
+    -68.101716,
+    45.809827
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Androscoggin",
+    "Aroostook",
+    "Cumberland",
+    "Franklin",
+    "Hancock",
+    "Kennebec",
+    "Knox",
+    "Lincoln",
+    "Oxford",
+    "Penobscot",
+    "Piscataquis",
+    "Sagadahoc",
+    "Somerset",
+    "Waldo",
+    "Washington",
+    "York"
+   ]
+  ]
+ ],
+ "mean_m": 229.4,
+ "high": {
+  "m": 1605.69,
+  "at": [
+   -68.92144,
+   45.9044
+  ],
+  "name": "Mount Katahdin",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 59478.4,
+  "trails": 12183.1,
+  "tracks": 35624.6,
+  "streams": 39028.8,
+  "rail": 1827.5
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 1916,
+ "summits": [
+  {
+   "name": "Mount Katahdin",
+   "m": 1605.69,
+   "at": [
+    -68.92144,
+    45.9044
+   ]
+  },
+  {
+   "name": "Hamlin Peak",
+   "m": 1448.0,
+   "at": [
+    -68.92762,
+    45.92422
+   ]
+  },
+  {
+   "name": "Sugarloaf Mountain",
+   "m": 1290.5,
+   "at": [
+    -70.3131,
+    45.03162
+   ]
+  },
+  {
+   "name": "Crocker Mountain",
+   "m": 1287.5,
+   "at": [
+    -70.38297,
+    45.04726
+   ]
+  },
+  {
+   "name": "Old Speck Mountain",
+   "m": 1276.0,
+   "at": [
+    -70.95374,
+    44.57108
+   ]
+  },
+  {
+   "name": "North Brother",
+   "m": 1260.5,
+   "at": [
+    -68.9853,
+    45.95705
+   ]
+  },
+  {
+   "name": "Mount Bigelow",
+   "m": 1258.0,
+   "at": [
+    -70.28804,
+    45.14687
+   ]
+  },
+  {
+   "name": "Saddleback Mountain",
+   "m": 1255.5,
+   "at": [
+    -70.50467,
+    44.93642
+   ]
+  },
+  {
+   "name": "Mount Abraham",
+   "m": 1233.5,
+   "at": [
+    -70.32632,
+    44.97287
+   ]
+  },
+  {
+   "name": "South Crocker Mountain",
+   "m": 1232.5,
+   "at": [
+    -70.37593,
+    45.03623
+   ]
+  }
+ ],
+ "extent_km": [
+  498.4,
+  324.2
+ ],
+ "bounds": [
+  -71.0839,
+  42.9778,
+  -66.9499,
+  47.4597
+ ],
+ "neighbors": [
+  [
+   "us-nh",
+   "New Hampshire",
+   "us"
+  ],
+  [
+   "ca-nb",
+   "New Brunswick",
+   "ca"
+  ],
+  [
+   "ca-qc",
+   "Quebec",
+   "ca"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Katahdin",
+  "at": [
+   -68.92144,
+   45.9044
+  ]
+ }
+}

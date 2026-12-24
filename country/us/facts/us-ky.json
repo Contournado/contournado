@@ -1,0 +1,322 @@
+{
+ "code": "us-ky",
+ "name": "Kentucky",
+ "wikidata": "Q1603",
+ "capital": [
+  "Frankfort"
+ ],
+ "land_km2": 102266.8,
+ "water_km2": 2384.1,
+ "area_km2": 102266.8,
+ "population": 4606864,
+ "population_year": "2025",
+ "density_km2": 45.05,
+ "towns": {
+  "count": 417,
+  "year": 2025,
+  "largest": [
+   641962,
+   "Louisville",
+   [
+    -85.647377,
+    38.165376
+   ]
+  ],
+  "smallest": [
+   17,
+   "Concord",
+   [
+    -83.492079,
+    38.688146
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Adair",
+    "Allen",
+    "Anderson",
+    "Ballard",
+    "Barren",
+    "Bath",
+    "Bell",
+    "Boone",
+    "Bourbon",
+    "Boyd",
+    "Boyle",
+    "Bracken",
+    "Breathitt",
+    "Breckinridge",
+    "Bullitt",
+    "Butler",
+    "Caldwell",
+    "Calloway",
+    "Campbell",
+    "Carlisle",
+    "Carroll",
+    "Carter",
+    "Casey",
+    "Christian",
+    "Clark",
+    "Clay",
+    "Clinton",
+    "Crittenden",
+    "Cumberland",
+    "Daviess",
+    "Edmonson",
+    "Elliott",
+    "Estill",
+    "Fayette",
+    "Fleming",
+    "Floyd",
+    "Franklin",
+    "Fulton",
+    "Gallatin",
+    "Garrard",
+    "Grant",
+    "Graves",
+    "Grayson",
+    "Green",
+    "Greenup",
+    "Hancock",
+    "Hardin",
+    "Harlan",
+    "Harrison",
+    "Hart",
+    "Henderson",
+    "Henry",
+    "Hickman",
+    "Hopkins",
+    "Jackson",
+    "Jefferson",
+    "Jessamine",
+    "Johnson",
+    "Kenton",
+    "Knott",
+    "Knox",
+    "Larue",
+    "Laurel",
+    "Lawrence",
+    "Lee",
+    "Leslie",
+    "Letcher",
+    "Lewis",
+    "Lincoln",
+    "Livingston",
+    "Logan",
+    "Lyon",
+    "Madison",
+    "Magoffin",
+    "Marion",
+    "Marshall",
+    "Martin",
+    "Mason",
+    "McCracken",
+    "McCreary",
+    "McLean",
+    "Meade",
+    "Menifee",
+    "Mercer",
+    "Metcalfe",
+    "Monroe",
+    "Montgomery",
+    "Morgan",
+    "Muhlenberg",
+    "Nelson",
+    "Nicholas",
+    "Ohio",
+    "Oldham",
+    "Owen",
+    "Owsley",
+    "Pendleton",
+    "Perry",
+    "Pike",
+    "Powell",
+    "Pulaski",
+    "Robertson",
+    "Rockcastle",
+    "Rowan",
+    "Russell",
+    "Scott",
+    "Shelby",
+    "Simpson",
+    "Spencer",
+    "Taylor",
+    "Todd",
+    "Trigg",
+    "Trimble",
+    "Union",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "Webster",
+    "Whitley",
+    "Wolfe",
+    "Woodford"
+   ]
+  ]
+ ],
+ "mean_m": 249.6,
+ "high": {
+  "m": 1263.4,
+  "at": [
+   -82.89399,
+   36.91428
+  ],
+  "name": "Black Mountain",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 78.33,
+  "name": "Mississippi River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 142760.0,
+  "trails": 6183.9,
+  "tracks": 9907.8,
+  "streams": 25590.8,
+  "rail": 5036.3
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 1038,
+ "summits": [
+  {
+   "name": "Black Mountain",
+   "m": 1263.4,
+   "at": [
+    -82.89399,
+    36.91428
+   ]
+  },
+  {
+   "name": null,
+   "m": 1251.5,
+   "at": [
+    -82.87751,
+    36.9081
+   ]
+  },
+  {
+   "name": null,
+   "m": 1231.5,
+   "at": [
+    -82.91408,
+    36.91304
+   ]
+  },
+  {
+   "name": null,
+   "m": 1208.5,
+   "at": [
+    -82.93725,
+    36.89863
+   ]
+  },
+  {
+   "name": null,
+   "m": 1194.0,
+   "at": [
+    -82.86,
+    36.93404
+   ]
+  },
+  {
+   "name": null,
+   "m": 1185.5,
+   "at": [
+    -82.96712,
+    36.89945
+   ]
+  },
+  {
+   "name": null,
+   "m": 1172.0,
+   "at": [
+    -82.86721,
+    36.91894
+   ]
+  },
+  {
+   "name": null,
+   "m": 1161.0,
+   "at": [
+    -82.97519,
+    36.88985
+   ]
+  },
+  {
+   "name": null,
+   "m": 1153.0,
+   "at": [
+    -82.85605,
+    36.95339
+   ]
+  },
+  {
+   "name": null,
+   "m": 1152.0,
+   "at": [
+    -82.93571,
+    36.93871
+   ]
+  }
+ ],
+ "extent_km": [
+  294.7,
+  668.9
+ ],
+ "bounds": [
+  -89.5715,
+  36.4971,
+  -81.965,
+  39.1475
+ ],
+ "neighbors": [
+  [
+   "us-il",
+   "Illinois",
+   "us"
+  ],
+  [
+   "us-in",
+   "Indiana",
+   "us"
+  ],
+  [
+   "us-mo",
+   "Missouri",
+   "us"
+  ],
+  [
+   "us-oh",
+   "Ohio",
+   "us"
+  ],
+  [
+   "us-tn",
+   "Tennessee",
+   "us"
+  ],
+  [
+   "us-va",
+   "Virginia",
+   "us"
+  ],
+  [
+   "us-wv",
+   "West Virginia",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Frankfort",
+  "at": [
+   -84.863,
+   38.197
+  ]
+ }
+}

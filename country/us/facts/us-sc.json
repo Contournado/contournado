@@ -1,0 +1,223 @@
+{
+ "code": "us-sc",
+ "name": "South Carolina",
+ "wikidata": "Q1456",
+ "capital": [
+  "Columbia"
+ ],
+ "land_km2": 77865.7,
+ "water_km2": 5074.8,
+ "area_km2": 77865.7,
+ "population": 5570274,
+ "population_year": "2025",
+ "density_km2": 71.54,
+ "towns": {
+  "count": 271,
+  "year": 2025,
+  "largest": [
+   159423,
+   "Charleston",
+   [
+    -79.972896,
+    32.828017
+   ]
+  ],
+  "smallest": [
+   36,
+   "Cope",
+   [
+    -81.007941,
+    33.377744
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Abbeville",
+    "Aiken",
+    "Allendale",
+    "Anderson",
+    "Bamberg",
+    "Barnwell",
+    "Beaufort",
+    "Berkeley",
+    "Calhoun",
+    "Charleston",
+    "Cherokee",
+    "Chester",
+    "Chesterfield",
+    "Clarendon",
+    "Colleton",
+    "Darlington",
+    "Dillon",
+    "Dorchester",
+    "Edgefield",
+    "Fairfield",
+    "Florence",
+    "Georgetown",
+    "Greenville",
+    "Greenwood",
+    "Hampton",
+    "Horry",
+    "Jasper",
+    "Kershaw",
+    "Lancaster",
+    "Laurens",
+    "Lee",
+    "Lexington",
+    "Marion",
+    "Marlboro",
+    "McCormick",
+    "Newberry",
+    "Oconee",
+    "Orangeburg",
+    "Pickens",
+    "Richland",
+    "Saluda",
+    "Spartanburg",
+    "Sumter",
+    "Union",
+    "Williamsburg",
+    "York"
+   ]
+  ]
+ ],
+ "mean_m": 97.1,
+ "high": {
+  "m": 1085.09,
+  "at": [
+   -82.77469,
+   35.06463
+  ],
+  "name": "Sassafras Mountain",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 140517.3,
+  "trails": 6460.9,
+  "tracks": 14849.1,
+  "streams": 70301.9,
+  "rail": 3918.7
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 273,
+ "summits": [
+  {
+   "name": "Sassafras Mountain",
+   "m": 1085.09,
+   "at": [
+    -82.77469,
+    35.06463
+   ]
+  },
+  {
+   "name": "Hickorynut Mountain",
+   "m": 1062.0,
+   "at": [
+    -82.76593,
+    35.0503
+   ]
+  },
+  {
+   "name": "Pinnacle Mountain",
+   "m": 1043.5,
+   "at": [
+    -82.74156,
+    35.03358
+   ]
+  },
+  {
+   "name": "Coldbranch Mountain",
+   "m": 1023.0,
+   "at": [
+    -82.67461,
+    35.09723
+   ]
+  },
+  {
+   "name": null,
+   "m": 1016.0,
+   "at": [
+    -82.79237,
+    35.08121
+   ]
+  },
+  {
+   "name": "Slicking Mountain",
+   "m": 1015.0,
+   "at": [
+    -82.70036,
+    35.09105
+   ]
+  },
+  {
+   "name": null,
+   "m": 1012.0,
+   "at": [
+    -82.59822,
+    35.13766
+   ]
+  },
+  {
+   "name": "Dolves Mountain",
+   "m": 1003.5,
+   "at": [
+    -82.72491,
+    35.094
+   ]
+  },
+  {
+   "name": "Whiteoak Mountain",
+   "m": 1003.5,
+   "at": [
+    -82.75512,
+    35.06828
+   ]
+  },
+  {
+   "name": "Fork Mountain",
+   "m": 1003.0,
+   "at": [
+    -83.08059,
+    34.9928
+   ]
+  }
+ ],
+ "extent_km": [
+  353.4,
+  445.5
+ ],
+ "bounds": [
+  -83.3539,
+  32.0376,
+  -78.5473,
+  35.2154
+ ],
+ "neighbors": [
+  [
+   "us-ga",
+   "Georgia",
+   "us"
+  ],
+  [
+   "us-nc",
+   "North Carolina",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Columbia",
+  "at": [
+   -81.04417,
+   34.00056
+  ]
+ }
+}

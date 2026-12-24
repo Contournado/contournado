@@ -1,0 +1,254 @@
+{
+ "code": "us-al",
+ "name": "Alabama",
+ "wikidata": "Q173",
+ "capital": [
+  "Montgomery"
+ ],
+ "land_km2": 131185.6,
+ "water_km2": 4581.8,
+ "area_km2": 131185.6,
+ "population": 5193088,
+ "population_year": "2025",
+ "density_km2": 39.59,
+ "towns": {
+  "count": 463,
+  "year": 2025,
+  "largest": [
+   233627,
+   "Huntsville",
+   [
+    -86.67667,
+    34.69772
+   ]
+  ],
+  "smallest": [
+   13,
+   "Oak Hill",
+   [
+    -87.085234,
+    31.92162
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Autauga",
+    "Baldwin",
+    "Barbour",
+    "Bibb",
+    "Blount",
+    "Bullock",
+    "Butler",
+    "Calhoun",
+    "Chambers",
+    "Cherokee",
+    "Chilton",
+    "Choctaw",
+    "Clarke",
+    "Clay",
+    "Cleburne",
+    "Coffee",
+    "Colbert",
+    "Conecuh",
+    "Coosa",
+    "Covington",
+    "Crenshaw",
+    "Cullman",
+    "Dale",
+    "Dallas",
+    "DeKalb",
+    "Elmore",
+    "Escambia",
+    "Etowah",
+    "Fayette",
+    "Franklin",
+    "Geneva",
+    "Greene",
+    "Hale",
+    "Henry",
+    "Houston",
+    "Jackson",
+    "Jefferson",
+    "Lamar",
+    "Lauderdale",
+    "Lawrence",
+    "Lee",
+    "Limestone",
+    "Lowndes",
+    "Macon",
+    "Madison",
+    "Marengo",
+    "Marion",
+    "Marshall",
+    "Mobile",
+    "Monroe",
+    "Montgomery",
+    "Morgan",
+    "Perry",
+    "Pickens",
+    "Pike",
+    "Randolph",
+    "Russell",
+    "Shelby",
+    "St. Clair",
+    "Sumter",
+    "Talladega",
+    "Tallapoosa",
+    "Tuscaloosa",
+    "Walker",
+    "Washington",
+    "Wilcox",
+    "Winston"
+   ]
+  ]
+ ],
+ "mean_m": 138.5,
+ "high": {
+  "m": 733.65,
+  "at": [
+   -85.80863,
+   33.4855
+  ],
+  "name": "Cheaha Mountain",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Gulf of Mexico",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 178983.1,
+  "trails": 6193.3,
+  "tracks": 28917.8,
+  "streams": 59525.5,
+  "rail": 5409.1
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 726,
+ "summits": [
+  {
+   "name": "Cheaha Mountain",
+   "m": 733.65,
+   "at": [
+    -85.80863,
+    33.4855
+   ]
+  },
+  {
+   "name": "Hernandez Peak",
+   "m": 712.5,
+   "at": [
+    -85.81241,
+    33.45872
+   ]
+  },
+  {
+   "name": "Odum Point",
+   "m": 710.0,
+   "at": [
+    -85.83112,
+    33.41675
+   ]
+  },
+  {
+   "name": null,
+   "m": 687.5,
+   "at": [
+    -85.81859,
+    33.44368
+   ]
+  },
+  {
+   "name": null,
+   "m": 682.0,
+   "at": [
+    -85.81138,
+    33.47175
+   ]
+  },
+  {
+   "name": "Dugger Mountain",
+   "m": 650.5,
+   "at": [
+    -85.58719,
+    33.88231
+   ]
+  },
+  {
+   "name": "Morton Hill",
+   "m": 633.0,
+   "at": [
+    -85.73859,
+    33.69342
+   ]
+  },
+  {
+   "name": "Big Oak Mountain",
+   "m": 624.0,
+   "at": [
+    -85.73052,
+    33.73811
+   ]
+  },
+  {
+   "name": null,
+   "m": 601.5,
+   "at": [
+    -85.57071,
+    34.72941
+   ]
+  },
+  {
+   "name": "Blue Mountain",
+   "m": 600.5,
+   "at": [
+    -85.79095,
+    33.5054
+   ]
+  }
+ ],
+ "extent_km": [
+  532.1,
+  336.1
+ ],
+ "bounds": [
+  -88.4732,
+  30.2233,
+  -84.8891,
+  35.008
+ ],
+ "neighbors": [
+  [
+   "us-fl",
+   "Florida",
+   "us"
+  ],
+  [
+   "us-ga",
+   "Georgia",
+   "us"
+  ],
+  [
+   "us-ms",
+   "Mississippi",
+   "us"
+  ],
+  [
+   "us-tn",
+   "Tennessee",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Cheaha Mountain",
+  "at": [
+   -85.80863,
+   33.4855
+  ]
+ }
+}

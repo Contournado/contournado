@@ -1,0 +1,258 @@
+{
+ "code": "us-mt",
+ "name": "Montana",
+ "wikidata": "Q1212",
+ "capital": [
+  "Helena"
+ ],
+ "land_km2": 376973.4,
+ "water_km2": 3867.0,
+ "area_km2": 376973.4,
+ "population": 1144694,
+ "population_year": "2025",
+ "density_km2": 3.04,
+ "towns": {
+  "count": 127,
+  "year": 2025,
+  "largest": [
+   121239,
+   "Billings",
+   [
+    -108.552475,
+    45.788538
+   ]
+  ],
+  "smallest": [
+   21,
+   "Ismay",
+   [
+    -104.792931,
+    46.500227
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Beaverhead",
+    "Big Horn",
+    "Blaine",
+    "Broadwater",
+    "Carbon",
+    "Carter",
+    "Cascade",
+    "Chouteau",
+    "Custer",
+    "Daniels",
+    "Dawson",
+    "Deer Lodge",
+    "Fallon",
+    "Fergus",
+    "Flathead",
+    "Gallatin",
+    "Garfield",
+    "Glacier",
+    "Golden Valley",
+    "Granite",
+    "Hill",
+    "Jefferson",
+    "Judith Basin",
+    "Lake",
+    "Lewis and Clark",
+    "Liberty",
+    "Lincoln",
+    "Madison",
+    "McCone",
+    "Meagher",
+    "Mineral",
+    "Missoula",
+    "Musselshell",
+    "Park",
+    "Petroleum",
+    "Phillips",
+    "Pondera",
+    "Powder River",
+    "Powell",
+    "Prairie",
+    "Ravalli",
+    "Richland",
+    "Roosevelt",
+    "Rosebud",
+    "Sanders",
+    "Sheridan",
+    "Silver Bow",
+    "Stillwater",
+    "Sweet Grass",
+    "Teton",
+    "Toole",
+    "Treasure",
+    "Valley",
+    "Wheatland",
+    "Wibaux",
+    "Yellowstone"
+   ]
+  ]
+ ],
+ "mean_m": 1260.6,
+ "high": {
+  "m": 3901.14,
+  "at": [
+   -114.713174,
+   46.715753
+  ],
+  "name": "Granite Peak",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 548.64,
+  "name": "Kootenai River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 142189.4,
+  "trails": 18329.2,
+  "tracks": 118431.4,
+  "streams": 76823.0,
+  "rail": 5143.7
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 2657,
+ "summits": [
+  {
+   "name": "Granite Peak",
+   "m": 3901.14,
+   "at": [
+    -114.713174,
+    46.715753
+   ]
+  },
+  {
+   "name": "Mount Wood",
+   "m": 3857.0,
+   "at": [
+    -109.81307,
+    45.27531
+   ]
+  },
+  {
+   "name": "Castle Mountain",
+   "m": 3849.0,
+   "at": [
+    -109.6342,
+    45.1006
+   ]
+  },
+  {
+   "name": null,
+   "m": 3817.0,
+   "at": [
+    -109.55558,
+    45.11841
+   ]
+  },
+  {
+   "name": "Whitetail Peak",
+   "m": 3815.5,
+   "at": [
+    -109.58785,
+    45.08873
+   ]
+  },
+  {
+   "name": "Tempest Mountain",
+   "m": 3805.5,
+   "at": [
+    -109.79144,
+    45.16696
+   ]
+  },
+  {
+   "name": "Mount Peal",
+   "m": 3783.5,
+   "at": [
+    -109.77256,
+    45.16091
+   ]
+  },
+  {
+   "name": "Glacier Peak",
+   "m": 3764.5,
+   "at": [
+    -109.84929,
+    45.14978
+   ]
+  },
+  {
+   "name": "Beartooth Mountain",
+   "m": 3763.0,
+   "at": [
+    -109.56862,
+    45.06072
+   ]
+  },
+  {
+   "name": "Mount Hague",
+   "m": 3760.5,
+   "at": [
+    -109.8359,
+    45.26081
+   ]
+  }
+ ],
+ "extent_km": [
+  516.3,
+  917.2
+ ],
+ "bounds": [
+  -116.0492,
+  44.358,
+  -104.0396,
+  49.0014
+ ],
+ "neighbors": [
+  [
+   "us-id",
+   "Idaho",
+   "us"
+  ],
+  [
+   "us-nd",
+   "North Dakota",
+   "us"
+  ],
+  [
+   "us-sd",
+   "South Dakota",
+   "us"
+  ],
+  [
+   "us-wy",
+   "Wyoming",
+   "us"
+  ],
+  [
+   "ca-ab",
+   "Alberta",
+   "ca"
+  ],
+  [
+   "ca-bc",
+   "British Columbia",
+   "ca"
+  ],
+  [
+   "ca-sk",
+   "Saskatchewan",
+   "ca"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Wood",
+  "at": [
+   -109.81307,
+   45.27531
+  ]
+ }
+}

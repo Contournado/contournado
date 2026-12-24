@@ -1,0 +1,126 @@
+{
+ "code": "us-hi",
+ "name": "Hawaii",
+ "wikidata": "Q782",
+ "capital": [
+  "Honolulu"
+ ],
+ "land_km2": 16634.4,
+ "water_km2": 11777.4,
+ "area_km2": 16634.4,
+ "population": 1432820,
+ "population_year": "2025",
+ "density_km2": 86.14,
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Hawaii",
+    "Honolulu",
+    "Kalawao",
+    "Kauai",
+    "Maui"
+   ]
+  ]
+ ],
+ "mean_m": 893.9,
+ "high": {
+  "m": 4205.02,
+  "at": [
+   -155.46796,
+   19.82057
+  ],
+  "name": "Mauna Kea",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Pacific Ocean",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 10707.4,
+  "trails": 2502.4,
+  "tracks": 5241.4,
+  "streams": 8608.4,
+  "rail": 70.2
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 970,
+ "summits": [
+  {
+   "name": "Mauna Kea",
+   "m": 4205.02,
+   "at": [
+    -155.46796,
+    19.82057
+   ]
+  },
+  {
+   "name": "Mauna Loa",
+   "m": 4169.0,
+   "at": [
+    -155.6058,
+    19.47557
+   ]
+  },
+  {
+   "name": "Puʻupoliʻahu",
+   "m": 4156.0,
+   "at": [
+    -155.48118,
+    19.82089
+   ]
+  },
+  {
+   "name": null,
+   "m": 4054.5,
+   "at": [
+    -155.59361,
+    19.45178
+   ]
+  },
+  {
+   "name": null,
+   "m": 4050.5,
+   "at": [
+    -155.57731,
+    19.47525
+   ]
+  },
+  {
+   "name": "Puʻupoepoe",
+   "m": 3865.0,
+   "at": [
+    -155.4453,
+    19.83461
+   ]
+  },
+  {
+   "name": "Puʻumākanaka",
+   "m": 3785.0,
+   "at": [
+    -155.42813,
+    19.84236
+   ]
+  }
+ ],
+ "extent_km": [
+  1055.5,
+  2399.0
+ ],
+ "bounds": [
+  -178.3347,
+  18.9104,
+  -154.8068,
+  28.4021
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Mauna Kea",
+  "at": [
+   -155.46796,
+   19.82057
+  ]
+ }
+}

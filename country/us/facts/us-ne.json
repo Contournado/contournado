@@ -1,0 +1,290 @@
+{
+ "code": "us-ne",
+ "name": "Nebraska",
+ "wikidata": "Q1553",
+ "capital": [
+  "Lincoln"
+ ],
+ "land_km2": 198950.0,
+ "water_km2": 1379.0,
+ "area_km2": 198950.0,
+ "population": 2018006,
+ "population_year": "2025",
+ "density_km2": 10.14,
+ "towns": {
+  "count": 528,
+  "year": 2025,
+  "largest": [
+   488797,
+   "Omaha",
+   [
+    -96.053475,
+    41.262705
+   ]
+  ],
+  "smallest": [
+   1,
+   "Monowi",
+   [
+    -98.32956,
+    42.830705
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Adams",
+    "Antelope",
+    "Arthur",
+    "Banner",
+    "Blaine",
+    "Boone",
+    "Box Butte",
+    "Boyd",
+    "Brown",
+    "Buffalo",
+    "Burt",
+    "Butler",
+    "Cass",
+    "Cedar",
+    "Chase",
+    "Cherry",
+    "Cheyenne",
+    "Clay",
+    "Colfax",
+    "Cuming",
+    "Custer",
+    "Dakota",
+    "Dawes",
+    "Dawson",
+    "Deuel",
+    "Dixon",
+    "Dodge",
+    "Douglas",
+    "Dundy",
+    "Fillmore",
+    "Franklin",
+    "Frontier",
+    "Furnas",
+    "Gage",
+    "Garden",
+    "Garfield",
+    "Gosper",
+    "Grant",
+    "Greeley",
+    "Hall",
+    "Hamilton",
+    "Harlan",
+    "Hayes",
+    "Hitchcock",
+    "Holt",
+    "Hooker",
+    "Howard",
+    "Jefferson",
+    "Johnson",
+    "Kearney",
+    "Keith",
+    "Keya Paha",
+    "Kimball",
+    "Knox",
+    "Lancaster",
+    "Lincoln",
+    "Logan",
+    "Loup",
+    "Madison",
+    "McPherson",
+    "Merrick",
+    "Morrill",
+    "Nance",
+    "Nemaha",
+    "Nuckolls",
+    "Otoe",
+    "Pawnee",
+    "Perkins",
+    "Phelps",
+    "Pierce",
+    "Platte",
+    "Polk",
+    "Red Willow",
+    "Richardson",
+    "Rock",
+    "Saline",
+    "Sarpy",
+    "Saunders",
+    "Scotts Bluff",
+    "Seward",
+    "Sheridan",
+    "Sherman",
+    "Sioux",
+    "Stanton",
+    "Thayer",
+    "Thomas",
+    "Thurston",
+    "Valley",
+    "Washington",
+    "Wayne",
+    "Webster",
+    "Wheeler",
+    "York"
+   ]
+  ]
+ ],
+ "mean_m": 794.6,
+ "high": {
+  "m": 1653.24,
+  "at": [
+   -104.03152,
+   41.00781
+  ],
+  "name": "Panorama Point",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 256.03,
+  "name": "Missouri River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 159190.2,
+  "trails": 5294.5,
+  "tracks": 4308.4,
+  "streams": 27126.5,
+  "rail": 7252.2
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 160,
+ "summits": [
+  {
+   "name": "Panorama Point",
+   "m": 1653.24,
+   "at": [
+    -104.03152,
+    41.00781
+   ]
+  },
+  {
+   "name": null,
+   "m": 1645.0,
+   "at": [
+    -104.05297,
+    41.04265
+   ]
+  },
+  {
+   "name": null,
+   "m": 1644.0,
+   "at": [
+    -104.05314,
+    41.00716
+   ]
+  },
+  {
+   "name": null,
+   "m": 1642.0,
+   "at": [
+    -104.05314,
+    41.06944
+   ]
+  },
+  {
+   "name": null,
+   "m": 1641.5,
+   "at": [
+    -104.01486,
+    41.02854
+   ]
+  },
+  {
+   "name": null,
+   "m": 1636.5,
+   "at": [
+    -104.00096,
+    41.03851
+   ]
+  },
+  {
+   "name": null,
+   "m": 1632.5,
+   "at": [
+    -104.05297,
+    41.10529
+   ]
+  },
+  {
+   "name": null,
+   "m": 1631.0,
+   "at": [
+    -104.04387,
+    41.48935
+   ]
+  },
+  {
+   "name": null,
+   "m": 1631.0,
+   "at": [
+    -104.05229,
+    41.43507
+   ]
+  },
+  {
+   "name": null,
+   "m": 1629.0,
+   "at": [
+    -103.98637,
+    41.00315
+   ]
+  }
+ ],
+ "extent_km": [
+  333.8,
+  729.1
+ ],
+ "bounds": [
+  -104.0535,
+  40.0,
+  -95.3083,
+  43.0017
+ ],
+ "neighbors": [
+  [
+   "us-co",
+   "Colorado",
+   "us"
+  ],
+  [
+   "us-ia",
+   "Iowa",
+   "us"
+  ],
+  [
+   "us-ks",
+   "Kansas",
+   "us"
+  ],
+  [
+   "us-mo",
+   "Missouri",
+   "us"
+  ],
+  [
+   "us-sd",
+   "South Dakota",
+   "us"
+  ],
+  [
+   "us-wy",
+   "Wyoming",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Lincoln",
+  "at": [
+   -96.67806,
+   40.80917
+  ]
+ }
+}

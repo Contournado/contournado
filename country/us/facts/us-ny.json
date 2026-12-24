@@ -1,0 +1,264 @@
+{
+ "code": "us-ny",
+ "name": "New York",
+ "wikidata": "Q1384",
+ "capital": [
+  "Albany"
+ ],
+ "land_km2": 122049.2,
+ "water_km2": 19256.8,
+ "area_km2": 122049.2,
+ "population": 20002427,
+ "population_year": "2025",
+ "density_km2": 163.89,
+ "towns": {
+  "count": 1522,
+  "year": 2025,
+  "largest": [
+   8584629,
+   "New York",
+   [
+    -73.938677,
+    40.662712
+   ]
+  ],
+  "smallest": [
+   29,
+   "Red House",
+   [
+    -78.73523,
+    42.069925
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Albany",
+    "Allegany",
+    "Bronx",
+    "Broome",
+    "Cattaraugus",
+    "Cayuga",
+    "Chautauqua",
+    "Chemung",
+    "Chenango",
+    "Clinton",
+    "Columbia",
+    "Cortland",
+    "Delaware",
+    "Dutchess",
+    "Erie",
+    "Essex",
+    "Franklin",
+    "Fulton",
+    "Genesee",
+    "Greene",
+    "Hamilton",
+    "Herkimer",
+    "Jefferson",
+    "Kings",
+    "Lewis",
+    "Livingston",
+    "Madison",
+    "Monroe",
+    "Montgomery",
+    "Nassau",
+    "New York",
+    "Niagara",
+    "Oneida",
+    "Onondaga",
+    "Ontario",
+    "Orange",
+    "Orleans",
+    "Oswego",
+    "Otsego",
+    "Putnam",
+    "Queens",
+    "Rensselaer",
+    "Richmond",
+    "Rockland",
+    "Saratoga",
+    "Schenectady",
+    "Schoharie",
+    "Schuyler",
+    "Seneca",
+    "St. Lawrence",
+    "Steuben",
+    "Suffolk",
+    "Sullivan",
+    "Tioga",
+    "Tompkins",
+    "Ulster",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "Westchester",
+    "Wyoming",
+    "Yates"
+   ]
+  ]
+ ],
+ "mean_m": 336.6,
+ "high": {
+  "m": 1628.85,
+  "at": [
+   -73.92383,
+   44.11279
+  ],
+  "name": "Mount Marcy",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 206448.1,
+  "trails": 31237.9,
+  "tracks": 13615.8,
+  "streams": 46119.2,
+  "rail": 9419.2
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 2667,
+ "summits": [
+  {
+   "name": "Mount Marcy",
+   "m": 1628.85,
+   "at": [
+    -73.92383,
+    44.11279
+   ]
+  },
+  {
+   "name": "Algonquin Peak",
+   "m": 1557.5,
+   "at": [
+    -73.98665,
+    44.1436
+   ]
+  },
+  {
+   "name": "Mount Haystack",
+   "m": 1506.0,
+   "at": [
+    -73.90065,
+    44.10576
+   ]
+  },
+  {
+   "name": "Mount Skylight",
+   "m": 1500.0,
+   "at": [
+    -73.93086,
+    44.09972
+   ]
+  },
+  {
+   "name": "Whiteface Mountain",
+   "m": 1481.5,
+   "at": [
+    -73.90323,
+    44.36601
+   ]
+  },
+  {
+   "name": "Basin Mountain",
+   "m": 1479.0,
+   "at": [
+    -73.8864,
+    44.12129
+   ]
+  },
+  {
+   "name": "Dix Mountain",
+   "m": 1479.0,
+   "at": [
+    -73.7865,
+    44.08222
+   ]
+  },
+  {
+   "name": "Gothics",
+   "m": 1444.5,
+   "at": [
+    -73.85739,
+    44.12782
+   ]
+  },
+  {
+   "name": "Mount Colden",
+   "m": 1437.0,
+   "at": [
+    -73.95919,
+    44.12708
+   ]
+  },
+  {
+   "name": "Giant Mountain",
+   "m": 1410.0,
+   "at": [
+    -73.72024,
+    44.16121
+   ]
+  }
+ ],
+ "extent_km": [
+  502.6,
+  646.2
+ ],
+ "bounds": [
+  -79.7622,
+  40.4961,
+  -71.8565,
+  45.0159
+ ],
+ "neighbors": [
+  [
+   "us-ct",
+   "Connecticut",
+   "us"
+  ],
+  [
+   "us-ma",
+   "Massachusetts",
+   "us"
+  ],
+  [
+   "us-nj",
+   "New Jersey",
+   "us"
+  ],
+  [
+   "us-pa",
+   "Pennsylvania",
+   "us"
+  ],
+  [
+   "us-vt",
+   "Vermont",
+   "us"
+  ],
+  [
+   "ca-on",
+   "Ontario",
+   "ca"
+  ],
+  [
+   "ca-qc",
+   "Quebec",
+   "ca"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Marcy",
+  "at": [
+   -73.92383,
+   44.11279
+  ]
+ }
+}

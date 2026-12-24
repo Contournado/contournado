@@ -1,0 +1,245 @@
+{
+ "code": "us-ca",
+ "name": "California",
+ "wikidata": "Q99",
+ "capital": [
+  "Sacramento"
+ ],
+ "land_km2": 403673.4,
+ "water_km2": 20291.6,
+ "area_km2": 403673.4,
+ "population": 39355309,
+ "population_year": "2025",
+ "density_km2": 97.49,
+ "towns": {
+  "count": 483,
+  "year": 2025,
+  "largest": [
+   3869089,
+   "Los Angeles",
+   [
+    -118.410825,
+    34.019394
+   ]
+  ],
+  "smallest": [
+   199,
+   "Industry",
+   [
+    -117.940327,
+    34.026232
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Alameda",
+    "Alpine",
+    "Amador",
+    "Butte",
+    "Calaveras",
+    "Colusa",
+    "Contra Costa",
+    "Del Norte",
+    "El Dorado",
+    "Fresno",
+    "Glenn",
+    "Humboldt",
+    "Imperial",
+    "Inyo",
+    "Kern",
+    "Kings",
+    "Lake",
+    "Lassen",
+    "Los Angeles",
+    "Madera",
+    "Marin",
+    "Mariposa",
+    "Mendocino",
+    "Merced",
+    "Modoc",
+    "Mono",
+    "Monterey",
+    "Napa",
+    "Nevada",
+    "Orange",
+    "Placer",
+    "Plumas",
+    "Riverside",
+    "Sacramento",
+    "San Benito",
+    "San Bernardino",
+    "San Diego",
+    "San Francisco",
+    "San Joaquin",
+    "San Luis Obispo",
+    "San Mateo",
+    "Santa Barbara",
+    "Santa Clara",
+    "Santa Cruz",
+    "Shasta",
+    "Sierra",
+    "Siskiyou",
+    "Solano",
+    "Sonoma",
+    "Stanislaus",
+    "Sutter",
+    "Tehama",
+    "Trinity",
+    "Tulare",
+    "Tuolumne",
+    "Ventura",
+    "Yolo",
+    "Yuba"
+   ]
+  ]
+ ],
+ "mean_m": 851.9,
+ "high": {
+  "m": 4417.77,
+  "at": [
+   -117.155169,
+   33.108801
+  ],
+  "name": "Mount Whitney",
+  "from": "usgs"
+ },
+ "low": {
+  "m": -85.95,
+  "name": "Death Valley",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 379626.9,
+  "trails": 80975.1,
+  "tracks": 247351.3,
+  "streams": 393363.1,
+  "rail": 12444.8
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 5084,
+ "summits": [
+  {
+   "name": "Mount Whitney",
+   "m": 4417.77,
+   "at": [
+    -117.155169,
+    33.108801
+   ]
+  },
+  {
+   "name": "Mount Williamson",
+   "m": 4380.5,
+   "at": [
+    -118.31117,
+    36.65595
+   ]
+  },
+  {
+   "name": "White Mountain Peak",
+   "m": 4342.5,
+   "at": [
+    -118.25572,
+    37.63414
+   ]
+  },
+  {
+   "name": "North Palisade",
+   "m": 4333.0,
+   "at": [
+    -118.51441,
+    37.09414
+   ]
+  },
+  {
+   "name": "Mount Shasta",
+   "m": 4311.5,
+   "at": [
+    -122.19483,
+    41.40906
+   ]
+  },
+  {
+   "name": "Mount Sill",
+   "m": 4308.0,
+   "at": [
+    -118.50326,
+    37.09592
+   ]
+  },
+  {
+   "name": "Mount Russell",
+   "m": 4287.5,
+   "at": [
+    -118.28919,
+    36.59065
+   ]
+  },
+  {
+   "name": "Split Mountain",
+   "m": 4281.0,
+   "at": [
+    -118.4224,
+    37.02099
+   ]
+  },
+  {
+   "name": "Mount Langley",
+   "m": 4275.5,
+   "at": [
+    -118.23958,
+    36.52336
+   ]
+  },
+  {
+   "name": "Middle Palisade",
+   "m": 4271.0,
+   "at": [
+    -118.4691,
+    37.06976
+   ]
+  }
+ ],
+ "extent_km": [
+  1053.6,
+  910.5
+ ],
+ "bounds": [
+  -124.4096,
+  32.5344,
+  -114.1312,
+  42.0095
+ ],
+ "neighbors": [
+  [
+   "us-az",
+   "Arizona",
+   "us"
+  ],
+  [
+   "us-nv",
+   "Nevada",
+   "us"
+  ],
+  [
+   "us-or",
+   "Oregon",
+   "us"
+  ],
+  [
+   "mx-bajacalifornia",
+   "Baja California",
+   "mx"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Whitney",
+  "at": [
+   -117.15517,
+   33.1088
+  ]
+ }
+}

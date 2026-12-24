@@ -1,0 +1,302 @@
+{
+ "code": "us-tn",
+ "name": "Tennessee",
+ "wikidata": "Q1509",
+ "capital": [
+  "Nashville"
+ ],
+ "land_km2": 106770.5,
+ "water_km2": 2345.4,
+ "area_km2": 106770.5,
+ "population": 7315076,
+ "population_year": "2025",
+ "density_km2": 68.51,
+ "towns": {
+  "count": 345,
+  "year": 2025,
+  "largest": [
+   721074,
+   "Nashville",
+   [
+    -86.785002,
+    36.1718
+   ]
+  ],
+  "smallest": [
+   66,
+   "Cottage Grove",
+   [
+    -88.478957,
+    36.378173
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Anderson",
+    "Bedford",
+    "Benton",
+    "Bledsoe",
+    "Blount",
+    "Bradley",
+    "Campbell",
+    "Cannon",
+    "Carroll",
+    "Carter",
+    "Cheatham",
+    "Chester",
+    "Claiborne",
+    "Clay",
+    "Cocke",
+    "Coffee",
+    "Crockett",
+    "Cumberland",
+    "Davidson",
+    "Decatur",
+    "DeKalb",
+    "Dickson",
+    "Dyer",
+    "Fayette",
+    "Fentress",
+    "Franklin",
+    "Gibson",
+    "Giles",
+    "Grainger",
+    "Greene",
+    "Grundy",
+    "Hamblen",
+    "Hamilton",
+    "Hancock",
+    "Hardeman",
+    "Hardin",
+    "Hawkins",
+    "Haywood",
+    "Henderson",
+    "Henry",
+    "Hickman",
+    "Houston",
+    "Humphreys",
+    "Jackson",
+    "Jefferson",
+    "Johnson",
+    "Knox",
+    "Lake",
+    "Lauderdale",
+    "Lawrence",
+    "Lewis",
+    "Lincoln",
+    "Loudon",
+    "Macon",
+    "Madison",
+    "Marion",
+    "Marshall",
+    "Maury",
+    "McMinn",
+    "McNairy",
+    "Meigs",
+    "Monroe",
+    "Montgomery",
+    "Moore",
+    "Morgan",
+    "Obion",
+    "Overton",
+    "Perry",
+    "Pickett",
+    "Polk",
+    "Putnam",
+    "Rhea",
+    "Roane",
+    "Robertson",
+    "Rutherford",
+    "Scott",
+    "Sequatchie",
+    "Sevier",
+    "Shelby",
+    "Smith",
+    "Stewart",
+    "Sullivan",
+    "Sumner",
+    "Tipton",
+    "Trousdale",
+    "Unicoi",
+    "Union",
+    "Van Buren",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "Weakley",
+    "White",
+    "Williamson",
+    "Wilson"
+   ]
+  ]
+ ],
+ "mean_m": 287.1,
+ "high": {
+  "m": 2024.79,
+  "at": [
+   -83.49858,
+   35.56302
+  ],
+  "name": "Kuwohi",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 54.25,
+  "name": "Mississippi River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 175996.2,
+  "trails": 10923.7,
+  "tracks": 9903.2,
+  "streams": 50049.3,
+  "rail": 4809.4
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 1408,
+ "summits": [
+  {
+   "name": "Kuwohi",
+   "m": 2024.79,
+   "at": [
+    -83.49858,
+    35.56302
+   ]
+  },
+  {
+   "name": "Mount Guyot",
+   "m": 2018.0,
+   "at": [
+    -83.2574,
+    35.70532
+   ]
+  },
+  {
+   "name": "Mount Le Conte",
+   "m": 2009.0,
+   "at": [
+    -83.43661,
+    35.65429
+   ]
+  },
+  {
+   "name": "Mount Chapman",
+   "m": 1959.0,
+   "at": [
+    -83.27096,
+    35.68679
+   ]
+  },
+  {
+   "name": null,
+   "m": 1913.5,
+   "at": [
+    -82.12237,
+    36.10453
+   ]
+  },
+  {
+   "name": "Mount Kephart",
+   "m": 1894.5,
+   "at": [
+    -83.38975,
+    35.63085
+   ]
+  },
+  {
+   "name": null,
+   "m": 1883.5,
+   "at": [
+    -83.47283,
+    35.58647
+   ]
+  },
+  {
+   "name": "Anakeesta Knob",
+   "m": 1824.5,
+   "at": [
+    -83.41378,
+    35.63406
+   ]
+  },
+  {
+   "name": null,
+   "m": 1816.0,
+   "at": [
+    -82.08066,
+    36.10577
+   ]
+  },
+  {
+   "name": "Inadu Knob",
+   "m": 1810.0,
+   "at": [
+    -83.27628,
+    35.71369
+   ]
+  }
+ ],
+ "extent_km": [
+  188.5,
+  781.9
+ ],
+ "bounds": [
+  -90.3105,
+  34.983,
+  -81.6469,
+  36.6781
+ ],
+ "neighbors": [
+  [
+   "us-al",
+   "Alabama",
+   "us"
+  ],
+  [
+   "us-ar",
+   "Arkansas",
+   "us"
+  ],
+  [
+   "us-ga",
+   "Georgia",
+   "us"
+  ],
+  [
+   "us-ky",
+   "Kentucky",
+   "us"
+  ],
+  [
+   "us-ms",
+   "Mississippi",
+   "us"
+  ],
+  [
+   "us-mo",
+   "Missouri",
+   "us"
+  ],
+  [
+   "us-nc",
+   "North Carolina",
+   "us"
+  ],
+  [
+   "us-va",
+   "Virginia",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Nashville",
+  "at": [
+   -86.77444,
+   36.16222
+  ]
+ }
+}

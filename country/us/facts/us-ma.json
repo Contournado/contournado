@@ -1,0 +1,206 @@
+{
+ "code": "us-ma",
+ "name": "Massachusetts",
+ "wikidata": "Q771",
+ "capital": [
+  "Boston"
+ ],
+ "land_km2": 20204.4,
+ "water_km2": 7130.6,
+ "area_km2": 20204.4,
+ "population": 7154084,
+ "population_year": "2025",
+ "density_km2": 354.09,
+ "towns": {
+  "count": 351,
+  "year": 2025,
+  "largest": [
+   672973,
+   "Boston",
+   [
+    -71.018253,
+    42.338551
+   ]
+  ],
+  "smallest": [
+   62,
+   "Gosnold",
+   [
+    -70.862707,
+    41.44311
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Barnstable",
+    "Berkshire",
+    "Bristol",
+    "Dukes",
+    "Essex",
+    "Franklin",
+    "Hampden",
+    "Hampshire",
+    "Middlesex",
+    "Nantucket",
+    "Norfolk",
+    "Plymouth",
+    "Suffolk",
+    "Worcester"
+   ]
+  ]
+ ],
+ "mean_m": 161.7,
+ "high": {
+  "m": 1064.06,
+  "at": [
+   -73.16611,
+   42.6373
+  ],
+  "name": "Mount Greylock",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 65405.1,
+  "trails": 22158.4,
+  "tracks": 7123.8,
+  "streams": 17659.1,
+  "rail": 2657.5
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 1508,
+ "summits": [
+  {
+   "name": "Mount Greylock",
+   "m": 1064.06,
+   "at": [
+    -73.16611,
+    42.6373
+   ]
+  },
+  {
+   "name": "Saddle Ball Mountain",
+   "m": 991.5,
+   "at": [
+    -73.18946,
+    42.61646
+   ]
+  },
+  {
+   "name": "Mount Fitch",
+   "m": 947.0,
+   "at": [
+    -73.16028,
+    42.65598
+   ]
+  },
+  {
+   "name": "Mount Williams",
+   "m": 903.0,
+   "at": [
+    -73.15822,
+    42.6676
+   ]
+  },
+  {
+   "name": "Crum Hill",
+   "m": 863.0,
+   "at": [
+    -73.02329,
+    42.71517
+   ]
+  },
+  {
+   "name": "Blackpoll Mountain",
+   "m": 852.0,
+   "at": [
+    -73.04149,
+    42.7221
+   ]
+  },
+  {
+   "name": null,
+   "m": 843.5,
+   "at": [
+    -73.04011,
+    42.73572
+   ]
+  },
+  {
+   "name": null,
+   "m": 843.0,
+   "at": [
+    -73.28507,
+    42.69171
+   ]
+  },
+  {
+   "name": "Spruce Mountain",
+   "m": 827.5,
+   "at": [
+    -73.00578,
+    42.70508
+   ]
+  },
+  {
+   "name": null,
+   "m": 821.0,
+   "at": [
+    -73.29812,
+    42.65535
+   ]
+  }
+ ],
+ "extent_km": [
+  183.3,
+  295.9
+ ],
+ "bounds": [
+  -73.5081,
+  41.238,
+  -69.9284,
+  42.8866
+ ],
+ "neighbors": [
+  [
+   "us-ct",
+   "Connecticut",
+   "us"
+  ],
+  [
+   "us-nh",
+   "New Hampshire",
+   "us"
+  ],
+  [
+   "us-ny",
+   "New York",
+   "us"
+  ],
+  [
+   "us-ri",
+   "Rhode Island",
+   "us"
+  ],
+  [
+   "us-vt",
+   "Vermont",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Greylock",
+  "at": [
+   -73.16611,
+   42.6373
+  ]
+ }
+}

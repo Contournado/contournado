@@ -1,0 +1,264 @@
+{
+ "code": "us-pa",
+ "name": "Pennsylvania",
+ "wikidata": "Q1400",
+ "capital": [
+  "Harrisburg"
+ ],
+ "land_km2": 115881.5,
+ "water_km2": 3397.6,
+ "area_km2": 115881.5,
+ "population": 13059432,
+ "population_year": "2025",
+ "density_km2": 112.7,
+ "towns": {
+  "count": 2558,
+  "year": 2025,
+  "largest": [
+   1574281,
+   "Philadelphia",
+   [
+    -75.133346,
+    40.009376
+   ]
+  ],
+  "smallest": [
+   4,
+   "Centralia",
+   [
+    -76.344007,
+    40.804486
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Adams",
+    "Allegheny",
+    "Armstrong",
+    "Beaver",
+    "Bedford",
+    "Berks",
+    "Blair",
+    "Bradford",
+    "Bucks",
+    "Butler",
+    "Cambria",
+    "Cameron",
+    "Carbon",
+    "Centre",
+    "Chester",
+    "Clarion",
+    "Clearfield",
+    "Clinton",
+    "Columbia",
+    "Crawford",
+    "Cumberland",
+    "Dauphin",
+    "Delaware",
+    "Elk",
+    "Erie",
+    "Fayette",
+    "Forest",
+    "Franklin",
+    "Fulton",
+    "Greene",
+    "Huntingdon",
+    "Indiana",
+    "Jefferson",
+    "Juniata",
+    "Lackawanna",
+    "Lancaster",
+    "Lawrence",
+    "Lebanon",
+    "Lehigh",
+    "Luzerne",
+    "Lycoming",
+    "McKean",
+    "Mercer",
+    "Mifflin",
+    "Monroe",
+    "Montgomery",
+    "Montour",
+    "Northampton",
+    "Northumberland",
+    "Perry",
+    "Philadelphia",
+    "Pike",
+    "Potter",
+    "Schuylkill",
+    "Snyder",
+    "Somerset",
+    "Sullivan",
+    "Susquehanna",
+    "Tioga",
+    "Union",
+    "Venango",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "Westmoreland",
+    "Wyoming",
+    "York"
+   ]
+  ]
+ ],
+ "mean_m": 380.0,
+ "high": {
+  "m": 979.32,
+  "at": [
+   -79.17769,
+   39.7838
+  ],
+  "name": "Mount Davis",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Delaware River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 228825.8,
+  "trails": 30567.8,
+  "tracks": 27980.3,
+  "streams": 55386.1,
+  "rail": 10823.3
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 1241,
+ "summits": [
+  {
+   "name": "Mount Davis",
+   "m": 979.32,
+   "at": [
+    -79.17769,
+    39.7838
+   ]
+  },
+  {
+   "name": null,
+   "m": 978.0,
+   "at": [
+    -79.17117,
+    39.79831
+   ]
+  },
+  {
+   "name": null,
+   "m": 972.5,
+   "at": [
+    -79.17615,
+    39.80675
+   ]
+  },
+  {
+   "name": "Baughman Rocks",
+   "m": 963.5,
+   "at": [
+    -79.19349,
+    39.77035
+   ]
+  },
+  {
+   "name": "Blue Knob",
+   "m": 960.5,
+   "at": [
+    -78.5628,
+    40.28888
+   ]
+  },
+  {
+   "name": null,
+   "m": 957.0,
+   "at": [
+    -79.19108,
+    39.76124
+   ]
+  },
+  {
+   "name": "Glade Mountain",
+   "m": 941.5,
+   "at": [
+    -79.20327,
+    39.79013
+   ]
+  },
+  {
+   "name": null,
+   "m": 923.5,
+   "at": [
+    -79.24687,
+    39.76309
+   ]
+  },
+  {
+   "name": null,
+   "m": 914.5,
+   "at": [
+    -79.31039,
+    40.02412
+   ]
+  },
+  {
+   "name": null,
+   "m": 912.5,
+   "at": [
+    -78.75798,
+    40.06013
+   ]
+  }
+ ],
+ "extent_km": [
+  283.6,
+  489.9
+ ],
+ "bounds": [
+  -80.5199,
+  39.7198,
+  -74.6895,
+  42.2699
+ ],
+ "neighbors": [
+  [
+   "us-de",
+   "Delaware",
+   "us"
+  ],
+  [
+   "us-md",
+   "Maryland",
+   "us"
+  ],
+  [
+   "us-nj",
+   "New Jersey",
+   "us"
+  ],
+  [
+   "us-ny",
+   "New York",
+   "us"
+  ],
+  [
+   "us-oh",
+   "Ohio",
+   "us"
+  ],
+  [
+   "us-wv",
+   "West Virginia",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Davis",
+  "at": [
+   -79.17769,
+   39.7838
+  ]
+ }
+}

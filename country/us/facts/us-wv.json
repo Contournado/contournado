@@ -1,0 +1,247 @@
+{
+ "code": "us-wv",
+ "name": "West Virginia",
+ "wikidata": "Q1371",
+ "capital": [
+  "Charleston"
+ ],
+ "land_km2": 62266.5,
+ "water_km2": 488.9,
+ "area_km2": 62266.5,
+ "population": 1766147,
+ "population_year": "2025",
+ "density_km2": 28.36,
+ "towns": {
+  "count": 230,
+  "year": 2025,
+  "largest": [
+   46117,
+   "Charleston",
+   [
+    -81.632324,
+    38.348692
+   ]
+  ],
+  "smallest": [
+   6,
+   "Thurmond",
+   [
+    -81.078978,
+    37.960921
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Barbour",
+    "Berkeley",
+    "Boone",
+    "Braxton",
+    "Brooke",
+    "Cabell",
+    "Calhoun",
+    "Clay",
+    "Doddridge",
+    "Fayette",
+    "Gilmer",
+    "Grant",
+    "Greenbrier",
+    "Hampshire",
+    "Hancock",
+    "Hardy",
+    "Harrison",
+    "Jackson",
+    "Jefferson",
+    "Kanawha",
+    "Lewis",
+    "Lincoln",
+    "Logan",
+    "Marion",
+    "Marshall",
+    "Mason",
+    "McDowell",
+    "Mercer",
+    "Mineral",
+    "Mingo",
+    "Monongalia",
+    "Monroe",
+    "Morgan",
+    "Nicholas",
+    "Ohio",
+    "Pendleton",
+    "Pleasants",
+    "Pocahontas",
+    "Preston",
+    "Putnam",
+    "Raleigh",
+    "Randolph",
+    "Ritchie",
+    "Roane",
+    "Summers",
+    "Taylor",
+    "Tucker",
+    "Tyler",
+    "Upshur",
+    "Wayne",
+    "Webster",
+    "Wetzel",
+    "Wirt",
+    "Wood",
+    "Wyoming"
+   ]
+  ]
+ ],
+ "mean_m": 506.4,
+ "high": {
+  "m": 1482.24,
+  "at": [
+   -79.53286,
+   38.69991
+  ],
+  "name": "Spruce Knob",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 73.15,
+  "name": "Potomac River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 77417.6,
+  "trails": 7039.8,
+  "tracks": 14120.2,
+  "streams": 18664.5,
+  "rail": 4559.5
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 807,
+ "summits": [
+  {
+   "name": "Spruce Knob",
+   "m": 1482.24,
+   "at": [
+    -79.53286,
+    38.69991
+   ]
+  },
+  {
+   "name": "Cheat Mountain",
+   "m": 1478.0,
+   "at": [
+    -80.0027,
+    38.44088
+   ]
+  },
+  {
+   "name": "Thorny Benchmark",
+   "m": 1478.0,
+   "at": [
+    -79.99206,
+    38.39515
+   ]
+  },
+  {
+   "name": "Bald Knob",
+   "m": 1476.0,
+   "at": [
+    -79.93146,
+    38.448
+   ]
+  },
+  {
+   "name": null,
+   "m": 1467.0,
+   "at": [
+    -79.96802,
+    38.40672
+   ]
+  },
+  {
+   "name": null,
+   "m": 1456.5,
+   "at": [
+    -79.996,
+    38.42972
+   ]
+  },
+  {
+   "name": "Mount Porte Crayon",
+   "m": 1454.0,
+   "at": [
+    -79.45682,
+    38.92903
+   ]
+  },
+  {
+   "name": null,
+   "m": 1454.0,
+   "at": [
+    -79.90966,
+    38.49182
+   ]
+  },
+  {
+   "name": "Tygart Valley North",
+   "m": 1452.5,
+   "at": [
+    -79.99635,
+    38.46938
+   ]
+  },
+  {
+   "name": null,
+   "m": 1447.5,
+   "at": [
+    -79.97901,
+    38.47207
+   ]
+  }
+ ],
+ "extent_km": [
+  382.2,
+  426.6
+ ],
+ "bounds": [
+  -82.6447,
+  37.2015,
+  -77.7195,
+  40.6388
+ ],
+ "neighbors": [
+  [
+   "us-ky",
+   "Kentucky",
+   "us"
+  ],
+  [
+   "us-md",
+   "Maryland",
+   "us"
+  ],
+  [
+   "us-oh",
+   "Ohio",
+   "us"
+  ],
+  [
+   "us-pa",
+   "Pennsylvania",
+   "us"
+  ],
+  [
+   "us-va",
+   "Virginia",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Spruce Knob",
+  "at": [
+   -79.53286,
+   38.69991
+  ]
+ }
+}

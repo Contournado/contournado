@@ -1,0 +1,220 @@
+{
+ "code": "us-wy",
+ "name": "Wyoming",
+ "wikidata": "Q1214",
+ "capital": [
+  "Cheyenne"
+ ],
+ "land_km2": 251458.2,
+ "water_km2": 1868.0,
+ "area_km2": 251458.2,
+ "population": 588753,
+ "population_year": "2025",
+ "density_km2": 2.34,
+ "towns": {
+  "count": 99,
+  "year": 2025,
+  "largest": [
+   66507,
+   "Cheyenne",
+   [
+    -104.799155,
+    41.128275
+   ]
+  ],
+  "smallest": [
+   3,
+   "Lost Springs",
+   [
+    -104.925493,
+    42.765165
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Albany",
+    "Big Horn",
+    "Campbell",
+    "Carbon",
+    "Converse",
+    "Crook",
+    "Fremont",
+    "Goshen",
+    "Hot Springs",
+    "Johnson",
+    "Laramie",
+    "Lincoln",
+    "Natrona",
+    "Niobrara",
+    "Park",
+    "Platte",
+    "Sheridan",
+    "Sublette",
+    "Sweetwater",
+    "Teton",
+    "Uinta",
+    "Washakie",
+    "Weston"
+   ]
+  ]
+ ],
+ "mean_m": 1949.9,
+ "high": {
+  "m": 4207.46,
+  "at": [
+   -109.65411,
+   43.18433
+  ],
+  "name": "Gannett Peak",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 944.58,
+  "name": "Belle Fourche River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 68313.1,
+  "trails": 16868.3,
+  "tracks": 134961.1,
+  "streams": 47026.8,
+  "rail": 4534.0
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 1678,
+ "summits": [
+  {
+   "name": "Gannett Peak",
+   "m": 4207.46,
+   "at": [
+    -109.65411,
+    43.18433
+   ]
+  },
+  {
+   "name": "Grand Teton",
+   "m": 4192.5,
+   "at": [
+    -110.80235,
+    43.74127
+   ]
+  },
+  {
+   "name": "Fremont Peak",
+   "m": 4186.0,
+   "at": [
+    -109.61823,
+    43.12473
+   ]
+  },
+  {
+   "name": "Mount Warren",
+   "m": 4183.5,
+   "at": [
+    -109.62596,
+    43.16355
+   ]
+  },
+  {
+   "name": "Mount Helen",
+   "m": 4144.0,
+   "at": [
+    -109.63128,
+    43.15103
+   ]
+  },
+  {
+   "name": "Mount Sacagawea",
+   "m": 4129.0,
+   "at": [
+    -109.6251,
+    43.13638
+   ]
+  },
+  {
+   "name": "Jackson Peak",
+   "m": 4119.5,
+   "at": [
+    -109.60347,
+    43.11946
+   ]
+  },
+  {
+   "name": "Mount Woodrow Wilson",
+   "m": 4113.0,
+   "at": [
+    -109.65188,
+    43.1668
+   ]
+  },
+  {
+   "name": "Bastion Peak",
+   "m": 4106.5,
+   "at": [
+    -109.66493,
+    43.20624
+   ]
+  },
+  {
+   "name": "Mount Febbas",
+   "m": 4100.0,
+   "at": [
+    -109.60158,
+    43.17582
+   ]
+  }
+ ],
+ "extent_km": [
+  446.0,
+  570.1
+ ],
+ "bounds": [
+  -111.0546,
+  40.9947,
+  -104.0522,
+  45.0058
+ ],
+ "neighbors": [
+  [
+   "us-co",
+   "Colorado",
+   "us"
+  ],
+  [
+   "us-id",
+   "Idaho",
+   "us"
+  ],
+  [
+   "us-mt",
+   "Montana",
+   "us"
+  ],
+  [
+   "us-ne",
+   "Nebraska",
+   "us"
+  ],
+  [
+   "us-sd",
+   "South Dakota",
+   "us"
+  ],
+  [
+   "us-ut",
+   "Utah",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Gannett Peak",
+  "at": [
+   -109.65411,
+   43.18433
+  ]
+ }
+}

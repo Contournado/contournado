@@ -1,0 +1,223 @@
+{
+ "code": "us-pr",
+ "name": "Puerto Rico",
+ "wikidata": "Q1183",
+ "capital": [
+  "San Juan"
+ ],
+ "land_km2": 8869.5,
+ "water_km2": 4921.8,
+ "area_km2": 8869.5,
+ "population": 3285874,
+ "population_year": "2020",
+ "density_km2": 370.47,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Adjuntas",
+    "Aguada",
+    "Aguadilla",
+    "Aguas Buenas",
+    "Aibonito",
+    "Arecibo",
+    "Arroyo",
+    "Añasco",
+    "Barceloneta",
+    "Barranquitas",
+    "Bayamón",
+    "Cabo Rojo",
+    "Caguas",
+    "Camuy",
+    "Canóvanas",
+    "Carolina",
+    "Cataño",
+    "Cayey",
+    "Ceiba",
+    "Ciales",
+    "Cidra",
+    "Coamo",
+    "Comerío",
+    "Corozal",
+    "Culebra",
+    "Dorado",
+    "Fajardo",
+    "Florida",
+    "Guayama",
+    "Guayanilla",
+    "Guaynabo",
+    "Gurabo",
+    "Guánica",
+    "Hatillo",
+    "Hormigueros",
+    "Humacao",
+    "Isabela",
+    "Jayuya",
+    "Juana Díaz",
+    "Juncos",
+    "Lajas",
+    "Lares",
+    "Las Marías",
+    "Las Piedras",
+    "Loíza",
+    "Luquillo",
+    "Manatí",
+    "Maricao",
+    "Maunabo",
+    "Mayagüez",
+    "Moca",
+    "Morovis",
+    "Naguabo",
+    "Naranjito",
+    "Orocovis",
+    "Patillas",
+    "Peñuelas",
+    "Ponce",
+    "Quebradillas",
+    "Rincón",
+    "Río Grande",
+    "Sabana Grande",
+    "Salinas",
+    "San Germán",
+    "San Juan",
+    "San Lorenzo",
+    "San Sebastián",
+    "Santa Isabel",
+    "Toa Alta",
+    "Toa Baja",
+    "Trujillo Alto",
+    "Utuado",
+    "Vega Alta",
+    "Vega Baja",
+    "Vieques",
+    "Villalba",
+    "Yabucoa",
+    "Yauco"
+   ]
+  ]
+ ],
+ "mean_m": 230.1,
+ "high": {
+  "m": 1338.07,
+  "at": [
+   -66.59165,
+   18.17219
+  ],
+  "name": "Cerro de Punta",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 32192.6,
+  "trails": 1387.1,
+  "tracks": 5836.4,
+  "streams": 3177.8,
+  "rail": 34.0
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 276,
+ "summits": [
+  {
+   "name": "Cerro de Punta",
+   "m": 1338.07,
+   "at": [
+    -66.59165,
+    18.17219
+   ]
+  },
+  {
+   "name": "Monte Jayuya",
+   "m": 1316.0,
+   "at": [
+    -66.57466,
+    18.16811
+   ]
+  },
+  {
+   "name": "Cerro Rosa",
+   "m": 1262.5,
+   "at": [
+    -66.53174,
+    18.17806
+   ]
+  },
+  {
+   "name": null,
+   "m": 1233.0,
+   "at": [
+    -66.53981,
+    18.1704
+   ]
+  },
+  {
+   "name": "Los Tres Picachos",
+   "m": 1203.5,
+   "at": [
+    -66.54136,
+    18.21459
+   ]
+  },
+  {
+   "name": "Monte Guilarte",
+   "m": 1200.5,
+   "at": [
+    -66.76898,
+    18.14185
+   ]
+  },
+  {
+   "name": null,
+   "m": 1195.5,
+   "at": [
+    -66.53724,
+    18.20464
+   ]
+  },
+  {
+   "name": null,
+   "m": 1164.5,
+   "at": [
+    -66.80743,
+    18.15409
+   ]
+  },
+  {
+   "name": null,
+   "m": 1112.0,
+   "at": [
+    -66.7925,
+    18.14349
+   ]
+  },
+  {
+   "name": "Monte Membrillo",
+   "m": 1092.0,
+   "at": [
+    -66.83438,
+    18.15621
+   ]
+  }
+ ],
+ "extent_km": [
+  70.4,
+  288.1
+ ],
+ "bounds": [
+  -67.9454,
+  17.8833,
+  -65.2211,
+  18.516
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Cerro de Punta",
+  "at": [
+   -66.59165,
+   18.17219
+  ]
+ }
+}

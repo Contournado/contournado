@@ -1,0 +1,287 @@
+{
+ "code": "us-nc",
+ "name": "North Carolina",
+ "wikidata": "Q1454",
+ "capital": [
+  "Raleigh"
+ ],
+ "land_km2": 125936.0,
+ "water_km2": 13453.5,
+ "area_km2": 125936.0,
+ "population": 11197968,
+ "population_year": "2025",
+ "density_km2": 88.92,
+ "towns": {
+  "count": 549,
+  "year": 2025,
+  "largest": [
+   964784,
+   "Charlotte",
+   [
+    -80.83099,
+    35.209045
+   ]
+  ],
+  "smallest": [
+   10,
+   "Fontana Dam",
+   [
+    -83.8248,
+    35.432797
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Alamance",
+    "Alexander",
+    "Alleghany",
+    "Anson",
+    "Ashe",
+    "Avery",
+    "Beaufort",
+    "Bertie",
+    "Bladen",
+    "Brunswick",
+    "Buncombe",
+    "Burke",
+    "Cabarrus",
+    "Caldwell",
+    "Camden",
+    "Carteret",
+    "Caswell",
+    "Catawba",
+    "Chatham",
+    "Cherokee",
+    "Chowan",
+    "Clay",
+    "Cleveland",
+    "Columbus",
+    "Craven",
+    "Cumberland",
+    "Currituck",
+    "Dare",
+    "Davidson",
+    "Davie",
+    "Duplin",
+    "Durham",
+    "Edgecombe",
+    "Forsyth",
+    "Franklin",
+    "Gaston",
+    "Gates",
+    "Graham",
+    "Granville",
+    "Greene",
+    "Guilford",
+    "Halifax",
+    "Harnett",
+    "Haywood",
+    "Henderson",
+    "Hertford",
+    "Hoke",
+    "Hyde",
+    "Iredell",
+    "Jackson",
+    "Johnston",
+    "Jones",
+    "Lee",
+    "Lenoir",
+    "Lincoln",
+    "Macon",
+    "Madison",
+    "Martin",
+    "McDowell",
+    "Mecklenburg",
+    "Mitchell",
+    "Montgomery",
+    "Moore",
+    "Nash",
+    "New Hanover",
+    "Northampton",
+    "Onslow",
+    "Orange",
+    "Pamlico",
+    "Pasquotank",
+    "Pender",
+    "Perquimans",
+    "Person",
+    "Pitt",
+    "Polk",
+    "Randolph",
+    "Richmond",
+    "Robeson",
+    "Rockingham",
+    "Rowan",
+    "Rutherford",
+    "Sampson",
+    "Scotland",
+    "Stanly",
+    "Stokes",
+    "Surry",
+    "Swain",
+    "Transylvania",
+    "Tyrrell",
+    "Union",
+    "Vance",
+    "Wake",
+    "Warren",
+    "Washington",
+    "Watauga",
+    "Wayne",
+    "Wilkes",
+    "Wilson",
+    "Yadkin",
+    "Yancey"
+   ]
+  ]
+ ],
+ "mean_m": 228.5,
+ "high": {
+  "m": 2037.28,
+  "at": [
+   -82.2652,
+   35.76496
+  ],
+  "name": "Mount Mitchell",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 227953.9,
+  "trails": 16115.6,
+  "tracks": 26106.5,
+  "streams": 176669.5,
+  "rail": 5589.9
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 1934,
+ "summits": [
+  {
+   "name": "Mount Mitchell",
+   "m": 2037.28,
+   "at": [
+    -82.2652,
+    35.76496
+   ]
+  },
+  {
+   "name": "Kuwohi",
+   "m": 2025.0,
+   "at": [
+    -83.49858,
+    35.56288
+   ]
+  },
+  {
+   "name": "Mount Craig",
+   "m": 2024.0,
+   "at": [
+    -82.26193,
+    35.7775
+   ]
+  },
+  {
+   "name": "Balsam Cone",
+   "m": 2008.0,
+   "at": [
+    -82.25593,
+    35.78947
+   ]
+  },
+  {
+   "name": "Cattail Peak",
+   "m": 2005.5,
+   "at": [
+    -82.25593,
+    35.79894
+   ]
+  },
+  {
+   "name": "Mount Gibbes",
+   "m": 2001.5,
+   "at": [
+    -82.28511,
+    35.73906
+   ]
+  },
+  {
+   "name": null,
+   "m": 1990.0,
+   "at": [
+    -83.25534,
+    35.7063
+   ]
+  },
+  {
+   "name": "Richland Balsam",
+   "m": 1953.0,
+   "at": [
+    -82.99012,
+    35.36714
+   ]
+  },
+  {
+   "name": "Hallback",
+   "m": 1947.0,
+   "at": [
+    -82.27532,
+    35.74895
+   ]
+  },
+  {
+   "name": "Blackstock Knob",
+   "m": 1931.0,
+   "at": [
+    -82.31841,
+    35.73808
+   ]
+  }
+ ],
+ "extent_km": [
+  305.3,
+  805.9
+ ],
+ "bounds": [
+  -84.3219,
+  33.8423,
+  -75.4606,
+  36.5881
+ ],
+ "neighbors": [
+  [
+   "us-ga",
+   "Georgia",
+   "us"
+  ],
+  [
+   "us-sc",
+   "South Carolina",
+   "us"
+  ],
+  [
+   "us-tn",
+   "Tennessee",
+   "us"
+  ],
+  [
+   "us-va",
+   "Virginia",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Mitchell",
+  "at": [
+   -82.2652,
+   35.76496
+  ]
+ }
+}

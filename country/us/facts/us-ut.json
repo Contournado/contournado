@@ -1,0 +1,221 @@
+{
+ "code": "us-ut",
+ "name": "Utah",
+ "wikidata": "Q829",
+ "capital": [
+  "Salt Lake City"
+ ],
+ "land_km2": 213921.9,
+ "water_km2": 5963.2,
+ "area_km2": 213921.9,
+ "population": 3538904,
+ "population_year": "2025",
+ "density_km2": 16.54,
+ "towns": {
+  "count": 255,
+  "year": 2025,
+  "largest": [
+   218428,
+   "Salt Lake City",
+   [
+    -111.930991,
+    40.776928
+   ]
+  ],
+  "smallest": [
+   26,
+   "Scofield",
+   [
+    -111.16226,
+    39.719827
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Beaver",
+    "Box Elder",
+    "Cache",
+    "Carbon",
+    "Daggett",
+    "Davis",
+    "Duchesne",
+    "Emery",
+    "Garfield",
+    "Grand",
+    "Iron",
+    "Juab",
+    "Kane",
+    "Millard",
+    "Morgan",
+    "Piute",
+    "Rich",
+    "Salt Lake",
+    "San Juan",
+    "Sanpete",
+    "Sevier",
+    "Summit",
+    "Tooele",
+    "Uintah",
+    "Utah",
+    "Wasatch",
+    "Washington",
+    "Wayne",
+    "Weber"
+   ]
+  ]
+ ],
+ "mean_m": 1832.8,
+ "high": {
+  "m": 4123.33,
+  "at": [
+   -110.37286,
+   40.77631
+  ],
+  "name": "Kings Peak",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 609.6,
+  "name": "Beaverdam Wash",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 76460.1,
+  "trails": 23559.8,
+  "tracks": 96506.0,
+  "streams": 74468.9,
+  "rail": 2901.2
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 2190,
+ "summits": [
+  {
+   "name": "Kings Peak",
+   "m": 4123.33,
+   "at": [
+    -110.37286,
+    40.77631
+   ]
+  },
+  {
+   "name": "South Kings Peak",
+   "m": 4119.5,
+   "at": [
+    -110.37784,
+    40.76591
+   ]
+  },
+  {
+   "name": "Gilbert Peak",
+   "m": 4098.5,
+   "at": [
+    -110.34007,
+    40.82348
+   ]
+  },
+  {
+   "name": "Mount Emmons",
+   "m": 4098.0,
+   "at": [
+    -110.30385,
+    40.71181
+   ]
+  },
+  {
+   "name": "Painter Peak",
+   "m": 4080.0,
+   "at": [
+    -110.35895,
+    40.75304
+   ]
+  },
+  {
+   "name": null,
+   "m": 4050.5,
+   "at": [
+    -110.33921,
+    40.73561
+   ]
+  },
+  {
+   "name": "Gunsight Peak",
+   "m": 4044.5,
+   "at": [
+    -110.35277,
+    40.80347
+   ]
+  },
+  {
+   "name": "Henrys Fork Peak",
+   "m": 4041.0,
+   "at": [
+    -110.38985,
+    40.78788
+   ]
+  },
+  {
+   "name": null,
+   "m": 4039.0,
+   "at": [
+    -110.3526,
+    40.74211
+   ]
+  },
+  {
+   "name": "Mount Lovenia",
+   "m": 4029.5,
+   "at": [
+    -110.60718,
+    40.75681
+   ]
+  }
+ ],
+ "extent_km": [
+  556.4,
+  430.5
+ ],
+ "bounds": [
+  -114.053,
+  36.998,
+  -109.0411,
+  42.0017
+ ],
+ "neighbors": [
+  [
+   "us-az",
+   "Arizona",
+   "us"
+  ],
+  [
+   "us-co",
+   "Colorado",
+   "us"
+  ],
+  [
+   "us-id",
+   "Idaho",
+   "us"
+  ],
+  [
+   "us-nv",
+   "Nevada",
+   "us"
+  ],
+  [
+   "us-wy",
+   "Wyoming",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Kings Peak",
+  "at": [
+   -110.37286,
+   40.77631
+  ]
+ }
+}

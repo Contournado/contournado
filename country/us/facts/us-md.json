@@ -1,0 +1,221 @@
+{
+ "code": "us-md",
+ "name": "Maryland",
+ "wikidata": "Q1391",
+ "capital": [
+  "Annapolis"
+ ],
+ "land_km2": 25151.2,
+ "water_km2": 6979.8,
+ "area_km2": 25151.2,
+ "population": 6265347,
+ "population_year": "2025",
+ "density_km2": 249.11,
+ "towns": {
+  "count": 157,
+  "year": 2025,
+  "largest": [
+   569997,
+   "Baltimore",
+   [
+    -76.610476,
+    39.300032
+   ]
+  ],
+  "smallest": [
+   23,
+   "Port Tobacco Village",
+   [
+    -77.020487,
+    38.512292
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Allegany",
+    "Anne Arundel",
+    "Baltimore",
+    "Calvert",
+    "Caroline",
+    "Carroll",
+    "Cecil",
+    "Charles",
+    "Dorchester",
+    "Frederick",
+    "Garrett",
+    "Harford",
+    "Howard",
+    "Kent",
+    "Montgomery",
+    "Prince George's",
+    "Queen Anne's",
+    "Somerset",
+    "St. Mary's",
+    "Talbot",
+    "Washington",
+    "Wicomico",
+    "Worcester"
+   ]
+  ],
+  [
+   "independent cities",
+   [
+    "Baltimore"
+   ]
+  ]
+ ],
+ "mean_m": 125.2,
+ "high": {
+  "m": 1024.13,
+  "at": [
+   -79.48531,
+   39.2375
+  ],
+  "name": "Hoye Crest",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 63429.6,
+  "trails": 10228.6,
+  "tracks": 5838.3,
+  "streams": 16346.9,
+  "rail": 2314.5
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 225,
+ "summits": [
+  {
+   "name": "Hoye Crest",
+   "m": 1024.13,
+   "at": [
+    -79.48531,
+    39.2375
+   ]
+  },
+  {
+   "name": null,
+   "m": 997.5,
+   "at": [
+    -79.47175,
+    39.25106
+   ]
+  },
+  {
+   "name": null,
+   "m": 995.0,
+   "at": [
+    -79.43913,
+    39.28322
+   ]
+  },
+  {
+   "name": null,
+   "m": 992.0,
+   "at": [
+    -79.4484,
+    39.27418
+   ]
+  },
+  {
+   "name": "Wild Turkey Rock",
+   "m": 984.5,
+   "at": [
+    -79.25838,
+    39.4283
+   ]
+  },
+  {
+   "name": null,
+   "m": 979.0,
+   "at": [
+    -79.33082,
+    39.37816
+   ]
+  },
+  {
+   "name": "Allegheny Heights",
+   "m": 979.0,
+   "at": [
+    -79.38334,
+    39.32891
+   ]
+  },
+  {
+   "name": null,
+   "m": 976.5,
+   "at": [
+    -79.37442,
+    39.33754
+   ]
+  },
+  {
+   "name": "Conneway Hill",
+   "m": 973.0,
+   "at": [
+    -79.4127,
+    39.30461
+   ]
+  },
+  {
+   "name": null,
+   "m": 964.5,
+   "at": [
+    -79.27417,
+    39.41848
+   ]
+  }
+ ],
+ "extent_km": [
+  201.4,
+  385.0
+ ],
+ "bounds": [
+  -79.4877,
+  37.9117,
+  -75.0489,
+  39.723
+ ],
+ "neighbors": [
+  [
+   "us-de",
+   "Delaware",
+   "us"
+  ],
+  [
+   "us-dc",
+   "District of Columbia",
+   "us"
+  ],
+  [
+   "us-pa",
+   "Pennsylvania",
+   "us"
+  ],
+  [
+   "us-va",
+   "Virginia",
+   "us"
+  ],
+  [
+   "us-wv",
+   "West Virginia",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -79.33082,
+   39.37816
+  ]
+ }
+}

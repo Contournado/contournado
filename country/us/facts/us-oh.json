@@ -1,0 +1,280 @@
+{
+ "code": "us-oh",
+ "name": "Ohio",
+ "wikidata": "Q1397",
+ "capital": [
+  "Columbus"
+ ],
+ "land_km2": 105824.1,
+ "water_km2": 10274.2,
+ "area_km2": 105824.1,
+ "population": 11900510,
+ "population_year": "2025",
+ "density_km2": 112.46,
+ "towns": {
+  "count": 924,
+  "year": 2025,
+  "largest": [
+   938396,
+   "Columbus",
+   [
+    -82.985594,
+    39.985531
+   ]
+  ],
+  "smallest": [
+   31,
+   "Miltonsburg",
+   [
+    -81.165175,
+    39.831584
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Adams",
+    "Allen",
+    "Ashland",
+    "Ashtabula",
+    "Athens",
+    "Auglaize",
+    "Belmont",
+    "Brown",
+    "Butler",
+    "Carroll",
+    "Champaign",
+    "Clark",
+    "Clermont",
+    "Clinton",
+    "Columbiana",
+    "Coshocton",
+    "Crawford",
+    "Cuyahoga",
+    "Darke",
+    "Defiance",
+    "Delaware",
+    "Erie",
+    "Fairfield",
+    "Fayette",
+    "Franklin",
+    "Fulton",
+    "Gallia",
+    "Geauga",
+    "Greene",
+    "Guernsey",
+    "Hamilton",
+    "Hancock",
+    "Hardin",
+    "Harrison",
+    "Henry",
+    "Highland",
+    "Hocking",
+    "Holmes",
+    "Huron",
+    "Jackson",
+    "Jefferson",
+    "Knox",
+    "Lake",
+    "Lawrence",
+    "Licking",
+    "Logan",
+    "Lorain",
+    "Lucas",
+    "Madison",
+    "Mahoning",
+    "Marion",
+    "Medina",
+    "Meigs",
+    "Mercer",
+    "Miami",
+    "Monroe",
+    "Montgomery",
+    "Morgan",
+    "Morrow",
+    "Muskingum",
+    "Noble",
+    "Ottawa",
+    "Paulding",
+    "Perry",
+    "Pickaway",
+    "Pike",
+    "Portage",
+    "Preble",
+    "Putnam",
+    "Richland",
+    "Ross",
+    "Sandusky",
+    "Scioto",
+    "Seneca",
+    "Shelby",
+    "Stark",
+    "Summit",
+    "Trumbull",
+    "Tuscarawas",
+    "Union",
+    "Van Wert",
+    "Vinton",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "Williams",
+    "Wood",
+    "Wyandot"
+   ]
+  ]
+ ],
+ "mean_m": 281.2,
+ "high": {
+  "m": 472.44,
+  "at": [
+   -83.031081,
+   38.873128
+  ],
+  "name": "Campbell Hill",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 138.68,
+  "name": "Ohio River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 210694.7,
+  "trails": 19915.4,
+  "tracks": 5451.7,
+  "streams": 36690.8,
+  "rail": 10472.2
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 366,
+ "summits": [
+  {
+   "name": "Campbell Hill",
+   "m": 472.44,
+   "at": [
+    -83.031081,
+    38.873128
+   ]
+  },
+  {
+   "name": null,
+   "m": 469.0,
+   "at": [
+    -83.72191,
+    40.41355
+   ]
+  },
+  {
+   "name": null,
+   "m": 462.0,
+   "at": [
+    -83.65668,
+    40.37251
+   ]
+  },
+  {
+   "name": "Noblet Benchmark",
+   "m": 460.5,
+   "at": [
+    -82.61779,
+    40.72729
+   ]
+  },
+  {
+   "name": null,
+   "m": 458.5,
+   "at": [
+    -81.02889,
+    39.90163
+   ]
+  },
+  {
+   "name": "Mount Miserable",
+   "m": 457.5,
+   "at": [
+    -83.71299,
+    40.34647
+   ]
+  },
+  {
+   "name": null,
+   "m": 457.0,
+   "at": [
+    -82.59461,
+    40.73002
+   ]
+  },
+  {
+   "name": null,
+   "m": 456.5,
+   "at": [
+    -82.48303,
+    40.67523
+   ]
+  },
+  {
+   "name": null,
+   "m": 455.5,
+   "at": [
+    -82.52252,
+    40.68213
+   ]
+  },
+  {
+   "name": null,
+   "m": 455.5,
+   "at": [
+    -82.51136,
+    40.66494
+   ]
+  }
+ ],
+ "extent_km": [
+  397.4,
+  365.8
+ ],
+ "bounds": [
+  -84.8202,
+  38.4032,
+  -80.5187,
+  41.9772
+ ],
+ "neighbors": [
+  [
+   "us-in",
+   "Indiana",
+   "us"
+  ],
+  [
+   "us-ky",
+   "Kentucky",
+   "us"
+  ],
+  [
+   "us-mi",
+   "Michigan",
+   "us"
+  ],
+  [
+   "us-pa",
+   "Pennsylvania",
+   "us"
+  ],
+  [
+   "us-wv",
+   "West Virginia",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Campbell Hill",
+  "at": [
+   -83.03108,
+   38.87313
+  ]
+ }
+}

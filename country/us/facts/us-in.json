@@ -1,0 +1,279 @@
+{
+ "code": "us-in",
+ "name": "Indiana",
+ "wikidata": "Q1415",
+ "capital": [
+  "Indianapolis"
+ ],
+ "land_km2": 92786.7,
+ "water_km2": 1543.9,
+ "area_km2": 92786.7,
+ "population": 6973333,
+ "population_year": "2025",
+ "density_km2": 75.15,
+ "towns": {
+  "count": 566,
+  "year": 2025,
+  "largest": [
+   901116,
+   "Indianapolis",
+   [
+    -86.145935,
+    39.776664
+   ]
+  ],
+  "smallest": [
+   13,
+   "New Amsterdam",
+   [
+    -86.276617,
+    38.102001
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Adams",
+    "Allen",
+    "Bartholomew",
+    "Benton",
+    "Blackford",
+    "Boone",
+    "Brown",
+    "Carroll",
+    "Cass",
+    "Clark",
+    "Clay",
+    "Clinton",
+    "Crawford",
+    "Daviess",
+    "Dearborn",
+    "Decatur",
+    "DeKalb",
+    "Delaware",
+    "Dubois",
+    "Elkhart",
+    "Fayette",
+    "Floyd",
+    "Fountain",
+    "Franklin",
+    "Fulton",
+    "Gibson",
+    "Grant",
+    "Greene",
+    "Hamilton",
+    "Hancock",
+    "Harrison",
+    "Hendricks",
+    "Henry",
+    "Howard",
+    "Huntington",
+    "Jackson",
+    "Jasper",
+    "Jay",
+    "Jefferson",
+    "Jennings",
+    "Johnson",
+    "Knox",
+    "Kosciusko",
+    "LaGrange",
+    "Lake",
+    "LaPorte",
+    "Lawrence",
+    "Madison",
+    "Marion",
+    "Marshall",
+    "Martin",
+    "Miami",
+    "Monroe",
+    "Montgomery",
+    "Morgan",
+    "Newton",
+    "Noble",
+    "Ohio",
+    "Orange",
+    "Owen",
+    "Parke",
+    "Perry",
+    "Pike",
+    "Porter",
+    "Posey",
+    "Pulaski",
+    "Putnam",
+    "Randolph",
+    "Ripley",
+    "Rush",
+    "Scott",
+    "Shelby",
+    "Spencer",
+    "St. Joseph",
+    "Starke",
+    "Steuben",
+    "Sullivan",
+    "Switzerland",
+    "Tippecanoe",
+    "Tipton",
+    "Union",
+    "Vanderburgh",
+    "Vermillion",
+    "Vigo",
+    "Wabash",
+    "Warren",
+    "Warrick",
+    "Washington",
+    "Wayne",
+    "Wells",
+    "White",
+    "Whitley"
+   ]
+  ]
+ ],
+ "mean_m": 226.3,
+ "high": {
+  "m": 383.13,
+  "at": [
+   -84.85059,
+   39.9948
+  ],
+  "name": "Hoosier Hill",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 97.54,
+  "name": "Ohio River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 172517.0,
+  "trails": 11849.4,
+  "tracks": 3652.5,
+  "streams": 24216.0,
+  "rail": 7520.9
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 341,
+ "summits": [
+  {
+   "name": "Hoosier Hill",
+   "m": 383.13,
+   "at": [
+    -84.85059,
+    39.9948
+   ]
+  },
+  {
+   "name": null,
+   "m": 379.0,
+   "at": [
+    -85.11786,
+    40.08365
+   ]
+  },
+  {
+   "name": null,
+   "m": 378.5,
+   "at": [
+    -84.89213,
+    40.02478
+   ]
+  },
+  {
+   "name": null,
+   "m": 378.0,
+   "at": [
+    -84.89161,
+    40.03661
+   ]
+  },
+  {
+   "name": null,
+   "m": 377.5,
+   "at": [
+    -85.01864,
+    40.01886
+   ]
+  },
+  {
+   "name": null,
+   "m": 376.0,
+   "at": [
+    -85.03633,
+    40.01032
+   ]
+  },
+  {
+   "name": null,
+   "m": 376.0,
+   "at": [
+    -84.93419,
+    39.99691
+   ]
+  },
+  {
+   "name": null,
+   "m": 375.5,
+   "at": [
+    -84.92251,
+    40.01098
+   ]
+  },
+  {
+   "name": null,
+   "m": 375.0,
+   "at": [
+    -85.01813,
+    40.03175
+   ]
+  },
+  {
+   "name": null,
+   "m": 373.5,
+   "at": [
+    -85.02173,
+    40.04411
+   ]
+  }
+ ],
+ "extent_km": [
+  443.6,
+  283.5
+ ],
+ "bounds": [
+  -88.0979,
+  37.7717,
+  -84.7846,
+  41.7606
+ ],
+ "neighbors": [
+  [
+   "us-il",
+   "Illinois",
+   "us"
+  ],
+  [
+   "us-ky",
+   "Kentucky",
+   "us"
+  ],
+  [
+   "us-mi",
+   "Michigan",
+   "us"
+  ],
+  [
+   "us-oh",
+   "Ohio",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -85.11786,
+   40.08365
+  ]
+ }
+}

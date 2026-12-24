@@ -1,0 +1,284 @@
+{
+ "code": "us-mn",
+ "name": "Minnesota",
+ "wikidata": "Q1527",
+ "capital": [
+  "Saint Paul"
+ ],
+ "land_km2": 206244.8,
+ "water_km2": 18937.2,
+ "area_km2": 206244.8,
+ "population": 5830405,
+ "population_year": "2025",
+ "density_km2": 28.27,
+ "towns": {
+  "count": 2631,
+  "year": 2025,
+  "largest": [
+   430324,
+   "Minneapolis",
+   [
+    -93.26832,
+    44.963324
+   ]
+  ],
+  "smallest": [
+   4,
+   "Hangaard",
+   [
+    -95.532897,
+    47.879367
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Aitkin",
+    "Anoka",
+    "Becker",
+    "Beltrami",
+    "Benton",
+    "Big Stone",
+    "Blue Earth",
+    "Brown",
+    "Carlton",
+    "Carver",
+    "Cass",
+    "Chippewa",
+    "Chisago",
+    "Clay",
+    "Clearwater",
+    "Cook",
+    "Cottonwood",
+    "Crow Wing",
+    "Dakota",
+    "Dodge",
+    "Douglas",
+    "Faribault",
+    "Fillmore",
+    "Freeborn",
+    "Goodhue",
+    "Grant",
+    "Hennepin",
+    "Houston",
+    "Hubbard",
+    "Isanti",
+    "Itasca",
+    "Jackson",
+    "Kanabec",
+    "Kandiyohi",
+    "Kittson",
+    "Koochiching",
+    "Lac qui Parle",
+    "Lake",
+    "Lake of the Woods",
+    "Le Sueur",
+    "Lincoln",
+    "Lyon",
+    "Mahnomen",
+    "Marshall",
+    "Martin",
+    "McLeod",
+    "Meeker",
+    "Mille Lacs",
+    "Morrison",
+    "Mower",
+    "Murray",
+    "Nicollet",
+    "Nobles",
+    "Norman",
+    "Olmsted",
+    "Otter Tail",
+    "Pennington",
+    "Pine",
+    "Pipestone",
+    "Polk",
+    "Pope",
+    "Ramsey",
+    "Red Lake",
+    "Redwood",
+    "Renville",
+    "Rice",
+    "Rock",
+    "Roseau",
+    "Scott",
+    "Sherburne",
+    "Sibley",
+    "St. Louis",
+    "Stearns",
+    "Steele",
+    "Stevens",
+    "Swift",
+    "Todd",
+    "Traverse",
+    "Wabasha",
+    "Wadena",
+    "Waseca",
+    "Washington",
+    "Watonwan",
+    "Wilkin",
+    "Winona",
+    "Wright",
+    "Yellow Medicine"
+   ]
+  ]
+ ],
+ "mean_m": 371.2,
+ "high": {
+  "m": 701.34,
+  "at": [
+   -90.56056,
+   47.89752
+  ],
+  "name": "Eagle Mountain",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 183.18,
+  "name": "Lake Superior",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 227066.0,
+  "trails": 25249.2,
+  "tracks": 19797.7,
+  "streams": 115237.9,
+  "rail": 7682.7
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 119,
+ "summits": [
+  {
+   "name": "Eagle Mountain",
+   "m": 701.34,
+   "at": [
+    -90.56056,
+    47.89752
+   ]
+  },
+  {
+   "name": "Misquah Hills",
+   "m": 689.0,
+   "at": [
+    -90.5185,
+    47.97515
+   ]
+  },
+  {
+   "name": "Peak 2266",
+   "m": 688.5,
+   "at": [
+    -90.37105,
+    47.92997
+   ]
+  },
+  {
+   "name": null,
+   "m": 687.0,
+   "at": [
+    -90.54717,
+    47.98596
+   ]
+  },
+  {
+   "name": null,
+   "m": 685.0,
+   "at": [
+    -90.57961,
+    47.98814
+   ]
+  },
+  {
+   "name": null,
+   "m": 685.0,
+   "at": [
+    -90.56125,
+    47.98607
+   ]
+  },
+  {
+   "name": "Lima Mountain",
+   "m": 681.5,
+   "at": [
+    -90.40366,
+    47.98699
+   ]
+  },
+  {
+   "name": null,
+   "m": 680.5,
+   "at": [
+    -90.46958,
+    47.97894
+   ]
+  },
+  {
+   "name": null,
+   "m": 680.5,
+   "at": [
+    -90.48245,
+    47.89499
+   ]
+  },
+  {
+   "name": null,
+   "m": 679.5,
+   "at": [
+    -90.50717,
+    47.98193
+   ]
+  }
+ ],
+ "extent_km": [
+  654.4,
+  594.1
+ ],
+ "bounds": [
+  -97.2392,
+  43.4994,
+  -89.494,
+  49.3844
+ ],
+ "neighbors": [
+  [
+   "us-ia",
+   "Iowa",
+   "us"
+  ],
+  [
+   "us-nd",
+   "North Dakota",
+   "us"
+  ],
+  [
+   "us-sd",
+   "South Dakota",
+   "us"
+  ],
+  [
+   "us-wi",
+   "Wisconsin",
+   "us"
+  ],
+  [
+   "ca-mb",
+   "Manitoba",
+   "ca"
+  ],
+  [
+   "ca-on",
+   "Ontario",
+   "ca"
+  ]
+ ],
+ "sample": {
+  "name": "Eagle Mountain",
+  "at": [
+   -90.56056,
+   47.89752
+  ]
+ }
+}

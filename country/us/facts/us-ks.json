@@ -1,0 +1,292 @@
+{
+ "code": "us-ks",
+ "name": "Kansas",
+ "wikidata": "Q1558",
+ "capital": [
+  "Topeka"
+ ],
+ "land_km2": 211753.8,
+ "water_km2": 1345.7,
+ "area_km2": 211753.8,
+ "population": 2977220,
+ "population_year": "2025",
+ "density_km2": 14.06,
+ "towns": {
+  "count": 624,
+  "year": 2025,
+  "largest": [
+   400987,
+   "Wichita",
+   [
+    -97.345836,
+    37.690638
+   ]
+  ],
+  "smallest": [
+   8,
+   "Waldron",
+   [
+    -98.182545,
+    37.001753
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Allen",
+    "Anderson",
+    "Atchison",
+    "Barber",
+    "Barton",
+    "Bourbon",
+    "Brown",
+    "Butler",
+    "Chase",
+    "Chautauqua",
+    "Cherokee",
+    "Cheyenne",
+    "Clark",
+    "Clay",
+    "Cloud",
+    "Coffey",
+    "Comanche",
+    "Cowley",
+    "Crawford",
+    "Decatur",
+    "Dickinson",
+    "Doniphan",
+    "Douglas",
+    "Edwards",
+    "Elk",
+    "Ellis",
+    "Ellsworth",
+    "Finney",
+    "Ford",
+    "Franklin",
+    "Geary",
+    "Gove",
+    "Graham",
+    "Grant",
+    "Gray",
+    "Greeley",
+    "Greenwood",
+    "Hamilton",
+    "Harper",
+    "Harvey",
+    "Haskell",
+    "Hodgeman",
+    "Jackson",
+    "Jefferson",
+    "Jewell",
+    "Johnson",
+    "Kearny",
+    "Kingman",
+    "Kiowa",
+    "Labette",
+    "Lane",
+    "Leavenworth",
+    "Lincoln",
+    "Linn",
+    "Logan",
+    "Lyon",
+    "Marion",
+    "Marshall",
+    "McPherson",
+    "Meade",
+    "Miami",
+    "Mitchell",
+    "Montgomery",
+    "Morris",
+    "Morton",
+    "Nemaha",
+    "Neosho",
+    "Ness",
+    "Norton",
+    "Osage",
+    "Osborne",
+    "Ottawa",
+    "Pawnee",
+    "Phillips",
+    "Pottawatomie",
+    "Pratt",
+    "Rawlins",
+    "Reno",
+    "Republic",
+    "Rice",
+    "Riley",
+    "Rooks",
+    "Rush",
+    "Russell",
+    "Saline",
+    "Scott",
+    "Sedgwick",
+    "Seward",
+    "Shawnee",
+    "Sheridan",
+    "Sherman",
+    "Smith",
+    "Stafford",
+    "Stanton",
+    "Stevens",
+    "Sumner",
+    "Thomas",
+    "Trego",
+    "Wabaunsee",
+    "Wallace",
+    "Washington",
+    "Wichita",
+    "Wilson",
+    "Woodson",
+    "Wyandotte"
+   ]
+  ]
+ ],
+ "mean_m": 582.2,
+ "high": {
+  "m": 1231.09,
+  "at": [
+   -102.03732,
+   39.02245
+  ],
+  "name": "Mount Sunflower",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 206.96,
+  "name": "Verdigris River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 235288.2,
+  "trails": 7684.9,
+  "tracks": 21212.6,
+  "streams": 31005.7,
+  "rail": 8377.2
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 138,
+ "summits": [
+  {
+   "name": "Mount Sunflower",
+   "m": 1231.09,
+   "at": [
+    -102.03732,
+    39.02245
+   ]
+  },
+  {
+   "name": null,
+   "m": 1229.0,
+   "at": [
+    -102.04677,
+    39.0935
+   ]
+  },
+  {
+   "name": null,
+   "m": 1224.0,
+   "at": [
+    -102.04282,
+    39.06737
+   ]
+  },
+  {
+   "name": null,
+   "m": 1221.5,
+   "at": [
+    -102.04745,
+    39.18789
+   ]
+  },
+  {
+   "name": null,
+   "m": 1220.0,
+   "at": [
+    -102.01844,
+    39.10029
+   ]
+  },
+  {
+   "name": null,
+   "m": 1219.0,
+   "at": [
+    -102.04539,
+    38.96348
+   ]
+  },
+  {
+   "name": null,
+   "m": 1217.5,
+   "at": [
+    -102.0478,
+    39.22554
+   ]
+  },
+  {
+   "name": null,
+   "m": 1217.5,
+   "at": [
+    -102.04539,
+    39.21569
+   ]
+  },
+  {
+   "name": null,
+   "m": 1217.0,
+   "at": [
+    -102.04556,
+    39.05098
+   ]
+  },
+  {
+   "name": null,
+   "m": 1216.0,
+   "at": [
+    -102.04797,
+    39.24455
+   ]
+  }
+ ],
+ "extent_km": [
+  334.7,
+  650.2
+ ],
+ "bounds": [
+  -102.0517,
+  36.993,
+  -94.5884,
+  40.0032
+ ],
+ "neighbors": [
+  [
+   "us-co",
+   "Colorado",
+   "us"
+  ],
+  [
+   "us-mo",
+   "Missouri",
+   "us"
+  ],
+  [
+   "us-ne",
+   "Nebraska",
+   "us"
+  ],
+  [
+   "us-ok",
+   "Oklahoma",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Topeka",
+  "at": [
+   -95.67804,
+   39.04833
+  ]
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "code": "us-nj",
+ "name": "New Jersey",
+ "wikidata": "Q1408",
+ "capital": [
+  "Trenton"
+ ],
+ "land_km2": 19049.2,
+ "water_km2": 3533.4,
+ "area_km2": 19049.2,
+ "population": 9548215,
+ "population_year": "2025",
+ "density_km2": 501.24,
+ "towns": {
+  "count": 564,
+  "year": 2025,
+  "largest": [
+   323808,
+   "Newark",
+   [
+    -74.172574,
+    40.72422
+   ]
+  ],
+  "smallest": [
+   3,
+   "Tavistock",
+   [
+    -75.029807,
+    39.876265
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Atlantic",
+    "Bergen",
+    "Burlington",
+    "Camden",
+    "Cape May",
+    "Cumberland",
+    "Essex",
+    "Gloucester",
+    "Hudson",
+    "Hunterdon",
+    "Mercer",
+    "Middlesex",
+    "Monmouth",
+    "Morris",
+    "Ocean",
+    "Passaic",
+    "Salem",
+    "Somerset",
+    "Sussex",
+    "Union",
+    "Warren"
+   ]
+  ]
+ ],
+ "mean_m": 67.7,
+ "high": {
+  "m": 549.55,
+  "at": [
+   -74.66163,
+   41.32094
+  ],
+  "name": "High Point",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 71717.9,
+  "trails": 11940.8,
+  "tracks": 4568.4,
+  "streams": 12400.9,
+  "rail": 2875.5
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 225,
+ "summits": [
+  {
+   "name": "High Point",
+   "m": 549.55,
+   "at": [
+    -74.66163,
+    41.32094
+   ]
+  },
+  {
+   "name": "Sunrise Mountain",
+   "m": 502.5,
+   "at": [
+    -74.72034,
+    41.21823
+   ]
+  },
+  {
+   "name": "Kittatiny Mountain",
+   "m": 489.5,
+   "at": [
+    -75.05147,
+    40.99654
+   ]
+  },
+  {
+   "name": null,
+   "m": 489.0,
+   "at": [
+    -74.8841,
+    41.11783
+   ]
+  },
+  {
+   "name": null,
+   "m": 487.0,
+   "at": [
+    -75.04769,
+    41.0126
+   ]
+  },
+  {
+   "name": null,
+   "m": 479.5,
+   "at": [
+    -74.97216,
+    41.04783
+   ]
+  },
+  {
+   "name": null,
+   "m": 472.0,
+   "at": [
+    -74.69785,
+    41.24174
+   ]
+  },
+  {
+   "name": null,
+   "m": 471.5,
+   "at": [
+    -75.10537,
+    40.97231
+   ]
+  },
+  {
+   "name": null,
+   "m": 471.0,
+   "at": [
+    -75.08306,
+    40.98281
+   ]
+  },
+  {
+   "name": null,
+   "m": 468.0,
+   "at": [
+    -74.76651,
+    41.18789
+   ]
+  }
+ ],
+ "extent_km": [
+  270.1,
+  141.8
+ ],
+ "bounds": [
+  -75.5595,
+  38.9285,
+  -73.8936,
+  41.3574
+ ],
+ "neighbors": [
+  [
+   "us-de",
+   "Delaware",
+   "us"
+  ],
+  [
+   "us-ny",
+   "New York",
+   "us"
+  ],
+  [
+   "us-pa",
+   "Pennsylvania",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Sunrise Mountain",
+  "at": [
+   -74.72034,
+   41.21823
+  ]
+ }
+}

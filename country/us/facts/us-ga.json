@@ -1,0 +1,351 @@
+{
+ "code": "us-ga",
+ "name": "Georgia",
+ "wikidata": "Q1428",
+ "capital": [
+  "Atlanta"
+ ],
+ "land_km2": 149485.8,
+ "water_km2": 4419.2,
+ "area_km2": 149485.8,
+ "population": 11302748,
+ "population_year": "2025",
+ "density_km2": 75.61,
+ "towns": {
+  "count": 538,
+  "year": 2025,
+  "largest": [
+   529110,
+   "Atlanta",
+   [
+    -84.422675,
+    33.762909
+   ]
+  ],
+  "smallest": [
+   27,
+   "Edge Hill",
+   [
+    -82.624989,
+    33.153421
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Appling",
+    "Atkinson",
+    "Bacon",
+    "Baker",
+    "Baldwin",
+    "Banks",
+    "Barrow",
+    "Bartow",
+    "Ben Hill",
+    "Berrien",
+    "Bibb",
+    "Bleckley",
+    "Brantley",
+    "Brooks",
+    "Bryan",
+    "Bulloch",
+    "Burke",
+    "Butts",
+    "Calhoun",
+    "Camden",
+    "Candler",
+    "Carroll",
+    "Catoosa",
+    "Charlton",
+    "Chatham",
+    "Chattahoochee",
+    "Chattooga",
+    "Cherokee",
+    "Clarke",
+    "Clay",
+    "Clayton",
+    "Clinch",
+    "Cobb",
+    "Coffee",
+    "Colquitt",
+    "Columbia",
+    "Cook",
+    "Coweta",
+    "Crawford",
+    "Crisp",
+    "Dade",
+    "Dawson",
+    "Decatur",
+    "DeKalb",
+    "Dodge",
+    "Dooly",
+    "Dougherty",
+    "Douglas",
+    "Early",
+    "Echols",
+    "Effingham",
+    "Elbert",
+    "Emanuel",
+    "Evans",
+    "Fannin",
+    "Fayette",
+    "Floyd",
+    "Forsyth",
+    "Franklin",
+    "Fulton",
+    "Gilmer",
+    "Glascock",
+    "Glynn",
+    "Gordon",
+    "Grady",
+    "Greene",
+    "Gwinnett",
+    "Habersham",
+    "Hall",
+    "Hancock",
+    "Haralson",
+    "Harris",
+    "Hart",
+    "Heard",
+    "Henry",
+    "Houston",
+    "Irwin",
+    "Jackson",
+    "Jasper",
+    "Jeff Davis",
+    "Jefferson",
+    "Jenkins",
+    "Johnson",
+    "Jones",
+    "Lamar",
+    "Lanier",
+    "Laurens",
+    "Lee",
+    "Liberty",
+    "Lincoln",
+    "Long",
+    "Lowndes",
+    "Lumpkin",
+    "Macon",
+    "Madison",
+    "Marion",
+    "McDuffie",
+    "McIntosh",
+    "Meriwether",
+    "Miller",
+    "Mitchell",
+    "Monroe",
+    "Montgomery",
+    "Morgan",
+    "Murray",
+    "Muscogee",
+    "Newton",
+    "Oconee",
+    "Oglethorpe",
+    "Paulding",
+    "Peach",
+    "Pickens",
+    "Pierce",
+    "Pike",
+    "Polk",
+    "Pulaski",
+    "Putnam",
+    "Quitman",
+    "Rabun",
+    "Randolph",
+    "Richmond",
+    "Rockdale",
+    "Schley",
+    "Screven",
+    "Seminole",
+    "Spalding",
+    "Stephens",
+    "Stewart",
+    "Sumter",
+    "Talbot",
+    "Taliaferro",
+    "Tattnall",
+    "Taylor",
+    "Telfair",
+    "Terrell",
+    "Thomas",
+    "Tift",
+    "Toombs",
+    "Towns",
+    "Treutlen",
+    "Troup",
+    "Turner",
+    "Twiggs",
+    "Union",
+    "Upson",
+    "Walker",
+    "Walton",
+    "Ware",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "Webster",
+    "Wheeler",
+    "White",
+    "Whitfield",
+    "Wilcox",
+    "Wilkes",
+    "Wilkinson",
+    "Worth"
+   ]
+  ]
+ ],
+ "mean_m": 152.4,
+ "high": {
+  "m": 1458.16,
+  "at": [
+   -83.81101,
+   34.87445
+  ],
+  "name": "Brasstown Bald",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 235047.8,
+  "trails": 11216.2,
+  "tracks": 39390.5,
+  "streams": 116738.3,
+  "rail": 7988.6
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 883,
+ "summits": [
+  {
+   "name": "Brasstown Bald",
+   "m": 1458.16,
+   "at": [
+    -83.81101,
+    34.87445
+   ]
+  },
+  {
+   "name": "Rabun Bald",
+   "m": 1431.5,
+   "at": [
+    -83.2998,
+    34.96552
+   ]
+  },
+  {
+   "name": "Dicks Knob",
+   "m": 1410.5,
+   "at": [
+    -83.52176,
+    34.98549
+   ]
+  },
+  {
+   "name": "Hightower Bald",
+   "m": 1390.5,
+   "at": [
+    -83.62012,
+    34.98478
+   ]
+  },
+  {
+   "name": "Wolfpen Ridge",
+   "m": 1389.5,
+   "at": [
+    -83.8086,
+    34.86374
+   ]
+  },
+  {
+   "name": "Blood Mountain",
+   "m": 1358.5,
+   "at": [
+    -83.93701,
+    34.73971
+   ]
+  },
+  {
+   "name": "Tray Mountain",
+   "m": 1345.0,
+   "at": [
+    -83.68398,
+    34.80147
+   ]
+  },
+  {
+   "name": "Grassy Ridge",
+   "m": 1343.0,
+   "at": [
+    -83.48296,
+    34.98352
+   ]
+  },
+  {
+   "name": null,
+   "m": 1334.5,
+   "at": [
+    -83.48296,
+    34.99336
+   ]
+  },
+  {
+   "name": "Slaughter Mountain",
+   "m": 1324.0,
+   "at": [
+    -83.95022,
+    34.74803
+   ]
+  }
+ ],
+ "extent_km": [
+  516.3,
+  446.5
+ ],
+ "bounds": [
+  -85.6052,
+  30.3579,
+  -80.8404,
+  35.0012
+ ],
+ "neighbors": [
+  [
+   "us-al",
+   "Alabama",
+   "us"
+  ],
+  [
+   "us-fl",
+   "Florida",
+   "us"
+  ],
+  [
+   "us-nc",
+   "North Carolina",
+   "us"
+  ],
+  [
+   "us-sc",
+   "South Carolina",
+   "us"
+  ],
+  [
+   "us-tn",
+   "Tennessee",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Brasstown Bald",
+  "at": [
+   -83.81101,
+   34.87445
+  ]
+ }
+}

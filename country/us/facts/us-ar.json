@@ -1,0 +1,272 @@
+{
+ "code": "us-ar",
+ "name": "Arkansas",
+ "wikidata": "Q1612",
+ "capital": [
+  "Little Rock"
+ ],
+ "land_km2": 134658.5,
+ "water_km2": 3122.7,
+ "area_km2": 134658.5,
+ "population": 3114791,
+ "population_year": "2025",
+ "density_km2": 23.13,
+ "towns": {
+  "count": 501,
+  "year": 2025,
+  "largest": [
+   206427,
+   "Little Rock",
+   [
+    -92.358556,
+    34.725393
+   ]
+  ],
+  "smallest": [
+   17,
+   "Victoria",
+   [
+    -90.060145,
+    35.757424
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Arkansas",
+    "Ashley",
+    "Baxter",
+    "Benton",
+    "Boone",
+    "Bradley",
+    "Calhoun",
+    "Carroll",
+    "Chicot",
+    "Clark",
+    "Clay",
+    "Cleburne",
+    "Cleveland",
+    "Columbia",
+    "Conway",
+    "Craighead",
+    "Crawford",
+    "Crittenden",
+    "Cross",
+    "Dallas",
+    "Desha",
+    "Drew",
+    "Faulkner",
+    "Franklin",
+    "Fulton",
+    "Garland",
+    "Grant",
+    "Greene",
+    "Hempstead",
+    "Hot Spring",
+    "Howard",
+    "Independence",
+    "Izard",
+    "Jackson",
+    "Jefferson",
+    "Johnson",
+    "Lafayette",
+    "Lawrence",
+    "Lee",
+    "Lincoln",
+    "Little River",
+    "Logan",
+    "Lonoke",
+    "Madison",
+    "Marion",
+    "Miller",
+    "Mississippi",
+    "Monroe",
+    "Montgomery",
+    "Nevada",
+    "Newton",
+    "Ouachita",
+    "Perry",
+    "Phillips",
+    "Pike",
+    "Poinsett",
+    "Polk",
+    "Pope",
+    "Prairie",
+    "Pulaski",
+    "Randolph",
+    "Saline",
+    "Scott",
+    "Searcy",
+    "Sebastian",
+    "Sevier",
+    "Sharp",
+    "St. Francis",
+    "Stone",
+    "Union",
+    "Van Buren",
+    "Washington",
+    "White",
+    "Woodruff",
+    "Yell"
+   ]
+  ]
+ ],
+ "mean_m": 160.1,
+ "high": {
+  "m": 839.11,
+  "at": [
+   -93.64463,
+   35.167
+  ],
+  "name": "Magazine Mountain",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 16.76,
+  "name": "Ouachita River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 160310.6,
+  "trails": 6269.7,
+  "tracks": 24331.6,
+  "streams": 41493.0,
+  "rail": 4388.0
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 1081,
+ "summits": [
+  {
+   "name": "Magazine Mountain",
+   "m": 839.11,
+   "at": [
+    -93.64463,
+    35.167
+   ]
+  },
+  {
+   "name": null,
+   "m": 830.5,
+   "at": [
+    -93.63124,
+    35.16686
+   ]
+  },
+  {
+   "name": null,
+   "m": 824.5,
+   "at": [
+    -93.67896,
+    35.16363
+   ]
+  },
+  {
+   "name": "Rich Mountain",
+   "m": 816.5,
+   "at": [
+    -94.32921,
+    34.67437
+   ]
+  },
+  {
+   "name": null,
+   "m": 814.5,
+   "at": [
+    -94.37539,
+    34.96271
+   ]
+  },
+  {
+   "name": null,
+   "m": 813.0,
+   "at": [
+    -94.39307,
+    34.68806
+   ]
+  },
+  {
+   "name": null,
+   "m": 811.0,
+   "at": [
+    -94.44165,
+    34.69271
+   ]
+  },
+  {
+   "name": null,
+   "m": 811.0,
+   "at": [
+    -94.42397,
+    34.6913
+   ]
+  },
+  {
+   "name": "Black Fork Mountain",
+   "m": 809.5,
+   "at": [
+    -94.36818,
+    34.71205
+   ]
+  },
+  {
+   "name": null,
+   "m": 797.5,
+   "at": [
+    -94.34346,
+    34.67945
+   ]
+  }
+ ],
+ "extent_km": [
+  388.7,
+  455.2
+ ],
+ "bounds": [
+  -94.6179,
+  33.0043,
+  -89.641,
+  36.4996
+ ],
+ "neighbors": [
+  [
+   "us-la",
+   "Louisiana",
+   "us"
+  ],
+  [
+   "us-ms",
+   "Mississippi",
+   "us"
+  ],
+  [
+   "us-mo",
+   "Missouri",
+   "us"
+  ],
+  [
+   "us-ok",
+   "Oklahoma",
+   "us"
+  ],
+  [
+   "us-tn",
+   "Tennessee",
+   "us"
+  ],
+  [
+   "us-tx",
+   "Texas",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Magazine Mountain",
+  "at": [
+   -93.64463,
+   35.167
+  ]
+ }
+}

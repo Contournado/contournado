@@ -616,7 +616,7 @@ def district_page(c, code, d, all_, every, style):
     <tr><th></th><th>Name</th><th>Height above sea level</th><th>Coordinates</th></tr>
     %s
   </table></div>
-  <p class="note">Each is at least 1 kilometer (0.6 mile) from any higher ground in %s. Heights are measured from the elevation data, so they can differ a little from surveyed ones.%s Names: OpenStreetMap%s and %s.%s</p>""" % (
+  <p class="note">Each is at least 1 kilometer (0.6 mile) from any higher ground in %s. Heights are measured from the elevation data, so they can differ a little from surveyed ones, and a mine's heap or a landfill can be among them.%s Names: OpenStreetMap%s and %s.%s</p>""" % (
             "%d points" % n if n > 1 else "point",
             "\n    ".join("<tr><td>%d</td><td>%s</td><td>%s</td><td>%s</td></tr>" % (i, E(x["name"]) if x.get("name") else '<span class="none">No name documented</span>',
                                                                                   two(num(x["m"] / FT) + " ft", num(x["m"]) + " m"), place_link(x["at"])) for i, x in enumerate(f["summits"], 1)),

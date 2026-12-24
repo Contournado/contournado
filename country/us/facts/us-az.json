@@ -1,0 +1,212 @@
+{
+ "code": "us-az",
+ "name": "Arizona",
+ "wikidata": "Q816",
+ "capital": [
+  "Phoenix"
+ ],
+ "land_km2": 294366.1,
+ "water_km2": 854.0,
+ "area_km2": 294366.1,
+ "population": 7623818,
+ "population_year": "2025",
+ "density_km2": 25.9,
+ "towns": {
+  "count": 91,
+  "year": 2025,
+  "largest": [
+   1665481,
+   "Phoenix",
+   [
+    -112.090132,
+    33.572154
+   ]
+  ],
+  "smallest": [
+   290,
+   "Winkelman",
+   [
+    -110.761687,
+    32.981677
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Apache",
+    "Cochise",
+    "Coconino",
+    "Gila",
+    "Graham",
+    "Greenlee",
+    "La Paz",
+    "Maricopa",
+    "Mohave",
+    "Navajo",
+    "Pima",
+    "Pinal",
+    "Santa Cruz",
+    "Yavapai",
+    "Yuma"
+   ]
+  ]
+ ],
+ "mean_m": 1284.7,
+ "high": {
+  "m": 3850.54,
+  "at": [
+   -111.678,
+   35.34642
+  ],
+  "name": "Humphreys Peak",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 21.34,
+  "name": "Colorado River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 140730.8,
+  "trails": 26814.1,
+  "tracks": 150487.4,
+  "streams": 168192.4,
+  "rail": 4258.4
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 2891,
+ "summits": [
+  {
+   "name": "Humphreys Peak",
+   "m": 3850.54,
+   "at": [
+    -111.678,
+    35.34642
+   ]
+  },
+  {
+   "name": "Agassiz Peak",
+   "m": 3765.0,
+   "at": [
+    -111.67766,
+    35.32598
+   ]
+  },
+  {
+   "name": "Fremont Peak",
+   "m": 3646.0,
+   "at": [
+    -111.66066,
+    35.32304
+   ]
+  },
+  {
+   "name": "Aubineau Peak",
+   "m": 3611.5,
+   "at": [
+    -111.65963,
+    35.35524
+   ]
+  },
+  {
+   "name": "Doyle Peak",
+   "m": 3493.5,
+   "at": [
+    -111.64607,
+    35.33018
+   ]
+  },
+  {
+   "name": "Baldy Peak",
+   "m": 3480.5,
+   "at": [
+    -109.56262,
+    33.90596
+   ]
+  },
+  {
+   "name": "Mount Ord",
+   "m": 3459.0,
+   "at": [
+    -109.60502,
+    33.93773
+   ]
+  },
+  {
+   "name": "Paradise Butte",
+   "m": 3397.5,
+   "at": [
+    -109.60536,
+    33.90924
+   ]
+  },
+  {
+   "name": "Mount Thomas",
+   "m": 3392.0,
+   "at": [
+    -109.55249,
+    33.9128
+   ]
+  },
+  {
+   "name": null,
+   "m": 3331.0,
+   "at": [
+    -109.56227,
+    33.94015
+   ]
+  }
+ ],
+ "extent_km": [
+  630.7,
+  531.6
+ ],
+ "bounds": [
+  -114.8165,
+  31.3322,
+  -109.0452,
+  37.0043
+ ],
+ "neighbors": [
+  [
+   "us-ca",
+   "California",
+   "us"
+  ],
+  [
+   "us-nv",
+   "Nevada",
+   "us"
+  ],
+  [
+   "us-nm",
+   "New Mexico",
+   "us"
+  ],
+  [
+   "us-ut",
+   "Utah",
+   "us"
+  ],
+  [
+   "mx-bajacalifornia",
+   "Baja California",
+   "mx"
+  ],
+  [
+   "mx-sonora",
+   "Sonora",
+   "mx"
+  ]
+ ],
+ "sample": {
+  "name": "Humphreys Peak",
+  "at": [
+   -111.678,
+   35.34642
+  ]
+ }
+}

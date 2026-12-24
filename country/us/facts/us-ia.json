@@ -1,0 +1,296 @@
+{
+ "code": "us-ia",
+ "name": "Iowa",
+ "wikidata": "Q1546",
+ "capital": [
+  "Des Moines"
+ ],
+ "land_km2": 144660.3,
+ "water_km2": 1085.3,
+ "area_km2": 144660.3,
+ "population": 3238387,
+ "population_year": "2025",
+ "density_km2": 22.39,
+ "towns": {
+  "count": 939,
+  "year": 2025,
+  "largest": [
+   212086,
+   "Des Moines",
+   [
+    -93.610243,
+    41.57259
+   ]
+  ],
+  "smallest": [
+   10,
+   "Le Roy",
+   [
+    -93.592622,
+    40.877911
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Adair",
+    "Adams",
+    "Allamakee",
+    "Appanoose",
+    "Audubon",
+    "Benton",
+    "Black Hawk",
+    "Boone",
+    "Bremer",
+    "Buchanan",
+    "Buena Vista",
+    "Butler",
+    "Calhoun",
+    "Carroll",
+    "Cass",
+    "Cedar",
+    "Cerro Gordo",
+    "Cherokee",
+    "Chickasaw",
+    "Clarke",
+    "Clay",
+    "Clayton",
+    "Clinton",
+    "Crawford",
+    "Dallas",
+    "Davis",
+    "Decatur",
+    "Delaware",
+    "Des Moines",
+    "Dickinson",
+    "Dubuque",
+    "Emmet",
+    "Fayette",
+    "Floyd",
+    "Franklin",
+    "Fremont",
+    "Greene",
+    "Grundy",
+    "Guthrie",
+    "Hamilton",
+    "Hancock",
+    "Hardin",
+    "Harrison",
+    "Henry",
+    "Howard",
+    "Humboldt",
+    "Ida",
+    "Iowa",
+    "Jackson",
+    "Jasper",
+    "Jefferson",
+    "Johnson",
+    "Jones",
+    "Keokuk",
+    "Kossuth",
+    "Lee",
+    "Linn",
+    "Louisa",
+    "Lucas",
+    "Lyon",
+    "Madison",
+    "Mahaska",
+    "Marion",
+    "Marshall",
+    "Mills",
+    "Mitchell",
+    "Monona",
+    "Monroe",
+    "Montgomery",
+    "Muscatine",
+    "O'Brien",
+    "Osceola",
+    "Page",
+    "Palo Alto",
+    "Plymouth",
+    "Pocahontas",
+    "Polk",
+    "Pottawattamie",
+    "Poweshiek",
+    "Ringgold",
+    "Sac",
+    "Scott",
+    "Shelby",
+    "Sioux",
+    "Story",
+    "Tama",
+    "Taylor",
+    "Union",
+    "Van Buren",
+    "Wapello",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "Webster",
+    "Winnebago",
+    "Winneshiek",
+    "Woodbury",
+    "Worth",
+    "Wright"
+   ]
+  ]
+ ],
+ "mean_m": 324.8,
+ "high": {
+  "m": 509.02,
+  "at": [
+   -95.70886,
+   43.46045
+  ],
+  "name": "Hawkeye Point",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 146.3,
+  "name": "Mississippi River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 190089.6,
+  "trails": 9987.7,
+  "tracks": 4860.0,
+  "streams": 69850.9,
+  "rail": 7351.6
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 38,
+ "summits": [
+  {
+   "name": "Hawkeye Point",
+   "m": 509.02,
+   "at": [
+    -95.70886,
+    43.46045
+   ]
+  },
+  {
+   "name": null,
+   "m": 508.5,
+   "at": [
+    -95.7013,
+    43.48063
+   ]
+  },
+  {
+   "name": null,
+   "m": 508.5,
+   "at": [
+    -95.70336,
+    43.45124
+   ]
+  },
+  {
+   "name": null,
+   "m": 508.0,
+   "at": [
+    -95.69152,
+    43.49334
+   ]
+  },
+  {
+   "name": null,
+   "m": 507.5,
+   "at": [
+    -95.69032,
+    43.46506
+   ]
+  },
+  {
+   "name": null,
+   "m": 507.0,
+   "at": [
+    -95.69753,
+    43.44276
+   ]
+  },
+  {
+   "name": null,
+   "m": 506.0,
+   "at": [
+    -95.69581,
+    43.43203
+   ]
+  },
+  {
+   "name": null,
+   "m": 505.0,
+   "at": [
+    -95.68517,
+    43.44899
+   ]
+  },
+  {
+   "name": null,
+   "m": 503.5,
+   "at": [
+    -95.73718,
+    43.49981
+   ]
+  },
+  {
+   "name": null,
+   "m": 502.0,
+   "at": [
+    -95.66543,
+    43.43179
+   ]
+  }
+ ],
+ "extent_km": [
+  347.6,
+  538.1
+ ],
+ "bounds": [
+  -96.6386,
+  40.3757,
+  -90.1401,
+  43.5012
+ ],
+ "neighbors": [
+  [
+   "us-il",
+   "Illinois",
+   "us"
+  ],
+  [
+   "us-mn",
+   "Minnesota",
+   "us"
+  ],
+  [
+   "us-mo",
+   "Missouri",
+   "us"
+  ],
+  [
+   "us-ne",
+   "Nebraska",
+   "us"
+  ],
+  [
+   "us-sd",
+   "South Dakota",
+   "us"
+  ],
+  [
+   "us-wi",
+   "Wisconsin",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -95.70336,
+   43.45124
+  ]
+ }
+}

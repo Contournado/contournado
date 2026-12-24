@@ -1,0 +1,274 @@
+{
+ "code": "us-ok",
+ "name": "Oklahoma",
+ "wikidata": "Q1649",
+ "capital": [
+  "Oklahoma City"
+ ],
+ "land_km2": 177664.6,
+ "water_km2": 3373.3,
+ "area_km2": 177664.6,
+ "population": 4123288,
+ "population_year": "2025",
+ "density_km2": 23.21,
+ "towns": {
+  "count": 590,
+  "year": 2025,
+  "largest": [
+   719849,
+   "Oklahoma City",
+   [
+    -97.513657,
+    35.467079
+   ]
+  ],
+  "smallest": [
+   4,
+   "Cooperton",
+   [
+    -98.875869,
+    34.86651
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Adair",
+    "Alfalfa",
+    "Atoka",
+    "Beaver",
+    "Beckham",
+    "Blaine",
+    "Bryan",
+    "Caddo",
+    "Canadian",
+    "Carter",
+    "Cherokee",
+    "Choctaw",
+    "Cimarron",
+    "Cleveland",
+    "Coal",
+    "Comanche",
+    "Cotton",
+    "Craig",
+    "Creek",
+    "Custer",
+    "Delaware",
+    "Dewey",
+    "Ellis",
+    "Garfield",
+    "Garvin",
+    "Grady",
+    "Grant",
+    "Greer",
+    "Harmon",
+    "Harper",
+    "Haskell",
+    "Hughes",
+    "Jackson",
+    "Jefferson",
+    "Johnston",
+    "Kay",
+    "Kingfisher",
+    "Kiowa",
+    "Latimer",
+    "Le Flore",
+    "Lincoln",
+    "Logan",
+    "Love",
+    "Major",
+    "Marshall",
+    "Mayes",
+    "McClain",
+    "McCurtain",
+    "McIntosh",
+    "Murray",
+    "Muskogee",
+    "Noble",
+    "Nowata",
+    "Okfuskee",
+    "Oklahoma",
+    "Okmulgee",
+    "Osage",
+    "Ottawa",
+    "Pawnee",
+    "Payne",
+    "Pittsburg",
+    "Pontotoc",
+    "Pottawatomie",
+    "Pushmataha",
+    "Roger Mills",
+    "Rogers",
+    "Seminole",
+    "Sequoyah",
+    "Stephens",
+    "Texas",
+    "Tillman",
+    "Tulsa",
+    "Wagoner",
+    "Washington",
+    "Washita",
+    "Woods",
+    "Woodward"
+   ]
+  ]
+ ],
+ "mean_m": 393.3,
+ "high": {
+  "m": 1515.77,
+  "at": [
+   -102.99949,
+   36.93239
+  ],
+  "name": "Black Mesa",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 88.09,
+  "name": "Little River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 214502.7,
+  "trails": 4105.3,
+  "tracks": 23011.2,
+  "streams": 89042.7,
+  "rail": 5636.5
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 567,
+ "summits": [
+  {
+   "name": "Black Mesa",
+   "m": 1515.77,
+   "at": [
+    -102.99949,
+    36.93239
+   ]
+  },
+  {
+   "name": null,
+   "m": 1480.0,
+   "at": [
+    -103.00223,
+    36.71363
+   ]
+  },
+  {
+   "name": null,
+   "m": 1478.0,
+   "at": [
+    -103.00223,
+    36.70138
+   ]
+  },
+  {
+   "name": null,
+   "m": 1472.5,
+   "at": [
+    -102.98747,
+    36.9863
+   ]
+  },
+  {
+   "name": null,
+   "m": 1470.5,
+   "at": [
+    -103.00206,
+    36.97903
+   ]
+  },
+  {
+   "name": null,
+   "m": 1467.0,
+   "at": [
+    -103.00206,
+    36.7725
+   ]
+  },
+  {
+   "name": null,
+   "m": 1463.0,
+   "at": [
+    -102.99417,
+    36.59934
+   ]
+  },
+  {
+   "name": null,
+   "m": 1462.0,
+   "at": [
+    -103.00206,
+    36.95627
+   ]
+  },
+  {
+   "name": null,
+   "m": 1459.0,
+   "at": [
+    -103.0012,
+    36.78419
+   ]
+  },
+  {
+   "name": null,
+   "m": 1458.0,
+   "at": [
+    -102.9988,
+    36.80825
+   ]
+  }
+ ],
+ "extent_km": [
+  376.6,
+  778.7
+ ],
+ "bounds": [
+  -103.0026,
+  33.6158,
+  -94.4307,
+  37.0022
+ ],
+ "neighbors": [
+  [
+   "us-ar",
+   "Arkansas",
+   "us"
+  ],
+  [
+   "us-co",
+   "Colorado",
+   "us"
+  ],
+  [
+   "us-ks",
+   "Kansas",
+   "us"
+  ],
+  [
+   "us-mo",
+   "Missouri",
+   "us"
+  ],
+  [
+   "us-nm",
+   "New Mexico",
+   "us"
+  ],
+  [
+   "us-tx",
+   "Texas",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Oklahoma City",
+  "at": [
+   -97.53528,
+   35.48222
+  ]
+ }
+}

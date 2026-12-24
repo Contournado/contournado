@@ -1,0 +1,246 @@
+{
+ "code": "us-la",
+ "name": "Louisiana",
+ "wikidata": "Q1588",
+ "capital": [
+  "Baton Rouge"
+ ],
+ "land_km2": 111920.9,
+ "water_km2": 23730.8,
+ "area_km2": 111920.9,
+ "population": 4618189,
+ "population_year": "2025",
+ "density_km2": 41.26,
+ "towns": {
+  "count": 302,
+  "year": 2025,
+  "largest": [
+   362154,
+   "New Orleans",
+   [
+    -89.934502,
+    30.05342
+   ]
+  ],
+  "smallest": [
+   12,
+   "Mound",
+   [
+    -91.024535,
+    32.331847
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "parishes",
+   [
+    "Acadia",
+    "Allen",
+    "Ascension",
+    "Assumption",
+    "Avoyelles",
+    "Beauregard",
+    "Bienville",
+    "Bossier",
+    "Caddo",
+    "Calcasieu",
+    "Caldwell",
+    "Cameron",
+    "Catahoula",
+    "Claiborne",
+    "Concordia",
+    "De Soto",
+    "East Baton Rouge",
+    "East Carroll",
+    "East Feliciana",
+    "Evangeline",
+    "Franklin",
+    "Grant",
+    "Iberia",
+    "Iberville",
+    "Jackson",
+    "Jefferson",
+    "Jefferson Davis",
+    "Lafayette",
+    "Lafourche",
+    "LaSalle",
+    "Lincoln",
+    "Livingston",
+    "Madison",
+    "Morehouse",
+    "Natchitoches",
+    "Orleans",
+    "Ouachita",
+    "Plaquemines",
+    "Pointe Coupee",
+    "Rapides",
+    "Red River",
+    "Richland",
+    "Sabine",
+    "St. Bernard",
+    "St. Charles",
+    "St. Helena",
+    "St. James",
+    "St. John the Baptist",
+    "St. Landry",
+    "St. Martin",
+    "St. Mary",
+    "St. Tammany",
+    "Tangipahoa",
+    "Tensas",
+    "Terrebonne",
+    "Union",
+    "Vermilion",
+    "Vernon",
+    "Washington",
+    "Webster",
+    "West Baton Rouge",
+    "West Carroll",
+    "West Feliciana",
+    "Winn"
+   ]
+  ]
+ ],
+ "mean_m": 28.4,
+ "high": {
+  "m": 163.07,
+  "at": [
+   -92.89687,
+   32.42496
+  ],
+  "name": "Driskill Mountain",
+  "from": "usgs"
+ },
+ "low": {
+  "m": -2.44,
+  "name": "New Orleans",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 136094.9,
+  "trails": 2525.5,
+  "tracks": 15165.9,
+  "streams": 55893.1,
+  "rail": 4527.3
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 58,
+ "summits": [
+  {
+   "name": "Driskill Mountain",
+   "m": 163.07,
+   "at": [
+    -92.89687,
+    32.42496
+   ]
+  },
+  {
+   "name": "Gentry Hill",
+   "m": 158.5,
+   "at": [
+    -92.89704,
+    32.40989
+   ]
+  },
+  {
+   "name": null,
+   "m": 154.5,
+   "at": [
+    -93.05943,
+    32.65982
+   ]
+  },
+  {
+   "name": null,
+   "m": 153.0,
+   "at": [
+    -93.57184,
+    32.01222
+   ]
+  },
+  {
+   "name": "Jordan Mountain",
+   "m": 149.5,
+   "at": [
+    -92.92588,
+    32.39786
+   ]
+  },
+  {
+   "name": null,
+   "m": 149.0,
+   "at": [
+    -93.04004,
+    32.58507
+   ]
+  },
+  {
+   "name": null,
+   "m": 149.0,
+   "at": [
+    -93.38199,
+    31.55813
+   ]
+  },
+  {
+   "name": null,
+   "m": 149.0,
+   "at": [
+    -93.40945,
+    31.54715
+   ]
+  },
+  {
+   "name": null,
+   "m": 149.0,
+   "at": [
+    -93.41529,
+    31.30883
+   ]
+  },
+  {
+   "name": null,
+   "m": 147.5,
+   "at": [
+    -92.97893,
+    32.50809
+   ]
+  }
+ ],
+ "extent_km": [
+  454.9,
+  498.8
+ ],
+ "bounds": [
+  -94.0431,
+  28.9286,
+  -88.817,
+  33.0195
+ ],
+ "neighbors": [
+  [
+   "us-ar",
+   "Arkansas",
+   "us"
+  ],
+  [
+   "us-ms",
+   "Mississippi",
+   "us"
+  ],
+  [
+   "us-tx",
+   "Texas",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Driskill Mountain",
+  "at": [
+   -92.89687,
+   32.42496
+  ]
+ }
+}

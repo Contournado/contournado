@@ -1,0 +1,263 @@
+{
+ "code": "us-sd",
+ "name": "South Dakota",
+ "wikidata": "Q1211",
+ "capital": [
+  "Pierre"
+ ],
+ "land_km2": 196341.7,
+ "water_km2": 3387.6,
+ "area_km2": 196341.7,
+ "population": 935094,
+ "population_year": "2025",
+ "density_km2": 4.76,
+ "towns": {
+  "count": 310,
+  "year": 2025,
+  "largest": [
+   213748,
+   "Sioux Falls",
+   [
+    -96.731962,
+    43.540696
+   ]
+  ],
+  "smallest": [
+   1,
+   "Hillsview",
+   [
+    -99.560659,
+    45.661968
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Aurora",
+    "Beadle",
+    "Bennett",
+    "Bon Homme",
+    "Brookings",
+    "Brown",
+    "Brule",
+    "Buffalo",
+    "Butte",
+    "Campbell",
+    "Charles Mix",
+    "Clark",
+    "Clay",
+    "Codington",
+    "Corson",
+    "Custer",
+    "Davison",
+    "Day",
+    "Deuel",
+    "Dewey",
+    "Douglas",
+    "Edmunds",
+    "Fall River",
+    "Faulk",
+    "Grant",
+    "Gregory",
+    "Haakon",
+    "Hamlin",
+    "Hand",
+    "Hanson",
+    "Harding",
+    "Hughes",
+    "Hutchinson",
+    "Hyde",
+    "Jackson",
+    "Jerauld",
+    "Jones",
+    "Kingsbury",
+    "Lake",
+    "Lawrence",
+    "Lincoln",
+    "Lyman",
+    "Marshall",
+    "McCook",
+    "McPherson",
+    "Meade",
+    "Mellette",
+    "Miner",
+    "Minnehaha",
+    "Moody",
+    "Oglala Lakota",
+    "Pennington",
+    "Perkins",
+    "Potter",
+    "Roberts",
+    "Sanborn",
+    "Spink",
+    "Stanley",
+    "Sully",
+    "Todd",
+    "Tripp",
+    "Turner",
+    "Union",
+    "Walworth",
+    "Yankton",
+    "Ziebach"
+   ]
+  ]
+ ],
+ "mean_m": 666.5,
+ "high": {
+  "m": 2207.36,
+  "at": [
+   -103.53129,
+   43.8659
+  ],
+  "name": "Black Elk Peak",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 294.44,
+  "name": "Big Stone Lake",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 126847.5,
+  "trails": 3080.1,
+  "tracks": 23242.2,
+  "streams": 31439.0,
+  "rail": 2918.2
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 404,
+ "summits": [
+  {
+   "name": "Black Elk Peak",
+   "m": 2207.36,
+   "at": [
+    -103.53129,
+    43.8659
+   ]
+  },
+  {
+   "name": "Odakota Mountain",
+   "m": 2194.0,
+   "at": [
+    -103.75445,
+    43.92355
+   ]
+  },
+  {
+   "name": "Green Mountain",
+   "m": 2187.0,
+   "at": [
+    -103.76956,
+    43.95025
+   ]
+  },
+  {
+   "name": "Bear Mountain",
+   "m": 2184.5,
+   "at": [
+    -103.74398,
+    43.86986
+   ]
+  },
+  {
+   "name": null,
+   "m": 2177.0,
+   "at": [
+    -103.92869,
+    44.12967
+   ]
+  },
+  {
+   "name": "Crooks Tower",
+   "m": 2173.0,
+   "at": [
+    -103.91839,
+    44.15604
+   ]
+  },
+  {
+   "name": null,
+   "m": 2172.0,
+   "at": [
+    -103.93521,
+    44.14384
+   ]
+  },
+  {
+   "name": null,
+   "m": 2165.0,
+   "at": [
+    -103.75445,
+    43.88818
+   ]
+  },
+  {
+   "name": "Terry Peak",
+   "m": 2154.0,
+   "at": [
+    -103.83565,
+    44.32771
+   ]
+  },
+  {
+   "name": "Crows Nest Peak",
+   "m": 2149.5,
+   "at": [
+    -103.96251,
+    44.05532
+   ]
+  }
+ ],
+ "extent_km": [
+  385.4,
+  608.1
+ ],
+ "bounds": [
+  -104.0579,
+  42.4796,
+  -96.4366,
+  45.9455
+ ],
+ "neighbors": [
+  [
+   "us-ia",
+   "Iowa",
+   "us"
+  ],
+  [
+   "us-mn",
+   "Minnesota",
+   "us"
+  ],
+  [
+   "us-mt",
+   "Montana",
+   "us"
+  ],
+  [
+   "us-ne",
+   "Nebraska",
+   "us"
+  ],
+  [
+   "us-nd",
+   "North Dakota",
+   "us"
+  ],
+  [
+   "us-wy",
+   "Wyoming",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Black Elk Peak",
+  "at": [
+   -103.53129,
+   43.8659
+  ]
+ }
+}

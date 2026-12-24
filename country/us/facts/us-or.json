@@ -1,0 +1,223 @@
+{
+ "code": "us-or",
+ "name": "Oregon",
+ "wikidata": "Q824",
+ "capital": [
+  "Salem"
+ ],
+ "land_km2": 248630.4,
+ "water_km2": 6168.8,
+ "area_km2": 248630.4,
+ "population": 4273586,
+ "population_year": "2025",
+ "density_km2": 17.19,
+ "towns": {
+  "count": 240,
+  "year": 2025,
+  "largest": [
+   635109,
+   "Portland",
+   [
+    -122.649971,
+    45.536951
+   ]
+  ],
+  "smallest": [
+   24,
+   "Lonerock",
+   [
+    -119.883974,
+    45.088769
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Baker",
+    "Benton",
+    "Clackamas",
+    "Clatsop",
+    "Columbia",
+    "Coos",
+    "Crook",
+    "Curry",
+    "Deschutes",
+    "Douglas",
+    "Gilliam",
+    "Grant",
+    "Harney",
+    "Hood River",
+    "Jackson",
+    "Jefferson",
+    "Josephine",
+    "Klamath",
+    "Lake",
+    "Lane",
+    "Lincoln",
+    "Linn",
+    "Malheur",
+    "Marion",
+    "Morrow",
+    "Multnomah",
+    "Polk",
+    "Sherman",
+    "Tillamook",
+    "Umatilla",
+    "Union",
+    "Wallowa",
+    "Wasco",
+    "Washington",
+    "Wheeler",
+    "Yamhill"
+   ]
+  ]
+ ],
+ "mean_m": 1072.7,
+ "high": {
+  "m": 3425.65,
+  "at": [
+   -121.69581,
+   45.37343
+  ],
+  "name": "Mount Hood",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Pacific Ocean",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 119181.6,
+  "trails": 23423.8,
+  "tracks": 181695.6,
+  "streams": 120015.0,
+  "rail": 4139.5
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 3056,
+ "summits": [
+  {
+   "name": "Mount Hood",
+   "m": 3425.65,
+   "at": [
+    -121.69581,
+    45.37343
+   ]
+  },
+  {
+   "name": "Mount Jefferson",
+   "m": 3196.0,
+   "at": [
+    -121.7995,
+    44.67432
+   ]
+  },
+  {
+   "name": "South Sister",
+   "m": 3152.0,
+   "at": [
+    -121.76929,
+    44.10354
+   ]
+  },
+  {
+   "name": "North Sister",
+   "m": 3061.0,
+   "at": [
+    -121.77152,
+    44.16724
+   ]
+  },
+  {
+   "name": "Middle Sister",
+   "m": 3055.0,
+   "at": [
+    -121.78405,
+    44.14852
+   ]
+  },
+  {
+   "name": "Sacajawea Peak",
+   "m": 2997.5,
+   "at": [
+    -117.29287,
+    45.24509
+   ]
+  },
+  {
+   "name": "Matterhorn",
+   "m": 2996.0,
+   "at": [
+    -117.29922,
+    45.22781
+   ]
+  },
+  {
+   "name": "Hurwal Divide",
+   "m": 2981.0,
+   "at": [
+    -117.26523,
+    45.25936
+   ]
+  },
+  {
+   "name": "Steens Mountain",
+   "m": 2970.5,
+   "at": [
+    -118.57638,
+    42.63578
+   ]
+  },
+  {
+   "name": null,
+   "m": 2964.5,
+   "at": [
+    -118.56471,
+    42.66583
+   ]
+  }
+ ],
+ "extent_km": [
+  478.1,
+  647.3
+ ],
+ "bounds": [
+  -124.5662,
+  41.9918,
+  -116.4635,
+  46.2908
+ ],
+ "neighbors": [
+  [
+   "us-ca",
+   "California",
+   "us"
+  ],
+  [
+   "us-id",
+   "Idaho",
+   "us"
+  ],
+  [
+   "us-nv",
+   "Nevada",
+   "us"
+  ],
+  [
+   "us-wa",
+   "Washington",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Hood",
+  "at": [
+   -121.69581,
+   45.37343
+  ]
+ }
+}

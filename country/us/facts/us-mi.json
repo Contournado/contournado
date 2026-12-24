@@ -1,0 +1,270 @@
+{
+ "code": "us-mi",
+ "name": "Michigan",
+ "wikidata": "Q1166",
+ "capital": [
+  "Lansing"
+ ],
+ "land_km2": 146621.7,
+ "water_km2": 103864.4,
+ "area_km2": 146621.7,
+ "population": 10127884,
+ "population_year": "2025",
+ "density_km2": 69.07,
+ "towns": {
+  "count": 1773,
+  "year": 2025,
+  "largest": [
+   649095,
+   "Detroit",
+   [
+    -83.102237,
+    42.383037
+   ]
+  ],
+  "smallest": [
+   13,
+   "Pointe Aux Barques",
+   [
+    -82.953762,
+    44.060363
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Alcona",
+    "Alger",
+    "Allegan",
+    "Alpena",
+    "Antrim",
+    "Arenac",
+    "Baraga",
+    "Barry",
+    "Bay",
+    "Benzie",
+    "Berrien",
+    "Branch",
+    "Calhoun",
+    "Cass",
+    "Charlevoix",
+    "Cheboygan",
+    "Chippewa",
+    "Clare",
+    "Clinton",
+    "Crawford",
+    "Delta",
+    "Dickinson",
+    "Eaton",
+    "Emmet",
+    "Genesee",
+    "Gladwin",
+    "Gogebic",
+    "Grand Traverse",
+    "Gratiot",
+    "Hillsdale",
+    "Houghton",
+    "Huron",
+    "Ingham",
+    "Ionia",
+    "Iosco",
+    "Iron",
+    "Isabella",
+    "Jackson",
+    "Kalamazoo",
+    "Kalkaska",
+    "Kent",
+    "Keweenaw",
+    "Lake",
+    "Lapeer",
+    "Leelanau",
+    "Lenawee",
+    "Livingston",
+    "Luce",
+    "Mackinac",
+    "Macomb",
+    "Manistee",
+    "Marquette",
+    "Mason",
+    "Mecosta",
+    "Menominee",
+    "Midland",
+    "Missaukee",
+    "Monroe",
+    "Montcalm",
+    "Montmorency",
+    "Muskegon",
+    "Newaygo",
+    "Oakland",
+    "Oceana",
+    "Ogemaw",
+    "Ontonagon",
+    "Osceola",
+    "Oscoda",
+    "Otsego",
+    "Ottawa",
+    "Presque Isle",
+    "Roscommon",
+    "Saginaw",
+    "Sanilac",
+    "Schoolcraft",
+    "Shiawassee",
+    "St. Clair",
+    "St. Joseph",
+    "Tuscola",
+    "Van Buren",
+    "Washtenaw",
+    "Wayne",
+    "Wexford"
+   ]
+  ]
+ ],
+ "mean_m": 273.2,
+ "high": {
+  "m": 603.2,
+  "at": [
+   -88.15558,
+   46.75591
+  ],
+  "name": "Mount Arvon",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 174.04,
+  "name": "Lake Erie",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 221179.0,
+  "trails": 31018.7,
+  "tracks": 57877.2,
+  "streams": 70346.6,
+  "rail": 6355.4
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 310,
+ "summits": [
+  {
+   "name": "Mount Arvon",
+   "m": 603.2,
+   "at": [
+    -88.15558,
+    46.75591
+   ]
+  },
+  {
+   "name": "Mount Curwood",
+   "m": 603.0,
+   "at": [
+    -88.23953,
+    46.70319
+   ]
+  },
+  {
+   "name": null,
+   "m": 601.5,
+   "at": [
+    -87.64884,
+    46.4605
+   ]
+  },
+  {
+   "name": null,
+   "m": 600.0,
+   "at": [
+    -88.16846,
+    46.72991
+   ]
+  },
+  {
+   "name": null,
+   "m": 598.5,
+   "at": [
+    -88.23352,
+    46.71626
+   ]
+  },
+  {
+   "name": null,
+   "m": 598.0,
+   "at": [
+    -88.16194,
+    46.71591
+   ]
+  },
+  {
+   "name": null,
+   "m": 597.5,
+   "at": [
+    -88.14649,
+    46.74521
+   ]
+  },
+  {
+   "name": null,
+   "m": 597.5,
+   "at": [
+    -88.21034,
+    46.72603
+   ]
+  },
+  {
+   "name": null,
+   "m": 597.5,
+   "at": [
+    -88.11559,
+    46.71826
+   ]
+  },
+  {
+   "name": "Summit Peak",
+   "m": 596.5,
+   "at": [
+    -89.7716,
+    46.74744
+   ]
+  }
+ ],
+ "extent_km": [
+  727.5,
+  630.4
+ ],
+ "bounds": [
+  -90.4181,
+  41.6961,
+  -82.4135,
+  48.2388
+ ],
+ "neighbors": [
+  [
+   "us-in",
+   "Indiana",
+   "us"
+  ],
+  [
+   "us-oh",
+   "Ohio",
+   "us"
+  ],
+  [
+   "us-wi",
+   "Wisconsin",
+   "us"
+  ],
+  [
+   "ca-on",
+   "Ontario",
+   "ca"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Arvon",
+  "at": [
+   -88.15558,
+   46.75591
+  ]
+ }
+}

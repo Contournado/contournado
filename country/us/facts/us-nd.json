@@ -1,0 +1,245 @@
+{
+ "code": "us-nd",
+ "name": "North Dakota",
+ "wikidata": "Q1207",
+ "capital": [
+  "Bismarck"
+ ],
+ "land_km2": 178694.3,
+ "water_km2": 4414.8,
+ "area_km2": 178694.3,
+ "population": 799358,
+ "population_year": "2025",
+ "density_km2": 4.47,
+ "towns": {
+  "count": 355,
+  "year": 2025,
+  "largest": [
+   136275,
+   "Fargo",
+   [
+    -96.82908,
+    46.8647
+   ]
+  ],
+  "smallest": [
+   4,
+   "Ruso",
+   [
+    -100.934268,
+    47.837332
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Adams",
+    "Barnes",
+    "Benson",
+    "Billings",
+    "Bottineau",
+    "Bowman",
+    "Burke",
+    "Burleigh",
+    "Cass",
+    "Cavalier",
+    "Dickey",
+    "Divide",
+    "Dunn",
+    "Eddy",
+    "Emmons",
+    "Foster",
+    "Golden Valley",
+    "Grand Forks",
+    "Grant",
+    "Griggs",
+    "Hettinger",
+    "Kidder",
+    "LaMoure",
+    "Logan",
+    "McHenry",
+    "McIntosh",
+    "McKenzie",
+    "McLean",
+    "Mercer",
+    "Morton",
+    "Mountrail",
+    "Nelson",
+    "Oliver",
+    "Pembina",
+    "Pierce",
+    "Ramsey",
+    "Ransom",
+    "Renville",
+    "Richland",
+    "Rolette",
+    "Sargent",
+    "Sheridan",
+    "Sioux",
+    "Slope",
+    "Stark",
+    "Steele",
+    "Stutsman",
+    "Towner",
+    "Traill",
+    "Walsh",
+    "Ward",
+    "Wells",
+    "Williams"
+   ]
+  ]
+ ],
+ "mean_m": 557.6,
+ "high": {
+  "m": 1068.63,
+  "at": [
+   -102.956011,
+   46.815566
+  ],
+  "name": "White Butte",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 228.6,
+  "name": "Red River of the North",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 112168.7,
+  "trails": 3007.0,
+  "tracks": 91649.3,
+  "streams": 46652.5,
+  "rail": 5296.0
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 260,
+ "summits": [
+  {
+   "name": "White Butte",
+   "m": 1068.63,
+   "at": [
+    -102.956011,
+    46.815566
+   ]
+  },
+  {
+   "name": null,
+   "m": 1060.0,
+   "at": [
+    -103.34023,
+    46.40809
+   ]
+  },
+  {
+   "name": null,
+   "m": 1058.0,
+   "at": [
+    -103.33989,
+    46.39755
+   ]
+  },
+  {
+   "name": "Black Butte",
+   "m": 1056.5,
+   "at": [
+    -103.44838,
+    46.39838
+   ]
+  },
+  {
+   "name": null,
+   "m": 1051.5,
+   "at": [
+    -103.63841,
+    46.11364
+   ]
+  },
+  {
+   "name": null,
+   "m": 1050.5,
+   "at": [
+    -103.67961,
+    46.10733
+   ]
+  },
+  {
+   "name": null,
+   "m": 1048.0,
+   "at": [
+    -103.33577,
+    46.38453
+   ]
+  },
+  {
+   "name": "Sentinel Butte",
+   "m": 1044.5,
+   "at": [
+    -103.83582,
+    46.87128
+   ]
+  },
+  {
+   "name": "Camel Butte",
+   "m": 1039.0,
+   "at": [
+    -103.71995,
+    46.00286
+   ]
+  },
+  {
+   "name": null,
+   "m": 1033.5,
+   "at": [
+    -103.74415,
+    46.00453
+   ]
+  }
+ ],
+ "extent_km": [
+  340.9,
+  564.0
+ ],
+ "bounds": [
+  -104.0489,
+  45.9351,
+  -96.5545,
+  49.0006
+ ],
+ "neighbors": [
+  [
+   "us-mn",
+   "Minnesota",
+   "us"
+  ],
+  [
+   "us-mt",
+   "Montana",
+   "us"
+  ],
+  [
+   "us-sd",
+   "South Dakota",
+   "us"
+  ],
+  [
+   "ca-mb",
+   "Manitoba",
+   "ca"
+  ],
+  [
+   "ca-sk",
+   "Saskatchewan",
+   "ca"
+  ]
+ ],
+ "sample": {
+  "name": "White Butte",
+  "at": [
+   -102.95601,
+   46.81557
+  ]
+ }
+}

@@ -1,0 +1,327 @@
+{
+ "code": "us-mo",
+ "name": "Missouri",
+ "wikidata": "Q1581",
+ "capital": [
+  "Jefferson City"
+ ],
+ "land_km2": 178052.4,
+ "water_km2": 2487.4,
+ "area_km2": 178052.4,
+ "population": 6270541,
+ "population_year": "2025",
+ "density_km2": 35.22,
+ "towns": {
+  "count": 935,
+  "year": 2025,
+  "largest": [
+   521220,
+   "Kansas City",
+   [
+    -94.550313,
+    39.125155
+   ]
+  ],
+  "smallest": [
+   3,
+   "Friedenswald",
+   [
+    -92.759953,
+    38.072781
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Adair",
+    "Andrew",
+    "Atchison",
+    "Audrain",
+    "Barry",
+    "Barton",
+    "Bates",
+    "Benton",
+    "Bollinger",
+    "Boone",
+    "Buchanan",
+    "Butler",
+    "Caldwell",
+    "Callaway",
+    "Camden",
+    "Cape Girardeau",
+    "Carroll",
+    "Carter",
+    "Cass",
+    "Cedar",
+    "Chariton",
+    "Christian",
+    "Clark",
+    "Clay",
+    "Clinton",
+    "Cole",
+    "Cooper",
+    "Crawford",
+    "Dade",
+    "Dallas",
+    "Daviess",
+    "DeKalb",
+    "Dent",
+    "Douglas",
+    "Dunklin",
+    "Franklin",
+    "Gasconade",
+    "Gentry",
+    "Greene",
+    "Grundy",
+    "Harrison",
+    "Henry",
+    "Hickory",
+    "Holt",
+    "Howard",
+    "Howell",
+    "Iron",
+    "Jackson",
+    "Jasper",
+    "Jefferson",
+    "Johnson",
+    "Knox",
+    "Laclede",
+    "Lafayette",
+    "Lawrence",
+    "Lewis",
+    "Lincoln",
+    "Linn",
+    "Livingston",
+    "Macon",
+    "Madison",
+    "Maries",
+    "Marion",
+    "McDonald",
+    "Mercer",
+    "Miller",
+    "Mississippi",
+    "Moniteau",
+    "Monroe",
+    "Montgomery",
+    "Morgan",
+    "New Madrid",
+    "Newton",
+    "Nodaway",
+    "Oregon",
+    "Osage",
+    "Ozark",
+    "Pemiscot",
+    "Perry",
+    "Pettis",
+    "Phelps",
+    "Pike",
+    "Platte",
+    "Polk",
+    "Pulaski",
+    "Putnam",
+    "Ralls",
+    "Randolph",
+    "Ray",
+    "Reynolds",
+    "Ripley",
+    "Saline",
+    "Schuyler",
+    "Scotland",
+    "Scott",
+    "Shannon",
+    "Shelby",
+    "St. Charles",
+    "St. Clair",
+    "St. Francois",
+    "St. Louis",
+    "Ste. Genevieve",
+    "Stoddard",
+    "Stone",
+    "Sullivan",
+    "Taney",
+    "Texas",
+    "Vernon",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "Webster",
+    "Worth",
+    "Wright"
+   ]
+  ],
+  [
+   "independent cities",
+   [
+    "St. Louis"
+   ]
+  ]
+ ],
+ "mean_m": 258.5,
+ "high": {
+  "m": 540.11,
+  "at": [
+   -90.72913,
+   37.57145
+  ],
+  "name": "Taum Sauk Mountain",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 70.1,
+  "name": "Saint Francis River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 249281.9,
+  "trails": 12316.0,
+  "tracks": 16865.9,
+  "streams": 63830.5,
+  "rail": 7087.1
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 534,
+ "summits": [
+  {
+   "name": "Taum Sauk Mountain",
+   "m": 540.11,
+   "at": [
+    -90.72913,
+    37.57145
+   ]
+  },
+  {
+   "name": "Lead Hill",
+   "m": 533.5,
+   "at": [
+    -92.63783,
+    37.10139
+   ]
+  },
+  {
+   "name": "Wildcat Mountain",
+   "m": 533.0,
+   "at": [
+    -90.75471,
+    37.56846
+   ]
+  },
+  {
+   "name": "Buford Mountain",
+   "m": 532.0,
+   "at": [
+    -90.69068,
+    37.69706
+   ]
+  },
+  {
+   "name": null,
+   "m": 529.5,
+   "at": [
+    -92.74135,
+    37.22862
+   ]
+  },
+  {
+   "name": "Russell Mountain",
+   "m": 526.0,
+   "at": [
+    -90.69514,
+    37.57295
+   ]
+  },
+  {
+   "name": null,
+   "m": 520.0,
+   "at": [
+    -92.81379,
+    37.02017
+   ]
+  },
+  {
+   "name": null,
+   "m": 519.5,
+   "at": [
+    -92.75954,
+    37.23928
+   ]
+  },
+  {
+   "name": "Bell Mountain",
+   "m": 519.0,
+   "at": [
+    -90.86629,
+    37.62626
+   ]
+  },
+  {
+   "name": null,
+   "m": 518.5,
+   "at": [
+    -92.66582,
+    37.10139
+   ]
+  }
+ ],
+ "extent_km": [
+  513.5,
+  583.2
+ ],
+ "bounds": [
+  -95.7747,
+  35.9957,
+  -89.0988,
+  40.6136
+ ],
+ "neighbors": [
+  [
+   "us-ar",
+   "Arkansas",
+   "us"
+  ],
+  [
+   "us-il",
+   "Illinois",
+   "us"
+  ],
+  [
+   "us-ia",
+   "Iowa",
+   "us"
+  ],
+  [
+   "us-ks",
+   "Kansas",
+   "us"
+  ],
+  [
+   "us-ky",
+   "Kentucky",
+   "us"
+  ],
+  [
+   "us-ne",
+   "Nebraska",
+   "us"
+  ],
+  [
+   "us-ok",
+   "Oklahoma",
+   "us"
+  ],
+  [
+   "us-tn",
+   "Tennessee",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Taum Sauk Mountain",
+  "at": [
+   -90.72913,
+   37.57145
+  ]
+ }
+}

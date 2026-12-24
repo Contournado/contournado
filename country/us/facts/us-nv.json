@@ -1,0 +1,208 @@
+{
+ "code": "us-nv",
+ "name": "Nevada",
+ "wikidata": "Q1227",
+ "capital": [
+  "Carson City"
+ ],
+ "land_km2": 284537.0,
+ "water_km2": 1839.9,
+ "area_km2": 284537.0,
+ "population": 3282188,
+ "population_year": "2025",
+ "density_km2": 11.54,
+ "towns": {
+  "count": 19,
+  "year": 2025,
+  "largest": [
+   679817,
+   "Las Vegas",
+   [
+    -115.264037,
+    36.233499
+   ]
+  ],
+  "smallest": [
+   943,
+   "Caliente",
+   [
+    -114.492926,
+    37.645755
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Churchill",
+    "Clark",
+    "Douglas",
+    "Elko",
+    "Esmeralda",
+    "Eureka",
+    "Humboldt",
+    "Lander",
+    "Lincoln",
+    "Lyon",
+    "Mineral",
+    "Nye",
+    "Pershing",
+    "Storey",
+    "Washoe",
+    "White Pine"
+   ]
+  ]
+ ],
+ "mean_m": 1685.3,
+ "high": {
+  "m": 4005.07,
+  "at": [
+   -118.35134,
+   37.84605
+  ],
+  "name": "Boundary Peak",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 146.0,
+  "name": "Colorado River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 63072.7,
+  "trails": 10272.6,
+  "tracks": 147073.8,
+  "streams": 68558.3,
+  "rail": 2276.1
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 1571,
+ "summits": [
+  {
+   "name": "Boundary Peak",
+   "m": 4005.07,
+   "at": [
+    -118.35134,
+    37.84605
+   ]
+  },
+  {
+   "name": "Wheeler Peak",
+   "m": 3979.5,
+   "at": [
+    -114.31386,
+    38.98576
+   ]
+  },
+  {
+   "name": "Doso Doyabi",
+   "m": 3890.5,
+   "at": [
+    -114.29875,
+    38.98829
+   ]
+  },
+  {
+   "name": "Baker Peak",
+   "m": 3748.0,
+   "at": [
+    -114.3094,
+    38.96881
+   ]
+  },
+  {
+   "name": "Mount Moriah",
+   "m": 3676.0,
+   "at": [
+    -114.19885,
+    39.27325
+   ]
+  },
+  {
+   "name": "Mount Jefferson (South Summit)",
+   "m": 3640.5,
+   "at": [
+    -116.92672,
+    38.75201
+   ]
+  },
+  {
+   "name": "Pyramid Peak",
+   "m": 3632.5,
+   "at": [
+    -114.29515,
+    38.94852
+   ]
+  },
+  {
+   "name": "Charleston Peak",
+   "m": 3632.5,
+   "at": [
+    -115.69556,
+    36.2716
+   ]
+  },
+  {
+   "name": "North Schell Peak",
+   "m": 3622.0,
+   "at": [
+    -114.59968,
+    39.41318
+   ]
+  },
+  {
+   "name": "North Summit Mount Jefferson",
+   "m": 3599.5,
+   "at": [
+    -116.92758,
+    38.79523
+   ]
+  }
+ ],
+ "extent_km": [
+  778.4,
+  519.8
+ ],
+ "bounds": [
+  -120.0065,
+  35.0019,
+  -114.0396,
+  42.0022
+ ],
+ "neighbors": [
+  [
+   "us-az",
+   "Arizona",
+   "us"
+  ],
+  [
+   "us-ca",
+   "California",
+   "us"
+  ],
+  [
+   "us-id",
+   "Idaho",
+   "us"
+  ],
+  [
+   "us-or",
+   "Oregon",
+   "us"
+  ],
+  [
+   "us-ut",
+   "Utah",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Wheeler Peak",
+  "at": [
+   -114.31386,
+   38.98576
+  ]
+ }
+}

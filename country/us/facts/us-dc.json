@@ -1,0 +1,149 @@
+{
+ "code": "us-dc",
+ "name": "District of Columbia",
+ "wikidata": "Q3551781",
+ "capital": [
+  "Washington, D.C."
+ ],
+ "land_km2": 158.3,
+ "water_km2": 18.7,
+ "area_km2": 158.3,
+ "population": 693645,
+ "population_year": "2025",
+ "density_km2": 4381.84,
+ "mean_m": 39.5,
+ "high": {
+  "m": 124.97,
+  "at": [
+   -77.0781,
+   38.95413
+  ],
+  "name": "Reno Reservoir, Tenleytown",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.3,
+  "name": "Potomac River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 1901.1,
+  "trails": 675.0,
+  "tracks": 7.0,
+  "streams": 123.1,
+  "rail": 214.6
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 17,
+ "summits": [
+  {
+   "name": "Reno Reservoir, Tenleytown",
+   "m": 124.97,
+   "at": [
+    -77.0781,
+    38.95413
+   ]
+  },
+  {
+   "name": null,
+   "m": 119.5,
+   "at": [
+    -77.06832,
+    38.97148
+   ]
+  },
+  {
+   "name": null,
+   "m": 111.5,
+   "at": [
+    -77.03227,
+    38.97989
+   ]
+  },
+  {
+   "name": null,
+   "m": 106.0,
+   "at": [
+    -77.05167,
+    38.95907
+   ]
+  },
+  {
+   "name": null,
+   "m": 100.0,
+   "at": [
+    -77.01167,
+    38.94198
+   ]
+  },
+  {
+   "name": null,
+   "m": 97.0,
+   "at": [
+    -77.03948,
+    38.9935
+   ]
+  },
+  {
+   "name": null,
+   "m": 96.5,
+   "at": [
+    -77.02935,
+    38.96455
+   ]
+  },
+  {
+   "name": null,
+   "m": 94.0,
+   "at": [
+    -76.93923,
+    38.87145
+   ]
+  },
+  {
+   "name": "Good Hope Hill",
+   "m": 89.0,
+   "at": [
+    -76.97528,
+    38.85688
+   ]
+  },
+  {
+   "name": null,
+   "m": 85.0,
+   "at": [
+    -77.01047,
+    38.96041
+   ]
+  }
+ ],
+ "extent_km": [
+  22.6,
+  18.2
+ ],
+ "bounds": [
+  -77.1198,
+  38.7916,
+  -76.9094,
+  38.9951
+ ],
+ "neighbors": [
+  [
+   "us-md",
+   "Maryland",
+   "us"
+  ],
+  [
+   "us-va",
+   "Virginia",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Reno Reservoir, Tenleytown",
+  "at": [
+   -77.0781,
+   38.95413
+  ]
+ }
+}

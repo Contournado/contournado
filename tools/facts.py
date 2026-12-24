@@ -47,9 +47,9 @@ def load(path):
 
 def save(path, d, **kw):
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path + ".part", "w", encoding="utf-8") as fh:
+    with open(path + ".part-" + os.uname().nodename, "w", encoding="utf-8") as fh:
         json.dump(d, fh, ensure_ascii=False, **kw)
-    os.replace(path + ".part", path)
+    os.replace(path + ".part-" + os.uname().nodename, path)
 
 
 def codes_of(cc, only):
@@ -374,6 +374,8 @@ def subdivisions(cc, c, geoms):
 def town(name):
     """A Census Bureau name without its kind: "Victory town" is Victory."""
     name = re.sub(r" \(balance\)$", "", name)
+    if name.startswith(("Louisville/Jefferson", "Nashville-Davidson")):       # one government for the city and its county
+        return re.split(r"[/-]", name)[0]
     return re.sub(r" (city and borough|unified government|consolidated government|metropolitan government|metro government|urban county|charter township|city|town|village|borough|township|municipality|plantation|corporation|comunidad|zona urbana)$", "", name)
 
 
@@ -414,7 +416,9 @@ def municipalities(cc):
             n = int(r["POPESTIMATE%d" % year])
             if r["SUMLEV"] == "040":
                 o["population"] = n
-            if r["FUNCSTAT"] != "A" or n < 1 or not (r["SUMLEV"] == "162" or r["SUMLEV"] == "061" and st in TOWN_STATES):
+            # "F" is a city that is one with its county, without the towns inside it that govern themselves (Indianapolis)
+            active = r["FUNCSTAT"] == "A" or r["FUNCSTAT"] == "F" and r["SUMLEV"] == "162" and "(balance)" in r["NAME"] and st not in TOWN_STATES
+            if not active or n < 1 or not (r["SUMLEV"] == "162" or r["SUMLEV"] == "061" and st in TOWN_STATES):
                 continue
             at = where.get(r["STATE"] + r["PLACE"] if r["SUMLEV"] == "162" else r["STATE"] + r["COUNTY"] + r["COUSUB"])
             if at:
@@ -759,6 +763,13 @@ def meters(a, b):
     return math.hypot((a[0] - b[0]) * math.cos(math.radians(a[1])), a[1] - b[1]) * 111195
 
 
+def same_height(ele, m):
+    try:
+        return abs(float(ele) - m) <= 5
+    except (TypeError, ValueError):
+        return False
+
+
 def summits(parts, peaks, roof=None, many=10, apart=1000):
     """The highest points, none with higher ground of the district within a kilometer, each with the name of the peak that
     OpenStreetMap has there, if any."""
@@ -773,8 +784,26 @@ def summits(parts, peaks, roof=None, many=10, apart=1000):
         if (d < apart).any():
             continue
         near = min(((meters((lon, lat), p), p[2]) for p in peaks if abs(p[1] - lat) < 0.005), default=(1e9, None))
-        out.append({"name": near[1] if near[0] < 400 else None, "m": float(h), "at": [float(lon), float(lat)]})
+        if near[0] >= 400:                           # a broad summit (Mauna Loa): farther off, when the peak's own height is this one
+            near = min(((meters((lon, lat), p), p[2]) for p in peaks if abs(p[1] - lat) < 0.032 and same_height(p[3], h) and p[2] not in [x["name"] for x in out]), default=(1e9, None))
+        out.append({"name": near[1] if near[0] < 3500 else None, "m": float(h), "at": [float(lon), float(lat)]})
     return out
+
+
+def by_name(parts, peaks, tops, name, height, apart=1000):
+    """The highest points with the official one first, where OpenStreetMap has the peak of that name: a mine's heap somewhere
+    else can be measured as high (Florida's and Michigan's are). Nothing else is higher than the official one."""
+    plain = lambda n: re.sub(r"[^a-z]", "", (n or "").lower().split(",")[0])
+    found = []
+    for p in peaks:
+        if plain(p[2]) == plain(name):
+            near = [t for x in parts for t in x["tops"] if meters(t[1:], p) < apart and t[0] <= height + 8]
+            found.append(max(near) if near else [height if not found else -1e9, p[0], p[1]])
+    if not found:
+        return tops
+    m, lon, lat = max(found)
+    rest = [x for x in summits(parts, peaks, height, 12) if meters(x["at"], (lon, lat)) >= apart and plain(x["name"]) != plain(name)]
+    return [{"name": name, "m": float(m), "at": [float(lon), float(lat)]}] + rest[:9]
 
 
 def lowest(parts, km2, named):
@@ -858,7 +887,9 @@ def area(cc, only):
         official = states.get(name)
         roof = official[0][1] + 3 if official and hi[0] > official[0][1] + 8 else None
         tops = summits(t, osm["peaks"] if osm else [], roof)
-        if roof and tops:
+        if official:
+            tops = by_name(t, osm["peaks"] if osm else [], tops, *official[0])
+        if tops and (roof or official):
             hi = [tops[0]["m"]] + tops[0]["at"]
         if official and (abs(hi[0] - official[0][1]) > 12 or abs(lo[0] - official[1][1]) > 12):
             B.say("  ", name, "measured %.0f to %.0f m, officially %.0f to %.0f m" % (lo[0], hi[0], official[1][1], official[0][1]))

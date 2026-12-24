@@ -1,0 +1,294 @@
+{
+ "code": "us-il",
+ "name": "Illinois",
+ "wikidata": "Q1204",
+ "capital": [
+  "Springfield"
+ ],
+ "land_km2": 143778.2,
+ "water_km2": 6216.8,
+ "area_km2": 143778.2,
+ "population": 12719141,
+ "population_year": "2025",
+ "density_km2": 88.46,
+ "towns": {
+  "count": 1294,
+  "year": 2025,
+  "largest": [
+   2731585,
+   "Chicago",
+   [
+    -87.684939,
+    41.837045
+   ]
+  ],
+  "smallest": [
+   13,
+   "Valley City",
+   [
+    -90.649398,
+    39.70721
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Adams",
+    "Alexander",
+    "Bond",
+    "Boone",
+    "Brown",
+    "Bureau",
+    "Calhoun",
+    "Carroll",
+    "Cass",
+    "Champaign",
+    "Christian",
+    "Clark",
+    "Clay",
+    "Clinton",
+    "Coles",
+    "Cook",
+    "Crawford",
+    "Cumberland",
+    "De Witt",
+    "DeKalb",
+    "Douglas",
+    "DuPage",
+    "Edgar",
+    "Edwards",
+    "Effingham",
+    "Fayette",
+    "Ford",
+    "Franklin",
+    "Fulton",
+    "Gallatin",
+    "Greene",
+    "Grundy",
+    "Hamilton",
+    "Hancock",
+    "Hardin",
+    "Henderson",
+    "Henry",
+    "Iroquois",
+    "Jackson",
+    "Jasper",
+    "Jefferson",
+    "Jersey",
+    "Jo Daviess",
+    "Johnson",
+    "Kane",
+    "Kankakee",
+    "Kendall",
+    "Knox",
+    "Lake",
+    "LaSalle",
+    "Lawrence",
+    "Lee",
+    "Livingston",
+    "Logan",
+    "Macon",
+    "Macoupin",
+    "Madison",
+    "Marion",
+    "Marshall",
+    "Mason",
+    "Massac",
+    "McDonough",
+    "McHenry",
+    "McLean",
+    "Menard",
+    "Mercer",
+    "Monroe",
+    "Montgomery",
+    "Morgan",
+    "Moultrie",
+    "Ogle",
+    "Peoria",
+    "Perry",
+    "Piatt",
+    "Pike",
+    "Pope",
+    "Pulaski",
+    "Putnam",
+    "Randolph",
+    "Richland",
+    "Rock Island",
+    "Saline",
+    "Sangamon",
+    "Schuyler",
+    "Scott",
+    "Shelby",
+    "St. Clair",
+    "Stark",
+    "Stephenson",
+    "Tazewell",
+    "Union",
+    "Vermilion",
+    "Wabash",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "White",
+    "Whiteside",
+    "Will",
+    "Williamson",
+    "Winnebago",
+    "Woodford"
+   ]
+  ]
+ ],
+ "mean_m": 189.8,
+ "high": {
+  "m": 376.43,
+  "at": [
+   -90.24007,
+   42.50418
+  ],
+  "name": "Charles Mound",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 85.04,
+  "name": "Mississippi River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 249373.4,
+  "trails": 18833.6,
+  "tracks": 7979.8,
+  "streams": 78529.9,
+  "rail": 15153.0
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 237,
+ "summits": [
+  {
+   "name": "Charles Mound",
+   "m": 376.43,
+   "at": [
+    -90.24007,
+    42.50418
+   ]
+  },
+  {
+   "name": null,
+   "m": 374.0,
+   "at": [
+    -90.03905,
+    42.39474
+   ]
+  },
+  {
+   "name": "High Point",
+   "m": 362.5,
+   "at": [
+    -88.55762,
+    42.47025
+   ]
+  },
+  {
+   "name": "Benton Mound",
+   "m": 362.0,
+   "at": [
+    -90.03579,
+    42.37699
+   ]
+  },
+  {
+   "name": null,
+   "m": 361.0,
+   "at": [
+    -88.55487,
+    42.48216
+   ]
+  },
+  {
+   "name": null,
+   "m": 360.5,
+   "at": [
+    -88.55161,
+    42.49267
+   ]
+  },
+  {
+   "name": null,
+   "m": 359.5,
+   "at": [
+    -90.08145,
+    42.48887
+   ]
+  },
+  {
+   "name": "Mount Sumner",
+   "m": 359.0,
+   "at": [
+    -90.14308,
+    42.46721
+   ]
+  },
+  {
+   "name": "Hudson Mound",
+   "m": 357.0,
+   "at": [
+    -90.17776,
+    42.47709
+   ]
+  },
+  {
+   "name": null,
+   "m": 357.0,
+   "at": [
+    -90.02772,
+    42.36533
+   ]
+  }
+ ],
+ "extent_km": [
+  615.8,
+  343.9
+ ],
+ "bounds": [
+  -91.5131,
+  36.9703,
+  -87.4952,
+  42.5085
+ ],
+ "neighbors": [
+  [
+   "us-in",
+   "Indiana",
+   "us"
+  ],
+  [
+   "us-ia",
+   "Iowa",
+   "us"
+  ],
+  [
+   "us-ky",
+   "Kentucky",
+   "us"
+  ],
+  [
+   "us-mo",
+   "Missouri",
+   "us"
+  ],
+  [
+   "us-wi",
+   "Wisconsin",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -90.03905,
+   42.39474
+  ]
+ }
+}

@@ -1,0 +1,269 @@
+{
+ "code": "us-ms",
+ "name": "Mississippi",
+ "wikidata": "Q1494",
+ "capital": [
+  "Jackson"
+ ],
+ "land_km2": 121534.1,
+ "water_km2": 3914.3,
+ "area_km2": 121534.1,
+ "population": 2954160,
+ "population_year": "2025",
+ "density_km2": 24.31,
+ "towns": {
+  "count": 299,
+  "year": 2025,
+  "largest": [
+   141196,
+   "Jackson",
+   [
+    -90.21285,
+    32.315834
+   ]
+  ],
+  "smallest": [
+   38,
+   "Satartia",
+   [
+    -90.544522,
+    32.671959
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Adams",
+    "Alcorn",
+    "Amite",
+    "Attala",
+    "Benton",
+    "Bolivar",
+    "Calhoun",
+    "Carroll",
+    "Chickasaw",
+    "Choctaw",
+    "Claiborne",
+    "Clarke",
+    "Clay",
+    "Coahoma",
+    "Copiah",
+    "Covington",
+    "DeSoto",
+    "Forrest",
+    "Franklin",
+    "George",
+    "Greene",
+    "Grenada",
+    "Hancock",
+    "Harrison",
+    "Hinds",
+    "Holmes",
+    "Humphreys",
+    "Issaquena",
+    "Itawamba",
+    "Jackson",
+    "Jasper",
+    "Jefferson",
+    "Jefferson Davis",
+    "Jones",
+    "Kemper",
+    "Lafayette",
+    "Lamar",
+    "Lauderdale",
+    "Lawrence",
+    "Leake",
+    "Lee",
+    "Leflore",
+    "Lincoln",
+    "Lowndes",
+    "Madison",
+    "Marion",
+    "Marshall",
+    "Monroe",
+    "Montgomery",
+    "Neshoba",
+    "Newton",
+    "Noxubee",
+    "Oktibbeha",
+    "Panola",
+    "Pearl River",
+    "Perry",
+    "Pike",
+    "Pontotoc",
+    "Prentiss",
+    "Quitman",
+    "Rankin",
+    "Scott",
+    "Sharkey",
+    "Simpson",
+    "Smith",
+    "Stone",
+    "Sunflower",
+    "Tallahatchie",
+    "Tate",
+    "Tippah",
+    "Tishomingo",
+    "Tunica",
+    "Union",
+    "Walthall",
+    "Warren",
+    "Washington",
+    "Wayne",
+    "Webster",
+    "Wilkinson",
+    "Winston",
+    "Yalobusha",
+    "Yazoo"
+   ]
+  ]
+ ],
+ "mean_m": 86.9,
+ "high": {
+  "m": 245.67,
+  "at": [
+   -88.24176,
+   34.78779
+  ],
+  "name": "Woodall Mountain",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Gulf of Mexico",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 145242.7,
+  "trails": 2308.2,
+  "tracks": 22699.1,
+  "streams": 26889.5,
+  "rail": 3939.1
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 159,
+ "summits": [
+  {
+   "name": "Woodall Mountain",
+   "m": 245.67,
+   "at": [
+    -88.24176,
+    34.78779
+   ]
+  },
+  {
+   "name": "Lebanon Mountain",
+   "m": 242.0,
+   "at": [
+    -88.72893,
+    34.57138
+   ]
+  },
+  {
+   "name": null,
+   "m": 241.0,
+   "at": [
+    -88.7267,
+    34.64485
+   ]
+  },
+  {
+   "name": null,
+   "m": 239.5,
+   "at": [
+    -88.72687,
+    34.61463
+   ]
+  },
+  {
+   "name": null,
+   "m": 237.5,
+   "at": [
+    -88.74421,
+    34.60022
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.5,
+   "at": [
+    -88.7255,
+    34.58566
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.0,
+   "at": [
+    -88.71572,
+    34.6392
+   ]
+  },
+  {
+   "name": null,
+   "m": 235.0,
+   "at": [
+    -89.08067,
+    34.98
+   ]
+  },
+  {
+   "name": null,
+   "m": 231.5,
+   "at": [
+    -88.74095,
+    34.57873
+   ]
+  },
+  {
+   "name": null,
+   "m": 230.5,
+   "at": [
+    -88.25858,
+    34.84937
+   ]
+  }
+ ],
+ "extent_km": [
+  536.1,
+  333.6
+ ],
+ "bounds": [
+  -91.655,
+  30.1754,
+  -88.0979,
+  34.9961
+ ],
+ "neighbors": [
+  [
+   "us-al",
+   "Alabama",
+   "us"
+  ],
+  [
+   "us-ar",
+   "Arkansas",
+   "us"
+  ],
+  [
+   "us-la",
+   "Louisiana",
+   "us"
+  ],
+  [
+   "us-tn",
+   "Tennessee",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Woodall Mountain",
+  "at": [
+   -88.24176,
+   34.78779
+  ]
+ }
+}

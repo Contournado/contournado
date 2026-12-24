@@ -1,0 +1,185 @@
+{
+ "code": "us-de",
+ "name": "Delaware",
+ "wikidata": "Q1393",
+ "capital": [
+  "Dover"
+ ],
+ "land_km2": 5046.7,
+ "water_km2": 1399.2,
+ "area_km2": 5046.7,
+ "population": 1059952,
+ "population_year": "2025",
+ "density_km2": 210.03,
+ "towns": {
+  "count": 57,
+  "year": 2025,
+  "largest": [
+   73512,
+   "Wilmington",
+   [
+    -75.532104,
+    39.735651
+   ]
+  ],
+  "smallest": [
+   79,
+   "Hartly",
+   [
+    -75.712436,
+    39.168179
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Kent",
+    "New Castle",
+    "Sussex"
+   ]
+  ]
+ ],
+ "mean_m": 14.1,
+ "high": {
+  "m": 136.55,
+  "at": [
+   -75.52268,
+   39.83629
+  ],
+  "name": "Ebright Azimuth",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 13601.8,
+  "trails": 1388.7,
+  "tracks": 703.0,
+  "streams": 2207.6,
+  "rail": 467.0
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": "Ebright Azimuth",
+   "m": 136.55,
+   "at": [
+    -75.52268,
+    39.83629
+   ]
+  },
+  {
+   "name": null,
+   "m": 136.0,
+   "at": [
+    -75.61692,
+    39.81822
+   ]
+  },
+  {
+   "name": null,
+   "m": 128.5,
+   "at": [
+    -75.55461,
+    39.83207
+   ]
+  },
+  {
+   "name": null,
+   "m": 127.0,
+   "at": [
+    -75.55512,
+    39.81453
+   ]
+  },
+  {
+   "name": null,
+   "m": 126.0,
+   "at": [
+    -75.69366,
+    39.802
+   ]
+  },
+  {
+   "name": null,
+   "m": 126.0,
+   "at": [
+    -75.66224,
+    39.78631
+   ]
+  },
+  {
+   "name": null,
+   "m": 125.5,
+   "at": [
+    -75.72026,
+    39.78327
+   ]
+  },
+  {
+   "name": null,
+   "m": 125.5,
+   "at": [
+    -75.73709,
+    39.76639
+   ]
+  },
+  {
+   "name": null,
+   "m": 124.0,
+   "at": [
+    -75.59787,
+    39.82785
+   ]
+  },
+  {
+   "name": null,
+   "m": 123.0,
+   "at": [
+    -75.70413,
+    39.79317
+   ]
+  }
+ ],
+ "extent_km": [
+  154.3,
+  63.9
+ ],
+ "bounds": [
+  -75.7887,
+  38.4512,
+  -75.0489,
+  39.839
+ ],
+ "neighbors": [
+  [
+   "us-md",
+   "Maryland",
+   "us"
+  ],
+  [
+   "us-nj",
+   "New Jersey",
+   "us"
+  ],
+  [
+   "us-pa",
+   "Pennsylvania",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Dover",
+  "at": [
+   -75.52571,
+   39.16166
+  ]
+ }
+}

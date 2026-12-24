@@ -1,0 +1,244 @@
+{
+ "code": "us-fl",
+ "name": "Florida",
+ "wikidata": "Q812",
+ "capital": [
+  "Tallahassee"
+ ],
+ "land_km2": 138965.4,
+ "water_km2": 45968.9,
+ "area_km2": 138965.4,
+ "population": 23462518,
+ "population_year": "2025",
+ "density_km2": 168.84,
+ "towns": {
+  "count": 411,
+  "year": 2025,
+  "largest": [
+   1017689,
+   "Jacksonville",
+   [
+    -81.661603,
+    30.336864
+   ]
+  ],
+  "smallest": [
+   9,
+   "Marineland",
+   [
+    -81.215479,
+    29.669956
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Alachua",
+    "Baker",
+    "Bay",
+    "Bradford",
+    "Brevard",
+    "Broward",
+    "Calhoun",
+    "Charlotte",
+    "Citrus",
+    "Clay",
+    "Collier",
+    "Columbia",
+    "DeSoto",
+    "Dixie",
+    "Duval",
+    "Escambia",
+    "Flagler",
+    "Franklin",
+    "Gadsden",
+    "Gilchrist",
+    "Glades",
+    "Gulf",
+    "Hamilton",
+    "Hardee",
+    "Hendry",
+    "Hernando",
+    "Highlands",
+    "Hillsborough",
+    "Holmes",
+    "Indian River",
+    "Jackson",
+    "Jefferson",
+    "Lafayette",
+    "Lake",
+    "Lee",
+    "Leon",
+    "Levy",
+    "Liberty",
+    "Madison",
+    "Manatee",
+    "Marion",
+    "Martin",
+    "Miami-Dade",
+    "Monroe",
+    "Nassau",
+    "Okaloosa",
+    "Okeechobee",
+    "Orange",
+    "Osceola",
+    "Palm Beach",
+    "Pasco",
+    "Pinellas",
+    "Polk",
+    "Putnam",
+    "Santa Rosa",
+    "Sarasota",
+    "Seminole",
+    "St. Johns",
+    "St. Lucie",
+    "Sumter",
+    "Suwannee",
+    "Taylor",
+    "Union",
+    "Volusia",
+    "Wakulla",
+    "Walton",
+    "Washington"
+   ]
+  ]
+ ],
+ "mean_m": 17.9,
+ "high": {
+  "m": 105.16,
+  "at": [
+   -86.28242,
+   30.98548
+  ],
+  "name": "Britton Hill",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 265309.4,
+  "trails": 26586.4,
+  "tracks": 65385.4,
+  "streams": 27283.5,
+  "rail": 5684.8
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 160,
+ "summits": [
+  {
+   "name": "Britton Hill",
+   "m": 105.16,
+   "at": [
+    -86.28242,
+    30.98548
+   ]
+  },
+  {
+   "name": null,
+   "m": 105.0,
+   "at": [
+    -81.91415,
+    27.84461
+   ]
+  },
+  {
+   "name": null,
+   "m": 105.0,
+   "at": [
+    -81.91209,
+    27.91639
+   ]
+  },
+  {
+   "name": null,
+   "m": 104.0,
+   "at": [
+    -82.03568,
+    27.81227
+   ]
+  },
+  {
+   "name": null,
+   "m": 103.5,
+   "at": [
+    -82.04478,
+    30.22399
+   ]
+  },
+  {
+   "name": null,
+   "m": 103.0,
+   "at": [
+    -82.04066,
+    27.82928
+   ]
+  },
+  {
+   "name": null,
+   "m": 102.0,
+   "at": [
+    -86.29392,
+    30.99387
+   ]
+  },
+  {
+   "name": null,
+   "m": 101.5,
+   "at": [
+    -85.46428,
+    30.69601
+   ]
+  },
+  {
+   "name": null,
+   "m": 101.5,
+   "at": [
+    -81.84772,
+    27.73421
+   ]
+  },
+  {
+   "name": null,
+   "m": 101.0,
+   "at": [
+    -86.28791,
+    30.96664
+   ]
+  }
+ ],
+ "extent_km": [
+  720.5,
+  749.0
+ ],
+ "bounds": [
+  -87.6349,
+  24.5213,
+  -80.0314,
+  31.0009
+ ],
+ "neighbors": [
+  [
+   "us-al",
+   "Alabama",
+   "us"
+  ],
+  [
+   "us-ga",
+   "Georgia",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -81.91415,
+   27.84461
+  ]
+ }
+}

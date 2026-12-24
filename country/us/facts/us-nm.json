@@ -1,0 +1,230 @@
+{
+ "code": "us-nm",
+ "name": "New Mexico",
+ "wikidata": "Q1522",
+ "capital": [
+  "Santa Fe"
+ ],
+ "land_km2": 314198.5,
+ "water_km2": 726.5,
+ "area_km2": 314198.5,
+ "population": 2125498,
+ "population_year": "2025",
+ "density_km2": 6.76,
+ "towns": {
+  "count": 105,
+  "year": 2025,
+  "largest": [
+   556588,
+   "Albuquerque",
+   [
+    -106.646809,
+    35.10478
+   ]
+  ],
+  "smallest": [
+   24,
+   "Grenville",
+   [
+    -103.614573,
+    36.590533
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Bernalillo",
+    "Catron",
+    "Chaves",
+    "Cibola",
+    "Colfax",
+    "Curry",
+    "De Baca",
+    "Doña Ana",
+    "Eddy",
+    "Grant",
+    "Guadalupe",
+    "Harding",
+    "Hidalgo",
+    "Lea",
+    "Lincoln",
+    "Los Alamos",
+    "Luna",
+    "McKinley",
+    "Mora",
+    "Otero",
+    "Quay",
+    "Rio Arriba",
+    "Roosevelt",
+    "San Juan",
+    "San Miguel",
+    "Sandoval",
+    "Santa Fe",
+    "Sierra",
+    "Socorro",
+    "Taos",
+    "Torrance",
+    "Union",
+    "Valencia"
+   ]
+  ]
+ ],
+ "mean_m": 1759.8,
+ "high": {
+  "m": 4011.47,
+  "at": [
+   -105.41699,
+   36.55687
+  ],
+  "name": "Wheeler Peak",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 866.24,
+  "name": "Red Bluff Reservoir",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 156812.4,
+  "trails": 16724.6,
+  "tracks": 106841.4,
+  "streams": 120049.3,
+  "rail": 4514.3
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 2218,
+ "summits": [
+  {
+   "name": "Wheeler Peak",
+   "m": 4011.47,
+   "at": [
+    -105.41699,
+    36.55687
+   ]
+  },
+  {
+   "name": "Old Mike Peak",
+   "m": 3994.5,
+   "at": [
+    -105.40669,
+    36.5457
+   ]
+  },
+  {
+   "name": "Truchas Peak",
+   "m": 3993.0,
+   "at": [
+    -105.64496,
+    35.96251
+   ]
+  },
+  {
+   "name": "North Truchas Peak",
+   "m": 3969.5,
+   "at": [
+    -105.63243,
+    35.97904
+   ]
+  },
+  {
+   "name": null,
+   "m": 3944.5,
+   "at": [
+    -105.33219,
+    36.90384
+   ]
+  },
+  {
+   "name": "Vintrero Peak",
+   "m": 3926.5,
+   "at": [
+    -105.3382,
+    36.96052
+   ]
+  },
+  {
+   "name": "Lake Fork Peak",
+   "m": 3925.0,
+   "at": [
+    -105.44515,
+    36.55025
+   ]
+  },
+  {
+   "name": null,
+   "m": 3916.5,
+   "at": [
+    -105.29546,
+    36.99384
+   ]
+  },
+  {
+   "name": "Chimayosos Peak",
+   "m": 3916.0,
+   "at": [
+    -105.60977,
+    35.97543
+   ]
+  },
+  {
+   "name": "Jicarita Peak",
+   "m": 3913.0,
+   "at": [
+    -105.56239,
+    36.05527
+   ]
+  }
+ ],
+ "extent_km": [
+  630.3,
+  557.1
+ ],
+ "bounds": [
+  -109.0502,
+  31.3323,
+  -103.002,
+  37.0002
+ ],
+ "neighbors": [
+  [
+   "us-az",
+   "Arizona",
+   "us"
+  ],
+  [
+   "us-co",
+   "Colorado",
+   "us"
+  ],
+  [
+   "us-ok",
+   "Oklahoma",
+   "us"
+  ],
+  [
+   "us-tx",
+   "Texas",
+   "us"
+  ],
+  [
+   "mx-chihuahua",
+   "Chihuahua",
+   "mx"
+  ],
+  [
+   "mx-sonora",
+   "Sonora",
+   "mx"
+  ]
+ ],
+ "sample": {
+  "name": "Wheeler Peak",
+  "at": [
+   -105.41699,
+   36.55687
+  ]
+ }
+}

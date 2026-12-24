@@ -1,0 +1,261 @@
+{
+ "code": "us-co",
+ "name": "Colorado",
+ "wikidata": "Q1261",
+ "capital": [
+  "Denver"
+ ],
+ "land_km2": 268419.0,
+ "water_km2": 1185.5,
+ "area_km2": 268419.0,
+ "population": 6012561,
+ "population_year": "2025",
+ "density_km2": 22.4,
+ "towns": {
+  "count": 271,
+  "year": 2025,
+  "largest": [
+   740613,
+   "Denver",
+   [
+    -104.881105,
+    39.76185
+   ]
+  ],
+  "smallest": [
+   16,
+   "Lakeside",
+   [
+    -105.057825,
+    39.779075
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Adams",
+    "Alamosa",
+    "Arapahoe",
+    "Archuleta",
+    "Baca",
+    "Bent",
+    "Boulder",
+    "Broomfield",
+    "Chaffee",
+    "Cheyenne",
+    "Clear Creek",
+    "Conejos",
+    "Costilla",
+    "Crowley",
+    "Custer",
+    "Delta",
+    "Denver",
+    "Dolores",
+    "Douglas",
+    "Eagle",
+    "El Paso",
+    "Elbert",
+    "Fremont",
+    "Garfield",
+    "Gilpin",
+    "Grand",
+    "Gunnison",
+    "Hinsdale",
+    "Huerfano",
+    "Jackson",
+    "Jefferson",
+    "Kiowa",
+    "Kit Carson",
+    "La Plata",
+    "Lake",
+    "Larimer",
+    "Las Animas",
+    "Lincoln",
+    "Logan",
+    "Mesa",
+    "Mineral",
+    "Moffat",
+    "Montezuma",
+    "Montrose",
+    "Morgan",
+    "Otero",
+    "Ouray",
+    "Park",
+    "Phillips",
+    "Pitkin",
+    "Prowers",
+    "Pueblo",
+    "Rio Blanco",
+    "Rio Grande",
+    "Routt",
+    "Saguache",
+    "San Juan",
+    "San Miguel",
+    "Sedgwick",
+    "Summit",
+    "Teller",
+    "Washington",
+    "Weld",
+    "Yuma"
+   ]
+  ]
+ ],
+ "mean_m": 2091.9,
+ "high": {
+  "m": 4399.18,
+  "at": [
+   -106.44542,
+   39.11773
+  ],
+  "name": "Mount Elbert",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 1010.41,
+  "name": "Arikaree River",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 169079.7,
+  "trails": 42094.2,
+  "tracks": 87718.0,
+  "streams": 223366.2,
+  "rail": 5044.7
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 2731,
+ "summits": [
+  {
+   "name": "Mount Elbert",
+   "m": 4399.18,
+   "at": [
+    -106.44542,
+    39.11773
+   ]
+  },
+  {
+   "name": "Mount Massive",
+   "m": 4393.0,
+   "at": [
+    -106.47563,
+    39.18736
+   ]
+  },
+  {
+   "name": "Mount Harvard",
+   "m": 4389.5,
+   "at": [
+    -106.32079,
+    38.92435
+   ]
+  },
+  {
+   "name": "Blanca Peak",
+   "m": 4370.5,
+   "at": [
+    -105.48566,
+    37.57758
+   ]
+  },
+  {
+   "name": "La Plata Peak",
+   "m": 4370.0,
+   "at": [
+    -106.47305,
+    39.02952
+   ]
+  },
+  {
+   "name": null,
+   "m": 4368.0,
+   "at": [
+    -106.48747,
+    39.1956
+   ]
+  },
+  {
+   "name": "Uncompahgre Peak",
+   "m": 4360.5,
+   "at": [
+    -107.46234,
+    38.07154
+   ]
+  },
+  {
+   "name": "Crestone Peak",
+   "m": 4357.0,
+   "at": [
+    -105.58539,
+    37.96686
+   ]
+  },
+  {
+   "name": "Mount Lincoln",
+   "m": 4353.0,
+   "at": [
+    -106.11136,
+    39.35148
+   ]
+  },
+  {
+   "name": "Grays Peak",
+   "m": 4349.5,
+   "at": [
+    -105.81748,
+    39.63378
+   ]
+  }
+ ],
+ "extent_km": [
+  446.0,
+  607.2
+ ],
+ "bounds": [
+  -109.0603,
+  36.9924,
+  -102.0415,
+  41.0034
+ ],
+ "neighbors": [
+  [
+   "us-ks",
+   "Kansas",
+   "us"
+  ],
+  [
+   "us-ne",
+   "Nebraska",
+   "us"
+  ],
+  [
+   "us-nm",
+   "New Mexico",
+   "us"
+  ],
+  [
+   "us-ok",
+   "Oklahoma",
+   "us"
+  ],
+  [
+   "us-ut",
+   "Utah",
+   "us"
+  ],
+  [
+   "us-wy",
+   "Wyoming",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Elbert",
+  "at": [
+   -106.44542,
+   39.11773
+  ]
+ }
+}

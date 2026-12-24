@@ -1,0 +1,259 @@
+{
+ "code": "us-wi",
+ "name": "Wisconsin",
+ "wikidata": "Q1537",
+ "capital": [
+  "Madison"
+ ],
+ "land_km2": 140294.6,
+ "water_km2": 29341.2,
+ "area_km2": 140294.6,
+ "population": 5972787,
+ "population_year": "2025",
+ "density_km2": 42.57,
+ "towns": {
+  "count": 1849,
+  "year": 2025,
+  "largest": [
+   562407,
+   "Milwaukee",
+   [
+    -87.966695,
+    43.063348
+   ]
+  ],
+  "smallest": [
+   41,
+   "Cedar Rapids",
+   [
+    -90.846636,
+    45.588286
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Adams",
+    "Ashland",
+    "Barron",
+    "Bayfield",
+    "Brown",
+    "Buffalo",
+    "Burnett",
+    "Calumet",
+    "Chippewa",
+    "Clark",
+    "Columbia",
+    "Crawford",
+    "Dane",
+    "Dodge",
+    "Door",
+    "Douglas",
+    "Dunn",
+    "Eau Claire",
+    "Florence",
+    "Fond du Lac",
+    "Forest",
+    "Grant",
+    "Green",
+    "Green Lake",
+    "Iowa",
+    "Iron",
+    "Jackson",
+    "Jefferson",
+    "Juneau",
+    "Kenosha",
+    "Kewaunee",
+    "La Crosse",
+    "Lafayette",
+    "Langlade",
+    "Lincoln",
+    "Manitowoc",
+    "Marathon",
+    "Marinette",
+    "Marquette",
+    "Menominee",
+    "Milwaukee",
+    "Monroe",
+    "Oconto",
+    "Oneida",
+    "Outagamie",
+    "Ozaukee",
+    "Pepin",
+    "Pierce",
+    "Polk",
+    "Portage",
+    "Price",
+    "Racine",
+    "Richland",
+    "Rock",
+    "Rusk",
+    "Sauk",
+    "Sawyer",
+    "Shawano",
+    "Sheboygan",
+    "St. Croix",
+    "Taylor",
+    "Trempealeau",
+    "Vernon",
+    "Vilas",
+    "Walworth",
+    "Washburn",
+    "Washington",
+    "Waukesha",
+    "Waupaca",
+    "Waushara",
+    "Winnebago",
+    "Wood"
+   ]
+  ]
+ ],
+ "mean_m": 329.2,
+ "high": {
+  "m": 594.66,
+  "at": [
+   -90.19526,
+   45.45079
+  ],
+  "name": "Timms Hill",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 176.48,
+  "name": "Lake Michigan",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 198184.1,
+  "trails": 17633.1,
+  "tracks": 18830.9,
+  "streams": 76452.3,
+  "rail": 5953.5
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 358,
+ "summits": [
+  {
+   "name": "Timms Hill",
+   "m": 594.66,
+   "at": [
+    -90.19526,
+    45.45079
+   ]
+  },
+  {
+   "name": "Pearson Hill",
+   "m": 594.0,
+   "at": [
+    -90.1793,
+    45.44778
+   ]
+  },
+  {
+   "name": "Lookout Mountain",
+   "m": 592.5,
+   "at": [
+    -89.48236,
+    45.40068
+   ]
+  },
+  {
+   "name": "Sugarbush Hill",
+   "m": 590.5,
+   "at": [
+    -88.81408,
+    45.55799
+   ]
+  },
+  {
+   "name": "Rib Mountain",
+   "m": 586.0,
+   "at": [
+    -89.69522,
+    44.92075
+   ]
+  },
+  {
+   "name": "Fred's Summit",
+   "m": 585.5,
+   "at": [
+    -90.19681,
+    45.44092
+   ]
+  },
+  {
+   "name": null,
+   "m": 582.0,
+   "at": [
+    -89.50707,
+    45.42068
+   ]
+  },
+  {
+   "name": null,
+   "m": 580.0,
+   "at": [
+    -89.05578,
+    46.00393
+   ]
+  },
+  {
+   "name": null,
+   "m": 579.5,
+   "at": [
+    -88.84446,
+    45.57025
+   ]
+  },
+  {
+   "name": "Kent Lookout",
+   "m": 579.0,
+   "at": [
+    -88.88497,
+    45.24352
+   ]
+  }
+ ],
+ "extent_km": [
+  510.3,
+  480.6
+ ],
+ "bounds": [
+  -92.8881,
+  42.492,
+  -86.8054,
+  47.0806
+ ],
+ "neighbors": [
+  [
+   "us-il",
+   "Illinois",
+   "us"
+  ],
+  [
+   "us-ia",
+   "Iowa",
+   "us"
+  ],
+  [
+   "us-mi",
+   "Michigan",
+   "us"
+  ],
+  [
+   "us-mn",
+   "Minnesota",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Timms Hill",
+  "at": [
+   -90.19526,
+   45.45079
+  ]
+ }
+}
