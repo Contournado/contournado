@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Over aerial imagery and USGS topo · Contournado examples</title>
+<meta name="description" content="Contour lines and hillshade over USGS aerial imagery and the USGS topo map in MapLibre GL JS: a look for each base, less hillshade over imagery, and overzoom past the base's last zoom.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f6f1e9'/%3E%3Cg fill='none' stroke='%238a5a35' stroke-width='2'%3E%3Cpath d='M4 24c5-9 9-14 12-14s7 5 12 14'/%3E%3Cpath d='M9 24c3-5 5-8 7-8s4 3 7 8'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="examples.css">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<script src="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js" integrity="sha384-X6kbdejl82fAIaiA17OIV7LfhWyT6rQvwuUjE6h1+vcrMM+DMjVkzy6lgHDrNksF" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/pmtiles@4.5.0/dist/pmtiles.js" integrity="sha384-pbKNZbDshUsLnZMIVsn/t+j3xEY9PGfuX5Z22l5rcy/obXz3EwaMx1F5d9sRsJMn" crossorigin="anonymous"></script>
+<style>
+  .map { height: 32em; }
+  .controls .hsgrp { display: inline-flex; align-items: center; gap: 0.5em; }
+  .controls input[type=range] { width: 8em; }
+  .maplibregl-ctrl-attrib { font-size: 11px; }
+</style>
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>Over aerial imagery and USGS topo</h1>
+  <p class="tag">Contournado contours and hillshade on two free USGS bases in MapLibre GL JS. The lines change color with the base, and the hillshade gets lighter over imagery.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="../">Contournado</a> › <a href="./">Examples</a> › Over aerial imagery and USGS topo</p>
+
+  <div class="controls">
+    <label>Base
+      <select id="base" aria-label="Base map">
+        <option value="imagery">USGS aerial imagery</option>
+        <option value="topo">USGS topo map</option>
+      </select></label>
+    <span class="hsgrp"><label><input type="checkbox" id="hs" checked> Hillshade</label>
+      <label>opacity <input type="range" id="op" min="0" max="1" step="0.05" value="0.35" aria-label="Hillshade opacity"> <output id="opv">35%</output></label></span>
+    <label><input type="checkbox" id="ct" checked> Contours</label>
+  </div>
+  <div id="map" class="map"></div>
+  <p class="note">The sample covers Mount Mansfield and Stowe, Vermont, only. Zoom in past 16 and the imagery stretches, because the USGS has no tiles beyond that. The contour lines stay sharp; the hillshade, which ends at zoom 15, stretches too.</p>
+
+  <h2>How it works</h2>
+  <p>Both USGS bases are plain raster tiles that MapLibre loads from a URL template. The two Contournado layers go on top: the hillshade as a raster layer, the contours as a vector layer, both read from PMTiles files. The page draws four things in this order: base, hillshade, contour lines, index labels. Three things are easy to get wrong.</p>
+  <ol class="steps">
+    <li><strong>One line color does not suit every base.</strong> A pale yellow line is clear on dark forest imagery and vanishes on the cream of a topo map. A dark violet line does the opposite. The USGS topo map also has brown contours of its own, so the page uses violet there to keep the two sets apart. Under each line sits a wider, translucent <em>casing</em> line (black on imagery, white on topo), and the labels have a matching halo. MapLibre has no halo for lines, so the casing is a second line layer. When the base changes, <code>setBase</code> swaps the colors with <code>setPaintProperty</code>; nothing reloads.</li>
+    <li><strong>Imagery already has shadows.</strong> Aerial photos were taken with the sun in the sky, so hillshade on top makes a second set of shadows from a different direction (Contournado's light comes from the northwest, at 45 degrees). The page starts at 35% over imagery and 60% over the topo map, and the slider resets to that when you change the base. Both numbers are taste: set your own. The USGS topo map also includes shaded relief (the service description lists it as a data theme), so it takes less than a plain map would.</li>
+    <li><strong>The base ends before your overlays do.</strong> The USGS tile services have tiles up to zoom 16 and return an HTTP 404 for zoom 17 (checked 2026-12-23 over Vermont and Washington, D.C.). If you do not say so, MapLibre asks for zoom 17 tiles, gets nothing, and the base goes blank when you zoom in. Set <code>maxzoom: 16</code> on the raster source: MapLibre then keeps showing the zoom 16 tiles, enlarged. Contournado's own sources carry their zoom range in the PMTiles header (contours 14, hillshade 15), so they overzoom by themselves. Set <code>maxZoom</code> on the map above all of them; the page uses 19.</li>
+  </ol>
+  <p>The USGS tile URLs have the row before the column: <code>.../tile/{z}/{y}/{x}</code>, not <code>{z}/{x}/{y}</code>. Both services send <code>access-control-allow-origin: *</code>, so a web page can load them without a key or a proxy.</p>
+  <p class="note">A third USGS service, <code>USGSImageryTopo</code>, is not available: on 2026-12-23 it was not in the service list at basemap.nationalmap.gov and its tile URLs answered 404. This page offers the two bases that work. For labels over imagery, add a label layer from another source.</p>
+
+  <h2>The code</h2>
+  <p>Load MapLibre GL JS 5.24.2 and PMTiles 4.5.0 first. This is the map above, with the sample files replaced by example addresses. The page also limits the view to the sample area with <code>map.setMaxBounds</code>; you do not need that for your own files.</p>
+  <pre><code>const protocol = new pmtiles.Protocol();
+maplibregl.addProtocol('pmtiles', protocol.tile);
+
+const usgs = (name) =&gt;
+  'https://basemap.nationalmap.gov/arcgis/rest/services/' + name + '/MapServer/tile/{z}/{y}/{x}';
+
+// Two looks for the same lines: one for dark imagery, one for a light map.
+const LOOK = {
+  dark:  { line: '#ffe08a', index: '#fff3c4', casing: '#000000', casingOpacity: 0.5,
+           text: '#fff3c4', halo: '#000000' },
+  light: { line: '#6a2c91', index: '#4a1670', casing: '#ffffff', casingOpacity: 0.7,
+           text: '#4a1670', halo: '#ffffff' }
+};
+// maxzoom is the last zoom the server really has. MapLibre stretches that zoom's tiles beyond it.
+const BASES = {
+  imagery: { layer: 'base-imagery', look: LOOK.dark,  hillshade: 0.35 },
+  topo:    { layer: 'base-topo',    look: LOOK.light, hillshade: 0.6 }
+};
+
+const map = new maplibregl.Map({
+  container: 'map',
+  center: [-72.80, 44.54],
+  zoom: 12.5,
+  minZoom: 10,
+  maxZoom: 19,
+  style: {
+    version: 8,
+    glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
+    sources: {
+      imagery: {
+        type: 'raster', tileSize: 256, maxzoom: 16,
+        tiles: [usgs('USGSImageryOnly')],
+        attribution: 'Imagery: USGS The National Map (USDA, USGS)'
+      },
+      topo: {
+        type: 'raster', tileSize: 256, maxzoom: 16,
+        tiles: [usgs('USGSTopo')],
+        attribution: 'Topo map: USGS The National Map'
+      },
+      hillshade: {
+        type: 'raster', tileSize: 256,
+        url: 'pmtiles://https://example.org/us-vt-hillshade.pmtiles',
+        attribution: 'Hillshade: &lt;a href="https://contournado.com"&gt;Contournado&lt;/a&gt; (CC BY 4.0), from Mapterhorn elevation data (USGS 3DEP)'
+      },
+      contours: {
+        type: 'vector',
+        url: 'pmtiles://https://example.org/us-vt-contours.pmtiles',
+        attribution: 'Contour lines: &lt;a href="https://contournado.com"&gt;Contournado&lt;/a&gt; (CC BY 4.0), from Mapterhorn elevation data (USGS 3DEP)'
+      }
+    },
+    layers: [
+      { id: 'base-imagery', type: 'raster', source: 'imagery' },
+      { id: 'base-topo', type: 'raster', source: 'topo', layout: { visibility: 'none' } },
+      { id: 'hillshade', type: 'raster', source: 'hillshade',
+        paint: { 'raster-opacity': BASES.imagery.hillshade } },
+      { id: 'contours-casing', type: 'line', source: 'contours', 'source-layer': 'contours',
+        paint: { 'line-color': LOOK.dark.casing, 'line-opacity': LOOK.dark.casingOpacity,
+                 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 1.6, 16, 3.4] } },
+      { id: 'contours', type: 'line', source: 'contours', 'source-layer': 'contours',
+        paint: { 'line-color': LOOK.dark.line,
+                 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 0.5, 16, 1.2] } },
+      { id: 'contours-index', type: 'line', source: 'contours', 'source-layer': 'contours',
+        filter: ['==', ['get', 'idx'], true],
+        paint: { 'line-color': LOOK.dark.index,
+                 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 1, 16, 2.2] } },
+      { id: 'contours-labels', type: 'symbol', source: 'contours', 'source-layer': 'contours',
+        minzoom: 12, filter: ['==', ['get', 'idx'], true],
+        layout: { 'symbol-placement': 'line', 'text-field': ['to-string', ['get', 'ele']],
+                  'text-font': ['Noto Sans Regular'], 'text-size': 11 },
+        paint: { 'text-color': LOOK.dark.text, 'text-halo-color': LOOK.dark.halo, 'text-halo-width': 1.6 } }
+    ]
+  }
+});
+map.addControl(new maplibregl.NavigationControl());
+map.addControl(new maplibregl.ScaleControl({ unit: 'imperial' }));
+
+// Switch the base and, with it, the look of the overlays.
+function setBase(name) {
+  const look = BASES[name].look;
+  for (const key in BASES) {
+    map.setLayoutProperty(BASES[key].layer, 'visibility', key === name ? 'visible' : 'none');
+  }
+  map.setPaintProperty('contours-casing', 'line-color', look.casing);
+  map.setPaintProperty('contours-casing', 'line-opacity', look.casingOpacity);
+  map.setPaintProperty('contours', 'line-color', look.line);
+  map.setPaintProperty('contours-index', 'line-color', look.index);
+  map.setPaintProperty('contours-labels', 'text-color', look.text);
+  map.setPaintProperty('contours-labels', 'text-halo-color', look.halo);
+  map.setPaintProperty('hillshade', 'raster-opacity', BASES[name].hillshade);
+}</code></pre>
+  <p>The page's controls call these functions. Hillshade opacity and the contour switch:</p>
+  <pre><code>map.setPaintProperty('hillshade', 'raster-opacity', 0.4);
+for (const id of ['contours-casing', 'contours', 'contours-index', 'contours-labels']) {
+  map.setLayoutProperty(id, 'visibility', 'none');   // or 'visible'
+}</code></pre>
+
+  <h2>With your own files</h2>
+  <p>Take the contour and hillshade files of your administrative district from the <a href="https://contournado.com/#download">download page</a>: <code>us-vt-contours.pmtiles</code> and a piece such as <code>us-vt-1-hillshade.pmtiles</code>. A web page cannot read them from the release address. Put them on a host that serves byte ranges and sends CORS headers, or serve them with a tile server; <a href="serving.html">Serving the files</a> explains how. Then replace the two <code>example.org</code> addresses. A district with more than one hillshade piece needs one raster source and layer for each piece.</p>
+  <p>The imagery and topo tiles come from the USGS servers, not from Contournado. Their terms and availability are the USGS's; a busy public site should consider a plan for the day they change.</p>
+
+  <h2>Credit</h2>
+  <p class="credit">The map shows these in its attribution control: Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP). Hillshade: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP). Imagery and topo: USGS The National Map. MapLibre shows only the credits of layers that are visible, so each appears with its layer.</p>
+</main>
+<footer>
+  <p>Contournado is free. If it helps you, you can support it:</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img height="36" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Support this project at ko-fi.com"></a></p>
+  <p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+</footer>
+<script>
+const protocol = new pmtiles.Protocol();
+maplibregl.addProtocol('pmtiles', protocol.tile);
+
+const usgs = (name) =>
+  'https://basemap.nationalmap.gov/arcgis/rest/services/' + name + '/MapServer/tile/{z}/{y}/{x}';
+
+// Two looks for the same lines: one for dark imagery, one for a light map.
+const LOOK = {
+  dark:  { line: '#ffe08a', index: '#fff3c4', casing: '#000000', casingOpacity: 0.5,
+           text: '#fff3c4', halo: '#000000' },
+  light: { line: '#6a2c91', index: '#4a1670', casing: '#ffffff', casingOpacity: 0.7,
+           text: '#4a1670', halo: '#ffffff' }
+};
+// maxzoom is the last zoom the server really has. MapLibre stretches that zoom's tiles beyond it.
+const BASES = {
+  imagery: { layer: 'base-imagery', look: LOOK.dark,  hillshade: 0.35 },
+  topo:    { layer: 'base-topo',    look: LOOK.light, hillshade: 0.6 }
+};
+
+const map = new maplibregl.Map({
+  container: 'map',
+  center: [-72.80, 44.54],
+  zoom: 12.5,
+  minZoom: 10,
+  maxZoom: 19,
+  style: {
+    version: 8,
+    glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
+    sources: {
+      imagery: {
+        type: 'raster', tileSize: 256, maxzoom: 16,
+        tiles: [usgs('USGSImageryOnly')],
+        attribution: 'Imagery: USGS The National Map (USDA, USGS)'
+      },
+      topo: {
+        type: 'raster', tileSize: 256, maxzoom: 16,
+        tiles: [usgs('USGSTopo')],
+        attribution: 'Topo map: USGS The National Map'
+      },
+      hillshade: {
+        type: 'raster', tileSize: 256,
+        url: 'pmtiles://' + new URL('data/mansfield-hillshade.pmtiles', location.href).href,
+        attribution: 'Hillshade: <a href="https://contournado.com">Contournado</a> (CC BY 4.0), from Mapterhorn elevation data (USGS 3DEP)'
+      },
+      contours: {
+        type: 'vector',
+        url: 'pmtiles://' + new URL('data/mansfield-contours.pmtiles', location.href).href,
+        attribution: 'Contour lines: <a href="https://contournado.com">Contournado</a> (CC BY 4.0), from Mapterhorn elevation data (USGS 3DEP)'
+      }
+    },
+    layers: [
+      { id: 'base-imagery', type: 'raster', source: 'imagery' },
+      { id: 'base-topo', type: 'raster', source: 'topo', layout: { visibility: 'none' } },
+      { id: 'hillshade', type: 'raster', source: 'hillshade',
+        paint: { 'raster-opacity': BASES.imagery.hillshade } },
+      { id: 'contours-casing', type: 'line', source: 'contours', 'source-layer': 'contours',
+        paint: { 'line-color': LOOK.dark.casing, 'line-opacity': LOOK.dark.casingOpacity,
+                 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 1.6, 16, 3.4] } },
+      { id: 'contours', type: 'line', source: 'contours', 'source-layer': 'contours',
+        paint: { 'line-color': LOOK.dark.line,
+                 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 0.5, 16, 1.2] } },
+      { id: 'contours-index', type: 'line', source: 'contours', 'source-layer': 'contours',
+        filter: ['==', ['get', 'idx'], true],
+        paint: { 'line-color': LOOK.dark.index,
+                 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 1, 16, 2.2] } },
+      { id: 'contours-labels', type: 'symbol', source: 'contours', 'source-layer': 'contours',
+        minzoom: 12, filter: ['==', ['get', 'idx'], true],
+        layout: { 'symbol-placement': 'line', 'text-field': ['to-string', ['get', 'ele']],
+                  'text-font': ['Noto Sans Regular'], 'text-size': 11 },
+        paint: { 'text-color': LOOK.dark.text, 'text-halo-color': LOOK.dark.halo, 'text-halo-width': 1.6 } }
+    ]
+  }
+});
+map.addControl(new maplibregl.NavigationControl());
+map.addControl(new maplibregl.ScaleControl({ unit: 'imperial' }));
+
+// Switch the base and, with it, the look of the overlays.
+function setBase(name) {
+  const look = BASES[name].look;
+  for (const key in BASES) {
+    map.setLayoutProperty(BASES[key].layer, 'visibility', key === name ? 'visible' : 'none');
+  }
+  map.setPaintProperty('contours-casing', 'line-color', look.casing);
+  map.setPaintProperty('contours-casing', 'line-opacity', look.casingOpacity);
+  map.setPaintProperty('contours', 'line-color', look.line);
+  map.setPaintProperty('contours-index', 'line-color', look.index);
+  map.setPaintProperty('contours-labels', 'text-color', look.text);
+  map.setPaintProperty('contours-labels', 'text-halo-color', look.halo);
+  map.setPaintProperty('hillshade', 'raster-opacity', BASES[name].hillshade);
+}
+
+map.setMaxBounds([[-72.92, 44.46], [-72.68, 44.62]]);   // the sample covers only this area
+const $ = (id) => document.getElementById(id);
+const show = (ids, on) => ids.forEach((id) =>
+  map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none'));
+function sync() { $('opv').textContent = Math.round($('op').value * 100) + '%'; }
+$('base').onchange = () => {
+  setBase($('base').value);
+  $('op').value = BASES[$('base').value].hillshade;   // each base starts at its own opacity
+  sync();
+};
+$('hs').onchange = () => show(['hillshade'], $('hs').checked);
+$('op').oninput = () => { map.setPaintProperty('hillshade', 'raster-opacity', +$('op').value); sync(); };
+$('ct').onchange = () => show(['contours-casing', 'contours', 'contours-index', 'contours-labels'], $('ct').checked);
+sync();
+</script>
+</body>
+</html>

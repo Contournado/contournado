@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D terrain and your own shading, from the elevation file · Contournado examples</title>
+<meta name="description" content="A MapLibre GL JS map that reads the Contournado elevation file for 3D terrain and live hillshade, and compares it with the ready-made hillshade tiles.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f6f1e9'/%3E%3Cg fill='none' stroke='%238a5a35' stroke-width='2'%3E%3Cpath d='M4 24c5-9 9-14 12-14s7 5 12 14'/%3E%3Cpath d='M9 24c3-5 5-8 7-8s4 3 7 8'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="examples.css">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<script src="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js" integrity="sha384-X6kbdejl82fAIaiA17OIV7LfhWyT6rQvwuUjE6h1+vcrMM+DMjVkzy6lgHDrNksF" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/pmtiles@4.5.0/dist/pmtiles.js" integrity="sha384-pbKNZbDshUsLnZMIVsn/t+j3xEY9PGfuX5Z22l5rcy/obXz3EwaMx1F5d9sRsJMn" crossorigin="anonymous"></script>
+<style>
+  .controls.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(20em, 1fr)); gap: 0.5em 1.5em; }
+  .controls.grid > div { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3em 1em; }
+  .controls label { white-space: nowrap; }
+  .controls input[type=range] { width: 8em; }
+  .controls output { min-width: 3em; color: var(--soft); font-variant-numeric: tabular-nums; }
+  .controls button { font: inherit; padding: 0.2em 0.7em; border: 1px solid var(--brown); border-radius: 6px; background: var(--card); color: var(--brown); cursor: pointer; }
+  .readout { display: flex; flex-wrap: wrap; gap: 0.3em 2em; margin: 0.7em 0; padding: 0.6em 0.9em; background: var(--card); border: 1px solid var(--line); border-radius: 8px; font-size: 0.95em; }
+  .readout b { font-variant-numeric: tabular-nums; }
+  #map { height: 36em; }
+</style>
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>3D terrain and your own shading, from the elevation file</h1>
+  <p class="tag">The elevation file lets MapLibre tilt the ground into 3D and shade it for any light direction. The ready-made hillshade is sharper. Switch between them on the map.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="../">Contournado</a> › <a href="./">Examples</a> › 3D terrain and your own shading</p>
+
+  <div class="controls grid">
+    <div><label><input type="checkbox" id="terrain" checked> 3D terrain</label>
+      <label>Exaggeration <input type="range" id="exag" min="0.5" max="3" step="0.1" value="1" aria-describedby="exag-val"> <output id="exag-val">1.0×</output></label></div>
+    <div><label>Shading <select id="shading"><option value="ready" selected>Ready-made tiles</option><option value="computed">Computed by MapLibre</option><option value="none">None</option></select></label></div>
+    <div><label>Tile opacity <input type="range" id="opacity" min="0" max="1" step="0.05" value="1"></label></div>
+    <div><label>Light from <input type="range" id="light" min="0" max="359" step="1" value="315" disabled> <output id="light-val">315°</output></label></div>
+    <div><label><input type="checkbox" id="contours-on" checked> Contour lines</label>
+      <button type="button" id="summit">Go to the summit</button></div>
+  </div>
+  <div id="map" class="map"></div>
+  <div class="readout" aria-live="off">
+    <span>Height under the map center: <b id="h-center">…</b></span>
+    <span>Height under the pointer: <b id="h-pointer">move the pointer over the map</b></span>
+  </div>
+  <p class="note">The sample covers Mount Mansfield and Stowe, Vermont, only; the map cannot be moved far from it. Drag to pan; right-drag, or <kbd>Ctrl</kbd> + drag, to turn and tilt. Press "Go to the summit": the center reading should come out near 1,340 m (4,395 ft), the height of the top of Mount Mansfield (44.5437, -72.8143). In a test it read 1,331 m (4,366 ft) there, within about 10 m; the elevation tiles stop at zoom 12, so a peak can read a little low.</p>
+
+  <h2>How it works</h2>
+  <p>The elevation file, <code>us-vt-elevation.pmtiles</code>, is the terrain the contour lines were made from. It is Mapterhorn's tiles, unchanged: lossless WebP, 512 px, zoom 0 to 12, in the Terrarium encoding (height in meters = R &times; 256 + G + B / 256 &minus; 32768). MapLibre can read that as a <code>raster-dem</code> source, and it uses it two ways here.</p>
+  <ul class="steps">
+    <li><b>3D terrain.</b> <code>terrain</code> in the style points at the elevation source. Every other layer, the OpenStreetMap tiles, the hillshade, and the contour lines, is draped over the ground, so the lines follow the slopes without any change to them.</li>
+    <li><b>Computed hillshade.</b> A <code>hillshade</code> layer shades the same elevation, live, for the light direction you choose. Use the "Light from" slider (0 is north, 90 is east).</li>
+    <li><b>Ready-made hillshade.</b> A plain <code>raster</code> layer over <code>us-vt-1-hillshade.pmtiles</code>. Nothing is computed; the shading is already in the tiles. Light is from the northwest.</li>
+  </ul>
+  <p>The two height readouts under the map prove the decoding. They call <code>queryTerrainElevation</code>, which reads the height from the elevation tiles you loaded. The reading is the height after the terrain is decoded, so a wrong encoding shows up as a wrong height.</p>
+
+  <h3>Three things that are easy to get wrong</h3>
+  <ol class="steps">
+    <li><b>Say <code>encoding: 'terrarium'</code> and <code>tileSize: 512</code>.</b> MapLibre's default encoding is <code>mapbox</code>, which turns the same colors into different heights. Neither setting is read from the file, so state both. The sample's tile size is 512 px.</li>
+    <li><b>Divide by the exaggeration.</b> The documentation says <code>queryTerrainElevation</code> returns the height multiplied by the exaggeration. At 1&times; it is the real height; at 2&times; the same summit reads 2,680 m. The page divides it out.</li>
+    <li><b>Show one shading at a time.</b> The ready-made and the computed hillshade both shade every slope, so together they shade it twice. This page switches between them. If you want both for comparison, turn the opacity of one down.</li>
+  </ol>
+
+  <h2>Which to use</h2>
+  <table>
+    <tr><th></th><th>Ready-made hillshade tiles</th><th>The elevation file</th></tr>
+    <tr><td>Detail</td><td>Sharper: zoom 1 to 15, 256 px tiles</td><td>Zoom 0 to 12; zoomed in further, MapLibre enlarges the zoom 12 tiles</td></tr>
+    <tr><td>Cost to draw</td><td>None: the browser draws an image</td><td>The browser computes the shading and the 3D surface from the elevation</td></tr>
+    <tr><td>3D terrain</td><td>No</td><td>Yes</td></tr>
+    <tr><td>Light direction</td><td>Fixed, from the northwest</td><td>Any</td></tr>
+    <tr><td>Heights under a point</td><td>No</td><td>Yes, with <code>queryTerrainElevation</code></td></tr>
+    <tr><td>Where it works</td><td>Any program that reads raster tiles</td><td>Programs that read a raster DEM (here, MapLibre)</td></tr>
+  </table>
+  <p>For a flat map that should look good and load fast, use the ready-made tiles. For a tilted map, a different light direction, or heights, use the elevation file. You can use both: the elevation file for the 3D ground, and the ready-made tiles over it. Press "Go to the summit" and switch the shading to see the difference in sharpness.</p>
+
+  <h2>The code</h2>
+  <p>A complete map: add the libraries, then this script. The demo above also limits the view to the sample's area with <code>maxBounds</code>, which you do not need with your own files.</p>
+<pre><code>&lt;link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css"&gt;
+&lt;script src="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js"&gt;&lt;/script&gt;
+&lt;script src="https://unpkg.com/pmtiles@4.5.0/dist/pmtiles.js"&gt;&lt;/script&gt;
+&lt;div id="map" style="height: 480px"&gt;&lt;/div&gt;
+&lt;script&gt;
+const CONTOURS  = 'pmtiles://https://example.org/us-vt-contours.pmtiles';
+const HILLSHADE = 'pmtiles://https://example.org/us-vt-1-hillshade.pmtiles';
+const ELEVATION = 'pmtiles://https://example.org/us-vt-elevation.pmtiles';
+
+maplibregl.addProtocol('pmtiles', new pmtiles.Protocol().tile);
+
+const elevationSource = {            // the same file twice: one source for the 3D terrain, one for shading
+  type: 'raster-dem',
+  url: ELEVATION,
+  encoding: 'terrarium',             // Mapterhorn's encoding. MapLibre's default is 'mapbox', which is wrong here
+  tileSize: 512,                     // the tiles are 512 px, not 256
+  attribution: '&lt;a href="https://mapterhorn.com/attribution">&amp;copy; Mapterhorn&lt;/a>'
+};
+
+const map = new maplibregl.Map({
+  container: 'map',
+  center: [-72.80, 44.54], zoom: 12.5, pitch: 60, bearing: 20, maxPitch: 80,
+  style: {
+    version: 8,
+    glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
+    sources: {
+      osm: {
+        type: 'raster', tileSize: 256, maxzoom: 19,
+        tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
+        attribution: '&amp;copy; &lt;a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors&lt;/a>'
+      },
+      dem: elevationSource,
+      'dem-shade': elevationSource,
+      hillshade: {
+        type: 'raster', url: HILLSHADE, tileSize: 256,
+        attribution: 'Hillshade: &lt;a href="https://contournado.com">Contournado&lt;/a>, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)'
+      },
+      contours: {
+        type: 'vector', url: CONTOURS,
+        attribution: 'Contour lines: &lt;a href="https://contournado.com">Contournado&lt;/a>, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)'
+      }
+    },
+    terrain: { source: 'dem', exaggeration: 1 },
+    layers: [
+      { id: 'osm', type: 'raster', source: 'osm' },
+      { id: 'shade-ready', type: 'raster', source: 'hillshade' },
+      { id: 'shade-computed', type: 'hillshade', source: 'dem-shade', layout: { visibility: 'none' },
+        paint: { 'hillshade-illumination-anchor': 'map', 'hillshade-illumination-direction': 315,
+                 'hillshade-exaggeration': 0.6 } },
+      { id: 'contours', type: 'line', source: 'contours', 'source-layer': 'contours',
+        paint: { 'line-color': '#7a4a25', 'line-opacity': 0.8,
+                 'line-width': ['case', ['get', 'idx'], 1.4, 0.6] } },
+      { id: 'contour-labels', type: 'symbol', source: 'contours', 'source-layer': 'contours',
+        filter: ['==', ['get', 'idx'], true], minzoom: 12,
+        layout: { 'symbol-placement': 'line', 'text-field': ['concat', ['get', 'ele'], ' ft'],
+                  'text-font': ['Noto Sans Regular'], 'text-size': 11 },
+        paint: { 'text-color': '#5a3516', 'text-halo-color': 'rgba(255,255,255,0.85)', 'text-halo-width': 1.5 } }
+    ]
+  }
+});
+map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }));
+map.addControl(new maplibregl.ScaleControl());
+&lt;/script&gt;</code></pre>
+  <p>To switch things on and off later, and to read a height:</p>
+<pre><code>// The switches: each one changes one layer or the terrain.
+function setShading(which) {         // 'ready' | 'computed' | 'none'
+  map.setLayoutProperty('shade-ready', 'visibility', which === 'ready' ? 'visible' : 'none');
+  map.setLayoutProperty('shade-computed', 'visibility', which === 'computed' ? 'visible' : 'none');
+}
+function setTerrain(on, exaggeration) {
+  map.setTerrain(on ? { source: 'dem', exaggeration: exaggeration } : null);
+}
+
+// The height under a point, in meters. queryTerrainElevation() includes the exaggeration, so divide it out.
+function heightAt(lngLat, exaggeration) {
+  const h = map.queryTerrainElevation(lngLat);
+  return h === null ? null : h / exaggeration;
+}</code></pre>
+  <p>The libraries are MapLibre GL JS 5.24.2 and PMTiles 4.5.0 (the <code>pmtiles://</code> protocol). MapLibre GL JS 6 is published as a module only, with no single-file script, so this page uses the 5.x line.</p>
+
+  <h2>With your own files</h2>
+  <p>Download the three files of your district from the <a href="https://contournado.com/#download">download section</a> and put them on a host that serves byte ranges and sends CORS headers, or behind a tile server; <a href="serving.html">how to serve them</a> is on its own page. The release downloads on GitHub cannot be read by a web page directly. Then replace the three sample addresses in the code. Hillshade comes in pieces for a large district; add one <code>raster</code> source and layer per piece, each at its own file.</p>
+
+  <h2>Credit</h2>
+  <p class="credit">Show these credits, as the map's attribution control does above:<br>
+  Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)<br>
+  Hillshade: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)<br>
+  Elevation tiles: <a href="https://mapterhorn.com/attribution">&copy; Mapterhorn</a><br>
+  The base map is &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>; its standard tile server is for light use only.</p>
+  <script>
+const SAMPLE = (name) => new URL('data/' + name, location.href).href;
+const CONTOURS  = 'pmtiles://' + SAMPLE('mansfield-contours.pmtiles');
+const HILLSHADE = 'pmtiles://' + SAMPLE('mansfield-hillshade.pmtiles');
+const ELEVATION = 'pmtiles://' + SAMPLE('mansfield-elevation.pmtiles');
+maplibregl.addProtocol('pmtiles', new pmtiles.Protocol().tile);
+
+const elevationSource = {            // the same file twice: one source for the 3D terrain, one for shading
+  type: 'raster-dem',
+  url: ELEVATION,
+  encoding: 'terrarium',             // Mapterhorn's encoding. MapLibre's default is 'mapbox', which is wrong here
+  tileSize: 512,                     // the tiles are 512 px, not 256
+  attribution: '<a href="https://mapterhorn.com/attribution">&copy; Mapterhorn</a>'
+};
+
+const map = new maplibregl.Map({
+  container: 'map',
+  center: [-72.80, 44.54], zoom: 12.5, pitch: 60, bearing: 20, maxPitch: 80,
+  maxBounds: [[-72.90, 44.47], [-72.70, 44.61]],
+  style: {
+    version: 8,
+    glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
+    sources: {
+      osm: {
+        type: 'raster', tileSize: 256, maxzoom: 19,
+        tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
+      },
+      dem: elevationSource,
+      'dem-shade': elevationSource,
+      hillshade: {
+        type: 'raster', url: HILLSHADE, tileSize: 256,
+        attribution: 'Hillshade: <a href="https://contournado.com">Contournado</a>, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)'
+      },
+      contours: {
+        type: 'vector', url: CONTOURS,
+        attribution: 'Contour lines: <a href="https://contournado.com">Contournado</a>, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)'
+      }
+    },
+    terrain: { source: 'dem', exaggeration: 1 },
+    layers: [
+      { id: 'osm', type: 'raster', source: 'osm' },
+      { id: 'shade-ready', type: 'raster', source: 'hillshade' },
+      { id: 'shade-computed', type: 'hillshade', source: 'dem-shade', layout: { visibility: 'none' },
+        paint: { 'hillshade-illumination-anchor': 'map', 'hillshade-illumination-direction': 315,
+                 'hillshade-exaggeration': 0.6 } },
+      { id: 'contours', type: 'line', source: 'contours', 'source-layer': 'contours',
+        paint: { 'line-color': '#7a4a25', 'line-opacity': 0.8,
+                 'line-width': ['case', ['get', 'idx'], 1.4, 0.6] } },
+      { id: 'contour-labels', type: 'symbol', source: 'contours', 'source-layer': 'contours',
+        filter: ['==', ['get', 'idx'], true], minzoom: 12,
+        layout: { 'symbol-placement': 'line', 'text-field': ['concat', ['get', 'ele'], ' ft'],
+                  'text-font': ['Noto Sans Regular'], 'text-size': 11 },
+        paint: { 'text-color': '#5a3516', 'text-halo-color': 'rgba(255,255,255,0.85)', 'text-halo-width': 1.5 } }
+    ]
+  }
+});
+map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }));
+map.addControl(new maplibregl.ScaleControl());
+// The switches: each one changes one layer or the terrain.
+function setShading(which) {         // 'ready' | 'computed' | 'none'
+  map.setLayoutProperty('shade-ready', 'visibility', which === 'ready' ? 'visible' : 'none');
+  map.setLayoutProperty('shade-computed', 'visibility', which === 'computed' ? 'visible' : 'none');
+}
+function setTerrain(on, exaggeration) {
+  map.setTerrain(on ? { source: 'dem', exaggeration: exaggeration } : null);
+}
+
+// The height under a point, in meters. queryTerrainElevation() includes the exaggeration, so divide it out.
+function heightAt(lngLat, exaggeration) {
+  const h = map.queryTerrainElevation(lngLat);
+  return h === null ? null : h / exaggeration;
+}
+
+const $ = (id) => document.getElementById(id);
+const fmt = (n) => Math.round(n).toLocaleString('en-US');
+const exaggeration = () => parseFloat($('exag').value);
+
+function show(id, lngLat) {
+  const h = lngLat && $('terrain').checked ? heightAt(lngLat, exaggeration()) : null;
+  $(id).textContent = h === null ? ($('terrain').checked ? 'loading…' : 'terrain is off') : fmt(h) + ' m (' + fmt(h * 3.28084) + ' ft)';
+}
+function readCenter() { show('h-center', map.getCenter()); }
+map.on('move', readCenter);
+map.on('idle', readCenter);
+map.on('mousemove', (e) => show('h-pointer', e.lngLat));
+map.on('mouseout', () => { $('h-pointer').textContent = 'move the pointer over the map'; });
+
+function applyTerrain() {
+  setTerrain($('terrain').checked, exaggeration());
+  $('exag').disabled = !$('terrain').checked;
+  $('exag-val').textContent = exaggeration().toFixed(1) + '×';
+  readCenter();
+}
+$('terrain').addEventListener('change', applyTerrain);
+$('exag').addEventListener('input', applyTerrain);
+
+function applyShading() {
+  const which = $('shading').value;
+  setShading(which);
+  $('opacity').disabled = which !== 'ready';
+  $('light').disabled = which !== 'computed';
+}
+$('shading').addEventListener('change', applyShading);
+$('opacity').addEventListener('input', () => map.setPaintProperty('shade-ready', 'raster-opacity', parseFloat($('opacity').value)));
+$('light').addEventListener('input', () => {
+  map.setPaintProperty('shade-computed', 'hillshade-illumination-direction', parseFloat($('light').value));
+  $('light-val').textContent = $('light').value + '°';
+});
+$('contours-on').addEventListener('change', () => {
+  const v = $('contours-on').checked ? 'visible' : 'none';
+  map.setLayoutProperty('contours', 'visibility', v);
+  map.setLayoutProperty('contour-labels', 'visibility', v);
+});
+$('summit').addEventListener('click', () => {
+  $('terrain').checked = true; applyTerrain();
+  map.flyTo({ center: [-72.8143, 44.5437], zoom: 14.5, pitch: 60, bearing: 20 });
+});
+map.on('load', () => { applyTerrain(); applyShading(); });
+
+  </script>
+
+
+</main>
+<footer>
+  <p>Contournado is free. If it helps you, you can support it:</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img height="36" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Support this project at ko-fi.com"></a></p>
+  <p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+</footer>
+</body>
+</html>

@@ -3,7 +3,7 @@
 An expanding, free dataset of contour lines, starting with North America (the United States, then Canada) and growing
 outward from there. One administrative district (state, province, etc.) at a time, in formats any project can use as they are: vector tiles for web
 and phone maps, a GeoPackage for GIS, and the elevation they were made from.
-Website: https://contournado.com
+Website: https://contournado.com · Examples of the layers over common maps: https://contournado.com/examples/
 
 ## What a district holds
 

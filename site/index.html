@@ -45,6 +45,7 @@
   <h1>Contournado</h1>
   <p class="tag">An expanding, free dataset of contour lines, starting with North America and growing outward. One administrative district (state, province, etc.) at a time, ready for any map: web, phone, GIS or print.</p>
   <a class="btn" href="#download">Download</a>
+  <a class="btn alt" href="examples/">Examples</a>
   <a class="btn alt" href="https://github.com/Contournado/contournado">How it's built</a>
 </header>
 <main>
@@ -68,8 +69,8 @@
   <h2 id="hillshade">Hillshade (preview)</h2>
   <p>Alongside the contour lines, Contournado makes shaded relief: light falling across the land from the northwest, as transparent tiles that lie over any map. Shadows are black and highlights white, each as strong as the slope; flat ground is fully clear, so the map underneath shows through unchanged. Each administrative district gets its own files, cut the same way as its contour lines, from zoom 1 to zoom 15 (about 3.5 meters a pixel at zoom 15). It is made from the same Mapterhorn elevation; in the United States the deepest zooms come from USGS 3D Elevation Program lidar.</p>
   <div class="cards">
-    <div class="card"><h3>WebP tiles</h3><p><code>-hillshade.pmtiles</code>: lossless WebP with transparency, for MapLibre, QGIS and other current tools.</p></div>
-    <div class="card"><h3>PNG tiles</h3><p><code>-hillshade.mbtiles</code>: the same tiles as PNG, for offline phone apps and older tools.</p></div>
+    <div class="card"><h3>WebP tiles</h3><p><code>-hillshade.pmtiles</code>: lossless WebP with transparency, for MapLibre, Leaflet, OpenLayers, and other web maps.</p></div>
+    <div class="card"><h3>PNG tiles</h3><p><code>-hillshade.mbtiles</code>: the same tiles as PNG, for QGIS, GDAL, and offline phone apps.</p></div>
     <div class="card"><h3>Manifest</h3><p><code>-hillshade.json</code>: sizes, checksums and how the shading was made, for each piece.</p></div>
   </div>
   <p>Districts are added as they are made: the Northeast first, then the rest of the United States, then Canada. Download them from the <a href="https://github.com/Contournado/contournado/releases/tag/us-hillshade-v1">United States hillshade release</a>; programs can read the list of pieces from <a href="https://github.com/Contournado/contournado/releases/download/us-hillshade-v1/us-hillshade.json">us-hillshade.json</a>. The hillshade is CC BY 4.0, like the contour lines.</p>
@@ -90,6 +91,7 @@
   <p>The elevation files are <a href="https://mapterhorn.com/">Mapterhorn</a>'s tiles, unchanged; in the United States their data comes from the USGS 3D Elevation Program and is in the public domain; in Canada from Natural Resources Canada (Open Government Licence – Canada) and Copernicus GLO-30, which ask to be credited too (each file's description lists its sources). The build tools are open source under the GNU GPL, version 3.</p>
 
   <h2>Using it</h2>
+  <p>The <a href="examples/">examples</a> are working maps with their code: contour lines and hillshade over OpenStreetMap, OpenFreeMap, and USGS imagery in MapLibre, Leaflet, and OpenLayers, as 3D terrain, and in QGIS and phone apps, with a guide to hosting the files and cutting out your own area. The short version:</p>
   <p>On a web map with <a href="https://maplibre.org/">MapLibre</a> and the <a href="https://github.com/protomaps/PMTiles">PMTiles</a> plugin, host the file anywhere that serves byte ranges, then:</p>
 <pre><code>map.addSource('contours', { type: 'vector', url: 'pmtiles://https://example.org/us-vt-contours.pmtiles' })
 map.addLayer({ id: 'contours', type: 'line', source: 'contours', 'source-layer': 'contours',

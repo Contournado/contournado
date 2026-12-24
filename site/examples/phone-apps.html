@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offline maps on a phone · Contournado examples</title>
+<meta name="description" content="How to put the Contournado hillshade and contour lines over the offline maps of phone apps, with steps checked against each app's own documentation.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f6f1e9'/%3E%3Cg fill='none' stroke='%238a5a35' stroke-width='2'%3E%3Cpath d='M4 24c5-9 9-14 12-14s7 5 12 14'/%3E%3Cpath d='M9 24c3-5 5-8 7-8s4 3 7 8'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="examples.css">
+<style>
+  .wide { overflow-x: auto; }
+  .wide table { min-width: 40em; }
+  .app { border-top: 1px solid var(--line); margin-top: 2em; }
+  .app h3 { margin-bottom: 0.2em; }
+</style>
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>Offline maps on a phone</h1>
+  <p class="tag">The Contournado hillshade as an overlay over the offline maps you already carry, and which apps can show the contour lines too.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="../">Contournado</a> › <a href="./">Examples</a> › Offline maps on a phone</p>
+  <p>This page is a set of instructions, not a live map. It says which phone apps can show Contournado's hillshade over their own offline map, and how. Every menu name and format below comes from the app's own documentation as it stood on 2026-12-23, linked at each step. Nothing here was run on a phone. Apps whose documentation does not say they can do it are listed after the table.</p>
+
+  <h2>What you are putting on the map</h2>
+  <ul>
+    <li><strong>Hillshade:</strong> <code>us-vt-1-hillshade.mbtiles</code> (Vermont, part 1, as the example), from the <a href="https://github.com/Contournado/contournado/releases/tag/us-hillshade-v1">hillshade release</a>. It holds PNG tiles with transparency, zoom 1 to 15. Shadows are black, highlights are white, and flat ground is fully clear, so it only works as an <strong>overlay</strong>. Used as a base map it shows black and white shading on nothing.</li>
+    <li><strong>Contour lines:</strong> <code>us-vt-contours.pmtiles</code> (vector tiles, layer <code>contours</code>) and <code>us-vt-contours.gpkg.zip</code> (GeoPackage). Get them from <a href="https://contournado.com/#download">the download page</a>.</li>
+  </ul>
+
+  <h2>Three things to know first</h2>
+  <ol>
+    <li><strong>It must be an overlay.</strong> Pick the app's overlay setting, not its base-map setting, and keep your own map underneath.</li>
+    <li><strong>The files are big.</strong> One piece of Vermont is 695 MB as MBTiles; the District of Columbia, a small one, is 124 MB. Check the free space on the phone, and take only the pieces you need. Each piece's <code>.json</code> manifest lists its size.</li>
+    <li><strong>Row order needs no fix.</strong> The <a href="https://github.com/mapbox/mbtiles-spec/blob/master/1.3/spec.md">MBTiles specification</a> numbers tile rows in TMS order (row 0 at the south), and the Contournado file follows it. Checked on the District of Columbia file, <code>us-dc-hillshade.mbtiles</code>: its <code>metadata</code> table says <code>format</code> <code>png</code>, <code>type</code> <code>overlay</code>, zoom 1 to 15. At zoom 12 the tile over the Washington Monument is column 1171, and it is stored in row 2528, which is 4095 &minus; 1567, where 1567 is its XYZ row. The XYZ row 1567 holds no tile.</li>
+  </ol>
+
+  <h2>Which apps</h2>
+  <div class="wide"><table>
+    <tr><th>App</th><th>Hillshade overlay (.mbtiles)</th><th>Contour lines</th><th>Notes</th></tr>
+    <tr><td><a href="#osmand">OsmAnd</a> (Android, iOS)</td><td>Yes, after converting to <code>.sqlitedb</code>. The docs read <code>.sqlitedb</code> files and use raster maps as Main, Underlay, or Overlay maps. They do not mention <code>.mbtiles</code> files being read directly</td><td>Not documented for GeoPackage or PMTiles</td><td>Docs name a converter, <code>mbtiles2osmand.py</code>. They do not say whether transparency is kept</td></tr>
+    <tr><td><a href="#locus">Locus Map</a> (Android)</td><td>Yes, with Premium: its docs list MBT among offline map types and have a Map overlays tool with a transparency control</td><td>Not documented for GeoPackage or PMTiles on the pages read</td><td>Docs call the overlay semitransparent and do not say whether a file's own transparency is kept</td></tr>
+    <tr><td><a href="#guru">Guru Maps</a> (iOS, Android)</td><td>Yes: a raster <code>.mbtiles</code> file can be made an overlay with a small <code>.ms</code> file, with opacity and zoom range</td><td>Not as shipped. Its vector overlay format is <code>.geojson</code>; Contournado does not offer GeoJSON</td><td>Import steps in its docs are for iOS. The docs do not say how to get the <code>.ms</code> file next to the raster file</td></tr>
+    <tr><td><a href="#qfield">QField</a> (Android, iOS) with QGIS</td><td>MBTiles is on QField's list of supported formats; you make the overlay as a layer in a QGIS project, with a Global opacity setting</td><td>Yes, from the GeoPackage (listed as supported). Vector PMTiles are not mentioned in its docs</td><td>You prepare a project in QGIS and package it with QFieldSync. The docs give no notes for MBTiles</td></tr>
+    <tr><td><a href="#gaia">Gaia GPS</a> (Android, iOS)</td><td>Yes, with a Premium membership: import the <code>.mbtiles</code> file as a layer, then stack it over a map with Layered Maps and an opacity slider</td><td>Not as shipped. The docs name no GeoPackage or vector PMTiles import</td><td>Only PNG or JPEG tiles import; this file is PNG. Up to 4 GB; files over 100 MB do not sync. The docs do not say that transparent tiles stay transparent</td></tr>
+  </table></div>
+  <p><strong>Apps whose support is not documented.</strong> Their documentation, as read on 2026-12-23, does not say they can show an MBTiles or other raster overlay with transparency:</p>
+  <ul>
+    <li>Organic Maps: its <a href="https://organicmaps.app/faq/">FAQ</a> does not mention raster maps, MBTiles, or overlays.</li>
+    <li>CoMaps: its <a href="https://comaps.app/">website</a> does not mention raster maps, MBTiles, or overlays, and it links to no user documentation.</li>
+    <li>ATAK and CivTAC: the <a href="https://static1.squarespace.com/static/5404b7d2e4b0feb6e5d9636b/t/6756e0a435922f074199ba09/1733746857539/ATAK+5.3+Software+User+Manual.pdf">ATAK 5.3 manual</a> says imagery goes in the <code>atak/imagery</code> folder or comes in through the Import Manager and refers to an in-app "ATAK Dataset Instructions" for supported file types. It does not name MBTiles, and its transparency slider is described only for map imagery in general.</li>
+  </ul>
+
+  <div class="app" id="osmand"></div>
+  <h2>OsmAnd</h2>
+  <p>Docs: <a href="https://osmand.net/docs/user/map/raster-maps">Raster maps</a>, <a href="https://osmand.net/docs/user/plugins/online-map">Online maps plugin</a>, and <a href="https://osmand.net/docs/technical/map-creation/create-offline-maps-yourself">Create offline raster and vector maps</a>. The raster maps page says: "Typically raster maps are distributed as files with <code>.sqlitedb</code> extension." It does not mention <code>.mbtiles</code>. The page on creating offline maps shows how to convert, with a script it names.</p>
+  <ol class="steps">
+    <li>Convert on a computer with Python: <code>python3 mbtiles2osmand.py us-vt-1-hillshade.mbtiles us-vt-1-hillshade.sqlitedb</code>. The script is <a href="https://github.com/tarwirdur/mbtiles2osmand">mbtiles2osmand</a>, the script that the docs step "Convert mbtiles format to sqlitedb (suitable for OsmAnd and RMaps)" runs. Its README says it also has a <code>--jpg</code> option, which you must not use here: JPEG has no transparency.</li>
+    <li>Put the <code>.sqlitedb</code> file on the phone. The docs for the Online maps plugin say that on Android you copy it to the <code>osmand/tiles/</code> folder. On iOS, open the file from the Files app or another app, and OsmAnd offers to add it. The raster maps page also lists <em>Import from documents</em> in the iOS Overlay and Underlay menus.</li>
+    <li>On Android, enable the plugin: <strong>Menu &rarr; Plugins &rarr; Online maps</strong>, then the three dots and <strong>Enable</strong>. The docs say iOS needs nothing.</li>
+    <li>Open <strong>Menu &rarr; Configure map &rarr; Overlay map&hellip;</strong> (on iOS, <strong>Overlay</strong>) and choose the file. The docs say 0% hides the overlay and 100% shows it fully; set it with the slider.</li>
+  </ol>
+  <p>The docs do not say whether PNG transparency in a <code>.sqlitedb</code> file is kept, and the converter's README does not mention transparency or row order. Check that your base map shows through.</p>
+
+  <div class="app" id="locus"></div>
+  <h2>Locus Map</h2>
+  <p>Docs: <a href="https://docs.locusmap.app/doku.php?id=manual:user_guide:maps_tools:overlays">Map Overlays</a>, <a href="https://docs.locusmap.app/doku.php?id=manual:user_guide:maps_external">External maps</a>, and <a href="https://docs.locusmap.app/doku.php?id=manual:user_guide:maps_offline">Offline maps</a>. The overlay page says the feature needs Premium and lists MBT among the supported offline map types.</p>
+  <ol class="steps">
+    <li>Copy <code>us-vt-1-hillshade.mbtiles</code> into the Locus <code>Maps</code> folder. The external maps page says maps in MBT format go in the Maps directory, on internal storage or the SD card. Or open the Map manager, go to the <strong>Offline</strong> tab, tap the add button, and choose <strong>External maps</strong> to add a file from the device, as the offline maps page describes.</li>
+    <li>Open the Content panel and tap <strong>Map overlays</strong>, then activate the overlay. The docs say the last-used overlay turns on by itself, and that you pick another map from the list of recent maps, which links to the Map manager.</li>
+    <li>Use the transparency control to set how much of the map beneath shows. The docs list a blend mode (off by default), a max re-scale limit, and per-zoom overlay selection as advanced options.</li>
+  </ol>
+  <p>The pages say the overlay is semitransparent. They do not say whether the transparent parts of a PNG tile stay clear, so check that your base map shows through.</p>
+
+  <div class="app" id="guru"></div>
+  <h2>Guru Maps</h2>
+  <p>Docs: <a href="https://gurumaps.app/docs/manual/map-sources">Map sources</a> and <a href="https://gurumaps.app/docs/manual/tips-and-tricks-and-troubleshooting">Offline Maps Import</a>. The docs say it supports <code>.sqlitedb</code> and <code>.mbtiles</code> for offline raster maps, and that importing them is free.</p>
+  <ol class="steps">
+    <li>Copy <code>us-vt-1-hillshade.mbtiles</code> to the phone. On iOS, put it in the Files app (or iCloud Drive), open the Files app, tap the share icon on the file, and choose <strong>Copy to Guru Maps</strong>. The docs also describe iTunes File Sharing (Guru Documents).</li>
+    <li>Make a text file with the same base name, <code>us-vt-1-hillshade.ms</code>. The docs say the raster file and the <code>.ms</code> file "share the common name". It makes the raster map an overlay:
+<pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;customMapSource overlay="true" overzoom="true"&gt;
+  &lt;name&gt;Contournado hillshade&lt;/name&gt;
+  &lt;minZoom&gt;1&lt;/minZoom&gt;
+  &lt;maxZoom&gt;15&lt;/maxZoom&gt;
+  &lt;opacity&gt;0.7&lt;/opacity&gt;
+&lt;/customMapSource&gt;</code></pre></li>
+    <li>Import the <code>.ms</code> file into the app the same way as the raster file. (The docs show the <code>.ms</code> contents but not how it reaches the app beside a local raster file. If the overlay does not appear, this is the step to try differently.)</li>
+    <li>In the app's settings, open <strong>Map Source</strong> and select the imported map. The docs give the overlay and opacity tags above: <code>overlay</code> shows the source as an overlay, and <code>opacity</code> runs from 0.0 (transparent) to 1.0 (opaque).</li>
+  </ol>
+  <p>The docs say personal raster maps use much more storage than vector maps. They also say Guru Maps has its own offline overlays for contour lines, hillshade, and slopes.</p>
+
+  <div class="app" id="qfield"></div>
+  <h2>QField, with QGIS</h2>
+  <p>Docs: QField <a href="https://docs.qfield.org/reference/data-format/">Supported Data Formats</a> (lists GeoPackage and MBTiles) and <a href="https://docs.qfield.org/get-started/tutorials/get-started-qfs/">Get started with QFieldSync</a>; QGIS <a href="https://docs.qgis.org/latest/en/docs/user_manual/managing_data_source/opening_data.html">Opening data</a> and <a href="https://docs.qgis.org/latest/en/docs/user_manual/working_with_raster/raster_properties.html">Raster properties</a>, and <a href="https://docs.qgis.org/latest/en/docs/user_manual/introduction/general_tools.html">General tools</a> (layer order).</p>
+  <ol class="steps">
+    <li>In QGIS, open or start a project with your own base map or data.</li>
+    <li>Choose <strong>Layer ► Add Layer ► Add Raster Layer</strong>, pick <code>us-vt-1-hillshade.mbtiles</code>, and press <strong>Add</strong>. In the Layers panel, drag it above the base map: the QGIS docs say layers nearer the top of the list are drawn over those below.</li>
+    <li>Open the layer's <strong>Properties ► Transparency</strong> tab and set <strong>Global opacity</strong> to taste.</li>
+    <li>For the contour lines, unzip <code>us-vt-contours.gpkg.zip</code> and use <strong>Layer ► Add Layer ► Add Vector Layer</strong> on the <code>.gpkg</code>. Style the <code>idx</code> field (true on every 100 ft line) with a thicker line.</li>
+    <li>Choose <strong>Plugins ► QFieldSync ► Package for QField</strong> (install QFieldSync first under <strong>Plugins ► Manage and Install Plugins</strong>) and copy the packaged project to the phone as the QFieldSync docs describe.</li>
+  </ol>
+  <p>Limits: the QField page lists MBTiles and GeoPackage but gives no notes, and the QFieldSync page names GeoPackage, Shapefile, and TIFF, not MBTiles, as file-based layers it can copy. After packaging, check that the <code>.mbtiles</code> file is in the packaged folder. A whole district's GeoPackage is large; the docs say nothing about phone limits.</p>
+
+  <div class="app" id="gaia"></div>
+  <h2>Gaia GPS</h2>
+  <p>Docs: Gaia GPS help center, <a href="https://help.gaiagps.com/hc/en-us/articles/115003640608-Import-maps-using-MBtiles-or-GeoTIFF-in-the-Android-app">Import maps using MBtiles or GeoTIFF (Android)</a>, <a href="https://help.gaiagps.com/hc/en-us/articles/360024366293-Import-Maps-Using-MBtiles-or-GeoTiff-into-the-iOS-app">(iOS)</a>, and <a href="https://help.gaiagps.com/hc/en-us/articles/115003525027-Add-Layer-and-Change-Map-Sources-in-the-Android-app">Add, Layer, and Change Map Sources (Android)</a>, <a href="https://help.gaiagps.com/hc/en-us/articles/115003640128-Add-Layer-and-Change-Map-Sources-in-the-iOS-app">(iOS)</a>. Both features need a Premium membership.</p>
+  <ol class="steps">
+    <li>Copy <code>us-vt-1-hillshade.mbtiles</code> to the phone, where the app can pick it from the device's storage or iCloud.</li>
+    <li>Tap the <strong>Saved</strong> folder icon, tap the three dots at the upper right, choose <strong>Import File</strong>, and tap the file. The imported file appears in the Layers menu.</li>
+    <li>Turn on layering. On Android: tap the Settings icon at the lower right, tap <strong>Map Controls</strong>, and switch <strong>Layered Maps</strong> on. On iOS: tap the Map Menu icon, then the circle icon with three dots, then <strong>Overlays Menu</strong>, and switch <strong>Layered Maps</strong> on at the bottom of the list. Use <strong>Custom</strong> mode, not an Adventure Mode.</li>
+    <li>Make the imported layer active, drag its slider to set the opacity, and press and hold it to drag it above your base map.</li>
+  </ol>
+  <p>Limits from the docs: MBTiles import works only when the tiles are JPEG or PNG; the app takes up to 4 GB of MBTiles; files over 100 MB do not sync. The docs call a map made for layering an overlay and say other maps are basemaps. They do not say whether an imported file counts as an overlay or keeps its transparency, so check that the base map shows through.</p>
+
+  <h2>Programs that bring the layers themselves</h2>
+  <ul>
+    <li><a href="https://jinxmesh.com/">JinxMesh</a> is firmware for the Elecrow ThinkNode M9 handheld. In builds from 2026-12-23 on, <strong>Settings &rarr; Maps &rarr; Download a region</strong> lists Contournado's countries and administrative districts. It downloads a district's contour lines, elevation, and, where it is ready, hillshade over Wi-Fi to the SD card, and checks each file's size and SHA-256. The choice reads like "Contours + hillshade, 88 MB". Nothing has to be converted.</li>
+    <li><a href="https://counterbind.com/">Counterbind</a> is an off-grid mesh radio messaging server. In it, turn on the Contour lines plugin and download the datasets you need.</li>
+  </ul>
+
+  <h2>With your own files</h2>
+  <p>Get the files from <a href="https://contournado.com/#download">the download page</a>; the hillshade pieces are in the <a href="https://github.com/Contournado/contournado/releases/tag/us-hillshade-v1">hillshade release</a>. For phone apps the files are copied onto the phone, so they need no web server. For a web map on the same data, see <a href="serving.html">serving the files</a>.</p>
+
+  <h2>Credit</h2>
+  <p>Wherever the app lets you, show:</p>
+  <p class="credit">Hillshade: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)<br>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)</p>
+  <p class="note">The hillshade file carries its credit line in its <code>attribution</code> metadata. Phone apps may not display it, so add it to your own notes or screenshots.</p>
+
+</main>
+<footer>
+  <p>Contournado is free. If it helps you, you can support it:</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img height="36" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Support this project at ko-fi.com"></a></p>
+  <p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+</footer>
+</body>
+</html>

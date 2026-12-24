@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leaflet · Contournado examples</title>
+<meta name="description" content="Hillshade and contour lines from PMTiles files, over OpenStreetMap, in a Leaflet map.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f6f1e9'/%3E%3Cg fill='none' stroke='%238a5a35' stroke-width='2'%3E%3Cpath d='M4 24c5-9 9-14 12-14s7 5 12 14'/%3E%3Cpath d='M9 24c3-5 5-8 7-8s4 3 7 8'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="examples.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+<style>
+  .map .leaflet-control-layers { font-size: 0.9em; }
+  .leaflet-container { font-family: inherit; }
+  .controls input[type=range] { width: 10em; }
+  .map { touch-action: pan-y; }
+</style>
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>Leaflet</h1>
+  <p class="tag">Contournado hillshade and contour lines, with height labels, over OpenStreetMap in Leaflet.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="../">Contournado</a> › <a href="./">Examples</a> › Leaflet</p>
+
+  <div class="controls">
+    <label>Hillshade opacity <input type="range" id="opacity" min="0" max="100" value="80" aria-label="Hillshade opacity"> </label>
+    <span class="note">Use the layer box (top right of the map, an icon on narrow screens) to switch layers.</span>
+  </div>
+  <div id="map" class="map" role="region" aria-label="Map of Mount Mansfield with hillshade, contour lines, and height labels"></div>
+  <p class="note">The sample covers Mount Mansfield and Stowe, Vermont, only; the map stays near it. Zoom in to see the 100 ft lines (from zoom 11) and every 20 ft line (from zoom 13). Height labels are drawn along the 100 ft index lines.</p>
+
+  <h2>How it works</h2>
+  <p>Leaflet draws tiles from addresses. A PMTiles file is a single file holding every tile, so Leaflet needs help to read it. Two small libraries do that, one for each kind of tile:</p>
+  <table>
+    <tr><th>Layer</th><th>Library</th><th>What it does</th><th>What it cannot do</th></tr>
+    <tr><td>Hillshade (raster)</td><td><a href="https://github.com/protomaps/PMTiles/tree/main/js">pmtiles</a> 4.5.0, <code>pmtiles.leafletRasterLayer</code></td><td>Reads raster tiles (WebP, PNG, JPEG, AVIF) from a PMTiles file and gives Leaflet an ordinary tile layer, so <code>setOpacity</code>, <code>zIndex</code>, and the layer control all work.</td><td>Nothing vector: its README sends vector tiles to protomaps-leaflet.</td></tr>
+    <tr><td>Contour lines and labels (vector)</td><td><a href="https://github.com/protomaps/protomaps-leaflet">protomaps-leaflet</a> 5.1.0, <code>protomapsL.leafletLayer</code></td><td>Reads vector tiles from a PMTiles file and draws them on canvas with rules you write: line color and width per feature, filters on fields such as <code>idx</code>, and text placed along lines.</td><td>It does not read MapLibre style files: you write the rules in JavaScript. It paints the lines onto canvas tiles, so individual lines cannot be clicked. Its README says it is in maintenance mode and recommends MapLibre GL JS for new maps.</td></tr>
+  </table>
+  <p>The layer control is Leaflet's own <code>L.control.layers</code>. The base maps are radio buttons, the three Contournado layers are check boxes. The slider sets the hillshade's opacity with <code>setOpacity</code>.</p>
+  <h3>Height labels</h3>
+  <p>They are possible, with a small amount of code. The library has a line label symbolizer, <code>LineLabelSymbolizer</code>, that sets text along a line and keeps labels from overlapping. Here it runs only on index lines (<code>idx</code> is true), so every 100 ft line carries its height, repeated along the line. For the 20 ft lines, which are too close together for labels, there are none. The labels are a separate layer from the lines, so you can switch them off alone.</p>
+  <p>For a WebGL map with style files, see the <a href="maplibre-osm.html">MapLibre example</a>.</p>
+
+  <h2>Three things that are easy to get wrong</h2>
+  <ol class="steps">
+    <li><strong>The file must be on a host that answers byte-range requests and allows cross-origin reads (CORS).</strong> The browser reads only the parts of the file it needs. A GitHub release download link does not work for this (it redirects and sends no CORS headers), so put your copy on your own server or storage; see <a href="serving.html">serving files</a>.</li>
+    <li><strong>The label text must be a string.</strong> The contour field <code>ele</code> is a number, and the library's label code only uses string fields. The subclass <code>HeightLabel</code> above writes <code>feature.props.label = ele + ' ft'</code> before the library looks for text. Without it, no labels appear and there is no error.</li>
+    <li><strong>Tell each layer the file's highest zoom.</strong> The hillshade file stops at zoom 15; with <code>maxNativeZoom: 15</code> Leaflet stretches those tiles when you zoom further, instead of asking for tiles that do not exist. The contour file stops at zoom 14: protomaps-leaflet assumes 15 unless you set <code>maxDataZoom: 14</code>, and without it the lines vanish beyond zoom 14. Give each layer a <code>zIndex</code> (2, 3, and 4 here) to fix the stacking: hillshade below the lines, lines below the labels. Also set an <code>attribution</code> yourself on each layer: protomaps-leaflet fills in its own credit if you leave it out.</li>
+  </ol>
+
+  <h2>The code</h2>
+  <p>The page above runs this code, with the sample files in place of <code>example.org</code>. It loads these files in the <code>&lt;head&gt;</code>, with the version numbers written out:</p>
+<pre><code>&lt;link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"&gt;
+&lt;script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"&gt;&lt;/script&gt;
+&lt;script src="https://unpkg.com/pmtiles@4.5.0/dist/pmtiles.js"&gt;&lt;/script&gt;
+&lt;script src="https://unpkg.com/protomaps-leaflet@5.1.0/dist/protomaps-leaflet.js"&gt;&lt;/script&gt;
+
+&lt;div id="map" style="height: 30em"&gt;&lt;/div&gt;
+&lt;input type="range" id="opacity" min="0" max="100" value="80"&gt;</code></pre>
+  <p>Then the script:</p>
+<pre><code>// Files: replace with the addresses of your own copies (they must allow byte-range requests and CORS).
+const HILLSHADE = 'https://example.org/us-vt-1-hillshade.pmtiles';
+const CONTOURS = 'https://example.org/us-vt-contours.pmtiles';
+
+const map = L.map('map', {
+  center: [44.54, -72.80], zoom: 13, minZoom: 11, maxZoom: 17,
+  maxBounds: [[44.49, -72.87], [44.59, -72.73]]   // the sample covers only this area
+});
+
+// 1. Base map
+const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '© &lt;a href="https://www.openstreetmap.org/copyright"&gt;OpenStreetMap&lt;/a&gt; contributors'
+}).addTo(map);
+
+// 2. Hillshade: raster PMTiles, drawn by the pmtiles library
+const hillshade = pmtiles.leafletRasterLayer(new pmtiles.PMTiles(HILLSHADE), {
+  maxNativeZoom: 15,            // the file's highest zoom; deeper views stretch it
+  opacity: 0.8,
+  zIndex: 2,
+  attribution: 'Hillshade: &lt;a href="https://contournado.com"&gt;Contournado&lt;/a&gt;, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)'
+}).addTo(map);
+
+// 3. Contour lines: vector PMTiles, drawn on canvas by protomaps-leaflet
+const source = new pmtiles.PMTiles(CONTOURS);   // one object, shared by both layers below
+const brown = '#7a4a28';
+const contours = protomapsL.leafletLayer({
+  url: source,
+  maxDataZoom: 14,              // the file's highest zoom (the library assumes 15)
+  zIndex: 3,
+  attribution: 'Contour lines: &lt;a href="https://contournado.com"&gt;Contournado&lt;/a&gt;, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)',
+  paintRules: [
+    { dataLayer: 'contours', filter: (z, f) =&gt; !f.props.idx,
+      symbolizer: new protomapsL.LineSymbolizer({ color: brown, width: 0.5, opacity: 0.85 }) },
+    { dataLayer: 'contours', filter: (z, f) =&gt; f.props.idx,
+      symbolizer: new protomapsL.LineSymbolizer({ color: brown, width: 1.3 }) }
+  ],
+  labelRules: []
+}).addTo(map);
+
+// 4. Height labels along index lines. The text must be a string, but "ele" is a number,
+//    so this subclass makes the string first.
+class HeightLabel extends protomapsL.LineLabelSymbolizer {
+  place(layout, geom, feature) {
+    feature.props.label = feature.props.ele + ' ft';
+    return super.place(layout, geom, feature);
+  }
+}
+const labels = protomapsL.leafletLayer({
+  url: source,
+  maxDataZoom: 14,
+  zIndex: 4,
+  attribution: '',               // already credited by the lines
+  paintRules: [],
+  labelRules: [{
+    dataLayer: 'contours',
+    filter: (z, f) =&gt; f.props.idx,
+    symbolizer: new HeightLabel({
+      labelProps: ['label'], fontSize: 11, fontWeight: 600,
+      fill: '#3b2412', stroke: 'white', width: 3, repeatDistance: 200
+    })
+  }]
+}).addTo(map);
+
+// 5. Switches
+L.control.layers(
+  { 'OpenStreetMap': osm, 'No base map': L.layerGroup() },
+  { 'Hillshade': hillshade, 'Contour lines': contours, 'Height labels': labels },
+  { collapsed: matchMedia('(max-width: 600px)').matches }   // open on wide screens
+).addTo(map);
+
+// 6. Hillshade opacity slider (an &lt;input type="range" id="opacity"&gt; in the page)
+document.getElementById('opacity').addEventListener('input', e =&gt; hillshade.setOpacity(e.target.value / 100));
+</code></pre>
+  <p>Leaflet 1.9.4 is the current stable release. Leaflet 2.0 is still in alpha and beta; this page has not been tried with it.</p>
+
+  <h2>With your own files</h2>
+  <p>Download the district's <code>-hillshade.pmtiles</code> pieces and <code>-contours.pmtiles</code> from the <a href="https://contournado.com/#download">download section</a> of the home page, and put them where a browser can read parts of them: a host that serves byte ranges and sends CORS headers, or behind a tile server. <a href="serving.html">Serving the files</a> shows how. Then replace the two <code>example.org</code> addresses. A district's hillshade comes in pieces; each piece is its own file and its own layer. Start the map where your data is, and change <code>maxBounds</code> or remove it.</p>
+
+  <h2>Credit</h2>
+  <div class="credit">
+    <p>The map's credit box shows these lines; keep them when you reuse the layers.</p>
+    <p>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)<br>Hillshade: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)<br>© OpenStreetMap contributors</p>
+  </div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/pmtiles@4.5.0/dist/pmtiles.js" integrity="sha384-pbKNZbDshUsLnZMIVsn/t+j3xEY9PGfuX5Z22l5rcy/obXz3EwaMx1F5d9sRsJMn" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/protomaps-leaflet@5.1.0/dist/protomaps-leaflet.js" integrity="sha384-pAKrddYWxjFAIJwatOtmmtq9ebz3ZwluHCEg3pqOMpOporUofLqz/l5hs+0LAWaH" crossorigin="anonymous"></script>
+  <script>
+// The sample files of this site:
+const HILLSHADE = new URL('data/mansfield-hillshade.pmtiles', location.href).href;
+const CONTOURS = new URL('data/mansfield-contours.pmtiles', location.href).href;
+
+const map = L.map('map', {
+  center: [44.54, -72.80], zoom: 13, minZoom: 11, maxZoom: 17,
+  maxBounds: [[44.49, -72.87], [44.59, -72.73]]   // the sample covers only this area
+});
+
+// 1. Base map
+const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+}).addTo(map);
+
+// 2. Hillshade: raster PMTiles, drawn by the pmtiles library
+const hillshade = pmtiles.leafletRasterLayer(new pmtiles.PMTiles(HILLSHADE), {
+  maxNativeZoom: 15,            // the file's highest zoom; deeper views stretch it
+  opacity: 0.8,
+  zIndex: 2,
+  attribution: 'Hillshade: <a href="https://contournado.com">Contournado</a>, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)'
+}).addTo(map);
+
+// 3. Contour lines: vector PMTiles, drawn on canvas by protomaps-leaflet
+const source = new pmtiles.PMTiles(CONTOURS);   // one object, shared by both layers below
+const brown = '#7a4a28';
+const contours = protomapsL.leafletLayer({
+  url: source,
+  maxDataZoom: 14,              // the file's highest zoom (the library assumes 15)
+  zIndex: 3,
+  attribution: 'Contour lines: <a href="https://contournado.com">Contournado</a>, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)',
+  paintRules: [
+    { dataLayer: 'contours', filter: (z, f) => !f.props.idx,
+      symbolizer: new protomapsL.LineSymbolizer({ color: brown, width: 0.5, opacity: 0.85 }) },
+    { dataLayer: 'contours', filter: (z, f) => f.props.idx,
+      symbolizer: new protomapsL.LineSymbolizer({ color: brown, width: 1.3 }) }
+  ],
+  labelRules: []
+}).addTo(map);
+
+// 4. Height labels along index lines. The text must be a string, but "ele" is a number,
+//    so this subclass makes the string first.
+class HeightLabel extends protomapsL.LineLabelSymbolizer {
+  place(layout, geom, feature) {
+    feature.props.label = feature.props.ele + ' ft';
+    return super.place(layout, geom, feature);
+  }
+}
+const labels = protomapsL.leafletLayer({
+  url: source,
+  maxDataZoom: 14,
+  zIndex: 4,
+  attribution: '',               // already credited by the lines
+  paintRules: [],
+  labelRules: [{
+    dataLayer: 'contours',
+    filter: (z, f) => f.props.idx,
+    symbolizer: new HeightLabel({
+      labelProps: ['label'], fontSize: 11, fontWeight: 600,
+      fill: '#3b2412', stroke: 'white', width: 3, repeatDistance: 200
+    })
+  }]
+}).addTo(map);
+
+// 5. Switches
+L.control.layers(
+  { 'OpenStreetMap': osm, 'No base map': L.layerGroup() },
+  { 'Hillshade': hillshade, 'Contour lines': contours, 'Height labels': labels },
+  { collapsed: matchMedia('(max-width: 600px)').matches }   // open on wide screens
+).addTo(map);
+
+// 6. Hillshade opacity slider (an <input type="range" id="opacity"> in the page)
+document.getElementById('opacity').addEventListener('input', e => hillshade.setOpacity(e.target.value / 100));
+  </script>
+</main>
+<footer>
+  <p>Contournado is free. If it helps you, you can support it:</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img height="36" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Support this project at ko-fi.com"></a></p>
+  <p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+</footer>
+</body>
+</html>

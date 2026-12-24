@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Examples: Contournado contours and hillshade over common maps</title>
+<meta name="description" content="Working examples of Contournado contour lines and hillshade as layers over OpenStreetMap, OpenFreeMap, USGS imagery, and more, in MapLibre, Leaflet, OpenLayers, QGIS, and phone apps.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f6f1e9'/%3E%3Cg fill='none' stroke='%238a5a35' stroke-width='2'%3E%3Cpath d='M4 24c5-9 9-14 12-14s7 5 12 14'/%3E%3Cpath d='M9 24c3-5 5-8 7-8s4 3 7 8'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="examples.css">
+<style>
+  a.card.ex img { display: block; width: calc(100% + 2.2em); max-width: none; height: auto; margin: -1em -1.1em 0.8em; border-radius: 9px 9px 0 0; border-bottom: 1px solid var(--line); }
+  .wide { overflow-x: auto; }
+  td code { white-space: nowrap; }
+</style>
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>Examples</h1>
+  <p class="tag">Contour lines and hillshade as layers over the maps people already use.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="../">Contournado</a> › Examples</p>
+
+  <h2>Live maps</h2>
+  <p>Each page is a working map with its code beside it. They all show the same small sample, Mount Mansfield and Stowe in Vermont, cut from the real files, so you can compare the libraries and base maps directly.</p>
+  <div class="cards">
+    <a class="card ex" href="maplibre-osm.html"><img src="img/maplibre-osm.jpg" width="560" height="320" alt="" loading="lazy"><h3>Over OpenStreetMap, with MapLibre</h3><p>The basic recipe: OpenStreetMap underneath, hillshade over it, and contour lines with height labels on top.</p></a>
+    <a class="card ex" href="maplibre-vector.html"><img src="img/maplibre-vector.jpg" width="560" height="320" alt="" loading="lazy"><h3>Inside a vector base map: OpenFreeMap</h3><p>Hillshade under the roads and contour lines under the place names of a style you did not write.</p></a>
+    <a class="card ex" href="maplibre-imagery.html"><img src="img/maplibre-imagery.jpg" width="560" height="320" alt="" loading="lazy"><h3>Over aerial imagery and USGS topo</h3><p>Lines and shading that stay readable over dark imagery and over a light topographic map.</p></a>
+    <a class="card ex" href="maplibre-terrain.html"><img src="img/maplibre-terrain.jpg" width="560" height="320" alt="" loading="lazy"><h3>3D terrain and your own shading</h3><p>The elevation file as 3D ground, with shading computed live beside the ready-made tiles.</p></a>
+    <a class="card ex" href="pieces.html"><img src="img/pieces.jpg" width="560" height="320" alt="" loading="lazy"><h3>A district in several pieces</h3><p>One map layer from several hillshade files, so tiles that two pieces share are drawn once.</p></a>
+    <a class="card ex" href="leaflet.html"><img src="img/leaflet.jpg" width="560" height="320" alt="" loading="lazy"><h3>Leaflet</h3><p>Hillshade and labeled contour lines in Leaflet, and which plugin does what.</p></a>
+    <a class="card ex" href="openlayers.html"><img src="img/openlayers.jpg" width="560" height="320" alt="" loading="lazy"><h3>OpenLayers</h3><p>Hillshade as a raster layer and contour lines as vector tiles in OpenLayers.</p></a>
+  </div>
+
+  <h2>Guides</h2>
+  <p>Step-by-step pages for desktop GIS, phones, and hosting.</p>
+  <div class="cards">
+    <a class="card ex" href="qgis.html"><h3>QGIS and GDAL</h3><p>Open the contour lines, the hillshade, and the elevation in QGIS, style and label them, and convert them with GDAL.</p></a>
+    <a class="card ex" href="phone-apps.html"><h3>Offline maps on a phone</h3><p>Which phone apps can lay the hillshade over their own offline maps, and how.</p></a>
+    <a class="card ex" href="serving.html"><h3>Hosting the files and cutting your own area</h3><p>Where the files can live so a web map can read them, and how to cut just the area you need.</p></a>
+  </div>
+
+  <h2>The layers</h2>
+  <div class="wide"><table>
+    <tr><th>File</th><th>What it is</th><th>Use it as</th></tr>
+    <tr><td><code>-contours.pmtiles</code></td><td>Contour lines as vector tiles, zoom 9 to 14, with the fields <code>ele</code> (feet), <code>ele_m</code> (meters), and <code>idx</code> (index lines)</td><td>A line layer, plus a label layer on the index lines</td></tr>
+    <tr><td><code>-hillshade.pmtiles</code></td><td>Shaded relief as transparent raster tiles, 256 px, zoom 1 to 15</td><td>A raster layer over the base map; no blend mode needed</td></tr>
+    <tr><td><code>-hillshade.mbtiles</code></td><td>The same tiles as PNG</td><td>An overlay in offline phone apps and desktop GIS</td></tr>
+    <tr><td><code>-elevation.pmtiles</code></td><td>The terrain itself, as Terrarium-encoded tiles, zoom 0 to 12</td><td>3D terrain, or shading and lines of your own</td></tr>
+    <tr><td><code>-contours.gpkg.zip</code></td><td>The contour lines as a GeoPackage</td><td>A vector layer in QGIS and other GIS tools</td></tr>
+  </table></div>
+  <p>Get the files for your administrative district from the <a href="../#download">download section</a>. All of it is free to use with credit (CC BY 4.0); each example shows the credit lines on its map.</p>
+</main>
+<footer>
+  <p>Contournado is free. If it helps you, you can support it:</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img height="36" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Support this project at ko-fi.com"></a></p>
+  <p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+</footer>
+</body>
+</html>
