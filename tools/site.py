@@ -277,19 +277,23 @@ def world_map(every):
         name = json.load(open(os.path.join(ROOT, "country", cc, "country.json")))["name"]
         if cc in done:
             n, total, _ = summary(done[cc])
-            to, say, more = "/country/%s/" % cc, "%s: %s, %s" % (name, count(n, done[cc]), size(total)), ' class="on"'
+            to, say, more = "/country/%s/" % cc, "%s: %s, %s" % (name, count(n, done[cc]), size(total)), ' class="c%d"' % x["c"]
         else:
-            to, say, more = "/countries/#%s" % cc, "%s: not released yet" % name, ' tabindex="-1"'
+            to, say, more = "/countries/#%s" % cc, "%s: not released yet" % name, ' class="h%d" tabindex="-1"' % x["c"]
         shapes.append('<a href="%s"%s aria-label="%s"><title>%s</title>%s%s</a>' % (
             to, more, E(say), E(say), '<path d="%s"/>' % x["d"] if x["d"] else "", '<circle cx="%d" cy="%d" r="6"/>' % tuple(x["dot"]) if "dot" in x else ""))
     return """<!-- map -->
   <section class="world" aria-label="Map of the world">
-    <div class="slide"><svg viewBox="-4 -4 %d %d" role="group" aria-label="Choose a country on the map"><path class="sea" d="%s"/>
+    <div class="slide"><svg viewBox="-4 -4 %d %d" role="group" aria-label="Choose a country on the map">
+    <defs>%s</defs>
+    <path class="sea" d="%s"/>
     %s
     </svg></div>
-    <p id="where">Choose a country. The dark ones can be downloaded now; the others are on the way.</p>
+    <p id="where">Choose a country. The solid ones can be downloaded now; the shaded ones are not ready yet.</p>
   </section>
-  <!-- /map -->""" % (w["size"][0] + 8, w["size"][1] + 8, w["edge"], "\n    ".join(shapes))
+  <!-- /map -->""" % (w["size"][0] + 8, w["size"][1] + 8, "".join(
+        '<pattern id="h%d" class="c%d" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7"/><path d="M0 0V7"/></pattern>' % (i, i)
+        for i in sorted({x["c"] for x in w["lands"].values()})), w["edge"], "\n    ".join(shapes))
 
 
 def countries_page(every, all_, style):

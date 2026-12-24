@@ -18,6 +18,7 @@ APART = 12.5                                          # between the middles of t
 A = (1.340264, -0.081106, 0.000893, 0.003796)
 SCALE = WIDE / (2 * 2.7066299836960748)
 HIGH = round(2 * 1.3173627591574133 * SCALE)
+COLORS = 6
 LAST = ("xa", "xo", "xt")                             # drawn over the countries that also have them
 OF = {"VI": "us", "GU": "us", "AS": "us", "MP": "us", "PR": "us", "SX": "mf", "HK": "cn", "MO": "cn", "AX": "fi", "NF": "au", "CX": "au", "CC": "au"}
 NAMED = {"Northern Cyprus": "xc", "Cyprus U.N. Buffer Zone": "cy", "Somaliland": "xs", "Dhekelia": "cy", "Akrotiri": "cy", "Baikonur": "kz",
@@ -87,14 +88,31 @@ def main():
         cc = next((c for c, d in W.DISPUTED.items() if d[0] == p.get("BRK_NAME") and c in LAST), None)
         if cc:
             lands.setdefault(cc, []).append(W.polygons(g if g.IsValid() else g.MakeValid()))
-    out = {}
+    out, rough = {}, {}
     for cc in sorted(lands, key=lambda c: (c in LAST, c)):
         g = shifted(W.union(lands[cc]))
-        d, big = path(W.polygons(g.SimplifyPreserveTopology(0.12)))
+        rough[cc] = W.polygons(g.SimplifyPreserveTopology(0.12))
+        d, big = path(rough[cc])
         out[cc] = {"d": d}
         if big[0] < 15:                               # too small to click: a dot as well
             xs, ys = [p[0] for p in big[1]], [p[1] for p in big[1]]
             out[cc]["dot"] = [round((min(xs) + max(xs)) / 2), round((min(ys) + max(ys)) / 2)]
+    # one of six colors each, never a neighbor's: the countries with the most neighbors choose first, the least used color
+    near = {cc: set() for cc in rough}
+    for a in rough:
+        ea, wide = rough[a].GetEnvelope(), rough[a].Buffer(0.3, 1)
+        for b in rough:
+            eb = rough[b].GetEnvelope()
+            if a < b and ea[0] < eb[1] + 1 and eb[0] < ea[1] + 1 and ea[2] < eb[3] + 1 and eb[2] < ea[3] + 1 and wide.Intersects(rough[b]):
+                near[a].add(b); near[b].add(a)
+    used = [0] * COLORS
+    for cc in sorted(near, key=lambda c: (-len(near[c]), c)):
+        taken = [out[n].get("c") for n in near[cc]]
+        c = min(range(COLORS), key=lambda i: (taken.count(i), used[i]))
+        used[c] += 1
+        out[cc]["c"] = c
+        if c in taken:
+            print("  same color as a neighbor:", cc)
     dots = [v["dot"] for v in out.values() if "dot" in v]
     for _ in range(300):                              # crowded dots are moved apart, so that each can be clicked
         for i, a in enumerate(dots):
