@@ -3,9 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Inside a vector base map: OpenFreeMap · Contournado examples</title>
-<meta name="description" content="Insert Contournado hillshade and contour lines inside an OpenFreeMap style in MapLibre GL JS: under the roads and under the labels.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f6f1e9'/%3E%3Cg fill='none' stroke='%238a5a35' stroke-width='2'%3E%3Cpath d='M4 24c5-9 9-14 12-14s7 5 12 14'/%3E%3Cpath d='M9 24c3-5 5-8 7-8s4 3 7 8'/%3E%3C/g%3E%3C/svg%3E">
+<title>Contour lines in an OpenFreeMap style with MapLibre GL JS</title>
+<meta name="description" content="Insert Contournado hillshade and contour lines inside an OpenFreeMap style in MapLibre GL JS: hillshade under the roads, contour lines under the labels.">
+<link rel="canonical" href="https://contournado.com/examples/maplibre-vector.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="Contour lines in an OpenFreeMap style with MapLibre GL JS">
+<meta property="og:description" content="Insert Contournado hillshade and contour lines inside an OpenFreeMap style in MapLibre GL JS: hillshade under the roads, contour lines under the labels.">
+<meta property="og:url" content="https://contournado.com/examples/maplibre-vector.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://contournado.com/img/og/maplibre-vector.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contournado example: Inside a vector base map: OpenFreeMap. A MapLibre map of Mount Mansfield, Vermont, in an OpenFreeMap style, with hillshade under the roads and brown contour lines with height labels under the place names.">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contour lines in an OpenFreeMap style with MapLibre GL JS">
+<meta name="twitter:description" content="Insert Contournado hillshade and contour lines inside an OpenFreeMap style in MapLibre GL JS: hillshade under the roads, contour lines under the labels.">
+<meta name="twitter:image" content="https://contournado.com/img/og/maplibre-vector.png">
+<meta name="twitter:image:alt" content="Contournado example: Inside a vector base map: OpenFreeMap. A MapLibre map of Mount Mansfield, Vermont, in an OpenFreeMap style, with hillshade under the roads and brown contour lines with height labels under the place names.">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://incognati.com/#organization","name":"Incognati","url":"https://incognati.com/","email":"incognati@incognati.com"},{"@type":"ImageObject","@id":"https://contournado.com/examples/maplibre-vector.html#primaryimage","url":"https://contournado.com/img/og/maplibre-vector.png","contentUrl":"https://contournado.com/img/og/maplibre-vector.png","width":1200,"height":630,"caption":"Contournado example: Inside a vector base map: OpenFreeMap. A MapLibre map of Mount Mansfield, Vermont, in an OpenFreeMap style, with hillshade under the roads and brown contour lines with height labels under the place names.","encodingFormat":"image/png"},{"@type":"WebSite","@id":"https://contournado.com/#website","url":"https://contournado.com/","name":"Contournado","inLanguage":"en-US","publisher":{"@id":"https://incognati.com/#organization"}},{"@type":"BreadcrumbList","@id":"https://contournado.com/examples/maplibre-vector.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Contournado","item":"https://contournado.com/"},{"@type":"ListItem","position":2,"name":"Examples","item":"https://contournado.com/examples/"},{"@type":"ListItem","position":3,"name":"Inside a vector base map: OpenFreeMap","item":"https://contournado.com/examples/maplibre-vector.html"}]},{"@type":"WebPage","@id":"https://contournado.com/examples/maplibre-vector.html#webpage","url":"https://contournado.com/examples/maplibre-vector.html","name":"Contour lines in an OpenFreeMap style with MapLibre GL JS","description":"Insert Contournado hillshade and contour lines inside an OpenFreeMap style in MapLibre GL JS: hillshade under the roads, contour lines under the labels.","inLanguage":"en-US","isPartOf":[{"@id":"https://contournado.com/#website"},{"@type":"CollectionPage","@id":"https://contournado.com/examples/#webpage","url":"https://contournado.com/examples/","name":"Examples"}],"publisher":{"@id":"https://incognati.com/#organization"},"primaryImageOfPage":{"@id":"https://contournado.com/examples/maplibre-vector.html#primaryimage"},"image":{"@id":"https://contournado.com/examples/maplibre-vector.html#primaryimage"},"dateModified":"2026-12-24","breadcrumb":{"@id":"https://contournado.com/examples/maplibre-vector.html#breadcrumb"},"mainEntity":{"@id":"https://contournado.com/examples/maplibre-vector.html#article"}},{"@type":"TechArticle","@id":"https://contournado.com/examples/maplibre-vector.html#article","headline":"Inside a vector base map: OpenFreeMap","name":"Contour lines in an OpenFreeMap style with MapLibre GL JS","description":"Insert Contournado hillshade and contour lines inside an OpenFreeMap style in MapLibre GL JS: hillshade under the roads, contour lines under the labels.","url":"https://contournado.com/examples/maplibre-vector.html","mainEntityOfPage":{"@id":"https://contournado.com/examples/maplibre-vector.html#webpage"},"image":["https://contournado.com/img/og/maplibre-vector.png","https://contournado.com/examples/img/maplibre-vector.jpg"],"author":{"@id":"https://incognati.com/#organization"},"publisher":{"@id":"https://incognati.com/#organization"},"inLanguage":"en-US","proficiencyLevel":"Expert","datePublished":"2026-12-23","dateModified":"2026-12-24","isPartOf":{"@type":"CollectionPage","@id":"https://contournado.com/examples/#webpage","url":"https://contournado.com/examples/","name":"Examples"},"about":[{"@type":"Thing","name":"Contour lines"},{"@type":"Thing","name":"Hillshade"}],"dependencies":"MapLibre GL JS 5.24.2, PMTiles 4.5.0"}]}
+</script>
 <link rel="stylesheet" href="examples.css">
 <style>
   pre.out { margin: 0.4em 0 0; font-size: 0.8em; }
@@ -154,11 +182,13 @@ contourOn.addEventListener('change', () =&gt; {
   <p>The two sources carry their credit lines, so the map's attribution control shows them next to OpenFreeMap's own. Keep them on your map:</p>
   <p class="credit">Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)<br>Hillshade: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)</p>
   <p>The base map's credit comes from the OpenFreeMap style.</p>
+  <h2>Related pages</h2>
+  <p>See also: <a href="maplibre-osm.html">Over OpenStreetMap, with MapLibre</a>, <a href="maplibre-imagery.html">Over aerial imagery and USGS topo</a>, <a href="serving.html">Hosting the files and cutting your own area</a>. All of them are listed in the <a href="./">examples</a>. Get the files for your administrative district from the <a href="../country/us/">United States</a> or <a href="../country/ca/">Canada</a> pages.</p>
 </main>
 <footer>
   <p>Contournado is free. If it helps you, you can support it:</p>
-  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img height="36" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Support this project at ko-fi.com"></a></p>
-  <p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img width="143" height="36" loading="lazy" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Support this project at ko-fi.com"></a></p>
+  <p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="/about/">About</a> · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
 </footer>
 <script>
 const OFM = 'https://tiles.openfreemap.org/styles/';

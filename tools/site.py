@@ -1,20 +1,48 @@
 #!/usr/bin/env python3
-"""Make the website's country pages and the country folders' READMEs from what is released:
+"""Make the website's country pages, its sitemap, and the country folders' READMEs from what is released:
 
     python3 tools/site.py
 
 For every country with released areas (country/<cc>/released/*.json): site/country/<cc>/index.html, its areas in
-alphabetical order with each file's size and download link; and on the front page (site/index.html, between the
-<!-- countries --> marks) the countries in alphabetical order. The look is the front page's own. Commit and push
-site/ to publish (the Website workflow sends site/ to GitHub Pages, contournado.com).
+alphabetical order with each file's size and download link, with the search-engine markup (title, description,
+canonical link, Open Graph and Twitter tags, and JSON-LD: breadcrumb, page, and the country's Dataset); on the front
+page (site/index.html) the countries in alphabetical order between the <!-- countries --> marks, and, in the JSON-LD
+Dataset of the contour lines, its dateModified (the latest "made" date) and the list of country Datasets; and
+site/sitemap.xml, every index.html and examples/*.html with its last change from git (today if the file has
+uncommitted changes). The look is the front page's own. Commit and push site/ to publish (the Website workflow sends
+site/ to GitHub Pages, contournado.com).
 """
-import glob, html, json, os, re
+import datetime, glob, html, json, os, re, subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = os.path.join(ROOT, "site")
 REPO = "Contournado/contournado"
 KINDS = (("-contours.pmtiles", "Vector tiles"), ("-contours.gpkg.zip", "GeoPackage"), ("-elevation.pmtiles", "Elevation"))
 E = html.escape
+BASE = "https://contournado.com"
+ORG_ID = "https://incognati.com/#organization"
+LICENSE = "https://creativecommons.org/licenses/by/4.0/"
+MAPTERHORN = {"@type": "CreativeWork", "name": "Mapterhorn terrain tiles", "url": "https://mapterhorn.com/attribution",
+              "creator": {"@type": "Organization", "name": "Mapterhorn", "url": "https://mapterhorn.com/"}}
+# Wording the data cannot give, by country code. A country not in the table gets its name, no "the", no Wikidata link,
+# its first area as the example, and its sources and outline credit from country.json as the elevation sources.
+#   short: the name in titles; by: the kind of area in "by state" (default: the singular of areas in country.json); the: "of the X"; wikidata: id of the country; example: code of the area shown as the
+#   example download; credit: added to the credit line of the Dataset; based_on: the sources, as schema.org works.
+PLACES = {
+    "us": {"short": "United States", "by": "state", "the": True, "wikidata": "Q30", "example": "us-vt", "credit": " (USGS 3DEP)",
+           "based_on": [{"@type": "CreativeWork", "name": "USGS 3D Elevation Program (3DEP)", "url": "https://www.usgs.gov/3d-elevation-program",
+                         "creator": {"@type": "Organization", "name": "U.S. Geological Survey"}},
+                        {"@type": "CreativeWork", "name": "U.S. Census Bureau cartographic boundary files (state outlines)",
+                         "creator": {"@type": "Organization", "name": "U.S. Census Bureau"}}]},
+    "ca": {"short": "Canada", "wikidata": "Q16", "credit": " (Natural Resources Canada; Copernicus)",
+           "based_on": [{"@type": "CreativeWork", "name": "Natural Resources Canada elevation data (Open Government Licence - Canada)",
+                         "creator": {"@type": "Organization", "name": "Natural Resources Canada"}},
+                        {"@type": "CreativeWork", "name": "Copernicus GLO-30 digital elevation model"}]},
+}
+KEYWORDS = ["contour lines", "contours", "elevation", "topography", "vector tiles", "PMTiles", "GeoPackage", "MapLibre", "QGIS",
+            "open data", "North America"]
+MEASURE = ("Contour lines computed per block (a tile of zoom 10) from the elevation of the block and a ring of tiles around it, "
+           "using Mapterhorn elevation tiles, and cut exactly at the block's edge so neighboring districts meet without seams.")
 
 
 def size(n):
@@ -44,8 +72,81 @@ def summary(c):
     return len(areas), total, made
 
 
-def page(c, style):
+def place(c):
+    """The wording for a country's page: its table entry in PLACES, with defaults from country.json."""
+    t = PLACES.get(c["prefix"], {})
+    short = t.get("short", c["name"])
+    # "states and territories" -> "state or territory"
+    by = t.get("by") or " or ".join(re.sub(r"ies$", "y", w) if w.endswith("ies") else w.rstrip("s") for w in c.get("areas", "areas").split(" and "))
+    ex = next((r for r in c["rows"] if r["code"] == t.get("example")), c["rows"][0])
+    based = t.get("based_on") or [{"@type": "CreativeWork", "name": x["name"]}
+                                  for x in c.get("sources", []) + [c.get("outline", {}).get("credit")] if x]
+    return {"short": short, "of": ("the " if t.get("the") else "") + short, "by": by, "wikidata": t.get("wikidata"),
+            "example": ex, "credit": t.get("credit", ""), "based_on": [MAPTERHORN] + based}
+
+
+def downloads(tag, r, label):
+    code = r["code"]
+    return [{"@type": "DataDownload", "name": "%s: contour lines, vector tiles" % label, "contentUrl": link(tag, code + "-contours.pmtiles"),
+             "encodingFormat": "application/vnd.pmtiles", "description": "PMTiles holding Mapbox Vector Tiles, layer contours, zoom 9 to 14"},
+            {"@type": "DataDownload", "name": "%s: contour lines, GeoPackage" % label, "contentUrl": link(tag, code + "-contours.gpkg.zip"),
+             "encodingFormat": "application/zip", "description": "Zipped GeoPackage, layer contours, EPSG:4326"},
+            {"@type": "DataDownload", "name": "%s: elevation tiles" % label, "contentUrl": link(tag, code + "-elevation.pmtiles"),
+             "encodingFormat": "application/vnd.pmtiles", "description": "Mapterhorn Terrarium elevation tiles as WebP, 512 px, zoom 0 to 12"}]
+
+
+def jsonld(c, p, n, total, made, title, desc, today):
+    cc, tag = c["prefix"], c["release"]
+    url = "%s/country/%s/" % (BASE, cc)
+    org, site, img = {"@id": ORG_ID}, {"@id": BASE + "/#website"}, {"@id": url + "#primaryimage"}
+    alt = "Contournado: %s contour lines, on a cream background with brown contour lines." % p["short"]
+    og = "%s/img/og/%s.png" % (BASE, cc)
+    keywords = KEYWORDS + [p["short"]]
+    where = {"@type": "Place", "name": c["name"]}
+    if p["wikidata"]:
+        where["sameAs"] = "https://www.wikidata.org/wiki/" + p["wikidata"]
+    graph = [
+        {"@type": "Organization", "@id": ORG_ID, "name": "Incognati", "url": "https://incognati.com/", "email": "incognati@incognati.com"},
+        {"@type": "ImageObject", "@id": url + "#primaryimage", "url": og, "contentUrl": og, "width": 1200, "height": 630, "caption": alt,
+         "encodingFormat": "image/png"},
+        {"@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/", "name": "Contournado", "inLanguage": "en-US", "publisher": org},
+        {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Contournado", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": p["short"], "item": url}]},
+        {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc, "inLanguage": "en-US",
+         "isPartOf": site, "publisher": org, "primaryImageOfPage": img, "image": img, "dateModified": today,
+         "breadcrumb": {"@id": url + "#breadcrumb"}, "about": {"@id": url + "#dataset"}, "mainEntity": {"@id": url + "#dataset"}},
+        {"@type": "Dataset", "@id": url + "#dataset", "name": "Contour lines of " + c["name"],
+         "description": "Contour lines for %d %s of %s, %s in all. Each area has its vector tiles (PMTiles), its GeoPackage, and the elevation "
+                        "the lines were made from. Large areas come in pieces. Updated %s." % (n, c.get("areas", "areas"), c["name"], size(total), made),
+         "url": url, "identifier": "https://github.com/%s/releases/tag/%s" % (REPO, tag), "keywords": keywords, "license": LICENSE,
+         "isAccessibleForFree": True, "creator": org, "publisher": org, "spatialCoverage": where,
+         "variableMeasured": [
+             {"@type": "PropertyValue", "name": "ele", "description": "Height of the line in feet (a multiple of 20)", "unitText": "ft"},
+             {"@type": "PropertyValue", "name": "ele_m", "description": "Height of the line in meters, to a tenth", "unitText": "m"},
+             {"@type": "PropertyValue", "name": "idx", "description": "True on index lines, every 100 feet"}],
+         "measurementTechnique": MEASURE, "dateModified": made, "inLanguage": "en-US",
+         "citation": CREDIT + p["credit"], "isPartOf": {"@id": BASE + "/#contours"},
+         "includedInDataCatalog": {"@type": "DataCatalog", "@id": BASE + "/#catalog", "url": BASE + "/", "name": "Contournado"},
+         "isBasedOn": p["based_on"],
+         "distribution": [{"@type": "DataDownload", "name": "List of every area and file (%s.json)" % c["prefix"],
+                           "contentUrl": link(tag, c["prefix"] + ".json"), "encodingFormat": "application/json",
+                           "description": "Every area, every file with its size, SHA-256, and url"}]
+                         + downloads(tag, p["example"], "%s (example area)" % p["example"]["name"]),
+         "version": tag.rsplit("-", 1)[-1]}]
+    return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":")), og, alt, url
+
+
+def page(c, style, every):
     n, total, made = summary(c)
+    p = place(c)
+    # links to the other countries' pages (the first few, in alphabetical order)
+    also = "".join('<a href="../%s/">%s contour lines</a> · ' % (E(o["prefix"]), E(place(o)["short"])) for o in [o for o in every if o is not c][:5])
+    today = datetime.date.today().isoformat()
+    title = "%s contour lines: free download by %s" % (p["short"], p["by"])
+    desc = ("Free contour lines for %d %s of %s, %s in all: vector tiles, GeoPackages, and elevation for each area. CC BY 4.0."
+            % (n, c.get("areas", "areas"), p["of"], size(total)))
+    ld, og, alt, url = jsonld(c, p, n, total, made, title, desc, today)
     tag = c["release"]
     rows = []
     for r in c["rows"]:
@@ -59,8 +160,35 @@ def page(c, style):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>%(name)s: contour lines, free to download | Contournado</title>
-<meta name="description" content="Free contour lines of %(name)s, for each of its %(areas)s: vector tiles, GeoPackages and elevation. CC BY 4.0.">
+<title>%(title)s</title>
+<meta name="description" content="%(desc)s">
+<link rel="canonical" href="%(url)s">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="%(title)s">
+<meta property="og:description" content="%(desc)s">
+<meta property="og:url" content="%(url)s">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="%(og)s">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="%(alt)s">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="%(title)s">
+<meta name="twitter:description" content="%(desc)s">
+<meta name="twitter:image" content="%(og)s">
+<meta name="twitter:image:alt" content="%(alt)s">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<script type="application/ld+json">
+%(ld)s
+</script>
 <style>%(style)s
   header.page { padding: 2.5em 1.2em 2em; }
   .back { margin: 0 0 1em; } .code { color: var(--soft); font-size: 0.85em; }
@@ -84,13 +212,14 @@ def page(c, style):
     %(rows)s
   </table></div>
   <p>Contour lines: CC BY 4.0, with credit: <em>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data</em>. The elevation files keep their sources' terms, listed in each area's description (.json).</p>
+  <p>Also: %(also)s<a href="../../#hillshade">hillshade</a> · <a href="../../examples/">examples of the layers over common maps</a> · <a href="../../examples/serving.html">hosting the files and cutting your own area</a> · <a href="../../#faq">questions and answers</a>.</p>
 </main>
-<footer><p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="https://github.com/%(repo)s">GitHub</a></p></footer>
+<footer><p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="/about/">About</a> · <a href="https://github.com/%(repo)s">GitHub</a></p></footer>
 </body>
 </html>
 """ % {"name": E(c["name"]), "areas": E(c.get("areas", "areas")), "one": "area", "count": n, "total": size(total), "made": E(made),
        "style": style, "repo": REPO, "tag": E(tag), "list": E(link(tag, c["prefix"] + ".json")), "cc": E(c["prefix"]),
-       "rows": "\n    ".join(rows)}
+       "rows": "\n    ".join(rows), "title": E(title), "desc": E(desc), "url": url, "og": og, "alt": E(alt), "ld": ld, "also": also}
 
 
 CREDIT = "Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data"
@@ -158,17 +287,61 @@ country and where its own list is. This file is made by `tools/site.py`.
 """ % ("\n".join(rows), REPO)
 
 
+def git_date(path):
+    """The date of the last commit that changed path, or today when it has uncommitted changes or git has nothing."""
+    today = datetime.date.today().isoformat()
+    try:
+        git = lambda *a: subprocess.run(("git", "-C", ROOT) + a, capture_output=True, text=True, check=True).stdout.strip()
+        if git("status", "--porcelain", "--", path):
+            return today
+        return git("log", "-1", "--format=%cs", "--", path) or today
+    except (OSError, subprocess.CalledProcessError):
+        return today
+
+
+def sitemap():
+    """site/sitemap.xml: every index.html and examples/*.html (not 404.html, not files starting with _)."""
+    urls = []
+    for f in glob.glob(os.path.join(SITE, "**", "*.html"), recursive=True):
+        rel = os.path.relpath(f, SITE).replace(os.sep, "/")
+        name = os.path.basename(rel)
+        if name.startswith("_") or not (name == "index.html" or rel.startswith("examples/")):
+            continue
+        url = BASE + "/" + (rel[:-len("index.html")] if name == "index.html" else rel)
+        urls.append((url, f))
+    urls.sort(key=lambda u: (u[0] != BASE + "/", u[0]))
+    body = "".join("  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n  </url>\n" % (E(u), git_date(f)) for u, f in urls)
+    with open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8") as fh:
+        fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</urlset>\n' % body)
+    return len(urls)
+
+
+def front_dataset(text, every):
+    """In the front page's JSON-LD Dataset of the contour lines: dateModified and hasPart. Nothing else changes."""
+    i = text.find('{"@type":"Dataset","@id":"%s/#contours"' % BASE)
+    if i < 0:
+        return text
+    j = text.find('{"@type":"Dataset"', i + 1)
+    seg = text[i:j if j > 0 else len(text)]
+    made = max(summary(c)[2] for c in every)
+    parts = json.dumps([{"@id": "%s/country/%s/#dataset" % (BASE, c["prefix"])} for c in sorted(every, key=lambda c: (c.get("rank", 1e9), c["name"]))], separators=(",", ":"))
+    seg = re.sub(r'"dateModified":"[^"]*"', lambda m: '"dateModified":"%s"' % made, seg, count=1)
+    seg = re.sub(r'"hasPart":\[[^\]]*\]', lambda m: '"hasPart":' + parts, seg, count=1)
+    return text[:i] + seg + (text[j:] if j > 0 else "")
+
+
 def main():
     front = os.path.join(SITE, "index.html")
     text = open(front, encoding="utf-8").read()
     style = re.search(r"<style>(.*?)</style>", text, re.S).group(1)
+    style = re.sub(r"  \.faq [^\n]*\n", "", style)  # the front page's question-and-answer styles, not used on country pages
     cards = []
     every = countries()
     for c in every:
         d = os.path.join(SITE, "country", c["prefix"])
         os.makedirs(d, exist_ok=True)
         with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as fh:
-            fh.write(page(c, style))
+            fh.write(page(c, style, every))
         with open(os.path.join(ROOT, "country", c["prefix"], "README.md"), "w", encoding="utf-8") as fh:
             fh.write(readme(c))
         n, total, made = summary(c)
@@ -181,11 +354,12 @@ def main():
         text = re.sub(r"<!-- countries -->.*?<!-- /countries -->", lambda m: block, text, flags=re.S)
     else:
         text = text.replace("<main>\n", "<main>\n  " + block + "\n", 1)
+    text = front_dataset(text, every)
     with open(front, "w", encoding="utf-8") as fh:
         fh.write(text)
     with open(os.path.join(ROOT, "country", "README.md"), "w", encoding="utf-8") as fh:
         fh.write(index_readme(every))
-    print("site: %d countries" % len(cards))
+    print("site: %d countries, %d pages in the sitemap" % (len(cards), sitemap()))
 
 
 if __name__ == "__main__":

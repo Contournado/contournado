@@ -1,0 +1,28 @@
+{
+  "name": "Contournado",
+  "short_name": "Contournado",
+  "description": "Free contour lines and hillshade by administrative district, starting with North America.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "lang": "en-US",
+  "theme_color": "#f6f1e9",
+  "background_color": "#f6f1e9",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

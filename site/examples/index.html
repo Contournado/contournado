@@ -3,9 +3,35 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Examples: Contournado contours and hillshade over common maps</title>
-<meta name="description" content="Working examples of Contournado contour lines and hillshade as layers over OpenStreetMap, OpenFreeMap, USGS imagery, and more, in MapLibre, Leaflet, OpenLayers, QGIS, and phone apps.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f6f1e9'/%3E%3Cg fill='none' stroke='%238a5a35' stroke-width='2'%3E%3Cpath d='M4 24c5-9 9-14 12-14s7 5 12 14'/%3E%3Cpath d='M9 24c3-5 5-8 7-8s4 3 7 8'/%3E%3C/g%3E%3C/svg%3E">
+<title>Contour line and hillshade map examples, with code</title>
+<meta name="description" content="Maps with code: contour lines and hillshade over OpenStreetMap, OpenFreeMap, and USGS imagery in MapLibre, Leaflet, OpenLayers, QGIS, and phone apps.">
+<link rel="canonical" href="https://contournado.com/examples/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="Contour line and hillshade map examples, with code">
+<meta property="og:description" content="Maps with code: contour lines and hillshade over OpenStreetMap, OpenFreeMap, and USGS imagery in MapLibre, Leaflet, OpenLayers, QGIS, and phone apps.">
+<meta property="og:url" content="https://contournado.com/examples/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://contournado.com/img/og/examples.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contournado: Contour line and hillshade map examples, on a cream background with brown contour lines.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Contour line and hillshade map examples, with code">
+<meta name="twitter:description" content="Maps with code: contour lines and hillshade over OpenStreetMap, OpenFreeMap, and USGS imagery in MapLibre, Leaflet, OpenLayers, QGIS, and phone apps.">
+<meta name="twitter:image" content="https://contournado.com/img/og/examples.png">
+<meta name="twitter:image:alt" content="Contournado: Contour line and hillshade map examples, on a cream background with brown contour lines.">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://incognati.com/#organization","name":"Incognati","url":"https://incognati.com/","email":"incognati@incognati.com"},{"@type":"ImageObject","@id":"https://contournado.com/examples/#primaryimage","url":"https://contournado.com/img/og/examples.png","contentUrl":"https://contournado.com/img/og/examples.png","width":1200,"height":630,"caption":"Contournado: Contour line and hillshade map examples, on a cream background with brown contour lines.","encodingFormat":"image/png"},{"@type":"WebSite","@id":"https://contournado.com/#website","url":"https://contournado.com/","name":"Contournado","inLanguage":"en-US","publisher":{"@id":"https://incognati.com/#organization"}},{"@type":"BreadcrumbList","@id":"https://contournado.com/examples/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Contournado","item":"https://contournado.com/"},{"@type":"ListItem","position":2,"name":"Examples","item":"https://contournado.com/examples/"}]},{"@type":"CollectionPage","@id":"https://contournado.com/examples/#webpage","url":"https://contournado.com/examples/","name":"Contour line and hillshade map examples, with code","description":"Maps with code: contour lines and hillshade over OpenStreetMap, OpenFreeMap, and USGS imagery in MapLibre, Leaflet, OpenLayers, QGIS, and phone apps.","inLanguage":"en-US","isPartOf":{"@id":"https://contournado.com/#website"},"publisher":{"@id":"https://incognati.com/#organization"},"primaryImageOfPage":{"@id":"https://contournado.com/examples/#primaryimage"},"image":{"@id":"https://contournado.com/examples/#primaryimage"},"dateModified":"2026-12-24","breadcrumb":{"@id":"https://contournado.com/examples/#breadcrumb"},"mainEntity":{"@id":"https://contournado.com/examples/#list"}},{"@type":"ItemList","@id":"https://contournado.com/examples/#list","name":"Contournado examples","numberOfItems":10,"itemListOrder":"https://schema.org/ItemListUnordered","itemListElement":[{"@type":"ListItem","position":1,"url":"https://contournado.com/examples/maplibre-osm.html","name":"Over OpenStreetMap, with MapLibre"},{"@type":"ListItem","position":2,"url":"https://contournado.com/examples/maplibre-vector.html","name":"Inside a vector base map: OpenFreeMap"},{"@type":"ListItem","position":3,"url":"https://contournado.com/examples/maplibre-imagery.html","name":"Over aerial imagery and USGS topo"},{"@type":"ListItem","position":4,"url":"https://contournado.com/examples/maplibre-terrain.html","name":"3D terrain and your own shading"},{"@type":"ListItem","position":5,"url":"https://contournado.com/examples/pieces.html","name":"A district in several pieces"},{"@type":"ListItem","position":6,"url":"https://contournado.com/examples/leaflet.html","name":"Leaflet"},{"@type":"ListItem","position":7,"url":"https://contournado.com/examples/openlayers.html","name":"OpenLayers"},{"@type":"ListItem","position":8,"url":"https://contournado.com/examples/qgis.html","name":"QGIS and GDAL"},{"@type":"ListItem","position":9,"url":"https://contournado.com/examples/phone-apps.html","name":"Offline maps on a phone"},{"@type":"ListItem","position":10,"url":"https://contournado.com/examples/serving.html","name":"Hosting the files and cutting your own area"}]}]}
+</script>
 <link rel="stylesheet" href="examples.css">
 <style>
   a.card.ex img { display: block; width: calc(100% + 2.2em); max-width: none; height: auto; margin: -1em -1.1em 0.8em; border-radius: 9px 9px 0 0; border-bottom: 1px solid var(--line); }
@@ -29,13 +55,13 @@
   <h2>Live maps</h2>
   <p>Each page is a working map with its code beside it. They all show the same small sample, Mount Mansfield and Stowe in Vermont, cut from the real files, so you can compare the libraries and base maps directly.</p>
   <div class="cards">
-    <a class="card ex" href="maplibre-osm.html"><img src="img/maplibre-osm.jpg" width="560" height="320" alt="" loading="lazy"><h3>Over OpenStreetMap, with MapLibre</h3><p>The basic recipe: OpenStreetMap underneath, hillshade over it, and contour lines with height labels on top.</p></a>
-    <a class="card ex" href="maplibre-vector.html"><img src="img/maplibre-vector.jpg" width="560" height="320" alt="" loading="lazy"><h3>Inside a vector base map: OpenFreeMap</h3><p>Hillshade under the roads and contour lines under the place names of a style you did not write.</p></a>
-    <a class="card ex" href="maplibre-imagery.html"><img src="img/maplibre-imagery.jpg" width="560" height="320" alt="" loading="lazy"><h3>Over aerial imagery and USGS topo</h3><p>Lines and shading that stay readable over dark imagery and over a light topographic map.</p></a>
-    <a class="card ex" href="maplibre-terrain.html"><img src="img/maplibre-terrain.jpg" width="560" height="320" alt="" loading="lazy"><h3>3D terrain and your own shading</h3><p>The elevation file as 3D ground, with shading computed live beside the ready-made tiles.</p></a>
-    <a class="card ex" href="pieces.html"><img src="img/pieces.jpg" width="560" height="320" alt="" loading="lazy"><h3>A district in several pieces</h3><p>One map layer from several hillshade files, so tiles that two pieces share are drawn once.</p></a>
-    <a class="card ex" href="leaflet.html"><img src="img/leaflet.jpg" width="560" height="320" alt="" loading="lazy"><h3>Leaflet</h3><p>Hillshade and labeled contour lines in Leaflet, and which plugin does what.</p></a>
-    <a class="card ex" href="openlayers.html"><img src="img/openlayers.jpg" width="560" height="320" alt="" loading="lazy"><h3>OpenLayers</h3><p>Hillshade as a raster layer and contour lines as vector tiles in OpenLayers.</p></a>
+    <a class="card ex" href="maplibre-osm.html"><img src="img/maplibre-osm.jpg" width="560" height="320" alt="A MapLibre map of Mount Mansfield, Vermont: OpenStreetMap underneath, hillshade over it, and brown contour lines with height labels in feet on top." loading="lazy"><h3>Over OpenStreetMap, with MapLibre</h3><p>The basic recipe: OpenStreetMap underneath, hillshade over it, and contour lines with height labels on top.</p></a>
+    <a class="card ex" href="maplibre-vector.html"><img src="img/maplibre-vector.jpg" width="560" height="320" alt="A MapLibre map of Mount Mansfield, Vermont, in an OpenFreeMap style, with hillshade under the roads and brown contour lines with height labels under the place names." loading="lazy"><h3>Inside a vector base map: OpenFreeMap</h3><p>Hillshade under the roads and contour lines under the place names of a style you did not write.</p></a>
+    <a class="card ex" href="maplibre-imagery.html"><img src="img/maplibre-imagery.jpg" width="560" height="320" alt="Pale contour lines with height labels drawn over dark green aerial imagery of Mount Mansfield and the Stowe ski area in Vermont." loading="lazy"><h3>Over aerial imagery and USGS topo</h3><p>Lines and shading that stay readable over dark imagery and over a light topographic map.</p></a>
+    <a class="card ex" href="maplibre-terrain.html"><img src="img/maplibre-terrain.jpg" width="560" height="320" alt="A tilted 3D view of Mount Mansfield, Vermont, as terrain with shading and brown contour lines draped over the slopes." loading="lazy"><h3>3D terrain and your own shading</h3><p>The elevation file as 3D ground, with shading computed live beside the ready-made tiles.</p></a>
+    <a class="card ex" href="pieces.html"><img src="img/pieces.jpg" width="560" height="320" alt="A MapLibre map near Morrisville and Elmore State Park, Vermont, with soft gray hillshade over OpenStreetMap, drawn from several hillshade pieces as one layer." loading="lazy"><h3>A district in several pieces</h3><p>One map layer from several hillshade files, so tiles that two pieces share are drawn once.</p></a>
+    <a class="card ex" href="leaflet.html"><img src="img/leaflet.jpg" width="560" height="320" alt="A Leaflet map of Mount Mansfield, Vermont, with hillshade and labeled brown contour lines over OpenStreetMap." loading="lazy"><h3>Leaflet</h3><p>Hillshade and labeled contour lines in Leaflet, and which plugin does what.</p></a>
+    <a class="card ex" href="openlayers.html"><img src="img/openlayers.jpg" width="560" height="320" alt="An OpenLayers map of Mount Mansfield, Vermont, with hillshade, brown contour lines, and index lines labeled along the line." loading="lazy"><h3>OpenLayers</h3><p>Hillshade as a raster layer and contour lines as vector tiles in OpenLayers.</p></a>
   </div>
 
   <h2>Guides</h2>
@@ -59,8 +85,8 @@
 </main>
 <footer>
   <p>Contournado is free. If it helps you, you can support it:</p>
-  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img height="36" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Support this project at ko-fi.com"></a></p>
-  <p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img width="143" height="36" loading="lazy" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Support this project at ko-fi.com"></a></p>
+  <p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="/about/">About</a> · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
 </footer>
 </body>
 </html>
