@@ -1,0 +1,103 @@
+{
+ "code": "at-6",
+ "name": "Steiermark",
+ "bounds": [
+  13.56411,
+  46.61233,
+  16.17289,
+  47.82838
+ ],
+ "made": "2026-12-24",
+ "files": [
+  {
+   "name": "at-6-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 83207565,
+   "sha256": "9236630ab29f8719f991c8fdd452ad299e871a0ee13c00a29384d66125cda7f3"
+  },
+  {
+   "name": "at-6-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 189873815,
+   "sha256": "8615cae103fd62f51962157753905a987ad74a7b0265955a8902e046c08f7560"
+  },
+  {
+   "name": "at-6-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 148041690,
+   "sha256": "f80fa72b4a2484662a1e82862ae2ec1ca8486ff84d9291884c5b2ef881cc143a"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "BEV - Bundesamt f\u00fcr Eich- und Vermessungswesen, Digitales Gel\u00e4ndeh\u00f6henmodell (ALS-DGM) - H\u00f6henraster",
+   "license": "CC-BY-4.0",
+   "url": "https://www.bev.gv.at/Services/Produkte/Digitales-Gelaendehoehenmodell/ALS-Hoehenraster.html",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "geoland.at, Land K\u00e4rnten., Digital Elevation Modell (DEM) Austria",
+   "license": "CC-BY-4.0: Land K\u00e4rnten - data.gv.at",
+   "url": "https://www.data.gv.at/datasets/b5de6975-417b-4320-afdb-eb2a9e2a1dbf?locale=de",
+   "note": "10 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "burgenland.at. Land Burgenland, Digitales Gel\u00e4ndemodell 5 Meter - Burgenland",
+   "license": "Creative Commons Namensnennung 4.0 International (CC BY 4.0)",
+   "url": "https://www.burgenland.at/service/open-government-data/bestandsliste/detail/digitales-gelaendemodell-5-meter-burgenland/",
+   "note": "5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "ktn.gv.at. Land K\u00e4rnten, Digitales Gel\u00e4nde- und Oberfl\u00e4chenmodell K\u00e4rnten",
+   "license": "CC-BY-4.0: Land K\u00e4rnten - data.gv.at",
+   "url": "https://www.data.gv.at/katalog/dataset/c4352e0c-f811-4c59-bdac-4ba199684fc2",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "land-oberoesterreich.gv.at. Land Ober\u00f6sterreich, Digitales Gel\u00e4ndemodell (DGM) Land Ober\u00f6sterreich",
+   "license": "Creative Commons Namensnennung 4.0 International (CC BY 4.0)",
+   "url": "https://www.data.gv.at/katalog/dataset/d8f39b43-f52b-4387-9b6d-b93b412a2fc2",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "salzburg.gv.at. Land Salzburg, Digitales Gel\u00e4ndemodell 1 m (DGM) Land Salzburg",
+   "license": "Creative Commons Namensnennung 4.0 International (CC BY 4.0)",
+   "url": "https://www.data.gv.at/katalog/dataset/093d4dec-8397-4faf-b690-b8cbe9a9dc31",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "geoBoundaries, Federal Office for Metrology and Survey, Austria, through geoBoundaries",
+   "license": "Creative Commons Attribution-ShareAlike 2.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/AUT/ADM1/geoBoundaries-AUT-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
