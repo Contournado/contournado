@@ -496,33 +496,59 @@ def draw_map(code, geom, stats, capital, imperial):
     draw = ImageDraw.Draw(im)
     for r in rings:
         draw.line(r + r[:1], fill=INK, width=3)
-    font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 19 * SS)
+    # a dot for each place, its name beside the district, and an arrow from the name to the dot
+    font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 20 * SS)
     small = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 14 * SS)
-    taken = []
-
-    def label(p, text, peak):
-        x, y = (X(p[0]) - ox) * scale * SS, (Y(p[1]) - oy) * scale * SS
-        r = 7 * SS
-        if peak:
-            draw.polygon([(x, y - r), (x - r, y + r * 0.8), (x + r, y + r * 0.8)], fill=INK, outline=PAPER)
-        else:
-            draw.ellipse((x - r, y - r, x + r, y + r), fill=(176, 48, 32), outline=PAPER, width=2 * SS)
-        tw = draw.textlength(text, font=font)
-        for lx, ly in ((x + 12 * SS, y - 12 * SS), (x - 12 * SS - tw, y - 12 * SS), (x - tw / 2, y - 36 * SS), (x - tw / 2, y + 12 * SS)):
-            box = (lx, ly, lx + tw, ly + 24 * SS)
-            if 8 < box[0] and box[2] < W * SS - 8 and 8 < box[1] and box[3] < H * SS - 8 and not any(
-                    box[0] < o[2] and o[0] < box[2] and box[1] < o[3] and o[1] < box[3] for o in taken):
-                break
-        else:
-            return
-        taken.append(box)
-        draw.text((lx, ly), text, font=font, fill=INK, stroke_width=3 * SS, stroke_fill=PAPER)
-    if capital:
-        label(capital[1], capital[0], False)
-    if stats.get("high_name"):
-        label(stats["high"][1:], stats["high_name"], True)
     note = "contournado.com · lines every %s %s" % (format(step, ","), "ft" if imperial else "m")
-    draw.text((W * SS - 14 * SS, H * SS - 12 * SS), note, font=small, fill=(96, 82, 70), anchor="rs", stroke_width=2 * SS, stroke_fill=PAPER)
+    draw.text((W * SS - 14 * SS, H * SS - 12 * SS), note, font=small, fill=INK, anchor="rs", stroke_width=2 * SS, stroke_fill=PAPER)
+    covered = np.pad(m.astype(np.int32).cumsum(0).cumsum(1), ((1, 0), (1, 0)))
+    places = [(capital[0], capital[1])] if capital else []
+    if stats.get("high_name"):
+        places.append((stats["high_name"], stats["high"][1:]))
+    dots = [((X(at[0]) - ox) * scale * SS, (Y(at[1]) - oy) * scale * SS) for _, at in places]
+    taken = [(W * SS - 30 * SS - draw.textlength(note, font=small), H * SS - 40 * SS, W * SS, H * SS)]
+    arrows = []
+
+    def crosses(a, b):
+        side = lambda p, q, r: (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])
+        return side(*a, b[0]) * side(*a, b[1]) < 0 and side(*b, a[0]) * side(*b, a[1]) < 0
+
+    for (text, _), (x, y) in zip(places, dots):
+        tw, th, gap = draw.textlength(text, font=font), 26 * SS, 14 * SS
+        best = None
+        for ly in range(12 * SS, int(H * SS - th - 12 * SS), 14 * SS):
+            for lx in range(14 * SS, int(W * SS - tw - 14 * SS), 14 * SS):
+                box = (lx - gap, ly - gap, lx + tw + gap, ly + th + gap)
+                if any(box[0] < o[2] and o[0] < box[2] and box[1] < o[3] and o[1] < box[3] for o in taken):
+                    continue
+                if any(box[0] < dx < box[2] and box[1] < dy < box[3] for dx, dy in dots):
+                    continue
+                a0, b0, a1, b1 = (int(max(0, v)) for v in box)
+                a1, b1 = min(a1, W * SS), min(b1, H * SS)
+                over = (covered[b1, a1] - covered[b0, a1] - covered[b1, a0] + covered[b0, a0]) / ((a1 - a0) * (b1 - b0))
+                start = (lx - 8 * SS if x < lx else lx + tw + 8 * SS if x > lx + tw else x, ly + th / 2 if x < lx or x > lx + tw else ly + th + 4 * SS if y > ly else ly - 4 * SS)
+                far = math.hypot(start[0] - x, start[1] - y)
+                if far < 45 * SS or any(crosses((start, (x, y)), o) for o in arrows):
+                    continue
+                cost = far + 1.5 * abs(start[1] - y) + over * 3000 * SS
+                if best is None or cost < best[0]:
+                    best = (cost, lx, ly, start, box)
+        if best:
+            _, lx, ly, start, box = best
+            taken.append(box)
+            arrows.append((start, (x, y)))
+            far = math.hypot(x - start[0], y - start[1])
+            ux, uy = (x - start[0]) / far, (y - start[1]) / far
+            tip = (x - ux * 11 * SS, y - uy * 11 * SS)
+            back = (tip[0] - ux * 13 * SS, tip[1] - uy * 13 * SS)
+            head = [tip, (back[0] - uy * 5.5 * SS, back[1] + ux * 5.5 * SS), (back[0] + uy * 5.5 * SS, back[1] - ux * 5.5 * SS)]
+            draw.line([start, back], fill=PAPER, width=5 * SS)
+            draw.polygon(head, fill=INK, outline=PAPER, width=SS)
+            draw.line([start, back], fill=INK, width=2 * SS)
+            draw.text((lx, ly), text, font=font, fill=INK, stroke_width=2 * SS, stroke_fill=PAPER)
+        r = 5.5 * SS
+        draw.ellipse((x - r - 2 * SS, y - r - 2 * SS, x + r + 2 * SS, y + r + 2 * SS), fill=PAPER)
+        draw.ellipse((x - r, y - r, x + r, y + r), fill=INK)
     out = os.path.join(B.ROOT, "site", "img", "map", code + ".jpg")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     im.resize((W, H), Image.Resampling.LANCZOS).save(out, quality=82, optimize=True, progressive=True)
