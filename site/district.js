@@ -23,17 +23,24 @@
   const box = document.getElementById('live');
   if (!box) return;
 
-  const LIBRARIES = [
-    ['link', 'https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css', 'sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK'],
-    ['script', 'https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js', 'sha384-X6kbdejl82fAIaiA17OIV7LfhWyT6rQvwuUjE6h1+vcrMM+DMjVkzy6lgHDrNksF'],
-    ['script', 'https://unpkg.com/pmtiles@4.5.0/dist/pmtiles.js', 'sha384-pbKNZbDshUsLnZMIVsn/t+j3xEY9PGfuX5Z22l5rcy/obXz3EwaMx1F5d9sRsJMn']];
+  // MapLibre GL JS 5.24.2 and PMTiles 4.5.0, served from this site; their licenses are beside them
+  const LIBRARIES = [['link', '/lib/maplibre-gl.css'], ['script', '/lib/maplibre-gl.js'], ['script', '/lib/pmtiles.js']];
 
-  function load([kind, url, integrity]) {
+  // the map under the lines; without it, the lines are drawn on plain paper
+  const BASE = 'https://tiles.openfreemap.org/styles/liberty';
+  const PAPER = { version: 8, sources: {}, layers: [{ id: 'paper', type: 'background', paint: { 'background-color': '#f2efe4' } }] };
+
+  function base() {
+    const stop = new AbortController();
+    const timer = setTimeout(() => stop.abort(), 8000);
+    return fetch(BASE, { signal: stop.signal }).then(r => { if (!r.ok) throw r.status; return r.json(); })
+      .catch(() => PAPER).finally(() => clearTimeout(timer));
+  }
+
+  function load([kind, url]) {
     return new Promise((done, failed) => {
       const e = document.createElement(kind);
       if (kind === 'link') { e.rel = 'stylesheet'; e.href = url; } else e.src = url;
-      e.integrity = integrity;
-      e.crossOrigin = 'anonymous';
       e.onload = done;
       e.onerror = failed;
       document.head.append(e);
@@ -41,13 +48,13 @@
   }
 
   async function start() {
-    await Promise.all(LIBRARIES.map(load));
+    const [style] = await Promise.all([base(), ...LIBRARIES.map(load)]);
     const [lon, lat] = box.dataset.at.split(',').map(Number);
     const reach = 0.075, wide = reach / Math.cos(lat * Math.PI / 180);
     maplibregl.addProtocol('pmtiles', new pmtiles.Protocol().tile);
     box.textContent = '';
     map = new maplibregl.Map({
-      container: box, style: 'https://tiles.openfreemap.org/styles/liberty', center: [lon, lat], zoom: 12.6, minZoom: 11, maxZoom: 16,
+      container: box, style, center: [lon, lat], zoom: 13, minZoom: 13, maxZoom: 16,
       maxBounds: [[lon - wide * 1.6, lat - reach], [lon + wide * 1.6, lat + reach]], cooperativeGestures: true
     });
     map.addControl(new maplibregl.NavigationControl());

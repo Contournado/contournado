@@ -1,0 +1,39 @@
+{
+ "rank": 629.5,
+ "name": "Northern Cyprus",
+ "prefix": "xc",
+ "areas": "area",
+ "release": "xc-v1",
+ "interval_m": 10,
+ "also_in": "cy",
+ "outline": {
+  "url": "https://www.naturalearthdata.com/",
+  "made_by": "tools/world.py",
+  "code_field": "code",
+  "name_field": "name",
+  "codes": {
+   "all": "all"
+  },
+  "credit": {
+   "name": "Natural Earth",
+   "license": "Public domain"
+  }
+ },
+ "sources": [
+  {
+   "name": "Τμήμα Κτηματολογίου και Χωρομετρίας, Cyprus DTM 2019",
+   "license": "CC BY 4.0",
+   "url": "https://www.data.gov.cy/el/dataset/ypsometria-inspire",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  }
+ ],
+ "license_note": "Credit also the elevation sources listed. Elevation: as its sources.",
+ "order": [
+  "all"
+ ]
+}

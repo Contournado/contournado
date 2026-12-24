@@ -4,6 +4,8 @@
     world.py countries [ISO3 ...]     country/<cc>/country.json and work/src/<cc>.gpkg for every country, or for these
     world.py missed [fill]            land that no country's outlines cover (from Natural Earth's land and islands); with
                                       "fill" the islands go to their country's <cc>-rest, or to a folder of their own
+    world.py disputed                 folders of their own for lands that govern themselves, or that have a claim to, and
+                                      that geoBoundaries has only as parts of another country
 
 Run inside the contournado-tools image. The outlines are geoBoundaries' (gbOpen): first-level districts (ADM1), kept in
 work/geob/<ISO3>-ADM1.geojson and -ADM0.geojson with the two indexes adm1.json and adm0.json; the elevation sources are
@@ -297,6 +299,38 @@ PART = {"Ashmore and Cartier Islands": "au", "Coral Sea Islands": "au", "Hong Ko
 NOT_OURS = {"Canada", "United States", "Antarctica", "Alaska", "Spratly Islands", "Paracel Islands", "Scarborough Reef", "Bajo Nuevo Bank (Petrel Islands)", "Serranilla Bank"}
 
 
+# lands with a dispute over whose they are, that geoBoundaries has inside another country: they get a folder of their own as
+# well, from Natural Earth. {code: (Natural Earth's name for the breakaway, name, the country that also has it)}
+# The codes that begin with x are free for private use in ISO 3166; eh is Western Sahara's own.
+DISPUTED = {"eh": ("W. Sahara", "Western Sahara", "ma"), "xa": ("Abkhazia", "Abkhazia", "ge"), "xc": ("N. Cyprus", "Northern Cyprus", "cy"),
+            "xo": ("South Ossetia", "South Ossetia", "ge"), "xs": ("Somaliland", "Somaliland", "so"), "xt": ("Transnistria", "Transnistria", "md")}
+
+
+def disputed():
+    lands = layer("/vsizip/" + os.path.join(NE, "ne_10m_admin_0_disputed_areas.zip"))
+    srs = osr.SpatialReference(); srs.ImportFromEPSG(4326); srs.SetAxisMappingStrategy(osr.OAMS_TRADITIONAL_GIS_ORDER)
+    for cc, (unit, name, other) in DISPUTED.items():
+        g = union([polygons(g if g.IsValid() else g.MakeValid()) for p, g in lands if p.get("BRK_NAME") == unit])
+        path = os.path.join(WORK, "src", cc + ".gpkg")
+        if os.path.exists(path):
+            os.remove(path)
+        ds = ogr.GetDriverByName("GPKG").CreateDataSource(path)
+        lyr = ds.CreateLayer("areas", srs, ogr.wkbMultiPolygon)
+        for f in ("code", "name"):
+            lyr.CreateField(ogr.FieldDefn(f, ogr.OFTString))
+        f = ogr.Feature(lyr.GetLayerDefn()); f.SetField("code", "all"); f.SetField("name", name); f.SetGeometry(g); lyr.CreateFeature(f)
+        f = lyr = ds = None
+        c = {"rank": json.load(open(os.path.join(COUNTRY, other, "country.json")))["rank"] + 0.5, "name": name, "prefix": cc, "areas": "area",
+             "release": cc + "-v1", "interval_m": 10, "also_in": other,
+             "outline": {"url": "https://www.naturalearthdata.com/", "made_by": "tools/world.py", "code_field": "code", "name_field": "name",
+                         "codes": {"all": "all"}, "credit": {"name": "Natural Earth", "license": "Public domain"}},
+             "sources": sources(other), "license_note": "Credit also the elevation sources listed. Elevation: as its sources.", "order": ["all"]}
+        os.makedirs(os.path.join(COUNTRY, cc), exist_ok=True)
+        with open(os.path.join(COUNTRY, cc, "country.json"), "w") as fh:
+            json.dump(c, fh, indent=1, ensure_ascii=False); fh.write("\n")
+        print("%s %s: %.0f km2" % (cc, name, km2(g)))
+
+
 def fill(found):
     """The islands no outline touches: to the <cc>-rest area of their country (<cc>-all of one that is a single area)."""
     two = {n: c for n, c in ((p.get("NAME_LONG") or p.get("NAME"), (p.get("ISO_A2_EH") or "-99").lower())
@@ -416,5 +450,7 @@ if __name__ == "__main__":
                     print("FAILED", j[0], repr(e)[:200], flush=True)
     elif sys.argv[1:2] == ["missed"]:
         missed(sys.argv[2:] == ["fill"])
+    elif sys.argv[1:2] == ["disputed"]:
+        disputed()
     else:
         print(__doc__); sys.exit(2)

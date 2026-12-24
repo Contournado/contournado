@@ -519,7 +519,14 @@ def neighbors(cc, code, geom):
             # a corner alone (Utah and New Mexico) leaves a length of about the width of the strip
             along = geom.Boundary().Intersection(g.Buffer(0.02))
             if along is not None and along.Length() > 0.09:
+                both = geom.Intersection(g)
+                if both is not None and both.GetArea() > 0.5 * min(geom.GetArea(), g.GetArea()):
+                    continue                         # the same land in another country's folder (Abkhazia is in Georgia's too)
                 out.append((k, name, other, g))
+    named = {}
+    for x in sorted(out, key=lambda x: x[2] != cc):
+        named.setdefault(x[1].lower(), x) if x[0].endswith("-all") else named.__setitem__(x[0], x)
+    out = [x for x in named.values() if not (x[0].endswith("-all") and any(y[1].lower() == x[1].lower() and y is not x for y in named.values()))]
     return sorted(out, key=lambda x: (x[2] != cc, x[1].lower()))
 
 
@@ -898,7 +905,8 @@ def area(cc, only):
 
 def sample(cc, c, code, geom, parts, f, capital):
     """site/data/<code>.pmtiles: the released contour tiles of a small place, for the live map: around the highest point,
-    or, when that is on the border, the highest named peak or the capital that is not."""
+    or, when that is on the border, the highest named peak or the capital that is not. One zoom level of a small place:
+    the site has room for 1 GB, and the world has about 2,900 districts."""
     spots = [(f["high"].get("name"), f["high"]["at"])] + [(p["name"], p["at"]) for p in f["summits"]] + ([capital] if capital else [])
     clear = [x for x in spots if geom.Contains(B.box_geom(x[1][0] - 0.06, x[1][1] - 0.045, x[1][0] + 0.06, x[1][1] + 0.045))]
     name, (lon, lat) = (clear or spots)[0]
@@ -908,7 +916,7 @@ def sample(cc, c, code, geom, parts, f, capital):
     dx = 0.045 / math.cos(math.radians(lat))
     out = os.path.join(B.ROOT, "site", "data", code + ".pmtiles")
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    subprocess.run(["pmtiles", "extract", RELEASE % (c["release"], part + "-contours.pmtiles"), out, "--minzoom=11", "--maxzoom=14",
+    subprocess.run(["pmtiles", "extract", RELEASE % (c["release"], part + "-contours.pmtiles"), out, "--minzoom=13", "--maxzoom=13",
                     "--bbox=%f,%f,%f,%f" % (lon - dx, lat - 0.045, lon + dx, lat + 0.045)], check=True, capture_output=True)
     f["sample"] = {"name": name, "at": [round(lon, 5), round(lat, 5)]}
 

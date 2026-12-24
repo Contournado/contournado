@@ -188,11 +188,14 @@ def publish_pages(cc):
     """Make the pages, then commit and push the country's folder (its README and released/) and the website (site/),
     nothing else. A failure here is said; the areas are shipped all the same."""
     name = countries()[cc]["name"]
+    git = lambda *a: subprocess.run(["git", "-C", ROOT, *a], capture_output=True, text=True)
+    # the newest pages first, so that these are made from them and by their own tools
+    if git("-c", "user.name=arugulax", "-c", "user.email=arugulax@users.noreply.github.com", "pull", "-q", "--rebase", "origin", "main").returncode != 0:
+        git("rebase", "--abort")
     if subprocess.run([sys.executable, os.path.join(ROOT, "tools", "site.py")]).returncode != 0:
         say("  the pages could not be made")
         return
     paths = [os.path.join("country", cc), os.path.join("country", "README.md"), "site"]
-    git = lambda *a: subprocess.run(["git", "-C", ROOT, *a], capture_output=True, text=True)
     git("add", "--", *paths)
     if git("diff", "--cached", "--quiet", "--", *paths).returncode != 0:
         n = len(glob.glob(os.path.join(ROOT, "country", cc, "released", "*.json")))

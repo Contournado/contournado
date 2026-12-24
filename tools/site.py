@@ -124,7 +124,8 @@ def jsonld(c, p, n, total, made, title, desc, today):
         {"@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/", "name": "Contournado", "inLanguage": "en-US", "publisher": org},
         {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Contournado", "item": BASE + "/"},
-            {"@type": "ListItem", "position": 2, "name": p["short"], "item": url}]},
+            {"@type": "ListItem", "position": 2, "name": "Countries", "item": BASE + "/countries/"},
+            {"@type": "ListItem", "position": 3, "name": p["short"], "item": url}]},
         {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc, "inLanguage": "en-US",
          "isPartOf": site, "publisher": org, "primaryImageOfPage": img, "image": img, "dateModified": today,
          "breadcrumb": {"@id": url + "#breadcrumb"}, "about": {"@id": url + "#dataset"}, "mainEntity": {"@id": url + "#dataset"}},
@@ -211,9 +212,9 @@ def page(c, style, every, mine):
 </head>
 <body>
 <header class="page">
-  <p class="back"><a href="../../">Contournado</a></p>
+  <p class="back"><a href="../../">Contournado</a> › <a href="/countries/">Countries</a></p>
   <h1>%(name)s</h1>
-  <p class="tag">Contour lines for %(count)s, %(total)s in all. Updated %(made)s.</p>
+  <p class="tag">%(status)sContour lines for %(count)s, %(total)s in all. Updated %(made)s.</p>
   <a class="btn" href="https://github.com/%(repo)s/releases/tag/%(tag)s">All files on GitHub</a>
   <a class="btn alt" href="%(list)s">The list, for programs (%(cc)s.json)</a>
 </header>
@@ -234,7 +235,133 @@ def page(c, style, every, mine):
 """ % {"name": E(c["name"]), "areas": E(c.get("areas", "areas")), "one": "area", "count": E(count(n, c)), "total": size(total), "made": E(made),
        "style": style, "repo": REPO, "tag": E(tag), "list": E(link(tag, c["prefix"] + ".json")), "cc": E(c["prefix"]),
        "rows": "\n    ".join(rows), "title": E(title), "desc": E(desc), "url": url, "og": og, "alt": E(alt), "ld": ld, "also": also,
+       "status": E(STATUS[c["prefix"]][0].upper() + STATUS[c["prefix"]][1:] + ". ") if c["prefix"] in STATUS else "",
        "spacing": "The lines are every %d meters, with every %d meters marked, and each line has its height in meters and in feet. " % (c["interval_m"], 5 * c["interval_m"]) if c.get("interval_m") else ""}
+
+
+# ---------- the list of all countries ----------
+
+# what a territory with a list of its own is, and of which country
+FRANCE, UK, NL = "France", "United Kingdom", "Netherlands"
+STATUS = {**{c: "overseas department of " + FRANCE for c in ("gp", "mq", "gf", "re", "yt")},
+          **{c: "overseas collectivity of " + FRANCE for c in ("pm", "pf", "wf", "bl")},
+          "mf": "the island: Saint Martin, an overseas collectivity of France, and Sint Maarten, a country in the Kingdom of the Netherlands",
+          "nc": "territory of " + FRANCE, "tf": "overseas territory of " + FRANCE, "cp": "overseas possession of " + FRANCE,
+          **{c: "British overseas territory" for c in ("ai", "bm", "io", "vg", "ky", "fk", "gi", "ms", "pn", "gs", "tc")},
+          "sh": "with Ascension and Tristan da Cunha, a British overseas territory",
+          **{c: "British Crown dependency" for c in ("gg", "je", "im")},
+          "aw": "country in the Kingdom of the Netherlands", "cw": "country in the Kingdom of the Netherlands",
+          "bq": "special municipalities of the Netherlands",
+          "gl": "self-governing part of the Kingdom of Denmark", "fo": "self-governing part of the Kingdom of Denmark",
+          "sj": "part of Norway", "bv": "dependency of Norway", "hm": "external territory of Australia",
+          "tk": "territory of New Zealand", "ck": "self-governing, in free association with New Zealand",
+          **{c: "sovereignty disputed" for c in ("eh", "ps", "tw", "xa", "xc", "xk", "xo", "xs", "xt")},
+          "nu": "self-governing, in free association with New Zealand", "um": "territories of the United States"}
+# places people look for that are in another list, as their source has them
+WITHIN = {"Åland Islands": "fi", "American Samoa": "us", "Christmas Island": "au", "Cocos (Keeling) Islands": "au", "Guam": "us", "Hong Kong": "cn",
+          "Macau": "cn", "Norfolk Island": "au", "Northern Mariana Islands": "us", "Puerto Rico": "us", "Sint Maarten": "mf",
+          "United States Virgin Islands": "us"}
+
+
+def plain(name):
+    """A name as it is put in order: without accents."""
+    return unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
+
+
+def countries_page(every, all_, style):
+    done = {c["prefix"]: c for c in every}
+    names = {}
+    for f in glob.glob(os.path.join(ROOT, "country", "*", "country.json")):
+        c = json.load(open(f))
+        names[c["prefix"]] = c["name"]
+    items = []
+    for cc, name in names.items():
+        note = '<span class="what">%s</span>' % E(STATUS[cc]) if cc in STATUS else ""
+        if cc in done:
+            n, total, _ = summary(done[cc])
+            items.append((plain(name), '<a href="/country/%s/">%s</a>%s<span class="size">%s · %s</span>' % (cc, E(name), note, E(count(n, done[cc])), size(total)), name))
+        else:
+            items.append((plain(name), '%s%s<span class="size">Not released yet</span>' % (E(name), note), name))
+    for name, cc in WITHIN.items():
+        own = next((d for d in all_.get(cc, {}).values() if plain(d["facts"]["name"]) == plain(name)), None)
+        to = "/country/%s/" % cc + (own["slug"] + "/" if own else "")
+        see = '<a href="%s">%s</a>' % (to, E(names[cc])) if cc in done else E(names[cc])
+        items.append((plain(name), '%s<span class="size">See %s</span>' % ('<a href="%s">%s</a>' % (to, E(name)) if own else E(name), see), name))
+    letters = {}
+    for key, html_, _ in sorted(items):
+        letters.setdefault(key[0].upper(), []).append(html_)
+    url = BASE + "/countries/"
+    title = "Countries A to Z: free contour lines"
+    desc = "Every country and territory in alphabetical order, with the ones whose contour lines can be downloaded now. Free, CC BY 4.0."
+    ld = json.dumps({"@context": "https://schema.org", "@graph": [
+        {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Contournado", "item": BASE + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Countries", "item": url}]},
+        {"@type": "CollectionPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc, "inLanguage": "en-US",
+         "isPartOf": {"@id": BASE + "/#website"}, "breadcrumb": {"@id": url + "#breadcrumb"},
+         "mainEntity": {"@type": "ItemList", "itemListElement": [
+             {"@type": "ListItem", "position": i + 1, "name": c["name"], "url": "%s/country/%s/" % (BASE, c["prefix"])}
+             for i, c in enumerate(sorted(every, key=lambda c: plain(c["name"])))]}}]}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>%(title)s</title>
+<meta name="description" content="%(desc)s">
+<link rel="canonical" href="%(url)s">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="%(title)s">
+<meta property="og:description" content="%(desc)s">
+<meta property="og:url" content="%(url)s">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="%(base)s/img/og/home.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<script type="application/ld+json">
+%(ld)s
+</script>
+<style>%(style)s
+  header.page { padding: 2.5em 1.2em 2em; } .back { margin: 0 0 1em; }
+  .find { width: 100%%; max-width: 24em; padding: 0.55em 0.7em; font: inherit; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); box-sizing: border-box; }
+  .letters { display: flex; flex-wrap: wrap; gap: 0.2em; } .letters a { padding: 0.3em 0.55em; text-decoration: none; font-weight: 600; }
+  .az { list-style: none; margin: 0; padding: 0; } .az li { display: flex; flex-wrap: wrap; gap: 0 0.7em; align-items: baseline; padding: 0.4em 0; border-bottom: 1px solid var(--line); }
+  .az li[hidden] { display: none; } .what, .size { color: var(--soft); font-size: 0.9em; } .size { margin-left: auto; }
+  section h2 { margin: 1.4em 0 0.2em; }
+</style>
+</head>
+<body>
+<header class="page">
+  <p class="back"><a href="/">Contournado</a></p>
+  <h1>Countries</h1>
+  <p class="tag">Every country and territory, A to Z. Contour lines for %(ready)d can be downloaded now; the others are added as they are finished.</p>
+</header>
+<main>
+  <p><input class="find" type="search" placeholder="Type to find one" aria-label="Find a country" id="find"></p>
+  <nav class="letters" aria-label="Letters">%(letters)s</nav>
+  %(sections)s
+</main>
+<footer><p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="/about/">About</a> · <a href="https://github.com/%(repo)s">GitHub</a></p></footer>
+<script>
+  document.getElementById('find').addEventListener('input', function () {
+    const bare = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(), q = bare(this.value.trim());
+    document.querySelectorAll('.az li').forEach(li => { li.hidden = !li.dataset.q.includes(q); });
+    document.querySelectorAll('main section').forEach(s => { s.hidden = !s.querySelector('li:not([hidden])'); });
+  });
+</script>
+</body>
+</html>
+""" % {"title": E(title), "desc": E(desc), "url": url, "base": BASE, "ld": ld, "style": style, "ready": len(every), "repo": REPO,
+       "letters": "".join('<a href="#%s">%s</a>' % (x, x) for x in sorted(letters)),
+       "sections": "\n  ".join('<section id="%s"><h2>%s</h2><ul class="az">\n    %s\n  </ul></section>' % (
+           x, x, "\n    ".join('<li data-q="%s">%s</li>' % (E(plain(re.sub(r"<[^>]+>", " ", h).split("Not released")[0])), h) for h in letters[x])) for x in sorted(letters))}
 
 
 # ---------- the districts' pages ----------
@@ -481,8 +608,9 @@ def district_page(c, code, d, all_, every, style):
         {"@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/", "name": "Contournado", "inLanguage": "en-US", "publisher": org},
         {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Contournado", "item": BASE + "/"},
-            {"@type": "ListItem", "position": 2, "name": p["short"], "item": "%s/country/%s/" % (BASE, cc)},
-            {"@type": "ListItem", "position": 3, "name": name, "item": url}]},
+            {"@type": "ListItem", "position": 2, "name": "Countries", "item": BASE + "/countries/"},
+            {"@type": "ListItem", "position": 3, "name": p["short"], "item": "%s/country/%s/" % (BASE, cc)},
+            {"@type": "ListItem", "position": 4, "name": name, "item": url}]},
         {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc, "inLanguage": "en-US", "isPartOf": {"@id": BASE + "/#website"},
          "publisher": org, "primaryImageOfPage": {"@type": "ImageObject", "url": img, "width": 1200, "height": 630, "caption": alt}, "dateModified": made,
          "breadcrumb": {"@id": url + "#breadcrumb"}, "mainEntity": {"@id": url + "#dataset"}},
@@ -539,7 +667,7 @@ def district_page(c, code, d, all_, every, style):
 </head>
 <body>
 """ % head + """<header class="page">
-  <p class="back"><a href="../../../">Contournado</a> › <a href="../">%(country)s</a></p>
+  <p class="back"><a href="../../../">Contournado</a> › <a href="/countries/">Countries</a> › <a href="../">%(country)s</a></p>
   <h1>%(name)s</h1>
   <p class="tag">Contour lines, elevation, and facts. Free to download, %(total)s in all.</p>
   <a class="btn" href="#download">Download</a>
@@ -685,7 +813,6 @@ def main():
     text = open(front, encoding="utf-8").read()
     style = re.search(r"<style>(.*?)</style>", text, re.S).group(1)
     style = re.sub(r"  \.faq [^\n]*\n", "", style)  # the front page's question-and-answer styles, not used on country pages
-    cards = []
     every = countries()
     all_ = {c["prefix"]: districts(c) for c in every}
     for c in every:
@@ -699,12 +826,12 @@ def main():
                 fh.write(district_page(c, code, x, all_, every, style))
         with open(os.path.join(ROOT, "country", c["prefix"], "README.md"), "w", encoding="utf-8") as fh:
             fh.write(readme(c))
-        n, total, made = summary(c)
-        cards.append('<a class="card" href="country/%s/"><h3>%s</h3><p>%s · %s · updated %s</p></a>'
-                     % (E(c["prefix"]), E(c["name"]), E(count(n, c)), size(total), E(made)))
-    block = ('<!-- countries -->\n  <h2 id="download">Download</h2>\n  <p>Choose a country, then its administrative district. '
-             'Programs can read the same from the catalog, <a href="https://github.com/%s/releases/download/catalog/countries.json">countries.json</a>, '
-             'and each country\'s own list.</p>\n  <div class="cards">\n    %s\n  </div>\n  <!-- /countries -->' % (REPO, "\n    ".join(cards)))
+    os.makedirs(os.path.join(SITE, "countries"), exist_ok=True)
+    with open(os.path.join(SITE, "countries", "index.html"), "w", encoding="utf-8") as fh:
+        fh.write(countries_page(every, all_, style))
+    block = ('<!-- countries -->\n  <h2 id="download">Download</h2>\n  <p>Contour lines for %d countries can be downloaded now, one administrative district at a time, '
+             'and more are added as they are finished.</p>\n  <p><a class="btn" href="/countries/">Choose a country</a></p>\n  <p>Programs can read the same from the catalog, '
+             '<a href="https://github.com/%s/releases/download/catalog/countries.json">countries.json</a>, and each country\'s own list.</p>\n  <!-- /countries -->' % (len(every), REPO))
     if "<!-- countries -->" in text:
         text = re.sub(r"<!-- countries -->.*?<!-- /countries -->", lambda m: block, text, flags=re.S)
     else:
@@ -714,7 +841,7 @@ def main():
         fh.write(text)
     with open(os.path.join(ROOT, "country", "README.md"), "w", encoding="utf-8") as fh:
         fh.write(index_readme(every))
-    print("site: %d countries, %d pages in the sitemap" % (len(cards), sitemap()))
+    print("site: %d countries, %d pages in the sitemap" % (len(every), sitemap()))
 
 
 if __name__ == "__main__":
