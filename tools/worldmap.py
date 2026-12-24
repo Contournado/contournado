@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""tools/worldmap.json: the shapes of the world map on the front page, one for each country folder. Run inside the
+"""tools/worldmap.json: the shapes of the flat world map on the front page, one for each country folder, and
+site/img/globe.json: the same for the globe. Run inside the
 contournado-tools image, after a country folder is added:
 
     worldmap.py
@@ -75,6 +76,34 @@ def path(g):
     return "".join(out), big
 
 
+def rings(g):
+    """The outline for the globe, in hundredths of a degree, each point as the step from the one before: finer where the
+    country is small. The outer rings go clockwise, as d3-geo has them."""
+    parts = [g.GetGeometryRef(i) for i in range(g.GetGeometryCount())]
+    span = lambda p: (lambda e: max(e[1] - e[0], e[3] - e[2]))(p.GetEnvelope())
+    big = max(map(span, parts))
+    g = W.polygons(g.SimplifyPreserveTopology(max(0.004, min(0.1, big / 60))))
+    out = []
+    for i in range(g.GetGeometryCount()):
+        p = g.GetGeometryRef(i)
+        if span(p) < min(0.25, big / 12):
+            continue
+        shape = []
+        for k in range(p.GetGeometryCount()):
+            q = [(round(a[0] * 100), round(a[1] * 100)) for a in p.GetGeometryRef(k).GetPoints()][:-1]
+            area = sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(q, q[1:] + q[:1]))
+            if (area > 0) == (k == 0):
+                q.reverse()
+            q = [a for a in q if a[1] > -8900]        # Antarctica's outline goes by way of the pole, on a flat map
+            q = [a for a, b in zip(q, q[-1:] + q) if a != b]
+            if len(q) > 2:
+                shape.append(" ".join("%d %d" % (a[0] - b[0], a[1] - b[1]) for a, b in zip(q, [(0, 0)] + q)).replace(" -", "-"))
+        if shape:
+            out.append(shape)
+    e = max(parts, key=lambda p: p.GetArea()).GetEnvelope()
+    return {"s": out, "at": [round((e[0] + e[1]) / 2, 2), round((e[2] + e[3]) / 2, 2)], "wide": round(big, 2)}
+
+
 def main():
     lands, unknown = {}, []
     for p, g in W.layer("/vsizip/" + os.path.join(W.NE, "ne_10m_admin_0_map_units.zip")):
@@ -88,11 +117,12 @@ def main():
         cc = next((c for c, d in W.DISPUTED.items() if d[0] == p.get("BRK_NAME") and c in LAST), None)
         if cc:
             lands.setdefault(cc, []).append(W.polygons(g if g.IsValid() else g.MakeValid()))
-    out, rough = {}, {}
+    out, rough, globe = {}, {}, {}
     for cc in sorted(lands, key=lambda c: (c in LAST, c)):
         g = shifted(W.union(lands[cc]))
         rough[cc] = W.polygons(g.SimplifyPreserveTopology(0.12))
         d, big = path(rough[cc])
+        globe[cc] = rings(g)
         out[cc] = {"d": d}
         if big[0] < 15:                               # too small to click: a dot as well
             xs, ys = [p[0] for p in big[1]], [p[1] for p in big[1]]
@@ -128,6 +158,8 @@ def main():
     edge = [xy(MIDDLE - 180, v) for v in range(-90, 91, 5)] + [xy(MIDDLE + 180, v) for v in range(90, -91, -5)]
     with open(os.path.join(W.ROOT, "tools", "worldmap.json"), "w") as fh:
         json.dump({"size": [WIDE, HIGH], "edge": "M" + "L".join("%d %d" % (round(x), round(y)) for x, y in edge) + "z", "lands": out}, fh, separators=(",", ":"))
+    with open(os.path.join(W.ROOT, "site", "img", "globe.json"), "w") as fh:
+        json.dump(globe, fh, separators=(",", ":"))
     have = {c for c in os.listdir(W.COUNTRY) if os.path.isdir(os.path.join(W.COUNTRY, c))}
     print(len(out), "lands,", sum(len(v["d"]) for v in out.values()), "characters,", sum("dot" in v for v in out.values()), "dots; without a shape:", sorted(have - set(out)), "unplaced:", unknown)
 

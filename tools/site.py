@@ -280,16 +280,20 @@ def world_map(every):
             to, say, more = "/country/%s/" % cc, "%s: %s, %s" % (name, count(n, done[cc]), size(total)), ' class="c%d"' % x["c"]
         else:
             to, say, more = "/countries/#%s" % cc, "%s: not released yet" % name, ' class="h%d" tabindex="-1"' % x["c"]
-        shapes.append('<a href="%s"%s aria-label="%s"><title>%s</title>%s%s</a>' % (
-            to, more, E(say), E(say), '<path d="%s"/>' % x["d"] if x["d"] else "", '<circle cx="%d" cy="%d" r="6"/>' % tuple(x["dot"]) if "dot" in x else ""))
+        shapes.append('<a data-cc="%s" href="%s"%s aria-label="%s"><title>%s</title>%s%s</a>' % (
+            cc, to, more, E(say), E(say), '<path d="%s"/>' % x["d"] if x["d"] else "", '<circle cx="%d" cy="%d" r="6"/>' % tuple(x["dot"]) if "dot" in x else ""))
     return """<!-- map -->
   <section class="world" aria-label="Map of the world">
+    <div class="maps"><button type="button" data-map="globe" aria-pressed="true">Globe</button><button type="button" data-map="flat" aria-pressed="false">Flat map</button></div>
+    <script>(function (w) { let k = null; try { k = localStorage.getItem('map'); } catch (e) { } w.classList.add('js'); if (k !== 'flat') w.classList.add('round'); else w.querySelectorAll('[data-map]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.map === k))); })(document.querySelector('.world'));</script>
+    <div class="ball"><canvas id="globe" tabindex="0" role="img" aria-label="A globe of the countries. Drag it, or use the arrow keys, to turn it. The flat map and the Countries page have the same links."></canvas>
+      <div class="turn"><button type="button" data-globe="in" aria-label="Zoom in">+</button><button type="button" data-globe="out" aria-label="Zoom out">−</button><button type="button" data-globe="up" aria-label="Turn north up" title="North up">N</button></div></div>
     <div class="slide"><svg viewBox="-4 -4 %d %d" role="group" aria-label="Choose a country on the map">
     <defs>%s</defs>
     <path class="sea" d="%s"/>
     %s
     </svg></div>
-    <p id="where">Choose a country. The solid ones can be downloaded now; the shaded ones are not ready yet.</p>
+    <p id="where">Click on the map to go to that country. Shaded means it is in progress and on track to be completed.</p>
   </section>
   <!-- /map -->""" % (w["size"][0] + 8, w["size"][1] + 8, "".join(
         '<pattern id="h%d" class="c%d" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7"/><path d="M0 0V7"/></pattern>' % (i, i)

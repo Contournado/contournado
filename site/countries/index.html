@@ -51,6 +51,8 @@
   .credit { background: var(--card); border-left: 4px solid var(--brown); padding: 0.8em 1em; border-radius: 0 8px 8px 0; }
   a { color: var(--brown); }
   footer { border-top: 1px solid var(--line); text-align: center; color: var(--soft); font-size: 0.9em; padding: 2em 1em; }
+  .world.round .slide { display: none; } .world.round .ball { display: block; position: relative; }
+  @media (max-width: 40em) { .world .slide svg { width: 52em; } .world .turn { position: static; flex-direction: row; justify-content: center; margin-top: 0.8em; } }
 
   header.page { padding: 2.5em 1.2em 2em; } .back { margin: 0 0 1em; }
   .find { width: 100%; max-width: 24em; padding: 0.55em 0.7em; font: inherit; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); box-sizing: border-box; }
