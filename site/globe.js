@@ -68,7 +68,6 @@
       return { href: a.getAttribute('href'), name: a.getAttribute('aria-label'), done: kind[0] === 'c', tone: +kind[1], pieces: s.s.map(piece), at: vector(...s.at), wide: s.wide, path: null };
     });
     const line = (f, from, to) => { const o = []; for (let v = from; v <= to; v += 2) o.push(...f(v)); GRID.push(Float64Array.from(o)); };
-    for (let lon = -180; lon < 180; lon += 10) line(v => vector(lon, v), lon % 90 ? -80 : -90, lon % 90 ? 80 : 90);
     for (let lat = -80; lat <= 80; lat += 10) line(v => vector(v, lat), -180, 180);
     view = facing(-40, 30);
     size();
