@@ -1,0 +1,179 @@
+{
+ "code": "al-07",
+ "name": "Kukës",
+ "wikidata": "Q231896",
+ "capital": [
+  "Kukës"
+ ],
+ "area_km2": 2463.9,
+ "population": 72768,
+ "population_year": "2022",
+ "density_km2": 29.53,
+ "subdivisions": [
+  [
+   "rrethe",
+   [
+    "Has",
+    "Kukës",
+    "Tropojë"
+   ]
+  ]
+ ],
+ "mean_m": 1003.4,
+ "high": {
+  "m": 2596.0,
+  "at": [
+   19.90405,
+   42.40843
+  ],
+  "name": "Maja Grykat e Hapëta"
+ },
+ "low": {
+  "m": 170.0
+ },
+ "km": {
+  "roads": 1945.9,
+  "trails": 553.7,
+  "tracks": 1452.2,
+  "streams": 1598.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 171,
+ "summits": [
+  {
+   "name": "Maja Grykat e Hapëta",
+   "m": 2596.0,
+   "at": [
+    19.90405,
+    42.40843
+   ]
+  },
+  {
+   "name": "Maja Popluqes",
+   "m": 2577.5,
+   "at": [
+    19.80123,
+    42.42909
+   ]
+  },
+  {
+   "name": "Maja Zhaporës",
+   "m": 2552.0,
+   "at": [
+    19.86938,
+    42.39702
+   ]
+  },
+  {
+   "name": "Maja Hekurave",
+   "m": 2547.0,
+   "at": [
+    19.96842,
+    42.38409
+   ]
+  },
+  {
+   "name": "Maja Kollatës",
+   "m": 2540.0,
+   "at": [
+    19.90834,
+    42.48267
+   ]
+  },
+  {
+   "name": "Maja Brijasit",
+   "m": 2517.5,
+   "at": [
+    19.88912,
+    42.40083
+   ]
+  },
+  {
+   "name": "Gusan",
+   "m": 2515.5,
+   "at": [
+    20.12464,
+    42.52733
+   ]
+  },
+  {
+   "name": "Maja Ismet Sali Bruçaj",
+   "m": 2501.5,
+   "at": [
+    19.90422,
+    42.41908
+   ]
+  },
+  {
+   "name": "Maja Gavnit",
+   "m": 2491.0,
+   "at": [
+    19.91658,
+    42.39499
+   ]
+  },
+  {
+   "name": "Rosni Peak",
+   "m": 2483.5,
+   "at": [
+    19.85066,
+    42.4795
+   ]
+  }
+ ],
+ "extent_km": [
+  82.3,
+  68.2
+ ],
+ "bounds": [
+  19.7939,
+  41.817,
+  20.6211,
+  42.5574
+ ],
+ "neighbors": [
+  [
+   "al-09",
+   "Dibër",
+   "al"
+  ],
+  [
+   "al-08",
+   "Lezhë",
+   "al"
+  ],
+  [
+   "al-10",
+   "Shkodër",
+   "al"
+  ],
+  [
+   "xk-gjakova",
+   "District of Gjakova",
+   "xk"
+  ],
+  [
+   "xk-prizren",
+   "District of Prizren",
+   "xk"
+  ],
+  [
+   "me-all",
+   "Montenegro",
+   "me"
+  ],
+  [
+   "mk-all",
+   "North Macedonia",
+   "mk"
+  ]
+ ],
+ "sample": {
+  "name": "Maja Grykat e Hapëta",
+  "at": [
+   19.90405,
+   42.40843
+  ]
+ }
+}

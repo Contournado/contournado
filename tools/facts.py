@@ -5,6 +5,7 @@
     facts.py terrain us-vt ...   highest, lowest, and mean elevation of a part, and its highest places, from the
                                  elevation file of the part (out/<part>/ or its release)
     facts.py area us [vt,nh]     everything together: country/<cc>/facts/<code>.json and site/img/map/<code>.jpg
+    facts.py auto [fr,de]        all three, for every district that is released whole and has no facts yet
 
 "ways" and "terrain" leave their results in work/facts/; "area" needs both, and gets the rest itself:
   Wikidata (CC0)             capital, population, and the names and heights of the highest and lowest points
@@ -50,6 +51,12 @@ def save(path, d, **kw):
     with open(path + ".part-" + os.uname().nodename, "w", encoding="utf-8") as fh:
         json.dump(d, fh, ensure_ascii=False, **kw)
     os.replace(path + ".part-" + os.uname().nodename, path)
+
+
+def no_line():
+    """The parts without a contour line, which are not released (tools/build_all.py)."""
+    p = os.path.join(B.WORK, "empty.txt")
+    return set(open(p).read().split()) if os.path.exists(p) else set()
 
 
 def codes_of(cc, only):
@@ -198,6 +205,9 @@ def terrain(part):
     code = "-".join(part.split("-")[:2])
     name = part + "-elevation.pmtiles"
     path, got = os.path.join(B.OUT, part, name), None
+    kept = cache("elevation", name)                      # left here by tools/ship.py
+    if os.path.exists(kept):
+        path = got = kept
     if not os.path.exists(path):
         path = got = cache("tmp", name)
         subprocess.run(["curl", "-sfL", "--retry", "5", "-A", "map-tools/1.0", "-o", path, RELEASE % (B.country(code)["release"], name)], check=True)
@@ -317,6 +327,8 @@ def match(cc, code, name, geom, wiki):
     near = 0.1 + 0.3 * max(env[1] - env[0], env[3] - env[2])
     o = wiki.get(code.upper())
     if o and (plain(o["name"]) == plain(name) or cc in ("us", "ca")) and (o["at"] is None or inside(o["at"], geom, near)):
+        return o
+    if o and o["at"] and inside(o["at"], geom):      # its code and its place agree: the name is in another language (Tyrol, Tirol)
         return o
     hits = [o for k, o in wiki.items() if k != cc.upper() and plain(name) and plain(o["name"]) == plain(name) and inside(o["at"], geom, near)]
     return hits[0] if len(hits) == 1 else None
@@ -534,6 +546,24 @@ def neighbors(cc, code, geom):
     return sorted(out, key=lambda x: (x[2] != cc, x[1].lower()))
 
 
+def lands_nearby(cc, geom, near):
+    """[(code, name, country, geometry)]: the small countries and territories that lie in the map of a district and do not
+    border it (Saint Pierre and Miquelon, off Newfoundland), the nearest six."""
+    w, e, s, n = geom.GetEnvelope()
+    if e - w > 180:
+        return []
+    dx, dy = 0.06 * (e - w), 0.08 * (n - s)
+    box, have, out = B.box_geom(w - dx, s - dy, e + dx, n + dy), {x[2] for x in near}, []
+    for f in glob.glob(os.path.join(B.COUNTRIES, "*", "country.json")):
+        other = os.path.basename(os.path.dirname(f))
+        if other == cc or other in have or not os.path.exists(os.path.join(B.WORK, "src", other + ".gpkg")):
+            continue
+        for k, name, g in simple(other):
+            if k.endswith("-all") and box.Contains(g) and not geom.Intersects(g):
+                out.append((geom.Distance(g), (k, name, other, g)))
+    return [x for _, x in sorted(out, key=lambda x: (x[0], x[1][0]))[:6]]
+
+
 def square_km(geom):
     t = srs()
     a = osr.SpatialReference()
@@ -551,7 +581,7 @@ PAPER, INK, BROWN = (246, 241, 233), (58, 48, 40), (122, 74, 36)
 
 def draw_map(code, geom, hi, lo, places, imperial, near):
     """site/img/map/<code>.jpg, 1200 x 630: the district's relief with contour lines, places: [(what, name, (lon, lat))],
-    and the names of its neighbors where they lie: [(name, country or None, geometry)]."""
+    and the names of its neighbors where they lie: [(name, country or None, geometry, whether it is a land by itself)]."""
     W, H, SS = 1200, 630, 2
     w, e, s, n = geom.GetEnvelope()
     wrap = e - w > 180                           # across the 180th meridian: the west side of it is drawn on, east of 180
@@ -637,7 +667,7 @@ def draw_map(code, geom, hi, lo, places, imperial, near):
         if l < r:
             frame.AddGeometry(B.box_geom(l, -85, r, 85))
     around = []                                  # the neighbors, each with a mask of where it is, at an eighth of the size
-    for name, country, g in near:
+    for name, country, g, island in near:
         small_mask = Image.new("L", (W * SS // 8, H * SS // 8), 0)
         d = ImageDraw.Draw(small_mask)
         g = g.Intersection(frame)
@@ -646,7 +676,7 @@ def draw_map(code, geom, hi, lo, places, imperial, near):
                 pts = [pixel(p) for p in q.GetGeometryRef(0).GetPoints()]
                 draw.line(pts, fill=(178, 160, 142), width=2 * SS)
                 d.polygon([(x / 8, y / 8) for x, y in pts], fill=1)
-        around.append((name, country, np.asarray(small_mask).astype(np.int32)))
+        around.append((name, country, island, np.asarray(small_mask).astype(np.int32)))
     for r in rings:
         draw.line(r + r[:1], fill=INK, width=3)
     # a dot for each place, its name beside the district, and an arrow from the name to the dot
@@ -674,7 +704,7 @@ def draw_map(code, geom, hi, lo, places, imperial, near):
     # the names of the neighbors, each over its own land
     soft = (128, 108, 90)
     eighth = np.pad(m[::8, ::8].astype(np.int32).cumsum(0).cumsum(1), ((1, 0), (1, 0)))
-    for name, country, mk in sorted(around, key=lambda a: a[2].sum()):
+    for name, country, island, mk in sorted(around, key=lambda a: a[3].sum()):
         if not mk.any():
             continue
         ys, xs = np.nonzero(mk)
@@ -699,7 +729,8 @@ def draw_map(code, geom, hi, lo, places, imperial, near):
                         cost = (1 - share(c, bx, by, a1, b1)) * 4000 * SS + math.hypot((box[0] + box[2]) / 2 - cx, (box[1] + box[3]) / 2 - cy) + (len(text) - 1) * 40 * SS
                         if best is None or cost < best[0]:
                             best = (cost, box, rows, share(c, bx, by, a1, b1))
-        if best and best[3] > 0.15:
+        # a small island's name is beside it
+        if best and (best[3] > 0.15 or island and math.hypot((best[1][0] + best[1][2]) / 2 - cx, (best[1][1] + best[1][3]) / 2 - cy) < 160 * SS):
             _, box, rows, _ = best
             y = box[1]
             for t, f, h in rows:
@@ -841,7 +872,7 @@ def area(cc, only):
         geom, name = B.outline(code)
         pieces = B.pieces(code, geom, name)
         parts = [p for p, _, _ in pieces]
-        empty = load(os.path.join(B.WORK, "empty.json")) or []
+        empty = no_line()
         t = [load(cache("part", p + ".json")) for p in parts if p not in empty]
         osm = load(cache("ways", code + ".json"))
         if not t or None in t:
@@ -926,7 +957,8 @@ def area(cc, only):
             if t["count"] > 1:
                 places.append(("smallest municipality", t["smallest"][1], t["smallest"][2]))
         places.append(("highest point", f["high"].get("name") or "", hi[1:]))
-        draw_map(code, geom, hi[0], lo[0], places, not c.get("interval_m") and cc == "us", [label(*x[:3]) + (x[3],) for x in near])
+        draw_map(code, geom, hi[0], lo[0], places, not c.get("interval_m") and cc == "us", [label(*x[:3]) + (x[3], False) for x in near] +
+                 [(x[1], None, x[3], True) for x in lands_nearby(cc, geom, near)])
         sample(cc, c, code, geom, pieces, f, caps[0] if "capital" in f else None)
         save(os.path.join(B.COUNTRIES, cc, "facts", code + ".json"), f, indent=1)
         B.say("area", code, name)
@@ -952,6 +984,36 @@ def sample(cc, c, code, geom, parts, f, capital):
     f["sample"] = {"name": name, "at": [round(lon, 5), round(lat, 5)]}
 
 
+def auto(only):
+    """For every country, those that are built first first: the parts released since are measured, and the districts that are
+    whole get their facts and their map. One country that fails does not stop the others."""
+    found = []
+    for f in glob.glob(os.path.join(B.ROOT, "country", "*", "released")):
+        c = B.country(os.path.basename(os.path.dirname(f)))
+        if not only or c["prefix"] in only:
+            found.append((c.get("rank", 9999), c["name"], c["prefix"], {os.path.basename(x)[:-5] for x in glob.glob(f + "/*.json")}))
+    bad = 0
+    for _, _, cc, have in sorted(found):
+        try:
+            ready, empty = [], no_line()
+            for code in codes_of(cc, None):
+                if os.path.exists(os.path.join(B.ROOT, "country", cc, "facts", code + ".json")) or not any(p == code or p.startswith(code + "-") for p in have):
+                    continue
+                parts = [p for p, _, _ in B.pieces(code, *B.outline(code))]
+                for p in parts:
+                    if p in have:
+                        terrain(p)
+                if all(p in have or p in empty for p in parts):
+                    ready.append(code.split("-", 1)[1])
+            if ready:
+                ways(cc, ready)
+                area(cc, ready)
+        except (Exception, SystemExit) as e:
+            B.say("  FAILED:", cc, type(e).__name__, str(e)[:300])
+            bad += 1
+    return bad
+
+
 def main():
     what, a = sys.argv[1], sys.argv[2:]
     only = set(a[1].split(",")) if len(a) > 1 and what != "terrain" else None
@@ -962,6 +1024,8 @@ def main():
             terrain(p)
     elif what == "area":
         area(a[0], only)
+    elif what == "auto":
+        sys.exit(1 if auto(set(a[0].split(",")) if a else None) else 0)
     else:
         raise SystemExit(__doc__)
 

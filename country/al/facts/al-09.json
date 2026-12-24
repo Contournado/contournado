@@ -1,0 +1,174 @@
+{
+ "code": "al-09",
+ "name": "Dibër",
+ "wikidata": "Q192123",
+ "capital": [
+  "Peshkopi"
+ ],
+ "area_km2": 2533.6,
+ "population": 61619,
+ "population_year": "",
+ "density_km2": 24.32,
+ "subdivisions": [
+  [
+   "rrethe",
+   [
+    "Bulqizë",
+    "Dibër",
+    "Mat"
+   ]
+  ]
+ ],
+ "mean_m": 986.5,
+ "high": {
+  "m": 2727.0,
+  "at": [
+   20.54709,
+   41.7898
+  ],
+  "name": "Mount Korab"
+ },
+ "low": {
+  "m": 29.5
+ },
+ "km": {
+  "roads": 2506.5,
+  "trails": 398.1,
+  "tracks": 1126.6,
+  "streams": 1125.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 29,
+ "summits": [
+  {
+   "name": "Mount Korab",
+   "m": 2727.0,
+   "at": [
+    20.54709,
+    41.7898
+   ]
+  },
+  {
+   "name": null,
+   "m": 2656.5,
+   "at": [
+    20.53164,
+    41.77713
+   ]
+  },
+  {
+   "name": null,
+   "m": 2582.0,
+   "at": [
+    20.53027,
+    41.76356
+   ]
+  },
+  {
+   "name": "Crna Cuka",
+   "m": 2557.5,
+   "at": [
+    20.57353,
+    41.79838
+   ]
+  },
+  {
+   "name": "Maja Trashe",
+   "m": 2513.5,
+   "at": [
+    20.56666,
+    41.78878
+   ]
+  },
+  {
+   "name": "Crn Kamen",
+   "m": 2405.0,
+   "at": [
+    20.51448,
+    41.72731
+   ]
+  },
+  {
+   "name": "Velivar",
+   "m": 2365.0,
+   "at": [
+    20.52512,
+    41.63732
+   ]
+  },
+  {
+   "name": "Maja Grames",
+   "m": 2335.0,
+   "at": [
+    20.49388,
+    41.7309
+   ]
+  },
+  {
+   "name": "Golem Krchin",
+   "m": 2329.5,
+   "at": [
+    20.5531,
+    41.59753
+   ]
+  },
+  {
+   "name": "Mali i Dejës",
+   "m": 2240.0,
+   "at": [
+    20.16566,
+    41.69759
+   ]
+  }
+ ],
+ "extent_km": [
+  61.6,
+  66.8
+ ],
+ "bounds": [
+  19.7727,
+  41.3351,
+  20.5747,
+  41.8893
+ ],
+ "neighbors": [
+  [
+   "al-02",
+   "Durrës",
+   "al"
+  ],
+  [
+   "al-03",
+   "Elbasan",
+   "al"
+  ],
+  [
+   "al-07",
+   "Kukës",
+   "al"
+  ],
+  [
+   "al-08",
+   "Lezhë",
+   "al"
+  ],
+  [
+   "al-11",
+   "Tiranë",
+   "al"
+  ],
+  [
+   "mk-all",
+   "North Macedonia",
+   "mk"
+  ]
+ ],
+ "sample": {
+  "name": "Mali i Dejës",
+  "at": [
+   20.16566,
+   41.69759
+  ]
+ }
+}

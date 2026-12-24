@@ -113,6 +113,7 @@ struct Add : osmium::handler::Handler {
         if (n.tags().empty()) return;
         if (n.tags().has_tag("natural", "peak") || n.tags().has_tag("natural", "volcano")) {
             const char* name = n.tags()["name:en"];
+            if (!name) name = n.tags()["int_name"];
             if (!name) name = n.tags()["name"];
             const uint16_t d = grid.at(n.location().lon(), n.location().lat());
             if (!name || !d) return;

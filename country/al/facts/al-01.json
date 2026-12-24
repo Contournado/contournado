@@ -1,0 +1,164 @@
+{
+ "code": "al-01",
+ "name": "Berat",
+ "wikidata": "Q189296",
+ "capital": [
+  "Berat"
+ ],
+ "area_km2": 1817.0,
+ "population": 115050,
+ "population_year": "2022",
+ "density_km2": 63.32,
+ "subdivisions": [
+  [
+   "rrethe",
+   [
+    "Berat",
+    "Kuçovë",
+    "Skrapar"
+   ]
+  ]
+ ],
+ "mean_m": 644.9,
+ "high": {
+  "m": 2398.5,
+  "at": [
+   20.14524,
+   40.70986
+  ],
+  "name": "Maja e Partizanit"
+ },
+ "low": {
+  "m": 12.5
+ },
+ "km": {
+  "roads": 1976.8,
+  "trails": 292.4,
+  "tracks": 924.4,
+  "streams": 850.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 77,
+ "summits": [
+  {
+   "name": "Maja e Partizanit",
+   "m": 2398.5,
+   "at": [
+    20.14524,
+    40.70986
+   ]
+  },
+  {
+   "name": "Mount Tomorr",
+   "m": 2387.0,
+   "at": [
+    20.16257,
+    40.63629
+   ]
+  },
+  {
+   "name": "Maja e Ostrovicë",
+   "m": 2358.0,
+   "at": [
+    20.44066,
+    40.55939
+   ]
+  },
+  {
+   "name": "Maja Faqekuqit",
+   "m": 2339.5,
+   "at": [
+    20.42573,
+    40.53252
+   ]
+  },
+  {
+   "name": null,
+   "m": 2275.5,
+   "at": [
+    20.15193,
+    40.68642
+   ]
+  },
+  {
+   "name": null,
+   "m": 2203.0,
+   "at": [
+    20.44702,
+    40.5723
+   ]
+  },
+  {
+   "name": null,
+   "m": 2166.0,
+   "at": [
+    20.24394,
+    40.58638
+   ]
+  },
+  {
+   "name": "Maja e Kulmakut",
+   "m": 2159.5,
+   "at": [
+    20.25098,
+    40.57648
+   ]
+  },
+  {
+   "name": null,
+   "m": 2151.0,
+   "at": [
+    20.40273,
+    40.52913
+   ]
+  },
+  {
+   "name": null,
+   "m": 2106.5,
+   "at": [
+    20.25304,
+    40.5972
+   ]
+  }
+ ],
+ "extent_km": [
+  55.2,
+  62.5
+ ],
+ "bounds": [
+  19.7262,
+  40.3774,
+  20.4657,
+  40.8743
+ ],
+ "neighbors": [
+  [
+   "al-03",
+   "Elbasan",
+   "al"
+  ],
+  [
+   "al-04",
+   "Fier",
+   "al"
+  ],
+  [
+   "al-05",
+   "Gjirokastër",
+   "al"
+  ],
+  [
+   "al-06",
+   "Korçë",
+   "al"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Tomorr",
+  "at": [
+   20.16257,
+   40.63629
+  ]
+ }
+}

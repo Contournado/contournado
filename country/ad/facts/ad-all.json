@@ -1,0 +1,145 @@
+{
+ "code": "ad-all",
+ "name": "Andorra",
+ "wikidata": "Q228",
+ "capital": [
+  "Andorra la Vella"
+ ],
+ "area_km2": 470.2,
+ "population": 89752,
+ "population_year": "2026",
+ "density_km2": 190.88,
+ "mean_m": 2047.5,
+ "high": {
+  "m": 2942.0,
+  "at": [
+   1.44359,
+   42.59182
+  ],
+  "name": "Coma Pedrosa",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 867.5
+ },
+ "km": {
+  "roads": 424.4,
+  "trails": 1043.7,
+  "tracks": 296.6,
+  "streams": 459.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 150,
+ "summits": [
+  {
+   "name": "Coma Pedrosa",
+   "m": 2942.0,
+   "at": [
+    1.44359,
+    42.59182
+   ]
+  },
+  {
+   "name": "Pic de la Serrera / Pic de Serrère",
+   "m": 2910.0,
+   "at": [
+    1.60254,
+    42.62556
+   ]
+  },
+  {
+   "name": "Pic de l'Estanyó",
+   "m": 2910.0,
+   "at": [
+    1.59259,
+    42.60875
+   ]
+  },
+  {
+   "name": "Tossa Plana de Lles",
+   "m": 2904.0,
+   "at": [
+    1.65679,
+    42.4681
+   ]
+  },
+  {
+   "name": "Pic de la Font Blanca / Pic du Port",
+   "m": 2901.0,
+   "at": [
+    1.5344,
+    42.64967
+   ]
+  },
+  {
+   "name": "Pic de Sanfons",
+   "m": 2887.0,
+   "at": [
+    1.42779,
+    42.58752
+   ]
+  },
+  {
+   "name": "Alt del Griu",
+   "m": 2874.5,
+   "at": [
+    1.65112,
+    42.52518
+   ]
+  },
+  {
+   "name": "Pic de Tristagne / Pic de Tristaina",
+   "m": 2874.0,
+   "at": [
+    1.49371,
+    42.65346
+   ]
+  },
+  {
+   "name": "Pessons",
+   "m": 2861.0,
+   "at": [
+    1.66469,
+    42.5081
+   ]
+  },
+  {
+   "name": "Pic de la Cabaneta",
+   "m": 2856.0,
+   "at": [
+    1.60735,
+    42.61343
+   ]
+  }
+ ],
+ "extent_km": [
+  25.1,
+  30.7
+ ],
+ "bounds": [
+  1.4123,
+  42.4297,
+  1.7867,
+  42.6552
+ ],
+ "neighbors": [
+  [
+   "es-catalunacatalunya",
+   "Cataluña/Catalunya",
+   "es"
+  ],
+  [
+   "fr-occ",
+   "Occitanie",
+   "fr"
+  ]
+ ],
+ "sample": {
+  "name": "Coma Pedrosa",
+  "at": [
+   1.44359,
+   42.59182
+  ]
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "code": "al-05",
+ "name": "Gjirokastër",
+ "wikidata": "Q193454",
+ "capital": [
+  "Gjirokastër"
+ ],
+ "area_km2": 2972.8,
+ "population": 55278,
+ "population_year": "2022",
+ "density_km2": 18.59,
+ "subdivisions": [
+  [
+   "rrethe",
+   [
+    "Gjirokastër",
+    "Përmet",
+    "Tepelenë"
+   ]
+  ]
+ ],
+ "mean_m": 775.4,
+ "high": {
+  "m": 2475.0,
+  "at": [
+   20.43242,
+   40.12409
+  ],
+  "name": "Maja e Drites"
+ },
+ "low": {
+  "m": 64.5
+ },
+ "km": {
+  "roads": 1985.8,
+  "trails": 979.6,
+  "tracks": 1141.0,
+  "streams": 1295.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 284,
+ "summits": [
+  {
+   "name": "Maja e Drites",
+   "m": 2475.0,
+   "at": [
+    20.43242,
+    40.12409
+   ]
+  },
+  {
+   "name": "Maja Stenas",
+   "m": 2363.0,
+   "at": [
+    20.45096,
+    40.0977
+   ]
+  },
+  {
+   "name": "Maja Gatakut",
+   "m": 2264.5,
+   "at": [
+    20.38831,
+    40.14351
+   ]
+  },
+  {
+   "name": "Μερόπη ΙΙ",
+   "m": 2189.5,
+   "at": [
+    20.46504,
+    40.07419
+   ]
+  },
+  {
+   "name": null,
+   "m": 2184.0,
+   "at": [
+    20.47311,
+    40.06749
+   ]
+  },
+  {
+   "name": null,
+   "m": 2145.0,
+   "at": [
+    20.36136,
+    40.16004
+   ]
+  },
+  {
+   "name": "Maja e Lalucit",
+   "m": 2143.5,
+   "at": [
+    20.25064,
+    40.13262
+   ]
+  },
+  {
+   "name": "Maja Poliçanit",
+   "m": 2132.0,
+   "at": [
+    20.34951,
+    40.17251
+   ]
+  },
+  {
+   "name": "Maja Këndrevcës",
+   "m": 2119.0,
+   "at": [
+    19.85015,
+    40.28652
+   ]
+  },
+  {
+   "name": "Maja Zgurës",
+   "m": 2079.0,
+   "at": [
+    20.22283,
+    40.14928
+   ]
+  }
+ ],
+ "extent_km": [
+  83.4,
+  75.3
+ ],
+ "bounds": [
+  19.7451,
+  39.7849,
+  20.6298,
+  40.5348
+ ],
+ "neighbors": [
+  [
+   "al-01",
+   "Berat",
+   "al"
+  ],
+  [
+   "al-04",
+   "Fier",
+   "al"
+  ],
+  [
+   "al-06",
+   "Korçë",
+   "al"
+  ],
+  [
+   "al-12",
+   "Vlorë",
+   "al"
+  ],
+  [
+   "gr-em",
+   "Epirus-Western Macedonia",
+   "gr"
+  ]
+ ],
+ "sample": {
+  "name": "Maja e Drites",
+  "at": [
+   20.43242,
+   40.12409
+  ]
+ }
+}

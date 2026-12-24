@@ -1,0 +1,159 @@
+{
+ "code": "al-10",
+ "name": "Shkodër",
+ "wikidata": "Q193438",
+ "capital": [
+  "Shkodër"
+ ],
+ "area_km2": 3443.5,
+ "population": 193009,
+ "population_year": "2022",
+ "density_km2": 56.05,
+ "subdivisions": [
+  [
+   "rrethe",
+   [
+    "Malësi e Madhe",
+    "Pukë",
+    "Shkodër"
+   ]
+  ]
+ ],
+ "mean_m": 710.5,
+ "high": {
+  "m": 2674.0,
+  "at": [
+   19.81187,
+   42.44226
+  ],
+  "name": "Maja e Jezercës"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 2966.3,
+  "trails": 1297.3,
+  "tracks": 2312.5,
+  "streams": 2131.8,
+  "rail": 55.7
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 600,
+ "summits": [
+  {
+   "name": "Maja e Jezercës",
+   "m": 2674.0,
+   "at": [
+    19.81187,
+    42.44226
+   ]
+  },
+  {
+   "name": "Maja e Radohimës",
+   "m": 2559.0,
+   "at": [
+    19.72552,
+    42.42669
+   ]
+  },
+  {
+   "name": null,
+   "m": 2543.0,
+   "at": [
+    19.80071,
+    42.42973
+   ]
+  },
+  {
+   "name": "Maja e Madhe",
+   "m": 2542.0,
+   "at": [
+    19.73685,
+    42.47253
+   ]
+  },
+  {
+   "name": "Maja Thatë",
+   "m": 2495.5,
+   "at": [
+    19.70407,
+    42.42098
+   ]
+  },
+  {
+   "name": "Maja Rriskullit",
+   "m": 2481.0,
+   "at": [
+    19.72741,
+    42.44404
+   ]
+  },
+  {
+   "name": "Maja Livadhit",
+   "m": 2468.0,
+   "at": [
+    19.6905,
+    42.42428
+   ]
+  },
+  {
+   "name": "Maja e Bojës",
+   "m": 2442.5,
+   "at": [
+    19.79899,
+    42.46557
+   ]
+  },
+  {
+   "name": "Maja Shkurt",
+   "m": 2429.5,
+   "at": [
+    19.76037,
+    42.47988
+   ]
+  },
+  {
+   "name": "Maja e Boshit",
+   "m": 2387.5,
+   "at": [
+    19.82732,
+    42.38498
+   ]
+  }
+ ],
+ "extent_km": [
+  92.0,
+  73.8
+ ],
+ "bounds": [
+  19.3426,
+  41.8347,
+  20.2383,
+  42.6619
+ ],
+ "neighbors": [
+  [
+   "al-07",
+   "Kukës",
+   "al"
+  ],
+  [
+   "al-08",
+   "Lezhë",
+   "al"
+  ],
+  [
+   "me-all",
+   "Montenegro",
+   "me"
+  ]
+ ],
+ "sample": {
+  "name": "Maja e Radohimës",
+  "at": [
+   19.72552,
+   42.42669
+  ]
+ }
+}

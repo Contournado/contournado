@@ -235,7 +235,7 @@ def page(c, style, every, mine):
 """ % {"name": E(c["name"]), "areas": E(c.get("areas", "areas")), "one": "area", "count": E(count(n, c)), "total": size(total), "made": E(made),
        "style": style, "repo": REPO, "tag": E(tag), "list": E(link(tag, c["prefix"] + ".json")), "cc": E(c["prefix"]),
        "rows": "\n    ".join(rows), "title": E(title), "desc": E(desc), "url": url, "og": og, "alt": E(alt), "ld": ld, "also": also,
-       "status": E(STATUS[c["prefix"]][0].upper() + STATUS[c["prefix"]][1:] + ". ") if c["prefix"] in STATUS else "",
+       "status": status(c["prefix"]),
        "spacing": "The lines are every %d meters, with every %d meters marked, and each line has its height in meters and in feet. " % (c["interval_m"], 5 * c["interval_m"]) if c.get("interval_m") else ""}
 
 
@@ -316,7 +316,7 @@ def countries_page(every, all_, style):
             items.append((plain(name), '%s%s<span class="size">Not released yet</span>' % (E(name), note), cc))
     for name, cc in WITHIN.items():
         own = next((d for d in all_.get(cc, {}).values() if plain(d["facts"]["name"]) == plain(name)), None)
-        to = "/country/%s/" % cc + (own["slug"] + "/" if own else "")
+        to = "/country/%s/" % cc + (own["slug"] + "/" if own and own["slug"] else "")
         see = '<a href="%s">%s</a>' % (to, E(names[cc])) if cc in done else E(names[cc])
         items.append((plain(name), '%s<span class="size">See %s</span>' % ('<a href="%s">%s</a>' % (to, E(name)) if own else E(name), see), ""))
     letters = {}
@@ -408,12 +408,18 @@ def slug(name):
     return re.sub(r"[^a-z0-9]+", "-", re.sub(r"['\u2019]", "", s).lower()).strip("-")
 
 
+def status(cc):
+    return E(STATUS[cc][0].upper() + STATUS[cc][1:] + ". ") if cc in STATUS else ""
+
+
+def alone(c):
+    """A country that is one area: what a district has on a page of its own is on the country's page."""
+    return c.get("areas") == "area"
+
+
 def districts(c):
     """{code: {"facts", "slug", "rows"}}: the districts of a country that are released whole and have their statistics."""
-    out = {}
-    if c.get("areas") == "area":
-        return out
-    parts = {}
+    out, parts = {}, {}
     for r in c["rows"]:
         parts.setdefault((r.get("part_of") or {}).get("code") or r["code"], []).append(r)
     for code, rows in parts.items():
@@ -423,7 +429,7 @@ def districts(c):
     names = [slug(d["facts"]["name"]) for d in out.values()]
     for code, d in out.items():
         s = slug(d["facts"]["name"])
-        d["slug"] = s if s and names.count(s) == 1 else code
+        d["slug"] = "" if alone(c) else s if s and names.count(s) == 1 else code
     return out
 
 
@@ -513,10 +519,10 @@ def borders(f, cc, all_):
         if other == cc:
             home.append(label)
         else:
-            v = abroad.setdefault(E(country_name(other)), [])
+            v = abroad.setdefault('<a href="/country/%s/">%s</a>' % (E(other), E(country_name(other))) if other in all_ else E(country_name(other)), [])
             if not code.endswith("-all"):
                 v.append(label)
-    return home, sorted(abroad.items())
+    return home, sorted(abroad.items(), key=lambda x: re.sub(r"<[^>]*>", "", x[0]))
 
 
 def fact_rows(f, c, all_):
@@ -533,7 +539,8 @@ def fact_rows(f, c, all_):
         "outline" if c["prefix"] == "us" else "subs")
     home, abroad = borders(f, c["prefix"], all_)
     ref_borders = ["outline"] + (["geob"] if "geob" in number else [])
-    add("Borders within " + ("the " if PLACES.get(c["prefix"], {}).get("the") else "") + E(place(c)["short"]), words(home) if home else "None", "outline")
+    if not alone(c):
+        add("Borders within " + ("the " if PLACES.get(c["prefix"], {}).get("the") else "") + E(place(c)["short"]), words(home) if home else "None", "outline")
     add("Borders with other countries", "; ".join("%s (%s)" % (k, words(v)) if v else k for k, v in abroad) if abroad else "None", *ref_borders)
     office = "people" if "people" in number else "wikidata"
     add("Municipalities", num(t["count"]) if t and not t.get("partly") else "", office)
@@ -569,7 +576,8 @@ def district_page(c, code, d, all_, every, style):
     f, rows, tag, cc = d["facts"], d["rows"], c["release"], c["prefix"]
     p = place(c)
     name = f["name"]
-    url = "%s/country/%s/%s/" % (BASE, cc, d["slug"])
+    one = alone(c)
+    url = "%s/country/%s/%s" % (BASE, cc, "" if one else d["slug"] + "/")
     made = max(r.get("made", "") for r in rows)
     total = sum(x.get("bytes", 0) for r in rows for x in r.get("files", []))
     imperial = not c.get("interval_m") and cc == "us"
@@ -578,8 +586,8 @@ def district_page(c, code, d, all_, every, style):
     if len(title) < 48:
         title = "%s contour lines, elevation, and facts: free download" % name
     hi = f["high"]
-    desc = "Free contour lines for %s, %s: vector tiles, GeoPackage, and elevation, %s. Highest point: %s%s. Area, roads, trails, and peaks." % (
-        name, p["short"], size(total), hi["name"] + ", " if hi.get("name") else "", ft(hi["m"]))
+    desc = "Free contour lines for %s: vector tiles, GeoPackage, and elevation, %s. Highest point: %s%s. Area, roads, trails, and peaks." % (
+        name if one else name + ", " + p["short"], size(total), hi["name"] + ", " if hi.get("name") else "", ft(hi["m"]))
     img = "%s/img/map/%s.jpg" % (BASE, code)
     shown = ["the capital, " + f["capital"][0]] if f.get("capital") else []
     if f.get("towns"):
@@ -587,17 +595,16 @@ def district_page(c, code, d, all_, every, style):
     shown.append("the highest point" + (", " + hi["name"] if hi.get("name") else ""))
     alt = "Relief map of %s with contour lines, showing %s." % (name, "; ".join(shown[:-1]) + ("; and " if len(shown) > 1 else "") + shown[-1])
     # prose, so that the page can be read and not only looked things up in
-    say = ["%s is %s of %s" % (E(name), ("a " if p["by"][0] not in "aeiou" else "an ") + p["by"] if " or " not in p["by"] else "part", E(p["of"]))]
-    say[0] += "."
+    say = [] if one else ["%s is %s of %s." % (E(name), ("a " if p["by"][0] not in "aeiou" else "an ") + p["by"] if " or " not in p["by"] else "part", E(p["of"]))]
     home, abroad = borders(f, cc, all_)
     if home or abroad:
         out = words(["%s (%s)" % (k, words(v)) if v else k for k, v in abroad]) if abroad else ""
-        text = "It borders " + (words(home) + (", and also " if out else "") if home else "") + out
+        text = ("%s borders " % E(name) if one else "It borders ") + (words(home) + (", and also " if out else "") if home else "") + out
         say.append(text + ".")
     if hi.get("name"):
-        say.append("Its land rises from %s%s to %s at %s." % (height(f["low"]["m"]), " at " + E(f["low"]["name"]) if f["low"].get("name") else "", height(hi["m"]), E(hi["name"])))
+        say.append("%s land rises from %s%s to %s at %s." % ("Its" if say else "The", height(f["low"]["m"]), " at " + E(f["low"]["name"]) if f["low"].get("name") else "", height(hi["m"]), E(hi["name"])))
     else:
-        say.append("Its land rises from %s to %s." % (height(f["low"]["m"]), height(hi["m"])))
+        say.append("%s land rises from %s to %s." % ("Its" if say else "The", height(f["low"]["m"]), height(hi["m"])))
     if c.get("interval_m"):
         say.append("The contour lines here are every %d meters, with every %d meters marked, and carry their heights in meters and in feet." % (c["interval_m"], 5 * c["interval_m"]))
     else:
@@ -616,7 +623,7 @@ def district_page(c, code, d, all_, every, style):
     <tr><th></th><th>Name</th><th>Height above sea level</th><th>Coordinates</th></tr>
     %s
   </table></div>
-  <p class="note">Each is at least 1 kilometer (0.6 mile) from any higher ground in %s. Heights are measured from the elevation data, so they can differ a little from surveyed ones, and a mine's heap or a landfill can be among them.%s Names: OpenStreetMap%s and %s.%s</p>""" % (
+  <p class="note">Each is at least 1 kilometer (0.6 mile) from any higher ground in %s. Heights are measured from the elevation data, so they can differ from surveyed ones, most on sharp summits, and a mine's heap or a landfill can be among them.%s Names: OpenStreetMap%s and %s.%s</p>""" % (
             "%d points" % n if n > 1 else "point",
             "\n    ".join("<tr><td>%d</td><td>%s</td><td>%s</td><td>%s</td></tr>" % (i, E(x["name"]) if x.get("name") else '<span class="none">No name documented</span>',
                                                                                   two(num(x["m"] / FT) + " ft", num(x["m"]) + " m"), place_link(x["at"])) for i, x in enumerate(f["summits"], 1)),
@@ -632,7 +639,7 @@ def district_page(c, code, d, all_, every, style):
                "driveways and service roads are not counted. Trails are paths, footpaths, bridleways, and cycleways, not sidewalks.</p>\n") if f.get("km") else ""
     if f.get("towns"):
         counted += '  <p class="note">Municipalities are the ones with a government of their own and at least one resident, by population in %s.</p>\n' % f["towns"]["year"]
-    org, where = {"@id": ORG_ID}, {"@type": "AdministrativeArea", "name": name, "containedInPlace": {"@type": "Country", "name": c["name"]},
+    org, where = {"@id": ORG_ID}, {"@type": "Place" if one else "AdministrativeArea", "name": name, **({} if one else {"containedInPlace": {"@type": "Country", "name": c["name"]}}),
                                    "geo": {"@type": "GeoShape", "box": "%s %s %s %s" % (f["bounds"][1], f["bounds"][0], f["bounds"][3], f["bounds"][2])}}
     if f.get("wikidata"):
         where["sameAs"] = "https://www.wikidata.org/wiki/" + f["wikidata"]
@@ -642,16 +649,16 @@ def district_page(c, code, d, all_, every, style):
         {"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Contournado", "item": BASE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Countries", "item": BASE + "/countries/"},
-            {"@type": "ListItem", "position": 3, "name": p["short"], "item": "%s/country/%s/" % (BASE, cc)},
-            {"@type": "ListItem", "position": 4, "name": name, "item": url}]},
+            {"@type": "ListItem", "position": 3, "name": p["short"], "item": "%s/country/%s/" % (BASE, cc)}] + ([] if one else [
+            {"@type": "ListItem", "position": 4, "name": name, "item": url}])},
         {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc, "inLanguage": "en-US", "isPartOf": {"@id": BASE + "/#website"},
          "publisher": org, "primaryImageOfPage": {"@type": "ImageObject", "url": img, "width": 1200, "height": 630, "caption": alt}, "dateModified": made,
          "breadcrumb": {"@id": url + "#breadcrumb"}, "mainEntity": {"@id": url + "#dataset"}},
-        {"@type": "Dataset", "@id": url + "#dataset", "name": "Contour lines of %s, %s" % (name, p["short"]),
-         "description": "Contour lines for %s, %s, as vector tiles (PMTiles) and a GeoPackage, with the elevation they were made from. %s in all." % (name, c["name"], size(total)),
+        {"@type": "Dataset", "@id": url + "#dataset", "name": "Contour lines of " + (name if one else "%s, %s" % (name, p["short"])),
+         "description": "Contour lines for %s, as vector tiles (PMTiles) and a GeoPackage, with the elevation they were made from. %s in all." % (name if one else "%s, %s" % (name, c["name"]), size(total)),
          "url": url, "license": LICENSE, "isAccessibleForFree": True, "creator": org, "publisher": org, "spatialCoverage": where, "dateModified": made, "inLanguage": "en-US",
-         "keywords": KEYWORDS + [name, p["short"]], "measurementTechnique": MEASURE, "citation": CREDIT + p["credit"], "isBasedOn": p["based_on"],
-         "isPartOf": {"@id": "%s/country/%s/#dataset" % (BASE, cc)}, "image": img,
+         "keywords": KEYWORDS + ([name] if one else [name, p["short"]]), "measurementTechnique": MEASURE, "citation": CREDIT + p["credit"], "isBasedOn": p["based_on"],
+         "isPartOf": {"@id": BASE + "/#contours" if one else "%s/country/%s/#dataset" % (BASE, cc)}, "image": img,
          "distribution": [x for r in rows for x in downloads(tag, r, r["name"])]}]
     head = {"title": E(title), "desc": E(desc), "url": url, "img": img, "alt": E(alt), "style": style, "units": "us" if imperial else "metric",
             "ld": json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")}
@@ -700,9 +707,9 @@ def district_page(c, code, d, all_, every, style):
 </head>
 <body>
 """ % head + """<header class="page">
-  <p class="back"><a href="../../../">Contournado</a> › <a href="/countries/">Countries</a> › <a href="../">%(country)s</a></p>
+  <p class="back"><a href="/">Contournado</a> › <a href="/countries/">Countries</a>%(up)s</p>
   <h1>%(name)s</h1>
-  <p class="tag">Contour lines, elevation, and facts. Free to download, %(total)s in all.</p>
+  <p class="tag">%(status)sContour lines, elevation, and facts. Free to download, %(total)s in all.</p>
   <a class="btn" href="#download">Download</a>
 </header>
 <main>
@@ -719,7 +726,7 @@ def district_page(c, code, d, all_, every, style):
     <tr><th>Area</th><th>Vector tiles</th><th>GeoPackage</th><th>Elevation</th></tr>
     %(table)s
   </table></div>
-  <p>Vector tiles (PMTiles) are for web maps and apps, the GeoPackage is for QGIS and other GIS programs, and the elevation file is what the lines were made from. See <a href="../../../examples/">examples of the layers over common maps</a>. Made %(made)s.</p>
+  <p>Vector tiles (PMTiles) are for web maps and apps, the GeoPackage is for QGIS and other GIS programs, and the elevation file is what the lines were made from. See <a href="/examples/">examples of the layers over common maps</a>. Made %(made)s.</p>
   %(peaks)s
   %(subs)s<p>We believe fundamental information about the Earth should be free. If Contournado has been useful to you, please support the work with a donation on <a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener">Ko-fi</a>.</p>
   %(refs)s
@@ -729,7 +736,7 @@ def district_page(c, code, d, all_, every, style):
 <script src="/district.js" defer></script>
 </body>
 </html>
-""" % {"country": E(p["short"]), "name": E(name), "total": size(total), "code": code, "alt": E(alt), "say": " ".join(say), "facts": fact_rows(f, c, all_), "counted": counted,
+""" % {"up": "" if one else ' › <a href="../">%s</a>' % E(p["short"]), "status": status(cc) if one else "", "name": E(name), "total": size(total), "code": code, "alt": E(alt), "say": " ".join(say), "facts": fact_rows(f, c, all_), "counted": counted,
        "live": live, "table": "\n    ".join(table), "made": E(made), "peaks": peaks, "subs": subs, "refs": refs, "credit": CREDIT, "repo": REPO}
 
 
@@ -798,16 +805,22 @@ country and where its own list is. This file is made by `tools/site.py`.
 """ % ("\n".join(rows), REPO)
 
 
-def git_date(path):
-    """The date of the last commit that changed path, or today when it has uncommitted changes or git has nothing."""
-    today = datetime.date.today().isoformat()
+def git_dates():
+    """{path: date of the last commit that changed it}, today for a file with uncommitted changes, of everything in site/."""
+    out = {}
     try:
-        git = lambda *a: subprocess.run(("git", "-C", ROOT) + a, capture_output=True, text=True, check=True).stdout.strip()
-        if git("status", "--porcelain", "--", path):
-            return today
-        return git("log", "-1", "--format=%cs", "--", path) or today
+        git = lambda *a: subprocess.run(("git", "-C", ROOT, "-c", "core.quotepath=off") + a, capture_output=True, text=True, check=True).stdout.splitlines()
+        day = ""
+        for l in git("log", "--no-renames", "--format=@%cs", "--name-only", "--", "site"):
+            if l.startswith("@"):
+                day = l[1:]
+            elif l:
+                out.setdefault(l, day)
+        for l in git("status", "--porcelain", "--no-renames", "-uall", "--", "site"):
+            out[l[3:].strip('"')] = datetime.date.today().isoformat()
     except (OSError, subprocess.CalledProcessError):
-        return today
+        pass
+    return out
 
 
 def sitemap():
@@ -821,7 +834,8 @@ def sitemap():
         url = BASE + "/" + (rel[:-len("index.html")] if name == "index.html" else rel)
         urls.append((url, f))
     urls.sort(key=lambda u: (u[0] != BASE + "/", u[0]))
-    body = "".join("  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n  </url>\n" % (E(u), git_date(f)) for u, f in urls)
+    dates, today = git_dates(), datetime.date.today().isoformat()
+    body = "".join("  <url>\n    <loc>%s</loc>\n    <lastmod>%s</lastmod>\n  </url>\n" % (E(u), dates.get(os.path.relpath(f, ROOT).replace(os.sep, "/"), today)) for u, f in urls)
     with open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8") as fh:
         fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</urlset>\n' % body)
     return len(urls)
@@ -852,8 +866,11 @@ def main():
         d = os.path.join(SITE, "country", c["prefix"])
         os.makedirs(d, exist_ok=True)
         with open(os.path.join(d, "index.html"), "w", encoding="utf-8") as fh:
-            fh.write(page(c, style, every, all_[c["prefix"]]))
+            mine = all_[c["prefix"]]
+            fh.write(district_page(c, *next(iter(mine.items())), all_, every, style) if alone(c) and mine else page(c, style, every, mine))
         for code, x in all_[c["prefix"]].items():
+            if alone(c):
+                continue
             os.makedirs(os.path.join(d, x["slug"]), exist_ok=True)
             with open(os.path.join(d, x["slug"], "index.html"), "w", encoding="utf-8") as fh:
                 fh.write(district_page(c, code, x, all_, every, style))

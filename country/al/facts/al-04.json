@@ -1,0 +1,169 @@
+{
+ "code": "al-04",
+ "name": "Fier",
+ "wikidata": "Q231900",
+ "capital": [
+  "Fier"
+ ],
+ "area_km2": 1867.3,
+ "population": 278413,
+ "population_year": "2022",
+ "density_km2": 149.1,
+ "subdivisions": [
+  [
+   "rrethe",
+   [
+    "Fier",
+    "Lushnjë",
+    "Mallakastër"
+   ]
+  ]
+ ],
+ "mean_m": 87.6,
+ "high": {
+  "m": 991.5,
+  "at": [
+   19.92293,
+   40.53121
+  ],
+  "name": "Maja Mullezës"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 3378.8,
+  "trails": 101.8,
+  "tracks": 1117.0,
+  "streams": 709.1,
+  "rail": 85.3
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 31,
+ "summits": [
+  {
+   "name": "Maja Mullezës",
+   "m": 991.5,
+   "at": [
+    19.92293,
+    40.53121
+   ]
+  },
+  {
+   "name": null,
+   "m": 856.0,
+   "at": [
+    19.9116,
+    40.51582
+   ]
+  },
+  {
+   "name": null,
+   "m": 758.5,
+   "at": [
+    19.8898,
+    40.5346
+   ]
+  },
+  {
+   "name": null,
+   "m": 712.0,
+   "at": [
+    19.80243,
+    40.58247
+   ]
+  },
+  {
+   "name": null,
+   "m": 668.0,
+   "at": [
+    19.80809,
+    40.57348
+   ]
+  },
+  {
+   "name": "Maja Cfirit",
+   "m": 659.5,
+   "at": [
+    19.80981,
+    40.63525
+   ]
+  },
+  {
+   "name": null,
+   "m": 658.5,
+   "at": [
+    19.88482,
+    40.49023
+   ]
+  },
+  {
+   "name": null,
+   "m": 650.0,
+   "at": [
+    19.86766,
+    40.53943
+   ]
+  },
+  {
+   "name": "Maja Bregu i Vëndit",
+   "m": 639.5,
+   "at": [
+    19.69102,
+    40.61075
+   ]
+  },
+  {
+   "name": null,
+   "m": 629.0,
+   "at": [
+    19.84414,
+    40.56956
+   ]
+  }
+ ],
+ "extent_km": [
+  72.1,
+  52.6
+ ],
+ "bounds": [
+  19.3046,
+  40.4203,
+  19.9286,
+  41.0689
+ ],
+ "neighbors": [
+  [
+   "al-01",
+   "Berat",
+   "al"
+  ],
+  [
+   "al-03",
+   "Elbasan",
+   "al"
+  ],
+  [
+   "al-05",
+   "Gjirokastër",
+   "al"
+  ],
+  [
+   "al-11",
+   "Tiranë",
+   "al"
+  ],
+  [
+   "al-12",
+   "Vlorë",
+   "al"
+  ]
+ ],
+ "sample": {
+  "name": "Maja Bregu i Vëndit",
+  "at": [
+   19.69102,
+   40.61075
+  ]
+ }
+}

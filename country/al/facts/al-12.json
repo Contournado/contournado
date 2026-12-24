@@ -1,0 +1,159 @@
+{
+ "code": "al-12",
+ "name": "Vlorë",
+ "wikidata": "Q192849",
+ "capital": [
+  "Vlorë"
+ ],
+ "area_km2": 2739.5,
+ "population": 184955,
+ "population_year": "2022",
+ "density_km2": 67.52,
+ "subdivisions": [
+  [
+   "rrethe",
+   [
+    "Delvinë",
+    "Sarandë",
+    "Vlorë"
+   ]
+  ]
+ ],
+ "mean_m": 401.5,
+ "high": {
+  "m": 2023.5,
+  "at": [
+   19.63952,
+   40.19808
+  ],
+  "name": "Maja Çikës"
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 2671.6,
+  "trails": 633.4,
+  "tracks": 1088.8,
+  "streams": 1012.9,
+  "rail": 20.2
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 365,
+ "summits": [
+  {
+   "name": "Maja Çikës",
+   "m": 2023.5,
+   "at": [
+    19.63952,
+    40.19808
+   ]
+  },
+  {
+   "name": "Maja Qores",
+   "m": 2006.5,
+   "at": [
+    19.60553,
+    40.21591
+   ]
+  },
+  {
+   "name": null,
+   "m": 1995.5,
+   "at": [
+    19.82835,
+    40.28587
+   ]
+  },
+  {
+   "name": "Maja Kudhësit",
+   "m": 1904.5,
+   "at": [
+    19.74269,
+    40.35982
+   ]
+  },
+  {
+   "name": "Maja Vallanderit",
+   "m": 1881.0,
+   "at": [
+    19.62167,
+    40.20857
+   ]
+  },
+  {
+   "name": null,
+   "m": 1874.0,
+   "at": [
+    19.75797,
+    40.33561
+   ]
+  },
+  {
+   "name": "Maja e Qiramanges",
+   "m": 1848.5,
+   "at": [
+    19.61841,
+    40.27408
+   ]
+  },
+  {
+   "name": "Chionades",
+   "m": 1773.0,
+   "at": [
+    20.30694,
+    39.81585
+   ]
+  },
+  {
+   "name": null,
+   "m": 1698.5,
+   "at": [
+    19.83985,
+    40.22023
+   ]
+  },
+  {
+   "name": "Mali i Pleshovicës",
+   "m": 1694.5,
+   "at": [
+    19.80775,
+    40.23164
+   ]
+  }
+ ],
+ "extent_km": [
+  113.5,
+  90.7
+ ],
+ "bounds": [
+  19.2639,
+  39.6362,
+  20.3298,
+  40.6572
+ ],
+ "neighbors": [
+  [
+   "al-04",
+   "Fier",
+   "al"
+  ],
+  [
+   "al-05",
+   "Gjirokastër",
+   "al"
+  ],
+  [
+   "gr-em",
+   "Epirus-Western Macedonia",
+   "gr"
+  ]
+ ],
+ "sample": {
+  "name": "Maja e Qiramanges",
+  "at": [
+   19.61841,
+   40.27408
+  ]
+ }
+}

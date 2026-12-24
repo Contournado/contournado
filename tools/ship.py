@@ -27,6 +27,7 @@ import glob, hashlib, json, os, shutil, subprocess, sys, tempfile, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.environ.get("CONTOURNADO_OUT") or os.path.join(ROOT, "out")
+WORK = os.environ.get("CONTOURNADO_WORK") or os.path.join(ROOT, "work")
 REPO = os.environ.get("CONTOURNADO_REPO", "Contournado/contournado")
 CATALOG = "catalog"
 LICENSE = "Contour lines: CC BY 4.0; elevation: as its sources"
@@ -180,6 +181,13 @@ def main(code):
     os.makedirs(released, exist_ok=True)
     shutil.copyfile(meta_path, os.path.join(released, code + ".json"))
     publish_lists(cc)
+    # the elevation is measured for the district's web page (tools/facts.py auto); it is left where that finds it, unless
+    # many are waiting there already: then it is downloaded again
+    keep = os.path.join(WORK, "facts", "elevation")
+    if os.path.isdir(keep) and len(os.listdir(keep)) < 40:
+        for p in files:
+            if p.endswith("-elevation.pmtiles"):
+                shutil.move(p, os.path.join(keep, os.path.basename(p)))
     shutil.rmtree(folder)
     say("shipped", code, "to", tag, "and removed it here")
 

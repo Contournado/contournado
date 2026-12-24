@@ -1,0 +1,175 @@
+{
+ "code": "al-03",
+ "name": "Elbasan",
+ "wikidata": "Q193790",
+ "capital": [
+  "Elbasan"
+ ],
+ "area_km2": 3362.4,
+ "population": 259112,
+ "population_year": "2022",
+ "density_km2": 77.06,
+ "subdivisions": [
+  [
+   "rrethe",
+   [
+    "Elbasan",
+    "Gramsh",
+    "Librazhd",
+    "Peqin"
+   ]
+  ]
+ ],
+ "mean_m": 719.3,
+ "high": {
+  "m": 2363.0,
+  "at": [
+   20.46504,
+   40.79399
+  ],
+  "name": "Maja e Valamarës"
+ },
+ "low": {
+  "m": 12.5
+ },
+ "km": {
+  "roads": 3684.5,
+  "trails": 532.0,
+  "tracks": 2481.8,
+  "streams": 1974.5,
+  "rail": 102.7
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 160,
+ "summits": [
+  {
+   "name": "Maja e Valamarës",
+   "m": 2363.0,
+   "at": [
+    20.46504,
+    40.79399
+   ]
+  },
+  {
+   "name": null,
+   "m": 2293.0,
+   "at": [
+    20.4635,
+    40.81205
+   ]
+  },
+  {
+   "name": "Dimevo cice",
+   "m": 2243.0,
+   "at": [
+    20.51894,
+    41.24948
+   ]
+  },
+  {
+   "name": "Maja e Shebenikut/Rreshpes",
+   "m": 2241.0,
+   "at": [
+    20.46264,
+    41.21681
+   ]
+  },
+  {
+   "name": null,
+   "m": 2237.5,
+   "at": [
+    20.47019,
+    41.20777
+   ]
+  },
+  {
+   "name": "Maja Lenijes",
+   "m": 2213.0,
+   "at": [
+    20.46041,
+    40.77202
+   ]
+  },
+  {
+   "name": "Fursit",
+   "m": 2185.5,
+   "at": [
+    20.47826,
+    41.19796
+   ]
+  },
+  {
+   "name": null,
+   "m": 2176.0,
+   "at": [
+    20.51173,
+    41.27167
+   ]
+  },
+  {
+   "name": null,
+   "m": 2172.0,
+   "at": [
+    20.51225,
+    41.26212
+   ]
+  },
+  {
+   "name": null,
+   "m": 2124.5,
+   "at": [
+    20.52169,
+    41.22624
+   ]
+  }
+ ],
+ "extent_km": [
+  78.4,
+  79.2
+ ],
+ "bounds": [
+  19.678,
+  40.6981,
+  20.622,
+  41.4028
+ ],
+ "neighbors": [
+  [
+   "al-01",
+   "Berat",
+   "al"
+  ],
+  [
+   "al-09",
+   "Dibër",
+   "al"
+  ],
+  [
+   "al-04",
+   "Fier",
+   "al"
+  ],
+  [
+   "al-06",
+   "Korçë",
+   "al"
+  ],
+  [
+   "al-11",
+   "Tiranë",
+   "al"
+  ],
+  [
+   "mk-all",
+   "North Macedonia",
+   "mk"
+  ]
+ ],
+ "sample": {
+  "name": "Elbasan",
+  "at": [
+   20.08178,
+   41.11306
+  ]
+ }
+}
