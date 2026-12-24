@@ -218,6 +218,7 @@ def page(c, style, every):
     <tr><th>Area</th><th>Vector tiles</th><th>GeoPackage</th><th>Elevation</th><th>Made</th></tr>
     %(rows)s
   </table></div>
+  <p>We believe fundamental information about the Earth should be free. If Contournado has been useful to you, please support the work with a donation on <a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener">Ko-fi</a>.</p>
   <p>Contour lines: CC BY 4.0, with credit: <em>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data</em>. The elevation files keep their sources' terms, listed in each area's description (.json).</p>
   <p>Also: %(also)s<a href="../../#hillshade">hillshade</a> · <a href="../../examples/">examples of the layers over common maps</a> · <a href="../../examples/serving.html">hosting the files and cutting your own area</a> · <a href="../../#faq">questions and answers</a>.</p>
 </main>
