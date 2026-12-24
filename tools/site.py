@@ -317,6 +317,8 @@ def references(f, c):
     a = lambda url, text: '<a href="%s" rel="noopener">%s</a>' % (E(url), E(text))
     geob = "https://www.geoboundaries.org/"
     out = [("wikidata", "Wikidata, %s. CC0." % a("https://www.wikidata.org/wiki/" + f["wikidata"], "%s (%s)" % (f["name"], f["wikidata"])))] if f.get("wikidata") else []
+    if "usgs" in (f["high"].get("from"), f["low"].get("from")):
+        out.append(("usgs", "U.S. Geological Survey, %s. Public domain." % a("https://www.usgs.gov/educational-resources/highest-and-lowest-elevations", "Highest and Lowest Elevations")))
     if f.get("towns") or cc in ("us", "ca"):
         out.append(("people", {"us": "U.S. Census Bureau, %s. Public domain." % a("https://www.census.gov/programs-surveys/popest.html", "Population Estimates Program, July 1, 2025"),
                                "ca": "Statistics Canada, %s. Statistics Canada Open Licence." % a("https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000201", "2021 Census of Population, table 98-10-0002-01")}.get(cc, "")))
@@ -374,7 +376,7 @@ def fact_rows(f, c, all_):
     add("Borders within " + ("the " if PLACES.get(c["prefix"], {}).get("the") else "") + E(place(c)["short"]), words(home) if home else "None", "outline")
     add("Borders with other countries", "; ".join("%s (%s)" % (k, words(v)) if v else k for k, v in abroad) if abroad else "None", *ref_borders)
     office = "people" if "people" in number else "wikidata"
-    add("Municipalities", num(t["count"]) if t else "", office)
+    add("Municipalities", num(t["count"]) if t and not t.get("partly") else "", office)
     add("Largest municipality", "%s, %s people" % (E(t["largest"][1]), num(t["largest"][0])) if t else "", office)
     if t and t["count"] > 1:
         more = t.get("as_small", [])
@@ -392,7 +394,7 @@ def fact_rows(f, c, all_):
     for key, label in (("high", "Highest point"), ("low", "Lowest point")):
         d = f[key]
         add(label, (E(d["name"]) + ", " if d.get("name") else "") + height(d["m"]) + (" · " + place_link(d["at"]) if key == "high" and d.get("at") else ""),
-            *(["wikidata"] if d.get("from") else ["osm"] if d.get("name") else []), "height")
+            *([d["from"]] if d.get("from") else ["osm"] if d.get("name") else []), "height")
     add("Mean elevation", height(f["mean_m"]), "height")
     if f.get("extent_km"):
         ns, ew = f["extent_km"]
@@ -454,11 +456,11 @@ def district_page(c, code, d, all_, every, style):
     <tr><th></th><th>Name</th><th>Height above sea level</th><th>Coordinates</th></tr>
     %s
   </table></div>
-  <p class="note">Each is at least 1 kilometer (0.6 mile) from any higher ground in %s. Heights are measured from the elevation data, so they can differ a little from surveyed ones.%s Names: OpenStreetMap%s and Wikidata.%s</p>""" % (
+  <p class="note">Each is at least 1 kilometer (0.6 mile) from any higher ground in %s. Heights are measured from the elevation data, so they can differ a little from surveyed ones.%s Names: OpenStreetMap%s and %s.%s</p>""" % (
             "%d points" % n if n > 1 else "point",
             "\n    ".join("<tr><td>%d</td><td>%s</td><td>%s</td><td>%s</td></tr>" % (i, E(x["name"]) if x.get("name") else '<span class="none">No name documented</span>',
                                                                                   two(num(x["m"] / FT) + " ft", num(x["m"]) + " m"), place_link(x["at"])) for i, x in enumerate(f["summits"], 1)),
-            E(name), ref.get("height", ""), ref.get("osm", ""), ref.get("wikidata", ""))
+            E(name), ref.get("height", ""), ref.get("osm", ""), "USGS" if hi.get("from") == "usgs" else "Wikidata", ref.get(hi.get("from") or "wikidata", ""))
     subs = "".join("<h2>%s of %s</h2>\n  <p>%s.%s</p>\n  " % (E(kind[:1].upper() + kind[1:]), E(name), E(words(names)), ref.get("outline" if cc == "us" else "subs", "")) for kind, names in f.get("subdivisions", []) if len(names) <= 260)
     live = ""
     if f.get("sample") and os.path.exists(os.path.join(SITE, "data", code + ".pmtiles")):

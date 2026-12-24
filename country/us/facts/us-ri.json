@@ -1,0 +1,182 @@
+{
+ "code": "us-ri",
+ "name": "Rhode Island",
+ "wikidata": "Q1387",
+ "capital": [
+  "Providence"
+ ],
+ "land_km2": 2677.8,
+ "water_km2": 1323.7,
+ "area_km2": 2677.8,
+ "population": 1114521,
+ "population_year": "2025",
+ "density_km2": 416.21,
+ "towns": {
+  "count": 39,
+  "year": 2025,
+  "largest": [
+   195310,
+   "Providence",
+   [
+    -71.418784,
+    41.823056
+   ]
+  ],
+  "smallest": [
+   1408,
+   "New Shoreham",
+   [
+    -71.572377,
+    41.194642
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Bristol",
+    "Kent",
+    "Newport",
+    "Providence",
+    "Washington"
+   ]
+  ]
+ ],
+ "mean_m": 73.8,
+ "high": {
+  "m": 247.5,
+  "at": [
+   -71.77892,
+   41.84993
+  ],
+  "name": "Jerimoth Hill",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 10423.3,
+  "trails": 2267.1,
+  "tracks": 442.4,
+  "streams": 1365.4,
+  "rail": 281.8
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 205,
+ "summits": [
+  {
+   "name": "Jerimoth Hill",
+   "m": 247.5,
+   "at": [
+    -71.77926,
+    41.84942
+   ]
+  },
+  {
+   "name": null,
+   "m": 246.5,
+   "at": [
+    -71.7554,
+    41.87217
+   ]
+  },
+  {
+   "name": "Durfee Hill",
+   "m": 246.0,
+   "at": [
+    -71.7439,
+    41.89135
+   ]
+  },
+  {
+   "name": null,
+   "m": 238.0,
+   "at": [
+    -71.78012,
+    42.00102
+   ]
+  },
+  {
+   "name": null,
+   "m": 238.0,
+   "at": [
+    -71.79471,
+    41.87869
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.0,
+   "at": [
+    -71.76845,
+    41.95406
+   ]
+  },
+  {
+   "name": null,
+   "m": 233.5,
+   "at": [
+    -71.79471,
+    42.00038
+   ]
+  },
+  {
+   "name": null,
+   "m": 232.5,
+   "at": [
+    -71.759,
+    41.9026
+   ]
+  },
+  {
+   "name": null,
+   "m": 225.0,
+   "at": [
+    -71.73703,
+    42.00204
+   ]
+  },
+  {
+   "name": "Buck Hill",
+   "m": 225.0,
+   "at": [
+    -71.77772,
+    41.97601
+   ]
+  }
+ ],
+ "extent_km": [
+  97.0,
+  61.8
+ ],
+ "bounds": [
+  -71.8628,
+  41.1463,
+  -71.1206,
+  42.0188
+ ],
+ "neighbors": [
+  [
+   "us-ct",
+   "Connecticut",
+   "us"
+  ],
+  [
+   "us-ma",
+   "Massachusetts",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Jerimoth Hill",
+  "at": [
+   -71.77892,
+   41.84993
+  ]
+ }
+}

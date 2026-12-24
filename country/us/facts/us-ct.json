@@ -1,0 +1,191 @@
+{
+ "code": "us-ct",
+ "name": "Connecticut",
+ "wikidata": "Q779",
+ "capital": [
+  "Hartford"
+ ],
+ "land_km2": 12542.0,
+ "water_km2": 1816.1,
+ "area_km2": 12542.0,
+ "population": 3688496,
+ "population_year": "2025",
+ "density_km2": 294.09,
+ "towns": {
+  "count": 178,
+  "year": 2025,
+  "largest": [
+   152273,
+   "Bridgeport",
+   [
+    -73.195757,
+    41.187393
+   ]
+  ],
+  "smallest": [
+   44,
+   "Fenwick",
+   [
+    -72.354585,
+    41.27107
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "planning regions",
+   [
+    "Capitol",
+    "Greater Bridgeport",
+    "Lower Connecticut River Valley",
+    "Naugatuck Valley",
+    "Northeastern Connecticut",
+    "Northwest Hills",
+    "South Central Connecticut",
+    "Southeastern Connecticut",
+    "Western Connecticut"
+   ]
+  ]
+ ],
+ "mean_m": 139.7,
+ "high": {
+  "m": 725.42,
+  "at": [
+   -73.48283,
+   42.0496
+  ],
+  "name": "Mount Frissell, south slope",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Long Island Sound",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 38454.6,
+  "trails": 10523.9,
+  "tracks": 3633.7,
+  "streams": 12557.6,
+  "rail": 1395.1
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 943,
+ "summits": [
+  {
+   "name": "Mount Frissell, south slope",
+   "m": 725.42,
+   "at": [
+    -73.48283,
+    42.0496
+   ]
+  },
+  {
+   "name": "Bear Mountain",
+   "m": 708.0,
+   "at": [
+    -73.45519,
+    42.04502
+   ]
+  },
+  {
+   "name": "Gridley Mountain",
+   "m": 676.0,
+   "at": [
+    -73.46721,
+    42.03903
+   ]
+  },
+  {
+   "name": null,
+   "m": 612.0,
+   "at": [
+    -73.46206,
+    42.01913
+   ]
+  },
+  {
+   "name": null,
+   "m": 609.0,
+   "at": [
+    -73.47098,
+    42.02666
+   ]
+  },
+  {
+   "name": "Bradford Mountain",
+   "m": 597.5,
+   "at": [
+    -73.29469,
+    41.98941
+   ]
+  },
+  {
+   "name": null,
+   "m": 547.0,
+   "at": [
+    -73.48609,
+    42.00612
+   ]
+  },
+  {
+   "name": null,
+   "m": 540.5,
+   "at": [
+    -73.31443,
+    42.00255
+   ]
+  },
+  {
+   "name": "Bald Mountain",
+   "m": 540.0,
+   "at": [
+    -73.21692,
+    42.02704
+   ]
+  },
+  {
+   "name": null,
+   "m": 538.0,
+   "at": [
+    -73.23735,
+    41.94601
+   ]
+  }
+ ],
+ "extent_km": [
+  119.0,
+  161.8
+ ],
+ "bounds": [
+  -73.7278,
+  40.9801,
+  -71.787,
+  42.0506
+ ],
+ "neighbors": [
+  [
+   "us-ma",
+   "Massachusetts",
+   "us"
+  ],
+  [
+   "us-ny",
+   "New York",
+   "us"
+  ],
+  [
+   "us-ri",
+   "Rhode Island",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Bradford Mountain",
+  "at": [
+   -73.29469,
+   41.98941
+  ]
+ }
+}
