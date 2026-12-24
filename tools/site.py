@@ -268,6 +268,30 @@ def plain(name):
     return unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()
 
 
+def world_map(every):
+    """The front page's map of the world: a released country leads to its page, another to its line in the list."""
+    w = json.load(open(os.path.join(ROOT, "tools", "worldmap.json")))
+    done = {c["prefix"]: c for c in every}
+    shapes = []
+    for cc, x in sorted(w["lands"].items(), key=lambda l: "dot" in l[1]):          # the small ones on top
+        name = json.load(open(os.path.join(ROOT, "country", cc, "country.json")))["name"]
+        if cc in done:
+            n, total, _ = summary(done[cc])
+            to, say, more = "/country/%s/" % cc, "%s: %s, %s" % (name, count(n, done[cc]), size(total)), ' class="on"'
+        else:
+            to, say, more = "/countries/#%s" % cc, "%s: not released yet" % name, ' tabindex="-1"'
+        shapes.append('<a href="%s"%s aria-label="%s"><title>%s</title>%s%s</a>' % (
+            to, more, E(say), E(say), '<path d="%s"/>' % x["d"] if x["d"] else "", '<circle cx="%d" cy="%d" r="6"/>' % tuple(x["dot"]) if "dot" in x else ""))
+    return """<!-- map -->
+  <section class="world" aria-label="Map of the world">
+    <div class="slide"><svg viewBox="-4 -4 %d %d" role="group" aria-label="Choose a country on the map"><path class="sea" d="%s"/>
+    %s
+    </svg></div>
+    <p id="where">Choose a country. The dark ones can be downloaded now; the others are on the way.</p>
+  </section>
+  <!-- /map -->""" % (w["size"][0] + 8, w["size"][1] + 8, w["edge"], "\n    ".join(shapes))
+
+
 def countries_page(every, all_, style):
     done = {c["prefix"]: c for c in every}
     names = {}
@@ -279,17 +303,17 @@ def countries_page(every, all_, style):
         note = '<span class="what">%s</span>' % E(STATUS[cc]) if cc in STATUS else ""
         if cc in done:
             n, total, _ = summary(done[cc])
-            items.append((plain(name), '<a href="/country/%s/">%s</a>%s<span class="size">%s · %s</span>' % (cc, E(name), note, E(count(n, done[cc])), size(total)), name))
+            items.append((plain(name), '<a href="/country/%s/">%s</a>%s<span class="size">%s · %s</span>' % (cc, E(name), note, E(count(n, done[cc])), size(total)), cc))
         else:
-            items.append((plain(name), '%s%s<span class="size">Not released yet</span>' % (E(name), note), name))
+            items.append((plain(name), '%s%s<span class="size">Not released yet</span>' % (E(name), note), cc))
     for name, cc in WITHIN.items():
         own = next((d for d in all_.get(cc, {}).values() if plain(d["facts"]["name"]) == plain(name)), None)
         to = "/country/%s/" % cc + (own["slug"] + "/" if own else "")
         see = '<a href="%s">%s</a>' % (to, E(names[cc])) if cc in done else E(names[cc])
-        items.append((plain(name), '%s<span class="size">See %s</span>' % ('<a href="%s">%s</a>' % (to, E(name)) if own else E(name), see), name))
+        items.append((plain(name), '%s<span class="size">See %s</span>' % ('<a href="%s">%s</a>' % (to, E(name)) if own else E(name), see), ""))
     letters = {}
-    for key, html_, _ in sorted(items):
-        letters.setdefault(key[0].upper(), []).append(html_)
+    for key, html_, cc in sorted(items):
+        letters.setdefault(key[0].upper(), []).append((html_, cc))
     url = BASE + "/countries/"
     title = "Countries A to Z: free contour lines"
     desc = "Every country and territory in alphabetical order, with the ones whose contour lines can be downloaded now. Free, CC BY 4.0."
@@ -333,6 +357,7 @@ def countries_page(every, all_, style):
   .find { width: 100%%; max-width: 24em; padding: 0.55em 0.7em; font: inherit; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); box-sizing: border-box; }
   .letters { display: flex; flex-wrap: wrap; gap: 0.2em; } .letters a { padding: 0.3em 0.55em; text-decoration: none; font-weight: 600; }
   .az { list-style: none; margin: 0; padding: 0; } .az li { display: flex; flex-wrap: wrap; gap: 0 0.7em; align-items: baseline; padding: 0.4em 0; border-bottom: 1px solid var(--line); }
+  .az li:target { background: var(--card); outline: 2px solid var(--brown); outline-offset: 0.2em; scroll-margin-top: 6em; }
   .az li[hidden] { display: none; } .what, .size { color: var(--soft); font-size: 0.9em; } .size { margin-left: auto; }
   section h2 { margin: 1.4em 0 0.2em; }
 </style>
@@ -361,7 +386,7 @@ def countries_page(every, all_, style):
 """ % {"title": E(title), "desc": E(desc), "url": url, "base": BASE, "ld": ld, "style": style, "ready": len(every), "repo": REPO,
        "letters": "".join('<a href="#%s">%s</a>' % (x, x) for x in sorted(letters)),
        "sections": "\n  ".join('<section id="%s"><h2>%s</h2><ul class="az">\n    %s\n  </ul></section>' % (
-           x, x, "\n    ".join('<li data-q="%s">%s</li>' % (E(plain(re.sub(r"<[^>]+>", " ", h).split("Not released")[0])), h) for h in letters[x])) for x in sorted(letters))}
+           x, x, "\n    ".join('<li%s data-q="%s">%s</li>' % (' id="%s"' % cc if cc else "", E(plain(re.sub(r"<[^>]+>", " ", h).split("Not released")[0])), h) for h, cc in letters[x])) for x in sorted(letters))}
 
 
 # ---------- the districts' pages ----------
@@ -812,7 +837,7 @@ def main():
     front = os.path.join(SITE, "index.html")
     text = open(front, encoding="utf-8").read()
     style = re.search(r"<style>(.*?)</style>", text, re.S).group(1)
-    style = re.sub(r"  \.faq [^\n]*\n", "", style)  # the front page's question-and-answer styles, not used on country pages
+    style = re.sub(r"  \.(faq|world) [^\n]*\n", "", style)  # the front page's question-and-answer styles, not used on country pages
     every = countries()
     all_ = {c["prefix"]: districts(c) for c in every}
     for c in every:
@@ -836,6 +861,7 @@ def main():
         text = re.sub(r"<!-- countries -->.*?<!-- /countries -->", lambda m: block, text, flags=re.S)
     else:
         text = text.replace("<main>\n", "<main>\n  " + block + "\n", 1)
+    text = re.sub(r"<!-- map -->.*?<!-- /map -->", lambda m: world_map(every), text, flags=re.S)
     text = front_dataset(text, every)
     with open(front, "w", encoding="utf-8") as fh:
         fh.write(text)

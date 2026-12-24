@@ -1,8 +1,7 @@
 # Contournado
 
-Contournado is an expanding, free dataset of contour lines, with hillshade (shaded relief) in preview, starting with North America
-(the United States, then Canada) and growing outward from there. One administrative district (state, province, etc.) at a
-time, in formats any project can use as they are: vector tiles for web and phone maps, a GeoPackage for GIS, and the
+Contournado is a free dataset of contour lines, broken down by country and administrative district, with hillshade (shaded
+relief) in preview. Ready for any map, in formats any project can use as they are: vector tiles for web and phone maps, a GeoPackage for GIS, and the
 elevation they were made from. The data is licensed CC BY 4.0, the build tools GPL-3.0; a project of [Incognati](https://incognati.com/).
 Website: https://contournado.com · Examples of the layers over common maps: https://contournado.com/examples/
 
