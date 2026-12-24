@@ -1,0 +1,64 @@
+{
+ "rank": 108,
+ "name": "Czechia",
+ "prefix": "cz",
+ "areas": "districts",
+ "release": "cz-v1",
+ "interval_m": 10,
+ "outline": {
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CZE/ADM1/geoBoundaries-CZE-ADM1.geojson",
+  "made_by": "tools/world.py",
+  "code_field": "code",
+  "name_field": "name",
+  "codes": {
+   "10": "10",
+   "20": "20",
+   "31": "31",
+   "32": "32",
+   "41": "41",
+   "42": "42",
+   "51": "51",
+   "52": "52",
+   "53": "53",
+   "63": "63",
+   "64": "64",
+   "71": "71",
+   "80": "80",
+   "72": "72"
+  },
+  "credit": {
+   "name": "Czech Office for Surveying, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  }
+ },
+ "sources": [
+  {
+   "name": "cuzk.gov.cz. Land Survey Office, Digital Terrain Model of the Czech Republic, 4th generation (DMR 4G), INSPIRE theme Elevation (EL) - GRID 5 m",
+   "license": "CC-BY 4.0",
+   "url": "https://geoportal.cuzk.cz/(S(rtmc0jv2tukm5cadwnkwsgd2))/Default.aspx?lng=EN&mode=TextMeta&side=vyskopis&metadataID=CZ-CUZK-EL&mapid=8&menu=304",
+   "note": "5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  }
+ ],
+ "license_note": "Credit also the elevation sources listed. Elevation: as its sources.",
+ "order": [
+  "10",
+  "31",
+  "64",
+  "41",
+  "63",
+  "52",
+  "51",
+  "80",
+  "71",
+  "53",
+  "32",
+  "20",
+  "42",
+  "72"
+ ]
+}

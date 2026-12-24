@@ -3,6 +3,7 @@
 
     python3 tools/ship.py ca-nl-newfoundland
     python3 tools/ship.py --lists ca              (only publish the country's list and the catalog again)
+    python3 tools/ship.py --pages ca              (make the web pages again, and commit and push them)
 
 Every country has its own release, named in country/<cc>/country.json under "release" (us-v1, ca-v1, ...;
 CONTOURNADO_TAG overrides it). Each file is uploaded there, then GitHub's copy is checked against the file's size and
@@ -13,10 +14,10 @@ SHA-256. Only when every file checks:
     size, SHA-256 and url;
   - the catalog, countries.json in the release "catalog", is published again: every country, with its release, its
     list's url, how many areas it has and their size;
-  - the website's pages and the country folders' READMEs are made again (tools/site.py);
-  - out/<code>/ is removed;
-  - the country's folder (country/<cc>/: its README and released/), country/README.md and site/ are committed and
-    pushed, nothing else.
+  - out/<code>/ is removed.
+
+The website's pages and the country folders' READMEs (tools/site.py) are made, committed, and pushed by --pages, which
+tools/build_all.py asks for once an hour: the country's folder, country/README.md, and site/, nothing else.
 
 Anything that fails leaves the files where they are. The first release, us-v1 (once v1), also holds states.json, the
 list Counterbind (then named MeshFu) 0.99.1.1 and older read through releases/latest; it is frozen and not changed here.
@@ -25,6 +26,7 @@ Needs the GitHub CLI (gh), signed in with the right to write to REPO.
 import glob, hashlib, json, os, shutil, subprocess, sys, tempfile, time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.environ.get("CONTOURNADO_OUT") or os.path.join(ROOT, "out")
 REPO = os.environ.get("CONTOURNADO_REPO", "Contournado/contournado")
 CATALOG = "catalog"
 LICENSE = "Contour lines: CC BY 4.0; elevation: as its sources"
@@ -153,12 +155,11 @@ def publish_lists(cc):
         check(tag_of(c), [lst])
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
-    subprocess.run([sys.executable, os.path.join(ROOT, "tools", "site.py")], check=False)
     say("lists published:", cc + ".json", "and countries.json")
 
 
 def main(code):
-    folder = os.path.join(ROOT, "out", code)
+    folder = os.path.join(OUT, code)
     meta_path = os.path.join(folder, code + ".json")
     if not os.path.isfile(meta_path):
         raise SystemExit("%s is not built (no %s)" % (code, meta_path))
@@ -181,28 +182,31 @@ def main(code):
     publish_lists(cc)
     shutil.rmtree(folder)
     say("shipped", code, "to", tag, "and removed it here")
-    publish_pages(cc, code, c["name"])
 
 
-def publish_pages(cc, code, name):
-    """Commit and push what shipping changed in the repository: the country's folder (its README and released/) and
-    the website (site/), nothing else. A failure here is said; the area is shipped all the same."""
+def publish_pages(cc):
+    """Make the pages, then commit and push the country's folder (its README and released/) and the website (site/),
+    nothing else. A failure here is said; the areas are shipped all the same."""
+    name = countries()[cc]["name"]
+    if subprocess.run([sys.executable, os.path.join(ROOT, "tools", "site.py")]).returncode != 0:
+        say("  the pages could not be made")
+        return
     paths = [os.path.join("country", cc), os.path.join("country", "README.md"), "site"]
     git = lambda *a: subprocess.run(["git", "-C", ROOT, *a], capture_output=True, text=True)
     git("add", "--", *paths)
-    if git("diff", "--cached", "--quiet", "--", *paths).returncode == 0:
-        return
-    r = git("-c", "user.name=arugulax", "-c", "user.email=arugulax@users.noreply.github.com", "commit", "-q",
-            "-m", "%s: %s shipped; the country's README and web page made again" % (name, code), "--", *paths)
-    if r.returncode != 0:
-        say("  the pages were not committed:", (r.stderr or r.stdout).strip()[:200])
-        return
+    if git("diff", "--cached", "--quiet", "--", *paths).returncode != 0:
+        n = len(glob.glob(os.path.join(ROOT, "country", cc, "released", "*.json")))
+        r = git("-c", "user.name=arugulax", "-c", "user.email=arugulax@users.noreply.github.com", "commit", "-q",
+                "-m", "%s: %d areas released; the country's README and web page made again" % (name, n), "--", *paths)
+        if r.returncode != 0:
+            say("  the pages were not committed:", (r.stderr or r.stdout).strip()[:200])
+            return
     for attempt in range(3):
         r = git("push", "-q", "origin", "HEAD:main")
         if r.returncode == 0:
             say("  README and web page pushed")
             return
-        git("pull", "-q", "--rebase", "origin", "main")
+        git("-c", "user.name=arugulax", "-c", "user.email=arugulax@users.noreply.github.com", "pull", "-q", "--rebase", "origin", "main")
         time.sleep(10)
     say("  the pages were committed but not pushed:", (r.stderr or "").strip()[:200])
 
@@ -210,6 +214,8 @@ def publish_pages(cc, code, name):
 if __name__ == "__main__":
     if len(sys.argv) == 3 and sys.argv[1] == "--lists":
         publish_lists(sys.argv[2])
+    elif len(sys.argv) == 3 and sys.argv[1] == "--pages":
+        publish_pages(sys.argv[2])
     elif len(sys.argv) == 2 and not sys.argv[1].startswith("-"):
         main(sys.argv[1])
     else:

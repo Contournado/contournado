@@ -1,0 +1,46 @@
+{
+ "rank": 109,
+ "name": "Denmark",
+ "prefix": "dk",
+ "areas": "districts",
+ "release": "dk-v1",
+ "interval_m": 10,
+ "outline": {
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/DNK/ADM1/geoBoundaries-DNK-ADM1.geojson",
+  "made_by": "tools/world.py",
+  "code_field": "code",
+  "name_field": "name",
+  "codes": {
+   "81": "81",
+   "82": "82",
+   "85": "85",
+   "84": "84",
+   "83": "83"
+  },
+  "credit": {
+   "name": "geoBoundaries, Web Vectors Map, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  }
+ },
+ "sources": [
+  {
+   "name": "Klimadatastyrelsen Danmark, Danmarks Højdemodel - Terræn",
+   "license": "CC BY 4.0",
+   "url": "https://dataforsyningen.dk/data/930",
+   "note": "0.4 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  }
+ ],
+ "license_note": "Credit also the elevation sources listed. Elevation: as its sources.",
+ "order": [
+  "84",
+  "82",
+  "81",
+  "85",
+  "83"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "rank": 385,
+ "name": "Australia",
+ "prefix": "au",
+ "areas": "districts",
+ "release": "au-v1",
+ "interval_m": 10,
+ "outline": {
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/AUS/ADM1/geoBoundaries-AUS-ADM1.geojson",
+  "made_by": "tools/world.py",
+  "code_field": "code",
+  "name_field": "name",
+  "codes": {
+   "newsouthwales": "newsouthwales",
+   "victoria": "victoria",
+   "queensland": "queensland",
+   "southaustralia": "southaustralia",
+   "westernaustralia": "westernaustralia",
+   "tasmania": "tasmania",
+   "northernterritory": "northernterritory",
+   "australiancapitalterritory": "australiancapitalterritory",
+   "otherterritories": "otherterritories",
+   "rest": "rest"
+  },
+  "credit": {
+   "name": "Australian Bureau of Statistics, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  }
+ },
+ "sources": [
+  {
+   "name": "Geoscience Australia, Digital Elevation Model (DEM) of Australia derived from LiDAR 5 Metre Grid",
+   "license": "CC BY 4.0",
+   "url": "https://pid.geoscience.gov.au/dataset/ga/89644",
+   "note": "5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "The LIST ©State of Tasmania. Downloaded via Source Coop., Tasmanian 2 metre Digital Elevation Model",
+   "license": "CC BY 3.0",
+   "url": "https://source.coop/alexgleith/tasmania-dem-2m",
+   "note": "2 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  }
+ ],
+ "license_note": "Credit also the elevation sources listed. Elevation: as its sources.",
+ "order": [
+  "australiancapitalterritory",
+  "newsouthwales",
+  "northernterritory",
+  "otherterritories",
+  "queensland",
+  "southaustralia",
+  "tasmania",
+  "victoria",
+  "westernaustralia",
+  "rest"
+ ]
+}

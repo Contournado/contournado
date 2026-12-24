@@ -1,0 +1,83 @@
+{
+ "rank": 137,
+ "name": "Portugal",
+ "prefix": "pt",
+ "areas": "districts",
+ "release": "pt-v1",
+ "interval_m": 10,
+ "cut": false,
+ "outline": {
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PRT/ADM1/geoBoundaries-PRT-ADM1.geojson",
+  "made_by": "tools/world.py",
+  "code_field": "code",
+  "name_field": "name",
+  "codes": {
+   "30": "30",
+   "20": "20",
+   "01": "01",
+   "02": "02",
+   "03": "03",
+   "04": "04",
+   "05": "05",
+   "06": "06",
+   "07": "07",
+   "08": "08",
+   "09": "09",
+   "10": "10",
+   "11": "11",
+   "12": "12",
+   "13": "13",
+   "14": "14",
+   "15": "15",
+   "16": "16",
+   "17": "17",
+   "18": "18"
+  },
+  "credit": {
+   "name": "DG Territory, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0"
+  }
+ },
+ "sources": [
+  {
+   "name": "Direção-Geral do Território, Digital Elevation Models of mainland Portugal",
+   "license": "CC BY 4.0",
+   "url": "https://cdd.dgterritorio.gov.pt/dgt-fe/catalogos/colecoes?filter=LiDAR+-+Modelos+Digitais+do+Relevo&language=en",
+   "note": "0.5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Instituto Geográfico Portugês, Modelo Digital do Terreno (MDT) da Ilha da Madeira",
+   "license": "CC BY 4.0",
+   "url": "https://catalogo-irig.madeira.gov.pt/geonetwork/srv/eng/catalog.search;jsessionid=38D04EB2937EF1FCD8FDC9E697BF4B3A#/metadata/74238358-6eee-45e1-a8fa-3a518321d4ba",
+   "note": "10 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  }
+ ],
+ "license_note": "Credit also the elevation sources listed. Elevation: as its sources.",
+ "order": [
+  "01",
+  "02",
+  "03",
+  "04",
+  "05",
+  "06",
+  "07",
+  "08",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "30",
+  "20",
+  "14",
+  "15",
+  "16",
+  "17",
+  "18"
+ ]
+}

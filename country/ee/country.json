@@ -1,0 +1,67 @@
+{
+ "rank": 110,
+ "name": "Estonia",
+ "prefix": "ee",
+ "areas": "districts",
+ "release": "ee-v1",
+ "interval_m": 10,
+ "cut": false,
+ "outline": {
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/EST/ADM1/geoBoundaries-EST-ADM1.geojson",
+  "made_by": "tools/world.py",
+  "code_field": "code",
+  "name_field": "name",
+  "codes": {
+   "74": "74",
+   "67": "67",
+   "39": "39",
+   "57": "57",
+   "44": "44",
+   "37": "37",
+   "59": "59",
+   "78": "78",
+   "82": "82",
+   "84": "84",
+   "65": "65",
+   "51": "51",
+   "70": "70",
+   "86": "86",
+   "49": "49"
+  },
+  "credit": {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0"
+  }
+ },
+ "sources": [
+  {
+   "name": "Elevation data 2021-2024, Republic of Estonia Land and Spatial Development Board, Elevation Data Estonia 1m",
+   "license": "Republic of Estonia Land and Spatial Development Board opendata licence 2025",
+   "url": "https://geoportaal.maaamet.ee/eng/spatial-data/elevation-data-p308.html",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  }
+ ],
+ "license_note": "Credit also the elevation sources listed. Elevation: as its sources.",
+ "order": [
+  "37",
+  "39",
+  "44",
+  "51",
+  "49",
+  "57",
+  "59",
+  "67",
+  "65",
+  "70",
+  "74",
+  "78",
+  "82",
+  "84",
+  "86"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "rank": 774,
+ "name": "Burundi",
+ "prefix": "bi",
+ "areas": "districts",
+ "release": "bi-v1",
+ "interval_m": 10,
+ "outline": {
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BDI/ADM1/geoBoundaries-BDI-ADM1.geojson",
+  "made_by": "tools/world.py",
+  "code_field": "code",
+  "name_field": "name",
+  "codes": {
+   "gi": "gi",
+   "ki": "ki",
+   "my": "my",
+   "ng": "ng",
+   "ma": "ma",
+   "rt": "rt",
+   "ry": "ry",
+   "ca": "ca",
+   "kr": "kr",
+   "ci": "ci",
+   "ky": "ky",
+   "bb": "bb",
+   "mu": "mu",
+   "bl": "bl",
+   "bm": "bm",
+   "br": "br",
+   "mw": "mw",
+   "rm": "rm"
+  },
+  "credit": {
+   "name": "geoBoundaries, Wikimedia, through geoBoundaries",
+   "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication"
+  }
+ },
+ "sources": [
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  }
+ ],
+ "license_note": "Credit also the elevation sources listed. Elevation: as its sources.",
+ "order": [
+  "bb",
+  "bm",
+  "bl",
+  "br",
+  "ca",
+  "ci",
+  "gi",
+  "kr",
+  "ky",
+  "ki",
+  "ma",
+  "mu",
+  "my",
+  "mw",
+  "ng",
+  "rm",
+  "rt",
+  "ry"
+ ]
+}

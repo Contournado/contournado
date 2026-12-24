@@ -1,0 +1,75 @@
+{
+ "rank": 668,
+ "name": "Yemen",
+ "prefix": "ye",
+ "areas": "districts",
+ "release": "ye-v1",
+ "interval_m": 10,
+ "cut": false,
+ "outline": {
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/YEM/ADM1/geoBoundaries-YEM-ADM1.geojson",
+  "made_by": "tools/world.py",
+  "code_field": "code",
+  "name_field": "name",
+  "codes": {
+   "sa": "sa",
+   "sn": "sn",
+   "la": "la",
+   "ad": "ad",
+   "hu": "hu",
+   "ta": "ta",
+   "sh": "sh",
+   "hd": "hd",
+   "ab": "ab",
+   "ja": "ja",
+   "ib": "ib",
+   "ba": "ba",
+   "da": "da",
+   "mw": "mw",
+   "sd": "sd",
+   "hj": "hj",
+   "dh": "dh",
+   "am": "am",
+   "mr": "mr",
+   "ma": "ma",
+   "ra": "ra",
+   "su": "su"
+  },
+  "credit": {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0"
+  }
+ },
+ "sources": [
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  }
+ ],
+ "license_note": "Credit also the elevation sources listed. Elevation: as its sources.",
+ "order": [
+  "ab",
+  "ad",
+  "da",
+  "ba",
+  "hu",
+  "ja",
+  "mr",
+  "mw",
+  "am",
+  "dh",
+  "hd",
+  "hj",
+  "ib",
+  "la",
+  "ma",
+  "ra",
+  "sd",
+  "sa",
+  "sn",
+  "sh",
+  "su",
+  "ta"
+ ]
+}

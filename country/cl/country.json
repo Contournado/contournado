@@ -1,0 +1,64 @@
+{
+ "rank": 509,
+ "name": "Chile",
+ "prefix": "cl",
+ "areas": "districts",
+ "release": "cl-v1",
+ "interval_m": 10,
+ "outline": {
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CHL/ADM1/geoBoundaries-CHL-ADM1.geojson",
+  "made_by": "tools/world.py",
+  "code_field": "code",
+  "name_field": "name",
+  "codes": {
+   "antofagasta": "antofagasta",
+   "aricaparinacota": "aricaparinacota",
+   "atacama": "atacama",
+   "aysengralibanezcampo": "aysengralibanezcampo",
+   "coquimbo": "coquimbo",
+   "araucania": "araucania",
+   "lagos": "lagos",
+   "rios": "rios",
+   "magallanesantarticachilena": "magallanesantarticachilena",
+   "nuble": "nuble",
+   "tarapaca": "tarapaca",
+   "valparaiso": "valparaiso",
+   "biobio": "biobio",
+   "libertadorbernardoohiggins": "libertadorbernardoohiggins",
+   "maule": "maule",
+   "metropolitanasantiago": "metropolitanasantiago",
+   "rest": "rest"
+  },
+  "credit": {
+   "name": "La Biblioteca del Congreso Nacional de Chile (BCN), OCHA ROLAC, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)"
+  }
+ },
+ "sources": [
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  }
+ ],
+ "license_note": "Credit also the elevation sources listed. Elevation: as its sources.",
+ "order": [
+  "antofagasta",
+  "aricaparinacota",
+  "atacama",
+  "aysengralibanezcampo",
+  "coquimbo",
+  "araucania",
+  "biobio",
+  "libertadorbernardoohiggins",
+  "maule",
+  "lagos",
+  "rios",
+  "magallanesantarticachilena",
+  "nuble",
+  "tarapaca",
+  "valparaiso",
+  "metropolitanasantiago",
+  "rest"
+ ]
+}

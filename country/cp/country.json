@@ -1,0 +1,32 @@
+{
+ "rank": 295,
+ "name": "Clipperton Island",
+ "prefix": "cp",
+ "areas": "area",
+ "release": "cp-v1",
+ "interval_m": 10,
+ "outline": {
+  "url": "https://www.naturalearthdata.com/",
+  "made_by": "tools/world.py",
+  "code_field": "code",
+  "name_field": "name",
+  "codes": {
+   "all": "all"
+  },
+  "credit": {
+   "name": "Natural Earth",
+   "license": "Public domain"
+  }
+ },
+ "sources": [
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  }
+ ],
+ "license_note": "Credit also the elevation sources listed. Elevation: as its sources.",
+ "order": [
+  "all"
+ ]
+}

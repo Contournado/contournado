@@ -40,7 +40,7 @@ PLACES = {
                         {"@type": "CreativeWork", "name": "Copernicus GLO-30 digital elevation model"}]},
 }
 KEYWORDS = ["contour lines", "contours", "elevation", "topography", "vector tiles", "PMTiles", "GeoPackage", "MapLibre", "QGIS",
-            "open data", "North America"]
+            "open data"]
 MEASURE = ("Contour lines computed per block (a tile of zoom 10) from the elevation of the block and a ring of tiles around it, "
            "using Mapterhorn elevation tiles, and cut exactly at the block's edge so neighboring districts meet without seams.")
 
@@ -59,6 +59,12 @@ def countries():
             c["rows"] = sorted(rows, key=lambda r: (((r.get("part_of") or {}).get("name") or r["name"]).lower(), r["name"].lower(), r["code"]))
             out.append(c)
     return sorted(out, key=lambda c: c["name"].lower())
+
+
+def count(n, c):
+    """"13 districts", "1 district", and for a country that is one file set, "the whole country"."""
+    a = c.get("areas", "areas")
+    return "the whole country" if a == "area" else "%d %s" % (n, a if n != 1 else re.sub(r"s$", "", a))
 
 
 def link(tag, name):
@@ -99,9 +105,10 @@ def jsonld(c, p, n, total, made, title, desc, today):
     cc, tag = c["prefix"], c["release"]
     url = "%s/country/%s/" % (BASE, cc)
     org, site, img = {"@id": ORG_ID}, {"@id": BASE + "/#website"}, {"@id": url + "#primaryimage"}
-    alt = "Contournado: %s contour lines, on a cream background with brown contour lines." % p["short"]
-    og = "%s/img/og/%s.png" % (BASE, cc)
-    keywords = KEYWORDS + [p["short"]]
+    alt = "Contournado: %scontour lines, on a cream background with brown contour lines." % (p["short"] + " " if cc in ("us", "ca") else "")
+    og = "%s/img/og/%s.png" % (BASE, cc if os.path.exists(os.path.join(SITE, "img", "og", cc + ".png")) else "home")
+    keywords = KEYWORDS + (["North America"] if cc in ("us", "ca") else []) + [p["short"]]
+    m = c.get("interval_m")
     where = {"@type": "Place", "name": c["name"]}
     if p["wikidata"]:
         where["sameAs"] = "https://www.wikidata.org/wiki/" + p["wikidata"]
@@ -117,14 +124,14 @@ def jsonld(c, p, n, total, made, title, desc, today):
          "isPartOf": site, "publisher": org, "primaryImageOfPage": img, "image": img, "dateModified": today,
          "breadcrumb": {"@id": url + "#breadcrumb"}, "about": {"@id": url + "#dataset"}, "mainEntity": {"@id": url + "#dataset"}},
         {"@type": "Dataset", "@id": url + "#dataset", "name": "Contour lines of " + c["name"],
-         "description": "Contour lines for %d %s of %s, %s in all. Each area has its vector tiles (PMTiles), its GeoPackage, and the elevation "
-                        "the lines were made from. Large areas come in pieces. Updated %s." % (n, c.get("areas", "areas"), c["name"], size(total), made),
+         "description": "Contour lines for %s of %s, %s in all. Each area has its vector tiles (PMTiles), its GeoPackage, and the elevation "
+                        "the lines were made from. Large areas come in pieces. Updated %s." % (count(n, c), c["name"], size(total), made),
          "url": url, "identifier": "https://github.com/%s/releases/tag/%s" % (REPO, tag), "keywords": keywords, "license": LICENSE,
          "isAccessibleForFree": True, "creator": org, "publisher": org, "spatialCoverage": where,
          "variableMeasured": [
-             {"@type": "PropertyValue", "name": "ele", "description": "Height of the line in feet (a multiple of 20)", "unitText": "ft"},
-             {"@type": "PropertyValue", "name": "ele_m", "description": "Height of the line in meters, to a tenth", "unitText": "m"},
-             {"@type": "PropertyValue", "name": "idx", "description": "True on index lines, every 100 feet"}],
+             {"@type": "PropertyValue", "name": "ele", "description": "Height of the line in feet" + ("" if m else " (a multiple of 20)"), "unitText": "ft"},
+             {"@type": "PropertyValue", "name": "ele_m", "description": "Height of the line in meters" + (" (a multiple of %d)" % m if m else ", to a tenth"), "unitText": "m"},
+             {"@type": "PropertyValue", "name": "idx", "description": "True on index lines, every " + ("%d meters" % (5 * m) if m else "100 feet")}],
          "measurementTechnique": MEASURE, "dateModified": made, "inLanguage": "en-US",
          "citation": CREDIT + p["credit"], "isPartOf": {"@id": BASE + "/#contours"},
          "includedInDataCatalog": {"@type": "DataCatalog", "@id": BASE + "/#catalog", "url": BASE + "/", "name": "Contournado"},
@@ -143,9 +150,9 @@ def page(c, style, every):
     # links to the other countries' pages (the first few, in alphabetical order)
     also = "".join('<a href="../%s/">%s contour lines</a> · ' % (E(o["prefix"]), E(place(o)["short"])) for o in [o for o in every if o is not c][:5])
     today = datetime.date.today().isoformat()
-    title = "%s contour lines: free download by %s" % (p["short"], p["by"])
-    desc = ("Free contour lines for %d %s of %s, %s in all: vector tiles, GeoPackages, and elevation for each area. CC BY 4.0."
-            % (n, c.get("areas", "areas"), p["of"], size(total)))
+    title = "%s contour lines: free download%s" % (p["short"], "" if c.get("areas") == "area" else " by " + p["by"])
+    desc = ("Free contour lines for %s%s, %s in all: vector tiles, GeoPackages, and elevation%s. CC BY 4.0."
+            % ("" if c.get("areas") == "area" else count(n, c) + " of ", p["of"], size(total), "" if c.get("areas") == "area" else " for each area"))
     ld, og, alt, url = jsonld(c, p, n, total, made, title, desc, today)
     tag = c["release"]
     rows = []
@@ -200,12 +207,12 @@ def page(c, style, every):
 <header class="page">
   <p class="back"><a href="../../">Contournado</a></p>
   <h1>%(name)s</h1>
-  <p class="tag">Contour lines for %(count)d %(areas)s, %(total)s in all. Updated %(made)s.</p>
+  <p class="tag">Contour lines for %(count)s, %(total)s in all. Updated %(made)s.</p>
   <a class="btn" href="https://github.com/%(repo)s/releases/tag/%(tag)s">All files on GitHub</a>
   <a class="btn alt" href="%(list)s">The list, for programs (%(cc)s.json)</a>
 </header>
 <main>
-  <p>Each %(one)s has its vector tiles, its GeoPackage and the elevation the lines were made from. Large ones come in pieces.</p>
+  <p>Each %(one)s has its vector tiles, its GeoPackage and the elevation the lines were made from. %(spacing)sLarge ones come in pieces.</p>
   <p><input class="find" type="search" placeholder="Type to find one" aria-label="Find an area" oninput="var q=this.value.toLowerCase();document.querySelectorAll('tr[data-q]').forEach(function(r){r.hidden=r.dataset.q.indexOf(q)<0})"></p>
   <div class="scroll"><table>
     <tr><th>Area</th><th>Vector tiles</th><th>GeoPackage</th><th>Elevation</th><th>Made</th></tr>
@@ -217,9 +224,10 @@ def page(c, style, every):
 <footer><p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="/about/">About</a> · <a href="https://github.com/%(repo)s">GitHub</a></p></footer>
 </body>
 </html>
-""" % {"name": E(c["name"]), "areas": E(c.get("areas", "areas")), "one": "area", "count": n, "total": size(total), "made": E(made),
+""" % {"name": E(c["name"]), "areas": E(c.get("areas", "areas")), "one": "area", "count": E(count(n, c)), "total": size(total), "made": E(made),
        "style": style, "repo": REPO, "tag": E(tag), "list": E(link(tag, c["prefix"] + ".json")), "cc": E(c["prefix"]),
-       "rows": "\n    ".join(rows), "title": E(title), "desc": E(desc), "url": url, "og": og, "alt": E(alt), "ld": ld, "also": also}
+       "rows": "\n    ".join(rows), "title": E(title), "desc": E(desc), "url": url, "og": og, "alt": E(alt), "ld": ld, "also": also,
+       "spacing": "The lines are every %d meters, with every %d meters marked, and each line has its height in meters and in feet. " % (c["interval_m"], 5 * c["interval_m"]) if c.get("interval_m") else ""}
 
 
 CREDIT = "Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data"
@@ -250,7 +258,7 @@ over 100 MB in a repository.
 - The web page: https://contournado.com/country/%(cc)s/
 - For programs: [%(cc)s.json](%(list)s), every area and file with its size and SHA-256
 
-%(count)d %(areas)s, %(total)s in all, updated %(made)s, in alphabetical order (large ones come in pieces):
+%(count)s, %(total)s in all, updated %(made)s, in alphabetical order (large ones come in pieces):
 
 | Area | Vector tiles | GeoPackage | Elevation | Made |
 |---|---|---|---|---|
@@ -261,8 +269,8 @@ listed in each area's description (`.json`) and in [DATA-LICENSE.md](../../DATA-
 
 In this folder: `country.json` (where the outlines come from, how large areas are cut, the order they are built in, and
 the release) and `released/` (the description of every area in the release). This file is made by `tools/site.py`.
-""" % {"name": c["name"], "tag": tag, "repo": REPO, "cc": cc, "list": link(tag, cc + ".json"), "count": n,
-       "areas": c.get("areas", "areas"), "total": size(total), "made": made, "rows": "\n".join(rows), "credit": CREDIT}
+""" % {"name": c["name"], "tag": tag, "repo": REPO, "cc": cc, "list": link(tag, cc + ".json"), "count": count(n, c)[:1].upper() + count(n, c)[1:],
+       "total": size(total), "made": made, "rows": "\n".join(rows), "credit": CREDIT}
 
 
 def index_readme(every):
@@ -270,8 +278,8 @@ def index_readme(every):
     rows = []
     for c in every:
         n, total, made = summary(c)
-        rows.append("| [%s](%s/) | %s | %d %s | %s | [%s](https://github.com/%s/releases/tag/%s) | https://contournado.com/country/%s/ |"
-                    % (c["prefix"], c["prefix"], md(c["name"]), n, md(c.get("areas", "areas")), size(total), c["release"], REPO,
+        rows.append("| [%s](%s/) | %s | %s | %s | [%s](https://github.com/%s/releases/tag/%s) | https://contournado.com/country/%s/ |"
+                    % (c["prefix"], c["prefix"], md(c["name"]), md(count(n, c)), size(total), c["release"], REPO,
                        c["release"], c["prefix"]))
     return """# Countries
 
@@ -345,8 +353,8 @@ def main():
         with open(os.path.join(ROOT, "country", c["prefix"], "README.md"), "w", encoding="utf-8") as fh:
             fh.write(readme(c))
         n, total, made = summary(c)
-        cards.append('<a class="card" href="country/%s/"><h3>%s</h3><p>%d %s · %s · updated %s</p></a>'
-                     % (E(c["prefix"]), E(c["name"]), n, E(c.get("areas", "areas")), size(total), E(made)))
+        cards.append('<a class="card" href="country/%s/"><h3>%s</h3><p>%s · %s · updated %s</p></a>'
+                     % (E(c["prefix"]), E(c["name"]), E(count(n, c)), size(total), E(made)))
     block = ('<!-- countries -->\n  <h2 id="download">Download</h2>\n  <p>Choose a country, then its administrative district. '
              'Programs can read the same from the catalog, <a href="https://github.com/%s/releases/download/catalog/countries.json">countries.json</a>, '
              'and each country\'s own list.</p>\n  <div class="cards">\n    %s\n  </div>\n  <!-- /countries -->' % (REPO, "\n    ".join(cards)))

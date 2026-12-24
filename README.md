@@ -29,6 +29,12 @@ Large districts come in pieces cut along simple lines: California (`us-ca-north`
 No names or labels are in the data: only lines and their heights, so they lie over any base map (OpenStreetMap,
 imagery) without repeating it. A map labels the lines from `ele` if its style asks for it.
 
+In the United States and Canada there is a line every 20 feet, with every 100 feet marked (`idx`). Everywhere else there is a
+line every 10 meters, with every 50 meters marked; `ele` is then the height in feet, rounded, and `ele_m` the exact one.
+District outlines outside the United States come from [geoBoundaries](https://www.geoboundaries.org/); each country's own
+credit is in its `country.json` and in every manifest. Where an outline's license is share-alike, that country's
+GeoPackages hold whole zoom-10 tiles instead of being cut along the outline.
+
 ## Districts meet without seams
 
 The lines are made per block (a tile of zoom 10) from the elevation of the block and a ring of tiles around it, and

@@ -1,0 +1,88 @@
+{
+ "rank": 143,
+ "name": "Spain",
+ "prefix": "es",
+ "areas": "districts",
+ "release": "es-v1",
+ "interval_m": 10,
+ "outline": {
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ESP/ADM1/geoBoundaries-ESP-ADM1.geojson",
+  "made_by": "tools/world.py",
+  "code_field": "code",
+  "name_field": "name",
+  "codes": {
+   "canarias": "canarias",
+   "ciudadmelilla": "ciudadmelilla",
+   "ciudadceuta": "ciudadceuta",
+   "rioja": "rioja",
+   "paisvascoeuskadi": "paisvascoeuskadi",
+   "comunidadforalnavarra": "comunidadforalnavarra",
+   "murcia": "murcia",
+   "comunidadmadrid": "comunidadmadrid",
+   "galicia": "galicia",
+   "extremadura": "extremadura",
+   "comunitatvalenciana": "comunitatvalenciana",
+   "catalunacatalunya": "catalunacatalunya",
+   "castillamancha": "castillamancha",
+   "castillaleon": "castillaleon",
+   "cantabria": "cantabria",
+   "illesbalears": "illesbalears",
+   "principadoasturias": "principadoasturias",
+   "aragon": "aragon",
+   "andalucia": "andalucia",
+   "rest": "rest"
+  },
+  "credit": {
+   "name": "Instituto de Geografico Nacional, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  }
+ },
+ "sources": [
+  {
+   "name": "MDT02-cob2 2015-2021 CC-BY 4.0 scne.es, Modelo Digital del Terreno - MDT02",
+   "license": "CC BY 4.0",
+   "url": "https://centrodedescargas.cnig.es/CentroDescargas/modelo-digital-terreno-mdt02-segunda-cobertura",
+   "note": "2 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "CC-BY 4.0 scne.es 2025, Digital Terrain Model 1st Coverage with 5 m grid spacing",
+   "license": "CC BY 4.0",
+   "url": "https://centrodedescargas.cnig.es/CentroDescargas/modelo-digital-terreno-mdt05-primera-cobertura",
+   "note": "5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "CC-BY 4.0 scne.es 2022-2025, Modelo Digital del Terreno - MDT50",
+   "license": "CC BY 4.0",
+   "url": "https://centrodedescargas.cnig.es/CentroDescargas/lidar-tercera-cobertura",
+   "note": "0.5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  }
+ ],
+ "license_note": "Credit also the elevation sources listed. Elevation: as its sources.",
+ "order": [
+  "andalucia",
+  "aragon",
+  "canarias",
+  "cantabria",
+  "castillamancha",
+  "castillaleon",
+  "catalunacatalunya",
+  "ciudadceuta",
+  "ciudadmelilla",
+  "comunidadmadrid",
+  "comunidadforalnavarra",
+  "comunitatvalenciana",
+  "extremadura",
+  "galicia",
+  "illesbalears",
+  "rioja",
+  "paisvascoeuskadi",
+  "principadoasturias",
+  "murcia",
+  "rest"
+ ]
+}

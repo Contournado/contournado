@@ -1,0 +1,81 @@
+{
+ "rank": 627,
+ "name": "Cambodia",
+ "prefix": "kh",
+ "areas": "districts",
+ "release": "kh-v1",
+ "interval_m": 10,
+ "cut": false,
+ "outline": {
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/KHM/ADM1/geoBoundaries-KHM-ADM1.geojson",
+  "made_by": "tools/world.py",
+  "code_field": "code",
+  "name_field": "name",
+  "codes": {
+   "19": "19",
+   "13": "13",
+   "6": "6",
+   "12": "12",
+   "9": "9",
+   "23": "23",
+   "7": "7",
+   "21": "21",
+   "8": "8",
+   "15": "15",
+   "16": "16",
+   "4": "4",
+   "24": "24",
+   "1": "1",
+   "17": "17",
+   "22": "22",
+   "3": "3",
+   "11": "11",
+   "10": "10",
+   "14": "14",
+   "5": "5",
+   "20": "20",
+   "18": "18",
+   "25": "25",
+   "2": "2"
+  },
+  "credit": {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0"
+  }
+ },
+ "sources": [
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  }
+ ],
+ "license_note": "Credit also the elevation sources listed. Elevation: as its sources.",
+ "order": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "23",
+  "9",
+  "10",
+  "11",
+  "22",
+  "24",
+  "12",
+  "18",
+  "13",
+  "14",
+  "15",
+  "16",
+  "17",
+  "19",
+  "20",
+  "21",
+  "25"
+ ]
+}

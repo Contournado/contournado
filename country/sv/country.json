@@ -1,0 +1,59 @@
+{
+ "rank": 265,
+ "name": "El Salvador",
+ "prefix": "sv",
+ "areas": "districts",
+ "release": "sv-v1",
+ "interval_m": 10,
+ "cut": false,
+ "outline": {
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SLV/ADM1/geoBoundaries-SLV-ADM1.geojson",
+  "made_by": "tools/world.py",
+  "code_field": "code",
+  "name_field": "name",
+  "codes": {
+   "cuscatlan": "cuscatlan",
+   "usulutan": "usulutan",
+   "libertad": "libertad",
+   "ahuachapan": "ahuachapan",
+   "sonsonate": "sonsonate",
+   "sanvicente": "sanvicente",
+   "sanmiguel": "sanmiguel",
+   "union": "union",
+   "morazan": "morazan",
+   "paz": "paz",
+   "santaana": "santaana",
+   "chalatenango": "chalatenango",
+   "sansalvador": "sansalvador",
+   "cabanas": "cabanas"
+  },
+  "credit": {
+   "name": "Open Street Map, through geoBoundaries",
+   "license": "Creative Commons Attribution-ShareAlike 2.0"
+  }
+ },
+ "sources": [
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  }
+ ],
+ "license_note": "Credit also the elevation sources listed. Elevation: as its sources.",
+ "order": [
+  "ahuachapan",
+  "cabanas",
+  "chalatenango",
+  "cuscatlan",
+  "paz",
+  "union",
+  "morazan",
+  "sanmiguel",
+  "sansalvador",
+  "santaana",
+  "sonsonate",
+  "usulutan",
+  "libertad",
+  "sanvicente"
+ ]
+}

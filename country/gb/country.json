@@ -1,0 +1,58 @@
+{
+ "rank": 147,
+ "name": "United Kingdom",
+ "prefix": "gb",
+ "areas": "districts",
+ "release": "gb-v1",
+ "interval_m": 10,
+ "outline": {
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GBR/ADM1/geoBoundaries-GBR-ADM1.geojson",
+  "made_by": "tools/world.py",
+  "code_field": "code",
+  "name_field": "name",
+  "codes": {
+   "nir": "nir",
+   "eng": "eng",
+   "sct": "sct",
+   "wls": "wls",
+   "rest": "rest"
+  },
+  "credit": {
+   "name": "Eurostat- European Commission, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  }
+ },
+ "sources": [
+  {
+   "name": "© Environment Agency, LIDAR Composite Digital Terrain Model (DTM) - 1m",
+   "license": "Open Government Licence",
+   "url": "https://environment.data.gov.uk/dataset/13787b9a-26a4-4775-8523-806d13af58fc",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Scottish Government, LiDAR for Scotland Phase 1 - DTM",
+   "license": "Open Government Licence",
+   "url": "https://www.spatialdata.gov.scot/geonetwork/srv/eng/catalog.search#/metadata/40017f89-2857-49cb-a913-e0784f250769",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Welsh Government and NRW, Wales DTM 1m",
+   "license": "Open Government License",
+   "url": "https://datamap.gov.wales/maps/lidar-data-download/",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  }
+ ],
+ "license_note": "Credit also the elevation sources listed. Elevation: as its sources.",
+ "order": [
+  "eng",
+  "nir",
+  "sct",
+  "wls",
+  "rest"
+ ]
+}

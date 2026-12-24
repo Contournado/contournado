@@ -1,0 +1,65 @@
+{
+ "rank": 261,
+ "name": "Cuba",
+ "prefix": "cu",
+ "areas": "districts",
+ "release": "cu-v1",
+ "interval_m": 10,
+ "cut": false,
+ "outline": {
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CUB/ADM1/geoBoundaries-CUB-ADM1.geojson",
+  "made_by": "tools/world.py",
+  "code_field": "code",
+  "name_field": "name",
+  "codes": {
+   "99": "99",
+   "03": "03",
+   "04": "04",
+   "01": "01",
+   "09": "09",
+   "08": "08",
+   "06": "06",
+   "12": "12",
+   "14": "14",
+   "11": "11",
+   "10": "10",
+   "13": "13",
+   "07": "07",
+   "05": "05",
+   "15": "15",
+   "16": "16",
+   "rest": "rest"
+  },
+  "credit": {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries; small islands from Natural Earth",
+   "license": "Open Data Commons Open Database License 1.0"
+  }
+ },
+ "sources": [
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  }
+ ],
+ "license_note": "Credit also the elevation sources listed. Elevation: as its sources.",
+ "order": [
+  "15",
+  "09",
+  "08",
+  "06",
+  "12",
+  "14",
+  "03",
+  "11",
+  "99",
+  "10",
+  "04",
+  "16",
+  "01",
+  "07",
+  "13",
+  "05",
+  "rest"
+ ]
+}

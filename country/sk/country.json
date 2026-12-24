@@ -1,0 +1,53 @@
+{
+ "rank": 141,
+ "name": "Slovakia",
+ "prefix": "sk",
+ "areas": "districts",
+ "release": "sk-v1",
+ "interval_m": 10,
+ "cut": false,
+ "outline": {
+  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SVK/ADM1/geoBoundaries-SVK-ADM1.geojson",
+  "made_by": "tools/world.py",
+  "code_field": "code",
+  "name_field": "name",
+  "codes": {
+   "bl": "bl",
+   "ta": "ta",
+   "tc": "tc",
+   "ni": "ni",
+   "zi": "zi",
+   "bc": "bc",
+   "pv": "pv",
+   "ki": "ki"
+  },
+  "credit": {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0"
+  }
+ },
+ "sources": [
+  {
+   "name": "ÚGKK SR, DMR v 5.0",
+   "license": "CC BY Creative Commons Attribution („uvedenie autora“) 4.0",
+   "url": "https://geoportal.gov.sk/gallery/datasets/detail/c310bf1e-68a0-43b9-9955-c7dad13a93aa?csrt=4917832570778447195",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  }
+ ],
+ "license_note": "Credit also the elevation sources listed. Elevation: as its sources.",
+ "order": [
+  "bc",
+  "bl",
+  "ki",
+  "ni",
+  "pv",
+  "tc",
+  "ta",
+  "zi"
+ ]
+}
