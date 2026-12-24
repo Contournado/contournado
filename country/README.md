@@ -13,6 +13,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [ba](ba/) | Bosnia and Herzegovina | 3 districts | 829 MB | [ba-v1](https://github.com/Contournado/contournado/releases/tag/ba-v1) | https://contournado.com/country/ba/ |
 | [bg](bg/) | Bulgaria | 28 districts | 1.7 GB | [bg-v1](https://github.com/Contournado/contournado/releases/tag/bg-v1) | https://contournado.com/country/bg/ |
 | [ca](ca/) | Canada | 9 provinces and territories | 35.4 GB | [ca-v1](https://github.com/Contournado/contournado/releases/tag/ca-v1) | https://contournado.com/country/ca/ |
+| [hr](hr/) | Croatia | 21 districts | 1.3 GB | [hr-v1](https://github.com/Contournado/contournado/releases/tag/hr-v1) | https://contournado.com/country/hr/ |
 | [us](us/) | United States of America | 51 states and territories | 61.8 GB | [us-v1](https://github.com/Contournado/contournado/releases/tag/us-v1) | https://contournado.com/country/us/ |
 
 For programs: the catalog [countries.json](https://github.com/Contournado/contournado/releases/download/catalog/countries.json) lists every

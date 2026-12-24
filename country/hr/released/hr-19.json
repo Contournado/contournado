@@ -1,0 +1,67 @@
+{
+ "code": "hr-19",
+ "name": "Dubrovnik-Neretva",
+ "bounds": [
+  16.4872,
+  42.39218,
+  18.53387,
+  43.17747
+ ],
+ "made": "2026-12-24",
+ "files": [
+  {
+   "name": "hr-19-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 7012810,
+   "sha256": "dbe3f1b715ff29d89085e01013f18f141b4c92ae23d1a0dc97ef5b5a603c3ce0"
+  },
+  {
+   "name": "hr-19-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 19544179,
+   "sha256": "0defc1274673bc0dc36336b130eddfe3a9d2680a644652df7de6934294522550"
+  },
+  {
+   "name": "hr-19-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 25845052,
+   "sha256": "081ee520acf424f5d02cbf45e3d1f277436349b87ae434feb9ca8f1052e40461"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/HRV/ADM1/geoBoundaries-HRV-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
