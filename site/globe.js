@@ -61,14 +61,11 @@
     return { rings: r, middle, reach };
   }
 
-  const GRID = [];
   function ready(shapes) {
     lands = [...world.querySelectorAll('svg a')].map(a => {
       const s = shapes[a.dataset.cc], kind = a.getAttribute('class');
       return { href: a.getAttribute('href'), name: a.getAttribute('aria-label'), done: kind[0] === 'c', tone: +kind[1], pieces: s.s.map(piece), at: vector(...s.at), wide: s.wide, path: null };
     });
-    const line = (f, from, to) => { const o = []; for (let v = from; v <= to; v += 2) o.push(...f(v)); GRID.push(Float64Array.from(o)); };
-    for (let lat = -80; lat <= 80; lat += 10) line(v => vector(v, lat), -180, 180);
     view = facing(-40, 30);
     size();
     canvas.classList.add('ready');
@@ -145,23 +142,11 @@
       draw();
     }
     last = now;
-    const R = radius * zoom, [a, b, c] = view;
+    const R = radius * zoom;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, width, height);
     ctx.lineJoin = 'round';
     ctx.beginPath(); ctx.arc(width / 2, height / 2, R, 0, 7); ctx.fillStyle = colors.sea; ctx.fill();
-    ctx.lineWidth = 0.5; ctx.strokeStyle = colors.line;
-    ctx.beginPath();
-    for (const g of GRID) {
-      let on = false;
-      for (let i = 0; i < g.length; i += 3) {
-        if (c[0] * g[i] + c[1] * g[i + 1] + c[2] * g[i + 2] < 0) { on = false; continue; }
-        const x = width / 2 + (a[0] * g[i] + a[1] * g[i + 1] + a[2] * g[i + 2]) * R, y = height / 2 - (b[0] * g[i] + b[1] * g[i + 1] + b[2] * g[i + 2]) * R;
-        if (on) ctx.lineTo(x, y); else ctx.moveTo(x, y);
-        on = true;
-      }
-    }
-    ctx.stroke();
     ctx.lineWidth = 0.7; ctx.strokeStyle = colors.page;
     const fill = l => { ctx.fillStyle = l === over ? LIT : l.done ? TONES[l.tone] : hatch[l.tone]; };
     for (const l of lands) {
