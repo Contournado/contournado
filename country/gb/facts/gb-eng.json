@@ -1,0 +1,145 @@
+{
+ "code": "gb-eng",
+ "name": "England",
+ "wikidata": "Q21",
+ "capital": [
+  "London"
+ ],
+ "area_km2": 130731.9,
+ "population": 57106398,
+ "population_year": "2022",
+ "density_km2": 436.82,
+ "mean_m": 107.7,
+ "high": {
+  "m": 978.0,
+  "at": [
+   -3.21153,
+   54.45422
+  ],
+  "name": "Scafell Pike",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -47.0
+ },
+ "km": {
+  "roads": 318683.8,
+  "trails": 253014.0,
+  "tracks": 94649.4,
+  "streams": 110371.4,
+  "rail": 26498.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 5421,
+ "summits": [
+  {
+   "name": "Scafell Pike",
+   "m": 978.0,
+   "at": [
+    -3.21153,
+    54.45422
+   ]
+  },
+  {
+   "name": "Sca Fell",
+   "m": 962.0,
+   "at": [
+    -3.22474,
+    54.44743
+   ]
+  },
+  {
+   "name": "Helvellyn",
+   "m": 948.5,
+   "at": [
+    -3.01892,
+    54.5276
+   ]
+  },
+  {
+   "name": "Skiddaw",
+   "m": 930.0,
+   "at": [
+    -3.14784,
+    54.65143
+   ]
+  },
+  {
+   "name": "Bowfell",
+   "m": 900.0,
+   "at": [
+    -3.16621,
+    54.44783
+   ]
+  },
+  {
+   "name": "Great Gable",
+   "m": 897.0,
+   "at": [
+    -3.21925,
+    54.48205
+   ]
+  },
+  {
+   "name": "Cross Fell",
+   "m": 893.0,
+   "at": [
+    -2.48677,
+    54.70324
+   ]
+  },
+  {
+   "name": "Pillar",
+   "m": 892.0,
+   "at": [
+    -3.28105,
+    54.4979
+   ]
+  },
+  {
+   "name": "Esk Pike",
+   "m": 882.5,
+   "at": [
+    -3.17925,
+    54.45711
+   ]
+  },
+  {
+   "name": "Raise",
+   "m": 882.0,
+   "at": [
+    -3.01738,
+    54.54762
+   ]
+  }
+ ],
+ "extent_km": [
+  661.2,
+  550.2
+ ],
+ "bounds": [
+  -6.4186,
+  49.8647,
+  1.7632,
+  55.8111
+ ],
+ "neighbors": [
+  [
+   "gb-sct",
+   "Scotland",
+   "gb"
+  ],
+  [
+   "gb-wls",
+   "Wales",
+   "gb"
+  ]
+ ],
+ "sample": {
+  "name": "Scafell Pike",
+  "at": [
+   -3.21153,
+   54.45422
+  ]
+ }
+}

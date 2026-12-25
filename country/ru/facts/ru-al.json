@@ -1,0 +1,183 @@
+{
+ "code": "ru-al",
+ "name": "Altai Republic",
+ "wikidata": "Q5971",
+ "capital": [
+  "Gorno-Altaysk"
+ ],
+ "area_km2": 92986.0,
+ "population": 210095,
+ "population_year": "2025",
+ "density_km2": 2.26,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Chemalsky Rayon",
+    "Choysky District",
+    "Gorno-Altaysk",
+    "Kosh-Agachsky Rayon",
+    "Mayminsky Rayon",
+    "Ongudaysky Rayon",
+    "Shebalinsky Rayon",
+    "Turochaksky Rayon",
+    "Ulagansky Rayon",
+    "Ust-Kansky District",
+    "Ust-Koksinsky Rayon"
+   ]
+  ]
+ ],
+ "mean_m": 1694.4,
+ "high": {
+  "m": 4506.0,
+  "at": [
+   86.59003,
+   49.80746
+  ],
+  "name": "Belukha Mountain",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 242.5
+ },
+ "km": {
+  "roads": 5857.0,
+  "trails": 10177.4,
+  "tracks": 21057.8,
+  "streams": 51655.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 665,
+ "summits": [
+  {
+   "name": "Belukha Mountain",
+   "m": 4506.0,
+   "at": [
+    86.59003,
+    49.80746
+   ]
+  },
+  {
+   "name": "Severnyy bugor",
+   "m": 4401.5,
+   "at": [
+    86.57046,
+    49.80259
+   ]
+  },
+  {
+   "name": "Delone",
+   "m": 4243.0,
+   "at": [
+    86.60033,
+    49.81754
+   ]
+  },
+  {
+   "name": "Maashey-Bashi",
+   "m": 4151.5,
+   "at": [
+    87.56799,
+    50.06314
+   ]
+  },
+  {
+   "name": null,
+   "m": 4116.5,
+   "at": [
+    86.53304,
+    49.81954
+   ]
+  },
+  {
+   "name": "Russkiy shater",
+   "m": 4113.5,
+   "at": [
+    87.82325,
+    49.17794
+   ]
+  },
+  {
+   "name": "Aktru",
+   "m": 4031.0,
+   "at": [
+    87.67957,
+    50.09365
+   ]
+  },
+  {
+   "name": null,
+   "m": 4018.0,
+   "at": [
+    87.87492,
+    49.17165
+   ]
+  },
+  {
+   "name": "Kurkurek",
+   "m": 3972.5,
+   "at": [
+    87.65502,
+    50.12492
+   ]
+  },
+  {
+   "name": null,
+   "m": 3966.0,
+   "at": [
+    86.67603,
+    49.8078
+   ]
+  }
+ ],
+ "extent_km": [
+  399.1,
+  416.8
+ ],
+ "bounds": [
+  83.9328,
+  49.0713,
+  89.8656,
+  52.6603
+ ],
+ "neighbors": [
+  [
+   "ru-alt",
+   "Altai Krai",
+   "ru"
+  ],
+  [
+   "ru-kem",
+   "Kemerovo Oblast",
+   "ru"
+  ],
+  [
+   "ru-kk",
+   "Khakassia",
+   "ru"
+  ],
+  [
+   "ru-ty",
+   "Tuva",
+   "ru"
+  ],
+  [
+   "mn-071",
+   "Bayan-Ölgii",
+   "mn"
+  ],
+  [
+   "kz-vos",
+   "East Kazakhstan Region",
+   "kz"
+  ]
+ ],
+ "sample": {
+  "name": "Maashey-Bashi",
+  "at": [
+   87.56799,
+   50.06314
+  ]
+ }
+}

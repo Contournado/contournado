@@ -1,0 +1,140 @@
+{
+ "code": "gb-sct",
+ "name": "Scotland",
+ "wikidata": "Q22",
+ "capital": [
+  "Edinburgh"
+ ],
+ "area_km2": 78898.7,
+ "population": 5404700,
+ "population_year": "2016",
+ "density_km2": 68.5,
+ "mean_m": 238.5,
+ "high": {
+  "m": 1344.527,
+  "at": [
+   -5.00367,
+   56.79679
+  ],
+  "name": "Ben Nevis",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -7.0
+ },
+ "km": {
+  "roads": 60724.4,
+  "trails": 40017.9,
+  "tracks": 52055.9,
+  "streams": 76934.4,
+  "rail": 4254.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 8153,
+ "summits": [
+  {
+   "name": "Ben Nevis",
+   "m": 1344.527,
+   "at": [
+    -5.00367,
+    56.79679
+   ]
+  },
+  {
+   "name": "Ben Macdui",
+   "m": 1307.0,
+   "at": [
+    -3.66952,
+    57.07046
+   ]
+  },
+  {
+   "name": "Braeriach",
+   "m": 1290.0,
+   "at": [
+    -3.72857,
+    57.07848
+   ]
+  },
+  {
+   "name": "Cairn Toul",
+   "m": 1287.0,
+   "at": [
+    -3.71072,
+    57.0545
+   ]
+  },
+  {
+   "name": "Carn na Criche",
+   "m": 1263.5,
+   "at": [
+    -3.75089,
+    57.06336
+   ]
+  },
+  {
+   "name": "Sgor an Lochain Uaine",
+   "m": 1252.0,
+   "at": [
+    -3.726,
+    57.05804
+   ]
+  },
+  {
+   "name": "Cairn Gorm",
+   "m": 1242.0,
+   "at": [
+    -3.64411,
+    57.11653
+   ]
+  },
+  {
+   "name": "Aonach Beag",
+   "m": 1228.5,
+   "at": [
+    -4.95458,
+    56.79998
+   ]
+  },
+  {
+   "name": "Aonach Mòr",
+   "m": 1218.0,
+   "at": [
+    -4.96127,
+    56.81332
+   ]
+  },
+  {
+   "name": "Cairn Lochan",
+   "m": 1211.0,
+   "at": [
+    -3.6769,
+    57.10254
+   ]
+  }
+ ],
+ "extent_km": [
+  692.5,
+  470.8
+ ],
+ "bounds": [
+  -8.65,
+  54.6332,
+  -0.7246,
+  60.8608
+ ],
+ "neighbors": [
+  [
+   "gb-eng",
+   "England",
+   "gb"
+  ]
+ ],
+ "sample": {
+  "name": "Ben Nevis",
+  "at": [
+   -5.00367,
+   56.79679
+  ]
+ }
+}

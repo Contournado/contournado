@@ -1,0 +1,156 @@
+{
+ "code": "ru-ad",
+ "name": "Adygea",
+ "wikidata": "Q3734",
+ "capital": [
+  "Maykop"
+ ],
+ "area_km2": 7819.1,
+ "population": 500731,
+ "population_year": "2025",
+ "density_km2": 64.04,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Giaginsky District",
+    "Koshekhablsky District",
+    "Krasnogvardeysky District",
+    "Maykopsky District",
+    "Shovgenovsky District",
+    "Takhtamukaysky District",
+    "Teuchezhsky District",
+    "городской округ Адыгейск",
+    "городской округ Майкоп"
+   ]
+  ]
+ ],
+ "mean_m": 482.8,
+ "high": {
+  "m": 3238.0,
+  "at": [
+   40.21108,
+   43.7973
+  ],
+  "name": "Chugush",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 12.0
+ },
+ "km": {
+  "roads": 4846.6,
+  "trails": 1531.5,
+  "tracks": 3869.1,
+  "streams": 5667.8,
+  "rail": 169.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 84,
+ "summits": [
+  {
+   "name": "Chugush",
+   "m": 3238.0,
+   "at": [
+    40.21108,
+    43.7973
+   ]
+  },
+  {
+   "name": null,
+   "m": 3143.0,
+   "at": [
+    40.25125,
+    43.82864
+   ]
+  },
+  {
+   "name": null,
+   "m": 3084.5,
+   "at": [
+    40.23271,
+    43.85637
+   ]
+  },
+  {
+   "name": "Tybga",
+   "m": 3050.0,
+   "at": [
+    40.22927,
+    43.86602
+   ]
+  },
+  {
+   "name": null,
+   "m": 3024.0,
+   "at": [
+    40.23631,
+    43.80758
+   ]
+  },
+  {
+   "name": "Urushten",
+   "m": 2971.5,
+   "at": [
+    40.38205,
+    43.80324
+   ]
+  },
+  {
+   "name": null,
+   "m": 2932.0,
+   "at": [
+    40.40952,
+    43.88867
+   ]
+  },
+  {
+   "name": null,
+   "m": 2903.0,
+   "at": [
+    40.41999,
+    43.88286
+   ]
+  },
+  {
+   "name": null,
+   "m": 2836.0,
+   "at": [
+    40.30601,
+    43.78218
+   ]
+  },
+  {
+   "name": "Pik Vorobyova Vostochnyy",
+   "m": 2828.5,
+   "at": [
+    40.30395,
+    43.79259
+   ]
+  }
+ ],
+ "extent_km": [
+  162.0,
+  166.3
+ ],
+ "bounds": [
+  38.684,
+  43.7601,
+  40.7776,
+  45.2171
+ ],
+ "neighbors": [
+  [
+   "ru-kda",
+   "Krasnodar Krai",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Maykop",
+  "at": [
+   40.08333,
+   44.6
+  ]
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "code": "gb-wls",
+ "name": "Wales",
+ "wikidata": "Q25",
+ "capital": [
+  "Cardiff"
+ ],
+ "area_km2": 20794.1,
+ "population": 3131640,
+ "population_year": "2022",
+ "density_km2": 150.6,
+ "mean_m": 213.5,
+ "high": {
+  "m": 1085.0,
+  "at": [
+   -4.07619,
+   53.0685
+  ],
+  "name": "Snowdon",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -4.0
+ },
+ "km": {
+  "roads": 34460.5,
+  "trails": 23271.1,
+  "tracks": 15971.6,
+  "streams": 29104.9,
+  "rail": 2104.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2040,
+ "summits": [
+  {
+   "name": "Snowdon",
+   "m": 1085.0,
+   "at": [
+    -4.07619,
+    53.0685
+   ]
+  },
+  {
+   "name": "Carnedd Llewelyn",
+   "m": 1061.5,
+   "at": [
+    -3.97027,
+    53.1602
+   ]
+  },
+  {
+   "name": "Carnedd Dafydd",
+   "m": 1044.0,
+   "at": [
+    -4.00048,
+    53.14764
+   ]
+  },
+  {
+   "name": "Glyder Fawr",
+   "m": 997.0,
+   "at": [
+    -4.02915,
+    53.10149
+   ]
+  },
+  {
+   "name": "Glyder Fach",
+   "m": 990.0,
+   "at": [
+    -4.00838,
+    53.10479
+   ]
+  },
+  {
+   "name": "Pen Yr Ole Wen",
+   "m": 978.0,
+   "at": [
+    -4.01095,
+    53.13765
+   ]
+  },
+  {
+   "name": "Y Garn",
+   "m": 944.5,
+   "at": [
+    -4.047,
+    53.11571
+   ]
+  },
+  {
+   "name": "Foel Fras",
+   "m": 942.5,
+   "at": [
+    -3.95328,
+    53.19435
+   ]
+  },
+  {
+   "name": "Elidir Fawr",
+   "m": 921.0,
+   "at": [
+    -4.07619,
+    53.13075
+   ]
+  },
+  {
+   "name": "Tryfan",
+   "m": 913.5,
+   "at": [
+    -3.99756,
+    53.11489
+   ]
+  }
+ ],
+ "extent_km": [
+  229.1,
+  205.1
+ ],
+ "bounds": [
+  -5.6701,
+  51.3751,
+  -2.6499,
+  53.4357
+ ],
+ "neighbors": [
+  [
+   "gb-eng",
+   "England",
+   "gb"
+  ]
+ ],
+ "sample": {
+  "name": "Snowdon",
+  "at": [
+   -4.07619,
+   53.0685
+  ]
+ }
+}

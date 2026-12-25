@@ -1,0 +1,160 @@
+{
+ "code": "gb-nir",
+ "name": "Northern Ireland",
+ "wikidata": "Q26",
+ "capital": [
+  "Belfast"
+ ],
+ "area_km2": 14149.5,
+ "population": 1903200,
+ "population_year": "2021",
+ "density_km2": 134.51,
+ "mean_m": 118.7,
+ "high": {
+  "m": 849.0,
+  "at": [
+   -5.92086,
+   54.18026
+  ],
+  "name": "Slieve Donard",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 26877.5,
+  "trails": 4393.5,
+  "tracks": 7323.5,
+  "streams": 9201.8,
+  "rail": 446.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 436,
+ "summits": [
+  {
+   "name": "Slieve Donard",
+   "m": 849.0,
+   "at": [
+    -5.92086,
+    54.18026
+   ]
+  },
+  {
+   "name": "Slieve Commedagh",
+   "m": 762.5,
+   "at": [
+    -5.93871,
+    54.189
+   ]
+  },
+  {
+   "name": "Slieve Binnian",
+   "m": 728.5,
+   "at": [
+    -5.98008,
+    54.14277
+   ]
+  },
+  {
+   "name": "Slieve Bearnagh",
+   "m": 719.0,
+   "at": [
+    -5.98969,
+    54.18478
+   ]
+  },
+  {
+   "name": "Slieve Meelbeg",
+   "m": 697.5,
+   "at": [
+    -6.00841,
+    54.18378
+   ]
+  },
+  {
+   "name": "Slievelamagan",
+   "m": 696.5,
+   "at": [
+    -5.96601,
+    54.1662
+   ]
+  },
+  {
+   "name": "Sawel",
+   "m": 677.0,
+   "at": [
+    -7.03958,
+    54.81992
+   ]
+  },
+  {
+   "name": "Slieve Muck",
+   "m": 669.0,
+   "at": [
+    -6.0393,
+    54.15816
+   ]
+  },
+  {
+   "name": "Cuilcagh",
+   "m": 661.5,
+   "at": [
+    -7.81171,
+    54.20095
+   ]
+  },
+  {
+   "name": "Chimney Rock Mtn",
+   "m": 651.0,
+   "at": [
+    -5.91228,
+    54.16248
+   ]
+  }
+ ],
+ "extent_km": [
+  143.5,
+  177.1
+ ],
+ "bounds": [
+  -8.1775,
+  54.0229,
+  -5.4268,
+  55.3131
+ ],
+ "neighbors": [
+  [
+   "ie-cn",
+   "Cavan",
+   "ie"
+  ],
+  [
+   "ie-dl",
+   "Donegal",
+   "ie"
+  ],
+  [
+   "ie-lm",
+   "Leitrim",
+   "ie"
+  ],
+  [
+   "ie-lh",
+   "Louth",
+   "ie"
+  ],
+  [
+   "ie-mn",
+   "Monaghan",
+   "ie"
+  ]
+ ],
+ "sample": {
+  "name": "Slieve Binnian",
+  "at": [
+   -5.98008,
+   54.14277
+  ]
+ }
+}
