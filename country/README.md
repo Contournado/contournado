@@ -29,6 +29,9 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [ie](ie/) | Ireland | 27 districts | 957 MB | [ie-v1](https://github.com/Contournado/contournado/releases/tag/ie-v1) | https://contournado.com/country/ie/ |
 | [im](im/) | Isle of Man | the whole country | 5 MB | [im-v1](https://github.com/Contournado/contournado/releases/tag/im-v1) | https://contournado.com/country/im/ |
 | [it](it/) | Italy | 6 districts | 3.6 GB | [it-v1](https://github.com/Contournado/contournado/releases/tag/it-v1) | https://contournado.com/country/it/ |
+| [je](je/) | Jersey | the whole country | 3 MB | [je-v1](https://github.com/Contournado/contournado/releases/tag/je-v1) | https://contournado.com/country/je/ |
+| [xk](xk/) | Kosovo | 7 districts | 442 MB | [xk-v1](https://github.com/Contournado/contournado/releases/tag/xk-v1) | https://contournado.com/country/xk/ |
+| [lv](lv/) | Latvia | 43 districts | 925 MB | [lv-v1](https://github.com/Contournado/contournado/releases/tag/lv-v1) | https://contournado.com/country/lv/ |
 | [us](us/) | United States of America | 51 states and territories | 61.8 GB | [us-v1](https://github.com/Contournado/contournado/releases/tag/us-v1) | https://contournado.com/country/us/ |
 
 For programs: the catalog [countries.json](https://github.com/Contournado/contournado/releases/download/catalog/countries.json) lists every
