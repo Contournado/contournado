@@ -1,0 +1,179 @@
+{
+ "code": "pt-17",
+ "name": "Vila Real",
+ "wikidata": "Q379372",
+ "capital": [
+  "Vila Real"
+ ],
+ "area_km2": 4307.2,
+ "population": 49868,
+ "population_year": "2018",
+ "density_km2": 11.58,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Alijo",
+    "Boticas",
+    "Chaves",
+    "Mondim de Basto",
+    "Montalegre",
+    "Murca",
+    "Peso da Regua",
+    "Ribeira de Pena",
+    "Sabrosa",
+    "Santa Marta de Penaguiao",
+    "Valpacos",
+    "Vila Pouca de Aguiar",
+    "Vila Real"
+   ]
+  ]
+ ],
+ "mean_m": 689.5,
+ "high": {
+  "m": 1542.5,
+  "at": [
+   -8.04105,
+   41.82486
+  ],
+  "name": "Pico da Nevosa"
+ },
+ "low": {
+  "m": 45.0
+ },
+ "km": {
+  "roads": 7431.7,
+  "trails": 850.0,
+  "tracks": 16913.3,
+  "streams": 4951.1,
+  "rail": 51.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 182,
+ "summits": [
+  {
+   "name": "Pico da Nevosa",
+   "m": 1542.5,
+   "at": [
+    -8.04105,
+    41.82486
+   ]
+  },
+  {
+   "name": null,
+   "m": 1535.5,
+   "at": [
+    -8.05083,
+    41.81936
+   ]
+  },
+  {
+   "name": "Larouco",
+   "m": 1535.5,
+   "at": [
+    -7.72502,
+    41.88278
+   ]
+  },
+  {
+   "name": "Outeiro do Pássaro",
+   "m": 1477.5,
+   "at": [
+    -8.06148,
+    41.78967
+   ]
+  },
+  {
+   "name": "Coto de Fonte Fría",
+   "m": 1445.5,
+   "at": [
+    -7.98852,
+    41.86744
+   ]
+  },
+  {
+   "name": null,
+   "m": 1435.0,
+   "at": [
+    -8.0256,
+    41.83024
+   ]
+  },
+  {
+   "name": null,
+   "m": 1422.5,
+   "at": [
+    -7.84261,
+    41.87141
+   ]
+  },
+  {
+   "name": null,
+   "m": 1414.0,
+   "at": [
+    -7.8869,
+    41.24845
+   ]
+  },
+  {
+   "name": "Rochão",
+   "m": 1398.5,
+   "at": [
+    -7.87316,
+    41.84379
+   ]
+  },
+  {
+   "name": "Fraga da Ermida",
+   "m": 1395.0,
+   "at": [
+    -7.87934,
+    41.2367
+   ]
+  }
+ ],
+ "extent_km": [
+  89.9,
+  79.1
+ ],
+ "bounds": [
+  -8.1195,
+  41.1187,
+  -7.1706,
+  41.9271
+ ],
+ "neighbors": [
+  [
+   "pt-03",
+   "Braga",
+   "pt"
+  ],
+  [
+   "pt-04",
+   "Bragança",
+   "pt"
+  ],
+  [
+   "pt-13",
+   "Porto",
+   "pt"
+  ],
+  [
+   "pt-18",
+   "Viseu",
+   "pt"
+  ],
+  [
+   "es-galicia",
+   "Galicia",
+   "es"
+  ]
+ ],
+ "sample": {
+  "name": "Vila Real",
+  "at": [
+   -7.74417,
+   41.30056
+  ]
+ }
+}

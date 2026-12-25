@@ -1,0 +1,180 @@
+{
+ "code": "pt-13",
+ "name": "Porto",
+ "wikidata": "Q322792",
+ "capital": [
+  "Porto"
+ ],
+ "area_km2": 2331.8,
+ "population": 1817172,
+ "population_year": "",
+ "density_km2": 779.31,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Amarante",
+    "Baiao",
+    "Felgueiras",
+    "Gondomar",
+    "Lousada",
+    "Maia",
+    "Marco de Canaveses",
+    "Matosinhos",
+    "Mesao Frio",
+    "Pacos de Ferreira",
+    "Paredes",
+    "Penafiel",
+    "Porto",
+    "Povoa de Varzim",
+    "Santo Tirso",
+    "Trofa",
+    "Valongo",
+    "Vila do Conde",
+    "Vila Nova de Gaia"
+   ]
+  ]
+ ],
+ "mean_m": 243.2,
+ "high": {
+  "m": 1414.0,
+  "at": [
+   -7.88707,
+   41.24845
+  ],
+  "name": "Marão"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 13426.0,
+  "trails": 1717.0,
+  "tracks": 4341.3,
+  "streams": 2262.3,
+  "rail": 397.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 85,
+ "summits": [
+  {
+   "name": "Marão",
+   "m": 1414.0,
+   "at": [
+    -7.88707,
+    41.24845
+   ]
+  },
+  {
+   "name": null,
+   "m": 1395.5,
+   "at": [
+    -7.87951,
+    41.2367
+   ]
+  },
+  {
+   "name": null,
+   "m": 1346.0,
+   "at": [
+    -7.89445,
+    41.25941
+   ]
+  },
+  {
+   "name": "Seixinhos",
+   "m": 1279.0,
+   "at": [
+    -7.89222,
+    41.21281
+   ]
+  },
+  {
+   "name": "Pena Suar",
+   "m": 1236.0,
+   "at": [
+    -7.91659,
+    41.29567
+   ]
+  },
+  {
+   "name": null,
+   "m": 1233.0,
+   "at": [
+    -7.90887,
+    41.2367
+   ]
+  },
+  {
+   "name": "Alto das Veias",
+   "m": 1211.0,
+   "at": [
+    -7.91659,
+    41.27219
+   ]
+  },
+  {
+   "name": "Senhora da Guia",
+   "m": 969.0,
+   "at": [
+    -8.028,
+    41.19589
+   ]
+  },
+  {
+   "name": null,
+   "m": 962.0,
+   "at": [
+    -8.01839,
+    41.20377
+   ]
+  },
+  {
+   "name": null,
+   "m": 959.0,
+   "at": [
+    -8.04259,
+    41.19357
+   ]
+  }
+ ],
+ "extent_km": [
+  52.3,
+  76.5
+ ],
+ "bounds": [
+  -8.7891,
+  41.0014,
+  -7.8756,
+  41.472
+ ],
+ "neighbors": [
+  [
+   "pt-01",
+   "Aveiro",
+   "pt"
+  ],
+  [
+   "pt-03",
+   "Braga",
+   "pt"
+  ],
+  [
+   "pt-17",
+   "Vila Real",
+   "pt"
+  ],
+  [
+   "pt-18",
+   "Viseu",
+   "pt"
+  ]
+ ],
+ "sample": {
+  "name": "Senhora da Guia",
+  "at": [
+   -8.028,
+   41.19589
+  ]
+ }
+}

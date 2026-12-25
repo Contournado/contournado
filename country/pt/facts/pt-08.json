@@ -1,0 +1,167 @@
+{
+ "code": "pt-08",
+ "name": "Faro",
+ "wikidata": "Q244521",
+ "capital": [
+  "Faro (city)"
+ ],
+ "area_km2": 4996.6,
+ "population": 60974,
+ "population_year": "2018",
+ "density_km2": 12.2,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Albufeira",
+    "Alcoutim",
+    "Alijezur",
+    "Castro Marim",
+    "Faro",
+    "Lagoa",
+    "Lagos",
+    "Loule",
+    "Monchique",
+    "Olhao",
+    "Portimao",
+    "Sao Bras de Alportel",
+    "Silves",
+    "Tavira",
+    "Vila do Bispo",
+    "Vila Real de Santo Antonio"
+   ]
+  ]
+ ],
+ "mean_m": 167.2,
+ "high": {
+  "m": 901.0,
+  "at": [
+   -8.59637,
+   37.31577
+  ],
+  "name": "Fóia"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 8998.1,
+  "trails": 2726.6,
+  "tracks": 11512.1,
+  "streams": 4734.7,
+  "rail": 177.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 209,
+ "summits": [
+  {
+   "name": "Fóia",
+   "m": 901.0,
+   "at": [
+    -8.59637,
+    37.31577
+   ]
+  },
+  {
+   "name": "Picota",
+   "m": 772.0,
+   "at": [
+    -8.53166,
+    37.30771
+   ]
+  },
+  {
+   "name": null,
+   "m": 738.5,
+   "at": [
+    -8.52084,
+    37.31549
+   ]
+  },
+  {
+   "name": null,
+   "m": 622.5,
+   "at": [
+    -8.50213,
+    37.31549
+   ]
+  },
+  {
+   "name": "Pelados",
+   "m": 588.0,
+   "at": [
+    -7.96174,
+    37.30717
+   ]
+  },
+  {
+   "name": "Picos",
+   "m": 571.5,
+   "at": [
+    -8.65319,
+    37.30457
+   ]
+  },
+  {
+   "name": "Malhões",
+   "m": 556.0,
+   "at": [
+    -8.54934,
+    37.3488
+   ]
+  },
+  {
+   "name": null,
+   "m": 544.5,
+   "at": [
+    -7.8596,
+    37.27425
+   ]
+  },
+  {
+   "name": "Zebro",
+   "m": 543.0,
+   "at": [
+    -7.94904,
+    37.27657
+   ]
+  },
+  {
+   "name": null,
+   "m": 542.5,
+   "at": [
+    -7.91419,
+    37.27958
+   ]
+  }
+ ],
+ "extent_km": [
+  63.1,
+  142.1
+ ],
+ "bounds": [
+  -8.997,
+  36.9617,
+  -7.3933,
+  37.5291
+ ],
+ "neighbors": [
+  [
+   "pt-02",
+   "Beja",
+   "pt"
+  ],
+  [
+   "es-andalucia",
+   "Andalucía",
+   "es"
+  ]
+ ],
+ "sample": {
+  "name": "Fóia",
+  "at": [
+   -8.59637,
+   37.31577
+  ]
+ }
+}

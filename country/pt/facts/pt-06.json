@@ -1,0 +1,182 @@
+{
+ "code": "pt-06",
+ "name": "Coimbra",
+ "wikidata": "Q244517",
+ "capital": [
+  "Coimbra"
+ ],
+ "area_km2": 3973.7,
+ "population": 133724,
+ "population_year": "2018",
+ "density_km2": 33.65,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Arganil",
+    "Cantanhede",
+    "Castanheira de Pera",
+    "Coimbra",
+    "Condeixa-a-Nova",
+    "Figueira da Foz",
+    "Gois",
+    "Lousa",
+    "Mira",
+    "Miranda do Corvo",
+    "Montemor-o-Velho",
+    "Oliveira do Hospital",
+    "Pampilhosa da Serra",
+    "Penacova",
+    "Penela",
+    "Soure",
+    "Vila Nova de Poiares"
+   ]
+  ]
+ ],
+ "mean_m": 257.2,
+ "high": {
+  "m": 1417.0,
+  "at": [
+   -7.80913,
+   40.18169
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 9488.6,
+  "trails": 1383.1,
+  "tracks": 12245.0,
+  "streams": 4510.8,
+  "rail": 157.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 105,
+ "summits": [
+  {
+   "name": null,
+   "m": 1417.0,
+   "at": [
+    -7.80913,
+    40.18169
+   ]
+  },
+  {
+   "name": "São Pedro de Açor",
+   "m": 1341.5,
+   "at": [
+    -7.81806,
+    40.21551
+   ]
+  },
+  {
+   "name": null,
+   "m": 1311.5,
+   "at": [
+    -7.7827,
+    40.22941
+   ]
+  },
+  {
+   "name": null,
+   "m": 1306.0,
+   "at": [
+    -7.79901,
+    40.22351
+   ]
+  },
+  {
+   "name": "Tojo",
+   "m": 1279.0,
+   "at": [
+    -7.84844,
+    40.21591
+   ]
+  },
+  {
+   "name": "Monte Colcurinho",
+   "m": 1243.5,
+   "at": [
+    -7.82561,
+    40.26636
+   ]
+  },
+  {
+   "name": null,
+   "m": 1204.5,
+   "at": [
+    -8.17924,
+    40.08969
+   ]
+  },
+  {
+   "name": "Rocha",
+   "m": 1189.0,
+   "at": [
+    -7.87951,
+    40.1401
+   ]
+  },
+  {
+   "name": null,
+   "m": 1177.0,
+   "at": [
+    -8.15743,
+    40.07826
+   ]
+  },
+  {
+   "name": "Carambola",
+   "m": 1161.5,
+   "at": [
+    -7.89273,
+    40.20267
+   ]
+  }
+ ],
+ "extent_km": [
+  66.3,
+  100.1
+ ],
+ "bounds": [
+  -8.9092,
+  39.9238,
+  -7.7318,
+  40.5204
+ ],
+ "neighbors": [
+  [
+   "pt-01",
+   "Aveiro",
+   "pt"
+  ],
+  [
+   "pt-05",
+   "Castelo Branco",
+   "pt"
+  ],
+  [
+   "pt-09",
+   "Guarda",
+   "pt"
+  ],
+  [
+   "pt-10",
+   "Leiria",
+   "pt"
+  ],
+  [
+   "pt-18",
+   "Viseu",
+   "pt"
+  ]
+ ],
+ "sample": {
+  "name": "Rocha",
+  "at": [
+   -7.87951,
+   40.1401
+  ]
+ }
+}

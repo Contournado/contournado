@@ -1,0 +1,161 @@
+{
+ "code": "pt-16",
+ "name": "Viana Do Castelo",
+ "wikidata": "Q326214",
+ "capital": [
+  "Viana do Castelo"
+ ],
+ "area_km2": 2218.8,
+ "population": 84636,
+ "population_year": "2018",
+ "density_km2": 38.15,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Arcos de Valdevez",
+    "Caminha",
+    "Melgaco",
+    "Moncao",
+    "Paredes de Coura",
+    "Ponte da Barca",
+    "Ponte de Lima",
+    "Valenca",
+    "Viana do Castelo",
+    "Vila Nova de Cerveira"
+   ]
+  ]
+ ],
+ "mean_m": 365.4,
+ "high": {
+  "m": 1416.0,
+  "at": [
+   -8.29185,
+   41.92941
+  ],
+  "name": "Serra do Soajo"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 6539.9,
+  "trails": 1330.6,
+  "tracks": 5087.9,
+  "streams": 1876.3,
+  "rail": 66.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 129,
+ "summits": [
+  {
+   "name": "Serra do Soajo",
+   "m": 1416.0,
+   "at": [
+    -8.29185,
+    41.92941
+   ]
+  },
+  {
+   "name": "Pedrinho",
+   "m": 1373.5,
+   "at": [
+    -8.30764,
+    41.969
+   ]
+  },
+  {
+   "name": "Maranho",
+   "m": 1362.5,
+   "at": [
+    -8.30764,
+    41.9561
+   ]
+  },
+  {
+   "name": "Louriça",
+   "m": 1359.0,
+   "at": [
+    -8.19554,
+    41.81373
+   ]
+  },
+  {
+   "name": "Muro",
+   "m": 1343.5,
+   "at": [
+    -8.20413,
+    41.80657
+   ]
+  },
+  {
+   "name": "Giestoso",
+   "m": 1335.0,
+   "at": [
+    -8.10302,
+    42.03979
+   ]
+  },
+  {
+   "name": "Cabreira",
+   "m": 1332.0,
+   "at": [
+    -8.08293,
+    42.02845
+   ]
+  },
+  {
+   "name": "Cabezo da Meda",
+   "m": 1316.5,
+   "at": [
+    -8.08448,
+    42.04502
+   ]
+  },
+  {
+   "name": "Outeiro Alvo",
+   "m": 1313.5,
+   "at": [
+    -8.22301,
+    42.00689
+   ]
+  },
+  {
+   "name": "Alto dos Cepos Alvos",
+   "m": 1300.5,
+   "at": [
+    -8.10937,
+    42.01173
+   ]
+  }
+ ],
+ "extent_km": [
+  60.9,
+  66.2
+ ],
+ "bounds": [
+  -8.8811,
+  41.6065,
+  -8.0828,
+  42.1543
+ ],
+ "neighbors": [
+  [
+   "pt-03",
+   "Braga",
+   "pt"
+  ],
+  [
+   "es-galicia",
+   "Galicia",
+   "es"
+  ]
+ ],
+ "sample": {
+  "name": "Serra do Soajo",
+  "at": [
+   -8.29185,
+   41.92941
+  ]
+ }
+}

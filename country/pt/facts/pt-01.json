@@ -1,0 +1,175 @@
+{
+ "code": "pt-01",
+ "name": "Aveiro",
+ "wikidata": "Q210527",
+ "capital": [
+  "Aveiro"
+ ],
+ "area_km2": 2801.0,
+ "population": 77916,
+ "population_year": "2018",
+ "density_km2": 27.82,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Agueda",
+    "Albergaria-a-Velha",
+    "Anadia",
+    "Arouca",
+    "Aveiro",
+    "Castelo de Paiva",
+    "Espinho",
+    "Estarreja",
+    "Ilhavo",
+    "Mealhada",
+    "Murtosa",
+    "Oliveira de Azemeis",
+    "Oliveira do Bairro",
+    "Ovar",
+    "Santa Maria da Feira",
+    "Sao Joao da Madeira",
+    "Sao Pedro do Sul",
+    "Server do Vouga",
+    "Vagos",
+    "Vale de Cambra"
+   ]
+  ]
+ ],
+ "mean_m": 182.2,
+ "high": {
+  "m": 1216.5,
+  "at": [
+   -8.10233,
+   41.00755
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 10492.6,
+  "trails": 1458.1,
+  "tracks": 6372.6,
+  "streams": 3863.8,
+  "rail": 313.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 61,
+ "summits": [
+  {
+   "name": null,
+   "m": 1216.5,
+   "at": [
+    -8.10233,
+    41.00755
+   ]
+  },
+  {
+   "name": null,
+   "m": 1177.0,
+   "at": [
+    -8.09186,
+    40.99628
+   ]
+  },
+  {
+   "name": "Detrelo da Malhada",
+   "m": 1101.0,
+   "at": [
+    -8.25391,
+    40.88204
+   ]
+  },
+  {
+   "name": "Serlei",
+   "m": 1095.5,
+   "at": [
+    -8.23108,
+    40.86478
+   ]
+  },
+  {
+   "name": null,
+   "m": 1091.0,
+   "at": [
+    -8.2479,
+    40.85855
+   ]
+  },
+  {
+   "name": "São Pedro Velho",
+   "m": 1075.0,
+   "at": [
+    -8.28086,
+    40.87516
+   ]
+  },
+  {
+   "name": "Pico do Gralheiro",
+   "m": 1048.5,
+   "at": [
+    -8.27983,
+    40.84505
+   ]
+  },
+  {
+   "name": null,
+   "m": 1039.5,
+   "at": [
+    -8.19057,
+    40.84622
+   ]
+  },
+  {
+   "name": null,
+   "m": 1029.0,
+   "at": [
+    -8.20516,
+    40.84985
+   ]
+  },
+  {
+   "name": "Drave",
+   "m": 989.5,
+   "at": [
+    -8.11074,
+    40.87568
+   ]
+  }
+ ],
+ "extent_km": [
+  89.1,
+  58.7
+ ],
+ "bounds": [
+  -8.784,
+  40.2788,
+  -8.0892,
+  41.0801
+ ],
+ "neighbors": [
+  [
+   "pt-06",
+   "Coimbra",
+   "pt"
+  ],
+  [
+   "pt-13",
+   "Porto",
+   "pt"
+  ],
+  [
+   "pt-18",
+   "Viseu",
+   "pt"
+  ]
+ ],
+ "sample": {
+  "name": "Aveiro",
+  "at": [
+   -8.65528,
+   40.63889
+  ]
+ }
+}

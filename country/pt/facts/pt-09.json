@@ -1,0 +1,185 @@
+{
+ "code": "pt-09",
+ "name": "Guarda",
+ "wikidata": "Q273533",
+ "capital": [
+  "Guarda"
+ ],
+ "area_km2": 5534.4,
+ "population": 39103,
+ "population_year": "2018",
+ "density_km2": 7.07,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Aguiar da Beira",
+    "Almeida",
+    "Celorico da Beira",
+    "Figueira de Castelo Rodrigo",
+    "Fornos de Algodres",
+    "Gouveia",
+    "Guarda",
+    "Manteigas",
+    "Meda",
+    "Pinhel",
+    "Sabugal",
+    "Seia",
+    "Trancoso",
+    "Vila Nova de Foz Coa"
+   ]
+  ]
+ ],
+ "mean_m": 691.8,
+ "high": {
+  "m": 1992.5,
+  "at": [
+   -7.61292,
+   40.32214
+  ],
+  "name": "Estrela"
+ },
+ "low": {
+  "m": 102.0
+ },
+ "km": {
+  "roads": 6418.9,
+  "trails": 938.7,
+  "tracks": 12760.9,
+  "streams": 5735.0,
+  "rail": 144.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 154,
+ "summits": [
+  {
+   "name": "Estrela",
+   "m": 1992.5,
+   "at": [
+    -7.61292,
+    40.32214
+   ]
+  },
+  {
+   "name": "Cântaro Gordo",
+   "m": 1878.5,
+   "at": [
+    -7.63095,
+    40.34281
+   ]
+  },
+  {
+   "name": "Piornal",
+   "m": 1757.5,
+   "at": [
+    -7.58906,
+    40.35144
+   ]
+  },
+  {
+   "name": null,
+   "m": 1731.0,
+   "at": [
+    -7.58992,
+    40.36426
+   ]
+  },
+  {
+   "name": null,
+   "m": 1725.0,
+   "at": [
+    -7.61996,
+    40.36727
+   ]
+  },
+  {
+   "name": "Poios Brancos",
+   "m": 1698.5,
+   "at": [
+    -7.55765,
+    40.33208
+   ]
+  },
+  {
+   "name": null,
+   "m": 1653.5,
+   "at": [
+    -7.53825,
+    40.31808
+   ]
+  },
+  {
+   "name": "Santinha",
+   "m": 1594.5,
+   "at": [
+    -7.53928,
+    40.4726
+   ]
+  },
+  {
+   "name": "Corgo das Mós",
+   "m": 1546.0,
+   "at": [
+    -7.57567,
+    40.40636
+   ]
+  },
+  {
+   "name": "Cabeço dos Pinheiros",
+   "m": 1517.5,
+   "at": [
+    -7.64142,
+    40.28456
+   ]
+  }
+ ],
+ "extent_km": [
+  105.6,
+  90.2
+ ],
+ "bounds": [
+  -7.8492,
+  40.2299,
+  -6.781,
+  41.1794
+ ],
+ "neighbors": [
+  [
+   "pt-04",
+   "Bragança",
+   "pt"
+  ],
+  [
+   "pt-05",
+   "Castelo Branco",
+   "pt"
+  ],
+  [
+   "pt-06",
+   "Coimbra",
+   "pt"
+  ],
+  [
+   "pt-18",
+   "Viseu",
+   "pt"
+  ],
+  [
+   "es-castillaleon",
+   "Castilla y León",
+   "es"
+  ],
+  [
+   "es-extremadura",
+   "Extremadura",
+   "es"
+  ]
+ ],
+ "sample": {
+  "name": "Santinha",
+  "at": [
+   -7.53928,
+   40.4726
+  ]
+ }
+}

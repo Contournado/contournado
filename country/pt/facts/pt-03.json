@@ -1,0 +1,174 @@
+{
+ "code": "pt-03",
+ "name": "Braga",
+ "wikidata": "Q326203",
+ "capital": [
+  "Braga"
+ ],
+ "area_km2": 2706.0,
+ "population": 181919,
+ "population_year": "2018",
+ "density_km2": 67.23,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Amares",
+    "Barcelos",
+    "Braga",
+    "Cabeceiras de Basto",
+    "Celorico de Basto",
+    "Esposende",
+    "Fafe",
+    "Guimaraes",
+    "Povoa de Lanhosa",
+    "Terras de Bouro",
+    "Vieira do Minho",
+    "Vila Nova de Famalicao",
+    "Vila Verde",
+    "Vizela"
+   ]
+  ]
+ ],
+ "mean_m": 349.6,
+ "high": {
+  "m": 1533.5,
+  "at": [
+   -8.05221,
+   41.82026
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 11064.9,
+  "trails": 1999.4,
+  "tracks": 5094.1,
+  "streams": 2309.0,
+  "rail": 109.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 160,
+ "summits": [
+  {
+   "name": null,
+   "m": 1533.5,
+   "at": [
+    -8.05221,
+    41.82026
+   ]
+  },
+  {
+   "name": null,
+   "m": 1482.5,
+   "at": [
+    -8.06165,
+    41.78993
+   ]
+  },
+  {
+   "name": "Alto da Amoreira",
+   "m": 1460.5,
+   "at": [
+    -8.07281,
+    41.81335
+   ]
+  },
+  {
+   "name": "Borrageiro",
+   "m": 1428.0,
+   "at": [
+    -8.11898,
+    41.75882
+   ]
+  },
+  {
+   "name": "Alto das Albas",
+   "m": 1387.0,
+   "at": [
+    -8.1116,
+    41.78008
+   ]
+  },
+  {
+   "name": null,
+   "m": 1349.0,
+   "at": [
+    -8.19537,
+    41.81258
+   ]
+  },
+  {
+   "name": "Porta Ruivas",
+   "m": 1300.0,
+   "at": [
+    -8.08002,
+    41.76484
+   ]
+  },
+  {
+   "name": "Cabreira",
+   "m": 1261.5,
+   "at": [
+    -8.04328,
+    41.63899
+   ]
+  },
+  {
+   "name": null,
+   "m": 1228.0,
+   "at": [
+    -8.16499,
+    41.81808
+   ]
+  },
+  {
+   "name": null,
+   "m": 1197.5,
+   "at": [
+    -8.02766,
+    41.63398
+   ]
+  }
+ ],
+ "extent_km": [
+  55.8,
+  83.4
+ ],
+ "bounds": [
+  -8.8116,
+  41.3188,
+  -7.8107,
+  41.8206
+ ],
+ "neighbors": [
+  [
+   "pt-13",
+   "Porto",
+   "pt"
+  ],
+  [
+   "pt-16",
+   "Viana Do Castelo",
+   "pt"
+  ],
+  [
+   "pt-17",
+   "Vila Real",
+   "pt"
+  ],
+  [
+   "es-galicia",
+   "Galicia",
+   "es"
+  ]
+ ],
+ "sample": {
+  "name": "Braga",
+  "at": [
+   -8.42,
+   41.55028
+  ]
+ }
+}

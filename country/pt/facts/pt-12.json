@@ -1,0 +1,177 @@
+{
+ "code": "pt-12",
+ "name": "Portalegre",
+ "wikidata": "Q225189",
+ "capital": [
+  "Portalegre"
+ ],
+ "area_km2": 6083.8,
+ "population": 22359,
+ "population_year": "2018",
+ "density_km2": 3.68,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Alter do Chao",
+    "Arronches",
+    "Avis",
+    "Campo Maior",
+    "Castelo de Vide",
+    "Crato",
+    "Elvas",
+    "Fronteira",
+    "Gaviao",
+    "Marvao",
+    "Monforte",
+    "Mora",
+    "Nisa",
+    "Ponte de Sor",
+    "Portalegre",
+    "Sousel"
+   ]
+  ]
+ ],
+ "mean_m": 262.5,
+ "high": {
+  "m": 1024.0,
+  "at": [
+   -7.36058,
+   39.31351
+  ],
+  "name": "São Mamede"
+ },
+ "low": {
+  "m": 32.5
+ },
+ "km": {
+  "roads": 4165.2,
+  "trails": 372.2,
+  "tracks": 7856.4,
+  "streams": 4285.9,
+  "rail": 154.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 82,
+ "summits": [
+  {
+   "name": "São Mamede",
+   "m": 1024.0,
+   "at": [
+    -7.36058,
+    39.31351
+   ]
+  },
+  {
+   "name": "Sierrafría",
+   "m": 969.0,
+   "at": [
+    -7.3072,
+    39.33582
+   ]
+  },
+  {
+   "name": "Alto dos Forninhos",
+   "m": 940.5,
+   "at": [
+    -7.35337,
+    39.29372
+   ]
+  },
+  {
+   "name": "Serra Fria",
+   "m": 888.0,
+   "at": [
+    -7.32471,
+    39.34338
+   ]
+  },
+  {
+   "name": "Tojeiras",
+   "m": 856.5,
+   "at": [
+    -7.3096,
+    39.29505
+   ]
+  },
+  {
+   "name": "Marvão",
+   "m": 855.0,
+   "at": [
+    -7.37929,
+    39.39633
+   ]
+  },
+  {
+   "name": null,
+   "m": 842.0,
+   "at": [
+    -7.31629,
+    39.30289
+   ]
+  },
+  {
+   "name": null,
+   "m": 840.5,
+   "at": [
+    -7.29054,
+    39.31842
+   ]
+  },
+  {
+   "name": null,
+   "m": 840.0,
+   "at": [
+    -7.27544,
+    39.31471
+   ]
+  },
+  {
+   "name": "Penha do Alto",
+   "m": 833.5,
+   "at": [
+    -7.41706,
+    39.37697
+   ]
+  }
+ ],
+ "extent_km": [
+  101.4,
+  120.1
+ ],
+ "bounds": [
+  -8.3439,
+  38.7515,
+  -6.9511,
+  39.6637
+ ],
+ "neighbors": [
+  [
+   "pt-05",
+   "Castelo Branco",
+   "pt"
+  ],
+  [
+   "pt-14",
+   "Santarém",
+   "pt"
+  ],
+  [
+   "pt-07",
+   "Évora",
+   "pt"
+  ],
+  [
+   "es-extremadura",
+   "Extremadura",
+   "es"
+  ]
+ ],
+ "sample": {
+  "name": "Penha do Alto",
+  "at": [
+   -7.41706,
+   39.37697
+  ]
+ }
+}

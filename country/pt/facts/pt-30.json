@@ -1,0 +1,152 @@
+{
+ "code": "pt-30",
+ "name": "Região Autónoma da Madeira",
+ "wikidata": "Q26253",
+ "capital": [
+  "Funchal"
+ ],
+ "also": "Madeira",
+ "area_km2": 801.5,
+ "population": 250769,
+ "population_year": "2021",
+ "density_km2": 312.87,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Calheta",
+    "Camara de Lobos",
+    "Funchal",
+    "Machico",
+    "Ponta do Sol",
+    "Porto Moniz",
+    "Ribeira Brava",
+    "Santa Cruz",
+    "Santana",
+    "Sao Vicente"
+   ]
+  ]
+ ],
+ "mean_m": 647.6,
+ "high": {
+  "m": 1862.0,
+  "at": [
+   -16.94272,
+   32.75876
+  ],
+  "name": "Pico Ruivo",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2345.1,
+  "trails": 2204.5,
+  "tracks": 902.8,
+  "streams": 1171.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 150,
+ "summits": [
+  {
+   "name": "Pico Ruivo",
+   "m": 1862.0,
+   "at": [
+    -16.94272,
+    32.75876
+   ]
+  },
+  {
+   "name": "Torres",
+   "m": 1836.5,
+   "at": [
+    -16.93585,
+    32.74837
+   ]
+  },
+  {
+   "name": "Arieiro",
+   "m": 1812.0,
+   "at": [
+    -16.92864,
+    32.73566
+   ]
+  },
+  {
+   "name": "Cidrão",
+   "m": 1792.0,
+   "at": [
+    -16.93929,
+    32.73927
+   ]
+  },
+  {
+   "name": "Coelho",
+   "m": 1730.5,
+   "at": [
+    -16.95645,
+    32.7605
+   ]
+  },
+  {
+   "name": "Casado",
+   "m": 1719.0,
+   "at": [
+    -16.98323,
+    32.75645
+   ]
+  },
+  {
+   "name": "Grande",
+   "m": 1650.5,
+   "at": [
+    -16.98735,
+    32.73682
+   ]
+  },
+  {
+   "name": "Ruivo do Paul",
+   "m": 1639.5,
+   "at": [
+    -17.08005,
+    32.77695
+   ]
+  },
+  {
+   "name": "Bica da Cana",
+   "m": 1611.0,
+   "at": [
+    -17.05516,
+    32.75602
+   ]
+  },
+  {
+   "name": null,
+   "m": 1594.0,
+   "at": [
+    -17.06889,
+    32.74923
+   ]
+  }
+ ],
+ "extent_km": [
+  344.6,
+  133.8
+ ],
+ "bounds": [
+  -17.2659,
+  30.0292,
+  -15.855,
+  33.128
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Pico Ruivo",
+  "at": [
+   -16.94272,
+   32.75876
+  ]
+ }
+}

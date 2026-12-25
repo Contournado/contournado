@@ -1,0 +1,173 @@
+{
+ "code": "pt-15",
+ "name": "Setúbal",
+ "wikidata": "Q274109",
+ "capital": [
+  "Setúbal"
+ ],
+ "area_km2": 5213.7,
+ "population": 902863,
+ "population_year": "2023",
+ "density_km2": 173.17,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Alcacer do Sal",
+    "Almada",
+    "Barriero",
+    "Grandola",
+    "Moita",
+    "Montijo",
+    "Palmela",
+    "Santiago do Cacem",
+    "Seixal",
+    "Sesimbra",
+    "Setubul",
+    "Sines"
+   ]
+  ]
+ ],
+ "mean_m": 73.2,
+ "high": {
+  "m": 499.0,
+  "at": [
+   -9.00046,
+   38.48081
+  ],
+  "name": "Formosinho"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 7805.5,
+  "trails": 1855.8,
+  "tracks": 9343.2,
+  "streams": 2382.5,
+  "rail": 482.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 61,
+ "summits": [
+  {
+   "name": "Formosinho",
+   "m": 499.0,
+   "at": [
+    -9.00046,
+    38.48081
+   ]
+  },
+  {
+   "name": "Alto do Picoto",
+   "m": 409.5,
+   "at": [
+    -8.97454,
+    38.49209
+   ]
+  },
+  {
+   "name": "São Luís",
+   "m": 391.0,
+   "at": [
+    -8.93867,
+    38.53359
+   ]
+  },
+  {
+   "name": "Píncaro",
+   "m": 380.5,
+   "at": [
+    -9.04939,
+    38.44652
+   ]
+  },
+  {
+   "name": null,
+   "m": 370.0,
+   "at": [
+    -8.69164,
+    37.76182
+   ]
+  },
+  {
+   "name": null,
+   "m": 357.5,
+   "at": [
+    -8.68323,
+    37.7534
+   ]
+  },
+  {
+   "name": "Cercal",
+   "m": 340.0,
+   "at": [
+    -8.71877,
+    37.79439
+   ]
+  },
+  {
+   "name": "Atalaia de Grândola",
+   "m": 325.0,
+   "at": [
+    -8.64564,
+    38.16917
+   ]
+  },
+  {
+   "name": null,
+   "m": 324.0,
+   "at": [
+    -8.69199,
+    37.77485
+   ]
+  },
+  {
+   "name": null,
+   "m": 321.0,
+   "at": [
+    -8.62744,
+    38.17363
+   ]
+  }
+ ],
+ "extent_km": [
+  121.9,
+  99.0
+ ],
+ "bounds": [
+  -9.263,
+  37.7494,
+  -8.1297,
+  38.8454
+ ],
+ "neighbors": [
+  [
+   "pt-02",
+   "Beja",
+   "pt"
+  ],
+  [
+   "pt-11",
+   "Lisboa",
+   "pt"
+  ],
+  [
+   "pt-14",
+   "Santarém",
+   "pt"
+  ],
+  [
+   "pt-07",
+   "Évora",
+   "pt"
+  ]
+ ],
+ "sample": {
+  "name": "Atalaia de Grândola",
+  "at": [
+   -8.64564,
+   38.16917
+  ]
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "code": "pt-05",
+ "name": "Castelo Branco",
+ "wikidata": "Q273529",
+ "capital": [
+  "Castelo Branco"
+ ],
+ "area_km2": 6626.8,
+ "population": 52192,
+ "population_year": "2018",
+ "density_km2": 7.88,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Belmonte",
+    "Castelo Branco",
+    "Covilha",
+    "Fundao",
+    "Idanha-a-Nova",
+    "Oleiros",
+    "Penamacor",
+    "Proenca-a-Nova",
+    "Serta",
+    "Vila de Rei",
+    "Vila Velha de Rodao"
+   ]
+  ]
+ ],
+ "mean_m": 418.4,
+ "high": {
+  "m": 1993.0,
+  "at": [
+   -7.61258,
+   40.32187
+  ]
+ },
+ "low": {
+  "m": 59.0
+ },
+ "km": {
+  "roads": 7385.9,
+  "trails": 538.9,
+  "tracks": 18733.6,
+  "streams": 9966.3,
+  "rail": 157.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 195,
+ "summits": [
+  {
+   "name": null,
+   "m": 1993.0,
+   "at": [
+    -7.61258,
+    40.32187
+   ]
+  },
+  {
+   "name": "Alto da Pedrice",
+   "m": 1756.0,
+   "at": [
+    -7.58031,
+    40.29477
+   ]
+  },
+  {
+   "name": null,
+   "m": 1647.0,
+   "at": [
+    -7.54066,
+    40.31821
+   ]
+  },
+  {
+   "name": null,
+   "m": 1630.0,
+   "at": [
+    -7.56795,
+    40.31991
+   ]
+  },
+  {
+   "name": null,
+   "m": 1517.5,
+   "at": [
+    -7.64125,
+    40.28456
+   ]
+  },
+  {
+   "name": null,
+   "m": 1485.0,
+   "at": [
+    -7.65498,
+    40.27487
+   ]
+  },
+  {
+   "name": null,
+   "m": 1471.0,
+   "at": [
+    -7.51079,
+    40.32279
+   ]
+  },
+  {
+   "name": "Cebola",
+   "m": 1414.5,
+   "at": [
+    -7.80896,
+    40.18182
+   ]
+  },
+  {
+   "name": null,
+   "m": 1362.0,
+   "at": [
+    -7.51697,
+    40.35223
+   ]
+  },
+  {
+   "name": "Serra do Açor",
+   "m": 1341.5,
+   "at": [
+    -7.77978,
+    40.23177
+   ]
+  }
+ ],
+ "extent_km": [
+  97.7,
+  121.9
+ ],
+ "bounds": [
+  -8.2931,
+  39.5374,
+  -6.8638,
+  40.4161
+ ],
+ "neighbors": [
+  [
+   "pt-06",
+   "Coimbra",
+   "pt"
+  ],
+  [
+   "pt-09",
+   "Guarda",
+   "pt"
+  ],
+  [
+   "pt-10",
+   "Leiria",
+   "pt"
+  ],
+  [
+   "pt-12",
+   "Portalegre",
+   "pt"
+  ],
+  [
+   "pt-14",
+   "Santarém",
+   "pt"
+  ],
+  [
+   "es-extremadura",
+   "Extremadura",
+   "es"
+  ]
+ ],
+ "sample": {
+  "name": "Castelo Branco",
+  "at": [
+   -7.49087,
+   39.82219
+  ]
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "code": "pt-04",
+ "name": "Bragança",
+ "wikidata": "Q373528",
+ "capital": [
+  "Bragança"
+ ],
+ "area_km2": 6596.7,
+ "population": 33586,
+ "population_year": "2018",
+ "density_km2": 5.09,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Alfandega da Fe",
+    "Braganca",
+    "Carrazeda de Ansiaes",
+    "Freixo de Espada a Cinta",
+    "Macedo de Cavaleiros",
+    "Miranda do Douro",
+    "Mirandela",
+    "Mogadouro",
+    "Torre de Moncorvo",
+    "Vila Flor",
+    "Vimioso",
+    "Vinhais"
+   ]
+  ]
+ ],
+ "mean_m": 611.9,
+ "high": {
+  "m": 1489.0,
+  "at": [
+   -6.80903,
+   41.99183
+  ],
+  "name": "Serra de Montesinho"
+ },
+ "low": {
+  "m": 74.0
+ },
+ "km": {
+  "roads": 6002.7,
+  "trails": 785.4,
+  "tracks": 22258.0,
+  "streams": 7039.7,
+  "rail": 12.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 248,
+ "summits": [
+  {
+   "name": "Serra de Montesinho",
+   "m": 1489.0,
+   "at": [
+    -6.80903,
+    41.99183
+   ]
+  },
+  {
+   "name": null,
+   "m": 1339.0,
+   "at": [
+    -6.75736,
+    41.95725
+   ]
+  },
+  {
+   "name": null,
+   "m": 1336.0,
+   "at": [
+    -6.76526,
+    41.9667
+   ]
+  },
+  {
+   "name": "Serra da Nogueira",
+   "m": 1318.5,
+   "at": [
+    -6.85538,
+    41.71758
+   ]
+  },
+  {
+   "name": null,
+   "m": 1309.0,
+   "at": [
+    -6.82689,
+    41.93759
+   ]
+  },
+  {
+   "name": "Coroa",
+   "m": 1270.0,
+   "at": [
+    -7.0037,
+    41.91473
+   ]
+  },
+  {
+   "name": null,
+   "m": 1269.0,
+   "at": [
+    -6.78741,
+    41.94269
+   ]
+  },
+  {
+   "name": "Cumeeira",
+   "m": 1265.5,
+   "at": [
+    -6.88474,
+    41.69771
+   ]
+  },
+  {
+   "name": null,
+   "m": 1236.0,
+   "at": [
+    -6.87203,
+    41.70707
+   ]
+  },
+  {
+   "name": "Pena Mourisca",
+   "m": 1222.5,
+   "at": [
+    -6.9122,
+    41.65656
+   ]
+  }
+ ],
+ "extent_km": [
+  107.6,
+  103.6
+ ],
+ "bounds": [
+  -7.4319,
+  41.0246,
+  -6.1892,
+  41.9925
+ ],
+ "neighbors": [
+  [
+   "pt-09",
+   "Guarda",
+   "pt"
+  ],
+  [
+   "pt-17",
+   "Vila Real",
+   "pt"
+  ],
+  [
+   "pt-18",
+   "Viseu",
+   "pt"
+  ],
+  [
+   "es-castillaleon",
+   "Castilla y León",
+   "es"
+  ],
+  [
+   "es-galicia",
+   "Galicia",
+   "es"
+  ]
+ ],
+ "sample": {
+  "name": "Serra da Nogueira",
+  "at": [
+   -6.85538,
+   41.71758
+  ]
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "code": "pt-14",
+ "name": "Santarém",
+ "wikidata": "Q244510",
+ "capital": [
+  "Santarém"
+ ],
+ "area_km2": 6718.0,
+ "population": 57398,
+ "population_year": "2018",
+ "density_km2": 8.54,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Abrantes",
+    "Alcanenena",
+    "Almeirim",
+    "Alpiarca",
+    "Benavente",
+    "Chamusca",
+    "Constancia",
+    "Coruche",
+    "Entroncamento",
+    "Ferreira do Zezere",
+    "Golega",
+    "Macao",
+    "Ourem",
+    "Rio Maior",
+    "Salvaterra de Magos",
+    "Santarem",
+    "Sardoal",
+    "Tomar",
+    "Torres Novas",
+    "Vila Nova da Barquinha"
+   ]
+  ]
+ ],
+ "mean_m": 121.9,
+ "high": {
+  "m": 678.0,
+  "at": [
+   -8.63654,
+   39.53588
+  ],
+  "name": "Aire"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 11286.7,
+  "trails": 1034.5,
+  "tracks": 14469.1,
+  "streams": 4800.8,
+  "rail": 357.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 130,
+ "summits": [
+  {
+   "name": "Aire",
+   "m": 678.0,
+   "at": [
+    -8.63654,
+    39.53588
+   ]
+  },
+  {
+   "name": "Bando dos Santos",
+   "m": 643.0,
+   "at": [
+    -7.97479,
+    39.61395
+   ]
+  },
+  {
+   "name": null,
+   "m": 624.0,
+   "at": [
+    -7.98594,
+    39.62823
+   ]
+  },
+  {
+   "name": "Bando",
+   "m": 621.0,
+   "at": [
+    -8.028,
+    39.62241
+   ]
+  },
+  {
+   "name": "Codes",
+   "m": 599.0,
+   "at": [
+    -8.0244,
+    39.60918
+   ]
+  },
+  {
+   "name": null,
+   "m": 565.0,
+   "at": [
+    -8.73473,
+    39.53244
+   ]
+  },
+  {
+   "name": "Cimadas",
+   "m": 563.0,
+   "at": [
+    -7.97307,
+    39.74052
+   ]
+  },
+  {
+   "name": "Lua",
+   "m": 529.0,
+   "at": [
+    -8.88751,
+    39.46926
+   ]
+  },
+  {
+   "name": null,
+   "m": 528.0,
+   "at": [
+    -7.97427,
+    39.71557
+   ]
+  },
+  {
+   "name": null,
+   "m": 526.0,
+   "at": [
+    -7.99985,
+    39.73867
+   ]
+  }
+ ],
+ "extent_km": [
+  123.1,
+  102.8
+ ],
+ "bounds": [
+  -9.0016,
+  38.7315,
+  -7.809,
+  39.8387
+ ],
+ "neighbors": [
+  [
+   "pt-05",
+   "Castelo Branco",
+   "pt"
+  ],
+  [
+   "pt-10",
+   "Leiria",
+   "pt"
+  ],
+  [
+   "pt-11",
+   "Lisboa",
+   "pt"
+  ],
+  [
+   "pt-12",
+   "Portalegre",
+   "pt"
+  ],
+  [
+   "pt-15",
+   "Setúbal",
+   "pt"
+  ],
+  [
+   "pt-07",
+   "Évora",
+   "pt"
+  ]
+ ],
+ "sample": {
+  "name": "Santarém",
+  "at": [
+   -8.68333,
+   39.23333
+  ]
+ }
+}

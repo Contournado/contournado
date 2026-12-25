@@ -1,0 +1,179 @@
+{
+ "code": "pt-07",
+ "name": "Évora",
+ "wikidata": "Q274118",
+ "capital": [
+  "Évora"
+ ],
+ "area_km2": 7393.3,
+ "population": 52454,
+ "population_year": "2018",
+ "density_km2": 7.09,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Alandroal",
+    "Arraiolos",
+    "Borba",
+    "Estremoz",
+    "Evora",
+    "Montemor-o-Novo",
+    "Mourao",
+    "Portel",
+    "Redondo",
+    "Reguengos de Monsaraz",
+    "Vendas Novas",
+    "Viana do Alentejo",
+    "Vila Vicosa"
+   ]
+  ]
+ ],
+ "mean_m": 222.1,
+ "high": {
+  "m": 653.5,
+  "at": [
+   -7.58374,
+   38.73942
+  ],
+  "name": "Ossa"
+ },
+ "low": {
+  "m": 13.0
+ },
+ "km": {
+  "roads": 4814.2,
+  "trails": 470.7,
+  "tracks": 10149.2,
+  "streams": 4595.2,
+  "rail": 185.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 88,
+ "summits": [
+  {
+   "name": "Ossa",
+   "m": 653.5,
+   "at": [
+    -7.58374,
+    38.73942
+   ]
+  },
+  {
+   "name": "Castelo",
+   "m": 642.5,
+   "at": [
+    -7.5422,
+    38.73794
+   ]
+  },
+  {
+   "name": null,
+   "m": 574.0,
+   "at": [
+    -7.59902,
+    38.72576
+   ]
+  },
+  {
+   "name": "Caldeireiros",
+   "m": 521.5,
+   "at": [
+    -7.53448,
+    38.83442
+   ]
+  },
+  {
+   "name": "Caramelo",
+   "m": 508.0,
+   "at": [
+    -7.67747,
+    38.75723
+   ]
+  },
+  {
+   "name": null,
+   "m": 506.0,
+   "at": [
+    -7.53671,
+    38.81423
+   ]
+  },
+  {
+   "name": "Carrascos",
+   "m": 505.5,
+   "at": [
+    -7.47251,
+    38.79081
+   ]
+  },
+  {
+   "name": null,
+   "m": 503.0,
+   "at": [
+    -7.45311,
+    38.7765
+   ]
+  },
+  {
+   "name": null,
+   "m": 498.0,
+   "at": [
+    -7.47285,
+    38.80232
+   ]
+  },
+  {
+   "name": null,
+   "m": 495.0,
+   "at": [
+    -7.47027,
+    38.77636
+   ]
+  }
+ ],
+ "extent_km": [
+  97.0,
+  135.0
+ ],
+ "bounds": [
+  -8.6584,
+  38.1547,
+  -7.1068,
+  39.0269
+ ],
+ "neighbors": [
+  [
+   "pt-02",
+   "Beja",
+   "pt"
+  ],
+  [
+   "pt-12",
+   "Portalegre",
+   "pt"
+  ],
+  [
+   "pt-14",
+   "Santarém",
+   "pt"
+  ],
+  [
+   "pt-15",
+   "Setúbal",
+   "pt"
+  ],
+  [
+   "es-extremadura",
+   "Extremadura",
+   "es"
+  ]
+ ],
+ "sample": {
+  "name": "Ossa",
+  "at": [
+   -7.58374,
+   38.73942
+  ]
+ }
+}

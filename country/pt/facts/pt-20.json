@@ -1,0 +1,163 @@
+{
+ "code": "pt-20",
+ "name": "Região Autónoma dos Açores",
+ "wikidata": "Q25263",
+ "capital": [
+  "Horta",
+  "Ponta Delgada",
+  "Angra do Heroísmo"
+ ],
+ "also": "Azores",
+ "area_km2": 2323.4,
+ "population": 236440,
+ "population_year": "2021",
+ "density_km2": 101.76,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Angra do Heroismo",
+    "Calheta",
+    "Corvo",
+    "Horta",
+    "Lagoa",
+    "Lajes das Flores",
+    "Lajes do Pico",
+    "Madalena",
+    "Nordeste",
+    "Ponta Delgada",
+    "Povoacao",
+    "Praia da Vitoria",
+    "Ribeira Grande",
+    "Santa Cruz da Graciosa",
+    "Santa Cruz das Flores",
+    "Sao Roque do Pico",
+    "Velas",
+    "Vila do Porto",
+    "Vila Franca do Campo"
+   ]
+  ]
+ ],
+ "mean_m": 354.1,
+ "high": {
+  "m": 2351.0,
+  "at": [
+   -28.3994,
+   38.46884
+  ],
+  "name": "Mount Pico",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4811.4,
+  "trails": 955.3,
+  "tracks": 3333.0,
+  "streams": 2953.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 188,
+ "summits": [
+  {
+   "name": "Mount Pico",
+   "m": 2351.0,
+   "at": [
+    -28.3994,
+    38.46884
+   ]
+  },
+  {
+   "name": "Pico da Vara",
+   "m": 1091.5,
+   "at": [
+    -25.21096,
+    37.80971
+   ]
+  },
+  {
+   "name": null,
+   "m": 1066.5,
+   "at": [
+    -28.21469,
+    38.44101
+   ]
+  },
+  {
+   "name": "Pico da Esperança",
+   "m": 1045.0,
+   "at": [
+    -28.07427,
+    38.65072
+   ]
+  },
+  {
+   "name": "Cabeço Gordo",
+   "m": 1039.5,
+   "at": [
+    -28.71303,
+    38.57601
+   ]
+  },
+  {
+   "name": "Pico Morro Pelado",
+   "m": 1039.0,
+   "at": [
+    -28.08681,
+    38.65595
+   ]
+  },
+  {
+   "name": "Serra de Santa Bárbara",
+   "m": 1024.0,
+   "at": [
+    -27.31845,
+    38.72991
+   ]
+  },
+  {
+   "name": "Topo",
+   "m": 1012.0,
+   "at": [
+    -28.22431,
+    38.42286
+   ]
+  },
+  {
+   "name": null,
+   "m": 999.0,
+   "at": [
+    -28.23907,
+    38.44639
+   ]
+  },
+  {
+   "name": null,
+   "m": 993.5,
+   "at": [
+    -28.18328,
+    38.43456
+   ]
+  }
+ ],
+ "extent_km": [
+  311.2,
+  546.3
+ ],
+ "bounds": [
+  -31.2688,
+  36.9276,
+  -25.0132,
+  39.726
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Mount Pico",
+  "at": [
+   -28.3994,
+   38.46884
+  ]
+ }
+}
