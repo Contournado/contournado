@@ -1,0 +1,166 @@
+{
+ "code": "ie-ww",
+ "name": "Wicklow",
+ "wikidata": "Q182591",
+ "capital": [
+  "Wicklow"
+ ],
+ "area_km2": 2025.8,
+ "population": 142332,
+ "population_year": "2016",
+ "density_km2": 70.26,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Arklow",
+    "Baltinglass",
+    "Bray",
+    "Greystones",
+    "Wicklow"
+   ]
+  ]
+ ],
+ "mean_m": 236.4,
+ "high": {
+  "m": 922.5,
+  "at": [
+   -6.46657,
+   52.9673
+  ],
+  "name": "Lugnaquilla"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2553.4,
+  "trails": 990.1,
+  "tracks": 2349.5,
+  "streams": 1717.7,
+  "rail": 64.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 157,
+ "summits": [
+  {
+   "name": "Lugnaquilla",
+   "m": 922.5,
+   "at": [
+    -6.46657,
+    52.9673
+   ]
+  },
+  {
+   "name": "Mullaghcleevaun",
+   "m": 845.5,
+   "at": [
+    -6.40683,
+    53.10376
+   ]
+  },
+  {
+   "name": "Tonelagee",
+   "m": 813.5,
+   "at": [
+    -6.3828,
+    53.05436
+   ]
+  },
+  {
+   "name": "Camenabologue",
+   "m": 756.5,
+   "at": [
+    -6.47635,
+    53.00533
+   ]
+  },
+  {
+   "name": "Kippure",
+   "m": 748.0,
+   "at": [
+    -6.33199,
+    53.17811
+   ]
+  },
+  {
+   "name": "Conavalla",
+   "m": 733.0,
+   "at": [
+    -6.45181,
+    53.01607
+   ]
+  },
+  {
+   "name": null,
+   "m": 721.0,
+   "at": [
+    -6.37542,
+    53.19261
+   ]
+  },
+  {
+   "name": "Djouce",
+   "m": 721.0,
+   "at": [
+    -6.24255,
+    53.13024
+   ]
+  },
+  {
+   "name": "Duff Hill",
+   "m": 719.0,
+   "at": [
+    -6.36735,
+    53.11417
+   ]
+  },
+  {
+   "name": "Gravale",
+   "m": 717.0,
+   "at": [
+    -6.35036,
+    53.12437
+   ]
+  }
+ ],
+ "extent_km": [
+  61.4,
+  53.3
+ ],
+ "bounds": [
+  -6.7922,
+  52.682,
+  -5.9979,
+  53.2344
+ ],
+ "neighbors": [
+  [
+   "ie-cw",
+   "Carlow",
+   "ie"
+  ],
+  [
+   "ie-d",
+   "Dublin",
+   "ie"
+  ],
+  [
+   "ie-ke",
+   "Kildare",
+   "ie"
+  ],
+  [
+   "ie-wx",
+   "Wexford",
+   "ie"
+  ]
+ ],
+ "sample": {
+  "name": "Lugnaquilla",
+  "at": [
+   -6.46657,
+   52.9673
+  ]
+ }
+}

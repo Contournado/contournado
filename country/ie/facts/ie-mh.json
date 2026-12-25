@@ -1,0 +1,181 @@
+{
+ "code": "ie-mh",
+ "name": "Meath",
+ "wikidata": "Q183544",
+ "capital": [
+  "Navan"
+ ],
+ "area_km2": 2342.6,
+ "population": 194942,
+ "population_year": "2016",
+ "density_km2": 83.22,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Ashbourne",
+    "Kells",
+    "Laytown—Bettystown",
+    "Navan",
+    "Ratoath",
+    "Trim"
+   ]
+  ]
+ ],
+ "mean_m": 79.5,
+ "high": {
+  "m": 274.0,
+  "at": [
+   -7.09193,
+   53.74856
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 3773.2,
+  "trails": 529.8,
+  "tracks": 1504.9,
+  "streams": 1110.9,
+  "rail": 72.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 58,
+ "summits": [
+  {
+   "name": null,
+   "m": 274.0,
+   "at": [
+    -7.09193,
+    53.74856
+   ]
+  },
+  {
+   "name": "Slieve Na Calliagh",
+   "m": 267.5,
+   "at": [
+    -7.11253,
+    53.7447
+   ]
+  },
+  {
+   "name": "Teevurcher",
+   "m": 250.0,
+   "at": [
+    -6.9201,
+    53.88516
+   ]
+  },
+  {
+   "name": null,
+   "m": 232.5,
+   "at": [
+    -7.0715,
+    53.74775
+   ]
+  },
+  {
+   "name": "Slieve Breagh",
+   "m": 225.5,
+   "at": [
+    -6.58793,
+    53.7658
+   ]
+  },
+  {
+   "name": null,
+   "m": 217.5,
+   "at": [
+    -6.55738,
+    53.77686
+   ]
+  },
+  {
+   "name": null,
+   "m": 212.5,
+   "at": [
+    -7.19338,
+    53.71494
+   ]
+  },
+  {
+   "name": null,
+   "m": 209.5,
+   "at": [
+    -7.12987,
+    53.72479
+   ]
+  },
+  {
+   "name": null,
+   "m": 206.5,
+   "at": [
+    -6.61248,
+    53.7515
+   ]
+  },
+  {
+   "name": "Ughtyneill",
+   "m": 198.5,
+   "at": [
+    -6.86328,
+    53.82208
+   ]
+  }
+ ],
+ "extent_km": [
+  59.6,
+  74.6
+ ],
+ "bounds": [
+  -7.3437,
+  53.3819,
+  -6.213,
+  53.9177
+ ],
+ "neighbors": [
+  [
+   "ie-cn",
+   "Cavan",
+   "ie"
+  ],
+  [
+   "ie-d",
+   "Dublin",
+   "ie"
+  ],
+  [
+   "ie-ke",
+   "Kildare",
+   "ie"
+  ],
+  [
+   "ie-lh",
+   "Louth",
+   "ie"
+  ],
+  [
+   "ie-mn",
+   "Monaghan",
+   "ie"
+  ],
+  [
+   "ie-oy",
+   "Offaly",
+   "ie"
+  ],
+  [
+   "ie-wh",
+   "Westmeath",
+   "ie"
+  ]
+ ],
+ "sample": {
+  "name": "Navan",
+  "at": [
+   -6.6814,
+   53.6528
+  ]
+ }
+}

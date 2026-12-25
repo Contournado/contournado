@@ -1,0 +1,168 @@
+{
+ "code": "is-5",
+ "name": "Northwestern Region",
+ "wikidata": "Q210866",
+ "capital": [
+  "Sauðárkrókur"
+ ],
+ "area_km2": 12324.6,
+ "population": 7322,
+ "population_year": "2020",
+ "density_km2": 0.59,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Akrahreppur",
+    "Blönduósbær",
+    "Húnavatnshreppur",
+    "Húnaþing vestra",
+    "Skagabyggð",
+    "Sveitarfélagið Skagafjörðu",
+    "Sveitarfélagið Skagaströnd"
+   ]
+  ]
+ ],
+ "mean_m": 475.4,
+ "high": {
+  "m": 1397.0,
+  "at": [
+   -18.82859,
+   65.67832
+  ],
+  "name": "Péturhnjúkur"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 1901.6,
+  "trails": 274.8,
+  "tracks": 1528.7,
+  "streams": 5222.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 232,
+ "summits": [
+  {
+   "name": "Péturhnjúkur",
+   "m": 1397.0,
+   "at": [
+    -18.82859,
+    65.67832
+   ]
+  },
+  {
+   "name": null,
+   "m": 1392.0,
+   "at": [
+    -18.84765,
+    65.64422
+   ]
+  },
+  {
+   "name": null,
+   "m": 1387.5,
+   "at": [
+    -18.88129,
+    65.67323
+   ]
+  },
+  {
+   "name": null,
+   "m": 1365.5,
+   "at": [
+    -18.80422,
+    65.72621
+   ]
+  },
+  {
+   "name": null,
+   "m": 1349.5,
+   "at": [
+    -18.79546,
+    65.76049
+   ]
+  },
+  {
+   "name": null,
+   "m": 1344.0,
+   "at": [
+    -18.91511,
+    65.68871
+   ]
+  },
+  {
+   "name": null,
+   "m": 1339.0,
+   "at": [
+    -18.84765,
+    65.62475
+   ]
+  },
+  {
+   "name": null,
+   "m": 1327.5,
+   "at": [
+    -18.94395,
+    65.70009
+   ]
+  },
+  {
+   "name": null,
+   "m": 1317.0,
+   "at": [
+    -18.86739,
+    65.79711
+   ]
+  },
+  {
+   "name": null,
+   "m": 1314.0,
+   "at": [
+    -18.88335,
+    65.62078
+   ]
+  }
+ ],
+ "extent_km": [
+  153.8,
+  130.6
+ ],
+ "bounds": [
+  -21.1144,
+  64.7762,
+  -18.2891,
+  66.1593
+ ],
+ "neighbors": [
+  [
+   "is-6",
+   "Northeastern Region",
+   "is"
+  ],
+  [
+   "is-8",
+   "Southern Region",
+   "is"
+  ],
+  [
+   "is-3",
+   "Western Region",
+   "is"
+  ],
+  [
+   "is-4",
+   "Westfjords",
+   "is"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -18.94395,
+   65.70009
+  ]
+ }
+}

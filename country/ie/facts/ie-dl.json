@@ -1,0 +1,156 @@
+{
+ "code": "ie-dl",
+ "name": "Donegal",
+ "wikidata": "Q179424",
+ "capital": [
+  "Lifford"
+ ],
+ "area_km2": 4861.1,
+ "population": 161137,
+ "population_year": "",
+ "density_km2": 33.15,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Donegal",
+    "Glenties",
+    "Inishowen",
+    "Letterkenny—Milford",
+    "Lifford-Stranorlar"
+   ]
+  ]
+ ],
+ "mean_m": 130.1,
+ "high": {
+  "m": 724.5,
+  "at": [
+   -8.11332,
+   55.03466
+  ],
+  "name": "Errigal"
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 6938.0,
+  "trails": 463.1,
+  "tracks": 1987.6,
+  "streams": 2974.6,
+  "rail": 3.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 409,
+ "summits": [
+  {
+   "name": "Errigal",
+   "m": 724.5,
+   "at": [
+    -8.11332,
+    55.03466
+   ]
+  },
+  {
+   "name": "Slieve Snaght",
+   "m": 676.0,
+   "at": [
+    -8.12018,
+    54.98091
+   ]
+  },
+  {
+   "name": "Croaghgorm",
+   "m": 670.5,
+   "at": [
+    -8.08087,
+    54.75409
+   ]
+  },
+  {
+   "name": "Lavagh More",
+   "m": 668.0,
+   "at": [
+    -8.10147,
+    54.76717
+   ]
+  },
+  {
+   "name": "Muckish",
+   "m": 664.0,
+   "at": [
+    -7.99384,
+    55.10572
+   ]
+  },
+  {
+   "name": "Dooish",
+   "m": 647.5,
+   "at": [
+    -8.02869,
+    55.03682
+   ]
+  },
+  {
+   "name": "Ardnageer",
+   "m": 637.0,
+   "at": [
+    -8.04791,
+    54.76608
+   ]
+  },
+  {
+   "name": null,
+   "m": 612.0,
+   "at": [
+    -7.33432,
+    55.19626
+   ]
+  },
+  {
+   "name": "Silver Hill",
+   "m": 598.0,
+   "at": [
+    -8.14559,
+    54.76955
+   ]
+  },
+  {
+   "name": "Aghla Beg (South)",
+   "m": 597.0,
+   "at": [
+    -8.05461,
+    55.06937
+   ]
+  }
+ ],
+ "extent_km": [
+  110.2,
+  122.5
+ ],
+ "bounds": [
+  -8.8382,
+  54.4591,
+  -6.9221,
+  55.4502
+ ],
+ "neighbors": [
+  [
+   "ie-lm",
+   "Leitrim",
+   "ie"
+  ],
+  [
+   "gb-nir",
+   "Northern Ireland",
+   "gb"
+  ]
+ ],
+ "sample": {
+  "name": "Errigal",
+  "at": [
+   -8.11332,
+   55.03466
+  ]
+ }
+}

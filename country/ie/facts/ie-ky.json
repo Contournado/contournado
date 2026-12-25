@@ -1,0 +1,162 @@
+{
+ "code": "ie-ky",
+ "name": "Kerry",
+ "wikidata": "Q184469",
+ "capital": [
+  "Tralee"
+ ],
+ "area_km2": 4813.1,
+ "population": 147707,
+ "population_year": "2016",
+ "density_km2": 30.69,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "An Daingean—Castleisland",
+    "Kenmare",
+    "Killarney",
+    "Listowel",
+    "Tralee"
+   ]
+  ]
+ ],
+ "mean_m": 148.9,
+ "high": {
+  "m": 1038.6,
+  "at": [
+   -9.7429,
+   51.99931
+  ],
+  "name": "Carrauntoohil",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5721.2,
+  "trails": 792.3,
+  "tracks": 2643.0,
+  "streams": 3124.4,
+  "rail": 62.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 403,
+ "summits": [
+  {
+   "name": "Carrauntoohil",
+   "m": 1038.6,
+   "at": [
+    -9.7429,
+    51.99931
+   ]
+  },
+  {
+   "name": "Caher",
+   "m": 989.0,
+   "at": [
+    -9.75869,
+    51.99444
+   ]
+  },
+  {
+   "name": "Knocknapeasta",
+   "m": 974.0,
+   "at": [
+    -9.69569,
+    51.99804
+   ]
+  },
+  {
+   "name": "Mount Brandon",
+   "m": 946.0,
+   "at": [
+    -10.25445,
+    52.2351
+   ]
+  },
+  {
+   "name": "Baurtregaum",
+   "m": 847.5,
+   "at": [
+    -9.8301,
+    52.20692
+   ]
+  },
+  {
+   "name": "Cnoc na Toinne",
+   "m": 839.0,
+   "at": [
+    -9.73123,
+    51.99021
+   ]
+  },
+  {
+   "name": "Mangerton",
+   "m": 837.0,
+   "at": [
+    -9.48489,
+    51.97044
+   ]
+  },
+  {
+   "name": "Brandon Peak",
+   "m": 830.0,
+   "at": [
+    -10.2366,
+    52.21618
+   ]
+  },
+  {
+   "name": "Caherconree",
+   "m": 830.0,
+   "at": [
+    -9.85396,
+    52.20281
+   ]
+  },
+  {
+   "name": "Purple Mountain",
+   "m": 826.5,
+   "at": [
+    -9.62205,
+    52.00818
+   ]
+  }
+ ],
+ "extent_km": [
+  101.7,
+  107.4
+ ],
+ "bounds": [
+  -10.6909,
+  51.6883,
+  -9.1188,
+  52.6025
+ ],
+ "neighbors": [
+  [
+   "ie-ce",
+   "Clare",
+   "ie"
+  ],
+  [
+   "ie-co",
+   "Cork",
+   "ie"
+  ],
+  [
+   "ie-lk",
+   "Limerick",
+   "ie"
+  ]
+ ],
+ "sample": {
+  "name": "Carrauntoohil",
+  "at": [
+   -9.7429,
+   51.99931
+  ]
+ }
+}

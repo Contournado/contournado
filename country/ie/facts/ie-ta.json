@@ -1,0 +1,187 @@
+{
+ "code": "ie-ta",
+ "name": "Tipperary",
+ "wikidata": "Q184618",
+ "capital": [
+  "Nenagh",
+  "Clonmel"
+ ],
+ "area_km2": 4305.0,
+ "population": 158652,
+ "population_year": "2011",
+ "density_km2": 36.85,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Carrick-on-Suir",
+    "Clonmel",
+    "Nenagh",
+    "Thurles",
+    "Tipperary—Cahir—Cashel"
+   ]
+  ]
+ ],
+ "mean_m": 132.0,
+ "high": {
+  "m": 912.5,
+  "at": [
+   -8.17872,
+   52.366
+  ],
+  "name": "Galtymore"
+ },
+ "low": {
+  "m": 0.5
+ },
+ "km": {
+  "roads": 5752.4,
+  "trails": 541.8,
+  "tracks": 2381.6,
+  "streams": 1597.7,
+  "rail": 277.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 133,
+ "summits": [
+  {
+   "name": "Galtymore",
+   "m": 912.5,
+   "at": [
+    -8.17872,
+    52.366
+   ]
+  },
+  {
+   "name": "Greenane",
+   "m": 800.0,
+   "at": [
+    -8.1116,
+    52.36726
+   ]
+  },
+  {
+   "name": "Greenane West",
+   "m": 784.0,
+   "at": [
+    -8.13186,
+    52.36747
+   ]
+  },
+  {
+   "name": null,
+   "m": 783.5,
+   "at": [
+    -7.91591,
+    52.22795
+   ]
+  },
+  {
+   "name": null,
+   "m": 770.5,
+   "at": [
+    -8.2146,
+    52.36464
+   ]
+  },
+  {
+   "name": "Slievenamon",
+   "m": 717.0,
+   "at": [
+    -7.56297,
+    52.4276
+   ]
+  },
+  {
+   "name": "Keeper Hill",
+   "m": 689.5,
+   "at": [
+    -8.2618,
+    52.75141
+   ]
+  },
+  {
+   "name": "Sugarloaf Hill",
+   "m": 659.0,
+   "at": [
+    -7.94251,
+    52.24645
+   ]
+  },
+  {
+   "name": "Knocknagnauv",
+   "m": 652.0,
+   "at": [
+    -7.88175,
+    52.22743
+   ]
+  },
+  {
+   "name": "Knockshanahullion",
+   "m": 651.5,
+   "at": [
+    -8.00122,
+    52.24624
+   ]
+  }
+ ],
+ "extent_km": [
+  107.4,
+  74.8
+ ],
+ "bounds": [
+  -8.4801,
+  52.202,
+  -7.3721,
+  53.1676
+ ],
+ "neighbors": [
+  [
+   "ie-ce",
+   "Clare",
+   "ie"
+  ],
+  [
+   "ie-co",
+   "Cork",
+   "ie"
+  ],
+  [
+   "ie-g",
+   "Galway",
+   "ie"
+  ],
+  [
+   "ie-kk",
+   "Kilkenny",
+   "ie"
+  ],
+  [
+   "ie-ls",
+   "Laois",
+   "ie"
+  ],
+  [
+   "ie-lk",
+   "Limerick",
+   "ie"
+  ],
+  [
+   "ie-oy",
+   "Offaly",
+   "ie"
+  ],
+  [
+   "ie-wd",
+   "Waterford",
+   "ie"
+  ]
+ ],
+ "sample": {
+  "name": "Slievenamon",
+  "at": [
+   -7.56297,
+   52.4276
+  ]
+ }
+}

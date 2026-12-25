@@ -1,0 +1,145 @@
+{
+ "code": "is-8",
+ "name": "Southern Region",
+ "wikidata": "Q204796",
+ "capital": [
+  "Selfoss"
+ ],
+ "area_km2": 22534.8,
+ "population": 28399,
+ "population_year": "2020",
+ "density_km2": 1.26,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Bláskógabyggð",
+    "Flóahreppur",
+    "Grímsnes- og Grafningshreppur",
+    "Hrunamannahreppur",
+    "Hveragerðisbær",
+    "Mýrdalshreppur",
+    "Rangárþing eystra",
+    "Rangárþing ytra",
+    "Skaftárhreppur",
+    "Skeiða- og Gnúpverjahreppur",
+    "Sveitarfélagið Árborg",
+    "Sveitarfélagið Ölfus",
+    "Vestmannaeyjabær",
+    "Ásahreppur"
+   ]
+  ]
+ ],
+ "mean_m": 449.3,
+ "high": {
+  "m": 1786.5,
+  "at": [
+   -18.86653,
+   64.80823
+  ],
+  "name": "Hofsjökull"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4392.8,
+  "trails": 1863.4,
+  "tracks": 3981.1,
+  "streams": 10744.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 471,
+ "summits": [
+  {
+   "name": "Hofsjökull",
+   "m": 1786.5,
+   "at": [
+    -18.86653,
+    64.80823
+   ]
+  },
+  {
+   "name": null,
+   "m": 1765.5,
+   "at": [
+    -18.90773,
+    64.79061
+   ]
+  },
+  {
+   "name": null,
+   "m": 1744.5,
+   "at": [
+    -18.82791,
+    64.82729
+   ]
+  },
+  {
+   "name": "Hásteinar (syðri)",
+   "m": 1595.0,
+   "at": [
+    -18.80559,
+    64.77716
+   ]
+  },
+  {
+   "name": "Hamarinn",
+   "m": 1559.0,
+   "at": [
+    -17.82163,
+    64.47801
+   ]
+  }
+ ],
+ "extent_km": [
+  187.1,
+  223.9
+ ],
+ "bounds": [
+  -21.9131,
+  63.2959,
+  -17.303,
+  64.9784
+ ],
+ "neighbors": [
+  [
+   "is-1",
+   "Capital Region",
+   "is"
+  ],
+  [
+   "is-7",
+   "Eastern Region",
+   "is"
+  ],
+  [
+   "is-6",
+   "Northeastern Region",
+   "is"
+  ],
+  [
+   "is-5",
+   "Northwestern Region",
+   "is"
+  ],
+  [
+   "is-2",
+   "Southern Peninsula",
+   "is"
+  ],
+  [
+   "is-3",
+   "Western Region",
+   "is"
+  ]
+ ],
+ "sample": {
+  "name": "Hofsjökull",
+  "at": [
+   -18.86653,
+   64.80823
+  ]
+ }
+}

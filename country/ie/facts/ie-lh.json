@@ -1,0 +1,159 @@
+{
+ "code": "ie-lh",
+ "name": "Louth",
+ "wikidata": "Q183539",
+ "capital": [
+  "Dundalk"
+ ],
+ "area_km2": 825.8,
+ "population": 128375,
+ "population_year": "2016",
+ "density_km2": 155.46,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Ardee",
+    "Drogheda",
+    "Dundalk"
+   ]
+  ]
+ ],
+ "mean_m": 61.0,
+ "high": {
+  "m": 582.0,
+  "at": [
+   -6.21629,
+   54.04442
+  ],
+  "name": "Slieve Foye"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1811.3,
+  "trails": 250.4,
+  "tracks": 532.0,
+  "streams": 376.6,
+  "rail": 95.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 33,
+ "summits": [
+  {
+   "name": "Slieve Foye",
+   "m": 582.0,
+   "at": [
+    -6.21629,
+    54.04442
+   ]
+  },
+  {
+   "name": "Clermont Carn",
+   "m": 504.0,
+   "at": [
+    -6.32152,
+    54.07927
+   ]
+  },
+  {
+   "name": "Carnavaddy",
+   "m": 473.0,
+   "at": [
+    -6.30057,
+    54.06185
+   ]
+  },
+  {
+   "name": "Barnavave",
+   "m": 343.5,
+   "at": [
+    -6.20461,
+    54.02627
+   ]
+  },
+  {
+   "name": "Slievenaglogh",
+   "m": 314.5,
+   "at": [
+    -6.26281,
+    54.0173
+   ]
+  },
+  {
+   "name": "Grange Upper",
+   "m": 306.0,
+   "at": [
+    -6.20496,
+    54.01417
+   ]
+  },
+  {
+   "name": "Mount Oriel",
+   "m": 247.5,
+   "at": [
+    -6.51223,
+    53.79035
+   ]
+  },
+  {
+   "name": null,
+   "m": 237.0,
+   "at": [
+    -6.53146,
+    53.78964
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.5,
+   "at": [
+    -6.51652,
+    53.80445
+   ]
+  },
+  {
+   "name": "Feede Mountain",
+   "m": 236.0,
+   "at": [
+    -6.35945,
+    54.07394
+   ]
+  }
+ ],
+ "extent_km": [
+  46.2,
+  38.8
+ ],
+ "bounds": [
+  -6.6953,
+  53.6985,
+  -6.103,
+  54.1139
+ ],
+ "neighbors": [
+  [
+   "ie-mh",
+   "Meath",
+   "ie"
+  ],
+  [
+   "ie-mn",
+   "Monaghan",
+   "ie"
+  ],
+  [
+   "gb-nir",
+   "Northern Ireland",
+   "gb"
+  ]
+ ],
+ "sample": {
+  "name": "Slieve Foye",
+  "at": [
+   -6.21629,
+   54.04442
+  ]
+ }
+}

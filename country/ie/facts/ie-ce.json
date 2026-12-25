@@ -1,0 +1,165 @@
+{
+ "code": "ie-ce",
+ "name": "Clare",
+ "wikidata": "Q181862",
+ "capital": [
+  "Ennis"
+ ],
+ "area_km2": 3449.6,
+ "population": 117096,
+ "population_year": "2011",
+ "density_km2": 33.95,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Ennis",
+    "Killaloe",
+    "Shannon",
+    "West Clare"
+   ]
+  ]
+ ],
+ "mean_m": 74.0,
+ "high": {
+  "m": 529.5,
+  "at": [
+   -8.5229,
+   52.83382
+  ],
+  "name": "Moylussa"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 4540.6,
+  "trails": 402.8,
+  "tracks": 1925.5,
+  "streams": 1461.8,
+  "rail": 49.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 52,
+ "summits": [
+  {
+   "name": "Moylussa",
+   "m": 529.5,
+   "at": [
+    -8.5229,
+    52.83382
+   ]
+  },
+  {
+   "name": "Cragnamurragh",
+   "m": 520.5,
+   "at": [
+    -8.5514,
+    52.8247
+   ]
+  },
+  {
+   "name": "Ballykildea Mountain",
+   "m": 409.5,
+   "at": [
+    -8.50247,
+    52.81381
+   ]
+  },
+  {
+   "name": "Maghera",
+   "m": 394.5,
+   "at": [
+    -8.71894,
+    52.96864
+   ]
+  },
+  {
+   "name": "Slievecallan",
+   "m": 387.5,
+   "at": [
+    -9.271,
+    52.84108
+   ]
+  },
+  {
+   "name": "Feenlea Mountain",
+   "m": 379.0,
+   "at": [
+    -8.49114,
+    52.83175
+   ]
+  },
+  {
+   "name": "Cappaghabaun Mountain East",
+   "m": 374.0,
+   "at": [
+    -8.48084,
+    52.98001
+   ]
+  },
+  {
+   "name": "Lackareagh Mountain",
+   "m": 355.0,
+   "at": [
+    -8.52977,
+    52.79523
+   ]
+  },
+  {
+   "name": "Slieve Elva",
+   "m": 342.0,
+   "at": [
+    -9.26877,
+    53.08407
+   ]
+  },
+  {
+   "name": "Cappaghabaun Mountain",
+   "m": 342.0,
+   "at": [
+    -8.52513,
+    52.96544
+   ]
+  }
+ ],
+ "extent_km": [
+  70.0,
+  111.3
+ ],
+ "bounds": [
+  -9.9387,
+  52.5545,
+  -8.2824,
+  53.1842
+ ],
+ "neighbors": [
+  [
+   "ie-g",
+   "Galway",
+   "ie"
+  ],
+  [
+   "ie-ky",
+   "Kerry",
+   "ie"
+  ],
+  [
+   "ie-lk",
+   "Limerick",
+   "ie"
+  ],
+  [
+   "ie-ta",
+   "Tipperary",
+   "ie"
+  ]
+ ],
+ "sample": {
+  "name": "Moylussa",
+  "at": [
+   -8.5229,
+   52.83382
+  ]
+ }
+}

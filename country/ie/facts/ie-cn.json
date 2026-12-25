@@ -1,0 +1,174 @@
+{
+ "code": "ie-cn",
+ "name": "Cavan",
+ "wikidata": "Q187402",
+ "capital": [
+  "Cavan"
+ ],
+ "area_km2": 1931.8,
+ "population": 73183,
+ "population_year": "2011",
+ "density_km2": 37.88,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Bailieborough—Cootehill",
+    "Ballyjamesduff",
+    "Cavan-Belturbet"
+   ]
+  ]
+ ],
+ "mean_m": 120.4,
+ "high": {
+  "m": 661.5,
+  "at": [
+   -7.81171,
+   54.20095
+  ],
+  "name": "Cuilcagh"
+ },
+ "low": {
+  "m": 34.5
+ },
+ "km": {
+  "roads": 3190.5,
+  "trails": 225.8,
+  "tracks": 1350.1,
+  "streams": 1810.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 409,
+ "summits": [
+  {
+   "name": "Cuilcagh",
+   "m": 661.5,
+   "at": [
+    -7.81171,
+    54.20095
+   ]
+  },
+  {
+   "name": "The Playbank",
+   "m": 542.5,
+   "at": [
+    -7.95093,
+    54.18036
+   ]
+  },
+  {
+   "name": "Benbeg",
+   "m": 536.5,
+   "at": [
+    -7.81789,
+    54.17835
+   ]
+  },
+  {
+   "name": "Benbrack",
+   "m": 498.5,
+   "at": [
+    -7.84707,
+    54.14368
+   ]
+  },
+  {
+   "name": "Benbrack NE Top",
+   "m": 491.5,
+   "at": [
+    -7.82887,
+    54.16057
+   ]
+  },
+  {
+   "name": "Benbrack W Top",
+   "m": 464.0,
+   "at": [
+    -7.90114,
+    54.1481
+   ]
+  },
+  {
+   "name": null,
+   "m": 437.5,
+   "at": [
+    -7.92157,
+    54.1665
+   ]
+  },
+  {
+   "name": "Gubaveeny",
+   "m": 428.0,
+   "at": [
+    -8.0026,
+    54.24922
+   ]
+  },
+  {
+   "name": "Bartonny Top",
+   "m": 410.5,
+   "at": [
+    -7.85119,
+    54.12206
+   ]
+  },
+  {
+   "name": "Slieve Rushen",
+   "m": 402.5,
+   "at": [
+    -7.64125,
+    54.15233
+   ]
+  }
+ ],
+ "extent_km": [
+  59.9,
+  84.7
+ ],
+ "bounds": [
+  -8.0582,
+  53.7656,
+  -6.762,
+  54.3047
+ ],
+ "neighbors": [
+  [
+   "ie-lm",
+   "Leitrim",
+   "ie"
+  ],
+  [
+   "ie-ld",
+   "Longford",
+   "ie"
+  ],
+  [
+   "ie-mh",
+   "Meath",
+   "ie"
+  ],
+  [
+   "ie-mn",
+   "Monaghan",
+   "ie"
+  ],
+  [
+   "ie-wh",
+   "Westmeath",
+   "ie"
+  ],
+  [
+   "gb-nir",
+   "Northern Ireland",
+   "gb"
+  ]
+ ],
+ "sample": {
+  "name": "Cavan",
+  "at": [
+   -7.36007,
+   53.99102
+  ]
+ }
+}

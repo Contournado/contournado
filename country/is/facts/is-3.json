@@ -1,0 +1,170 @@
+{
+ "code": "is-3",
+ "name": "Western Region",
+ "wikidata": "Q221791",
+ "capital": [
+  "Borgarnes"
+ ],
+ "area_km2": 9815.2,
+ "population": 17541,
+ "population_year": "2023",
+ "density_km2": 1.79,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Akraneskaupstaður",
+    "Borgarbyggð",
+    "Dalabyggð",
+    "Eyja- og Miklaholtshreppur",
+    "Grundarfjarðarbær",
+    "Helgafellssveit",
+    "Hvalfjarðarsveit",
+    "Skorradalshreppur",
+    "Snæfellsbær",
+    "Stykkishólmsbær"
+   ]
+  ]
+ ],
+ "mean_m": 356.1,
+ "high": {
+  "m": 1430.0,
+  "at": [
+   -19.92654,
+   64.8305
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 2115.2,
+  "trails": 459.2,
+  "tracks": 1277.6,
+  "streams": 4684.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 312,
+ "summits": [
+  {
+   "name": null,
+   "m": 1430.0,
+   "at": [
+    -19.92654,
+    64.8305
+   ]
+  },
+  {
+   "name": null,
+   "m": 1411.5,
+   "at": [
+    -20.35071,
+    64.76406
+   ]
+  },
+  {
+   "name": null,
+   "m": 1407.0,
+   "at": [
+    -20.269,
+    64.67704
+   ]
+  },
+  {
+   "name": null,
+   "m": 1401.0,
+   "at": [
+    -20.36067,
+    64.78666
+   ]
+  },
+  {
+   "name": null,
+   "m": 1400.5,
+   "at": [
+    -20.41114,
+    64.79229
+   ]
+  },
+  {
+   "name": null,
+   "m": 1395.0,
+   "at": [
+    -20.44084,
+    64.78081
+   ]
+  },
+  {
+   "name": null,
+   "m": 1381.5,
+   "at": [
+    -19.99623,
+    64.79324
+   ]
+  },
+  {
+   "name": null,
+   "m": 1374.0,
+   "at": [
+    -20.46023,
+    64.62708
+   ]
+  },
+  {
+   "name": null,
+   "m": 1359.5,
+   "at": [
+    -20.4144,
+    64.75315
+   ]
+  },
+  {
+   "name": null,
+   "m": 1352.5,
+   "at": [
+    -19.98473,
+    64.75249
+   ]
+  }
+ ],
+ "extent_km": [
+  131.8,
+  200.1
+ ],
+ "bounds": [
+  -24.0483,
+  64.2985,
+  -19.8122,
+  65.4839
+ ],
+ "neighbors": [
+  [
+   "is-1",
+   "Capital Region",
+   "is"
+  ],
+  [
+   "is-5",
+   "Northwestern Region",
+   "is"
+  ],
+  [
+   "is-8",
+   "Southern Region",
+   "is"
+  ],
+  [
+   "is-4",
+   "Westfjords",
+   "is"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -19.92654,
+   64.8305
+  ]
+ }
+}

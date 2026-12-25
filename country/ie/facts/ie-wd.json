@@ -1,0 +1,164 @@
+{
+ "code": "ie-wd",
+ "name": "Waterford",
+ "wikidata": "Q184594",
+ "capital": [
+  "Waterford"
+ ],
+ "area_km2": 1858.3,
+ "population": 113795,
+ "population_year": "2011",
+ "density_km2": 61.24,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Comeragh",
+    "Dungarvan—Lismore",
+    "Waterford City"
+   ]
+  ]
+ ],
+ "mean_m": 127.0,
+ "high": {
+  "m": 787.5,
+  "at": [
+   -7.53688,
+   52.24603
+  ],
+  "name": "Kilclooney Mountain"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3034.8,
+  "trails": 412.1,
+  "tracks": 1155.0,
+  "streams": 724.5,
+  "rail": 12.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 63,
+ "summits": [
+  {
+   "name": "Kilclooney Mountain",
+   "m": 787.5,
+   "at": [
+    -7.53688,
+    52.24603
+   ]
+  },
+  {
+   "name": "Knockmealdown",
+   "m": 784.5,
+   "at": [
+    -7.91625,
+    52.22795
+   ]
+  },
+  {
+   "name": "Carrignagower",
+   "m": 765.5,
+   "at": [
+    -7.54426,
+    52.26022
+   ]
+  },
+  {
+   "name": "Knockanaffrin",
+   "m": 743.5,
+   "at": [
+    -7.5822,
+    52.289
+   ]
+  },
+  {
+   "name": "Coumfea",
+   "m": 741.0,
+   "at": [
+    -7.56829,
+    52.23962
+   ]
+  },
+  {
+   "name": "Seefin",
+   "m": 722.0,
+   "at": [
+    -7.59953,
+    52.21323
+   ]
+  },
+  {
+   "name": "Knocksheegowna",
+   "m": 670.5,
+   "at": [
+    -7.59336,
+    52.29908
+   ]
+  },
+  {
+   "name": "Knocknafallia",
+   "m": 665.0,
+   "at": [
+    -7.86853,
+    52.22028
+   ]
+  },
+  {
+   "name": null,
+   "m": 654.0,
+   "at": [
+    -7.94269,
+    52.24614
+   ]
+  },
+  {
+   "name": null,
+   "m": 652.0,
+   "at": [
+    -7.8814,
+    52.22743
+   ]
+  }
+ ],
+ "extent_km": [
+  47.4,
+  82.8
+ ],
+ "bounds": [
+  -8.1628,
+  51.938,
+  -6.95,
+  52.3639
+ ],
+ "neighbors": [
+  [
+   "ie-co",
+   "Cork",
+   "ie"
+  ],
+  [
+   "ie-kk",
+   "Kilkenny",
+   "ie"
+  ],
+  [
+   "ie-ta",
+   "Tipperary",
+   "ie"
+  ],
+  [
+   "ie-wx",
+   "Wexford",
+   "ie"
+  ]
+ ],
+ "sample": {
+  "name": "Kilclooney Mountain",
+  "at": [
+   -7.53688,
+   52.24603
+  ]
+ }
+}

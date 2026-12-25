@@ -1,0 +1,171 @@
+{
+ "code": "ie-kk",
+ "name": "Kilkenny",
+ "wikidata": "Q180231",
+ "capital": [
+  "Kilkenny"
+ ],
+ "area_km2": 2071.7,
+ "population": 99232,
+ "population_year": "2016",
+ "density_km2": 47.9,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Callan—Thomastown",
+    "Castlecomer",
+    "Kilkenny City",
+    "Piltown"
+   ]
+  ]
+ ],
+ "mean_m": 115.6,
+ "high": {
+  "m": 515.0,
+  "at": [
+   -6.97434,
+   52.50989
+  ],
+  "name": "Brandon Hill",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3246.0,
+  "trails": 320.5,
+  "tracks": 1737.6,
+  "streams": 1136.4,
+  "rail": 102.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 27,
+ "summits": [
+  {
+   "name": "Brandon Hill",
+   "m": 515.0,
+   "at": [
+    -6.97434,
+    52.50989
+   ]
+  },
+  {
+   "name": "Coppanagh",
+   "m": 375.5,
+   "at": [
+    -7.04129,
+    52.53935
+   ]
+  },
+  {
+   "name": "Croghan",
+   "m": 372.0,
+   "at": [
+    -7.0243,
+    52.55782
+   ]
+  },
+  {
+   "name": "Clomantagh Hill",
+   "m": 346.5,
+   "at": [
+    -7.50787,
+    52.74195
+   ]
+  },
+  {
+   "name": null,
+   "m": 339.5,
+   "at": [
+    -7.51353,
+    52.66383
+   ]
+  },
+  {
+   "name": null,
+   "m": 337.5,
+   "at": [
+    -7.14498,
+    52.72116
+   ]
+  },
+  {
+   "name": "Knockmannon Hill",
+   "m": 327.0,
+   "at": [
+    -7.43852,
+    52.78931
+   ]
+  },
+  {
+   "name": "Carricktriss Gorse",
+   "m": 323.5,
+   "at": [
+    -7.29089,
+    52.41241
+   ]
+  },
+  {
+   "name": null,
+   "m": 322.5,
+   "at": [
+    -7.50375,
+    52.75453
+   ]
+  },
+  {
+   "name": null,
+   "m": 318.5,
+   "at": [
+    -7.32556,
+    52.40257
+   ]
+  }
+ ],
+ "extent_km": [
+  72.4,
+  51.4
+ ],
+ "bounds": [
+  -7.6741,
+  52.2428,
+  -6.9145,
+  52.894
+ ],
+ "neighbors": [
+  [
+   "ie-cw",
+   "Carlow",
+   "ie"
+  ],
+  [
+   "ie-ls",
+   "Laois",
+   "ie"
+  ],
+  [
+   "ie-ta",
+   "Tipperary",
+   "ie"
+  ],
+  [
+   "ie-wd",
+   "Waterford",
+   "ie"
+  ],
+  [
+   "ie-wx",
+   "Wexford",
+   "ie"
+  ]
+ ],
+ "sample": {
+  "name": "Coppanagh",
+  "at": [
+   -7.04129,
+   52.53935
+  ]
+ }
+}

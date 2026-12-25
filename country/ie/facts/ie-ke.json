@@ -1,0 +1,176 @@
+{
+ "code": "ie-ke",
+ "name": "Kildare",
+ "wikidata": "Q173332",
+ "capital": [
+  "Naas"
+ ],
+ "area_km2": 1694.5,
+ "population": 222130,
+ "population_year": "2016",
+ "density_km2": 131.09,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Athy",
+    "Celbridge-Leixlip",
+    "Clane-Maynooth",
+    "Kildare—Newbridge",
+    "Naas"
+   ]
+  ]
+ ],
+ "mean_m": 92.8,
+ "high": {
+  "m": 383.0,
+  "at": [
+   -6.49404,
+   53.22664
+  ],
+  "name": "Cupidstown Hill"
+ },
+ "low": {
+  "m": 32.0
+ },
+ "km": {
+  "roads": 3043.5,
+  "trails": 529.8,
+  "tracks": 720.5,
+  "streams": 709.8,
+  "rail": 246.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 25,
+ "summits": [
+  {
+   "name": "Cupidstown Hill",
+   "m": 383.0,
+   "at": [
+    -6.49404,
+    53.22664
+   ]
+  },
+  {
+   "name": null,
+   "m": 349.0,
+   "at": [
+    -6.52871,
+    53.20443
+   ]
+  },
+  {
+   "name": "Slieveroe",
+   "m": 333.0,
+   "at": [
+    -6.57454,
+    53.16967
+   ]
+  },
+  {
+   "name": null,
+   "m": 294.5,
+   "at": [
+    -6.5809,
+    53.14867
+   ]
+  },
+  {
+   "name": null,
+   "m": 294.0,
+   "at": [
+    -6.7505,
+    52.94496
+   ]
+  },
+  {
+   "name": null,
+   "m": 274.0,
+   "at": [
+    -6.54983,
+    53.18757
+   ]
+  },
+  {
+   "name": "Corballis Hill",
+   "m": 259.5,
+   "at": [
+    -6.77676,
+    52.92903
+   ]
+  },
+  {
+   "name": null,
+   "m": 251.5,
+   "at": [
+    -6.52871,
+    53.2366
+   ]
+  },
+  {
+   "name": null,
+   "m": 235.0,
+   "at": [
+    -6.65814,
+    53.08819
+   ]
+  },
+  {
+   "name": "Dunmurry Hill",
+   "m": 227.0,
+   "at": [
+    -6.93263,
+    53.19836
+   ]
+  }
+ ],
+ "extent_km": [
+  66.0,
+  47.3
+ ],
+ "bounds": [
+  -7.1689,
+  52.8576,
+  -6.46,
+  53.4512
+ ],
+ "neighbors": [
+  [
+   "ie-cw",
+   "Carlow",
+   "ie"
+  ],
+  [
+   "ie-d",
+   "Dublin",
+   "ie"
+  ],
+  [
+   "ie-ls",
+   "Laois",
+   "ie"
+  ],
+  [
+   "ie-mh",
+   "Meath",
+   "ie"
+  ],
+  [
+   "ie-oy",
+   "Offaly",
+   "ie"
+  ],
+  [
+   "ie-ww",
+   "Wicklow",
+   "ie"
+  ]
+ ],
+ "sample": {
+  "name": "Dunmurry Hill",
+  "at": [
+   -6.93263,
+   53.19836
+  ]
+ }
+}

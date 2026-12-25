@@ -1,0 +1,172 @@
+{
+ "code": "ie-g",
+ "name": "Galway",
+ "wikidata": "Q169923",
+ "capital": [
+  "Galway"
+ ],
+ "area_km2": 6149.3,
+ "population": 277737,
+ "population_year": "2022",
+ "density_km2": 45.17,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Athenry",
+    "Ballinasloe",
+    "Conamara",
+    "Galway City",
+    "Loughrea",
+    "Tuam"
+   ]
+  ]
+ ],
+ "mean_m": 69.2,
+ "high": {
+  "m": 722.0,
+  "at": [
+   -9.83165,
+   53.52137
+  ],
+  "name": "Benbaun"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 8066.6,
+  "trails": 717.8,
+  "tracks": 2779.4,
+  "streams": 3426.7,
+  "rail": 152.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 144,
+ "summits": [
+  {
+   "name": "Benbaun",
+   "m": 722.0,
+   "at": [
+    -9.83165,
+    53.52137
+   ]
+  },
+  {
+   "name": "Bencorr",
+   "m": 701.0,
+   "at": [
+    -9.79199,
+    53.50637
+   ]
+  },
+  {
+   "name": "Binn idir an dá Log",
+   "m": 694.5,
+   "at": [
+    -9.67698,
+    53.51392
+   ]
+  },
+  {
+   "name": "Bencollaghduff",
+   "m": 689.0,
+   "at": [
+    -9.81259,
+    53.51321
+   ]
+  },
+  {
+   "name": "Benbreen",
+   "m": 683.0,
+   "at": [
+    -9.83457,
+    53.50014
+   ]
+  },
+  {
+   "name": null,
+   "m": 676.5,
+   "at": [
+    -9.56643,
+    53.61149
+   ]
+  },
+  {
+   "name": "Derryclare",
+   "m": 669.0,
+   "at": [
+    -9.7865,
+    53.49647
+   ]
+  },
+  {
+   "name": "Letterbreckaun",
+   "m": 662.0,
+   "at": [
+    -9.72642,
+    53.53352
+   ]
+  },
+  {
+   "name": "Binn Mhór",
+   "m": 654.0,
+   "at": [
+    -9.62995,
+    53.48329
+   ]
+  },
+  {
+   "name": "Muckanaght",
+   "m": 649.0,
+   "at": [
+    -9.85843,
+    53.52239
+   ]
+  }
+ ],
+ "extent_km": [
+  83.5,
+  155.8
+ ],
+ "bounds": [
+  -10.3123,
+  52.9682,
+  -7.9673,
+  53.7189
+ ],
+ "neighbors": [
+  [
+   "ie-ce",
+   "Clare",
+   "ie"
+  ],
+  [
+   "ie-mo",
+   "Mayo",
+   "ie"
+  ],
+  [
+   "ie-oy",
+   "Offaly",
+   "ie"
+  ],
+  [
+   "ie-rn",
+   "Roscommon",
+   "ie"
+  ],
+  [
+   "ie-ta",
+   "Tipperary",
+   "ie"
+  ]
+ ],
+ "sample": {
+  "name": "Benbaun",
+  "at": [
+   -9.83165,
+   53.52137
+  ]
+ }
+}

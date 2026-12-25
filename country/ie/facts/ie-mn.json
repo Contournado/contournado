@@ -1,0 +1,164 @@
+{
+ "code": "ie-mn",
+ "name": "Monaghan",
+ "wikidata": "Q184760",
+ "capital": [
+  "Monaghan"
+ ],
+ "area_km2": 1294.5,
+ "population": 60483,
+ "population_year": "2011",
+ "density_km2": 46.72,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Ballybay—Clones",
+    "Carrickmacross—Castleblayney",
+    "Monaghan"
+   ]
+  ]
+ ],
+ "mean_m": 108.7,
+ "high": {
+  "m": 371.5,
+  "at": [
+   -7.18308,
+   54.33859
+  ],
+  "name": "Slieve Beagh SE Top"
+ },
+ "low": {
+  "m": 23.0
+ },
+ "km": {
+  "roads": 2739.4,
+  "trails": 145.4,
+  "tracks": 693.5,
+  "streams": 805.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 32,
+ "summits": [
+  {
+   "name": "Slieve Beagh SE Top",
+   "m": 371.5,
+   "at": [
+    -7.18308,
+    54.33859
+   ]
+  },
+  {
+   "name": null,
+   "m": 350.0,
+   "at": [
+    -7.13845,
+    54.34019
+   ]
+  },
+  {
+   "name": "Mullyash Mountain",
+   "m": 328.0,
+   "at": [
+    -6.67033,
+    54.17845
+   ]
+  },
+  {
+   "name": null,
+   "m": 315.0,
+   "at": [
+    -7.10584,
+    54.33288
+   ]
+  },
+  {
+   "name": null,
+   "m": 277.5,
+   "at": [
+    -7.20763,
+    54.29954
+   ]
+  },
+  {
+   "name": "Bananimma",
+   "m": 263.5,
+   "at": [
+    -6.90328,
+    54.07575
+   ]
+  },
+  {
+   "name": null,
+   "m": 263.0,
+   "at": [
+    -6.87633,
+    54.08129
+   ]
+  },
+  {
+   "name": null,
+   "m": 254.5,
+   "at": [
+    -6.68733,
+    54.19121
+   ]
+  },
+  {
+   "name": null,
+   "m": 239.0,
+   "at": [
+    -6.8183,
+    54.01427
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.0,
+   "at": [
+    -6.77247,
+    54.07484
+   ]
+  }
+ ],
+ "extent_km": [
+  57.9,
+  51.5
+ ],
+ "bounds": [
+  -7.3395,
+  53.9007,
+  -6.5497,
+  54.4214
+ ],
+ "neighbors": [
+  [
+   "ie-cn",
+   "Cavan",
+   "ie"
+  ],
+  [
+   "ie-lh",
+   "Louth",
+   "ie"
+  ],
+  [
+   "ie-mh",
+   "Meath",
+   "ie"
+  ],
+  [
+   "gb-nir",
+   "Northern Ireland",
+   "gb"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -6.87633,
+   54.08129
+  ]
+ }
+}

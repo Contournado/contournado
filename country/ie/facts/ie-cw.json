@@ -1,0 +1,169 @@
+{
+ "code": "ie-cw",
+ "name": "Carlow",
+ "wikidata": "Q181882",
+ "capital": [
+  "Carlow"
+ ],
+ "area_km2": 896.4,
+ "population": 56875,
+ "population_year": "2016",
+ "density_km2": 63.45,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Carlow",
+    "Muinebeag",
+    "Tullow"
+   ]
+  ]
+ ],
+ "mean_m": 117.8,
+ "high": {
+  "m": 791.0,
+  "at": [
+   -6.78037,
+   52.61821
+  ],
+  "name": "Mount Leinster"
+ },
+ "low": {
+  "m": 3.0
+ },
+ "km": {
+  "roads": 1404.7,
+  "trails": 136.5,
+  "tracks": 408.8,
+  "streams": 594.7,
+  "rail": 26.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 19,
+ "summits": [
+  {
+   "name": "Mount Leinster",
+   "m": 791.0,
+   "at": [
+    -6.78037,
+    52.61821
+   ]
+  },
+  {
+   "name": null,
+   "m": 729.5,
+   "at": [
+    -6.80577,
+    52.54926
+   ]
+  },
+  {
+   "name": "Knockroe",
+   "m": 537.0,
+   "at": [
+    -6.79238,
+    52.59278
+   ]
+  },
+  {
+   "name": "Slievebawn",
+   "m": 521.5,
+   "at": [
+    -6.80989,
+    52.63895
+   ]
+  },
+  {
+   "name": null,
+   "m": 507.0,
+   "at": [
+    -6.83925,
+    52.50927
+   ]
+  },
+  {
+   "name": "Carrigroe",
+   "m": 493.0,
+   "at": [
+    -6.83221,
+    52.51961
+   ]
+  },
+  {
+   "name": null,
+   "m": 460.0,
+   "at": [
+    -6.83667,
+    52.53058
+   ]
+  },
+  {
+   "name": "Croaghaun",
+   "m": 454.5,
+   "at": [
+    -6.76715,
+    52.66393
+   ]
+  },
+  {
+   "name": "Greenoge",
+   "m": 424.0,
+   "at": [
+    -6.72544,
+    52.65894
+   ]
+  },
+  {
+   "name": "John's Hill",
+   "m": 362.0,
+   "at": [
+    -6.70518,
+    52.65405
+   ]
+  }
+ ],
+ "extent_km": [
+  50.5,
+  40.7
+ ],
+ "bounds": [
+  -7.1079,
+  52.4637,
+  -6.5049,
+  52.918
+ ],
+ "neighbors": [
+  [
+   "ie-ke",
+   "Kildare",
+   "ie"
+  ],
+  [
+   "ie-kk",
+   "Kilkenny",
+   "ie"
+  ],
+  [
+   "ie-ls",
+   "Laois",
+   "ie"
+  ],
+  [
+   "ie-wx",
+   "Wexford",
+   "ie"
+  ],
+  [
+   "ie-ww",
+   "Wicklow",
+   "ie"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Leinster",
+  "at": [
+   -6.78037,
+   52.61821
+  ]
+ }
+}

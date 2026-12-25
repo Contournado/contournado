@@ -1,0 +1,169 @@
+{
+ "code": "ie-ls",
+ "name": "Laois",
+ "wikidata": "Q55299",
+ "capital": [
+  "Port Laoise"
+ ],
+ "area_km2": 1719.7,
+ "population": 67012,
+ "population_year": "2016",
+ "density_km2": 38.97,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Borris-in-Ossory—Mountmellick",
+    "Graiguecullen—Portarlington",
+    "Portlaoise"
+   ]
+  ]
+ ],
+ "mean_m": 134.6,
+ "high": {
+  "m": 524.5,
+  "at": [
+   -7.65429,
+   53.04064
+  ],
+  "name": "Arderin"
+ },
+ "low": {
+  "m": 44.0
+ },
+ "km": {
+  "roads": 2521.9,
+  "trails": 203.4,
+  "tracks": 792.9,
+  "streams": 801.9,
+  "rail": 144.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 59,
+ "summits": [
+  {
+   "name": "Arderin",
+   "m": 524.5,
+   "at": [
+    -7.65429,
+    53.04064
+   ]
+  },
+  {
+   "name": null,
+   "m": 512.5,
+   "at": [
+    -7.60623,
+    53.07654
+   ]
+  },
+  {
+   "name": "Baunreaghcong",
+   "m": 508.0,
+   "at": [
+    -7.51473,
+    53.08304
+   ]
+  },
+  {
+   "name": null,
+   "m": 496.5,
+   "at": [
+    -7.61825,
+    53.06159
+   ]
+  },
+  {
+   "name": "Wolftrap Mountain",
+   "m": 486.5,
+   "at": [
+    -7.5925,
+    53.09335
+   ]
+  },
+  {
+   "name": "Ridge of Capard",
+   "m": 481.5,
+   "at": [
+    -7.49019,
+    53.09087
+   ]
+  },
+  {
+   "name": "Knockachorra Mountain",
+   "m": 465.0,
+   "at": [
+    -7.56692,
+    53.10706
+   ]
+  },
+  {
+   "name": null,
+   "m": 425.5,
+   "at": [
+    -7.6979,
+    53.02505
+   ]
+  },
+  {
+   "name": "Knockanastumba",
+   "m": 410.0,
+   "at": [
+    -7.51405,
+    53.10871
+   ]
+  },
+  {
+   "name": "Garraunbaun",
+   "m": 403.5,
+   "at": [
+    -7.70802,
+    53.01018
+   ]
+  }
+ ],
+ "extent_km": [
+  48.3,
+  53.8
+ ],
+ "bounds": [
+  -7.7347,
+  52.7813,
+  -6.9319,
+  53.2157
+ ],
+ "neighbors": [
+  [
+   "ie-cw",
+   "Carlow",
+   "ie"
+  ],
+  [
+   "ie-ke",
+   "Kildare",
+   "ie"
+  ],
+  [
+   "ie-kk",
+   "Kilkenny",
+   "ie"
+  ],
+  [
+   "ie-oy",
+   "Offaly",
+   "ie"
+  ],
+  [
+   "ie-ta",
+   "Tipperary",
+   "ie"
+  ]
+ ],
+ "sample": {
+  "name": "Baunreaghcong",
+  "at": [
+   -7.51473,
+   53.08304
+  ]
+ }
+}

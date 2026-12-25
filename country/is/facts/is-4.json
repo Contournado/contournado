@@ -1,0 +1,160 @@
+{
+ "code": "is-4",
+ "name": "Westfjords",
+ "wikidata": "Q727267",
+ "capital": [
+  "Ísafjörður"
+ ],
+ "area_km2": 9188.8,
+ "population": 7379,
+ "population_year": "2023",
+ "density_km2": 0.8,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Bolungarvíkurkaupstaður",
+    "Kaldrananeshreppur",
+    "Reykhólahreppur",
+    "Strandabyggð",
+    "Súðavíkurhreppur",
+    "Tálknafjarðarhreppur",
+    "Vesturbyggð",
+    "Árneshreppur",
+    "Ísafjarðarbær"
+   ]
+  ]
+ ],
+ "mean_m": 323.6,
+ "high": {
+  "m": 992.5,
+  "at": [
+   -21.18842,
+   65.00465
+  ],
+  "name": "Tröllakirkja"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 1728.3,
+  "trails": 606.1,
+  "tracks": 1105.2,
+  "streams": 5142.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 235,
+ "summits": [
+  {
+   "name": "Tröllakirkja",
+   "m": 992.5,
+   "at": [
+    -21.18842,
+    65.00465
+   ]
+  },
+  {
+   "name": "Kaldbakur",
+   "m": 991.0,
+   "at": [
+    -23.65708,
+    65.82116
+   ]
+  },
+  {
+   "name": null,
+   "m": 952.0,
+   "at": [
+    -23.68936,
+    65.82911
+   ]
+  },
+  {
+   "name": null,
+   "m": 946.0,
+   "at": [
+    -23.13369,
+    65.89678
+   ]
+  },
+  {
+   "name": null,
+   "m": 915.0,
+   "at": [
+    -23.03481,
+    65.83073
+   ]
+  },
+  {
+   "name": null,
+   "m": 901.5,
+   "at": [
+    -23.18828,
+    65.94937
+   ]
+  },
+  {
+   "name": null,
+   "m": 900.5,
+   "at": [
+    -22.34696,
+    65.65923
+   ]
+  },
+  {
+   "name": null,
+   "m": 897.5,
+   "at": [
+    -22.99533,
+    65.79852
+   ]
+  },
+  {
+   "name": null,
+   "m": 894.5,
+   "at": [
+    -23.70721,
+    65.85573
+   ]
+  },
+  {
+   "name": "Þverfell",
+   "m": 871.0,
+   "at": [
+    -23.18519,
+    65.96678
+   ]
+  }
+ ],
+ "extent_km": [
+  169.5,
+  162.8
+ ],
+ "bounds": [
+  -24.5317,
+  64.9453,
+  -20.9777,
+  66.4695
+ ],
+ "neighbors": [
+  [
+   "is-5",
+   "Northwestern Region",
+   "is"
+  ],
+  [
+   "is-3",
+   "Western Region",
+   "is"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -23.13369,
+   65.89678
+  ]
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "code": "ie-ld",
+ "name": "Longford",
+ "wikidata": "Q186220",
+ "capital": [
+  "Longford"
+ ],
+ "area_km2": 1091.5,
+ "population": 40873,
+ "population_year": "2016",
+ "density_km2": 37.45,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Ballymahon",
+    "Granard",
+    "Longford"
+   ]
+  ]
+ ],
+ "mean_m": 73.9,
+ "high": {
+  "m": 276.0,
+  "at": [
+   -7.71644,
+   53.80739
+  ],
+  "name": "Corn Hill"
+ },
+ "low": {
+  "m": 33.0
+ },
+ "km": {
+  "roads": 1625.4,
+  "trails": 116.1,
+  "tracks": 135.1,
+  "streams": 265.5,
+  "rail": 116.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": "Corn Hill",
+   "m": 276.0,
+   "at": [
+    -7.71644,
+    53.80739
+   ]
+  },
+  {
+   "name": null,
+   "m": 231.5,
+   "at": [
+    -7.65962,
+    53.8463
+   ]
+  },
+  {
+   "name": null,
+   "m": 206.5,
+   "at": [
+    -7.62185,
+    53.89417
+   ]
+  },
+  {
+   "name": null,
+   "m": 200.0,
+   "at": [
+    -7.69687,
+    53.83637
+   ]
+  },
+  {
+   "name": null,
+   "m": 197.0,
+   "at": [
+    -7.72691,
+    53.65923
+   ]
+  },
+  {
+   "name": null,
+   "m": 189.5,
+   "at": [
+    -7.61962,
+    53.81286
+   ]
+  },
+  {
+   "name": null,
+   "m": 179.5,
+   "at": [
+    -7.6397,
+    53.82117
+   ]
+  },
+  {
+   "name": null,
+   "m": 179.0,
+   "at": [
+    -7.61601,
+    53.87383
+   ]
+  },
+  {
+   "name": null,
+   "m": 169.0,
+   "at": [
+    -7.50066,
+    53.77544
+   ]
+  },
+  {
+   "name": null,
+   "m": 166.0,
+   "at": [
+    -7.62031,
+    53.8543
+   ]
+  }
+ ],
+ "extent_km": [
+  46.7,
+  43.5
+ ],
+ "bounds": [
+  -8.036,
+  53.5217,
+  -7.3749,
+  53.942
+ ],
+ "neighbors": [
+  [
+   "ie-cn",
+   "Cavan",
+   "ie"
+  ],
+  [
+   "ie-lm",
+   "Leitrim",
+   "ie"
+  ],
+  [
+   "ie-rn",
+   "Roscommon",
+   "ie"
+  ],
+  [
+   "ie-wh",
+   "Westmeath",
+   "ie"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -7.72691,
+   53.65923
+  ]
+ }
+}

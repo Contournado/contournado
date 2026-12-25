@@ -1,0 +1,170 @@
+{
+ "code": "ie-co",
+ "name": "Cork",
+ "wikidata": "Q162475",
+ "capital": [
+  "Cork"
+ ],
+ "area_km2": 7503.2,
+ "population": 584156,
+ "population_year": "2022",
+ "density_km2": 77.85,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Bandon—Kinsale",
+    "Carrigaline",
+    "Cobh",
+    "Cork City",
+    "East Cork",
+    "Fermoy",
+    "Kanturk—Mallow",
+    "Macroom",
+    "West Cork"
+   ]
+  ]
+ ],
+ "mean_m": 128.7,
+ "high": {
+  "m": 700.5,
+  "at": [
+   -9.44369,
+   51.8024
+  ],
+  "name": "Knockboy"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 14235.1,
+  "trails": 1455.7,
+  "tracks": 6560.1,
+  "streams": 3704.9,
+  "rail": 214.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 206,
+ "summits": [
+  {
+   "name": "Knockboy",
+   "m": 700.5,
+   "at": [
+    -9.44369,
+    51.8024
+   ]
+  },
+  {
+   "name": null,
+   "m": 689.5,
+   "at": [
+    -9.4358,
+    51.82522
+   ]
+  },
+  {
+   "name": "Hungry Hill",
+   "m": 681.0,
+   "at": [
+    -9.79234,
+    51.68708
+   ]
+  },
+  {
+   "name": "Caherbarnagh",
+   "m": 678.5,
+   "at": [
+    -9.17848,
+    52.031
+   ]
+  },
+  {
+   "name": "Knockowen",
+   "m": 653.0,
+   "at": [
+    -9.72505,
+    51.73898
+   ]
+  },
+  {
+   "name": "Mullaghanish",
+   "m": 646.5,
+   "at": [
+    -9.14432,
+    51.98302
+   ]
+  },
+  {
+   "name": "Musheramore",
+   "m": 641.0,
+   "at": [
+    -8.97866,
+    52.01388
+   ]
+  },
+  {
+   "name": "Maulin",
+   "m": 620.0,
+   "at": [
+    -9.8622,
+    51.69325
+   ]
+  },
+  {
+   "name": null,
+   "m": 593.5,
+   "at": [
+    -9.8289,
+    51.71846
+   ]
+  },
+  {
+   "name": "Cushnaficulla",
+   "m": 593.0,
+   "at": [
+    -9.70531,
+    51.74366
+   ]
+  }
+ ],
+ "extent_km": [
+  111.1,
+  169.2
+ ],
+ "bounds": [
+  -10.3031,
+  51.389,
+  -7.8411,
+  52.388
+ ],
+ "neighbors": [
+  [
+   "ie-ky",
+   "Kerry",
+   "ie"
+  ],
+  [
+   "ie-lk",
+   "Limerick",
+   "ie"
+  ],
+  [
+   "ie-ta",
+   "Tipperary",
+   "ie"
+  ],
+  [
+   "ie-wd",
+   "Waterford",
+   "ie"
+  ]
+ ],
+ "sample": {
+  "name": "Musheramore",
+  "at": [
+   -8.97866,
+   52.01388
+  ]
+ }
+}

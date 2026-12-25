@@ -1,0 +1,179 @@
+{
+ "code": "ie-rn",
+ "name": "Roscommon",
+ "wikidata": "Q179437",
+ "capital": [
+  "Roscommon"
+ ],
+ "area_km2": 2548.2,
+ "population": 64436,
+ "population_year": "2016",
+ "density_km2": 25.29,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Athlone",
+    "Boyle",
+    "Roscommon"
+   ]
+  ]
+ ],
+ "mean_m": 73.8,
+ "high": {
+  "m": 413.5,
+  "at": [
+   -8.14799,
+   54.12507
+  ],
+  "name": "Seltannasaggart SE Slope"
+ },
+ "low": {
+  "m": 30.5
+ },
+ "km": {
+  "roads": 3816.7,
+  "trails": 160.1,
+  "tracks": 894.3,
+  "streams": 1235.2,
+  "rail": 177.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": "Seltannasaggart SE Slope",
+   "m": 413.5,
+   "at": [
+    -8.14799,
+    54.12507
+   ]
+  },
+  {
+   "name": "Kilronan Mountain",
+   "m": 334.0,
+   "at": [
+    -8.15263,
+    54.08381
+   ]
+  },
+  {
+   "name": null,
+   "m": 333.0,
+   "at": [
+    -8.17237,
+    54.09257
+   ]
+  },
+  {
+   "name": "Curlew Mountains",
+   "m": 266.0,
+   "at": [
+    -8.38403,
+    53.99187
+   ]
+  },
+  {
+   "name": "Slieve Bawn",
+   "m": 260.5,
+   "at": [
+    -8.0692,
+    53.7192
+   ]
+  },
+  {
+   "name": null,
+   "m": 257.5,
+   "at": [
+    -8.06594,
+    53.72956
+   ]
+  },
+  {
+   "name": null,
+   "m": 254.5,
+   "at": [
+    -8.33236,
+    53.99934
+   ]
+  },
+  {
+   "name": null,
+   "m": 229.5,
+   "at": [
+    -8.30094,
+    54.00257
+   ]
+  },
+  {
+   "name": "Bockagh Hill",
+   "m": 223.0,
+   "at": [
+    -8.60513,
+    53.93653
+   ]
+  },
+  {
+   "name": null,
+   "m": 200.5,
+   "at": [
+    -8.66675,
+    53.9247
+   ]
+  }
+ ],
+ "extent_km": [
+  94.9,
+  62.5
+ ],
+ "bounds": [
+  -8.8237,
+  53.2715,
+  -7.8758,
+  54.1251
+ ],
+ "neighbors": [
+  [
+   "ie-g",
+   "Galway",
+   "ie"
+  ],
+  [
+   "ie-lm",
+   "Leitrim",
+   "ie"
+  ],
+  [
+   "ie-ld",
+   "Longford",
+   "ie"
+  ],
+  [
+   "ie-mo",
+   "Mayo",
+   "ie"
+  ],
+  [
+   "ie-oy",
+   "Offaly",
+   "ie"
+  ],
+  [
+   "ie-so",
+   "Sligo",
+   "ie"
+  ],
+  [
+   "ie-wh",
+   "Westmeath",
+   "ie"
+  ]
+ ],
+ "sample": {
+  "name": "Slieve Bawn",
+  "at": [
+   -8.0692,
+   53.7192
+  ]
+ }
+}

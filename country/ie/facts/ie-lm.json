@@ -1,0 +1,173 @@
+{
+ "code": "ie-lm",
+ "name": "Leitrim",
+ "wikidata": "Q107397",
+ "capital": [
+  "Carrick-on-Shannon"
+ ],
+ "area_km2": 1588.5,
+ "population": 35199,
+ "population_year": "2022",
+ "density_km2": 22.16,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Ballinamore",
+    "Carrick-on-Shannon",
+    "Manorhamilton"
+   ]
+  ]
+ ],
+ "mean_m": 127.5,
+ "high": {
+  "m": 630.5,
+  "at": [
+   -8.366,
+   54.37361
+  ]
+ },
+ "low": {
+  "m": 3.5
+ },
+ "km": {
+  "roads": 2305.4,
+  "trails": 105.8,
+  "tracks": 769.8,
+  "streams": 1154.4,
+  "rail": 15.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 46,
+ "summits": [
+  {
+   "name": null,
+   "m": 630.5,
+   "at": [
+    -8.366,
+    54.37361
+   ]
+  },
+  {
+   "name": "Tievebaun",
+   "m": 610.0,
+   "at": [
+    -8.35742,
+    54.39699
+   ]
+  },
+  {
+   "name": "Sliabh an Iarainn",
+   "m": 583.0,
+   "at": [
+    -7.97221,
+    54.09297
+   ]
+  },
+  {
+   "name": "Knockacullion",
+   "m": 559.5,
+   "at": [
+    -7.95419,
+    54.10928
+   ]
+  },
+  {
+   "name": null,
+   "m": 537.0,
+   "at": [
+    -7.95316,
+    54.17886
+   ]
+  },
+  {
+   "name": "Arroo Mountain",
+   "m": 519.5,
+   "at": [
+    -8.25871,
+    54.41678
+   ]
+  },
+  {
+   "name": "Bencroy",
+   "m": 516.5,
+   "at": [
+    -7.92603,
+    54.11984
+   ]
+  },
+  {
+   "name": "Aganny Top",
+   "m": 484.5,
+   "at": [
+    -8.23983,
+    54.3896
+   ]
+  },
+  {
+   "name": null,
+   "m": 464.0,
+   "at": [
+    -7.90149,
+    54.148
+   ]
+  },
+  {
+   "name": "Dough Mountain",
+   "m": 461.5,
+   "at": [
+    -8.08997,
+    54.32958
+   ]
+  }
+ ],
+ "extent_km": [
+  74.3,
+  55.0
+ ],
+ "bounds": [
+  -8.4277,
+  53.806,
+  -7.5842,
+  54.4744
+ ],
+ "neighbors": [
+  [
+   "ie-cn",
+   "Cavan",
+   "ie"
+  ],
+  [
+   "ie-dl",
+   "Donegal",
+   "ie"
+  ],
+  [
+   "ie-ld",
+   "Longford",
+   "ie"
+  ],
+  [
+   "ie-rn",
+   "Roscommon",
+   "ie"
+  ],
+  [
+   "ie-so",
+   "Sligo",
+   "ie"
+  ],
+  [
+   "gb-nir",
+   "Northern Ireland",
+   "gb"
+  ]
+ ],
+ "sample": {
+  "name": "Sliabh an Iarainn",
+  "at": [
+   -7.97221,
+   54.09297
+  ]
+ }
+}

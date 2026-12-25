@@ -1,0 +1,162 @@
+{
+ "code": "is-1",
+ "name": "Capital Region",
+ "wikidata": "Q203304",
+ "capital": [
+  "Reykjavík"
+ ],
+ "area_km2": 974.1,
+ "population": 233034,
+ "population_year": "2020",
+ "density_km2": 239.24,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Garðabær",
+    "Hafnarfjarðarbær",
+    "Kjósarhreppur",
+    "Kópavogsbær",
+    "Mosfellsbær",
+    "Reykjavíkurborg",
+    "Seltjarnarnesbær"
+   ]
+  ]
+ ],
+ "mean_m": 217.9,
+ "high": {
+  "m": 1072.0,
+  "at": [
+   -21.18773,
+   64.35243
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1554.4,
+  "trails": 1831.4,
+  "tracks": 364.2,
+  "streams": 477.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 79,
+ "summits": [
+  {
+   "name": null,
+   "m": 1072.0,
+   "at": [
+    -21.18773,
+    64.35243
+   ]
+  },
+  {
+   "name": "Esja",
+   "m": 909.0,
+   "at": [
+    -21.65723,
+    64.24508
+   ]
+  },
+  {
+   "name": "Hátindur",
+   "m": 902.0,
+   "at": [
+    -21.60127,
+    64.24411
+   ]
+  },
+  {
+   "name": null,
+   "m": 897.5,
+   "at": [
+    -21.61311,
+    64.25261
+   ]
+  },
+  {
+   "name": "Kambshorn",
+   "m": 848.5,
+   "at": [
+    -21.7513,
+    64.23672
+   ]
+  },
+  {
+   "name": "Kistufell",
+   "m": 843.0,
+   "at": [
+    -21.69465,
+    64.26319
+   ]
+  },
+  {
+   "name": "Þverfellshorn",
+   "m": 837.0,
+   "at": [
+    -21.70238,
+    64.2409
+   ]
+  },
+  {
+   "name": "Móskarðshnjúkar",
+   "m": 791.0,
+   "at": [
+    -21.51629,
+    64.24441
+   ]
+  },
+  {
+   "name": "Selfjall",
+   "m": 780.5,
+   "at": [
+    -21.73156,
+    64.27318
+   ]
+  },
+  {
+   "name": null,
+   "m": 775.0,
+   "at": [
+    -21.29073,
+    64.30907
+   ]
+  }
+ ],
+ "extent_km": [
+  45.2,
+  45.7
+ ],
+ "bounds": [
+  -22.1255,
+  63.9774,
+  -21.1827,
+  64.3842
+ ],
+ "neighbors": [
+  [
+   "is-2",
+   "Southern Peninsula",
+   "is"
+  ],
+  [
+   "is-8",
+   "Southern Region",
+   "is"
+  ],
+  [
+   "is-3",
+   "Western Region",
+   "is"
+  ]
+ ],
+ "sample": {
+  "name": "Hátindur",
+  "at": [
+   -21.60127,
+   64.24411
+  ]
+ }
+}

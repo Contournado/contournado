@@ -1,0 +1,159 @@
+{
+ "code": "ie-d",
+ "name": "Dublin",
+ "wikidata": "Q173500",
+ "capital": [
+  "Dublin"
+ ],
+ "area_km2": 921.0,
+ "population": 1270603,
+ "population_year": "2011",
+ "density_km2": 1379.63,
+ "subdivisions": [
+  [
+   "Municipal District, Borough District, City Council",
+   [
+    "Dublin City",
+    "Dun Laoghaire—Rathdown",
+    "Fingal",
+    "South Dublin"
+   ]
+  ]
+ ],
+ "mean_m": 92.3,
+ "high": {
+  "m": 747.0,
+  "at": [
+   -6.33216,
+   53.17831
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5161.1,
+  "trails": 2848.2,
+  "tracks": 494.3,
+  "streams": 628.2,
+  "rail": 234.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 36,
+ "summits": [
+  {
+   "name": null,
+   "m": 747.0,
+   "at": [
+    -6.33216,
+    53.17831
+   ]
+  },
+  {
+   "name": "Seefingan",
+   "m": 721.0,
+   "at": [
+    -6.37456,
+    53.1925
+   ]
+  },
+  {
+   "name": "Seahan",
+   "m": 644.0,
+   "at": [
+    -6.3816,
+    53.21708
+   ]
+  },
+  {
+   "name": "Glendoo Mountain",
+   "m": 584.0,
+   "at": [
+    -6.29148,
+    53.22222
+   ]
+  },
+  {
+   "name": "Prince William's Seat",
+   "m": 554.5,
+   "at": [
+    -6.26006,
+    53.20608
+   ]
+  },
+  {
+   "name": null,
+   "m": 551.5,
+   "at": [
+    -6.23998,
+    53.20248
+   ]
+  },
+  {
+   "name": "Two Rock Mountain",
+   "m": 532.0,
+   "at": [
+    -6.24513,
+    53.23907
+   ]
+  },
+  {
+   "name": "Knackannavea",
+   "m": 403.0,
+   "at": [
+    -6.41267,
+    53.25221
+   ]
+  },
+  {
+   "name": "Saggart Hill",
+   "m": 399.5,
+   "at": [
+    -6.47859,
+    53.24585
+   ]
+  },
+  {
+   "name": "Carrickgollogan Hill",
+   "m": 268.0,
+   "at": [
+    -6.15758,
+    53.21698
+   ]
+  }
+ ],
+ "extent_km": [
+  50.8,
+  36.7
+ ],
+ "bounds": [
+  -6.5469,
+  53.1782,
+  -5.9945,
+  53.6347
+ ],
+ "neighbors": [
+  [
+   "ie-ke",
+   "Kildare",
+   "ie"
+  ],
+  [
+   "ie-mh",
+   "Meath",
+   "ie"
+  ],
+  [
+   "ie-ww",
+   "Wicklow",
+   "ie"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -6.33216,
+   53.17831
+  ]
+ }
+}

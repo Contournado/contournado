@@ -1,0 +1,168 @@
+{
+ "code": "is-6",
+ "name": "Northeastern Region",
+ "wikidata": "Q241551",
+ "capital": [
+  "Akureyri"
+ ],
+ "area_km2": 21562.1,
+ "population": 30600,
+ "population_year": "2020",
+ "density_km2": 1.42,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Akureyrarkaupstaður",
+    "Dalvíkurbyggð",
+    "Eyjafjarðarsveit",
+    "Fjallabyggð",
+    "Grýtubakkahreppur",
+    "Hörgársveit",
+    "Langanesbyggð",
+    "Norðurþing",
+    "Skútustaðahreppur",
+    "Svalbarðshreppur",
+    "Svalbarðsstrandarhreppur",
+    "Tjörneshreppur",
+    "Þingeyjarsveit"
+   ]
+  ]
+ ],
+ "mean_m": 514.9,
+ "high": {
+  "m": 1685.5,
+  "at": [
+   -17.52637,
+   64.67624
+  ]
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 2791.7,
+  "trails": 1105.8,
+  "tracks": 3555.1,
+  "streams": 6640.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 493,
+ "summits": [
+  {
+   "name": null,
+   "m": 1685.5,
+   "at": [
+    -17.52637,
+    64.67624
+   ]
+  },
+  {
+   "name": null,
+   "m": 1582.5,
+   "at": [
+    -17.5607,
+    64.67
+   ]
+  },
+  {
+   "name": "Herðubreið",
+   "m": 1570.5,
+   "at": [
+    -16.3486,
+    65.1747
+   ]
+  },
+  {
+   "name": "Kerling",
+   "m": 1537.0,
+   "at": [
+    -18.25593,
+    65.55778
+   ]
+  },
+  {
+   "name": "Háhyrna",
+   "m": 1527.0,
+   "at": [
+    -17.98505,
+    64.7369
+   ]
+  },
+  {
+   "name": null,
+   "m": 1522.5,
+   "at": [
+    -17.62645,
+    64.65376
+   ]
+  },
+  {
+   "name": null,
+   "m": 1516.0,
+   "at": [
+    -17.9078,
+    64.73565
+   ]
+  },
+  {
+   "name": null,
+   "m": 1500.0,
+   "at": [
+    -16.7599,
+    65.01226
+   ]
+  },
+  {
+   "name": "Tröllafjall",
+   "m": 1481.0,
+   "at": [
+    -18.34125,
+    65.59426
+   ]
+  },
+  {
+   "name": "Kista",
+   "m": 1465.5,
+   "at": [
+    -18.31635,
+    65.63735
+   ]
+  }
+ ],
+ "extent_km": [
+  215.2,
+  207.6
+ ],
+ "bounds": [
+  -19.0442,
+  64.6309,
+  -14.5294,
+  66.5664
+ ],
+ "neighbors": [
+  [
+   "is-7",
+   "Eastern Region",
+   "is"
+  ],
+  [
+   "is-5",
+   "Northwestern Region",
+   "is"
+  ],
+  [
+   "is-8",
+   "Southern Region",
+   "is"
+  ]
+ ],
+ "sample": {
+  "name": "Herðubreið",
+  "at": [
+   -16.3486,
+   65.1747
+  ]
+ }
+}
