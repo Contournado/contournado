@@ -1,0 +1,67 @@
+{
+ "code": "gi-all",
+ "name": "Gibraltar",
+ "bounds": [
+  -5.36576,
+  36.10898,
+  -5.33774,
+  36.15345
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "gi-all-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 58584,
+   "sha256": "f8e6306bffa9d3f75a0610f07522e770be13f31b1acfde7b4a1196b3ad5d4684"
+  },
+  {
+   "name": "gi-all-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 34523,
+   "sha256": "bd62df56009f141701d10cd372f579aa1829125297de693b54b8ccdbfc555210"
+  },
+  {
+   "name": "gi-all-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 6836562,
+   "sha256": "926c4f8c3b3a3f9e46863b90346c49bbdd75cb8b6da77f7fcfbee5b98c0696e4"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "raster2polygon from Sentinel-2 10m Land Cover where Image Year = 2021 / exclude gridcode = 1 (water) / dissolve / erase adm0 overlap / processed by IMB, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GIB/ADM0/geoBoundaries-GIB-ADM0.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
