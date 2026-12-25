@@ -1,0 +1,248 @@
+{
+ "code": "ro-carasseverin",
+ "name": "Caras-Severin",
+ "wikidata": "Q187925",
+ "capital": [
+  "Reșița"
+ ],
+ "area_km2": 8519.2,
+ "population": 246588,
+ "population_year": "2021",
+ "density_km2": 28.94,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "ANINA",
+    "ARMENIS",
+    "BAILE HERCULANE",
+    "BANIA",
+    "BAUTAR",
+    "BERLISTE",
+    "BERZASCA",
+    "BERZOVIA",
+    "BOCSA",
+    "BOLVASNITA",
+    "BOZOVICI",
+    "BREBU",
+    "BREBU NOU",
+    "BUCHIN",
+    "BUCOSNITA",
+    "CARANSEBES",
+    "CARASOVA",
+    "CARBUNARI",
+    "CICLOVA ROMANA",
+    "CIUCHICI",
+    "CIUDANOVITA",
+    "CONSTANTIN DAICOVICIU",
+    "COPACELE",
+    "CORNEA",
+    "CORNEREVA",
+    "CORONINI",
+    "DALBOSET",
+    "DOCLIN",
+    "DOGNECEA",
+    "DOMASNEA",
+    "EFTIMIE MURGU",
+    "EZERIS",
+    "FARLIUG",
+    "FOROTIC",
+    "GARNIC",
+    "GLIMBOCA",
+    "GORUIA",
+    "GRADINARI",
+    "IABLANITA",
+    "LAPUSNICEL",
+    "LAPUSNICU MARE",
+    "LUNCAVITA",
+    "LUPAC",
+    "MARGA",
+    "MAURENI",
+    "MEHADIA",
+    "MEHADICA",
+    "MOLDOVA NOUA",
+    "NAIDAS",
+    "OBREJA",
+    "OCNA DE FIER",
+    "ORAVITA",
+    "OTELU ROSU",
+    "PALTINIS",
+    "POJEJENA",
+    "PRIGOR",
+    "RACASDIA",
+    "RAMNA",
+    "RESITA",
+    "RUSCA MONTANA",
+    "SACU",
+    "SASCA MONTANA",
+    "SICHEVITA",
+    "SLATINA-TIMIS",
+    "SOCOL",
+    "SOPOTU NOU",
+    "TARNOVA",
+    "TEREGOVA",
+    "TICVANIU MARE",
+    "TOPLET",
+    "TURNU RUIENI",
+    "VALIUG",
+    "VARADIA",
+    "VERMES",
+    "VRANI",
+    "ZAVOI",
+    "ZORLENTU MARE"
+   ]
+  ]
+ ],
+ "mean_m": 545.1,
+ "high": {
+  "m": 2289.0,
+  "at": [
+   22.67398,
+   45.27736
+  ],
+  "name": "Gugu"
+ },
+ "low": {
+  "m": 67.0
+ },
+ "km": {
+  "roads": 3431.8,
+  "trails": 1332.7,
+  "tracks": 5441.0,
+  "streams": 2508.8,
+  "rail": 250.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 301,
+ "summits": [
+  {
+   "name": "Gugu",
+   "m": 2289.0,
+   "at": [
+    22.67398,
+    45.27736
+   ]
+  },
+  {
+   "name": "Moraru",
+   "m": 2278.0,
+   "at": [
+    22.67552,
+    45.25271
+   ]
+  },
+  {
+   "name": "Godeanu",
+   "m": 2227.0,
+   "at": [
+    22.6472,
+    45.23192
+   ]
+  },
+  {
+   "name": "Căleanu",
+   "m": 2194.5,
+   "at": [
+    22.55673,
+    45.30284
+   ]
+  },
+  {
+   "name": "Pietrii",
+   "m": 2189.0,
+   "at": [
+    22.66162,
+    45.37535
+   ]
+  },
+  {
+   "name": "Țarcu",
+   "m": 2183.5,
+   "at": [
+    22.53596,
+    45.2799
+   ]
+  },
+  {
+   "name": "Vârful Scărița",
+   "m": 2155.0,
+   "at": [
+    22.6587,
+    45.23712
+   ]
+  },
+  {
+   "name": "Mătania",
+   "m": 2148.5,
+   "at": [
+    22.61956,
+    45.31684
+   ]
+  },
+  {
+   "name": "Baicu",
+   "m": 2121.5,
+   "at": [
+    22.64119,
+    45.32916
+   ]
+  },
+  {
+   "name": "Cununii",
+   "m": 2092.0,
+   "at": [
+    22.66591,
+    45.39839
+   ]
+  }
+ ],
+ "extent_km": [
+  120.5,
+  106.8
+ ],
+ "bounds": [
+  21.3531,
+  44.5853,
+  22.7129,
+  45.6689
+ ],
+ "neighbors": [
+  [
+   "ro-gorj",
+   "Gorj",
+   "ro"
+  ],
+  [
+   "ro-hunedoara",
+   "Hunedoara",
+   "ro"
+  ],
+  [
+   "ro-mehedinti",
+   "Mehedinti",
+   "ro"
+  ],
+  [
+   "ro-timis",
+   "Timis",
+   "ro"
+  ],
+  [
+   "rs-11",
+   "Branicevo District",
+   "rs"
+  ],
+  [
+   "rs-04",
+   "South Banat District",
+   "rs"
+  ]
+ ],
+ "sample": {
+  "name": "Căleanu",
+  "at": [
+   22.55673,
+   45.30284
+  ]
+ }
+}

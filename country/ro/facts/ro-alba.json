@@ -1,0 +1,253 @@
+{
+ "code": "ro-alba",
+ "name": "Alba",
+ "wikidata": "Q45868",
+ "capital": [
+  "Alba Iulia"
+ ],
+ "area_km2": 6243.4,
+ "population": 325941,
+ "population_year": "2021",
+ "density_km2": 52.21,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "ABRUD",
+    "AIUD",
+    "ALBA IULIA",
+    "ALBAC",
+    "ALMASU MARE",
+    "ARIESENI",
+    "AVRAM IANCU",
+    "BAIA DE ARIES",
+    "BERGHIN",
+    "BISTRA",
+    "BLAJ",
+    "BLANDIANA",
+    "BUCERDEA GRANOASA",
+    "BUCIUM",
+    "CALNIC",
+    "CAMPENI",
+    "CENADE",
+    "CERGAU",
+    "CERU-BACAINTI",
+    "CETATEA DE BALTA",
+    "CIUGUD",
+    "CIURULEASA",
+    "CRACIUNELU DE JOS",
+    "CRICAU",
+    "CUGIR",
+    "CUT",
+    "DAIA ROMANA",
+    "DOSTAT",
+    "FARAU",
+    "GALDA DE JOS",
+    "GARBOVA",
+    "GARDA DE SUS",
+    "HOPARTA",
+    "HOREA",
+    "IGHIU",
+    "INTREGALDE",
+    "JIDVEI",
+    "LIVEZILE",
+    "LOPADEA NOUA",
+    "LUNCA MURESULUI",
+    "LUPSA",
+    "METES",
+    "MIHALT",
+    "MIRASLAU",
+    "MOGOS",
+    "NOSLAC",
+    "OCNA MURES",
+    "OCOLIS",
+    "OHABA",
+    "PIANU",
+    "POIANA VADULUI",
+    "PONOR",
+    "POSAGA",
+    "RADESTI",
+    "RAMET",
+    "RAMETEA",
+    "ROSIA DE SECAS",
+    "ROSIA MONTANA",
+    "SALCIUA",
+    "SALISTEA",
+    "SANCEL",
+    "SANTIMBRU",
+    "SASCIORI",
+    "SCARISOARA",
+    "SEBES",
+    "SIBOT",
+    "SOHODOL",
+    "SONA",
+    "SPRING",
+    "STREMT",
+    "SUGAG",
+    "TEIUS",
+    "UNIREA",
+    "VADU MOTILOR",
+    "VALEA LUNGA",
+    "VIDRA",
+    "VINTU DE JOS",
+    "ZLATNA"
+   ]
+  ]
+ ],
+ "mean_m": 666.9,
+ "high": {
+  "m": 2130.0,
+  "at": [
+   23.53675,
+   45.54969
+  ]
+ },
+ "low": {
+  "m": 201.0
+ },
+ "km": {
+  "roads": 4706.4,
+  "trails": 1052.9,
+  "tracks": 5993.6,
+  "streams": 1784.8,
+  "rail": 389.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 320,
+ "summits": [
+  {
+   "name": null,
+   "m": 2130.0,
+   "at": [
+    23.53675,
+    45.54969
+   ]
+  },
+  {
+   "name": "Șureanu",
+   "m": 2059.0,
+   "at": [
+    23.49521,
+    45.57902
+   ]
+  },
+  {
+   "name": "Cârpa",
+   "m": 2012.5,
+   "at": [
+    23.49074,
+    45.59824
+   ]
+  },
+  {
+   "name": null,
+   "m": 1923.5,
+   "at": [
+    23.70343,
+    45.49677
+   ]
+  },
+  {
+   "name": null,
+   "m": 1905.0,
+   "at": [
+    23.4456,
+    45.58803
+   ]
+  },
+  {
+   "name": null,
+   "m": 1846.0,
+   "at": [
+    23.42259,
+    45.60328
+   ]
+  },
+  {
+   "name": null,
+   "m": 1845.0,
+   "at": [
+    22.68926,
+    46.44064
+   ]
+  },
+  {
+   "name": null,
+   "m": 1837.5,
+   "at": [
+    23.63992,
+    45.45573
+   ]
+  },
+  {
+   "name": "Muntele Mare",
+   "m": 1827.0,
+   "at": [
+    23.2372,
+    46.49041
+   ]
+  },
+  {
+   "name": "Bătrâna",
+   "m": 1799.0,
+   "at": [
+    23.42088,
+    45.6381
+   ]
+  }
+ ],
+ "extent_km": [
+  123.8,
+  122.1
+ ],
+ "bounds": [
+  22.6724,
+  45.4555,
+  24.2517,
+  46.569
+ ],
+ "neighbors": [
+  [
+   "ro-arad",
+   "Arad",
+   "ro"
+  ],
+  [
+   "ro-bihor",
+   "Bihor",
+   "ro"
+  ],
+  [
+   "ro-cluj",
+   "Cluj",
+   "ro"
+  ],
+  [
+   "ro-hunedoara",
+   "Hunedoara",
+   "ro"
+  ],
+  [
+   "ro-mures",
+   "Mures",
+   "ro"
+  ],
+  [
+   "ro-sibiu",
+   "Sibiu",
+   "ro"
+  ],
+  [
+   "ro-valcea",
+   "Valcea",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": "Alba Iulia",
+  "at": [
+   23.57278,
+   46.07639
+  ]
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "code": "ro-gorj",
+ "name": "Gorj",
+ "wikidata": "Q190406",
+ "capital": [
+  "Târgu Jiu"
+ ],
+ "area_km2": 5584.6,
+ "population": 314685,
+ "population_year": "2021",
+ "density_km2": 56.35,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "ALBENI",
+    "ALIMPESTI",
+    "ANINOASA",
+    "ARCANI",
+    "BAIA DE FIER",
+    "BALANESTI",
+    "BALESTI",
+    "BALTENI",
+    "BARBATESTI",
+    "BENGESTI-CIOCADIA",
+    "BERLESTI",
+    "BOLBOSI",
+    "BORASCU",
+    "BRANESTI",
+    "BUMBESTI-JIU",
+    "BUMBESTI-PITIC",
+    "BUSTUCHIN",
+    "CALNIC",
+    "CAPRENI",
+    "CATUNELE",
+    "CIUPERCENI",
+    "CRASNA",
+    "CRUSET",
+    "DANCIULESTI",
+    "DANESTI",
+    "DRAGOTESTI",
+    "DRAGUTESTI",
+    "FARCASESTI",
+    "GLOGOVA",
+    "GODINESTI",
+    "HUREZANI",
+    "IONESTI",
+    "JUPANESTI",
+    "LELESTI",
+    "LICURICI",
+    "LOGRESTI",
+    "MATASARI",
+    "MOTRU",
+    "MUSETESTI",
+    "NEGOMIR",
+    "NOVACI",
+    "PADES",
+    "PESTISANI",
+    "PLOPSORU",
+    "POLOVRAGI",
+    "PRIGORIA",
+    "ROSIA DE AMARADIA",
+    "ROVINARI",
+    "RUNCU",
+    "SACELU",
+    "SAMARINESTI",
+    "SAULESTI",
+    "SCHELA",
+    "SCOARTA",
+    "SLIVILESTI",
+    "STANESTI",
+    "STEJARI",
+    "STOINA",
+    "TANTARENI",
+    "TARGU CARBUNESTI",
+    "TARGU JIU",
+    "TELESTI",
+    "TICLENI",
+    "TISMANA",
+    "TURBUREA",
+    "TURCENI",
+    "TURCINESTI",
+    "URDARI",
+    "VAGIULESTI",
+    "VLADIMIR"
+   ]
+  ]
+ ],
+ "mean_m": 514.4,
+ "high": {
+  "m": 2515.0,
+  "at": [
+   23.5395,
+   45.34002
+  ]
+ },
+ "low": {
+  "m": 76.0
+ },
+ "km": {
+  "roads": 3936.0,
+  "trails": 345.7,
+  "tracks": 1442.2,
+  "streams": 1412.0,
+  "rail": 317.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 64,
+ "summits": [
+  {
+   "name": null,
+   "m": 2515.0,
+   "at": [
+    23.5395,
+    45.34002
+   ]
+  },
+  {
+   "name": null,
+   "m": 2369.0,
+   "at": [
+    23.56473,
+    45.34701
+   ]
+  },
+  {
+   "name": null,
+   "m": 2349.0,
+   "at": [
+    23.6073,
+    45.34026
+   ]
+  },
+  {
+   "name": "Mohoru",
+   "m": 2333.5,
+   "at": [
+    23.63631,
+    45.34159
+   ]
+  },
+  {
+   "name": "Piatra Scărișoarei",
+   "m": 2243.0,
+   "at": [
+    22.69767,
+    45.25247
+   ]
+  },
+  {
+   "name": null,
+   "m": 2227.0,
+   "at": [
+    22.67655,
+    45.24654
+   ]
+  },
+  {
+   "name": null,
+   "m": 2225.5,
+   "at": [
+    22.64737,
+    45.23192
+   ]
+  },
+  {
+   "name": "Galbenul",
+   "m": 2188.5,
+   "at": [
+    23.71013,
+    45.3329
+   ]
+  },
+  {
+   "name": null,
+   "m": 2179.0,
+   "at": [
+    22.76135,
+    45.26769
+   ]
+  },
+  {
+   "name": "Micușa",
+   "m": 2173.0,
+   "at": [
+    22.72651,
+    45.25355
+   ]
+  }
+ ],
+ "extent_km": [
+  87.3,
+  102.0
+ ],
+ "bounds": [
+  22.5601,
+  44.5683,
+  23.8556,
+  45.3531
+ ],
+ "neighbors": [
+  [
+   "ro-carasseverin",
+   "Caras-Severin",
+   "ro"
+  ],
+  [
+   "ro-dolj",
+   "Dolj",
+   "ro"
+  ],
+  [
+   "ro-hunedoara",
+   "Hunedoara",
+   "ro"
+  ],
+  [
+   "ro-mehedinti",
+   "Mehedinti",
+   "ro"
+  ],
+  [
+   "ro-valcea",
+   "Valcea",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": "Târgu Jiu",
+  "at": [
+   23.27472,
+   45.03417
+  ]
+ }
+}

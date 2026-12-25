@@ -1,0 +1,263 @@
+{
+ "code": "ro-iasi",
+ "name": "Iasi",
+ "wikidata": "Q182888",
+ "capital": [
+  "Iași"
+ ],
+ "area_km2": 5472.1,
+ "population": 760774,
+ "population_year": "2021",
+ "density_km2": 139.03,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "ALEXANDRU I. CUZA",
+    "ANDRIESENI",
+    "ARONEANU",
+    "BALS",
+    "BALTATI",
+    "BARNOVA",
+    "BELCESTI",
+    "BIVOLARI",
+    "BRAESTI",
+    "BUTEA",
+    "CEPLENITA",
+    "CIOHORANI",
+    "CIORTESTI",
+    "CIUREA",
+    "COARNELE CAPREI",
+    "COMARNA",
+    "COSTESTI",
+    "COSTULENI",
+    "COTNARI",
+    "COZMESTI",
+    "CRISTESTI",
+    "CUCUTENI",
+    "DAGATA",
+    "DELENI",
+    "DOBROVAT",
+    "DOLHESTI",
+    "DRAGUSENI",
+    "DUMESTI",
+    "ERBICENI",
+    "FANTANELE",
+    "FOCURI",
+    "GOLAIESTI",
+    "GORBAN",
+    "GRAJDURI",
+    "GROPNITA",
+    "GROZESTI",
+    "HALAUCESTI",
+    "HARLAU",
+    "HARMANESTI",
+    "HELESTENI",
+    "HOLBOCA",
+    "HORLESTI",
+    "IASI",
+    "ION NECULCE",
+    "IPATELE",
+    "LESPEZI",
+    "LETCANI",
+    "LUNGANI",
+    "MADARJAC",
+    "MIRCESTI",
+    "MIRONEASA",
+    "MIROSLAVA",
+    "MIROSLOVESTI",
+    "MOGOSESTI",
+    "MOGOSESTI-SIRET",
+    "MOSNA",
+    "MOTCA",
+    "MOVILENI",
+    "ORAS TARGU FRUMOS",
+    "OTELENI",
+    "PASCANI",
+    "PLUGARI",
+    "PODU ILOAIEI",
+    "POPESTI",
+    "POPRICANI",
+    "PRISACANI",
+    "PROBOTA",
+    "RACHITENI",
+    "RADUCANENI",
+    "REDIU",
+    "ROMANESTI",
+    "ROSCANI",
+    "RUGINOASA",
+    "SCANTEIA",
+    "SCHEIA",
+    "SCHITU DUCA",
+    "SCOBINTI",
+    "SINESTI",
+    "SIPOTE",
+    "SIRETEL",
+    "STOLNICENI-PRAJESCU",
+    "STRUNGA",
+    "TANSA",
+    "TATARUSI",
+    "TIBANA",
+    "TIBANESTI",
+    "TIGANASI",
+    "TODIRESTI",
+    "TOMESTI",
+    "TRIFESTI",
+    "TUTORA",
+    "UNGHENI",
+    "VALEA LUPULUI",
+    "VALEA SEACA",
+    "VANATORI",
+    "VICTORIA",
+    "VLADENI",
+    "VOINESTI"
+   ]
+  ]
+ ],
+ "mean_m": 180.6,
+ "high": {
+  "m": 604.0,
+  "at": [
+   26.69824,
+   47.49255
+  ]
+ },
+ "low": {
+  "m": 23.0
+ },
+ "km": {
+  "roads": 6647.5,
+  "trails": 426.8,
+  "tracks": 4082.9,
+  "streams": 1792.3,
+  "rail": 431.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 90,
+ "summits": [
+  {
+   "name": null,
+   "m": 604.0,
+   "at": [
+    26.69824,
+    47.49255
+   ]
+  },
+  {
+   "name": null,
+   "m": 587.5,
+   "at": [
+    26.70236,
+    47.50844
+   ]
+  },
+  {
+   "name": null,
+   "m": 562.0,
+   "at": [
+    26.71351,
+    47.47167
+   ]
+  },
+  {
+   "name": null,
+   "m": 554.0,
+   "at": [
+    26.83677,
+    47.49974
+   ]
+  },
+  {
+   "name": "D Berezlogi",
+   "m": 550.5,
+   "at": [
+    26.75403,
+    47.43534
+   ]
+  },
+  {
+   "name": "D Podul de Lut",
+   "m": 546.0,
+   "at": [
+    26.78252,
+    47.39841
+   ]
+  },
+  {
+   "name": null,
+   "m": 537.0,
+   "at": [
+    26.74424,
+    47.4574
+   ]
+  },
+  {
+   "name": null,
+   "m": 524.0,
+   "at": [
+    26.77737,
+    47.42245
+   ]
+  },
+  {
+   "name": "D Cetățuia",
+   "m": 523.0,
+   "at": [
+    26.79248,
+    47.42082
+   ]
+  },
+  {
+   "name": null,
+   "m": 498.0,
+   "at": [
+    26.53447,
+    47.38504
+   ]
+  }
+ ],
+ "extent_km": [
+  85.6,
+  123.5
+ ],
+ "bounds": [
+  26.4932,
+  46.8194,
+  28.1266,
+  47.5895
+ ],
+ "neighbors": [
+  [
+   "ro-botosani",
+   "Botosani",
+   "ro"
+  ],
+  [
+   "ro-neamt",
+   "Neamt",
+   "ro"
+  ],
+  [
+   "ro-suceava",
+   "Suceava",
+   "ro"
+  ],
+  [
+   "ro-vaslui",
+   "Vaslui",
+   "ro"
+  ],
+  [
+   "md-all",
+   "Moldova",
+   "md"
+  ]
+ ],
+ "sample": {
+  "name": "D Podul de Lut",
+  "at": [
+   26.78252,
+   47.39841
+  ]
+ }
+}

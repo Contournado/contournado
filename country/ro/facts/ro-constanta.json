@@ -1,0 +1,241 @@
+{
+ "code": "ro-constanta",
+ "name": "Constanta",
+ "wikidata": "Q188505",
+ "capital": [
+  "Constanța"
+ ],
+ "area_km2": 7066.6,
+ "population": 655997,
+ "population_year": "2021",
+ "density_km2": 92.83,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "23 AUGUST",
+    "ADAMCLISI",
+    "AGIGEA",
+    "ALBESTI",
+    "ALIMAN",
+    "AMZACEA",
+    "BANEASA",
+    "BARAGANU",
+    "CASTELU",
+    "CERCHEZU",
+    "CERNAVODA",
+    "CHIRNOGENI",
+    "CIOBANU",
+    "CIOCARLIA",
+    "COBADIN",
+    "COGEALAC",
+    "COMANA",
+    "CONSTANTA",
+    "CORBU",
+    "COSTINESTI",
+    "CRUCEA",
+    "CUMPANA",
+    "CUZA VODA",
+    "DELENI",
+    "DOBROMIR",
+    "DUMBRAVENI",
+    "EFORIE",
+    "FANTANELE",
+    "GARLICIU",
+    "GHINDARESTI",
+    "GRADINA",
+    "HARSOVA",
+    "HORIA",
+    "INDEPENDENTA",
+    "ION CORVIN",
+    "ISTRIA",
+    "LIMANU",
+    "LIPNITA",
+    "LUMINA",
+    "MANGALIA",
+    "MEDGIDIA",
+    "MERENI",
+    "MIHAI VITEAZU",
+    "MIHAIL KOGALNICEANU",
+    "MIRCEA VODA",
+    "MURFATLAR",
+    "NAVODARI",
+    "NEGRU VODA",
+    "NICOLAE BALCESCU",
+    "OLTINA",
+    "OSTROV",
+    "OVIDIU",
+    "PANTELIMON",
+    "PECINEAGA",
+    "PESTERA",
+    "POARTA ALBA",
+    "RASOVA",
+    "SACELE",
+    "SALIGNY",
+    "SARAIU",
+    "SEIMENI",
+    "SILISTEA",
+    "TARGUSOR",
+    "TECHIRGHIOL",
+    "TOPALU",
+    "TOPRAISAR",
+    "TORTOMAN",
+    "TUZLA",
+    "VALU LUI TRAIAN",
+    "VULTURU"
+   ]
+  ]
+ ],
+ "mean_m": 83.3,
+ "high": {
+  "m": 232.0,
+  "at": [
+   28.18706,
+   44.53683
+  ],
+  "name": "Stupina"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 5459.2,
+  "trails": 430.9,
+  "tracks": 4465.5,
+  "streams": 1288.8,
+  "rail": 406.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 78,
+ "summits": [
+  {
+   "name": "Stupina",
+   "m": 232.0,
+   "at": [
+    28.18706,
+    44.53683
+   ]
+  },
+  {
+   "name": null,
+   "m": 219.0,
+   "at": [
+    27.74348,
+    43.99731
+   ]
+  },
+  {
+   "name": null,
+   "m": 218.0,
+   "at": [
+    28.19993,
+    44.52252
+   ]
+  },
+  {
+   "name": null,
+   "m": 213.5,
+   "at": [
+    28.32696,
+    44.7074
+   ]
+  },
+  {
+   "name": null,
+   "m": 212.5,
+   "at": [
+    28.29812,
+    44.5701
+   ]
+  },
+  {
+   "name": null,
+   "m": 211.0,
+   "at": [
+    28.33005,
+    44.69361
+   ]
+  },
+  {
+   "name": null,
+   "m": 210.0,
+   "at": [
+    28.32421,
+    44.68335
+   ]
+  },
+  {
+   "name": null,
+   "m": 209.5,
+   "at": [
+    27.73593,
+    44.01078
+   ]
+  },
+  {
+   "name": null,
+   "m": 208.5,
+   "at": [
+    27.77575,
+    43.98472
+   ]
+  },
+  {
+   "name": null,
+   "m": 208.0,
+   "at": [
+    27.75292,
+    43.97558
+   ]
+  }
+ ],
+ "extent_km": [
+  119.0,
+  137.4
+ ],
+ "bounds": [
+  27.2713,
+  43.7337,
+  28.9951,
+  44.8041
+ ],
+ "neighbors": [
+  [
+   "ro-braila",
+   "Braila",
+   "ro"
+  ],
+  [
+   "ro-calarasi",
+   "Calarasi",
+   "ro"
+  ],
+  [
+   "ro-ialomita",
+   "Ialomita",
+   "ro"
+  ],
+  [
+   "ro-tulcea",
+   "Tulcea",
+   "ro"
+  ],
+  [
+   "bg-08",
+   "Dobrich",
+   "bg"
+  ],
+  [
+   "bg-19",
+   "Silistra",
+   "bg"
+  ]
+ ],
+ "sample": {
+  "name": "Stupina",
+  "at": [
+   28.18706,
+   44.53683
+  ]
+ }
+}

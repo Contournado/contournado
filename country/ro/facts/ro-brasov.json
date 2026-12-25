@@ -1,0 +1,238 @@
+{
+ "code": "ro-brasov",
+ "name": "Brasov",
+ "wikidata": "Q182614",
+ "capital": [
+  "Brașov"
+ ],
+ "area_km2": 5364.2,
+ "population": 546615,
+ "population_year": "2021",
+ "density_km2": 101.9,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "APATA",
+    "AUGUSTIN",
+    "BECLEAN",
+    "BOD",
+    "BRAN",
+    "BRASOV",
+    "BUDILA",
+    "BUNESTI",
+    "CATA",
+    "CINCU",
+    "CODLEA",
+    "COMANA",
+    "CRISTIAN",
+    "CRIZBAV",
+    "DRAGUS",
+    "DUMBRAVITA",
+    "FAGARAS",
+    "FELDIOARA",
+    "FUNDATA",
+    "GHIMBAV",
+    "HALCHIU",
+    "HARMAN",
+    "HARSENI",
+    "HOGHIZ",
+    "HOLBAV",
+    "HOMOROD",
+    "JIBERT",
+    "LISA",
+    "MAIERUS",
+    "MANDRA",
+    "MOIECIU",
+    "ORMENIS",
+    "PARAU",
+    "POIANA MARULUI",
+    "PREDEAL",
+    "PREJMER",
+    "RACOS",
+    "RASNOV",
+    "RECEA",
+    "RUPEA",
+    "SACELE",
+    "SAMBATA DE SUS",
+    "SANPETRU",
+    "SERCAIA",
+    "SINCA",
+    "SINCA NOUA",
+    "SOARS",
+    "TARLUNGENI",
+    "TELIU",
+    "TICUSU",
+    "UCEA",
+    "UNGRA",
+    "VAMA BUZAULUI",
+    "VICTORIA",
+    "VISTEA",
+    "VOILA",
+    "VULCAN",
+    "ZARNESTI"
+   ]
+  ]
+ ],
+ "mean_m": 753.4,
+ "high": {
+  "m": 2503.0,
+  "at": [
+   25.45609,
+   45.44598
+  ]
+ },
+ "low": {
+  "m": 402.0
+ },
+ "km": {
+  "roads": 4097.6,
+  "trails": 1887.3,
+  "tracks": 3863.8,
+  "streams": 3589.9,
+  "rail": 428.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 197,
+ "summits": [
+  {
+   "name": null,
+   "m": 2503.0,
+   "at": [
+    25.45609,
+    45.44598
+   ]
+  },
+  {
+   "name": null,
+   "m": 2501.5,
+   "at": [
+    24.73615,
+    45.60316
+   ]
+  },
+  {
+   "name": "Urlea",
+   "m": 2463.0,
+   "at": [
+    24.82987,
+    45.60652
+   ]
+  },
+  {
+   "name": "Găleșescu Mare",
+   "m": 2447.5,
+   "at": [
+    24.76893,
+    45.61025
+   ]
+  },
+  {
+   "name": "Hârtopul Ursului",
+   "m": 2438.0,
+   "at": [
+    24.75297,
+    45.60616
+   ]
+  },
+  {
+   "name": null,
+   "m": 2419.5,
+   "at": [
+    24.68568,
+    45.60388
+   ]
+  },
+  {
+   "name": null,
+   "m": 2417.0,
+   "at": [
+    24.71692,
+    45.60773
+   ]
+  },
+  {
+   "name": null,
+   "m": 2412.5,
+   "at": [
+    24.8364,
+    45.59212
+   ]
+  },
+  {
+   "name": "Scara",
+   "m": 2411.0,
+   "at": [
+    25.43378,
+    45.44875
+   ]
+  },
+  {
+   "name": null,
+   "m": 2295.5,
+   "at": [
+    24.92841,
+    45.58575
+   ]
+  }
+ ],
+ "extent_km": [
+  90.0,
+  113.8
+ ],
+ "bounds": [
+  24.6393,
+  45.3814,
+  26.1047,
+  46.1904
+ ],
+ "neighbors": [
+  [
+   "ro-arges",
+   "Arges",
+   "ro"
+  ],
+  [
+   "ro-buzau",
+   "Buzau",
+   "ro"
+  ],
+  [
+   "ro-covasna",
+   "Covasna",
+   "ro"
+  ],
+  [
+   "ro-dambovita",
+   "Dambovita",
+   "ro"
+  ],
+  [
+   "ro-harghita",
+   "Harghita",
+   "ro"
+  ],
+  [
+   "ro-mures",
+   "Mures",
+   "ro"
+  ],
+  [
+   "ro-prahova",
+   "Prahova",
+   "ro"
+  ],
+  [
+   "ro-sibiu",
+   "Sibiu",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": "Brașov",
+  "at": [
+   25.61056,
+   45.65222
+  ]
+ }
+}

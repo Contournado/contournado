@@ -1,0 +1,252 @@
+{
+ "code": "ro-cluj",
+ "name": "Cluj",
+ "wikidata": "Q182624",
+ "capital": [
+  "Cluj-Napoca"
+ ],
+ "area_km2": 6672.8,
+ "population": 679141,
+ "population_year": "2021",
+ "density_km2": 101.78,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "AGHIRESU",
+    "AITON",
+    "ALUNIS",
+    "APAHIDA",
+    "ASCHILEU",
+    "BACIU",
+    "BAISOARA",
+    "BELIS",
+    "BOBALNA",
+    "BONTIDA",
+    "BORSA",
+    "BUZA",
+    "CAIANU",
+    "CALARASI",
+    "CALATELE",
+    "CAMARASU",
+    "CAMPIA TURZII",
+    "CAPUSU MARE",
+    "CASEIU",
+    "CATCAU",
+    "CATINA",
+    "CEANU MARE",
+    "CHINTENI",
+    "CHIUIESTI",
+    "CIUCEA",
+    "CIURILA",
+    "CLUJ-NAPOCA",
+    "COJOCNA",
+    "CORNESTI",
+    "CUZDRIOARA",
+    "DABACA",
+    "DEJ",
+    "FELEACU",
+    "FIZESU GHERLII",
+    "FLORESTI",
+    "FRATA",
+    "GARBAU",
+    "GEACA",
+    "GHERLA",
+    "GILAU",
+    "HUEDIN",
+    "IARA",
+    "ICLOD",
+    "IZVORU CRISULUI",
+    "JICHISU DE JOS",
+    "JUCU",
+    "LUNA",
+    "MAGURI-RACATAU",
+    "MANASTIRENI",
+    "MARGAU",
+    "MARISEL",
+    "MICA",
+    "MIHAI VITEAZU",
+    "MINTIU GHERLII",
+    "MOCIU",
+    "MOLDOVENESTI",
+    "NEGRENI",
+    "PALATCA",
+    "PANTICEU",
+    "PETRESTII DE JOS",
+    "PLOSCOS",
+    "POIENI",
+    "RECEA-CRISTUR",
+    "RISCA",
+    "SACUIEU",
+    "SANCRAIU",
+    "SANDULESTI",
+    "SANMARTIN",
+    "SANPAUL",
+    "SAVADISLA",
+    "SIC",
+    "SUATU",
+    "TAGA",
+    "TRITENII DE JOS",
+    "TURDA",
+    "TURENI",
+    "UNGURAS",
+    "VAD",
+    "VALEA IERII",
+    "VIISOARA",
+    "VULTURENI"
+   ]
+  ]
+ ],
+ "mean_m": 600.6,
+ "high": {
+  "m": 1834.5,
+  "at": [
+   22.79414,
+   46.75908
+  ],
+  "name": "Vlădeasa"
+ },
+ "low": {
+  "m": 220.0
+ },
+ "km": {
+  "roads": 6041.4,
+  "trails": 1156.7,
+  "tracks": 6140.0,
+  "streams": 3338.3,
+  "rail": 399.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 574,
+ "summits": [
+  {
+   "name": "Vlădeasa",
+   "m": 1834.5,
+   "at": [
+    22.79414,
+    46.75908
+   ]
+  },
+  {
+   "name": null,
+   "m": 1825.5,
+   "at": [
+    23.23737,
+    46.49124
+   ]
+  },
+  {
+   "name": "Cicera Hideși",
+   "m": 1757.5,
+   "at": [
+    23.1881,
+    46.50932
+   ]
+  },
+  {
+   "name": "Pietrele Mărunte",
+   "m": 1730.5,
+   "at": [
+    23.27994,
+    46.51251
+   ]
+  },
+  {
+   "name": null,
+   "m": 1720.5,
+   "at": [
+    23.27308,
+    46.50424
+   ]
+  },
+  {
+   "name": "Plaiului",
+   "m": 1701.0,
+   "at": [
+    22.77354,
+    46.77319
+   ]
+  },
+  {
+   "name": "Vârfurașu",
+   "m": 1691.5,
+   "at": [
+    22.77543,
+    46.7305
+   ]
+  },
+  {
+   "name": "Buscat",
+   "m": 1676.5,
+   "at": [
+    23.27788,
+    46.53636
+   ]
+  },
+  {
+   "name": "Silha",
+   "m": 1669.0,
+   "at": [
+    23.00031,
+    46.55278
+   ]
+  },
+  {
+   "name": "Coltăul Vârfului",
+   "m": 1652.5,
+   "at": [
+    22.98039,
+    46.55266
+   ]
+  }
+ ],
+ "extent_km": [
+  109.4,
+  120.9
+ ],
+ "bounds": [
+  22.6373,
+  46.3967,
+  24.2262,
+  47.3802
+ ],
+ "neighbors": [
+  [
+   "ro-alba",
+   "Alba",
+   "ro"
+  ],
+  [
+   "ro-bihor",
+   "Bihor",
+   "ro"
+  ],
+  [
+   "ro-bistritanasaud",
+   "Bistrita-Nasaud",
+   "ro"
+  ],
+  [
+   "ro-maramures",
+   "Maramures",
+   "ro"
+  ],
+  [
+   "ro-mures",
+   "Mures",
+   "ro"
+  ],
+  [
+   "ro-salaj",
+   "Salaj",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": "Cluj-Napoca",
+  "at": [
+   23.59066,
+   46.76891
+  ]
+ }
+}

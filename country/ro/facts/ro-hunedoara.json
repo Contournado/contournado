@@ -1,0 +1,240 @@
+{
+ "code": "ro-hunedoara",
+ "name": "Hunedoara",
+ "wikidata": "Q191071",
+ "capital": [
+  "Deva"
+ ],
+ "area_km2": 7063.1,
+ "population": 361657,
+ "population_year": "2021",
+ "density_km2": 51.2,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "ANINOASA",
+    "BACIA",
+    "BAIA DE CRIS",
+    "BAITA",
+    "BALSA",
+    "BANITA",
+    "BARU",
+    "BATRANA",
+    "BERIU",
+    "BLAJENI",
+    "BOSOROD",
+    "BRAD",
+    "BRANISCA",
+    "BRETEA ROMANA",
+    "BUCES",
+    "BUCURESCI",
+    "BULZESTII DE SUS",
+    "BUNILA",
+    "BURJUC",
+    "CALAN",
+    "CARJITI",
+    "CERBAL",
+    "CERTEJU DE SUS",
+    "CRISCIOR",
+    "DENSUS",
+    "DEVA",
+    "DOBRA",
+    "GENERAL BERTHELOT",
+    "GEOAGIU",
+    "GHELARI",
+    "GURASADA",
+    "HARAU",
+    "HATEG",
+    "HUNEDOARA",
+    "ILIA",
+    "LAPUGIU DE JOS",
+    "LELESE",
+    "LUNCA CERNII DE JOS",
+    "LUNCOIU DE JOS",
+    "LUPENI",
+    "MARTINESTI",
+    "ORASTIE",
+    "ORASTIOARA DE SUS",
+    "PESTISU MIC",
+    "PETRILA",
+    "PETROSANI",
+    "PUI",
+    "RACHITOVA",
+    "RAPOLTU MARE",
+    "RAU DE MORI",
+    "RIBITA",
+    "ROMOS",
+    "SALASU DE SUS",
+    "SANTAMARIA-ORLEA",
+    "SARMIZEGETUSA",
+    "SIMERIA",
+    "SOIMUS",
+    "TELIUCU INFERIOR",
+    "TOMESTI",
+    "TOPLITA",
+    "TOTESTI",
+    "TURDAS",
+    "URICANI",
+    "VALISOARA",
+    "VATA DE JOS",
+    "VETEL",
+    "VORTA",
+    "VULCAN",
+    "ZAM"
+   ]
+  ]
+ ],
+ "mean_m": 699.7,
+ "high": {
+  "m": 2517.0,
+  "at": [
+   23.53932,
+   45.34014
+  ],
+  "name": "Parângul Mare"
+ },
+ "low": {
+  "m": 154.5
+ },
+ "km": {
+  "roads": 4663.1,
+  "trails": 1351.9,
+  "tracks": 4333.4,
+  "streams": 2764.7,
+  "rail": 420.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 167,
+ "summits": [
+  {
+   "name": "Parângul Mare",
+   "m": 2517.0,
+   "at": [
+    23.53932,
+    45.34014
+   ]
+  },
+  {
+   "name": "Peleaga",
+   "m": 2505.5,
+   "at": [
+    22.89285,
+    45.36559
+   ]
+  },
+  {
+   "name": "Vârful Păpușa",
+   "m": 2499.0,
+   "at": [
+    22.90795,
+    45.36981
+   ]
+  },
+  {
+   "name": "Vârful Retezat",
+   "m": 2480.0,
+   "at": [
+    22.84925,
+    45.38078
+   ]
+  },
+  {
+   "name": "Custura",
+   "m": 2455.0,
+   "at": [
+    22.92975,
+    45.34943
+   ]
+  },
+  {
+   "name": "Mare",
+   "m": 2450.0,
+   "at": [
+    22.92151,
+    45.38464
+   ]
+  },
+  {
+   "name": "Bucura I",
+   "m": 2431.0,
+   "at": [
+    22.8616,
+    45.36595
+   ]
+  },
+  {
+   "name": "Sîntămăria",
+   "m": 2392.0,
+   "at": [
+    22.85491,
+    45.35304
+   ]
+  },
+  {
+   "name": "Leșul",
+   "m": 2364.0,
+   "at": [
+    23.5649,
+    45.34774
+   ]
+  },
+  {
+   "name": null,
+   "m": 2298.0,
+   "at": [
+    23.58619,
+    45.35606
+   ]
+  }
+ ],
+ "extent_km": [
+  122.2,
+  98.2
+ ],
+ "bounds": [
+  22.336,
+  45.2539,
+  23.6016,
+  46.3528
+ ],
+ "neighbors": [
+  [
+   "ro-alba",
+   "Alba",
+   "ro"
+  ],
+  [
+   "ro-arad",
+   "Arad",
+   "ro"
+  ],
+  [
+   "ro-carasseverin",
+   "Caras-Severin",
+   "ro"
+  ],
+  [
+   "ro-gorj",
+   "Gorj",
+   "ro"
+  ],
+  [
+   "ro-timis",
+   "Timis",
+   "ro"
+  ],
+  [
+   "ro-valcea",
+   "Valcea",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": "Peleaga",
+  "at": [
+   22.89285,
+   45.36559
+  ]
+ }
+}

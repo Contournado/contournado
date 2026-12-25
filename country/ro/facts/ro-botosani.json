@@ -1,0 +1,239 @@
+{
+ "code": "ro-botosani",
+ "name": "Botosani",
+ "wikidata": "Q178861",
+ "capital": [
+  "Botoșani"
+ ],
+ "area_km2": 4985.2,
+ "population": 392821,
+ "population_year": "2021",
+ "density_km2": 78.8,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "ADASENI",
+    "ALBESTI",
+    "AVRAMENI",
+    "BALUSENI",
+    "BLANDESTI",
+    "BOTOSANI",
+    "BRAESTI",
+    "BROSCAUTI",
+    "BUCECEA",
+    "CALARASI",
+    "CANDESTI",
+    "CONCESTI",
+    "COPALAU",
+    "CORDARENI",
+    "CORLATENI",
+    "CORNI",
+    "COSULA",
+    "COTUSCA",
+    "CRISTESTI",
+    "CRISTINESTI",
+    "CURTESTI",
+    "DANGENI",
+    "DARABANI",
+    "DERSCA",
+    "DIMACHENI",
+    "DOBARCENI",
+    "DOROHOI",
+    "DRAGUSENI",
+    "DURNESTI",
+    "FLAMANZI",
+    "FRUMUSICA",
+    "GEORGE ENESCU",
+    "GORBANESTI",
+    "HANESTI",
+    "HAVARNA",
+    "HILISEU-HORIA",
+    "HLIPICENI",
+    "HUDESTI",
+    "IBANESTI",
+    "LEORDA",
+    "LOZNA",
+    "LUNCA",
+    "MANOLEASA",
+    "MIHAI EMINESCU",
+    "MIHAILENI",
+    "MIHALASENI",
+    "MILEANCA",
+    "MITOC",
+    "NICSENI",
+    "PALTINIS",
+    "POMARLA",
+    "PRAJENI",
+    "RACHITI",
+    "RADAUTI-PRUT",
+    "RAUSENI",
+    "RIPICENI",
+    "ROMA",
+    "ROMANESTI",
+    "SANTA MARE",
+    "SAVENI",
+    "SENDRICENI",
+    "STAUCENI",
+    "STEFANESTI",
+    "STIUBIENI",
+    "SUHARAU",
+    "SULITA",
+    "TODIRENI",
+    "TRUSESTI",
+    "TUDORA",
+    "UNGURENI",
+    "UNTENI",
+    "VACULESTI",
+    "VARFU CAMPULUI",
+    "VIISOARA",
+    "VLADENI",
+    "VLASINESTI",
+    "VORNICENI",
+    "VORONA"
+   ]
+  ]
+ ],
+ "mean_m": 183.5,
+ "high": {
+  "m": 606.5,
+  "at": [
+   26.69721,
+   47.49255
+  ],
+  "name": "Dealul Mare - Tudora"
+ },
+ "low": {
+  "m": 51.5
+ },
+ "km": {
+  "roads": 5196.0,
+  "trails": 70.0,
+  "tracks": 1589.3,
+  "streams": 1208.2,
+  "rail": 120.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": "Dealul Mare - Tudora",
+   "m": 606.5,
+   "at": [
+    26.69721,
+    47.49255
+   ]
+  },
+  {
+   "name": null,
+   "m": 593.5,
+   "at": [
+    26.69995,
+    47.50508
+   ]
+  },
+  {
+   "name": null,
+   "m": 571.0,
+   "at": [
+    26.82527,
+    47.50914
+   ]
+  },
+  {
+   "name": null,
+   "m": 565.5,
+   "at": [
+    26.81977,
+    47.52572
+   ]
+  },
+  {
+   "name": "D Holm",
+   "m": 555.0,
+   "at": [
+    26.83711,
+    47.49963
+   ]
+  },
+  {
+   "name": null,
+   "m": 553.5,
+   "at": [
+    26.81119,
+    47.53939
+   ]
+  },
+  {
+   "name": "D Mesteacăn",
+   "m": 523.0,
+   "at": [
+    26.70562,
+    47.54263
+   ]
+  },
+  {
+   "name": null,
+   "m": 518.0,
+   "at": [
+    26.70012,
+    47.52282
+   ]
+  },
+  {
+   "name": null,
+   "m": 515.5,
+   "at": [
+    26.68416,
+    47.54124
+   ]
+  },
+  {
+   "name": null,
+   "m": 489.0,
+   "at": [
+    26.70167,
+    47.55747
+   ]
+  }
+ ],
+ "extent_km": [
+  92.0,
+  96.5
+ ],
+ "bounds": [
+  26.0988,
+  47.4382,
+  27.3911,
+  48.2654
+ ],
+ "neighbors": [
+  [
+   "ro-iasi",
+   "Iasi",
+   "ro"
+  ],
+  [
+   "ro-suceava",
+   "Suceava",
+   "ro"
+  ],
+  [
+   "ua-77",
+   "Chernivtsi Oblast",
+   "ua"
+  ],
+  [
+   "md-all",
+   "Moldova",
+   "md"
+  ]
+ ],
+ "sample": {
+  "name": "Botoșani",
+  "at": [
+   26.66944,
+   47.74861
+  ]
+ }
+}

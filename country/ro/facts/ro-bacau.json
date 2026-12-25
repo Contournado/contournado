@@ -1,0 +1,259 @@
+{
+ "code": "ro-bacau",
+ "name": "Bacau",
+ "wikidata": "Q179779",
+ "capital": [
+  "Bacău"
+ ],
+ "area_km2": 6621.1,
+ "population": 601387,
+ "population_year": "2021",
+ "density_km2": 90.83,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "AGAS",
+    "ARDEOANI",
+    "ASAU",
+    "BACAU",
+    "BALCANI",
+    "BARSANESTI",
+    "BERESTI-BISTRITA",
+    "BERESTI-TAZLAU",
+    "BERZUNTI",
+    "BLAGESTI",
+    "BOGDANESTI",
+    "BRUSTUROASA",
+    "BUCIUMI",
+    "BUHOCI",
+    "BUHUSI",
+    "CAIUTI",
+    "CASIN",
+    "CLEJA",
+    "COLONESTI",
+    "COMANESTI",
+    "CORBASCA",
+    "COTOFANESTI",
+    "DAMIENESTI",
+    "DARMANESTI",
+    "DEALU MORII",
+    "DOFTEANA",
+    "FARAOANI",
+    "FILIPENI",
+    "FILIPESTI",
+    "GAICEANA",
+    "GARLENI",
+    "GHIMES-FAGET",
+    "GIOSENI",
+    "GLAVANESTI",
+    "GURA VAII",
+    "HELEGIU",
+    "HEMEIUS",
+    "HORGESTI",
+    "HURUIESTI",
+    "ITESTI",
+    "IZVORU BERHECIULUI",
+    "LETEA VECHE",
+    "LIPOVA",
+    "LIVEZI",
+    "LUIZI-CALUGARA",
+    "MAGIRESTI",
+    "MAGURA",
+    "MANASTIREA CASIN",
+    "MARGINENI",
+    "MOINESTI",
+    "MOTOSENI",
+    "NEGRI",
+    "NICOLAE BALCESCU",
+    "ODOBESTI",
+    "OITUZ",
+    "ONCESTI",
+    "ONESTI",
+    "ORBENI",
+    "PALANCA",
+    "PANCESTI",
+    "PARAVA",
+    "PARGARESTI",
+    "PARINCEA",
+    "PARJOL",
+    "PLOPANA",
+    "PODU TURCULUI",
+    "PODURI",
+    "PRAJESTI",
+    "RACACIUNI",
+    "RACHITOASA",
+    "RACOVA",
+    "ROSIORI",
+    "SANDULENI",
+    "SARATA",
+    "SASCUT",
+    "SAUCESTI",
+    "SCORTENI",
+    "SECUIENI",
+    "SLANIC-MOLDOVA",
+    "SOLONT",
+    "STANISESTI",
+    "STEFAN CEL MARE",
+    "STRUGARI",
+    "TAMASI",
+    "TARGU OCNA",
+    "TARGU TROTUS",
+    "TATARASTI",
+    "TRAIAN",
+    "UNGURENI",
+    "URECHESTI",
+    "VALEA SEACA",
+    "VULTURENI",
+    "ZEMES"
+   ]
+  ]
+ ],
+ "mean_m": 470.5,
+ "high": {
+  "m": 1665.0,
+  "at": [
+   26.15767,
+   46.63806
+  ],
+  "name": "Grindușul"
+ },
+ "low": {
+  "m": 87.5
+ },
+ "km": {
+  "roads": 6257.3,
+  "trails": 508.2,
+  "tracks": 3068.5,
+  "streams": 2143.3,
+  "rail": 346.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 173,
+ "summits": [
+  {
+   "name": "Grindușul",
+   "m": 1665.0,
+   "at": [
+    26.15767,
+    46.63806
+   ]
+  },
+  {
+   "name": "Ciudomiru",
+   "m": 1651.5,
+   "at": [
+    26.16609,
+    46.60292
+   ]
+  },
+  {
+   "name": "Nemira Mare",
+   "m": 1645.0,
+   "at": [
+    26.32384,
+    46.25626
+   ]
+  },
+  {
+   "name": null,
+   "m": 1644.0,
+   "at": [
+    26.17003,
+    46.58841
+   ]
+  },
+  {
+   "name": "La Stâncă",
+   "m": 1639.0,
+   "at": [
+    26.14789,
+    46.65691
+   ]
+  },
+  {
+   "name": null,
+   "m": 1637.0,
+   "at": [
+    26.33929,
+    46.19926
+   ]
+  },
+  {
+   "name": null,
+   "m": 1624.0,
+   "at": [
+    26.32504,
+    46.23109
+   ]
+  },
+  {
+   "name": "Bolovanul Mare",
+   "m": 1576.5,
+   "at": [
+    26.07184,
+    46.70626
+   ]
+  },
+  {
+   "name": null,
+   "m": 1557.0,
+   "at": [
+    26.00387,
+    46.69613
+   ]
+  },
+  {
+   "name": "Gura Muntelui",
+   "m": 1554.5,
+   "at": [
+    26.18119,
+    46.33987
+   ]
+  }
+ ],
+ "extent_km": [
+  90.3,
+  118.0
+ ],
+ "bounds": [
+  25.9727,
+  46.0168,
+  27.5101,
+  46.8286
+ ],
+ "neighbors": [
+  [
+   "ro-covasna",
+   "Covasna",
+   "ro"
+  ],
+  [
+   "ro-harghita",
+   "Harghita",
+   "ro"
+  ],
+  [
+   "ro-neamt",
+   "Neamt",
+   "ro"
+  ],
+  [
+   "ro-vaslui",
+   "Vaslui",
+   "ro"
+  ],
+  [
+   "ro-vrancea",
+   "Vrancea",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   26.17003,
+   46.58841
+  ]
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "code": "ro-covasna",
+ "name": "Covasna",
+ "wikidata": "Q188959",
+ "capital": [
+  "Sfântu Gheorghe"
+ ],
+ "area_km2": 3708.8,
+ "population": 200042,
+ "population_year": "2021",
+ "density_km2": 53.94,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "AITA MARE",
+    "ARCUS",
+    "BAILE TUSNAD",
+    "BARAOLT",
+    "BARCANI",
+    "BATANI",
+    "BELIN",
+    "BIXAD",
+    "BODOC",
+    "BOROSNEU MARE",
+    "BRADUT",
+    "BRATES",
+    "BRETCU",
+    "CATALINA",
+    "CERNAT",
+    "CHICHIS",
+    "COMANDAU",
+    "COVASNA",
+    "DALNIC",
+    "DOBARLAU",
+    "ESTELNIC",
+    "GHELINTA",
+    "GHIDFALAU",
+    "HAGHIG",
+    "ILIENI",
+    "INTORSURA BUZAULUI",
+    "LEMNIA",
+    "MALNAS",
+    "MERENI",
+    "MICFALAU",
+    "MOACSA",
+    "OJDULA",
+    "OZUN",
+    "POIAN",
+    "RECI",
+    "SANZIENI",
+    "SFANTU GHEORGHE",
+    "SITA BUZAULUI",
+    "TARGU SECUIESC",
+    "TURIA",
+    "VALCELE",
+    "VALEA CRISULUI",
+    "VALEA MARE",
+    "VARGHIS",
+    "ZABALA",
+    "ZAGON"
+   ]
+  ]
+ ],
+ "mean_m": 777.8,
+ "high": {
+  "m": 1776.0,
+  "at": [
+   26.37534,
+   45.82335
+  ],
+  "name": "Lăcăuți"
+ },
+ "low": {
+  "m": 444.5
+ },
+ "km": {
+  "roads": 2044.8,
+  "trails": 617.6,
+  "tracks": 3643.5,
+  "streams": 2269.3,
+  "rail": 121.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 101,
+ "summits": [
+  {
+   "name": "Lăcăuți",
+   "m": 1776.0,
+   "at": [
+    26.37534,
+    45.82335
+   ]
+  },
+  {
+   "name": "Manișca Mare",
+   "m": 1680.0,
+   "at": [
+    26.34564,
+    45.80145
+   ]
+  },
+  {
+   "name": "Șandrul Mare",
+   "m": 1637.0,
+   "at": [
+    26.33912,
+    46.19938
+   ]
+  },
+  {
+   "name": "Nemira Mica",
+   "m": 1624.5,
+   "at": [
+    26.32453,
+    46.2312
+   ]
+  },
+  {
+   "name": null,
+   "m": 1622.5,
+   "at": [
+    26.35509,
+    45.78218
+   ]
+  },
+  {
+   "name": "Clabuci",
+   "m": 1619.5,
+   "at": [
+    26.36813,
+    45.77057
+   ]
+  },
+  {
+   "name": "Zârna",
+   "m": 1604.5,
+   "at": [
+    26.32968,
+    45.86305
+   ]
+  },
+  {
+   "name": "Muntele Cucului",
+   "m": 1560.5,
+   "at": [
+    25.76114,
+    46.21826
+   ]
+  },
+  {
+   "name": null,
+   "m": 1546.5,
+   "at": [
+    26.38547,
+    45.88086
+   ]
+  },
+  {
+   "name": "Piscul Negru",
+   "m": 1545.5,
+   "at": [
+    26.3132,
+    45.83998
+   ]
+  }
+ ],
+ "extent_km": [
+  84.6,
+  77.1
+ ],
+ "bounds": [
+  25.4506,
+  45.5164,
+  26.4456,
+  46.277
+ ],
+ "neighbors": [
+  [
+   "ro-bacau",
+   "Bacau",
+   "ro"
+  ],
+  [
+   "ro-brasov",
+   "Brasov",
+   "ro"
+  ],
+  [
+   "ro-buzau",
+   "Buzau",
+   "ro"
+  ],
+  [
+   "ro-harghita",
+   "Harghita",
+   "ro"
+  ],
+  [
+   "ro-vrancea",
+   "Vrancea",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": "Sfântu Gheorghe",
+  "at": [
+   25.78778,
+   45.86528
+  ]
+ }
+}

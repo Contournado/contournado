@@ -1,0 +1,259 @@
+{
+ "code": "ro-buzau",
+ "name": "Buzau",
+ "wikidata": "Q185309",
+ "capital": [
+  "Buzău"
+ ],
+ "area_km2": 6101.6,
+ "population": 404979,
+ "population_year": "2021",
+ "density_km2": 66.37,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "AMARU",
+    "BALACEANU",
+    "BALTA ALBA",
+    "BECENI",
+    "BERCA",
+    "BISOCA",
+    "BLAJANI",
+    "BOLDU",
+    "BOZIORU",
+    "BRADEANU",
+    "BRAESTI",
+    "BREAZA",
+    "BUDA",
+    "BUZAU",
+    "C.A. ROSETTI",
+    "CALVINI",
+    "CANESTI",
+    "CATINA",
+    "CERNATESTI",
+    "CHILIILE",
+    "CHIOJDU",
+    "CILIBIA",
+    "CISLAU",
+    "COCHIRLEANCA",
+    "COLTI",
+    "COSTESTI",
+    "COZIENI",
+    "FLORICA",
+    "GALBINASI",
+    "GHERASENI",
+    "GHERGHEASA",
+    "GLODEANU SARAT",
+    "GLODEANU-SILISTEA",
+    "GREBANU",
+    "GURA TEGHII",
+    "LARGU",
+    "LOPATARI",
+    "LUCIU",
+    "MAGURA",
+    "MANZALESTI",
+    "MARACINENI",
+    "MARGARITESTI",
+    "MEREI",
+    "MIHAILESTI",
+    "MOVILA BANULUI",
+    "MURGESTI",
+    "NAENI",
+    "NEHOIU",
+    "ODAILE",
+    "PADINA",
+    "PANATAU",
+    "PARDOSI",
+    "PARSCOV",
+    "PATARLAGELE",
+    "PIETROASELE",
+    "PODGORIA",
+    "POGOANELE",
+    "POSTA CALNAU",
+    "PUIESTI",
+    "RACOVITENI",
+    "RAMNICELU",
+    "RAMNICU SARAT",
+    "ROBEASCA",
+    "RUSETU",
+    "SAGEATA",
+    "SAHATENI",
+    "SAPOCA",
+    "SARULESTI",
+    "SCORTOASA",
+    "SCUTELNICI",
+    "SIRIU",
+    "SMEENI",
+    "STALPU",
+    "TINTESTI",
+    "TISAU",
+    "TOPLICENI",
+    "ULMENI",
+    "UNGURIU",
+    "VADU PASII",
+    "VALCELELE",
+    "VALEA RAMNICULUI",
+    "VALEA SALCIEI",
+    "VERNESTI",
+    "VINTILA VODA",
+    "VIPERESTI",
+    "ZARNESTI",
+    "ZIDURI"
+   ]
+  ]
+ ],
+ "mean_m": 344.8,
+ "high": {
+  "m": 1772.0,
+  "at": [
+   26.41671,
+   45.60268
+  ],
+  "name": "Penteleu",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 23.0
+ },
+ "km": {
+  "roads": 5246.7,
+  "trails": 308.7,
+  "tracks": 3050.9,
+  "streams": 1309.7,
+  "rail": 365.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 57,
+ "summits": [
+  {
+   "name": "Penteleu",
+   "m": 1772.0,
+   "at": [
+    26.41671,
+    45.60268
+   ]
+  },
+  {
+   "name": null,
+   "m": 1718.0,
+   "at": [
+    26.44332,
+    45.75776
+   ]
+  },
+  {
+   "name": null,
+   "m": 1698.0,
+   "at": [
+    26.43645,
+    45.74015
+   ]
+  },
+  {
+   "name": "Mălâia",
+   "m": 1658.5,
+   "at": [
+    26.12798,
+    45.50652
+   ]
+  },
+  {
+   "name": "Siriu",
+   "m": 1653.0,
+   "at": [
+    26.146,
+    45.52349
+   ]
+  },
+  {
+   "name": null,
+   "m": 1640.5,
+   "at": [
+    26.42375,
+    45.61733
+   ]
+  },
+  {
+   "name": null,
+   "m": 1632.5,
+   "at": [
+    26.41997,
+    45.79056
+   ]
+  },
+  {
+   "name": null,
+   "m": 1626.5,
+   "at": [
+    26.40916,
+    45.78063
+   ]
+  },
+  {
+   "name": "Ciulianos",
+   "m": 1602.5,
+   "at": [
+    26.39508,
+    45.6657
+   ]
+  },
+  {
+   "name": "Coriiu",
+   "m": 1600.5,
+   "at": [
+    26.40676,
+    45.64699
+   ]
+  }
+ ],
+ "extent_km": [
+  118.8,
+  107.3
+ ],
+ "bounds": [
+  26.0722,
+  44.7343,
+  27.4417,
+  45.8024
+ ],
+ "neighbors": [
+  [
+   "ro-braila",
+   "Braila",
+   "ro"
+  ],
+  [
+   "ro-brasov",
+   "Brasov",
+   "ro"
+  ],
+  [
+   "ro-covasna",
+   "Covasna",
+   "ro"
+  ],
+  [
+   "ro-ialomita",
+   "Ialomita",
+   "ro"
+  ],
+  [
+   "ro-prahova",
+   "Prahova",
+   "ro"
+  ],
+  [
+   "ro-vrancea",
+   "Vrancea",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": "Penteleu",
+  "at": [
+   26.41671,
+   45.60268
+  ]
+ }
+}

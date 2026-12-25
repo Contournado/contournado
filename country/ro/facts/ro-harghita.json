@@ -1,0 +1,238 @@
+{
+ "code": "ro-harghita",
+ "name": "Harghita",
+ "wikidata": "Q190702",
+ "capital": [
+  "Miercurea Ciuc"
+ ],
+ "area_km2": 6638.5,
+ "population": 291950,
+ "population_year": "2021",
+ "density_km2": 43.98,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "ATID",
+    "AVRAMESTI",
+    "BAILE TUSNAD",
+    "BALAN",
+    "BILBOR",
+    "BORSEC",
+    "BRADESTI",
+    "CAPALNITA",
+    "CARTA",
+    "CICEU",
+    "CIUCSANGEORGIU",
+    "CIUMANI",
+    "CORBU",
+    "CORUND",
+    "COZMENI",
+    "CRISTURU SECUIESC",
+    "DANESTI",
+    "DARJIU",
+    "DEALU",
+    "DITRAU",
+    "FELICENI",
+    "FRUMOASA",
+    "GALAUTAS",
+    "GHEORGHENI",
+    "JOSENI",
+    "LAZAREA",
+    "LELICENI",
+    "LUETA",
+    "LUNCA DE JOS",
+    "LUNCA DE SUS",
+    "LUPENI",
+    "MADARAS",
+    "MARTINIS",
+    "MERESTI",
+    "MIERCUREA CIUC",
+    "MIHAILENI",
+    "MUGENI",
+    "OCLAND",
+    "ODORHEIU SECUIESC",
+    "PAULENI-CIUC",
+    "PLAIESII DE JOS",
+    "PORUMBENI",
+    "PRAID",
+    "RACU",
+    "REMETEA",
+    "SACEL",
+    "SANCRAIENI",
+    "SANDOMINIC",
+    "SANMARTIN",
+    "SANSIMION",
+    "SANTIMBRU",
+    "SARMAS",
+    "SATU MARE",
+    "SECUIENI",
+    "SICULENI",
+    "SIMONESTI",
+    "SUBCETATE",
+    "SUSENI",
+    "TOMESTI",
+    "TOPLITA",
+    "TULGHES",
+    "TUSNAD",
+    "ULIES",
+    "VARSAG",
+    "VLAHITA",
+    "VOSLABENI",
+    "ZETEA"
+   ]
+  ]
+ ],
+ "mean_m": 921.4,
+ "high": {
+  "m": 2026.0,
+  "at": [
+   25.28735,
+   47.13315
+  ],
+  "name": "Iezerul Călimanului"
+ },
+ "low": {
+  "m": 369.0
+ },
+ "km": {
+  "roads": 3803.7,
+  "trails": 1078.2,
+  "tracks": 7770.8,
+  "streams": 5672.1,
+  "rail": 209.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 420,
+ "summits": [
+  {
+   "name": "Iezerul Călimanului",
+   "m": 2026.0,
+   "at": [
+    25.28735,
+    47.13315
+   ]
+  },
+  {
+   "name": null,
+   "m": 2017.5,
+   "at": [
+    25.24632,
+    47.09765
+   ]
+  },
+  {
+   "name": null,
+   "m": 1992.0,
+   "at": [
+    25.29284,
+    47.15476
+   ]
+  },
+  {
+   "name": null,
+   "m": 1897.5,
+   "at": [
+    25.27637,
+    47.10349
+   ]
+  },
+  {
+   "name": "Harghita-Mădăraș",
+   "m": 1799.5,
+   "at": [
+    25.58192,
+    46.45329
+   ]
+  },
+  {
+   "name": "Hășmașu Mare",
+   "m": 1786.0,
+   "at": [
+    25.8044,
+    46.70402
+   ]
+  },
+  {
+   "name": "Harghita-Ciceu",
+   "m": 1759.5,
+   "at": [
+    25.61866,
+    46.40738
+   ]
+  },
+  {
+   "name": "Harghita Racoșului",
+   "m": 1753.0,
+   "at": [
+    25.61728,
+    46.44253
+   ]
+  },
+  {
+   "name": null,
+   "m": 1735.0,
+   "at": [
+    25.24581,
+    46.67247
+   ]
+  },
+  {
+   "name": "Harghita Siculeni",
+   "m": 1708.5,
+   "at": [
+    25.62398,
+    46.42265
+   ]
+  }
+ ],
+ "extent_km": [
+  120.3,
+  110.0
+ ],
+ "bounds": [
+  24.8537,
+  46.1021,
+  26.2931,
+  47.184
+ ],
+ "neighbors": [
+  [
+   "ro-bacau",
+   "Bacau",
+   "ro"
+  ],
+  [
+   "ro-brasov",
+   "Brasov",
+   "ro"
+  ],
+  [
+   "ro-covasna",
+   "Covasna",
+   "ro"
+  ],
+  [
+   "ro-mures",
+   "Mures",
+   "ro"
+  ],
+  [
+   "ro-neamt",
+   "Neamt",
+   "ro"
+  ],
+  [
+   "ro-suceava",
+   "Suceava",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": "Harghita-Mădăraș",
+  "at": [
+   25.58192,
+   46.45329
+  ]
+ }
+}
