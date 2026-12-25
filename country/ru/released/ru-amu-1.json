@@ -1,0 +1,71 @@
+{
+ "code": "ru-amu-1",
+ "name": "Amur Oblast, part 1",
+ "bounds": [
+  119.65539,
+  49.5697,
+  127.96875,
+  57.06051
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "ru-amu-1-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 291148108,
+   "sha256": "6753b65046c5e166aca1dafde847b6e83d4b8dc88eeb90c3f08aa704bec746f5"
+  },
+  {
+   "name": "ru-amu-1-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 464409131,
+   "sha256": "37f244acfe89d7e3223405845bc68a6717aa15ee29d1f3cc3513c6a9df070933"
+  },
+  {
+   "name": "ru-amu-1-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 724468189,
+   "sha256": "38a61a7715e92288ea682fa245490a247d802a52d0da48e5815cb0296c2d27f2"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries; small islands from Natural Earth",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/RUS/ADM1/geoBoundaries-RUS-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "part_of": {
+  "code": "ru-amu",
+  "name": "Amur Oblast"
+ }
+}
