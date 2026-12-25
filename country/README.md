@@ -20,7 +20,9 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [fo](fo/) | Faroe Islands | the whole country | 28 MB | [fo-v1](https://github.com/Contournado/contournado/releases/tag/fo-v1) | https://contournado.com/country/fo/ |
 | [fi](fi/) | Finland | 20 districts | 3.7 GB | [fi-v1](https://github.com/Contournado/contournado/releases/tag/fi-v1) | https://contournado.com/country/fi/ |
 | [fr](fr/) | France | 14 districts | 4.5 GB | [fr-v1](https://github.com/Contournado/contournado/releases/tag/fr-v1) | https://contournado.com/country/fr/ |
-| [de](de/) | Germany | 15 districts | 2.6 GB | [de-v1](https://github.com/Contournado/contournado/releases/tag/de-v1) | https://contournado.com/country/de/ |
+| [de](de/) | Germany | 17 districts | 2.7 GB | [de-v1](https://github.com/Contournado/contournado/releases/tag/de-v1) | https://contournado.com/country/de/ |
+| [gi](gi/) | Gibraltar | the whole country | 7 MB | [gi-v1](https://github.com/Contournado/contournado/releases/tag/gi-v1) | https://contournado.com/country/gi/ |
+| [gr](gr/) | Greece | 9 districts | 1.6 GB | [gr-v1](https://github.com/Contournado/contournado/releases/tag/gr-v1) | https://contournado.com/country/gr/ |
 | [us](us/) | United States of America | 51 states and territories | 61.8 GB | [us-v1](https://github.com/Contournado/contournado/releases/tag/us-v1) | https://contournado.com/country/us/ |
 
 For programs: the catalog [countries.json](https://github.com/Contournado/contournado/releases/download/catalog/countries.json) lists every
