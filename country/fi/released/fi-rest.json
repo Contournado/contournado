@@ -1,0 +1,73 @@
+{
+ "code": "fi-rest",
+ "name": "Other parts of Finland",
+ "bounds": [
+  19.32626,
+  59.76406,
+  27.31829,
+  65.71528
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "fi-rest-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 29654,
+   "sha256": "7aaa6325eaa08cb1a901bc791d9043f3de10d52aee65340a28ed45e7fdd4ba86"
+  },
+  {
+   "name": "fi-rest-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 1557097,
+   "sha256": "f4991857d8014ebc1d8d564ab82ae06de0fc8519fe8af7fc4693ede87dd977b6"
+  },
+  {
+   "name": "fi-rest-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 32101696,
+   "sha256": "20c2787e13874b00dccc2590ab078cb3b535a0d1c158aceb6b29206c1dacac28"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "National Land Survey of Finland 2025. Downloaded via GeoCubes., Elevation model 2 m",
+   "license": "Attribution 4.0 International (CC BY 4.0)",
+   "url": "https://www.maanmittauslaitos.fi/en/maps-and-spatial-data/datasets-and-interfaces/product-descriptions/elevation-model-2-m",
+   "note": "2 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries; small islands from Natural Earth",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/FIN/ADM1/geoBoundaries-FIN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
