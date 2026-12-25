@@ -1,0 +1,73 @@
+{
+ "code": "se-o",
+ "name": "V\u00e4stra G\u00f6talands l\u00e4n",
+ "bounds": [
+  10.98139,
+  57.15967,
+  14.77966,
+  59.26065
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "se-o-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 41089934,
+   "sha256": "64f327da456c2ec0143d98b314509af20a963160e83b55a22e1f12d02216a817"
+  },
+  {
+   "name": "se-o-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 62343829,
+   "sha256": "53fe3951303ab5d7aa55c722b061417e8378689ed2274e0bc82724122a8f97bd"
+  },
+  {
+   "name": "se-o-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 160190861,
+   "sha256": "214b786c977790b9068e7ad1228689334192a256e4d9cc88dadb12c28b05a0a2"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Lantm\u00e4teriet, Markh\u00f6jdmodell Nedladdning",
+   "license": "CC0",
+   "url": "https://www.lantmateriet.se/sv/geodata/vara-produkter/produktlista/markhojdmodell-nedladdning/",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "geoBoundaries, Erik Frohne, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution 3.0 License",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SWE/ADM1/geoBoundaries-SWE-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
