@@ -1,0 +1,199 @@
+{
+ "code": "hr-08",
+ "name": "Primorje-Gorski Kotar",
+ "wikidata": "Q58071",
+ "capital": [
+  "Rijeka"
+ ],
+ "area_km2": 3571.9,
+ "population": 265419,
+ "population_year": "2021",
+ "density_km2": 74.31,
+ "subdivisions": [
+  [
+   "Municipalities and Towns",
+   [
+    "Grad Bakar",
+    "Grad Crikvenica",
+    "Grad Delnice",
+    "Grad Kastav",
+    "Grad Kraljevica",
+    "Grad Novi Vinodolski",
+    "Grad Opatija",
+    "Grad Rab",
+    "Grad Rijeka",
+    "Grad Vrbovsko",
+    "Grad Čabar",
+    "Općina Brod Moravice",
+    "Općina Fužine",
+    "Općina Jelenje",
+    "Općina Klana",
+    "Općina Kostrena",
+    "Općina Lokve",
+    "Općina Lopar",
+    "Općina Lovran",
+    "Općina Malinska - Dubašnica",
+    "Općina Matulji",
+    "Općina Mošćenička Draga",
+    "Općina Mrkopalj",
+    "Općina Omišalj",
+    "Općina Ravna Gora",
+    "Općina Skrad",
+    "Općina Vinodolska općina",
+    "Općina Viškovo",
+    "Općina Čavle",
+    "Otok Cres",
+    "Otok Ilovik",
+    "Otok Krk",
+    "Otok Losinj",
+    "Otok Plavnik",
+    "Otok Susak",
+    "Otok Unije",
+    "Otok Vele Orjule",
+    "Otok Zeca"
+   ]
+  ]
+ ],
+ "mean_m": 553.9,
+ "high": {
+  "m": 1524.5,
+  "at": [
+   14.96123,
+   45.2735
+  ],
+  "name": "Kula"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3874.1,
+  "trails": 3151.1,
+  "tracks": 4685.8,
+  "streams": 929.5,
+  "rail": 159.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1159,
+ "summits": [
+  {
+   "name": "Kula",
+   "m": 1524.5,
+   "at": [
+    14.96123,
+    45.2735
+   ]
+  },
+  {
+   "name": "Veliki Risnjak",
+   "m": 1513.0,
+   "at": [
+    14.62134,
+    45.43152
+   ]
+  },
+  {
+   "name": "Snježnik",
+   "m": 1495.5,
+   "at": [
+    14.58426,
+    45.44055
+   ]
+  },
+  {
+   "name": "Guslica",
+   "m": 1484.0,
+   "at": [
+    14.57122,
+    45.4567
+   ]
+  },
+  {
+   "name": "Gornji Medvejci",
+   "m": 1473.0,
+   "at": [
+    14.53019,
+    45.48679
+   ]
+  },
+  {
+   "name": "Ceclje",
+   "m": 1464.0,
+   "at": [
+    14.51165,
+    45.49966
+   ]
+  },
+  {
+   "name": "Ričički vrh",
+   "m": 1455.5,
+   "at": [
+    14.50444,
+    45.49076
+   ]
+  },
+  {
+   "name": "Brankov vrh",
+   "m": 1454.5,
+   "at": [
+    14.51303,
+    45.51254
+   ]
+  },
+  {
+   "name": null,
+   "m": 1449.5,
+   "at": [
+    14.98115,
+    45.25899
+   ]
+  },
+  {
+   "name": "Bukova gora I",
+   "m": 1429.5,
+   "at": [
+    14.5271,
+    45.51675
+   ]
+  }
+ ],
+ "extent_km": [
+  137.0,
+  88.1
+ ],
+ "bounds": [
+  14.1072,
+  44.4408,
+  15.2278,
+  45.6729
+ ],
+ "neighbors": [
+  [
+   "hr-18",
+   "Istria",
+   "hr"
+  ],
+  [
+   "hr-04",
+   "Karlovac",
+   "hr"
+  ],
+  [
+   "hr-09",
+   "Lika-Senj",
+   "hr"
+  ],
+  [
+   "si-vzhodna",
+   "Vzhodna",
+   "si"
+  ]
+ ],
+ "sample": {
+  "name": "Veliki Risnjak",
+  "at": [
+   14.62134,
+   45.43152
+  ]
+ }
+}

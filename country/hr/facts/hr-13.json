@@ -1,0 +1,188 @@
+{
+ "code": "hr-13",
+ "name": "Zadar County",
+ "wikidata": "Q58146",
+ "capital": [
+  "Zadar"
+ ],
+ "area_km2": 3630.4,
+ "population": 159766,
+ "population_year": "2021",
+ "density_km2": 44.01,
+ "subdivisions": [
+  [
+   "Municipalities and Towns",
+   [
+    "Grad Benkovac",
+    "Grad Biograd na Moru",
+    "Grad Nin",
+    "Grad Obrovac",
+    "Grad Pag",
+    "Grad Zadar",
+    "Općina Bibinje",
+    "Općina Galovac",
+    "Općina Gračac",
+    "Općina Jasenice",
+    "Općina Kali",
+    "Općina Kolan",
+    "Općina Kukljica",
+    "Općina Novigrad",
+    "Općina Pakoštane",
+    "Općina Pašman",
+    "Općina Polača",
+    "Općina Poličnik",
+    "Općina Posedarje",
+    "Općina Povljana",
+    "Općina Preko",
+    "Općina Privlaka",
+    "Općina Ražanac",
+    "Općina Sali",
+    "Općina Starigrad",
+    "Općina Sukošan",
+    "Općina Sveti Filip i Jakov",
+    "Općina Tkon",
+    "Općina Vir",
+    "Općina Vrsi",
+    "Općina Zemunik Donji",
+    "Općina Škabrnja"
+   ]
+  ]
+ ],
+ "mean_m": 353.5,
+ "high": {
+  "m": 1694.5,
+  "at": [
+   15.51398,
+   44.35484
+  ],
+  "name": "Liburnija"
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 3965.6,
+  "trails": 1557.5,
+  "tracks": 4657.9,
+  "streams": 633.8,
+  "rail": 100.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1172,
+ "summits": [
+  {
+   "name": "Liburnija",
+   "m": 1694.5,
+   "at": [
+    15.51398,
+    44.35484
+   ]
+  },
+  {
+   "name": null,
+   "m": 1652.5,
+   "at": [
+    15.486,
+    44.36454
+   ]
+  },
+  {
+   "name": "Debelo brdo",
+   "m": 1585.5,
+   "at": [
+    15.44892,
+    44.37239
+   ]
+  },
+  {
+   "name": "Kremen",
+   "m": 1583.5,
+   "at": [
+    15.88632,
+    44.46411
+   ]
+  },
+  {
+   "name": "Bijeli vrh",
+   "m": 1443.5,
+   "at": [
+    16.13917,
+    44.24009
+   ]
+  },
+  {
+   "name": "Kučina kosa",
+   "m": 1442.0,
+   "at": [
+    16.13591,
+    44.25251
+   ]
+  },
+  {
+   "name": null,
+   "m": 1419.0,
+   "at": [
+    15.3794,
+    44.39178
+   ]
+  },
+  {
+   "name": "Poštak",
+   "m": 1419.0,
+   "at": [
+    16.11222,
+    44.25534
+   ]
+  },
+  {
+   "name": "Gutešin Vrh",
+   "m": 1411.0,
+   "at": [
+    16.01523,
+    44.40821
+   ]
+  },
+  {
+   "name": null,
+   "m": 1394.5,
+   "at": [
+    15.40566,
+    44.38208
+   ]
+  }
+ ],
+ "extent_km": [
+  77.1,
+  130.7
+ ],
+ "bounds": [
+  14.5823,
+  43.8457,
+  16.2192,
+  44.5386
+ ],
+ "neighbors": [
+  [
+   "hr-09",
+   "Lika-Senj",
+   "hr"
+  ],
+  [
+   "hr-15",
+   "Šibenik-Knin",
+   "hr"
+  ],
+  [
+   "ba-federationbosniaherzegovina",
+   "Federation of Bosnia and Herzegovina",
+   "ba"
+  ]
+ ],
+ "sample": {
+  "name": "Liburnija",
+  "at": [
+   15.51398,
+   44.35484
+  ]
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "code": "hr-03",
+ "name": "Sisak-Moslavina",
+ "wikidata": "Q57060",
+ "capital": [
+  "Sisak"
+ ],
+ "area_km2": 4476.7,
+ "population": 185387,
+ "population_year": "2001",
+ "density_km2": 41.41,
+ "subdivisions": [
+  [
+   "Municipalities and Towns",
+   [
+    "Grad Glina",
+    "Grad Hrvatska Kostajnica",
+    "Grad Kutina",
+    "Grad Novska",
+    "Grad Petrinja",
+    "Grad Popovača",
+    "Grad Sisak",
+    "Općina Donji Kukuzari",
+    "Općina Dvor",
+    "Općina Gvozd",
+    "Općina Hvratska Dubica",
+    "Općina Jasenovac",
+    "Općina Lekenik",
+    "Općina Lipovljani",
+    "Općina Majur",
+    "Općina Martinska Ves",
+    "Općina Sunja",
+    "Općina Topusko",
+    "Općina Velika Ludina"
+   ]
+  ]
+ ],
+ "mean_m": 173.2,
+ "high": {
+  "m": 621.5,
+  "at": [
+   16.29848,
+   45.20472
+  ],
+  "name": "Piramida"
+ },
+ "low": {
+  "m": 88.0
+ },
+ "km": {
+  "roads": 3933.1,
+  "trails": 295.9,
+  "tracks": 3570.3,
+  "streams": 1665.8,
+  "rail": 201.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 671,
+ "summits": [
+  {
+   "name": "Piramida",
+   "m": 621.5,
+   "at": [
+    16.29848,
+    45.20472
+   ]
+  },
+  {
+   "name": "Kapija brdo",
+   "m": 618.0,
+   "at": [
+    16.23136,
+    45.19237
+   ]
+  },
+  {
+   "name": null,
+   "m": 614.5,
+   "at": [
+    16.31701,
+    45.21258
+   ]
+  },
+  {
+   "name": null,
+   "m": 607.5,
+   "at": [
+    16.32869,
+    45.21899
+   ]
+  },
+  {
+   "name": null,
+   "m": 601.5,
+   "at": [
+    16.17127,
+    45.06824
+   ]
+  },
+  {
+   "name": null,
+   "m": 588.5,
+   "at": [
+    16.1457,
+    45.08473
+   ]
+  },
+  {
+   "name": "Dikavac",
+   "m": 586.0,
+   "at": [
+    16.20509,
+    45.18765
+   ]
+  },
+  {
+   "name": "Duga kosa",
+   "m": 583.0,
+   "at": [
+    16.28783,
+    45.21476
+   ]
+  },
+  {
+   "name": "Razbojne",
+   "m": 563.0,
+   "at": [
+    16.18157,
+    45.18064
+   ]
+  },
+  {
+   "name": "Goletna rudina",
+   "m": 552.5,
+   "at": [
+    16.20646,
+    45.1522
+   ]
+  }
+ ],
+ "extent_km": [
+  75.0,
+  111.5
+ ],
+ "bounds": [
+  15.7676,
+  44.9957,
+  17.1929,
+  45.6704
+ ],
+ "neighbors": [
+  [
+   "hr-07",
+   "Bjelovar-Bilogora",
+   "hr"
+  ],
+  [
+   "hr-12",
+   "Brod-Posavina",
+   "hr"
+  ],
+  [
+   "hr-04",
+   "Karlovac",
+   "hr"
+  ],
+  [
+   "hr-11",
+   "Požega-Slavonia",
+   "hr"
+  ],
+  [
+   "hr-01",
+   "Zagreb County",
+   "hr"
+  ],
+  [
+   "ba-federationbosniaherzegovina",
+   "Federation of Bosnia and Herzegovina",
+   "ba"
+  ],
+  [
+   "ba-republikasrpska",
+   "Republika Srpska",
+   "ba"
+  ]
+ ],
+ "sample": {
+  "name": "Piramida",
+  "at": [
+   16.29848,
+   45.20472
+  ]
+ }
+}

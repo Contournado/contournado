@@ -1,0 +1,192 @@
+{
+ "code": "hr-18",
+ "name": "Istria",
+ "wikidata": "Q58268",
+ "capital": [
+  "Pazin"
+ ],
+ "area_km2": 2808.3,
+ "population": 195237,
+ "population_year": "2021",
+ "density_km2": 69.52,
+ "subdivisions": [
+  [
+   "Municipalities and Towns",
+   [
+    "Grad Buje",
+    "Grad Buzet",
+    "Grad Labin",
+    "Grad Novigrad",
+    "Grad Pazin",
+    "Grad Poreč",
+    "Grad Pula",
+    "Grad Rovinj",
+    "Grad Umag",
+    "Grad Vodnjan",
+    "Općina Bale",
+    "Općina Barban",
+    "Općina Brtonigla",
+    "Općina Cerovlje",
+    "Općina Fažana",
+    "Općina Funtana",
+    "Općina Gračišće",
+    "Općina Grožnjan",
+    "Općina Kanfanar",
+    "Općina Karojba",
+    "Općina Kaštelir - Labinci",
+    "Općina Kršan",
+    "Općina Lanišće",
+    "Općina Ližnjan",
+    "Općina Lupoglav",
+    "Općina Marčana",
+    "Općina Medulin",
+    "Općina Motovun",
+    "Općina Oprtalj",
+    "Općina Pićan",
+    "Općina Raša",
+    "Općina Sveta Nedelja",
+    "Općina Sveti Lovreč",
+    "Općina Sveti Petar u Šumi",
+    "Općina Svetvinčenat",
+    "Općina Tar-Vabriga",
+    "Općina Tinjan",
+    "Općina Višnjan",
+    "Općina Vižinada",
+    "Općina Vrsar",
+    "Općina Žminj"
+   ]
+  ]
+ ],
+ "mean_m": 234.0,
+ "high": {
+  "m": 1266.5,
+  "at": [
+   14.1903,
+   45.36185
+  ],
+  "name": "Veliki Planik"
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 4398.2,
+  "trails": 2574.1,
+  "tracks": 7312.2,
+  "streams": 774.1,
+  "rail": 97.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 873,
+ "summits": [
+  {
+   "name": "Veliki Planik",
+   "m": 1266.5,
+   "at": [
+    14.1903,
+    45.36185
+   ]
+  },
+  {
+   "name": null,
+   "m": 1225.5,
+   "at": [
+    14.20627,
+    45.4008
+   ]
+  },
+  {
+   "name": "Oštri vrh",
+   "m": 1170.0,
+   "at": [
+    14.18223,
+    45.41068
+   ]
+  },
+  {
+   "name": "Županj vrh",
+   "m": 1137.5,
+   "at": [
+    14.16696,
+    45.38826
+   ]
+  },
+  {
+   "name": null,
+   "m": 1123.5,
+   "at": [
+    14.21519,
+    45.32747
+   ]
+  },
+  {
+   "name": "Orljak",
+   "m": 1100.5,
+   "at": [
+    14.12662,
+    45.41959
+   ]
+  },
+  {
+   "name": "Razsušica (Glavičorka)",
+   "m": 1079.5,
+   "at": [
+    14.05915,
+    45.49377
+   ]
+  },
+  {
+   "name": "Mocvil",
+   "m": 1058.5,
+   "at": [
+    14.11185,
+    45.4414
+   ]
+  },
+  {
+   "name": "Vršić",
+   "m": 1030.5,
+   "at": [
+    14.09778,
+    45.45091
+   ]
+  },
+  {
+   "name": "Ribnik (Žabnik)",
+   "m": 1023.0,
+   "at": [
+    14.0916,
+    45.48185
+   ]
+  }
+ ],
+ "extent_km": [
+  83.8,
+  58.0
+ ],
+ "bounds": [
+  13.4897,
+  44.7661,
+  14.2286,
+  45.52
+ ],
+ "neighbors": [
+  [
+   "hr-08",
+   "Primorje-Gorski Kotar",
+   "hr"
+  ],
+  [
+   "si-zahodnaslovenija",
+   "Zahodna Slovenija",
+   "si"
+  ]
+ ],
+ "sample": {
+  "name": "Pazin",
+  "at": [
+   13.93861,
+   45.23917
+  ]
+ }
+}

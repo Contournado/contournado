@@ -1,0 +1,175 @@
+{
+ "code": "cz-71",
+ "name": "Olomoucký kraj",
+ "wikidata": "Q193307",
+ "capital": [
+  "Olomouc"
+ ],
+ "area_km2": 5271.8,
+ "population": 631500,
+ "population_year": "2025",
+ "density_km2": 119.79,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Jeseník",
+    "Olomouc",
+    "Prostějov",
+    "Přerov",
+    "Šumperk"
+   ]
+  ]
+ ],
+ "mean_m": 431.7,
+ "high": {
+  "m": 1487.0,
+  "at": [
+   17.23025,
+   50.08352
+  ]
+ },
+ "low": {
+  "m": 191.5
+ },
+ "km": {
+  "roads": 6951.6,
+  "trails": 3640.2,
+  "tracks": 12914.6,
+  "streams": 7205.5,
+  "rail": 766.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 636,
+ "summits": [
+  {
+   "name": null,
+   "m": 1487.0,
+   "at": [
+    17.23025,
+    50.08352
+   ]
+  },
+  {
+   "name": null,
+   "m": 1464.5,
+   "at": [
+    17.23008,
+    50.05884
+   ]
+  },
+  {
+   "name": "Keprník",
+   "m": 1422.0,
+   "at": [
+    17.11644,
+    50.17101
+   ]
+  },
+  {
+   "name": "Velký Máj",
+   "m": 1385.0,
+   "at": [
+    17.21189,
+    50.04616
+   ]
+  },
+  {
+   "name": "Vozka",
+   "m": 1373.0,
+   "at": [
+    17.10837,
+    50.15308
+   ]
+  },
+  {
+   "name": null,
+   "m": 1369.0,
+   "at": [
+    17.22064,
+    50.10114
+   ]
+  },
+  {
+   "name": "Břidličná hora",
+   "m": 1358.0,
+   "at": [
+    17.18682,
+    50.03315
+   ]
+  },
+  {
+   "name": "Dlouhé stráně",
+   "m": 1353.5,
+   "at": [
+    17.15661,
+    50.07141
+   ]
+  },
+  {
+   "name": "Šerák",
+   "m": 1351.0,
+   "at": [
+    17.10649,
+    50.18662
+   ]
+  },
+  {
+   "name": "Červená hora",
+   "m": 1332.0,
+   "at": [
+    17.13601,
+    50.1445
+   ]
+  }
+ ],
+ "extent_km": [
+  131.3,
+  86.6
+ ],
+ "bounds": [
+  16.712,
+  49.2688,
+  17.9181,
+  50.4495
+ ],
+ "neighbors": [
+  [
+   "cz-64",
+   "Jihomoravský kraj",
+   "cz"
+  ],
+  [
+   "cz-80",
+   "Moravskoslezský kraj",
+   "cz"
+  ],
+  [
+   "cz-53",
+   "Pardubický kraj",
+   "cz"
+  ],
+  [
+   "cz-72",
+   "Zlínský kraj",
+   "cz"
+  ],
+  [
+   "pl-ds",
+   "Lower Silesian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-op",
+   "Opole Voivodeship",
+   "pl"
+  ]
+ ],
+ "sample": {
+  "name": "Keprník",
+  "at": [
+   17.11644,
+   50.17101
+  ]
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "code": "hr-19",
+ "name": "Dubrovnik-Neretva",
+ "wikidata": "Q58289",
+ "capital": [
+  "Dubrovnik"
+ ],
+ "area_km2": 1765.1,
+ "population": 115862,
+ "population_year": "2021",
+ "density_km2": 65.64,
+ "subdivisions": [
+  [
+   "Municipalities and Towns",
+   [
+    "Grad Dubrovnik",
+    "Grad Korčula",
+    "Grad Metković",
+    "Grad Opuzen",
+    "Grad Ploče",
+    "Općina Blato",
+    "Općina Dubrovačko primorje",
+    "Općina Janjina",
+    "Općina Konavle",
+    "Općina Kula Norinska",
+    "Općina Lastovo",
+    "Općina Lumbarda",
+    "Općina Mljet",
+    "Općina Orebić",
+    "Općina Pojezerje",
+    "Općina Slivno",
+    "Općina Smokvica",
+    "Općina Ston",
+    "Općina Trpanj",
+    "Općina Vela Luka",
+    "Općina Zažablje",
+    "Općina Župa dubrovačka"
+   ]
+  ]
+ ],
+ "mean_m": 215.2,
+ "high": {
+  "m": 1228.5,
+  "at": [
+   18.35172,
+   42.574
+  ],
+  "name": "Ilijin vrh"
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 2131.4,
+  "trails": 783.3,
+  "tracks": 2123.1,
+  "streams": 457.6,
+  "rail": 22.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 784,
+ "summits": [
+  {
+   "name": "Ilijin vrh",
+   "m": 1228.5,
+   "at": [
+    18.35172,
+    42.574
+   ]
+  },
+  {
+   "name": null,
+   "m": 1156.0,
+   "at": [
+    18.4154,
+    42.57665
+   ]
+  },
+  {
+   "name": "Goliš",
+   "m": 989.5,
+   "at": [
+    18.38811,
+    42.58461
+   ]
+  },
+  {
+   "name": null,
+   "m": 987.0,
+   "at": [
+    18.43703,
+    42.52759
+   ]
+  },
+  {
+   "name": "Neprobić",
+   "m": 960.0,
+   "at": [
+    17.91312,
+    42.80743
+   ]
+  },
+  {
+   "name": null,
+   "m": 960.0,
+   "at": [
+    18.43738,
+    42.53859
+   ]
+  },
+  {
+   "name": "Sveti Ilija",
+   "m": 950.5,
+   "at": [
+    17.16022,
+    42.99529
+   ]
+  },
+  {
+   "name": "Kišnik",
+   "m": 944.5,
+   "at": [
+    18.37283,
+    42.55365
+   ]
+  },
+  {
+   "name": null,
+   "m": 943.0,
+   "at": [
+    17.9399,
+    42.801
+   ]
+  },
+  {
+   "name": "Kosmač",
+   "m": 940.5,
+   "at": [
+    18.43806,
+    42.55567
+   ]
+  }
+ ],
+ "extent_km": [
+  87.3,
+  167.2
+ ],
+ "bounds": [
+  16.4872,
+  42.3922,
+  18.5339,
+  43.1775
+ ],
+ "neighbors": [
+  [
+   "hr-17",
+   "Split-Dalmatia",
+   "hr"
+  ],
+  [
+   "ba-federationbosniaherzegovina",
+   "Federation of Bosnia and Herzegovina",
+   "ba"
+  ],
+  [
+   "me-all",
+   "Montenegro",
+   "me"
+  ],
+  [
+   "ba-republikasrpska",
+   "Republika Srpska",
+   "ba"
+  ]
+ ],
+ "sample": {
+  "name": "Ilijin vrh",
+  "at": [
+   18.35172,
+   42.574
+  ]
+ }
+}

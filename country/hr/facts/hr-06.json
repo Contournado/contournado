@@ -1,0 +1,196 @@
+{
+ "code": "hr-06",
+ "name": "Koprivnica-Križevci",
+ "wikidata": "Q58026",
+ "capital": [
+  "Koprivnica"
+ ],
+ "area_km2": 1747.8,
+ "population": 115584,
+ "population_year": "2011",
+ "density_km2": 66.13,
+ "subdivisions": [
+  [
+   "Municipalities and Towns",
+   [
+    "Grad Koprivnica",
+    "Grad Križevci",
+    "Grad Đurđevac",
+    "Općina Drnje",
+    "Općina Ferdinandovac",
+    "Općina Gola",
+    "Općina Gornja Rijeka",
+    "Općina Hlebine",
+    "Općina Kalinovac",
+    "Općina Kalnik",
+    "Općina Kloštar Podravski",
+    "Općina Koprivnički Bregi",
+    "Općina Koprivnički Ivanec",
+    "Općina Legrad",
+    "Općina Molve",
+    "Općina Novigrad Podravski",
+    "Općina Novo Virje",
+    "Općina Peteranec",
+    "Općina Podravske Sesvete",
+    "Općina Rasinja",
+    "Općina Sokolovac",
+    "Općina Sveti Ivan Žabno",
+    "Općina Sveti Petar Orehovec",
+    "Općina Virje",
+    "Općina Đelekovec"
+   ]
+  ]
+ ],
+ "mean_m": 165.6,
+ "high": {
+  "m": 623.5,
+  "at": [
+   16.45486,
+   46.13137
+  ],
+  "name": "Vranilac"
+ },
+ "low": {
+  "m": 101.5
+ },
+ "km": {
+  "roads": 2294.7,
+  "trails": 351.7,
+  "tracks": 2226.4,
+  "streams": 892.4,
+  "rail": 145.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 59,
+ "summits": [
+  {
+   "name": "Vranilac",
+   "m": 623.5,
+   "at": [
+    16.45486,
+    46.13137
+   ]
+  },
+  {
+   "name": "Vuklec",
+   "m": 566.0,
+   "at": [
+    16.47048,
+    46.13387
+   ]
+  },
+  {
+   "name": null,
+   "m": 551.5,
+   "at": [
+    16.39478,
+    46.13185
+   ]
+  },
+  {
+   "name": "Korenić",
+   "m": 540.0,
+   "at": [
+    16.42602,
+    46.13744
+   ]
+  },
+  {
+   "name": "Jasenov vrh",
+   "m": 507.5,
+   "at": [
+    16.50018,
+    46.15444
+   ]
+  },
+  {
+   "name": null,
+   "m": 503.5,
+   "at": [
+    16.50207,
+    46.16859
+   ]
+  },
+  {
+   "name": "Škrinja",
+   "m": 499.0,
+   "at": [
+    16.48198,
+    46.14814
+   ]
+  },
+  {
+   "name": null,
+   "m": 416.0,
+   "at": [
+    16.48404,
+    46.16253
+   ]
+  },
+  {
+   "name": "Leskovica",
+   "m": 411.5,
+   "at": [
+    16.55511,
+    46.17132
+   ]
+  },
+  {
+   "name": "Gradec",
+   "m": 379.5,
+   "at": [
+    16.56129,
+    46.13851
+   ]
+  }
+ ],
+ "extent_km": [
+  52.4,
+  74.4
+ ],
+ "bounds": [
+  16.3417,
+  45.8842,
+  17.3062,
+  46.3552
+ ],
+ "neighbors": [
+  [
+   "hr-07",
+   "Bjelovar-Bilogora",
+   "hr"
+  ],
+  [
+   "hr-20",
+   "Međimurje",
+   "hr"
+  ],
+  [
+   "hr-05",
+   "Varaždin",
+   "hr"
+  ],
+  [
+   "hr-10",
+   "Virovitica-Podravina",
+   "hr"
+  ],
+  [
+   "hr-01",
+   "Zagreb County",
+   "hr"
+  ],
+  [
+   "hu-so",
+   "Somogy",
+   "hu"
+  ]
+ ],
+ "sample": {
+  "name": "Koprivnica",
+  "at": [
+   16.81667,
+   46.15
+  ]
+ }
+}

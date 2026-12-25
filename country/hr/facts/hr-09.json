@@ -1,0 +1,173 @@
+{
+ "code": "hr-09",
+ "name": "Lika-Senj",
+ "wikidata": "Q58081",
+ "capital": [
+  "Gospić"
+ ],
+ "area_km2": 5351.8,
+ "population": 42748,
+ "population_year": "2021",
+ "density_km2": 7.99,
+ "subdivisions": [
+  [
+   "Municipalities and Towns",
+   [
+    "Grad Gospić",
+    "Grad Novalja",
+    "Grad Otočac",
+    "Grad Senj",
+    "Općina Brinje",
+    "Općina Donji Lapac",
+    "Općina Karlobag",
+    "Općina Lovinac",
+    "Općina Perušić",
+    "Općina Plitvička Jezera",
+    "Općina Udbina",
+    "Općina Vrhovine"
+   ]
+  ]
+ ],
+ "mean_m": 767.2,
+ "high": {
+  "m": 1753.5,
+  "at": [
+   15.50471,
+   44.36736
+  ],
+  "name": "Vaganski vrh"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3632.1,
+  "trails": 1317.6,
+  "tracks": 4582.4,
+  "streams": 853.6,
+  "rail": 107.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2186,
+ "summits": [
+  {
+   "name": "Vaganski vrh",
+   "m": 1753.5,
+   "at": [
+    15.50471,
+    44.36736
+   ]
+  },
+  {
+   "name": "Sveto brdo",
+   "m": 1743.0,
+   "at": [
+    15.5696,
+    44.32857
+   ]
+  },
+  {
+   "name": "Babin Vrh",
+   "m": 1735.0,
+   "at": [
+    15.56376,
+    44.3395
+   ]
+  },
+  {
+   "name": "Babin vrh",
+   "m": 1733.0,
+   "at": [
+    15.48875,
+    44.37607
+   ]
+  },
+  {
+   "name": "Malovan",
+   "m": 1699.0,
+   "at": [
+    15.52789,
+    44.35607
+   ]
+  },
+  {
+   "name": "Mali Rajinac",
+   "m": 1690.0,
+   "at": [
+    15.01307,
+    44.79444
+   ]
+  },
+  {
+   "name": "Krajačev kuk",
+   "m": 1670.5,
+   "at": [
+    14.99539,
+    44.75093
+   ]
+  },
+  {
+   "name": "Veliki Pivčevac",
+   "m": 1668.0,
+   "at": [
+    14.99248,
+    44.80503
+   ]
+  },
+  {
+   "name": "Veliki Zavižan",
+   "m": 1667.0,
+   "at": [
+    14.97342,
+    44.80235
+   ]
+  },
+  {
+   "name": "Vratarski kuk",
+   "m": 1667.0,
+   "at": [
+    15.00054,
+    44.76581
+   ]
+  }
+ ],
+ "extent_km": [
+  94.9,
+  111.5
+ ],
+ "bounds": [
+  14.7322,
+  44.2705,
+  16.1411,
+  45.1236
+ ],
+ "neighbors": [
+  [
+   "hr-04",
+   "Karlovac",
+   "hr"
+  ],
+  [
+   "hr-08",
+   "Primorje-Gorski Kotar",
+   "hr"
+  ],
+  [
+   "hr-13",
+   "Zadar County",
+   "hr"
+  ],
+  [
+   "ba-federationbosniaherzegovina",
+   "Federation of Bosnia and Herzegovina",
+   "ba"
+  ]
+ ],
+ "sample": {
+  "name": "Mali Rajinac",
+  "at": [
+   15.01307,
+   44.79444
+  ]
+ }
+}

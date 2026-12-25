@@ -1,0 +1,171 @@
+{
+ "code": "cz-51",
+ "name": "Liberecký kraj",
+ "wikidata": "Q193266",
+ "capital": [
+  "Liberec"
+ ],
+ "area_km2": 3163.4,
+ "population": 449494,
+ "population_year": "2025",
+ "density_km2": 142.09,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Jablonec nad Nisou",
+    "Liberec",
+    "Semily",
+    "Česká Lípa"
+   ]
+  ]
+ ],
+ "mean_m": 450.3,
+ "high": {
+  "m": 1435.0,
+  "at": [
+   15.52943,
+   50.75258
+  ],
+  "name": "Kotel",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 213.5
+ },
+ "km": {
+  "roads": 5383.4,
+  "trails": 3402.4,
+  "tracks": 8584.7,
+  "streams": 4627.4,
+  "rail": 458.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1352,
+ "summits": [
+  {
+   "name": "Kotel",
+   "m": 1435.0,
+   "at": [
+    15.52943,
+    50.75258
+   ]
+  },
+  {
+   "name": null,
+   "m": 1407.5,
+   "at": [
+    15.53493,
+    50.77929
+   ]
+  },
+  {
+   "name": null,
+   "m": 1296.5,
+   "at": [
+    15.49047,
+    50.78895
+   ]
+  },
+  {
+   "name": "Plešivec",
+   "m": 1208.5,
+   "at": [
+    15.47948,
+    50.76094
+   ]
+  },
+  {
+   "name": "Vlčí hřeben",
+   "m": 1137.0,
+   "at": [
+    15.50969,
+    50.7327
+   ]
+  },
+  {
+   "name": "Smrk",
+   "m": 1124.0,
+   "at": [
+    15.27263,
+    50.88922
+   ]
+  },
+  {
+   "name": "Jizera",
+   "m": 1117.0,
+   "at": [
+    15.25958,
+    50.83396
+   ]
+  },
+  {
+   "name": "Černá hora",
+   "m": 1084.5,
+   "at": [
+    15.20997,
+    50.82713
+   ]
+  },
+  {
+   "name": "Smědavská hora",
+   "m": 1080.0,
+   "at": [
+    15.2443,
+    50.85044
+   ]
+  },
+  {
+   "name": null,
+   "m": 1073.5,
+   "at": [
+    15.56788,
+    50.72716
+   ]
+  }
+ ],
+ "extent_km": [
+  61.3,
+  90.9
+ ],
+ "bounds": [
+  14.3426,
+  50.4719,
+  15.6326,
+  51.0232
+ ],
+ "neighbors": [
+  [
+   "cz-52",
+   "Královéhradecký kraj",
+   "cz"
+  ],
+  [
+   "cz-20",
+   "Středočeský kraj",
+   "cz"
+  ],
+  [
+   "cz-42",
+   "Ústecký kraj",
+   "cz"
+  ],
+  [
+   "pl-ds",
+   "Lower Silesian Voivodeship",
+   "pl"
+  ],
+  [
+   "de-sn",
+   "Sachsen",
+   "de"
+  ]
+ ],
+ "sample": {
+  "name": "Černá hora",
+  "at": [
+   15.20997,
+   50.82713
+  ]
+ }
+}

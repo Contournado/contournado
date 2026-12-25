@@ -1,0 +1,186 @@
+{
+ "code": "hr-20",
+ "name": "Međimurje",
+ "wikidata": "Q58330",
+ "capital": [
+  "Čakovec"
+ ],
+ "area_km2": 708.4,
+ "population": 105250,
+ "population_year": "2021",
+ "density_km2": 148.56,
+ "subdivisions": [
+  [
+   "Municipalities and Towns",
+   [
+    "Grad Mursko Središće",
+    "Grad Prelog",
+    "Grad Čakovec",
+    "Općina Belica",
+    "Općina Dekanovec",
+    "Općina Domašinec",
+    "Općina Donja Dubrava",
+    "Općina Donji Kraljevec",
+    "Općina Donji Vidovec",
+    "Općina Goričan",
+    "Općina Gornji Mihaljevec",
+    "Općina Kotoriba",
+    "Općina Mala Subotica",
+    "Općina Nedelišće",
+    "Općina Orehovica",
+    "Općina Podturen",
+    "Općina Pribislavec",
+    "Općina Selnica",
+    "Općina Strahoninec",
+    "Općina Sveta Marija",
+    "Općina Sveti Juraj na Bregu",
+    "Općina Sveti Martin na Muri",
+    "Općina Vratišinec",
+    "Općina Šenkovec",
+    "Općina Štrigova"
+   ]
+  ]
+ ],
+ "mean_m": 172.4,
+ "high": {
+  "m": 344.0,
+  "at": [
+   16.35787,
+   46.45612
+  ],
+  "name": "Cimermanov breg"
+ },
+ "low": {
+  "m": 128.0
+ },
+ "km": {
+  "roads": 1294.6,
+  "trails": 224.8,
+  "tracks": 1340.7,
+  "streams": 456.0,
+  "rail": 69.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": "Cimermanov breg",
+   "m": 344.0,
+   "at": [
+    16.35787,
+    46.45612
+   ]
+  },
+  {
+   "name": "Slamek",
+   "m": 327.5,
+   "at": [
+    16.29333,
+    46.47504
+   ]
+  },
+  {
+   "name": "Mađerkin Breg",
+   "m": 319.5,
+   "at": [
+    16.26414,
+    46.49124
+   ]
+  },
+  {
+   "name": "Orehovščak",
+   "m": 318.5,
+   "at": [
+    16.30689,
+    46.48107
+   ]
+  },
+  {
+   "name": null,
+   "m": 317.0,
+   "at": [
+    16.27736,
+    46.47681
+   ]
+  },
+  {
+   "name": null,
+   "m": 303.0,
+   "at": [
+    16.35255,
+    46.49337
+   ]
+  },
+  {
+   "name": null,
+   "m": 302.0,
+   "at": [
+    16.26861,
+    46.46038
+   ]
+  },
+  {
+   "name": null,
+   "m": 301.0,
+   "at": [
+    16.32749,
+    46.4482
+   ]
+  },
+  {
+   "name": "Venec",
+   "m": 295.5,
+   "at": [
+    16.33109,
+    46.50542
+   ]
+  },
+  {
+   "name": "Štrigovščak",
+   "m": 295.0,
+   "at": [
+    16.28526,
+    46.49585
+   ]
+  }
+ ],
+ "extent_km": [
+  29.4,
+  47.0
+ ],
+ "bounds": [
+  16.2408,
+  46.2907,
+  16.8532,
+  46.555
+ ],
+ "neighbors": [
+  [
+   "hr-06",
+   "Koprivnica-Križevci",
+   "hr"
+  ],
+  [
+   "hr-05",
+   "Varaždin",
+   "hr"
+  ],
+  [
+   "si-vzhodna",
+   "Vzhodna",
+   "si"
+  ],
+  [
+   "hu-za",
+   "Zala",
+   "hu"
+  ]
+ ],
+ "sample": {
+  "name": "Cimermanov breg",
+  "at": [
+   16.35787,
+   46.45612
+  ]
+ }
+}

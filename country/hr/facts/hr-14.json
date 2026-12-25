@@ -1,0 +1,217 @@
+{
+ "code": "hr-14",
+ "name": "Osijek-Baranja",
+ "wikidata": "Q58159",
+ "capital": [
+  "Osijek"
+ ],
+ "area_km2": 4035.5,
+ "population": 305032,
+ "population_year": "2011",
+ "density_km2": 75.59,
+ "subdivisions": [
+  [
+   "Municipalities and Towns",
+   [
+    "Grad Beli Manastir",
+    "Grad Belišće",
+    "Grad Donji Miholjac",
+    "Grad Našice",
+    "Grad Osijek",
+    "Grad Valpovo",
+    "Grad Đakovo",
+    "Općina Antunovac",
+    "Općina Bilje",
+    "Općina Bizovac",
+    "Općina Darda",
+    "Općina Donja Motičina",
+    "Općina Draž",
+    "Općina Drenje",
+    "Općina Erdut",
+    "Općina Ernestinovo",
+    "Općina Feričanci",
+    "Općina Gorjani",
+    "Općina Jagodnjak",
+    "Općina Kneževi Vinogradi",
+    "Općina Koška",
+    "Općina Levanjska Varoš",
+    "Općina Magdenovac",
+    "Općina Marijanci",
+    "Općina Petlovac",
+    "Općina Petrijevci",
+    "Općina Podgorač",
+    "Općina Podravska Moslavina",
+    "Općina Popovac",
+    "Općina Punitovci",
+    "Općina Satnica Đakovačka",
+    "Općina Semeljci",
+    "Općina Strizivojna",
+    "Općina Trnava",
+    "Općina Viljevo",
+    "Općina Viškovci",
+    "Općina Vladislavci",
+    "Općina Vuka",
+    "Općina Čeminac",
+    "Općina Čepin",
+    "Općina Đurđenovac",
+    "Općina Šodolovci"
+   ]
+  ]
+ ],
+ "mean_m": 109.8,
+ "high": {
+  "m": 633.0,
+  "at": [
+   17.88566,
+   45.47475
+  ]
+ },
+ "low": {
+  "m": 77.0
+ },
+ "km": {
+  "roads": 3272.0,
+  "trails": 735.1,
+  "tracks": 4639.9,
+  "streams": 1393.0,
+  "rail": 235.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 48,
+ "summits": [
+  {
+   "name": null,
+   "m": 633.0,
+   "at": [
+    17.88566,
+    45.47475
+   ]
+  },
+  {
+   "name": null,
+   "m": 615.5,
+   "at": [
+    17.89836,
+    45.45357
+   ]
+  },
+  {
+   "name": null,
+   "m": 479.5,
+   "at": [
+    17.92857,
+    45.47247
+   ]
+  },
+  {
+   "name": null,
+   "m": 455.0,
+   "at": [
+    17.97217,
+    45.4326
+   ]
+  },
+  {
+   "name": null,
+   "m": 422.5,
+   "at": [
+    17.9835,
+    45.4214
+   ]
+  },
+  {
+   "name": null,
+   "m": 422.5,
+   "at": [
+    18.09371,
+    45.26177
+   ]
+  },
+  {
+   "name": null,
+   "m": 416.5,
+   "at": [
+    18.08066,
+    45.26649
+   ]
+  },
+  {
+   "name": null,
+   "m": 394.0,
+   "at": [
+    18.11482,
+    45.25996
+   ]
+  },
+  {
+   "name": null,
+   "m": 367.0,
+   "at": [
+    18.1356,
+    45.25645
+   ]
+  },
+  {
+   "name": null,
+   "m": 294.0,
+   "at": [
+    18.04856,
+    45.43357
+   ]
+  }
+ ],
+ "extent_km": [
+  78.7,
+  94.9
+ ],
+ "bounds": [
+  17.8841,
+  45.2099,
+  19.1024,
+  45.918
+ ],
+ "neighbors": [
+  [
+   "hr-12",
+   "Brod-Posavina",
+   "hr"
+  ],
+  [
+   "hr-11",
+   "Požega-Slavonia",
+   "hr"
+  ],
+  [
+   "hr-10",
+   "Virovitica-Podravina",
+   "hr"
+  ],
+  [
+   "hr-16",
+   "Vukovar-Syrmia",
+   "hr"
+  ],
+  [
+   "hu-ba",
+   "Baranya",
+   "hu"
+  ],
+  [
+   "rs-06",
+   "South Backa District",
+   "rs"
+  ],
+  [
+   "rs-05",
+   "West Backa District",
+   "rs"
+  ]
+ ],
+ "sample": {
+  "name": "Osijek",
+  "at": [
+   18.67028,
+   45.56028
+  ]
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "code": "cz-63",
+ "name": "Kraj Vysočina",
+ "wikidata": "Q190930",
+ "capital": [
+  "Jihlava"
+ ],
+ "area_km2": 6796.3,
+ "population": 514915,
+ "population_year": "2026",
+ "density_km2": 75.76,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Havlíčkův Brod",
+    "Jihlava",
+    "Pelhřimov",
+    "Třebíč",
+    "Žďár nad Sázavou"
+   ]
+  ]
+ ],
+ "mean_m": 541.7,
+ "high": {
+  "m": 837.0,
+  "at": [
+   15.33975,
+   49.22124
+  ],
+  "name": "Javořice",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 253.5
+ },
+ "km": {
+  "roads": 8770.7,
+  "trails": 2267.5,
+  "tracks": 14506.3,
+  "streams": 8916.0,
+  "rail": 711.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 507,
+ "summits": [
+  {
+   "name": "Javořice",
+   "m": 837.0,
+   "at": [
+    15.33975,
+    49.22124
+   ]
+  },
+  {
+   "name": "Křovina",
+   "m": 830.0,
+   "at": [
+    16.05317,
+    49.65701
+   ]
+  },
+  {
+   "name": "Devět skal",
+   "m": 827.0,
+   "at": [
+    16.03223,
+    49.67068
+   ]
+  },
+  {
+   "name": "Křivý javor",
+   "m": 823.5,
+   "at": [
+    16.02141,
+    49.643
+   ]
+  },
+  {
+   "name": "Kopeček",
+   "m": 822.0,
+   "at": [
+    16.09042,
+    49.61065
+   ]
+  },
+  {
+   "name": "Buchtův kopec",
+   "m": 812.5,
+   "at": [
+    16.13317,
+    49.65968
+   ]
+  },
+  {
+   "name": "Žákova hora",
+   "m": 810.0,
+   "at": [
+    15.99189,
+    49.65712
+   ]
+  },
+  {
+   "name": "Pohledecká skála",
+   "m": 809.0,
+   "at": [
+    16.12046,
+    49.59296
+   ]
+  },
+  {
+   "name": "Šindelný vrch",
+   "m": 805.5,
+   "at": [
+    15.94777,
+    49.66679
+   ]
+  },
+  {
+   "name": "Vysoký kopec",
+   "m": 805.0,
+   "at": [
+    16.11651,
+    49.66835
+   ]
+  }
+ ],
+ "extent_km": [
+  102.7,
+  110.8
+ ],
+ "bounds": [
+  14.8882,
+  48.9376,
+  16.4183,
+  49.8612
+ ],
+ "neighbors": [
+  [
+   "cz-64",
+   "Jihomoravský kraj",
+   "cz"
+  ],
+  [
+   "cz-31",
+   "Jihočeský kraj",
+   "cz"
+  ],
+  [
+   "cz-53",
+   "Pardubický kraj",
+   "cz"
+  ],
+  [
+   "cz-20",
+   "Středočeský kraj",
+   "cz"
+  ]
+ ],
+ "sample": {
+  "name": "Křivý javor",
+  "at": [
+   16.02141,
+   49.643
+  ]
+ }
+}

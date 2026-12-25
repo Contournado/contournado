@@ -1,0 +1,176 @@
+{
+ "code": "cz-53",
+ "name": "Pardubický kraj",
+ "wikidata": "Q193317",
+ "capital": [
+  "Pardubice"
+ ],
+ "area_km2": 4520.1,
+ "population": 530469,
+ "population_year": "2025",
+ "density_km2": 117.36,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Chrudim",
+    "Pardubice",
+    "Svitavy",
+    "Ústí nad Orlicí"
+   ]
+  ]
+ ],
+ "mean_m": 421.0,
+ "high": {
+  "m": 1423.0,
+  "at": [
+   16.84745,
+   50.20739
+  ],
+  "name": "Králický Sněžník",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 201.5
+ },
+ "km": {
+  "roads": 6656.0,
+  "trails": 2753.3,
+  "tracks": 10002.0,
+  "streams": 5981.1,
+  "rail": 739.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 368,
+ "summits": [
+  {
+   "name": "Králický Sněžník",
+   "m": 1423.0,
+   "at": [
+    16.84745,
+    50.20739
+   ]
+  },
+  {
+   "name": null,
+   "m": 1325.0,
+   "at": [
+    16.81552,
+    50.19212
+   ]
+  },
+  {
+   "name": null,
+   "m": 1321.0,
+   "at": [
+    16.86307,
+    50.17398
+   ]
+  },
+  {
+   "name": "Podbělka",
+   "m": 1308.0,
+   "at": [
+    16.84831,
+    50.16507
+   ]
+  },
+  {
+   "name": null,
+   "m": 1250.0,
+   "at": [
+    16.86393,
+    50.19563
+   ]
+  },
+  {
+   "name": "Hleďsebe / Puchacz",
+   "m": 1190.0,
+   "at": [
+    16.79904,
+    50.17178
+   ]
+  },
+  {
+   "name": null,
+   "m": 1143.5,
+   "at": [
+    16.79063,
+    50.15704
+   ]
+  },
+  {
+   "name": null,
+   "m": 1003.0,
+   "at": [
+    16.81294,
+    50.05686
+   ]
+  },
+  {
+   "name": "Suchý vrch",
+   "m": 995.0,
+   "at": [
+    16.6933,
+    50.05091
+   ]
+  },
+  {
+   "name": "Buková hora",
+   "m": 958.5,
+   "at": [
+    16.7096,
+    50.00978
+   ]
+  }
+ ],
+ "extent_km": [
+  70.7,
+  107.9
+ ],
+ "bounds": [
+  15.3628,
+  49.5721,
+  16.8674,
+  50.2076
+ ],
+ "neighbors": [
+  [
+   "cz-64",
+   "Jihomoravský kraj",
+   "cz"
+  ],
+  [
+   "cz-63",
+   "Kraj Vysočina",
+   "cz"
+  ],
+  [
+   "cz-52",
+   "Královéhradecký kraj",
+   "cz"
+  ],
+  [
+   "cz-71",
+   "Olomoucký kraj",
+   "cz"
+  ],
+  [
+   "cz-20",
+   "Středočeský kraj",
+   "cz"
+  ],
+  [
+   "pl-ds",
+   "Lower Silesian Voivodeship",
+   "pl"
+  ]
+ ],
+ "sample": {
+  "name": "Suchý vrch",
+  "at": [
+   16.6933,
+   50.05091
+  ]
+ }
+}

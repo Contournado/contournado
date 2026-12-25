@@ -1,0 +1,172 @@
+{
+ "code": "cz-42",
+ "name": "Ústecký kraj",
+ "wikidata": "Q192702",
+ "capital": [
+  "Ústí nad Labem"
+ ],
+ "area_km2": 5339.6,
+ "population": 808356,
+ "population_year": "2025",
+ "density_km2": 151.39,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Chomutov",
+    "Děčín",
+    "Litoměřice",
+    "Louny",
+    "Most",
+    "Teplice",
+    "Ústí nad Labem"
+   ]
+  ]
+ ],
+ "mean_m": 377.2,
+ "high": {
+  "m": 1232.0,
+  "at": [
+   12.96979,
+   50.39664
+  ]
+ },
+ "low": {
+  "m": 35.0
+ },
+ "km": {
+  "roads": 7963.5,
+  "trails": 4158.0,
+  "tracks": 12216.9,
+  "streams": 7027.5,
+  "rail": 1388.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1861,
+ "summits": [
+  {
+   "name": null,
+   "m": 1232.0,
+   "at": [
+    12.96979,
+    50.39664
+   ]
+  },
+  {
+   "name": "Macecha",
+   "m": 1114.0,
+   "at": [
+    12.99245,
+    50.39818
+   ]
+  },
+  {
+   "name": "Loučná",
+   "m": 1019.0,
+   "at": [
+    13.01871,
+    50.40441
+   ]
+  },
+  {
+   "name": "Vysoká seč",
+   "m": 1006.5,
+   "at": [
+    13.04378,
+    50.40704
+   ]
+  },
+  {
+   "name": "Jelení hora",
+   "m": 993.0,
+   "at": [
+    13.15845,
+    50.49043
+   ]
+  },
+  {
+   "name": "Hajský kopec",
+   "m": 989.0,
+   "at": [
+    13.00378,
+    50.41918
+   ]
+  },
+  {
+   "name": "Vlčí kopec",
+   "m": 973.0,
+   "at": [
+    13.01339,
+    50.42869
+   ]
+  },
+  {
+   "name": "Velký Špičák",
+   "m": 964.0,
+   "at": [
+    13.08618,
+    50.46062
+   ]
+  },
+  {
+   "name": "Kamenný vrch",
+   "m": 963.0,
+   "at": [
+    13.03502,
+    50.44564
+   ]
+  },
+  {
+   "name": "Loučná",
+   "m": 952.0,
+   "at": [
+    13.61043,
+    50.64864
+   ]
+  }
+ ],
+ "extent_km": [
+  108.8,
+  121.1
+ ],
+ "bounds": [
+  12.9403,
+  50.0769,
+  14.6528,
+  51.0557
+ ],
+ "neighbors": [
+  [
+   "cz-41",
+   "Karlovarský kraj",
+   "cz"
+  ],
+  [
+   "cz-51",
+   "Liberecký kraj",
+   "cz"
+  ],
+  [
+   "cz-32",
+   "Plzeňský kraj",
+   "cz"
+  ],
+  [
+   "cz-20",
+   "Středočeský kraj",
+   "cz"
+  ],
+  [
+   "de-sn",
+   "Sachsen",
+   "de"
+  ]
+ ],
+ "sample": {
+  "name": "Loučná",
+  "at": [
+   13.61043,
+   50.64864
+  ]
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "code": "hr-17",
+ "name": "Split-Dalmatia",
+ "wikidata": "Q58253",
+ "capital": [
+  "Split"
+ ],
+ "area_km2": 4532.4,
+ "population": 423407,
+ "population_year": "2021",
+ "density_km2": 93.42,
+ "subdivisions": [
+  [
+   "Municipalities and Towns",
+   [
+    "Grad Hvar",
+    "Grad Imotski",
+    "Grad Kaštela",
+    "Grad Komiža",
+    "Grad Makarska",
+    "Grad Omiš",
+    "Grad Sinj",
+    "Grad Solin",
+    "Grad Split",
+    "Grad Stari Grad",
+    "Grad Supetar",
+    "Grad Trilj",
+    "Grad Trogir",
+    "Grad Vis",
+    "Grad Vrgorac",
+    "Grad Vrlika",
+    "Općina Baška Voda",
+    "Općina Bol",
+    "Općina Brela",
+    "Općina Cista Provo",
+    "Općina Dicmo",
+    "Općina Dugi Rat",
+    "Općina Dugopolje",
+    "Općina Gradac",
+    "Općina Hrvace",
+    "Općina Jelsa",
+    "Općina Klis",
+    "Općina Lećevica",
+    "Općina Lokvičići",
+    "Općina Lovreć",
+    "Općina Marina",
+    "Općina Milna",
+    "Općina Muć",
+    "Općina Nerežišća",
+    "Općina Okrug",
+    "Općina Otok",
+    "Općina Podbablje",
+    "Općina Podgora",
+    "Općina Podstrana",
+    "Općina Postira",
+    "Općina Prgomet",
+    "Općina Primorski Dolac",
+    "Općina Proložac",
+    "Općina Pučišća",
+    "Općina Runovići",
+    "Općina Seget",
+    "Općina Selca",
+    "Općina Sutivan",
+    "Općina Sućuraj",
+    "Općina Tučepi",
+    "Općina Zadvarje",
+    "Općina Zagvozd",
+    "Općina Zmijavci",
+    "Općina Šestanovac",
+    "Općina Šolta"
+   ]
+  ]
+ ],
+ "mean_m": 462.0,
+ "high": {
+  "m": 1771.0,
+  "at": [
+   16.54876,
+   43.96743
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5847.1,
+  "trails": 2895.6,
+  "tracks": 5465.4,
+  "streams": 584.8,
+  "rail": 49.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1063,
+ "summits": [
+  {
+   "name": null,
+   "m": 1771.0,
+   "at": [
+    16.54876,
+    43.96743
+   ]
+  },
+  {
+   "name": "Sveti Jure",
+   "m": 1754.0,
+   "at": [
+    17.05379,
+    43.34197
+   ]
+  },
+  {
+   "name": "Velika Duvjakuša",
+   "m": 1704.5,
+   "at": [
+    16.56919,
+    43.93789
+   ]
+  },
+  {
+   "name": "Glavice",
+   "m": 1694.0,
+   "at": [
+    16.58824,
+    43.93405
+   ]
+  },
+  {
+   "name": null,
+   "m": 1681.0,
+   "at": [
+    16.58532,
+    43.9437
+   ]
+  },
+  {
+   "name": "Torlakova glava",
+   "m": 1672.0,
+   "at": [
+    16.55768,
+    43.94432
+   ]
+  },
+  {
+   "name": "Jančarska glava",
+   "m": 1667.0,
+   "at": [
+    16.54498,
+    43.94666
+   ]
+  },
+  {
+   "name": "Sveti Ilija",
+   "m": 1622.5,
+   "at": [
+    16.99714,
+    43.3713
+   ]
+  },
+  {
+   "name": "Šćirovac",
+   "m": 1609.5,
+   "at": [
+    16.97534,
+    43.38091
+   ]
+  },
+  {
+   "name": "Ćorin Lacman",
+   "m": 1575.0,
+   "at": [
+    16.52043,
+    43.95631
+   ]
+  }
+ ],
+ "extent_km": [
+  113.5,
+  139.3
+ ],
+ "bounds": [
+  15.7252,
+  42.9534,
+  17.4491,
+  43.9741
+ ],
+ "neighbors": [
+  [
+   "hr-19",
+   "Dubrovnik-Neretva",
+   "hr"
+  ],
+  [
+   "hr-15",
+   "Šibenik-Knin",
+   "hr"
+  ],
+  [
+   "ba-federationbosniaherzegovina",
+   "Federation of Bosnia and Herzegovina",
+   "ba"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   16.54876,
+   43.96743
+  ]
+ }
+}

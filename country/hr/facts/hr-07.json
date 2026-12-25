@@ -1,0 +1,186 @@
+{
+ "code": "hr-07",
+ "name": "Bjelovar-Bilogora",
+ "wikidata": "Q58060",
+ "capital": [
+  "Bjelovar"
+ ],
+ "area_km2": 2642.0,
+ "population": 119764,
+ "population_year": "2011",
+ "density_km2": 45.33,
+ "subdivisions": [
+  [
+   "Municipalities and Towns",
+   [
+    "Grad Bjelovar",
+    "Grad Daruvar",
+    "Grad Garešnica",
+    "Grad Grubišno Polje",
+    "Grad Čazma",
+    "Općina Berek",
+    "Općina Dežanovac",
+    "Općina Hercegovac",
+    "Općina Kapela",
+    "Općina Končanica",
+    "Općina Nova Rača",
+    "Općina Severin",
+    "Općina Sirač",
+    "Općina Velika Trnovitica",
+    "Općina Veliki Grđevac",
+    "Općina Veliki Pisanica",
+    "Općina Veliko Trojstvo",
+    "Općina Đulovac",
+    "Općina Šandrovac",
+    "Općina Štefanje"
+   ]
+  ]
+ ],
+ "mean_m": 177.3,
+ "high": {
+  "m": 872.0,
+  "at": [
+   17.43196,
+   45.60256
+  ],
+  "name": "Crni vrh"
+ },
+ "low": {
+  "m": 98.5
+ },
+ "km": {
+  "roads": 2393.2,
+  "trails": 265.1,
+  "tracks": 2484.5,
+  "streams": 1723.2,
+  "rail": 71.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 169,
+ "summits": [
+  {
+   "name": "Crni vrh",
+   "m": 872.0,
+   "at": [
+    17.43196,
+    45.60256
+   ]
+  },
+  {
+   "name": "Vrani kamen",
+   "m": 848.0,
+   "at": [
+    17.39625,
+    45.60172
+   ]
+  },
+  {
+   "name": null,
+   "m": 800.0,
+   "at": [
+    17.42286,
+    45.51675
+   ]
+  },
+  {
+   "name": null,
+   "m": 778.0,
+   "at": [
+    17.40535,
+    45.51097
+   ]
+  },
+  {
+   "name": null,
+   "m": 732.5,
+   "at": [
+    17.44123,
+    45.57554
+   ]
+  },
+  {
+   "name": "Ljutoč",
+   "m": 692.5,
+   "at": [
+    17.40998,
+    45.57494
+   ]
+  },
+  {
+   "name": "Pogani vrh",
+   "m": 646.5,
+   "at": [
+    17.34321,
+    45.5932
+   ]
+  },
+  {
+   "name": null,
+   "m": 633.5,
+   "at": [
+    17.3626,
+    45.51795
+   ]
+  },
+  {
+   "name": null,
+   "m": 628.5,
+   "at": [
+    17.43676,
+    45.5438
+   ]
+  },
+  {
+   "name": "Petrov vrh",
+   "m": 621.0,
+   "at": [
+    17.3142,
+    45.58455
+   ]
+  }
+ ],
+ "extent_km": [
+  68.9,
+  78.4
+ ],
+ "bounds": [
+  16.489,
+  45.4706,
+  17.499,
+  46.0905
+ ],
+ "neighbors": [
+  [
+   "hr-06",
+   "Koprivnica-Križevci",
+   "hr"
+  ],
+  [
+   "hr-11",
+   "Požega-Slavonia",
+   "hr"
+  ],
+  [
+   "hr-03",
+   "Sisak-Moslavina",
+   "hr"
+  ],
+  [
+   "hr-10",
+   "Virovitica-Podravina",
+   "hr"
+  ],
+  [
+   "hr-01",
+   "Zagreb County",
+   "hr"
+  ]
+ ],
+ "sample": {
+  "name": "Pogani vrh",
+  "at": [
+   17.34321,
+   45.5932
+  ]
+ }
+}

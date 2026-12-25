@@ -1,0 +1,167 @@
+{
+ "code": "cz-52",
+ "name": "Královéhradecký kraj",
+ "wikidata": "Q193295",
+ "capital": [
+  "Hradec Králové"
+ ],
+ "area_km2": 4759.0,
+ "population": 555923,
+ "population_year": "2025",
+ "density_km2": 116.81,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Hradec Králové",
+    "Jičín",
+    "Náchod",
+    "Rychnov nad Kněžnou",
+    "Trutnov"
+   ]
+  ]
+ ],
+ "mean_m": 416.7,
+ "high": {
+  "m": 1603.3,
+  "at": [
+   15.73937,
+   50.73597
+  ],
+  "name": "Sněžka",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 206.0
+ },
+ "km": {
+  "roads": 7028.0,
+  "trails": 2840.3,
+  "tracks": 10672.0,
+  "streams": 6904.8,
+  "rail": 647.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 985,
+ "summits": [
+  {
+   "name": "Sněžka",
+   "m": 1603.3,
+   "at": [
+    15.73937,
+    50.73597
+   ]
+  },
+  {
+   "name": "Luční hora",
+   "m": 1555.0,
+   "at": [
+    15.68238,
+    50.72792
+   ]
+  },
+  {
+   "name": "Studniční hora",
+   "m": 1555.0,
+   "at": [
+    15.70573,
+    50.72705
+   ]
+  },
+  {
+   "name": null,
+   "m": 1507.5,
+   "at": [
+    15.56771,
+    50.77668
+   ]
+  },
+  {
+   "name": null,
+   "m": 1489.5,
+   "at": [
+    15.67534,
+    50.75551
+   ]
+  },
+  {
+   "name": "Mały Szyszak / Malý Šišák",
+   "m": 1438.5,
+   "at": [
+    15.64874,
+    50.7592
+   ]
+  },
+  {
+   "name": null,
+   "m": 1433.5,
+   "at": [
+    15.68959,
+    50.74226
+   ]
+  },
+  {
+   "name": "Zadní Planina",
+   "m": 1423.0,
+   "at": [
+    15.66813,
+    50.71194
+   ]
+  },
+  {
+   "name": null,
+   "m": 1412.5,
+   "at": [
+    15.59415,
+    50.77679
+   ]
+  },
+  {
+   "name": "Vrbatovo návrší",
+   "m": 1411.5,
+   "at": [
+    15.54746,
+    50.75258
+   ]
+  }
+ ],
+ "extent_km": [
+  82.5,
+  105.1
+ ],
+ "bounds": [
+  15.1042,
+  50.0385,
+  16.5855,
+  50.7805
+ ],
+ "neighbors": [
+  [
+   "cz-51",
+   "Liberecký kraj",
+   "cz"
+  ],
+  [
+   "cz-53",
+   "Pardubický kraj",
+   "cz"
+  ],
+  [
+   "cz-20",
+   "Středočeský kraj",
+   "cz"
+  ],
+  [
+   "pl-ds",
+   "Lower Silesian Voivodeship",
+   "pl"
+  ]
+ ],
+ "sample": {
+  "name": "Sněžka",
+  "at": [
+   15.73937,
+   50.73597
+  ]
+ }
+}

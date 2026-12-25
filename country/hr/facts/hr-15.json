@@ -1,0 +1,183 @@
+{
+ "code": "hr-15",
+ "name": "Šibenik-Knin",
+ "wikidata": "Q58194",
+ "capital": [
+  "Šibenik"
+ ],
+ "area_km2": 2973.4,
+ "population": 109375,
+ "population_year": "2011",
+ "density_km2": 36.78,
+ "subdivisions": [
+  [
+   "Municipalities and Towns",
+   [
+    "Grad Drniš",
+    "Grad Knin",
+    "Grad Skradin",
+    "Grad Vodice",
+    "Grad Šibenik",
+    "Opicina Muter-Kornati",
+    "Opicina Pirovac",
+    "Općina Bilice",
+    "Općina Biskupija",
+    "Općina Civljane",
+    "Općina Ervenik",
+    "Općina Kijevo",
+    "Općina Kistanje",
+    "Općina Primošten",
+    "Općina Promina",
+    "Općina Rogoznica",
+    "Općina Ružić",
+    "Općina Unešić",
+    "Otok Arta Vela",
+    "Otok Kornat",
+    "Otok Kurba Vela",
+    "Otok Lavsa",
+    "Otok Leveraka",
+    "Otok Piskera",
+    "Otok Vela Smokvica",
+    "Otok Zut"
+   ]
+  ]
+ ],
+ "mean_m": 337.4,
+ "high": {
+  "m": 1831.0,
+  "at": [
+   16.38345,
+   44.06297
+  ],
+  "name": "Dinara",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 2988.8,
+  "trails": 894.7,
+  "tracks": 3119.7,
+  "streams": 468.1,
+  "rail": 144.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 631,
+ "summits": [
+  {
+   "name": "Dinara",
+   "m": 1831.0,
+   "at": [
+    16.38345,
+    44.06297
+   ]
+  },
+  {
+   "name": "Lišanjski vrh",
+   "m": 1789.5,
+   "at": [
+    16.51614,
+    44.01423
+   ]
+  },
+  {
+   "name": null,
+   "m": 1771.0,
+   "at": [
+    16.53211,
+    43.99805
+   ]
+  },
+  {
+   "name": "Slime",
+   "m": 1759.0,
+   "at": [
+    16.50241,
+    44.02436
+   ]
+  },
+  {
+   "name": null,
+   "m": 1727.0,
+   "at": [
+    16.53674,
+    43.98422
+   ]
+  },
+  {
+   "name": null,
+   "m": 1507.5,
+   "at": [
+    16.51151,
+    43.97632
+   ]
+  },
+  {
+   "name": null,
+   "m": 1449.5,
+   "at": [
+    16.36285,
+    44.09861
+   ]
+  },
+  {
+   "name": "Turjača",
+   "m": 1335.5,
+   "at": [
+    16.41967,
+    43.80845
+   ]
+  },
+  {
+   "name": null,
+   "m": 1303.5,
+   "at": [
+    16.15617,
+    44.21316
+   ]
+  },
+  {
+   "name": null,
+   "m": 1298.5,
+   "at": [
+    16.43924,
+    43.81377
+   ]
+  }
+ ],
+ "extent_km": [
+  81.5,
+  106.3
+ ],
+ "bounds": [
+  15.2205,
+  43.4868,
+  16.5447,
+  44.2198
+ ],
+ "neighbors": [
+  [
+   "hr-17",
+   "Split-Dalmatia",
+   "hr"
+  ],
+  [
+   "hr-13",
+   "Zadar County",
+   "hr"
+  ],
+  [
+   "ba-federationbosniaherzegovina",
+   "Federation of Bosnia and Herzegovina",
+   "ba"
+  ]
+ ],
+ "sample": {
+  "name": "Dinara",
+  "at": [
+   16.38345,
+   44.06297
+  ]
+ }
+}

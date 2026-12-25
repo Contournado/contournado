@@ -1,0 +1,171 @@
+{
+ "code": "cz-72",
+ "name": "Zlínský kraj",
+ "wikidata": "Q192536",
+ "capital": [
+  "Zlín"
+ ],
+ "area_km2": 3962.3,
+ "population": 578998,
+ "population_year": "2025",
+ "density_km2": 146.13,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Kroměříž",
+    "Uherské Hradiště",
+    "Vsetín",
+    "Zlín"
+   ]
+  ]
+ ],
+ "mean_m": 399.3,
+ "high": {
+  "m": 1206.0,
+  "at": [
+   18.30159,
+   49.48926
+  ],
+  "name": "Čertův mlýn",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 170.5
+ },
+ "km": {
+  "roads": 5312.5,
+  "trails": 2826.8,
+  "tracks": 9815.4,
+  "streams": 6512.2,
+  "rail": 457.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 512,
+ "summits": [
+  {
+   "name": "Čertův mlýn",
+   "m": 1206.0,
+   "at": [
+    18.30159,
+    49.48926
+   ]
+  },
+  {
+   "name": "Radhošť",
+   "m": 1128.5,
+   "at": [
+    18.22297,
+    49.4916
+   ]
+  },
+  {
+   "name": "Radegast",
+   "m": 1105.5,
+   "at": [
+    18.25438,
+    49.48267
+   ]
+  },
+  {
+   "name": null,
+   "m": 1081.5,
+   "at": [
+    18.27584,
+    49.49405
+   ]
+  },
+  {
+   "name": "Vysoká",
+   "m": 1023.5,
+   "at": [
+    18.36099,
+    49.40398
+   ]
+  },
+  {
+   "name": null,
+   "m": 1017.5,
+   "at": [
+    18.30297,
+    49.30592
+   ]
+  },
+  {
+   "name": "Černá hora",
+   "m": 985.5,
+   "at": [
+    18.35446,
+    49.32283
+   ]
+  },
+  {
+   "name": "Veľká Javorina, hrebeň",
+   "m": 968.5,
+   "at": [
+    17.67589,
+    48.85788
+   ]
+  },
+  {
+   "name": "Frňovské",
+   "m": 960.0,
+   "at": [
+    18.27172,
+    49.30268
+   ]
+  },
+  {
+   "name": null,
+   "m": 960.0,
+   "at": [
+    18.25095,
+    49.29618
+   ]
+  }
+ ],
+ "extent_km": [
+  76.2,
+  95.0
+ ],
+ "bounds": [
+  17.1097,
+  48.8542,
+  18.4156,
+  49.5398
+ ],
+ "neighbors": [
+  [
+   "cz-64",
+   "Jihomoravský kraj",
+   "cz"
+  ],
+  [
+   "cz-80",
+   "Moravskoslezský kraj",
+   "cz"
+  ],
+  [
+   "cz-71",
+   "Olomoucký kraj",
+   "cz"
+  ],
+  [
+   "sk-tc",
+   "Region of Trenčín",
+   "sk"
+  ],
+  [
+   "sk-zi",
+   "Region of Žilina",
+   "sk"
+  ]
+ ],
+ "sample": {
+  "name": "Zlín",
+  "at": [
+   17.66694,
+   49.23306
+  ]
+ }
+}

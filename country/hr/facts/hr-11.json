@@ -1,0 +1,176 @@
+{
+ "code": "hr-11",
+ "name": "Požega-Slavonia",
+ "wikidata": "Q58111",
+ "capital": [
+  "Požega"
+ ],
+ "area_km2": 1818.5,
+ "population": 64084,
+ "population_year": "2021",
+ "density_km2": 35.24,
+ "subdivisions": [
+  [
+   "Municipalities and Towns",
+   [
+    "Grad Kutjevo",
+    "Grad Lipik",
+    "Grad Pakrac",
+    "Grad Pleternica",
+    "Grad Požega",
+    "Općina Brestovac",
+    "Općina Jakšić",
+    "Općina Kaptol",
+    "Općina Velika",
+    "Općina Čaglin"
+   ]
+  ]
+ ],
+ "mean_m": 306.2,
+ "high": {
+  "m": 1008.0,
+  "at": [
+   17.33291,
+   45.38657
+  ],
+  "name": "Brezovo polje"
+ },
+ "low": {
+  "m": 100.5
+ },
+ "km": {
+  "roads": 1339.5,
+  "trails": 423.1,
+  "tracks": 2229.8,
+  "streams": 688.6,
+  "rail": 85.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 218,
+ "summits": [
+  {
+   "name": "Brezovo polje",
+   "m": 1008.0,
+   "at": [
+    17.33291,
+    45.38657
+   ]
+  },
+  {
+   "name": "Papuk",
+   "m": 952.0,
+   "at": [
+    17.60345,
+    45.52228
+   ]
+  },
+  {
+   "name": null,
+   "m": 926.5,
+   "at": [
+    17.43196,
+    45.41321
+   ]
+  },
+  {
+   "name": null,
+   "m": 922.0,
+   "at": [
+    17.40312,
+    45.40212
+   ]
+  },
+  {
+   "name": "Ivačka glava",
+   "m": 911.5,
+   "at": [
+    17.63572,
+    45.51458
+   ]
+  },
+  {
+   "name": "Lom",
+   "m": 898.0,
+   "at": [
+    17.56705,
+    45.55378
+   ]
+  },
+  {
+   "name": null,
+   "m": 892.5,
+   "at": [
+    17.60207,
+    45.53611
+   ]
+  },
+  {
+   "name": null,
+   "m": 884.5,
+   "at": [
+    17.53993,
+    45.57241
+   ]
+  },
+  {
+   "name": "Čučevo",
+   "m": 876.5,
+   "at": [
+    17.45444,
+    45.50327
+   ]
+  },
+  {
+   "name": null,
+   "m": 866.5,
+   "at": [
+    17.47161,
+    45.50592
+   ]
+  }
+ ],
+ "extent_km": [
+  44.4,
+  92.5
+ ],
+ "bounds": [
+  16.9289,
+  45.1824,
+  18.1116,
+  45.5814
+ ],
+ "neighbors": [
+  [
+   "hr-07",
+   "Bjelovar-Bilogora",
+   "hr"
+  ],
+  [
+   "hr-12",
+   "Brod-Posavina",
+   "hr"
+  ],
+  [
+   "hr-14",
+   "Osijek-Baranja",
+   "hr"
+  ],
+  [
+   "hr-03",
+   "Sisak-Moslavina",
+   "hr"
+  ],
+  [
+   "hr-10",
+   "Virovitica-Podravina",
+   "hr"
+  ]
+ ],
+ "sample": {
+  "name": "Požega",
+  "at": [
+   17.67444,
+   45.33139
+  ]
+ }
+}

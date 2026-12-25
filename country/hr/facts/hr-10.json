@@ -1,0 +1,186 @@
+{
+ "code": "hr-10",
+ "name": "Virovitica-Podravina",
+ "wikidata": "Q58092",
+ "capital": [
+  "Virovitica"
+ ],
+ "area_km2": 2019.5,
+ "population": 84836,
+ "population_year": "2011",
+ "density_km2": 42.01,
+ "subdivisions": [
+  [
+   "Municipalities and Towns",
+   [
+    "Grad Orahovica",
+    "Grad Slatina",
+    "Grad Virovitica",
+    "Općina Crnac",
+    "Općina Gradina",
+    "Općina Lukač",
+    "Općina Mikleuš",
+    "Općina Nova Bukovica",
+    "Općina Pitomača",
+    "Općina Sopje",
+    "Općina Suhopolje",
+    "Općina Voćin",
+    "Općina Zdenci",
+    "Općina Čačinci",
+    "Općina Čađavica",
+    "Općina Špišić Bukovica"
+   ]
+  ]
+ ],
+ "mean_m": 175.8,
+ "high": {
+  "m": 898.0,
+  "at": [
+   17.56722,
+   45.55378
+  ]
+ },
+ "low": {
+  "m": 94.0
+ },
+ "km": {
+  "roads": 1452.6,
+  "trails": 307.2,
+  "tracks": 1759.1,
+  "streams": 625.4,
+  "rail": 92.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 174,
+ "summits": [
+  {
+   "name": null,
+   "m": 898.0,
+   "at": [
+    17.56722,
+    45.55378
+   ]
+  },
+  {
+   "name": "Točak",
+   "m": 895.5,
+   "at": [
+    17.53942,
+    45.57349
+   ]
+  },
+  {
+   "name": null,
+   "m": 884.0,
+   "at": [
+    17.61563,
+    45.52277
+   ]
+  },
+  {
+   "name": null,
+   "m": 882.0,
+   "at": [
+    17.6431,
+    45.51639
+   ]
+  },
+  {
+   "name": null,
+   "m": 881.5,
+   "at": [
+    17.60619,
+    45.53503
+   ]
+  },
+  {
+   "name": null,
+   "m": 871.5,
+   "at": [
+    17.43196,
+    45.60244
+   ]
+  },
+  {
+   "name": null,
+   "m": 789.0,
+   "at": [
+    17.71451,
+    45.50062
+   ]
+  },
+  {
+   "name": "Rust",
+   "m": 786.0,
+   "at": [
+    17.75743,
+    45.51507
+   ]
+  },
+  {
+   "name": "Kuzminski kamen",
+   "m": 738.0,
+   "at": [
+    17.4517,
+    45.5801
+   ]
+  },
+  {
+   "name": null,
+   "m": 737.5,
+   "at": [
+    17.77905,
+    45.47439
+   ]
+  }
+ ],
+ "extent_km": [
+  58.2,
+  74.5
+ ],
+ "bounds": [
+  17.1139,
+  45.4726,
+  18.0733,
+  45.9961
+ ],
+ "neighbors": [
+  [
+   "hr-07",
+   "Bjelovar-Bilogora",
+   "hr"
+  ],
+  [
+   "hr-06",
+   "Koprivnica-Križevci",
+   "hr"
+  ],
+  [
+   "hr-14",
+   "Osijek-Baranja",
+   "hr"
+  ],
+  [
+   "hr-11",
+   "Požega-Slavonia",
+   "hr"
+  ],
+  [
+   "hu-ba",
+   "Baranya",
+   "hu"
+  ],
+  [
+   "hu-so",
+   "Somogy",
+   "hu"
+  ]
+ ],
+ "sample": {
+  "name": "Virovitica",
+  "at": [
+   17.38333,
+   45.83333
+  ]
+ }
+}

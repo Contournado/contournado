@@ -1,0 +1,211 @@
+{
+ "code": "hr-01",
+ "name": "Zagreb County",
+ "wikidata": "Q27038",
+ "area_km2": 3049.9,
+ "population": 317642,
+ "population_year": "2011",
+ "density_km2": 104.15,
+ "subdivisions": [
+  [
+   "Municipalities and Towns",
+   [
+    "Grad Dugo Selo",
+    "Grad Ivanić Grad",
+    "Grad Jastrebarsko",
+    "Grad Samobor",
+    "Grad Sveta Nedelja",
+    "Grad Sveti Ivan Zelina",
+    "Grad Velika Gorica",
+    "Grad Vrbovec",
+    "Grad Zaprešić",
+    "Općina Bedenica",
+    "Općina Bistra",
+    "Općina Brckovljani",
+    "Općina Brdovec",
+    "Općina Dubrava",
+    "Općina Dubravica",
+    "Općina Farkaševac",
+    "Općina Gradec",
+    "Općina Jakovlje",
+    "Općina Klinča Sela",
+    "Općina Kloštar Ivanić",
+    "Općina Kravarsko",
+    "Općina Krašić",
+    "Općina Križ",
+    "Općina Luka",
+    "Općina Marija Gorica",
+    "Općina Orle",
+    "Općina Pisarovina",
+    "Općina Pokupsko",
+    "Općina Preseka",
+    "Općina Pušća",
+    "Općina Rakovec",
+    "Općina Rugvica",
+    "Općina Stupnik",
+    "Općina Žumberak"
+   ]
+  ]
+ ],
+ "mean_m": 184.2,
+ "high": {
+  "m": 1068.0,
+  "at": [
+   15.32962,
+   45.76207
+  ]
+ },
+ "low": {
+  "m": 94.0
+ },
+ "km": {
+  "roads": 5040.3,
+  "trails": 1002.4,
+  "tracks": 3497.0,
+  "streams": 1403.0,
+  "rail": 188.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 337,
+ "summits": [
+  {
+   "name": null,
+   "m": 1068.0,
+   "at": [
+    15.32962,
+    45.76207
+   ]
+  },
+  {
+   "name": null,
+   "m": 1004.0,
+   "at": [
+    15.94811,
+    45.90129
+   ]
+  },
+  {
+   "name": "Ravna gora",
+   "m": 1001.0,
+   "at": [
+    15.34987,
+    45.76926
+   ]
+  },
+  {
+   "name": "Pliješ",
+   "m": 979.0,
+   "at": [
+    15.38232,
+    45.77022
+   ]
+  },
+  {
+   "name": null,
+   "m": 977.5,
+   "at": [
+    15.37271,
+    45.77907
+   ]
+  },
+  {
+   "name": "Ječmište",
+   "m": 976.0,
+   "at": [
+    15.4218,
+    45.78051
+   ]
+  },
+  {
+   "name": "Ječmenišće",
+   "m": 950.0,
+   "at": [
+    15.44068,
+    45.79236
+   ]
+  },
+  {
+   "name": "Blaževo brdo",
+   "m": 942.0,
+   "at": [
+    15.40086,
+    45.78482
+   ]
+  },
+  {
+   "name": "Japetić",
+   "m": 872.5,
+   "at": [
+    15.60925,
+    45.74961
+   ]
+  },
+  {
+   "name": "Ravnice",
+   "m": 865.0,
+   "at": [
+    15.49184,
+    45.81342
+   ]
+  }
+ ],
+ "extent_km": [
+  67.2,
+  107.8
+ ],
+ "bounds": [
+  15.3228,
+  45.4654,
+  16.7109,
+  46.0695
+ ],
+ "neighbors": [
+  [
+   "hr-07",
+   "Bjelovar-Bilogora",
+   "hr"
+  ],
+  [
+   "hr-21",
+   "City of Zagreb",
+   "hr"
+  ],
+  [
+   "hr-04",
+   "Karlovac",
+   "hr"
+  ],
+  [
+   "hr-06",
+   "Koprivnica-Križevci",
+   "hr"
+  ],
+  [
+   "hr-02",
+   "Krapina-Zagorje",
+   "hr"
+  ],
+  [
+   "hr-03",
+   "Sisak-Moslavina",
+   "hr"
+  ],
+  [
+   "hr-05",
+   "Varaždin",
+   "hr"
+  ],
+  [
+   "si-vzhodna",
+   "Vzhodna",
+   "si"
+  ]
+ ],
+ "sample": {
+  "name": "Japetić",
+  "at": [
+   15.60925,
+   45.74961
+  ]
+ }
+}

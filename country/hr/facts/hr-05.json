@@ -1,0 +1,193 @@
+{
+ "code": "hr-05",
+ "name": "Varaždin",
+ "wikidata": "Q57967",
+ "capital": [
+  "Varaždin"
+ ],
+ "area_km2": 1271.8,
+ "population": 175951,
+ "population_year": "2011",
+ "density_km2": 138.35,
+ "subdivisions": [
+  [
+   "Municipalities and Towns",
+   [
+    "Grad Ivanec",
+    "Grad Lepoglava",
+    "Grad Ludbreg",
+    "Grad Novi Marof",
+    "Grad Varaždin",
+    "Grad Varaždinske Toplice",
+    "Općina Bednja",
+    "Općina Beretinec",
+    "Općina Breznica",
+    "Općina Breznički Hum",
+    "Općina Cestica",
+    "Općina Donja Voća",
+    "Općina Gornji Kneginec",
+    "Općina Jalžabet",
+    "Općina Klenovnik",
+    "Općina Mali Bukovec",
+    "Općina Martijanec",
+    "Općina Maruševec",
+    "Općina Petrijanec",
+    "Općina Sračinec",
+    "Općina Sveti Ilija",
+    "Općina Sveti Đurđ",
+    "Općina Trnovec Bartolovečki",
+    "Općina Veliki Bukovec",
+    "Općina Vidovec",
+    "Općina Vinica",
+    "Općina Visoko"
+   ]
+  ]
+ ],
+ "mean_m": 230.1,
+ "high": {
+  "m": 1057.0,
+  "at": [
+   16.12699,
+   46.18143
+  ],
+  "name": "Ivanščica"
+ },
+ "low": {
+  "m": 131.5
+ },
+ "km": {
+  "roads": 2637.8,
+  "trails": 441.7,
+  "tracks": 1470.1,
+  "streams": 543.3,
+  "rail": 92.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 131,
+ "summits": [
+  {
+   "name": "Ivanščica",
+   "m": 1057.0,
+   "at": [
+    16.12699,
+    46.18143
+   ]
+  },
+  {
+   "name": null,
+   "m": 718.0,
+   "at": [
+    16.06845,
+    46.19617
+   ]
+  },
+  {
+   "name": "Piramida Ravna Gora",
+   "m": 692.0,
+   "at": [
+    15.98399,
+    46.2718
+   ]
+  },
+  {
+   "name": null,
+   "m": 691.5,
+   "at": [
+    16.00184,
+    46.18749
+   ]
+  },
+  {
+   "name": null,
+   "m": 689.5,
+   "at": [
+    16.02468,
+    46.18928
+   ]
+  },
+  {
+   "name": "Ravna gora",
+   "m": 680.5,
+   "at": [
+    16.0003,
+    46.28046
+   ]
+  },
+  {
+   "name": null,
+   "m": 677.5,
+   "at": [
+    16.21453,
+    46.18975
+   ]
+  },
+  {
+   "name": "Hudo duplje",
+   "m": 660.5,
+   "at": [
+    15.99841,
+    46.26528
+   ]
+  },
+  {
+   "name": "Peca",
+   "m": 628.5,
+   "at": [
+    16.4564,
+    46.14695
+   ]
+  },
+  {
+   "name": "Rudski Gobec",
+   "m": 597.0,
+   "at": [
+    16.23462,
+    46.17346
+   ]
+  }
+ ],
+ "extent_km": [
+  44.0,
+  68.6
+ ],
+ "bounds": [
+  15.8715,
+  46.0097,
+  16.7619,
+  46.4052
+ ],
+ "neighbors": [
+  [
+   "hr-06",
+   "Koprivnica-Križevci",
+   "hr"
+  ],
+  [
+   "hr-02",
+   "Krapina-Zagorje",
+   "hr"
+  ],
+  [
+   "hr-20",
+   "Međimurje",
+   "hr"
+  ],
+  [
+   "hr-01",
+   "Zagreb County",
+   "hr"
+  ],
+  [
+   "si-vzhodna",
+   "Vzhodna",
+   "si"
+  ]
+ ],
+ "sample": {
+  "name": "Ivanščica",
+  "at": [
+   16.12699,
+   46.18143
+  ]
+ }
+}

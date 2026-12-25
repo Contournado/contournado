@@ -1,0 +1,187 @@
+{
+ "code": "cz-64",
+ "name": "Jihomoravský kraj",
+ "wikidata": "Q192697",
+ "capital": [
+  "Brno"
+ ],
+ "area_km2": 7187.0,
+ "population": 1229343,
+ "population_year": "2025",
+ "density_km2": 171.05,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Blansko",
+    "Brno-City",
+    "Brno-Country",
+    "Břeclav",
+    "Hodonín",
+    "Vyškov",
+    "Znojmo"
+   ]
+  ]
+ ],
+ "mean_m": 307.9,
+ "high": {
+  "m": 835.5,
+  "at": [
+   17.6467,
+   48.85438
+  ]
+ },
+ "low": {
+  "m": 149.5
+ },
+ "km": {
+  "roads": 9508.2,
+  "trails": 5236.5,
+  "tracks": 18529.4,
+  "streams": 7160.3,
+  "rail": 1108.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 388,
+ "summits": [
+  {
+   "name": null,
+   "m": 835.5,
+   "at": [
+    17.6467,
+    48.85438
+   ]
+  },
+  {
+   "name": "Čapec",
+   "m": 818.5,
+   "at": [
+    17.62044,
+    48.84692
+   ]
+  },
+  {
+   "name": null,
+   "m": 729.5,
+   "at": [
+    16.78823,
+    49.50096
+   ]
+  },
+  {
+   "name": "Paprč",
+   "m": 723.0,
+   "at": [
+    16.77552,
+    49.52548
+   ]
+  },
+  {
+   "name": null,
+   "m": 720.0,
+   "at": [
+    16.77878,
+    49.51478
+   ]
+  },
+  {
+   "name": "Sýkoř",
+   "m": 702.5,
+   "at": [
+    16.40765,
+    49.44664
+   ]
+  },
+  {
+   "name": null,
+   "m": 700.0,
+   "at": [
+    16.45177,
+    49.52548
+   ]
+  },
+  {
+   "name": null,
+   "m": 699.0,
+   "at": [
+    16.39701,
+    49.46125
+   ]
+  },
+  {
+   "name": null,
+   "m": 699.0,
+   "at": [
+    16.45194,
+    49.48613
+   ]
+  },
+  {
+   "name": null,
+   "m": 694.0,
+   "at": [
+    16.78754,
+    49.46918
+   ]
+  }
+ ],
+ "extent_km": [
+  113.1,
+  153.3
+ ],
+ "bounds": [
+  15.5424,
+  48.6165,
+  17.6469,
+  49.6333
+ ],
+ "neighbors": [
+  [
+   "cz-31",
+   "Jihočeský kraj",
+   "cz"
+  ],
+  [
+   "cz-63",
+   "Kraj Vysočina",
+   "cz"
+  ],
+  [
+   "cz-71",
+   "Olomoucký kraj",
+   "cz"
+  ],
+  [
+   "cz-53",
+   "Pardubický kraj",
+   "cz"
+  ],
+  [
+   "cz-72",
+   "Zlínský kraj",
+   "cz"
+  ],
+  [
+   "at-3",
+   "Niederösterreich",
+   "at"
+  ],
+  [
+   "sk-tc",
+   "Region of Trenčín",
+   "sk"
+  ],
+  [
+   "sk-ta",
+   "Region of Trnava",
+   "sk"
+  ]
+ ],
+ "sample": {
+  "name": "Brno",
+  "at": [
+   16.60833,
+   49.19528
+  ]
+ }
+}
