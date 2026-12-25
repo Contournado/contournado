@@ -1,0 +1,85 @@
+{
+ "code": "es-aragon",
+ "name": "Arag\u00f3n",
+ "bounds": [
+  -2.17367,
+  39.84678,
+  0.77131,
+  42.9245
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "es-aragon-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 128052644,
+   "sha256": "66513931826de1c72e20c8117b68d159a8fdc82638e07d3e696def7c4400932f"
+  },
+  {
+   "name": "es-aragon-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 186874499,
+   "sha256": "5c06ac60133ad6b240cde7a8463dc3b143319c0445a3b2b0084ffd0c81b6dd30"
+  },
+  {
+   "name": "es-aragon-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 266657121,
+   "sha256": "f0645f894c18488dce37057acd90331166f73cc2dd59ffcd93194e52c2ff6b0d"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "MDT02-cob2 2015-2021 CC-BY 4.0 scne.es, Modelo Digital del Terreno - MDT02",
+   "license": "CC BY 4.0",
+   "url": "https://centrodedescargas.cnig.es/CentroDescargas/modelo-digital-terreno-mdt02-segunda-cobertura",
+   "note": "2 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "CC-BY 4.0 scne.es 2025, Digital Terrain Model 1st Coverage with 5 m grid spacing",
+   "license": "CC BY 4.0",
+   "url": "https://centrodedescargas.cnig.es/CentroDescargas/modelo-digital-terreno-mdt05-primera-cobertura",
+   "note": "5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "CC-BY 4.0 scne.es 2022-2025, Modelo Digital del Terreno - MDT50",
+   "license": "CC BY 4.0",
+   "url": "https://centrodedescargas.cnig.es/CentroDescargas/lidar-tercera-cobertura",
+   "note": "0.5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Instituto de Geografico Nacional, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ESP/ADM1/geoBoundaries-ESP-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
