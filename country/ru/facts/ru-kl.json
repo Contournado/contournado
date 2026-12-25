@@ -1,0 +1,181 @@
+{
+ "code": "ru-kl",
+ "name": "Kalmykia",
+ "wikidata": "Q3953",
+ "capital": [
+  "Elista"
+ ],
+ "area_km2": 69873.7,
+ "population": 267588,
+ "population_year": "2025",
+ "density_km2": 3.83,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Chernozemelsky District",
+    "Gorodovikovsky District",
+    "Iki-Burulsky District",
+    "Ketchenerovsky District",
+    "Lagansky District",
+    "Maloderbetovsky District",
+    "Oktyabrsky District",
+    "Priyutnensky District",
+    "Sarpinsky District",
+    "Tselinny District",
+    "Yashaltinsky District",
+    "Yashkulsky District",
+    "Yustinsky District",
+    "городской округ Элиста"
+   ]
+  ]
+ ],
+ "mean_m": 23.7,
+ "high": {
+  "m": 222.2,
+  "at": [
+   44.58037,
+   45.64531
+  ],
+  "name": "Gora Shared",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -29.0
+ },
+ "km": {
+  "roads": 7029.6,
+  "trails": 66.0,
+  "tracks": 22256.2,
+  "streams": 7845.3,
+  "rail": 166.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": "Gora Shared",
+   "m": 222.2,
+   "at": [
+    44.57728,
+    45.64495
+   ]
+  },
+  {
+   "name": null,
+   "m": 218.0,
+   "at": [
+    43.81202,
+    46.37897
+   ]
+  },
+  {
+   "name": null,
+   "m": 217.5,
+   "at": [
+    44.48974,
+    45.68201
+   ]
+  },
+  {
+   "name": null,
+   "m": 215.0,
+   "at": [
+    44.01423,
+    46.34947
+   ]
+  },
+  {
+   "name": null,
+   "m": 214.0,
+   "at": [
+    43.9878,
+    46.34864
+   ]
+  },
+  {
+   "name": null,
+   "m": 211.5,
+   "at": [
+    44.22229,
+    46.34236
+   ]
+  },
+  {
+   "name": null,
+   "m": 210.5,
+   "at": [
+    44.18864,
+    46.34366
+   ]
+  },
+  {
+   "name": null,
+   "m": 209.5,
+   "at": [
+    44.15568,
+    46.20947
+   ]
+  },
+  {
+   "name": null,
+   "m": 209.0,
+   "at": [
+    44.17182,
+    46.30668
+   ]
+  },
+  {
+   "name": null,
+   "m": 208.5,
+   "at": [
+    43.96205,
+    46.3708
+   ]
+  }
+ ],
+ "extent_km": [
+  390.4,
+  452.4
+ ],
+ "bounds": [
+  41.6343,
+  44.7598,
+  47.5402,
+  48.2709
+ ],
+ "neighbors": [
+  [
+   "ru-ast",
+   "Astrakhan Oblast",
+   "ru"
+  ],
+  [
+   "ru-da",
+   "Dagestan",
+   "ru"
+  ],
+  [
+   "ru-ros",
+   "Rostov Oblast",
+   "ru"
+  ],
+  [
+   "ru-sta",
+   "Stavropol Krai",
+   "ru"
+  ],
+  [
+   "ru-vgg",
+   "Volgograd Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Gora Shared",
+  "at": [
+   44.58037,
+   45.64531
+  ]
+ }
+}

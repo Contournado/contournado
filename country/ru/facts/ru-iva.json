@@ -1,0 +1,187 @@
+{
+ "code": "ru-iva",
+ "name": "Ivanovo Oblast",
+ "wikidata": "Q2654",
+ "capital": [
+  "Ivanovo"
+ ],
+ "area_km2": 21657.0,
+ "population": 905900,
+ "population_year": "2024",
+ "density_km2": 41.83,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Furmanovsky District",
+    "Gavrilovo-Posadsky District",
+    "Ilyinsky District",
+    "Ivanovo",
+    "Ivanovsky District",
+    "Kineshemsky District",
+    "Kineshma",
+    "Kokhma",
+    "Komsomolsky District",
+    "Lezhnevsky District",
+    "Lukhsky District",
+    "Palekhsky District",
+    "Pestyakovsky District",
+    "Privolzhsky District",
+    "Puchezhsky District",
+    "Rodnikovsky District",
+    "Savinsky District",
+    "Shuya",
+    "Shuysky District",
+    "Teykovo",
+    "Teykovsky District",
+    "Verkhnelandekhovsky District",
+    "Vichuga",
+    "Vichugsky District",
+    "Yuryevetsky District",
+    "Yuzhsky District",
+    "Zavolzhsky District"
+   ]
+  ]
+ ],
+ "mean_m": 127.6,
+ "high": {
+  "m": 230.0,
+  "at": [
+   39.91651,
+   56.49306
+  ]
+ },
+ "low": {
+  "m": 75.0
+ },
+ "km": {
+  "roads": 11537.8,
+  "trails": 1487.3,
+  "tracks": 6989.0,
+  "streams": 5536.6,
+  "rail": 345.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 16,
+ "summits": [
+  {
+   "name": null,
+   "m": 230.0,
+   "at": [
+    39.91651,
+    56.49306
+   ]
+  },
+  {
+   "name": null,
+   "m": 220.0,
+   "at": [
+    39.94603,
+    56.46993
+   ]
+  },
+  {
+   "name": null,
+   "m": 216.0,
+   "at": [
+    40.58959,
+    57.24176
+   ]
+  },
+  {
+   "name": null,
+   "m": 215.0,
+   "at": [
+    39.82862,
+    56.60746
+   ]
+  },
+  {
+   "name": null,
+   "m": 212.0,
+   "at": [
+    40.48059,
+    57.23387
+   ]
+  },
+  {
+   "name": null,
+   "m": 209.5,
+   "at": [
+    41.02149,
+    57.32527
+   ]
+  },
+  {
+   "name": null,
+   "m": 209.0,
+   "at": [
+    39.83806,
+    56.58827
+   ]
+  },
+  {
+   "name": null,
+   "m": 208.0,
+   "at": [
+    40.91952,
+    57.3006
+   ]
+  },
+  {
+   "name": null,
+   "m": 207.0,
+   "at": [
+    41.70281,
+    57.62476
+   ]
+  },
+  {
+   "name": null,
+   "m": 206.5,
+   "at": [
+    41.70333,
+    57.6073
+   ]
+  }
+ ],
+ "extent_km": [
+  154.4,
+  239.2
+ ],
+ "bounds": [
+  39.374,
+  56.3523,
+  43.3246,
+  57.7405
+ ],
+ "neighbors": [
+  [
+   "ru-kos",
+   "Kostroma Oblast",
+   "ru"
+  ],
+  [
+   "ru-niz",
+   "Nizhny Novgorod Oblast",
+   "ru"
+  ],
+  [
+   "ru-vla",
+   "Vladimir Oblast",
+   "ru"
+  ],
+  [
+   "ru-yar",
+   "Yaroslavl Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   41.70281,
+   57.62476
+  ]
+ }
+}

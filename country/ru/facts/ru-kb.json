@@ -1,0 +1,180 @@
+{
+ "code": "ru-kb",
+ "name": "Kabardino-Balkaria",
+ "wikidata": "Q5267",
+ "capital": [
+  "Nalchik"
+ ],
+ "area_km2": 12460.4,
+ "population": 905464,
+ "population_year": "2024",
+ "density_km2": 72.67,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Baksansky District",
+    "Chegemsky District",
+    "Chereksky District",
+    "Elbrussky District",
+    "Leskensky District",
+    "Maysky District",
+    "Prokhladnensky District",
+    "Prokhladny",
+    "Tersky District",
+    "Urvansky District",
+    "Zolsky District",
+    "городской округ Баксан",
+    "городской округ Нальчик"
+   ]
+  ]
+ ],
+ "mean_m": 1363.5,
+ "high": {
+  "m": 5642.0,
+  "at": [
+   42.43787,
+   43.35245
+  ],
+  "name": "Mount Elbrus",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 147.5
+ },
+ "km": {
+  "roads": 5685.0,
+  "trails": 1200.1,
+  "tracks": 3620.3,
+  "streams": 6259.1,
+  "rail": 161.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 380,
+ "summits": [
+  {
+   "name": "Mount Elbrus",
+   "m": 5642.0,
+   "at": [
+    42.43787,
+    43.35245
+   ]
+  },
+  {
+   "name": "Mount Elbrus (East Summit)",
+   "m": 5608.0,
+   "at": [
+    42.45383,
+    43.34683
+   ]
+  },
+  {
+   "name": "Koshtantau",
+   "m": 5123.5,
+   "at": [
+    43.21292,
+    43.04988
+   ]
+  },
+  {
+   "name": null,
+   "m": 5094.0,
+   "at": [
+    43.10992,
+    43.00006
+   ]
+  },
+  {
+   "name": "Dykhtau",
+   "m": 5005.5,
+   "at": [
+    43.13396,
+    43.05164
+   ]
+  },
+  {
+   "name": "West Jangha",
+   "m": 4949.0,
+   "at": [
+    43.05104,
+    43.01926
+   ]
+  },
+  {
+   "name": null,
+   "m": 4915.0,
+   "at": [
+    43.03662,
+    43.0298
+   ]
+  },
+  {
+   "name": null,
+   "m": 4821.0,
+   "at": [
+    43.02581,
+    43.04812
+   ]
+  },
+  {
+   "name": "Krumkol",
+   "m": 4676.5,
+   "at": [
+    43.18769,
+    43.0416
+   ]
+  },
+  {
+   "name": "Glavnaya Dumala",
+   "m": 4661.5,
+   "at": [
+    43.22082,
+    43.0791
+   ]
+  }
+ ],
+ "extent_km": [
+  125.7,
+  167.9
+ ],
+ "bounds": [
+  42.3973,
+  42.8895,
+  44.4754,
+  44.0203
+ ],
+ "neighbors": [
+  [
+   "ru-kc",
+   "Karachay-Cherkessia",
+   "ru"
+  ],
+  [
+   "ru-se",
+   "North Ossetia–Alania",
+   "ru"
+  ],
+  [
+   "ru-sta",
+   "Stavropol Krai",
+   "ru"
+  ],
+  [
+   "ge-rl",
+   "Racha-Lechkhumi and Kvemo Svaneti",
+   "ge"
+  ],
+  [
+   "ge-sz",
+   "Samegrelo-Zemo Svaneti",
+   "ge"
+  ]
+ ],
+ "sample": {
+  "name": "Koshtantau",
+  "at": [
+   43.21292,
+   43.04988
+  ]
+ }
+}

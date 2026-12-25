@@ -1,0 +1,182 @@
+{
+ "code": "ru-kgd",
+ "name": "Kaliningrad",
+ "wikidata": "Q1749",
+ "capital": [
+  "Kaliningrad"
+ ],
+ "area_km2": 13474.5,
+ "population": 994599,
+ "population_year": "2023",
+ "density_km2": 73.81,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Bagrationovsky District",
+    "Baltiysky District",
+    "Chernyakhovsky District",
+    "Guryevsky District",
+    "Gusevsky District",
+    "Gvardeysky District",
+    "Kaliningrad",
+    "Krasnoznamensky District",
+    "Nemansky District",
+    "Nesterovsky District",
+    "Ozyorsky District",
+    "Polessky District",
+    "Pravdinsky District",
+    "Slavsky District",
+    "Svetlogorsky District",
+    "Yantarny",
+    "Zelenogradsky District",
+    "Ладушкинский городской окр",
+    "Мамоновский городской окру",
+    "Пионерский городской округ",
+    "Светловский городской окру",
+    "Советский городской округ"
+   ]
+  ]
+ ],
+ "mean_m": 42.0,
+ "high": {
+  "m": 256.0,
+  "at": [
+   22.77251,
+   54.37281
+  ]
+ },
+ "low": {
+  "m": -280.5
+ },
+ "km": {
+  "roads": 10411.8,
+  "trails": 2271.4,
+  "tracks": 7197.1,
+  "streams": 5222.0,
+  "rail": 956.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 100,
+ "summits": [
+  {
+   "name": null,
+   "m": 256.0,
+   "at": [
+    22.76238,
+    54.36831
+   ]
+  },
+  {
+   "name": null,
+   "m": 247.5,
+   "at": [
+    22.55347,
+    54.42247
+   ]
+  },
+  {
+   "name": null,
+   "m": 242.0,
+   "at": [
+    22.68685,
+    54.3799
+   ]
+  },
+  {
+   "name": null,
+   "m": 239.5,
+   "at": [
+    22.70522,
+    54.3886
+   ]
+  },
+  {
+   "name": null,
+   "m": 238.5,
+   "at": [
+    22.64102,
+    54.3755
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.0,
+   "at": [
+    22.65613,
+    54.3843
+   ]
+  },
+  {
+   "name": null,
+   "m": 235.0,
+   "at": [
+    22.54849,
+    54.3902
+   ]
+  },
+  {
+   "name": null,
+   "m": 232.0,
+   "at": [
+    22.46764,
+    54.359
+   ]
+  },
+  {
+   "name": null,
+   "m": 231.5,
+   "at": [
+    22.64085,
+    54.39449
+   ]
+  },
+  {
+   "name": null,
+   "m": 229.5,
+   "at": [
+    22.65029,
+    54.45681
+   ]
+  }
+ ],
+ "extent_km": [
+  108.5,
+  208.4
+ ],
+ "bounds": [
+  19.6389,
+  54.3182,
+  22.8867,
+  55.2937
+ ],
+ "neighbors": [
+  [
+   "lt-kl",
+   "Klaipeda County",
+   "lt"
+  ],
+  [
+   "lt-mr",
+   "Marijampole County",
+   "lt"
+  ],
+  [
+   "lt-ta",
+   "Taurage County",
+   "lt"
+  ],
+  [
+   "pl-wn",
+   "Warmian-Masurian Voivodeship",
+   "pl"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   22.55347,
+   54.42247
+  ]
+ }
+}
