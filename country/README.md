@@ -42,6 +42,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [nl](nl/) | Netherlands | 12 districts | 266 MB | [nl-v1](https://github.com/Contournado/contournado/releases/tag/nl-v1) | https://contournado.com/country/nl/ |
 | [mk](mk/) | North Macedonia | the whole country | 335 MB | [mk-v1](https://github.com/Contournado/contournado/releases/tag/mk-v1) | https://contournado.com/country/mk/ |
 | [no](no/) | Norway | 12 districts | 7.1 GB | [no-v1](https://github.com/Contournado/contournado/releases/tag/no-v1) | https://contournado.com/country/no/ |
+| [pl](pl/) | Poland | 17 districts | 2.2 GB | [pl-v1](https://github.com/Contournado/contournado/releases/tag/pl-v1) | https://contournado.com/country/pl/ |
 | [xt](xt/) | Transnistria | the whole country | 55 MB | [xt-v1](https://github.com/Contournado/contournado/releases/tag/xt-v1) | https://contournado.com/country/xt/ |
 | [us](us/) | United States of America | 51 states and territories | 61.8 GB | [us-v1](https://github.com/Contournado/contournado/releases/tag/us-v1) | https://contournado.com/country/us/ |
 

@@ -1,0 +1,73 @@
+{
+ "code": "pl-sl",
+ "name": "Silesian Voivodeship",
+ "bounds": [
+  18.03504,
+  49.39398,
+  19.97407,
+  51.09943
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "pl-sl-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 12584092,
+   "sha256": "b23f0c4449f3448f9cea23160348d080b162ddc1fc9d3ad2d0f7d35c05e94e7b"
+  },
+  {
+   "name": "pl-sl-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 29591090,
+   "sha256": "d49d77d4d515069ba12b53096e8fcf36022e58634fc86449500b61df5dc657a5"
+  },
+  {
+   "name": "pl-sl-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 78239548,
+   "sha256": "725c6255a03b0f9fb3f0aa702a9ad0547f3571d0ab0d244c101d085f6adac81d"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Head Office of Geodesy and Cartography (GUGiK), National Geodetic and Cartographic Resource (PZGiK), Poland, Numeryczny Model Terenu 1 m",
+   "license": "Open Government Data (Art. 40a. geod. i kartogr.)",
+   "url": "https://www.geoportal.gov.pl/",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/POL/ADM1/geoBoundaries-POL-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
