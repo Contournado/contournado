@@ -1,0 +1,73 @@
+{
+ "code": "dk-85",
+ "name": "Sj\u00e6lland",
+ "bounds": [
+  10.87608,
+  54.59366,
+  12.55753,
+  56.01052
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "dk-85-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 3782872,
+   "sha256": "3c9a0928c9fd41ebfa278ad96ff2373925f2b4e0b38d9b5b1c2fa7aba103208f"
+  },
+  {
+   "name": "dk-85-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 5550219,
+   "sha256": "cc9472941819adf3e430aa12ce2e7f48e581e5752a1eb0d77411a678968a5e94"
+  },
+  {
+   "name": "dk-85-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 27617720,
+   "sha256": "0e4eeac434890163688a42d9d9af3a4959972c9dc5860cf42b7b4e55b646de63"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Klimadatastyrelsen Danmark, Danmarks H\u00f8jdemodel - Terr\u00e6n",
+   "license": "CC BY 4.0",
+   "url": "https://dataforsyningen.dk/data/930",
+   "note": "0.4 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "geoBoundaries, Web Vectors Map, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/DNK/ADM1/geoBoundaries-DNK-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
