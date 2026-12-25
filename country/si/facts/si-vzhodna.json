@@ -1,0 +1,187 @@
+{
+ "code": "si-vzhodna",
+ "name": "Eastern Slovenia",
+ "area_km2": 12433.0,
+ "mean_m": 485.6,
+ "high": {
+  "m": 2421.0,
+  "at": [
+   14.56521,
+   46.36783
+  ],
+  "name": "Štajerska Rinka"
+ },
+ "low": {
+  "m": 127.5
+ },
+ "km": {
+  "roads": 27932.9,
+  "trails": 6768.2,
+  "tracks": 19704.7,
+  "streams": 6925.8,
+  "rail": 987.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 3960,
+ "summits": [
+  {
+   "name": "Štajerska Rinka",
+   "m": 2421.0,
+   "at": [
+    14.56521,
+    46.36783
+   ]
+  },
+  {
+   "name": "Ojstrica",
+   "m": 2343.0,
+   "at": [
+    14.63885,
+    46.3644
+   ]
+  },
+  {
+   "name": null,
+   "m": 2293.0,
+   "at": [
+    14.6174,
+    46.35847
+   ]
+  },
+  {
+   "name": null,
+   "m": 2218.0,
+   "at": [
+    14.58735,
+    46.35539
+   ]
+  },
+  {
+   "name": "Mrzla gora",
+   "m": 2179.0,
+   "at": [
+    14.57826,
+    46.37719
+   ]
+  },
+  {
+   "name": "Kordeževa glava / Kordeschkopf",
+   "m": 2121.0,
+   "at": [
+    14.77979,
+    46.49999
+   ]
+  },
+  {
+   "name": "Velika Zelenica",
+   "m": 2112.5,
+   "at": [
+    14.66718,
+    46.36108
+   ]
+  },
+  {
+   "name": null,
+   "m": 2101.5,
+   "at": [
+    14.76314,
+    46.50377
+   ]
+  },
+  {
+   "name": "Raduha",
+   "m": 2060.0,
+   "at": [
+    14.73773,
+    46.40986
+   ]
+  },
+  {
+   "name": "Dleskovec",
+   "m": 1970.5,
+   "at": [
+    14.68211,
+    46.35385
+   ]
+  }
+ ],
+ "extent_km": [
+  161.8,
+  197.0
+ ],
+ "bounds": [
+  14.0424,
+  45.4215,
+  16.5967,
+  46.8767
+ ],
+ "neighbors": [
+  [
+   "si-zahodnaslovenija",
+   "Western Slovenia",
+   "si"
+  ],
+  [
+   "at-1",
+   "Burgenland",
+   "at"
+  ],
+  [
+   "hr-04",
+   "Karlovac",
+   "hr"
+  ],
+  [
+   "hr-02",
+   "Krapina-Zagorje",
+   "hr"
+  ],
+  [
+   "at-2",
+   "Kärnten",
+   "at"
+  ],
+  [
+   "hr-20",
+   "Međimurje",
+   "hr"
+  ],
+  [
+   "hr-08",
+   "Primorje-Gorski Kotar",
+   "hr"
+  ],
+  [
+   "at-6",
+   "Steiermark",
+   "at"
+  ],
+  [
+   "hr-05",
+   "Varaždin",
+   "hr"
+  ],
+  [
+   "hu-va",
+   "Vas",
+   "hu"
+  ],
+  [
+   "hr-01",
+   "Zagreb County",
+   "hr"
+  ],
+  [
+   "hu-za",
+   "Zala",
+   "hu"
+  ]
+ ],
+ "sample": {
+  "name": "Raduha",
+  "at": [
+   14.73773,
+   46.40986
+  ]
+ }
+}

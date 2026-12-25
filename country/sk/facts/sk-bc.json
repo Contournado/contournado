@@ -1,0 +1,190 @@
+{
+ "code": "sk-bc",
+ "name": "Region of Banská Bystrica",
+ "wikidata": "Q183640",
+ "capital": [
+  "Banská Bystrica"
+ ],
+ "area_km2": 9454.6,
+ "population": 607581,
+ "population_year": "2025",
+ "density_km2": 64.26,
+ "subdivisions": [
+  [
+   "Okres",
+   [
+    "District of Banskk vtiavnica",
+    "District of Bansks Bystrica",
+    "District of Brezno",
+    "District of Detva",
+    "District of Giar nad Hronom",
+    "District of Krupina",
+    "District of Lucenec",
+    "District of Poltcr",
+    "District of Revnca",
+    "District of Rimavsk",
+    "District of Tarnovica",
+    "District of Velka Krta",
+    "District of Zvolen"
+   ]
+  ]
+ ],
+ "mean_m": 516.1,
+ "high": {
+  "m": 2045.9,
+  "at": [
+   19.64021,
+   48.93631
+  ],
+  "name": "Ďumbier",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 127.5
+ },
+ "km": {
+  "roads": 6726.2,
+  "trails": 3965.9,
+  "tracks": 28332.1,
+  "streams": 11794.9,
+  "rail": 756.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1595,
+ "summits": [
+  {
+   "name": "Ďumbier",
+   "m": 2045.9,
+   "at": [
+    19.64021,
+    48.93631
+   ]
+  },
+  {
+   "name": "Chopok",
+   "m": 2022.0,
+   "at": [
+    19.59266,
+    48.94296
+   ]
+  },
+  {
+   "name": null,
+   "m": 2001.5,
+   "at": [
+    19.57257,
+    48.94059
+   ]
+  },
+  {
+   "name": "Skalka",
+   "m": 1979.5,
+   "at": [
+    19.51953,
+    48.92876
+   ]
+  },
+  {
+   "name": "Chabenec",
+   "m": 1956.5,
+   "at": [
+    19.49481,
+    48.94138
+   ]
+  },
+  {
+   "name": "Kráľova hoľa",
+   "m": 1943.0,
+   "at": [
+    20.13511,
+    48.88475
+   ]
+  },
+  {
+   "name": "Kotliská",
+   "m": 1936.0,
+   "at": [
+    19.51747,
+    48.93879
+   ]
+  },
+  {
+   "name": "Poľana",
+   "m": 1888.0,
+   "at": [
+    19.53996,
+    48.94713
+   ]
+  },
+  {
+   "name": "Stredná hoľa",
+   "m": 1875.0,
+   "at": [
+    20.10644,
+    48.88847
+   ]
+  },
+  {
+   "name": "Žiarska hoľa",
+   "m": 1843.5,
+   "at": [
+    19.50339,
+    48.91725
+   ]
+  }
+ ],
+ "extent_km": [
+  99.4,
+  146.9
+ ],
+ "bounds": [
+  18.4787,
+  48.0537,
+  20.4699,
+  48.9472
+ ],
+ "neighbors": [
+  [
+   "sk-ki",
+   "Region of Košice",
+   "sk"
+  ],
+  [
+   "sk-ni",
+   "Region of Nitra",
+   "sk"
+  ],
+  [
+   "sk-pv",
+   "Region of Prešov",
+   "sk"
+  ],
+  [
+   "sk-tc",
+   "Region of Trenčín",
+   "sk"
+  ],
+  [
+   "sk-zi",
+   "Region of Žilina",
+   "sk"
+  ],
+  [
+   "hu-bz",
+   "Borsod-Abaúj-Zemplén",
+   "hu"
+  ],
+  [
+   "hu-no",
+   "Nógrád",
+   "hu"
+  ]
+ ],
+ "sample": {
+  "name": "Banská Bystrica",
+  "at": [
+   19.14528,
+   48.73528
+  ]
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "code": "sk-zi",
+ "name": "Region of Žilina",
+ "wikidata": "Q184228",
+ "capital": [
+  "Žilina"
+ ],
+ "area_km2": 6806.9,
+ "population": 684190,
+ "population_year": "2025",
+ "density_km2": 100.51,
+ "subdivisions": [
+  [
+   "Okres",
+   [
+    "District of Bytca",
+    "District of Cadca",
+    "District of Dolne Kub",
+    "District of Kysucki Novi Mesto",
+    "District of Liptovsk",
+    "District of Martin",
+    "District of Numestovo",
+    "District of Pilina",
+    "District of Ruromberok",
+    "District of Turcianske Teplice",
+    "District of Tvrdo"
+   ]
+  ]
+ ],
+ "mean_m": 777.6,
+ "high": {
+  "m": 2494.0,
+  "at": [
+   20.00001,
+   49.16268
+  ],
+  "name": "Kriváň",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 291.0
+ },
+ "km": {
+  "roads": 5751.0,
+  "trails": 7091.0,
+  "tracks": 19295.8,
+  "streams": 12256.5,
+  "rail": 624.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1421,
+ "summits": [
+  {
+   "name": "Kriváň",
+   "m": 2494.0,
+   "at": [
+    20.00001,
+    49.16268
+   ]
+  },
+  {
+   "name": "Bystrá",
+   "m": 2247.0,
+   "at": [
+    19.8426,
+    49.1886
+   ]
+  },
+  {
+   "name": "Jakubina",
+   "m": 2192.5,
+   "at": [
+    19.80123,
+    49.19331
+   ]
+  },
+  {
+   "name": "Baranec",
+   "m": 2180.0,
+   "at": [
+    19.7408,
+    49.17345
+   ]
+  },
+  {
+   "name": "Baníkov",
+   "m": 2175.5,
+   "at": [
+    19.71025,
+    49.19802
+   ]
+  },
+  {
+   "name": null,
+   "m": 2174.5,
+   "at": [
+    19.81994,
+    49.19937
+   ]
+  },
+  {
+   "name": "Nižná Bystrá",
+   "m": 2159.0,
+   "at": [
+    19.83075,
+    49.1785
+   ]
+  },
+  {
+   "name": "Veľká Kamenistá / Kamienista",
+   "m": 2126.5,
+   "at": [
+    19.87058,
+    49.19533
+   ]
+  },
+  {
+   "name": "Plačlivé",
+   "m": 2124.0,
+   "at": [
+    19.74818,
+    49.19712
+   ]
+  },
+  {
+   "name": "Smreczyński Wierch / Smrečiny",
+   "m": 2067.0,
+   "at": [
+    19.88379,
+    49.20408
+   ]
+  }
+ ],
+ "extent_km": [
+  97.0,
+  126.5
+ ],
+ "bounds": [
+  18.3226,
+  48.7412,
+  20.0604,
+  49.6138
+ ],
+ "neighbors": [
+  [
+   "sk-bc",
+   "Region of Banská Bystrica",
+   "sk"
+  ],
+  [
+   "sk-pv",
+   "Region of Prešov",
+   "sk"
+  ],
+  [
+   "sk-tc",
+   "Region of Trenčín",
+   "sk"
+  ],
+  [
+   "pl-ma",
+   "Lesser Poland Voivodeship",
+   "pl"
+  ],
+  [
+   "cz-80",
+   "Moravskoslezský kraj",
+   "cz"
+  ],
+  [
+   "pl-sl",
+   "Silesian Voivodeship",
+   "pl"
+  ],
+  [
+   "cz-72",
+   "Zlínský kraj",
+   "cz"
+  ]
+ ],
+ "sample": {
+  "name": "Žilina",
+  "at": [
+   18.73333,
+   49.21667
+  ]
+ }
+}

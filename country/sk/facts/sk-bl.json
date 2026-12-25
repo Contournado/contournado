@@ -1,0 +1,170 @@
+{
+ "code": "sk-bl",
+ "name": "Region of Bratislava",
+ "wikidata": "Q183498",
+ "capital": [
+  "Bratislava"
+ ],
+ "area_km2": 2051.6,
+ "population": 739635,
+ "population_year": "2025",
+ "density_km2": 360.52,
+ "subdivisions": [
+  [
+   "Okres",
+   [
+    "District of Bratislava I",
+    "District of Bratislava II",
+    "District of Bratislava III",
+    "District of Bratislava IV",
+    "District of Bratislava V",
+    "District of Malacky",
+    "District of Pezinok",
+    "District of Senec"
+   ]
+  ]
+ ],
+ "mean_m": 211.0,
+ "high": {
+  "m": 754.3,
+  "at": [
+   17.21858,
+   48.41695
+  ],
+  "name": "Vysoká",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 118.5
+ },
+ "km": {
+  "roads": 3194.4,
+  "trails": 2827.3,
+  "tracks": 5477.5,
+  "streams": 1572.5,
+  "rail": 371.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 311,
+ "summits": [
+  {
+   "name": "Vysoká",
+   "m": 754.3,
+   "at": [
+    17.21858,
+    48.41695
+   ]
+  },
+  {
+   "name": "Čertov kopec",
+   "m": 752.0,
+   "at": [
+    17.21154,
+    48.38093
+   ]
+  },
+  {
+   "name": "Vápenná",
+   "m": 745.0,
+   "at": [
+    17.2742,
+    48.46012
+   ]
+  },
+  {
+   "name": "Čmeľok",
+   "m": 710.0,
+   "at": [
+    17.19781,
+    48.36451
+   ]
+  },
+  {
+   "name": "Veľká homoľa",
+   "m": 709.0,
+   "at": [
+    17.26115,
+    48.36326
+   ]
+  },
+  {
+   "name": "Jelenec",
+   "m": 694.0,
+   "at": [
+    17.29754,
+    48.43141
+   ]
+  },
+  {
+   "name": "Geldek",
+   "m": 693.5,
+   "at": [
+    17.31196,
+    48.43232
+   ]
+  },
+  {
+   "name": "Klokoč",
+   "m": 659.5,
+   "at": [
+    17.30973,
+    48.47263
+   ]
+  },
+  {
+   "name": null,
+   "m": 659.0,
+   "at": [
+    17.34218,
+    48.49925
+   ]
+  },
+  {
+   "name": "Konské hlavy",
+   "m": 653.5,
+   "at": [
+    17.18184,
+    48.33497
+   ]
+  }
+ ],
+ "extent_km": [
+  72.0,
+  51.5
+ ],
+ "bounds": [
+  16.8332,
+  48.0067,
+  17.5292,
+  48.654
+ ],
+ "neighbors": [
+  [
+   "sk-ta",
+   "Region of Trnava",
+   "sk"
+  ],
+  [
+   "at-1",
+   "Burgenland",
+   "at"
+  ],
+  [
+   "hu-gs",
+   "Győr-Moson-Sopron",
+   "hu"
+  ],
+  [
+   "at-3",
+   "Niederösterreich",
+   "at"
+  ]
+ ],
+ "sample": {
+  "name": "Vysoká",
+  "at": [
+   17.21858,
+   48.41695
+  ]
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "code": "sk-ni",
+ "name": "Region of Nitra",
+ "wikidata": "Q184548",
+ "capital": [
+  "Nitra"
+ ],
+ "area_km2": 6341.2,
+ "population": 661995,
+ "population_year": "2025",
+ "density_km2": 104.4,
+ "subdivisions": [
+  [
+   "Okres",
+   [
+    "District of Gala",
+    "District of Komprno",
+    "District of Levice",
+    "District of Nitra",
+    "District of Nova Zkmky",
+    "District of Topolcany",
+    "District of Zlatc Moravce"
+   ]
+  ]
+ ],
+ "mean_m": 184.5,
+ "high": {
+  "m": 942.6,
+  "at": [
+   18.01303,
+   48.71208
+  ],
+  "name": "Panská Javorina",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 102.0
+ },
+ "km": {
+  "roads": 6287.7,
+  "trails": 1512.6,
+  "tracks": 10455.7,
+  "streams": 3594.8,
+  "rail": 631.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 319,
+ "summits": [
+  {
+   "name": "Panská Javorina",
+   "m": 942.6,
+   "at": [
+    18.01303,
+    48.71208
+   ]
+  },
+  {
+   "name": "Veľký Inovec",
+   "m": 897.5,
+   "at": [
+    18.54363,
+    48.41
+   ]
+  },
+  {
+   "name": null,
+   "m": 893.5,
+   "at": [
+    17.99174,
+    48.70653
+   ]
+  },
+  {
+   "name": "Veľký Tribeč",
+   "m": 829.0,
+   "at": [
+    18.23962,
+    48.46922
+   ]
+  },
+  {
+   "name": null,
+   "m": 811.5,
+   "at": [
+    18.03843,
+    48.70155
+   ]
+  },
+  {
+   "name": "Drieňov",
+   "m": 767.0,
+   "at": [
+    18.74534,
+    48.40681
+   ]
+  },
+  {
+   "name": "Veľký Veterník",
+   "m": 756.0,
+   "at": [
+    18.72233,
+    48.38846
+   ]
+  },
+  {
+   "name": null,
+   "m": 745.0,
+   "at": [
+    18.4887,
+    48.54382
+   ]
+  },
+  {
+   "name": "Agraš",
+   "m": 736.5,
+   "at": [
+    18.68989,
+    48.36269
+   ]
+  },
+  {
+   "name": "Ťatiar",
+   "m": 733.5,
+   "at": [
+    18.70671,
+    48.37534
+   ]
+  }
+ ],
+ "extent_km": [
+  109.3,
+  101.4
+ ],
+ "bounds": [
+  17.7054,
+  47.7314,
+  19.0721,
+  48.7144
+ ],
+ "neighbors": [
+  [
+   "sk-bc",
+   "Region of Banská Bystrica",
+   "sk"
+  ],
+  [
+   "sk-tc",
+   "Region of Trenčín",
+   "sk"
+  ],
+  [
+   "sk-ta",
+   "Region of Trnava",
+   "sk"
+  ],
+  [
+   "hu-gs",
+   "Győr-Moson-Sopron",
+   "hu"
+  ],
+  [
+   "hu-ke",
+   "Komárom-Esztergom",
+   "hu"
+  ],
+  [
+   "hu-no",
+   "Nógrád",
+   "hu"
+  ],
+  [
+   "hu-pe",
+   "Pest",
+   "hu"
+  ]
+ ],
+ "sample": {
+  "name": "Veľký Tribeč",
+  "at": [
+   18.23962,
+   48.46922
+  ]
+ }
+}

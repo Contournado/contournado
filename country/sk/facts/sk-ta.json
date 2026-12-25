@@ -1,0 +1,179 @@
+{
+ "code": "sk-ta",
+ "name": "Region of Trnava",
+ "wikidata": "Q181342",
+ "capital": [
+  "Trnava"
+ ],
+ "area_km2": 4145.5,
+ "population": 565462,
+ "population_year": "2025",
+ "density_km2": 136.4,
+ "subdivisions": [
+  [
+   "Okres",
+   [
+    "District of Dunajskn Streda",
+    "District of Galanta",
+    "District of Hlohovec",
+    "District of Piertany",
+    "District of Senica",
+    "District of Skalica",
+    "District of Trnava"
+   ]
+  ]
+ ],
+ "mean_m": 176.9,
+ "high": {
+  "m": 767.4,
+  "at": [
+   17.39282,
+   48.52348
+  ],
+  "name": "Záruby",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 108.0
+ },
+ "km": {
+  "roads": 4607.0,
+  "trails": 1549.9,
+  "tracks": 7340.5,
+  "streams": 2626.2,
+  "rail": 433.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 205,
+ "summits": [
+  {
+   "name": "Záruby",
+   "m": 767.4,
+   "at": [
+    17.39282,
+    48.52348
+   ]
+  },
+  {
+   "name": "Marhát",
+   "m": 745.5,
+   "at": [
+    17.97063,
+    48.59482
+   ]
+  },
+  {
+   "name": "Veterlín",
+   "m": 722.0,
+   "at": [
+    17.36381,
+    48.51404
+   ]
+  },
+  {
+   "name": null,
+   "m": 660.5,
+   "at": [
+    17.31231,
+    48.47456
+   ]
+  },
+  {
+   "name": "Čierna skala",
+   "m": 656.0,
+   "at": [
+    17.34252,
+    48.49925
+   ]
+  },
+  {
+   "name": "Starý Plášť",
+   "m": 643.5,
+   "at": [
+    17.32982,
+    48.48059
+   ]
+  },
+  {
+   "name": null,
+   "m": 620.5,
+   "at": [
+    17.96016,
+    48.61026
+   ]
+  },
+  {
+   "name": "Gajda",
+   "m": 605.5,
+   "at": [
+    17.94694,
+    48.58608
+   ]
+  },
+  {
+   "name": "Klenová",
+   "m": 586.0,
+   "at": [
+    17.59177,
+    48.63818
+   ]
+  },
+  {
+   "name": "Pecková",
+   "m": 576.0,
+   "at": [
+    17.44637,
+    48.76778
+   ]
+  }
+ ],
+ "extent_km": [
+  124.5,
+  77.9
+ ],
+ "bounds": [
+  16.9336,
+  47.759,
+  17.9854,
+  48.8781
+ ],
+ "neighbors": [
+  [
+   "sk-bl",
+   "Region of Bratislava",
+   "sk"
+  ],
+  [
+   "sk-ni",
+   "Region of Nitra",
+   "sk"
+  ],
+  [
+   "sk-tc",
+   "Region of Trenčín",
+   "sk"
+  ],
+  [
+   "hu-gs",
+   "Győr-Moson-Sopron",
+   "hu"
+  ],
+  [
+   "cz-64",
+   "Jihomoravský kraj",
+   "cz"
+  ],
+  [
+   "at-3",
+   "Niederösterreich",
+   "at"
+  ]
+ ],
+ "sample": {
+  "name": "Trnava",
+  "at": [
+   17.58621,
+   48.37775
+  ]
+ }
+}
