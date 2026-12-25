@@ -1,0 +1,73 @@
+{
+ "code": "fr-cvl",
+ "name": "Centre-Val de Loire",
+ "bounds": [
+  0.05274,
+  46.3469,
+  3.1286,
+  48.94103
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "fr-cvl-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 18175779,
+   "sha256": "b42763e63697cd14af7b8b245188de07b355f122ab164366a0d9b03a4ce97db4"
+  },
+  {
+   "name": "fr-cvl-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 22629721,
+   "sha256": "d809d06d4b504f3982a23f821225e5e02f58edfd9ad4756c993c48fdbebfc188"
+  },
+  {
+   "name": "fr-cvl-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 131407759,
+   "sha256": "af5041350de54814375c80ab600221b6a34cfa533685f524a7aa36006e80790a"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Institut national de l'information g\u00e9ographique et foresti\u00e8re IGN, MNT LiDAR HD",
+   "license": "Licence Ouverte / Open Licence version 2.0",
+   "url": "https://www.data.gouv.fr/datasets/mnt-lidar-hd",
+   "note": "0.5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Institut national de l'information g\u00e9ographique et foresti\u00e8re (IGN-F), through geoBoundaries",
+   "license": "Etalab Open License 2.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/FRA/ADM1/geoBoundaries-FRA-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
