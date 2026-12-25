@@ -1,0 +1,67 @@
+{
+ "code": "hu-bk",
+ "name": "B\u00e1cs-Kiskun",
+ "bounds": [
+  18.74086,
+  45.91545,
+  20.14253,
+  47.11693
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "hu-bk-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 5178579,
+   "sha256": "dea34dcef10427ca5fb77bbe696a0df44ad5291ecd281fcd45afd020f8f5824e"
+  },
+  {
+   "name": "hu-bk-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 7168170,
+   "sha256": "34fa5529d5487536f3a4cd1399f7af01ef7dc79bd5b0e294c7ac4c4b5ced0a44"
+  },
+  {
+   "name": "hu-bk-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 45646814,
+   "sha256": "024d04b5653af8ddb5cec7066193853ff0c1a5023d36f81d304ca31db05e98c0"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "geoBoundaries, Wikimedia Commons, through geoBoundaries",
+   "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/HUN/ADM1/geoBoundaries-HUN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}

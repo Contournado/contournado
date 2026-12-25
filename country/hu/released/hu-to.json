@@ -1,0 +1,67 @@
+{
+ "code": "hu-to",
+ "name": "Tolna",
+ "bounds": [
+  18.06077,
+  46.09811,
+  19.01563,
+  46.82236
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "hu-to-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 4279148,
+   "sha256": "add3b42acd07434ef5a480abfb6ebbe14104a72230bafdceef4ce2d53c175cc2"
+  },
+  {
+   "name": "hu-to-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 5200372,
+   "sha256": "5a66dd0611fa0225c93a4dcf58dd130d57ad03d5af79082361d38e6302ebe500"
+  },
+  {
+   "name": "hu-to-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 30336764,
+   "sha256": "9e0176ff0d75f31108f4ac86f51056525412e8b2bb404c8777b62ed867c15c4f"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "geoBoundaries, Wikimedia Commons, through geoBoundaries",
+   "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/HUN/ADM1/geoBoundaries-HUN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
