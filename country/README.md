@@ -17,6 +17,8 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [cz](cz/) | Czechia | 14 districts | 1.0 GB | [cz-v1](https://github.com/Contournado/contournado/releases/tag/cz-v1) | https://contournado.com/country/cz/ |
 | [dk](dk/) | Denmark | 5 districts | 255 MB | [dk-v1](https://github.com/Contournado/contournado/releases/tag/dk-v1) | https://contournado.com/country/dk/ |
 | [ee](ee/) | Estonia | 15 districts | 413 MB | [ee-v1](https://github.com/Contournado/contournado/releases/tag/ee-v1) | https://contournado.com/country/ee/ |
+| [fo](fo/) | Faroe Islands | the whole country | 28 MB | [fo-v1](https://github.com/Contournado/contournado/releases/tag/fo-v1) | https://contournado.com/country/fo/ |
+| [fi](fi/) | Finland | 12 districts | 2.7 GB | [fi-v1](https://github.com/Contournado/contournado/releases/tag/fi-v1) | https://contournado.com/country/fi/ |
 | [us](us/) | United States of America | 51 states and territories | 61.8 GB | [us-v1](https://github.com/Contournado/contournado/releases/tag/us-v1) | https://contournado.com/country/us/ |
 
 For programs: the catalog [countries.json](https://github.com/Contournado/contournado/releases/download/catalog/countries.json) lists every
