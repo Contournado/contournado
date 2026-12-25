@@ -1,0 +1,73 @@
+{
+ "code": "lv-limbazunovads",
+ "name": "Limba\u017eu novads",
+ "bounds": [
+  24.33317,
+  57.22145,
+  25.09997,
+  57.99052
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "lv-limbazunovads-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 940715,
+   "sha256": "e337c46ff244276d9e0ca1b3096807bead7d26b8a2dd4f7b6e95715fe4a78d89"
+  },
+  {
+   "name": "lv-limbazunovads-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 1104135,
+   "sha256": "632ecff4106956c1af83e5a33c41501759d69864a19823d4ace2a0566961f0da"
+  },
+  {
+   "name": "lv-limbazunovads-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 18735285,
+   "sha256": "a2b2c03d2d9b73692301ad03615b70e354aa21aecf6e26420c211b76852c43e8"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Latvijas \u0122eotelpisk\u0101s inform\u0101cijas a\u0123ent\u016bra, Digital terrain model",
+   "license": "Creative Commons Attribution 4.0",
+   "url": "https://www.lgia.gov.lv/en/Digit%C4%81lais%20reljefa%20modelis",
+   "note": "20 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Geoportal of Latvia, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/LVA/ADM1/geoBoundaries-LVA-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
