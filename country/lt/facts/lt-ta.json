@@ -1,0 +1,174 @@
+{
+ "code": "lt-ta",
+ "name": "Taurage County",
+ "wikidata": "Q188960",
+ "capital": [
+  "Tauragė"
+ ],
+ "area_km2": 4408.7,
+ "population": 90652,
+ "population_year": "2023",
+ "density_km2": 20.56,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Jurbarko rajono savivaldybė",
+    "Pagėgių savivaldybė",
+    "Tauragės rajono savivaldybė",
+    "Šilalės rajono savivaldybė"
+   ]
+  ]
+ ],
+ "mean_m": 71.9,
+ "high": {
+  "m": 232.0,
+  "at": [
+   22.46009,
+   55.67076
+  ]
+ },
+ "low": {
+  "m": 1.0
+ },
+ "km": {
+  "roads": 4619.5,
+  "trails": 324.3,
+  "tracks": 4209.3,
+  "streams": 2435.0,
+  "rail": 108.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": null,
+   "m": 232.0,
+   "at": [
+    22.46009,
+    55.67076
+   ]
+  },
+  {
+   "name": "Medvėgalis",
+   "m": 231.0,
+   "at": [
+    22.38851,
+    55.62892
+   ]
+  },
+  {
+   "name": null,
+   "m": 223.5,
+   "at": [
+    22.33169,
+    55.60962
+   ]
+  },
+  {
+   "name": null,
+   "m": 223.0,
+   "at": [
+    22.37409,
+    55.61583
+   ]
+  },
+  {
+   "name": null,
+   "m": 221.0,
+   "at": [
+    22.36653,
+    55.58557
+   ]
+  },
+  {
+   "name": null,
+   "m": 214.0,
+   "at": [
+    22.44206,
+    55.66524
+   ]
+  },
+  {
+   "name": null,
+   "m": 213.5,
+   "at": [
+    22.38421,
+    55.64703
+   ]
+  },
+  {
+   "name": null,
+   "m": 213.0,
+   "at": [
+    22.42112,
+    55.6326
+   ]
+  },
+  {
+   "name": null,
+   "m": 212.0,
+   "at": [
+    22.39348,
+    55.58334
+   ]
+  },
+  {
+   "name": null,
+   "m": 211.5,
+   "at": [
+    22.43108,
+    55.57111
+   ]
+  }
+ ],
+ "extent_km": [
+  73.9,
+  117.4
+ ],
+ "bounds": [
+  21.65,
+  55.0241,
+  23.5044,
+  55.6888
+ ],
+ "neighbors": [
+  [
+   "lt-ku",
+   "Kaunas County",
+   "lt"
+  ],
+  [
+   "lt-kl",
+   "Klaipeda County",
+   "lt"
+  ],
+  [
+   "lt-mr",
+   "Marijampole County",
+   "lt"
+  ],
+  [
+   "lt-sa",
+   "Siauliai County",
+   "lt"
+  ],
+  [
+   "lt-te",
+   "Telsiai County",
+   "lt"
+  ],
+  [
+   "ru-kgd",
+   "Kaliningrad",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   22.33169,
+   55.60962
+  ]
+ }
+}

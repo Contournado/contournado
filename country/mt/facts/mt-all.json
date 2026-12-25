@@ -1,0 +1,136 @@
+{
+ "code": "mt-all",
+ "name": "Malta",
+ "wikidata": "Q233",
+ "capital": [
+  "Valletta"
+ ],
+ "area_km2": 320.8,
+ "population": 553214,
+ "population_year": "2023",
+ "density_km2": 1724.67,
+ "mean_m": 79.5,
+ "high": {
+  "m": 253.0,
+  "at": [
+   14.39612,
+   35.84585
+  ],
+  "name": "Ta' Dmejrek",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Mediterranean Sea",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 2182.0,
+  "trails": 529.2,
+  "tracks": 899.4,
+  "streams": 52.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 17,
+ "summits": [
+  {
+   "name": "Ta' Dmejrek",
+   "m": 253.0,
+   "at": [
+    14.39612,
+    35.84585
+   ]
+  },
+  {
+   "name": null,
+   "m": 249.5,
+   "at": [
+    14.38085,
+    35.85322
+   ]
+  },
+  {
+   "name": "Nadur",
+   "m": 238.0,
+   "at": [
+    14.37089,
+    35.90052
+   ]
+  },
+  {
+   "name": null,
+   "m": 213.0,
+   "at": [
+    14.38668,
+    35.9058
+   ]
+  },
+  {
+   "name": "Ta’ Dbieġi",
+   "m": 188.5,
+   "at": [
+    14.2133,
+    36.05194
+   ]
+  },
+  {
+   "name": "Ta’ Kuljat",
+   "m": 164.0,
+   "at": [
+    14.23356,
+    36.06318
+   ]
+  },
+  {
+   "name": "Ta' Ġurdan",
+   "m": 162.5,
+   "at": [
+    14.22069,
+    36.07164
+   ]
+  },
+  {
+   "name": null,
+   "m": 161.0,
+   "at": [
+    14.29519,
+    36.03792
+   ]
+  },
+  {
+   "name": null,
+   "m": 160.5,
+   "at": [
+    14.19082,
+    36.03556
+   ]
+  },
+  {
+   "name": null,
+   "m": 158.5,
+   "at": [
+    14.20506,
+    36.03765
+   ]
+  }
+ ],
+ "extent_km": [
+  30.7,
+  35.5
+ ],
+ "bounds": [
+  14.1834,
+  35.8067,
+  14.5774,
+  36.083
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Ta' Dmejrek",
+  "at": [
+   14.39612,
+   35.84585
+  ]
+ }
+}

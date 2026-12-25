@@ -1,0 +1,169 @@
+{
+ "code": "lt-te",
+ "name": "Telsiai County",
+ "wikidata": "Q188963",
+ "capital": [
+  "Telšiai"
+ ],
+ "area_km2": 4349.3,
+ "population": 131431,
+ "population_year": "2023",
+ "density_km2": 30.22,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Mažeikių rajono savivaldybė",
+    "Plungės rajono savivaldybė",
+    "Rietavo savivaldybė",
+    "Telšių rajono savivaldybė"
+   ]
+  ]
+ ],
+ "mean_m": 121.6,
+ "high": {
+  "m": 231.0,
+  "at": [
+   22.46936,
+   55.69562
+  ]
+ },
+ "low": {
+  "m": 40.5
+ },
+ "km": {
+  "roads": 4753.3,
+  "trails": 417.4,
+  "tracks": 2399.3,
+  "streams": 2197.4,
+  "rail": 140.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 231.0,
+   "at": [
+    22.46936,
+    55.69562
+   ]
+  },
+  {
+   "name": null,
+   "m": 228.0,
+   "at": [
+    22.34731,
+    55.88412
+   ]
+  },
+  {
+   "name": "Šatrijos kalnas",
+   "m": 228.0,
+   "at": [
+    22.54832,
+    55.87006
+   ]
+  },
+  {
+   "name": null,
+   "m": 226.5,
+   "at": [
+    22.17668,
+    55.75981
+   ]
+  },
+  {
+   "name": null,
+   "m": 222.0,
+   "at": [
+    22.44258,
+    55.66611
+   ]
+  },
+  {
+   "name": "Žąsūgalos kalnas",
+   "m": 221.5,
+   "at": [
+    22.3952,
+    55.85609
+   ]
+  },
+  {
+   "name": null,
+   "m": 221.5,
+   "at": [
+    22.49442,
+    55.71158
+   ]
+  },
+  {
+   "name": null,
+   "m": 221.0,
+   "at": [
+    22.48584,
+    55.70278
+   ]
+  },
+  {
+   "name": null,
+   "m": 218.5,
+   "at": [
+    22.51639,
+    55.84982
+   ]
+  },
+  {
+   "name": null,
+   "m": 218.0,
+   "at": [
+    22.45957,
+    55.67153
+   ]
+  }
+ ],
+ "extent_km": [
+  92.9,
+  76.3
+ ],
+ "bounds": [
+  21.5119,
+  55.597,
+  22.7377,
+  56.4324
+ ],
+ "neighbors": [
+  [
+   "lt-kl",
+   "Klaipeda County",
+   "lt"
+  ],
+  [
+   "lt-sa",
+   "Siauliai County",
+   "lt"
+  ],
+  [
+   "lt-ta",
+   "Taurage County",
+   "lt"
+  ],
+  [
+   "lv-dienvidkurzemesnovads",
+   "Dienvidkurzemes novads",
+   "lv"
+  ],
+  [
+   "lv-saldusnovads",
+   "Saldus novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   22.34731,
+   55.88412
+  ]
+ }
+}

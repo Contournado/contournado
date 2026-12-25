@@ -1,0 +1,178 @@
+{
+ "code": "lt-ku",
+ "name": "Kaunas County",
+ "wikidata": "Q853861",
+ "capital": [
+  "Kaunas"
+ ],
+ "area_km2": 8078.8,
+ "population": 580333,
+ "population_year": "2023",
+ "density_km2": 71.83,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Birštonas Municipality",
+    "Jonavos rajono savivaldybė",
+    "Kaišiadorių rajono savivaldybė",
+    "Kaunas District Municipality",
+    "Kauno miesto savivaldybė",
+    "Kėdainių rajono savivaldybė",
+    "Prienai District Municipality",
+    "Raseinių rajono savivaldybė"
+   ]
+  ]
+ ],
+ "mean_m": 85.2,
+ "high": {
+  "m": 267.0,
+  "at": [
+   24.4802,
+   54.61139
+  ]
+ },
+ "low": {
+  "m": 14.5
+ },
+ "km": {
+  "roads": 10396.1,
+  "trails": 1648.7,
+  "tracks": 6961.9,
+  "streams": 4400.5,
+  "rail": 443.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 267.0,
+   "at": [
+    24.4802,
+    54.61139
+   ]
+  },
+  {
+   "name": null,
+   "m": 262.5,
+   "at": [
+    24.46355,
+    54.63336
+   ]
+  },
+  {
+   "name": "Užukalnio kalnas",
+   "m": 232.0,
+   "at": [
+    24.39385,
+    54.60294
+   ]
+  },
+  {
+   "name": null,
+   "m": 232.0,
+   "at": [
+    24.45273,
+    54.60016
+   ]
+  },
+  {
+   "name": null,
+   "m": 230.0,
+   "at": [
+    24.43643,
+    54.60354
+   ]
+  },
+  {
+   "name": null,
+   "m": 228.0,
+   "at": [
+    24.43231,
+    54.68995
+   ]
+  },
+  {
+   "name": null,
+   "m": 228.0,
+   "at": [
+    24.45085,
+    54.67815
+   ]
+  },
+  {
+   "name": null,
+   "m": 224.5,
+   "at": [
+    24.46904,
+    54.66991
+   ]
+  },
+  {
+   "name": null,
+   "m": 222.0,
+   "at": [
+    24.41377,
+    54.6968
+   ]
+  },
+  {
+   "name": null,
+   "m": 211.5,
+   "at": [
+    24.43316,
+    54.65431
+   ]
+  }
+ ],
+ "extent_km": [
+  124.7,
+  136.7
+ ],
+ "bounds": [
+  22.67,
+  54.4554,
+  24.8115,
+  55.5767
+ ],
+ "neighbors": [
+  [
+   "lt-al",
+   "Alytus County",
+   "lt"
+  ],
+  [
+   "lt-mr",
+   "Marijampole County",
+   "lt"
+  ],
+  [
+   "lt-pn",
+   "Panevezys County",
+   "lt"
+  ],
+  [
+   "lt-sa",
+   "Siauliai County",
+   "lt"
+  ],
+  [
+   "lt-ta",
+   "Taurage County",
+   "lt"
+  ],
+  [
+   "lt-vl",
+   "Vilnius County",
+   "lt"
+  ]
+ ],
+ "sample": {
+  "name": "Kaunas",
+  "at": [
+   23.93333,
+   54.9
+  ]
+ }
+}

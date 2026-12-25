@@ -1,0 +1,187 @@
+{
+ "code": "lt-sa",
+ "name": "Siauliai County",
+ "wikidata": "Q186410",
+ "capital": [
+  "Šiauliai"
+ ],
+ "area_km2": 8542.6,
+ "population": 261764,
+ "population_year": "2023",
+ "density_km2": 30.64,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Akmenės rajono savivaldybė",
+    "Joniškio rajono savivaldybė",
+    "Kelmės rajono savivaldybė",
+    "Pakruojo rajono savivaldybė",
+    "Radviliškio rajono savivaldybė",
+    "Šiaulių miesto savivaldybė",
+    "Šiaulių rajono savivaldybė"
+   ]
+  ]
+ ],
+ "mean_m": 101.1,
+ "high": {
+  "m": 223.0,
+  "at": [
+   22.48309,
+   55.69098
+  ]
+ },
+ "low": {
+  "m": 34.5
+ },
+ "km": {
+  "roads": 9695.2,
+  "trails": 992.1,
+  "tracks": 4347.7,
+  "streams": 3299.8,
+  "rail": 395.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 14,
+ "summits": [
+  {
+   "name": null,
+   "m": 223.0,
+   "at": [
+    22.48309,
+    55.69098
+   ]
+  },
+  {
+   "name": null,
+   "m": 218.0,
+   "at": [
+    23.0288,
+    55.75865
+   ]
+  },
+  {
+   "name": null,
+   "m": 211.5,
+   "at": [
+    22.56188,
+    55.80045
+   ]
+  },
+  {
+   "name": null,
+   "m": 209.5,
+   "at": [
+    22.53699,
+    55.67908
+   ]
+  },
+  {
+   "name": null,
+   "m": 208.5,
+   "at": [
+    23.01284,
+    55.80094
+   ]
+  },
+  {
+   "name": null,
+   "m": 207.5,
+   "at": [
+    22.53528,
+    55.7488
+   ]
+  },
+  {
+   "name": null,
+   "m": 207.5,
+   "at": [
+    22.51983,
+    55.66281
+   ]
+  },
+  {
+   "name": null,
+   "m": 207.5,
+   "at": [
+    22.51485,
+    55.65235
+   ]
+  },
+  {
+   "name": null,
+   "m": 205.5,
+   "at": [
+    23.0149,
+    55.77266
+   ]
+  },
+  {
+   "name": null,
+   "m": 205.5,
+   "at": [
+    22.87293,
+    55.68373
+   ]
+  }
+ ],
+ "extent_km": [
+  105.7,
+  107.0
+ ],
+ "bounds": [
+  22.4658,
+  55.4644,
+  24.1823,
+  56.4149
+ ],
+ "neighbors": [
+  [
+   "lt-ku",
+   "Kaunas County",
+   "lt"
+  ],
+  [
+   "lt-pn",
+   "Panevezys County",
+   "lt"
+  ],
+  [
+   "lt-ta",
+   "Taurage County",
+   "lt"
+  ],
+  [
+   "lt-te",
+   "Telsiai County",
+   "lt"
+  ],
+  [
+   "lv-bauskasnovads",
+   "Bauskas novads",
+   "lv"
+  ],
+  [
+   "lv-dobelesnovads",
+   "Dobeles novads",
+   "lv"
+  ],
+  [
+   "lv-jelgavasnovads",
+   "Jelgavas novads",
+   "lv"
+  ],
+  [
+   "lv-saldusnovads",
+   "Saldus novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   23.0288,
+   55.75865
+  ]
+ }
+}

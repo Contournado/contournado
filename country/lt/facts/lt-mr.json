@@ -1,0 +1,171 @@
+{
+ "code": "lt-mr",
+ "name": "Marijampole County",
+ "wikidata": "Q853948",
+ "capital": [
+  "Marijampolė"
+ ],
+ "area_km2": 4474.0,
+ "population": 135891,
+ "population_year": "2023",
+ "density_km2": 30.37,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Kalvarija Municipality",
+    "Kazlų Rūdos savivaldybė",
+    "Marijampolė Municipality",
+    "Vilkaviškis District Municipality",
+    "Šakių rajono savivaldybė"
+   ]
+  ]
+ ],
+ "mean_m": 84.2,
+ "high": {
+  "m": 295.5,
+  "at": [
+   22.79723,
+   54.40619
+  ],
+  "name": "Pavištyčio kalnas"
+ },
+ "low": {
+  "m": 8.0
+ },
+ "km": {
+  "roads": 4901.3,
+  "trails": 393.8,
+  "tracks": 5297.6,
+  "streams": 2168.0,
+  "rail": 257.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": "Pavištyčio kalnas",
+   "m": 295.5,
+   "at": [
+    22.79723,
+    54.40619
+   ]
+  },
+  {
+   "name": null,
+   "m": 291.0,
+   "at": [
+    22.87242,
+    54.42168
+   ]
+  },
+  {
+   "name": "Janaukos kalva",
+   "m": 284.5,
+   "at": [
+    22.8295,
+    54.41138
+   ]
+  },
+  {
+   "name": null,
+   "m": 284.0,
+   "at": [
+    22.94881,
+    54.41218
+   ]
+  },
+  {
+   "name": null,
+   "m": 283.0,
+   "at": [
+    22.85422,
+    54.43984
+   ]
+  },
+  {
+   "name": null,
+   "m": 282.0,
+   "at": [
+    22.8132,
+    54.44314
+   ]
+  },
+  {
+   "name": "Dunojaus kalnas",
+   "m": 282.0,
+   "at": [
+    22.8465,
+    54.41978
+   ]
+  },
+  {
+   "name": "Aukštakalnis",
+   "m": 280.0,
+   "at": [
+    22.89731,
+    54.40099
+   ]
+  },
+  {
+   "name": null,
+   "m": 279.5,
+   "at": [
+    22.99619,
+    54.39989
+   ]
+  },
+  {
+   "name": null,
+   "m": 276.5,
+   "at": [
+    22.99001,
+    54.41868
+   ]
+  }
+ ],
+ "extent_km": [
+  94.7,
+  77.5
+ ],
+ "bounds": [
+  22.5892,
+  54.2533,
+  23.7937,
+  55.1051
+ ],
+ "neighbors": [
+  [
+   "lt-al",
+   "Alytus County",
+   "lt"
+  ],
+  [
+   "lt-ku",
+   "Kaunas County",
+   "lt"
+  ],
+  [
+   "lt-ta",
+   "Taurage County",
+   "lt"
+  ],
+  [
+   "ru-kgd",
+   "Kaliningrad",
+   "ru"
+  ],
+  [
+   "pl-pd",
+   "Podlaskie Voivodeship",
+   "pl"
+  ]
+ ],
+ "sample": {
+  "name": "Marijampolė",
+  "at": [
+   23.35444,
+   54.55667
+  ]
+ }
+}

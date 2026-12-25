@@ -1,0 +1,170 @@
+{
+ "code": "lt-al",
+ "name": "Alytus County",
+ "wikidata": "Q669470",
+ "capital": [
+  "Alytus"
+ ],
+ "area_km2": 5413.6,
+ "population": 135367,
+ "population_year": "2023",
+ "density_km2": 25.0,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Alytaus miesto savivaldybė",
+    "Alytus District Municipality",
+    "Druskininkų savivaldybė",
+    "Lazdijų rajono savivaldybė",
+    "Varėnos rajono savivaldybė"
+   ]
+  ]
+ ],
+ "mean_m": 132.2,
+ "high": {
+  "m": 223.5,
+  "at": [
+   23.41521,
+   54.28862
+  ]
+ },
+ "low": {
+  "m": 51.0
+ },
+ "km": {
+  "roads": 4761.7,
+  "trails": 980.4,
+  "tracks": 7580.1,
+  "streams": 2035.5,
+  "rail": 101.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": null,
+   "m": 223.5,
+   "at": [
+    23.41521,
+    54.28862
+   ]
+  },
+  {
+   "name": null,
+   "m": 223.0,
+   "at": [
+    24.19971,
+    54.43375
+   ]
+  },
+  {
+   "name": null,
+   "m": 219.5,
+   "at": [
+    24.22305,
+    54.41298
+   ]
+  },
+  {
+   "name": null,
+   "m": 219.5,
+   "at": [
+    24.08589,
+    54.33939
+   ]
+  },
+  {
+   "name": null,
+   "m": 217.0,
+   "at": [
+    23.37522,
+    54.25364
+   ]
+  },
+  {
+   "name": null,
+   "m": 215.5,
+   "at": [
+    24.16846,
+    54.41408
+   ]
+  },
+  {
+   "name": null,
+   "m": 214.0,
+   "at": [
+    24.72568,
+    54.15816
+   ]
+  },
+  {
+   "name": null,
+   "m": 213.5,
+   "at": [
+    24.74799,
+    54.17805
+   ]
+  },
+  {
+   "name": null,
+   "m": 213.0,
+   "at": [
+    24.2936,
+    54.36711
+   ]
+  },
+  {
+   "name": null,
+   "m": 212.5,
+   "at": [
+    23.41229,
+    54.26407
+   ]
+  }
+ ],
+ "extent_km": [
+  74.1,
+  111.5
+ ],
+ "bounds": [
+  23.3118,
+  53.8968,
+  25.0256,
+  54.5628
+ ],
+ "neighbors": [
+  [
+   "lt-ku",
+   "Kaunas County",
+   "lt"
+  ],
+  [
+   "lt-mr",
+   "Marijampole County",
+   "lt"
+  ],
+  [
+   "lt-vl",
+   "Vilnius County",
+   "lt"
+  ],
+  [
+   "by-hr",
+   "Grodno",
+   "by"
+  ],
+  [
+   "pl-pd",
+   "Podlaskie Voivodeship",
+   "pl"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   23.41521,
+   54.28862
+  ]
+ }
+}

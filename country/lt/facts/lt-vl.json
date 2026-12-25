@@ -1,0 +1,179 @@
+{
+ "code": "lt-vl",
+ "name": "Vilnius County",
+ "wikidata": "Q188061",
+ "capital": [
+  "Vilnius"
+ ],
+ "area_km2": 9744.1,
+ "population": 851346,
+ "population_year": "2023",
+ "density_km2": 87.37,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Elektrėnai Municipality",
+    "Trakų rajono savivaldybė",
+    "Ukmergės rajono savivaldybė",
+    "Vilniaus rajono savivaldybė",
+    "Vilnius city municipality",
+    "Šalčininkų rajono savivaldybė",
+    "Širvintų rajono savivaldybė",
+    "Švenčionių rajono savivaldybė"
+   ]
+  ]
+ ],
+ "mean_m": 153.5,
+ "high": {
+  "m": 308.0,
+  "at": [
+   25.48665,
+   54.54403
+  ],
+  "name": "Kruopynė Hill"
+ },
+ "low": {
+  "m": 43.0
+ },
+ "km": {
+  "roads": 11964.4,
+  "trails": 3815.7,
+  "tracks": 11800.7,
+  "streams": 3966.1,
+  "rail": 503.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 33,
+ "summits": [
+  {
+   "name": "Kruopynė Hill",
+   "m": 308.0,
+   "at": [
+    25.48665,
+    54.54403
+   ]
+  },
+  {
+   "name": "Aukštojas",
+   "m": 307.0,
+   "at": [
+    25.62793,
+    54.52651
+   ]
+  },
+  {
+   "name": null,
+   "m": 301.5,
+   "at": [
+    25.52424,
+    54.5276
+   ]
+  },
+  {
+   "name": null,
+   "m": 300.5,
+   "at": [
+    25.57677,
+    54.51894
+   ]
+  },
+  {
+   "name": null,
+   "m": 300.0,
+   "at": [
+    25.51051,
+    54.50837
+   ]
+  },
+  {
+   "name": null,
+   "m": 299.5,
+   "at": [
+    25.5984,
+    54.51724
+   ]
+  },
+  {
+   "name": null,
+   "m": 298.5,
+   "at": [
+    25.65127,
+    54.51984
+   ]
+  },
+  {
+   "name": null,
+   "m": 298.0,
+   "at": [
+    25.49901,
+    54.5276
+   ]
+  },
+  {
+   "name": "Juozapinė Hill",
+   "m": 296.5,
+   "at": [
+    25.64956,
+    54.50937
+   ]
+  },
+  {
+   "name": null,
+   "m": 293.0,
+   "at": [
+    25.59497,
+    54.53497
+   ]
+  }
+ ],
+ "extent_km": [
+  154.6,
+  152.3
+ ],
+ "bounds": [
+  24.385,
+  54.1277,
+  26.7595,
+  55.5177
+ ],
+ "neighbors": [
+  [
+   "lt-al",
+   "Alytus County",
+   "lt"
+  ],
+  [
+   "lt-ku",
+   "Kaunas County",
+   "lt"
+  ],
+  [
+   "lt-pn",
+   "Panevezys County",
+   "lt"
+  ],
+  [
+   "lt-ut",
+   "Utena County",
+   "lt"
+  ],
+  [
+   "by-hr",
+   "Grodno",
+   "by"
+  ],
+  [
+   "by-vi",
+   "Vitebsk",
+   "by"
+  ]
+ ],
+ "sample": {
+  "name": "Kruopynė Hill",
+  "at": [
+   25.48665,
+   54.54403
+  ]
+ }
+}

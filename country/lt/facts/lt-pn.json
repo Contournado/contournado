@@ -1,0 +1,186 @@
+{
+ "code": "lt-pn",
+ "name": "Panevezys County",
+ "wikidata": "Q188085",
+ "capital": [
+  "Panevėžys"
+ ],
+ "area_km2": 7876.4,
+ "population": 211652,
+ "population_year": "2023",
+ "density_km2": 26.87,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Biržų rajono savivaldybė",
+    "Kupiškio rajono savivaldybė",
+    "Panevėžio miesto savivaldybė",
+    "Panevėžio rajono savivaldybė",
+    "Pasvalio rajono savivaldybė",
+    "Rokiškio rajono savivaldybė"
+   ]
+  ]
+ ],
+ "mean_m": 77.4,
+ "high": {
+  "m": 191.5,
+  "at": [
+   25.62123,
+   55.824
+  ]
+ },
+ "low": {
+  "m": 16.5
+ },
+ "km": {
+  "roads": 7858.5,
+  "trails": 590.5,
+  "tracks": 5028.1,
+  "streams": 3140.7,
+  "rail": 162.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 191.5,
+   "at": [
+    25.62123,
+    55.824
+   ]
+  },
+  {
+   "name": null,
+   "m": 189.5,
+   "at": [
+    25.94413,
+    55.88931
+   ]
+  },
+  {
+   "name": null,
+   "m": 188.0,
+   "at": [
+    25.87804,
+    55.92492
+   ]
+  },
+  {
+   "name": null,
+   "m": 183.0,
+   "at": [
+    25.91065,
+    55.89345
+   ]
+  },
+  {
+   "name": null,
+   "m": 182.5,
+   "at": [
+    25.68269,
+    55.86611
+   ]
+  },
+  {
+   "name": null,
+   "m": 181.5,
+   "at": [
+    25.6305,
+    55.74464
+   ]
+  },
+  {
+   "name": null,
+   "m": 180.5,
+   "at": [
+    25.62467,
+    55.77189
+   ]
+  },
+  {
+   "name": null,
+   "m": 180.0,
+   "at": [
+    25.85675,
+    55.98066
+   ]
+  },
+  {
+   "name": null,
+   "m": 179.5,
+   "at": [
+    25.91718,
+    55.87921
+   ]
+  },
+  {
+   "name": null,
+   "m": 179.0,
+   "at": [
+    25.91718,
+    55.92098
+   ]
+  }
+ ],
+ "extent_km": [
+  118.2,
+  135.1
+ ],
+ "bounds": [
+  23.8796,
+  55.3872,
+  26.046,
+  56.4503
+ ],
+ "neighbors": [
+  [
+   "lt-ku",
+   "Kaunas County",
+   "lt"
+  ],
+  [
+   "lt-sa",
+   "Siauliai County",
+   "lt"
+  ],
+  [
+   "lt-ut",
+   "Utena County",
+   "lt"
+  ],
+  [
+   "lt-vl",
+   "Vilnius County",
+   "lt"
+  ],
+  [
+   "lv-aizkrauklesnovads",
+   "Aizkraukles novads",
+   "lv"
+  ],
+  [
+   "lv-augsdaugavasnovads",
+   "Augšdaugavas novads",
+   "lv"
+  ],
+  [
+   "lv-bauskasnovads",
+   "Bauskas novads",
+   "lv"
+  ],
+  [
+   "lv-jekabpilsnovads",
+   "Jēkabpils novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.62123,
+   55.824
+  ]
+ }
+}

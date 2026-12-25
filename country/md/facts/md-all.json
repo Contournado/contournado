@@ -1,0 +1,170 @@
+{
+ "code": "md-all",
+ "name": "Moldova",
+ "wikidata": "Q217",
+ "capital": [
+  "Chișinău"
+ ],
+ "area_km2": 33995.6,
+ "population": 2409207,
+ "population_year": "2024",
+ "density_km2": 70.87,
+ "mean_m": 145.7,
+ "high": {
+  "m": 430.0,
+  "at": [
+   28.01162,
+   47.32759
+  ],
+  "name": "Bălănești Hill",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 41980.6,
+  "trails": 3368.6,
+  "tracks": 46220.7,
+  "streams": 8536.6,
+  "rail": 1273.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 108,
+ "summits": [
+  {
+   "name": "Bălănești Hill",
+   "m": 430.0,
+   "at": [
+    28.01162,
+    47.32759
+   ]
+  },
+  {
+   "name": null,
+   "m": 433.5,
+   "at": [
+    28.0808,
+    47.22196
+   ]
+  },
+  {
+   "name": null,
+   "m": 427.0,
+   "at": [
+    28.042,
+    47.28243
+   ]
+  },
+  {
+   "name": null,
+   "m": 423.0,
+   "at": [
+    28.02913,
+    47.27952
+   ]
+  },
+  {
+   "name": null,
+   "m": 419.0,
+   "at": [
+    28.06243,
+    47.22219
+   ]
+  },
+  {
+   "name": null,
+   "m": 418.0,
+   "at": [
+    28.17315,
+    47.1613
+   ]
+  },
+  {
+   "name": null,
+   "m": 417.0,
+   "at": [
+    28.13916,
+    47.33155
+   ]
+  },
+  {
+   "name": null,
+   "m": 415.0,
+   "at": [
+    28.05161,
+    47.27369
+   ]
+  },
+  {
+   "name": "Dealul Veverița",
+   "m": 414.0,
+   "at": [
+    28.11564,
+    47.3476
+   ]
+  },
+  {
+   "name": null,
+   "m": 412.5,
+   "at": [
+    28.04355,
+    47.24281
+   ]
+  }
+ ],
+ "extent_km": [
+  336.1,
+  268.8
+ ],
+ "bounds": [
+  26.6187,
+  45.4682,
+  30.1585,
+  48.491
+ ],
+ "neighbors": [
+  [
+   "ro-botosani",
+   "Botosani",
+   "ro"
+  ],
+  [
+   "ua-77",
+   "Chernivtsi Oblast",
+   "ua"
+  ],
+  [
+   "ro-galati",
+   "Galati",
+   "ro"
+  ],
+  [
+   "ro-iasi",
+   "Iasi",
+   "ro"
+  ],
+  [
+   "ua-51",
+   "Odessa Oblast",
+   "ua"
+  ],
+  [
+   "ro-vaslui",
+   "Vaslui",
+   "ro"
+  ],
+  [
+   "ua-05",
+   "Vinnytsia Oblast",
+   "ua"
+  ]
+ ],
+ "sample": {
+  "name": "Bălănești Hill",
+  "at": [
+   28.01162,
+   47.32759
+  ]
+ }
+}

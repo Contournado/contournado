@@ -1,0 +1,167 @@
+{
+ "code": "lt-ut",
+ "name": "Utena County",
+ "wikidata": "Q188659",
+ "capital": [
+  "Utena"
+ ],
+ "area_km2": 7191.2,
+ "population": 125462,
+ "population_year": "2023",
+ "density_km2": 17.45,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Anykščių rajono savivaldybė",
+    "Ignalinos rajono savivaldybė",
+    "Molėtų rajono savivaldybė",
+    "Utenos rajono savivaldybė",
+    "Visagino savivaldybė",
+    "Zarasų rajono savivaldybė"
+   ]
+  ]
+ ],
+ "mean_m": 148.6,
+ "high": {
+  "m": 293.0,
+  "at": [
+   26.27852,
+   55.28083
+  ],
+  "name": "Būdakalnis"
+ },
+ "low": {
+  "m": 56.5
+ },
+ "km": {
+  "roads": 6627.7,
+  "trails": 760.6,
+  "tracks": 6805.7,
+  "streams": 2542.0,
+  "rail": 165.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": "Būdakalnis",
+   "m": 293.0,
+   "at": [
+    26.2272,
+    55.34393
+   ]
+  },
+  {
+   "name": "Nevaišių kalnas",
+   "m": 293.0,
+   "at": [
+    26.27852,
+    55.28083
+   ]
+  },
+  {
+   "name": null,
+   "m": 291.5,
+   "at": [
+    26.26634,
+    55.29177
+   ]
+  },
+  {
+   "name": null,
+   "m": 284.5,
+   "at": [
+    26.24848,
+    55.30154
+   ]
+  },
+  {
+   "name": null,
+   "m": 277.0,
+   "at": [
+    26.25329,
+    55.31717
+   ]
+  },
+  {
+   "name": null,
+   "m": 267.5,
+   "at": [
+    26.3132,
+    55.28522
+   ]
+  },
+  {
+   "name": null,
+   "m": 258.5,
+   "at": [
+    25.8104,
+    55.41356
+   ]
+  },
+  {
+   "name": null,
+   "m": 253.5,
+   "at": [
+    26.20797,
+    55.31913
+   ]
+  },
+  {
+   "name": null,
+   "m": 253.0,
+   "at": [
+    25.83976,
+    55.50408
+   ]
+  },
+  {
+   "name": null,
+   "m": 252.0,
+   "at": [
+    25.894,
+    55.48872
+   ]
+  }
+ ],
+ "extent_km": [
+  101.5,
+  137.7
+ ],
+ "bounds": [
+  24.6528,
+  55.0317,
+  26.8355,
+  55.9445
+ ],
+ "neighbors": [
+  [
+   "lt-pn",
+   "Panevezys County",
+   "lt"
+  ],
+  [
+   "lt-vl",
+   "Vilnius County",
+   "lt"
+  ],
+  [
+   "lv-augsdaugavasnovads",
+   "Augšdaugavas novads",
+   "lv"
+  ],
+  [
+   "by-vi",
+   "Vitebsk",
+   "by"
+  ]
+ ],
+ "sample": {
+  "name": "Būdakalnis",
+  "at": [
+   26.2272,
+   55.34393
+  ]
+ }
+}
