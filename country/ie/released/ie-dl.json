@@ -1,0 +1,67 @@
+{
+ "code": "ie-dl",
+ "name": "Donegal",
+ "bounds": [
+  -8.83815,
+  54.45907,
+  -6.92215,
+  55.45021
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "ie-dl-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 8457328,
+   "sha256": "bf17ba7c71f1ba896849b8063f69c3d8428faecf1d67e1b6607a4c31ac7f00d3"
+  },
+  {
+   "name": "ie-dl-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 10898709,
+   "sha256": "8f6720420fb86c12ff91f44dc46d30245d1f0724ec2405268945403b7a543892"
+  },
+  {
+   "name": "ie-dl-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 28464088,
+   "sha256": "879c4da18895e8cdd697bdaeadd91a27b452bbaabeac5fab8bbd5c0b7e34c0b9"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Ordnance Survey Ireland, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IRL/ADM1/geoBoundaries-IRL-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
