@@ -1,0 +1,175 @@
+{
+ "code": "hu-sz",
+ "name": "Szabolcs-Szatmár-Bereg",
+ "wikidata": "Q190518",
+ "capital": [
+  "Nyíregyháza"
+ ],
+ "area_km2": 6175.4,
+ "population": 529381,
+ "population_year": "2022",
+ "density_km2": 85.72,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Baktalórántháza",
+    "Csenger",
+    "Fehérgyarmat",
+    "Hajdúhadház",
+    "Ibrány",
+    "Kemecse",
+    "Kisvárda",
+    "Mátészalka",
+    "Nagykálló",
+    "Nyírbátor",
+    "Nyíregyháza",
+    "Tiszavasvári",
+    "Vásárosnamény",
+    "Záhony"
+   ]
+  ]
+ ],
+ "mean_m": 118.0,
+ "high": {
+  "m": 515.5,
+  "at": [
+   21.38188,
+   48.12009
+  ],
+  "name": "Kopasz-hegy"
+ },
+ "low": {
+  "m": 86.0
+ },
+ "km": {
+  "roads": 5864.9,
+  "trails": 869.2,
+  "tracks": 10553.7,
+  "streams": 1672.1,
+  "rail": 586.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 52,
+ "summits": [
+  {
+   "name": "Kopasz-hegy",
+   "m": 515.5,
+   "at": [
+    21.38188,
+    48.12009
+   ]
+  },
+  {
+   "name": null,
+   "m": 218.5,
+   "at": [
+    22.48223,
+    48.24896
+   ]
+  },
+  {
+   "name": "Hoportyó",
+   "m": 186.0,
+   "at": [
+    22.03385,
+    47.75577
+   ]
+  },
+  {
+   "name": null,
+   "m": 183.5,
+   "at": [
+    22.01875,
+    47.709
+   ]
+  },
+  {
+   "name": null,
+   "m": 183.0,
+   "at": [
+    22.02201,
+    47.74457
+   ]
+  },
+  {
+   "name": null,
+   "m": 182.0,
+   "at": [
+    22.01823,
+    47.76915
+   ]
+  },
+  {
+   "name": null,
+   "m": 182.0,
+   "at": [
+    22.03849,
+    47.71605
+   ]
+  },
+  {
+   "name": null,
+   "m": 180.5,
+   "at": [
+    22.01291,
+    47.73152
+   ]
+  },
+  {
+   "name": null,
+   "m": 180.5,
+   "at": [
+    21.98356,
+    47.67191
+   ]
+  },
+  {
+   "name": null,
+   "m": 180.5,
+   "at": [
+    22.06716,
+    47.64382
+   ]
+  }
+ ],
+ "extent_km": [
+  92.7,
+  138.5
+ ],
+ "bounds": [
+  21.0314,
+  47.5815,
+  22.8907,
+  48.4149
+ ],
+ "neighbors": [
+  [
+   "hu-bz",
+   "Borsod-Abaúj-Zemplén",
+   "hu"
+  ],
+  [
+   "hu-hb",
+   "Hajdú-Bihar",
+   "hu"
+  ],
+  [
+   "ro-satumare",
+   "Satu Mare",
+   "ro"
+  ],
+  [
+   "ua-21",
+   "Zakarpattia Oblast",
+   "ua"
+  ]
+ ],
+ "sample": {
+  "name": "Hoportyó",
+  "at": [
+   22.03385,
+   47.75577
+  ]
+ }
+}

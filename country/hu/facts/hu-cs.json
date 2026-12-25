@@ -1,0 +1,182 @@
+{
+ "code": "hu-cs",
+ "name": "Csongrád-Csanád",
+ "wikidata": "Q193031",
+ "capital": [
+  "Szeged"
+ ],
+ "area_km2": 3958.2,
+ "population": 391184,
+ "population_year": "2022",
+ "density_km2": 98.83,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Csongrád",
+    "Hódmezővásárhely",
+    "Kistelek",
+    "Makó",
+    "Mórahalom",
+    "Szeged",
+    "Szentes"
+   ]
+  ]
+ ],
+ "mean_m": 86.6,
+ "high": {
+  "m": 151.5,
+  "at": [
+   19.67608,
+   46.23762
+  ]
+ },
+ "low": {
+  "m": 72.0
+ },
+ "km": {
+  "roads": 3811.0,
+  "trails": 898.2,
+  "tracks": 8658.4,
+  "streams": 866.0,
+  "rail": 312.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 14,
+ "summits": [
+  {
+   "name": null,
+   "m": 151.5,
+   "at": [
+    19.67608,
+    46.23762
+   ]
+  },
+  {
+   "name": null,
+   "m": 150.0,
+   "at": [
+    19.70029,
+    46.26362
+   ]
+  },
+  {
+   "name": null,
+   "m": 148.0,
+   "at": [
+    19.71471,
+    46.25591
+   ]
+  },
+  {
+   "name": null,
+   "m": 147.0,
+   "at": [
+    19.70372,
+    46.23002
+   ]
+  },
+  {
+   "name": null,
+   "m": 145.0,
+   "at": [
+    19.68673,
+    46.26872
+   ]
+  },
+  {
+   "name": null,
+   "m": 145.0,
+   "at": [
+    19.69686,
+    46.27999
+   ]
+  },
+  {
+   "name": null,
+   "m": 144.0,
+   "at": [
+    19.75951,
+    46.21007
+   ]
+  },
+  {
+   "name": null,
+   "m": 143.5,
+   "at": [
+    19.73668,
+    46.24367
+   ]
+  },
+  {
+   "name": null,
+   "m": 142.0,
+   "at": [
+    19.69119,
+    46.30822
+   ]
+  },
+  {
+   "name": null,
+   "m": 141.5,
+   "at": [
+    19.73222,
+    46.32044
+   ]
+  }
+ ],
+ "extent_km": [
+  73.6,
+  86.4
+ ],
+ "bounds": [
+  19.6578,
+  46.1296,
+  20.7846,
+  46.7919
+ ],
+ "neighbors": [
+  [
+   "hu-bk",
+   "Bács-Kiskun",
+   "hu"
+  ],
+  [
+   "hu-be",
+   "Békés",
+   "hu"
+  ],
+  [
+   "hu-jn",
+   "Jász-Nagykun-Szolnok",
+   "hu"
+  ],
+  [
+   "ro-arad",
+   "Arad",
+   "ro"
+  ],
+  [
+   "rs-01",
+   "North Backa District",
+   "rs"
+  ],
+  [
+   "rs-03",
+   "North Banat District",
+   "rs"
+  ],
+  [
+   "ro-timis",
+   "Timis",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": "Szeged",
+  "at": [
+   20.16667,
+   46.25
+  ]
+ }
+}

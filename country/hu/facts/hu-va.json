@@ -1,0 +1,172 @@
+{
+ "code": "hu-va",
+ "name": "Vas",
+ "wikidata": "Q187677",
+ "capital": [
+  "Szombathely"
+ ],
+ "area_km2": 3561.6,
+ "population": 249513,
+ "population_year": "2022",
+ "density_km2": 70.06,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Celldömölk",
+    "Körmend",
+    "Kőszeg",
+    "Szentgotthárd",
+    "Szombathely",
+    "Sárvár",
+    "Vasvár"
+   ]
+  ]
+ ],
+ "mean_m": 201.8,
+ "high": {
+  "m": 806.0,
+  "at": [
+   16.44919,
+   47.35748
+  ]
+ },
+ "low": {
+  "m": 120.5
+ },
+ "km": {
+  "roads": 3274.3,
+  "trails": 814.1,
+  "tracks": 7294.7,
+  "streams": 2112.5,
+  "rail": 318.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 66,
+ "summits": [
+  {
+   "name": null,
+   "m": 806.0,
+   "at": [
+    16.44919,
+    47.35748
+   ]
+  },
+  {
+   "name": "Tábor-hegy",
+   "m": 644.0,
+   "at": [
+    16.47666,
+    47.39039
+   ]
+  },
+  {
+   "name": null,
+   "m": 510.5,
+   "at": [
+    16.48164,
+    47.33446
+   ]
+  },
+  {
+   "name": "Ezüst-hegy",
+   "m": 382.5,
+   "at": [
+    16.1481,
+    46.86799
+   ]
+  },
+  {
+   "name": null,
+   "m": 381.5,
+   "at": [
+    16.16149,
+    46.88864
+   ]
+  },
+  {
+   "name": null,
+   "m": 374.0,
+   "at": [
+    16.1972,
+    46.86799
+   ]
+  },
+  {
+   "name": null,
+   "m": 372.5,
+   "at": [
+    16.17763,
+    46.86647
+   ]
+  },
+  {
+   "name": "Katalin-hegy",
+   "m": 371.5,
+   "at": [
+    16.19823,
+    46.88289
+   ]
+  },
+  {
+   "name": null,
+   "m": 366.5,
+   "at": [
+    16.22758,
+    46.87714
+   ]
+  },
+  {
+   "name": null,
+   "m": 365.0,
+   "at": [
+    16.53056,
+    47.33411
+   ]
+  }
+ ],
+ "extent_km": [
+  82.6,
+  91.3
+ ],
+ "bounds": [
+  16.1273,
+  46.7106,
+  17.3318,
+  47.4535
+ ],
+ "neighbors": [
+  [
+   "hu-gs",
+   "Győr-Moson-Sopron",
+   "hu"
+  ],
+  [
+   "hu-ve",
+   "Veszprém",
+   "hu"
+  ],
+  [
+   "hu-za",
+   "Zala",
+   "hu"
+  ],
+  [
+   "at-1",
+   "Burgenland",
+   "at"
+  ],
+  [
+   "si-vzhodna",
+   "Eastern Slovenia",
+   "si"
+  ]
+ ],
+ "sample": {
+  "name": "Szombathely",
+  "at": [
+   16.63333,
+   47.23333
+  ]
+ }
+}

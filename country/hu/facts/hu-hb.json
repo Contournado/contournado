@@ -1,0 +1,174 @@
+{
+ "code": "hu-hb",
+ "name": "Hajdú-Bihar",
+ "wikidata": "Q185368",
+ "capital": [
+  "Debrecen"
+ ],
+ "area_km2": 6320.9,
+ "population": 519141,
+ "population_year": "2022",
+ "density_km2": 82.13,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Balmazújváros",
+    "Berettyóújfalu",
+    "Debrecen",
+    "Derecske",
+    "Hajdúböszörmény",
+    "Hajdúnánás",
+    "Hajdúszoboszló",
+    "Nyíradony",
+    "Püspökladány"
+   ]
+  ]
+ ],
+ "mean_m": 99.9,
+ "high": {
+  "m": 180.0,
+  "at": [
+   21.98356,
+   47.61871
+  ]
+ },
+ "low": {
+  "m": 81.5
+ },
+ "km": {
+  "roads": 5097.3,
+  "trails": 835.0,
+  "tracks": 10737.4,
+  "streams": 2272.5,
+  "rail": 439.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 107,
+ "summits": [
+  {
+   "name": null,
+   "m": 180.0,
+   "at": [
+    21.98356,
+    47.61871
+   ]
+  },
+  {
+   "name": null,
+   "m": 178.0,
+   "at": [
+    21.88399,
+    47.68925
+   ]
+  },
+  {
+   "name": null,
+   "m": 178.0,
+   "at": [
+    22.00364,
+    47.65295
+   ]
+  },
+  {
+   "name": null,
+   "m": 177.0,
+   "at": [
+    22.01858,
+    47.66659
+   ]
+  },
+  {
+   "name": null,
+   "m": 176.0,
+   "at": [
+    21.57603,
+    47.66786
+   ]
+  },
+  {
+   "name": null,
+   "m": 176.0,
+   "at": [
+    21.94768,
+    47.64578
+   ]
+  },
+  {
+   "name": null,
+   "m": 175.0,
+   "at": [
+    21.6083,
+    47.67006
+   ]
+  },
+  {
+   "name": null,
+   "m": 175.0,
+   "at": [
+    21.6447,
+    47.67376
+   ]
+  },
+  {
+   "name": null,
+   "m": 175.0,
+   "at": [
+    21.98545,
+    47.63919
+   ]
+  },
+  {
+   "name": null,
+   "m": 174.5,
+   "at": [
+    21.59251,
+    47.67214
+   ]
+  }
+ ],
+ "extent_km": [
+  112.9,
+  98.8
+ ],
+ "bounds": [
+  20.7624,
+  46.9311,
+  22.0741,
+  47.9464
+ ],
+ "neighbors": [
+  [
+   "hu-bz",
+   "Borsod-Abaúj-Zemplén",
+   "hu"
+  ],
+  [
+   "hu-be",
+   "Békés",
+   "hu"
+  ],
+  [
+   "hu-jn",
+   "Jász-Nagykun-Szolnok",
+   "hu"
+  ],
+  [
+   "hu-sz",
+   "Szabolcs-Szatmár-Bereg",
+   "hu"
+  ],
+  [
+   "ro-bihor",
+   "Bihor",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": "Debrecen",
+  "at": [
+   21.63917,
+   47.53
+  ]
+ }
+}

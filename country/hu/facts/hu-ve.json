@@ -1,0 +1,181 @@
+{
+ "code": "hu-ve",
+ "name": "Veszprém",
+ "wikidata": "Q188890",
+ "capital": [
+  "Veszprém"
+ ],
+ "area_km2": 4564.3,
+ "population": 335361,
+ "population_year": "2022",
+ "density_km2": 73.48,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Ajka",
+    "Balatonalmádi",
+    "Balatonfüred",
+    "Devecser",
+    "Pápa",
+    "Sümeg",
+    "Tapolca",
+    "Veszprém",
+    "Várpalota",
+    "Zirc"
+   ]
+  ]
+ ],
+ "mean_m": 222.3,
+ "high": {
+  "m": 697.5,
+  "at": [
+   17.75434,
+   47.29419
+  ],
+  "name": "Kőris-hegy"
+ },
+ "low": {
+  "m": 103.0
+ },
+ "km": {
+  "roads": 4525.7,
+  "trails": 1705.7,
+  "tracks": 10388.7,
+  "streams": 2590.3,
+  "rail": 403.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 300,
+ "summits": [
+  {
+   "name": "Kőris-hegy",
+   "m": 697.5,
+   "at": [
+    17.75434,
+    47.29419
+   ]
+  },
+  {
+   "name": "Kék-hegy",
+   "m": 665.5,
+   "at": [
+    17.7667,
+    47.30443
+   ]
+  },
+  {
+   "name": "Középső-Hajag",
+   "m": 659.5,
+   "at": [
+    17.73854,
+    47.18941
+   ]
+  },
+  {
+   "name": "Nagy-Som-hegy",
+   "m": 658.0,
+   "at": [
+    17.77991,
+    47.25342
+   ]
+  },
+  {
+   "name": "Papod",
+   "m": 644.5,
+   "at": [
+    17.85579,
+    47.18136
+   ]
+  },
+  {
+   "name": "Parajos-tető",
+   "m": 625.0,
+   "at": [
+    17.74438,
+    47.28208
+   ]
+  },
+  {
+   "name": "Borzás-hegy",
+   "m": 622.5,
+   "at": [
+    17.83278,
+    47.1879
+   ]
+  },
+  {
+   "name": "Kab-hegy",
+   "m": 600.5,
+   "at": [
+    17.65735,
+    47.04655
+   ]
+  },
+  {
+   "name": "Öreg-Futóné",
+   "m": 579.5,
+   "at": [
+    18.03208,
+    47.22557
+   ]
+  },
+  {
+   "name": "Hegyes-berek",
+   "m": 572.0,
+   "at": [
+    18.0108,
+    47.23338
+   ]
+  }
+ ],
+ "extent_km": [
+  84.9,
+  87.3
+ ],
+ "bounds": [
+  17.1195,
+  46.7275,
+  18.2719,
+  47.4908
+ ],
+ "neighbors": [
+  [
+   "hu-fe",
+   "Fejér",
+   "hu"
+  ],
+  [
+   "hu-gs",
+   "Győr-Moson-Sopron",
+   "hu"
+  ],
+  [
+   "hu-ke",
+   "Komárom-Esztergom",
+   "hu"
+  ],
+  [
+   "hu-so",
+   "Somogy",
+   "hu"
+  ],
+  [
+   "hu-va",
+   "Vas",
+   "hu"
+  ],
+  [
+   "hu-za",
+   "Zala",
+   "hu"
+  ]
+ ],
+ "sample": {
+  "name": "Középső-Hajag",
+  "at": [
+   17.73854,
+   47.18941
+  ]
+ }
+}

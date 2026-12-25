@@ -1,0 +1,187 @@
+{
+ "code": "hu-bz",
+ "name": "Borsod-Abaúj-Zemplén",
+ "wikidata": "Q188895",
+ "capital": [
+  "Miskolc"
+ ],
+ "area_km2": 7160.8,
+ "population": 623024,
+ "population_year": "2022",
+ "density_km2": 87.0,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Cigánd",
+    "Edelény",
+    "Encs",
+    "Gönc",
+    "Kazincbarcika",
+    "Mezőcsát",
+    "Mezőkövesd",
+    "Miskolc",
+    "Putnok",
+    "Szerencs",
+    "Szikszó",
+    "Sárospatak",
+    "Sátoraljaújhely",
+    "Tiszaújváros",
+    "Tokaj",
+    "Ózd"
+   ]
+  ]
+ ],
+ "mean_m": 209.8,
+ "high": {
+  "m": 963.5,
+  "at": [
+   20.47259,
+   48.09992
+  ],
+  "name": "Bálvány"
+ },
+ "low": {
+  "m": 47.5
+ },
+ "km": {
+  "roads": 6664.0,
+  "trails": 1931.1,
+  "tracks": 15339.5,
+  "streams": 3957.2,
+  "rail": 572.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 643,
+ "summits": [
+  {
+   "name": "Bálvány",
+   "m": 963.5,
+   "at": [
+    20.47259,
+    48.09992
+   ]
+  },
+  {
+   "name": "Felső-Borovnyák",
+   "m": 956.0,
+   "at": [
+    20.49268,
+    48.0998
+   ]
+  },
+  {
+   "name": "Kis-kő-hát",
+   "m": 948.0,
+   "at": [
+    20.48684,
+    48.06689
+   ]
+  },
+  {
+   "name": "Pipis-hegy",
+   "m": 944.5,
+   "at": [
+    20.47963,
+    48.08902
+   ]
+  },
+  {
+   "name": "Nyárjú-hegy",
+   "m": 907.0,
+   "at": [
+    20.49714,
+    48.1131
+   ]
+  },
+  {
+   "name": null,
+   "m": 893.0,
+   "at": [
+    20.51328,
+    48.06861
+   ]
+  },
+  {
+   "name": null,
+   "m": 863.5,
+   "at": [
+    21.46033,
+    48.57269
+   ]
+  },
+  {
+   "name": "Nagy-hárs",
+   "m": 845.5,
+   "at": [
+    20.5519,
+    48.09051
+   ]
+  },
+  {
+   "name": "Nagy-Kőris",
+   "m": 834.5,
+   "at": [
+    20.52941,
+    48.08891
+   ]
+  },
+  {
+   "name": "Vargai Kurta-bérc",
+   "m": 832.5,
+   "at": [
+    20.56701,
+    48.08983
+   ]
+  }
+ ],
+ "extent_km": [
+  101.3,
+  155.0
+ ],
+ "bounds": [
+  20.0314,
+  47.6642,
+  22.1173,
+  48.5748
+ ],
+ "neighbors": [
+  [
+   "hu-hb",
+   "Hajdú-Bihar",
+   "hu"
+  ],
+  [
+   "hu-he",
+   "Heves",
+   "hu"
+  ],
+  [
+   "hu-jn",
+   "Jász-Nagykun-Szolnok",
+   "hu"
+  ],
+  [
+   "hu-sz",
+   "Szabolcs-Szatmár-Bereg",
+   "hu"
+  ],
+  [
+   "sk-bc",
+   "Region of Banská Bystrica",
+   "sk"
+  ],
+  [
+   "sk-ki",
+   "Region of Košice",
+   "sk"
+  ]
+ ],
+ "sample": {
+  "name": "Nagy-hárs",
+  "at": [
+   20.5519,
+   48.09051
+  ]
+ }
+}

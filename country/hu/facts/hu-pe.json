@@ -1,0 +1,218 @@
+{
+ "code": "hu-pe",
+ "name": "Pest",
+ "wikidata": "Q188612",
+ "capital": [
+  "Budapest"
+ ],
+ "area_km2": 6923.9,
+ "population": 1333533,
+ "population_year": "2022",
+ "density_km2": 192.6,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Aszód",
+    "Budakeszi",
+    "Cegléd",
+    "Dabas",
+    "Dunakeszi",
+    "Gyál",
+    "Gödöllő",
+    "I. kerület",
+    "II. kerület",
+    "III. kerület",
+    "IV. kerület",
+    "IX. kerület",
+    "Monor",
+    "Nagykáta",
+    "Nagykőrös",
+    "Pilisvörösvár",
+    "Ráckeve",
+    "Szentendre",
+    "Szigetszentmiklós",
+    "Szob",
+    "V. kerület",
+    "Vecsés",
+    "VI. kerület",
+    "VII. kerület",
+    "VIII. kerület",
+    "Vác",
+    "X. kerület",
+    "XI. kerület",
+    "XII. kerület",
+    "XIII. kerület",
+    "XIV. kerület",
+    "XIX. kerület",
+    "XV. kerület",
+    "XVI. kerület",
+    "XVII. kerület",
+    "XVIII. kerület",
+    "XX. kerület",
+    "XXI. kerület",
+    "XXII. kerület",
+    "XXIII. kerület",
+    "Érd"
+   ]
+  ]
+ ],
+ "mean_m": 158.8,
+ "high": {
+  "m": 938.0,
+  "at": [
+   18.9491,
+   47.94894
+  ],
+  "name": "Csóványos",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 86.0
+ },
+ "km": {
+  "roads": 15303.0,
+  "trails": 6147.5,
+  "tracks": 17310.6,
+  "streams": 2454.5,
+  "rail": 1496.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 563,
+ "summits": [
+  {
+   "name": "Csóványos",
+   "m": 938.0,
+   "at": [
+    18.9491,
+    47.94894
+   ]
+  },
+  {
+   "name": "Magos-fa",
+   "m": 931.0,
+   "at": [
+    18.93897,
+    47.95779
+   ]
+  },
+  {
+   "name": "Hangyás-bérc",
+   "m": 876.5,
+   "at": [
+    18.93708,
+    47.94078
+   ]
+  },
+  {
+   "name": "Nagy-Hideg-hegy",
+   "m": 861.5,
+   "at": [
+    18.92266,
+    47.93687
+   ]
+  },
+  {
+   "name": "Korom-bérc",
+   "m": 837.0,
+   "at": [
+    18.91391,
+    47.92664
+   ]
+  },
+  {
+   "name": "Vár-bükk",
+   "m": 743.0,
+   "at": [
+    18.87752,
+    47.95802
+   ]
+  },
+  {
+   "name": "Miklós-tető",
+   "m": 731.5,
+   "at": [
+    18.91305,
+    47.97228
+   ]
+  },
+  {
+   "name": "Kövirózsás",
+   "m": 702.5,
+   "at": [
+    18.88095,
+    47.96802
+   ]
+  },
+  {
+   "name": "Naszály",
+   "m": 663.5,
+   "at": [
+    19.15252,
+    47.83337
+   ]
+  },
+  {
+   "name": null,
+   "m": 658.0,
+   "at": [
+    18.91992,
+    47.71143
+   ]
+  }
+ ],
+ "extent_km": [
+  129.6,
+  105.1
+ ],
+ "bounds": [
+  18.6908,
+  46.916,
+  20.0878,
+  48.0812
+ ],
+ "neighbors": [
+  [
+   "hu-bk",
+   "Bács-Kiskun",
+   "hu"
+  ],
+  [
+   "hu-fe",
+   "Fejér",
+   "hu"
+  ],
+  [
+   "hu-he",
+   "Heves",
+   "hu"
+  ],
+  [
+   "hu-jn",
+   "Jász-Nagykun-Szolnok",
+   "hu"
+  ],
+  [
+   "hu-ke",
+   "Komárom-Esztergom",
+   "hu"
+  ],
+  [
+   "hu-no",
+   "Nógrád",
+   "hu"
+  ],
+  [
+   "sk-ni",
+   "Region of Nitra",
+   "sk"
+  ]
+ ],
+ "sample": {
+  "name": "Budapest",
+  "at": [
+   19.04083,
+   47.49833
+  ]
+ }
+}

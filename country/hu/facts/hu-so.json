@@ -1,0 +1,183 @@
+{
+ "code": "hu-so",
+ "name": "Somogy",
+ "wikidata": "Q190522",
+ "capital": [
+  "Kaposvár"
+ ],
+ "area_km2": 5878.9,
+ "population": 293470,
+ "population_year": "2022",
+ "density_km2": 49.92,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Barcs",
+    "Csurgó",
+    "Fonyód",
+    "Kaposvár",
+    "Marcali",
+    "Nagyatád",
+    "Siófok",
+    "Tab"
+   ]
+  ]
+ ],
+ "mean_m": 161.4,
+ "high": {
+  "m": 322.5,
+  "at": [
+   17.87724,
+   46.7672
+  ]
+ },
+ "low": {
+  "m": 99.0
+ },
+ "km": {
+  "roads": 4230.4,
+  "trails": 829.0,
+  "tracks": 9835.2,
+  "streams": 1992.7,
+  "rail": 454.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 66,
+ "summits": [
+  {
+   "name": null,
+   "m": 322.5,
+   "at": [
+    17.87724,
+    46.7672
+   ]
+  },
+  {
+   "name": null,
+   "m": 313.0,
+   "at": [
+    17.71125,
+    46.72438
+   ]
+  },
+  {
+   "name": "Gyugy-hát",
+   "m": 311.0,
+   "at": [
+    17.92926,
+    46.81233
+   ]
+  },
+  {
+   "name": null,
+   "m": 309.0,
+   "at": [
+    17.70902,
+    46.70684
+   ]
+  },
+  {
+   "name": null,
+   "m": 308.5,
+   "at": [
+    17.79124,
+    46.24071
+   ]
+  },
+  {
+   "name": null,
+   "m": 306.5,
+   "at": [
+    17.90128,
+    46.77284
+   ]
+  },
+  {
+   "name": null,
+   "m": 306.5,
+   "at": [
+    17.7564,
+    46.25044
+   ]
+  },
+  {
+   "name": null,
+   "m": 305.5,
+   "at": [
+    17.71949,
+    46.6886
+   ]
+  },
+  {
+   "name": null,
+   "m": 304.5,
+   "at": [
+    17.83776,
+    46.72568
+   ]
+  },
+  {
+   "name": "Bükk-kúti-erdő",
+   "m": 303.5,
+   "at": [
+    17.97389,
+    46.56517
+   ]
+  }
+ ],
+ "extent_km": [
+  121.4,
+  101.4
+ ],
+ "bounds": [
+  16.9099,
+  45.8597,
+  18.2303,
+  46.9517
+ ],
+ "neighbors": [
+  [
+   "hu-ba",
+   "Baranya",
+   "hu"
+  ],
+  [
+   "hu-fe",
+   "Fejér",
+   "hu"
+  ],
+  [
+   "hu-to",
+   "Tolna",
+   "hu"
+  ],
+  [
+   "hu-ve",
+   "Veszprém",
+   "hu"
+  ],
+  [
+   "hu-za",
+   "Zala",
+   "hu"
+  ],
+  [
+   "hr-06",
+   "Koprivnica-Križevci",
+   "hr"
+  ],
+  [
+   "hr-10",
+   "Virovitica-Podravina",
+   "hr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   17.87724,
+   46.7672
+  ]
+ }
+}

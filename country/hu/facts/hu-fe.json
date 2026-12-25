@@ -1,0 +1,180 @@
+{
+ "code": "hu-fe",
+ "name": "Fejér",
+ "wikidata": "Q187693",
+ "capital": [
+  "Székesfehérvár"
+ ],
+ "area_km2": 4501.8,
+ "population": 419656,
+ "population_year": "2022",
+ "density_km2": 93.22,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Bicske",
+    "Dunaújváros",
+    "Enying",
+    "Gárdony",
+    "Martonvásár",
+    "Mór",
+    "Polgard",
+    "Székesfehérvár",
+    "Sárbogárd"
+   ]
+  ]
+ ],
+ "mean_m": 153.1,
+ "high": {
+  "m": 500.0,
+  "at": [
+   18.25782,
+   47.37143
+  ],
+  "name": "Csóka-hegy"
+ },
+ "low": {
+  "m": 90.0
+ },
+ "km": {
+  "roads": 4459.9,
+  "trails": 1428.7,
+  "tracks": 8282.2,
+  "streams": 1371.1,
+  "rail": 491.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 142,
+ "summits": [
+  {
+   "name": "Csóka-hegy",
+   "m": 500.0,
+   "at": [
+    18.25782,
+    47.37143
+   ]
+  },
+  {
+   "name": null,
+   "m": 488.0,
+   "at": [
+    18.28511,
+    47.38469
+   ]
+  },
+  {
+   "name": "Köves-domb",
+   "m": 481.5,
+   "at": [
+    18.07912,
+    47.27451
+   ]
+  },
+  {
+   "name": null,
+   "m": 462.5,
+   "at": [
+    18.09354,
+    47.26624
+   ]
+  },
+  {
+   "name": "Nagy-Bükk",
+   "m": 459.0,
+   "at": [
+    18.43223,
+    47.43778
+   ]
+  },
+  {
+   "name": "Közép-berek",
+   "m": 457.5,
+   "at": [
+    18.1198,
+    47.2519
+   ]
+  },
+  {
+   "name": "Hajdúvár",
+   "m": 454.0,
+   "at": [
+    18.32185,
+    47.39748
+   ]
+  },
+  {
+   "name": "Sár-berek",
+   "m": 451.0,
+   "at": [
+    18.13079,
+    47.25948
+   ]
+  },
+  {
+   "name": null,
+   "m": 443.5,
+   "at": [
+    18.44047,
+    47.48049
+   ]
+  },
+  {
+   "name": null,
+   "m": 426.0,
+   "at": [
+    18.38794,
+    47.45961
+   ]
+  }
+ ],
+ "extent_km": [
+  103.1,
+  70.5
+ ],
+ "bounds": [
+  18.0416,
+  46.6474,
+  18.9721,
+  47.5747
+ ],
+ "neighbors": [
+  [
+   "hu-bk",
+   "Bács-Kiskun",
+   "hu"
+  ],
+  [
+   "hu-ke",
+   "Komárom-Esztergom",
+   "hu"
+  ],
+  [
+   "hu-pe",
+   "Pest",
+   "hu"
+  ],
+  [
+   "hu-so",
+   "Somogy",
+   "hu"
+  ],
+  [
+   "hu-to",
+   "Tolna",
+   "hu"
+  ],
+  [
+   "hu-ve",
+   "Veszprém",
+   "hu"
+  ]
+ ],
+ "sample": {
+  "name": "Székesfehérvár",
+  "at": [
+   18.41081,
+   47.19102
+  ]
+ }
+}

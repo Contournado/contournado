@@ -1,0 +1,191 @@
+{
+ "code": "hu-bk",
+ "name": "Bács-Kiskun",
+ "wikidata": "Q181018",
+ "capital": [
+  "Kecskemét"
+ ],
+ "area_km2": 8086.3,
+ "population": 495318,
+ "population_year": "2022",
+ "density_km2": 61.25,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Baja",
+    "Bácsalmás",
+    "Jánoshalma",
+    "Kalocsa",
+    "Kecskemét",
+    "Kiskunfélegyháza",
+    "Kiskunhalas",
+    "Kiskunmajsa",
+    "Kiskőrös",
+    "Kunszentmiklós",
+    "Tiszakécske"
+   ]
+  ]
+ ],
+ "mean_m": 110.5,
+ "high": {
+  "m": 180.5,
+  "at": [
+   19.08282,
+   46.26635
+  ]
+ },
+ "low": {
+  "m": 77.5
+ },
+ "km": {
+  "roads": 5905.1,
+  "trails": 1411.9,
+  "tracks": 18328.0,
+  "streams": 1600.0,
+  "rail": 683.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 68,
+ "summits": [
+  {
+   "name": null,
+   "m": 180.5,
+   "at": [
+    19.08282,
+    46.26635
+   ]
+  },
+  {
+   "name": "Ólom-hegy",
+   "m": 178.0,
+   "at": [
+    19.07939,
+    46.2331
+   ]
+  },
+  {
+   "name": null,
+   "m": 176.5,
+   "at": [
+    19.08849,
+    46.2839
+   ]
+  },
+  {
+   "name": null,
+   "m": 176.0,
+   "at": [
+    19.10377,
+    46.26599
+   ]
+  },
+  {
+   "name": null,
+   "m": 175.5,
+   "at": [
+    19.09896,
+    46.24783
+   ]
+  },
+  {
+   "name": null,
+   "m": 172.5,
+   "at": [
+    19.28006,
+    46.326
+   ]
+  },
+  {
+   "name": null,
+   "m": 172.5,
+   "at": [
+    19.14102,
+    46.25472
+   ]
+  },
+  {
+   "name": null,
+   "m": 172.0,
+   "at": [
+    19.07887,
+    46.21339
+   ]
+  },
+  {
+   "name": null,
+   "m": 171.0,
+   "at": [
+    19.05879,
+    46.24771
+   ]
+  },
+  {
+   "name": null,
+   "m": 170.0,
+   "at": [
+    19.3271,
+    46.34982
+   ]
+  }
+ ],
+ "extent_km": [
+  133.6,
+  107.4
+ ],
+ "bounds": [
+  18.7409,
+  45.9155,
+  20.1425,
+  47.1169
+ ],
+ "neighbors": [
+  [
+   "hu-ba",
+   "Baranya",
+   "hu"
+  ],
+  [
+   "hu-cs",
+   "Csongrád-Csanád",
+   "hu"
+  ],
+  [
+   "hu-fe",
+   "Fejér",
+   "hu"
+  ],
+  [
+   "hu-jn",
+   "Jász-Nagykun-Szolnok",
+   "hu"
+  ],
+  [
+   "hu-pe",
+   "Pest",
+   "hu"
+  ],
+  [
+   "hu-to",
+   "Tolna",
+   "hu"
+  ],
+  [
+   "rs-01",
+   "North Backa District",
+   "rs"
+  ],
+  [
+   "rs-05",
+   "West Backa District",
+   "rs"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   19.08282,
+   46.26635
+  ]
+ }
+}

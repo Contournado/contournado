@@ -1,0 +1,182 @@
+{
+ "code": "hu-gs",
+ "name": "Győr-Moson-Sopron",
+ "wikidata": "Q187753",
+ "capital": [
+  "Győr"
+ ],
+ "area_km2": 4164.2,
+ "population": 465945,
+ "population_year": "2022",
+ "density_km2": 111.89,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Csorna",
+    "Győr",
+    "Kapuvár",
+    "Mosonmagyaróvár",
+    "Pannonhalm",
+    "Sopron",
+    "Tét"
+   ]
+  ]
+ ],
+ "mean_m": 141.8,
+ "high": {
+  "m": 559.0,
+  "at": [
+   17.80103,
+   47.27754
+  ]
+ },
+ "low": {
+  "m": 103.5
+ },
+ "km": {
+  "roads": 4582.4,
+  "trails": 1128.4,
+  "tracks": 7933.6,
+  "streams": 2290.8,
+  "rail": 481.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 72,
+ "summits": [
+  {
+   "name": null,
+   "m": 559.0,
+   "at": [
+    17.77287,
+    47.31246
+   ]
+  },
+  {
+   "name": "Hajmás-hegy",
+   "m": 559.0,
+   "at": [
+    17.80103,
+    47.27754
+   ]
+  },
+  {
+   "name": null,
+   "m": 553.0,
+   "at": [
+    17.79502,
+    47.26763
+   ]
+  },
+  {
+   "name": null,
+   "m": 552.0,
+   "at": [
+    16.4528,
+    47.65445
+   ]
+  },
+  {
+   "name": "Muck",
+   "m": 536.0,
+   "at": [
+    16.52146,
+    47.65133
+   ]
+  },
+  {
+   "name": "Vörös-bérc",
+   "m": 529.5,
+   "at": [
+    16.43151,
+    47.66798
+   ]
+  },
+  {
+   "name": null,
+   "m": 529.0,
+   "at": [
+    16.44181,
+    47.6748
+   ]
+  },
+  {
+   "name": "Jóremény-bérc",
+   "m": 519.0,
+   "at": [
+    16.5091,
+    47.64474
+   ]
+  },
+  {
+   "name": "Zörög-tető",
+   "m": 503.0,
+   "at": [
+    17.84926,
+    47.35806
+   ]
+  },
+  {
+   "name": null,
+   "m": 488.5,
+   "at": [
+    17.80309,
+    47.32875
+   ]
+  }
+ ],
+ "extent_km": [
+  83.1,
+  114.0
+ ],
+ "bounds": [
+  16.431,
+  47.2662,
+  17.9515,
+  48.0132
+ ],
+ "neighbors": [
+  [
+   "hu-ke",
+   "Komárom-Esztergom",
+   "hu"
+  ],
+  [
+   "hu-va",
+   "Vas",
+   "hu"
+  ],
+  [
+   "hu-ve",
+   "Veszprém",
+   "hu"
+  ],
+  [
+   "at-1",
+   "Burgenland",
+   "at"
+  ],
+  [
+   "sk-bl",
+   "Region of Bratislava",
+   "sk"
+  ],
+  [
+   "sk-ni",
+   "Region of Nitra",
+   "sk"
+  ],
+  [
+   "sk-ta",
+   "Region of Trnava",
+   "sk"
+  ]
+ ],
+ "sample": {
+  "name": "Győr",
+  "at": [
+   17.63444,
+   47.68417
+  ]
+ }
+}

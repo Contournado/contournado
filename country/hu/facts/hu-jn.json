@@ -1,0 +1,184 @@
+{
+ "code": "hu-jn",
+ "name": "Jász-Nagykun-Szolnok",
+ "wikidata": "Q189655",
+ "capital": [
+  "Szolnok"
+ ],
+ "area_km2": 5699.3,
+ "population": 355809,
+ "population_year": "2022",
+ "density_km2": 62.43,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Jászapáti",
+    "Jászberény",
+    "Karcag",
+    "Kunhegyes",
+    "Kunszentmártonj",
+    "Mezőtúr",
+    "Szolnok",
+    "Tiszafüred",
+    "Törökszentmiklós"
+   ]
+  ]
+ ],
+ "mean_m": 88.4,
+ "high": {
+  "m": 139.5,
+  "at": [
+   19.77651,
+   47.57311
+  ]
+ },
+ "low": {
+  "m": 73.5
+ },
+ "km": {
+  "roads": 4411.8,
+  "trails": 483.9,
+  "tracks": 9101.5,
+  "streams": 1587.7,
+  "rail": 590.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 17,
+ "summits": [
+  {
+   "name": null,
+   "m": 139.5,
+   "at": [
+    19.71557,
+    47.53626
+   ]
+  },
+  {
+   "name": null,
+   "m": 139.5,
+   "at": [
+    19.77651,
+    47.57311
+   ]
+  },
+  {
+   "name": null,
+   "m": 138.0,
+   "at": [
+    19.67763,
+    47.55944
+   ]
+  },
+  {
+   "name": null,
+   "m": 137.5,
+   "at": [
+    19.68192,
+    47.54762
+   ]
+  },
+  {
+   "name": null,
+   "m": 137.0,
+   "at": [
+    19.64107,
+    47.53615
+   ]
+  },
+  {
+   "name": null,
+   "m": 137.0,
+   "at": [
+    19.76707,
+    47.47944
+   ]
+  },
+  {
+   "name": null,
+   "m": 136.0,
+   "at": [
+    19.68158,
+    47.50682
+   ]
+  },
+  {
+   "name": null,
+   "m": 134.0,
+   "at": [
+    19.79487,
+    47.46541
+   ]
+  },
+  {
+   "name": null,
+   "m": 134.0,
+   "at": [
+    19.74492,
+    47.45589
+   ]
+  },
+  {
+   "name": null,
+   "m": 133.5,
+   "at": [
+    19.85547,
+    47.43905
+   ]
+  }
+ ],
+ "extent_km": [
+  106.7,
+  100.6
+ ],
+ "bounds": [
+  19.6323,
+  46.721,
+  20.9625,
+  47.6807
+ ],
+ "neighbors": [
+  [
+   "hu-bz",
+   "Borsod-Abaúj-Zemplén",
+   "hu"
+  ],
+  [
+   "hu-bk",
+   "Bács-Kiskun",
+   "hu"
+  ],
+  [
+   "hu-be",
+   "Békés",
+   "hu"
+  ],
+  [
+   "hu-cs",
+   "Csongrád-Csanád",
+   "hu"
+  ],
+  [
+   "hu-hb",
+   "Hajdú-Bihar",
+   "hu"
+  ],
+  [
+   "hu-he",
+   "Heves",
+   "hu"
+  ],
+  [
+   "hu-pe",
+   "Pest",
+   "hu"
+  ]
+ ],
+ "sample": {
+  "name": "Szolnok",
+  "at": [
+   20.17639,
+   47.17472
+  ]
+ }
+}

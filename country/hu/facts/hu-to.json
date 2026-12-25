@@ -1,0 +1,167 @@
+{
+ "code": "hu-to",
+ "name": "Tolna",
+ "wikidata": "Q191625",
+ "capital": [
+  "Szekszárd"
+ ],
+ "area_km2": 3476.4,
+ "population": 207931,
+ "population_year": "2022",
+ "density_km2": 59.81,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Bonyhád",
+    "Dombóvár",
+    "Paks",
+    "Szekszárd",
+    "Tamási",
+    "Tolna"
+   ]
+  ]
+ ],
+ "mean_m": 139.0,
+ "high": {
+  "m": 532.5,
+  "at": [
+   18.38742,
+   46.20306
+  ],
+  "name": "Somos-hegy"
+ },
+ "low": {
+  "m": 82.0
+ },
+ "km": {
+  "roads": 2792.6,
+  "trails": 540.8,
+  "tracks": 6873.2,
+  "streams": 1386.8,
+  "rail": 249.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 19,
+ "summits": [
+  {
+   "name": "Somos-hegy",
+   "m": 532.5,
+   "at": [
+    18.38742,
+    46.20306
+   ]
+  },
+  {
+   "name": null,
+   "m": 511.0,
+   "at": [
+    18.38536,
+    46.21826
+   ]
+  },
+  {
+   "name": null,
+   "m": 490.5,
+   "at": [
+    18.39978,
+    46.2261
+   ]
+  },
+  {
+   "name": "Templom-hegy",
+   "m": 485.5,
+   "at": [
+    18.43944,
+    46.2147
+   ]
+  },
+  {
+   "name": null,
+   "m": 317.5,
+   "at": [
+    18.5917,
+    46.18428
+   ]
+  },
+  {
+   "name": null,
+   "m": 316.0,
+   "at": [
+    18.61058,
+    46.1932
+   ]
+  },
+  {
+   "name": null,
+   "m": 312.5,
+   "at": [
+    18.44579,
+    46.25496
+   ]
+  },
+  {
+   "name": "Pásztor-hegy",
+   "m": 308.0,
+   "at": [
+    18.46381,
+    46.26314
+   ]
+  },
+  {
+   "name": null,
+   "m": 303.0,
+   "at": [
+    18.3603,
+    46.43638
+   ]
+  },
+  {
+   "name": null,
+   "m": 297.0,
+   "at": [
+    18.34331,
+    46.43046
+   ]
+  }
+ ],
+ "extent_km": [
+  80.5,
+  73.2
+ ],
+ "bounds": [
+  18.0608,
+  46.0981,
+  19.0156,
+  46.8224
+ ],
+ "neighbors": [
+  [
+   "hu-ba",
+   "Baranya",
+   "hu"
+  ],
+  [
+   "hu-bk",
+   "Bács-Kiskun",
+   "hu"
+  ],
+  [
+   "hu-fe",
+   "Fejér",
+   "hu"
+  ],
+  [
+   "hu-so",
+   "Somogy",
+   "hu"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   18.3603,
+   46.43638
+  ]
+ }
+}

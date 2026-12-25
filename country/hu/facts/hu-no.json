@@ -1,0 +1,167 @@
+{
+ "code": "hu-no",
+ "name": "Nógrád",
+ "wikidata": "Q194273",
+ "capital": [
+  "Salgótarján"
+ ],
+ "area_km2": 2449.6,
+ "population": 182459,
+ "population_year": "2022",
+ "density_km2": 74.49,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Balassagyarmat",
+    "Bátonyterenye",
+    "Pásztó",
+    "Rétság",
+    "Salgótarján",
+    "Szécsény"
+   ]
+  ]
+ ],
+ "mean_m": 255.0,
+ "high": {
+  "m": 813.0,
+  "at": [
+   18.96094,
+   47.94216
+  ],
+  "name": "Három-hárs"
+ },
+ "low": {
+  "m": 125.0
+ },
+ "km": {
+  "roads": 2188.2,
+  "trails": 725.6,
+  "tracks": 6053.2,
+  "streams": 1563.1,
+  "rail": 196.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 427,
+ "summits": [
+  {
+   "name": "Három-hárs",
+   "m": 813.0,
+   "at": [
+    18.96094,
+    47.94216
+   ]
+  },
+  {
+   "name": null,
+   "m": 803.0,
+   "at": [
+    18.96918,
+    47.9509
+   ]
+  },
+  {
+   "name": "Ólom-tető",
+   "m": 802.0,
+   "at": [
+    19.76758,
+    47.89625
+   ]
+  },
+  {
+   "name": null,
+   "m": 793.0,
+   "at": [
+    19.87075,
+    47.93032
+   ]
+  },
+  {
+   "name": "Hidegkút-hegy",
+   "m": 735.5,
+   "at": [
+    19.79676,
+    47.88647
+   ]
+  },
+  {
+   "name": "Karancs",
+   "m": 726.0,
+   "at": [
+    19.78972,
+    48.15824
+   ]
+  },
+  {
+   "name": null,
+   "m": 700.0,
+   "at": [
+    19.81479,
+    47.88417
+   ]
+  },
+  {
+   "name": "Kámor",
+   "m": 670.5,
+   "at": [
+    19.01965,
+    47.97687
+   ]
+  },
+  {
+   "name": null,
+   "m": 661.5,
+   "at": [
+    19.74595,
+    47.87519
+   ]
+  },
+  {
+   "name": null,
+   "m": 640.5,
+   "at": [
+    19.84139,
+    48.1753
+   ]
+  }
+ ],
+ "extent_km": [
+  62.9,
+  81.4
+ ],
+ "bounds": [
+  18.9597,
+  47.6834,
+  20.0512,
+  48.2494
+ ],
+ "neighbors": [
+  [
+   "hu-he",
+   "Heves",
+   "hu"
+  ],
+  [
+   "hu-pe",
+   "Pest",
+   "hu"
+  ],
+  [
+   "sk-bc",
+   "Region of Banská Bystrica",
+   "sk"
+  ],
+  [
+   "sk-ni",
+   "Region of Nitra",
+   "sk"
+  ]
+ ],
+ "sample": {
+  "name": "Salgótarján",
+  "at": [
+   19.78667,
+   48.08528
+  ]
+ }
+}

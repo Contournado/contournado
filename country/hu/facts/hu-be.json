@@ -1,0 +1,174 @@
+{
+ "code": "hu-be",
+ "name": "Békés",
+ "wikidata": "Q191616",
+ "capital": [
+  "Békéscsaba"
+ ],
+ "area_km2": 5482.4,
+ "population": 315222,
+ "population_year": "2022",
+ "density_km2": 57.5,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Békés",
+    "Békéscsaba",
+    "Gyomaendrőd",
+    "Gyula",
+    "Mezőkovácsháza",
+    "Orosháza",
+    "Sarkad",
+    "Szarvas",
+    "Szeghalom"
+   ]
+  ]
+ ],
+ "mean_m": 88.9,
+ "high": {
+  "m": 126.0,
+  "at": [
+   21.13795,
+   46.47681
+  ]
+ },
+ "low": {
+  "m": 78.0
+ },
+ "km": {
+  "roads": 4034.3,
+  "trails": 704.3,
+  "tracks": 9240.2,
+  "streams": 1208.4,
+  "rail": 483.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 19,
+ "summits": [
+  {
+   "name": null,
+   "m": 126.0,
+   "at": [
+    21.13795,
+    46.47681
+   ]
+  },
+  {
+   "name": null,
+   "m": 123.5,
+   "at": [
+    21.1843,
+    46.37494
+   ]
+  },
+  {
+   "name": null,
+   "m": 123.0,
+   "at": [
+    21.08577,
+    46.51357
+   ]
+  },
+  {
+   "name": null,
+   "m": 123.0,
+   "at": [
+    20.80287,
+    46.31439
+   ]
+  },
+  {
+   "name": null,
+   "m": 123.0,
+   "at": [
+    21.07169,
+    46.26623
+   ]
+  },
+  {
+   "name": null,
+   "m": 122.5,
+   "at": [
+    21.09212,
+    46.48379
+   ]
+  },
+  {
+   "name": null,
+   "m": 122.5,
+   "at": [
+    20.86896,
+    46.35326
+   ]
+  },
+  {
+   "name": null,
+   "m": 122.0,
+   "at": [
+    20.93505,
+    46.36902
+   ]
+  },
+  {
+   "name": null,
+   "m": 121.5,
+   "at": [
+    20.84476,
+    46.31807
+   ]
+  },
+  {
+   "name": null,
+   "m": 121.5,
+   "at": [
+    20.92097,
+    46.28877
+   ]
+  }
+ ],
+ "extent_km": [
+  105.9,
+  97.6
+ ],
+ "bounds": [
+  20.3921,
+  46.2609,
+  21.6711,
+  47.2131
+ ],
+ "neighbors": [
+  [
+   "hu-cs",
+   "Csongrád-Csanád",
+   "hu"
+  ],
+  [
+   "hu-hb",
+   "Hajdú-Bihar",
+   "hu"
+  ],
+  [
+   "hu-jn",
+   "Jász-Nagykun-Szolnok",
+   "hu"
+  ],
+  [
+   "ro-arad",
+   "Arad",
+   "ro"
+  ],
+  [
+   "ro-bihor",
+   "Bihor",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   21.13795,
+   46.47681
+  ]
+ }
+}

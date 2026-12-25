@@ -1,0 +1,176 @@
+{
+ "code": "hu-ba",
+ "name": "Baranya",
+ "wikidata": "Q186195",
+ "capital": [
+  "Pécs"
+ ],
+ "area_km2": 4022.5,
+ "population": 354022,
+ "population_year": "2022",
+ "density_km2": 88.01,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Bóly",
+    "Hegyhát",
+    "Komló",
+    "Mohács",
+    "Pécs",
+    "Pécsvárad",
+    "Sellye",
+    "Siklós",
+    "Szentlőrinc",
+    "Szigetvár"
+   ]
+  ]
+ ],
+ "mean_m": 162.0,
+ "high": {
+  "m": 690.5,
+  "at": [
+   18.37712,
+   46.18
+  ],
+  "name": "Zengő"
+ },
+ "low": {
+  "m": 81.5
+ },
+ "km": {
+  "roads": 3784.0,
+  "trails": 1431.1,
+  "tracks": 8192.3,
+  "streams": 1711.2,
+  "rail": 249.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 113,
+ "summits": [
+  {
+   "name": "Zengő",
+   "m": 690.5,
+   "at": [
+    18.37712,
+    46.18
+   ]
+  },
+  {
+   "name": "Dobogó",
+   "m": 614.5,
+   "at": [
+    18.36047,
+    46.2261
+   ]
+  },
+  {
+   "name": "Tubes",
+   "m": 610.5,
+   "at": [
+    18.20271,
+    46.10912
+   ]
+  },
+  {
+   "name": "Hármas-hegy",
+   "m": 609.5,
+   "at": [
+    18.33764,
+    46.17715
+   ]
+  },
+  {
+   "name": "Jakab-hegy",
+   "m": 598.5,
+   "at": [
+    18.14023,
+    46.09388
+   ]
+  },
+  {
+   "name": "Hárs-tető",
+   "m": 547.5,
+   "at": [
+    18.37111,
+    46.19807
+   ]
+  },
+  {
+   "name": "Rózsa-hegy",
+   "m": 536.0,
+   "at": [
+    18.17491,
+    46.11257
+   ]
+  },
+  {
+   "name": "Bargyag",
+   "m": 511.0,
+   "at": [
+    18.38622,
+    46.23061
+   ]
+  },
+  {
+   "name": "Kecske-hát",
+   "m": 509.0,
+   "at": [
+    18.41781,
+    46.19748
+   ]
+  },
+  {
+   "name": "Balázs orma",
+   "m": 501.0,
+   "at": [
+    18.3421,
+    46.21648
+   ]
+  }
+ ],
+ "extent_km": [
+  67.6,
+  94.0
+ ],
+ "bounds": [
+  17.6483,
+  45.7633,
+  18.865,
+  46.3716
+ ],
+ "neighbors": [
+  [
+   "hu-bk",
+   "Bács-Kiskun",
+   "hu"
+  ],
+  [
+   "hu-so",
+   "Somogy",
+   "hu"
+  ],
+  [
+   "hu-to",
+   "Tolna",
+   "hu"
+  ],
+  [
+   "hr-14",
+   "Osijek-Baranja",
+   "hr"
+  ],
+  [
+   "hr-10",
+   "Virovitica-Podravina",
+   "hr"
+  ]
+ ],
+ "sample": {
+  "name": "Tubes",
+  "at": [
+   18.20271,
+   46.10912
+  ]
+ }
+}
