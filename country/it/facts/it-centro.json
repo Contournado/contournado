@@ -1,0 +1,153 @@
+{
+ "code": "it-centro",
+ "name": "Centro",
+ "area_km2": 57971.2,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Lazio",
+    "Marche",
+    "Toscana",
+    "Umbria"
+   ]
+  ]
+ ],
+ "mean_m": 394.2,
+ "high": {
+  "m": 2475.0,
+  "at": [
+   13.275,
+   42.82442
+  ],
+  "name": "Monte Vettore"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 117368.5,
+  "trails": 40528.6,
+  "tracks": 78073.1,
+  "streams": 47979.0,
+  "rail": 6049.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 6697,
+ "summits": [
+  {
+   "name": "Monte Vettore",
+   "m": 2475.0,
+   "at": [
+    13.275,
+    42.82442
+   ]
+  },
+  {
+   "name": "Monte Gorzano",
+   "m": 2453.0,
+   "at": [
+    13.39534,
+    42.61811
+   ]
+  },
+  {
+   "name": "Cima del Redentore",
+   "m": 2441.5,
+   "at": [
+    13.25509,
+    42.82543
+   ]
+  },
+  {
+   "name": null,
+   "m": 2440.5,
+   "at": [
+    13.36856,
+    42.65144
+   ]
+  },
+  {
+   "name": "Pizzo di Sevo",
+   "m": 2415.5,
+   "at": [
+    13.3471,
+    42.66874
+   ]
+  },
+  {
+   "name": null,
+   "m": 2407.5,
+   "at": [
+    13.39808,
+    42.64677
+   ]
+  },
+  {
+   "name": "Cima della Laghetta",
+   "m": 2365.5,
+   "at": [
+    13.38899,
+    42.60142
+   ]
+  },
+  {
+   "name": "Monte Priora",
+   "m": 2328.5,
+   "at": [
+    13.24067,
+    42.9321
+   ]
+  },
+  {
+   "name": "Pizzo Berro",
+   "m": 2255.0,
+   "at": [
+    13.22282,
+    42.9267
+   ]
+  },
+  {
+   "name": null,
+   "m": 2236.5,
+   "at": [
+    13.93865,
+    41.689
+   ]
+  }
+ ],
+ "extent_km": [
+  410.1,
+  355.5
+ ],
+ "bounds": [
+  9.6867,
+  40.7847,
+  14.0275,
+  44.4727
+ ],
+ "neighbors": [
+  [
+   "it-nordest",
+   "Nord-Est",
+   "it"
+  ],
+  [
+   "it-nordovest",
+   "Nord-Ovest",
+   "it"
+  ],
+  [
+   "it-sud",
+   "Sud",
+   "it"
+  ]
+ ],
+ "sample": {
+  "name": "Monte Vettore",
+  "at": [
+   13.275,
+   42.82442
+  ]
+ }
+}

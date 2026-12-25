@@ -1,0 +1,178 @@
+{
+ "code": "it-nordest",
+ "name": "Nord-Est",
+ "area_km2": 62363.5,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Emilia-Romagna",
+    "Friuli Venezia Giulia",
+    "Trentino-Alto Adige",
+    "Veneto"
+   ]
+  ]
+ ],
+ "mean_m": 639.8,
+ "high": {
+  "m": 3892.5,
+  "at": [
+   10.5449,
+   46.50896
+  ],
+  "name": "Ortler - Ortles"
+ },
+ "low": {
+  "m": -4.5
+ },
+ "km": {
+  "roads": 131022.8,
+  "trails": 70222.2,
+  "tracks": 90870.9,
+  "streams": 54052.0,
+  "rail": 5724.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 9281,
+ "summits": [
+  {
+   "name": "Ortler - Ortles",
+   "m": 3892.5,
+   "at": [
+    10.5449,
+    46.50896
+   ]
+  },
+  {
+   "name": null,
+   "m": 3849.5,
+   "at": [
+    10.56842,
+    46.47871
+   ]
+  },
+  {
+   "name": null,
+   "m": 3764.5,
+   "at": [
+    10.617,
+    46.44383
+   ]
+  },
+  {
+   "name": "Weißkugel - Palla Bianca",
+   "m": 3733.5,
+   "at": [
+    10.726,
+    46.79788
+   ]
+  },
+  {
+   "name": "Monte Zebrù",
+   "m": 3733.0,
+   "at": [
+    10.54988,
+    46.4923
+   ]
+  },
+  {
+   "name": null,
+   "m": 3692.0,
+   "at": [
+    10.61751,
+    46.41637
+   ]
+  },
+  {
+   "name": "Punta San Matteo",
+   "m": 3670.5,
+   "at": [
+    10.56739,
+    46.37779
+   ]
+  },
+  {
+   "name": "Thurwieserspitze - Punta Thurwieser",
+   "m": 3644.0,
+   "at": [
+    10.52516,
+    46.49538
+   ]
+  },
+  {
+   "name": "Monte Vioz",
+   "m": 3635.0,
+   "at": [
+    10.63228,
+    46.40158
+   ]
+  },
+  {
+   "name": "Punta Taviela",
+   "m": 3605.5,
+   "at": [
+    10.61631,
+    46.38856
+   ]
+  }
+ ],
+ "extent_km": [
+  373.6,
+  368.9
+ ],
+ "bounds": [
+  9.1979,
+  43.7319,
+  13.9189,
+  47.0918
+ ],
+ "neighbors": [
+  [
+   "it-centro",
+   "Centro",
+   "it"
+  ],
+  [
+   "it-nordovest",
+   "Nord-Ovest",
+   "it"
+  ],
+  [
+   "ch-gr",
+   "Graubünden",
+   "ch"
+  ],
+  [
+   "at-2",
+   "Kärnten",
+   "at"
+  ],
+  [
+   "at-5",
+   "Salzburg",
+   "at"
+  ],
+  [
+   "sm-all",
+   "San Marino",
+   "sm"
+  ],
+  [
+   "at-7",
+   "Tirol",
+   "at"
+  ],
+  [
+   "si-zahodnaslovenija",
+   "Western Slovenia",
+   "si"
+  ]
+ ],
+ "sample": {
+  "name": "Ortler - Ortles",
+  "at": [
+   10.5449,
+   46.50896
+  ]
+ }
+}

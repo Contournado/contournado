@@ -1,0 +1,135 @@
+{
+ "code": "it-isole",
+ "name": "Isole",
+ "area_km2": 49838.5,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Sardegna",
+    "Sicilia"
+   ]
+  ]
+ ],
+ "mean_m": 382.3,
+ "high": {
+  "m": 3321.0,
+  "at": [
+   14.99539,
+   37.75435
+  ],
+  "name": "North East Crater"
+ },
+ "low": {
+  "m": -3.5
+ },
+ "km": {
+  "roads": 82968.7,
+  "trails": 19502.2,
+  "tracks": 81883.0,
+  "streams": 36996.2,
+  "rail": 2740.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 4753,
+ "summits": [
+  {
+   "name": "North East Crater",
+   "m": 3321.0,
+   "at": [
+    14.99539,
+    37.75435
+   ]
+  },
+  {
+   "name": "Pizzo Carbonara",
+   "m": 1977.0,
+   "at": [
+    14.02534,
+    37.89402
+   ]
+  },
+  {
+   "name": "Monte San Salvatore",
+   "m": 1908.0,
+   "at": [
+    14.05417,
+    37.83873
+   ]
+  },
+  {
+   "name": "Monte Ferro",
+   "m": 1904.0,
+   "at": [
+    14.04645,
+    37.88142
+   ]
+  },
+  {
+   "name": "Monte Quacella",
+   "m": 1865.5,
+   "at": [
+    14.02911,
+    37.8569
+   ]
+  },
+  {
+   "name": "Monte Mufara",
+   "m": 1863.0,
+   "at": [
+    14.02019,
+    37.86882
+   ]
+  },
+  {
+   "name": "Mount Soro",
+   "m": 1846.0,
+   "at": [
+    14.69413,
+    37.9314
+   ]
+  },
+  {
+   "name": "Perda Cràpias/Punta La Marmora",
+   "m": 1826.5,
+   "at": [
+    9.32456,
+    39.98797
+   ]
+  },
+  {
+   "name": "Bruncu Spina",
+   "m": 1823.5,
+   "at": [
+    9.30413,
+    40.01545
+   ]
+  },
+  {
+   "name": "Monte dei Cervi",
+   "m": 1792.0,
+   "at": [
+    13.96594,
+    37.87464
+   ]
+  }
+ ],
+ "extent_km": [
+  647.2,
+  656.2
+ ],
+ "bounds": [
+  8.1307,
+  35.4929,
+  15.6528,
+  41.3133
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "North East Crater",
+  "at": [
+   14.99539,
+   37.75435
+  ]
+ }
+}
