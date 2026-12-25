@@ -1,0 +1,67 @@
+{
+ "code": "ua-07",
+ "name": "Volyn Oblast",
+ "bounds": [
+  23.60537,
+  50.28727,
+  26.10729,
+  51.96924
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "ua-07-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 16626215,
+   "sha256": "6b9b4063b61b0e25c65a0a07a2410c50dffb53d1cd03f773c75343870b9180a9"
+  },
+  {
+   "name": "ua-07-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 37669767,
+   "sha256": "b4db7b3db76ee29400c3c490337a58e657d71ecd5ec8a340638f457307b44a4f"
+  },
+  {
+   "name": "ua-07-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 92290007,
+   "sha256": "c670eb8984a51258323a34c970b68dc55291210c0d9d0687c31f04ef50c3d901"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/UKR/ADM1/geoBoundaries-UKR-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
