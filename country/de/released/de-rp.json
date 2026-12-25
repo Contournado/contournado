@@ -1,0 +1,163 @@
+{
+ "code": "de-rp",
+ "name": "Rheinland-Pfalz",
+ "bounds": [
+  6.11235,
+  48.96657,
+  8.50836,
+  50.94234
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "de-rp-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 41481565,
+   "sha256": "9ab4d13a59e3a78dc304e02542b3bdde1c9d7ab40bc4a5d411203efba5a23385"
+  },
+  {
+   "name": "de-rp-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 54629330,
+   "sha256": "bd22155da03129fcdeb01f6e373348c61487cf2f66ff08ddc486ef569fc9eba2"
+  },
+  {
+   "name": "de-rp-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 130263763,
+   "sha256": "6d3491f087c4df44a778980904c6d1da2a01072bff19be9973107f827d9cd9c3"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Bayerische Vermessungsverwaltung, Digitales Gel\u00e4ndemodell 1m (DGM1)",
+   "license": "CC BY 4.0",
+   "url": "https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=dgm1",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Senatsverwaltung f\u00fcr Stadtentwicklung, Bauen und Wohnen Berlin, Digitale Gel\u00e4ndemodelle - ATKIS DGM",
+   "license": "Datenlizenz Deutschland - Zero - Version 2.0",
+   "url": "https://www.berlin.de/sen/sbw/stadtdaten/geoinformation/landesvermessung/geotopographie-atkis/dgm-digitale-gelaendemodelle/",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "GeoBasis-DE / LGB, Digitales Gel\u00e4ndemodell 1m Brandenburg",
+   "license": "Datenlizenz Deutschland - Namensnennung - Version 2.0",
+   "url": "https://data.geobasis-bb.de/geobasis/daten/dgm/tif/",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Landesamt GeoInformation Bremen, ATKIS - DGM1 Land Bremen",
+   "license": "CC-BY-4.0",
+   "url": "https://www.metaver.de/trefferanzeige?docuuid=2351ABA6-019D-4155-853F-76EEFC26CA52",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "LGL, www.lgl-bw.de, dl-de/by-2-0, DGM 1 Baden-W\u00fcrttemberg",
+   "license": "Datenlizenz Deutschland - Namensnennung - Version 2.0",
+   "url": "https://www.lgl-bw.de/Produkte/Open-Data/",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Freie und Hansestadt Hamburg, Landesbetrieb Geoinformation und Vermessung (LGV), Digitales H\u00f6henmodell Hamburg DGM 1",
+   "license": "Datenlizenz Deutschland - Namensnennung - Version 2.0",
+   "url": "https://metaver.de/trefferanzeige?docuuid=A39B4E86-15E2-4BF7-BA82-66F9913D5640",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Hessisches Ministerium f\u00fcr Umwelt, Klimaschutz, Landwirtschaft und Verbraucherschutz, ATKIS-DGM 1",
+   "license": "Datenlizenz Deutschland - Zero - Version 2.0",
+   "url": "https://www.metaver.de/trefferanzeige?docuuid=dbf48a95-b44d-48b3-a5b4-981e4c1bd8e6",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "\u00a9 GeoBasis-DE/M-V 2025, Digitales Gel\u00e4ndemodell 1m (DGM1) Mecklenburg-Vorpommern",
+   "license": "CC BY 4.0",
+   "url": "https://www.laiv-mv.de/Geoinformation/Geobasisdaten/Gelaendemodelle/",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Landesamtes f\u00fcr Geoinformation und Landesvermessung Niedersachsen (LGLN), Digitales Gel\u00e4ndemodell 1m (DGM1)",
+   "license": "CC BY 4.0",
+   "url": "https://www.lgln.niedersachsen.de/startseite/geodaten_karten/3d_geobasisdaten/dgm/digitale-gelandemodelle-dgm-143150.html",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Ministerium des Innern des Landes Nordrhein-Westfalen, Digitales Gel\u00e4ndemodell - Rasterweite 1 m",
+   "license": "Datenlizenz Deutschland - Zero - Version 2.0",
+   "url": "https://www.opengeodata.nrw.de/produkte/geobasis/hm/dgm1_tiff/dgm1_tiff/",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "\u00a9GeoBasis-DE / LVermGeoRP 2025, Digitales Gel\u00e4ndemodell Gitterweite 1 m",
+   "license": "DL-DE->BY-2.0",
+   "url": "https://lvermgeo.rlp.de/geodaten-geoshop/open-data",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "GeoBasis DE/LVGL-SL 2025, DGM 1 Saarland",
+   "license": "Datenlizenz Deutschland \u2013 Namensnennung \u2013 Version 2.0",
+   "url": "https://www.shop.lvgl.saarland.de/cloud/index.php/s/wWELJP3D5aRsrqi?path=%2FOD_DGM1_tiff_LK",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "GeoSN, dl-de/by-2-0, Digitales Gel\u00e4ndemodell (DGM1)",
+   "license": "Datenlizenz Deutschland - Namensnennung - Version 2.0",
+   "url": "https://www.geodaten.sachsen.de/downloadbereich-digitale-hoehenmodelle-4851.html",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Landesamt f\u00fcr Vermessung und Geoinformation Sachsen-Anhalt (LVermGeo), DGM - Digitales Gel\u00e4ndemodell",
+   "license": "Datenlizenz Deutschland - Namensnennung - Version 2.0",
+   "url": "https://www.lvermgeo.sachsen-anhalt.de/de/gdp-dgm-dom-lsa.html",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "\u00a9 GeoBasis-DE/LVermGeo SH/CC BY 4.0, DGM 1 Schleswig-Holstein",
+   "license": "CC BY 4.0",
+   "url": "https://geodaten.schleswig-holstein.de/gaialight-sh/_apps/dladownload/dl-dgm1.html",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "\u00a9 GDI-Th, DGM 1 Th\u00fcringen",
+   "license": "Datenlizenz Deutschland - Namensnennung - Version 2.0",
+   "url": "https://tlbg.thueringen.de/geobasisdaten/3d-informationen/digitale-gelaendemodelle#c75998",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Federal Agency for Cartography and Geodesy, through geoBoundaries; small islands from Natural Earth",
+   "license": "Data license Germany - Attribution - Version 2.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/DEU/ADM1/geoBoundaries-DEU-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
