@@ -1,0 +1,79 @@
+{
+ "code": "pt-13",
+ "name": "Porto",
+ "bounds": [
+  -8.78905,
+  41.00138,
+  -7.87558,
+  41.47197
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "pt-13-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 6696441,
+   "sha256": "7b4c7f15499c2d892ff6221c7062d88e1c7477f7999be7eff3aa1093ecf2f1e7"
+  },
+  {
+   "name": "pt-13-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 20085570,
+   "sha256": "d3fc9f363495b23f138a6c67873aa9ae4632013d3f3337af755bcf6a6ab42d02"
+  },
+  {
+   "name": "pt-13-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 27721606,
+   "sha256": "e09a74427e00145e1c2dc4903101c80abce3463438da2990cdc325622ec816b4"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Dire\u00e7\u00e3o-Geral do Territ\u00f3rio, Digital Elevation Models of mainland Portugal",
+   "license": "CC BY 4.0",
+   "url": "https://cdd.dgterritorio.gov.pt/dgt-fe/catalogos/colecoes?filter=LiDAR+-+Modelos+Digitais+do+Relevo&language=en",
+   "note": "0.5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Instituto Geogr\u00e1fico Portug\u00eas, Modelo Digital do Terreno (MDT) da Ilha da Madeira",
+   "license": "CC BY 4.0",
+   "url": "https://catalogo-irig.madeira.gov.pt/geonetwork/srv/eng/catalog.search;jsessionid=38D04EB2937EF1FCD8FDC9E697BF4B3A#/metadata/74238358-6eee-45e1-a8fa-3a518321d4ba",
+   "note": "10 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "DG Territory, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PRT/ADM1/geoBoundaries-PRT-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
