@@ -1,0 +1,73 @@
+{
+ "code": "ro-dambovita",
+ "name": "Dambovita",
+ "bounds": [
+  25.12477,
+  44.40336,
+  25.99194,
+  45.44082
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "ro-dambovita-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 7097361,
+   "sha256": "8d032562ef0f836657defd28af650f9c3f9858f6e8cfe305180d292ea0371b87"
+  },
+  {
+   "name": "ro-dambovita-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 8273940,
+   "sha256": "58c5650e67576d0d5485d0a1c2a31b6c7bcc06f96afa22bcf4266e2b9f8fbc76"
+  },
+  {
+   "name": "ro-dambovita-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 39321336,
+   "sha256": "677e2a57d0daf338af225efeef27ef9f086be5e3b36f64795a3def32e2ee63c7"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "www.geoportal.gov.ro, LAKI II MNT 0.5m",
+   "license": "Romanian Open Government License v1.0 (OGL-ROU-1.0)",
+   "url": "https://geoportal.ancpi.ro/portal/apps/webappviewer/index.html?id=3f34ee5af71c400396dda574f0d53274",
+   "note": "0.5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "World Bank, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ROU/ADM1/geoBoundaries-ROU-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}

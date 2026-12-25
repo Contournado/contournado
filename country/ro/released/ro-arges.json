@@ -1,0 +1,73 @@
+{
+ "code": "ro-arges",
+ "name": "Arges",
+ "bounds": [
+  24.4215,
+  44.37682,
+  25.32583,
+  45.61119
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "ro-arges-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 20661773,
+   "sha256": "4827e8d7f7d4213b5dc82ccd86dea10bc47e23ae460a956416c5258e4c51358d"
+  },
+  {
+   "name": "ro-arges-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 26797788,
+   "sha256": "ec6fbba63cefd9719f7c3dd8fe42143dab845281cec833f034691f12cd0e66ff"
+  },
+  {
+   "name": "ro-arges-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 58585601,
+   "sha256": "c4e69a4b32174ae405343c32b7601388c73b5e19d7ca9e574ebf2232783daeb3"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "www.geoportal.gov.ro, LAKI II MNT 0.5m",
+   "license": "Romanian Open Government License v1.0 (OGL-ROU-1.0)",
+   "url": "https://geoportal.ancpi.ro/portal/apps/webappviewer/index.html?id=3f34ee5af71c400396dda574f0d53274",
+   "note": "0.5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "World Bank, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ROU/ADM1/geoBoundaries-ROU-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
