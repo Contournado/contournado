@@ -1,0 +1,67 @@
+{
+ "code": "rs-10",
+ "name": "Podunavlje District",
+ "bounds": [
+  20.74551,
+  44.22255,
+  21.1774,
+  44.72153
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "rs-10-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 1332897,
+   "sha256": "26ad8222e0b1c3c4238a61b01e3ba39dfaa7d942e2b1ffafead841d937783a8d"
+  },
+  {
+   "name": "rs-10-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 6328403,
+   "sha256": "cff6925f837ae7ffbdb731087d21e8a3f02b1de1bed6229fbf3fdaee984fbd67"
+  },
+  {
+   "name": "rs-10-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 22132536,
+   "sha256": "7dcc4cf13a24a2d69453dc84f20a6d8b2ba30217ef6d56871448992e8747902b"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SRB/ADM1/geoBoundaries-SRB-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
