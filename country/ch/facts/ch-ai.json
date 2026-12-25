@@ -1,0 +1,145 @@
+{
+ "code": "ch-ai",
+ "name": "Appenzell Innerrhoden",
+ "wikidata": "Q12094",
+ "capital": [
+  "Appenzell"
+ ],
+ "area_km2": 172.5,
+ "population": 16585,
+ "population_year": "",
+ "density_km2": 96.17,
+ "mean_m": 1128.6,
+ "high": {
+  "m": 2501.0,
+  "at": [
+   9.34327,
+   47.24934
+  ],
+  "name": "Säntis",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 608.5
+ },
+ "km": {
+  "roads": 245.3,
+  "trails": 388.2,
+  "tracks": 390.3,
+  "streams": 273.3,
+  "rail": 20.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 44,
+ "summits": [
+  {
+   "name": "Säntis",
+   "m": 2501.0,
+   "at": [
+    9.34327,
+    47.24934
+   ]
+  },
+  {
+   "name": "Fliskopf",
+   "m": 2427.0,
+   "at": [
+    9.37194,
+    47.23955
+   ]
+  },
+  {
+   "name": "Hundstein",
+   "m": 2152.0,
+   "at": [
+    9.40198,
+    47.25249
+   ]
+  },
+  {
+   "name": null,
+   "m": 2150.0,
+   "at": [
+    9.40438,
+    47.23874
+   ]
+  },
+  {
+   "name": null,
+   "m": 1951.0,
+   "at": [
+    9.44747,
+    47.25668
+   ]
+  },
+  {
+   "name": null,
+   "m": 1787.5,
+   "at": [
+    9.48489,
+    47.28371
+   ]
+  },
+  {
+   "name": "Kronberg",
+   "m": 1661.0,
+   "at": [
+    9.32954,
+    47.29151
+   ]
+  },
+  {
+   "name": "Fähnerenspitz",
+   "m": 1504.5,
+   "at": [
+    9.48077,
+    47.31421
+   ]
+  },
+  {
+   "name": null,
+   "m": 1367.5,
+   "at": [
+    9.36353,
+    47.30338
+   ]
+  },
+  {
+   "name": null,
+   "m": 1355.0,
+   "at": [
+    9.38807,
+    47.30466
+   ]
+  }
+ ],
+ "extent_km": [
+  23.3,
+  23.3
+ ],
+ "bounds": [
+  9.3097,
+  47.234,
+  9.6184,
+  47.4437
+ ],
+ "neighbors": [
+  [
+   "ch-ar",
+   "Appenzell Ausserrhoden",
+   "ch"
+  ],
+  [
+   "ch-sg",
+   "St. Gallen",
+   "ch"
+  ]
+ ],
+ "sample": {
+  "name": "Säntis",
+  "at": [
+   9.34327,
+   47.24934
+  ]
+ }
+}

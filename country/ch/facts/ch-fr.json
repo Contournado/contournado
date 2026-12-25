@@ -1,0 +1,166 @@
+{
+ "code": "ch-fr",
+ "name": "Fribourg",
+ "wikidata": "Q12640",
+ "capital": [
+  "Fribourg"
+ ],
+ "area_km2": 1672.4,
+ "population": 350918,
+ "population_year": "2025",
+ "density_km2": 209.83,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "La Broye",
+    "La Glâne",
+    "La Gruyère",
+    "La Sarine",
+    "La Veveyse",
+    "Lac",
+    "Sense"
+   ]
+  ]
+ ],
+ "mean_m": 855.7,
+ "high": {
+  "m": 2389.0,
+  "at": [
+   7.14841,
+   46.52857
+  ],
+  "name": "Vanil Noir",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 429.0,
+  "name": "Lake Neuchâtel",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 3892.0,
+  "trails": 1886.1,
+  "tracks": 3887.8,
+  "streams": 1588.8,
+  "rail": 300.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 121,
+ "summits": [
+  {
+   "name": "Vanil Noir",
+   "m": 2389.0,
+   "at": [
+    7.14841,
+    46.52857
+   ]
+  },
+  {
+   "name": null,
+   "m": 2370.0,
+   "at": [
+    7.13708,
+    46.51321
+   ]
+  },
+  {
+   "name": "Dent de Brenleire",
+   "m": 2350.5,
+   "at": [
+    7.17484,
+    46.55089
+   ]
+  },
+  {
+   "name": null,
+   "m": 2247.0,
+   "at": [
+    7.22669,
+    46.54971
+   ]
+  },
+  {
+   "name": "Schafberg",
+   "m": 2233.0,
+   "at": [
+    7.31647,
+    46.63711
+   ]
+  },
+  {
+   "name": "Gros Perré",
+   "m": 2204.0,
+   "at": [
+    7.12626,
+    46.50318
+   ]
+  },
+  {
+   "name": "Pra de Cray",
+   "m": 2190.5,
+   "at": [
+    7.11459,
+    46.4962
+   ]
+  },
+  {
+   "name": "Kaiseregg",
+   "m": 2183.0,
+   "at": [
+    7.31904,
+    46.65243
+   ]
+  },
+  {
+   "name": null,
+   "m": 2168.0,
+   "at": [
+    7.35063,
+    46.65173
+   ]
+  },
+  {
+   "name": "Hochmatt",
+   "m": 2149.0,
+   "at": [
+    7.22136,
+    46.57626
+   ]
+  }
+ ],
+ "extent_km": [
+  63.3,
+  48.7
+ ],
+ "bounds": [
+  6.7419,
+  46.4379,
+  7.3802,
+  47.0068
+ ],
+ "neighbors": [
+  [
+   "ch-be",
+   "Bern",
+   "ch"
+  ],
+  [
+   "ch-ne",
+   "Neuchâtel",
+   "ch"
+  ],
+  [
+   "ch-vd",
+   "Vaud",
+   "ch"
+  ]
+ ],
+ "sample": {
+  "name": "Fribourg",
+  "at": [
+   7.15,
+   46.8
+  ]
+ }
+}

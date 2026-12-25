@@ -1,0 +1,171 @@
+{
+ "code": "se-u",
+ "name": "Västmanlands län",
+ "wikidata": "Q105075",
+ "capital": [
+  "Västerås"
+ ],
+ "area_km2": 5607.4,
+ "population": 281055,
+ "population_year": "2026",
+ "density_km2": 50.12,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Arboga",
+    "Fagersta",
+    "Hallstahammar",
+    "Kungsör",
+    "Köping",
+    "Norberg",
+    "Sala",
+    "Skinnskatteberg",
+    "Surahammar",
+    "Västerås"
+   ]
+  ]
+ ],
+ "mean_m": 71.3,
+ "high": {
+  "m": 331.5,
+  "at": [
+   15.45974,
+   59.88312
+  ],
+  "name": "Timmeråsarna"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 6144.3,
+  "trails": 2675.6,
+  "tracks": 4235.6,
+  "streams": 1889.1,
+  "rail": 413.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 205,
+ "summits": [
+  {
+   "name": "Timmeråsarna",
+   "m": 331.5,
+   "at": [
+    15.45974,
+    59.88312
+   ]
+  },
+  {
+   "name": null,
+   "m": 300.0,
+   "at": [
+    15.5363,
+    59.95298
+   ]
+  },
+  {
+   "name": null,
+   "m": 297.5,
+   "at": [
+    15.51518,
+    59.93932
+   ]
+  },
+  {
+   "name": null,
+   "m": 290.0,
+   "at": [
+    15.52634,
+    59.88234
+   ]
+  },
+  {
+   "name": null,
+   "m": 285.0,
+   "at": [
+    15.43845,
+    59.86132
+   ]
+  },
+  {
+   "name": null,
+   "m": 277.0,
+   "at": [
+    15.57149,
+    59.94611
+   ]
+  },
+  {
+   "name": "Orrberget",
+   "m": 276.0,
+   "at": [
+    15.66058,
+    59.92865
+   ]
+  },
+  {
+   "name": null,
+   "m": 276.0,
+   "at": [
+    15.5708,
+    59.8496
+   ]
+  },
+  {
+   "name": null,
+   "m": 275.0,
+   "at": [
+    15.43553,
+    59.85046
+   ]
+  },
+  {
+   "name": null,
+   "m": 274.5,
+   "at": [
+    15.50797,
+    59.85813
+   ]
+  }
+ ],
+ "extent_km": [
+  108.5,
+  87.2
+ ],
+ "bounds": [
+  15.4309,
+  59.21,
+  16.9826,
+  60.1854
+ ],
+ "neighbors": [
+  [
+   "se-w",
+   "Dalarnas län",
+   "se"
+  ],
+  [
+   "se-d",
+   "Södermanlands län",
+   "se"
+  ],
+  [
+   "se-c",
+   "Uppsala län",
+   "se"
+  ],
+  [
+   "se-t",
+   "Örebro län",
+   "se"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   15.5708,
+   59.8496
+  ]
+ }
+}

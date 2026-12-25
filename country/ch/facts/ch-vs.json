@@ -1,0 +1,188 @@
+{
+ "code": "ch-vs",
+ "name": "Valais",
+ "wikidata": "Q834",
+ "capital": [
+  "Sion"
+ ],
+ "area_km2": 5223.7,
+ "population": 365844,
+ "population_year": "2024",
+ "density_km2": 70.04,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Brig",
+    "Conthey",
+    "Entremont",
+    "Goms",
+    "Hérens",
+    "Leuk",
+    "Martigny",
+    "Monthey",
+    "Raron",
+    "Saint-Maurice",
+    "Sierre",
+    "Sion",
+    "Visp",
+    "West Raron"
+   ]
+  ]
+ ],
+ "mean_m": 2134.2,
+ "high": {
+  "m": 4634.0,
+  "at": [
+   7.86681,
+   45.93688
+  ],
+  "name": "Dufourspitze",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 372.0,
+  "name": "Lake Geneva",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 5158.0,
+  "trails": 9033.1,
+  "tracks": 5252.2,
+  "streams": 4077.1,
+  "rail": 528.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1203,
+ "summits": [
+  {
+   "name": "Dufourspitze",
+   "m": 4634.0,
+   "at": [
+    7.86681,
+    45.93688
+   ]
+  },
+  {
+   "name": "Dom",
+   "m": 4540.0,
+   "at": [
+    7.85874,
+    46.094
+   ]
+  },
+  {
+   "name": "Liskamm Ostgipfel",
+   "m": 4526.5,
+   "at": [
+    7.83488,
+    45.92279
+   ]
+  },
+  {
+   "name": "Weisshorn",
+   "m": 4500.0,
+   "at": [
+    7.71609,
+    46.10126
+   ]
+  },
+  {
+   "name": "Täschhorn",
+   "m": 4487.0,
+   "at": [
+    7.8572,
+    46.08341
+   ]
+  },
+  {
+   "name": "Liskamm westlicher Vorgipfel",
+   "m": 4471.0,
+   "at": [
+    7.82304,
+    45.92673
+   ]
+  },
+  {
+   "name": "Pic Tyndall",
+   "m": 4469.0,
+   "at": [
+    7.65738,
+    45.97662
+   ]
+  },
+  {
+   "name": "Dent Blanche",
+   "m": 4353.0,
+   "at": [
+    7.61189,
+    46.03421
+   ]
+  },
+  {
+   "name": "Nadelhorn Vorgipfel",
+   "m": 4319.0,
+   "at": [
+    7.86407,
+    46.109
+   ]
+  },
+  {
+   "name": "Grand Combin de Grafeneire",
+   "m": 4306.5,
+   "at": [
+    7.29913,
+    45.9376
+   ]
+  }
+ ],
+ "extent_km": [
+  88.5,
+  131.5
+ ],
+ "bounds": [
+  6.7706,
+  45.8582,
+  8.4785,
+  46.654
+ ],
+ "neighbors": [
+  [
+   "ch-be",
+   "Bern",
+   "ch"
+  ],
+  [
+   "ch-ti",
+   "Ticino",
+   "ch"
+  ],
+  [
+   "ch-ur",
+   "Uri",
+   "ch"
+  ],
+  [
+   "ch-vd",
+   "Vaud",
+   "ch"
+  ],
+  [
+   "fr-ara",
+   "Auvergne-Rhône-Alpes",
+   "fr"
+  ],
+  [
+   "it-nordovest",
+   "Nord-Ovest",
+   "it"
+  ]
+ ],
+ "sample": {
+  "name": "Dom",
+  "at": [
+   7.85874,
+   46.094
+  ]
+ }
+}

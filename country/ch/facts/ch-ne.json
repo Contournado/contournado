@@ -1,0 +1,170 @@
+{
+ "code": "ch-ne",
+ "name": "Neuchâtel",
+ "wikidata": "Q12738",
+ "capital": [
+  "Neuchâtel"
+ ],
+ "area_km2": 802.2,
+ "population": 178291,
+ "population_year": "2024",
+ "density_km2": 222.25,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Boudry",
+    "La Chaux-de-Fonds",
+    "Le Locle",
+    "Neuchâtel",
+    "Val-de-Ruz",
+    "Val-de-Travers"
+   ]
+  ]
+ ],
+ "mean_m": 912.4,
+ "high": {
+  "m": 1552.0,
+  "at": [
+   7.03528,
+   47.12194
+  ],
+  "name": "Chasseral Ouest",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 429.0,
+  "name": "Lake Biel",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 1708.3,
+  "trails": 1058.8,
+  "tracks": 2162.1,
+  "streams": 173.4,
+  "rail": 212.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 28,
+ "summits": [
+  {
+   "name": "Chasseral Ouest",
+   "m": 1552.0,
+   "at": [
+    7.03528,
+    47.12194
+   ]
+  },
+  {
+   "name": "Roches Blanches",
+   "m": 1466.5,
+   "at": [
+    6.53043,
+    46.86037
+   ]
+  },
+  {
+   "name": "Le Soliat",
+   "m": 1464.0,
+   "at": [
+    6.72475,
+    46.92863
+   ]
+  },
+  {
+   "name": null,
+   "m": 1452.5,
+   "at": [
+    6.54502,
+    46.86858
+   ]
+  },
+  {
+   "name": null,
+   "m": 1451.0,
+   "at": [
+    6.74655,
+    46.93215
+   ]
+  },
+  {
+   "name": "Mont Racine",
+   "m": 1437.0,
+   "at": [
+    6.81659,
+    47.02257
+   ]
+  },
+  {
+   "name": "Bosse des Neigeux",
+   "m": 1428.0,
+   "at": [
+    6.83547,
+    47.03989
+   ]
+  },
+  {
+   "name": "Tête de Ran",
+   "m": 1421.0,
+   "at": [
+    6.85332,
+    47.05415
+   ]
+  },
+  {
+   "name": "Mont d'Amin",
+   "m": 1416.0,
+   "at": [
+    6.90654,
+    47.08268
+   ]
+  },
+  {
+   "name": "Signal du Lessy",
+   "m": 1386.0,
+   "at": [
+    6.76389,
+    46.94246
+   ]
+  }
+ ],
+ "extent_km": [
+  35.5,
+  49.7
+ ],
+ "bounds": [
+  6.4327,
+  46.8466,
+  7.0877,
+  47.1657
+ ],
+ "neighbors": [
+  [
+   "ch-be",
+   "Bern",
+   "ch"
+  ],
+  [
+   "ch-fr",
+   "Fribourg",
+   "ch"
+  ],
+  [
+   "ch-vd",
+   "Vaud",
+   "ch"
+  ],
+  [
+   "fr-bfc",
+   "Bourgogne-Franche-Comté",
+   "fr"
+  ]
+ ],
+ "sample": {
+  "name": "Mont Racine",
+  "at": [
+   6.81659,
+   47.02257
+  ]
+ }
+}

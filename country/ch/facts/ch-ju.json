@@ -1,0 +1,175 @@
+{
+ "code": "ch-ju",
+ "name": "Jura",
+ "wikidata": "Q12755",
+ "capital": [
+  "Delémont"
+ ],
+ "area_km2": 838.4,
+ "population": 74548,
+ "population_year": "2024",
+ "density_km2": 88.91,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Delémont",
+    "Les Franches-Montagnes",
+    "Porrentruy"
+   ]
+  ]
+ ],
+ "mean_m": 688.1,
+ "high": {
+  "m": 1302.0,
+  "at": [
+   7.43011,
+   47.30734
+  ],
+  "name": "Mont Raimeux",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 369.0
+ },
+ "km": {
+  "roads": 1441.5,
+  "trails": 743.0,
+  "tracks": 3603.6,
+  "streams": 455.9,
+  "rail": 131.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 42,
+ "summits": [
+  {
+   "name": "Mont Raimeux",
+   "m": 1302.0,
+   "at": [
+    7.43011,
+    47.30734
+   ]
+  },
+  {
+   "name": null,
+   "m": 1217.0,
+   "at": [
+    7.46598,
+    47.30722
+   ]
+  },
+  {
+   "name": "Schönenberg",
+   "m": 1192.5,
+   "at": [
+    7.52675,
+    47.32131
+   ]
+  },
+  {
+   "name": null,
+   "m": 1184.0,
+   "at": [
+    6.97194,
+    47.20411
+   ]
+  },
+  {
+   "name": null,
+   "m": 1178.5,
+   "at": [
+    7.13777,
+    47.24363
+   ]
+  },
+  {
+   "name": null,
+   "m": 1167.5,
+   "at": [
+    7.31801,
+    47.29139
+   ]
+  },
+  {
+   "name": null,
+   "m": 1156.5,
+   "at": [
+    7.29552,
+    47.28674
+   ]
+  },
+  {
+   "name": null,
+   "m": 1133.5,
+   "at": [
+    7.3326,
+    47.30687
+   ]
+  },
+  {
+   "name": null,
+   "m": 1126.5,
+   "at": [
+    7.35166,
+    47.30664
+   ]
+  },
+  {
+   "name": null,
+   "m": 1122.0,
+   "at": [
+    6.98533,
+    47.17646
+   ]
+  }
+ ],
+ "extent_km": [
+  39.4,
+  54.1
+ ],
+ "bounds": [
+  6.8407,
+  47.1504,
+  7.5583,
+  47.5045
+ ],
+ "neighbors": [
+  [
+   "ch-bl",
+   "Basel-Landschaft",
+   "ch"
+  ],
+  [
+   "ch-be",
+   "Bern",
+   "ch"
+  ],
+  [
+   "ch-ne",
+   "Neuchâtel",
+   "ch"
+  ],
+  [
+   "ch-so",
+   "Solothurn",
+   "ch"
+  ],
+  [
+   "fr-bfc",
+   "Bourgogne-Franche-Comté",
+   "fr"
+  ],
+  [
+   "fr-ges",
+   "Grand Est",
+   "fr"
+  ]
+ ],
+ "sample": {
+  "name": "Mont Raimeux",
+  "at": [
+   7.43011,
+   47.30734
+  ]
+ }
+}

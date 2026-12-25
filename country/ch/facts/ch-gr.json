@@ -1,0 +1,201 @@
+{
+ "code": "ch-gr",
+ "name": "Graubünden",
+ "wikidata": "Q11925",
+ "capital": [
+  "Chur"
+ ],
+ "also": "Canton of the Grisons",
+ "area_km2": 7104.9,
+ "population": 204888,
+ "population_year": "2024",
+ "density_km2": 28.84,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Albula",
+    "Bernina",
+    "Hinterrhein",
+    "Imboden",
+    "Inn",
+    "Landquart",
+    "Maloja",
+    "Moësa",
+    "Plessur",
+    "Prättigau/Davos",
+    "Surselva"
+   ]
+  ]
+ ],
+ "mean_m": 2020.4,
+ "high": {
+  "m": 4048.0,
+  "at": [
+   9.90804,
+   46.3824
+  ],
+  "name": "Piz Bernina",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 273.0,
+  "name": "Moesa",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 3541.6,
+  "trails": 8677.8,
+  "tracks": 8004.5,
+  "streams": 9508.4,
+  "rail": 525.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1629,
+ "summits": [
+  {
+   "name": "Piz Bernina",
+   "m": 4048.0,
+   "at": [
+    9.90804,
+    46.3824
+   ]
+  },
+  {
+   "name": null,
+   "m": 3987.0,
+   "at": [
+    9.93104,
+    46.36831
+   ]
+  },
+  {
+   "name": "Pizzo Roseg",
+   "m": 3932.0,
+   "at": [
+    9.88297,
+    46.37364
+   ]
+  },
+  {
+   "name": "Pizzo Palù Centrale",
+   "m": 3897.5,
+   "at": [
+    9.95919,
+    46.37826
+   ]
+  },
+  {
+   "name": "Piz Morteratsch",
+   "m": 3748.5,
+   "at": [
+    9.90151,
+    46.40241
+   ]
+  },
+  {
+   "name": null,
+   "m": 3610.0,
+   "at": [
+    8.91463,
+    46.81116
+   ]
+  },
+  {
+   "name": "Piz Glüschaint",
+   "m": 3589.5,
+   "at": [
+    9.84023,
+    46.3625
+   ]
+  },
+  {
+   "name": "Piz Tschierva",
+   "m": 3544.0,
+   "at": [
+    9.88624,
+    46.41412
+   ]
+  },
+  {
+   "name": null,
+   "m": 3499.5,
+   "at": [
+    9.86821,
+    46.36238
+   ]
+  },
+  {
+   "name": "Piz Corvatsch",
+   "m": 3448.0,
+   "at": [
+    9.8162,
+    46.40832
+   ]
+  }
+ ],
+ "extent_km": [
+  99.6,
+  140.8
+ ],
+ "bounds": [
+  8.6511,
+  46.1691,
+  10.4922,
+  47.0651
+ ],
+ "neighbors": [
+  [
+   "ch-gl",
+   "Glarus",
+   "ch"
+  ],
+  [
+   "ch-sg",
+   "St. Gallen",
+   "ch"
+  ],
+  [
+   "ch-ti",
+   "Ticino",
+   "ch"
+  ],
+  [
+   "ch-ur",
+   "Uri",
+   "ch"
+  ],
+  [
+   "li-all",
+   "Liechtenstein",
+   "li"
+  ],
+  [
+   "it-nordest",
+   "Nord-Est",
+   "it"
+  ],
+  [
+   "it-nordovest",
+   "Nord-Ovest",
+   "it"
+  ],
+  [
+   "at-7",
+   "Tirol",
+   "at"
+  ],
+  [
+   "at-8",
+   "Vorarlberg",
+   "at"
+  ]
+ ],
+ "sample": {
+  "name": "Piz Bernina",
+  "at": [
+   9.90804,
+   46.3824
+  ]
+ }
+}

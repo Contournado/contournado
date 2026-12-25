@@ -1,0 +1,183 @@
+{
+ "code": "ch-ag",
+ "name": "Aargau",
+ "wikidata": "Q11972",
+ "capital": [
+  "Aarau"
+ ],
+ "area_km2": 1403.6,
+ "population": 726894,
+ "population_year": "2024",
+ "density_km2": 517.88,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Aarau",
+    "Baden",
+    "Bremgarten",
+    "Brugg",
+    "Kulm",
+    "Laufenburg",
+    "Lenzburg",
+    "Muri",
+    "Rheinfelden",
+    "Zofingen",
+    "Zurzach"
+   ]
+  ]
+ ],
+ "mean_m": 474.7,
+ "high": {
+  "m": 908.0,
+  "at": [
+   7.96466,
+   47.42279
+  ],
+  "name": "Geissfluegrat",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 261.0
+ },
+ "km": {
+  "roads": 5219.0,
+  "trails": 2455.1,
+  "tracks": 8788.8,
+  "streams": 1129.9,
+  "rail": 574.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 129,
+ "summits": [
+  {
+   "name": "Geissfluegrat",
+   "m": 908.0,
+   "at": [
+    7.96466,
+    47.42279
+   ]
+  },
+  {
+   "name": "Stierenberg",
+   "m": 872.0,
+   "at": [
+    8.15898,
+    47.23827
+   ]
+  },
+  {
+   "name": null,
+   "m": 868.0,
+   "at": [
+    7.98388,
+    47.43812
+   ]
+  },
+  {
+   "name": "Strihen",
+   "m": 865.5,
+   "at": [
+    8.03693,
+    47.44939
+   ]
+  },
+  {
+   "name": "Wileberg",
+   "m": 863.0,
+   "at": [
+    8.02062,
+    47.43116
+   ]
+  },
+  {
+   "name": "Lägeren Burghorn",
+   "m": 857.0,
+   "at": [
+    8.36343,
+    47.48083
+   ]
+  },
+  {
+   "name": null,
+   "m": 854.5,
+   "at": [
+    8.31553,
+    47.23023
+   ]
+  },
+  {
+   "name": null,
+   "m": 821.5,
+   "at": [
+    7.99951,
+    47.42965
+   ]
+  },
+  {
+   "name": null,
+   "m": 811.0,
+   "at": [
+    8.10817,
+    47.24549
+   ]
+  },
+  {
+   "name": null,
+   "m": 803.5,
+   "at": [
+    8.34678,
+    47.47909
+   ]
+  }
+ ],
+ "extent_km": [
+  53.8,
+  55.9
+ ],
+ "bounds": [
+  7.7135,
+  47.1375,
+  8.4551,
+  47.6211
+ ],
+ "neighbors": [
+  [
+   "ch-bl",
+   "Basel-Landschaft",
+   "ch"
+  ],
+  [
+   "ch-lu",
+   "Luzern",
+   "ch"
+  ],
+  [
+   "ch-so",
+   "Solothurn",
+   "ch"
+  ],
+  [
+   "ch-zg",
+   "Zug",
+   "ch"
+  ],
+  [
+   "ch-zh",
+   "Zürich",
+   "ch"
+  ],
+  [
+   "de-bw",
+   "Baden-Württemberg",
+   "de"
+  ]
+ ],
+ "sample": {
+  "name": "Geissfluegrat",
+  "at": [
+   7.96466,
+   47.42279
+  ]
+ }
+}

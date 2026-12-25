@@ -1,0 +1,163 @@
+{
+ "code": "ch-sh",
+ "name": "Schaffhausen",
+ "wikidata": "Q12697",
+ "capital": [
+  "Schaffhausen"
+ ],
+ "area_km2": 298.3,
+ "population": 87111,
+ "population_year": "2024",
+ "density_km2": 292.0,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Oberklettgau",
+    "Reiat",
+    "Schaffhausen",
+    "Schleitheim",
+    "Stein",
+    "Unterklettgau"
+   ]
+  ]
+ ],
+ "mean_m": 537.7,
+ "high": {
+  "m": 912.0,
+  "at": [
+   8.56771,
+   47.77503
+  ],
+  "name": "Hagen",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 343.5
+ },
+ "km": {
+  "roads": 726.9,
+  "trails": 442.3,
+  "tracks": 2217.6,
+  "streams": 192.3,
+  "rail": 74.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 25,
+ "summits": [
+  {
+   "name": "Hagen",
+   "m": 912.0,
+   "at": [
+    8.56771,
+    47.77503
+   ]
+  },
+  {
+   "name": null,
+   "m": 900.0,
+   "at": [
+    8.53492,
+    47.73914
+   ]
+  },
+  {
+   "name": null,
+   "m": 897.0,
+   "at": [
+    8.55826,
+    47.76384
+   ]
+  },
+  {
+   "name": null,
+   "m": 895.0,
+   "at": [
+    8.53887,
+    47.75138
+   ]
+  },
+  {
+   "name": null,
+   "m": 861.0,
+   "at": [
+    8.56891,
+    47.79107
+   ]
+  },
+  {
+   "name": null,
+   "m": 831.5,
+   "at": [
+    8.56599,
+    47.80664
+   ]
+  },
+  {
+   "name": null,
+   "m": 801.5,
+   "at": [
+    8.5986,
+    47.80249
+   ]
+  },
+  {
+   "name": null,
+   "m": 745.5,
+   "at": [
+    8.6259,
+    47.76188
+   ]
+  },
+  {
+   "name": null,
+   "m": 704.5,
+   "at": [
+    8.64839,
+    47.77411
+   ]
+  },
+  {
+   "name": "Chroobach",
+   "m": 684.0,
+   "at": [
+    8.85472,
+    47.7045
+   ]
+  }
+ ],
+ "extent_km": [
+  28.5,
+  35.3
+ ],
+ "bounds": [
+  8.4046,
+  47.5524,
+  8.8762,
+  47.8085
+ ],
+ "neighbors": [
+  [
+   "ch-tg",
+   "Thurgau",
+   "ch"
+  ],
+  [
+   "ch-zh",
+   "Zürich",
+   "ch"
+  ],
+  [
+   "de-bw",
+   "Baden-Württemberg",
+   "de"
+  ]
+ ],
+ "sample": {
+  "name": "Hagen",
+  "at": [
+   8.56771,
+   47.77503
+  ]
+ }
+}

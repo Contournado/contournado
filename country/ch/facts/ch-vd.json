@@ -1,0 +1,189 @@
+{
+ "code": "ch-vd",
+ "name": "Vaud",
+ "wikidata": "Q12771",
+ "capital": [
+  "Lausanne"
+ ],
+ "area_km2": 3211.7,
+ "population": 845870,
+ "population_year": "2024",
+ "density_km2": 263.37,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Aigle",
+    "Broye-Vully",
+    "Gros-de-Vaud",
+    "Jura-North Vaudois",
+    "Lausanne",
+    "Lavaux-Oron",
+    "Morges",
+    "Nyon",
+    "Ouest lausannois",
+    "Pays-d'Enhaut"
+   ]
+  ]
+ ],
+ "mean_m": 841.7,
+ "high": {
+  "m": 3216.0,
+  "at": [
+   7.18892,
+   46.30395
+  ],
+  "name": "Les Diablerets summit",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 372.0,
+  "name": "Lake Geneva",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 7191.8,
+  "trails": 4198.0,
+  "tracks": 7290.1,
+  "streams": 2053.8,
+  "rail": 778.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 215,
+ "summits": [
+  {
+   "name": "Les Diablerets summit",
+   "m": 3216.0,
+   "at": [
+    7.18892,
+    46.30395
+   ]
+  },
+  {
+   "name": "Oldehore",
+   "m": 3118.0,
+   "at": [
+    7.22136,
+    46.3292
+   ]
+  },
+  {
+   "name": "Grand Muveran",
+   "m": 3046.5,
+   "at": [
+    7.12626,
+    46.23714
+   ]
+  },
+  {
+   "name": "Grande Dent de Morcles",
+   "m": 2967.0,
+   "at": [
+    7.07545,
+    46.19938
+   ]
+  },
+  {
+   "name": "Scex Rouge",
+   "m": 2966.0,
+   "at": [
+    7.20248,
+    46.32707
+   ]
+  },
+  {
+   "name": "Dent Favre",
+   "m": 2912.5,
+   "at": [
+    7.10378,
+    46.2103
+   ]
+  },
+  {
+   "name": null,
+   "m": 2897.5,
+   "at": [
+    7.15528,
+    46.25282
+   ]
+  },
+  {
+   "name": "Petit Muveran",
+   "m": 2807.5,
+   "at": [
+    7.12249,
+    46.22348
+   ]
+  },
+  {
+   "name": "Culan",
+   "m": 2786.0,
+   "at": [
+    7.15631,
+    46.30466
+   ]
+  },
+  {
+   "name": "La Tarent",
+   "m": 2545.0,
+   "at": [
+    7.14738,
+    46.38217
+   ]
+  }
+ ],
+ "extent_km": [
+  88.9,
+  90.7
+ ],
+ "bounds": [
+  6.0639,
+  46.1871,
+  7.2492,
+  46.9869
+ ],
+ "neighbors": [
+  [
+   "ch-be",
+   "Bern",
+   "ch"
+  ],
+  [
+   "ch-fr",
+   "Fribourg",
+   "ch"
+  ],
+  [
+   "ch-ge",
+   "Genève",
+   "ch"
+  ],
+  [
+   "ch-ne",
+   "Neuchâtel",
+   "ch"
+  ],
+  [
+   "ch-vs",
+   "Valais",
+   "ch"
+  ],
+  [
+   "fr-ara",
+   "Auvergne-Rhône-Alpes",
+   "fr"
+  ],
+  [
+   "fr-bfc",
+   "Bourgogne-Franche-Comté",
+   "fr"
+  ]
+ ],
+ "sample": {
+  "name": "Lausanne",
+  "at": [
+   6.63333,
+   46.53333
+  ]
+ }
+}

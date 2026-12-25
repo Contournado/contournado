@@ -1,0 +1,189 @@
+{
+ "code": "ch-zh",
+ "name": "Zürich",
+ "wikidata": "Q11943",
+ "capital": [
+  "Zurich"
+ ],
+ "area_km2": 1728.7,
+ "population": 1620020,
+ "population_year": "2024",
+ "density_km2": 937.14,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Affoltern",
+    "Andelfingen",
+    "Bülach",
+    "Dielsdorf",
+    "Dietikon",
+    "Hinwil",
+    "Horgen",
+    "Meilen",
+    "Pfäffikon",
+    "Uster",
+    "Winterthur",
+    "Zürich"
+   ]
+  ]
+ ],
+ "mean_m": 533.4,
+ "high": {
+  "m": 1291.3,
+  "at": [
+   8.97969,
+   47.3255
+  ],
+  "name": "Schnebelhorn",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 333.5
+ },
+ "km": {
+  "roads": 6971.9,
+  "trails": 5330.8,
+  "tracks": 9679.7,
+  "streams": 2632.3,
+  "rail": 857.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 170,
+ "summits": [
+  {
+   "name": "Schnebelhorn",
+   "m": 1291.3,
+   "at": [
+    8.97969,
+    47.3255
+   ]
+  },
+  {
+   "name": "Brandegg",
+   "m": 1243.0,
+   "at": [
+    8.94244,
+    47.30897
+   ]
+  },
+  {
+   "name": null,
+   "m": 1225.5,
+   "at": [
+    8.67551,
+    47.15978
+   ]
+  },
+  {
+   "name": "Warten",
+   "m": 1204.5,
+   "at": [
+    8.96167,
+    47.32852
+   ]
+  },
+  {
+   "name": "Tössstock",
+   "m": 1148.0,
+   "at": [
+    8.96476,
+    47.30629
+   ]
+  },
+  {
+   "name": null,
+   "m": 1147.0,
+   "at": [
+    8.97437,
+    47.34737
+   ]
+  },
+  {
+   "name": "Hörnli",
+   "m": 1133.0,
+   "at": [
+    8.94176,
+    47.37085
+   ]
+  },
+  {
+   "name": "Bachtel",
+   "m": 1117.0,
+   "at": [
+    8.88631,
+    47.29488
+   ]
+  },
+  {
+   "name": "Allmen",
+   "m": 1079.0,
+   "at": [
+    8.88837,
+    47.3156
+   ]
+  },
+  {
+   "name": "Baschlis",
+   "m": 1062.5,
+   "at": [
+    8.90485,
+    47.34109
+   ]
+  }
+ ],
+ "extent_km": [
+  59.5,
+  47.2
+ ],
+ "bounds": [
+  8.3577,
+  47.1594,
+  8.985,
+  47.6945
+ ],
+ "neighbors": [
+  [
+   "ch-ag",
+   "Aargau",
+   "ch"
+  ],
+  [
+   "ch-sh",
+   "Schaffhausen",
+   "ch"
+  ],
+  [
+   "ch-sz",
+   "Schwyz",
+   "ch"
+  ],
+  [
+   "ch-sg",
+   "St. Gallen",
+   "ch"
+  ],
+  [
+   "ch-tg",
+   "Thurgau",
+   "ch"
+  ],
+  [
+   "ch-zg",
+   "Zug",
+   "ch"
+  ],
+  [
+   "de-bw",
+   "Baden-Württemberg",
+   "de"
+  ]
+ ],
+ "sample": {
+  "name": "Zurich",
+  "at": [
+   8.54111,
+   47.37444
+  ]
+ }
+}

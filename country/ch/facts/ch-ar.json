@@ -1,0 +1,146 @@
+{
+ "code": "ch-ar",
+ "name": "Appenzell Ausserrhoden",
+ "wikidata": "Q12079",
+ "capital": [
+  "Trogen",
+  "Herisau"
+ ],
+ "area_km2": 242.8,
+ "population": 56495,
+ "population_year": "",
+ "density_km2": 232.66,
+ "mean_m": 929.2,
+ "high": {
+  "m": 2501.0,
+  "at": [
+   9.34276,
+   47.24934
+  ],
+  "name": "Säntis",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 476.5
+ },
+ "km": {
+  "roads": 607.9,
+  "trails": 506.6,
+  "tracks": 646.2,
+  "streams": 497.5,
+  "rail": 52.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 19,
+ "summits": [
+  {
+   "name": "Säntis",
+   "m": 2501.0,
+   "at": [
+    9.34276,
+    47.24934
+   ]
+  },
+  {
+   "name": null,
+   "m": 1586.0,
+   "at": [
+    9.30688,
+    47.28674
+   ]
+  },
+  {
+   "name": "Hochalp",
+   "m": 1527.5,
+   "at": [
+    9.25401,
+    47.27533
+   ]
+  },
+  {
+   "name": null,
+   "m": 1510.0,
+   "at": [
+    9.27547,
+    47.26565
+   ]
+  },
+  {
+   "name": null,
+   "m": 1304.0,
+   "at": [
+    9.33331,
+    47.34074
+   ]
+  },
+  {
+   "name": "Hochhamm",
+   "m": 1273.0,
+   "at": [
+    9.24508,
+    47.317
+   ]
+  },
+  {
+   "name": "Gäbris",
+   "m": 1250.0,
+   "at": [
+    9.46773,
+    47.38132
+   ]
+  },
+  {
+   "name": null,
+   "m": 1213.5,
+   "at": [
+    9.24663,
+    47.29791
+   ]
+  },
+  {
+   "name": "Kellerseck",
+   "m": 1193.0,
+   "at": [
+    9.4909,
+    47.38818
+   ]
+  },
+  {
+   "name": "Sommersberg",
+   "m": 1177.5,
+   "at": [
+    9.48901,
+    47.36818
+   ]
+  }
+ ],
+ "extent_km": [
+  24.7,
+  33.2
+ ],
+ "bounds": [
+  9.1911,
+  47.247,
+  9.631,
+  47.469
+ ],
+ "neighbors": [
+  [
+   "ch-ai",
+   "Appenzell Innerrhoden",
+   "ch"
+  ],
+  [
+   "ch-sg",
+   "St. Gallen",
+   "ch"
+  ]
+ ],
+ "sample": {
+  "name": "Säntis",
+  "at": [
+   9.34276,
+   47.24934
+  ]
+ }
+}

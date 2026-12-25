@@ -1,0 +1,157 @@
+{
+ "code": "ch-ow",
+ "name": "Obwalden",
+ "wikidata": "Q12573",
+ "capital": [
+  "Sarnen"
+ ],
+ "area_km2": 490.6,
+ "population": 39272,
+ "population_year": "2024",
+ "density_km2": 80.05,
+ "mean_m": 1337.4,
+ "high": {
+  "m": 3238.0,
+  "at": [
+   8.43776,
+   46.77225
+  ],
+  "name": "Titlis",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 434.0,
+  "name": "Lake Lucerne",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 560.7,
+  "trails": 873.8,
+  "tracks": 848.7,
+  "streams": 663.0,
+  "rail": 46.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 134,
+ "summits": [
+  {
+   "name": "Titlis",
+   "m": 3238.0,
+   "at": [
+    8.43776,
+    46.77225
+   ]
+  },
+  {
+   "name": null,
+   "m": 3000.5,
+   "at": [
+    8.40085,
+    46.76649
+   ]
+  },
+  {
+   "name": "Grassen",
+   "m": 2939.5,
+   "at": [
+    8.44857,
+    46.76355
+   ]
+  },
+  {
+   "name": null,
+   "m": 2929.5,
+   "at": [
+    8.4726,
+    46.7679
+   ]
+  },
+  {
+   "name": "Wissigstock",
+   "m": 2884.5,
+   "at": [
+    8.50677,
+    46.84545
+   ]
+  },
+  {
+   "name": "Engelberger Rotstock",
+   "m": 2815.5,
+   "at": [
+    8.49784,
+    46.85367
+   ]
+  },
+  {
+   "name": null,
+   "m": 2799.5,
+   "at": [
+    8.47312,
+    46.85461
+   ]
+  },
+  {
+   "name": "Stotzigberg",
+   "m": 2736.0,
+   "at": [
+    8.48239,
+    46.81844
+   ]
+  },
+  {
+   "name": "Hüenderbergli",
+   "m": 2697.5,
+   "at": [
+    8.34386,
+    46.80059
+   ]
+  },
+  {
+   "name": "Barglen / Schiben",
+   "m": 2674.0,
+   "at": [
+    8.33184,
+    46.81151
+   ]
+  }
+ ],
+ "extent_km": [
+  25.3,
+  35.4
+ ],
+ "bounds": [
+  8.0422,
+  46.7532,
+  8.5069,
+  46.9803
+ ],
+ "neighbors": [
+  [
+   "ch-be",
+   "Bern",
+   "ch"
+  ],
+  [
+   "ch-lu",
+   "Luzern",
+   "ch"
+  ],
+  [
+   "ch-nw",
+   "Nidwalden",
+   "ch"
+  ],
+  [
+   "ch-ur",
+   "Uri",
+   "ch"
+  ]
+ ],
+ "sample": {
+  "name": "Titlis",
+  "at": [
+   8.43776,
+   46.77225
+  ]
+ }
+}

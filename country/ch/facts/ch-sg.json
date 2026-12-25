@@ -1,0 +1,197 @@
+{
+ "code": "ch-sg",
+ "name": "St. Gallen",
+ "wikidata": "Q12746",
+ "capital": [
+  "St. Gallen"
+ ],
+ "area_km2": 2028.2,
+ "population": 535114,
+ "population_year": "2024",
+ "density_km2": 263.84,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Rheintal",
+    "Rorschach",
+    "Sankt Gallen",
+    "Sarganserland",
+    "See-Gaster",
+    "Toggenburg",
+    "Werdenberg",
+    "Wil"
+   ]
+  ]
+ ],
+ "mean_m": 982.5,
+ "high": {
+  "m": 3247.0,
+  "at": [
+   9.3431,
+   46.89838
+  ],
+  "name": "Ringelspitz",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 395.23,
+  "name": "Lake Constance",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 4529.8,
+  "trails": 3787.0,
+  "tracks": 5510.4,
+  "streams": 3613.4,
+  "rail": 424.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 335,
+ "summits": [
+  {
+   "name": "Ringelspitz",
+   "m": 3247.0,
+   "at": [
+    9.3431,
+    46.89838
+   ]
+  },
+  {
+   "name": null,
+   "m": 3100.5,
+   "at": [
+    9.36027,
+    46.89756
+   ]
+  },
+  {
+   "name": null,
+   "m": 3096.5,
+   "at": [
+    9.31649,
+    46.90213
+   ]
+  },
+  {
+   "name": null,
+   "m": 3052.0,
+   "at": [
+    9.25143,
+    46.92301
+   ]
+  },
+  {
+   "name": null,
+   "m": 2996.0,
+   "at": [
+    9.26602,
+    46.90389
+   ]
+  },
+  {
+   "name": "Pizol",
+   "m": 2838.5,
+   "at": [
+    9.3867,
+    46.95922
+   ]
+  },
+  {
+   "name": "Sazmartinshorn",
+   "m": 2822.5,
+   "at": [
+    9.37589,
+    46.94398
+   ]
+  },
+  {
+   "name": "Zanaihorn",
+   "m": 2816.0,
+   "at": [
+    9.40507,
+    46.94762
+   ]
+  },
+  {
+   "name": null,
+   "m": 2800.5,
+   "at": [
+    9.46721,
+    46.89978
+   ]
+  },
+  {
+   "name": "Piz Sax",
+   "m": 2785.0,
+   "at": [
+    9.28679,
+    46.90518
+   ]
+  }
+ ],
+ "extent_km": [
+  75.3,
+  66.4
+ ],
+ "bounds": [
+  8.7957,
+  46.8729,
+  9.6741,
+  47.5497
+ ],
+ "neighbors": [
+  [
+   "ch-ar",
+   "Appenzell Ausserrhoden",
+   "ch"
+  ],
+  [
+   "ch-ai",
+   "Appenzell Innerrhoden",
+   "ch"
+  ],
+  [
+   "ch-gl",
+   "Glarus",
+   "ch"
+  ],
+  [
+   "ch-gr",
+   "Graubünden",
+   "ch"
+  ],
+  [
+   "ch-sz",
+   "Schwyz",
+   "ch"
+  ],
+  [
+   "ch-tg",
+   "Thurgau",
+   "ch"
+  ],
+  [
+   "ch-zh",
+   "Zürich",
+   "ch"
+  ],
+  [
+   "li-all",
+   "Liechtenstein",
+   "li"
+  ],
+  [
+   "at-8",
+   "Vorarlberg",
+   "at"
+  ]
+ ],
+ "sample": {
+  "name": "Pizol",
+  "at": [
+   9.3867,
+   46.95922
+  ]
+ }
+}

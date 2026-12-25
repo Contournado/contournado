@@ -1,0 +1,179 @@
+{
+ "code": "ch-bl",
+ "name": "Basel-Landschaft",
+ "wikidata": "Q12146",
+ "capital": [
+  "Liestal"
+ ],
+ "area_km2": 517.6,
+ "population": 298837,
+ "population_year": "2024",
+ "density_km2": 577.38,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Arlesheim",
+    "Laufen",
+    "Liestal",
+    "Sissach",
+    "Waldenburg"
+   ]
+  ]
+ ],
+ "mean_m": 517.1,
+ "high": {
+  "m": 1168.0,
+  "at": [
+   7.71077,
+   47.3726
+  ],
+  "name": "Hinteri Egg",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 249.0,
+  "name": "Birs",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 1922.7,
+  "trails": 1129.4,
+  "tracks": 2819.0,
+  "streams": 427.9,
+  "rail": 163.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 172,
+ "summits": [
+  {
+   "name": "Hinteri Egg",
+   "m": 1168.0,
+   "at": [
+    7.71077,
+    47.3726
+   ]
+  },
+  {
+   "name": "Schattberg",
+   "m": 1162.0,
+   "at": [
+    7.68657,
+    47.37283
+   ]
+  },
+  {
+   "name": "Geitenberg",
+   "m": 1132.0,
+   "at": [
+    7.66339,
+    47.37574
+   ]
+  },
+  {
+   "name": "Bilsteinberg",
+   "m": 1122.0,
+   "at": [
+    7.73566,
+    47.35772
+   ]
+  },
+  {
+   "name": "Ruchen",
+   "m": 1111.5,
+   "at": [
+    7.80519,
+    47.36237
+   ]
+  },
+  {
+   "name": "Schellenberg",
+   "m": 1061.0,
+   "at": [
+    7.79197,
+    47.37515
+   ]
+  },
+  {
+   "name": "Ämmenegg",
+   "m": 1050.5,
+   "at": [
+    7.6452,
+    47.38015
+   ]
+  },
+  {
+   "name": null,
+   "m": 1033.0,
+   "at": [
+    7.75163,
+    47.34435
+   ]
+  },
+  {
+   "name": "Wisenberg",
+   "m": 1000.0,
+   "at": [
+    7.88175,
+    47.40247
+   ]
+  },
+  {
+   "name": null,
+   "m": 977.5,
+   "at": [
+    7.82956,
+    47.36492
+   ]
+  }
+ ],
+ "extent_km": [
+  25.2,
+  47.9
+ ],
+ "bounds": [
+  7.3252,
+  47.3379,
+  7.9618,
+  47.5644
+ ],
+ "neighbors": [
+  [
+   "ch-ag",
+   "Aargau",
+   "ch"
+  ],
+  [
+   "ch-bs",
+   "Basel-Stadt",
+   "ch"
+  ],
+  [
+   "ch-ju",
+   "Jura",
+   "ch"
+  ],
+  [
+   "ch-so",
+   "Solothurn",
+   "ch"
+  ],
+  [
+   "de-bw",
+   "Baden-Württemberg",
+   "de"
+  ],
+  [
+   "fr-ges",
+   "Grand Est",
+   "fr"
+  ]
+ ],
+ "sample": {
+  "name": "Hinteri Egg",
+  "at": [
+   7.71077,
+   47.3726
+  ]
+ }
+}

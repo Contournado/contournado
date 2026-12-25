@@ -1,0 +1,172 @@
+{
+ "code": "ch-ti",
+ "name": "Ticino",
+ "wikidata": "Q12724",
+ "capital": [
+  "Bellinzona"
+ ],
+ "area_km2": 2811.7,
+ "population": 358903,
+ "population_year": "2024",
+ "density_km2": 127.65,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Bellinzona",
+    "Blenio",
+    "Leventina",
+    "Locarno",
+    "Lugano",
+    "Mendrisio",
+    "Riviera",
+    "Vallemaggia"
+   ]
+  ]
+ ],
+ "mean_m": 1391.2,
+ "high": {
+  "m": 3402.2,
+  "at": [
+   9.04012,
+   46.49384
+  ],
+  "name": "Rheinwaldhorn",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 193.0,
+  "name": "Lake Maggiore",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 3547.2,
+  "trails": 6759.7,
+  "tracks": 1941.2,
+  "streams": 3852.0,
+  "rail": 475.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 604,
+ "summits": [
+  {
+   "name": "Rheinwaldhorn",
+   "m": 3402.2,
+   "at": [
+    9.04012,
+    46.49384
+   ]
+  },
+  {
+   "name": "Basòdino",
+   "m": 3267.5,
+   "at": [
+    8.46848,
+    46.41152
+   ]
+  },
+  {
+   "name": null,
+   "m": 3251.0,
+   "at": [
+    9.02793,
+    46.50483
+   ]
+  },
+  {
+   "name": null,
+   "m": 3216.0,
+   "at": [
+    9.06518,
+    46.47823
+   ]
+  },
+  {
+   "name": "Puntone dei Fracion",
+   "m": 3201.5,
+   "at": [
+    9.08509,
+    46.4709
+   ]
+  },
+  {
+   "name": null,
+   "m": 3200.0,
+   "at": [
+    8.91137,
+    46.61838
+   ]
+  },
+  {
+   "name": null,
+   "m": 3186.5,
+   "at": [
+    8.82966,
+    46.57131
+   ]
+  },
+  {
+   "name": "Pizzo Rotondo",
+   "m": 3178.0,
+   "at": [
+    8.46625,
+    46.51758
+   ]
+  },
+  {
+   "name": null,
+   "m": 3158.5,
+   "at": [
+    9.08698,
+    46.44371
+   ]
+  },
+  {
+   "name": null,
+   "m": 3142.5,
+   "at": [
+    9.03394,
+    46.59997
+   ]
+  }
+ ],
+ "extent_km": [
+  90.6,
+  59.9
+ ],
+ "bounds": [
+  8.3822,
+  45.818,
+  9.1597,
+  46.6325
+ ],
+ "neighbors": [
+  [
+   "ch-gr",
+   "Graubünden",
+   "ch"
+  ],
+  [
+   "ch-ur",
+   "Uri",
+   "ch"
+  ],
+  [
+   "ch-vs",
+   "Valais",
+   "ch"
+  ],
+  [
+   "it-nordovest",
+   "Nord-Ovest",
+   "it"
+  ]
+ ],
+ "sample": {
+  "name": "Rheinwaldhorn",
+  "at": [
+   9.04012,
+   46.49384
+  ]
+ }
+}

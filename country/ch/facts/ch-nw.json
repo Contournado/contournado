@@ -1,0 +1,162 @@
+{
+ "code": "ch-nw",
+ "name": "Nidwalden",
+ "wikidata": "Q12592",
+ "capital": [
+  "Stans"
+ ],
+ "area_km2": 275.9,
+ "population": 45016,
+ "population_year": "2024",
+ "density_km2": 163.18,
+ "mean_m": 1071.5,
+ "high": {
+  "m": 2900.0,
+  "at": [
+   8.42557,
+   46.77766
+  ],
+  "name": "Rotstöckli",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 434.0,
+  "name": "Lake Lucerne",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 382.8,
+  "trails": 558.0,
+  "tracks": 472.0,
+  "streams": 334.6,
+  "rail": 20.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 70,
+ "summits": [
+  {
+   "name": "Rotstöckli",
+   "m": 2900.0,
+   "at": [
+    8.42557,
+    46.77766
+   ]
+  },
+  {
+   "name": "Ruchstock",
+   "m": 2810.0,
+   "at": [
+    8.47072,
+    46.85649
+   ]
+  },
+  {
+   "name": "Rotsandnollen",
+   "m": 2697.5,
+   "at": [
+    8.34403,
+    46.80059
+   ]
+  },
+  {
+   "name": "Huetstock",
+   "m": 2674.0,
+   "at": [
+    8.33201,
+    46.81139
+   ]
+  },
+  {
+   "name": "Schwarzhorn",
+   "m": 2639.5,
+   "at": [
+    8.36909,
+    46.78813
+   ]
+  },
+  {
+   "name": "Gross Sättelistock",
+   "m": 2637.0,
+   "at": [
+    8.43638,
+    46.85273
+   ]
+  },
+  {
+   "name": "Rigidalstock",
+   "m": 2590.0,
+   "at": [
+    8.41956,
+    46.85226
+   ]
+  },
+  {
+   "name": null,
+   "m": 2551.0,
+   "at": [
+    8.39519,
+    46.77166
+   ]
+  },
+  {
+   "name": "Hoh Brisen",
+   "m": 2406.5,
+   "at": [
+    8.46574,
+    46.89756
+   ]
+  },
+  {
+   "name": "Chaiserstuel",
+   "m": 2400.0,
+   "at": [
+    8.4678,
+    46.87714
+   ]
+  }
+ ],
+ "extent_km": [
+  27.6,
+  27.1
+ ],
+ "bounds": [
+  8.2181,
+  46.7715,
+  8.5749,
+  47.02
+ ],
+ "neighbors": [
+  [
+   "ch-be",
+   "Bern",
+   "ch"
+  ],
+  [
+   "ch-lu",
+   "Luzern",
+   "ch"
+  ],
+  [
+   "ch-ow",
+   "Obwalden",
+   "ch"
+  ],
+  [
+   "ch-sz",
+   "Schwyz",
+   "ch"
+  ],
+  [
+   "ch-ur",
+   "Uri",
+   "ch"
+  ]
+ ],
+ "sample": {
+  "name": "Rotstöckli",
+  "at": [
+   8.42557,
+   46.77766
+  ]
+ }
+}

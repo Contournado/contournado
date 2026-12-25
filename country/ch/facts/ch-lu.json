@@ -1,0 +1,178 @@
+{
+ "code": "ch-lu",
+ "name": "Luzern",
+ "wikidata": "Q12121",
+ "capital": [
+  "Lucerne"
+ ],
+ "also": "Canton of Lucerne",
+ "area_km2": 1493.4,
+ "population": 432744,
+ "population_year": "2024",
+ "density_km2": 289.77,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Entlebuch",
+    "Hochdorf",
+    "Luzern",
+    "Sursee",
+    "Willisau"
+   ]
+  ]
+ ],
+ "mean_m": 770.6,
+ "high": {
+  "m": 2349.0,
+  "at": [
+   8.04706,
+   46.78718
+  ],
+  "name": "Brienzer Rothorn",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 406.0
+ },
+ "km": {
+  "roads": 3342.7,
+  "trails": 2377.5,
+  "tracks": 5240.5,
+  "streams": 2132.6,
+  "rail": 255.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 106,
+ "summits": [
+  {
+   "name": "Brienzer Rothorn",
+   "m": 2349.0,
+   "at": [
+    8.04706,
+    46.78718
+   ]
+  },
+  {
+   "name": "Tannhorn",
+   "m": 2212.0,
+   "at": [
+    7.98457,
+    46.77507
+   ]
+  },
+  {
+   "name": "Briefehörnli",
+   "m": 2156.5,
+   "at": [
+    8.00448,
+    46.78319
+   ]
+  },
+  {
+   "name": "Hächle",
+   "m": 2088.5,
+   "at": [
+    7.97118,
+    46.84545
+   ]
+  },
+  {
+   "name": "Hengst",
+   "m": 2088.5,
+   "at": [
+    7.95762,
+    46.83406
+   ]
+  },
+  {
+   "name": "Widderfeld",
+   "m": 2074.0,
+   "at": [
+    8.22885,
+    46.97
+   ]
+  },
+  {
+   "name": "Fürstein",
+   "m": 2037.5,
+   "at": [
+    8.06972,
+    46.89544
+   ]
+  },
+  {
+   "name": "Schibengütsch",
+   "m": 2034.5,
+   "at": [
+    7.94784,
+    46.81398
+   ]
+  },
+  {
+   "name": "Schafmatt",
+   "m": 1977.0,
+   "at": [
+    8.06354,
+    46.9121
+   ]
+  },
+  {
+   "name": null,
+   "m": 1947.0,
+   "at": [
+    8.04225,
+    46.83664
+   ]
+  }
+ ],
+ "extent_km": [
+  57.0,
+  51.4
+ ],
+ "bounds": [
+  7.8364,
+  46.775,
+  8.5141,
+  47.2872
+ ],
+ "neighbors": [
+  [
+   "ch-ag",
+   "Aargau",
+   "ch"
+  ],
+  [
+   "ch-be",
+   "Bern",
+   "ch"
+  ],
+  [
+   "ch-nw",
+   "Nidwalden",
+   "ch"
+  ],
+  [
+   "ch-ow",
+   "Obwalden",
+   "ch"
+  ],
+  [
+   "ch-sz",
+   "Schwyz",
+   "ch"
+  ],
+  [
+   "ch-zg",
+   "Zug",
+   "ch"
+  ]
+ ],
+ "sample": {
+  "name": "Brienzer Rothorn",
+  "at": [
+   8.04706,
+   46.78718
+  ]
+ }
+}

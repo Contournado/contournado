@@ -1,0 +1,146 @@
+{
+ "code": "ch-ge",
+ "name": "Genève",
+ "wikidata": "Q11917",
+ "capital": [
+  "Geneva"
+ ],
+ "also": "Canton of Geneva",
+ "area_km2": 282.4,
+ "population": 524410,
+ "population_year": "2024",
+ "density_km2": 1856.8,
+ "mean_m": 418.7,
+ "high": {
+  "m": 516.0,
+  "at": [
+   6.30864,
+   46.24189
+  ],
+  "name": "highest point of the Canton of Geneva",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 336.0
+ },
+ "km": {
+  "roads": 1354.3,
+  "trails": 902.2,
+  "tracks": 687.1,
+  "streams": 216.4,
+  "rail": 106.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": "highest point of the Canton of Geneva",
+   "m": 516.0,
+   "at": [
+    6.30864,
+    46.24189
+   ]
+  },
+  {
+   "name": "Signal de Bernex",
+   "m": 509.0,
+   "at": [
+    6.06866,
+    46.16835
+   ]
+  },
+  {
+   "name": null,
+   "m": 506.0,
+   "at": [
+    6.02506,
+    46.22111
+   ]
+  },
+  {
+   "name": null,
+   "m": 505.0,
+   "at": [
+    5.97442,
+    46.19356
+   ]
+  },
+  {
+   "name": null,
+   "m": 502.0,
+   "at": [
+    6.12702,
+    46.1422
+   ]
+  },
+  {
+   "name": null,
+   "m": 498.5,
+   "at": [
+    6.19243,
+    46.22444
+   ]
+  },
+  {
+   "name": null,
+   "m": 481.0,
+   "at": [
+    6.10265,
+    46.28509
+   ]
+  },
+  {
+   "name": null,
+   "m": 477.0,
+   "at": [
+    6.17045,
+    46.34793
+   ]
+  },
+  {
+   "name": null,
+   "m": 474.5,
+   "at": [
+    5.97322,
+    46.21315
+   ]
+  },
+  {
+   "name": null,
+   "m": 473.0,
+   "at": [
+    6.17887,
+    46.36404
+   ]
+  }
+ ],
+ "extent_km": [
+  26.2,
+  27.3
+ ],
+ "bounds": [
+  5.9559,
+  46.1286,
+  6.3103,
+  46.3646
+ ],
+ "neighbors": [
+  [
+   "ch-vd",
+   "Vaud",
+   "ch"
+  ],
+  [
+   "fr-ara",
+   "Auvergne-Rhône-Alpes",
+   "fr"
+  ]
+ ],
+ "sample": {
+  "name": "highest point of the Canton of Geneva",
+  "at": [
+   6.30864,
+   46.24189
+  ]
+ }
+}

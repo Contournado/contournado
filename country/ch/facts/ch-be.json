@@ -1,0 +1,218 @@
+{
+ "code": "ch-be",
+ "name": "Bern",
+ "wikidata": "Q11911",
+ "capital": [
+  "Bern"
+ ],
+ "area_km2": 5958.4,
+ "population": 1063533,
+ "population_year": "2024",
+ "density_km2": 178.49,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Aarberg",
+    "Aarwangen",
+    "Bern",
+    "Biel",
+    "Burgdorf",
+    "Büren",
+    "Courtelary",
+    "Erlach",
+    "Fraubrunnen",
+    "Frutigen \r\n",
+    "Interlaken",
+    "Konolfingen",
+    "La Neuveville",
+    "Laupen",
+    "Moutier",
+    "Nidau",
+    "Niedersimmental",
+    "Oberhasli",
+    "Obersimmental",
+    "Saanen",
+    "Schwarzenburg",
+    "Seftigen",
+    "Signau",
+    "Thun",
+    "Trachselwald",
+    "Wangen"
+   ]
+  ]
+ ],
+ "mean_m": 1198.4,
+ "high": {
+  "m": 4274.0,
+  "at": [
+   8.12619,
+   46.53742
+  ],
+  "name": "Finsteraarhorn",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 403.0
+ },
+ "km": {
+  "roads": 10654.2,
+  "trails": 8856.5,
+  "tracks": 17053.2,
+  "streams": 6596.3,
+  "rail": 1290.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 936,
+ "summits": [
+  {
+   "name": "Finsteraarhorn",
+   "m": 4274.0,
+   "at": [
+    8.12619,
+    46.53742
+   ]
+  },
+  {
+   "name": "Jungfrau",
+   "m": 4150.0,
+   "at": [
+    7.96243,
+    46.53672
+   ]
+  },
+  {
+   "name": null,
+   "m": 4102.5,
+   "at": [
+    7.99727,
+    46.55857
+   ]
+  },
+  {
+   "name": "Schreckhorn",
+   "m": 4074.0,
+   "at": [
+    8.11812,
+    46.58983
+   ]
+  },
+  {
+   "name": null,
+   "m": 4040.0,
+   "at": [
+    8.0613,
+    46.55148
+   ]
+  },
+  {
+   "name": "Lauteraarhorn",
+   "m": 4036.5,
+   "at": [
+    8.12842,
+    46.58322
+   ]
+  },
+  {
+   "name": "Eiger",
+   "m": 3963.0,
+   "at": [
+    8.00551,
+    46.57768
+   ]
+  },
+  {
+   "name": "Ebnefluh / Äbeni Flue",
+   "m": 3961.0,
+   "at": [
+    7.96758,
+    46.51286
+   ]
+  },
+  {
+   "name": null,
+   "m": 3955.0,
+   "at": [
+    7.9535,
+    46.50802
+   ]
+  },
+  {
+   "name": "Mittaghorn",
+   "m": 3886.5,
+   "at": [
+    7.93256,
+    46.49833
+   ]
+  }
+ ],
+ "extent_km": [
+  113.3,
+  121.4
+ ],
+ "bounds": [
+  6.8615,
+  46.3265,
+  8.4552,
+  47.3453
+ ],
+ "neighbors": [
+  [
+   "ch-fr",
+   "Fribourg",
+   "ch"
+  ],
+  [
+   "ch-ju",
+   "Jura",
+   "ch"
+  ],
+  [
+   "ch-lu",
+   "Luzern",
+   "ch"
+  ],
+  [
+   "ch-ne",
+   "Neuchâtel",
+   "ch"
+  ],
+  [
+   "ch-nw",
+   "Nidwalden",
+   "ch"
+  ],
+  [
+   "ch-ow",
+   "Obwalden",
+   "ch"
+  ],
+  [
+   "ch-so",
+   "Solothurn",
+   "ch"
+  ],
+  [
+   "ch-ur",
+   "Uri",
+   "ch"
+  ],
+  [
+   "ch-vs",
+   "Valais",
+   "ch"
+  ],
+  [
+   "ch-vd",
+   "Vaud",
+   "ch"
+  ]
+ ],
+ "sample": {
+  "name": "Bern",
+  "at": [
+   7.44743,
+   46.94798
+  ]
+ }
+}

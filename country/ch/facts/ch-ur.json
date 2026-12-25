@@ -1,0 +1,177 @@
+{
+ "code": "ch-ur",
+ "name": "Uri",
+ "wikidata": "Q12404",
+ "capital": [
+  "Altdorf"
+ ],
+ "area_km2": 1076.5,
+ "population": 37931,
+ "population_year": "2024",
+ "density_km2": 35.24,
+ "mean_m": 1899.8,
+ "high": {
+  "m": 3630.0,
+  "at": [
+   8.42111,
+   46.64336
+  ],
+  "name": "Dammastock",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 434.0,
+  "name": "Lake Lucerne",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 491.3,
+  "trails": 1719.3,
+  "tracks": 933.5,
+  "streams": 1298.0,
+  "rail": 194.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 411,
+ "summits": [
+  {
+   "name": "Dammastock",
+   "m": 3630.0,
+   "at": [
+    8.42111,
+    46.64336
+   ]
+  },
+  {
+   "name": "Galenstock",
+   "m": 3576.5,
+   "at": [
+    8.41699,
+    46.61248
+   ]
+  },
+  {
+   "name": "Sustenhorn",
+   "m": 3498.5,
+   "at": [
+    8.4551,
+    46.69896
+   ]
+  },
+  {
+   "name": "Hinter Tierberg",
+   "m": 3441.0,
+   "at": [
+    8.39742,
+    46.68424
+   ]
+  },
+  {
+   "name": "Fleckistock",
+   "m": 3413.0,
+   "at": [
+    8.4975,
+    46.70743
+   ]
+  },
+  {
+   "name": null,
+   "m": 3394.5,
+   "at": [
+    8.40068,
+    46.67235
+   ]
+  },
+  {
+   "name": "Gwächtenhorn",
+   "m": 3391.5,
+   "at": [
+    8.41235,
+    46.6906
+   ]
+  },
+  {
+   "name": null,
+   "m": 3321.5,
+   "at": [
+    8.76958,
+    46.74274
+   ]
+  },
+  {
+   "name": "Gletschhorn",
+   "m": 3297.5,
+   "at": [
+    8.43879,
+    46.61979
+   ]
+  },
+  {
+   "name": "Gross-Schärhorn",
+   "m": 3292.0,
+   "at": [
+    8.82932,
+    46.82701
+   ]
+  }
+ ],
+ "extent_km": [
+  51.8,
+  42.7
+ ],
+ "bounds": [
+  8.3974,
+  46.5276,
+  8.9578,
+  46.9934
+ ],
+ "neighbors": [
+  [
+   "ch-be",
+   "Bern",
+   "ch"
+  ],
+  [
+   "ch-gl",
+   "Glarus",
+   "ch"
+  ],
+  [
+   "ch-gr",
+   "Graubünden",
+   "ch"
+  ],
+  [
+   "ch-nw",
+   "Nidwalden",
+   "ch"
+  ],
+  [
+   "ch-ow",
+   "Obwalden",
+   "ch"
+  ],
+  [
+   "ch-sz",
+   "Schwyz",
+   "ch"
+  ],
+  [
+   "ch-ti",
+   "Ticino",
+   "ch"
+  ],
+  [
+   "ch-vs",
+   "Valais",
+   "ch"
+  ]
+ ],
+ "sample": {
+  "name": "Dammastock",
+  "at": [
+   8.42111,
+   46.64336
+  ]
+ }
+}

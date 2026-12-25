@@ -1,0 +1,185 @@
+{
+ "code": "ch-sz",
+ "name": "Schwyz",
+ "wikidata": "Q12433",
+ "capital": [
+  "Schwyz"
+ ],
+ "area_km2": 907.8,
+ "population": 167403,
+ "population_year": "2024",
+ "density_km2": 184.4,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Einsiedeln",
+    "Gersau",
+    "Höfe",
+    "Küssnacht",
+    "March",
+    "Schwyz"
+   ]
+  ]
+ ],
+ "mean_m": 1096.1,
+ "high": {
+  "m": 2801.0,
+  "at": [
+   8.94553,
+   46.96707
+  ],
+  "name": "Bös Fulen",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 406.0,
+  "name": "Lake Zurich",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 1397.1,
+  "trails": 1475.5,
+  "tracks": 1671.9,
+  "streams": 1779.3,
+  "rail": 176.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 223,
+ "summits": [
+  {
+   "name": "Bös Fulen",
+   "m": 2801.0,
+   "at": [
+    8.94553,
+    46.96707
+   ]
+  },
+  {
+   "name": "Ortstock",
+   "m": 2714.0,
+   "at": [
+    8.94811,
+    46.92535
+   ]
+  },
+  {
+   "name": "Höch Turm",
+   "m": 2664.5,
+   "at": [
+    8.93575,
+    46.93215
+   ]
+  },
+  {
+   "name": null,
+   "m": 2580.0,
+   "at": [
+    8.91017,
+    46.9094
+   ]
+  },
+  {
+   "name": "Pfannenstock",
+   "m": 2571.0,
+   "at": [
+    8.9124,
+    46.9618
+   ]
+  },
+  {
+   "name": "Chaiserstock",
+   "m": 2512.5,
+   "at": [
+    8.72855,
+    46.9284
+   ]
+  },
+  {
+   "name": "Fulen",
+   "m": 2488.5,
+   "at": [
+    8.71499,
+    46.91832
+   ]
+  },
+  {
+   "name": "Wasserbergfirst",
+   "m": 2338.0,
+   "at": [
+    8.78949,
+    46.93953
+   ]
+  },
+  {
+   "name": "Silberen / Twärenen",
+   "m": 2318.0,
+   "at": [
+    8.89953,
+    46.99248
+   ]
+  },
+  {
+   "name": "Mutteristock",
+   "m": 2290.0,
+   "at": [
+    8.94279,
+    47.04878
+   ]
+  }
+ ],
+ "extent_km": [
+  37.5,
+  46.7
+ ],
+ "bounds": [
+  8.3888,
+  46.8853,
+  9.0047,
+  47.2226
+ ],
+ "neighbors": [
+  [
+   "ch-gl",
+   "Glarus",
+   "ch"
+  ],
+  [
+   "ch-lu",
+   "Luzern",
+   "ch"
+  ],
+  [
+   "ch-nw",
+   "Nidwalden",
+   "ch"
+  ],
+  [
+   "ch-sg",
+   "St. Gallen",
+   "ch"
+  ],
+  [
+   "ch-ur",
+   "Uri",
+   "ch"
+  ],
+  [
+   "ch-zg",
+   "Zug",
+   "ch"
+  ],
+  [
+   "ch-zh",
+   "Zürich",
+   "ch"
+  ]
+ ],
+ "sample": {
+  "name": "Bös Fulen",
+  "at": [
+   8.94553,
+   46.96707
+  ]
+ }
+}

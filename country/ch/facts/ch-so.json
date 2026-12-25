@@ -1,0 +1,177 @@
+{
+ "code": "ch-so",
+ "name": "Solothurn",
+ "wikidata": "Q11929",
+ "capital": [
+  "Solothurn"
+ ],
+ "area_km2": 790.4,
+ "population": 286844,
+ "population_year": "2024",
+ "density_km2": 362.91,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Bucheggberg",
+    "Dorneck",
+    "Gäu",
+    "Gösgen",
+    "Lebern",
+    "Olten",
+    "Solothurn",
+    "Thal",
+    "Thierstein",
+    "Wasseramt"
+   ]
+  ]
+ ],
+ "mean_m": 616.6,
+ "high": {
+  "m": 1445.0,
+  "at": [
+   7.45088,
+   47.24212
+  ],
+  "name": "Hasenmatt",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 291.5
+ },
+ "km": {
+  "roads": 2574.7,
+  "trails": 1566.7,
+  "tracks": 3769.4,
+  "streams": 935.1,
+  "rail": 241.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 194,
+ "summits": [
+  {
+   "name": "Hasenmatt",
+   "m": 1445.0,
+   "at": [
+    7.45088,
+    47.24212
+   ]
+  },
+  {
+   "name": "Stallflue",
+   "m": 1409.0,
+   "at": [
+    7.43371,
+    47.23862
+   ]
+  },
+  {
+   "name": "Grenchenberg",
+   "m": 1400.0,
+   "at": [
+    7.38273,
+    47.22941
+   ]
+  },
+  {
+   "name": "Wandflue",
+   "m": 1396.0,
+   "at": [
+    7.40985,
+    47.23268
+   ]
+  },
+  {
+   "name": "Röti",
+   "m": 1395.0,
+   "at": [
+    7.52778,
+    47.25796
+   ]
+  },
+  {
+   "name": "Dilitschchopf",
+   "m": 1330.0,
+   "at": [
+    7.48555,
+    47.25214
+   ]
+  },
+  {
+   "name": "Gitziflue",
+   "m": 1322.5,
+   "at": [
+    7.46924,
+    47.24375
+   ]
+  },
+  {
+   "name": "Bettlachstock",
+   "m": 1294.5,
+   "at": [
+    7.41895,
+    47.25458
+   ]
+  },
+  {
+   "name": "Bürenchopf",
+   "m": 1263.0,
+   "at": [
+    7.34839,
+    47.21939
+   ]
+  },
+  {
+   "name": "Chamben",
+   "m": 1249.5,
+   "at": [
+    7.57379,
+    47.27416
+   ]
+  }
+ ],
+ "extent_km": [
+  47.6,
+  52.2
+ ],
+ "bounds": [
+  7.3404,
+  47.0743,
+  8.0314,
+  47.5027
+ ],
+ "neighbors": [
+  [
+   "ch-ag",
+   "Aargau",
+   "ch"
+  ],
+  [
+   "ch-bl",
+   "Basel-Landschaft",
+   "ch"
+  ],
+  [
+   "ch-be",
+   "Bern",
+   "ch"
+  ],
+  [
+   "ch-ju",
+   "Jura",
+   "ch"
+  ],
+  [
+   "fr-ges",
+   "Grand Est",
+   "fr"
+  ]
+ ],
+ "sample": {
+  "name": "Hasenmatt",
+  "at": [
+   7.45088,
+   47.24212
+  ]
+ }
+}
