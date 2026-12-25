@@ -1,0 +1,222 @@
+{
+ "code": "no-34",
+ "name": "Innlandet",
+ "wikidata": "Q56404886",
+ "capital": [
+  "Hamar"
+ ],
+ "area_km2": 52063.8,
+ "population": 379488,
+ "population_year": "2026",
+ "density_km2": 7.29,
+ "subdivisions": [
+  [
+   "Kommuner",
+   [
+    "Alvdal",
+    "Dovre",
+    "Eidskog",
+    "Elverum",
+    "Engerdal",
+    "Etnedal",
+    "Folldal",
+    "Gausdal",
+    "Gjøvik",
+    "Gran",
+    "Grue",
+    "Hamar",
+    "Kongsvinger",
+    "Lesja",
+    "Lillehammer",
+    "Lom",
+    "Løten",
+    "Nord-Aurdal",
+    "Nord-Fron",
+    "Nord-Odal",
+    "Nordre Land",
+    "Os",
+    "Rendalen",
+    "Ringebu",
+    "Ringsaker",
+    "Sel",
+    "Skjåk",
+    "Stange",
+    "Stor-Elvdal",
+    "Søndre Land",
+    "Sør-Aurdal",
+    "Sør-Fron",
+    "Sør-Odal",
+    "Tolga",
+    "Trysil",
+    "Tynset",
+    "Vang",
+    "Vestre Slidre",
+    "Vestre Toten",
+    "Vågå",
+    "Våler i Innlandet",
+    "Åmot",
+    "Åsnes",
+    "Østre Toten",
+    "Øyer",
+    "Øystre Slidre"
+   ]
+  ]
+ ],
+ "mean_m": 795.9,
+ "high": {
+  "m": 2467.5,
+  "at": [
+   8.31244,
+   61.63646
+  ],
+  "name": "Galdhøpiggen"
+ },
+ "low": {
+  "m": 119.5
+ },
+ "km": {
+  "roads": 27882.2,
+  "trails": 26112.8,
+  "tracks": 10801.1,
+  "streams": 52811.5,
+  "rail": 857.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1785,
+ "summits": [
+  {
+   "name": "Galdhøpiggen",
+   "m": 2467.5,
+   "at": [
+    8.31244,
+    61.63646
+   ]
+  },
+  {
+   "name": "Glittertinden",
+   "m": 2450.5,
+   "at": [
+    8.55758,
+    61.65138
+   ]
+  },
+  {
+   "name": "Skardstinden",
+   "m": 2372.0,
+   "at": [
+    8.26575,
+    61.63344
+   ]
+  },
+  {
+   "name": "Surtningssue",
+   "m": 2365.0,
+   "at": [
+    8.57183,
+    61.53476
+   ]
+  },
+  {
+   "name": "Store Memurutinden austtoppen",
+   "m": 2364.5,
+   "at": [
+    8.48823,
+    61.56739
+   ]
+  },
+  {
+   "name": "Store Hellstugutinden",
+   "m": 2343.5,
+   "at": [
+    8.4278,
+    61.54449
+   ]
+  },
+  {
+   "name": "Knutsholstinden",
+   "m": 2337.5,
+   "at": [
+    8.56221,
+    61.42427
+   ]
+  },
+  {
+   "name": "Leirhøe",
+   "m": 2328.5,
+   "at": [
+    8.46694,
+    61.59124
+   ]
+  },
+  {
+   "name": "Tjønnholstinden",
+   "m": 2321.5,
+   "at": [
+    8.64581,
+    61.4448
+   ]
+  },
+  {
+   "name": "Bukkehøe",
+   "m": 2312.5,
+   "at": [
+    8.2661,
+    61.60423
+   ]
+  }
+ ],
+ "extent_km": [
+  317.6,
+  295.8
+ ],
+ "bounds": [
+  7.3425,
+  59.8408,
+  12.8708,
+  62.6969
+ ],
+ "neighbors": [
+  [
+   "no-15",
+   "Møre og Romsdal",
+   "no"
+  ],
+  [
+   "no-50",
+   "Trøndelag",
+   "no"
+  ],
+  [
+   "no-46",
+   "Vestland",
+   "no"
+  ],
+  [
+   "no-30",
+   "Viken",
+   "no"
+  ],
+  [
+   "se-w",
+   "Dalarnas län",
+   "se"
+  ],
+  [
+   "se-z",
+   "Jämtlands län",
+   "se"
+  ],
+  [
+   "se-s",
+   "Värmlands län",
+   "se"
+  ]
+ ],
+ "sample": {
+  "name": "Galdhøpiggen",
+  "at": [
+   8.31244,
+   61.63646
+  ]
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "code": "no-30",
+ "name": "Viken",
+ "area_km2": 24563.0,
+ "subdivisions": [
+  [
+   "Kommuner",
+   [
+    "Aremark",
+    "Asker",
+    "Aurskog-Høland",
+    "Bærum",
+    "Drammen",
+    "Eidsvoll",
+    "Enebakk",
+    "Flesberg",
+    "Flå",
+    "Fredrikstad",
+    "Frogn",
+    "Gjerdrum",
+    "Gol",
+    "Halden",
+    "Hemsedal",
+    "Hol",
+    "Hole",
+    "Hurdal",
+    "Hvaler",
+    "Indre Østfold",
+    "Jevnaker",
+    "Kongsberg",
+    "Krødsherad",
+    "Lier",
+    "Lillestrøm",
+    "Lunner",
+    "Lørenskog",
+    "Marker",
+    "Modum",
+    "Moss",
+    "Nannestad",
+    "Nes (tidligere Nes i Akershus)",
+    "Nesbyen (tidligere Nes i Buskerud)",
+    "Nesodden",
+    "Nittedal",
+    "Nordre Follo",
+    "Nore og Uvdal",
+    "Rakkestad",
+    "Ringerike",
+    "Rollag",
+    "Råde",
+    "Rælingen",
+    "Sarpsborg",
+    "Sigdal",
+    "Skiptvet",
+    "Ullensaker",
+    "Vestby",
+    "Våler i Viken",
+    "Ål",
+    "Ås",
+    "Øvre Eiker"
+   ]
+  ]
+ ],
+ "mean_m": 533.1,
+ "high": {
+  "m": 1932.0,
+  "at": [
+   7.78253,
+   60.6074
+  ],
+  "name": "Folarskardnuten"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 25113.7,
+  "trails": 23377.0,
+  "tracks": 8304.4,
+  "streams": 30595.3,
+  "rail": 1229.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1358,
+ "summits": [
+  {
+   "name": "Folarskardnuten",
+   "m": 1932.0,
+   "at": [
+    7.78253,
+    60.6074
+   ]
+  },
+  {
+   "name": null,
+   "m": 1918.5,
+   "at": [
+    8.2146,
+    61.05392
+   ]
+  },
+  {
+   "name": null,
+   "m": 1904.0,
+   "at": [
+    7.85016,
+    60.5951
+   ]
+  },
+  {
+   "name": null,
+   "m": 1899.5,
+   "at": [
+    8.50625,
+    61.01834
+   ]
+  },
+  {
+   "name": null,
+   "m": 1886.5,
+   "at": [
+    7.71317,
+    60.60799
+   ]
+  },
+  {
+   "name": null,
+   "m": 1870.0,
+   "at": [
+    7.87488,
+    60.60453
+   ]
+  },
+  {
+   "name": "Prestholtskarvet",
+   "m": 1859.5,
+   "at": [
+    8.01255,
+    60.55866
+   ]
+  },
+  {
+   "name": null,
+   "m": 1857.0,
+   "at": [
+    7.753,
+    60.61035
+   ]
+  },
+  {
+   "name": "Miljonuten",
+   "m": 1852.0,
+   "at": [
+    7.97307,
+    60.57048
+   ]
+  },
+  {
+   "name": null,
+   "m": 1851.5,
+   "at": [
+    8.0062,
+    60.57773
+   ]
+  }
+ ],
+ "extent_km": [
+  246.3,
+  251.0
+ ],
+ "bounds": [
+  7.4388,
+  58.8769,
+  11.946,
+  61.0917
+ ],
+ "neighbors": [
+  [
+   "no-34",
+   "Innlandet",
+   "no"
+  ],
+  [
+   "no-03",
+   "Oslo",
+   "no"
+  ],
+  [
+   "no-38",
+   "Vestfold og Telemark",
+   "no"
+  ],
+  [
+   "no-46",
+   "Vestland",
+   "no"
+  ],
+  [
+   "se-s",
+   "Värmlands län",
+   "se"
+  ],
+  [
+   "se-o",
+   "Västra Götalands län",
+   "se"
+  ]
+ ],
+ "sample": {
+  "name": "Folarskardnuten",
+  "at": [
+   7.78253,
+   60.6074
+  ]
+ }
+}

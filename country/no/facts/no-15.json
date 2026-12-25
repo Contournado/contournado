@@ -1,0 +1,182 @@
+{
+ "code": "no-15",
+ "name": "Møre og Romsdal",
+ "wikidata": "Q50627",
+ "capital": [
+  "Molde"
+ ],
+ "area_km2": 14357.8,
+ "population": 265392,
+ "population_year": "2019",
+ "density_km2": 18.48,
+ "subdivisions": [
+  [
+   "Kommuner",
+   [
+    "Aukra",
+    "Aure",
+    "Averøy",
+    "Fjord",
+    "Giske",
+    "Gjemnes",
+    "Hareid",
+    "Herøy i Møre og Romsdal",
+    "Hustadvika",
+    "Kristiansund",
+    "Molde",
+    "Rauma",
+    "Sande",
+    "Smøla",
+    "Stranda",
+    "Sula",
+    "Sunndal",
+    "Surnadal",
+    "Sykkylven",
+    "Tingvoll",
+    "Ulstein",
+    "Vanylven",
+    "Vestnes",
+    "Volda",
+    "Ålesund",
+    "Ørsta"
+   ]
+  ]
+ ],
+ "mean_m": 599.6,
+ "high": {
+  "m": 1999.0,
+  "at": [
+   7.69429,
+   62.21471
+  ],
+  "name": "Pyttegga"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 7613.0,
+  "trails": 7626.6,
+  "tracks": 2113.6,
+  "streams": 17764.2,
+  "rail": 52.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1371,
+ "summits": [
+  {
+   "name": "Pyttegga",
+   "m": 1999.0,
+   "at": [
+    7.69429,
+    62.21471
+   ]
+  },
+  {
+   "name": "Storskrymten",
+   "m": 1984.5,
+   "at": [
+    9.06175,
+    62.37258
+   ]
+  },
+  {
+   "name": "Karitinden",
+   "m": 1982.0,
+   "at": [
+    7.73446,
+    62.18469
+   ]
+  },
+  {
+   "name": null,
+   "m": 1972.0,
+   "at": [
+    7.6555,
+    62.14108
+   ]
+  },
+  {
+   "name": "Kleneggen",
+   "m": 1965.0,
+   "at": [
+    8.20584,
+    62.39621
+   ]
+  },
+  {
+   "name": null,
+   "m": 1958.0,
+   "at": [
+    9.08475,
+    62.37775
+   ]
+  },
+  {
+   "name": null,
+   "m": 1950.5,
+   "at": [
+    7.68416,
+    62.1995
+   ]
+  },
+  {
+   "name": null,
+   "m": 1942.5,
+   "at": [
+    7.86407,
+    62.17099
+   ]
+  },
+  {
+   "name": null,
+   "m": 1934.0,
+   "at": [
+    7.58203,
+    62.14918
+   ]
+  },
+  {
+   "name": null,
+   "m": 1926.0,
+   "at": [
+    8.88974,
+    62.37568
+   ]
+  }
+ ],
+ "extent_km": [
+  172.9,
+  205.5
+ ],
+ "bounds": [
+  5.3401,
+  61.9233,
+  9.3648,
+  63.4779
+ ],
+ "neighbors": [
+  [
+   "no-34",
+   "Innlandet",
+   "no"
+  ],
+  [
+   "no-50",
+   "Trøndelag",
+   "no"
+  ],
+  [
+   "no-46",
+   "Vestland",
+   "no"
+  ]
+ ],
+ "sample": {
+  "name": "Kleneggen",
+  "at": [
+   8.20584,
+   62.39621
+  ]
+ }
+}

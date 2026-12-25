@@ -1,0 +1,177 @@
+{
+ "code": "no-42",
+ "name": "Agder",
+ "wikidata": "Q2729021",
+ "capital": [
+  "Kristiansand",
+  "Arendal"
+ ],
+ "area_km2": 16396.9,
+ "population": 323930,
+ "population_year": "2026",
+ "density_km2": 19.76,
+ "subdivisions": [
+  [
+   "Kommuner",
+   [
+    "Arendal",
+    "Birkenes",
+    "Bygland",
+    "Bykle",
+    "Evje og Hornnes",
+    "Farsund",
+    "Flekkefjord",
+    "Froland",
+    "Gjerstad",
+    "Grimstad",
+    "Hægebostad",
+    "Iveland",
+    "Kristiansand",
+    "Kvinesdal",
+    "Lillesand",
+    "Lindesnes",
+    "Lyngdal",
+    "Risør",
+    "Sirdal",
+    "Tvedestrand",
+    "Valle",
+    "Vegårshei",
+    "Vennesla",
+    "Åmli",
+    "Åseral"
+   ]
+  ]
+ ],
+ "mean_m": 494.5,
+ "high": {
+  "m": 1503.5,
+  "at": [
+   7.62546,
+   59.46186
+  ],
+  "name": "Sæbyggjenuten"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 10785.6,
+  "trails": 6885.2,
+  "tracks": 3738.5,
+  "streams": 23082.2,
+  "rail": 317.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 560,
+ "summits": [
+  {
+   "name": "Sæbyggjenuten",
+   "m": 1503.5,
+   "at": [
+    7.62546,
+    59.46186
+   ]
+  },
+  {
+   "name": null,
+   "m": 1492.5,
+   "at": [
+    7.58254,
+    59.50135
+   ]
+  },
+  {
+   "name": "Gråsteinsnosi",
+   "m": 1463.0,
+   "at": [
+    7.53636,
+    59.52391
+   ]
+  },
+  {
+   "name": null,
+   "m": 1450.5,
+   "at": [
+    6.98035,
+    59.52339
+   ]
+  },
+  {
+   "name": null,
+   "m": 1447.5,
+   "at": [
+    7.5192,
+    59.54184
+   ]
+  },
+  {
+   "name": null,
+   "m": 1443.5,
+   "at": [
+    6.98173,
+    59.53366
+   ]
+  },
+  {
+   "name": "Snjoheinuten",
+   "m": 1437.5,
+   "at": [
+    7.25707,
+    59.42713
+   ]
+  },
+  {
+   "name": null,
+   "m": 1433.5,
+   "at": [
+    7.51439,
+    59.56167
+   ]
+  },
+  {
+   "name": "Urdalsknuten",
+   "m": 1433.5,
+   "at": [
+    7.15751,
+    59.16365
+   ]
+  },
+  {
+   "name": null,
+   "m": 1433.0,
+   "at": [
+    7.54392,
+    59.42582
+   ]
+  }
+ ],
+ "extent_km": [
+  188.9,
+  172.1
+ ],
+ "bounds": [
+  6.3808,
+  57.9739,
+  9.3679,
+  59.6727
+ ],
+ "neighbors": [
+  [
+   "no-11",
+   "Rogaland",
+   "no"
+  ],
+  [
+   "no-38",
+   "Vestfold og Telemark",
+   "no"
+  ]
+ ],
+ "sample": {
+  "name": "Snjoheinuten",
+  "at": [
+   7.25707,
+   59.42713
+  ]
+ }
+}

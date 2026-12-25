@@ -1,0 +1,193 @@
+{
+ "code": "no-54",
+ "name": "Troms og Finnmark",
+ "area_km2": 74889.2,
+ "subdivisions": [
+  [
+   "Kommuner",
+   [
+    "Alta",
+    "Balsfjord",
+    "Bardu",
+    "Berlevåg",
+    "Båtsfjord",
+    "Deatnu – Tana",
+    "Dielddanuorri – Tjeldsund",
+    "Dyrøy",
+    "Gamvik",
+    "Gratangen",
+    "Guovdageaidnu – Kautokeino",
+    "Gáivuotna – Kåfjord – Kaivuono",
+    "Hammerfest – Hámmerfeasta",
+    "Harstad – Hárstták",
+    "Hasvik",
+    "Ibestad",
+    "Karlsøy",
+    "Kvæfjord",
+    "Kvænangen",
+    "Kárášjohka – Karasjok",
+    "Lebesby",
+    "Loabák – Lavangen",
+    "Loppa",
+    "Lyngen",
+    "Målselv",
+    "Måsøy",
+    "Nordkapp",
+    "Nordreisa – Ráisa – Raisi",
+    "Porsanger – Porsáŋgu – Porsanki",
+    "Salangen",
+    "Senja",
+    "Skjervøy",
+    "Storfjord – Omasvuotna – Omasvuono",
+    "Sør-Varanger",
+    "Sørreisa",
+    "Tromsø",
+    "Unjárga – Nesseby",
+    "Vadsø",
+    "Vardø"
+   ]
+  ]
+ ],
+ "mean_m": 389.6,
+ "high": {
+  "m": 1830.5,
+  "at": [
+   19.8783,
+   69.46938
+  ],
+  "name": "Jiehkkevárri"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 10858.1,
+  "trails": 9583.3,
+  "tracks": 5566.7,
+  "streams": 86767.4,
+  "rail": 8.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1380,
+ "summits": [
+  {
+   "name": "Jiehkkevárri",
+   "m": 1830.5,
+   "at": [
+    19.8783,
+    69.46938
+   ]
+  },
+  {
+   "name": "Kveita",
+   "m": 1744.0,
+   "at": [
+    19.93049,
+    69.48383
+   ]
+  },
+  {
+   "name": "Njunis",
+   "m": 1720.5,
+   "at": [
+    19.48794,
+    68.74923
+   ]
+  },
+  {
+   "name": null,
+   "m": 1681.5,
+   "at": [
+    19.44726,
+    68.744
+   ]
+  },
+  {
+   "name": "Fugldalstinden",
+   "m": 1679.0,
+   "at": [
+    19.83573,
+    69.51755
+   ]
+  },
+  {
+   "name": "Kjerkestinden",
+   "m": 1677.0,
+   "at": [
+    19.10205,
+    68.78802
+   ]
+  },
+  {
+   "name": "Holmbukttinden",
+   "m": 1671.5,
+   "at": [
+    19.79659,
+    69.47023
+   ]
+  },
+  {
+   "name": null,
+   "m": 1666.5,
+   "at": [
+    19.91538,
+    69.49742
+   ]
+  },
+  {
+   "name": null,
+   "m": 1665.5,
+   "at": [
+    19.85255,
+    69.45083
+   ]
+  },
+  {
+   "name": "Rakkunbarri",
+   "m": 1660.5,
+   "at": [
+    19.3525,
+    68.55589
+   ]
+  }
+ ],
+ "extent_km": [
+  314.7,
+  598.9
+ ],
+ "bounds": [
+  15.5925,
+  68.356,
+  31.1509,
+  71.1857
+ ],
+ "neighbors": [
+  [
+   "no-18",
+   "Nordland",
+   "no"
+  ],
+  [
+   "fi-10",
+   "Lapland",
+   "fi"
+  ],
+  [
+   "ru-mur",
+   "Murmansk Oblast",
+   "ru"
+  ],
+  [
+   "se-bd",
+   "Norrbottens län",
+   "se"
+  ]
+ ],
+ "sample": {
+  "name": "Jiehkkevárri",
+  "at": [
+   19.8783,
+   69.46938
+  ]
+ }
+}

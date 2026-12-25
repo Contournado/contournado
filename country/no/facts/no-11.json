@@ -1,0 +1,179 @@
+{
+ "code": "no-11",
+ "name": "Rogaland",
+ "wikidata": "Q50624",
+ "capital": [
+  "Stavanger"
+ ],
+ "area_km2": 9339.1,
+ "population": 508922,
+ "population_year": "2026",
+ "density_km2": 54.49,
+ "subdivisions": [
+  [
+   "Kommuner",
+   [
+    "Bjerkreim",
+    "Bokn",
+    "Eigersund",
+    "Gjesdal",
+    "Haugesund",
+    "Hjelmeland",
+    "Hå",
+    "Karmøy",
+    "Klepp",
+    "Kvitsøy",
+    "Lund",
+    "Randaberg",
+    "Sandnes",
+    "Sauda",
+    "Sokndal",
+    "Sola",
+    "Stavanger",
+    "Strand",
+    "Suldal",
+    "Time",
+    "Tysvær",
+    "Utsira",
+    "Vindafjord"
+   ]
+  ]
+ ],
+ "mean_m": 455.4,
+ "high": {
+  "m": 1655.0,
+  "at": [
+   7.1103,
+   59.76335
+  ],
+  "name": "Vassdalseggi"
+ },
+ "low": {
+  "m": -13.0
+ },
+ "km": {
+  "roads": 7172.4,
+  "trails": 5979.8,
+  "tracks": 3067.5,
+  "streams": 11722.8,
+  "rail": 141.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 799,
+ "summits": [
+  {
+   "name": "Vassdalseggi",
+   "m": 1655.0,
+   "at": [
+    7.1103,
+    59.76335
+   ]
+  },
+  {
+   "name": null,
+   "m": 1647.0,
+   "at": [
+    7.09622,
+    59.78253
+   ]
+  },
+  {
+   "name": "Trollaskeinuten",
+   "m": 1620.0,
+   "at": [
+    6.99769,
+    59.73195
+   ]
+  },
+  {
+   "name": "Breifonn",
+   "m": 1615.0,
+   "at": [
+    6.91667,
+    59.75246
+   ]
+  },
+  {
+   "name": null,
+   "m": 1607.5,
+   "at": [
+    6.90362,
+    59.73844
+   ]
+  },
+  {
+   "name": null,
+   "m": 1605.5,
+   "at": [
+    7.01245,
+    59.74744
+   ]
+  },
+  {
+   "name": null,
+   "m": 1604.0,
+   "at": [
+    6.88045,
+    59.74164
+   ]
+  },
+  {
+   "name": "Snønuten",
+   "m": 1603.0,
+   "at": [
+    6.86345,
+    59.52017
+   ]
+  },
+  {
+   "name": "Kyrkjenuten",
+   "m": 1601.0,
+   "at": [
+    6.54914,
+    59.79446
+   ]
+  },
+  {
+   "name": "Mælen",
+   "m": 1573.0,
+   "at": [
+    6.928,
+    59.69603
+   ]
+  }
+ ],
+ "extent_km": [
+  174.2,
+  135.1
+ ],
+ "bounds": [
+  4.8539,
+  58.278,
+  7.2147,
+  59.8446
+ ],
+ "neighbors": [
+  [
+   "no-42",
+   "Agder",
+   "no"
+  ],
+  [
+   "no-38",
+   "Vestfold og Telemark",
+   "no"
+  ],
+  [
+   "no-46",
+   "Vestland",
+   "no"
+  ]
+ ],
+ "sample": {
+  "name": "Snønuten",
+  "at": [
+   6.86345,
+   59.52017
+  ]
+ }
+}

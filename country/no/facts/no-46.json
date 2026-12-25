@@ -1,0 +1,209 @@
+{
+ "code": "no-46",
+ "name": "Vestland",
+ "wikidata": "Q56407177",
+ "capital": [
+  "Bergen"
+ ],
+ "area_km2": 33727.9,
+ "population": 658342,
+ "population_year": "2026",
+ "density_km2": 19.52,
+ "subdivisions": [
+  [
+   "Kommuner",
+   [
+    "Alver",
+    "Askvoll",
+    "Askøy",
+    "Aurland",
+    "Austevoll",
+    "Austrheim",
+    "Bergen",
+    "Bjørnafjorden",
+    "Bremanger",
+    "Bømlo",
+    "Eidfjord",
+    "Etne",
+    "Fedje",
+    "Fitjar",
+    "Fjaler",
+    "Gloppen",
+    "Gulen",
+    "Hyllestad",
+    "Høyanger",
+    "Kinn",
+    "Kvam",
+    "Kvinnherad",
+    "Luster",
+    "Lærdal",
+    "Masfjorden",
+    "Modalen",
+    "Osterøy",
+    "Samnanger",
+    "Sogndal",
+    "Solund",
+    "Stad",
+    "Stord",
+    "Stryn",
+    "Sunnfjord",
+    "Sveio",
+    "Tysnes",
+    "Ullensvang",
+    "Ulvik",
+    "Vaksdal",
+    "Vik",
+    "Voss",
+    "Årdal",
+    "Øygarden"
+   ]
+  ]
+ ],
+ "mean_m": 757.8,
+ "high": {
+  "m": 2402.0,
+  "at": [
+   7.87196,
+   61.4612
+  ],
+  "name": "Storen"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 14297.3,
+  "trails": 17428.1,
+  "tracks": 4085.5,
+  "streams": 49474.8,
+  "rail": 277.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2072,
+ "summits": [
+  {
+   "name": "Storen",
+   "m": 2402.0,
+   "at": [
+    7.87196,
+    61.4612
+   ]
+  },
+  {
+   "name": "Store Styggedalstinden Østtoppen",
+   "m": 2385.5,
+   "at": [
+    7.902,
+    61.46456
+   ]
+  },
+  {
+   "name": "Store Austanbottstind",
+   "m": 2199.0,
+   "at": [
+    7.7954,
+    61.43166
+   ]
+  },
+  {
+   "name": "Store Rauddalseggje",
+   "m": 2159.5,
+   "at": [
+    8.31279,
+    61.46743
+   ]
+  },
+  {
+   "name": "Store Rauddalstinden",
+   "m": 2156.0,
+   "at": [
+    8.18679,
+    61.49448
+   ]
+  },
+  {
+   "name": "Uranostinden",
+   "m": 2154.0,
+   "at": [
+    8.15022,
+    61.4269
+   ]
+  },
+  {
+   "name": "Store Dyrhaugstinden",
+   "m": 2142.0,
+   "at": [
+    7.83008,
+    61.45948
+   ]
+  },
+  {
+   "name": "Mjølkedalstinden",
+   "m": 2127.0,
+   "at": [
+    8.2503,
+    61.45948
+   ]
+  },
+  {
+   "name": "Store Ringstind",
+   "m": 2122.0,
+   "at": [
+    7.80038,
+    61.44184
+   ]
+  },
+  {
+   "name": "Gravdalstinden",
+   "m": 2112.0,
+   "at": [
+    8.11778,
+    61.52282
+   ]
+  }
+ ],
+ "extent_km": [
+  305.1,
+  201.2
+ ],
+ "bounds": [
+  4.612,
+  59.4754,
+  8.3221,
+  62.219
+ ],
+ "neighbors": [
+  [
+   "no-34",
+   "Innlandet",
+   "no"
+  ],
+  [
+   "no-15",
+   "Møre og Romsdal",
+   "no"
+  ],
+  [
+   "no-11",
+   "Rogaland",
+   "no"
+  ],
+  [
+   "no-38",
+   "Vestfold og Telemark",
+   "no"
+  ],
+  [
+   "no-30",
+   "Viken",
+   "no"
+  ]
+ ],
+ "sample": {
+  "name": "Storen",
+  "at": [
+   7.87196,
+   61.4612
+  ]
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "code": "no-18",
+ "name": "Nordland",
+ "wikidata": "Q50630",
+ "capital": [
+  "Bodø"
+ ],
+ "area_km2": 37810.4,
+ "population": 243385,
+ "population_year": "2019",
+ "density_km2": 6.44,
+ "subdivisions": [
+  [
+   "Kommuner",
+   [
+    "Aarborte – Hattfjelldal",
+    "Alstahaug",
+    "Andøy",
+    "Beiarn",
+    "Bindal",
+    "Bodø",
+    "Brønnøy",
+    "Bø",
+    "Dønna",
+    "Evenes",
+    "Fauske – Fuossko",
+    "Flakstad",
+    "Gildeskål",
+    "Grane",
+    "Hadsel",
+    "Hemnes",
+    "Herøy i Nordland",
+    "Hábmer – Hamarøy",
+    "Leirfjord",
+    "Lurøy",
+    "Lødingen",
+    "Meløy",
+    "Moskenes",
+    "Narvik",
+    "Nesna",
+    "Rana",
+    "Rødøy",
+    "Røst",
+    "Saltdal",
+    "Sortland – Suortá",
+    "Steigen",
+    "Sømna",
+    "Sørfold",
+    "Træna",
+    "Vefsn",
+    "Vega",
+    "Vestvågøy",
+    "Vevelstad",
+    "Vågan",
+    "Værøy",
+    "Øksnes"
+   ]
+  ]
+ ],
+ "mean_m": 501.7,
+ "high": {
+  "m": 1914.0,
+  "at": [
+   14.33862,
+   66.01428
+  ],
+  "name": "Oksskolten"
+ },
+ "low": {
+  "m": -10.5
+ },
+ "km": {
+  "roads": 10188.2,
+  "trails": 8051.8,
+  "tracks": 2467.7,
+  "streams": 61831.1,
+  "rail": 447.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1330,
+ "summits": [
+  {
+   "name": "Oksskolten",
+   "m": 1914.0,
+   "at": [
+    14.33862,
+    66.01428
+   ]
+  },
+  {
+   "name": "Suliskongen",
+   "m": 1905.5,
+   "at": [
+    16.37727,
+    67.14686
+   ]
+  },
+  {
+   "name": "Kirken",
+   "m": 1892.5,
+   "at": [
+    17.8769,
+    68.23157
+   ]
+  },
+  {
+   "name": null,
+   "m": 1869.5,
+   "at": [
+    14.34239,
+    65.99794
+   ]
+  },
+  {
+   "name": null,
+   "m": 1821.5,
+   "at": [
+    14.24712,
+    65.9874
+   ]
+  },
+  {
+   "name": null,
+   "m": 1811.5,
+   "at": [
+    16.27324,
+    67.14379
+   ]
+  },
+  {
+   "name": "Okstinden",
+   "m": 1804.0,
+   "at": [
+    14.25382,
+    65.99906
+   ]
+  },
+  {
+   "name": "Huinarčohkka",
+   "m": 1789.0,
+   "at": [
+    17.72361,
+    68.245
+   ]
+  },
+  {
+   "name": "Dama",
+   "m": 1775.5,
+   "at": [
+    16.35839,
+    67.15479
+   ]
+  },
+  {
+   "name": "Nordre Saulo – Nuortta Sávllo",
+   "m": 1755.0,
+   "at": [
+    16.19342,
+    66.98418
+   ]
+  }
+ ],
+ "extent_km": [
+  488.0,
+  278.8
+ ],
+ "bounds": [
+  11.7067,
+  64.9395,
+  18.1514,
+  69.3279
+ ],
+ "neighbors": [
+  [
+   "no-54",
+   "Troms og Finnmark",
+   "no"
+  ],
+  [
+   "no-50",
+   "Trøndelag",
+   "no"
+  ],
+  [
+   "se-bd",
+   "Norrbottens län",
+   "se"
+  ],
+  [
+   "se-ac",
+   "Västerbottens län",
+   "se"
+  ]
+ ],
+ "sample": {
+  "name": "Oksskolten",
+  "at": [
+   14.33862,
+   66.01428
+  ]
+ }
+}
