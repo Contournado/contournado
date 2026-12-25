@@ -1,0 +1,73 @@
+{
+ "code": "cz-51",
+ "name": "Libereck\u00fd kraj",
+ "bounds": [
+  14.34264,
+  50.4719,
+  15.63263,
+  51.02322
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "cz-51-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 7715247,
+   "sha256": "78216a95d536e70c68db55f53485bf4398f8626e49669f764f095f77fc37b321"
+  },
+  {
+   "name": "cz-51-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 9156089,
+   "sha256": "b007ff4a396e51ba477dd941ff974a06c05415b33d910e27fd8afefcbda9c994"
+  },
+  {
+   "name": "cz-51-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 47346879,
+   "sha256": "d1e8ee0c3e49b287967abb6b7c0387ada4ba953cffa7472ab34e284ce29ff344"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "cuzk.gov.cz. Land Survey Office, Digital Terrain Model of the Czech Republic, 4th generation (DMR 4G), INSPIRE theme Elevation (EL) - GRID 5 m",
+   "license": "CC-BY 4.0",
+   "url": "https://geoportal.cuzk.cz/(S(rtmc0jv2tukm5cadwnkwsgd2))/Default.aspx?lng=EN&mode=TextMeta&side=vyskopis&metadataID=CZ-CUZK-EL&mapid=8&menu=304",
+   "note": "5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Czech Office for Surveying, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CZE/ADM1/geoBoundaries-CZE-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
