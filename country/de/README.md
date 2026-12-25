@@ -7,7 +7,7 @@ over 100 MB in a repository.
 - The web page: https://contournado.com/country/de/
 - For programs: [de.json](https://github.com/Contournado/contournado/releases/download/de-v1/de.json), every area and file with its size and SHA-256
 
-14 districts, 2.5 GB in all, updated 2026-12-25, in alphabetical order (large ones come in pieces):
+15 districts, 2.6 GB in all, updated 2026-12-25, in alphabetical order (large ones come in pieces):
 
 | Area | Vector tiles | GeoPackage | Elevation | Made |
 |---|---|---|---|---|
@@ -25,6 +25,7 @@ over 100 MB in a repository.
 | Saarland (`de-sl`) | [de-sl-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/de-v1/de-sl-contours.pmtiles) (5 MB) | [de-sl-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/de-v1/de-sl-contours.gpkg.zip) (6 MB) | [de-sl-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/de-v1/de-sl-elevation.pmtiles) (42 MB) | 2026-12-25 |
 | Sachsen (`de-sn`) | [de-sn-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/de-v1/de-sn-contours.pmtiles) (20 MB) | [de-sn-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/de-v1/de-sn-contours.gpkg.zip) (26 MB) | [de-sn-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/de-v1/de-sn-elevation.pmtiles) (109 MB) | 2026-12-25 |
 | Sachsen-Anhalt (`de-st`) | [de-st-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/de-v1/de-st-contours.pmtiles) (13 MB) | [de-st-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/de-v1/de-st-contours.gpkg.zip) (16 MB) | [de-st-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/de-v1/de-st-elevation.pmtiles) (92 MB) | 2026-12-25 |
+| Schleswig-Holstein (`de-sh`) | [de-sh-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/de-v1/de-sh-contours.pmtiles) (7 MB) | [de-sh-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/de-v1/de-sh-contours.gpkg.zip) (11 MB) | [de-sh-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/de-v1/de-sh-elevation.pmtiles) (58 MB) | 2026-12-25 |
 
 Contour lines: CC BY 4.0, with credit: *Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data*. The elevation files keep their sources' terms,
 listed in each area's description (`.json`) and in [DATA-LICENSE.md](../../DATA-LICENSE.md).
