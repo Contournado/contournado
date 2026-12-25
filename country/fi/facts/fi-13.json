@@ -1,0 +1,169 @@
+{
+ "code": "fi-13",
+ "name": "North Karelia",
+ "wikidata": "Q5703",
+ "capital": [
+  "Joensuu"
+ ],
+ "area_km2": 21590.7,
+ "population": 161418,
+ "population_year": "2025",
+ "density_km2": 7.48,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Joensuun seutukunta",
+    "Keski-Karjalan seutukunta",
+    "Pielisen Karjalan seutukunta"
+   ]
+  ]
+ ],
+ "mean_m": 135.4,
+ "high": {
+  "m": 345.5,
+  "at": [
+   29.80874,
+   63.09432
+  ],
+  "name": "Ukko-Koli"
+ },
+ "low": {
+  "m": 64.5
+ },
+ "km": {
+  "roads": 15450.2,
+  "trails": 4422.3,
+  "tracks": 16604.4,
+  "streams": 3601.3,
+  "rail": 492.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 237,
+ "summits": [
+  {
+   "name": "Ukko-Koli",
+   "m": 345.5,
+   "at": [
+    29.80874,
+    63.09432
+   ]
+  },
+  {
+   "name": null,
+   "m": 336.0,
+   "at": [
+    28.38,
+    63.76932
+   ]
+  },
+  {
+   "name": null,
+   "m": 319.0,
+   "at": [
+    29.11197,
+    63.16323
+   ]
+  },
+  {
+   "name": null,
+   "m": 315.5,
+   "at": [
+    29.08141,
+    63.18422
+   ]
+  },
+  {
+   "name": "Ryläys",
+   "m": 315.5,
+   "at": [
+    29.82831,
+    63.04083
+   ]
+  },
+  {
+   "name": "Mäkrä",
+   "m": 309.0,
+   "at": [
+    29.83981,
+    63.07599
+   ]
+  },
+  {
+   "name": null,
+   "m": 307.0,
+   "at": [
+    29.10321,
+    63.14136
+   ]
+  },
+  {
+   "name": "Räsävaara",
+   "m": 303.5,
+   "at": [
+    29.72857,
+    63.12926
+   ]
+  },
+  {
+   "name": null,
+   "m": 296.5,
+   "at": [
+    29.44207,
+    63.83767
+   ]
+  },
+  {
+   "name": null,
+   "m": 295.5,
+   "at": [
+    29.03403,
+    63.21239
+   ]
+  }
+ ],
+ "extent_km": [
+  240.2,
+  164.2
+ ],
+ "bounds": [
+  28.3592,
+  61.7221,
+  31.5867,
+  63.8824
+ ],
+ "neighbors": [
+  [
+   "fi-05",
+   "Kainuu",
+   "fi"
+  ],
+  [
+   "fi-15",
+   "Northern Savonia",
+   "fi"
+  ],
+  [
+   "fi-02",
+   "South Karelia",
+   "fi"
+  ],
+  [
+   "fi-04",
+   "Southern Savonia",
+   "fi"
+  ],
+  [
+   "ru-kr",
+   "Republic of Karelia",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Ukko-Koli",
+  "at": [
+   29.80874,
+   63.09432
+  ]
+ }
+}

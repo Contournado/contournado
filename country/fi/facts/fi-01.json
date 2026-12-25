@@ -1,0 +1,136 @@
+{
+ "code": "fi-01",
+ "name": "Åland Islands",
+ "area_km2": 1364.9,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Mariehamns stad",
+    "Ålands landsbygd",
+    "Ålands skärgård"
+   ]
+  ]
+ ],
+ "mean_m": 14.3,
+ "high": {
+  "m": 129.5,
+  "at": [
+   20.1212,
+   60.32826
+  ],
+  "name": "Orrdalsklint"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2278.3,
+  "trails": 513.3,
+  "tracks": 785.2,
+  "streams": 218.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 32,
+ "summits": [
+  {
+   "name": "Orrdalsklint",
+   "m": 129.5,
+   "at": [
+    20.1212,
+    60.32826
+   ]
+  },
+  {
+   "name": "Kasberg",
+   "m": 115.0,
+   "at": [
+    20.057,
+    60.34686
+   ]
+  },
+  {
+   "name": null,
+   "m": 114.5,
+   "at": [
+    20.14335,
+    60.31755
+   ]
+  },
+  {
+   "name": "Getabergen",
+   "m": 99.5,
+   "at": [
+    19.85169,
+    60.38557
+   ]
+  },
+  {
+   "name": null,
+   "m": 96.5,
+   "at": [
+    19.88637,
+    60.40117
+   ]
+  },
+  {
+   "name": null,
+   "m": 90.0,
+   "at": [
+    19.96156,
+    60.31942
+   ]
+  },
+  {
+   "name": null,
+   "m": 88.5,
+   "at": [
+    19.98113,
+    60.33565
+   ]
+  },
+  {
+   "name": null,
+   "m": 78.0,
+   "at": [
+    20.1164,
+    60.08851
+   ]
+  },
+  {
+   "name": null,
+   "m": 77.5,
+   "at": [
+    20.21012,
+    60.27051
+   ]
+  },
+  {
+   "name": null,
+   "m": 76.5,
+   "at": [
+    20.20755,
+    60.29008
+   ]
+  }
+ ],
+ "extent_km": [
+  75.1,
+  90.7
+ ],
+ "bounds": [
+  19.4713,
+  59.8837,
+  21.1118,
+  60.5593
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Orrdalsklint",
+  "at": [
+   20.1212,
+   60.32826
+  ]
+ }
+}

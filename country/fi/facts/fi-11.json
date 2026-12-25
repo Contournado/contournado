@@ -1,0 +1,176 @@
+{
+ "code": "fi-11",
+ "name": "Pirkanmaa",
+ "wikidata": "Q5701",
+ "capital": [
+  "Tampere"
+ ],
+ "area_km2": 14612.4,
+ "population": 548910,
+ "population_year": "2025",
+ "density_km2": 37.56,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Etelä-Pirkanmaan seutukunta",
+    "Lounais-Pirkanmaan seutukunta",
+    "Luoteis-Pirkanmaan seutukunta",
+    "Tampereen seutukunta",
+    "Ylä-Pirkanmaan seutukunta"
+   ]
+  ]
+ ],
+ "mean_m": 120.3,
+ "high": {
+  "m": 236.0,
+  "at": [
+   24.60534,
+   61.87771
+  ],
+  "name": "Venäläisvuori"
+ },
+ "low": {
+  "m": 43.0
+ },
+ "km": {
+  "roads": 18228.5,
+  "trails": 7866.8,
+  "tracks": 11736.3,
+  "streams": 2032.0,
+  "rail": 548.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 511,
+ "summits": [
+  {
+   "name": "Venäläisvuori",
+   "m": 236.0,
+   "at": [
+    24.60534,
+    61.87771
+   ]
+  },
+  {
+   "name": null,
+   "m": 226.0,
+   "at": [
+    24.72877,
+    61.79118
+   ]
+  },
+  {
+   "name": null,
+   "m": 219.5,
+   "at": [
+    24.17207,
+    61.79823
+   ]
+  },
+  {
+   "name": null,
+   "m": 218.0,
+   "at": [
+    23.52748,
+    62.05642
+   ]
+  },
+  {
+   "name": null,
+   "m": 216.0,
+   "at": [
+    23.50293,
+    62.02108
+   ]
+  },
+  {
+   "name": null,
+   "m": 216.0,
+   "at": [
+    23.48765,
+    62.00054
+   ]
+  },
+  {
+   "name": null,
+   "m": 215.0,
+   "at": [
+    24.35197,
+    61.97256
+   ]
+  },
+  {
+   "name": null,
+   "m": 214.5,
+   "at": [
+    23.47667,
+    62.04145
+   ]
+  },
+  {
+   "name": null,
+   "m": 214.5,
+   "at": [
+    23.57074,
+    62.01754
+   ]
+  },
+  {
+   "name": null,
+   "m": 214.0,
+   "at": [
+    23.53812,
+    62.04193
+   ]
+  }
+ ],
+ "extent_km": [
+  172.9,
+  133.8
+ ],
+ "bounds": [
+  22.4342,
+  60.9397,
+  24.9705,
+  62.4943
+ ],
+ "neighbors": [
+  [
+   "fi-08",
+   "Central Finland",
+   "fi"
+  ],
+  [
+   "fi-19",
+   "Finland Proper",
+   "fi"
+  ],
+  [
+   "fi-16",
+   "Päijät-Häme",
+   "fi"
+  ],
+  [
+   "fi-17",
+   "Satakunta",
+   "fi"
+  ],
+  [
+   "fi-03",
+   "South Ostrobothnia",
+   "fi"
+  ],
+  [
+   "fi-06",
+   "Tavastia Proper",
+   "fi"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   24.17207,
+   61.79823
+  ]
+ }
+}

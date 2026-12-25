@@ -1,0 +1,163 @@
+{
+ "code": "fi-05",
+ "name": "Kainuu",
+ "wikidata": "Q5694",
+ "capital": [
+  "Kajaani"
+ ],
+ "area_km2": 24446.9,
+ "population": 69193,
+ "population_year": "2025",
+ "density_km2": 2.83,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Kajaanin seutukunta",
+    "Kehys-Kainuun seutukunta"
+   ]
+  ]
+ ],
+ "mean_m": 197.1,
+ "high": {
+  "m": 388.0,
+  "at": [
+   28.23237,
+   64.78491
+  ],
+  "name": "Iso Tuomivaara"
+ },
+ "low": {
+  "m": 87.0
+ },
+ "km": {
+  "roads": 10930.7,
+  "trails": 5830.5,
+  "tracks": 14226.8,
+  "streams": 6804.8,
+  "rail": 441.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 140,
+ "summits": [
+  {
+   "name": "Iso Tuomivaara",
+   "m": 388.0,
+   "at": [
+    28.23237,
+    64.78491
+   ]
+  },
+  {
+   "name": null,
+   "m": 387.5,
+   "at": [
+    28.23941,
+    64.76955
+   ]
+  },
+  {
+   "name": null,
+   "m": 387.5,
+   "at": [
+    28.20199,
+    64.64648
+   ]
+  },
+  {
+   "name": null,
+   "m": 385.0,
+   "at": [
+    27.94639,
+    65.11987
+   ]
+  },
+  {
+   "name": null,
+   "m": 385.0,
+   "at": [
+    28.07548,
+    64.73081
+   ]
+  },
+  {
+   "name": null,
+   "m": 383.0,
+   "at": [
+    28.06689,
+    64.6827
+   ]
+  },
+  {
+   "name": null,
+   "m": 383.0,
+   "at": [
+    28.23649,
+    64.65119
+   ]
+  },
+  {
+   "name": null,
+   "m": 381.0,
+   "at": [
+    27.95463,
+    65.14211
+   ]
+  },
+  {
+   "name": "Välivaara",
+   "m": 380.0,
+   "at": [
+    27.89266,
+    65.03075
+   ]
+  },
+  {
+   "name": null,
+   "m": 380.0,
+   "at": [
+    27.87395,
+    64.89242
+   ]
+  }
+ ],
+ "extent_km": [
+  205.9,
+  203.6
+ ],
+ "bounds": [
+  26.2909,
+  63.6688,
+  30.5536,
+  65.5208
+ ],
+ "neighbors": [
+  [
+   "fi-13",
+   "North Karelia",
+   "fi"
+  ],
+  [
+   "fi-14",
+   "Northern Ostrobothnia",
+   "fi"
+  ],
+  [
+   "fi-15",
+   "Northern Savonia",
+   "fi"
+  ],
+  [
+   "ru-kr",
+   "Republic of Karelia",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Iso Tuomivaara",
+  "at": [
+   28.23237,
+   64.78491
+  ]
+ }
+}

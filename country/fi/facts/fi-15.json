@@ -1,0 +1,171 @@
+{
+ "code": "fi-15",
+ "name": "Northern Savonia",
+ "wikidata": "Q5706",
+ "capital": [
+  "Kuopio"
+ ],
+ "also": "North Savo",
+ "area_km2": 20365.5,
+ "population": 248512,
+ "population_year": "2025",
+ "density_km2": 12.2,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Kuopio sub-region",
+    "North Eastern Savonia",
+    "Sisä-Savon seutukunta",
+    "Varkauden seutukunta",
+    "Ylä-Savon seutukunta"
+   ]
+  ]
+ ],
+ "mean_m": 125.1,
+ "high": {
+  "m": 319.5,
+  "at": [
+   28.42566,
+   63.67257
+  ]
+ },
+ "low": {
+  "m": -79.5
+ },
+ "km": {
+  "roads": 18425.6,
+  "trails": 3318.2,
+  "tracks": 13622.8,
+  "streams": 1589.2,
+  "rail": 385.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 276,
+ "summits": [
+  {
+   "name": null,
+   "m": 319.5,
+   "at": [
+    28.42566,
+    63.67257
+   ]
+  },
+  {
+   "name": "Välimäki",
+   "m": 315.0,
+   "at": [
+    27.99325,
+    63.28333
+   ]
+  },
+  {
+   "name": "Kinahmi",
+   "m": 314.5,
+   "at": [
+    27.98638,
+    63.19421
+   ]
+  },
+  {
+   "name": null,
+   "m": 298.0,
+   "at": [
+    27.99085,
+    63.16795
+   ]
+  },
+  {
+   "name": "Korkea-aho",
+   "m": 297.5,
+   "at": [
+    27.98999,
+    63.29945
+   ]
+  },
+  {
+   "name": null,
+   "m": 293.0,
+   "at": [
+    28.36627,
+    63.74291
+   ]
+  },
+  {
+   "name": null,
+   "m": 281.5,
+   "at": [
+    28.41279,
+    63.71768
+   ]
+  },
+  {
+   "name": null,
+   "m": 280.5,
+   "at": [
+    28.44901,
+    63.6261
+   ]
+  },
+  {
+   "name": null,
+   "m": 275.5,
+   "at": [
+    28.254,
+    63.45921
+   ]
+  },
+  {
+   "name": null,
+   "m": 275.0,
+   "at": [
+    28.38395,
+    63.71768
+   ]
+  }
+ ],
+ "extent_km": [
+  210.8,
+  154.1
+ ],
+ "bounds": [
+  26.0398,
+  62.141,
+  29.0977,
+  64.0367
+ ],
+ "neighbors": [
+  [
+   "fi-08",
+   "Central Finland",
+   "fi"
+  ],
+  [
+   "fi-05",
+   "Kainuu",
+   "fi"
+  ],
+  [
+   "fi-13",
+   "North Karelia",
+   "fi"
+  ],
+  [
+   "fi-14",
+   "Northern Ostrobothnia",
+   "fi"
+  ],
+  [
+   "fi-04",
+   "Southern Savonia",
+   "fi"
+  ]
+ ],
+ "sample": {
+  "name": "Välimäki",
+  "at": [
+   27.99325,
+   63.28333
+  ]
+ }
+}

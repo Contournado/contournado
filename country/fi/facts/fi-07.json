@@ -1,0 +1,163 @@
+{
+ "code": "fi-07",
+ "name": "Keski-Pohjanmaa",
+ "wikidata": "Q5696",
+ "capital": [
+  "Kokkola"
+ ],
+ "also": "Central Ostrobothnia",
+ "area_km2": 5209.1,
+ "population": 67498,
+ "population_year": "2025",
+ "density_km2": 12.96,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Kaustisen seutukunta",
+    "Kokkolan seutukunta"
+   ]
+  ]
+ ],
+ "mean_m": 104.4,
+ "high": {
+  "m": 219.5,
+  "at": [
+   24.65066,
+   63.22322
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4062.1,
+  "trails": 1127.1,
+  "tracks": 3978.7,
+  "streams": 870.7,
+  "rail": 125.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 219.5,
+   "at": [
+    24.65066,
+    63.22322
+   ]
+  },
+  {
+   "name": null,
+   "m": 217.0,
+   "at": [
+    24.67916,
+    63.21177
+   ]
+  },
+  {
+   "name": null,
+   "m": 216.0,
+   "at": [
+    24.63641,
+    63.18151
+   ]
+  },
+  {
+   "name": null,
+   "m": 215.5,
+   "at": [
+    24.59779,
+    63.16036
+   ]
+  },
+  {
+   "name": null,
+   "m": 215.0,
+   "at": [
+    24.66336,
+    63.19916
+   ]
+  },
+  {
+   "name": null,
+   "m": 212.5,
+   "at": [
+    24.68843,
+    63.14695
+   ]
+  },
+  {
+   "name": null,
+   "m": 212.0,
+   "at": [
+    24.62714,
+    63.22833
+   ]
+  },
+  {
+   "name": null,
+   "m": 211.0,
+   "at": [
+    24.7298,
+    63.18313
+   ]
+  },
+  {
+   "name": null,
+   "m": 210.5,
+   "at": [
+    24.71589,
+    63.15509
+   ]
+  },
+  {
+   "name": null,
+   "m": 210.0,
+   "at": [
+    24.70473,
+    63.21115
+   ]
+  }
+ ],
+ "extent_km": [
+  108.5,
+  111.4
+ ],
+ "bounds": [
+  22.7861,
+  63.1164,
+  25.0363,
+  64.0921
+ ],
+ "neighbors": [
+  [
+   "fi-08",
+   "Central Finland",
+   "fi"
+  ],
+  [
+   "fi-14",
+   "Northern Ostrobothnia",
+   "fi"
+  ],
+  [
+   "fi-12",
+   "Ostrobothnia",
+   "fi"
+  ],
+  [
+   "fi-03",
+   "South Ostrobothnia",
+   "fi"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   24.65066,
+   63.22322
+  ]
+ }
+}

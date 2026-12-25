@@ -1,0 +1,166 @@
+{
+ "code": "fi-19",
+ "name": "Finland Proper",
+ "wikidata": "Q5712",
+ "capital": [
+  "Turku"
+ ],
+ "also": "Southwest Finland",
+ "area_km2": 10558.1,
+ "population": 497800,
+ "population_year": "2025",
+ "density_km2": 47.15,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Loimaan seutukunta",
+    "Salon seutukunta",
+    "Turun seutukunta",
+    "Turunmaan seutukunta",
+    "Vakka-Suomen seutukunta"
+   ]
+  ]
+ ],
+ "mean_m": 47.3,
+ "high": {
+  "m": 164.0,
+  "at": [
+   23.70378,
+   60.47308
+  ]
+ },
+ "low": {
+  "m": -68.0
+ },
+ "km": {
+  "roads": 17664.4,
+  "trails": 6847.4,
+  "tracks": 10637.3,
+  "streams": 2684.7,
+  "rail": 232.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 565,
+ "summits": [
+  {
+   "name": null,
+   "m": 164.0,
+   "at": [
+    23.70378,
+    60.47308
+   ]
+  },
+  {
+   "name": null,
+   "m": 160.5,
+   "at": [
+    23.72437,
+    60.51983
+   ]
+  },
+  {
+   "name": null,
+   "m": 153.5,
+   "at": [
+    23.87578,
+    60.5849
+   ]
+  },
+  {
+   "name": null,
+   "m": 152.5,
+   "at": [
+    23.70618,
+    60.65631
+   ]
+  },
+  {
+   "name": null,
+   "m": 151.0,
+   "at": [
+    23.68094,
+    60.47265
+   ]
+  },
+  {
+   "name": null,
+   "m": 151.0,
+   "at": [
+    23.91217,
+    60.59527
+   ]
+  },
+  {
+   "name": null,
+   "m": 149.5,
+   "at": [
+    23.62052,
+    60.68633
+   ]
+  },
+  {
+   "name": null,
+   "m": 149.0,
+   "at": [
+    23.58842,
+    60.69523
+   ]
+  },
+  {
+   "name": null,
+   "m": 148.0,
+   "at": [
+    23.88745,
+    60.56904
+   ]
+  },
+  {
+   "name": null,
+   "m": 147.5,
+   "at": [
+    23.80506,
+    60.64487
+   ]
+  }
+ ],
+ "extent_km": [
+  144.7,
+  160.2
+ ],
+ "bounds": [
+  21.0017,
+  59.8002,
+  23.9205,
+  61.1014
+ ],
+ "neighbors": [
+  [
+   "fi-11",
+   "Pirkanmaa",
+   "fi"
+  ],
+  [
+   "fi-17",
+   "Satakunta",
+   "fi"
+  ],
+  [
+   "fi-06",
+   "Tavastia Proper",
+   "fi"
+  ],
+  [
+   "fi-18",
+   "Uusimaa",
+   "fi"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   23.70378,
+   60.47308
+  ]
+ }
+}

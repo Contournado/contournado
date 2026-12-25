@@ -1,0 +1,164 @@
+{
+ "code": "fi-16",
+ "name": "Päijät-Häme",
+ "wikidata": "Q5708",
+ "capital": [
+  "Lahti"
+ ],
+ "area_km2": 6940.6,
+ "population": 204522,
+ "population_year": "2025",
+ "density_km2": 29.47,
+ "mean_m": 100.3,
+ "high": {
+  "m": 223.0,
+  "at": [
+   25.5251,
+   61.00686
+  ],
+  "name": "Tiirismaa"
+ },
+ "low": {
+  "m": 29.5
+ },
+ "km": {
+  "roads": 8916.0,
+  "trails": 3754.5,
+  "tracks": 4864.4,
+  "streams": 1336.1,
+  "rail": 274.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 261,
+ "summits": [
+  {
+   "name": "Tiirismaa",
+   "m": 223.0,
+   "at": [
+    25.5251,
+    61.00686
+   ]
+  },
+  {
+   "name": "Kammiovuori",
+   "m": 221.0,
+   "at": [
+    25.70312,
+    61.69772
+   ]
+  },
+  {
+   "name": null,
+   "m": 216.0,
+   "at": [
+    25.23654,
+    61.41483
+   ]
+  },
+  {
+   "name": null,
+   "m": 213.0,
+   "at": [
+    25.82036,
+    61.72758
+   ]
+  },
+  {
+   "name": null,
+   "m": 208.0,
+   "at": [
+    25.88113,
+    61.75115
+   ]
+  },
+  {
+   "name": null,
+   "m": 207.0,
+   "at": [
+    25.80028,
+    61.72473
+   ]
+  },
+  {
+   "name": null,
+   "m": 206.5,
+   "at": [
+    25.86705,
+    61.73327
+   ]
+  },
+  {
+   "name": null,
+   "m": 203.5,
+   "at": [
+    26.27698,
+    61.65122
+   ]
+  },
+  {
+   "name": "Pirttivuori",
+   "m": 202.0,
+   "at": [
+    25.69814,
+    61.66816
+   ]
+  },
+  {
+   "name": "Rahkavuori",
+   "m": 200.0,
+   "at": [
+    25.70689,
+    61.6429
+   ]
+  }
+ ],
+ "extent_km": [
+  125.7,
+  90.5
+ ],
+ "bounds": [
+  24.8555,
+  60.6715,
+  26.5449,
+  61.8014
+ ],
+ "neighbors": [
+  [
+   "fi-08",
+   "Central Finland",
+   "fi"
+  ],
+  [
+   "fi-09",
+   "Kymenlaakso",
+   "fi"
+  ],
+  [
+   "fi-11",
+   "Pirkanmaa",
+   "fi"
+  ],
+  [
+   "fi-04",
+   "Southern Savonia",
+   "fi"
+  ],
+  [
+   "fi-06",
+   "Tavastia Proper",
+   "fi"
+  ],
+  [
+   "fi-18",
+   "Uusimaa",
+   "fi"
+  ]
+ ],
+ "sample": {
+  "name": "Tiirismaa",
+  "at": [
+   25.5251,
+   61.00686
+  ]
+ }
+}

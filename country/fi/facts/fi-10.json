@@ -1,0 +1,171 @@
+{
+ "code": "fi-10",
+ "name": "Lapland",
+ "wikidata": "Q5700",
+ "capital": [
+  "Rovaniemi"
+ ],
+ "area_km2": 98950.4,
+ "population": 176215,
+ "population_year": "2025",
+ "density_km2": 1.78,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Itä-Lapin seutukunta",
+    "Kemi-Tornion seutukunta",
+    "Pohjois-Lapin seutukunta",
+    "Rovaniemen seutukunta",
+    "Torniolaakson seutukunta",
+    "Tunturi-Lapin seutukunta"
+   ]
+  ]
+ ],
+ "mean_m": 242.6,
+ "high": {
+  "m": 1324.0,
+  "at": [
+   21.2655,
+   69.30816
+  ]
+ },
+ "low": {
+  "m": -67.0
+ },
+ "km": {
+  "roads": 22499.0,
+  "trails": 15900.6,
+  "tracks": 32511.6,
+  "streams": 28990.6,
+  "rail": 457.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1105,
+ "summits": [
+  {
+   "name": null,
+   "m": 1324.0,
+   "at": [
+    21.2655,
+    69.30816
+   ]
+  },
+  {
+   "name": "Ritničohkka",
+   "m": 1316.5,
+   "at": [
+    21.33845,
+    69.28777
+   ]
+  },
+  {
+   "name": "Gieddečohkka",
+   "m": 1287.0,
+   "at": [
+    21.21297,
+    69.29172
+   ]
+  },
+  {
+   "name": null,
+   "m": 1231.0,
+   "at": [
+    21.17417,
+    69.22332
+   ]
+  },
+  {
+   "name": "Etu-Halti",
+   "m": 1201.0,
+   "at": [
+    21.24541,
+    69.27167
+   ]
+  },
+  {
+   "name": "Govddošgáisi",
+   "m": 1196.0,
+   "at": [
+    21.18018,
+    69.23367
+   ]
+  },
+  {
+   "name": "Loassonibba",
+   "m": 1190.5,
+   "at": [
+    21.07667,
+    69.18584
+   ]
+  },
+  {
+   "name": null,
+   "m": 1160.0,
+   "at": [
+    21.0389,
+    69.23166
+   ]
+  },
+  {
+   "name": null,
+   "m": 1158.0,
+   "at": [
+    21.04028,
+    69.15581
+   ]
+  },
+  {
+   "name": "Kahperusvaara",
+   "m": 1145.0,
+   "at": [
+    21.14774,
+    69.142
+   ]
+  }
+ ],
+ "extent_km": [
+  500.8,
+  397.6
+ ],
+ "bounds": [
+  20.5486,
+  65.5885,
+  30.0173,
+  70.0921
+ ],
+ "neighbors": [
+  [
+   "fi-14",
+   "Northern Ostrobothnia",
+   "fi"
+  ],
+  [
+   "ru-mur",
+   "Murmansk Oblast",
+   "ru"
+  ],
+  [
+   "se-bd",
+   "Norrbottens län",
+   "se"
+  ],
+  [
+   "ru-kr",
+   "Republic of Karelia",
+   "ru"
+  ],
+  [
+   "no-54",
+   "Troms og Finnmark",
+   "no"
+  ]
+ ],
+ "sample": {
+  "name": "Rovaniemi",
+  "at": [
+   25.72848,
+   66.50279
+  ]
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "code": "fo-all",
+ "name": "Faroe Islands",
+ "wikidata": "Q4628",
+ "capital": [
+  "Tórshavn"
+ ],
+ "area_km2": 1368.0,
+ "population": 54149,
+ "population_year": "2023",
+ "density_km2": 39.58,
+ "mean_m": 256.3,
+ "high": {
+  "m": 880.0,
+  "at": [
+   -7.01331,
+   62.29678
+  ],
+  "name": "Slættaratindur",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1008.7,
+  "trails": 879.5,
+  "tracks": 367.1,
+  "streams": 2947.6,
+  "rail": 0.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 275,
+ "summits": [
+  {
+   "name": "Slættaratindur",
+   "m": 880.0,
+   "at": [
+    -7.01331,
+    62.29678
+   ]
+  },
+  {
+   "name": "Gráfelli",
+   "m": 854.5,
+   "at": [
+    -6.99872,
+    62.31075
+   ]
+  },
+  {
+   "name": "Villingadalsfjall",
+   "m": 840.5,
+   "at": [
+    -6.55807,
+    62.38102
+   ]
+  },
+  {
+   "name": "Kúvingafjall",
+   "m": 828.5,
+   "at": [
+    -6.66947,
+    62.31433
+   ]
+  },
+  {
+   "name": "Kunoyarnakkur",
+   "m": 819.0,
+   "at": [
+    -6.69076,
+    62.36326
+   ]
+  },
+  {
+   "name": "Urðafjall",
+   "m": 817.5,
+   "at": [
+    -6.64132,
+    62.29303
+   ]
+  },
+  {
+   "name": "Havnartindur",
+   "m": 816.0,
+   "at": [
+    -6.68939,
+    62.34072
+   ]
+  },
+  {
+   "name": "Svartbakstindur",
+   "m": 799.5,
+   "at": [
+    -6.99786,
+    62.25645
+   ]
+  },
+  {
+   "name": "Koppsenni",
+   "m": 788.0,
+   "at": [
+    -7.20677,
+    62.22847
+   ]
+  },
+  {
+   "name": "Blámansfjall",
+   "m": 788.0,
+   "at": [
+    -7.00404,
+    62.267
+   ]
+  }
+ ],
+ "extent_km": [
+  111.4,
+  75.1
+ ],
+ "bounds": [
+  -7.6885,
+  61.3911,
+  -6.2566,
+  62.3933
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Slættaratindur",
+  "at": [
+   -7.01331,
+   62.29678
+  ]
+ }
+}

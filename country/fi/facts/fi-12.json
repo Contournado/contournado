@@ -1,0 +1,160 @@
+{
+ "code": "fi-12",
+ "name": "Ostrobothnia",
+ "wikidata": "Q5702",
+ "capital": [
+  "Vaasa"
+ ],
+ "area_km2": 7832.3,
+ "population": 179555,
+ "population_year": "2025",
+ "density_km2": 22.92,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Kyrönmaan seutukunta",
+    "Pietarsaaren seutukunta",
+    "Sydösterbotten",
+    "Vaasa sub-region"
+   ]
+  ]
+ ],
+ "mean_m": 24.8,
+ "high": {
+  "m": 131.5,
+  "at": [
+   21.66169,
+   62.30189
+  ],
+  "name": "Susivuori"
+ },
+ "low": {
+  "m": -8.5
+ },
+ "km": {
+  "roads": 8350.5,
+  "trails": 2569.0,
+  "tracks": 6037.6,
+  "streams": 2988.8,
+  "rail": 123.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 18,
+ "summits": [
+  {
+   "name": "Susivuori",
+   "m": 131.5,
+   "at": [
+    21.66169,
+    62.30189
+   ]
+  },
+  {
+   "name": "Bötombergen",
+   "m": 131.5,
+   "at": [
+    21.64229,
+    62.28616
+   ]
+  },
+  {
+   "name": "Söderberget",
+   "m": 108.0,
+   "at": [
+    21.62959,
+    62.27323
+   ]
+  },
+  {
+   "name": null,
+   "m": 102.0,
+   "at": [
+    21.93601,
+    62.79207
+   ]
+  },
+  {
+   "name": null,
+   "m": 100.0,
+   "at": [
+    21.99094,
+    62.81787
+   ]
+  },
+  {
+   "name": null,
+   "m": 98.0,
+   "at": [
+    21.65448,
+    62.3404
+   ]
+  },
+  {
+   "name": null,
+   "m": 96.5,
+   "at": [
+    21.57672,
+    62.50292
+   ]
+  },
+  {
+   "name": null,
+   "m": 95.0,
+   "at": [
+    22.19796,
+    62.75469
+   ]
+  },
+  {
+   "name": null,
+   "m": 94.0,
+   "at": [
+    23.6576,
+    63.47601
+   ]
+  },
+  {
+   "name": null,
+   "m": 93.5,
+   "at": [
+    22.21255,
+    62.76136
+   ]
+  }
+ ],
+ "extent_km": [
+  219.7,
+  149.6
+ ],
+ "bounds": [
+  20.7889,
+  61.9541,
+  23.7441,
+  63.9302
+ ],
+ "neighbors": [
+  [
+   "fi-07",
+   "Keski-Pohjanmaa",
+   "fi"
+  ],
+  [
+   "fi-17",
+   "Satakunta",
+   "fi"
+  ],
+  [
+   "fi-03",
+   "South Ostrobothnia",
+   "fi"
+  ]
+ ],
+ "sample": {
+  "name": "Susivuori",
+  "at": [
+   21.66169,
+   62.30189
+  ]
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "code": "fi-14",
+ "name": "Northern Ostrobothnia",
+ "wikidata": "Q5704",
+ "capital": [
+  "Oulu"
+ ],
+ "also": "North Ostrobothnia",
+ "area_km2": 37395.5,
+ "population": 417939,
+ "population_year": "2025",
+ "density_km2": 11.18,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Haapaveden-Siikalatvan seutukunta",
+    "Koillismaan seutukunta",
+    "Nivala–Haapajärven seutukunta",
+    "Oulun seutukunta",
+    "Oulunkaaren seutukunta",
+    "Raahen seutukunta",
+    "Ylivieskan seutukunta"
+   ]
+  ]
+ ],
+ "mean_m": 136.7,
+ "high": {
+  "m": 497.0,
+  "at": [
+   29.15179,
+   66.16616
+  ],
+  "name": "Ruka"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 20543.5,
+  "trails": 11298.3,
+  "tracks": 24303.4,
+  "streams": 7379.7,
+  "rail": 481.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 186,
+ "summits": [
+  {
+   "name": "Ruka",
+   "m": 497.0,
+   "at": [
+    29.15179,
+    66.16616
+   ]
+  },
+  {
+   "name": "Valtavaara",
+   "m": 492.0,
+   "at": [
+    29.19162,
+    66.18668
+   ]
+  },
+  {
+   "name": null,
+   "m": 479.5,
+   "at": [
+    29.79278,
+    66.14326
+   ]
+  },
+  {
+   "name": "Iivaara",
+   "m": 470.0,
+   "at": [
+    29.67656,
+    65.80169
+   ]
+  },
+  {
+   "name": "Pyhävaara",
+   "m": 460.0,
+   "at": [
+    29.15368,
+    66.13305
+   ]
+  },
+  {
+   "name": "Konttainen",
+   "m": 434.5,
+   "at": [
+    29.2129,
+    66.21176
+   ]
+  },
+  {
+   "name": null,
+   "m": 433.0,
+   "at": [
+    29.71278,
+    65.77739
+   ]
+  },
+  {
+   "name": null,
+   "m": 431.0,
+   "at": [
+    28.69294,
+    66.48317
+   ]
+  },
+  {
+   "name": null,
+   "m": 431.0,
+   "at": [
+    28.79783,
+    66.11067
+   ]
+  },
+  {
+   "name": "Iso-Syöte",
+   "m": 430.5,
+   "at": [
+    27.60444,
+    65.6256
+   ]
+  }
+ ],
+ "extent_km": [
+  339.9,
+  308.9
+ ],
+ "bounds": [
+  23.5825,
+  63.4291,
+  30.1385,
+  66.4862
+ ],
+ "neighbors": [
+  [
+   "fi-08",
+   "Central Finland",
+   "fi"
+  ],
+  [
+   "fi-05",
+   "Kainuu",
+   "fi"
+  ],
+  [
+   "fi-07",
+   "Keski-Pohjanmaa",
+   "fi"
+  ],
+  [
+   "fi-10",
+   "Lapland",
+   "fi"
+  ],
+  [
+   "fi-15",
+   "Northern Savonia",
+   "fi"
+  ],
+  [
+   "ru-kr",
+   "Republic of Karelia",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Ruka",
+  "at": [
+   29.15179,
+   66.16616
+  ]
+ }
+}
