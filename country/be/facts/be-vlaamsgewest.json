@@ -1,75 +1,72 @@
 {
  "code": "be-vlaamsgewest",
- "name": "Vlaams Gewest",
+ "name": "Flanders",
  "wikidata": "Q9337",
  "capital": [
   "Brussels"
  ],
  "capital_outside": true,
  "also": "Flemish Region",
- "area_km2": 13660.4,
+ "area_km2": 13601.4,
  "population": 6864766,
  "population_year": "2025",
- "density_km2": 502.53,
- "subdivisions": [
-  [
-   "subdivisions",
-   [
-    "Antwerpen",
-    "Limburg",
-    "Oost-Vlaanderen",
-    "Vlaams-Brabant",
-    "West-Vlaanderen"
-   ]
-  ]
- ],
- "mean_m": 29.9,
+ "density_km2": 504.71,
+ "mean_m": 30.1,
  "high": {
-  "m": 265.0,
+  "m": 291.0,
   "at": [
-   5.83949,
-   50.72596
-  ]
+   5.87777,
+   50.71238
+  ],
+  "name": "Reesberg"
  },
  "low": {
   "m": -11.5
  },
  "km": {
-  "roads": 54847.6,
-  "trails": 24500.3,
-  "tracks": 19924.5,
-  "streams": 13581.1,
-  "rail": 3419.4
+  "roads": 55072.3,
+  "trails": 24517.6,
+  "tracks": 20067.4,
+  "streams": 13678.5,
+  "rail": 3389.9
  },
- "osm_date": "2026-12-24",
- "named_peaks": 136,
+ "osm_date": "2026-12-25",
+ "named_peaks": 131,
  "summits": [
   {
-   "name": null,
-   "m": 265.0,
+   "name": "Reesberg",
+   "m": 291.0,
    "at": [
-    5.83949,
-    50.72596
+    5.87777,
+    50.71238
+   ]
+  },
+  {
+   "name": "Hagelstein",
+   "m": 287.5,
+   "at": [
+    5.85185,
+    50.71846
    ]
   },
   {
    "name": null,
-   "m": 259.0,
+   "m": 274.5,
    "at": [
-    5.85958,
-    50.73727
+    5.9109,
+    50.73521
    ]
   },
   {
    "name": null,
-   "m": 259.0,
+   "m": 260.0,
    "at": [
     5.81889,
-    50.71466
+    50.71444
    ]
   },
   {
-   "name": null,
+   "name": "Hakkenberg",
    "m": 249.0,
    "at": [
     5.88807,
@@ -102,48 +99,40 @@
   },
   {
    "name": null,
-   "m": 173.0,
+   "m": 171.0,
    "at": [
-    5.78902,
-    50.77006
+    5.77855,
+    50.77799
    ]
   },
   {
-   "name": "Pottelberg",
-   "m": 159.0,
+   "name": null,
+   "m": 171.0,
    "at": [
-    3.6987,
-    50.76322
-   ]
-  },
-  {
-   "name": "Kemmelberg",
-   "m": 153.0,
-   "at": [
-    2.81293,
-    50.77896
+    5.7837,
+    50.76821
    ]
   }
  ],
  "extent_km": [
-  90.2,
-  233.9
+  90.9,
+  235.3
  ],
  "bounds": [
-  2.546,
-  50.6916,
-  5.8921,
-  51.5025
+  2.5455,
+  50.6874,
+  5.9111,
+  51.5051
  ],
  "neighbors": [
   [
    "be-brusselshoofdstedelijk",
-   "Brussels Hoofdstedelijk",
+   "Brussels",
    "be"
   ],
   [
    "be-wallonnegewest",
-   "Wallonne Gewest",
+   "Wallonia",
    "be"
   ],
   [

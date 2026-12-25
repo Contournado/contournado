@@ -1,28 +1,15 @@
 {
  "code": "be-wallonnegewest",
- "name": "Wallonne Gewest",
+ "name": "Wallonia",
  "wikidata": "Q231",
  "capital": [
   "Namur"
  ],
- "also": "Wallonia",
- "area_km2": 16935.7,
+ "area_km2": 16902.9,
  "population": 3704990,
  "population_year": "2025",
- "density_km2": 218.77,
- "subdivisions": [
-  [
-   "subdivisions",
-   [
-    "Henegouwen",
-    "Luik",
-    "Luxemburg",
-    "Namen",
-    "Waals-Brabant"
-   ]
-  ]
- ],
- "mean_m": 258.9,
+ "density_km2": 219.19,
+ "mean_m": 258.0,
  "high": {
   "m": 694.24,
   "at": [
@@ -36,14 +23,14 @@
   "m": -115.0
  },
  "km": {
-  "roads": 42752.8,
-  "trails": 15371.5,
-  "tracks": 33516.0,
-  "streams": 13059.0,
-  "rail": 3039.5
+  "roads": 43084.4,
+  "trails": 15523.8,
+  "tracks": 33625.6,
+  "streams": 13063.9,
+  "rail": 3055.8
  },
- "osm_date": "2026-12-24",
- "named_peaks": 233,
+ "osm_date": "2026-12-25",
+ "named_peaks": 236,
  "summits": [
   {
    "name": "Signal de Botrange",
@@ -54,19 +41,11 @@
    ]
   },
   {
-   "name": "Odekopp",
-   "m": 683.0,
+   "name": null,
+   "m": 692.5,
    "at": [
-    6.361,
-    50.40857
-   ]
-  },
-  {
-   "name": "Holzbrush",
-   "m": 682.0,
-   "at": [
-    6.36083,
-    50.3985
+    6.36924,
+    50.40879
    ]
   },
   {
@@ -75,14 +54,6 @@
    "at": [
     6.06952,
     50.51523
-   ]
-  },
-  {
-   "name": null,
-   "m": 679.0,
-   "at": [
-    6.35482,
-    50.41677
    ]
   },
   {
@@ -110,6 +81,14 @@
    ]
   },
   {
+   "name": "Steling",
+   "m": 660.5,
+   "at": [
+    6.21251,
+    50.5786
+   ]
+  },
+  {
    "name": "Baraque de Fraiture",
    "m": 653.0,
    "at": [
@@ -124,22 +103,30 @@
     6.3028,
     50.43678
    ]
+  },
+  {
+   "name": null,
+   "m": 641.5,
+   "at": [
+    6.29096,
+    50.36621
+   ]
   }
  ],
  "extent_km": [
   146.2,
-  253.1
+  254.3
  ],
  "bounds": [
-  2.8563,
-  49.4972,
-  6.405,
-  50.8119
+  2.842,
+  49.4971,
+  6.4081,
+  50.8121
  ],
  "neighbors": [
   [
    "be-vlaamsgewest",
-   "Vlaams Gewest",
+   "Flanders",
    "be"
   ],
   [

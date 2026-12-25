@@ -1,42 +1,41 @@
 {
  "code": "be-brusselshoofdstedelijk",
- "name": "Brussels Hoofdstedelijk",
+ "name": "Brussels",
  "wikidata": "Q240",
  "capital": [
   "Brussels"
  ],
- "also": "Brussels-Capital Region",
- "area_km2": 158.9,
+ "area_km2": 162.4,
  "population": 1255795,
  "population_year": "2025",
- "density_km2": 7904.15,
- "mean_m": 63.4,
+ "density_km2": 7732.06,
+ "mean_m": 60.7,
  "high": {
-  "m": 129.5,
+  "m": 129.0,
   "at": [
-   4.38226,
-   50.76398
+   4.38312,
+   50.76441
   ]
  },
  "low": {
   "m": 14.5
  },
  "km": {
-  "roads": 1717.1,
-  "trails": 1005.9,
-  "tracks": 105.9,
-  "streams": 90.6,
-  "rail": 384.5
+  "roads": 1795.0,
+  "trails": 1059.2,
+  "tracks": 90.5,
+  "streams": 88.5,
+  "rail": 419.1
  },
- "osm_date": "2026-12-24",
+ "osm_date": "2026-12-25",
  "named_peaks": 2,
  "summits": [
   {
    "name": null,
-   "m": 129.5,
+   "m": 129.0,
    "at": [
-    4.38226,
-    50.76398
+    4.38312,
+    50.76441
    ]
   },
   {
@@ -81,10 +80,10 @@
   },
   {
    "name": null,
-   "m": 113.5,
+   "m": 116.5,
    "at": [
-    4.46242,
-    50.81932
+    4.47564,
+    50.8216
    ]
   },
   {
@@ -113,27 +112,27 @@
   }
  ],
  "extent_km": [
-  15.5,
-  14.2
+  16.7,
+  16.8
  ],
  "bounds": [
-  4.2831,
-  50.7597,
-  4.4851,
-  50.899
+  4.2438,
+  50.7637,
+  4.4823,
+  50.9139
  ],
  "neighbors": [
   [
    "be-vlaamsgewest",
-   "Vlaams Gewest",
+   "Flanders",
    "be"
   ]
  ],
  "sample": {
   "name": null,
   "at": [
-   4.38226,
-   50.76398
+   4.38312,
+   50.76441
   ]
  }
 }
