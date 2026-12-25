@@ -1,25 +1,25 @@
 {
  "code": "be-brusselshoofdstedelijk",
- "name": "Brussels Hoofdstedelijk",
+ "name": "Brussels",
  "bounds": [
-  4.28308,
-  50.75974,
-  4.48508,
-  50.89895
+  4.24377,
+  50.76368,
+  4.48227,
+  50.9139
  ],
- "made": "2026-12-24",
+ "made": "2026-12-25",
  "files": [
   {
    "name": "be-brusselshoofdstedelijk-contours.pmtiles",
    "what": "contour lines, vector tiles",
-   "bytes": 214768,
-   "sha256": "1efec5d1995513e83a8865f322e55229f291b9518ce78ce3e3385d97740a2ab8"
+   "bytes": 220777,
+   "sha256": "e716f7e3b58aefd871cf4f5ace43fcdcfb9f536750b21c45f41937cd5c338fff"
   },
   {
    "name": "be-brusselshoofdstedelijk-contours.gpkg.zip",
    "what": "contour lines, GeoPackage (zipped)",
-   "bytes": 206780,
-   "sha256": "940eaa46935430b46c2669065659947da2490626347f1ef71141dc71c7795f5c"
+   "bytes": 674557,
+   "sha256": "1d495f6e9b3b7754770aa41d29d124bbb3b4cbc1bddcefd196d285e075d5e99d"
   },
   {
    "name": "be-brusselshoofdstedelijk-elevation.pmtiles",
@@ -43,7 +43,7 @@
    "10 m lines": 13,
    "max": 14
   },
-  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
  },
  "sources": [
   {
@@ -69,9 +69,9 @@
    "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
   },
   {
-   "name": "Eurostat- European Commission, through geoBoundaries",
-   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BEL/ADM1/geoBoundaries-BEL-ADM1.geojson",
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
    "note": "the outline"
   }
  ],

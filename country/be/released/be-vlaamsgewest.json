@@ -1,25 +1,25 @@
 {
  "code": "be-vlaamsgewest",
- "name": "Vlaams Gewest",
+ "name": "Flanders",
  "bounds": [
-  2.54601,
-  50.69157,
-  5.89207,
-  51.50246
+  2.54549,
+  50.68738,
+  5.91111,
+  51.50511
  ],
- "made": "2026-12-24",
+ "made": "2026-12-25",
  "files": [
   {
    "name": "be-vlaamsgewest-contours.pmtiles",
    "what": "contour lines, vector tiles",
-   "bytes": 5060935,
-   "sha256": "2bcce5568eea4d695e84877138166c1e8502b7ed416f21827fc9791d26f85b85"
+   "bytes": 5170197,
+   "sha256": "04ab64a5720bc4378203a0c8e3bb40984a9cced2e7a273a18a88bc2749c39bcf"
   },
   {
    "name": "be-vlaamsgewest-contours.gpkg.zip",
    "what": "contour lines, GeoPackage (zipped)",
-   "bytes": 6532286,
-   "sha256": "87c52454a7b9130eebd07365171101143b1ad554dc2e3d65b7fb6f536a7110b5"
+   "bytes": 14600448,
+   "sha256": "c01dd30afeeadcce90a2ad9be5852d180af791db92e22d92d96f7c2297abde7e"
   },
   {
    "name": "be-vlaamsgewest-elevation.pmtiles",
@@ -43,7 +43,7 @@
    "10 m lines": 13,
    "max": 14
   },
-  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
  },
  "sources": [
   {
@@ -69,9 +69,9 @@
    "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
   },
   {
-   "name": "Eurostat- European Commission, through geoBoundaries",
-   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BEL/ADM1/geoBoundaries-BEL-ADM1.geojson",
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
    "note": "the outline"
   }
  ],

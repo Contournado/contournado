@@ -1,25 +1,25 @@
 {
  "code": "be-wallonnegewest",
- "name": "Wallonne Gewest",
+ "name": "Wallonia",
  "bounds": [
-  2.85634,
-  49.49724,
-  6.40503,
-  50.81192
+  2.84203,
+  49.49706,
+  6.40809,
+  50.81212
  ],
- "made": "2026-12-24",
+ "made": "2026-12-25",
  "files": [
   {
    "name": "be-wallonnegewest-contours.pmtiles",
    "what": "contour lines, vector tiles",
-   "bytes": 20757965,
-   "sha256": "823ea08d0397dc607450cafab075110a8cb78f0f2e47a957ffb4d59e82c0b3cb"
+   "bytes": 20880905,
+   "sha256": "160855994a30d3447b47ca8adff8c124d1a957b9f998867293ca5e07f3566a5b"
   },
   {
    "name": "be-wallonnegewest-contours.gpkg.zip",
    "what": "contour lines, GeoPackage (zipped)",
-   "bytes": 26352813,
-   "sha256": "f1902b76452cf7896f8f43d59b84cf5b6deb62855482fefe531f6b5273b17c7e"
+   "bytes": 43306833,
+   "sha256": "f7097111610605d0d33b0b644e910f2aa4378bec8f141091eeaf4318c9f01837"
   },
   {
    "name": "be-wallonnegewest-elevation.pmtiles",
@@ -43,7 +43,7 @@
    "10 m lines": 13,
    "max": 14
   },
-  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
  },
  "sources": [
   {
@@ -69,9 +69,9 @@
    "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
   },
   {
-   "name": "Eurostat- European Commission, through geoBoundaries",
-   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
-   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BEL/ADM1/geoBoundaries-BEL-ADM1.geojson",
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
    "note": "the outline"
   }
  ],
