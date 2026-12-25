@@ -50,7 +50,8 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [sk](sk/) | Slovakia | 8 districts | 1.0 GB | [sk-v1](https://github.com/Contournado/contournado/releases/tag/sk-v1) | https://contournado.com/country/sk/ |
 | [si](si/) | Slovenia | 2 districts | 524 MB | [si-v1](https://github.com/Contournado/contournado/releases/tag/si-v1) | https://contournado.com/country/si/ |
 | [es](es/) | Spain | 20 districts | 5.4 GB | [es-v1](https://github.com/Contournado/contournado/releases/tag/es-v1) | https://contournado.com/country/es/ |
-| [se](se/) | Sweden | 19 districts | 5.0 GB | [se-v1](https://github.com/Contournado/contournado/releases/tag/se-v1) | https://contournado.com/country/se/ |
+| [se](se/) | Sweden | 22 districts | 5.4 GB | [se-v1](https://github.com/Contournado/contournado/releases/tag/se-v1) | https://contournado.com/country/se/ |
+| [ch](ch/) | Switzerland | 26 districts | 1.7 GB | [ch-v1](https://github.com/Contournado/contournado/releases/tag/ch-v1) | https://contournado.com/country/ch/ |
 | [xt](xt/) | Transnistria | the whole country | 55 MB | [xt-v1](https://github.com/Contournado/contournado/releases/tag/xt-v1) | https://contournado.com/country/xt/ |
 | [us](us/) | United States of America | 51 states and territories | 61.8 GB | [us-v1](https://github.com/Contournado/contournado/releases/tag/us-v1) | https://contournado.com/country/us/ |
 

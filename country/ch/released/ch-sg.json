@@ -1,0 +1,79 @@
+{
+ "code": "ch-sg",
+ "name": "St. Gallen",
+ "bounds": [
+  8.79567,
+  46.87288,
+  9.67414,
+  47.54974
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "ch-sg-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 12164977,
+   "sha256": "75d3e8f49eccbb17a1500ee77ca55ed9fcb053f098b77725496add0ccc305a5e"
+  },
+  {
+   "name": "ch-sg-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 13310770,
+   "sha256": "3d91a9833dca103dd2d243f92b26375f9cdc909c6ed7c7e7004219685078dea0"
+  },
+  {
+   "name": "ch-sg-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 52565655,
+   "sha256": "b118232742feb6d4257c3a0a75ccde11a4aa72203f970e8474ec314429035ef1"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Kanton Z\u00fcrich, Amt f\u00fcr Raumentwicklung, Abteilung Geoinformation, DTM Kanton Z\u00fcrich",
+   "license": "CC0",
+   "url": "https://data.stadt-zuerich.ch/dataset/ktzh_digitales_terrainmodell__dtm__2021_bis_2022__ogd_",
+   "note": "0.25 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Federal Office of Topography swisstopo, swissALTI3D",
+   "license": "Open Government Data",
+   "url": "https://www.swisstopo.admin.ch/en/height-model-swissalti3d",
+   "note": "0.5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Federal Office of Topography swisstopo, through geoBoundaries",
+   "license": "Federal Office of Topography swisstopo License",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CHE/ADM1/geoBoundaries-CHE-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
