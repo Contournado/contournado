@@ -1,0 +1,235 @@
+{
+ "code": "ru-ba",
+ "name": "Bashkortostan",
+ "wikidata": "Q5710",
+ "capital": [
+  "Ufa"
+ ],
+ "area_km2": 142980.6,
+ "population": 4042377,
+ "population_year": "2025",
+ "density_km2": 28.27,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Abzelilovsky District",
+    "Alsheyevsky District",
+    "Arkhangelsky District",
+    "Askinsky District",
+    "Aurgazinsky District",
+    "Bakalinsky District",
+    "Baltachevsky District",
+    "Baymaksky District",
+    "Belebeyevsky District",
+    "Belokataysky District",
+    "Beloretsky District",
+    "Birsky District",
+    "Bizhbulyaksky District",
+    "Blagovarsky District",
+    "Blagoveshchensky District",
+    "Burayevsky District",
+    "Burzyansky District",
+    "Buzdyaksky District",
+    "Chekmagushevsky District",
+    "Chishminsky District",
+    "Davlekanovsky District",
+    "Duvansky District",
+    "Dyurtyulinsky District",
+    "Fyodorovsky District",
+    "Gafuriysky District",
+    "Iglinsky District",
+    "Ilishevsky District",
+    "Ishimbaysky District",
+    "Kaltasinsky District",
+    "Karaidelsky District",
+    "Karmaskalinsky District",
+    "Khaybullinsky District",
+    "Kiginsky District",
+    "Krasnokamsky District",
+    "Kugarchinsky District",
+    "Kumertau",
+    "Kushnarenkovsky District",
+    "Kuyurgazinsky District",
+    "Mechetlinsky District",
+    "Meleuzovsky District",
+    "Mishkinsky District",
+    "Miyakinsky District",
+    "Nurimanovsky District",
+    "Salavatsky District",
+    "Sharansky District",
+    "Sterlibashevsky District",
+    "Sterlitamaksky District",
+    "Tatyshlinsky District",
+    "Tuymazinsky District",
+    "Uchalinsky District",
+    "Ufimsky District",
+    "Yanaulsky District",
+    "Yermekeyevsky District",
+    "Zianchurinsky District",
+    "Zilairsky District",
+    "городской округ Агидель",
+    "городской округ Нефтекамск",
+    "городской округ Октябрьски",
+    "городской округ Салават",
+    "городской округ Сибай",
+    "городской округ Стерлитама",
+    "городской округ Уфа",
+    "ЗАТО Межгорье"
+   ]
+  ]
+ ],
+ "mean_m": 329.3,
+ "high": {
+  "m": 1640.0,
+  "at": [
+   58.10403,
+   54.25524
+  ],
+  "name": "Mount Yamantau",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 61.5
+ },
+ "km": {
+  "roads": 57794.4,
+  "trails": 4113.5,
+  "tracks": 48881.4,
+  "streams": 42539.7,
+  "rail": 2241.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1454,
+ "summits": [
+  {
+   "name": "Mount Yamantau",
+   "m": 1640.0,
+   "at": [
+    58.10386,
+    54.25514
+   ]
+  },
+  {
+   "name": "Big Iremel",
+   "m": 1579.0,
+   "at": [
+    58.84252,
+    54.52053
+   ]
+  },
+  {
+   "name": "Small Yamantau",
+   "m": 1507.5,
+   "at": [
+    58.12463,
+    54.2404
+   ]
+  },
+  {
+   "name": "Small Iremel",
+   "m": 1442.5,
+   "at": [
+    58.89745,
+    54.55299
+   ]
+  },
+  {
+   "name": "Bolshoy Shelom",
+   "m": 1419.5,
+   "at": [
+    58.33594,
+    54.52203
+   ]
+  },
+  {
+   "name": null,
+   "m": 1406.5,
+   "at": [
+    58.81625,
+    54.53139
+   ]
+  },
+  {
+   "name": null,
+   "m": 1400.5,
+   "at": [
+    58.87736,
+    54.55967
+   ]
+  },
+  {
+   "name": "Uglovoy Mashak",
+   "m": 1376.0,
+   "at": [
+    58.21063,
+    54.27599
+   ]
+  },
+  {
+   "name": "Suktash",
+   "m": 1372.0,
+   "at": [
+    58.84732,
+    54.55857
+   ]
+  },
+  {
+   "name": null,
+   "m": 1366.5,
+   "at": [
+    58.20291,
+    54.28471
+   ]
+  }
+ ],
+ "extent_km": [
+  552.1,
+  447.3
+ ],
+ "bounds": [
+  53.1575,
+  51.5696,
+  60.0018,
+  56.5346
+ ],
+ "neighbors": [
+  [
+   "ru-che",
+   "Chelyabinsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-ore",
+   "Orenburg Oblast",
+   "ru"
+  ],
+  [
+   "ru-per",
+   "Perm Krai",
+   "ru"
+  ],
+  [
+   "ru-sve",
+   "Sverdlovsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-ta",
+   "Tatarstan",
+   "ru"
+  ],
+  [
+   "ru-ud",
+   "Udmurtia",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Yamantau",
+  "at": [
+   58.10403,
+   54.25524
+  ]
+ }
+}

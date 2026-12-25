@@ -1,0 +1,193 @@
+{
+ "code": "ru-ark",
+ "name": "Arkhangelsk Oblast",
+ "wikidata": "Q1875",
+ "capital": [
+  "Arkhangelsk"
+ ],
+ "area_km2": 404786.6,
+ "population": 989434,
+ "population_year": "2025",
+ "density_km2": 2.44,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Kholmogorsky District",
+    "Konoshsky District",
+    "Kotlassky District",
+    "Krasnoborsky District",
+    "Lensky District",
+    "Leshukonsky District",
+    "Mezensky District",
+    "Nyandomsky District",
+    "Onezhsky District",
+    "Pinezhsky District",
+    "Plesetsky District",
+    "Primorsky District",
+    "Shenkursky District",
+    "Ustyansky District",
+    "Velsky District",
+    "Verkhnetoyemsky District",
+    "Vilegodsky District",
+    "Vinogradovsky District",
+    "городской округ Архангельс",
+    "городской округ Коряжма",
+    "городской округ Котлас",
+    "городской округ Новая Земл",
+    "городской округ Новодвинск",
+    "городской округ Северодвин",
+    "ЗАТО Мирный",
+    "Каргопольский район"
+   ]
+  ]
+ ],
+ "mean_m": 152.6,
+ "high": {
+  "m": 1547.0,
+  "at": [
+   57.82525,
+   75.17588
+  ],
+  "name": "Mount Kruzenshtern",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -4.5
+ },
+ "km": {
+  "roads": 29212.3,
+  "trails": 11993.9,
+  "tracks": 50021.2,
+  "streams": 80174.8,
+  "rail": 3252.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 20,
+ "summits": [
+  {
+   "name": "Mount Kruzenshtern",
+   "m": 1547.0,
+   "at": [
+    57.82525,
+    75.17588
+   ]
+  },
+  {
+   "name": null,
+   "m": 1283.0,
+   "at": [
+    56.59547,
+    74.34582
+   ]
+  },
+  {
+   "name": null,
+   "m": 1276.0,
+   "at": [
+    56.8794,
+    74.02996
+   ]
+  },
+  {
+   "name": null,
+   "m": 1275.5,
+   "at": [
+    54.56489,
+    73.12078
+   ]
+  },
+  {
+   "name": null,
+   "m": 1260.5,
+   "at": [
+    56.6116,
+    74.37317
+   ]
+  },
+  {
+   "name": null,
+   "m": 1259.5,
+   "at": [
+    56.82567,
+    73.9909
+   ]
+  },
+  {
+   "name": null,
+   "m": 1240.5,
+   "at": [
+    54.5357,
+    73.10647
+   ]
+  },
+  {
+   "name": null,
+   "m": 1227.5,
+   "at": [
+    54.60008,
+    73.06627
+   ]
+  },
+  {
+   "name": null,
+   "m": 1215.5,
+   "at": [
+    57.08642,
+    74.52183
+   ]
+  },
+  {
+   "name": null,
+   "m": 1212.5,
+   "at": [
+    56.8485,
+    74.31666
+   ]
+  }
+ ],
+ "extent_km": [
+  2360.1,
+  1202.1
+ ],
+ "bounds": [
+  35.5019,
+  60.6358,
+  69.0917,
+  81.8596
+ ],
+ "neighbors": [
+  [
+   "ru-kir",
+   "Kirov Oblast",
+   "ru"
+  ],
+  [
+   "ru-ko",
+   "Komi Republic",
+   "ru"
+  ],
+  [
+   "ru-nen",
+   "Nenets Autonomous Okrug",
+   "ru"
+  ],
+  [
+   "ru-kr",
+   "Republic of Karelia",
+   "ru"
+  ],
+  [
+   "ru-vlg",
+   "Vologda Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Kruzenshtern",
+  "at": [
+   57.82525,
+   75.17588
+  ]
+ }
+}

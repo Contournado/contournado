@@ -1,0 +1,213 @@
+{
+ "code": "ru-bry",
+ "name": "Bryansk Oblast",
+ "wikidata": "Q2810",
+ "capital": [
+  "Bryansk"
+ ],
+ "area_km2": 34921.1,
+ "population": 1132795,
+ "population_year": "2025",
+ "density_km2": 32.44,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Brasovsky District",
+    "Bryansk",
+    "Bryansky District",
+    "Dubrovsky District",
+    "Dyatkovsky District",
+    "Gordeyevsky District",
+    "Karachevsky District",
+    "Kletnyansky District",
+    "Klimovsky District",
+    "Klintsovsky District",
+    "Komarichsky District",
+    "Krasnogorsky District",
+    "Mglinsky District",
+    "Navlinsky District",
+    "Novozybkov",
+    "Novozybkovsky District",
+    "Pochepsky District",
+    "Pogarsky District",
+    "Rognedinsky District",
+    "Seltso",
+    "Sevsky District",
+    "Starodub",
+    "Starodubsky District",
+    "Surazhsky District",
+    "Suzemsky District",
+    "Trubchevsky District",
+    "Unechsky District",
+    "Vygonichsky District",
+    "Zhiryatinsky District",
+    "Zhukovsky District",
+    "Zlynkovsky District",
+    "городской округ Клинцы",
+    "городской округ Фокино"
+   ]
+  ]
+ ],
+ "mean_m": 183.3,
+ "high": {
+  "m": 301.0,
+  "at": [
+   33.35458,
+   53.7934
+  ]
+ },
+ "low": {
+  "m": 120.0
+ },
+ "km": {
+  "roads": 19469.4,
+  "trails": 886.4,
+  "tracks": 9471.2,
+  "streams": 6574.8,
+  "rail": 1194.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 301.0,
+   "at": [
+    33.35406,
+    53.7933
+   ]
+  },
+  {
+   "name": null,
+   "m": 301.0,
+   "at": [
+    33.37192,
+    53.78792
+   ]
+  },
+  {
+   "name": null,
+   "m": 298.5,
+   "at": [
+    33.30153,
+    53.82958
+   ]
+  },
+  {
+   "name": null,
+   "m": 291.0,
+   "at": [
+    33.42032,
+    53.63522
+   ]
+  },
+  {
+   "name": null,
+   "m": 290.5,
+   "at": [
+    33.43938,
+    53.63542
+   ]
+  },
+  {
+   "name": null,
+   "m": 287.5,
+   "at": [
+    33.2454,
+    53.87099
+   ]
+  },
+  {
+   "name": null,
+   "m": 287.0,
+   "at": [
+    33.40213,
+    53.76124
+   ]
+  },
+  {
+   "name": null,
+   "m": 285.0,
+   "at": [
+    33.27081,
+    53.84467
+   ]
+  },
+  {
+   "name": null,
+   "m": 283.0,
+   "at": [
+    33.46925,
+    53.64102
+   ]
+  },
+  {
+   "name": null,
+   "m": 283.0,
+   "at": [
+    35.20371,
+    53.04394
+   ]
+  }
+ ],
+ "extent_km": [
+  243.6,
+  274.0
+ ],
+ "bounds": [
+  31.2409,
+  51.8431,
+  35.3251,
+  54.034
+ ],
+ "neighbors": [
+  [
+   "ru-klu",
+   "Kaluga Oblast",
+   "ru"
+  ],
+  [
+   "ru-krs",
+   "Kursk Oblast",
+   "ru"
+  ],
+  [
+   "ru-orl",
+   "Oryol Oblast",
+   "ru"
+  ],
+  [
+   "ru-smo",
+   "Smolensk Oblast",
+   "ru"
+  ],
+  [
+   "ua-74",
+   "Chernihiv Oblast",
+   "ua"
+  ],
+  [
+   "by-ho",
+   "Gomel",
+   "by"
+  ],
+  [
+   "by-ma",
+   "Mogilev",
+   "by"
+  ],
+  [
+   "ua-59",
+   "Sumy Oblast",
+   "ua"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   33.37192,
+   53.78792
+  ]
+ }
+}

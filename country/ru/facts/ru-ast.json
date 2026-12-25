@@ -1,0 +1,180 @@
+{
+ "code": "ru-ast",
+ "name": "Astrakhan Oblast",
+ "wikidata": "Q3941",
+ "capital": [
+  "Astrakhan"
+ ],
+ "area_km2": 52763.2,
+ "population": 946429,
+ "population_year": "2024",
+ "density_km2": 17.94,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Akhtubinsky District",
+    "Astrakhan",
+    "Chernoyarsky District",
+    "Ikryaninsky District",
+    "Kamyzyaksky District",
+    "Kharabalinsky District",
+    "Krasnoyarsky District",
+    "Limansky District",
+    "Narimanovsky District",
+    "Privolzhsky District",
+    "Yenotayevsky District",
+    "Znamensk",
+    "Володарский район"
+   ]
+  ]
+ ],
+ "mean_m": -11.4,
+ "high": {
+  "m": 151.0,
+  "at": [
+   46.8554,
+   48.14266
+  ],
+  "name": "Bolshoye Bogdo",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -29.0
+ },
+ "km": {
+  "roads": 11016.0,
+  "trails": 1692.3,
+  "tracks": 52701.8,
+  "streams": 13005.2,
+  "rail": 1063.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": "Bolshoye Bogdo",
+   "m": 151.0,
+   "at": [
+    46.8554,
+    48.14266
+   ]
+  },
+  {
+   "name": null,
+   "m": 58.5,
+   "at": [
+    46.78725,
+    48.19967
+   ]
+  },
+  {
+   "name": null,
+   "m": 46.5,
+   "at": [
+    46.68889,
+    48.19189
+   ]
+  },
+  {
+   "name": null,
+   "m": 44.0,
+   "at": [
+    46.80184,
+    48.20779
+   ]
+  },
+  {
+   "name": null,
+   "m": 42.0,
+   "at": [
+    46.72391,
+    48.22404
+   ]
+  },
+  {
+   "name": null,
+   "m": 40.0,
+   "at": [
+    46.72236,
+    48.17884
+   ]
+  },
+  {
+   "name": null,
+   "m": 38.5,
+   "at": [
+    46.69885,
+    48.15469
+   ]
+  },
+  {
+   "name": null,
+   "m": 37.5,
+   "at": [
+    46.63499,
+    48.17106
+   ]
+  },
+  {
+   "name": null,
+   "m": 37.5,
+   "at": [
+    46.65542,
+    48.16064
+   ]
+  },
+  {
+   "name": null,
+   "m": 37.5,
+   "at": [
+    47.06037,
+    48.16385
+   ]
+  }
+ ],
+ "extent_km": [
+  389.5,
+  331.7
+ ],
+ "bounds": [
+  44.961,
+  45.3608,
+  49.3394,
+  48.8636
+ ],
+ "neighbors": [
+  [
+   "ru-da",
+   "Dagestan",
+   "ru"
+  ],
+  [
+   "ru-kl",
+   "Kalmykia",
+   "ru"
+  ],
+  [
+   "ru-vgg",
+   "Volgograd Oblast",
+   "ru"
+  ],
+  [
+   "kz-aty",
+   "Atyrau Region",
+   "kz"
+  ],
+  [
+   "kz-zap",
+   "West Kazakhstan Region",
+   "kz"
+  ]
+ ],
+ "sample": {
+  "name": "Bolshoye Bogdo",
+  "at": [
+   46.8554,
+   48.14266
+  ]
+ }
+}
