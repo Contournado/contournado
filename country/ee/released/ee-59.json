@@ -1,0 +1,73 @@
+{
+ "code": "ee-59",
+ "name": "L\u00e4\u00e4ne-Viru maakond",
+ "bounds": [
+  25.53639,
+  58.87693,
+  26.95275,
+  59.63613
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "ee-59-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 1702201,
+   "sha256": "543edc60eab4b9fbef95bd3d91b226dce426b7c89ff99622f7fb9c33ff4eb2d4"
+  },
+  {
+   "name": "ee-59-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 3645802,
+   "sha256": "19471dbb0e9721bdaaa517d4927e1eb211206af5a09547a49491f39f31bb6cf8"
+  },
+  {
+   "name": "ee-59-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 23167458,
+   "sha256": "9b5ed6ad4ec144aae159f9c626903b4a4208e84d2aacdd851de1487adbe66f6a"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Elevation data 2021-2024, Republic of Estonia Land and Spatial Development Board, Elevation Data Estonia 1m",
+   "license": "Republic of Estonia Land and Spatial Development Board opendata licence 2025",
+   "url": "https://geoportaal.maaamet.ee/eng/spatial-data/elevation-data-p308.html",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/EST/ADM1/geoBoundaries-EST-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
