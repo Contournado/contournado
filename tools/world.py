@@ -6,6 +6,7 @@
                                       "fill" the islands go to their country's <cc>-rest, or to a folder of their own
     world.py disputed                 folders of their own for lands that govern themselves, or that have a claim to, and
                                       that geoBoundaries has only as parts of another country
+    world.py tidy LAND.shp CC ...    puts each piece of land that is in no district where it belongs
     world.py borders CC AREAS.tsv LAND.shp   better outlines for a country whose file is very coarse, from OpenStreetMap: AREAS.tsv
                                       is what tools/borders.cpp prints, LAND.shp the land polygons of osmdata.openstreetmap.de
 
@@ -532,6 +533,119 @@ def borders(cc, tsv, land):
         fh.write("\n")
 
 
+BOTH = {("il", "sy"), ("jp", "ru"), ("np", "in")}    # land that two countries claim stays with both
+WET = ("ru",)                        # outlines that reach out to sea, already under OpenStreetMap's license
+
+
+def tidy(cc, land):
+    """Puts the pieces of a country's "rest" where they belong: what lies in another country goes, sea goes, what touches
+    a district joins it (a glacier, a lake, a stretch of coast its file left out), and only islands by themselves stay."""
+    gpkg = os.path.join(WORK, "src", cc + ".gpkg")
+    old = {}
+    ds = ogr.Open(gpkg)
+    for f in ds.GetLayer("areas"):
+        g = f.GetGeometryRef().Clone()
+        old[f.GetField("code")] = (f.GetField("name"), polygons(g if g.IsValid() else g.MakeValid()))
+    ds = None
+    if "rest" not in old:
+        return cc + ": no rest"
+    rest = old["rest"][1]
+    pieces = [rest.GetGeometryRef(i).Clone() for i in range(rest.GetGeometryCount())]
+    lds = ogr.Open(land); tiles, dry, said = lds.GetLayer(0), [], []
+    if cc not in WET:                                # a look only: the land polygons decide whether a piece is sea
+        for g in list(pieces):
+            a = km2(g)
+            if a > 20:
+                e = g.GetEnvelope(); tiles.SetSpatialFilterRect(e[0], e[2], e[1], e[3]); ready, on = g.CreatePreparedGeometry(), 0
+                for t in tiles:
+                    t = t.GetGeometryRef()
+                    if ready.Intersects(t):
+                        on += km2(t) if ready.Contains(t) else km2(polygons(g.Intersection(t)))
+                if on < a / 4:
+                    pieces.remove(g)
+                    said.append("%.0f km2 is water" % a)
+    else:
+        for g in pieces:
+            e = g.GetEnvelope(); tiles.SetSpatialFilterRect(e[0], e[2], e[1], e[3]); ready = g.CreatePreparedGeometry()
+            for t in tiles:
+                t = t.GetGeometryRef()
+                if ready.Intersects(t):
+                    dry.append(polygons(t.Clone() if ready.Contains(t) else g.Intersection(t)))
+        dry = union([d for d in dry if d.GetGeometryCount()]).Simplify(SIMPLIFY)
+        dry = polygons(dry if dry.IsValid() else dry.MakeValid())
+        pieces = [dry.GetGeometryRef(i).Clone() for i in range(dry.GetGeometryCount())]
+    box = lambda g: g.GetEnvelope()
+    near = lambda a, b: a[0] < b[1] and a[1] > b[0] and a[2] < b[3] and a[3] > b[2]
+    others = []
+    big = [box(g) for g in pieces if km2(g) > 20]
+    for path in sorted(glob.glob(os.path.join(WORK, "src", "??.gpkg"))):
+        o = os.path.basename(path)[:2]
+        if o == cc or o in ("us", "ca"):
+            continue
+        ods = ogr.Open(path)
+        for f in ods.GetLayer("areas"):
+            g = f.GetGeometryRef(); b = box(g)
+            if f.GetField("code") != "rest" and any(near(b, x) for x in big):
+                g = g.Simplify(0.002); others.append((o, box(g), g if g.IsValid() else g.MakeValid()))
+    stay, join = [], {}
+    own = {k: (box(g), g, g.CreatePreparedGeometry()) for k, (_, g) in old.items() if k != "rest"}
+    for g in pieces:
+        a, b = km2(g), box(g)
+        if a > 20:
+            hit = {}
+            for o, ob, og in others:
+                if near(b, ob) and og.Intersects(g):
+                    hit[o] = hit.get(o, 0) + km2(polygons(og.Intersection(g)))
+            o = max(hit, key=hit.get) if hit else None
+            if o and hit[o] > a / 2:
+                if (cc, o) in BOTH or (o, cc) in BOTH:
+                    stay.append(g)
+                    said.append("%.0f km2 stays, claimed by %s too" % (a, o))
+                    continue
+                said.append("%.0f km2 is in %s" % (a, o))
+                continue
+        w = g.Buffer(0.002, 2); wb = box(w); touch = {}
+        for k, (kb, kg, ready) in own.items():
+            if near(wb, kb) and ready.Intersects(w):
+                touch[k] = km2(polygons(w.Intersection(kg)))
+        if touch and max(touch.values()) > 0:
+            k = max(touch, key=touch.get)
+            join.setdefault(k, []).append(g)
+            if a > 50:
+                said.append("%.0f km2 joins %s" % (a, old[k][0]))
+        else:
+            stay.append(g)
+    new = {k: v for k, v in old.items() if k != "rest"}
+    for k, gs in join.items():                       # widened by a hair, so that no crack is left between the two
+        new[k] = (old[k][0], polygons(union([old[k][1]] + [polygons(g.Buffer(0.0005, 2)) for g in gs])))
+    if stay:
+        new["rest"] = (old["rest"][0], union([polygons(g) for g in stay]))
+    os.makedirs(os.path.join(WORK, "src-before"), exist_ok=True)
+    kept = os.path.join(WORK, "src-before", cc + ".gpkg")
+    if not os.path.exists(kept):
+        shutil.copy(gpkg, kept)
+    ds = ogr.GetDriverByName("GPKG").CreateDataSource(gpkg + ".part.gpkg")
+    srs = osr.SpatialReference(); srs.ImportFromEPSG(4326); srs.SetAxisMappingStrategy(osr.OAMS_TRADITIONAL_GIS_ORDER)
+    lyr = ds.CreateLayer("areas", srs, ogr.wkbMultiPolygon)
+    for f in ("code", "name"):
+        lyr.CreateField(ogr.FieldDefn(f, ogr.OFTString))
+    for k, (n, g) in new.items():
+        f = ogr.Feature(lyr.GetLayerDefn()); f.SetField("code", k); f.SetField("name", n); f.SetGeometry(g); lyr.CreateFeature(f)
+    ds = None
+    os.replace(gpkg + ".part.gpkg", gpkg)
+    for f in glob.glob(os.path.join(WORK, "plan", cc + "-*.json")) + glob.glob(os.path.join(WORK, "facts", "simple", cc + ".json")):
+        os.remove(f)
+    if "rest" not in new:
+        path = os.path.join(COUNTRY, cc, "country.json")
+        c = json.load(open(path))
+        c["order"] = [k for k in c["order"] if k != "rest"]
+        c["outline"]["codes"].pop("rest", None)
+        with open(path, "w") as fh:
+            json.dump(c, fh, indent=1, ensure_ascii=False)
+            fh.write("\n")
+    return "%s: %d pieces, %.0f km2; now %d, %.0f km2; %s" % (cc, rest.GetGeometryCount(), km2(rest), len(stay), sum(map(km2, stay)), "; ".join(said))
+
+
 if __name__ == "__main__":
     if sys.argv[1:2] == ["countries"]:
         want = set(sys.argv[2:])
@@ -548,5 +662,9 @@ if __name__ == "__main__":
         disputed()
     elif sys.argv[1:2] == ["borders"]:
         borders(*sys.argv[2:5])
+    elif sys.argv[1:2] == ["tidy"]:
+        with ProcessPoolExecutor(int(os.environ.get("WORKERS", "5"))) as pool:
+            for r in [pool.submit(tidy, c, sys.argv[2]) for c in sys.argv[3:]]:
+                print(r.result(), flush=True)
     else:
         print(__doc__); sys.exit(2)
