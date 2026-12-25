@@ -2,6 +2,11 @@
  "code": "cz-20",
  "name": "Středočeský kraj",
  "wikidata": "Q188399",
+ "capital": [
+  "Prague"
+ ],
+ "capital_outside": true,
+ "also": "Central Bohemian Region",
  "area_km2": 10930.0,
  "population": 1455940,
  "population_year": "2024",
@@ -46,7 +51,7 @@
   "rail": 1881.6
  },
  "osm_date": "2026-12-25",
- "named_peaks": 873,
+ "named_peaks": 870,
  "summits": [
   {
    "name": "Tok",

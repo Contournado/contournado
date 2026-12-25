@@ -2,6 +2,10 @@
  "code": "by-mi",
  "name": "Minsk",
  "wikidata": "Q192959",
+ "capital": [
+  "Minsk"
+ ],
+ "capital_outside": true,
  "area_km2": 39641.5,
  "population": 1454737,
  "population_year": "2026",
@@ -54,7 +58,7 @@
   "rail": 1549.1
  },
  "osm_date": "2026-12-24",
- "named_peaks": 104,
+ "named_peaks": 89,
  "summits": [
   {
    "name": null,
@@ -81,7 +85,7 @@
    ]
   },
   {
-   "name": "Найвышэйшы пункт Лагойскага раёна",
+   "name": null,
    "m": 352.5,
    "at": [
     27.56169,
@@ -129,7 +133,7 @@
    ]
   },
   {
-   "name": "Дубавая",
+   "name": "Dubavaya",
    "m": 348.5,
    "at": [
     26.93376,

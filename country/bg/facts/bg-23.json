@@ -2,6 +2,10 @@
  "code": "bg-23",
  "name": "Sofia",
  "wikidata": "Q202904",
+ "capital": [
+  "Sofia"
+ ],
+ "capital_outside": true,
  "area_km2": 7064.7,
  "population": 222946,
  "population_year": "2025",
@@ -55,7 +59,7 @@
   "rail": 409.0
  },
  "osm_date": "2026-12-25",
- "named_peaks": 805,
+ "named_peaks": 794,
  "summits": [
   {
    "name": "Musala",
@@ -82,7 +86,7 @@
    ]
   },
   {
-   "name": "Овчарец",
+   "name": "Ovcharets",
    "m": 2757.5,
    "at": [
     23.59511,
@@ -90,7 +94,7 @@
    ]
   },
   {
-   "name": "Среден Скакавец",
+   "name": "Sreden Skakavets",
    "m": 2698.0,
    "at": [
     23.53435,
@@ -98,7 +102,7 @@
    ]
   },
   {
-   "name": "Скакавец",
+   "name": "Skakavets",
    "m": 2693.5,
    "at": [
     23.52868,
@@ -106,7 +110,7 @@
    ]
   },
   {
-   "name": "Погледец (Йозола)",
+   "name": "Pogledets (Yozola)",
    "m": 2683.0,
    "at": [
     23.50207,

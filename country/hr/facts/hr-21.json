@@ -2,6 +2,9 @@
  "code": "hr-21",
  "name": "City of Zagreb",
  "wikidata": "Q1435",
+ "capital": [
+  "Zagreb"
+ ],
  "area_km2": 642.6,
  "population": 767131,
  "population_year": "2021",
@@ -53,7 +56,7 @@
    ]
   },
   {
-   "name": "Stol (866m)",
+   "name": "Stol",
    "m": 881.5,
    "at": [
     15.99858,
@@ -132,10 +135,10 @@
   ]
  ],
  "sample": {
-  "name": "Sljeme",
+  "name": "Zagreb",
   "at": [
-   15.94794,
-   45.89986
+   15.97722,
+   45.81306
   ]
  }
 }

@@ -1,7 +1,16 @@
 {
  "code": "be-vlaamsgewest",
  "name": "Vlaams Gewest",
+ "wikidata": "Q9337",
+ "capital": [
+  "Brussels"
+ ],
+ "capital_outside": true,
+ "also": "Flemish Region",
  "area_km2": 13660.4,
+ "population": 6864766,
+ "population_year": "2025",
+ "density_km2": 502.53,
  "subdivisions": [
   [
    "subdivisions",
@@ -33,7 +42,7 @@
   "rail": 3419.4
  },
  "osm_date": "2026-12-24",
- "named_peaks": 137,
+ "named_peaks": 136,
  "summits": [
   {
    "name": null,

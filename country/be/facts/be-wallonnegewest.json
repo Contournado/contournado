@@ -1,7 +1,15 @@
 {
  "code": "be-wallonnegewest",
  "name": "Wallonne Gewest",
+ "wikidata": "Q231",
+ "capital": [
+  "Namur"
+ ],
+ "also": "Wallonia",
  "area_km2": 16935.7,
+ "population": 3704990,
+ "population_year": "2025",
+ "density_km2": 218.77,
  "subdivisions": [
   [
    "subdivisions",
@@ -16,12 +24,13 @@
  ],
  "mean_m": 258.9,
  "high": {
-  "m": 695.0,
+  "m": 694.24,
   "at": [
    6.09252,
    50.50168
   ],
-  "name": "Signal de Botrange"
+  "name": "Signal de Botrange",
+  "from": "wikidata"
  },
  "low": {
   "m": -115.0
@@ -34,11 +43,11 @@
   "rail": 3039.5
  },
  "osm_date": "2026-12-24",
- "named_peaks": 235,
+ "named_peaks": 233,
  "summits": [
   {
    "name": "Signal de Botrange",
-   "m": 695.0,
+   "m": 694.24,
    "at": [
     6.09252,
     50.50168
@@ -69,7 +78,7 @@
    ]
   },
   {
-   "name": "Odekopp",
+   "name": null,
    "m": 679.0,
    "at": [
     6.35482,
