@@ -1,0 +1,252 @@
+{
+ "code": "ro-maramures",
+ "name": "Maramures",
+ "wikidata": "Q188813",
+ "capital": [
+  "Baia Mare"
+ ],
+ "area_km2": 6304.6,
+ "population": 452475,
+ "population_year": "2021",
+ "density_km2": 71.77,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "ARDUSAT",
+    "ARINIS",
+    "ASUAJU DE SUS",
+    "BAIA MARE",
+    "BAIA SPRIE",
+    "BAITA DE SUB CODRU",
+    "BAIUT",
+    "BARSANA",
+    "BASESTI",
+    "BICAZ",
+    "BISTRA",
+    "BOCICOIU MARE",
+    "BOGDAN VODA",
+    "BOIU MARE",
+    "BORSA",
+    "BOTIZA",
+    "BUDESTI",
+    "CALINESTI",
+    "CAMPULUNG LA TISA",
+    "CAVNIC",
+    "CERNESTI",
+    "CICARLAU",
+    "COAS",
+    "COLTAU",
+    "COPALNIC-MANASTUR",
+    "COROIENI",
+    "CUPSENI",
+    "DESESTI",
+    "DRAGOMIRESTI",
+    "DUMBRAVITA",
+    "FARCASA",
+    "GARDANI",
+    "GIULESTI",
+    "GROSI",
+    "GROSII TIBLESULUI",
+    "IEUD",
+    "LAPUS",
+    "LEORDINA",
+    "MIRESU MARE",
+    "MOISEI",
+    "OARTA DE JOS",
+    "OCNA SUGATAG",
+    "ONCESTI",
+    "PETROVA",
+    "POIENILE DE SUB MUNTE",
+    "POIENILE IZEI",
+    "RECEA",
+    "REMETEA CHIOARULUI",
+    "REMETI",
+    "REPEDEA",
+    "RONA DE JOS",
+    "RONA DE SUS",
+    "ROZAVLEA",
+    "RUSCOVA",
+    "SACALASENI",
+    "SACEL",
+    "SALISTEA DE SUS",
+    "SALSIG",
+    "SAPANTA",
+    "SARASAU",
+    "SATULUNG",
+    "SEINI",
+    "SIEU",
+    "SIGHETU MARMATIEI",
+    "SISESTI",
+    "SOMCUTA MARE",
+    "STRAMTURA",
+    "SUCIU DE SUS",
+    "TARGU LAPUS",
+    "TAUTII MAGHERAUS",
+    "ULMENI",
+    "VADU IZEI",
+    "VALEA CHIOARULUI",
+    "VIMA MICA",
+    "VISEU DE JOS",
+    "VISEU DE SUS"
+   ]
+  ]
+ ],
+ "mean_m": 666.4,
+ "high": {
+  "m": 2289.0,
+  "at": [
+   24.63418,
+   47.59707
+  ],
+  "name": "Pietrosul Rodnei"
+ },
+ "low": {
+  "m": 135.5
+ },
+ "km": {
+  "roads": 4139.1,
+  "trails": 1449.1,
+  "tracks": 8169.5,
+  "streams": 2285.0,
+  "rail": 201.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 122,
+ "summits": [
+  {
+   "name": "Pietrosul Rodnei",
+   "m": 2289.0,
+   "at": [
+    24.63418,
+    47.59707
+   ]
+  },
+  {
+   "name": "Buhăescu Mare",
+   "m": 2259.0,
+   "at": [
+    24.63573,
+    47.58561
+   ]
+  },
+  {
+   "name": "Puzdrelor",
+   "m": 2178.5,
+   "at": [
+    24.72447,
+    47.57948
+   ]
+  },
+  {
+   "name": "Laptelui Mare",
+   "m": 2158.5,
+   "at": [
+    24.7346,
+    47.57149
+   ]
+  },
+  {
+   "name": null,
+   "m": 2075.0,
+   "at": [
+    24.80721,
+    47.56673
+   ]
+  },
+  {
+   "name": null,
+   "m": 2065.5,
+   "at": [
+    24.65959,
+    47.55399
+   ]
+  },
+  {
+   "name": "Obârșia Rebrii",
+   "m": 2048.5,
+   "at": [
+    24.64929,
+    47.56905
+   ]
+  },
+  {
+   "name": null,
+   "m": 2042.0,
+   "at": [
+    24.75795,
+    47.57264
+   ]
+  },
+  {
+   "name": "Negoiasa Mare",
+   "m": 2040.5,
+   "at": [
+    24.69083,
+    47.55851
+   ]
+  },
+  {
+   "name": "Farcău",
+   "m": 1954.0,
+   "at": [
+    24.45033,
+    47.92146
+   ]
+  }
+ ],
+ "extent_km": [
+  77.8,
+  157.0
+ ],
+ "bounds": [
+  22.9614,
+  47.3206,
+  25.0564,
+  48.0198
+ ],
+ "neighbors": [
+  [
+   "ro-bistritanasaud",
+   "Bistrita-Nasaud",
+   "ro"
+  ],
+  [
+   "ro-cluj",
+   "Cluj",
+   "ro"
+  ],
+  [
+   "ro-salaj",
+   "Salaj",
+   "ro"
+  ],
+  [
+   "ro-satumare",
+   "Satu Mare",
+   "ro"
+  ],
+  [
+   "ro-suceava",
+   "Suceava",
+   "ro"
+  ],
+  [
+   "ua-26",
+   "Ivano-Frankivsk Oblast",
+   "ua"
+  ],
+  [
+   "ua-21",
+   "Zakarpattia Oblast",
+   "ua"
+  ]
+ ],
+ "sample": {
+  "name": "Baia Mare",
+  "at": [
+   23.57194,
+   47.65667
+  ]
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "code": "ro-satumare",
+ "name": "Satu Mare",
+ "wikidata": "Q165459",
+ "capital": [
+  "Satu Mare"
+ ],
+ "area_km2": 4417.8,
+ "population": 330668,
+ "population_year": "2021",
+ "density_km2": 74.85,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "ACAS",
+    "AGRIS",
+    "ANDRID",
+    "APA",
+    "ARDUD",
+    "BARSAU",
+    "BATARCI",
+    "BELTIUG",
+    "BERVENI",
+    "BIXAD",
+    "BOGDAND",
+    "BOTIZ",
+    "CALINESTI-OAS",
+    "CAMARZANA",
+    "CAMIN",
+    "CAPLENI",
+    "CAREI",
+    "CAUAS",
+    "CEHAL",
+    "CERTEZE",
+    "CIUMESTI",
+    "CRAIDOROLT",
+    "CRUCISOR",
+    "CULCIU",
+    "DOBA",
+    "DOROLT",
+    "FOIENI",
+    "GHERTA MICA",
+    "HALMEU",
+    "HODOD",
+    "HOMOROADE",
+    "LAZURI",
+    "LIVADA",
+    "MEDIESU AURIT",
+    "MICULA",
+    "MOFTIN",
+    "NEGRESTI-OAS",
+    "ODOREU",
+    "ORASU NOU",
+    "PAULESTI",
+    "PETRESTI",
+    "PIR",
+    "PISCOLT",
+    "POMI",
+    "PORUMBESTI",
+    "RACSA",
+    "SACASENI",
+    "SANISLAU",
+    "SANTAU",
+    "SATU MARE",
+    "SAUCA",
+    "SOCOND",
+    "SUPUR",
+    "TARNA MARE",
+    "TARSOLT",
+    "TASNAD",
+    "TEREBESTI",
+    "TIREAM",
+    "TURT",
+    "TURULUNG",
+    "URZICENI",
+    "VALEA VINULUI",
+    "VAMA",
+    "VETIS",
+    "VIILE SATU MARE"
+   ]
+  ]
+ ],
+ "mean_m": 191.7,
+ "high": {
+  "m": 1198.5,
+  "at": [
+   23.5237,
+   47.79649
+  ],
+  "name": "Pietroasa"
+ },
+ "low": {
+  "m": 109.5
+ },
+ "km": {
+  "roads": 3154.6,
+  "trails": 883.0,
+  "tracks": 3307.1,
+  "streams": 799.1,
+  "rail": 184.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 16,
+ "summits": [
+  {
+   "name": "Pietroasa",
+   "m": 1198.5,
+   "at": [
+    23.5237,
+    47.79649
+   ]
+  },
+  {
+   "name": null,
+   "m": 1195.0,
+   "at": [
+    23.63202,
+    47.85722
+   ]
+  },
+  {
+   "name": null,
+   "m": 1175.5,
+   "at": [
+    23.61262,
+    47.84743
+   ]
+  },
+  {
+   "name": "Piatra Strungii",
+   "m": 1141.5,
+   "at": [
+    23.57383,
+    47.83579
+   ]
+  },
+  {
+   "name": null,
+   "m": 1070.5,
+   "at": [
+    23.56181,
+    47.81298
+   ]
+  },
+  {
+   "name": null,
+   "m": 1036.5,
+   "at": [
+    23.54619,
+    47.94043
+   ]
+  },
+  {
+   "name": null,
+   "m": 1022.0,
+   "at": [
+    23.56868,
+    47.934
+   ]
+  },
+  {
+   "name": "Muntele Mic",
+   "m": 1012.5,
+   "at": [
+    23.45693,
+    47.79233
+   ]
+  },
+  {
+   "name": null,
+   "m": 990.0,
+   "at": [
+    23.59271,
+    47.89867
+   ]
+  },
+  {
+   "name": null,
+   "m": 972.5,
+   "at": [
+    23.56353,
+    47.94377
+   ]
+  }
+ ],
+ "extent_km": [
+  87.5,
+  109.3
+ ],
+ "bounds": [
+  22.1808,
+  47.3331,
+  23.6398,
+  48.1201
+ ],
+ "neighbors": [
+  [
+   "ro-bihor",
+   "Bihor",
+   "ro"
+  ],
+  [
+   "ro-maramures",
+   "Maramures",
+   "ro"
+  ],
+  [
+   "ro-salaj",
+   "Salaj",
+   "ro"
+  ],
+  [
+   "hu-sz",
+   "Szabolcs-Szatmár-Bereg",
+   "hu"
+  ],
+  [
+   "ua-21",
+   "Zakarpattia Oblast",
+   "ua"
+  ]
+ ],
+ "sample": {
+  "name": "Satu Mare",
+  "at": [
+   22.89,
+   47.79
+  ]
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "code": "ro-salaj",
+ "name": "Salaj",
+ "wikidata": "Q190690",
+ "capital": [
+  "Zalău"
+ ],
+ "area_km2": 3864.2,
+ "population": 212224,
+ "population_year": "2021",
+ "density_km2": 54.92,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "AGRIJ",
+    "ALMASU",
+    "BABENI",
+    "BALAN",
+    "BANISOR",
+    "BENESAT",
+    "BOBOTA",
+    "BOCSA",
+    "BOGHIS",
+    "BUCIUMI",
+    "CAMAR",
+    "CARASTELEC",
+    "CEHU SILVANIEI",
+    "CHIESD",
+    "CIZER",
+    "COSEIU",
+    "CRASNA",
+    "CREACA",
+    "CRISENI",
+    "CRISTOLT",
+    "CUZAPLAC",
+    "DOBRIN",
+    "DRAGU",
+    "FILDU DE JOS",
+    "GALGAU",
+    "GARBOU",
+    "HALMASD",
+    "HERECLEAN",
+    "HIDA",
+    "HOROATU CRASNEI",
+    "ILEANDA",
+    "IP",
+    "JIBOU",
+    "LETCA",
+    "LOZNA",
+    "MAERISTE",
+    "MARCA",
+    "MESESENII DE JOS",
+    "MIRSID",
+    "NAPRADEA",
+    "NUSFALAU",
+    "PERICEI",
+    "PLOPIS",
+    "POIANA BLENCHII",
+    "ROMANASI",
+    "RUS",
+    "SAG",
+    "SALATIG",
+    "SAMSUD",
+    "SANMIHAIU ALMASULUI",
+    "SARMASAG",
+    "SIMISNA",
+    "SIMLEU SILVANIEI",
+    "SOMES-ODORHEI",
+    "SURDUC",
+    "TREZNEA",
+    "VALCAU DE JOS",
+    "VARSOLT",
+    "ZALAU",
+    "ZALHA",
+    "ZIMBOR"
+   ]
+  ]
+ ],
+ "mean_m": 341.2,
+ "high": {
+  "m": 999.0,
+  "at": [
+   22.91036,
+   47.00782
+  ],
+  "name": "Magura Priei"
+ },
+ "low": {
+  "m": 151.0
+ },
+ "km": {
+  "roads": 3062.4,
+  "trails": 256.4,
+  "tracks": 3058.1,
+  "streams": 1278.9,
+  "rail": 217.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 37,
+ "summits": [
+  {
+   "name": "Magura Priei",
+   "m": 999.0,
+   "at": [
+    22.91036,
+    47.00782
+   ]
+  },
+  {
+   "name": null,
+   "m": 973.0,
+   "at": [
+    22.89731,
+    46.94516
+   ]
+  },
+  {
+   "name": null,
+   "m": 964.0,
+   "at": [
+    22.89783,
+    46.95957
+   ]
+  },
+  {
+   "name": null,
+   "m": 891.0,
+   "at": [
+    22.9016,
+    46.98101
+   ]
+  },
+  {
+   "name": null,
+   "m": 881.0,
+   "at": [
+    23.02451,
+    47.10699
+   ]
+  },
+  {
+   "name": "Merișoru",
+   "m": 880.0,
+   "at": [
+    22.72702,
+    47.0084
+   ]
+  },
+  {
+   "name": null,
+   "m": 862.0,
+   "at": [
+    22.93628,
+    47.03954
+   ]
+  },
+  {
+   "name": null,
+   "m": 859.5,
+   "at": [
+    23.01078,
+    47.09508
+   ]
+  },
+  {
+   "name": null,
+   "m": 852.5,
+   "at": [
+    22.99756,
+    47.08689
+   ]
+  },
+  {
+   "name": null,
+   "m": 796.0,
+   "at": [
+    22.75998,
+    47.00068
+   ]
+  }
+ ],
+ "extent_km": [
+  67.4,
+  102.1
+ ],
+ "bounds": [
+  22.4929,
+  46.8534,
+  23.8421,
+  47.4591
+ ],
+ "neighbors": [
+  [
+   "ro-bihor",
+   "Bihor",
+   "ro"
+  ],
+  [
+   "ro-cluj",
+   "Cluj",
+   "ro"
+  ],
+  [
+   "ro-maramures",
+   "Maramures",
+   "ro"
+  ],
+  [
+   "ro-satumare",
+   "Satu Mare",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   23.02451,
+   47.10699
+  ]
+ }
+}

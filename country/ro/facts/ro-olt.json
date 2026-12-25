@@ -1,0 +1,282 @@
+{
+ "code": "ro-olt",
+ "name": "Olt",
+ "wikidata": "Q188945",
+ "capital": [
+  "Slatina"
+ ],
+ "area_km2": 5503.3,
+ "population": 383280,
+ "population_year": "2021",
+ "density_km2": 69.65,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "BABICIU",
+    "BALDOVINESTI",
+    "BALS",
+    "BALTENI",
+    "BARASTI",
+    "BARZA",
+    "BOBICESTI",
+    "BRANCOVENI",
+    "BRASTAVATU",
+    "BREBENI",
+    "BUCINISU",
+    "CALUI",
+    "CARACAL",
+    "CARLOGANI",
+    "CEZIENI",
+    "CILIENI",
+    "COLONESTI",
+    "CORABIA",
+    "CORBU",
+    "COTEANA",
+    "CRAMPOIA",
+    "CUNGREA",
+    "CURTISOARA",
+    "DANEASA",
+    "DEVESELU",
+    "DOBRETU",
+    "DOBROSLOVENI",
+    "DOBROTEASA",
+    "DOBRUN",
+    "DRAGANESTI-OLT",
+    "DRAGHICENI",
+    "FAGETELU",
+    "FALCOIU",
+    "FARCASELE",
+    "GANEASA",
+    "GARCOV",
+    "GAVANESTI",
+    "GHIMPETENI",
+    "GIUVARASTI",
+    "GOSTAVATU",
+    "GRADINARI",
+    "GRADINILE",
+    "GROJDIBODU",
+    "GURA PADINII",
+    "IANCA",
+    "IANCU JIANU",
+    "ICOANA",
+    "IPOTESTI",
+    "IZBICENI",
+    "IZVOARELE",
+    "LELEASCA",
+    "MARUNTEI",
+    "MIHAESTI",
+    "MILCOV",
+    "MORUNGLAV",
+    "MOVILENI",
+    "NICOLAE TITULESCU",
+    "OBARSIA",
+    "OBOGA",
+    "OPORELU",
+    "OPTASI-MAGURA",
+    "ORLEA",
+    "OSICA DE JOS",
+    "OSICA DE SUS",
+    "PARSCOVENI",
+    "PERIETI",
+    "PIATRA-OLT",
+    "PLESOIU",
+    "POBORU",
+    "POTCOAVA",
+    "PRISEACA",
+    "RADOMIRESTI",
+    "REDEA",
+    "ROTUNDA",
+    "RUSANESTI",
+    "SAMBURESTI",
+    "SARBII - MAGURA",
+    "SCARISOARA",
+    "SCHITU",
+    "SCORNICESTI",
+    "SEACA",
+    "SERBANESTI",
+    "SLATINA",
+    "SLATIOARA",
+    "SOPARLITA",
+    "SPINENI",
+    "SPRANCENATA",
+    "STEFAN CEL MARE",
+    "STOENESTI",
+    "STOICANESTI",
+    "STREJESTI",
+    "STUDINA",
+    "TATULESTI",
+    "TESLUI",
+    "TIA MARE",
+    "TOPANA",
+    "TRAIAN",
+    "TUFENI",
+    "URZICA",
+    "VADASTRA",
+    "VADASTRITA",
+    "VALCELE",
+    "VALEA MARE",
+    "VALENI",
+    "VERGULEASA",
+    "VISINA",
+    "VISINA NOUA",
+    "VITOMIRESTI",
+    "VLADILA",
+    "VOINEASA",
+    "VULPENI",
+    "VULTURESTI"
+   ]
+  ]
+ ],
+ "mean_m": 144.7,
+ "high": {
+  "m": 446.5,
+  "at": [
+   24.53856,
+   44.88342
+  ]
+ },
+ "low": {
+  "m": 19.0
+ },
+ "km": {
+  "roads": 4731.5,
+  "trails": 153.3,
+  "tracks": 6634.1,
+  "streams": 1936.7,
+  "rail": 302.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 446.5,
+   "at": [
+    24.53856,
+    44.88342
+   ]
+  },
+  {
+   "name": null,
+   "m": 442.5,
+   "at": [
+    24.41016,
+    44.89424
+   ]
+  },
+  {
+   "name": null,
+   "m": 441.5,
+   "at": [
+    24.52294,
+    44.89424
+   ]
+  },
+  {
+   "name": null,
+   "m": 433.0,
+   "at": [
+    24.50852,
+    44.86493
+   ]
+  },
+  {
+   "name": null,
+   "m": 432.5,
+   "at": [
+    24.38836,
+    44.90106
+   ]
+  },
+  {
+   "name": null,
+   "m": 414.0,
+   "at": [
+    24.53959,
+    44.83816
+   ]
+  },
+  {
+   "name": null,
+   "m": 401.5,
+   "at": [
+    24.43299,
+    44.84741
+   ]
+  },
+  {
+   "name": null,
+   "m": 396.0,
+   "at": [
+    24.48226,
+    44.82732
+   ]
+  },
+  {
+   "name": null,
+   "m": 394.0,
+   "at": [
+    24.38956,
+    44.8311
+   ]
+  },
+  {
+   "name": null,
+   "m": 394.0,
+   "at": [
+    24.46733,
+    44.81648
+   ]
+  }
+ ],
+ "extent_km": [
+  135.6,
+  80.1
+ ],
+ "bounds": [
+  23.8819,
+  43.6824,
+  24.8865,
+  44.9015
+ ],
+ "neighbors": [
+  [
+   "ro-arges",
+   "Arges",
+   "ro"
+  ],
+  [
+   "ro-dolj",
+   "Dolj",
+   "ro"
+  ],
+  [
+   "ro-teleorman",
+   "Teleorman",
+   "ro"
+  ],
+  [
+   "ro-valcea",
+   "Valcea",
+   "ro"
+  ],
+  [
+   "bg-15",
+   "Pleven",
+   "bg"
+  ],
+  [
+   "bg-06",
+   "Vratsa",
+   "bg"
+  ]
+ ],
+ "sample": {
+  "name": "Slatina",
+  "at": [
+   24.36417,
+   44.42972
+  ]
+ }
+}

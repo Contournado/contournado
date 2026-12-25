@@ -1,0 +1,249 @@
+{
+ "code": "ro-neamt",
+ "name": "Neamt",
+ "wikidata": "Q188661",
+ "capital": [
+  "Piatra Neamț"
+ ],
+ "area_km2": 5900.1,
+ "population": 454203,
+ "population_year": "2021",
+ "density_km2": 76.98,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "AGAPIA",
+    "ALEXANDRU CEL BUN",
+    "BAHNA",
+    "BALTATESTI",
+    "BARGAUANI",
+    "BICAZ",
+    "BICAZ-CHEI",
+    "BICAZU ARDELEAN",
+    "BIRA",
+    "BODESTI",
+    "BOGHICEA",
+    "BORCA",
+    "BORLESTI",
+    "BOTESTI",
+    "BOZIENI",
+    "BRUSTURI",
+    "CANDESTI",
+    "CEAHLAU",
+    "CORDUN",
+    "COSTISA",
+    "CRACAOANI",
+    "DAMUC",
+    "DOBRENI",
+    "DOCHIA",
+    "DOLJESTI",
+    "DRAGANESTI",
+    "DRAGOMIRESTI",
+    "DULCESTI",
+    "DUMBRAVA ROSIE",
+    "FARCASA",
+    "FAUREI",
+    "GADINTI",
+    "GARCINA",
+    "GHERAESTI",
+    "GHINDAOANI",
+    "GIROV",
+    "GRINTIES",
+    "GRUMAZESTI",
+    "HANGU",
+    "HORIA",
+    "ICUSESTI",
+    "ION CREANGA",
+    "MARGINENI",
+    "MOLDOVENI",
+    "NEGRESTI",
+    "ONICENI",
+    "PANCESTI",
+    "PANGARATI",
+    "PASTRAVENI",
+    "PETRICANI",
+    "PIATRA SOIMULUI",
+    "PIATRA-NEAMT",
+    "PIPIRIG",
+    "PODOLENI",
+    "POIANA TEIULUI",
+    "POIENARI",
+    "RAUCESTI",
+    "RAZBOIENI",
+    "REDIU",
+    "ROMAN",
+    "ROMANI",
+    "ROZNOV",
+    "RUGINOASA",
+    "SABAOANI",
+    "SAGNA",
+    "SAVINESTI",
+    "SECUIENI",
+    "STANITA",
+    "STEFAN CEL MARE",
+    "TAMASENI",
+    "TARCAU",
+    "TARGU NEAMT",
+    "TASCA",
+    "TAZLAU",
+    "TIBUCANI",
+    "TIMISESTI",
+    "TRIFESTI",
+    "TUPILATI",
+    "URECHENI",
+    "VALEA URSULUI",
+    "VALENI",
+    "VANATORI-NEAMT",
+    "ZANESTI"
+   ]
+  ]
+ ],
+ "mean_m": 603.9,
+ "high": {
+  "m": 1893.5,
+  "at": [
+   25.94602,
+   46.95336
+  ],
+  "name": "Ocolașu Mare"
+ },
+ "low": {
+  "m": 158.5
+ },
+ "km": {
+  "roads": 4790.4,
+  "trails": 1381.8,
+  "tracks": 4710.5,
+  "streams": 2825.8,
+  "rail": 180.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 747,
+ "summits": [
+  {
+   "name": "Ocolașu Mare",
+   "m": 1893.5,
+   "at": [
+    25.94602,
+    46.95336
+   ]
+  },
+  {
+   "name": "Toaca",
+   "m": 1888.0,
+   "at": [
+    25.94996,
+    46.97762
+   ]
+  },
+  {
+   "name": "Budacu",
+   "m": 1855.5,
+   "at": [
+    25.67513,
+    47.12264
+   ]
+  },
+  {
+   "name": "Muntele între Borci",
+   "m": 1827.0,
+   "at": [
+    25.69179,
+    47.10641
+   ]
+  },
+  {
+   "name": null,
+   "m": 1782.0,
+   "at": [
+    25.80783,
+    46.70414
+   ]
+  },
+  {
+   "name": "Hășmașul Negru",
+   "m": 1771.5,
+   "at": [
+    25.81847,
+    46.74027
+   ]
+  },
+  {
+   "name": "Grințieșul Mare",
+   "m": 1753.5,
+   "at": [
+    25.74912,
+    47.0849
+   ]
+  },
+  {
+   "name": "Telecul Mare",
+   "m": 1706.5,
+   "at": [
+    25.81349,
+    46.71885
+   ]
+  },
+  {
+   "name": null,
+   "m": 1694.5,
+   "at": [
+    25.69728,
+    47.14472
+   ]
+  },
+  {
+   "name": "Șlopătu",
+   "m": 1692.5,
+   "at": [
+    25.69144,
+    47.15359
+   ]
+  }
+ ],
+ "extent_km": [
+  77.7,
+  120.3
+ ],
+ "bounds": [
+  25.6595,
+  46.6417,
+  27.2437,
+  47.3403
+ ],
+ "neighbors": [
+  [
+   "ro-bacau",
+   "Bacau",
+   "ro"
+  ],
+  [
+   "ro-harghita",
+   "Harghita",
+   "ro"
+  ],
+  [
+   "ro-iasi",
+   "Iasi",
+   "ro"
+  ],
+  [
+   "ro-suceava",
+   "Suceava",
+   "ro"
+  ],
+  [
+   "ro-vaslui",
+   "Vaslui",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": "Ocolașu Mare",
+  "at": [
+   25.94602,
+   46.95336
+  ]
+ }
+}

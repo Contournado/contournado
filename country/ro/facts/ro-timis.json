@@ -1,0 +1,275 @@
+{
+ "code": "ro-timis",
+ "name": "Timis",
+ "wikidata": "Q185586",
+ "capital": [
+  "Timișoara"
+ ],
+ "area_km2": 8698.6,
+ "population": 650533,
+ "population_year": "2021",
+ "density_km2": 74.79,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "BALINT",
+    "BANLOC",
+    "BARA",
+    "BARNA",
+    "BEBA VECHE",
+    "BECICHERECU MIC",
+    "BELINT",
+    "BETHAUSEN",
+    "BILED",
+    "BIRDA",
+    "BOGDA",
+    "BOLDUR",
+    "BRESTOVAT",
+    "BUCOVAT",
+    "BUZIAS",
+    "CARPINIS",
+    "CENAD",
+    "CENEI",
+    "CHECEA",
+    "CHEVERESU MARE",
+    "CIACOVA",
+    "COMLOSU MARE",
+    "COSTEIU",
+    "CRICIOVA",
+    "CURTEA",
+    "DAROVA",
+    "DENTA",
+    "DETA",
+    "DUDESTII NOI",
+    "DUDESTII VECHI",
+    "DUMBRAVA",
+    "DUMBRAVITA",
+    "FAGET",
+    "FARDEA",
+    "FIBIS",
+    "FOENI",
+    "GATAIA",
+    "GAVOJDIA",
+    "GHILAD",
+    "GHIRODA",
+    "GHIZELA",
+    "GIARMATA",
+    "GIERA",
+    "GIROC",
+    "GIULVAZ",
+    "GOTTLOB",
+    "IECEA MARE",
+    "JAMU MARE",
+    "JEBEL",
+    "JIMBOLIA",
+    "LENAUHEIM",
+    "LIEBLING",
+    "LIVEZILE",
+    "LOVRIN",
+    "LUGOJ",
+    "MANASTIUR",
+    "MARGINA",
+    "MASLOC",
+    "MORAVITA",
+    "MOSNITA NOUA",
+    "NADRAG",
+    "NITCHIDORF",
+    "OHABA LUNGA",
+    "ORTISOARA",
+    "OTELEC",
+    "PADURENI",
+    "PARTA",
+    "PECIU NOU",
+    "PERIAM",
+    "PESAC",
+    "PIETROASA",
+    "PISCHIA",
+    "RACOVITA",
+    "RECAS",
+    "REMETEA MARE",
+    "SACALAZ",
+    "SACOSU TURCESC",
+    "SAG",
+    "SANANDREI",
+    "SANDRA",
+    "SANMIHAIU ROMAN",
+    "SANNICOLAU MARE",
+    "SANPETRU MARE",
+    "SARAVALE",
+    "SATCHINEZ",
+    "SECAS",
+    "STIUCA",
+    "TEREMIA MARE",
+    "TIMISOARA",
+    "TOMESTI",
+    "TOMNATIC",
+    "TOPOLOVATU MARE",
+    "TORMAC",
+    "TRAIAN VUIA",
+    "UIVAR",
+    "VALCANI",
+    "VARIAS",
+    "VICTOR VLAD DELAMARINA",
+    "VOITEG"
+   ]
+  ]
+ ],
+ "mean_m": 149.5,
+ "high": {
+  "m": 1375.0,
+  "at": [
+   22.32173,
+   45.66258
+  ],
+  "name": "Padeș"
+ },
+ "low": {
+  "m": 73.0
+ },
+ "km": {
+  "roads": 6396.6,
+  "trails": 1127.6,
+  "tracks": 7300.5,
+  "streams": 2256.6,
+  "rail": 649.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 29,
+ "summits": [
+  {
+   "name": "Padeș",
+   "m": 1375.0,
+   "at": [
+    22.32173,
+    45.66258
+   ]
+  },
+  {
+   "name": null,
+   "m": 1349.5,
+   "at": [
+    22.42644,
+    45.66894
+   ]
+  },
+  {
+   "name": null,
+   "m": 1261.0,
+   "at": [
+    22.40069,
+    45.66882
+   ]
+  },
+  {
+   "name": null,
+   "m": 1231.0,
+   "at": [
+    22.46507,
+    45.69101
+   ]
+  },
+  {
+   "name": null,
+   "m": 1171.5,
+   "at": [
+    22.47296,
+    45.7332
+   ]
+  },
+  {
+   "name": null,
+   "m": 1161.0,
+   "at": [
+    22.49511,
+    45.74326
+   ]
+  },
+  {
+   "name": null,
+   "m": 1159.0,
+   "at": [
+    22.43794,
+    45.69856
+   ]
+  },
+  {
+   "name": null,
+   "m": 1153.0,
+   "at": [
+    22.29632,
+    45.63666
+   ]
+  },
+  {
+   "name": null,
+   "m": 1087.0,
+   "at": [
+    22.28688,
+    45.60268
+   ]
+  },
+  {
+   "name": null,
+   "m": 1076.5,
+   "at": [
+    22.45545,
+    45.71546
+   ]
+  }
+ ],
+ "extent_km": [
+  110.8,
+  178.0
+ ],
+ "bounds": [
+  20.262,
+  45.1936,
+  22.5517,
+  46.1899
+ ],
+ "neighbors": [
+  [
+   "ro-arad",
+   "Arad",
+   "ro"
+  ],
+  [
+   "ro-carasseverin",
+   "Caras-Severin",
+   "ro"
+  ],
+  [
+   "ro-hunedoara",
+   "Hunedoara",
+   "ro"
+  ],
+  [
+   "rs-02",
+   "Central Banat District",
+   "rs"
+  ],
+  [
+   "hu-cs",
+   "Csongrád-Csanád",
+   "hu"
+  ],
+  [
+   "rs-03",
+   "North Banat District",
+   "rs"
+  ],
+  [
+   "rs-04",
+   "South Banat District",
+   "rs"
+  ]
+ ],
+ "sample": {
+  "name": "Timișoara",
+  "at": [
+   21.23,
+   45.75972
+  ]
+ }
+}

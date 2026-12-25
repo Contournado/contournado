@@ -1,0 +1,232 @@
+{
+ "code": "ro-mehedinti",
+ "name": "Mehedinti",
+ "wikidata": "Q191717",
+ "capital": [
+  "Drobeta-Turnu Severin"
+ ],
+ "area_km2": 4950.8,
+ "population": 234339,
+ "population_year": "2021",
+ "density_km2": 47.33,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "BACLES",
+    "BAIA DE ARAMA",
+    "BALA",
+    "BALACITA",
+    "BALTA",
+    "BALVANESTI",
+    "BRANISTEA",
+    "BREZNITA-MOTRU",
+    "BREZNITA-OCOL",
+    "BROSTENI",
+    "BURILA MARE",
+    "BUTOIESTI",
+    "CAZANESTI",
+    "CIRESU",
+    "CORCOVA",
+    "CORLATEL",
+    "CUJMIR",
+    "DARVARI",
+    "DEVESEL",
+    "DROBETA-TURNU SEVERIN",
+    "DUBOVA",
+    "DUMBRAVA",
+    "ESELNITA",
+    "FLORESTI",
+    "GARLA MARE",
+    "GODEANU",
+    "GOGOSU",
+    "GRECI",
+    "GROZESTI",
+    "GRUIA",
+    "HINOVA",
+    "HUSNICIOARA",
+    "ILOVAT",
+    "ILOVITA",
+    "ISVERNA",
+    "IZVORU BARZII",
+    "JIANA",
+    "LIVEZILE",
+    "MALOVAT",
+    "OBARSIA DE CAMP",
+    "OBARSIA-CLOSANI",
+    "OPRISOR",
+    "ORSOVA",
+    "PADINA",
+    "PATULELE",
+    "PODENI",
+    "PONOARELE",
+    "POROINA MARE",
+    "PRISTOL",
+    "PRUNISOR",
+    "PUNGHINA",
+    "ROGOVA",
+    "SALCIA",
+    "SIMIAN",
+    "SISESTI",
+    "SOVARNA",
+    "STANGACEAUA",
+    "STREHAIA",
+    "SVINITA",
+    "TAMNA",
+    "VANATORI",
+    "VANJU MARE",
+    "VANJULET",
+    "VLADAIA",
+    "VOLOIAC",
+    "VRATA"
+   ]
+  ]
+ ],
+ "mean_m": 275.3,
+ "high": {
+  "m": 1457.5,
+  "at": [
+   22.5981,
+   45.02325
+  ],
+  "name": "Vârful lui Stan"
+ },
+ "low": {
+  "m": 26.5
+ },
+ "km": {
+  "roads": 4069.6,
+  "trails": 378.1,
+  "tracks": 3797.2,
+  "streams": 1214.4,
+  "rail": 161.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 117,
+ "summits": [
+  {
+   "name": "Vârful lui Stan",
+   "m": 1457.5,
+   "at": [
+    22.5981,
+    45.02325
+   ]
+  },
+  {
+   "name": "Tâlva",
+   "m": 1354.5,
+   "at": [
+    22.58489,
+    45.00747
+   ]
+  },
+  {
+   "name": "Pietrele Albe",
+   "m": 1327.5,
+   "at": [
+    22.54111,
+    44.98015
+   ]
+  },
+  {
+   "name": "Broscan",
+   "m": 1301.5,
+   "at": [
+    22.57527,
+    44.99848
+   ]
+  },
+  {
+   "name": null,
+   "m": 1273.5,
+   "at": [
+    22.56034,
+    44.99169
+   ]
+  },
+  {
+   "name": "Colțu Pietrii",
+   "m": 1222.5,
+   "at": [
+    22.48258,
+    44.90519
+   ]
+  },
+  {
+   "name": null,
+   "m": 1182.5,
+   "at": [
+    22.67552,
+    45.05575
+   ]
+  },
+  {
+   "name": null,
+   "m": 1152.0,
+   "at": [
+    22.48704,
+    44.8878
+   ]
+  },
+  {
+   "name": null,
+   "m": 1145.5,
+   "at": [
+    22.65389,
+    45.03623
+   ]
+  },
+  {
+   "name": "Ciolanu Mare",
+   "m": 1145.5,
+   "at": [
+    22.51605,
+    44.94092
+   ]
+  }
+ ],
+ "extent_km": [
+  112.2,
+  114.0
+ ],
+ "bounds": [
+  22.0161,
+  44.0985,
+  23.455,
+  45.1077
+ ],
+ "neighbors": [
+  [
+   "ro-carasseverin",
+   "Caras-Severin",
+   "ro"
+  ],
+  [
+   "ro-dolj",
+   "Dolj",
+   "ro"
+  ],
+  [
+   "ro-gorj",
+   "Gorj",
+   "ro"
+  ],
+  [
+   "rs-14",
+   "Bor District",
+   "rs"
+  ],
+  [
+   "bg-05",
+   "Vidin",
+   "bg"
+  ]
+ ],
+ "sample": {
+  "name": "Vârful lui Stan",
+  "at": [
+   22.5981,
+   45.02325
+  ]
+ }
+}

@@ -1,0 +1,270 @@
+{
+ "code": "ro-prahova",
+ "name": "Prahova",
+ "wikidata": "Q188665",
+ "capital": [
+  "Ploiești"
+ ],
+ "area_km2": 4697.7,
+ "population": 695119,
+ "population_year": "2021",
+ "density_km2": 147.97,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "ADUNATI",
+    "ALBESTI-PALEOLOGU",
+    "ALUNIS",
+    "APOSTOLACHE",
+    "ARICESTII RAHTIVANI",
+    "ARICESTII ZELETIN",
+    "AZUGA",
+    "BABA ANA",
+    "BAICOI",
+    "BALTA DOAMNEI",
+    "BALTESTI",
+    "BANESTI",
+    "BARCANESTI",
+    "BATRANI",
+    "BERCENI",
+    "BERTEA",
+    "BLEJOI",
+    "BOLDESTI-GRADISTEA",
+    "BOLDESTI-SCAENI",
+    "BRAZI",
+    "BREAZA",
+    "BREBU",
+    "BUCOV",
+    "BUSTENI",
+    "CALUGARENI",
+    "CAMPINA",
+    "CARBUNESTI",
+    "CEPTURA",
+    "CERASU",
+    "CHIOJDEANCA",
+    "CIORANI",
+    "COCORASTII COLT",
+    "COCORASTII MISLII",
+    "COLCEAG",
+    "COMARNIC",
+    "CORNU",
+    "COSMINELE",
+    "DRAGANESTI",
+    "DRAJNA",
+    "DUMBRAVA",
+    "DUMBRAVESTI",
+    "FANTANELE",
+    "FILIPESTII DE PADURE",
+    "FILIPESTII DE TARG",
+    "FLORESTI",
+    "FULGA",
+    "GHERGHITA",
+    "GORGOTA",
+    "GORNET",
+    "GORNET-CRICOV",
+    "GURA VADULUI",
+    "GURA VITIOAREI",
+    "IORDACHEANU",
+    "IZVOARELE",
+    "JUGURENI",
+    "LAPOS",
+    "LIPANESTI",
+    "MAGURELE",
+    "MAGURENI",
+    "MANECIU",
+    "MANESTI",
+    "MIZIL",
+    "OLARI",
+    "PACURETI",
+    "PAULESTI",
+    "PLOIESTI",
+    "PLOPENI",
+    "PLOPU",
+    "PODENII NOI",
+    "POIANA CAMPINA",
+    "POIENARII BURCHII",
+    "POSESTI",
+    "PREDEAL-SARARI",
+    "PROVITA DE JOS",
+    "PROVITA DE SUS",
+    "PUCHENII MARI",
+    "RAFOV",
+    "SALCIA",
+    "SALCIILE",
+    "SANGERU",
+    "SCORTENI",
+    "SECARIA",
+    "SINAIA",
+    "SIRNA",
+    "SLANIC",
+    "SOIMARI",
+    "SOTRILE",
+    "STARCHIOJD",
+    "STEFESTI",
+    "SURANI",
+    "TALEA",
+    "TARGSORU VECHI",
+    "TATARU",
+    "TEISANI",
+    "TELEGA",
+    "TINOSU",
+    "TOMSANI",
+    "URLATI",
+    "VADU SAPAT",
+    "VALCANESTI",
+    "VALEA CALUGAREASCA",
+    "VALEA DOFTANEI",
+    "VALENII DE MUNTE",
+    "VARBILAU"
+   ]
+  ]
+ ],
+ "mean_m": 496.6,
+ "high": {
+  "m": 2504.5,
+  "at": [
+   25.45627,
+   45.44585
+  ],
+  "name": "Omu"
+ },
+ "low": {
+  "m": 60.5
+ },
+ "km": {
+  "roads": 5654.8,
+  "trails": 1033.9,
+  "tracks": 3812.3,
+  "streams": 2073.4,
+  "rail": 464.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 141,
+ "summits": [
+  {
+   "name": "Omu",
+   "m": 2504.5,
+   "at": [
+    25.45627,
+    45.44585
+   ]
+  },
+  {
+   "name": "Coștila",
+   "m": 2491.5,
+   "at": [
+    25.48528,
+    45.42706
+   ]
+  },
+  {
+   "name": "Jepii Mici",
+   "m": 2148.5,
+   "at": [
+    25.49438,
+    45.39899
+   ]
+  },
+  {
+   "name": "Furnica",
+   "m": 2095.0,
+   "at": [
+    25.49352,
+    45.36354
+   ]
+  },
+  {
+   "name": "Jepii Mari",
+   "m": 2063.0,
+   "at": [
+    25.4997,
+    45.38307
+   ]
+  },
+  {
+   "name": "Piatra Arsă",
+   "m": 2034.0,
+   "at": [
+    25.48631,
+    45.37644
+   ]
+  },
+  {
+   "name": null,
+   "m": 1942.0,
+   "at": [
+    25.92645,
+    45.52132
+   ]
+  },
+  {
+   "name": "Vânturiș",
+   "m": 1918.5,
+   "at": [
+    25.47738,
+    45.33688
+   ]
+  },
+  {
+   "name": "Neamțu",
+   "m": 1916.5,
+   "at": [
+    25.6947,
+    45.46801
+   ]
+  },
+  {
+   "name": "Ștevia",
+   "m": 1900.0,
+   "at": [
+    25.68423,
+    45.45862
+   ]
+  }
+ ],
+ "extent_km": [
+  87.6,
+  91.0
+ ],
+ "bounds": [
+  25.4514,
+  44.734,
+  26.61,
+  45.5221
+ ],
+ "neighbors": [
+  [
+   "ro-brasov",
+   "Brasov",
+   "ro"
+  ],
+  [
+   "ro-buzau",
+   "Buzau",
+   "ro"
+  ],
+  [
+   "ro-dambovita",
+   "Dambovita",
+   "ro"
+  ],
+  [
+   "ro-ialomita",
+   "Ialomita",
+   "ro"
+  ],
+  [
+   "ro-ilfov",
+   "Ilfov",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": "Ploiești",
+  "at": [
+   26.0225,
+   44.94111
+  ]
+ }
+}

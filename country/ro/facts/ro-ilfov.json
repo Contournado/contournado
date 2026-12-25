@@ -1,0 +1,211 @@
+{
+ "code": "ro-ilfov",
+ "name": "Ilfov",
+ "wikidata": "Q191670",
+ "capital": [
+  "Bucharest"
+ ],
+ "capital_outside": true,
+ "area_km2": 1570.0,
+ "population": 542704,
+ "population_year": "2021",
+ "density_km2": 345.68,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "1 DECEMBRIE",
+    "AFUMATI",
+    "BALOTESTI",
+    "BERCENI",
+    "BRAGADIRU",
+    "BRANESTI",
+    "BUFTEA",
+    "CERNICA",
+    "CHIAJNA",
+    "CHITILA",
+    "CIOLPANI",
+    "CIOROGARLA",
+    "CLINCENI",
+    "COPACENI",
+    "CORBEANCA",
+    "CORNETU",
+    "DARASTI-ILFOV",
+    "DASCALU",
+    "DOBROESTI",
+    "DOMNESTI",
+    "DRAGOMIRESTI-VALE",
+    "GANEASA",
+    "GLINA",
+    "GRADISTEA",
+    "GRUIU",
+    "JILAVA",
+    "MAGURELE",
+    "MOARA VLASIEI",
+    "MOGOSOAIA",
+    "NUCI",
+    "OTOPENI",
+    "PANTELIMON",
+    "PERIS",
+    "PETRACHIOAIA",
+    "POPESTI LEORDENI",
+    "SNAGOV",
+    "STEFANESTII DE JOS",
+    "TUNARI",
+    "VIDRA",
+    "VOLUNTARI"
+   ]
+  ]
+ ],
+ "mean_m": 85.6,
+ "high": {
+  "m": 142.0,
+  "at": [
+   25.99168,
+   44.71789
+  ]
+ },
+ "low": {
+  "m": 41.5
+ },
+ "km": {
+  "roads": 4226.6,
+  "trails": 423.4,
+  "tracks": 1702.2,
+  "streams": 465.7,
+  "rail": 358.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 142.0,
+   "at": [
+    25.99168,
+    44.71789
+   ]
+  },
+  {
+   "name": null,
+   "m": 141.0,
+   "at": [
+    26.0049,
+    44.7235
+   ]
+  },
+  {
+   "name": null,
+   "m": 140.0,
+   "at": [
+    25.98619,
+    44.60397
+   ]
+  },
+  {
+   "name": null,
+   "m": 139.5,
+   "at": [
+    25.97486,
+    44.70789
+   ]
+  },
+  {
+   "name": null,
+   "m": 139.5,
+   "at": [
+    26.02944,
+    44.73033
+   ]
+  },
+  {
+   "name": null,
+   "m": 138.0,
+   "at": [
+    26.043,
+    44.70203
+   ]
+  },
+  {
+   "name": null,
+   "m": 137.5,
+   "at": [
+    25.99339,
+    44.70532
+   ]
+  },
+  {
+   "name": null,
+   "m": 136.5,
+   "at": [
+    26.05536,
+    44.70789
+   ]
+  },
+  {
+   "name": null,
+   "m": 136.0,
+   "at": [
+    26.04489,
+    44.71521
+   ]
+  },
+  {
+   "name": null,
+   "m": 136.0,
+   "at": [
+    25.90756,
+    44.55909
+   ]
+  }
+ ],
+ "extent_km": [
+  61.5,
+  50.8
+ ],
+ "bounds": [
+  25.8237,
+  44.2156,
+  26.4635,
+  44.7689
+ ],
+ "neighbors": [
+  [
+   "ro-bucuresti",
+   "Bucuresti",
+   "ro"
+  ],
+  [
+   "ro-calarasi",
+   "Calarasi",
+   "ro"
+  ],
+  [
+   "ro-dambovita",
+   "Dambovita",
+   "ro"
+  ],
+  [
+   "ro-giurgiu",
+   "Giurgiu",
+   "ro"
+  ],
+  [
+   "ro-ialomita",
+   "Ialomita",
+   "ro"
+  ],
+  [
+   "ro-prahova",
+   "Prahova",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.99168,
+   44.71789
+  ]
+ }
+}
