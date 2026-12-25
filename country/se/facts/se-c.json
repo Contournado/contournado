@@ -1,0 +1,169 @@
+{
+ "code": "se-c",
+ "name": "Uppsala län",
+ "wikidata": "Q104926",
+ "capital": [
+  "Uppsala"
+ ],
+ "area_km2": 8248.8,
+ "population": 411860,
+ "population_year": "2026",
+ "density_km2": 49.93,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Enköping",
+    "Heby",
+    "Håbo",
+    "Knivsta",
+    "Tierp",
+    "Uppsala",
+    "Älvkarleby",
+    "Östhammar"
+   ]
+  ]
+ ],
+ "mean_m": 33.1,
+ "high": {
+  "m": 117.0,
+  "at": [
+   17.08812,
+   59.97112
+  ],
+  "name": "Tallmossen"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 10358.5,
+  "trails": 3683.7,
+  "tracks": 4978.3,
+  "streams": 2400.7,
+  "rail": 453.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 37,
+ "summits": [
+  {
+   "name": "Tallmossen",
+   "m": 117.0,
+   "at": [
+    17.08812,
+    59.97112
+   ]
+  },
+  {
+   "name": "Hjortmossberget",
+   "m": 114.5,
+   "at": [
+    17.10631,
+    59.95857
+   ]
+  },
+  {
+   "name": null,
+   "m": 114.0,
+   "at": [
+    17.08795,
+    59.94791
+   ]
+  },
+  {
+   "name": null,
+   "m": 113.0,
+   "at": [
+    17.12708,
+    59.96802
+   ]
+  },
+  {
+   "name": null,
+   "m": 113.0,
+   "at": [
+    17.12966,
+    59.95419
+   ]
+  },
+  {
+   "name": null,
+   "m": 112.5,
+   "at": [
+    17.08743,
+    59.98143
+   ]
+  },
+  {
+   "name": "Malmberget",
+   "m": 110.5,
+   "at": [
+    16.75784,
+    60.06702
+   ]
+  },
+  {
+   "name": "Uppsalaberget",
+   "m": 109.0,
+   "at": [
+    17.16348,
+    59.96536
+   ]
+  },
+  {
+   "name": null,
+   "m": 108.0,
+   "at": [
+    16.87457,
+    60.11538
+   ]
+  },
+  {
+   "name": null,
+   "m": 107.5,
+   "at": [
+    17.10614,
+    59.98374
+   ]
+  }
+ ],
+ "extent_km": [
+  139.7,
+  107.5
+ ],
+ "bounds": [
+  16.7,
+  59.4064,
+  18.6336,
+  60.6629
+ ],
+ "neighbors": [
+  [
+   "se-x",
+   "Gävleborgs län",
+   "se"
+  ],
+  [
+   "se-ab",
+   "Stockholms län",
+   "se"
+  ],
+  [
+   "se-d",
+   "Södermanlands län",
+   "se"
+  ],
+  [
+   "se-u",
+   "Västmanlands län",
+   "se"
+  ]
+ ],
+ "sample": {
+  "name": "Tallmossen",
+  "at": [
+   17.08812,
+   59.97112
+  ]
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "code": "se-y",
+ "name": "Västernorrlands län",
+ "wikidata": "Q104891",
+ "capital": [
+  "Härnösand"
+ ],
+ "area_km2": 22315.2,
+ "population": 239865,
+ "population_year": "2026",
+ "density_km2": 10.75,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Härnösand",
+    "Kramfors",
+    "Sollefteå",
+    "Sundsvall",
+    "Timrå",
+    "Ånge",
+    "Örnsköldsvik"
+   ]
+  ]
+ ],
+ "mean_m": 241.8,
+ "high": {
+  "m": 593.5,
+  "at": [
+   17.63537,
+   63.80677
+  ],
+  "name": "Solbergsliden"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 13505.4,
+  "trails": 3336.2,
+  "tracks": 15931.8,
+  "streams": 4731.9,
+  "rail": 774.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1135,
+ "summits": [
+  {
+   "name": "Solbergsliden",
+   "m": 593.5,
+   "at": [
+    17.63537,
+    63.80677
+   ]
+  },
+  {
+   "name": null,
+   "m": 578.5,
+   "at": [
+    16.15428,
+    63.40347
+   ]
+  },
+  {
+   "name": "Myckelmyrberget",
+   "m": 578.0,
+   "at": [
+    15.07436,
+    62.46716
+   ]
+  },
+  {
+   "name": "Gammtratten",
+   "m": 577.5,
+   "at": [
+    18.13388,
+    63.86022
+   ]
+  },
+  {
+   "name": null,
+   "m": 573.0,
+   "at": [
+    17.75228,
+    63.88796
+   ]
+  },
+  {
+   "name": "Koberget",
+   "m": 570.5,
+   "at": [
+    15.28069,
+    62.55898
+   ]
+  },
+  {
+   "name": null,
+   "m": 566.5,
+   "at": [
+    16.19102,
+    63.3944
+   ]
+  },
+  {
+   "name": null,
+   "m": 562.5,
+   "at": [
+    16.09317,
+    63.41837
+   ]
+  },
+  {
+   "name": null,
+   "m": 562.0,
+   "at": [
+    15.30198,
+    62.54395
+   ]
+  },
+  {
+   "name": null,
+   "m": 560.5,
+   "at": [
+    15.33031,
+    62.54126
+   ]
+  }
+ ],
+ "extent_km": [
+  206.0,
+  226.3
+ ],
+ "bounds": [
+  14.7985,
+  62.1501,
+  19.2871,
+  64.0023
+ ],
+ "neighbors": [
+  [
+   "se-x",
+   "Gävleborgs län",
+   "se"
+  ],
+  [
+   "se-z",
+   "Jämtlands län",
+   "se"
+  ],
+  [
+   "se-ac",
+   "Västerbottens län",
+   "se"
+  ]
+ ],
+ "sample": {
+  "name": "Solbergsliden",
+  "at": [
+   17.63537,
+   63.80677
+  ]
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "code": "se-f",
+ "name": "Jönköpings län",
+ "wikidata": "Q103672",
+ "capital": [
+  "Jönköping"
+ ],
+ "area_km2": 11737.5,
+ "population": 369609,
+ "population_year": "2026",
+ "density_km2": 31.49,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Aneby",
+    "Eksjö",
+    "Gislaved",
+    "Gnosjö",
+    "Habo",
+    "Jönköping",
+    "Mullsjö",
+    "Nässjö",
+    "Sävsjö",
+    "Tranås",
+    "Vaggeryd",
+    "Vetlanda",
+    "Värnamo"
+   ]
+  ]
+ ],
+ "mean_m": 213.7,
+ "high": {
+  "m": 377.0,
+  "at": [
+   14.47011,
+   57.50037
+  ],
+  "name": "Tomtabacken"
+ },
+ "low": {
+  "m": 88.5
+ },
+ "km": {
+  "roads": 14314.9,
+  "trails": 4743.0,
+  "tracks": 8431.9,
+  "streams": 2555.2,
+  "rail": 727.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 60,
+ "summits": [
+  {
+   "name": "Tomtabacken",
+   "m": 377.0,
+   "at": [
+    14.47011,
+    57.50037
+   ]
+  },
+  {
+   "name": null,
+   "m": 373.5,
+   "at": [
+    14.54221,
+    57.61144
+   ]
+  },
+  {
+   "name": null,
+   "m": 372.5,
+   "at": [
+    14.49946,
+    57.50775
+   ]
+  },
+  {
+   "name": null,
+   "m": 369.5,
+   "at": [
+    14.53122,
+    57.51135
+   ]
+  },
+  {
+   "name": null,
+   "m": 369.5,
+   "at": [
+    14.53465,
+    57.48321
+   ]
+  },
+  {
+   "name": null,
+   "m": 368.5,
+   "at": [
+    14.56487,
+    57.48616
+   ]
+  },
+  {
+   "name": null,
+   "m": 367.0,
+   "at": [
+    14.52075,
+    57.52204
+   ]
+  },
+  {
+   "name": null,
+   "m": 366.5,
+   "at": [
+    14.52538,
+    57.57905
+   ]
+  },
+  {
+   "name": null,
+   "m": 366.5,
+   "at": [
+    14.49672,
+    57.53015
+   ]
+  },
+  {
+   "name": null,
+   "m": 366.5,
+   "at": [
+    14.54221,
+    57.52177
+   ]
+  }
+ ],
+ "extent_km": [
+  146.0,
+  154.4
+ ],
+ "bounds": [
+  13.0803,
+  56.8824,
+  15.6645,
+  58.1954
+ ],
+ "neighbors": [
+  [
+   "se-n",
+   "Hallands län",
+   "se"
+  ],
+  [
+   "se-h",
+   "Kalmar län",
+   "se"
+  ],
+  [
+   "se-g",
+   "Kronobergs län",
+   "se"
+  ],
+  [
+   "se-o",
+   "Västra Götalands län",
+   "se"
+  ],
+  [
+   "se-e",
+   "Östergötlands län",
+   "se"
+  ]
+ ],
+ "sample": {
+  "name": "Tomtabacken",
+  "at": [
+   14.47011,
+   57.50037
+  ]
+ }
+}

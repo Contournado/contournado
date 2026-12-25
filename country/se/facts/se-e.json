@@ -1,0 +1,179 @@
+{
+ "code": "se-e",
+ "name": "Östergötlands län",
+ "wikidata": "Q104940",
+ "capital": [
+  "Linköping"
+ ],
+ "area_km2": 12025.4,
+ "population": 473203,
+ "population_year": "2026",
+ "density_km2": 39.35,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Boxholm",
+    "Finspång",
+    "Kinda",
+    "Linköping",
+    "Mjölby",
+    "Motala",
+    "Norrköping",
+    "Söderköping",
+    "Vadstena",
+    "Valdemarsvik",
+    "Ydre",
+    "Åtvidaberg",
+    "Ödeshög"
+   ]
+  ]
+ ],
+ "mean_m": 99.9,
+ "high": {
+  "m": 327.5,
+  "at": [
+   15.24207,
+   57.76833
+  ],
+  "name": "Stenabohöjden"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 15645.7,
+  "trails": 5610.4,
+  "tracks": 9892.5,
+  "streams": 2326.0,
+  "rail": 541.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 323,
+ "summits": [
+  {
+   "name": "Stenabohöjden",
+   "m": 327.5,
+   "at": [
+    15.24207,
+    57.76833
+   ]
+  },
+  {
+   "name": null,
+   "m": 327.0,
+   "at": [
+    15.26456,
+    57.7535
+   ]
+  },
+  {
+   "name": null,
+   "m": 327.0,
+   "at": [
+    15.15264,
+    57.71648
+   ]
+  },
+  {
+   "name": null,
+   "m": 316.0,
+   "at": [
+    15.22336,
+    57.77346
+   ]
+  },
+  {
+   "name": null,
+   "m": 312.5,
+   "at": [
+    15.35159,
+    57.76824
+   ]
+  },
+  {
+   "name": null,
+   "m": 309.0,
+   "at": [
+    15.03436,
+    57.91224
+   ]
+  },
+  {
+   "name": "Helgaklint",
+   "m": 307.5,
+   "at": [
+    15.01479,
+    57.94679
+   ]
+  },
+  {
+   "name": null,
+   "m": 307.5,
+   "at": [
+    15.25426,
+    57.70997
+   ]
+  },
+  {
+   "name": null,
+   "m": 305.5,
+   "at": [
+    15.33219,
+    57.75799
+   ]
+  },
+  {
+   "name": null,
+   "m": 304.5,
+   "at": [
+    15.37305,
+    57.76897
+   ]
+  }
+ ],
+ "extent_km": [
+  147.9,
+  147.6
+ ],
+ "bounds": [
+  14.42,
+  57.7039,
+  16.9489,
+  59.0339
+ ],
+ "neighbors": [
+  [
+   "se-f",
+   "Jönköpings län",
+   "se"
+  ],
+  [
+   "se-h",
+   "Kalmar län",
+   "se"
+  ],
+  [
+   "se-d",
+   "Södermanlands län",
+   "se"
+  ],
+  [
+   "se-o",
+   "Västra Götalands län",
+   "se"
+  ],
+  [
+   "se-t",
+   "Örebro län",
+   "se"
+  ]
+ ],
+ "sample": {
+  "name": "Stenabohöjden",
+  "at": [
+   15.24207,
+   57.76833
+  ]
+ }
+}

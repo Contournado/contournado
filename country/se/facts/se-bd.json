@@ -1,0 +1,176 @@
+{
+ "code": "se-bd",
+ "name": "Norrbottens län",
+ "wikidata": "Q103686",
+ "capital": [
+  "Luleå"
+ ],
+ "area_km2": 105655.2,
+ "population": 249536,
+ "population_year": "2026",
+ "density_km2": 2.36,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Arjeplog",
+    "Arvidsjaur",
+    "Boden",
+    "Gällivare",
+    "Haparanda",
+    "Jokkmokk",
+    "Kalix",
+    "Kiruna",
+    "Luleå",
+    "Pajala",
+    "Piteå",
+    "Älvsbyn",
+    "Överkalix",
+    "Övertorneå"
+   ]
+  ]
+ ],
+ "mean_m": 460.7,
+ "high": {
+  "m": 2096.8,
+  "at": [
+   18.52836,
+   67.90471
+  ],
+  "name": "Kebnekaise",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -50.5
+ },
+ "km": {
+  "roads": 22397.8,
+  "trails": 7850.5,
+  "tracks": 27787.6,
+  "streams": 21684.9,
+  "rail": 1158.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1215,
+ "summits": [
+  {
+   "name": "Kebnekaise",
+   "m": 2096.8,
+   "at": [
+    18.52836,
+    67.90471
+   ]
+  },
+  {
+   "name": "Sarektjåhkkå",
+   "m": 2087.0,
+   "at": [
+    17.72309,
+    67.43144
+   ]
+  },
+  {
+   "name": "Kaskasatjåkka",
+   "m": 2070.0,
+   "at": [
+    18.57985,
+    67.94258
+   ]
+  },
+  {
+   "name": null,
+   "m": 2037.0,
+   "at": [
+    18.54844,
+    67.93549
+   ]
+  },
+  {
+   "name": "Buchttoppen",
+   "m": 2028.0,
+   "at": [
+    17.73768,
+    67.42195
+   ]
+  },
+  {
+   "name": "Bálgattjåhkkå",
+   "m": 2015.0,
+   "at": [
+    17.61237,
+    67.17784
+   ]
+  },
+  {
+   "name": "Áhkká",
+   "m": 2011.0,
+   "at": [
+    17.48672,
+    67.57863
+   ]
+  },
+  {
+   "name": "Bårddetjåhkkå",
+   "m": 2006.5,
+   "at": [
+    17.5995,
+    67.16352
+   ]
+  },
+  {
+   "name": "Šielmmáčohkka",
+   "m": 2003.0,
+   "at": [
+    18.44853,
+    68.04056
+   ]
+  },
+  {
+   "name": "Kåtotjåkka",
+   "m": 1985.0,
+   "at": [
+    18.62157,
+    68.14565
+   ]
+  }
+ ],
+ "extent_km": [
+  444.2,
+  380.7
+ ],
+ "bounds": [
+  15.3772,
+  65.0651,
+  24.153,
+  69.06
+ ],
+ "neighbors": [
+  [
+   "se-ac",
+   "Västerbottens län",
+   "se"
+  ],
+  [
+   "fi-10",
+   "Lapland",
+   "fi"
+  ],
+  [
+   "no-18",
+   "Nordland",
+   "no"
+  ],
+  [
+   "no-54",
+   "Troms og Finnmark",
+   "no"
+  ]
+ ],
+ "sample": {
+  "name": "Kebnekaise",
+  "at": [
+   18.52836,
+   67.90471
+  ]
+ }
+}

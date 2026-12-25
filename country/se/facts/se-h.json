@@ -1,0 +1,172 @@
+{
+ "code": "se-h",
+ "name": "Kalmar län",
+ "wikidata": "Q103707",
+ "capital": [
+  "Kalmar"
+ ],
+ "area_km2": 11689.4,
+ "population": 244595,
+ "population_year": "2026",
+ "density_km2": 20.92,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Borgholm",
+    "Emmaboda",
+    "Hultsfred",
+    "Högsby",
+    "Kalmar",
+    "Mönsterås",
+    "Mörbylånga",
+    "Nybro",
+    "Oskarshamn",
+    "Torsås",
+    "Vimmerby",
+    "Västervik"
+   ]
+  ]
+ ],
+ "mean_m": 81.7,
+ "high": {
+  "m": 292.0,
+  "at": [
+   15.51244,
+   57.73499
+  ]
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 12043.3,
+  "trails": 3433.8,
+  "tracks": 13514.5,
+  "streams": 3230.8,
+  "rail": 472.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 68,
+ "summits": [
+  {
+   "name": null,
+   "m": 292.0,
+   "at": [
+    15.51244,
+    57.73499
+   ]
+  },
+  {
+   "name": null,
+   "m": 286.0,
+   "at": [
+    15.44154,
+    57.70896
+   ]
+  },
+  {
+   "name": null,
+   "m": 279.0,
+   "at": [
+    15.47107,
+    57.75405
+   ]
+  },
+  {
+   "name": null,
+   "m": 269.5,
+   "at": [
+    15.56085,
+    57.80411
+   ]
+  },
+  {
+   "name": null,
+   "m": 268.0,
+   "at": [
+    15.61681,
+    57.79488
+   ]
+  },
+  {
+   "name": null,
+   "m": 268.0,
+   "at": [
+    15.62385,
+    57.55023
+   ]
+  },
+  {
+   "name": null,
+   "m": 256.0,
+   "at": [
+    15.60222,
+    57.56507
+   ]
+  },
+  {
+   "name": null,
+   "m": 253.0,
+   "at": [
+    15.61492,
+    57.55843
+   ]
+  },
+  {
+   "name": null,
+   "m": 249.5,
+   "at": [
+    15.68753,
+    57.56645
+   ]
+  },
+  {
+   "name": null,
+   "m": 247.5,
+   "at": [
+    15.61423,
+    57.86306
+   ]
+  }
+ ],
+ "extent_km": [
+  217.9,
+  109.9
+ ],
+ "bounds": [
+  15.3289,
+  56.1947,
+  17.1506,
+  58.1546
+ ],
+ "neighbors": [
+  [
+   "se-k",
+   "Blekinge län",
+   "se"
+  ],
+  [
+   "se-f",
+   "Jönköpings län",
+   "se"
+  ],
+  [
+   "se-g",
+   "Kronobergs län",
+   "se"
+  ],
+  [
+   "se-e",
+   "Östergötlands län",
+   "se"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   15.51244,
+   57.73499
+  ]
+ }
+}

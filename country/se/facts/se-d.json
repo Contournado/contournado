@@ -1,0 +1,174 @@
+{
+ "code": "se-d",
+ "name": "Södermanlands län",
+ "wikidata": "Q106915",
+ "capital": [
+  "Nyköping"
+ ],
+ "area_km2": 7063.7,
+ "population": 299536,
+ "population_year": "2026",
+ "density_km2": 42.4,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Eskilstuna",
+    "Flen",
+    "Gnesta",
+    "Katrineholm",
+    "Nyköping",
+    "Oxelösund",
+    "Strängnäs",
+    "Trosa",
+    "Vingåker"
+   ]
+  ]
+ ],
+ "mean_m": 37.2,
+ "high": {
+  "m": 127.5,
+  "at": [
+   16.34276,
+   58.73378
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 10142.8,
+  "trails": 3210.9,
+  "tracks": 4110.0,
+  "streams": 941.4,
+  "rail": 538.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 106,
+ "summits": [
+  {
+   "name": null,
+   "m": 127.5,
+   "at": [
+    16.34276,
+    58.73378
+   ]
+  },
+  {
+   "name": "Vensbrinksberget",
+   "m": 127.0,
+   "at": [
+    16.33023,
+    58.77074
+   ]
+  },
+  {
+   "name": null,
+   "m": 126.0,
+   "at": [
+    16.34414,
+    58.75444
+   ]
+  },
+  {
+   "name": null,
+   "m": 126.0,
+   "at": [
+    16.34654,
+    58.74411
+   ]
+  },
+  {
+   "name": null,
+   "m": 121.5,
+   "at": [
+    16.32731,
+    58.79084
+   ]
+  },
+  {
+   "name": null,
+   "m": 118.5,
+   "at": [
+    16.4655,
+    58.71141
+   ]
+  },
+  {
+   "name": null,
+   "m": 118.0,
+   "at": [
+    16.29985,
+    58.78523
+   ]
+  },
+  {
+   "name": "Skuttberget",
+   "m": 116.5,
+   "at": [
+    15.71826,
+    58.97748
+   ]
+  },
+  {
+   "name": null,
+   "m": 116.5,
+   "at": [
+    16.41709,
+    58.7115
+   ]
+  },
+  {
+   "name": null,
+   "m": 116.0,
+   "at": [
+    15.66075,
+    58.98863
+   ]
+  }
+ ],
+ "extent_km": [
+  103.7,
+  114.8
+ ],
+ "bounds": [
+  15.622,
+  58.61,
+  17.6291,
+  59.5427
+ ],
+ "neighbors": [
+  [
+   "se-ab",
+   "Stockholms län",
+   "se"
+  ],
+  [
+   "se-c",
+   "Uppsala län",
+   "se"
+  ],
+  [
+   "se-u",
+   "Västmanlands län",
+   "se"
+  ],
+  [
+   "se-t",
+   "Örebro län",
+   "se"
+  ],
+  [
+   "se-e",
+   "Östergötlands län",
+   "se"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   16.34276,
+   58.73378
+  ]
+ }
+}

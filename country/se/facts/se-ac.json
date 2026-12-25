@@ -1,0 +1,176 @@
+{
+ "code": "se-ac",
+ "name": "Västerbottens län",
+ "wikidata": "Q104877",
+ "capital": [
+  "Umeå"
+ ],
+ "area_km2": 59527.9,
+ "population": 278543,
+ "population_year": "2026",
+ "density_km2": 4.68,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Bjurholm",
+    "Dorotea",
+    "Lycksele",
+    "Malå",
+    "Nordmaling",
+    "Norsjö",
+    "Robertsfors",
+    "Skellefteå",
+    "Sorsele",
+    "Storuman",
+    "Umeå",
+    "Vilhelmina",
+    "Vindeln",
+    "Vännäs",
+    "Åsele"
+   ]
+  ]
+ ],
+ "mean_m": 409.2,
+ "high": {
+  "m": 1766.5,
+  "at": [
+   15.26971,
+   65.89229
+  ],
+  "name": "Norra Sytertoppen"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 22788.1,
+  "trails": 6621.1,
+  "tracks": 26278.9,
+  "streams": 21043.7,
+  "rail": 854.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1799,
+ "summits": [
+  {
+   "name": "Norra Sytertoppen",
+   "m": 1766.5,
+   "at": [
+    15.26971,
+    65.89229
+   ]
+  },
+  {
+   "name": "Måskoestjåhke",
+   "m": 1698.0,
+   "at": [
+    15.22525,
+    65.90238
+   ]
+  },
+  {
+   "name": "Södra Sytertoppen",
+   "m": 1690.0,
+   "at": [
+    15.26044,
+    65.86444
+   ]
+  },
+  {
+   "name": "Mohtseretjåhke",
+   "m": 1648.0,
+   "at": [
+    15.26181,
+    65.85327
+   ]
+  },
+  {
+   "name": "Ammarfjället",
+   "m": 1611.5,
+   "at": [
+    15.68599,
+    66.08494
+   ]
+  },
+  {
+   "name": null,
+   "m": 1609.5,
+   "at": [
+    15.20139,
+    65.87076
+   ]
+  },
+  {
+   "name": "Skraahpettjåhke",
+   "m": 1592.0,
+   "at": [
+    15.18216,
+    65.92879
+   ]
+  },
+  {
+   "name": "Marsfjället",
+   "m": 1589.0,
+   "at": [
+    15.37511,
+    65.11821
+   ]
+  },
+  {
+   "name": null,
+   "m": 1588.5,
+   "at": [
+    15.37992,
+    65.10665
+   ]
+  },
+  {
+   "name": null,
+   "m": 1574.0,
+   "at": [
+    15.24241,
+    65.94287
+   ]
+  }
+ ],
+ "extent_km": [
+  333.0,
+  344.1
+ ],
+ "bounds": [
+  14.3293,
+  63.4059,
+  21.6165,
+  66.4005
+ ],
+ "neighbors": [
+  [
+   "se-z",
+   "Jämtlands län",
+   "se"
+  ],
+  [
+   "se-bd",
+   "Norrbottens län",
+   "se"
+  ],
+  [
+   "se-y",
+   "Västernorrlands län",
+   "se"
+  ],
+  [
+   "no-18",
+   "Nordland",
+   "no"
+  ]
+ ],
+ "sample": {
+  "name": "Norra Sytertoppen",
+  "at": [
+   15.26971,
+   65.89229
+  ]
+ }
+}

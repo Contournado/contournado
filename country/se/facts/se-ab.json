@@ -1,0 +1,170 @@
+{
+ "code": "se-ab",
+ "name": "Stockholms län",
+ "area_km2": 7024.0,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Botkyrka",
+    "Danderyd",
+    "Ekerö",
+    "Haninge",
+    "Huddinge",
+    "Järfälla",
+    "Lidingö",
+    "Nacka",
+    "Norrtälje",
+    "Nykvarn",
+    "Nynäshamn",
+    "Salem",
+    "Sigtuna",
+    "Sollentuna",
+    "Solna",
+    "Stockholm",
+    "Sundbyberg",
+    "Södertälje",
+    "Tyresö",
+    "Täby",
+    "Upplands Väsby",
+    "Upplands-Bro",
+    "Vallentuna",
+    "Vaxholm",
+    "Värmdö",
+    "Österåker"
+   ]
+  ]
+ ],
+ "mean_m": 25.2,
+ "high": {
+  "m": 110.5,
+  "at": [
+   18.01612,
+   59.13689
+  ],
+  "name": "Tornberget"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 16759.4,
+  "trails": 14166.4,
+  "tracks": 4367.0,
+  "streams": 1425.7,
+  "rail": 1096.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 190,
+ "summits": [
+  {
+   "name": "Tornberget",
+   "m": 110.5,
+   "at": [
+    18.01457,
+    59.1368
+   ]
+  },
+  {
+   "name": null,
+   "m": 104.0,
+   "at": [
+    17.85373,
+    59.08904
+   ]
+  },
+  {
+   "name": "Flottsbrobacken",
+   "m": 103.0,
+   "at": [
+    17.88342,
+    59.22739
+   ]
+  },
+  {
+   "name": null,
+   "m": 102.5,
+   "at": [
+    17.83038,
+    59.12253
+   ]
+  },
+  {
+   "name": "Hökarängstoppen",
+   "m": 102.0,
+   "at": [
+    18.06333,
+    59.25583
+   ]
+  },
+  {
+   "name": null,
+   "m": 101.5,
+   "at": [
+    17.99638,
+    59.17298
+   ]
+  },
+  {
+   "name": null,
+   "m": 101.0,
+   "at": [
+    17.82369,
+    59.10711
+   ]
+  },
+  {
+   "name": null,
+   "m": 101.0,
+   "at": [
+    17.98865,
+    59.14745
+   ]
+  },
+  {
+   "name": null,
+   "m": 101.0,
+   "at": [
+    18.02041,
+    59.1508
+   ]
+  },
+  {
+   "name": null,
+   "m": 99.5,
+   "at": [
+    17.98265,
+    59.13777
+   ]
+  }
+ ],
+ "extent_km": [
+  159.1,
+  110.7
+ ],
+ "bounds": [
+  17.2411,
+  58.7918,
+  19.1999,
+  60.2228
+ ],
+ "neighbors": [
+  [
+   "se-d",
+   "Södermanlands län",
+   "se"
+  ],
+  [
+   "se-c",
+   "Uppsala län",
+   "se"
+  ]
+ ],
+ "sample": {
+  "name": "Tornberget",
+  "at": [
+   18.01612,
+   59.13689
+  ]
+ }
+}

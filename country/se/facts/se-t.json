@@ -1,0 +1,183 @@
+{
+ "code": "se-t",
+ "name": "Örebro län",
+ "wikidata": "Q104257",
+ "capital": [
+  "Örebro"
+ ],
+ "area_km2": 9580.9,
+ "population": 308324,
+ "population_year": "2026",
+ "density_km2": 32.18,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Askersund",
+    "Degerfors",
+    "Hallsberg",
+    "Hällefors",
+    "Karlskoga",
+    "Kumla",
+    "Laxå",
+    "Lekeberg",
+    "Lindesberg",
+    "Ljusnarsberg",
+    "Nora",
+    "Örebro"
+   ]
+  ]
+ ],
+ "mean_m": 134.9,
+ "high": {
+  "m": 436.0,
+  "at": [
+   14.83403,
+   60.02074
+  ],
+  "name": "Svinhöjden"
+ },
+ "low": {
+  "m": 14.5
+ },
+ "km": {
+  "roads": 10245.3,
+  "trails": 4574.3,
+  "tracks": 7478.4,
+  "streams": 2690.8,
+  "rail": 645.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 374,
+ "summits": [
+  {
+   "name": "Svinhöjden",
+   "m": 436.0,
+   "at": [
+    14.46925,
+    59.9913
+   ]
+  },
+  {
+   "name": "Djupdalshöjden",
+   "m": 436.0,
+   "at": [
+    14.83403,
+    60.02074
+   ]
+  },
+  {
+   "name": "Kullberget",
+   "m": 431.0,
+   "at": [
+    14.79833,
+    60.01009
+   ]
+  },
+  {
+   "name": null,
+   "m": 425.5,
+   "at": [
+    14.79833,
+    60.00048
+   ]
+  },
+  {
+   "name": "Kindlahöjden",
+   "m": 425.0,
+   "at": [
+    14.89961,
+    59.76335
+   ]
+  },
+  {
+   "name": null,
+   "m": 416.5,
+   "at": [
+    14.85188,
+    60.04371
+   ]
+  },
+  {
+   "name": null,
+   "m": 409.0,
+   "at": [
+    14.81978,
+    60.05297
+   ]
+  },
+  {
+   "name": "Gillers klack",
+   "m": 408.0,
+   "at": [
+    15.04912,
+    59.91772
+   ]
+  },
+  {
+   "name": "Kalklinten",
+   "m": 401.5,
+   "at": [
+    14.88828,
+    59.74043
+   ]
+  },
+  {
+   "name": null,
+   "m": 400.5,
+   "at": [
+    14.81944,
+    60.10409
+   ]
+  }
+ ],
+ "extent_km": [
+  159.3,
+  86.0
+ ],
+ "bounds": [
+  14.2888,
+  58.6736,
+  15.8061,
+  60.1058
+ ],
+ "neighbors": [
+  [
+   "se-w",
+   "Dalarnas län",
+   "se"
+  ],
+  [
+   "se-d",
+   "Södermanlands län",
+   "se"
+  ],
+  [
+   "se-s",
+   "Värmlands län",
+   "se"
+  ],
+  [
+   "se-u",
+   "Västmanlands län",
+   "se"
+  ],
+  [
+   "se-o",
+   "Västra Götalands län",
+   "se"
+  ],
+  [
+   "se-e",
+   "Östergötlands län",
+   "se"
+  ]
+ ],
+ "sample": {
+  "name": "Kindlahöjden",
+  "at": [
+   14.89961,
+   59.76335
+  ]
+ }
+}

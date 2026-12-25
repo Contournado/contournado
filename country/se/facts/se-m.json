@@ -1,0 +1,188 @@
+{
+ "code": "se-m",
+ "name": "Skåne län",
+ "wikidata": "Q103659",
+ "capital": [
+  "Malmö"
+ ],
+ "area_km2": 11327.8,
+ "population": 1435906,
+ "population_year": "2026",
+ "density_km2": 126.76,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Bjuv",
+    "Bromölla",
+    "Burlöv",
+    "Båstad",
+    "Eslöv",
+    "Helsingborg",
+    "Hässleholm",
+    "Höganäs",
+    "Hörby",
+    "Höör",
+    "Klippan",
+    "Kristianstad",
+    "Kävlinge",
+    "Landskrona",
+    "Lomma",
+    "Lund",
+    "Malmö",
+    "Osby",
+    "Perstorp",
+    "Simrishamn",
+    "Sjöbo",
+    "Skurup",
+    "Staffanstorp",
+    "Svalöv",
+    "Svedala",
+    "Tomelilla",
+    "Trelleborg",
+    "Vellinge",
+    "Ystad",
+    "Ängelholm",
+    "Åstorp",
+    "Örkelljunga",
+    "Östra Göinge"
+   ]
+  ]
+ ],
+ "mean_m": 69.6,
+ "high": {
+  "m": 211.0,
+  "at": [
+   13.12446,
+   56.34189
+  ]
+ },
+ "low": {
+  "m": -51.5
+ },
+ "km": {
+  "roads": 20980.5,
+  "trails": 10767.7,
+  "tracks": 6203.7,
+  "streams": 3539.4,
+  "rail": 1071.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 60,
+ "summits": [
+  {
+   "name": null,
+   "m": 211.0,
+   "at": [
+    13.12446,
+    56.34189
+   ]
+  },
+  {
+   "name": "Skånehatten",
+   "m": 210.5,
+   "at": [
+    13.13888,
+    56.06508
+   ]
+  },
+  {
+   "name": "Höjehall",
+   "m": 209.5,
+   "at": [
+    13.149,
+    56.04495
+   ]
+  },
+  {
+   "name": null,
+   "m": 207.5,
+   "at": [
+    13.9335,
+    55.80036
+   ]
+  },
+  {
+   "name": null,
+   "m": 206.5,
+   "at": [
+    12.87435,
+    56.38886
+   ]
+  },
+  {
+   "name": null,
+   "m": 206.0,
+   "at": [
+    13.16016,
+    56.05972
+   ]
+  },
+  {
+   "name": null,
+   "m": 202.5,
+   "at": [
+    13.07261,
+    56.35635
+   ]
+  },
+  {
+   "name": null,
+   "m": 200.5,
+   "at": [
+    12.84791,
+    56.37594
+   ]
+  },
+  {
+   "name": null,
+   "m": 200.0,
+   "at": [
+    12.85048,
+    56.38744
+   ]
+  },
+  {
+   "name": null,
+   "m": 200.0,
+   "at": [
+    13.02558,
+    56.34494
+   ]
+  }
+ ],
+ "extent_km": [
+  133.0,
+  133.3
+ ],
+ "bounds": [
+  12.4455,
+  55.337,
+  14.5836,
+  56.5333
+ ],
+ "neighbors": [
+  [
+   "se-k",
+   "Blekinge län",
+   "se"
+  ],
+  [
+   "se-n",
+   "Hallands län",
+   "se"
+  ],
+  [
+   "se-g",
+   "Kronobergs län",
+   "se"
+  ]
+ ],
+ "sample": {
+  "name": "Skånehatten",
+  "at": [
+   13.13888,
+   56.06508
+  ]
+ }
+}

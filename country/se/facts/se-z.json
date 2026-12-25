@@ -1,0 +1,179 @@
+{
+ "code": "se-z",
+ "name": "Jämtlands län",
+ "wikidata": "Q103679",
+ "capital": [
+  "Östersund"
+ ],
+ "area_km2": 54248.3,
+ "population": 132593,
+ "population_year": "2026",
+ "density_km2": 2.44,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Berg",
+    "Bräcke",
+    "Härjedalen",
+    "Krokom",
+    "Ragunda",
+    "Strömsund",
+    "Åre",
+    "Östersund"
+   ]
+  ]
+ ],
+ "mean_m": 526.7,
+ "high": {
+  "m": 1796.0,
+  "at": [
+   12.45292,
+   62.90409
+  ],
+  "name": "Helagsfjället"
+ },
+ "low": {
+  "m": 37.0
+ },
+ "km": {
+  "roads": 17109.1,
+  "trails": 7190.3,
+  "tracks": 21689.6,
+  "streams": 12757.0,
+  "rail": 794.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1636,
+ "summits": [
+  {
+   "name": "Helagsfjället",
+   "m": 1796.0,
+   "at": [
+    12.45292,
+    62.90409
+   ]
+  },
+  {
+   "name": null,
+   "m": 1741.5,
+   "at": [
+    12.19954,
+    63.02137
+   ]
+  },
+  {
+   "name": "Templet",
+   "m": 1726.0,
+   "at": [
+    12.22924,
+    63.00158
+   ]
+  },
+  {
+   "name": "Norra Helagsstöten",
+   "m": 1703.0,
+   "at": [
+    12.40605,
+    62.92238
+   ]
+  },
+  {
+   "name": "Predikstolen",
+   "m": 1681.0,
+   "at": [
+    12.41292,
+    62.89126
+   ]
+  },
+  {
+   "name": "Stora Härjångsstöten",
+   "m": 1626.0,
+   "at": [
+    12.59282,
+    63.01934
+   ]
+  },
+  {
+   "name": "Rusengälta",
+   "m": 1593.5,
+   "at": [
+    12.22787,
+    62.78751
+   ]
+  },
+  {
+   "name": "Västra Bunnerstöten",
+   "m": 1555.0,
+   "at": [
+    12.50716,
+    63.12802
+   ]
+  },
+  {
+   "name": "Västra Bunnerstöten Östtoppen",
+   "m": 1546.5,
+   "at": [
+    12.52845,
+    63.12585
+   ]
+  },
+  {
+   "name": "Härjångsfjällen",
+   "m": 1533.0,
+   "at": [
+    12.61891,
+    63.01179
+   ]
+  }
+ ],
+ "extent_km": [
+  399.3,
+  252.6
+ ],
+ "bounds": [
+  11.9746,
+  61.5577,
+  17.0341,
+  65.1482
+ ],
+ "neighbors": [
+  [
+   "se-w",
+   "Dalarnas län",
+   "se"
+  ],
+  [
+   "se-x",
+   "Gävleborgs län",
+   "se"
+  ],
+  [
+   "se-ac",
+   "Västerbottens län",
+   "se"
+  ],
+  [
+   "se-y",
+   "Västernorrlands län",
+   "se"
+  ],
+  [
+   "no-34",
+   "Innlandet",
+   "no"
+  ],
+  [
+   "no-50",
+   "Trøndelag",
+   "no"
+  ]
+ ],
+ "sample": {
+  "name": "Helagsfjället",
+  "at": [
+   12.45292,
+   62.90409
+  ]
+ }
+}

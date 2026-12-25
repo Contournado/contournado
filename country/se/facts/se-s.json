@@ -1,0 +1,182 @@
+{
+ "code": "se-s",
+ "name": "Värmlands län",
+ "wikidata": "Q106789",
+ "capital": [
+  "Karlstad"
+ ],
+ "area_km2": 21698.2,
+ "population": 283047,
+ "population_year": "2026",
+ "density_km2": 13.04,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Arvika",
+    "Eda",
+    "Filipstad",
+    "Forshaga",
+    "Grums",
+    "Hagfors",
+    "Hammarö",
+    "Karlstad",
+    "Kil",
+    "Kristinehamn",
+    "Munkfors",
+    "Storfors",
+    "Sunne",
+    "Säffle",
+    "Torsby",
+    "Årjäng"
+   ]
+  ]
+ ],
+ "mean_m": 188.4,
+ "high": {
+  "m": 701.0,
+  "at": [
+   12.74182,
+   60.89784
+  ],
+  "name": "Granberget"
+ },
+ "low": {
+  "m": 42.5
+ },
+ "km": {
+  "roads": 17104.2,
+  "trails": 5277.6,
+  "tracks": 9147.2,
+  "streams": 3955.4,
+  "rail": 485.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 966,
+ "summits": [
+  {
+   "name": "Granberget",
+   "m": 701.0,
+   "at": [
+    12.74182,
+    60.89784
+   ]
+  },
+  {
+   "name": "Västersjöknölen",
+   "m": 694.0,
+   "at": [
+    12.58338,
+    60.80805
+   ]
+  },
+  {
+   "name": "Gräsdalshöjden",
+   "m": 693.5,
+   "at": [
+    12.57754,
+    60.82445
+   ]
+  },
+  {
+   "name": "Västra Brånberget",
+   "m": 690.0,
+   "at": [
+    12.68998,
+    60.94056
+   ]
+  },
+  {
+   "name": "Mellanbjörnåsen",
+   "m": 688.0,
+   "at": [
+    12.71539,
+    60.93014
+   ]
+  },
+  {
+   "name": "Kvarnsjöberget",
+   "m": 682.0,
+   "at": [
+    12.69874,
+    60.88949
+   ]
+  },
+  {
+   "name": "Mellersta knallen",
+   "m": 680.5,
+   "at": [
+    12.70303,
+    60.87211
+   ]
+  },
+  {
+   "name": null,
+   "m": 679.0,
+   "at": [
+    12.64346,
+    60.94581
+   ]
+  },
+  {
+   "name": "Knölfallen",
+   "m": 678.5,
+   "at": [
+    12.63951,
+    60.80018
+   ]
+  },
+  {
+   "name": "Norrstug-Kerstiberget",
+   "m": 677.5,
+   "at": [
+    12.76088,
+    60.88958
+   ]
+  }
+ ],
+ "extent_km": [
+  258.0,
+  155.4
+ ],
+ "bounds": [
+  11.6911,
+  58.7321,
+  14.4747,
+  61.0521
+ ],
+ "neighbors": [
+  [
+   "se-w",
+   "Dalarnas län",
+   "se"
+  ],
+  [
+   "se-o",
+   "Västra Götalands län",
+   "se"
+  ],
+  [
+   "se-t",
+   "Örebro län",
+   "se"
+  ],
+  [
+   "no-34",
+   "Innlandet",
+   "no"
+  ],
+  [
+   "no-30",
+   "Viken",
+   "no"
+  ]
+ ],
+ "sample": {
+  "name": "Västersjöknölen",
+  "at": [
+   12.58338,
+   60.80805
+  ]
+ }
+}

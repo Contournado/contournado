@@ -1,0 +1,171 @@
+{
+ "code": "se-x",
+ "name": "Gävleborgs län",
+ "wikidata": "Q103699",
+ "capital": [
+  "Gävle"
+ ],
+ "area_km2": 19640.3,
+ "population": 282396,
+ "population_year": "2026",
+ "density_km2": 14.38,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Bollnäs",
+    "Gävle",
+    "Hofors",
+    "Hudiksvall",
+    "Ljusdal",
+    "Nordanstig",
+    "Ockelbo",
+    "Ovanåker",
+    "Sandviken",
+    "Söderhamn"
+   ]
+  ]
+ ],
+ "mean_m": 205.8,
+ "high": {
+  "m": 710.5,
+  "at": [
+   14.62564,
+   61.63744
+  ],
+  "name": "Stora Korpmägg"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 17839.6,
+  "trails": 4471.5,
+  "tracks": 10105.3,
+  "streams": 4639.8,
+  "rail": 786.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 922,
+ "summits": [
+  {
+   "name": "Stora Korpmägg",
+   "m": 710.5,
+   "at": [
+    14.62564,
+    61.63744
+   ]
+  },
+  {
+   "name": "Stora Digerberget",
+   "m": 696.5,
+   "at": [
+    14.5671,
+    61.65195
+   ]
+  },
+  {
+   "name": null,
+   "m": 680.0,
+   "at": [
+    14.49964,
+    61.62593
+   ]
+  },
+  {
+   "name": "Palomägg",
+   "m": 670.5,
+   "at": [
+    14.57139,
+    61.63205
+   ]
+  },
+  {
+   "name": null,
+   "m": 666.0,
+   "at": [
+    14.57843,
+    61.60685
+   ]
+  },
+  {
+   "name": "Lattorimamägg",
+   "m": 665.0,
+   "at": [
+    14.56882,
+    61.62145
+   ]
+  },
+  {
+   "name": null,
+   "m": 664.5,
+   "at": [
+    14.60074,
+    61.64828
+   ]
+  },
+  {
+   "name": "Lilla Korpmägg",
+   "m": 664.5,
+   "at": [
+    14.64761,
+    61.62928
+   ]
+  },
+  {
+   "name": "Harjamägg",
+   "m": 661.0,
+   "at": [
+    14.5913,
+    61.62234
+   ]
+  },
+  {
+   "name": null,
+   "m": 649.0,
+   "at": [
+    14.61328,
+    61.65733
+   ]
+  }
+ ],
+ "extent_km": [
+  240.4,
+  165.1
+ ],
+ "bounds": [
+  14.4729,
+  60.1868,
+  17.5573,
+  62.3483
+ ],
+ "neighbors": [
+  [
+   "se-w",
+   "Dalarnas län",
+   "se"
+  ],
+  [
+   "se-z",
+   "Jämtlands län",
+   "se"
+  ],
+  [
+   "se-c",
+   "Uppsala län",
+   "se"
+  ],
+  [
+   "se-y",
+   "Västernorrlands län",
+   "se"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   14.61328,
+   61.65733
+  ]
+ }
+}

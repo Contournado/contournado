@@ -1,0 +1,186 @@
+{
+ "code": "se-w",
+ "name": "Dalarnas län",
+ "wikidata": "Q103732",
+ "capital": [
+  "Falun"
+ ],
+ "area_km2": 30744.7,
+ "population": 285681,
+ "population_year": "2026",
+ "density_km2": 9.29,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Avesta",
+    "Borlänge",
+    "Falun",
+    "Gagnef",
+    "Hedemora",
+    "Leksand",
+    "Ludvika",
+    "Malung-Sälen",
+    "Mora",
+    "Orsa",
+    "Rättvik",
+    "Smedjebacken",
+    "Säter",
+    "Vansbro",
+    "Älvdalen"
+   ]
+  ]
+ ],
+ "mean_m": 384.9,
+ "high": {
+  "m": 1203.0,
+  "at": [
+   12.45103,
+   62.12086
+  ],
+  "name": "Storvätteshågna"
+ },
+ "low": {
+  "m": 56.5
+ },
+ "km": {
+  "roads": 20370.4,
+  "trails": 7876.4,
+  "tracks": 15703.3,
+  "streams": 10211.8,
+  "rail": 675.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2467,
+ "summits": [
+  {
+   "name": "Storvätteshågna",
+   "m": 1203.0,
+   "at": [
+    12.45103,
+    62.12086
+   ]
+  },
+  {
+   "name": "Mulen",
+   "m": 1191.0,
+   "at": [
+    12.85289,
+    61.98216
+   ]
+  },
+  {
+   "name": null,
+   "m": 1185.0,
+   "at": [
+    12.13792,
+    61.72376
+   ]
+  },
+  {
+   "name": null,
+   "m": 1175.0,
+   "at": [
+    12.83778,
+    61.97627
+   ]
+  },
+  {
+   "name": "Städjan",
+   "m": 1131.0,
+   "at": [
+    12.87847,
+    61.91935
+   ]
+  },
+  {
+   "name": "Slagufjället",
+   "m": 1129.0,
+   "at": [
+    12.41035,
+    62.23591
+   ]
+  },
+  {
+   "name": "Slagebäckstöten",
+   "m": 1105.0,
+   "at": [
+    12.82971,
+    61.99062
+   ]
+  },
+  {
+   "name": "Jakobshöjden",
+   "m": 1103.0,
+   "at": [
+    12.33258,
+    62.11853
+   ]
+  },
+  {
+   "name": "Fonnfjället",
+   "m": 1095.5,
+   "at": [
+    13.1866,
+    62.01117
+   ]
+  },
+  {
+   "name": null,
+   "m": 1092.5,
+   "at": [
+    12.22049,
+    61.67248
+   ]
+  }
+ ],
+ "extent_km": [
+  268.6,
+  246.6
+ ],
+ "bounds": [
+  12.1379,
+  59.8516,
+  16.7163,
+  62.2675
+ ],
+ "neighbors": [
+  [
+   "se-x",
+   "Gävleborgs län",
+   "se"
+  ],
+  [
+   "se-z",
+   "Jämtlands län",
+   "se"
+  ],
+  [
+   "se-s",
+   "Värmlands län",
+   "se"
+  ],
+  [
+   "se-u",
+   "Västmanlands län",
+   "se"
+  ],
+  [
+   "se-t",
+   "Örebro län",
+   "se"
+  ],
+  [
+   "no-34",
+   "Innlandet",
+   "no"
+  ]
+ ],
+ "sample": {
+  "name": "Storvätteshågna",
+  "at": [
+   12.45103,
+   62.12086
+  ]
+ }
+}

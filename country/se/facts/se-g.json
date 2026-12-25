@@ -1,0 +1,173 @@
+{
+ "code": "se-g",
+ "name": "Kronobergs län",
+ "wikidata": "Q104746",
+ "capital": [
+  "Växjö"
+ ],
+ "area_km2": 9397.0,
+ "population": 202580,
+ "population_year": "2026",
+ "density_km2": 21.56,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Alvesta",
+    "Lessebo",
+    "Ljungby",
+    "Markaryd",
+    "Tingsryd",
+    "Uppvidinge",
+    "Växjö",
+    "Älmhult"
+   ]
+  ]
+ ],
+ "mean_m": 171.5,
+ "high": {
+  "m": 315.0,
+  "at": [
+   15.08586,
+   57.1992
+  ]
+ },
+ "low": {
+  "m": 87.0
+ },
+ "km": {
+  "roads": 12218.7,
+  "trails": 2391.3,
+  "tracks": 5455.8,
+  "streams": 1769.9,
+  "rail": 298.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 30,
+ "summits": [
+  {
+   "name": null,
+   "m": 315.0,
+   "at": [
+    14.8524,
+    57.19492
+   ]
+  },
+  {
+   "name": null,
+   "m": 315.0,
+   "at": [
+    15.08586,
+    57.1992
+   ]
+  },
+  {
+   "name": null,
+   "m": 314.5,
+   "at": [
+    15.06114,
+    57.16663
+   ]
+  },
+  {
+   "name": null,
+   "m": 312.0,
+   "at": [
+    15.09049,
+    57.13945
+   ]
+  },
+  {
+   "name": null,
+   "m": 311.0,
+   "at": [
+    14.73996,
+    57.23341
+   ]
+  },
+  {
+   "name": null,
+   "m": 310.5,
+   "at": [
+    15.06269,
+    57.17836
+   ]
+  },
+  {
+   "name": null,
+   "m": 310.5,
+   "at": [
+    15.19229,
+    57.17874
+   ]
+  },
+  {
+   "name": null,
+   "m": 310.0,
+   "at": [
+    14.66392,
+    57.20998
+   ]
+  },
+  {
+   "name": null,
+   "m": 309.0,
+   "at": [
+    15.20946,
+    57.18237
+   ]
+  },
+  {
+   "name": null,
+   "m": 307.0,
+   "at": [
+    15.23761,
+    57.10236
+   ]
+  }
+ ],
+ "extent_km": [
+  97.7,
+  154.5
+ ],
+ "bounds": [
+  13.3053,
+  56.3652,
+  15.8403,
+  57.2438
+ ],
+ "neighbors": [
+  [
+   "se-k",
+   "Blekinge län",
+   "se"
+  ],
+  [
+   "se-n",
+   "Hallands län",
+   "se"
+  ],
+  [
+   "se-f",
+   "Jönköpings län",
+   "se"
+  ],
+  [
+   "se-h",
+   "Kalmar län",
+   "se"
+  ],
+  [
+   "se-m",
+   "Skåne län",
+   "se"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   15.23761,
+   57.10236
+  ]
+ }
+}

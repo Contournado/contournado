@@ -1,0 +1,161 @@
+{
+ "code": "se-k",
+ "name": "Blekinge län",
+ "wikidata": "Q102377",
+ "capital": [
+  "Karlskrona"
+ ],
+ "area_km2": 3120.5,
+ "population": 156138,
+ "population_year": "2026",
+ "density_km2": 50.04,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Karlshamn",
+    "Karlskrona",
+    "Olofström",
+    "Ronneby",
+    "Sölvesborg"
+   ]
+  ]
+ ],
+ "mean_m": 68.4,
+ "high": {
+  "m": 189.0,
+  "at": [
+   14.52744,
+   56.44128
+  ],
+  "name": "Rävabacken"
+ },
+ "low": {
+  "m": -13.0
+ },
+ "km": {
+  "roads": 5093.4,
+  "trails": 1850.2,
+  "tracks": 2717.3,
+  "streams": 799.7,
+  "rail": 158.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": "Rävabacken",
+   "m": 189.0,
+   "at": [
+    14.50015,
+    56.46671
+   ]
+  },
+  {
+   "name": null,
+   "m": 189.0,
+   "at": [
+    14.52744,
+    56.44128
+   ]
+  },
+  {
+   "name": null,
+   "m": 179.0,
+   "at": [
+    14.48573,
+    56.23137
+   ]
+  },
+  {
+   "name": null,
+   "m": 177.0,
+   "at": [
+    14.47114,
+    56.23776
+   ]
+  },
+  {
+   "name": null,
+   "m": 176.5,
+   "at": [
+    14.50599,
+    56.45276
+   ]
+  },
+  {
+   "name": null,
+   "m": 174.5,
+   "at": [
+    14.5041,
+    56.42306
+   ]
+  },
+  {
+   "name": null,
+   "m": 174.5,
+   "at": [
+    14.51749,
+    56.41793
+   ]
+  },
+  {
+   "name": null,
+   "m": 170.0,
+   "at": [
+    14.5065,
+    56.40103
+   ]
+  },
+  {
+   "name": null,
+   "m": 168.0,
+   "at": [
+    14.47989,
+    56.42135
+   ]
+  },
+  {
+   "name": null,
+   "m": 166.0,
+   "at": [
+    14.60263,
+    56.4334
+   ]
+  }
+ ],
+ "extent_km": [
+  62.3,
+  104.3
+ ],
+ "bounds": [
+  14.3766,
+  55.9462,
+  16.0612,
+  56.5064
+ ],
+ "neighbors": [
+  [
+   "se-h",
+   "Kalmar län",
+   "se"
+  ],
+  [
+   "se-g",
+   "Kronobergs län",
+   "se"
+  ],
+  [
+   "se-m",
+   "Skåne län",
+   "se"
+  ]
+ ],
+ "sample": {
+  "name": "Rävabacken",
+  "at": [
+   14.52744,
+   56.44128
+  ]
+ }
+}
