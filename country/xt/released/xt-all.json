@@ -1,0 +1,67 @@
+{
+ "code": "xt-all",
+ "name": "Transnistria",
+ "bounds": [
+  28.50108,
+  46.55313,
+  29.95262,
+  48.15595
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "xt-all-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 3034690,
+   "sha256": "599d40c167c2f7639591509bd48378db22b02b16049a4b63b55c527ef98e79fe"
+  },
+  {
+   "name": "xt-all-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 2604811,
+   "sha256": "0ce7842da2089465c674da11ea6f067bf66b850224f67fad85d8bcd209db0b3a"
+  },
+  {
+   "name": "xt-all-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 49362790,
+   "sha256": "22fd1bba8a3dc4668382738cf9a1b5726c3f7f79006c47cc746103a986a9ff0d"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Natural Earth",
+   "license": "Public domain",
+   "url": "https://www.naturalearthdata.com/",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
