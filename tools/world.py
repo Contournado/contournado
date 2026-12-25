@@ -444,7 +444,8 @@ def missed(put=False):
 # municipalities. Which of OpenStreetMap's areas goes to which district is told by where it lies.
 KEPT = {"be": {"brusselshoofdstedelijk": "Brussels", "vlaamsgewest": "Flanders", "wallonnegewest": "Wallonia"},
         "si": {"vzhodna": "Eastern Slovenia", "zahodnaslovenija": "Western Slovenia"}}
-CALLED = {"LY-MI": "Misrata", "LY-SU": "Surman", "TD-BG": "Bahr el Gazel", "TD-EE": "Ennedi-Est"}
+WHOLE = ("cn",)                                      # what the old outlines had besides belongs to neighbors
+CALLED = {"CN-HK": "Hong Kong", "CN-MO": "Macau", "CN-XZ": "Tibet", "LY-MI": "Misrata", "LY-SU": "Surman", "TD-BG": "Bahr el Gazel", "TD-EE": "Ennedi-Est"}
 
 
 def borders(cc, tsv, land):
@@ -481,7 +482,11 @@ def borders(cc, tsv, land):
                 raise SystemExit("two areas have the code " + iso)
             names[code] = CALLED.get(iso) or re.sub(r"^(District|Province|State) of | (Province|District|Region|Municipality|Autonomous Region)$", "", english or name).strip()
         tiles.SetSpatialFilter(g)
-        cut = [polygons(g.Intersection(t.GetGeometryRef())) for t in tiles]
+        ready, cut = g.CreatePreparedGeometry(), []
+        for t in tiles:                              # most islands lie wholly inside
+            t = t.GetGeometryRef()
+            if ready.Intersects(t):
+                cut.append(polygons(t.Clone() if ready.Contains(t) else g.Intersection(t)))
         parts.setdefault(code, []).append(union([c for c in cut if c.GetGeometryCount()]))
     new = {}
     for k, v in parts.items():
@@ -489,17 +494,19 @@ def borders(cc, tsv, land):
         new[k] = polygons(t if t.IsValid() else t.MakeValid())
     everything = union(list(new.values()))
     was = union([g for _, g in old.values()])
-    for word, d in (("only before", was.Difference(everything.Buffer(0.02, 2))), ("only now", everything.Difference(was.Buffer(0.02, 2)))):
+    # with coarse copies: widening the whole coast of Scotland took more than 8 GB
+    rough = lambda g: polygons(g.Simplify(0.005).MakeValid())
+    for word, d in (("only before", rough(was).Difference(rough(everything).Buffer(0.02, 2))), ("only now", rough(everything).Difference(rough(was).Buffer(0.02, 2)))):
         d = polygons(d)
         big = sorted(((km2(m), m.GetEnvelope()) for m in (union([polygons(d.GetGeometryRef(i))]) for i in range(d.GetGeometryCount()))), key=lambda x: -x[0])
         print("  %s: %.0f km2; largest %s" % (word, sum(x[0] for x in big), [(round(a), [round(x, 1) for x in e]) for a, e in big[:4]]))
     if "rest" in old:                                # its islands that are still in no district
-        near, more = everything.Buffer(0.02, 2), ogr.Geometry(ogr.wkbMultiPolygon)
+        more = ogr.Geometry(ogr.wkbMultiPolygon)
         for i in range(old["rest"][1].GetGeometryCount()):
             q = old["rest"][1].GetGeometryRef(i)
-            if not q.Intersects(near):
+            if not q.Buffer(0.02, 2).Intersects(everything):
                 more.AddGeometry(q)
-        if more.GetGeometryCount():
+        if more.GetGeometryCount() and cc not in WHOLE:
             new["rest"], names["rest"] = more, old["rest"][0]
     ds = ogr.GetDriverByName("GPKG").CreateDataSource(gpkg + ".part.gpkg")
     srs = osr.SpatialReference(); srs.ImportFromEPSG(4326); srs.SetAxisMappingStrategy(osr.OAMS_TRADITIONAL_GIS_ORDER)
