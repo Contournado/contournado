@@ -1,0 +1,185 @@
+{
+ "code": "ca-nb",
+ "name": "New Brunswick",
+ "wikidata": "Q1965",
+ "capital": [
+  "Fredericton"
+ ],
+ "area_km2": 72724.3,
+ "population": 775610,
+ "population_year": "2021",
+ "density_km2": 10.67,
+ "towns": {
+  "count": 104,
+  "year": 2021,
+  "largest": [
+   79470,
+   "Moncton",
+   [
+    -64.79541,
+    46.11655
+   ]
+  ],
+  "smallest": [
+   180,
+   "Meductic",
+   [
+    -67.48393,
+    45.98755
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "economic regions",
+   [
+    "Campbellton–Miramichi",
+    "Edmundston–Woodstock",
+    "Fredericton–Oromocto",
+    "Moncton–Richibucto",
+    "Saint John–St. Stephen"
+   ]
+  ]
+ ],
+ "mean_m": 178.4,
+ "high": {
+  "m": 820.0,
+  "at": [
+   -66.8761,
+   47.37795
+  ],
+  "name": "Mount Carleton",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0,
+  "name": "Bay of Fundy",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 33869.0,
+  "trails": 13668.6,
+  "tracks": 8190.9,
+  "streams": 61560.3,
+  "rail": 1170.0
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 542,
+ "summits": [
+  {
+   "name": "Mount Carleton",
+   "m": 820.0,
+   "at": [
+    -66.8761,
+    47.37795
+   ]
+  },
+  {
+   "name": null,
+   "m": 798.0,
+   "at": [
+    -66.77808,
+    47.30361
+   ]
+  },
+  {
+   "name": "Mount Head",
+   "m": 791.0,
+   "at": [
+    -66.86889,
+    47.39562
+   ]
+  },
+  {
+   "name": "Sagamook Mountain",
+   "m": 780.0,
+   "at": [
+    -66.8749,
+    47.40816
+   ]
+  },
+  {
+   "name": "Nalaisk Mountain",
+   "m": 777.5,
+   "at": [
+    -66.75456,
+    47.20061
+   ]
+  },
+  {
+   "name": "Mount Edward",
+   "m": 772.0,
+   "at": [
+    -66.77413,
+    47.31991
+   ]
+  },
+  {
+   "name": "Wilkinson Mountain",
+   "m": 766.0,
+   "at": [
+    -66.74203,
+    47.11295
+   ]
+  },
+  {
+   "name": null,
+   "m": 765.0,
+   "at": [
+    -66.88863,
+    47.31118
+   ]
+  },
+  {
+   "name": "Mount DesBarres",
+   "m": 760.0,
+   "at": [
+    -66.59148,
+    47.32678
+   ]
+  },
+  {
+   "name": "Mount Johnson",
+   "m": 756.0,
+   "at": [
+    -66.61963,
+    47.29384
+   ]
+  }
+ ],
+ "extent_km": [
+  389.7,
+  406.1
+ ],
+ "bounds": [
+  -69.053,
+  44.5677,
+  -63.7706,
+  48.0725
+ ],
+ "neighbors": [
+  [
+   "ca-ns",
+   "Nova Scotia",
+   "ca"
+  ],
+  [
+   "ca-qc",
+   "Quebec",
+   "ca"
+  ],
+  [
+   "us-me",
+   "Maine",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Carleton",
+  "at": [
+   -66.8761,
+   47.37795
+  ]
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "code": "ca-qc",
+ "name": "Quebec",
+ "wikidata": "Q176",
+ "capital": [
+  "Quebec City"
+ ],
+ "area_km2": 1508785.5,
+ "population": 8501833,
+ "population_year": "2021",
+ "density_km2": 5.63,
+ "towns": {
+  "count": 1120,
+  "year": 2021,
+  "largest": [
+   1762949,
+   "Montréal",
+   [
+    -73.58952,
+    45.5679
+   ]
+  ],
+  "smallest": [
+   30,
+   "L'Île-Dorval",
+   [
+    -73.74097,
+    45.4314
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "economic regions",
+   [
+    "Abitibi-Témiscamingue",
+    "Bas-Saint-Laurent",
+    "Capitale-Nationale",
+    "Centre-du-Québec",
+    "Chaudière-Appalaches",
+    "Côte-Nord",
+    "Estrie",
+    "Gaspésie–Îles-de-la-Madeleine",
+    "Lanaudière",
+    "Laurentides",
+    "Laval",
+    "Mauricie",
+    "Montréal",
+    "Montérégie",
+    "Nord-du-Québec",
+    "Outaouais",
+    "Saguenay–Lac-Saint-Jean"
+   ]
+  ]
+ ],
+ "mean_m": 349.7,
+ "high": {
+  "m": 1652,
+  "at": [
+   -63.71275,
+   58.88728
+  ],
+  "name": "Mont D'Iberville",
+  "from": "yearbook"
+ },
+ "low": {
+  "m": 0,
+  "name": "Gulf of Saint Lawrence",
+  "from": "outline"
+ },
+ "km": {
+  "roads": 166867.0,
+  "trails": 49533.3,
+  "tracks": 83503.8,
+  "streams": 937124.0,
+  "rail": 6349.6
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 1646,
+ "summits": [
+  {
+   "name": "Mont D'Iberville",
+   "m": 1652,
+   "at": [
+    -63.71275,
+    58.88728
+   ]
+  },
+  {
+   "name": null,
+   "m": 1558.0,
+   "at": [
+    -63.69435,
+    58.8826
+   ]
+  },
+  {
+   "name": null,
+   "m": 1459.5,
+   "at": [
+    -63.89794,
+    58.83733
+   ]
+  },
+  {
+   "name": null,
+   "m": 1445.0,
+   "at": [
+    -64.04077,
+    58.81147
+   ]
+  },
+  {
+   "name": null,
+   "m": 1437.5,
+   "at": [
+    -63.66088,
+    58.85465
+   ]
+  },
+  {
+   "name": null,
+   "m": 1374.5,
+   "at": [
+    -64.04008,
+    58.79457
+   ]
+  },
+  {
+   "name": null,
+   "m": 1367.0,
+   "at": [
+    -63.97244,
+    58.82969
+   ]
+  },
+  {
+   "name": null,
+   "m": 1351.5,
+   "at": [
+    -63.94824,
+    58.68938
+   ]
+  },
+  {
+   "name": null,
+   "m": 1332.0,
+   "at": [
+    -63.86704,
+    58.70409
+   ]
+  },
+  {
+   "name": null,
+   "m": 1284.5,
+   "at": [
+    -63.648,
+    58.83368
+   ]
+  }
+ ],
+ "extent_km": [
+  1956.2,
+  1490.1
+ ],
+ "bounds": [
+  -79.7629,
+  44.9911,
+  -57.1055,
+  62.5825
+ ],
+ "neighbors": [
+  [
+   "ca-nb",
+   "New Brunswick",
+   "ca"
+  ],
+  [
+   "ca-nl",
+   "Newfoundland and Labrador",
+   "ca"
+  ],
+  [
+   "ca-nu",
+   "Nunavut",
+   "ca"
+  ],
+  [
+   "ca-on",
+   "Ontario",
+   "ca"
+  ],
+  [
+   "us-me",
+   "Maine",
+   "us"
+  ],
+  [
+   "us-nh",
+   "New Hampshire",
+   "us"
+  ],
+  [
+   "us-ny",
+   "New York",
+   "us"
+  ],
+  [
+   "us-vt",
+   "Vermont",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Mont D'Iberville",
+  "at": [
+   -63.71275,
+   58.88728
+  ]
+ }
+}

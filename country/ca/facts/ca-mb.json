@@ -1,0 +1,198 @@
+{
+ "code": "ca-mb",
+ "name": "Manitoba",
+ "wikidata": "Q1948",
+ "capital": [
+  "Winnipeg"
+ ],
+ "area_km2": 649753.3,
+ "population": 1342153,
+ "population_year": "2021",
+ "density_km2": 2.07,
+ "towns": {
+  "count": 137,
+  "year": 2021,
+  "largest": [
+   749607,
+   "Winnipeg",
+   [
+    -97.17518,
+    49.8469
+   ]
+  ],
+  "smallest": [
+   213,
+   "Grand Rapids",
+   [
+    -99.30363,
+    53.19545
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "economic regions",
+   [
+    "Interlake",
+    "North",
+    "North Central",
+    "Parklands",
+    "South Central",
+    "Southeast",
+    "Southwest",
+    "Winnipeg"
+   ]
+  ]
+ ],
+ "mean_m": 259.0,
+ "high": {
+  "m": 832.0,
+  "at": [
+   -100.72085,
+   51.46924
+  ],
+  "name": "Baldy Mountain",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0,
+  "name": "Hudson Bay",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 89505.6,
+  "trails": 21802.4,
+  "tracks": 10733.5,
+  "streams": 141044.3,
+  "rail": 4784.3
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 103,
+ "summits": [
+  {
+   "name": "Baldy Mountain",
+   "m": 832.0,
+   "at": [
+    -100.72085,
+    51.46924
+   ]
+  },
+  {
+   "name": null,
+   "m": 835.0,
+   "at": [
+    -101.45488,
+    52.71565
+   ]
+  },
+  {
+   "name": null,
+   "m": 830.5,
+   "at": [
+    -101.48046,
+    52.69922
+   ]
+  },
+  {
+   "name": null,
+   "m": 823.5,
+   "at": [
+    -101.48646,
+    52.68902
+   ]
+  },
+  {
+   "name": null,
+   "m": 823.0,
+   "at": [
+    -101.44063,
+    52.68975
+   ]
+  },
+  {
+   "name": null,
+   "m": 820.0,
+   "at": [
+    -100.82917,
+    51.89826
+   ]
+  },
+  {
+   "name": null,
+   "m": 818.0,
+   "at": [
+    -101.43394,
+    52.72345
+   ]
+  },
+  {
+   "name": null,
+   "m": 813.5,
+   "at": [
+    -101.42243,
+    52.69766
+   ]
+  },
+  {
+   "name": null,
+   "m": 808.5,
+   "at": [
+    -101.48664,
+    52.66945
+   ]
+  },
+  {
+   "name": null,
+   "m": 807.0,
+   "at": [
+    -101.40819,
+    52.70795
+   ]
+  }
+ ],
+ "extent_km": [
+  1223.3,
+  842.2
+ ],
+ "bounds": [
+  -102.0076,
+  48.9989,
+  -88.9796,
+  60.0
+ ],
+ "neighbors": [
+  [
+   "ca-nu",
+   "Nunavut",
+   "ca"
+  ],
+  [
+   "ca-on",
+   "Ontario",
+   "ca"
+  ],
+  [
+   "ca-sk",
+   "Saskatchewan",
+   "ca"
+  ],
+  [
+   "us-mn",
+   "Minnesota",
+   "us"
+  ],
+  [
+   "us-nd",
+   "North Dakota",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Baldy Mountain",
+  "at": [
+   -100.72085,
+   51.46924
+  ]
+ }
+}

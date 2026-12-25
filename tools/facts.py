@@ -308,12 +308,64 @@ def plain(s):
     return re.sub(r"[^a-z0-9]+", "", s)
 
 
+# Cyrillic and Greek letters as each country writes them in Latin ones on its signs and maps, for the names of peaks
+CYRILLIC = dict(zip("абвгдежзийклмнопрстуфхцчшщъыьэюя", "a b v g d e zh z i y k l m n o p r s t u f kh ts ch sh shch - y - e yu ya".replace("-", "").split(" ")))
+CYRILLIC.update({"ё": "yo", "і": "i", "ї": "i", "є": "ie", "ґ": "g", "ў": "w", "ђ": "đ", "ј": "j", "љ": "lj", "њ": "nj", "ћ": "ć", "џ": "dž", "ѓ": "gj", "ќ": "kj", "ѕ": "dz", "ѝ": "i"})
+SERBIAN = {"ж": "ž", "ч": "č", "ш": "š", "ц": "c", "х": "h", "й": "j"}
+LETTERS = {"bg": {"х": "h", "щ": "sht", "ъ": "a", "ь": "y"}, "rs": SERBIAN, "me": SERBIAN, "ba": SERBIAN, "xk": SERBIAN, "mk": {**SERBIAN, "ж": "zh", "ч": "ch", "ш": "sh"},
+           "ua": {"г": "h", "и": "y"}, "by": {"г": "h", "ў": "w"}}
+GREEK = dict(zip("αβγδεζηθικλμνξοπρσςτυφχψω", "a v g d e z i th i k l m n x o p r s s t y f ch ps o".split()))
+GREEK_PAIRS = (("γγ", "ng"), ("γκ", "gk"), ("ου", "ou"), ("μπ", "b"), ("αυ", "av"), ("ευ", "ev"))
+
+
+def latin(name, cc):
+    """The name of a peak as it goes on a page: in Latin letters, without a number or a height that was put into it, or None."""
+    name = next((x for x in (x.strip() for x in name.split(";")) if x and not re.fullmatch(r"[A-Z]{0,4}[ -]?[\d.,]+ ?m?", x)), "")
+    name = re.sub(r"\s*\(\s*[\d.,]+\s*(m|м)?\.?\s*\)", "", name).strip()
+    # "Highest Point in Saskatchewan" is not a name, in Belarusian and Russian neither
+    if not name or re.search(r"highest (point|peak)|high ?point$|найвышэйш|высшая точка|найвища точка", name, re.I):
+        return None
+    if re.search(r"[\u0370-\u03ff\u1f00-\u1fff]", name):
+        low = "".join(c for c in unicodedata.normalize("NFD", name) if unicodedata.category(c) != "Mn")
+        low = re.sub(r"(?i)(?<=\w)μπ", "mp", low)       # "b" only at the start of a word: Olympos
+        for a, b in GREEK_PAIRS:
+            low = low.replace(a, b).replace(a.capitalize(), b.capitalize())
+        table, name = GREEK, low
+    elif re.search(r"[\u0400-\u04ff]", name):
+        table = {**CYRILLIC, **LETTERS.get(cc, {})}
+    else:
+        return name
+    out = []
+    for i, c in enumerate(name):
+        t = table.get(c.lower())
+        if t is None:
+            out.append(c)
+        elif c == c.lower():
+            out.append(t)
+        else:                                        # a capital, or all of a word in capitals
+            out.append(t.upper() if i + 1 < len(name) and name[i + 1].isupper() else t[:1].upper() + t[1:])
+    return "".join(out)
+
+
 def inside(p, geom, pad=0.0):
     if not p:
         return False
     g = ogr.Geometry(ogr.wkbPoint)
     g.AddPoint_2D(*p)
     return geom.Distance(g) <= pad
+
+
+# points that the measuring gets wrong. A summit on a border is a little outside both outlines: Mount Caubvick and Mont
+# D'Iberville are one summit, the highest point of two provinces (Canada Year Book 1990, table 1.2; the height is
+# OpenStreetMap's, the year book's is older). What is measured lower than the sea in Ontario is the bed of a lake, and
+# in Quebec a mine.
+FIXED = {"ca-nl": {"high": {"m": 1652, "at": [-63.71275, 58.88728], "name": "Mount Caubvick", "from": "yearbook"}, "low": {"m": 0, "name": "Atlantic Ocean", "from": "outline"}},
+         "ca-qc": {"high": {"m": 1652, "at": [-63.71275, 58.88728], "name": "Mont D'Iberville", "from": "yearbook"}, "low": {"m": 0, "name": "Gulf of Saint Lawrence", "from": "outline"}},
+         "ca-on": {"low": {"m": 0, "name": "Hudson Bay", "from": "outline"}},
+         "ca-sk": {"high": {"name": "Cypress Hills", "from": "yearbook"}}}
+
+# districts whose folder does not go by the ISO code
+ISO = {"be-brusselshoofdstedelijk": "BE-BRU", "be-vlaamsgewest": "BE-VLG", "be-wallonnegewest": "BE-WAL"}
 
 
 def match(cc, code, name, geom, wiki):
@@ -325,7 +377,9 @@ def match(cc, code, name, geom, wiki):
         return None
     env = geom.GetEnvelope()
     near = 0.1 + 0.3 * max(env[1] - env[0], env[3] - env[2])
-    o = wiki.get(code.upper())
+    o = wiki.get(ISO.get(code, code.upper()))
+    if o and code in ISO:
+        return o
     if o and (plain(o["name"]) == plain(name) or cc in ("us", "ca")) and (o["at"] is None or inside(o["at"], geom, near)):
         return o
     if o and o["at"] and inside(o["at"], geom):      # its code and its place agree: the name is in another language (Tyrol, Tirol)
@@ -369,11 +423,13 @@ def subdivisions(cc, c, geoms):
         return {}
     ds = ogr.Open(B.fetch(m["simplifiedGeometryGeoJSON"], cache("adm2", iso3 + ".geojson")))
     kind = (m.get("boundaryCanonical") or "").strip()
-    kind = "subdivisions" if not kind or kind.lower() in ("unknown", "nan") else {"Divisions": "census divisions"}.get(kind, kind).lower() if cc == "ca" else kind
+    kind = "subdivisions" if not kind or kind.lower() in ("unknown", "nan") else {"Divisions": "economic regions"}.get(kind, kind).lower() if cc == "ca" else kind
     for f in ds.GetLayer(0):
         name, g = f.GetField("shapeName"), f.GetGeometryRef()
         if not name or g is None:
             continue
+        if cc == "ca":                           # two languages in one name, and one name cut off
+            name = re.sub(r"Madelei$", "Madeleine", name.split(" / ")[0].replace("--", "–"))
         p = (g if g.IsValid() else g.MakeValid()).PointOnSurface()
         for code, geom in geoms.items():
             if geom.Intersects(p):
@@ -579,7 +635,7 @@ SHADES = ((0, (222, 229, 205)), (0.18, (236, 232, 205)), (0.4, (232, 214, 178)),
 PAPER, INK, BROWN = (246, 241, 233), (58, 48, 40), (122, 74, 36)
 
 
-def draw_map(code, geom, hi, lo, places, imperial, near):
+def draw_map(code, geom, hi, lo, places, imperial, near, known=()):
     """site/img/map/<code>.jpg, 1200 x 630: the district's relief with contour lines, places: [(what, name, (lon, lat))],
     and the names of its neighbors where they lie: [(name, country or None, geometry, whether it is a land by itself)]."""
     W, H, SS = 1200, 630, 2
@@ -684,7 +740,7 @@ def draw_map(code, geom, hi, lo, places, imperial, near):
     small = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 14 * SS)
     note = "contournado.com · lines every %s %s" % (format(step, ","), "ft" if imperial else "m")
     have = " ".join(what for what, _, _ in places)
-    missing = [w for w in ("capital", "largest municipality", "smallest municipality") if w not in have and "only" not in have]
+    missing = [w for w in ("capital", "largest municipality", "smallest municipality") if w not in have and w not in known and "only" not in have]
     for i, w in enumerate(reversed(missing)):
         draw.text((14 * SS, H * SS - (12 + 20 * i) * SS), "%s: information not available" % (w[:1].upper() + w[1:]), font=small, fill=INK, anchor="ls", stroke_width=2 * SS, stroke_fill=PAPER)
     draw.text((W * SS - 14 * SS, H * SS - 12 * SS), note, font=small, fill=INK, anchor="rs", stroke_width=2 * SS, stroke_fill=PAPER)
@@ -693,7 +749,7 @@ def draw_map(code, geom, hi, lo, places, imperial, near):
     # one place can be two things: Boston is a capital and the largest
     merged = []
     for what, name, at in places:
-        same = next((q for q in merged if q[1] and plain(q[1]) == plain(name) and math.hypot(q[2][0] - at[0], q[2][1] - at[1]) < 0.3), None)
+        same = next((q for q in merged if q[1] and plain(q[1]) == plain(name) and math.hypot(q[2][0] - at[0], q[2][1] - at[1]) < 1.5), None)       # Halifax is large, and its middle far from the city
         if same:
             same[0].append(what)
         else:
@@ -875,6 +931,8 @@ def area(cc, only):
         empty = no_line()
         t = [load(cache("part", p + ".json")) for p in parts if p not in empty]
         osm = load(cache("ways", code + ".json"))
+        if osm:
+            osm["peaks"] = [[*p[:2], latin(p[2], cc), *p[3:]] for p in osm["peaks"] if latin(p[2], cc)]
         if not t or None in t:
             left.append(code)
             continue
@@ -882,9 +940,20 @@ def area(cc, only):
         f = {"code": code, "name": name}
         if o:
             f["wikidata"] = o["item"]
-        caps = [(k, p) for k, p in o.get("capitals", {}).items() if inside(p, geom, 0.03)]
-        if caps and len(caps) == len(o["capitals"]):
+        seats = o.get("capitals", {})
+        caps = [(k, p) for k, p in seats.items() if inside(p, geom, 0.03)]
+        if caps and len(caps) == len(seats):
             f["capital"] = [k for k, _ in caps]
+        else:
+            caps, near_by = [], [k for k, p in seats.items() if inside(p, geom, 0.6)]
+            whole = [(k, p) for k, p in wiki.get(cc.upper(), {}).get("capitals", {}).items() if inside(p, geom)]
+            if near_by and len(near_by) == len(seats):       # governed from a city beside it: Prague, for the region around it
+                f["capital"], f["capital_outside"] = near_by, True
+            elif not seats and len(whole) == 1 and square_km(geom) < 2000:      # the country's capital, a district by itself
+                caps = whole
+                f["capital"] = [whole[0][0]]
+        if o and plain(o["name"]) != plain(name) and not plain(o["name"]).startswith(plain(name)) and not plain(name).startswith(plain(o["name"])):
+            f["also"] = o["name"]
         km2 = square_km(geom)
         if cc == "us":
             ds = ogr.Open(os.path.join(B.WORK, "src", "us.gpkg"))
@@ -936,11 +1005,22 @@ def area(cc, only):
                 d["from"] = "usgs" if official else "wikidata"
             elif key == "high" and tops and tops[0]["name"]:
                 d["name"] = tops[0]["name"]
-            f[key] = d
+            fixed = FIXED.get(code, {}).get(key, {})
+            f[key] = {**({} if "m" in fixed else d), **fixed}
+            if key == "high" and "at" in fixed:
+                hi = [fixed["m"]] + fixed["at"]
+                tops = [{"name": fixed["name"], "m": fixed["m"], "at": fixed["at"]}] + [x for x in tops if meters(x["at"], fixed["at"]) >= 1000][:9]
+            elif "m" in fixed:
+                lo[0] = fixed["m"]
         if osm:
             f["km"], f["osm_date"], f["named_peaks"] = osm["km"], osm["date"], len({p[2].lower() for p in osm["peaks"]})
         if tops and f["high"].get("name"):
             tops[0]["name"], tops[0]["m"] = f["high"]["name"], f["high"]["m"]
+        named = set()
+        for x in tops:                               # two places by one peak: the higher has its name
+            if x["name"] in named:
+                x["name"] = None
+            named.add(x["name"])
         f["summits"] = tops
         w, e, s, n = geom.GetEnvelope()
         mid = (s + n) / 2
@@ -950,7 +1030,7 @@ def area(cc, only):
         near = neighbors(cc, code, coarse(geom))
         f["neighbors"] = [list(x[:3]) for x in near]
         label = lambda k, name, other: (name, None) if other == cc else (country_name(other), None) if k.endswith("-all") else (name, country_name(other))
-        places = [("capital", *caps[0])] if "capital" in f else []
+        places = [("capital", *caps[0])] if caps and "capital" in f else []
         if "towns" in f:
             t = f["towns"]
             places.append(("largest municipality" if t["count"] > 1 else "only municipality", t["largest"][1], t["largest"][2]))
@@ -958,8 +1038,8 @@ def area(cc, only):
                 places.append(("smallest municipality", t["smallest"][1], t["smallest"][2]))
         places.append(("highest point", f["high"].get("name") or "", hi[1:]))
         draw_map(code, geom, hi[0], lo[0], places, not c.get("interval_m") and cc == "us", [label(*x[:3]) + (x[3], False) for x in near] +
-                 [(x[1], None, x[3], True) for x in lands_nearby(cc, geom, near)])
-        sample(cc, c, code, geom, pieces, f, caps[0] if "capital" in f else None)
+                 [(x[1], None, x[3], True) for x in lands_nearby(cc, geom, near)], ("capital",) if "capital" in f else ())
+        sample(cc, c, code, geom, pieces, f, caps[0] if caps and "capital" in f else None)
         save(os.path.join(B.COUNTRIES, cc, "facts", code + ".json"), f, indent=1)
         B.say("area", code, name)
     if left:

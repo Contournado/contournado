@@ -1,0 +1,191 @@
+{
+ "code": "ca-ab",
+ "name": "Alberta",
+ "wikidata": "Q1951",
+ "capital": [
+  "Edmonton"
+ ],
+ "area_km2": 663240.0,
+ "population": 4262635,
+ "population_year": "2021",
+ "density_km2": 6.43,
+ "towns": {
+  "count": 326,
+  "year": 2021,
+  "largest": [
+   1306784,
+   "Calgary",
+   [
+    -114.04985,
+    51.0377
+   ]
+  ],
+  "smallest": [
+   15,
+   "Castle Island",
+   [
+    -114.34201,
+    53.709
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "economic regions",
+   [
+    "Athabasca–Grande Prairie–Pe*",
+    "Banff–Jasper–Rocky Mountain*",
+    "Calgary",
+    "Camrose–Drumheller",
+    "Edmonton",
+    "Lethbridge–Medicine Hat",
+    "Red Deer",
+    "Wood Buffalo–Cold Lake"
+   ]
+  ]
+ ],
+ "mean_m": 772.0,
+ "high": {
+  "m": 3741.0,
+  "at": [
+   -117.4417,
+   52.14713
+  ],
+  "name": "Mount Columbia",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 169.0
+ },
+ "km": {
+  "roads": 240789.7,
+  "trails": 26483.7,
+  "tracks": 13863.9,
+  "streams": 237167.0,
+  "rail": 7081.6
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 1812,
+ "summits": [
+  {
+   "name": "Mount Columbia",
+   "m": 3741.0,
+   "at": [
+    -117.4417,
+    52.14713
+   ]
+  },
+  {
+   "name": "North Twin Peak",
+   "m": 3663.5,
+   "at": [
+    -117.43398,
+    52.22354
+   ]
+  },
+  {
+   "name": "Mount Alberta",
+   "m": 3561.0,
+   "at": [
+    -117.47638,
+    52.28805
+   ]
+  },
+  {
+   "name": "Mount Temple",
+   "m": 3519.5,
+   "at": [
+    -116.20608,
+    51.35114
+   ]
+  },
+  {
+   "name": null,
+   "m": 3517.5,
+   "at": [
+    -115.65059,
+    50.86994
+   ]
+  },
+  {
+   "name": "Mount Forbes",
+   "m": 3516.0,
+   "at": [
+    -116.93341,
+    51.86011
+   ]
+  },
+  {
+   "name": "Mount Kitchener",
+   "m": 3491.5,
+   "at": [
+    -117.32205,
+    52.21723
+   ]
+  },
+  {
+   "name": "Edward Peak",
+   "m": 3487.0,
+   "at": [
+    -117.09512,
+    51.95944
+   ]
+  },
+  {
+   "name": "Mount Athabasca",
+   "m": 3473.0,
+   "at": [
+    -117.2012,
+    52.18082
+   ]
+  },
+  {
+   "name": "Stutfield Peak",
+   "m": 3458.0,
+   "at": [
+    -117.40685,
+    52.23899
+   ]
+  }
+ ],
+ "extent_km": [
+  1223.6,
+  646.7
+ ],
+ "bounds": [
+  -120.0027,
+  48.9967,
+  -109.9996,
+  60.0
+ ],
+ "neighbors": [
+  [
+   "ca-bc",
+   "British Columbia",
+   "ca"
+  ],
+  [
+   "ca-nt",
+   "Northwest Territories",
+   "ca"
+  ],
+  [
+   "ca-sk",
+   "Saskatchewan",
+   "ca"
+  ],
+  [
+   "us-mt",
+   "Montana",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "North Twin Peak",
+  "at": [
+   -117.43398,
+   52.22354
+  ]
+ }
+}

@@ -253,9 +253,9 @@ def fetch(url, path):
     if not os.path.exists(path):
         say("fetching", url)
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "map-tools/1.0"}), timeout=300) as r, open(path + ".part", "wb") as fh:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "map-tools/1.0"}), timeout=300) as r, open(path + ".part-" + os.uname().nodename, "wb") as fh:
             shutil.copyfileobj(r, fh, 1 << 20)
-        os.replace(path + ".part", path)
+        os.replace(path + ".part-" + os.uname().nodename, path)
     return path
 
 

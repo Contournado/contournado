@@ -1,0 +1,171 @@
+{
+ "code": "ca-nl",
+ "name": "Newfoundland and Labrador",
+ "wikidata": "Q2003",
+ "capital": [
+  "St. John's"
+ ],
+ "area_km2": 406732.0,
+ "population": 510550,
+ "population_year": "2021",
+ "density_km2": 1.26,
+ "towns": {
+  "count": 276,
+  "year": 2021,
+  "largest": [
+   110525,
+   "St. John's",
+   [
+    -52.79567,
+    47.483
+   ]
+  ],
+  "smallest": [
+   5,
+   "Tilt Cove",
+   [
+    -55.62129,
+    49.8876
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "economic regions",
+   [
+    "Avalon Peninsula",
+    "Notre Dame–Central Bonavista*",
+    "South Coast–Burin Peninsula *",
+    "West Coast–Northern Peninsul*"
+   ]
+  ]
+ ],
+ "mean_m": 349.6,
+ "high": {
+  "m": 1652,
+  "at": [
+   -63.71275,
+   58.88728
+  ],
+  "name": "Mount Caubvick",
+  "from": "yearbook"
+ },
+ "low": {
+  "m": 0,
+  "name": "Atlantic Ocean",
+  "from": "outline"
+ },
+ "km": {
+  "roads": 25895.1,
+  "trails": 6059.6,
+  "tracks": 9790.0,
+  "streams": 284132.3,
+  "rail": 440.7
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 684,
+ "summits": [
+  {
+   "name": "Mount Caubvick",
+   "m": 1652,
+   "at": [
+    -63.71275,
+    58.88728
+   ]
+  },
+  {
+   "name": "Torngarsoak Mountain",
+   "m": 1591.5,
+   "at": [
+    -63.79066,
+    58.94438
+   ]
+  },
+  {
+   "name": "Cirque Mountain",
+   "m": 1557.0,
+   "at": [
+    -63.56423,
+    58.92135
+   ]
+  },
+  {
+   "name": null,
+   "m": 1549.5,
+   "at": [
+    -64.0454,
+    58.92959
+   ]
+  },
+  {
+   "name": null,
+   "m": 1519.5,
+   "at": [
+    -63.96695,
+    58.90434
+   ]
+  },
+  {
+   "name": null,
+   "m": 1519.0,
+   "at": [
+    -63.70723,
+    58.90398
+   ]
+  },
+  {
+   "name": "Jens Haven",
+   "m": 1516.0,
+   "at": [
+    -63.73727,
+    58.91204
+   ]
+  },
+  {
+   "name": null,
+   "m": 1515.0,
+   "at": [
+    -64.09724,
+    58.9581
+   ]
+  },
+  {
+   "name": "Innuit Mountain",
+   "m": 1504.5,
+   "at": [
+    -64.11595,
+    59.05728
+   ]
+  }
+ ],
+ "extent_km": [
+  1530.9,
+  1006.8
+ ],
+ "bounds": [
+  -67.8217,
+  46.611,
+  -52.6194,
+  60.3777
+ ],
+ "neighbors": [
+  [
+   "ca-nu",
+   "Nunavut",
+   "ca"
+  ],
+  [
+   "ca-qc",
+   "Quebec",
+   "ca"
+  ]
+ ],
+ "sample": {
+  "name": "Torngarsoak Mountain",
+  "at": [
+   -63.79066,
+   58.94438
+  ]
+ }
+}

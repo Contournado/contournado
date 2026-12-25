@@ -471,7 +471,7 @@ def words(items):
 
 
 SINGULAR = {"counties": "county", "parishes": "parish", "municipios": "municipio", "boroughs": "borough", "districts": "district", "islands": "island",
-            "municipalities": "municipality", "independent cities": "independent city", "planning regions": "planning region", "census divisions": "census division"}
+            "municipalities": "municipality", "independent cities": "independent city", "planning regions": "planning region", "economic regions": "economic region"}
 
 
 NONE = "Information not available"
@@ -485,6 +485,8 @@ def references(f, c):
     out = [("wikidata", "Wikidata, %s. CC0." % a("https://www.wikidata.org/wiki/" + f["wikidata"], "%s (%s)" % (f["name"], f["wikidata"])))] if f.get("wikidata") else []
     if "usgs" in (f["high"].get("from"), f["low"].get("from")):
         out.append(("usgs", "U.S. Geological Survey, %s. Public domain." % a("https://www.usgs.gov/educational-resources/highest-and-lowest-elevations", "Highest and Lowest Elevations")))
+    if f["high"].get("from") == "yearbook":
+        out.append(("yearbook", "Statistics Canada, %s, for the name of the highest point." % a("https://www66.statcan.gc.ca/eng/1990/199000310021_Tables.pdf", "Canada Year Book 1990, table 1.2, Principal heights in each province and territory")))
     if f.get("towns") or cc in ("us", "ca"):
         out.append(("people", {"us": "U.S. Census Bureau, %s. Public domain." % a("https://www.census.gov/programs-surveys/popest.html", "Population Estimates Program, July 1, 2025"),
                                "ca": "Statistics Canada, %s. Statistics Canada Open Licence." % a("https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000201", "2021 Census of Population, table 98-10-0002-01")}.get(cc, "")))
@@ -534,7 +536,7 @@ def fact_rows(f, c, all_):
         rows.append('<tr><th scope="row">%s</th><td>%s%s</td></tr>' % (label, value or '<span class="none">%s</span>' % NONE, marks))
 
     caps, t, k = f.get("capital"), f.get("towns"), f.get("km") or {}
-    add("Capital" if not caps or len(caps) == 1 else "Capitals", E(words(caps)) if caps else "", "wikidata")
+    add("Capital" if not caps or len(caps) == 1 else "Capitals", E(words(caps)) + (", outside the area" if f.get("capital_outside") else "") if caps else "", "wikidata")
     add("Subdivisions", E(words(["%s %s" % (num(len(n)), SINGULAR.get(kind, kind) if len(n) == 1 else kind) for kind, n in f["subdivisions"]])) if f.get("subdivisions") else "",
         "outline" if c["prefix"] == "us" else "subs")
     home, abroad = borders(f, c["prefix"], all_)
@@ -589,20 +591,20 @@ def district_page(c, code, d, all_, every, style):
     desc = "Free contour lines for %s: vector tiles, GeoPackage, and elevation, %s. Highest point: %s%s. Area, roads, trails, and peaks." % (
         name if one else name + ", " + p["short"], size(total), hi["name"] + ", " if hi.get("name") else "", ft(hi["m"]))
     img = "%s/img/map/%s.jpg" % (BASE, code)
-    shown = ["the capital, " + f["capital"][0]] if f.get("capital") else []
+    shown = ["the capital, " + f["capital"][0]] if f.get("capital") and not f.get("capital_outside") else []
     if f.get("towns"):
         shown += ["the largest municipality, " + f["towns"]["largest"][1], "the smallest, " + f["towns"]["smallest"][1]]
     shown.append("the highest point" + (", " + hi["name"] if hi.get("name") else ""))
     alt = "Relief map of %s with contour lines, showing %s." % (name, "; ".join(shown[:-1]) + ("; and " if len(shown) > 1 else "") + shown[-1])
     # prose, so that the page can be read and not only looked things up in
-    say = [] if one else ["%s is %s of %s." % (E(name), ("a " if p["by"][0] not in "aeiou" else "an ") + p["by"] if " or " not in p["by"] else "part", E(p["of"]))]
+    say = [] if one else ["%s is %s of %s." % (E(name) + (", also called %s," % E(f["also"]) if f.get("also") else ""), ("a " if p["by"][0] not in "aeiou" else "an ") + p["by"] if " or " not in p["by"] else "part", E(p["of"]))]
     home, abroad = borders(f, cc, all_)
     if home or abroad:
         out = words(["%s (%s)" % (k, words(v)) if v else k for k, v in abroad]) if abroad else ""
         text = ("%s borders " % E(name) if one else "It borders ") + (words(home) + (", and also " if out else "") if home else "") + out
         say.append(text + ".")
     if hi.get("name"):
-        say.append("%s land rises from %s%s to %s at %s." % ("Its" if say else "The", height(f["low"]["m"]), " at " + E(f["low"]["name"]) if f["low"].get("name") else "", height(hi["m"]), E(hi["name"])))
+        say.append("%s land rises from %s%s to %s at %s." % ("Its" if say else "The", height(f["low"]["m"]), " at " + ("the " if re.search(r"Ocean|Sea$|^Gulf|^Bay of|Gulf$|River$", f["low"]["name"]) else "") + E(f["low"]["name"]) if f["low"].get("name") else "", height(hi["m"]), E(hi["name"])))
     else:
         say.append("%s land rises from %s to %s." % ("Its" if say else "The", height(f["low"]["m"]), height(hi["m"])))
     if c.get("interval_m"):
@@ -623,11 +625,11 @@ def district_page(c, code, d, all_, every, style):
     <tr><th></th><th>Name</th><th>Height above sea level</th><th>Coordinates</th></tr>
     %s
   </table></div>
-  <p class="note">Each is at least 1 kilometer (0.6 mile) from any higher ground in %s. Heights are measured from the elevation data, so they can differ from surveyed ones, most on sharp summits, and a mine's heap or a landfill can be among them.%s Names: OpenStreetMap%s and %s.%s</p>""" % (
+  <p class="note">Each is at least 1 kilometer (0.6 mile) from any higher ground in %s. Heights are measured from the elevation data, so they can differ from surveyed ones, most on sharp summits, and a mine's heap or a landfill can be among them.%s%s Names: OpenStreetMap%s and %s.%s</p>""" % (
             "%d points" % n if n > 1 else "point",
             "\n    ".join("<tr><td>%d</td><td>%s</td><td>%s</td><td>%s</td></tr>" % (i, E(x["name"]) if x.get("name") else '<span class="none">No name documented</span>',
                                                                                   two(num(x["m"] / FT) + " ft", num(x["m"]) + " m"), place_link(x["at"])) for i, x in enumerate(f["summits"], 1)),
-            E(name), ref.get("height", ""), ref.get("osm", ""), "USGS" if hi.get("from") == "usgs" else "Wikidata", ref.get(hi.get("from") or "wikidata", ""))
+            E(name), ref.get("height", ""), "" if cc in ("us", "ca") else " The outline is simplified, so a summit right on the border can fall outside it.", ref.get("osm", ""), {"usgs": "USGS", "yearbook": "the Canada Year Book"}.get(hi.get("from"), "Wikidata"), ref.get(hi.get("from") or "wikidata", ""))
     subs = "".join("<h2>%s of %s</h2>\n  <p>%s.%s</p>\n  " % (E(kind[:1].upper() + kind[1:]), E(name), E(words(names)), ref.get("outline" if cc == "us" else "subs", "")) for kind, names in f.get("subdivisions", []) if len(names) <= 260)
     live = ""
     if f.get("sample") and os.path.exists(os.path.join(SITE, "data", code + ".pmtiles")):
@@ -657,7 +659,7 @@ def district_page(c, code, d, all_, every, style):
         {"@type": "Dataset", "@id": url + "#dataset", "name": "Contour lines of " + (name if one else "%s, %s" % (name, p["short"])),
          "description": "Contour lines for %s, as vector tiles (PMTiles) and a GeoPackage, with the elevation they were made from. %s in all." % (name if one else "%s, %s" % (name, c["name"]), size(total)),
          "url": url, "license": LICENSE, "isAccessibleForFree": True, "creator": org, "publisher": org, "spatialCoverage": where, "dateModified": made, "inLanguage": "en-US",
-         "keywords": KEYWORDS + ([name] if one else [name, p["short"]]), "measurementTechnique": MEASURE, "citation": CREDIT + p["credit"], "isBasedOn": p["based_on"],
+         "keywords": KEYWORDS + ([name] if one else [name, p["short"]]) + ([f["also"]] if f.get("also") else []), "measurementTechnique": MEASURE, "citation": CREDIT + p["credit"], "isBasedOn": p["based_on"],
          "isPartOf": {"@id": BASE + "/#contours" if one else "%s/country/%s/#dataset" % (BASE, cc)}, "image": img,
          "distribution": [x for r in rows for x in downloads(tag, r, r["name"])]}]
     head = {"title": E(title), "desc": E(desc), "url": url, "img": img, "alt": E(alt), "style": style, "units": "us" if imperial else "metric",

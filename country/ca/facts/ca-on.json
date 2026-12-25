@@ -1,0 +1,206 @@
+{
+ "code": "ca-on",
+ "name": "Ontario",
+ "wikidata": "Q1904",
+ "capital": [
+  "Toronto"
+ ],
+ "area_km2": 985794.5,
+ "population": 14223942,
+ "population_year": "2021",
+ "density_km2": 14.43,
+ "towns": {
+  "count": 414,
+  "year": 2021,
+  "largest": [
+   2794356,
+   "Toronto",
+   [
+    -79.42153,
+    43.7152
+   ]
+  ],
+  "smallest": [
+   16,
+   "Cockburn Island",
+   [
+    -83.37115,
+    45.9198
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "economic regions",
+   [
+    "Hamilton–Niagara Peninsula",
+    "Kingston–Pembroke",
+    "Kitchener–Waterloo–Barrie",
+    "London",
+    "Muskoka–Kawarthas",
+    "Northeast",
+    "Northwest",
+    "Ottawa",
+    "Stratford–Bruce Peninsula",
+    "Toronto",
+    "Windsor–Sarnia"
+   ]
+  ]
+ ],
+ "mean_m": 259.1,
+ "high": {
+  "m": 693.0,
+  "at": [
+   -80.74891,
+   47.31677
+  ],
+  "name": "Ishpatina Ridge",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0,
+  "name": "Hudson Bay",
+  "from": "outline"
+ },
+ "km": {
+  "roads": 215064.0,
+  "trails": 51020.0,
+  "tracks": 56117.6,
+  "streams": 580490.1,
+  "rail": 11957.3
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 423,
+ "summits": [
+  {
+   "name": "Ishpatina Ridge",
+   "m": 693.0,
+   "at": [
+    -80.74891,
+    47.31677
+   ]
+  },
+  {
+   "name": "Tower Mountain",
+   "m": 681.0,
+   "at": [
+    -90.09536,
+    48.30951
+   ]
+  },
+  {
+   "name": null,
+   "m": 680.5,
+   "at": [
+    -80.73449,
+    47.33318
+   ]
+  },
+  {
+   "name": null,
+   "m": 675.0,
+   "at": [
+    -90.01468,
+    48.35505
+   ]
+  },
+  {
+   "name": null,
+   "m": 673.5,
+   "at": [
+    -90.07991,
+    48.31076
+   ]
+  },
+  {
+   "name": null,
+   "m": 666.5,
+   "at": [
+    -90.12179,
+    48.29638
+   ]
+  },
+  {
+   "name": null,
+   "m": 666.0,
+   "at": [
+    -80.76505,
+    47.30641
+   ]
+  },
+  {
+   "name": "Ogidaki Mountain",
+   "m": 664.5,
+   "at": [
+    -83.98421,
+    46.99225
+   ]
+  },
+  {
+   "name": null,
+   "m": 662.5,
+   "at": [
+    -90.86337,
+    49.77589
+   ]
+  },
+  {
+   "name": null,
+   "m": 655.5,
+   "at": [
+    -90.36607,
+    48.17255
+   ]
+  }
+ ],
+ "extent_km": [
+  1688.0,
+  1511.7
+ ],
+ "bounds": [
+  -95.1557,
+  41.6814,
+  -74.3435,
+  56.8617
+ ],
+ "neighbors": [
+  [
+   "ca-mb",
+   "Manitoba",
+   "ca"
+  ],
+  [
+   "ca-nu",
+   "Nunavut",
+   "ca"
+  ],
+  [
+   "ca-qc",
+   "Quebec",
+   "ca"
+  ],
+  [
+   "us-mi",
+   "Michigan",
+   "us"
+  ],
+  [
+   "us-mn",
+   "Minnesota",
+   "us"
+  ],
+  [
+   "us-ny",
+   "New York",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Ishpatina Ridge",
+  "at": [
+   -80.74891,
+   47.31677
+  ]
+ }
+}

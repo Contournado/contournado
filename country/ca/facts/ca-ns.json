@@ -1,0 +1,176 @@
+{
+ "code": "ca-ns",
+ "name": "Nova Scotia",
+ "wikidata": "Q1952",
+ "capital": [
+  "Halifax"
+ ],
+ "area_km2": 55398.7,
+ "population": 969383,
+ "population_year": "2021",
+ "density_km2": 17.5,
+ "towns": {
+  "count": 40,
+  "year": 2021,
+  "largest": [
+   439819,
+   "Halifax",
+   [
+    -63.17756,
+    44.8531
+   ]
+  ],
+  "smallest": [
+   476,
+   "Lockeport",
+   [
+    -65.12416,
+    43.70315
+   ]
+  ],
+  "as_small": [],
+  "partly": true
+ },
+ "subdivisions": [
+  [
+   "economic regions",
+   [
+    "Annapolis Valley",
+    "Cape Breton",
+    "Halifax",
+    "North Shore",
+    "Southern"
+   ]
+  ]
+ ],
+ "mean_m": 110.5,
+ "high": {
+  "m": 535.0,
+  "at": [
+   -60.761,
+   46.59832
+  ],
+  "name": "White Hill",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 33361.9,
+  "trails": 6367.3,
+  "tracks": 19830.9,
+  "streams": 39629.2,
+  "rail": 537.7
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 424,
+ "summits": [
+  {
+   "name": "White Hill",
+   "m": 535.0,
+   "at": [
+    -60.761,
+    46.59832
+   ]
+  },
+  {
+   "name": null,
+   "m": 530.0,
+   "at": [
+    -60.59861,
+    46.70261
+   ]
+  },
+  {
+   "name": null,
+   "m": 528.5,
+   "at": [
+    -60.76598,
+    46.60847
+   ]
+  },
+  {
+   "name": "The Pinnacle",
+   "m": 527.5,
+   "at": [
+    -60.77302,
+    46.68577
+   ]
+  },
+  {
+   "name": null,
+   "m": 526.0,
+   "at": [
+    -60.69114,
+    46.69343
+   ]
+  },
+  {
+   "name": null,
+   "m": 525.0,
+   "at": [
+    -60.67071,
+    46.66351
+   ]
+  },
+  {
+   "name": null,
+   "m": 521.0,
+   "at": [
+    -60.57698,
+    46.71202
+   ]
+  },
+  {
+   "name": null,
+   "m": 518.5,
+   "at": [
+    -60.63569,
+    46.75556
+   ]
+  },
+  {
+   "name": null,
+   "m": 518.0,
+   "at": [
+    -60.71054,
+    46.7212
+   ]
+  },
+  {
+   "name": null,
+   "m": 517.5,
+   "at": [
+    -60.6199,
+    46.72721
+   ]
+  }
+ ],
+ "extent_km": [
+  427.0,
+  527.2
+ ],
+ "bounds": [
+  -66.3954,
+  43.3878,
+  -59.6612,
+  47.2277
+ ],
+ "neighbors": [
+  [
+   "ca-nb",
+   "New Brunswick",
+   "ca"
+  ]
+ ],
+ "sample": {
+  "name": "White Hill",
+  "at": [
+   -60.761,
+   46.59832
+  ]
+ }
+}

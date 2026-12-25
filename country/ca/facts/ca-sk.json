@@ -1,0 +1,198 @@
+{
+ "code": "ca-sk",
+ "name": "Saskatchewan",
+ "wikidata": "Q1989",
+ "capital": [
+  "Regina"
+ ],
+ "area_km2": 652203.8,
+ "population": 1132505,
+ "population_year": "2021",
+ "density_km2": 1.74,
+ "towns": {
+  "count": 775,
+  "year": 2021,
+  "largest": [
+   266141,
+   "Saskatoon",
+   [
+    -106.66395,
+    52.1366
+   ]
+  ],
+  "smallest": [
+   15,
+   "Krydor",
+   [
+    -107.07736,
+    52.78885
+   ]
+  ],
+  "as_small": [
+   "Waldron"
+  ]
+ },
+ "subdivisions": [
+  [
+   "economic regions",
+   [
+    "Northern",
+    "Prince Albert",
+    "Regina–Moose Mountain",
+    "Saskatoon–Biggar",
+    "Swift Current–Moose Jaw",
+    "Yorkton–Melville"
+   ]
+  ]
+ ],
+ "mean_m": 527.3,
+ "high": {
+  "m": 1389.5,
+  "at": [
+   -109.99572,
+   49.54197
+  ],
+  "name": "Cypress Hills",
+  "from": "yearbook"
+ },
+ "low": {
+  "m": 213.0,
+  "name": "Lake Athabasca",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 204128.5,
+  "trails": 3423.7,
+  "tracks": 49255.2,
+  "streams": 100443.1,
+  "rail": 8313.6
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 41,
+ "summits": [
+  {
+   "name": "Cypress Hills",
+   "m": 1389.5,
+   "at": [
+    -109.99572,
+    49.54197
+   ]
+  },
+  {
+   "name": null,
+   "m": 1386.5,
+   "at": [
+    -110.00499,
+    49.55545
+   ]
+  },
+  {
+   "name": null,
+   "m": 1378.5,
+   "at": [
+    -110.00379,
+    49.6052
+   ]
+  },
+  {
+   "name": null,
+   "m": 1373.0,
+   "at": [
+    -109.97804,
+    49.6569
+   ]
+  },
+  {
+   "name": null,
+   "m": 1372.0,
+   "at": [
+    -109.96259,
+    49.64778
+   ]
+  },
+  {
+   "name": null,
+   "m": 1367.0,
+   "at": [
+    -110.00361,
+    49.66424
+   ]
+  },
+  {
+   "name": null,
+   "m": 1364.0,
+   "at": [
+    -109.92946,
+    49.63467
+   ]
+  },
+  {
+   "name": null,
+   "m": 1364.0,
+   "at": [
+    -109.91109,
+    49.63355
+   ]
+  },
+  {
+   "name": null,
+   "m": 1356.5,
+   "at": [
+    -109.9722,
+    49.68378
+   ]
+  },
+  {
+   "name": null,
+   "m": 1350.5,
+   "at": [
+    -109.86199,
+    49.61221
+   ]
+  }
+ ],
+ "extent_km": [
+  1223.3,
+  559.1
+ ],
+ "bounds": [
+  -110.0104,
+  48.999,
+  -101.362,
+  60.0
+ ],
+ "neighbors": [
+  [
+   "ca-ab",
+   "Alberta",
+   "ca"
+  ],
+  [
+   "ca-mb",
+   "Manitoba",
+   "ca"
+  ],
+  [
+   "ca-nt",
+   "Northwest Territories",
+   "ca"
+  ],
+  [
+   "us-mt",
+   "Montana",
+   "us"
+  ],
+  [
+   "us-nd",
+   "North Dakota",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -109.92946,
+   49.63467
+  ]
+ }
+}
