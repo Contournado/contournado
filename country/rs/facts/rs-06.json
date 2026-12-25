@@ -1,0 +1,188 @@
+{
+ "code": "rs-06",
+ "name": "South Backa District",
+ "wikidata": "Q648718",
+ "capital": [
+  "Novi Sad"
+ ],
+ "area_km2": 4027.6,
+ "population": 607178,
+ "population_year": "2022",
+ "density_km2": 150.76,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Bac Municipality",
+    "Backa Palanka Municipality",
+    "Backi Petrovac Municipality",
+    "Becej Municipality",
+    "Beocin Municipality",
+    "Novi Sad City",
+    "Srbobran Municipality",
+    "Sremski Karlovci Municipality",
+    "Temerin Municipality",
+    "Titel Municipality",
+    "Vrbas Municipality",
+    "Zabalj Municipality"
+   ]
+  ]
+ ],
+ "mean_m": 92.4,
+ "high": {
+  "m": 551.0,
+  "at": [
+   19.70887,
+   45.15741
+  ],
+  "name": "Crveni cot (vojni)"
+ },
+ "low": {
+  "m": 69.5
+ },
+ "km": {
+  "roads": 3985.8,
+  "trails": 1390.1,
+  "tracks": 9635.9,
+  "streams": 1126.9,
+  "rail": 248.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 106,
+ "summits": [
+  {
+   "name": "Crveni cot (vojni)",
+   "m": 551.0,
+   "at": [
+    19.70887,
+    45.15741
+   ]
+  },
+  {
+   "name": null,
+   "m": 532.5,
+   "at": [
+    19.86285,
+    45.15765
+   ]
+  },
+  {
+   "name": null,
+   "m": 518.5,
+   "at": [
+    19.85049,
+    45.15402
+   ]
+  },
+  {
+   "name": "Kraljeva stolica",
+   "m": 517.0,
+   "at": [
+    19.80998,
+    45.15777
+   ]
+  },
+  {
+   "name": null,
+   "m": 517.0,
+   "at": [
+    19.82457,
+    45.15341
+   ]
+  },
+  {
+   "name": "Licaj",
+   "m": 502.5,
+   "at": [
+    19.78457,
+    45.16454
+   ]
+  },
+  {
+   "name": "Vadjevine",
+   "m": 497.0,
+   "at": [
+    19.76758,
+    45.16237
+   ]
+  },
+  {
+   "name": null,
+   "m": 469.0,
+   "at": [
+    19.66887,
+    45.14905
+   ]
+  },
+  {
+   "name": "Ravni breg",
+   "m": 437.0,
+   "at": [
+    19.70286,
+    45.1718
+   ]
+  },
+  {
+   "name": "Mali Tresnjevac",
+   "m": 424.0,
+   "at": [
+    19.63077,
+    45.14784
+   ]
+  }
+ ],
+ "extent_km": [
+  70.0,
+  104.9
+ ],
+ "bounds": [
+  18.9695,
+  45.1345,
+  20.3124,
+  45.7638
+ ],
+ "neighbors": [
+  [
+   "rs-02",
+   "Central Banat District",
+   "rs"
+  ],
+  [
+   "rs-01",
+   "North Backa District",
+   "rs"
+  ],
+  [
+   "rs-03",
+   "North Banat District",
+   "rs"
+  ],
+  [
+   "rs-07",
+   "Syrmia District",
+   "rs"
+  ],
+  [
+   "rs-05",
+   "West Backa District",
+   "rs"
+  ],
+  [
+   "hr-14",
+   "Osijek-Baranja",
+   "hr"
+  ],
+  [
+   "hr-16",
+   "Vukovar-Syrmia",
+   "hr"
+  ]
+ ],
+ "sample": {
+  "name": "Novi Sad",
+  "at": [
+   19.83167,
+   45.26444
+  ]
+ }
+}

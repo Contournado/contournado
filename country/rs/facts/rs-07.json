@@ -1,0 +1,178 @@
+{
+ "code": "rs-07",
+ "name": "Syrmia District",
+ "wikidata": "Q217331",
+ "capital": [
+  "Sremska Mitrovica"
+ ],
+ "also": "Srem District",
+ "area_km2": 3481.4,
+ "population": 282547,
+ "population_year": "2022",
+ "density_km2": 81.16,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Indjija Municipality",
+    "Irig Municipality",
+    "Pecinci Municipality",
+    "Ruma Municipality",
+    "Sid Municipality",
+    "Sremska Mitrovica City",
+    "Stara Pazova Municipality"
+   ]
+  ]
+ ],
+ "mean_m": 110.2,
+ "high": {
+  "m": 546.5,
+  "at": [
+   19.7178,
+   45.15426
+  ]
+ },
+ "low": {
+  "m": 65.5
+ },
+ "km": {
+  "roads": 3070.9,
+  "trails": 671.5,
+  "tracks": 7993.8,
+  "streams": 1132.5,
+  "rail": 265.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 68,
+ "summits": [
+  {
+   "name": null,
+   "m": 546.5,
+   "at": [
+    19.7178,
+    45.15426
+   ]
+  },
+  {
+   "name": null,
+   "m": 530.0,
+   "at": [
+    19.86354,
+    45.1568
+   ]
+  },
+  {
+   "name": null,
+   "m": 513.5,
+   "at": [
+    19.84088,
+    45.15172
+   ]
+  },
+  {
+   "name": null,
+   "m": 512.0,
+   "at": [
+    19.87916,
+    45.1562
+   ]
+  },
+  {
+   "name": "Klanci",
+   "m": 489.5,
+   "at": [
+    19.81788,
+    45.15075
+   ]
+  },
+  {
+   "name": "Popov cot",
+   "m": 486.5,
+   "at": [
+    19.64673,
+    45.13912
+   ]
+  },
+  {
+   "name": "Djurdjin grab",
+   "m": 481.5,
+   "at": [
+    19.66149,
+    45.13815
+   ]
+  },
+  {
+   "name": "Dugi cot",
+   "m": 476.0,
+   "at": [
+    19.78818,
+    45.15728
+   ]
+  },
+  {
+   "name": "Tatarica",
+   "m": 475.5,
+   "at": [
+    19.75848,
+    45.14263
+   ]
+  },
+  {
+   "name": "Letenka",
+   "m": 474.0,
+   "at": [
+    19.67505,
+    45.13767
+   ]
+  }
+ ],
+ "extent_km": [
+  64.4,
+  108.3
+ ],
+ "bounds": [
+  18.9892,
+  44.6296,
+  20.3626,
+  45.2091
+ ],
+ "neighbors": [
+  [
+   "rs-00",
+   "Belgrade",
+   "rs"
+  ],
+  [
+   "rs-02",
+   "Central Banat District",
+   "rs"
+  ],
+  [
+   "rs-08",
+   "Macva District",
+   "rs"
+  ],
+  [
+   "rs-06",
+   "South Backa District",
+   "rs"
+  ],
+  [
+   "ba-republikasrpska",
+   "Republika Srpska",
+   "ba"
+  ],
+  [
+   "hr-16",
+   "Vukovar-Syrmia",
+   "hr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   19.7178,
+   45.15426
+  ]
+ }
+}

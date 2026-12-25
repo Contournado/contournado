@@ -1,0 +1,165 @@
+{
+ "code": "rs-21",
+ "name": "Toplica District",
+ "wikidata": "Q1048184",
+ "capital": [
+  "Prokuplje"
+ ],
+ "area_km2": 2216.9,
+ "population": 77341,
+ "population_year": "2022",
+ "density_km2": 34.89,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Blace Municipality",
+    "Kursumlija Municipality",
+    "Prokuplje Municipality",
+    "Zitoradja Municipality"
+   ]
+  ]
+ ],
+ "mean_m": 604.1,
+ "high": {
+  "m": 1697.0,
+  "at": [
+   20.96801,
+   43.13074
+  ],
+  "name": "Pilatovica / Pilatovica"
+ },
+ "low": {
+  "m": 198.5
+ },
+ "km": {
+  "roads": 2782.8,
+  "trails": 66.5,
+  "tracks": 2202.8,
+  "streams": 1041.3,
+  "rail": 27.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 112,
+ "summits": [
+  {
+   "name": "Pilatovica / Pilatovica",
+   "m": 1697.0,
+   "at": [
+    20.96801,
+    43.13074
+   ]
+  },
+  {
+   "name": null,
+   "m": 1608.5,
+   "at": [
+    20.93797,
+    43.13488
+   ]
+  },
+  {
+   "name": null,
+   "m": 1542.0,
+   "at": [
+    20.92698,
+    43.1469
+   ]
+  },
+  {
+   "name": null,
+   "m": 1474.5,
+   "at": [
+    21.01401,
+    43.1345
+   ]
+  },
+  {
+   "name": "Kučavica / Kučavica",
+   "m": 1469.0,
+   "at": [
+    20.99736,
+    43.13801
+   ]
+  },
+  {
+   "name": null,
+   "m": 1453.5,
+   "at": [
+    21.46548,
+    43.38066
+   ]
+  },
+  {
+   "name": "Treska",
+   "m": 1415.5,
+   "at": [
+    20.97968,
+    43.19573
+   ]
+  },
+  {
+   "name": null,
+   "m": 1412.5,
+   "at": [
+    21.45278,
+    43.3854
+   ]
+  },
+  {
+   "name": null,
+   "m": 1401.5,
+   "at": [
+    21.4363,
+    43.39513
+   ]
+  },
+  {
+   "name": null,
+   "m": 1398.0,
+   "at": [
+    21.4854,
+    43.00584
+   ]
+  }
+ ],
+ "extent_km": [
+  59.5,
+  72.7
+ ],
+ "bounds": [
+  20.9264,
+  42.8665,
+  21.821,
+  43.4015
+ ],
+ "neighbors": [
+  [
+   "rs-23",
+   "Jablanica District",
+   "rs"
+  ],
+  [
+   "rs-20",
+   "Nisava District",
+   "rs"
+  ],
+  [
+   "rs-19",
+   "Rasina District",
+   "rs"
+  ],
+  [
+   "xk-prishtina",
+   "District of Prishtina",
+   "xk"
+  ]
+ ],
+ "sample": {
+  "name": "Pilatovica / Pilatovica",
+  "at": [
+   20.96801,
+   43.13074
+  ]
+ }
+}

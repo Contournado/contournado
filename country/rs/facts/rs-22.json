@@ -1,0 +1,179 @@
+{
+ "code": "rs-22",
+ "name": "Pirot District",
+ "wikidata": "Q580069",
+ "capital": [
+  "Pirot"
+ ],
+ "area_km2": 2759.8,
+ "population": 76700,
+ "population_year": "2022",
+ "density_km2": 27.79,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Babusnica Municipality",
+    "Bela Palanka Municipality",
+    "Dimitrovgrad Municipality",
+    "Pirot Municipality"
+   ]
+  ]
+ ],
+ "mean_m": 811.8,
+ "high": {
+  "m": 2159.5,
+  "at": [
+   22.68222,
+   43.39413
+  ]
+ },
+ "low": {
+  "m": 254.5
+ },
+ "km": {
+  "roads": 2047.9,
+  "trails": 396.6,
+  "tracks": 2636.5,
+  "streams": 1512.3,
+  "rail": 78.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 232,
+ "summits": [
+  {
+   "name": null,
+   "m": 2159.5,
+   "at": [
+    22.68222,
+    43.39413
+   ]
+  },
+  {
+   "name": "Bezimeni vrh",
+   "m": 2007.5,
+   "at": [
+    22.74487,
+    43.38765
+   ]
+  },
+  {
+   "name": null,
+   "m": 1964.5,
+   "at": [
+    22.76805,
+    43.37641
+   ]
+  },
+  {
+   "name": null,
+   "m": 1962.0,
+   "at": [
+    22.83774,
+    43.30425
+   ]
+  },
+  {
+   "name": "Bratkova strana",
+   "m": 1941.0,
+   "at": [
+    22.76187,
+    43.32337
+   ]
+  },
+  {
+   "name": "Tri cuke",
+   "m": 1935.5,
+   "at": [
+    22.81491,
+    43.305
+   ]
+  },
+  {
+   "name": null,
+   "m": 1932.0,
+   "at": [
+    22.8235,
+    43.33235
+   ]
+  },
+  {
+   "name": "Srebrna glava",
+   "m": 1926.5,
+   "at": [
+    23.00614,
+    43.19272
+   ]
+  },
+  {
+   "name": "Vraža glava",
+   "m": 1924.5,
+   "at": [
+    22.79414,
+    43.34359
+   ]
+  },
+  {
+   "name": null,
+   "m": 1916.5,
+   "at": [
+    22.82985,
+    43.31824
+   ]
+  }
+ ],
+ "extent_km": [
+  60.0,
+  72.6
+ ],
+ "bounds": [
+  22.1131,
+  42.8628,
+  23.0063,
+  43.4027
+ ],
+ "neighbors": [
+  [
+   "rs-23",
+   "Jablanica District",
+   "rs"
+  ],
+  [
+   "rs-20",
+   "Nisava District",
+   "rs"
+  ],
+  [
+   "rs-15",
+   "Zajecar District",
+   "rs"
+  ],
+  [
+   "bg-12",
+   "Montana",
+   "bg"
+  ],
+  [
+   "bg-14",
+   "Pernik",
+   "bg"
+  ],
+  [
+   "bg-23",
+   "Sofia",
+   "bg"
+  ],
+  [
+   "bg-05",
+   "Vidin",
+   "bg"
+  ]
+ ],
+ "sample": {
+  "name": "Pirot",
+  "at": [
+   22.585,
+   43.15194
+  ]
+ }
+}

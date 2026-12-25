@@ -1,0 +1,264 @@
+{
+ "code": "ro-valcea",
+ "name": "Valcea",
+ "wikidata": "Q186838",
+ "capital": [
+  "Râmnicu Vâlcea"
+ ],
+ "area_km2": 5765.7,
+ "population": 341861,
+ "population_year": "2021",
+ "density_km2": 59.29,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "ALUNU",
+    "AMARASTI",
+    "BABENI",
+    "BAILE GOVORA",
+    "BAILE OLANESTI",
+    "BALCESTI",
+    "BARBATESTI",
+    "BERBESTI",
+    "BERISLAVESTI",
+    "BOISOARA",
+    "BREZOI",
+    "BUDESTI",
+    "BUJORENI",
+    "BUNESTI",
+    "CAINENI",
+    "CALIMANESTI",
+    "CERNISOARA",
+    "COPACENI",
+    "COSTESTI",
+    "CRETENI",
+    "DAESTI",
+    "DANICEI",
+    "DICULESTI",
+    "DRAGASANI",
+    "DRAGOESTI",
+    "FARTATESTI",
+    "FAURESTI",
+    "FRANCESTI",
+    "GALICEA",
+    "GHIOROIU",
+    "GLAVILE",
+    "GOLESTI",
+    "GRADISTEA",
+    "GUSOENI",
+    "HOREZU",
+    "IONESTI",
+    "LACUSTENI",
+    "LADESTI",
+    "LALOSU",
+    "LAPUSATA",
+    "LIVEZI",
+    "LUNGESTI",
+    "MACIUCA",
+    "MADULARI",
+    "MALAIA",
+    "MALDARESTI",
+    "MATEESTI",
+    "MIHAESTI",
+    "MILCOIU",
+    "MITROFANI",
+    "MUEREASCA",
+    "NICOLAE BALCESCU",
+    "OCNELE MARI",
+    "OLANU",
+    "ORLESTI",
+    "OTESANI",
+    "PAUSESTI",
+    "PAUSESTI-MAGLASI",
+    "PERISANI",
+    "PESCEANA",
+    "PIETRARI",
+    "POPESTI",
+    "PRUNDENI",
+    "RACOVITA",
+    "RAMNICU VALCEA",
+    "ROESTI",
+    "ROSIILE",
+    "RUNCU",
+    "SALATRUCEL",
+    "SCUNDU",
+    "SINESTI",
+    "SIRINEASA",
+    "SLATIOARA",
+    "STANESTI",
+    "STEFANESTI",
+    "STOENESTI",
+    "STOILESTI",
+    "STROESTI",
+    "SUSANI",
+    "SUTESTI",
+    "TETOIU",
+    "TITESTI",
+    "TOMSANI",
+    "VAIDEENI",
+    "VALEA MARE",
+    "VLADESTI",
+    "VOICESTI",
+    "VOINEASA",
+    "ZATRENI"
+   ]
+  ]
+ ],
+ "mean_m": 658.6,
+ "high": {
+  "m": 2416.5,
+  "at": [
+   24.48157,
+   45.57241
+  ]
+ },
+ "low": {
+  "m": 127.0
+ },
+ "km": {
+  "roads": 5205.4,
+  "trails": 1083.9,
+  "tracks": 4269.9,
+  "streams": 8291.3,
+  "rail": 189.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 405,
+ "summits": [
+  {
+   "name": null,
+   "m": 2416.5,
+   "at": [
+    24.48157,
+    45.57241
+   ]
+  },
+  {
+   "name": "Setea Mare",
+   "m": 2352.0,
+   "at": [
+    23.60662,
+    45.34098
+   ]
+  },
+  {
+   "name": "Boia",
+   "m": 2339.0,
+   "at": [
+    24.45874,
+    45.58191
+   ]
+  },
+  {
+   "name": "Scărișoara",
+   "m": 2298.5,
+   "at": [
+    24.50406,
+    45.58371
+   ]
+  },
+  {
+   "name": "Piatra Tăiată",
+   "m": 2293.0,
+   "at": [
+    23.5867,
+    45.35618
+   ]
+  },
+  {
+   "name": "Suru",
+   "m": 2275.5,
+   "at": [
+    24.43814,
+    45.58791
+   ]
+  },
+  {
+   "name": null,
+   "m": 2264.5,
+   "at": [
+    23.63408,
+    45.344
+   ]
+  },
+  {
+   "name": null,
+   "m": 2236.5,
+   "at": [
+    23.80609,
+    45.53166
+   ]
+  },
+  {
+   "name": "Balindru Mare",
+   "m": 2201.0,
+   "at": [
+    23.87544,
+    45.52277
+   ]
+  },
+  {
+   "name": null,
+   "m": 2195.0,
+   "at": [
+    23.78892,
+    45.52637
+   ]
+  }
+ ],
+ "extent_km": [
+  122.4,
+  75.9
+ ],
+ "bounds": [
+  23.5761,
+  44.4902,
+  24.5405,
+  45.5909
+ ],
+ "neighbors": [
+  [
+   "ro-alba",
+   "Alba",
+   "ro"
+  ],
+  [
+   "ro-arges",
+   "Arges",
+   "ro"
+  ],
+  [
+   "ro-dolj",
+   "Dolj",
+   "ro"
+  ],
+  [
+   "ro-gorj",
+   "Gorj",
+   "ro"
+  ],
+  [
+   "ro-hunedoara",
+   "Hunedoara",
+   "ro"
+  ],
+  [
+   "ro-olt",
+   "Olt",
+   "ro"
+  ],
+  [
+   "ro-sibiu",
+   "Sibiu",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": "Râmnicu Vâlcea",
+  "at": [
+   24.37556,
+   45.10472
+  ]
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "code": "rs-04",
+ "name": "South Banat District",
+ "wikidata": "Q720030",
+ "capital": [
+  "Pančevo"
+ ],
+ "area_km2": 4244.5,
+ "population": 293730,
+ "population_year": "2011",
+ "density_km2": 69.2,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Alibunar Municipality",
+    "Bela Crkva Municipality",
+    "Kovacica Municipality",
+    "Kovin Municipality",
+    "Opovo Municipality",
+    "Pancevo City",
+    "Plandiste Municipality",
+    "Vrsac Municipality"
+   ]
+  ]
+ ],
+ "mean_m": 99.8,
+ "high": {
+  "m": 640.5,
+  "at": [
+   21.41295,
+   45.13694
+  ],
+  "name": "Gudurički vrh"
+ },
+ "low": {
+  "m": 65.0
+ },
+ "km": {
+  "roads": 2784.2,
+  "trails": 506.0,
+  "tracks": 10466.5,
+  "streams": 1163.5,
+  "rail": 133.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 18,
+ "summits": [
+  {
+   "name": "Gudurički vrh",
+   "m": 640.5,
+   "at": [
+    21.41295,
+    45.13694
+   ]
+  },
+  {
+   "name": "Lisicija glava",
+   "m": 596.0,
+   "at": [
+    21.37124,
+    45.14009
+   ]
+  },
+  {
+   "name": "Vrsisor",
+   "m": 466.0,
+   "at": [
+    21.4969,
+    45.12592
+   ]
+  },
+  {
+   "name": "Djakov vrh",
+   "m": 449.5,
+   "at": [
+    21.34412,
+    45.12374
+   ]
+  },
+  {
+   "name": "Zagajičko brdo",
+   "m": 247.5,
+   "at": [
+    21.20387,
+    44.92792
+   ]
+  },
+  {
+   "name": null,
+   "m": 246.0,
+   "at": [
+    21.18773,
+    44.93982
+   ]
+  },
+  {
+   "name": null,
+   "m": 241.5,
+   "at": [
+    21.17263,
+    44.93995
+   ]
+  },
+  {
+   "name": null,
+   "m": 230.5,
+   "at": [
+    21.54136,
+    44.92719
+   ]
+  },
+  {
+   "name": null,
+   "m": 216.0,
+   "at": [
+    21.13074,
+    44.96158
+   ]
+  },
+  {
+   "name": null,
+   "m": 212.0,
+   "at": [
+    21.50325,
+    44.87733
+   ]
+  }
+ ],
+ "extent_km": [
+  74.9,
+  90.4
+ ],
+ "bounds": [
+  20.4117,
+  44.6584,
+  21.56,
+  45.3319
+ ],
+ "neighbors": [
+  [
+   "rs-00",
+   "Belgrade",
+   "rs"
+  ],
+  [
+   "rs-11",
+   "Branicevo District",
+   "rs"
+  ],
+  [
+   "rs-02",
+   "Central Banat District",
+   "rs"
+  ],
+  [
+   "rs-10",
+   "Podunavlje District",
+   "rs"
+  ],
+  [
+   "ro-carasseverin",
+   "Caras-Severin",
+   "ro"
+  ],
+  [
+   "ro-timis",
+   "Timis",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": "Lisicija glava",
+  "at": [
+   21.37124,
+   45.14009
+  ]
+ }
+}

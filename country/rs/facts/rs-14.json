@@ -1,0 +1,169 @@
+{
+ "code": "rs-14",
+ "name": "Bor District",
+ "wikidata": "Q477586",
+ "capital": [
+  "Bor"
+ ],
+ "area_km2": 3497.4,
+ "population": 101100,
+ "population_year": "2022",
+ "density_km2": 28.91,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Bor Municipality",
+    "Kladovo Municipality",
+    "Majdanpek Municipality",
+    "Negotin Municipality"
+   ]
+  ]
+ ],
+ "mean_m": 352.7,
+ "high": {
+  "m": 1277.5,
+  "at": [
+   21.82528,
+   44.08284
+  ]
+ },
+ "low": {
+  "m": 29.0
+ },
+ "km": {
+  "roads": 3615.6,
+  "trails": 359.1,
+  "tracks": 2151.0,
+  "streams": 2190.7,
+  "rail": 105.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 249,
+ "summits": [
+  {
+   "name": null,
+   "m": 1277.5,
+   "at": [
+    21.82528,
+    44.08284
+   ]
+  },
+  {
+   "name": null,
+   "m": 1215.0,
+   "at": [
+    21.79164,
+    44.03201
+   ]
+  },
+  {
+   "name": null,
+   "m": 1194.0,
+   "at": [
+    21.80005,
+    44.04879
+   ]
+  },
+  {
+   "name": null,
+   "m": 1167.0,
+   "at": [
+    21.86185,
+    44.09159
+   ]
+  },
+  {
+   "name": "Stol",
+   "m": 1148.0,
+   "at": [
+    22.13805,
+    44.17807
+   ]
+  },
+  {
+   "name": "Veliki krš",
+   "m": 1140.0,
+   "at": [
+    22.08655,
+    44.17167
+   ]
+  },
+  {
+   "name": "Deli Jovan",
+   "m": 1139.0,
+   "at": [
+    22.21702,
+    44.22078
+   ]
+  },
+  {
+   "name": null,
+   "m": 1103.0,
+   "at": [
+    21.91918,
+    43.99447
+   ]
+  },
+  {
+   "name": null,
+   "m": 1070.5,
+   "at": [
+    22.06269,
+    44.19014
+   ]
+  },
+  {
+   "name": "Tilva ku Stobori",
+   "m": 1043.5,
+   "at": [
+    21.90579,
+    44.07778
+   ]
+  }
+ ],
+ "extent_km": [
+  91.1,
+  78.4
+ ],
+ "bounds": [
+  21.7805,
+  43.8964,
+  22.7651,
+  44.7155
+ ],
+ "neighbors": [
+  [
+   "rs-11",
+   "Branicevo District",
+   "rs"
+  ],
+  [
+   "rs-13",
+   "Pomoravlje District",
+   "rs"
+  ],
+  [
+   "rs-15",
+   "Zajecar District",
+   "rs"
+  ],
+  [
+   "ro-mehedinti",
+   "Mehedinti",
+   "ro"
+  ],
+  [
+   "bg-05",
+   "Vidin",
+   "bg"
+  ]
+ ],
+ "sample": {
+  "name": "Stol",
+  "at": [
+   22.13805,
+   44.17807
+  ]
+ }
+}

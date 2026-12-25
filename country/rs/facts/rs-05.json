@@ -1,0 +1,164 @@
+{
+ "code": "rs-05",
+ "name": "West Backa District",
+ "wikidata": "Q735169",
+ "capital": [
+  "Sombor"
+ ],
+ "area_km2": 2481.1,
+ "population": 154491,
+ "population_year": "2022",
+ "density_km2": 62.27,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Apatin Municipality",
+    "Kula Municipality",
+    "Odzaci Municipality",
+    "Sombor City"
+   ]
+  ]
+ ],
+ "mean_m": 90.9,
+ "high": {
+  "m": 132.0,
+  "at": [
+   19.33345,
+   45.92171
+  ]
+ },
+ "low": {
+  "m": 77.0
+ },
+ "km": {
+  "roads": 1650.0,
+  "trails": 198.2,
+  "tracks": 5214.4,
+  "streams": 537.1,
+  "rail": 83.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 132.0,
+   "at": [
+    19.33345,
+    45.92171
+   ]
+  },
+  {
+   "name": null,
+   "m": 129.5,
+   "at": [
+    19.26873,
+    45.99582
+   ]
+  },
+  {
+   "name": null,
+   "m": 129.0,
+   "at": [
+    19.34701,
+    45.87417
+   ]
+  },
+  {
+   "name": null,
+   "m": 128.0,
+   "at": [
+    19.28504,
+    45.99642
+   ]
+  },
+  {
+   "name": null,
+   "m": 128.0,
+   "at": [
+    19.3101,
+    45.95025
+   ]
+  },
+  {
+   "name": null,
+   "m": 127.5,
+   "at": [
+    19.25191,
+    45.99511
+   ]
+  },
+  {
+   "name": null,
+   "m": 126.0,
+   "at": [
+    19.32212,
+    45.9075
+   ]
+  },
+  {
+   "name": null,
+   "m": 125.5,
+   "at": [
+    18.91305,
+    45.81474
+   ]
+  },
+  {
+   "name": null,
+   "m": 125.5,
+   "at": [
+    19.32366,
+    45.96624
+   ]
+  },
+  {
+   "name": null,
+   "m": 125.5,
+   "at": [
+    19.31354,
+    45.9358
+   ]
+  }
+ ],
+ "extent_km": [
+  69.0,
+  63.1
+ ],
+ "bounds": [
+  18.8143,
+  45.4193,
+  19.6261,
+  46.04
+ ],
+ "neighbors": [
+  [
+   "rs-01",
+   "North Backa District",
+   "rs"
+  ],
+  [
+   "rs-06",
+   "South Backa District",
+   "rs"
+  ],
+  [
+   "hu-bk",
+   "Bács-Kiskun",
+   "hu"
+  ],
+  [
+   "hr-14",
+   "Osijek-Baranja",
+   "hr"
+  ]
+ ],
+ "sample": {
+  "name": "Sombor",
+  "at": [
+   19.12,
+   45.78
+  ]
+ }
+}

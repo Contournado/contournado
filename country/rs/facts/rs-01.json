@@ -1,0 +1,168 @@
+{
+ "code": "rs-01",
+ "name": "North Backa District",
+ "wikidata": "Q648758",
+ "capital": [
+  "Subotica"
+ ],
+ "area_km2": 1785.9,
+ "population": 160163,
+ "population_year": "2022",
+ "density_km2": 89.68,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Backa Topola Municipality",
+    "Mali Idjos Municipality",
+    "Subotica City"
+   ]
+  ]
+ ],
+ "mean_m": 110.1,
+ "high": {
+  "m": 155.5,
+  "at": [
+   19.48743,
+   46.0846
+  ]
+ },
+ "low": {
+  "m": 84.0
+ },
+ "km": {
+  "roads": 1819.9,
+  "trails": 284.6,
+  "tracks": 3645.8,
+  "streams": 196.3,
+  "rail": 201.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 155.5,
+   "at": [
+    19.48743,
+    46.0846
+   ]
+  },
+  {
+   "name": null,
+   "m": 154.0,
+   "at": [
+    19.47799,
+    46.09448
+   ]
+  },
+  {
+   "name": null,
+   "m": 154.0,
+   "at": [
+    19.45138,
+    46.06876
+   ]
+  },
+  {
+   "name": null,
+   "m": 152.0,
+   "at": [
+    19.57927,
+    46.17263
+   ]
+  },
+  {
+   "name": null,
+   "m": 151.5,
+   "at": [
+    19.46305,
+    46.06269
+   ]
+  },
+  {
+   "name": null,
+   "m": 151.0,
+   "at": [
+    19.58167,
+    46.1605
+   ]
+  },
+  {
+   "name": null,
+   "m": 150.0,
+   "at": [
+    19.59729,
+    46.1712
+   ]
+  },
+  {
+   "name": null,
+   "m": 148.0,
+   "at": [
+    19.60776,
+    46.14743
+   ]
+  },
+  {
+   "name": null,
+   "m": 146.5,
+   "at": [
+    19.65583,
+    46.15813
+   ]
+  },
+  {
+   "name": null,
+   "m": 143.0,
+   "at": [
+    19.66681,
+    46.15135
+   ]
+  }
+ ],
+ "extent_km": [
+  64.4,
+  47.8
+ ],
+ "bounds": [
+  19.2816,
+  45.6111,
+  19.8987,
+  46.1901
+ ],
+ "neighbors": [
+  [
+   "rs-03",
+   "North Banat District",
+   "rs"
+  ],
+  [
+   "rs-06",
+   "South Backa District",
+   "rs"
+  ],
+  [
+   "rs-05",
+   "West Backa District",
+   "rs"
+  ],
+  [
+   "hu-bk",
+   "Bács-Kiskun",
+   "hu"
+  ],
+  [
+   "hu-cs",
+   "Csongrád-Csanád",
+   "hu"
+  ]
+ ],
+ "sample": {
+  "name": "Subotica",
+  "at": [
+   19.66533,
+   46.10021
+  ]
+ }
+}

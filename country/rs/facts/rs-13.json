@@ -1,0 +1,186 @@
+{
+ "code": "rs-13",
+ "name": "Pomoravlje District",
+ "wikidata": "Q867816",
+ "capital": [
+  "Jagodina"
+ ],
+ "area_km2": 2608.8,
+ "population": 182047,
+ "population_year": "2022",
+ "density_km2": 69.78,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Cuprija Municipality",
+    "Despotovac Municipality",
+    "Jagodina City",
+    "Paracin Municipality",
+    "Rekovac Municipality",
+    "Svilajnac Municipality"
+   ]
+  ]
+ ],
+ "mean_m": 352.5,
+ "high": {
+  "m": 1282.0,
+  "at": [
+   21.70049,
+   44.10773
+  ]
+ },
+ "low": {
+  "m": 91.5
+ },
+ "km": {
+  "roads": 3156.6,
+  "trails": 291.3,
+  "tracks": 3337.5,
+  "streams": 1290.3,
+  "rail": 108.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 129,
+ "summits": [
+  {
+   "name": null,
+   "m": 1282.0,
+   "at": [
+    21.70049,
+    44.10773
+   ]
+  },
+  {
+   "name": null,
+   "m": 1277.0,
+   "at": [
+    21.8222,
+    44.08247
+   ]
+  },
+  {
+   "name": null,
+   "m": 1248.0,
+   "at": [
+    21.68744,
+    44.1102
+   ]
+  },
+  {
+   "name": null,
+   "m": 1243.5,
+   "at": [
+    21.74306,
+    44.11143
+   ]
+  },
+  {
+   "name": "Oštri kamen",
+   "m": 1215.5,
+   "at": [
+    21.79164,
+    44.03213
+   ]
+  },
+  {
+   "name": "Omanis",
+   "m": 1202.0,
+   "at": [
+    21.77808,
+    44.02572
+   ]
+  },
+  {
+   "name": "Tilva Palcin",
+   "m": 1199.5,
+   "at": [
+    21.77808,
+    44.00658
+   ]
+  },
+  {
+   "name": "Kiseli vrh",
+   "m": 1195.5,
+   "at": [
+    21.79971,
+    44.04891
+   ]
+  },
+  {
+   "name": "Crvene stene",
+   "m": 1189.5,
+   "at": [
+    21.66427,
+    44.12043
+   ]
+  },
+  {
+   "name": "Jelova kosa",
+   "m": 1167.5,
+   "at": [
+    21.74958,
+    44.09344
+   ]
+  }
+ ],
+ "extent_km": [
+  66.0,
+  71.7
+ ],
+ "bounds": [
+  20.9279,
+  43.7242,
+  21.8231,
+  44.3177
+ ],
+ "neighbors": [
+  [
+   "rs-14",
+   "Bor District",
+   "rs"
+  ],
+  [
+   "rs-11",
+   "Branicevo District",
+   "rs"
+  ],
+  [
+   "rs-20",
+   "Nisava District",
+   "rs"
+  ],
+  [
+   "rs-10",
+   "Podunavlje District",
+   "rs"
+  ],
+  [
+   "rs-19",
+   "Rasina District",
+   "rs"
+  ],
+  [
+   "rs-18",
+   "Raska District",
+   "rs"
+  ],
+  [
+   "rs-12",
+   "Sumadija District",
+   "rs"
+  ],
+  [
+   "rs-15",
+   "Zajecar District",
+   "rs"
+  ]
+ ],
+ "sample": {
+  "name": "Jagodina",
+  "at": [
+   21.25639,
+   43.975
+  ]
+ }
+}

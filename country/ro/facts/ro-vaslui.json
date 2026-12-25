@@ -1,0 +1,256 @@
+{
+ "code": "ro-vaslui",
+ "name": "Vaslui",
+ "wikidata": "Q167199",
+ "capital": [
+  "Vaslui"
+ ],
+ "area_km2": 5322.3,
+ "population": 374700,
+ "population_year": "2021",
+ "density_km2": 70.4,
+ "subdivisions": [
+  [
+   "municipalities",
+   [
+    "ALBESTI",
+    "ALEXANDRU VLAHUTA",
+    "ARSURA",
+    "BACANI",
+    "BACESTI",
+    "BALTENI",
+    "BANCA",
+    "BARLAD",
+    "BEREZENI",
+    "BLAGESTI",
+    "BOGDANA",
+    "BOGDANESTI",
+    "BOGDANITA",
+    "BOTESTI",
+    "BUNESTI-AVERESTI",
+    "CIOCANI",
+    "CODAESTI",
+    "COROIESTI",
+    "COSTESTI",
+    "COZMESTI",
+    "CRETESTI",
+    "DANESTI",
+    "DELENI",
+    "DELESTI",
+    "DIMITRIE CANTEMIR",
+    "DODESTI",
+    "DRAGOMIRESTI",
+    "DRANCENI",
+    "DUDA-EPURENI",
+    "DUMESTI",
+    "EPURENI",
+    "FALCIU",
+    "FERESTI",
+    "FRUNTISENI",
+    "GAGESTI",
+    "GARCENI",
+    "GHERGHESTI",
+    "GRIVITA",
+    "HOCENI",
+    "HUSI",
+    "IANA",
+    "IBANESTI",
+    "IVANESTI",
+    "IVESTI",
+    "LAZA",
+    "LIPOVAT",
+    "LUNCA BANULUI",
+    "MALUSTENI",
+    "MICLESTI",
+    "MUNTENII DE JOS",
+    "MUNTENII DE SUS",
+    "MURGENI",
+    "NEGRESTI",
+    "OLTENESTI",
+    "OSESTI",
+    "PADURENI",
+    "PERIENI",
+    "POCHIDIA",
+    "POGANA",
+    "POGONESTI",
+    "POIENESTI",
+    "PUIESTI",
+    "PUNGESTI",
+    "PUSCASI",
+    "RAFAILA",
+    "REBRICEA",
+    "ROSIESTI",
+    "SOLESTI",
+    "STANILESTI",
+    "STEFAN CEL MARE",
+    "SULETEA",
+    "TACUTA",
+    "TANACU",
+    "TATARANI",
+    "TODIRESTI",
+    "TUTOVA",
+    "VALENI",
+    "VASLUI",
+    "VETRISOAIA",
+    "VIISOARA",
+    "VINDEREI",
+    "VOINESTI",
+    "VULTURESTI",
+    "VUTCANI",
+    "ZAPODENI",
+    "ZORLENI"
+   ]
+  ]
+ ],
+ "mean_m": 179.5,
+ "high": {
+  "m": 493.0,
+  "at": [
+   27.46762,
+   46.56753
+  ]
+ },
+ "low": {
+  "m": 10.0
+ },
+ "km": {
+  "roads": 4985.0,
+  "trails": 75.9,
+  "tracks": 1635.5,
+  "streams": 504.4,
+  "rail": 274.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": null,
+   "m": 493.0,
+   "at": [
+    27.46762,
+    46.56753
+   ]
+  },
+  {
+   "name": "Dealul Mângăralei",
+   "m": 490.5,
+   "at": [
+    27.44857,
+    46.60481
+   ]
+  },
+  {
+   "name": null,
+   "m": 488.5,
+   "at": [
+    27.41183,
+    46.62403
+   ]
+  },
+  {
+   "name": null,
+   "m": 488.0,
+   "at": [
+    27.39741,
+    46.47717
+   ]
+  },
+  {
+   "name": null,
+   "m": 486.5,
+   "at": [
+    27.38814,
+    46.49148
+   ]
+  },
+  {
+   "name": null,
+   "m": 483.0,
+   "at": [
+    27.27674,
+    46.62557
+   ]
+  },
+  {
+   "name": null,
+   "m": 479.0,
+   "at": [
+    27.4999,
+    46.60233
+   ]
+  },
+  {
+   "name": null,
+   "m": 478.5,
+   "at": [
+    27.61439,
+    46.59313
+   ]
+  },
+  {
+   "name": null,
+   "m": 474.0,
+   "at": [
+    27.31055,
+    46.59891
+   ]
+  },
+  {
+   "name": null,
+   "m": 473.5,
+   "at": [
+    27.47226,
+    46.60835
+   ]
+  }
+ ],
+ "extent_km": [
+  109.9,
+  82.2
+ ],
+ "bounds": [
+  27.1883,
+  46.0033,
+  28.2608,
+  46.9917
+ ],
+ "neighbors": [
+  [
+   "ro-bacau",
+   "Bacau",
+   "ro"
+  ],
+  [
+   "ro-galati",
+   "Galati",
+   "ro"
+  ],
+  [
+   "ro-iasi",
+   "Iasi",
+   "ro"
+  ],
+  [
+   "ro-neamt",
+   "Neamt",
+   "ro"
+  ],
+  [
+   "ro-vrancea",
+   "Vrancea",
+   "ro"
+  ],
+  [
+   "md-all",
+   "Moldova",
+   "md"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   27.46762,
+   46.56753
+  ]
+ }
+}

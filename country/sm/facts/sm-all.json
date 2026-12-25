@@ -1,0 +1,107 @@
+{
+ "code": "sm-all",
+ "name": "San Marino",
+ "wikidata": "Q238",
+ "capital": [
+  "San Marino"
+ ],
+ "area_km2": 61.1,
+ "population": 34167,
+ "population_year": "2026",
+ "density_km2": 559.06,
+ "mean_m": 293.2,
+ "high": {
+  "m": 739.0,
+  "at": [
+   12.45172,
+   43.9322
+  ],
+  "name": "Monte Titano",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 49.5
+ },
+ "summits": [
+  {
+   "name": "Monte Titano",
+   "m": 739.0,
+   "at": [
+    12.45172,
+    43.9322
+   ]
+  },
+  {
+   "name": null,
+   "m": 604.5,
+   "at": [
+    12.4615,
+    43.89412
+   ]
+  },
+  {
+   "name": null,
+   "m": 510.0,
+   "at": [
+    12.41876,
+    43.90055
+   ]
+  },
+  {
+   "name": null,
+   "m": 454.5,
+   "at": [
+    12.42562,
+    43.94394
+   ]
+  },
+  {
+   "name": null,
+   "m": 364.0,
+   "at": [
+    12.48296,
+    43.93257
+   ]
+  },
+  {
+   "name": null,
+   "m": 282.5,
+   "at": [
+    12.50596,
+    43.95322
+   ]
+  },
+  {
+   "name": null,
+   "m": 226.0,
+   "at": [
+    12.46373,
+    43.97471
+   ]
+  }
+ ],
+ "extent_km": [
+  10.9,
+  9.0
+ ],
+ "bounds": [
+  12.4033,
+  43.8937,
+  12.5161,
+  43.9921
+ ],
+ "neighbors": [
+  [
+   "it-nordest",
+   "Nord-Est",
+   "it"
+  ]
+ ],
+ "sample": {
+  "name": "Monte Titano",
+  "at": [
+   12.45172,
+   43.9322
+  ]
+ }
+}

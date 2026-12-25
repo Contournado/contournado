@@ -1,0 +1,169 @@
+{
+ "code": "rs-00",
+ "name": "Belgrade",
+ "wikidata": "Q2074197",
+ "capital": [
+  "Belgrade"
+ ],
+ "area_km2": 3238.9,
+ "population": 1681405,
+ "population_year": "2022",
+ "density_km2": 519.13,
+ "mean_m": 145.7,
+ "high": {
+  "m": 627.5,
+  "at": [
+   20.56495,
+   44.46607
+  ],
+  "name": "Kosmaj"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 8383.8,
+  "trails": 1614.7,
+  "tracks": 3919.2,
+  "streams": 1440.3,
+  "rail": 381.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 42,
+ "summits": [
+  {
+   "name": "Kosmaj",
+   "m": 627.5,
+   "at": [
+    20.56495,
+    44.46607
+   ]
+  },
+  {
+   "name": "Avala",
+   "m": 511.0,
+   "at": [
+    20.5162,
+    44.68921
+   ]
+  },
+  {
+   "name": null,
+   "m": 469.5,
+   "at": [
+    20.55842,
+    44.45038
+   ]
+  },
+  {
+   "name": "Parcancki Vis",
+   "m": 411.0,
+   "at": [
+    20.50057,
+    44.56888
+   ]
+  },
+  {
+   "name": "Varovnice",
+   "m": 404.5,
+   "at": [
+    20.70399,
+    44.51321
+   ]
+  },
+  {
+   "name": null,
+   "m": 398.5,
+   "at": [
+    20.55001,
+    44.58979
+   ]
+  },
+  {
+   "name": null,
+   "m": 398.0,
+   "at": [
+    20.70949,
+    44.50415
+   ]
+  },
+  {
+   "name": null,
+   "m": 397.5,
+   "at": [
+    20.33132,
+    44.34662
+   ]
+  },
+  {
+   "name": null,
+   "m": 391.5,
+   "at": [
+    20.30007,
+    44.34846
+   ]
+  },
+  {
+   "name": null,
+   "m": 379.5,
+   "at": [
+    20.40376,
+    44.32648
+   ]
+  }
+ ],
+ "extent_km": [
+  92.6,
+  70.1
+ ],
+ "bounds": [
+  19.9698,
+  44.2632,
+  20.8558,
+  45.0957
+ ],
+ "neighbors": [
+  [
+   "rs-02",
+   "Central Banat District",
+   "rs"
+  ],
+  [
+   "rs-09",
+   "Kolubara District",
+   "rs"
+  ],
+  [
+   "rs-08",
+   "Macva District",
+   "rs"
+  ],
+  [
+   "rs-10",
+   "Podunavlje District",
+   "rs"
+  ],
+  [
+   "rs-04",
+   "South Banat District",
+   "rs"
+  ],
+  [
+   "rs-12",
+   "Sumadija District",
+   "rs"
+  ],
+  [
+   "rs-07",
+   "Syrmia District",
+   "rs"
+  ]
+ ],
+ "sample": {
+  "name": "Avala",
+  "at": [
+   20.5162,
+   44.68921
+  ]
+ }
+}

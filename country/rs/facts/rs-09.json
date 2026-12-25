@@ -1,0 +1,172 @@
+{
+ "code": "rs-09",
+ "name": "Kolubara District",
+ "wikidata": "Q1048139",
+ "capital": [
+  "Valjevo"
+ ],
+ "area_km2": 2488.3,
+ "population": 154497,
+ "population_year": "2022",
+ "density_km2": 62.09,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Lajkovac Municipality",
+    "Ljig Municipality",
+    "Mionica Municipality",
+    "Osecina Municipality",
+    "Ub Municipality",
+    "Valjevo City"
+   ]
+  ]
+ ],
+ "mean_m": 335.1,
+ "high": {
+  "m": 1341.0,
+  "at": [
+   19.74029,
+   44.13066
+  ],
+  "name": "Mali Povlen"
+ },
+ "low": {
+  "m": 38.0
+ },
+ "km": {
+  "roads": 5102.0,
+  "trails": 293.3,
+  "tracks": 1237.3,
+  "streams": 1133.3,
+  "rail": 66.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 233,
+ "summits": [
+  {
+   "name": "Mali Povlen",
+   "m": 1341.0,
+   "at": [
+    19.74029,
+    44.13066
+   ]
+  },
+  {
+   "name": null,
+   "m": 1294.0,
+   "at": [
+    19.71763,
+    44.14273
+   ]
+  },
+  {
+   "name": "Jablanik",
+   "m": 1271.5,
+   "at": [
+    19.66681,
+    44.17635
+   ]
+  },
+  {
+   "name": "Medvednik",
+   "m": 1247.5,
+   "at": [
+    19.63609,
+    44.21057
+   ]
+  },
+  {
+   "name": "Miljacki vis",
+   "m": 1153.5,
+   "at": [
+    19.64347,
+    44.19137
+   ]
+  },
+  {
+   "name": "Govedja glava",
+   "m": 1153.5,
+   "at": [
+    19.77496,
+    44.12006
+   ]
+  },
+  {
+   "name": "Ciker",
+   "m": 1114.5,
+   "at": [
+    19.79487,
+    44.11143
+   ]
+  },
+  {
+   "name": "Kicer",
+   "m": 1111.5,
+   "at": [
+    19.68896,
+    44.15468
+   ]
+  },
+  {
+   "name": "Kraljev sto",
+   "m": 1102.0,
+   "at": [
+    20.0225,
+    44.11919
+   ]
+  },
+  {
+   "name": "Strazara",
+   "m": 1062.0,
+   "at": [
+    20.00052,
+    44.11895
+   ]
+  }
+ ],
+ "extent_km": [
+  57.7,
+  79.7
+ ],
+ "bounds": [
+  19.4362,
+  44.0696,
+  20.4373,
+  44.5889
+ ],
+ "neighbors": [
+  [
+   "rs-00",
+   "Belgrade",
+   "rs"
+  ],
+  [
+   "rs-08",
+   "Macva District",
+   "rs"
+  ],
+  [
+   "rs-17",
+   "Moravica District",
+   "rs"
+  ],
+  [
+   "rs-12",
+   "Sumadija District",
+   "rs"
+  ],
+  [
+   "rs-16",
+   "Zlatibor District",
+   "rs"
+  ]
+ ],
+ "sample": {
+  "name": "Valjevo",
+  "at": [
+   19.88333,
+   44.26667
+  ]
+ }
+}

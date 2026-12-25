@@ -1,0 +1,174 @@
+{
+ "code": "rs-08",
+ "name": "Macva District",
+ "wikidata": "Q867803",
+ "capital": [
+  "Šabac"
+ ],
+ "area_km2": 3240.2,
+ "population": 265377,
+ "population_year": "2022",
+ "density_km2": 81.9,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Bogatic Municipality",
+    "Koceljeva Municipality",
+    "Krupanj Municipality",
+    "Ljubovija Municipality",
+    "Loznica City",
+    "Mali Zvornik Municipality",
+    "Sabac City",
+    "Vladimirci Municipality"
+   ]
+  ]
+ ],
+ "mean_m": 240.5,
+ "high": {
+  "m": 1273.0,
+  "at": [
+   19.5542,
+   44.19654
+  ],
+  "name": "Tornička Bobija"
+ },
+ "low": {
+  "m": 71.5
+ },
+ "km": {
+  "roads": 5653.9,
+  "trails": 259.7,
+  "tracks": 2649.1,
+  "streams": 1342.3,
+  "rail": 77.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 347,
+ "summits": [
+  {
+   "name": "Tornička Bobija",
+   "m": 1273.0,
+   "at": [
+    19.5542,
+    44.19654
+   ]
+  },
+  {
+   "name": null,
+   "m": 1088.0,
+   "at": [
+    19.56656,
+    44.11969
+   ]
+  },
+  {
+   "name": "Zmajevac",
+   "m": 1080.0,
+   "at": [
+    19.63523,
+    44.15739
+   ]
+  },
+  {
+   "name": "Jovica vis",
+   "m": 1044.0,
+   "at": [
+    19.61291,
+    44.16773
+   ]
+  },
+  {
+   "name": "Deznica",
+   "m": 1042.0,
+   "at": [
+    19.58064,
+    44.15948
+   ]
+  },
+  {
+   "name": "Velika barica",
+   "m": 1041.0,
+   "at": [
+    19.58854,
+    44.1665
+   ]
+  },
+  {
+   "name": "Ramni",
+   "m": 1039.5,
+   "at": [
+    19.60622,
+    44.1532
+   ]
+  },
+  {
+   "name": null,
+   "m": 1009.0,
+   "at": [
+    19.57721,
+    44.12868
+   ]
+  },
+  {
+   "name": "Kosljansko brdo",
+   "m": 1006.5,
+   "at": [
+    19.56021,
+    44.16465
+   ]
+  },
+  {
+   "name": "Zuta stena",
+   "m": 964.5,
+   "at": [
+    19.50511,
+    44.17142
+   ]
+  }
+ ],
+ "extent_km": [
+  93.8,
+  71.1
+ ],
+ "bounds": [
+  19.1027,
+  44.097,
+  19.9988,
+  44.9401
+ ],
+ "neighbors": [
+  [
+   "rs-00",
+   "Belgrade",
+   "rs"
+  ],
+  [
+   "rs-09",
+   "Kolubara District",
+   "rs"
+  ],
+  [
+   "rs-07",
+   "Syrmia District",
+   "rs"
+  ],
+  [
+   "rs-16",
+   "Zlatibor District",
+   "rs"
+  ],
+  [
+   "ba-republikasrpska",
+   "Republika Srpska",
+   "ba"
+  ]
+ ],
+ "sample": {
+  "name": "Tornička Bobija",
+  "at": [
+   19.5542,
+   44.19654
+  ]
+ }
+}

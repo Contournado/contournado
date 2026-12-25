@@ -1,0 +1,186 @@
+{
+ "code": "rs-18",
+ "name": "Raska District",
+ "wikidata": "Q1061082",
+ "capital": [
+  "Kraljevo"
+ ],
+ "area_km2": 3921.6,
+ "population": 296532,
+ "population_year": "2022",
+ "density_km2": 75.61,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Kraljevo City",
+    "Novi Pazar City",
+    "Raska Municipality",
+    "Tutin Municipality",
+    "Vrnjacka Banja Municipality"
+   ]
+  ]
+ ],
+ "mean_m": 812.9,
+ "high": {
+  "m": 2147.5,
+  "at": [
+   20.36359,
+   42.8326
+  ],
+  "name": "Pogled"
+ },
+ "low": {
+  "m": 165.0
+ },
+ "km": {
+  "roads": 6007.8,
+  "trails": 537.1,
+  "tracks": 2481.1,
+  "streams": 1210.7,
+  "rail": 140.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 283,
+ "summits": [
+  {
+   "name": "Pogled",
+   "m": 2147.5,
+   "at": [
+    20.36359,
+    42.8326
+   ]
+  },
+  {
+   "name": null,
+   "m": 2000.5,
+   "at": [
+    20.82278,
+    43.26902
+   ]
+  },
+  {
+   "name": null,
+   "m": 1935.0,
+   "at": [
+    20.40084,
+    42.84595
+   ]
+  },
+  {
+   "name": "Velika gobelja",
+   "m": 1931.5,
+   "at": [
+    20.82707,
+    43.29625
+   ]
+  },
+  {
+   "name": null,
+   "m": 1931.0,
+   "at": [
+    20.82313,
+    43.31799
+   ]
+  },
+  {
+   "name": "Ujërat e Kuqe / Crvene Vode",
+   "m": 1839.5,
+   "at": [
+    20.41818,
+    42.84431
+   ]
+  },
+  {
+   "name": null,
+   "m": 1833.0,
+   "at": [
+    20.53834,
+    42.88521
+   ]
+  },
+  {
+   "name": "Maja e Klinës/Klinski vrh",
+   "m": 1814.5,
+   "at": [
+    20.51482,
+    42.87779
+   ]
+  },
+  {
+   "name": "Crni Vrh",
+   "m": 1796.0,
+   "at": [
+    20.39088,
+    43.31212
+   ]
+  },
+  {
+   "name": null,
+   "m": 1796.0,
+   "at": [
+    20.46367,
+    42.85312
+   ]
+  }
+ ],
+ "extent_km": [
+  116.6,
+  74.2
+ ],
+ "bounds": [
+  20.0538,
+  42.8322,
+  20.9705,
+  43.8811
+ ],
+ "neighbors": [
+  [
+   "rs-17",
+   "Moravica District",
+   "rs"
+  ],
+  [
+   "rs-13",
+   "Pomoravlje District",
+   "rs"
+  ],
+  [
+   "rs-19",
+   "Rasina District",
+   "rs"
+  ],
+  [
+   "rs-12",
+   "Sumadija District",
+   "rs"
+  ],
+  [
+   "rs-16",
+   "Zlatibor District",
+   "rs"
+  ],
+  [
+   "xk-mitrovica",
+   "District of Mitrovica",
+   "xk"
+  ],
+  [
+   "xk-peja",
+   "District of Peja",
+   "xk"
+  ],
+  [
+   "me-all",
+   "Montenegro",
+   "me"
+  ]
+ ],
+ "sample": {
+  "name": "Kraljevo",
+  "at": [
+   20.68698,
+   43.72342
+  ]
+ }
+}

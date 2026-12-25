@@ -1,0 +1,177 @@
+{
+ "code": "rs-20",
+ "name": "Nisava District",
+ "wikidata": "Q1061076",
+ "capital": [
+  "Niš"
+ ],
+ "area_km2": 2724.6,
+ "population": 343950,
+ "population_year": "2022",
+ "density_km2": 126.24,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Aleksinac Municipality",
+    "Doljevac Municipality",
+    "Gadzin Han Municipality",
+    "Merosina Municipality",
+    "Nis City",
+    "Razanj Municipality",
+    "Svrljig Municipality"
+   ]
+  ]
+ ],
+ "mean_m": 441.4,
+ "high": {
+  "m": 1800.5,
+  "at": [
+   22.17101,
+   43.18321
+  ]
+ },
+ "low": {
+  "m": 143.0
+ },
+ "km": {
+  "roads": 3502.5,
+  "trails": 482.2,
+  "tracks": 4476.7,
+  "streams": 1244.1,
+  "rail": 204.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 178,
+ "summits": [
+  {
+   "name": null,
+   "m": 1800.5,
+   "at": [
+    22.17101,
+    43.18321
+   ]
+  },
+  {
+   "name": "Djordjina cuka",
+   "m": 1727.5,
+   "at": [
+    22.19247,
+    43.17144
+   ]
+  },
+  {
+   "name": "Golemo stražište",
+   "m": 1706.5,
+   "at": [
+    22.21513,
+    43.14402
+   ]
+  },
+  {
+   "name": "Litica",
+   "m": 1677.5,
+   "at": [
+    22.25324,
+    43.11821
+   ]
+  },
+  {
+   "name": "Debelac",
+   "m": 1666.5,
+   "at": [
+    22.2038,
+    43.15491
+   ]
+  },
+  {
+   "name": null,
+   "m": 1586.0,
+   "at": [
+    22.26766,
+    43.10931
+   ]
+  },
+  {
+   "name": null,
+   "m": 1528.5,
+   "at": [
+    22.11865,
+    43.20786
+   ]
+  },
+  {
+   "name": null,
+   "m": 1420.0,
+   "at": [
+    22.26336,
+    43.15078
+   ]
+  },
+  {
+   "name": "Zeleni vrh",
+   "m": 1330.5,
+   "at": [
+    22.25272,
+    43.33061
+   ]
+  },
+  {
+   "name": null,
+   "m": 1268.5,
+   "at": [
+    21.48402,
+    43.37591
+   ]
+  }
+ ],
+ "extent_km": [
+  84.3,
+  71.3
+ ],
+ "bounds": [
+  21.4643,
+  43.0606,
+  22.3461,
+  43.8187
+ ],
+ "neighbors": [
+  [
+   "rs-23",
+   "Jablanica District",
+   "rs"
+  ],
+  [
+   "rs-22",
+   "Pirot District",
+   "rs"
+  ],
+  [
+   "rs-13",
+   "Pomoravlje District",
+   "rs"
+  ],
+  [
+   "rs-19",
+   "Rasina District",
+   "rs"
+  ],
+  [
+   "rs-21",
+   "Toplica District",
+   "rs"
+  ],
+  [
+   "rs-15",
+   "Zajecar District",
+   "rs"
+  ]
+ ],
+ "sample": {
+  "name": "Niš",
+  "at": [
+   21.89611,
+   43.31917
+  ]
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "code": "rs-16",
+ "name": "Zlatibor District",
+ "wikidata": "Q478278",
+ "capital": [
+  "Užice"
+ ],
+ "area_km2": 6141.5,
+ "population": 254659,
+ "population_year": "2022",
+ "density_km2": 41.47,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Arilje Municipality",
+    "Bajina Basta Municipality",
+    "Cajetina Municipality",
+    "Kosjeric Municipality",
+    "Nova Varos Municipality",
+    "Pozega Municipality",
+    "Priboj Municipality",
+    "Prijepolje Municipality",
+    "Sjenica Municipality",
+    "Uzice City"
+   ]
+  ]
+ ],
+ "mean_m": 905.6,
+ "high": {
+  "m": 1798.0,
+  "at": [
+   20.27656,
+   43.33373
+  ]
+ },
+ "low": {
+  "m": 189.5
+ },
+ "km": {
+  "roads": 10118.6,
+  "trails": 1343.3,
+  "tracks": 4214.8,
+  "streams": 2796.1,
+  "rail": 216.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 720,
+ "summits": [
+  {
+   "name": null,
+   "m": 1798.0,
+   "at": [
+    20.27656,
+    43.33373
+   ]
+  },
+  {
+   "name": "Katunić",
+   "m": 1729.5,
+   "at": [
+    19.83333,
+    43.27689
+   ]
+  },
+  {
+   "name": "Javor",
+   "m": 1700.0,
+   "at": [
+    19.82697,
+    43.25764
+   ]
+  },
+  {
+   "name": null,
+   "m": 1691.0,
+   "at": [
+    20.29681,
+    43.31237
+   ]
+  },
+  {
+   "name": "Orlovača",
+   "m": 1685.0,
+   "at": [
+    19.84603,
+    43.24488
+   ]
+  },
+  {
+   "name": null,
+   "m": 1658.5,
+   "at": [
+    20.23604,
+    43.32536
+   ]
+  },
+  {
+   "name": "Kamarista",
+   "m": 1638.0,
+   "at": [
+    19.84363,
+    43.22962
+   ]
+  },
+  {
+   "name": "Velika krševa",
+   "m": 1622.5,
+   "at": [
+    19.79041,
+    43.41009
+   ]
+  },
+  {
+   "name": "Jelenak",
+   "m": 1611.0,
+   "at": [
+    19.90714,
+    43.17945
+   ]
+  },
+  {
+   "name": "Žilindar",
+   "m": 1610.5,
+   "at": [
+    20.0122,
+    43.0426
+   ]
+  }
+ ],
+ "extent_km": [
+  128.8,
+  87.0
+ ],
+ "bounds": [
+  19.2231,
+  43.0071,
+  20.3026,
+  44.1653
+ ],
+ "neighbors": [
+  [
+   "rs-09",
+   "Kolubara District",
+   "rs"
+  ],
+  [
+   "rs-08",
+   "Macva District",
+   "rs"
+  ],
+  [
+   "rs-17",
+   "Moravica District",
+   "rs"
+  ],
+  [
+   "rs-18",
+   "Raska District",
+   "rs"
+  ],
+  [
+   "me-all",
+   "Montenegro",
+   "me"
+  ],
+  [
+   "ba-republikasrpska",
+   "Republika Srpska",
+   "ba"
+  ]
+ ],
+ "sample": {
+  "name": "Katunić",
+  "at": [
+   19.83333,
+   43.27689
+  ]
+ }
+}

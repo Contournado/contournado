@@ -1,0 +1,169 @@
+{
+ "code": "rs-15",
+ "name": "Zajecar District",
+ "wikidata": "Q967339",
+ "capital": [
+  "Zaječar"
+ ],
+ "area_km2": 3627.1,
+ "population": 96715,
+ "population_year": "2022",
+ "density_km2": 26.66,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Boljevac Municipality",
+    "Knjazevac Municipality",
+    "Sokobanja Municipality",
+    "Zajecar City"
+   ]
+  ]
+ ],
+ "mean_m": 510.8,
+ "high": {
+  "m": 2067.0,
+  "at": [
+   22.66694,
+   43.40273
+  ]
+ },
+ "low": {
+  "m": 64.5
+ },
+ "km": {
+  "roads": 3181.2,
+  "trails": 454.8,
+  "tracks": 2794.5,
+  "streams": 2116.7,
+  "rail": 106.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 332,
+ "summits": [
+  {
+   "name": null,
+   "m": 2067.0,
+   "at": [
+    22.66694,
+    43.40273
+   ]
+  },
+  {
+   "name": null,
+   "m": 2019.0,
+   "at": [
+    22.66059,
+    43.4258
+   ]
+  },
+  {
+   "name": null,
+   "m": 1964.5,
+   "at": [
+    22.63879,
+    43.43328
+   ]
+  },
+  {
+   "name": "Babin Zub",
+   "m": 1756.5,
+   "at": [
+    22.60926,
+    43.36967
+   ]
+  },
+  {
+   "name": null,
+   "m": 1736.0,
+   "at": [
+    22.55364,
+    43.46158
+   ]
+  },
+  {
+   "name": null,
+   "m": 1711.5,
+   "at": [
+    22.57545,
+    43.46357
+   ]
+  },
+  {
+   "name": null,
+   "m": 1702.0,
+   "at": [
+    22.60325,
+    43.43478
+   ]
+  },
+  {
+   "name": "Golaš",
+   "m": 1575.5,
+   "at": [
+    22.53356,
+    43.47117
+   ]
+  },
+  {
+   "name": "Šiljak",
+   "m": 1553.5,
+   "at": [
+    21.89326,
+    43.77611
+   ]
+  },
+  {
+   "name": "Vuz",
+   "m": 1434.5,
+   "at": [
+    22.52275,
+    43.49732
+   ]
+  }
+ ],
+ "extent_km": [
+  96.2,
+  81.4
+ ],
+ "bounds": [
+  21.6551,
+  43.3231,
+  22.6678,
+  44.1881
+ ],
+ "neighbors": [
+  [
+   "rs-14",
+   "Bor District",
+   "rs"
+  ],
+  [
+   "rs-20",
+   "Nisava District",
+   "rs"
+  ],
+  [
+   "rs-22",
+   "Pirot District",
+   "rs"
+  ],
+  [
+   "rs-13",
+   "Pomoravlje District",
+   "rs"
+  ],
+  [
+   "bg-05",
+   "Vidin",
+   "bg"
+  ]
+ ],
+ "sample": {
+  "name": "Šiljak",
+  "at": [
+   21.89326,
+   43.77611
+  ]
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "code": "rs-23",
+ "name": "Jablanica District",
+ "wikidata": "Q876541",
+ "capital": [
+  "Leskovac"
+ ],
+ "area_km2": 2766.0,
+ "population": 184502,
+ "population_year": "2022",
+ "density_km2": 66.7,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Bojnik Municipality",
+    "Crna Trava Municipality",
+    "Lebane Municipality",
+    "Leskovac City",
+    "Medvedja Municipality",
+    "Vlasotince Municipality"
+   ]
+  ]
+ ],
+ "mean_m": 591.0,
+ "high": {
+  "m": 1718.5,
+  "at": [
+   22.37271,
+   42.79281
+  ]
+ },
+ "low": {
+  "m": 195.5
+ },
+ "km": {
+  "roads": 3835.5,
+  "trails": 165.1,
+  "tracks": 2321.6,
+  "streams": 842.5,
+  "rail": 49.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 90,
+ "summits": [
+  {
+   "name": null,
+   "m": 1718.5,
+   "at": [
+    22.37271,
+    42.79281
+   ]
+  },
+  {
+   "name": "Orlovac",
+   "m": 1706.5,
+   "at": [
+    22.35623,
+    42.82405
+   ]
+  },
+  {
+   "name": "Mali Vrtop",
+   "m": 1676.5,
+   "at": [
+    22.35143,
+    42.78198
+   ]
+  },
+  {
+   "name": null,
+   "m": 1562.0,
+   "at": [
+    22.27315,
+    42.74834
+   ]
+  },
+  {
+   "name": "Ostrozupska čuka",
+   "m": 1546.0,
+   "at": [
+    22.23985,
+    42.88143
+   ]
+  },
+  {
+   "name": "Title",
+   "m": 1488.5,
+   "at": [
+    22.26972,
+    42.89803
+   ]
+  },
+  {
+   "name": "Golema Rudina",
+   "m": 1480.5,
+   "at": [
+    22.44121,
+    42.82556
+   ]
+  },
+  {
+   "name": null,
+   "m": 1475.5,
+   "at": [
+    22.25753,
+    42.86835
+   ]
+  },
+  {
+   "name": "Karačev kamik",
+   "m": 1474.5,
+   "at": [
+    22.45494,
+    42.82946
+   ]
+  },
+  {
+   "name": null,
+   "m": 1474.5,
+   "at": [
+    22.26645,
+    42.79407
+   ]
+  }
+ ],
+ "extent_km": [
+  56.1,
+  91.6
+ ],
+ "bounds": [
+  21.3944,
+  42.6664,
+  22.5176,
+  43.1708
+ ],
+ "neighbors": [
+  [
+   "rs-20",
+   "Nisava District",
+   "rs"
+  ],
+  [
+   "rs-24",
+   "Pcinja District",
+   "rs"
+  ],
+  [
+   "rs-22",
+   "Pirot District",
+   "rs"
+  ],
+  [
+   "rs-21",
+   "Toplica District",
+   "rs"
+  ],
+  [
+   "xk-gjilan",
+   "District of Gjilan",
+   "xk"
+  ],
+  [
+   "xk-prishtina",
+   "District of Prishtina",
+   "xk"
+  ],
+  [
+   "bg-14",
+   "Pernik",
+   "bg"
+  ]
+ ],
+ "sample": {
+  "name": "Ostrozupska čuka",
+  "at": [
+   22.23985,
+   42.88143
+  ]
+ }
+}

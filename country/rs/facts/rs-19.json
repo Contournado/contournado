@@ -1,0 +1,172 @@
+{
+ "code": "rs-19",
+ "name": "Rasina District",
+ "wikidata": "Q1043446",
+ "capital": [
+  "Kruševac"
+ ],
+ "area_km2": 2663.0,
+ "population": 207197,
+ "population_year": "2022",
+ "density_km2": 77.81,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Aleksandrovac Municipality",
+    "Brus Municipality",
+    "Cicevac Municipality",
+    "Krusevac City",
+    "Trstenik Municipality",
+    "Varvarin Municipality"
+   ]
+  ]
+ ],
+ "mean_m": 487.0,
+ "high": {
+  "m": 2009.5,
+  "at": [
+   20.82347,
+   43.26927
+  ],
+  "name": "Panchichev vrh"
+ },
+ "low": {
+  "m": 123.5
+ },
+ "km": {
+  "roads": 3874.6,
+  "trails": 197.7,
+  "tracks": 3084.5,
+  "streams": 1152.3,
+  "rail": 87.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 78,
+ "summits": [
+  {
+   "name": "Panchichev vrh",
+   "m": 2009.5,
+   "at": [
+    20.82347,
+    43.26927
+   ]
+  },
+  {
+   "name": "Vucak",
+   "m": 1931.0,
+   "at": [
+    20.82725,
+    43.29638
+   ]
+  },
+  {
+   "name": "Mali karaman",
+   "m": 1912.0,
+   "at": [
+    20.82467,
+    43.31837
+   ]
+  },
+  {
+   "name": "Plocka cuka",
+   "m": 1773.5,
+   "at": [
+    20.80562,
+    43.4744
+   ]
+  },
+  {
+   "name": null,
+   "m": 1648.5,
+   "at": [
+    20.79841,
+    43.45485
+   ]
+  },
+  {
+   "name": "Velika Siljaca",
+   "m": 1617.5,
+   "at": [
+    20.86192,
+    43.33223
+   ]
+  },
+  {
+   "name": null,
+   "m": 1588.0,
+   "at": [
+    20.85368,
+    43.34484
+   ]
+  },
+  {
+   "name": null,
+   "m": 1572.5,
+   "at": [
+    20.87274,
+    43.34309
+   ]
+  },
+  {
+   "name": "Ciker",
+   "m": 1550.5,
+   "at": [
+    20.81849,
+    43.45435
+   ]
+  },
+  {
+   "name": null,
+   "m": 1542.5,
+   "at": [
+    20.78038,
+    43.52223
+   ]
+  }
+ ],
+ "extent_km": [
+  78.6,
+  65.0
+ ],
+ "bounds": [
+  20.7782,
+  43.1475,
+  21.5831,
+  43.8546
+ ],
+ "neighbors": [
+  [
+   "rs-20",
+   "Nisava District",
+   "rs"
+  ],
+  [
+   "rs-13",
+   "Pomoravlje District",
+   "rs"
+  ],
+  [
+   "rs-18",
+   "Raska District",
+   "rs"
+  ],
+  [
+   "rs-21",
+   "Toplica District",
+   "rs"
+  ],
+  [
+   "xk-mitrovica",
+   "District of Mitrovica",
+   "xk"
+  ]
+ ],
+ "sample": {
+  "name": "Kruševac",
+  "at": [
+   21.32667,
+   43.58333
+  ]
+ }
+}

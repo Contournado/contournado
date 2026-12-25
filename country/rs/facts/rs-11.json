@@ -1,0 +1,174 @@
+{
+ "code": "rs-11",
+ "name": "Branicevo District",
+ "wikidata": "Q861539",
+ "capital": [
+  "Požarevac"
+ ],
+ "area_km2": 3874.1,
+ "population": 156367,
+ "population_year": "2022",
+ "density_km2": 40.36,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Golubac Municipality",
+    "Kucevo Municipality",
+    "Malo Crnice Municipality",
+    "Petrovac-na-Mlavi Municipality",
+    "Pozarevac City",
+    "Veliko Gradiste Municipality",
+    "Zabari Municipality",
+    "Zagubica Municipality"
+   ]
+  ]
+ ],
+ "mean_m": 307.9,
+ "high": {
+  "m": 1334.5,
+  "at": [
+   21.70959,
+   44.11858
+  ],
+  "name": "Beljanica"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4378.3,
+  "trails": 395.0,
+  "tracks": 2084.6,
+  "streams": 1893.6,
+  "rail": 89.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 152,
+ "summits": [
+  {
+   "name": "Beljanica",
+   "m": 1334.5,
+   "at": [
+    21.70959,
+    44.11858
+   ]
+  },
+  {
+   "name": null,
+   "m": 1333.0,
+   "at": [
+    21.69946,
+    44.11168
+   ]
+  },
+  {
+   "name": "Beljanicka kapa",
+   "m": 1294.0,
+   "at": [
+    21.7446,
+    44.11353
+   ]
+  },
+  {
+   "name": "Velika Tresta",
+   "m": 1284.5,
+   "at": [
+    21.82288,
+    44.08296
+   ]
+  },
+  {
+   "name": "Straza",
+   "m": 1251.5,
+   "at": [
+    21.81069,
+    44.09714
+   ]
+  },
+  {
+   "name": "Stenjkin kamen",
+   "m": 1186.0,
+   "at": [
+    21.7537,
+    44.13176
+   ]
+  },
+  {
+   "name": "Recicki vrh",
+   "m": 1183.5,
+   "at": [
+    21.67336,
+    44.13682
+   ]
+  },
+  {
+   "name": "Veliki krs",
+   "m": 1183.5,
+   "at": [
+    21.8682,
+    44.09233
+   ]
+  },
+  {
+   "name": null,
+   "m": 1175.5,
+   "at": [
+    21.76658,
+    44.1277
+   ]
+  },
+  {
+   "name": "Veliki Lisac",
+   "m": 1103.5,
+   "at": [
+    21.86374,
+    44.1086
+   ]
+  }
+ ],
+ "extent_km": [
+  82.4,
+  78.5
+ ],
+ "bounds": [
+  21.0217,
+  44.0818,
+  22.0094,
+  44.8232
+ ],
+ "neighbors": [
+  [
+   "rs-14",
+   "Bor District",
+   "rs"
+  ],
+  [
+   "rs-10",
+   "Podunavlje District",
+   "rs"
+  ],
+  [
+   "rs-13",
+   "Pomoravlje District",
+   "rs"
+  ],
+  [
+   "rs-04",
+   "South Banat District",
+   "rs"
+  ],
+  [
+   "ro-carasseverin",
+   "Caras-Severin",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": "Beljanica",
+  "at": [
+   21.70959,
+   44.11858
+  ]
+ }
+}

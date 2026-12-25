@@ -1,0 +1,178 @@
+{
+ "code": "rs-12",
+ "name": "Sumadija District",
+ "wikidata": "Q544118",
+ "capital": [
+  "Kragujevac"
+ ],
+ "area_km2": 2414.8,
+ "population": 269728,
+ "population_year": "2022",
+ "density_km2": 111.7,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Arandjelovac Municipality",
+    "Batocina Municipality",
+    "Knic Municipality",
+    "Kragujevac City",
+    "Lapovo Municipality",
+    "Raca Municipality",
+    "Topola Municipality"
+   ]
+  ]
+ ],
+ "mean_m": 313.2,
+ "high": {
+  "m": 1120.0,
+  "at": [
+   20.5507,
+   44.12277
+  ],
+  "name": "Javor"
+ },
+ "low": {
+  "m": 94.5
+ },
+ "km": {
+  "roads": 4664.6,
+  "trails": 290.1,
+  "tracks": 1231.0,
+  "streams": 769.5,
+  "rail": 91.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 79,
+ "summits": [
+  {
+   "name": "Javor",
+   "m": 1120.0,
+   "at": [
+    20.5507,
+    44.12277
+   ]
+  },
+  {
+   "name": "Tavan",
+   "m": 1011.0,
+   "at": [
+    20.56443,
+    44.14852
+   ]
+  },
+  {
+   "name": null,
+   "m": 968.0,
+   "at": [
+    20.53765,
+    44.14162
+   ]
+  },
+  {
+   "name": "Dulenski Crni vrh",
+   "m": 894.0,
+   "at": [
+    20.90466,
+    43.86095
+   ]
+  },
+  {
+   "name": "Ramacski visovi",
+   "m": 809.5,
+   "at": [
+    20.66606,
+    44.10773
+   ]
+  },
+  {
+   "name": null,
+   "m": 791.5,
+   "at": [
+    20.57387,
+    44.0911
+   ]
+  },
+  {
+   "name": null,
+   "m": 789.5,
+   "at": [
+    20.94003,
+    43.82976
+   ]
+  },
+  {
+   "name": "Dugacka kosa",
+   "m": 786.0,
+   "at": [
+    20.62572,
+    44.11685
+   ]
+  },
+  {
+   "name": "Zelena",
+   "m": 783.0,
+   "at": [
+    20.95771,
+    43.83533
+   ]
+  },
+  {
+   "name": "Ugara",
+   "m": 781.5,
+   "at": [
+    20.97402,
+    43.85253
+   ]
+  }
+ ],
+ "extent_km": [
+  71.9,
+  62.6
+ ],
+ "bounds": [
+  20.3993,
+  43.7955,
+  21.1831,
+  44.442
+ ],
+ "neighbors": [
+  [
+   "rs-00",
+   "Belgrade",
+   "rs"
+  ],
+  [
+   "rs-09",
+   "Kolubara District",
+   "rs"
+  ],
+  [
+   "rs-17",
+   "Moravica District",
+   "rs"
+  ],
+  [
+   "rs-10",
+   "Podunavlje District",
+   "rs"
+  ],
+  [
+   "rs-13",
+   "Pomoravlje District",
+   "rs"
+  ],
+  [
+   "rs-18",
+   "Raska District",
+   "rs"
+  ]
+ ],
+ "sample": {
+  "name": "Kragujevac",
+  "at": [
+   20.91722,
+   44.01011
+  ]
+ }
+}

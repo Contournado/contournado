@@ -1,0 +1,173 @@
+{
+ "code": "rs-24",
+ "name": "Pcinja District",
+ "wikidata": "Q1061099",
+ "capital": [
+  "Vranje"
+ ],
+ "area_km2": 3515.4,
+ "population": 193802,
+ "population_year": "2022",
+ "density_km2": 55.13,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Bosilegrad Municipality",
+    "Bujanovac Municipality",
+    "Presevo Municipality",
+    "Surdulica Municipality",
+    "Trgoviste Municipality",
+    "Vladicin Han Municipality",
+    "Vranje City"
+   ]
+  ]
+ ],
+ "mean_m": 917.3,
+ "high": {
+  "m": 1918.5,
+  "at": [
+   22.23041,
+   42.52936
+  ],
+  "name": "Besna kobila"
+ },
+ "low": {
+  "m": 292.0
+ },
+ "km": {
+  "roads": 4609.7,
+  "trails": 96.0,
+  "tracks": 2851.8,
+  "streams": 1871.3,
+  "rail": 83.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 188,
+ "summits": [
+  {
+   "name": "Besna kobila",
+   "m": 1918.5,
+   "at": [
+    22.23041,
+    42.52936
+   ]
+  },
+  {
+   "name": "Crnook",
+   "m": 1877.5,
+   "at": [
+    22.39057,
+    42.42529
+   ]
+  },
+  {
+   "name": "Veliki Streser",
+   "m": 1871.0,
+   "at": [
+    22.26731,
+    42.62657
+   ]
+  },
+  {
+   "name": "Suplja padina",
+   "m": 1855.5,
+   "at": [
+    22.2359,
+    42.50557
+   ]
+  },
+  {
+   "name": "Golemi vrh",
+   "m": 1828.0,
+   "at": [
+    22.31418,
+    42.37357
+   ]
+  },
+  {
+   "name": "Valozi",
+   "m": 1824.5,
+   "at": [
+    22.31229,
+    42.54935
+   ]
+  },
+  {
+   "name": null,
+   "m": 1786.0,
+   "at": [
+    22.29581,
+    42.37293
+   ]
+  },
+  {
+   "name": "Musulj Cukar",
+   "m": 1773.5,
+   "at": [
+    22.20775,
+    42.52278
+   ]
+  },
+  {
+   "name": null,
+   "m": 1751.0,
+   "at": [
+    22.31383,
+    42.60029
+   ]
+  },
+  {
+   "name": "Mecit",
+   "m": 1750.0,
+   "at": [
+    22.37494,
+    42.52809
+   ]
+  }
+ ],
+ "extent_km": [
+  66.8,
+  84.6
+ ],
+ "bounds": [
+  21.5282,
+  42.2322,
+  22.5593,
+  42.8331
+ ],
+ "neighbors": [
+  [
+   "rs-23",
+   "Jablanica District",
+   "rs"
+  ],
+  [
+   "xk-gjilan",
+   "District of Gjilan",
+   "xk"
+  ],
+  [
+   "bg-10",
+   "Kyustendil",
+   "bg"
+  ],
+  [
+   "mk-all",
+   "North Macedonia",
+   "mk"
+  ],
+  [
+   "bg-14",
+   "Pernik",
+   "bg"
+  ]
+ ],
+ "sample": {
+  "name": "Besna kobila",
+  "at": [
+   22.23041,
+   42.52936
+  ]
+ }
+}
