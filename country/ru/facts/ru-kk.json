@@ -1,0 +1,175 @@
+{
+ "code": "ru-kk",
+ "name": "Khakassia",
+ "wikidata": "Q6543",
+ "capital": [
+  "Abakan"
+ ],
+ "area_km2": 61651.9,
+ "population": 525557,
+ "population_year": "2025",
+ "density_km2": 8.52,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Abaza",
+    "Altaysky Rayon",
+    "Askizsky Rayon",
+    "Beysky Rayon",
+    "Bogradsky Rayon",
+    "Ordzhonikidzevsky Rayon",
+    "Shirinsky Rayon",
+    "Sorsk",
+    "Tashtypsky Rayon",
+    "Ust-Abakansky Rayon",
+    "городской округ Абакан",
+    "городской округ Саяногорск",
+    "городской округ Черногорск"
+   ]
+  ]
+ ],
+ "mean_m": 878.9,
+ "high": {
+  "m": 2931.8,
+  "at": [
+   89.20821,
+   51.66025
+  ],
+  "name": "Gora Karagosh",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 224.5
+ },
+ "km": {
+  "roads": 8600.9,
+  "trails": 1257.2,
+  "tracks": 8035.8,
+  "streams": 10849.7,
+  "rail": 964.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 182,
+ "summits": [
+  {
+   "name": "Gora Karagosh",
+   "m": 2931.8,
+   "at": [
+    89.20821,
+    51.66025
+   ]
+  },
+  {
+   "name": null,
+   "m": 2961.5,
+   "at": [
+    89.14847,
+    51.63511
+   ]
+  },
+  {
+   "name": null,
+   "m": 2955.5,
+   "at": [
+    89.18281,
+    51.6479
+   ]
+  },
+  {
+   "name": "Karagosh",
+   "m": 2906.5,
+   "at": [
+    89.40648,
+    51.73218
+   ]
+  },
+  {
+   "name": null,
+   "m": 2898.0,
+   "at": [
+    89.29524,
+    51.74132
+   ]
+  },
+  {
+   "name": null,
+   "m": 2883.5,
+   "at": [
+    89.27653,
+    51.74121
+   ]
+  },
+  {
+   "name": "Azhu-Tayga",
+   "m": 2852.0,
+   "at": [
+    88.79125,
+    51.55396
+   ]
+  },
+  {
+   "name": "Kolash",
+   "m": 2849.5,
+   "at": [
+    89.28117,
+    51.55482
+   ]
+  },
+  {
+   "name": null,
+   "m": 2844.0,
+   "at": [
+    89.26023,
+    51.75163
+   ]
+  },
+  {
+   "name": null,
+   "m": 2824.0,
+   "at": [
+    88.9121,
+    51.56677
+   ]
+  }
+ ],
+ "extent_km": [
+  461.8,
+  268.5
+ ],
+ "bounds": [
+  87.8826,
+  51.2851,
+  91.9247,
+  55.4379
+ ],
+ "neighbors": [
+  [
+   "ru-al",
+   "Altai Republic",
+   "ru"
+  ],
+  [
+   "ru-kem",
+   "Kemerovo Oblast",
+   "ru"
+  ],
+  [
+   "ru-kya",
+   "Krasnoyarsk Krai",
+   "ru"
+  ],
+  [
+   "ru-ty",
+   "Tuva",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Karagosh",
+  "at": [
+   89.40648,
+   51.73218
+  ]
+ }
+}

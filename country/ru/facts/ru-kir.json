@@ -1,0 +1,231 @@
+{
+ "code": "ru-kir",
+ "name": "Kirov Oblast",
+ "wikidata": "Q5387",
+ "capital": [
+  "Kirov"
+ ],
+ "area_km2": 120602.3,
+ "population": 1129935,
+ "population_year": "2024",
+ "density_km2": 9.37,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Afanasyevsky District",
+    "Arbazhsky District",
+    "Belokholunitsky District",
+    "Bogorodsky District",
+    "Falyonsky District",
+    "Kiknursky District",
+    "Kilmezsky District",
+    "Kirovo-Chepetsk",
+    "Kirovo-Chepetsky District",
+    "Kotelnich",
+    "Kotelnichsky District",
+    "Kumyonsky District",
+    "Lebyazhsky District",
+    "Luza district",
+    "Malmyzhsky District",
+    "Murashinsky District",
+    "Nagorsky District",
+    "Nemsky District",
+    "Nolinsky District",
+    "Omutninsky District",
+    "Oparinsky District",
+    "Orichevsky District",
+    "Orlovsky District",
+    "Pervomaysky",
+    "Pizhansky District",
+    "Podosinovsky District",
+    "Sanchursky District",
+    "Shabalinsky District",
+    "Slobodskoy District",
+    "Sovetsky District",
+    "Sunsky District",
+    "Svechinsky District",
+    "Tuzhinsky District",
+    "Uninsky District",
+    "Urzhumsky District",
+    "Verkhnekamsky District",
+    "Verkhoshizhemsky District",
+    "Vyatskiye Polyany",
+    "Vyatskopolyansky District",
+    "Yaransky District",
+    "Yuryansky District",
+    "Zuyevsky District",
+    "городской округ Киров",
+    "городской округ Слободской",
+    "Даровской район"
+   ]
+  ]
+ ],
+ "mean_m": 167.5,
+ "high": {
+  "m": 358.5,
+  "at": [
+   53.85798,
+   59.11584
+  ],
+  "name": "Local H.P."
+ },
+ "low": {
+  "m": 54.0
+ },
+ "km": {
+  "roads": 29080.3,
+  "trails": 2794.7,
+  "tracks": 44078.9,
+  "streams": 51261.9,
+  "rail": 1890.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": "Local H.P.",
+   "m": 358.5,
+   "at": [
+    53.85661,
+    59.11557
+   ]
+  },
+  {
+   "name": null,
+   "m": 355.0,
+   "at": [
+    53.64633,
+    58.71533
+   ]
+  },
+  {
+   "name": null,
+   "m": 352.5,
+   "at": [
+    53.78125,
+    58.88783
+   ]
+  },
+  {
+   "name": null,
+   "m": 351.5,
+   "at": [
+    53.76649,
+    58.92888
+   ]
+  },
+  {
+   "name": null,
+   "m": 351.5,
+   "at": [
+    53.48393,
+    58.68082
+   ]
+  },
+  {
+   "name": null,
+   "m": 349.5,
+   "at": [
+    53.75876,
+    58.97607
+   ]
+  },
+  {
+   "name": null,
+   "m": 349.0,
+   "at": [
+    53.89215,
+    59.08411
+   ]
+  },
+  {
+   "name": null,
+   "m": 343.5,
+   "at": [
+    53.73919,
+    58.67645
+   ]
+  },
+  {
+   "name": null,
+   "m": 339.5,
+   "at": [
+    53.71224,
+    59.01877
+   ]
+  },
+  {
+   "name": null,
+   "m": 339.0,
+   "at": [
+    53.64118,
+    59.02169
+   ]
+  }
+ ],
+ "extent_km": [
+  556.7,
+  445.2
+ ],
+ "bounds": [
+  46.2638,
+  56.0608,
+  53.9312,
+  61.0674
+ ],
+ "neighbors": [
+  [
+   "ru-ark",
+   "Arkhangelsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-ko",
+   "Komi Republic",
+   "ru"
+  ],
+  [
+   "ru-kos",
+   "Kostroma Oblast",
+   "ru"
+  ],
+  [
+   "ru-me",
+   "Mari El",
+   "ru"
+  ],
+  [
+   "ru-niz",
+   "Nizhny Novgorod Oblast",
+   "ru"
+  ],
+  [
+   "ru-per",
+   "Perm Krai",
+   "ru"
+  ],
+  [
+   "ru-ta",
+   "Tatarstan",
+   "ru"
+  ],
+  [
+   "ru-ud",
+   "Udmurtia",
+   "ru"
+  ],
+  [
+   "ru-vlg",
+   "Vologda Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   53.64633,
+   58.71533
+  ]
+ }
+}

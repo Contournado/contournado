@@ -1,0 +1,186 @@
+{
+ "code": "ru-kha",
+ "name": "Khabarovsk Krai",
+ "wikidata": "Q7788",
+ "capital": [
+  "Khabarovsk"
+ ],
+ "area_km2": 785475.4,
+ "population": 1273488,
+ "population_year": "2025",
+ "density_km2": 1.62,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Amursky Rayon",
+    "Ayano-Maysky Rayon",
+    "Bikinsky Rayon",
+    "imeni Lazo Rayon",
+    "imeni Poliny Osipenko Rayon",
+    "Khabarovsk",
+    "Khabarovsky Rayon",
+    "Komsomolsk-on-Amur",
+    "Komsomolsky",
+    "Nanaysky Rayon",
+    "Nikolayevsky District",
+    "Okhotsky Rayon",
+    "Solnechny Rayon",
+    "Sovetsko-Gavansky Rayon",
+    "Tuguro-Chumikansky Rayon",
+    "Ulchsky Rayon",
+    "Vaninsky Rayon",
+    "Verkhnebureinsky District",
+    "Vyazemsky Rayon"
+   ]
+  ]
+ ],
+ "mean_m": 579.3,
+ "high": {
+  "m": 2933.0,
+  "at": [
+   141.32684,
+   62.39701
+  ],
+  "name": "Berill Mountain",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 20757.2,
+  "trails": 8788.6,
+  "tracks": 19996.3,
+  "streams": 152813.9,
+  "rail": 3116.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2063,
+ "summits": [
+  {
+   "name": "Berill Mountain",
+   "m": 2933.0,
+   "at": [
+    141.32684,
+    62.39701
+   ]
+  },
+  {
+   "name": null,
+   "m": 2876.5,
+   "at": [
+    141.31757,
+    62.41466
+   ]
+  },
+  {
+   "name": "gora Rakovskogo",
+   "m": 2869.5,
+   "at": [
+    141.32529,
+    62.21327
+   ]
+  },
+  {
+   "name": null,
+   "m": 2801.5,
+   "at": [
+    141.34778,
+    62.12118
+   ]
+  },
+  {
+   "name": null,
+   "m": 2798.5,
+   "at": [
+    141.42142,
+    62.3176
+   ]
+  },
+  {
+   "name": "pik Vaskovskogo",
+   "m": 2798.5,
+   "at": [
+    141.35293,
+    62.04797
+   ]
+  },
+  {
+   "name": null,
+   "m": 2796.0,
+   "at": [
+    141.28839,
+    62.23255
+   ]
+  },
+  {
+   "name": null,
+   "m": 2777.0,
+   "at": [
+    141.38949,
+    62.0688
+   ]
+  },
+  {
+   "name": null,
+   "m": 2775.0,
+   "at": [
+    141.27173,
+    62.38054
+   ]
+  },
+  {
+   "name": null,
+   "m": 2775.0,
+   "at": [
+    141.30143,
+    62.20046
+   ]
+  }
+ ],
+ "extent_km": [
+  1767.7,
+  1085.7
+ ],
+ "bounds": [
+  130.3867,
+  46.635,
+  147.2168,
+  62.5316
+ ],
+ "neighbors": [
+  [
+   "ru-amu",
+   "Amur Oblast",
+   "ru"
+  ],
+  [
+   "ru-yev",
+   "Jewish Autonomous Oblast",
+   "ru"
+  ],
+  [
+   "ru-mag",
+   "Magadan Oblast",
+   "ru"
+  ],
+  [
+   "ru-pri",
+   "Primorsky Krai",
+   "ru"
+  ],
+  [
+   "ru-sa",
+   "Sakha Republic",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "gora Rakovskogo",
+  "at": [
+   141.32529,
+   62.21327
+  ]
+ }
+}

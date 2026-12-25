@@ -1,0 +1,195 @@
+{
+ "code": "ru-khm",
+ "name": "Khanty-Mansiysk Autonomous Okrug – Ugra",
+ "wikidata": "Q6320",
+ "capital": [
+  "Khanty-Mansiysk"
+ ],
+ "also": "Khanty-Mansi Autonomous Okrug",
+ "area_km2": 534859.2,
+ "population": 1759356,
+ "population_year": "2024",
+ "density_km2": 3.29,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Beloyarsky District",
+    "Beryozovsky District",
+    "Khanty-Mansiysk Urban Okrug",
+    "Khanty-Mansiysky District",
+    "Kondinsky District",
+    "Langepas",
+    "Megion",
+    "Nefteyugansky District",
+    "Nizhnevartovsky District",
+    "Oktyabrsky District",
+    "Pyt-Yakh",
+    "Sovetsky District",
+    "Surgut",
+    "Surgutsky District",
+    "Yugorsk",
+    "городской округ Когалым",
+    "городской округ Нефтеюганс",
+    "городской округ Нижневарто",
+    "городской округ Нягань",
+    "городской округ Покачи",
+    "городской округ Радужный",
+    "городской округ Урай"
+   ]
+  ]
+ ],
+ "mean_m": 91.1,
+ "high": {
+  "m": 1894.0,
+  "at": [
+   60.11418,
+   65.03517
+  ],
+  "name": "Mount Narodnaya",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 4.5
+ },
+ "km": {
+  "roads": 36874.0,
+  "trails": 2458.3,
+  "tracks": 27691.4,
+  "streams": 98189.4,
+  "rail": 1320.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 115,
+ "summits": [
+  {
+   "name": "Mount Narodnaya",
+   "m": 1894.0,
+   "at": [
+    60.11418,
+    65.03517
+   ]
+  },
+  {
+   "name": null,
+   "m": 1799.5,
+   "at": [
+    60.19229,
+    65.06406
+   ]
+  },
+  {
+   "name": null,
+   "m": 1758.0,
+   "at": [
+    60.00964,
+    64.95477
+   ]
+  },
+  {
+   "name": "Mansinyor",
+   "m": 1742.5,
+   "at": [
+    60.0541,
+    64.98382
+   ]
+  },
+  {
+   "name": "Komsomola",
+   "m": 1704.0,
+   "at": [
+    59.88467,
+    64.9136
+   ]
+  },
+  {
+   "name": null,
+   "m": 1696.0,
+   "at": [
+    60.03488,
+    65.02843
+   ]
+  },
+  {
+   "name": "Aleshkova",
+   "m": 1669.5,
+   "at": [
+    59.96501,
+    64.88943
+   ]
+  },
+  {
+   "name": "Dioritovaya",
+   "m": 1662.5,
+   "at": [
+    59.86699,
+    64.85648
+   ]
+  },
+  {
+   "name": "Granichnaya",
+   "m": 1651.5,
+   "at": [
+    59.88965,
+    64.90217
+   ]
+  },
+  {
+   "name": "Sverdlova",
+   "m": 1651.5,
+   "at": [
+    59.92381,
+    64.90013
+   ]
+  }
+ ],
+ "extent_km": [
+  793.7,
+  1392.4
+ ],
+ "bounds": [
+  59.2038,
+  58.5799,
+  85.9767,
+  65.7177
+ ],
+ "neighbors": [
+  [
+   "ru-ko",
+   "Komi Republic",
+   "ru"
+  ],
+  [
+   "ru-kya",
+   "Krasnoyarsk Krai",
+   "ru"
+  ],
+  [
+   "ru-sve",
+   "Sverdlovsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-tom",
+   "Tomsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-tyu",
+   "Tyumen Oblast",
+   "ru"
+  ],
+  [
+   "ru-yan",
+   "Yamalo-Nenets Autonomous Okrug",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Khanty-Mansiysk",
+  "at": [
+   69.0,
+   61.0
+  ]
+ }
+}
