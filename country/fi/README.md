@@ -7,7 +7,7 @@ over 100 MB in a repository.
 - The web page: https://contournado.com/country/fi/
 - For programs: [fi.json](https://github.com/Contournado/contournado/releases/download/fi-v1/fi.json), every area and file with its size and SHA-256
 
-12 districts, 2.7 GB in all, updated 2026-12-25, in alphabetical order (large ones come in pieces):
+13 districts, 2.9 GB in all, updated 2026-12-25, in alphabetical order (large ones come in pieces):
 
 | Area | Vector tiles | GeoPackage | Elevation | Made |
 |---|---|---|---|---|
@@ -22,6 +22,7 @@ over 100 MB in a repository.
 | Northern Ostrobothnia (`fi-14`) | [fi-14-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/fi-v1/fi-14-contours.pmtiles) (27 MB) | [fi-14-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/fi-v1/fi-14-contours.gpkg.zip) (46 MB) | [fi-14-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/fi-v1/fi-14-elevation.pmtiles) (208 MB) | 2026-12-25 |
 | Northern Savonia (`fi-15`) | [fi-15-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/fi-v1/fi-15-contours.pmtiles) (24 MB) | [fi-15-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/fi-v1/fi-15-contours.gpkg.zip) (44 MB) | [fi-15-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/fi-v1/fi-15-elevation.pmtiles) (134 MB) | 2026-12-25 |
 | Ostrobothnia (`fi-12`) | [fi-12-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/fi-v1/fi-12-contours.pmtiles) (5 MB) | [fi-12-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/fi-v1/fi-12-contours.gpkg.zip) (10 MB) | [fi-12-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/fi-v1/fi-12-elevation.pmtiles) (57 MB) | 2026-12-25 |
+| Pirkanmaa (`fi-11`) | [fi-11-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/fi-v1/fi-11-contours.pmtiles) (20 MB) | [fi-11-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/fi-v1/fi-11-contours.gpkg.zip) (39 MB) | [fi-11-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/fi-v1/fi-11-elevation.pmtiles) (113 MB) | 2026-12-25 |
 | Päijät-Häme (`fi-16`) | [fi-16-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/fi-v1/fi-16-contours.pmtiles) (11 MB) | [fi-16-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/fi-v1/fi-16-contours.gpkg.zip) (27 MB) | [fi-16-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/fi-v1/fi-16-elevation.pmtiles) (74 MB) | 2026-12-25 |
 | Åland Islands (`fi-01`) | [fi-01-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/fi-v1/fi-01-contours.pmtiles) (2 MB) | [fi-01-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/fi-v1/fi-01-contours.gpkg.zip) (3 MB) | [fi-01-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/fi-v1/fi-01-elevation.pmtiles) (12 MB) | 2026-12-25 |
 
