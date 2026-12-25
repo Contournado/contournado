@@ -6,21 +6,21 @@
  "release": "tm-v1",
  "interval_m": 10,
  "outline": {
-  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TKM/ADM1/geoBoundaries-TKM-ADM1.geojson",
+  "url": "https://www.openstreetmap.org/copyright",
   "made_by": "tools/world.py",
   "code_field": "code",
   "name_field": "name",
   "codes": {
+   "s": "s",
    "b": "b",
-   "a": "a",
-   "d": "d",
-   "l": "l",
    "m": "m",
-   "rest": "rest"
+   "a": "a",
+   "l": "l",
+   "d": "d"
   },
   "credit": {
-   "name": "geoBoundaries, Wikimedia, through geoBoundaries; small islands from Natural Earth",
-   "license": "Public Domain"
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0"
   }
  },
  "sources": [
@@ -33,10 +33,11 @@
  "license_note": "Credit also the elevation sources listed. Elevation: as its sources.",
  "order": [
   "a",
+  "s",
   "b",
   "d",
   "l",
-  "m",
-  "rest"
- ]
+  "m"
+ ],
+ "cut": false
 }

@@ -30,7 +30,8 @@ imagery) without repeating it. A map labels the lines from `ele` if its style as
 
 In the United States and Canada there is a line every 20 feet, with every 100 feet marked (`idx`). Everywhere else there is a
 line every 10 meters, with every 50 meters marked; `ele` is then the height in feet, rounded, and `ele_m` the exact one.
-District outlines outside the United States come from [geoBoundaries](https://www.geoboundaries.org/); each country's own
+District outlines outside the United States come from [geoBoundaries](https://www.geoboundaries.org/), and for a few countries whose files there are
+coarse from [OpenStreetMap](https://www.openstreetmap.org/copyright) (`tools/borders.cpp`); each country's own
 credit is in its `country.json` and in every manifest. Where an outline's license is share-alike, that country's
 GeoPackages hold whole zoom-10 tiles instead of being cut along the outline.
 

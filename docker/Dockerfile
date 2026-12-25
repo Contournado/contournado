@@ -30,5 +30,7 @@ RUN g++ -O2 -std=c++17 -o /usr/local/bin/contours /usr/local/src/contours.cpp
 RUN apt-get update && apt-get install -y --no-install-recommends libosmium2-dev fonts-dejavu-core && rm -rf /var/lib/apt/lists/*
 COPY tools/ways.cpp /usr/local/src/ways.cpp
 RUN g++ -O2 -std=c++17 -o /usr/local/bin/ways /usr/local/src/ways.cpp -lz -lbz2 -lexpat -lpthread
+COPY tools/borders.cpp /usr/local/src/borders.cpp
+RUN g++ -O2 -std=c++17 -o /usr/local/bin/borders /usr/local/src/borders.cpp -lz -lbz2 -lexpat -lpthread
 
 WORKDIR /work

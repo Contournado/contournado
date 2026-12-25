@@ -6,38 +6,38 @@
  "release": "td-v1",
  "interval_m": 10,
  "outline": {
-  "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TCD/ADM1/geoBoundaries-TCD-ADM1.geojson",
+  "url": "https://www.openstreetmap.org/copyright",
   "made_by": "tools/world.py",
   "code_field": "code",
   "name_field": "name",
   "codes": {
-   "lr": "lr",
-   "ta": "ta",
-   "me": "me",
-   "mc": "mc",
-   "ma": "ma",
-   "mo": "mo",
-   "ti": "ti",
-   "lo": "lo",
-   "sa": "sa",
-   "nd": "nd",
-   "cb": "cb",
-   "gr": "gr",
-   "si": "si",
-   "hl": "hl",
-   "od": "od",
-   "ba": "ba",
-   "wf": "wf",
    "bg": "bg",
-   "bo": "bo",
-   "eo": "eo",
-   "lc": "lc",
    "ka": "ka",
-   "ee": "ee"
+   "ba": "ba",
+   "lc": "lc",
+   "hl": "hl",
+   "eo": "eo",
+   "ti": "ti",
+   "bo": "bo",
+   "ta": "ta",
+   "ma": "ma",
+   "mc": "mc",
+   "nd": "nd",
+   "sa": "sa",
+   "gr": "gr",
+   "cb": "cb",
+   "me": "me",
+   "lo": "lo",
+   "lr": "lr",
+   "od": "od",
+   "ee": "ee",
+   "wf": "wf",
+   "si": "si",
+   "mo": "mo"
   },
   "credit": {
-   "name": "UNHCR Operational Data Portal, through geoBoundaries",
-   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)"
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0"
   }
  },
  "sources": [
@@ -65,12 +65,13 @@
   "me",
   "mo",
   "mc",
+  "nd",
   "od",
   "sa",
   "si",
   "ta",
   "ti",
-  "nd",
   "wf"
- ]
+ ],
+ "cut": false
 }

@@ -6,6 +6,8 @@
                                       "fill" the islands go to their country's <cc>-rest, or to a folder of their own
     world.py disputed                 folders of their own for lands that govern themselves, or that have a claim to, and
                                       that geoBoundaries has only as parts of another country
+    world.py borders CC AREAS.tsv LAND.shp   better outlines for a country whose file is very coarse, from OpenStreetMap: AREAS.tsv
+                                      is what tools/borders.cpp prints, LAND.shp the land polygons of osmdata.openstreetmap.de
 
 Run inside the contournado-tools image. The outlines are geoBoundaries' (gbOpen): first-level districts (ADM1), kept in
 work/geob/<ISO3>-ADM1.geojson and -ADM0.geojson with the two indexes adm1.json and adm0.json; the elevation sources are
@@ -18,7 +20,7 @@ Mapterhorn's list, work/geob/attribution.json; the land is Natural Earth 10m, wo
     ("cut": false), so that nothing of the outline is in them.
   - The order: Europe, Central America with the rest of North America, Oceania, South America, Asia, Africa, Antarctica.
 """
-import json, math, os, re, sys, unicodedata
+import glob, json, math, os, re, shutil, sys, unicodedata
 from concurrent.futures import ProcessPoolExecutor
 
 from osgeo import gdal, ogr, osr
@@ -438,6 +440,91 @@ def missed(put=False):
         print("  %s: %d, such as %s" % (k, len(rows), sorted(rows)[:3]))
 
 
+# Countries whose districts keep the codes they have: Belgium's are released, and Slovenia's two regions are made of its
+# municipalities. Which of OpenStreetMap's areas goes to which district is told by where it lies.
+KEPT = {"be": {"brusselshoofdstedelijk": "Brussels", "vlaamsgewest": "Flanders", "wallonnegewest": "Wallonia"},
+        "si": {"vzhodna": "Eastern Slovenia", "zahodnaslovenija": "Western Slovenia"}}
+CALLED = {"LY-MI": "Misrata", "LY-SU": "Surman", "TD-BG": "Bahr el Gazel", "TD-EE": "Ennedi-Est"}
+
+
+def borders(cc, tsv, land):
+    """The outlines of a country's districts again, with their names and codes, from OpenStreetMap's borders cut at the coast.
+    The outlines before are kept in work/src-before/."""
+    gpkg, before = os.path.join(WORK, "src", cc + ".gpkg"), os.path.join(WORK, "src-before", cc + ".gpkg")
+    if not os.path.exists(before):
+        os.makedirs(os.path.dirname(before), exist_ok=True)
+        shutil.copyfile(gpkg, before)
+    old = {}
+    ds = ogr.Open(before)
+    for f in ds.GetLayer("areas"):
+        old[f.GetField("code")] = (f.GetField("name"), polygons(f.GetGeometryRef().Clone().MakeValid()))
+    ds = None
+    coast = ogr.Open(land)
+    tiles = coast.GetLayer(0)
+    parts, names = {}, {}
+    for l in open(tsv, encoding="utf-8"):
+        rel, iso, name, english, wkb = l.rstrip("\n").split("\t")
+        if iso[:2].lower() != cc:
+            print("  not used:", rel, iso, name, english)
+            continue
+        g = ogr.CreateGeometryFromWkb(bytes.fromhex(wkb))
+        g = polygons(g if g.IsValid() else g.MakeValid())
+        if cc in KEPT:
+            over = {k: km2(polygons(g.Intersection(o))) for k, (_, o) in old.items() if g.Intersects(o)}
+            code = max(over, key=over.get)
+            names[code] = KEPT[cc][code]
+            if over[code] < 0.8 * sum(over.values()):
+                print("  between two:", name, {k: round(v) for k, v in over.items()})
+        else:
+            code = iso[3:].lower()
+            if code in parts:
+                raise SystemExit("two areas have the code " + iso)
+            names[code] = CALLED.get(iso) or re.sub(r"^(District|Province|State) of | (Province|District|Region|Municipality|Autonomous Region)$", "", english or name).strip()
+        tiles.SetSpatialFilter(g)
+        cut = [polygons(g.Intersection(t.GetGeometryRef())) for t in tiles]
+        parts.setdefault(code, []).append(union([c for c in cut if c.GetGeometryCount()]))
+    new = {}
+    for k, v in parts.items():
+        t = union(v).Simplify(SIMPLIFY)
+        new[k] = polygons(t if t.IsValid() else t.MakeValid())
+    everything = union(list(new.values()))
+    was = union([g for _, g in old.values()])
+    for word, d in (("only before", was.Difference(everything.Buffer(0.02, 2))), ("only now", everything.Difference(was.Buffer(0.02, 2)))):
+        d = polygons(d)
+        big = sorted(((km2(m), m.GetEnvelope()) for m in (union([polygons(d.GetGeometryRef(i))]) for i in range(d.GetGeometryCount()))), key=lambda x: -x[0])
+        print("  %s: %.0f km2; largest %s" % (word, sum(x[0] for x in big), [(round(a), [round(x, 1) for x in e]) for a, e in big[:4]]))
+    if "rest" in old:                                # its islands that are still in no district
+        near, more = everything.Buffer(0.02, 2), ogr.Geometry(ogr.wkbMultiPolygon)
+        for i in range(old["rest"][1].GetGeometryCount()):
+            q = old["rest"][1].GetGeometryRef(i)
+            if not q.Intersects(near):
+                more.AddGeometry(q)
+        if more.GetGeometryCount():
+            new["rest"], names["rest"] = more, old["rest"][0]
+    ds = ogr.GetDriverByName("GPKG").CreateDataSource(gpkg + ".part.gpkg")
+    srs = osr.SpatialReference(); srs.ImportFromEPSG(4326); srs.SetAxisMappingStrategy(osr.OAMS_TRADITIONAL_GIS_ORDER)
+    lyr = ds.CreateLayer("areas", srs, ogr.wkbMultiPolygon)
+    for f in ("code", "name"):
+        lyr.CreateField(ogr.FieldDefn(f, ogr.OFTString))
+    for k, g in new.items():
+        f = ogr.Feature(lyr.GetLayerDefn()); f.SetField("code", k); f.SetField("name", names[k]); f.SetGeometry(g); lyr.CreateFeature(f)
+        over = {n: km2(polygons(g.Intersection(o))) for n, o in old.values() if g.Intersects(o)}
+        print("  %-24s %-30s %8.0f km2, before: %s" % (k, names[k], km2(g), ", ".join("%s %.0f" % x for x in sorted(over.items(), key=lambda x: -x[1])[:2])))
+    ds = None
+    os.replace(gpkg + ".part.gpkg", gpkg)
+    for f in glob.glob(os.path.join(WORK, "plan", cc + "-*.json")) + glob.glob(os.path.join(WORK, "facts", "simple", cc + ".json")):
+        os.remove(f)                                 # made from the outlines before (tools/build.py, tools/facts.py)
+    path = os.path.join(COUNTRY, cc, "country.json")
+    c = json.load(open(path))
+    c["cut"] = False
+    c["order"] = sorted(new, key=lambda k: (k == "rest", slug(names[k])))
+    c["outline"].update({"url": "https://www.openstreetmap.org/copyright", "codes": {k: k for k in new},
+                         "credit": {"name": "OpenStreetMap contributors", "license": "Open Data Commons Open Database License 1.0"}})
+    with open(path, "w") as fh:
+        json.dump(c, fh, indent=1, ensure_ascii=False)
+        fh.write("\n")
+
+
 if __name__ == "__main__":
     if sys.argv[1:2] == ["countries"]:
         want = set(sys.argv[2:])
@@ -452,5 +539,7 @@ if __name__ == "__main__":
         missed(sys.argv[2:] == ["fill"])
     elif sys.argv[1:2] == ["disputed"]:
         disputed()
+    elif sys.argv[1:2] == ["borders"]:
+        borders(*sys.argv[2:5])
     else:
         print(__doc__); sys.exit(2)
