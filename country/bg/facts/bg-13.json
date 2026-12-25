@@ -1,0 +1,172 @@
+{
+ "code": "bg-13",
+ "name": "Pazardzhik",
+ "wikidata": "Q2012227",
+ "capital": [
+  "Pazardzhik"
+ ],
+ "area_km2": 4226.1,
+ "population": 221176,
+ "population_year": "2025",
+ "density_km2": 52.34,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Batak",
+    "Belovo",
+    "Bratsigovo",
+    "Lesichovo",
+    "Panagyurishte",
+    "Pazardzhik",
+    "Peshtera",
+    "Rakitovo",
+    "Septemvri",
+    "Strelcha",
+    "Velingrad"
+   ]
+  ]
+ ],
+ "mean_m": 902.9,
+ "high": {
+  "m": 2626.5,
+  "at": [
+   23.77158,
+   42.18064
+  ],
+  "name": "Belmeken"
+ },
+ "low": {
+  "m": 180.0
+ },
+ "km": {
+  "roads": 3300.7,
+  "trails": 735.0,
+  "tracks": 6519.8,
+  "streams": 2516.3,
+  "rail": 226.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 162,
+ "summits": [
+  {
+   "name": "Belmeken",
+   "m": 2626.5,
+   "at": [
+    23.77158,
+    42.18064
+   ]
+  },
+  {
+   "name": "Славов връх",
+   "m": 2300.0,
+   "at": [
+    23.81604,
+    42.13801
+   ]
+  },
+  {
+   "name": "Голяма Сюткя",
+   "m": 2185.5,
+   "at": [
+    24.02135,
+    41.89569
+   ]
+  },
+  {
+   "name": "Балабаница",
+   "m": 2159.5,
+   "at": [
+    23.85879,
+    42.12731
+   ]
+  },
+  {
+   "name": null,
+   "m": 2128.0,
+   "at": [
+    23.82548,
+    42.15863
+   ]
+  },
+  {
+   "name": null,
+   "m": 2087.0,
+   "at": [
+    23.82583,
+    42.18191
+   ]
+  },
+  {
+   "name": "Малка Сюткя",
+   "m": 2086.0,
+   "at": [
+    24.02049,
+    41.85926
+   ]
+  },
+  {
+   "name": "Batashki Snezhnik",
+   "m": 2076.5,
+   "at": [
+    24.25052,
+    41.88521
+   ]
+  },
+  {
+   "name": "Шпаньовица",
+   "m": 2022.5,
+   "at": [
+    23.82308,
+    42.20633
+   ]
+  },
+  {
+   "name": null,
+   "m": 2012.0,
+   "at": [
+    24.27369,
+    41.88099
+   ]
+  }
+ ],
+ "extent_km": [
+  105.7,
+  62.5
+ ],
+ "bounds": [
+  23.76,
+  41.6764,
+  24.5178,
+  42.6265
+ ],
+ "neighbors": [
+  [
+   "bg-01",
+   "Blagoevgrad",
+   "bg"
+  ],
+  [
+   "bg-16",
+   "Plovdiv",
+   "bg"
+  ],
+  [
+   "bg-21",
+   "Smolyan",
+   "bg"
+  ],
+  [
+   "bg-23",
+   "Sofia",
+   "bg"
+  ]
+ ],
+ "sample": {
+  "name": "Голяма Сюткя",
+  "at": [
+   24.02135,
+   41.89569
+  ]
+ }
+}

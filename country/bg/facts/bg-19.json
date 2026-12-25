@@ -1,0 +1,177 @@
+{
+ "code": "bg-19",
+ "name": "Silistra",
+ "wikidata": "Q2012423",
+ "capital": [
+  "Silistra"
+ ],
+ "area_km2": 2865.5,
+ "population": 92365,
+ "population_year": "2025",
+ "density_km2": 32.23,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Alfatar",
+    "Dulovo",
+    "Glavinitsa",
+    "Kaynardzha",
+    "Silistra",
+    "Sitovo",
+    "Tutrakan"
+   ]
+  ]
+ ],
+ "mean_m": 138.6,
+ "high": {
+  "m": 293.5,
+  "at": [
+   27.137,
+   43.6827
+  ]
+ },
+ "low": {
+  "m": 4.0
+ },
+ "km": {
+  "roads": 2014.5,
+  "trails": 45.1,
+  "tracks": 1609.8,
+  "streams": 385.1,
+  "rail": 74.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 293.5,
+   "at": [
+    27.13614,
+    43.68233
+   ]
+  },
+  {
+   "name": null,
+   "m": 292.0,
+   "at": [
+    27.11915,
+    43.68866
+   ]
+  },
+  {
+   "name": null,
+   "m": 289.5,
+   "at": [
+    27.14215,
+    43.69934
+   ]
+  },
+  {
+   "name": null,
+   "m": 288.5,
+   "at": [
+    27.16979,
+    43.69238
+   ]
+  },
+  {
+   "name": null,
+   "m": 280.0,
+   "at": [
+    27.14953,
+    43.712
+   ]
+  },
+  {
+   "name": null,
+   "m": 278.5,
+   "at": [
+    27.18284,
+    43.712
+   ]
+  },
+  {
+   "name": null,
+   "m": 277.5,
+   "at": [
+    27.05443,
+    43.72564
+   ]
+  },
+  {
+   "name": null,
+   "m": 276.5,
+   "at": [
+    27.00225,
+    43.71249
+   ]
+  },
+  {
+   "name": null,
+   "m": 273.0,
+   "at": [
+    27.12636,
+    43.7306
+   ]
+  },
+  {
+   "name": null,
+   "m": 272.5,
+   "at": [
+    27.17013,
+    43.66842
+   ]
+  }
+ ],
+ "extent_km": [
+  52.6,
+  108.8
+ ],
+ "bounds": [
+  26.3398,
+  43.6655,
+  27.6965,
+  44.1382
+ ],
+ "neighbors": [
+  [
+   "bg-08",
+   "Dobrich",
+   "bg"
+  ],
+  [
+   "bg-17",
+   "Razgrad",
+   "bg"
+  ],
+  [
+   "bg-18",
+   "Ruse",
+   "bg"
+  ],
+  [
+   "bg-27",
+   "Shumen",
+   "bg"
+  ],
+  [
+   "ro-calarasi",
+   "Calarasi",
+   "ro"
+  ],
+  [
+   "ro-constanta",
+   "Constanta",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   27.137,
+   43.6827
+  ]
+ }
+}

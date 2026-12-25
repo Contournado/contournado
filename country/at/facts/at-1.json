@@ -1,0 +1,180 @@
+{
+ "code": "at-1",
+ "name": "Burgenland",
+ "wikidata": "Q43210",
+ "capital": [
+  "Eisenstadt"
+ ],
+ "area_km2": 3965.5,
+ "population": 301790,
+ "population_year": "2025",
+ "density_km2": 76.1,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Eisenstadt(Stadt)",
+    "Eisenstadt-Umgebung",
+    "Güssing",
+    "Jennersdorf",
+    "Mattersburg",
+    "Neusiedl am See",
+    "Oberpullendorf",
+    "Oberwart",
+    "Rust(Stadt)"
+   ]
+  ]
+ ],
+ "mean_m": 261.1,
+ "high": {
+  "m": 882.0,
+  "at": [
+   16.43357,
+   47.35283
+  ],
+  "name": "Geschriebenstein / Írott-kő"
+ },
+ "low": {
+  "m": 113.0
+ },
+ "km": {
+  "roads": 6259.5,
+  "trails": 1071.4,
+  "tracks": 13123.2,
+  "streams": 2041.2,
+  "rail": 266.9
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 232,
+ "summits": [
+  {
+   "name": "Geschriebenstein / Írott-kő",
+   "m": 882.0,
+   "at": [
+    16.43357,
+    47.35283
+   ]
+  },
+  {
+   "name": "Großer Hirschenstein",
+   "m": 860.5,
+   "at": [
+    16.37916,
+    47.34551
+   ]
+  },
+  {
+   "name": null,
+   "m": 857.5,
+   "at": [
+    16.39409,
+    47.34807
+   ]
+  },
+  {
+   "name": "Kleiner Hirschenstein",
+   "m": 836.5,
+   "at": [
+    16.36903,
+    47.35632
+   ]
+  },
+  {
+   "name": "Wenzelanger",
+   "m": 832.0,
+   "at": [
+    16.27324,
+    47.43081
+   ]
+  },
+  {
+   "name": "Ochsenriegel",
+   "m": 782.0,
+   "at": [
+    16.29161,
+    47.4351
+   ]
+  },
+  {
+   "name": "Kalteneckberg",
+   "m": 776.0,
+   "at": [
+    16.26534,
+    47.44927
+   ]
+  },
+  {
+   "name": "Pauliberg",
+   "m": 759.5,
+   "at": [
+    16.33933,
+    47.58469
+   ]
+  },
+  {
+   "name": null,
+   "m": 747.0,
+   "at": [
+    16.30672,
+    47.69757
+   ]
+  },
+  {
+   "name": "Klosterberg",
+   "m": 744.0,
+   "at": [
+    16.33349,
+    47.56616
+   ]
+  }
+ ],
+ "extent_km": [
+  143.2,
+  87.6
+ ],
+ "bounds": [
+  15.9973,
+  46.831,
+  17.1621,
+  48.1191
+ ],
+ "neighbors": [
+  [
+   "at-3",
+   "Niederösterreich",
+   "at"
+  ],
+  [
+   "at-6",
+   "Steiermark",
+   "at"
+  ],
+  [
+   "hu-gs",
+   "Győr-Moson-Sopron",
+   "hu"
+  ],
+  [
+   "sk-bl",
+   "Region of Bratislava",
+   "sk"
+  ],
+  [
+   "hu-va",
+   "Vas",
+   "hu"
+  ],
+  [
+   "si-vzhodna",
+   "Vzhodna",
+   "si"
+  ]
+ ],
+ "sample": {
+  "name": "Kleiner Hirschenstein",
+  "at": [
+   16.36903,
+   47.35632
+  ]
+ }
+}

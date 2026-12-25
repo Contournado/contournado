@@ -1,0 +1,176 @@
+{
+ "code": "at-8",
+ "name": "Vorarlberg",
+ "wikidata": "Q38981",
+ "capital": [
+  "Bregenz"
+ ],
+ "area_km2": 2603.8,
+ "population": 411784,
+ "population_year": "2025",
+ "density_km2": 158.15,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Bludenz",
+    "Bregenz",
+    "Dornbirn",
+    "Feldkirch"
+   ]
+  ]
+ ],
+ "mean_m": 1328.2,
+ "high": {
+  "m": 3312.0,
+  "at": [
+   10.11746,
+   46.84439
+  ],
+  "name": "Piz Buin",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 395.0
+ },
+ "km": {
+  "roads": 3490.8,
+  "trails": 4262.2,
+  "tracks": 5271.5,
+  "streams": 4426.3,
+  "rail": 209.6
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 811,
+ "summits": [
+  {
+   "name": "Piz Buin",
+   "m": 3312.0,
+   "at": [
+    10.11746,
+    46.84439
+   ]
+  },
+  {
+   "name": "Schneeglocke",
+   "m": 3219.0,
+   "at": [
+    10.08536,
+    46.86436
+   ]
+  },
+  {
+   "name": null,
+   "m": 3190.5,
+   "at": [
+    10.14493,
+    46.85097
+   ]
+  },
+  {
+   "name": "Tiroler Kopf",
+   "m": 3097.0,
+   "at": [
+    10.14047,
+    46.866
+   ]
+  },
+  {
+   "name": null,
+   "m": 3041.0,
+   "at": [
+    10.03249,
+    46.88864
+   ]
+  },
+  {
+   "name": "Verhupfspitze",
+   "m": 2951.5,
+   "at": [
+    10.05601,
+    46.88852
+   ]
+  },
+  {
+   "name": "Hohes Rad",
+   "m": 2931.0,
+   "at": [
+    10.11163,
+    46.89275
+   ]
+  },
+  {
+   "name": null,
+   "m": 2923.0,
+   "at": [
+    9.70702,
+    47.05415
+   ]
+  },
+  {
+   "name": "Pflunspitzen",
+   "m": 2906.5,
+   "at": [
+    10.13274,
+    47.07976
+   ]
+  },
+  {
+   "name": "Schrottenkopf",
+   "m": 2883.5,
+   "at": [
+    10.15454,
+    46.99342
+   ]
+  }
+ ],
+ "extent_km": [
+  84.0,
+  53.4
+ ],
+ "bounds": [
+  9.531,
+  46.8414,
+  10.2375,
+  47.5967
+ ],
+ "neighbors": [
+  [
+   "at-7",
+   "Tirol",
+   "at"
+  ],
+  [
+   "ch-ar",
+   "Appenzell Ausserrhoden",
+   "ch"
+  ],
+  [
+   "de-by",
+   "Bayern",
+   "de"
+  ],
+  [
+   "ch-gr",
+   "Graubünden",
+   "ch"
+  ],
+  [
+   "li-all",
+   "Liechtenstein",
+   "li"
+  ],
+  [
+   "ch-sg",
+   "St. Gallen",
+   "ch"
+  ]
+ ],
+ "sample": {
+  "name": "Piz Buin",
+  "at": [
+   10.11746,
+   46.84439
+  ]
+ }
+}

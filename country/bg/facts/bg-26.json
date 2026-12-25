@@ -1,0 +1,182 @@
+{
+ "code": "bg-26",
+ "name": "Haskovo",
+ "wikidata": "Q182809",
+ "capital": [
+  "Haskovo"
+ ],
+ "area_km2": 5552.8,
+ "population": 205702,
+ "population_year": "2025",
+ "density_km2": 37.04,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Dimitrovgrad",
+    "Harmanli",
+    "Haskovo",
+    "Ivaylovgrad",
+    "Lyubimets",
+    "Madzharovo",
+    "Mineralni Bani",
+    "Simeonovgrad",
+    "Stambolovo",
+    "Svilengrad",
+    "Topolovgrad"
+   ]
+  ]
+ ],
+ "mean_m": 251.7,
+ "high": {
+  "m": 902.5,
+  "at": [
+   25.94722,
+   41.31965
+  ],
+  "name": "Сивритепе"
+ },
+ "low": {
+  "m": 43.0
+ },
+ "km": {
+  "roads": 4405.5,
+  "trails": 909.7,
+  "tracks": 5846.1,
+  "streams": 2776.8,
+  "rail": 213.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 49,
+ "summits": [
+  {
+   "name": "Сивритепе",
+   "m": 902.5,
+   "at": [
+    25.94722,
+    41.31965
+   ]
+  },
+  {
+   "name": "Аида",
+   "m": 857.5,
+   "at": [
+    25.29593,
+    41.89978
+   ]
+  },
+  {
+   "name": "Vishegrad",
+   "m": 856.5,
+   "at": [
+    26.32745,
+    41.99234
+   ]
+  },
+  {
+   "name": null,
+   "m": 853.0,
+   "at": [
+    25.8377,
+    41.55682
+   ]
+  },
+  {
+   "name": null,
+   "m": 841.5,
+   "at": [
+    25.83169,
+    41.53588
+   ]
+  },
+  {
+   "name": null,
+   "m": 794.0,
+   "at": [
+    25.85624,
+    41.5477
+   ]
+  },
+  {
+   "name": null,
+   "m": 780.0,
+   "at": [
+    26.30273,
+    42.01365
+   ]
+  },
+  {
+   "name": null,
+   "m": 774.0,
+   "at": [
+    25.85469,
+    41.58713
+   ]
+  },
+  {
+   "name": null,
+   "m": 763.0,
+   "at": [
+    26.2823,
+    42.00587
+   ]
+  },
+  {
+   "name": null,
+   "m": 759.0,
+   "at": [
+    25.88199,
+    41.59573
+   ]
+  }
+ ],
+ "extent_km": [
+  100.7,
+  111.6
+ ],
+ "bounds": [
+  25.2284,
+  41.3153,
+  26.5721,
+  42.2206
+ ],
+ "neighbors": [
+  [
+   "bg-09",
+   "Kardzhali",
+   "bg"
+  ],
+  [
+   "bg-16",
+   "Plovdiv",
+   "bg"
+  ],
+  [
+   "bg-24",
+   "Stara Zagora",
+   "bg"
+  ],
+  [
+   "bg-28",
+   "Yambol",
+   "bg"
+  ],
+  [
+   "tr-22",
+   "Edirne",
+   "tr"
+  ],
+  [
+   "gr-mh",
+   "Macedonia-Thrace",
+   "gr"
+  ]
+ ],
+ "sample": {
+  "name": "Vishegrad",
+  "at": [
+   26.32745,
+   41.99234
+  ]
+ }
+}

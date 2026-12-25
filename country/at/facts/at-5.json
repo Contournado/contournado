@@ -1,0 +1,176 @@
+{
+ "code": "at-5",
+ "name": "Salzburg",
+ "wikidata": "Q43325",
+ "capital": [
+  "Salzburg"
+ ],
+ "area_km2": 7162.3,
+ "population": 572846,
+ "population_year": "2025",
+ "density_km2": 79.98,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Hallein",
+    "Salzburg(Stadt)",
+    "Salzburg-Umgebung",
+    "Sankt Johann im Pongau",
+    "Tamsweg",
+    "Zell am See"
+   ]
+  ]
+ ],
+ "mean_m": 1400.4,
+ "high": {
+  "m": 3628.5,
+  "at": [
+   12.34511,
+   47.10968
+  ]
+ },
+ "low": {
+  "m": 381.0
+ },
+ "km": {
+  "roads": 6919.9,
+  "trails": 7337.0,
+  "tracks": 15633.8,
+  "streams": 8131.1,
+  "rail": 553.0
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 1774,
+ "summits": [
+  {
+   "name": null,
+   "m": 3628.5,
+   "at": [
+    12.34511,
+    47.10968
+   ]
+  },
+  {
+   "name": "Großes Wiesbachhorn",
+   "m": 3559.0,
+   "at": [
+    12.75487,
+    47.15675
+   ]
+  },
+  {
+   "name": "Kleinvenediger",
+   "m": 3459.0,
+   "at": [
+    12.35782,
+    47.11704
+   ]
+  },
+  {
+   "name": null,
+   "m": 3443.0,
+   "at": [
+    12.67282,
+    47.10945
+   ]
+  },
+  {
+   "name": "Klockerin",
+   "m": 3417.0,
+   "at": [
+    12.73564,
+    47.14729
+   ]
+  },
+  {
+   "name": "Westliche Simonyspitze",
+   "m": 3392.0,
+   "at": [
+    12.26048,
+    47.07298
+   ]
+  },
+  {
+   "name": null,
+   "m": 3383.5,
+   "at": [
+    12.7317,
+    47.13105
+   ]
+  },
+  {
+   "name": null,
+   "m": 3369.0,
+   "at": [
+    12.65685,
+    47.10022
+   ]
+  },
+  {
+   "name": "Hoher Tenn",
+   "m": 3364.5,
+   "at": [
+    12.75882,
+    47.18008
+   ]
+  },
+  {
+   "name": "Mittlerer Bärenkopf",
+   "m": 3356.0,
+   "at": [
+    12.71316,
+    47.1279
+   ]
+  }
+ ],
+ "extent_km": [
+  122.1,
+  144.4
+ ],
+ "bounds": [
+  12.0767,
+  46.9443,
+  13.9969,
+  48.0421
+ ],
+ "neighbors": [
+  [
+   "at-2",
+   "Kärnten",
+   "at"
+  ],
+  [
+   "at-4",
+   "Oberösterreich",
+   "at"
+  ],
+  [
+   "at-6",
+   "Steiermark",
+   "at"
+  ],
+  [
+   "at-7",
+   "Tirol",
+   "at"
+  ],
+  [
+   "de-by",
+   "Bayern",
+   "de"
+  ],
+  [
+   "it-nordest",
+   "Nord-Est",
+   "it"
+  ]
+ ],
+ "sample": {
+  "name": "Hoher Tenn",
+  "at": [
+   12.75882,
+   47.18008
+  ]
+ }
+}

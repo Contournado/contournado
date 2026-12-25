@@ -1,0 +1,139 @@
+{
+ "code": "at-9",
+ "name": "Wien",
+ "wikidata": "Q1741",
+ "area_km2": 415.0,
+ "population": 2028289,
+ "population_year": "2025",
+ "density_km2": 4887.1,
+ "mean_m": 211.5,
+ "high": {
+  "m": 544.0,
+  "at": [
+   16.29453,
+   48.27068
+  ],
+  "name": "Hermannskogel",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 162.0,
+  "name": "Lobau",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 2811.3,
+  "trails": 3487.3,
+  "tracks": 756.2,
+  "streams": 319.0,
+  "rail": 570.2
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 74,
+ "summits": [
+  {
+   "name": "Hermannskogel",
+   "m": 544.0,
+   "at": [
+    16.29453,
+    48.27068
+   ]
+  },
+  {
+   "name": "Vogelsangberg",
+   "m": 515.5,
+   "at": [
+    16.31083,
+    48.27273
+   ]
+  },
+  {
+   "name": null,
+   "m": 515.0,
+   "at": [
+    16.1881,
+    48.17404
+   ]
+  },
+  {
+   "name": "Schutzengelberg",
+   "m": 508.0,
+   "at": [
+    16.22054,
+    48.25708
+   ]
+  },
+  {
+   "name": "Kaltbründlberg",
+   "m": 507.5,
+   "at": [
+    16.21934,
+    48.169
+   ]
+  },
+  {
+   "name": "Rosskopf",
+   "m": 507.0,
+   "at": [
+    16.23513,
+    48.24885
+   ]
+  },
+  {
+   "name": "Hochbruckenberg",
+   "m": 497.5,
+   "at": [
+    16.22655,
+    48.23582
+   ]
+  },
+  {
+   "name": null,
+   "m": 487.0,
+   "at": [
+    16.20973,
+    48.26462
+   ]
+  },
+  {
+   "name": "Kahlenberg",
+   "m": 484.0,
+   "at": [
+    16.33264,
+    48.27639
+   ]
+  },
+  {
+   "name": "Heuberg",
+   "m": 463.0,
+   "at": [
+    16.27479,
+    48.22964
+   ]
+  }
+ ],
+ "extent_km": [
+  22.8,
+  29.3
+ ],
+ "bounds": [
+  16.183,
+  48.1184,
+  16.5787,
+  48.3232
+ ],
+ "neighbors": [
+  [
+   "at-3",
+   "Niederösterreich",
+   "at"
+  ]
+ ],
+ "sample": {
+  "name": "Hermannskogel",
+  "at": [
+   16.29453,
+   48.27068
+  ]
+ }
+}

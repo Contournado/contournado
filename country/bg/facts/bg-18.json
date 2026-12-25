@@ -1,0 +1,178 @@
+{
+ "code": "bg-18",
+ "name": "Ruse",
+ "wikidata": "Q1251933",
+ "capital": [
+  "Ruse"
+ ],
+ "area_km2": 2826.8,
+ "population": 184251,
+ "population_year": "2025",
+ "density_km2": 65.18,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Borovo",
+    "Byala",
+    "Dve Mogili",
+    "Ivanovo",
+    "Ruse",
+    "Slivo Pole",
+    "Tsenovo",
+    "Vetovo"
+   ]
+  ]
+ ],
+ "mean_m": 152.3,
+ "high": {
+  "m": 426.0,
+  "at": [
+   25.97692,
+   43.36955
+  ]
+ },
+ "low": {
+  "m": 11.0
+ },
+ "km": {
+  "roads": 2682.0,
+  "trails": 191.4,
+  "tracks": 1202.3,
+  "streams": 465.9,
+  "rail": 152.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 426.0,
+   "at": [
+    25.97692,
+    43.36955
+   ]
+  },
+  {
+   "name": null,
+   "m": 426.0,
+   "at": [
+    25.98927,
+    43.35906
+   ]
+  },
+  {
+   "name": null,
+   "m": 410.5,
+   "at": [
+    26.00078,
+    43.34608
+   ]
+  },
+  {
+   "name": null,
+   "m": 379.5,
+   "at": [
+    25.88971,
+    43.36431
+   ]
+  },
+  {
+   "name": null,
+   "m": 379.0,
+   "at": [
+    25.94602,
+    43.32499
+   ]
+  },
+  {
+   "name": null,
+   "m": 377.0,
+   "at": [
+    25.98207,
+    43.43515
+   ]
+  },
+  {
+   "name": null,
+   "m": 376.5,
+   "at": [
+    25.98189,
+    43.44625
+   ]
+  },
+  {
+   "name": null,
+   "m": 375.5,
+   "at": [
+    25.87993,
+    43.37017
+   ]
+  },
+  {
+   "name": null,
+   "m": 375.0,
+   "at": [
+    25.99528,
+    43.45971
+   ]
+  },
+  {
+   "name": null,
+   "m": 369.0,
+   "at": [
+    25.94327,
+    43.38652
+   ]
+  }
+ ],
+ "extent_km": [
+  78.6,
+  86.8
+ ],
+ "bounds": [
+  25.4541,
+  43.3164,
+  26.5321,
+  44.0233
+ ],
+ "neighbors": [
+  [
+   "bg-17",
+   "Razgrad",
+   "bg"
+  ],
+  [
+   "bg-19",
+   "Silistra",
+   "bg"
+  ],
+  [
+   "bg-25",
+   "Targovishte",
+   "bg"
+  ],
+  [
+   "bg-04",
+   "Veliko Tarnovo",
+   "bg"
+  ],
+  [
+   "ro-giurgiu",
+   "Giurgiu",
+   "ro"
+  ],
+  [
+   "ro-teleorman",
+   "Teleorman",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.97692,
+   43.36955
+  ]
+ }
+}

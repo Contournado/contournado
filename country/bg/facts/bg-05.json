@@ -1,0 +1,181 @@
+{
+ "code": "bg-05",
+ "name": "Vidin",
+ "wikidata": "Q2012772",
+ "capital": [
+  "Vidin"
+ ],
+ "area_km2": 3021.8,
+ "population": 69465,
+ "population_year": "2025",
+ "density_km2": 22.99,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Belogradchik",
+    "Boynitsa",
+    "Bregovo",
+    "Chuprene",
+    "Dimovo",
+    "Gramada",
+    "Kula",
+    "Makresh",
+    "Novo Selo",
+    "Ruzhinsi",
+    "Vidin"
+   ]
+  ]
+ ],
+ "mean_m": 325.2,
+ "high": {
+  "m": 2069.0,
+  "at": [
+   22.66711,
+   43.40261
+  ]
+ },
+ "low": {
+  "m": 25.0
+ },
+ "km": {
+  "roads": 2455.7,
+  "trails": 240.6,
+  "tracks": 2868.6,
+  "streams": 1757.6,
+  "rail": 115.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 218,
+ "summits": [
+  {
+   "name": null,
+   "m": 2069.0,
+   "at": [
+    22.66711,
+    43.40261
+   ]
+  },
+  {
+   "name": "Dupljak / Oba",
+   "m": 2024.5,
+   "at": [
+    22.66093,
+    43.42593
+   ]
+  },
+  {
+   "name": null,
+   "m": 1993.0,
+   "at": [
+    22.72222,
+    43.39638
+   ]
+  },
+  {
+   "name": null,
+   "m": 1971.0,
+   "at": [
+    22.69303,
+    43.39737
+   ]
+  },
+  {
+   "name": "Реплянска Църква",
+   "m": 1968.0,
+   "at": [
+    22.63862,
+    43.43366
+   ]
+  },
+  {
+   "name": "Хайдушки камък",
+   "m": 1724.5,
+   "at": [
+    22.55931,
+    43.46319
+   ]
+  },
+  {
+   "name": "Хайдушки камък",
+   "m": 1720.5,
+   "at": [
+    22.57545,
+    43.46407
+   ]
+  },
+  {
+   "name": null,
+   "m": 1696.0,
+   "at": [
+    22.60291,
+    43.43565
+   ]
+  },
+  {
+   "name": null,
+   "m": 1569.0,
+   "at": [
+    22.53339,
+    43.47154
+   ]
+  },
+  {
+   "name": "Горно язово(Забръц)",
+   "m": 1569.0,
+   "at": [
+    22.78195,
+    43.42942
+   ]
+  }
+ ],
+ "extent_km": [
+  91.0,
+  56.5
+ ],
+ "bounds": [
+  22.3482,
+  43.3924,
+  23.0518,
+  44.2103
+ ],
+ "neighbors": [
+  [
+   "bg-12",
+   "Montana",
+   "bg"
+  ],
+  [
+   "rs-14",
+   "Bor District",
+   "rs"
+  ],
+  [
+   "ro-dolj",
+   "Dolj",
+   "ro"
+  ],
+  [
+   "ro-mehedinti",
+   "Mehedinti",
+   "ro"
+  ],
+  [
+   "rs-22",
+   "Pirot District",
+   "rs"
+  ],
+  [
+   "rs-15",
+   "Zajecar District",
+   "rs"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   22.66711,
+   43.40261
+  ]
+ }
+}

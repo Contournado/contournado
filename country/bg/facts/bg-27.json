@@ -1,0 +1,186 @@
+{
+ "code": "bg-27",
+ "name": "Shumen",
+ "wikidata": "Q184981",
+ "capital": [
+  "Shumen"
+ ],
+ "area_km2": 3554.4,
+ "population": 148601,
+ "population_year": "2025",
+ "density_km2": 41.81,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Hitrino",
+    "Kaolinovo",
+    "Kaspichan",
+    "Nikola Kozlevo",
+    "Novi Pazar",
+    "Shumen",
+    "Smyadovo",
+    "Varbitsa",
+    "Veliki Preslav",
+    "Venets"
+   ]
+  ]
+ ],
+ "mean_m": 294.1,
+ "high": {
+  "m": 1005.0,
+  "at": [
+   26.56983,
+   42.94819
+  ],
+  "name": "Инджебурун"
+ },
+ "low": {
+  "m": 42.0
+ },
+ "km": {
+  "roads": 3030.3,
+  "trails": 225.8,
+  "tracks": 1811.3,
+  "streams": 1202.2,
+  "rail": 226.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 39,
+ "summits": [
+  {
+   "name": "Инджебурун",
+   "m": 1005.0,
+   "at": [
+    26.56983,
+    42.94819
+   ]
+  },
+  {
+   "name": null,
+   "m": 1003.5,
+   "at": [
+    26.55662,
+    42.92318
+   ]
+  },
+  {
+   "name": null,
+   "m": 979.0,
+   "at": [
+    26.58374,
+    42.94995
+   ]
+  },
+  {
+   "name": null,
+   "m": 938.0,
+   "at": [
+    26.5379,
+    42.9267
+   ]
+  },
+  {
+   "name": null,
+   "m": 917.5,
+   "at": [
+    26.66751,
+    42.92645
+   ]
+  },
+  {
+   "name": null,
+   "m": 877.0,
+   "at": [
+    26.64622,
+    42.91903
+   ]
+  },
+  {
+   "name": null,
+   "m": 873.0,
+   "at": [
+    26.63901,
+    42.92695
+   ]
+  },
+  {
+   "name": "Копана",
+   "m": 837.5,
+   "at": [
+    26.69549,
+    42.92984
+   ]
+  },
+  {
+   "name": "Икдиа",
+   "m": 834.5,
+   "at": [
+    26.71523,
+    42.93437
+   ]
+  },
+  {
+   "name": null,
+   "m": 833.0,
+   "at": [
+    26.6615,
+    42.89866
+   ]
+  }
+ ],
+ "extent_km": [
+  92.2,
+  73.5
+ ],
+ "bounds": [
+  26.5203,
+  42.8984,
+  27.4282,
+  43.7274
+ ],
+ "neighbors": [
+  [
+   "bg-02",
+   "Burgas",
+   "bg"
+  ],
+  [
+   "bg-08",
+   "Dobrich",
+   "bg"
+  ],
+  [
+   "bg-17",
+   "Razgrad",
+   "bg"
+  ],
+  [
+   "bg-19",
+   "Silistra",
+   "bg"
+  ],
+  [
+   "bg-20",
+   "Sliven",
+   "bg"
+  ],
+  [
+   "bg-25",
+   "Targovishte",
+   "bg"
+  ],
+  [
+   "bg-03",
+   "Varna",
+   "bg"
+  ]
+ ],
+ "sample": {
+  "name": "Shumen",
+  "at": [
+   26.93486,
+   43.27459
+  ]
+ }
+}

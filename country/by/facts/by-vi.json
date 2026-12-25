@@ -1,0 +1,211 @@
+{
+ "code": "by-vi",
+ "name": "Vitebsk",
+ "wikidata": "Q185700",
+ "capital": [
+  "Vitebsk"
+ ],
+ "area_km2": 40355.5,
+ "population": 1060687,
+ "population_year": "2026",
+ "density_km2": 26.28,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Beshankovichy",
+    "Braslaw",
+    "Chashniki",
+    "Dokshytsy",
+    "Dubrowna",
+    "Haradok",
+    "Hlybokaye",
+    "Liozna",
+    "Lyepyel",
+    "Miory",
+    "Orsha",
+    "Pastavy",
+    "Polotsk",
+    "Rasony",
+    "Sharkawshchyna",
+    "Shumilina",
+    "Syanno",
+    "Talachyn",
+    "Ushachy",
+    "Verkhnyadzvinsk",
+    "Vitebsk"
+   ]
+  ]
+ ],
+ "mean_m": 168.5,
+ "high": {
+  "m": 309.0,
+  "at": [
+   30.82858,
+   55.17931
+  ]
+ },
+ "low": {
+  "m": 98.5
+ },
+ "km": {
+  "roads": 26184.0,
+  "trails": 3283.5,
+  "tracks": 17686.0,
+  "streams": 18452.7,
+  "rail": 1487.1
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 86,
+ "summits": [
+  {
+   "name": null,
+   "m": 309.0,
+   "at": [
+    30.82858,
+    55.17931
+   ]
+  },
+  {
+   "name": null,
+   "m": 307.0,
+   "at": [
+    30.79974,
+    55.17892
+   ]
+  },
+  {
+   "name": null,
+   "m": 305.5,
+   "at": [
+    29.74832,
+    54.63415
+   ]
+  },
+  {
+   "name": null,
+   "m": 301.0,
+   "at": [
+    30.78395,
+    55.16519
+   ]
+  },
+  {
+   "name": "Гаршэва",
+   "m": 300.5,
+   "at": [
+    30.75408,
+    55.15802
+   ]
+  },
+  {
+   "name": null,
+   "m": 298.0,
+   "at": [
+    29.77904,
+    54.63515
+   ]
+  },
+  {
+   "name": null,
+   "m": 294.5,
+   "at": [
+    28.95782,
+    54.77302
+   ]
+  },
+  {
+   "name": null,
+   "m": 294.0,
+   "at": [
+    29.7581,
+    54.61249
+   ]
+  },
+  {
+   "name": null,
+   "m": 287.5,
+   "at": [
+    28.00406,
+    54.59101
+   ]
+  },
+  {
+   "name": null,
+   "m": 285.0,
+   "at": [
+    30.66035,
+    55.14125
+   ]
+  }
+ ],
+ "extent_km": [
+  218.0,
+  317.4
+ ],
+ "bounds": [
+  26.2095,
+  54.2245,
+  31.2066,
+  56.1849
+ ],
+ "neighbors": [
+  [
+   "by-hr",
+   "Grodno",
+   "by"
+  ],
+  [
+   "by-mi",
+   "Minsk",
+   "by"
+  ],
+  [
+   "by-ma",
+   "Mogilev",
+   "by"
+  ],
+  [
+   "lv-augsdaugavasnovads",
+   "Augšdaugavas novads",
+   "lv"
+  ],
+  [
+   "lv-kraslavasnovads",
+   "Krāslavas novads",
+   "lv"
+  ],
+  [
+   "lv-ludzasnovads",
+   "Ludzas novads",
+   "lv"
+  ],
+  [
+   "ru-psk",
+   "Pskov Oblast",
+   "ru"
+  ],
+  [
+   "ru-smo",
+   "Smolensk Oblast",
+   "ru"
+  ],
+  [
+   "lt-ut",
+   "Utena County",
+   "lt"
+  ],
+  [
+   "lt-vl",
+   "Vilnius County",
+   "lt"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   30.82858,
+   55.17931
+  ]
+ }
+}

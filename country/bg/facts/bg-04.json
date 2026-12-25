@@ -1,0 +1,190 @@
+{
+ "code": "bg-04",
+ "name": "Veliko Tarnovo",
+ "wikidata": "Q2012621",
+ "capital": [
+  "Veliko Tarnovo"
+ ],
+ "area_km2": 4550.4,
+ "population": 198803,
+ "population_year": "2025",
+ "density_km2": 43.69,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Elena",
+    "Gorna Oryahovitsa",
+    "Lyaskovets",
+    "Pavlikeni",
+    "Polski Trambesh",
+    "Strazhitsa",
+    "Suhindol",
+    "Svishtov",
+    "Veliko Tarnovo",
+    "Zlataritsa"
+   ]
+  ]
+ ],
+ "mean_m": 257.1,
+ "high": {
+  "m": 1252.0,
+  "at": [
+   25.95769,
+   42.79495
+  ]
+ },
+ "low": {
+  "m": 14.0
+ },
+ "km": {
+  "roads": 4209.0,
+  "trails": 312.0,
+  "tracks": 1864.5,
+  "streams": 1617.1,
+  "rail": 288.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 114,
+ "summits": [
+  {
+   "name": null,
+   "m": 1252.0,
+   "at": [
+    25.95769,
+    42.79495
+   ]
+  },
+  {
+   "name": null,
+   "m": 1249.0,
+   "at": [
+    25.9225,
+    42.79218
+   ]
+  },
+  {
+   "name": null,
+   "m": 1049.5,
+   "at": [
+    25.88353,
+    42.7913
+   ]
+  },
+  {
+   "name": "Голямата турла",
+   "m": 983.5,
+   "at": [
+    25.96232,
+    42.86382
+   ]
+  },
+  {
+   "name": null,
+   "m": 980.5,
+   "at": [
+    25.85195,
+    42.79092
+   ]
+  },
+  {
+   "name": null,
+   "m": 972.0,
+   "at": [
+    25.65333,
+    42.79218
+   ]
+  },
+  {
+   "name": "Главите",
+   "m": 955.5,
+   "at": [
+    25.74775,
+    42.84343
+   ]
+  },
+  {
+   "name": "Букачев чукар",
+   "m": 951.5,
+   "at": [
+    26.03082,
+    42.83009
+   ]
+  },
+  {
+   "name": "Боровец",
+   "m": 949.0,
+   "at": [
+    25.95391,
+    42.81914
+   ]
+  },
+  {
+   "name": "Клъшка чукара",
+   "m": 947.0,
+   "at": [
+    25.63497,
+    42.79054
+   ]
+  }
+ ],
+ "extent_km": [
+  98.5,
+  89.5
+ ],
+ "bounds": [
+  25.0682,
+  42.7628,
+  26.1718,
+  43.6485
+ ],
+ "neighbors": [
+  [
+   "bg-07",
+   "Gabrovo",
+   "bg"
+  ],
+  [
+   "bg-11",
+   "Lovech",
+   "bg"
+  ],
+  [
+   "bg-15",
+   "Pleven",
+   "bg"
+  ],
+  [
+   "bg-18",
+   "Ruse",
+   "bg"
+  ],
+  [
+   "bg-20",
+   "Sliven",
+   "bg"
+  ],
+  [
+   "bg-24",
+   "Stara Zagora",
+   "bg"
+  ],
+  [
+   "bg-25",
+   "Targovishte",
+   "bg"
+  ],
+  [
+   "ro-teleorman",
+   "Teleorman",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": "Главите",
+  "at": [
+   25.74775,
+   42.84343
+  ]
+ }
+}

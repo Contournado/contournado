@@ -1,0 +1,175 @@
+{
+ "code": "bg-20",
+ "name": "Sliven",
+ "wikidata": "Q113120",
+ "capital": [
+  "Sliven"
+ ],
+ "area_km2": 3509.4,
+ "population": 168267,
+ "population_year": "2025",
+ "density_km2": 47.95,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Kotel",
+    "Nova Zagora",
+    "Sliven",
+    "Tvarditsa"
+   ]
+  ]
+ ],
+ "mean_m": 441.7,
+ "high": {
+  "m": 1532.5,
+  "at": [
+   25.9728,
+   42.7821
+  ],
+  "name": "Chumerna"
+ },
+ "low": {
+  "m": 110.0
+ },
+ "km": {
+  "roads": 2875.7,
+  "trails": 451.8,
+  "tracks": 3352.0,
+  "streams": 2010.4,
+  "rail": 143.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 137,
+ "summits": [
+  {
+   "name": "Chumerna",
+   "m": 1532.5,
+   "at": [
+    25.9728,
+    42.7821
+   ]
+  },
+  {
+   "name": null,
+   "m": 1421.5,
+   "at": [
+    25.99769,
+    42.74518
+   ]
+  },
+  {
+   "name": null,
+   "m": 1350.0,
+   "at": [
+    25.97365,
+    42.7501
+   ]
+  },
+  {
+   "name": null,
+   "m": 1313.5,
+   "at": [
+    25.98807,
+    42.72261
+   ]
+  },
+  {
+   "name": null,
+   "m": 1306.0,
+   "at": [
+    25.80543,
+    42.73926
+   ]
+  },
+  {
+   "name": null,
+   "m": 1298.5,
+   "at": [
+    25.94705,
+    42.74203
+   ]
+  },
+  {
+   "name": null,
+   "m": 1282.5,
+   "at": [
+    25.8322,
+    42.73017
+   ]
+  },
+  {
+   "name": null,
+   "m": 1282.0,
+   "at": [
+    25.8413,
+    42.75665
+   ]
+  },
+  {
+   "name": null,
+   "m": 1264.5,
+   "at": [
+    25.9328,
+    42.73598
+   ]
+  },
+  {
+   "name": "Хайдушки чукар",
+   "m": 1260.0,
+   "at": [
+    25.91666,
+    42.79017
+   ]
+  }
+ ],
+ "extent_km": [
+  88.3,
+  74.1
+ ],
+ "bounds": [
+  25.7955,
+  42.2445,
+  26.7006,
+  43.0383
+ ],
+ "neighbors": [
+  [
+   "bg-02",
+   "Burgas",
+   "bg"
+  ],
+  [
+   "bg-27",
+   "Shumen",
+   "bg"
+  ],
+  [
+   "bg-24",
+   "Stara Zagora",
+   "bg"
+  ],
+  [
+   "bg-25",
+   "Targovishte",
+   "bg"
+  ],
+  [
+   "bg-04",
+   "Veliko Tarnovo",
+   "bg"
+  ],
+  [
+   "bg-28",
+   "Yambol",
+   "bg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.99769,
+   42.74518
+  ]
+ }
+}

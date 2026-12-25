@@ -1,0 +1,206 @@
+{
+ "code": "ba-federationbosniaherzegovina",
+ "name": "Federation of Bosnia and Herzegovina",
+ "wikidata": "Q11198",
+ "capital": [
+  "Sarajevo"
+ ],
+ "area_km2": 25845.4,
+ "population": 2219220,
+ "population_year": "2013",
+ "density_km2": 85.87,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Bosnian-Podrinje Canton Goražde",
+    "Canton 10",
+    "Central Bosnia Canton",
+    "Herzegovina-Neretva Canton",
+    "Posavina Canton",
+    "Sarajevo Canton",
+    "Tuzla Canton",
+    "Una-Sana Canton",
+    "West Herzegovina Canton",
+    "Zenica-Doboj Canton"
+   ]
+  ]
+ ],
+ "mean_m": 766.3,
+ "high": {
+  "m": 2218.0,
+  "at": [
+   17.56465,
+   43.59922
+  ],
+  "name": "Pločno"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 31850.8,
+  "trails": 4256.7,
+  "tracks": 15835.5,
+  "streams": 7343.6,
+  "rail": 611.8
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 2249,
+ "summits": [
+  {
+   "name": "Pločno",
+   "m": 2218.0,
+   "at": [
+    17.56465,
+    43.59922
+   ]
+  },
+  {
+   "name": "Kota",
+   "m": 2205.0,
+   "at": [
+    17.55246,
+    43.60195
+   ]
+  },
+  {
+   "name": "Veliki Vilinac",
+   "m": 2105.5,
+   "at": [
+    17.61941,
+    43.62743
+   ]
+  },
+  {
+   "name": "Nadkrstac",
+   "m": 2100.5,
+   "at": [
+    17.71657,
+    43.95668
+   ]
+  },
+  {
+   "name": "Ločika",
+   "m": 2100.5,
+   "at": [
+    17.74335,
+    43.9385
+   ]
+  },
+  {
+   "name": null,
+   "m": 2096.5,
+   "at": [
+    17.73099,
+    43.95433
+   ]
+  },
+  {
+   "name": "Zelena glava",
+   "m": 2080.0,
+   "at": [
+    17.90454,
+    43.54935
+   ]
+  },
+  {
+   "name": "Lupoglav",
+   "m": 2080.0,
+   "at": [
+    17.85733,
+    43.54325
+   ]
+  },
+  {
+   "name": "Mala Ćaba",
+   "m": 2078.5,
+   "at": [
+    18.3464,
+    43.59599
+   ]
+  },
+  {
+   "name": "Veliki Vran",
+   "m": 2069.5,
+   "at": [
+    17.50543,
+    43.6683
+   ]
+  }
+ ],
+ "extent_km": [
+  292.3,
+  265.5
+ ],
+ "bounds": [
+  15.7243,
+  42.6036,
+  19.0349,
+  45.2323
+ ],
+ "neighbors": [
+  [
+   "ba-brcko",
+   "Brčko District",
+   "ba"
+  ],
+  [
+   "ba-republikasrpska",
+   "Republika Srpska",
+   "ba"
+  ],
+  [
+   "hr-12",
+   "Brod-Posavina",
+   "hr"
+  ],
+  [
+   "hr-19",
+   "Dubrovnik-Neretva",
+   "hr"
+  ],
+  [
+   "hr-04",
+   "Karlovac",
+   "hr"
+  ],
+  [
+   "hr-09",
+   "Lika-Senj",
+   "hr"
+  ],
+  [
+   "hr-03",
+   "Sisak-Moslavina",
+   "hr"
+  ],
+  [
+   "hr-17",
+   "Split-Dalmatia",
+   "hr"
+  ],
+  [
+   "hr-16",
+   "Vukovar-Syrmia",
+   "hr"
+  ],
+  [
+   "hr-13",
+   "Zadar County",
+   "hr"
+  ],
+  [
+   "hr-15",
+   "Šibenik-Knin",
+   "hr"
+  ]
+ ],
+ "sample": {
+  "name": "Pločno",
+  "at": [
+   17.56465,
+   43.59922
+  ]
+ }
+}

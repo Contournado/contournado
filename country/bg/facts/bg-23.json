@@ -1,0 +1,210 @@
+{
+ "code": "bg-23",
+ "name": "Sofia",
+ "wikidata": "Q202904",
+ "area_km2": 7064.7,
+ "population": 222946,
+ "population_year": "2025",
+ "density_km2": 31.56,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Anton",
+    "Botevgrad",
+    "Bozhurishte",
+    "Chavdar",
+    "Chelopech",
+    "Dolna Banya",
+    "Dragoman",
+    "Elin Pelin",
+    "Etropole",
+    "Godech",
+    "Gorna Malina",
+    "Ihtiman",
+    "Koprivshtitsa",
+    "Kostenets",
+    "Kostinbrod",
+    "Mirkovo",
+    "Pirdop",
+    "Pravets",
+    "Samokov",
+    "Slivnitsa",
+    "Svoge",
+    "Zlatitsa"
+   ]
+  ]
+ ],
+ "mean_m": 919.0,
+ "high": {
+  "m": 2919.0,
+  "at": [
+   23.58516,
+   42.17924
+  ],
+  "name": "Musala"
+ },
+ "low": {
+  "m": 204.0
+ },
+ "km": {
+  "roads": 5844.9,
+  "trails": 1342.3,
+  "tracks": 9061.5,
+  "streams": 5594.7,
+  "rail": 409.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 805,
+ "summits": [
+  {
+   "name": "Musala",
+   "m": 2919.0,
+   "at": [
+    23.58516,
+    42.17924
+   ]
+  },
+  {
+   "name": "Deno",
+   "m": 2782.0,
+   "at": [
+    23.60318,
+    42.19679
+   ]
+  },
+  {
+   "name": "Goljam Bliznak",
+   "m": 2764.5,
+   "at": [
+    23.58756,
+    42.16143
+   ]
+  },
+  {
+   "name": "Овчарец",
+   "m": 2757.5,
+   "at": [
+    23.59511,
+    42.1431
+   ]
+  },
+  {
+   "name": "Среден Скакавец",
+   "m": 2698.0,
+   "at": [
+    23.53435,
+    42.15978
+   ]
+  },
+  {
+   "name": "Скакавец",
+   "m": 2693.5,
+   "at": [
+    23.52868,
+    42.17326
+   ]
+  },
+  {
+   "name": "Погледец (Йозола)",
+   "m": 2683.0,
+   "at": [
+    23.50207,
+    42.15443
+   ]
+  },
+  {
+   "name": "Shishkovitsa",
+   "m": 2666.5,
+   "at": [
+    23.52971,
+    42.12718
+   ]
+  },
+  {
+   "name": "Ibar",
+   "m": 2661.5,
+   "at": [
+    23.71133,
+    42.17326
+   ]
+  },
+  {
+   "name": null,
+   "m": 2640.0,
+   "at": [
+    23.46551,
+    42.15112
+   ]
+  }
+ ],
+ "extent_km": [
+  123.6,
+  142.4
+ ],
+ "bounds": [
+  22.7396,
+  42.0948,
+  24.4783,
+  43.2065
+ ],
+ "neighbors": [
+  [
+   "bg-01",
+   "Blagoevgrad",
+   "bg"
+  ],
+  [
+   "bg-10",
+   "Kyustendil",
+   "bg"
+  ],
+  [
+   "bg-11",
+   "Lovech",
+   "bg"
+  ],
+  [
+   "bg-12",
+   "Montana",
+   "bg"
+  ],
+  [
+   "bg-13",
+   "Pazardzhik",
+   "bg"
+  ],
+  [
+   "bg-14",
+   "Pernik",
+   "bg"
+  ],
+  [
+   "bg-16",
+   "Plovdiv",
+   "bg"
+  ],
+  [
+   "bg-22",
+   "Sofia City",
+   "bg"
+  ],
+  [
+   "bg-06",
+   "Vratsa",
+   "bg"
+  ],
+  [
+   "rs-22",
+   "Pirot District",
+   "rs"
+  ]
+ ],
+ "sample": {
+  "name": "Musala",
+  "at": [
+   23.58516,
+   42.17924
+  ]
+ }
+}

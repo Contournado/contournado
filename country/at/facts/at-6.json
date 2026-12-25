@@ -1,0 +1,184 @@
+{
+ "code": "at-6",
+ "name": "Steiermark",
+ "wikidata": "Q41358",
+ "capital": [
+  "Graz"
+ ],
+ "area_km2": 16417.1,
+ "population": 1271716,
+ "population_year": "2025",
+ "density_km2": 77.46,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Bruck-Mürzzuschlag",
+    "Deutschlandsberg",
+    "Graz(Stadt)",
+    "Graz-Umgebung",
+    "Hartberg-Fürstenfeld",
+    "Leibnitz",
+    "Leoben",
+    "Liezen",
+    "Murau",
+    "Murtal",
+    "Südoststeiermark",
+    "Voitsberg",
+    "Weiz"
+   ]
+  ]
+ ],
+ "mean_m": 958.5,
+ "high": {
+  "m": 2991.0,
+  "at": [
+   13.60562,
+   47.47515
+  ],
+  "name": "Hoher Dachstein"
+ },
+ "low": {
+  "m": 199.5
+ },
+ "km": {
+  "roads": 24109.3,
+  "trails": 13537.8,
+  "tracks": 56574.4,
+  "streams": 27768.4,
+  "rail": 1498.5
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 2517,
+ "summits": [
+  {
+   "name": "Hoher Dachstein",
+   "m": 2991.0,
+   "at": [
+    13.60562,
+    47.47515
+   ]
+  },
+  {
+   "name": "Großer Koppenkarstein",
+   "m": 2862.5,
+   "at": [
+    13.64064,
+    47.46622
+   ]
+  },
+  {
+   "name": null,
+   "m": 2766.0,
+   "at": [
+    13.76149,
+    47.26682
+   ]
+  },
+  {
+   "name": "Hochwildstelle",
+   "m": 2745.0,
+   "at": [
+    13.83016,
+    47.33492
+   ]
+  },
+  {
+   "name": null,
+   "m": 2712.0,
+   "at": [
+    13.85127,
+    47.23105
+   ]
+  },
+  {
+   "name": null,
+   "m": 2682.5,
+   "at": [
+    13.81711,
+    47.2964
+   ]
+  },
+  {
+   "name": null,
+   "m": 2675.0,
+   "at": [
+    13.86569,
+    47.22021
+   ]
+  },
+  {
+   "name": "Elendberg",
+   "m": 2669.5,
+   "at": [
+    13.74639,
+    47.28394
+   ]
+  },
+  {
+   "name": null,
+   "m": 2665.0,
+   "at": [
+    13.82226,
+    47.27078
+   ]
+  },
+  {
+   "name": "Scheichenspitze",
+   "m": 2664.5,
+   "at": [
+    13.65609,
+    47.45078
+   ]
+  }
+ ],
+ "extent_km": [
+  135.2,
+  197.2
+ ],
+ "bounds": [
+  13.5641,
+  46.6123,
+  16.1729,
+  47.8284
+ ],
+ "neighbors": [
+  [
+   "at-1",
+   "Burgenland",
+   "at"
+  ],
+  [
+   "at-2",
+   "Kärnten",
+   "at"
+  ],
+  [
+   "at-3",
+   "Niederösterreich",
+   "at"
+  ],
+  [
+   "at-4",
+   "Oberösterreich",
+   "at"
+  ],
+  [
+   "at-5",
+   "Salzburg",
+   "at"
+  ],
+  [
+   "si-vzhodna",
+   "Vzhodna",
+   "si"
+  ]
+ ],
+ "sample": {
+  "name": "Graz",
+  "at": [
+   15.43861,
+   47.07083
+  ]
+ }
+}

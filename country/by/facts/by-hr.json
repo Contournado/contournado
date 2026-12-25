@@ -1,0 +1,187 @@
+{
+ "code": "by-hr",
+ "name": "Grodno",
+ "wikidata": "Q191061",
+ "capital": [
+  "Hrodna"
+ ],
+ "area_km2": 25214.6,
+ "population": 976218,
+ "population_year": "2026",
+ "density_km2": 38.72,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Ashmyany",
+    "Astravyets",
+    "Byerastavitsa",
+    "Dzyatlava",
+    "Grodno",
+    "Iwye",
+    "Karelichy",
+    "Lida",
+    "Masty",
+    "Novogrudok",
+    "Shchuchyn",
+    "Slonim",
+    "Smarhon",
+    "Svislach",
+    "Vawkavysk",
+    "Voranava",
+    "Zel'va"
+   ]
+  ]
+ ],
+ "mean_m": 165.4,
+ "high": {
+  "m": 341.0,
+  "at": [
+   26.36453,
+   54.32648
+  ]
+ },
+ "low": {
+  "m": 80.0
+ },
+ "km": {
+  "roads": 21114.4,
+  "trails": 4323.4,
+  "tracks": 18826.6,
+  "streams": 11120.0,
+  "rail": 881.8
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 64,
+ "summits": [
+  {
+   "name": null,
+   "m": 341.0,
+   "at": [
+    26.36436,
+    54.32638
+   ]
+  },
+  {
+   "name": null,
+   "m": 331.5,
+   "at": [
+    25.76165,
+    53.62748
+   ]
+  },
+  {
+   "name": null,
+   "m": 328.5,
+   "at": [
+    26.38513,
+    54.30645
+   ]
+  },
+  {
+   "name": "Dziejbisy",
+   "m": 327.0,
+   "at": [
+    25.93366,
+    54.52611
+   ]
+  },
+  {
+   "name": "Zamkavaja",
+   "m": 327.0,
+   "at": [
+    25.77744,
+    53.61597
+   ]
+  },
+  {
+   "name": null,
+   "m": 326.5,
+   "at": [
+    25.82276,
+    53.59082
+   ]
+  },
+  {
+   "name": null,
+   "m": 326.5,
+   "at": [
+    25.80749,
+    53.56819
+   ]
+  },
+  {
+   "name": null,
+   "m": 325.5,
+   "at": [
+    25.78139,
+    53.64632
+   ]
+  },
+  {
+   "name": null,
+   "m": 325.0,
+   "at": [
+    25.78603,
+    53.59979
+   ]
+  },
+  {
+   "name": null,
+   "m": 323.5,
+   "at": [
+    26.28161,
+    54.37211
+   ]
+  }
+ ],
+ "extent_km": [
+  251.2,
+  209.8
+ ],
+ "bounds": [
+  23.5082,
+  52.745,
+  26.7043,
+  55.0043
+ ],
+ "neighbors": [
+  [
+   "by-br",
+   "Brest",
+   "by"
+  ],
+  [
+   "by-mi",
+   "Minsk",
+   "by"
+  ],
+  [
+   "by-vi",
+   "Vitebsk",
+   "by"
+  ],
+  [
+   "lt-al",
+   "Alytus County",
+   "lt"
+  ],
+  [
+   "pl-pd",
+   "Podlaskie Voivodeship",
+   "pl"
+  ],
+  [
+   "lt-vl",
+   "Vilnius County",
+   "lt"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   26.36453,
+   54.32648
+  ]
+ }
+}

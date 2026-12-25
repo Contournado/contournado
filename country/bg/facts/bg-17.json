@@ -1,0 +1,167 @@
+{
+ "code": "bg-17",
+ "name": "Razgrad",
+ "wikidata": "Q2790675",
+ "capital": [
+  "Razgrad"
+ ],
+ "area_km2": 2406.7,
+ "population": 98083,
+ "population_year": "2025",
+ "density_km2": 40.75,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Isperih",
+    "Kubrat",
+    "Loznitsa",
+    "Razgrad",
+    "Samuil",
+    "Tsar Kaloyan",
+    "Zavet"
+   ]
+  ]
+ ],
+ "mean_m": 264.1,
+ "high": {
+  "m": 507.0,
+  "at": [
+   26.80964,
+   43.49122
+  ]
+ },
+ "low": {
+  "m": 40.5
+ },
+ "km": {
+  "roads": 2110.9,
+  "trails": 72.3,
+  "tracks": 897.6,
+  "streams": 293.1,
+  "rail": 81.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 507.0,
+   "at": [
+    26.80964,
+    43.49122
+   ]
+  },
+  {
+   "name": null,
+   "m": 498.5,
+   "at": [
+    26.46907,
+    43.42468
+   ]
+  },
+  {
+   "name": null,
+   "m": 492.0,
+   "at": [
+    26.77583,
+    43.481
+   ]
+  },
+  {
+   "name": null,
+   "m": 487.0,
+   "at": [
+    26.45619,
+    43.41632
+   ]
+  },
+  {
+   "name": null,
+   "m": 486.5,
+   "at": [
+    26.72845,
+    43.52509
+   ]
+  },
+  {
+   "name": null,
+   "m": 481.0,
+   "at": [
+    26.75609,
+    43.50641
+   ]
+  },
+  {
+   "name": null,
+   "m": 480.5,
+   "at": [
+    26.80879,
+    43.51638
+   ]
+  },
+  {
+   "name": null,
+   "m": 470.0,
+   "at": [
+    26.70476,
+    43.52135
+   ]
+  },
+  {
+   "name": null,
+   "m": 467.5,
+   "at": [
+    26.76948,
+    43.49458
+   ]
+  },
+  {
+   "name": null,
+   "m": 466.5,
+   "at": [
+    26.52057,
+    43.47303
+   ]
+  }
+ ],
+ "extent_km": [
+  67.8,
+  77.6
+ ],
+ "bounds": [
+  26.044,
+  43.3368,
+  27.0068,
+  43.9465
+ ],
+ "neighbors": [
+  [
+   "bg-18",
+   "Ruse",
+   "bg"
+  ],
+  [
+   "bg-27",
+   "Shumen",
+   "bg"
+  ],
+  [
+   "bg-19",
+   "Silistra",
+   "bg"
+  ],
+  [
+   "bg-25",
+   "Targovishte",
+   "bg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   26.52057,
+   43.47303
+  ]
+ }
+}

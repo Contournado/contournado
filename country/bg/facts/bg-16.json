@@ -1,0 +1,194 @@
+{
+ "code": "bg-16",
+ "name": "Plovdiv",
+ "wikidata": "Q187874",
+ "capital": [
+  "Plovdiv"
+ ],
+ "area_km2": 5957.2,
+ "population": 638290,
+ "population_year": "2025",
+ "density_km2": 107.15,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Asenovgrad",
+    "Brezovo",
+    "Hisarya",
+    "Kaloyanovo",
+    "Karlovo",
+    "Krichim",
+    "Kuklen",
+    "Laki",
+    "Maritsa",
+    "Parvomay",
+    "Perushtitsa",
+    "Plovdiv",
+    "Rakovski",
+    "Rodopi",
+    "Sadovo",
+    "Saedinenie",
+    "Sopot",
+    "Stamboliyski"
+   ]
+  ]
+ ],
+ "mean_m": 528.7,
+ "high": {
+  "m": 2377.5,
+  "at": [
+   24.91708,
+   42.71744
+  ],
+  "name": "Botev Peak"
+ },
+ "low": {
+  "m": 111.5
+ },
+ "km": {
+  "roads": 5731.4,
+  "trails": 1550.1,
+  "tracks": 6992.6,
+  "streams": 2845.1,
+  "rail": 398.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 338,
+ "summits": [
+  {
+   "name": "Botev Peak",
+   "m": 2377.5,
+   "at": [
+    24.91708,
+    42.71744
+   ]
+  },
+  {
+   "name": null,
+   "m": 2242.0,
+   "at": [
+    24.8697,
+    42.7216
+   ]
+  },
+  {
+   "name": "Параджика",
+   "m": 2204.0,
+   "at": [
+    24.94746,
+    42.7245
+   ]
+  },
+  {
+   "name": "Vezhen",
+   "m": 2194.0,
+   "at": [
+    24.4069,
+    42.75199
+   ]
+  },
+  {
+   "name": "Безимен",
+   "m": 2169.0,
+   "at": [
+    24.89614,
+    42.72059
+   ]
+  },
+  {
+   "name": "Ambaritsa",
+   "m": 2163.5,
+   "at": [
+    24.78095,
+    42.72046
+   ]
+  },
+  {
+   "name": "Golyam Kupen",
+   "m": 2152.5,
+   "at": [
+    24.8194,
+    42.72349
+   ]
+  },
+  {
+   "name": "Юрушка грамада",
+   "m": 2133.5,
+   "at": [
+    24.96703,
+    42.73282
+   ]
+  },
+  {
+   "name": "Kostenurkata",
+   "m": 2034.5,
+   "at": [
+    24.84927,
+    42.71895
+   ]
+  },
+  {
+   "name": "Черната могила",
+   "m": 2017.5,
+   "at": [
+    24.88618,
+    42.6772
+   ]
+  }
+ ],
+ "extent_km": [
+  122.6,
+  81.9
+ ],
+ "bounds": [
+  24.3343,
+  41.6961,
+  25.3284,
+  42.7984
+ ],
+ "neighbors": [
+  [
+   "bg-26",
+   "Haskovo",
+   "bg"
+  ],
+  [
+   "bg-09",
+   "Kardzhali",
+   "bg"
+  ],
+  [
+   "bg-11",
+   "Lovech",
+   "bg"
+  ],
+  [
+   "bg-13",
+   "Pazardzhik",
+   "bg"
+  ],
+  [
+   "bg-21",
+   "Smolyan",
+   "bg"
+  ],
+  [
+   "bg-23",
+   "Sofia",
+   "bg"
+  ],
+  [
+   "bg-24",
+   "Stara Zagora",
+   "bg"
+  ]
+ ],
+ "sample": {
+  "name": "Plovdiv",
+  "at": [
+   24.74145,
+   42.14209
+  ]
+ }
+}

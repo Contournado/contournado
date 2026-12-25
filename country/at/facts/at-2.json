@@ -1,0 +1,181 @@
+{
+ "code": "at-2",
+ "name": "Kärnten",
+ "wikidata": "Q37985",
+ "capital": [
+  "Klagenfurt am Wörthersee"
+ ],
+ "area_km2": 9545.1,
+ "population": 570095,
+ "population_year": "2025",
+ "density_km2": 59.73,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Feldkirchen",
+    "Hermagor",
+    "Klagenfurt Land",
+    "Klagenfurt(Stadt)",
+    "Sankt Veit an der Glan",
+    "Spittal an der Drau",
+    "Villach Land",
+    "Villach(Stadt)",
+    "Völkermarkt",
+    "Wolfsberg"
+   ]
+  ]
+ ],
+ "mean_m": 1168.9,
+ "high": {
+  "m": 3710.0,
+  "at": [
+   12.69462,
+   47.07497
+  ],
+  "name": "Glocknerhorn"
+ },
+ "low": {
+  "m": 341.0
+ },
+ "km": {
+  "roads": 12878.6,
+  "trails": 6970.4,
+  "tracks": 29539.5,
+  "streams": 10412.0,
+  "rail": 868.5
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 1509,
+ "summits": [
+  {
+   "name": "Glocknerhorn",
+   "m": 3710.0,
+   "at": [
+    12.69462,
+    47.07497
+   ]
+  },
+  {
+   "name": "Johannisberg",
+   "m": 3451.0,
+   "at": [
+    12.67316,
+    47.10921
+   ]
+  },
+  {
+   "name": "Großer Bärenkopf",
+   "m": 3393.5,
+   "at": [
+    12.73118,
+    47.13105
+   ]
+  },
+  {
+   "name": "Hochalmspitze",
+   "m": 3355.5,
+   "at": [
+    13.32049,
+    47.01543
+   ]
+  },
+  {
+   "name": null,
+   "m": 3353.0,
+   "at": [
+    12.71178,
+    47.12498
+   ]
+  },
+  {
+   "name": "Fuscher-Kar-Kopf",
+   "m": 3329.0,
+   "at": [
+    12.74491,
+    47.09905
+   ]
+  },
+  {
+   "name": null,
+   "m": 3326.5,
+   "at": [
+    12.66681,
+    47.12311
+   ]
+  },
+  {
+   "name": "Petzeck",
+   "m": 3280.0,
+   "at": [
+    12.80414,
+    46.9482
+   ]
+  },
+  {
+   "name": "Hocharn",
+   "m": 3251.5,
+   "at": [
+    12.93752,
+    47.07602
+   ]
+  },
+  {
+   "name": "Großer Hornkopf",
+   "m": 3247.0,
+   "at": [
+    12.77856,
+    46.96754
+   ]
+  }
+ ],
+ "extent_km": [
+  84.4,
+  183.7
+ ],
+ "bounds": [
+  12.6574,
+  46.3727,
+  15.066,
+  47.1318
+ ],
+ "neighbors": [
+  [
+   "at-5",
+   "Salzburg",
+   "at"
+  ],
+  [
+   "at-6",
+   "Steiermark",
+   "at"
+  ],
+  [
+   "at-7",
+   "Tirol",
+   "at"
+  ],
+  [
+   "it-nordest",
+   "Nord-Est",
+   "it"
+  ],
+  [
+   "si-vzhodna",
+   "Vzhodna",
+   "si"
+  ],
+  [
+   "si-zahodnaslovenija",
+   "Zahodna Slovenija",
+   "si"
+  ]
+ ],
+ "sample": {
+  "name": "Hochalmspitze",
+  "at": [
+   13.32049,
+   47.01543
+  ]
+ }
+}

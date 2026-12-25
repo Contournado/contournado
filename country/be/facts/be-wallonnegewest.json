@@ -1,0 +1,174 @@
+{
+ "code": "be-wallonnegewest",
+ "name": "Wallonne Gewest",
+ "area_km2": 16935.7,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Henegouwen",
+    "Luik",
+    "Luxemburg",
+    "Namen",
+    "Waals-Brabant"
+   ]
+  ]
+ ],
+ "mean_m": 258.9,
+ "high": {
+  "m": 695.0,
+  "at": [
+   6.09252,
+   50.50168
+  ],
+  "name": "Signal de Botrange"
+ },
+ "low": {
+  "m": -115.0
+ },
+ "km": {
+  "roads": 42752.8,
+  "trails": 15371.5,
+  "tracks": 33516.0,
+  "streams": 13059.0,
+  "rail": 3039.5
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 235,
+ "summits": [
+  {
+   "name": "Signal de Botrange",
+   "m": 695.0,
+   "at": [
+    6.09252,
+    50.50168
+   ]
+  },
+  {
+   "name": "Odekopp",
+   "m": 683.0,
+   "at": [
+    6.361,
+    50.40857
+   ]
+  },
+  {
+   "name": "Holzbrush",
+   "m": 682.0,
+   "at": [
+    6.36083,
+    50.3985
+   ]
+  },
+  {
+   "name": null,
+   "m": 681.0,
+   "at": [
+    6.06952,
+    50.51523
+   ]
+  },
+  {
+   "name": "Odekopp",
+   "m": 679.0,
+   "at": [
+    6.35482,
+    50.41677
+   ]
+  },
+  {
+   "name": "Eichelsberg",
+   "m": 679.0,
+   "at": [
+    6.3416,
+    50.38307
+   ]
+  },
+  {
+   "name": "Lanzerath ridge",
+   "m": 663.0,
+   "at": [
+    6.32941,
+    50.36533
+   ]
+  },
+  {
+   "name": "Pannensterzkopf",
+   "m": 661.0,
+   "at": [
+    6.16427,
+    50.53192
+   ]
+  },
+  {
+   "name": "Baraque de Fraiture",
+   "m": 653.0,
+   "at": [
+    5.73255,
+    50.24901
+   ]
+  },
+  {
+   "name": null,
+   "m": 651.5,
+   "at": [
+    6.3028,
+    50.43678
+   ]
+  }
+ ],
+ "extent_km": [
+  146.2,
+  253.1
+ ],
+ "bounds": [
+  2.8563,
+  49.4972,
+  6.405,
+  50.8119
+ ],
+ "neighbors": [
+  [
+   "be-vlaamsgewest",
+   "Vlaams Gewest",
+   "be"
+  ],
+  [
+   "fr-ges",
+   "Grand Est",
+   "fr"
+  ],
+  [
+   "fr-hdf",
+   "Hauts-de-France",
+   "fr"
+  ],
+  [
+   "nl-li",
+   "Limburg",
+   "nl"
+  ],
+  [
+   "lu-all",
+   "Luxembourg",
+   "lu"
+  ],
+  [
+   "de-nw",
+   "Nordrhein-Westfalen",
+   "de"
+  ],
+  [
+   "de-rp",
+   "Rheinland-Pfalz",
+   "de"
+  ]
+ ],
+ "sample": {
+  "name": "Signal de Botrange",
+  "at": [
+   6.09252,
+   50.50168
+  ]
+ }
+}

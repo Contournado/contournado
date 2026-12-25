@@ -1,0 +1,180 @@
+{
+ "code": "ba-republikasrpska",
+ "name": "Republika Srpska",
+ "wikidata": "Q11196",
+ "capital": [
+  "Banja Luka",
+  "Sarajevo"
+ ],
+ "area_km2": 25115.1,
+ "population": 1228423,
+ "population_year": "2013",
+ "density_km2": 48.91,
+ "mean_m": 624.2,
+ "high": {
+  "m": 2354.0,
+  "at": [
+   18.73298,
+   43.28126
+  ],
+  "name": "Maglić"
+ },
+ "low": {
+  "m": 72.5
+ },
+ "km": {
+  "roads": 33884.5,
+  "trails": 2042.7,
+  "tracks": 10976.2,
+  "streams": 8012.3,
+  "rail": 417.1
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 1407,
+ "summits": [
+  {
+   "name": "Maglić",
+   "m": 2354.0,
+   "at": [
+    18.73298,
+    43.28126
+   ]
+  },
+  {
+   "name": "Veliki Oštrikovac",
+   "m": 2293.0,
+   "at": [
+    18.68886,
+    43.25552
+   ]
+  },
+  {
+   "name": "Prsti",
+   "m": 2263.5,
+   "at": [
+    18.67444,
+    43.26927
+   ]
+  },
+  {
+   "name": null,
+   "m": 2210.5,
+   "at": [
+    18.70963,
+    43.22975
+   ]
+  },
+  {
+   "name": null,
+   "m": 2205.0,
+   "at": [
+    19.08334,
+    43.32224
+   ]
+  },
+  {
+   "name": "Lica (južni vrh)",
+   "m": 2122.5,
+   "at": [
+    18.66483,
+    43.28451
+   ]
+  },
+  {
+   "name": "Velika Lelija",
+   "m": 2024.5,
+   "at": [
+    18.4875,
+    43.42268
+   ]
+  },
+  {
+   "name": "Bregoč",
+   "m": 2004.0,
+   "at": [
+    18.5675,
+    43.3547
+   ]
+  },
+  {
+   "name": "Velika Radovina",
+   "m": 1987.0,
+   "at": [
+    19.0351,
+    43.30787
+   ]
+  },
+  {
+   "name": "Kalelija",
+   "m": 1971.0,
+   "at": [
+    18.52269,
+    43.37229
+   ]
+  }
+ ],
+ "extent_km": [
+  301.7,
+  274.9
+ ],
+ "bounds": [
+  16.1949,
+  42.5572,
+  19.6228,
+  45.2705
+ ],
+ "neighbors": [
+  [
+   "ba-brcko",
+   "Brčko District",
+   "ba"
+  ],
+  [
+   "ba-federationbosniaherzegovina",
+   "Federation of Bosnia and Herzegovina",
+   "ba"
+  ],
+  [
+   "hr-12",
+   "Brod-Posavina",
+   "hr"
+  ],
+  [
+   "hr-19",
+   "Dubrovnik-Neretva",
+   "hr"
+  ],
+  [
+   "rs-08",
+   "Macva District",
+   "rs"
+  ],
+  [
+   "me-all",
+   "Montenegro",
+   "me"
+  ],
+  [
+   "hr-03",
+   "Sisak-Moslavina",
+   "hr"
+  ],
+  [
+   "rs-07",
+   "Syrmia District",
+   "rs"
+  ],
+  [
+   "rs-16",
+   "Zlatibor District",
+   "rs"
+  ]
+ ],
+ "sample": {
+  "name": "Velika Lelija",
+  "at": [
+   18.4875,
+   43.42268
+  ]
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "code": "by-mi",
+ "name": "Minsk",
+ "wikidata": "Q192959",
+ "area_km2": 39641.5,
+ "population": 1454737,
+ "population_year": "2026",
+ "density_km2": 36.7,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Barysaw",
+    "Byerazino",
+    "Chervyen",
+    "Dzyarzhynsk",
+    "Kapyl",
+    "Kletsk",
+    "Krupki",
+    "Lahoysk",
+    "Lyuban",
+    "Maladzyechna",
+    "Minsk",
+    "Myadzyel",
+    "Nyasvizh",
+    "Puchavičy",
+    "Salihorsk",
+    "Slutsk",
+    "Smalyavichy",
+    "Staryya Darohi",
+    "Stowbtsy",
+    "Uzda",
+    "Valozhyn",
+    "Vileyka"
+   ]
+  ]
+ ],
+ "mean_m": 185.6,
+ "high": {
+  "m": 360.5,
+  "at": [
+   27.06662,
+   53.85642
+  ]
+ },
+ "low": {
+  "m": 130.5
+ },
+ "km": {
+  "roads": 35130.4,
+  "trails": 8473.4,
+  "tracks": 30790.8,
+  "streams": 13590.9,
+  "rail": 1549.1
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 104,
+ "summits": [
+  {
+   "name": null,
+   "m": 360.5,
+   "at": [
+    27.06662,
+    53.85642
+   ]
+  },
+  {
+   "name": "Lysaja hara",
+   "m": 355.5,
+   "at": [
+    27.53217,
+    54.1665
+   ]
+  },
+  {
+   "name": null,
+   "m": 353.5,
+   "at": [
+    27.58143,
+    54.20799
+   ]
+  },
+  {
+   "name": "Найвышэйшы пункт Лагойскага раёна",
+   "m": 352.5,
+   "at": [
+    27.56169,
+    54.21301
+   ]
+  },
+  {
+   "name": null,
+   "m": 352.5,
+   "at": [
+    27.02165,
+    53.8235
+   ]
+  },
+  {
+   "name": null,
+   "m": 351.5,
+   "at": [
+    27.03126,
+    53.88
+   ]
+  },
+  {
+   "name": null,
+   "m": 351.0,
+   "at": [
+    27.5641,
+    54.1666
+   ]
+  },
+  {
+   "name": null,
+   "m": 350.5,
+   "at": [
+    27.56101,
+    54.18679
+   ]
+  },
+  {
+   "name": null,
+   "m": 349.5,
+   "at": [
+    27.65388,
+    54.24872
+   ]
+  },
+  {
+   "name": "Дубавая",
+   "m": 348.5,
+   "at": [
+    26.93376,
+    53.80415
+   ]
+  }
+ ],
+ "extent_km": [
+  291.1,
+  229.9
+ ],
+ "bounds": [
+  26.0139,
+  52.3911,
+  29.5019,
+  55.009
+ ],
+ "neighbors": [
+  [
+   "by-br",
+   "Brest",
+   "by"
+  ],
+  [
+   "by-ho",
+   "Gomel",
+   "by"
+  ],
+  [
+   "by-hr",
+   "Grodno",
+   "by"
+  ],
+  [
+   "by-hm",
+   "Minsk City",
+   "by"
+  ],
+  [
+   "by-ma",
+   "Mogilev",
+   "by"
+  ],
+  [
+   "by-vi",
+   "Vitebsk",
+   "by"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   27.06662,
+   53.85642
+  ]
+ }
+}

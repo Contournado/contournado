@@ -1,0 +1,178 @@
+{
+ "code": "bg-02",
+ "name": "Burgas",
+ "wikidata": "Q369220",
+ "capital": [
+  "Burgas"
+ ],
+ "area_km2": 7673.7,
+ "population": 388919,
+ "population_year": "2024",
+ "density_km2": 50.68,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Aytos",
+    "Burgas",
+    "Kameno",
+    "Karnobat",
+    "Malko Tarnovo",
+    "Nesebar",
+    "Pomorie",
+    "Primorsko",
+    "Ruen",
+    "Sozopol",
+    "Sredets",
+    "Sungurlare",
+    "Tsarevo"
+   ]
+  ]
+ ],
+ "mean_m": 209.7,
+ "high": {
+  "m": 1047.0,
+  "at": [
+   26.58168,
+   42.92318
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5063.6,
+  "trails": 813.4,
+  "tracks": 5744.6,
+  "streams": 3057.6,
+  "rail": 299.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 100,
+ "summits": [
+  {
+   "name": null,
+   "m": 1047.0,
+   "at": [
+    26.58168,
+    42.92318
+   ]
+  },
+  {
+   "name": null,
+   "m": 916.5,
+   "at": [
+    26.63404,
+    42.91739
+   ]
+  },
+  {
+   "name": null,
+   "m": 898.0,
+   "at": [
+    26.68193,
+    42.8964
+   ]
+  },
+  {
+   "name": null,
+   "m": 882.5,
+   "at": [
+    26.60279,
+    42.89929
+   ]
+  },
+  {
+   "name": null,
+   "m": 882.0,
+   "at": [
+    26.58837,
+    42.89702
+   ]
+  },
+  {
+   "name": null,
+   "m": 866.5,
+   "at": [
+    26.56486,
+    42.89476
+   ]
+  },
+  {
+   "name": null,
+   "m": 863.5,
+   "at": [
+    26.61086,
+    42.92695
+   ]
+  },
+  {
+   "name": null,
+   "m": 834.5,
+   "at": [
+    26.6615,
+    42.89853
+   ]
+  },
+  {
+   "name": null,
+   "m": 830.0,
+   "at": [
+    26.74012,
+    42.90394
+   ]
+  },
+  {
+   "name": null,
+   "m": 829.0,
+   "at": [
+    26.97307,
+    42.92381
+   ]
+  }
+ ],
+ "extent_km": [
+  118.3,
+  121.1
+ ],
+ "bounds": [
+  26.5609,
+  41.9025,
+  28.0346,
+  42.966
+ ],
+ "neighbors": [
+  [
+   "bg-27",
+   "Shumen",
+   "bg"
+  ],
+  [
+   "bg-20",
+   "Sliven",
+   "bg"
+  ],
+  [
+   "bg-03",
+   "Varna",
+   "bg"
+  ],
+  [
+   "bg-28",
+   "Yambol",
+   "bg"
+  ],
+  [
+   "tr-39",
+   "Kırklareli",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   26.58168,
+   42.92318
+  ]
+ }
+}

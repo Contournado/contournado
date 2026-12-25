@@ -1,0 +1,205 @@
+{
+ "code": "at-3",
+ "name": "Niederösterreich",
+ "wikidata": "Q42497",
+ "capital": [
+  "St. Pölten"
+ ],
+ "area_km2": 19199.5,
+ "population": 1727514,
+ "population_year": "2025",
+ "density_km2": 89.98,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Amstetten",
+    "Baden",
+    "Bruck an der Leitha",
+    "Gmünd",
+    "Gänserndorf",
+    "Hollabrunn",
+    "Horn",
+    "Korneuburg",
+    "Krems an der Donau(Stadt)",
+    "Krems(Land)",
+    "Lilienfeld",
+    "Melk",
+    "Mistelbach",
+    "Mödling",
+    "Neunkirchen",
+    "Sankt Pölten(Land)",
+    "Sankt Pölten(Stadt)",
+    "Scheibbs",
+    "Tulln",
+    "Waidhofen an der Thaya",
+    "Waidhofen an der Ybbs(Stadt)",
+    "Wiener Neustadt(Land)",
+    "Wiener Neustadt(Stadt)",
+    "Zwettl"
+   ]
+  ]
+ ],
+ "mean_m": 457.8,
+ "high": {
+  "m": 2073.5,
+  "at": [
+   15.80443,
+   47.76707
+  ],
+  "name": "Klosterwappen"
+ },
+ "low": {
+  "m": 134.0
+ },
+ "km": {
+  "roads": 32767.2,
+  "trails": 10377.1,
+  "tracks": 71440.0,
+  "streams": 16515.5,
+  "rail": 2740.1
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 2332,
+ "summits": [
+  {
+   "name": "Klosterwappen",
+   "m": 2073.5,
+   "at": [
+    15.80443,
+    47.76707
+   ]
+  },
+  {
+   "name": "Scheibwaldhöhe",
+   "m": 1942.0,
+   "at": [
+    15.72204,
+    47.71501
+   ]
+  },
+  {
+   "name": "Ötscher",
+   "m": 1892.0,
+   "at": [
+    15.20242,
+    47.86183
+   ]
+  },
+  {
+   "name": "Waxriegel",
+   "m": 1887.0,
+   "at": [
+    15.83035,
+    47.76027
+   ]
+  },
+  {
+   "name": "Dürrenstein",
+   "m": 1875.5,
+   "at": [
+    15.0596,
+    47.78553
+   ]
+  },
+  {
+   "name": null,
+   "m": 1842.5,
+   "at": [
+    15.67981,
+    47.69954
+   ]
+  },
+  {
+   "name": "Preiner Wand",
+   "m": 1793.0,
+   "at": [
+    15.74006,
+    47.70288
+   ]
+  },
+  {
+   "name": null,
+   "m": 1783.5,
+   "at": [
+    14.90132,
+    47.71143
+   ]
+  },
+  {
+   "name": null,
+   "m": 1780.0,
+   "at": [
+    15.63775,
+    47.71593
+   ]
+  },
+  {
+   "name": null,
+   "m": 1770.5,
+   "at": [
+    14.77738,
+    47.72944
+   ]
+  }
+ ],
+ "extent_km": [
+  177.8,
+  194.1
+ ],
+ "bounds": [
+  14.4536,
+  47.4226,
+  17.0701,
+  49.0212
+ ],
+ "neighbors": [
+  [
+   "at-1",
+   "Burgenland",
+   "at"
+  ],
+  [
+   "at-4",
+   "Oberösterreich",
+   "at"
+  ],
+  [
+   "at-6",
+   "Steiermark",
+   "at"
+  ],
+  [
+   "at-9",
+   "Wien",
+   "at"
+  ],
+  [
+   "cz-64",
+   "Jihomoravský kraj",
+   "cz"
+  ],
+  [
+   "cz-31",
+   "Jihočeský kraj",
+   "cz"
+  ],
+  [
+   "sk-bl",
+   "Region of Bratislava",
+   "sk"
+  ],
+  [
+   "sk-ta",
+   "Region of Trnava",
+   "sk"
+  ]
+ ],
+ "sample": {
+  "name": "Klosterwappen",
+  "at": [
+   15.80443,
+   47.76707
+  ]
+ }
+}

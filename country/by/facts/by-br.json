@@ -1,0 +1,191 @@
+{
+ "code": "by-br",
+ "name": "Brest",
+ "wikidata": "Q173822",
+ "capital": [
+  "Brest"
+ ],
+ "area_km2": 33080.1,
+ "population": 1290628,
+ "population_year": "2026",
+ "density_km2": 39.02,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Baranovichy",
+    "Brest",
+    "Byaroza",
+    "Drahichyn",
+    "Hantsavichy",
+    "Ivanava",
+    "Ivatsevichy",
+    "Kamenets",
+    "Kobryn",
+    "Luninets",
+    "Lyakhavichy",
+    "Malaryta",
+    "Pinsk",
+    "Pruzhany",
+    "Stolin",
+    "Zhabinka"
+   ]
+  ]
+ ],
+ "mean_m": 155.9,
+ "high": {
+  "m": 276.0,
+  "at": [
+   25.91323,
+   53.38757
+  ]
+ },
+ "low": {
+  "m": 5.0
+ },
+ "km": {
+  "roads": 22746.1,
+  "trails": 4471.3,
+  "tracks": 27860.4,
+  "streams": 8892.0,
+  "rail": 1475.5
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 82,
+ "summits": [
+  {
+   "name": null,
+   "m": 276.0,
+   "at": [
+    25.91323,
+    53.38757
+   ]
+  },
+  {
+   "name": null,
+   "m": 273.5,
+   "at": [
+    25.89555,
+    53.39474
+   ]
+  },
+  {
+   "name": null,
+   "m": 266.0,
+   "at": [
+    25.92113,
+    53.37313
+   ]
+  },
+  {
+   "name": null,
+   "m": 263.0,
+   "at": [
+    25.9467,
+    53.38225
+   ]
+  },
+  {
+   "name": null,
+   "m": 259.0,
+   "at": [
+    25.72904,
+    53.3383
+   ]
+  },
+  {
+   "name": null,
+   "m": 259.0,
+   "at": [
+    25.7862,
+    53.34721
+   ]
+  },
+  {
+   "name": null,
+   "m": 254.5,
+   "at": [
+    25.97142,
+    53.24698
+   ]
+  },
+  {
+   "name": null,
+   "m": 254.0,
+   "at": [
+    25.66878,
+    53.3426
+   ]
+  },
+  {
+   "name": null,
+   "m": 253.0,
+   "at": [
+    25.68629,
+    53.36227
+   ]
+  },
+  {
+   "name": null,
+   "m": 253.0,
+   "at": [
+    25.80131,
+    53.33871
+   ]
+  }
+ ],
+ "extent_km": [
+  213.1,
+  301.8
+ ],
+ "bounds": [
+  23.1796,
+  51.4869,
+  27.6279,
+  53.403
+ ],
+ "neighbors": [
+  [
+   "by-ho",
+   "Gomel",
+   "by"
+  ],
+  [
+   "by-hr",
+   "Grodno",
+   "by"
+  ],
+  [
+   "by-mi",
+   "Minsk",
+   "by"
+  ],
+  [
+   "pl-lu",
+   "Lublin Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-pd",
+   "Podlaskie Voivodeship",
+   "pl"
+  ],
+  [
+   "ua-56",
+   "Rivne Oblast",
+   "ua"
+  ],
+  [
+   "ua-07",
+   "Volyn Oblast",
+   "ua"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.97142,
+   53.24698
+  ]
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "code": "bg-01",
+ "name": "Blagoevgrad",
+ "wikidata": "Q804311",
+ "capital": [
+  "Blagoevgrad"
+ ],
+ "area_km2": 6508.8,
+ "population": 285644,
+ "population_year": "2025",
+ "density_km2": 43.89,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Bansko",
+    "Belitsa",
+    "Blagoevgrad",
+    "Garmen",
+    "Gotse Delchev",
+    "Hadzhidimovo",
+    "Kresna",
+    "Petrich",
+    "Razlog",
+    "Sandanski",
+    "Satovcha",
+    "Simitli",
+    "Strumyarni",
+    "Yakoruda"
+   ]
+  ]
+ ],
+ "mean_m": 1040.5,
+ "high": {
+  "m": 2908.0,
+  "at": [
+   23.3989,
+   41.76728
+  ],
+  "name": "Vihren"
+ },
+ "low": {
+  "m": 67.0
+ },
+ "km": {
+  "roads": 4167.2,
+  "trails": 1720.3,
+  "tracks": 8941.7,
+  "streams": 4412.4,
+  "rail": 162.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 450,
+ "summits": [
+  {
+   "name": "Vihren",
+   "m": 2908.0,
+   "at": [
+    23.3989,
+    41.76728
+   ]
+  },
+  {
+   "name": "Kutelo 2",
+   "m": 2894.0,
+   "at": [
+    23.3953,
+    41.77995
+   ]
+  },
+  {
+   "name": "Polezhan",
+   "m": 2842.0,
+   "at": [
+    23.49607,
+    41.72513
+   ]
+  },
+  {
+   "name": "Bayuvi Dupki",
+   "m": 2806.0,
+   "at": [
+    23.37762,
+    41.79326
+   ]
+  },
+  {
+   "name": "Kamenitsa",
+   "m": 2801.5,
+   "at": [
+    23.4892,
+    41.68464
+   ]
+  },
+  {
+   "name": "Песоклива Вапа",
+   "m": 2763.5,
+   "at": [
+    23.60301,
+    42.14221
+   ]
+  },
+  {
+   "name": "Яловарника 2",
+   "m": 2754.5,
+   "at": [
+    23.48748,
+    41.67117
+   ]
+  },
+  {
+   "name": "Kajmakchal",
+   "m": 2745.5,
+   "at": [
+    23.48954,
+    41.74563
+   ]
+  },
+  {
+   "name": "Todorka",
+   "m": 2735.5,
+   "at": [
+    23.43186,
+    41.75255
+   ]
+  },
+  {
+   "name": null,
+   "m": 2730.0,
+   "at": [
+    23.60438,
+    42.15697
+   ]
+  }
+ ],
+ "extent_km": [
+  96.9,
+  103.0
+ ],
+ "bounds": [
+  22.8728,
+  41.3144,
+  24.1133,
+  42.1857
+ ],
+ "neighbors": [
+  [
+   "bg-10",
+   "Kyustendil",
+   "bg"
+  ],
+  [
+   "bg-13",
+   "Pazardzhik",
+   "bg"
+  ],
+  [
+   "bg-21",
+   "Smolyan",
+   "bg"
+  ],
+  [
+   "bg-23",
+   "Sofia",
+   "bg"
+  ],
+  [
+   "gr-mh",
+   "Macedonia-Thrace",
+   "gr"
+  ],
+  [
+   "mk-all",
+   "North Macedonia",
+   "mk"
+  ]
+ ],
+ "sample": {
+  "name": "Vihren",
+  "at": [
+   23.3989,
+   41.76728
+  ]
+ }
+}

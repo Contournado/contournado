@@ -1,0 +1,180 @@
+{
+ "code": "at-7",
+ "name": "Tirol",
+ "wikidata": "Q42880",
+ "capital": [
+  "Innsbruck"
+ ],
+ "area_km2": 12651.3,
+ "population": 777660,
+ "population_year": "2025",
+ "density_km2": 61.47,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Imst",
+    "Innsbruck-Land",
+    "Innsbruck-Stadt",
+    "Kitzbühel",
+    "Kufstein",
+    "Landeck",
+    "Lienz",
+    "Reutte",
+    "Schwaz"
+   ]
+  ]
+ ],
+ "mean_m": 1733.8,
+ "high": {
+  "m": 3794.5,
+  "at": [
+   12.69393,
+   47.0745
+  ],
+  "name": "Großglockner"
+ },
+ "low": {
+  "m": 463.5
+ },
+ "km": {
+  "roads": 8321.8,
+  "trails": 16710.0,
+  "tracks": 22596.2,
+  "streams": 14627.0,
+  "rail": 829.7
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 3705,
+ "summits": [
+  {
+   "name": "Großglockner",
+   "m": 3794.5,
+   "at": [
+    12.69393,
+    47.0745
+   ]
+  },
+  {
+   "name": "Wildspitze",
+   "m": 3764.5,
+   "at": [
+    10.86728,
+    46.88524
+   ]
+  },
+  {
+   "name": "Weißkugel - Palla Bianca",
+   "m": 3707.5,
+   "at": [
+    10.72652,
+    46.79788
+   ]
+  },
+  {
+   "name": "Großvenediger",
+   "m": 3653.5,
+   "at": [
+    12.34529,
+    47.10933
+   ]
+  },
+  {
+   "name": null,
+   "m": 3599.5,
+   "at": [
+    10.915,
+    46.77402
+   ]
+  },
+  {
+   "name": "Vorderer Brochkogel",
+   "m": 3558.5,
+   "at": [
+    10.8508,
+    46.87491
+   ]
+  },
+  {
+   "name": "Rainerhorn",
+   "m": 3556.0,
+   "at": [
+    12.36417,
+    47.10092
+   ]
+  },
+  {
+   "name": null,
+   "m": 3551.0,
+   "at": [
+    10.88136,
+    46.76414
+   ]
+  },
+  {
+   "name": "Großer Ramolkogel",
+   "m": 3543.0,
+   "at": [
+    10.95895,
+    46.84686
+   ]
+  },
+  {
+   "name": "Schalfkogel",
+   "m": 3534.5,
+   "at": [
+    10.95895,
+    46.80188
+   ]
+  }
+ ],
+ "extent_km": [
+  121.4,
+  217.0
+ ],
+ "bounds": [
+  10.0981,
+  46.6519,
+  12.9666,
+  47.7436
+ ],
+ "neighbors": [
+  [
+   "at-2",
+   "Kärnten",
+   "at"
+  ],
+  [
+   "at-5",
+   "Salzburg",
+   "at"
+  ],
+  [
+   "at-8",
+   "Vorarlberg",
+   "at"
+  ],
+  [
+   "de-by",
+   "Bayern",
+   "de"
+  ],
+  [
+   "ch-gr",
+   "Graubünden",
+   "ch"
+  ],
+  [
+   "it-nordest",
+   "Nord-Est",
+   "it"
+  ]
+ ],
+ "sample": {
+  "name": "Wildspitze",
+  "at": [
+   10.86728,
+   46.88524
+  ]
+ }
+}

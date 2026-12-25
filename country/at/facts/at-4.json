@@ -1,0 +1,184 @@
+{
+ "code": "at-4",
+ "name": "Oberösterreich",
+ "wikidata": "Q41967",
+ "capital": [
+  "Linz"
+ ],
+ "area_km2": 11987.6,
+ "population": 1535519,
+ "population_year": "2025",
+ "density_km2": 128.09,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Braunau am Inn",
+    "Eferding",
+    "Freistadt",
+    "Gmunden",
+    "Grieskirchen",
+    "Kirchdorf an der Krems",
+    "Linz(Stadt)",
+    "Linz-Land",
+    "Perg",
+    "Ried im Innkreis",
+    "Rohrbach",
+    "Schärding",
+    "Steyr(Stadt)",
+    "Steyr-Land",
+    "Urfahr-Umgebung",
+    "Vöcklabruck",
+    "Wels(Stadt)",
+    "Wels-Land"
+   ]
+  ]
+ ],
+ "mean_m": 609.0,
+ "high": {
+  "m": 2968.5,
+  "at": [
+   13.60579,
+   47.4755
+  ],
+  "name": "Niederer Dachstein"
+ },
+ "low": {
+  "m": 226.5
+ },
+ "km": {
+  "roads": 28212.0,
+  "trails": 8673.2,
+  "tracks": 34396.6,
+  "streams": 11544.8,
+  "rail": 1313.8
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 1381,
+ "summits": [
+  {
+   "name": "Niederer Dachstein",
+   "m": 2968.5,
+   "at": [
+    13.60579,
+    47.4755
+   ]
+  },
+  {
+   "name": "Hohes Kreuz",
+   "m": 2835.0,
+   "at": [
+    13.60408,
+    47.48837
+   ]
+  },
+  {
+   "name": null,
+   "m": 2811.5,
+   "at": [
+    13.64339,
+    47.46668
+   ]
+  },
+  {
+   "name": "Hoher Gjaidstein",
+   "m": 2794.0,
+   "at": [
+    13.63223,
+    47.48176
+   ]
+  },
+  {
+   "name": "Großer Priel",
+   "m": 2513.0,
+   "at": [
+    14.06327,
+    47.71697
+   ]
+  },
+  {
+   "name": null,
+   "m": 2447.0,
+   "at": [
+    13.66845,
+    47.4632
+   ]
+  },
+  {
+   "name": "Spitzmauer",
+   "m": 2444.5,
+   "at": [
+    14.06207,
+    47.69549
+   ]
+  },
+  {
+   "name": "Hochkesselkopf",
+   "m": 2435.5,
+   "at": [
+    13.56803,
+    47.48315
+   ]
+  },
+  {
+   "name": "Schermberg",
+   "m": 2393.5,
+   "at": [
+    14.03546,
+    47.71536
+   ]
+  },
+  {
+   "name": "Warscheneck",
+   "m": 2385.5,
+   "at": [
+    14.24077,
+    47.6526
+   ]
+  }
+ ],
+ "extent_km": [
+  145.9,
+  166.7
+ ],
+ "bounds": [
+  12.75,
+  47.4616,
+  14.9931,
+  48.7732
+ ],
+ "neighbors": [
+  [
+   "at-3",
+   "Niederösterreich",
+   "at"
+  ],
+  [
+   "at-5",
+   "Salzburg",
+   "at"
+  ],
+  [
+   "at-6",
+   "Steiermark",
+   "at"
+  ],
+  [
+   "de-by",
+   "Bayern",
+   "de"
+  ],
+  [
+   "cz-31",
+   "Jihočeský kraj",
+   "cz"
+  ]
+ ],
+ "sample": {
+  "name": "Linz",
+  "at": [
+   14.28639,
+   48.30583
+  ]
+ }
+}
