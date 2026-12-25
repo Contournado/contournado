@@ -1,0 +1,314 @@
+# The text of the pages of the United States, one entry a page. Lines are paragraphs, except:
+#   lead: the line under the name    live: above the live map    peaks: under the highest points
+#   when: the number of released areas the text is right for (after that the general text is used until this is changed)
+# In braces, filled in from country/us/facts and shown in the reader's units: {high} {low} {mean}, {h2} (the second of the
+# highest points), {roads} {trails}, {count} (municipalities), {total} (size of the files), {ft:20} {mi:85} (converted),
+# {mi:85|137} (with the kilometers given). Another language has the same file in its own folder: text/<language>/us.txt
+@us
+when: 51
+lead: 49 states, Washington, D.C., and Puerto Rico. {total} of contour lines and elevation.
+Every state but Alaska is here. Alaska is still to come, along with Guam, American Samoa, the Northern Marianas, and the U.S. Virgin Islands.
+Pick a state to see its map, its highest points, and some figures, or take the files straight from the table. California, Montana, and Texas are so large that they come in pieces.
+@us-al
+lead: The whole state, from the last ridges of the Appalachians to Mobile Bay.
+The Appalachians end in Alabama. They come in from Georgia and Tennessee as long, narrow ridges running northeast to southwest, and past Birmingham they sink under the coastal plain. Cheaha Mountain, the highest of them at {high}, is near the southern end.
+South of Montgomery the ground is low and rolling, and the last stretch before the Gulf is close to flat.
+live: This is Cheaha Mountain. Keep zooming and the 20-foot lines appear.
+peaks: Nine of the ten are within {mi:35|55} of Cheaha.
+@us-az
+lead: Low desert, high plateau, and the Grand Canyon cut into it.
+Arizona climbs in steps. The southwest corner is hot, low desert, only {low} above the sea where the Colorado River leaves for Mexico. Across the middle runs the Mogollon Rim, a line of cliffs, and above it the Colorado Plateau carries on into Utah.
+The Grand Canyon is cut into that plateau. Look for it on the contour map and you'll find the lines packed so tightly that they nearly touch.
+live: The San Francisco Peaks, with Humphreys Peak at the top. The rings are what's left of an old volcano.
+peaks: The first five are all parts of that one volcano, just north of Flagstaff. Most of the others are in the White Mountains, over by New Mexico.
+@us-ar
+lead: Two kinds of mountains, a river between them, and the flat Delta.
+The Arkansas River splits the high country in two. North of it are the Ozarks, a plateau that streams have cut into steep hollows. South of it are the Ouachitas, long folded ridges that run east and west. Magazine Mountain, the highest point at {high}, stands on its own in the valley between them.
+The eastern side of the state is Mississippi River floodplain, and large parts of it have hardly any contour lines at all.
+live: Magazine Mountain: a flat top with bluffs around it, which is why the lines bunch up at the edge.
+peaks: It's a close field. Only {ft:137} separate first place from tenth.
+@us-ca
+lead: The highest point in the lower 48 states and the lowest in North America.
+Mount Whitney, at {high}, and Badwater Basin in Death Valley, at {low}, are only about {mi:85|137} apart, with nearly {ft:14800|4500} of difference between them.
+Between the Sierra Nevada and the Coast Ranges lies the Central Valley, so level that it's almost blank on the contour map. The state is too big for one set of files, so it comes in a northern and a southern half. They fit together without a seam.
+live: Mount Whitney and the eastern wall of the Sierra. The steep side faces the Owens Valley.
+peaks: Eight of the ten are in the Sierra Nevada. White Mountain Peak is across the Owens Valley, and Mount Shasta is a volcano far to the north.
+@us-co
+lead: Even the lowest corner of Colorado is {low} up.
+That low spot is where the Arikaree River runs into Kansas, and it's higher than the highest point of eighteen other states. From there the plains rise slowly for {mi:150|240} or so until they meet the Front Range.
+West of that line are the mountains, with more than fifty summits over {ft:14000|4270}. Mount Elbert is the tallest at {high}, and Mount Massive, right next to it, is only {ft:20} lower.
+live: Mount Elbert, near Leadville. It's a broad, rounded mountain for its height, and the lines show it.
+peaks: Ten mountains within {ft:163} of each other.
+@us-ct
+lead: Low hills, a wide river valley, and a high point that isn't a summit.
+The top of Mount Frissell is in Massachusetts. The state line crosses its south slope at {high}, and that patch of hillside is the highest ground in Connecticut. The highest real summit is Bear Mountain, close by in Salisbury, at {h2}.
+The hills are mostly in the northwest. From there the land comes down to the Connecticut River and Long Island Sound. Counties haven't had governments here since 1960, so the Census Bureau counts nine planning regions instead, and so do we.
+live: Bradford Mountain, in the hills of the northwest corner.
+peaks: Several of these are nameless as far as we can tell. If you know what the locals call one, OpenStreetMap would like to hear about it.
+@us-de
+lead: Three counties and not much of a climb.
+Delaware averages {mean} above the sea. Its high point, Ebright Azimuth at {high}, is a spot beside a suburban road near the Pennsylvania line, and you could drive over it without noticing.
+The hills, such as they are, stop around Wilmington. South of there it's coastal plain all the way, and with lines 20 feet apart you may see only a few between one town and the next. If you need more detail, the elevation file lets you draw your own lines closer together.
+live: Dover, on the coastal plain. This is what most of Delaware looks like: a few lines, following the creeks.
+peaks: Every one of them is in the far north of the state, and none is a mountain.
+@us-dc
+lead: One city, two rivers, and more hills than people expect.
+The Mall and the old downtown are low ground, close to the level of the Potomac. Go north and the streets start to climb near Florida Avenue, and they keep climbing to Tenleytown, where the Reno Reservoir stands on the highest natural point in the city at {high}.
+Rock Creek is the easiest thing to spot on the contour map. Its valley cuts straight through Northwest.
+live: Tenleytown and the Reno Reservoir. Zoom in far enough and you can count the lines block by block.
+@us-fl
+lead: No state has a lower high point, and most of Florida is a good deal lower than that.
+The top of Florida is Britton Hill, {high}, up in the Panhandle and within a few miles of Alabama.
+Down the peninsula there's a sandy ridge through the middle, around Lake Wales, and little else to climb. South Florida is so level that you can go for miles without crossing a 20-foot line. The elevation file is the better tool there, since you can draw your own lines as close together as you like.
+live: One of the tall mine heaps near Bartow. You won't see lines this close together in many other parts of Florida.
+peaks: Some of these aren't natural. The five near 27.8° N are in the phosphate country around Bartow and are almost certainly heaps of mine waste, and the one west of Jacksonville looks like a landfill.
+@us-ga
+lead: The end of the Blue Ridge, then a long way down to the sea islands.
+Georgia's mountains are all in the north. Brasstown Bald is the highest at {high}, and Springer Mountain, not far away, is where the Appalachian Trail begins.
+Below the mountains come the red hills of the Piedmont. They stop along a line through Columbus, Macon, and Augusta, where the rivers drop over their last rapids. Everything south of that is coastal plain, nearly level by the time you reach the Okefenokee Swamp. Georgia has 159 counties, more than any state but Texas.
+live: Brasstown Bald and its neighbors, near the North Carolina line.
+peaks: Blood Mountain, at {h6}, is the highest on Georgia's stretch of the Appalachian Trail.
+@us-hi
+lead: Volcanoes, from the beach to {high}.
+Every island here is the top of a volcano. The two biggest stand side by side on the island of Hawaiʻi: Mauna Kea at {high} and Mauna Loa at {h2}. Mauna Loa's slopes are long and even, so its contour lines sit wide apart in smooth curves. On the older islands, Kauaʻi most of all, rain has cut the slopes into cliffs and deep valleys, and the lines crowd together.
+Hawaii's local governments are its counties. There are no separate town governments, which is why the table has no municipalities in it.
+live: The top of Mauna Kea. The small closed rings are cinder cones.
+peaks: All of them are on the Big Island, on Mauna Kea or Mauna Loa.
+@us-id
+lead: A lava plain in the south, and mountains nearly everywhere else.
+The Snake River crosses southern Idaho on a broad plain of old lava, and most of the state's people live along it. North of the plain the mountains start, and they go on most of the way to Canada, with very few roads. In the west the Snake turns north into Hells Canyon. It leaves the state at Lewiston, the lowest point at {low}.
+Borah Peak is the highest at {high}. An earthquake in 1983 left a fresh step in the ground along its foot.
+live: Borah Peak, on the crest of the Lost River Range.
+peaks: Most of these stand in a single line, the Lost River Range. Diamond Peak is one valley over, in the Lemhis.
+@us-il
+lead: Mostly prairie, with real hills in two corners.
+Glaciers planed down most of Illinois. They missed the northwest corner, around Galena, and that's where Charles Mound stands, the highest point in the state at {high}. They also stopped short of the Shawnee Hills in the far south, which are lower but steeper.
+In between, look for the long, low curves around the bottom of Lake Michigan. Those are moraines, the gravel left where the edge of the ice stood.
+live: The hills east of Galena, in the corner the glaciers missed.
+peaks: Seven of them are in the northwest corner. The other three are near Harvard, out toward Lake Geneva.
+@us-in
+lead: Level farmland up north, and steep little hills in the south.
+The highest point in Indiana is Hoosier Hill, {high}, a slight rise among fields near the Ohio line. It doesn't look like much. For steep ground, go to Brown County and the hills around Bloomington, where the ice never reached. They're lower than Hoosier Hill and far harder to walk.
+The state's northern edge is Lake Michigan and its sand dunes. The southern edge is the Ohio River, where Indiana reaches its lowest point at {low}.
+live: High farmland west of Hoosier Hill. The lines are far apart because the ground is so even.
+peaks: First and tenth are {ft:32} apart, so don't read too much into the order.
+@us-ia
+lead: Steeper than its reputation, mainly along the two big rivers.
+Iowa's highest point is Hawkeye Point, a low rise near Sibley in the northwest, at {high}. It was part of a family farm for most of its history.
+The steep country is at the edges of the state. In the northeast, streams have cut deep valleys down to the Mississippi. In the west, the Loess Hills stand over the Missouri River, built out of dust the wind picked up from the valley floor. Both are easy to find on the contour map.
+live: Farm country near Hawkeye Point, about as high as Iowa gets.
+peaks: Only the first has a name on our maps. The rest are high spots in fields, all within {ft:23} of it.
+@us-ks
+lead: A long tilt, from the Verdigris River up to Colorado.
+The Verdigris River leaves Kansas at {low}. Mount Sunflower, out by the Colorado line, is at {high}. That makes a climb of {ft:3360|1024} from one end of the state to the other, spread so thin that you'd never feel it from a car.
+The Flint Hills, in the east, have the best shapes on the map: rounded, stony, and too rough to plow, which is why the prairie is still there.
+live: Topeka and the Kansas River. The hills on either side are gentle, but they show.
+peaks: All ten are along the Colorado line. Being the highest in Kansas has a lot to do with how far west you are.
+@us-ky
+lead: Mountains at one end, the Mississippi at the other.
+Eastern Kentucky is a plateau that streams have cut to pieces. There's very little level ground, and the contour lines wander around every hollow. Black Mountain, right on the Virginia line, is the highest point at {high}.
+The Bluegrass country around Lexington is much gentler. In the far west the state ends at the Mississippi, {low} above the sea, and one small piece, the Kentucky Bend, is cut off from the rest by a loop of the river.
+live: Frankfort, where the Kentucky River loops through town between steep banks.
+peaks: All ten are on or near the long ridge of Black Mountain. Only the summit has a name on our maps.
+@us-la
+lead: Pine hills in the north, and a coast barely above the water.
+Driskill Mountain, at {high}, is the highest point in Louisiana. It's a wooded hill in the north of the state, and people do climb it.
+South of Baton Rouge the 20-foot lines nearly run out. Most of the coast is within a few feet of the sea, and parts of New Orleans are lower still, {low}. For work down there, use the elevation file and draw lines at a smaller spacing. Louisiana has parishes where other states have counties.
+live: Driskill Mountain and the pine hills around it.
+peaks: Two of the ten are called mountains, which is generous.
+@us-me
+lead: Katahdin, a great deal of forest, and a very ragged coast.
+Maine is the only state that touches just one other. Canada wraps around the whole northern end. Mount Katahdin, {high}, is the highest point and the northern end of the Appalachian Trail, and it stands well apart from the other big mountains, which are over toward New Hampshire.
+The northern third is woods, lakes, and logging roads, with hardly a town. The coast is a tangle of long points and islands.
+live: Katahdin. The scooped-out hollows on its sides were carved by glaciers.
+peaks: Hamlin Peak is part of Katahdin too. Most of the others are in the western mountains, near Rangeley and Carrabassett Valley.
+@us-md
+lead: Atlantic beaches, Chesapeake marsh, and Appalachian ridges, all in one small state.
+Maryland gets a lot into its odd shape. The Eastern Shore is flat farmland and marsh. West of the Chesapeake the ground starts to roll, and past Hagerstown it folds into one ridge after another. At Hancock the whole state is less than {mi:2|3} from top to bottom.
+Hoye Crest, on Backbone Mountain, is the highest point at {high}. West Virginia is a few steps away.
+live: The long ridge of Backbone Mountain, a few miles north of Hoye Crest.
+peaks: All ten are in Garrett County, the far western end.
+@us-ma
+lead: The Berkshires, the hills in the middle, and a cape made of sand.
+Mount Greylock, {high}, is in the far northwest corner. South of it the Berkshires run down to Connecticut. Then comes the Connecticut River valley, wide and level, then the worn hills around Worcester, then the coast.
+Cape Cod is the odd one out. It's sand and gravel that the glaciers dropped, and very little of it reaches even {ft:300|90}. For its size the state has a remarkable number of mapped trails, {trails} of them.
+live: Mount Greylock and the ridge it belongs to.
+peaks: The first four are neighbors on that same ridge, so you can walk all of them in a day if your legs are up to it.
+@us-mi
+lead: Two peninsulas, four Great Lakes, and a one-foot contest for the top.
+Mount Arvon is the highest point in Michigan at {high}. Mount Curwood is about a foot lower. For years Curwood was thought to be the winner, until a new survey in 1982 settled it. Both are in the Upper Peninsula, in the rough country east of L'Anse.
+The Lower Peninsula is gentler, mostly hills of gravel and sand left by the ice, with tall dunes along Lake Michigan. The state never gets anywhere near sea level: its low point is the shore of Lake Erie, at {low}.
+live: Mount Arvon, in the woods east of L'Anse.
+peaks: Second place misses by about a foot.
+@us-mn
+lead: Lake country, with its highest and lowest points almost side by side.
+Eagle Mountain, {high}, is the top of Minnesota. The bottom is Lake Superior, {low}, and the two are only about {mi:15|24} apart.
+The rest of the state is gentler. The Red River valley in the northwest was the floor of a huge glacial lake, and it's about as flat as land gets. Water leaves Minnesota in three directions: north to Hudson Bay, east through the Great Lakes, and south down the Mississippi.
+live: Eagle Mountain, in the woods above Lake Superior.
+peaks: Peak 2266 is named for a height in feet from an older survey. Our elevation data makes it {h3}.
+@us-ms
+lead: The Delta, the bluffs beside it, and low hills up to {high}.
+Mississippi has one of the clearest edges on any contour map. The Delta, in the northwest, is river floodplain and almost perfectly level. It stops all at once at a line of steep bluffs running from Memphis down to Vicksburg.
+East of the bluffs it's hill country, wooded and gentle. Woodall Mountain, in the northeast corner, is the highest point at {high}.
+live: Woodall Mountain, near Iuka and the Tennessee line.
+@us-mo
+lead: Ozark hills in the south, glacier-smoothed farmland in the north.
+The Missouri River makes a fair dividing line. North of it the ice came through and left rolling farmland. South of it are the Ozarks, a high plateau full of springs and caves, with rivers winding through it in deep loops.
+Taum Sauk Mountain, {high}, is the highest point. It belongs to the Saint Francois Mountains, whose rock is far older than the Ozark limestone around it. The Bootheel, in the southeast corner, is flat Mississippi bottomland and holds the state's lowest point, {low}.
+live: Taum Sauk Mountain. The top is broad and nearly level.
+peaks: Lead Hill, second at {h2}, is out on the Ozark plateau, well to the southwest. The other named ones are all in or around the Saint Francois Mountains.
+@us-mt
+lead: Plains in the east, mountains in the west, and a set of files for each.
+More of Montana is prairie than people think. The eastern half is open country with buttes and river breaks. The mountains fill the west, and in Glacier National Park there's a peak, Triple Divide, that sends water to the Pacific, the Gulf of Mexico, and Hudson Bay.
+Granite Peak, the highest at {high}, isn't in Glacier. It's down by Wyoming. The low point, {low}, is where the Kootenai River crosses into Idaho.
+live: Granite Peak, one of the harder state high points to climb.
+peaks: All ten are in the Beartooth Mountains, just north of Yellowstone.
+@us-ne
+lead: A long, slow rise to the west, with a sea of grassy dunes in the middle.
+Nebraska starts at {low} on the Missouri River and ends at {high} on Panorama Point, a low rise in a pasture where Nebraska, Colorado, and Wyoming come together. The state climbs about {ft:4600|1400} and hardly anyone notices.
+The Sandhills cover about a quarter of it. They're sand dunes held in place by grass, and on the contour map they look like crumpled paper. Monowi, the smallest village in the table, has a population of one.
+live: Lincoln and the creeks around it.
+peaks: Panorama Point is the only one with a name on our maps. All of them are near the Wyoming line.
+@us-nv
+lead: Range, valley, range, valley, all the way across.
+Drive across Nevada and you go over one mountain pass after another, with a flat desert valley between each pair. The ranges run north and south, and on the contour map they look like stripes. Much of the water that falls here never gets to the sea. It sinks in or dries up on the valley floors.
+Boundary Peak is the highest point at {high}, though it's really a shoulder of a bigger mountain in California. Wheeler Peak, in Great Basin National Park, is the highest that's all Nevada's, at {h2}. The state has only {count} incorporated cities.
+live: Wheeler Peak, in Great Basin National Park.
+peaks: Doso Doyabi is close to Wheeler Peak in the Snake Range. The ten are spread over five different ranges.
+@us-nh
+lead: The White Mountains, the lakes, and a very short coast.
+Mount Washington, at {high}, is the highest mountain in the Northeast. It stands on a long ridge with Adams, Jefferson, Clay, and Monroe, and glaciers have bitten deep ravines into its east side.
+South of the White Mountains the land eases off into lakes and low hills, with single mountains like Monadnock standing up out of them. The coast is about {mi:18|29} long, the shortest of any state that has one.
+live: Mount Washington and the Presidential Range. The tight lines on the east side are the big ravines.
+peaks: The first five are in a row along one ridge. Lafayette and Lincoln are across the way in Franconia.
+@us-nj
+lead: One long ridge in the corner, and beaches at the other end.
+High Point really is the high point, {high}, up where New Jersey meets New York and Pennsylvania. It's on Kittatinny Mountain, a ridge that runs along the Delaware River as straight as a wall until the river breaks through it at the Water Gap.
+From there the state steps down through the Highlands and the suburbs to the coastal plain. The southern half is low and sandy, Pine Barrens and shore, with few lines to look at. No state is more crowded, yet it still has {trails} of mapped trails.
+live: Sunrise Mountain, on the Kittatinny ridge a few miles south of High Point.
+peaks: All of these are along that one ridge.
+@us-nm
+lead: High country throughout. Even the bottom is {low} up.
+The Rio Grande runs down the middle of New Mexico in a long trough, with mountains on both sides. The biggest are in the north: the Sangre de Cristo range, with Wheeler Peak at {high}. Farther south the ranges get smaller and stand alone, with desert between them.
+The east is plains, a continuation of West Texas. The lowest point is Red Bluff Reservoir, where the Pecos River leaves the state.
+live: Wheeler Peak, above Taos.
+peaks: Every one of them is in the Sangre de Cristo Mountains, somewhere between Pecos and the Colorado line.
+@us-ny
+lead: The Adirondacks, the Catskills, the Finger Lakes, and Long Island.
+The Adirondacks are a big dome of old, hard rock in the northeast, and Mount Marcy is the top at {high}. The Catskills are something else: a high plateau that streams have carved up until it looks like mountains.
+Farther west the ice did most of the work. It deepened the valleys that hold the Finger Lakes, and between Rochester and Syracuse it left thousands of small, narrow hills, all pointing the same way. They look wonderful as contour lines. Long Island is mostly what the glaciers dropped at the end.
+live: Mount Marcy and the High Peaks. Zoom out a little to see how suddenly they start.
+peaks: All in the Adirondacks. The Catskills don't make the list.
+@us-nc
+lead: From {high} on Mount Mitchell to the Outer Banks.
+Mount Mitchell is the highest mountain east of the Mississippi. The whole west of the state is like that, crowded with ridges and coves, and the Blue Ridge drops off along its eastern edge so abruptly that you can trace it with a finger.
+The middle of the state is rolling Piedmont. The east is coastal plain, sloping down to wide, shallow sounds and the thin line of sand beyond them.
+live: Mount Mitchell and the Black Mountains.
+peaks: Most of these belong to the Black Mountains, a short range with Mount Mitchell in the middle. Kuwohi, on the Tennessee line, was called Clingmans Dome until 2024.
+@us-nd
+lead: A lake bed, a prairie, and the Badlands.
+The Red River valley, along the eastern edge, was the bottom of a glacial lake and is still nearly as level as one. The lowest point is there, {low}, where the river flows north into Manitoba.
+Going west the ground rises in broad steps, past the Missouri River, to the Badlands along the Little Missouri, where the contour lines suddenly have a lot to do. White Butte, south of there, is the highest point at {high}.
+live: White Butte, in the southwest corner of the state.
+peaks: All in the southwest. The ones with names are buttes that stand alone on the prairie.
+@us-oh
+lead: Smoothed by ice in the west, steep and wooded in the southeast.
+The glaciers stopped along a line that runs, very roughly, from Canton down to Cincinnati. North and west of it is corn country. Southeast of it are steep, wooded hills that run down to the Ohio River, and the contour lines are twice as busy.
+Campbell Hill, the highest point at {high}, is on the smooth side, in Bellefontaine. There's a school on top.
+live: Campbell Hill and the town of Bellefontaine.
+peaks: Mount Miserable is sixth, at {h6}. We didn't make up the name.
+@us-or
+lead: Volcanoes down the middle, rain on one side, desert on the other.
+The Cascades divide Oregon in two. West of them are the Willamette Valley, the Coast Range, and most of the people. East of them it's dry, high, and empty. Mount Hood, {high}, is the tallest of the volcanoes, and you can see it from half the state.
+Two places in the east deserve a look on the contour map. One is Hells Canyon, on the Idaho line. The other is Steens Mountain, which rises gently from the west for miles and then falls about a mile straight down to the Alvord Desert.
+live: Mount Hood. The smooth stretches near the top are glaciers.
+peaks: The first five are Cascade volcanoes. Sacajawea Peak, the Matterhorn, and the Hurwal Divide are in the Wallowas, in the far northeast.
+@us-ok
+lead: Plains, a lava-topped mesa, and more mountains than Oklahoma gets credit for.
+Black Mesa, at the tip of the Panhandle, is the highest point at {high}. It's a sheet of old lava that flowed in from the west, and it has kept its flat top while the softer ground around it wore away. The lowest point, {low}, is at the other end of the state, where the Little River runs into Arkansas.
+In between are the Wichita Mountains, old granite sticking up out of the plains, then the Arbuckles, then the Ouachitas in the southeast, with long ridges and pine woods.
+live: Oklahoma City. The land is rolling here, cut by small creeks.
+peaks: All ten are at the far end of the Panhandle.
+@us-pa
+lead: Long, curved ridges with rivers cutting right through them.
+Look at central Pennsylvania on a contour map and you'll see why it's famous among people who like maps. The ridges run side by side for a hundred miles and more, bending together, and every so often a river has sawed straight through one.
+North and west of the ridges is a high plateau, cut up by streams. The highest point, Mount Davis at {high}, is in the southwest, on a ridge so broad that you need the sign to tell you you've arrived. The low point is the tidal Delaware at Philadelphia. Centralia, the smallest municipality, has had a coal fire burning underneath it since 1962.
+live: Mount Davis, in the Laurel Highlands. Flat on top.
+peaks: Second place is {ft:4} short.
+@us-pr
+lead: Mountains along the middle, limestone in the north, beaches all the way around.
+The Cordillera Central runs nearly the length of the island, closer to the south coast than the north. So the rivers going north are long and the ones going south are short and steep. Cerro de Punta, the highest point at {high}, is in the middle of the range.
+In the northwest the ground is limestone, full of sinkholes and small round hills called mogotes. They turn up on the contour map as hundreds of little circles. The 78 municipios do the job of both county and town, so there's no separate count of municipalities.
+live: Cerro de Punta, on the crest of the Cordillera Central.
+peaks: El Yunque, the one everybody knows, is too low to make this list.
+@us-ri
+lead: The smallest state: low, stony hills around a big bay.
+Jerimoth Hill, {high}, is the highest point in Rhode Island, and it's hard to tell when you're on it, because the top is flat and wooded. It's in Foster, close to the Connecticut line. Durfee Hill, over in Glocester, is only {ft:3} lower.
+Hills like these make up the west side of the state. The east side is Narragansett Bay and its islands. New Shoreham, the smallest town, is Block Island.
+live: Jerimoth Hill and the woods of Foster.
+peaks: The whole list fits between {ft:738} and {ft:812}.
+@us-sc
+lead: A corner of the Blue Ridge, and then downhill to Charleston.
+The mountains only clip the northwest corner of South Carolina, but they do it dramatically: the edge of the Blue Ridge drops around {ft:2000|600} to the foothills. Sassafras Mountain, right on the North Carolina line, is the top at {high}.
+Below that is the Piedmont, then a belt of sand hills through Columbia that marks a shoreline from millions of years ago. The Lowcountry beyond it is just that. Between the marshes and the islands there's hardly a contour line to be found.
+live: Columbia, where the Piedmont ends and the sand hills begin.
+peaks: All of them are in the northwest corner, along the Blue Ridge.
+@us-sd
+lead: The Black Hills in the west, prairie the rest of the way.
+The Missouri River divides South Dakota about in half. East of it is farmland the glaciers smoothed, dotted with small lakes. The lowest point is Big Stone Lake, on the Minnesota line, at {low}. West of it are open range, buttes, and the Badlands.
+Then come the Black Hills, an island of mountains in the middle of the plains. Black Elk Peak is the highest at {high}. Until 2016 it was called Harney Peak.
+live: Black Elk Peak. The knobby lines around it are granite spires.
+peaks: The Black Hills take all ten places.
+@us-tn
+lead: The Smokies at one end and the Mississippi at the other, {ew} apart.
+Tennessee crosses nearly every kind of country the Southeast has. The Great Smoky Mountains are on the eastern border. Next are the long, narrow ridges around Knoxville, then the Cumberland Plateau with its sharp eastern edge, then the bowl that Nashville sits in, and at last the flat land by the Mississippi, down at {low}.
+The highest point is Kuwohi, {high}, on the North Carolina line. It was called Clingmans Dome until 2024. Tennessee borders eight states, and only Missouri can match that.
+live: Nashville, with the Cumberland River winding through it.
+peaks: The named ones are all in the Great Smoky Mountains, and Mount Le Conte is the one you see from Gatlinburg. The two near 36.1° N are on Roan Mountain.
+@us-tx
+lead: So big it comes in three pieces.
+Most of Texas is a long slope up from the Gulf. The coast is flat, the middle rolls, and the Hill Country around Austin and San Antonio breaks into limestone ridges. In the Panhandle you come up over the Caprock, a line of cliffs, onto the Llano Estacado, which is so level that the contour lines all but vanish.
+The mountains are out past the Pecos. Guadalupe Peak is the highest at {high}, close to New Mexico and a long day's drive from Houston. The three sets of files join without a seam.
+live: Guadalupe Peak and El Capitan, the cliff at the end of the range.
+peaks: Mount Livermore, at {h6}, is in the Davis Mountains. The others with names are all in the Guadalupes.
+@us-ut
+lead: Snowy mountains, salt flats, and canyon country.
+Utah comes in three parts. The northeast is mountains: the Wasatch, right behind Salt Lake City, and the Uintas, which run east and west when nearly every other range in the Rockies runs north and south. The west is desert basins, and the Bonneville Salt Flats are as level as anything on Earth. The south and east are canyons.
+Kings Peak, in the Uintas, is the highest at {high}. The lowest ground is down in the southwest corner, along Beaver Dam Wash, at {low}.
+live: Kings Peak and the high basins of the Uintas.
+peaks: The Uintas have the top ten to themselves. The Wasatch summits you see from Salt Lake City are lower.
+@us-vt
+lead: The Green Mountains, with a big lake on one side and a long river on the other.
+The Green Mountains run the full length of Vermont. Mount Mansfield, {high}, is the highest. To the west the land drops to the Champlain Valley and the lake, which at {low} is the lowest place in the state. To the east it comes down more slowly, through hill farms and woods, to the Connecticut River.
+The Northeast Kingdom, up in the corner, is its own kind of country, with rounder hills, more bogs, and fewer people. Victory, the smallest town, is there.
+live: Mount Mansfield. From the east it looks like a face lying down, and the lines show the long, level ridge that makes it.
+peaks: The Nose is part of Mount Mansfield, whose true summit is the Chin. Leave it out and you have the five mountains Vermonters count as over {ft:4000|1220}.
+@us-va
+lead: Tidewater to Appalachians, with the Shenandoah Valley in between.
+Virginia rises from east to west in bands. First come the tidal rivers and the coastal plain, then the Piedmont, then the Blue Ridge, which stands up like a wall. Behind it is the Great Valley, with the Shenandoah in its northern part, and then more ridges out to West Virginia.
+Mount Rogers, down in the southwest, is the highest point at {high}. The top is in thick spruce with no view, so most people take their pictures on the balds below. The 38 independent cities belong to no county, so the table counts them separately.
+live: Mount Rogers and Whitetop, near where Virginia, North Carolina, and Tennessee meet.
+@us-wa
+lead: Five big volcanoes, a rainforest, and a desert.
+Mount Rainier is {high} high and you can see it from Seattle, {mi:60|95} away. The Cascades it belongs to divide the state. To the west are Puget Sound and the Olympic Mountains, some of the wettest places in the country. To the east it's dry, and the bare rock channels west of Spokane were cut by enormous floods at the end of the last ice age.
+The highest and the lowest are close to each other here: Rainier's glaciers melt into rivers that reach salt water at Tacoma.
+live: Mount Rainier. Those smooth lines near the top are ice.
+peaks: Liberty Cap and Little Tahoma are both part of Rainier, and Colfax Peak is part of Mount Baker. Mount Saint Helens might have made the list before 1980. It lost about {ft:1300|400} that May.
+@us-wv
+lead: Steep nearly everywhere, and on average the highest state east of the Mississippi.
+The average height here is {mean}, and there isn't much flat ground anywhere. The western two thirds are a maze of steep, narrow valleys. The east has the long, straight ridges of the Appalachians, with Spruce Knob the highest at {high}.
+On the contour map it's one of the busiest states of all. The lowest point, {low}, is at Harpers Ferry, where the Potomac takes in the Shenandoah and leaves for Washington.
+live: Spruce Knob. The summit is a broad, windy ridge.
+peaks: Second and third place are {ft:14} behind Spruce Knob.
+@us-wi
+lead: Lakes and gravel hills from the ice age, and a corner the ice missed.
+Glaciers covered most of Wisconsin and left the lakes, the marshes, and the long gravel ridges of the Kettle Moraine. They went around the southwest. That area, the Driftless, has steep valleys and winding ridges, and the contour lines change completely when you cross into it.
+Timms Hill, in the north, is the highest point at {high}. Pearson Hill, down the road, is only {ft:2} lower.
+live: Timms Hill, with Pearson Hill just to the east.
+peaks: Rib Mountain is the one that looks like a mountain. It's hard quartzite, and it stands alone above Wausau.
+@us-wy
+lead: The fewest people of any state, and an average height of {mean}.
+Wyoming is high plains with mountain ranges set down here and there: the Bighorns, the Wind Rivers, the Absarokas, the Tetons. Only Colorado stands higher on average. In the south, the Great Divide Basin sits right on the Continental Divide, and rain that falls in it doesn't run to either ocean.
+Gannett Peak is the highest at {high}. Grand Teton gets the photographs, but it's {ft:49} lower.
+live: Gannett Peak, in the Wind River Range. It's a long walk from any road.
+peaks: Nine of the ten are in the Wind River Range. Grand Teton is the exception.

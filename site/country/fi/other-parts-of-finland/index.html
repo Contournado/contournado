@@ -69,17 +69,21 @@
   #live { height: 26em; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: grid; place-items: center; background: var(--card); color: var(--soft); }
   #live.maplibregl-map { display: block; color: #222; }
 </style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/country/fi/other-parts-of-finland/">
+<script src="/lang.js"></script>
+<!-- /languages -->
 </head>
 <body>
 <header class="page">
   <p class="back"><a href="/">Contournado</a> › <a href="/countries/">Countries</a> › <a href="../">Finland</a></p>
   <h1>Other parts of Finland</h1>
-  <p class="tag">Contour lines, elevation, and facts. Free to download, 34 MB in all.</p>
-  <a class="btn" href="#download">Download</a>
+  <p class="tag">Contour lines, elevation, and facts.</p>
+  <a class="btn" href="#download">Download, 34 MB</a>
 </header>
 <main>
   <img class="map" src="/img/map/fi-rest.jpg" width="1200" height="630" alt="Relief map of Other parts of Finland with contour lines, showing the highest point, Kappelinkallio.">
-  <p>Other parts of Finland is a district of Finland. Its land rises from <span class="us">sea level</span><span class="me">sea level</span> to <span class="us">85 ft above sea level</span><span class="me">26 m above sea level</span> at Kappelinkallio. The contour lines here are every 10 meters, with every 50 meters marked, and carry their heights in meters and in feet.</p>
+  <p>Other parts of Finland is part of Finland. The land rises from <span class="us">sea level</span><span class="me">sea level</span> to <span class="us">85 ft above sea level</span><span class="me">26 m above sea level</span> at Kappelinkallio.</p>
   <div class="units" role="group" aria-label="Units"><button type="button" data-set-units="us">Imperial</button><button type="button" data-set-units="metric">Metric</button></div>
   <h2>Other parts of Finland in numbers</h2>
   <div class="scroll"><table class="facts">
@@ -104,16 +108,16 @@
     <tr><th scope="row"><span class="us">Documented miles of railways</span><span class="me">Documented kilometers of railways</span></th><td><span class="us">0</span><span class="me">0</span><sup><a href="#ref-3">[3]</a></sup></td></tr>
     <tr><th scope="row">Named peaks</th><td>1<sup><a href="#ref-3">[3]</a></sup></td></tr>
   </table></div>
-  <p class="note">Documented roads, trails, and tracks are the ones mapped in OpenStreetMap. Roads run from motorways to residential streets, with a divided highway counted once; driveways and service roads are not counted. Trails are paths, footpaths, bridleways, and cycleways, not sidewalks.</p>
+  <p class="note">The road and trail figures come from OpenStreetMap, which is mapped by volunteers, so the real totals are probably somewhat higher. Roads run from highways down to residential streets, and a divided highway counts once. Driveways and service roads are left out. Trails are footpaths, bridleways, and cycleways. Sidewalks don't count.</p>
   <h2>See the contour lines</h2>
-  <p>The released contour lines around Kappelinkallio, live: zoom in for every line. The download covers all of Other parts of Finland like this.</p>
-  <div id="live" data-at="21.37193,60.07122" data-tiles="/data/fi-rest.pmtiles">Loading the map…</div>
+  <p>These are the contour lines around Kappelinkallio. You can zoom and look around a little here, and the download has the rest of Other parts of Finland.</p>
+  <div id="live" data-at="21.37193,60.07122" data-tiles="/data/fi-rest.pmtiles" data-failed="The map could not be loaded.">Loading the map…</div>
   <h2 id="download">Download</h2>
   <div class="scroll"><table>
     <tr><th>Area</th><th>Vector tiles</th><th>GeoPackage</th><th>Elevation</th></tr>
     <tr><td>Other parts of Finland</td><td><a href="https://github.com/Contournado/contournado/releases/download/fi-v1/fi-rest-contours.pmtiles">1 MB</a></td><td><a href="https://github.com/Contournado/contournado/releases/download/fi-v1/fi-rest-contours.gpkg.zip">2 MB</a></td><td><a href="https://github.com/Contournado/contournado/releases/download/fi-v1/fi-rest-elevation.pmtiles">32 MB</a></td></tr>
   </table></div>
-  <p>Vector tiles (PMTiles) are for web maps and apps, the GeoPackage is for QGIS and other GIS programs, and the elevation file is what the lines were made from. See <a href="/examples/">examples of the layers over common maps</a>. Made 2026-12-25.</p>
+  <p>The lines are 10 meters apart, with a marked one every 50 meters, and each has its height in feet and in meters. The vector tiles (PMTiles) are for web maps and apps. The GeoPackage opens in QGIS and most other GIS programs. The elevation file is what the lines were drawn from. The <a href="/examples/">examples</a> show them on common maps. These files were made on 2026-12-25.</p>
   <h2>Highest 10 points</h2>
   <div class="scroll"><table>
     <tr><th></th><th>Name</th><th>Height above sea level</th><th>Coordinates</th></tr>
@@ -128,7 +132,7 @@
     <tr><td>9</td><td><span class="none">No name documented</span></td><td><span class="us">56 ft</span><span class="me">17 m</span></td><td><a href="https://www.openstreetmap.org/?mlat=60.20183&amp;mlon=19.33705#map=14/60.20183/19.33705" rel="noopener">60.2018° N, 19.3371° E</a></td></tr>
     <tr><td>10</td><td><span class="none">No name documented</span></td><td><span class="us">51 ft</span><span class="me">16 m</span></td><td><a href="https://www.openstreetmap.org/?mlat=60.08226&amp;mlon=20.71481#map=14/60.08226/20.71481" rel="noopener">60.0823° N, 20.7148° E</a></td></tr>
   </table></div>
-  <p class="note">Each is at least 1 kilometer (0.6 mile) from any higher ground in Other parts of Finland. Heights are measured from the elevation data, so they can differ from surveyed ones, most on sharp summits, and a mine's heap or a landfill can be among them.<sup><a href="#ref-2">[2]</a></sup> The outline is simplified, so a summit right on the border can fall outside it. Names: OpenStreetMap<sup><a href="#ref-3">[3]</a></sup> and Wikidata.</p>
+  <p class="note">To keep one mountain from filling the whole table, we only list points at least 1 kilometer (0.6 mile) from higher ground in Other parts of Finland. Heights are measured in the elevation data<sup><a href="#ref-2">[2]</a></sup>, not surveyed, so expect small differences, and the odd landfill or mine heap. OpenStreetMap<sup><a href="#ref-3">[3]</a></sup> and Wikidata supplied the names. The outline is simplified, so a summit right on the border can fall outside it.</p>
   <p>We believe fundamental information about the Earth should be free. If Contournado has been useful to you, please support the work with a donation on <a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener">Ko-fi</a>.</p>
   <h2 id="references">References</h2>
   <ol class="refs">
@@ -136,7 +140,7 @@
     <li id="ref-2">Measured from the elevation data in this download: <a href="https://mapterhorn.com/attribution" rel="noopener">Mapterhorn and its sources</a>.</li>
     <li id="ref-3">© <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>, data of 2026-12-25. Open Database License.</li>
   </ol>
-  <p class="note">The contour lines are CC BY 4.0, with credit: <em>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data</em>.</p>
+  <p class="note">The contour lines are free to use under CC BY 4.0. Please give credit: <em>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data</em>.</p>
 </main>
 <footer><p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="/about/">About</a> · <a href="https://github.com/Contournado/contournado">GitHub</a></p></footer>
 <script src="/district.js" defer></script>

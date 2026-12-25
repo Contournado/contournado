@@ -69,17 +69,21 @@
   #live { height: 26em; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: grid; place-items: center; background: var(--card); color: var(--soft); }
   #live.maplibregl-map { display: block; color: #222; }
 </style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/country/bg/sofia/">
+<script src="/lang.js"></script>
+<!-- /languages -->
 </head>
 <body>
 <header class="page">
   <p class="back"><a href="/">Contournado</a> › <a href="/countries/">Countries</a> › <a href="../">Bulgaria</a></p>
   <h1>Sofia</h1>
-  <p class="tag">Contour lines, elevation, and facts. Free to download, 125 MB in all.</p>
-  <a class="btn" href="#download">Download</a>
+  <p class="tag">Contour lines, elevation, and facts.</p>
+  <a class="btn" href="#download">Download, 125 MB</a>
 </header>
 <main>
   <img class="map" src="/img/map/bg-23.jpg" width="1200" height="630" alt="Relief map of Sofia with contour lines, showing the highest point, Musala.">
-  <p>Sofia is a district of Bulgaria. It borders <a href="/country/bg/blagoevgrad/">Blagoevgrad</a>, <a href="/country/bg/kyustendil/">Kyustendil</a>, <a href="/country/bg/lovech/">Lovech</a>, <a href="/country/bg/montana/">Montana</a>, <a href="/country/bg/pazardzhik/">Pazardzhik</a>, <a href="/country/bg/pernik/">Pernik</a>, <a href="/country/bg/plovdiv/">Plovdiv</a>, <a href="/country/bg/sofia-city/">Sofia City</a>, and <a href="/country/bg/vratsa/">Vratsa</a>, and also Serbia (Pirot District). Its land rises from <span class="us">669 ft above sea level</span><span class="me">204 m above sea level</span> to <span class="us">9,577 ft above sea level</span><span class="me">2,919 m above sea level</span> at Musala. The contour lines here are every 10 meters, with every 50 meters marked, and carry their heights in meters and in feet.</p>
+  <p>Sofia is part of Bulgaria. It borders <a href="/country/bg/blagoevgrad/">Blagoevgrad</a>, <a href="/country/bg/kyustendil/">Kyustendil</a>, <a href="/country/bg/lovech/">Lovech</a>, <a href="/country/bg/montana/">Montana</a>, <a href="/country/bg/pazardzhik/">Pazardzhik</a>, <a href="/country/bg/pernik/">Pernik</a>, <a href="/country/bg/plovdiv/">Plovdiv</a>, <a href="/country/bg/sofia-city/">Sofia City</a>, <a href="/country/bg/vratsa/">Vratsa</a>, and Serbia (Pirot District). The land rises from <span class="us">669 ft above sea level</span><span class="me">204 m above sea level</span> to <span class="us">9,577 ft above sea level</span><span class="me">2,919 m above sea level</span> at Musala.</p>
   <div class="units" role="group" aria-label="Units"><button type="button" data-set-units="us">Imperial</button><button type="button" data-set-units="metric">Metric</button></div>
   <h2>Sofia in numbers</h2>
   <div class="scroll"><table class="facts">
@@ -104,16 +108,16 @@
     <tr><th scope="row"><span class="us">Documented miles of railways</span><span class="me">Documented kilometers of railways</span></th><td><span class="us">254</span><span class="me">409</span><sup><a href="#ref-5">[5]</a></sup></td></tr>
     <tr><th scope="row">Named peaks</th><td>794<sup><a href="#ref-5">[5]</a></sup></td></tr>
   </table></div>
-  <p class="note">Documented roads, trails, and tracks are the ones mapped in OpenStreetMap. Roads run from motorways to residential streets, with a divided highway counted once; driveways and service roads are not counted. Trails are paths, footpaths, bridleways, and cycleways, not sidewalks.</p>
+  <p class="note">Roads and trails are counted from OpenStreetMap, and only what people have mapped there is in the totals. Driveways, service roads, and sidewalks are left out, and a divided highway counts once. Footpaths, bridleways, and cycleways all count as trails.</p>
   <h2>See the contour lines</h2>
-  <p>The released contour lines around Musala, live: zoom in for every line. The download covers all of Sofia like this.</p>
-  <div id="live" data-at="23.58516,42.17924" data-tiles="/data/bg-23.pmtiles">Loading the map…</div>
+  <p>These are the contour lines around Musala. Zoom in for every line. The download covers all of Sofia.</p>
+  <div id="live" data-at="23.58516,42.17924" data-tiles="/data/bg-23.pmtiles" data-failed="The map could not be loaded.">Loading the map…</div>
   <h2 id="download">Download</h2>
   <div class="scroll"><table>
     <tr><th>Area</th><th>Vector tiles</th><th>GeoPackage</th><th>Elevation</th></tr>
     <tr><td>Sofia</td><td><a href="https://github.com/Contournado/contournado/releases/download/bg-v1/bg-23-contours.pmtiles">26 MB</a></td><td><a href="https://github.com/Contournado/contournado/releases/download/bg-v1/bg-23-contours.gpkg.zip">31 MB</a></td><td><a href="https://github.com/Contournado/contournado/releases/download/bg-v1/bg-23-elevation.pmtiles">68 MB</a></td></tr>
   </table></div>
-  <p>Vector tiles (PMTiles) are for web maps and apps, the GeoPackage is for QGIS and other GIS programs, and the elevation file is what the lines were made from. See <a href="/examples/">examples of the layers over common maps</a>. Made 2026-12-24.</p>
+  <p>The lines are 10 meters apart, with a marked one every 50 meters, and each has its height in feet and in meters. The vector tiles (PMTiles) are for web maps and apps. The GeoPackage opens in QGIS and most other GIS programs. The elevation file is what the lines were drawn from. The <a href="/examples/">examples</a> show them on common maps. These files were made on 2026-12-24.</p>
   <h2>Highest 10 points</h2>
   <div class="scroll"><table>
     <tr><th></th><th>Name</th><th>Height above sea level</th><th>Coordinates</th></tr>
@@ -128,7 +132,7 @@
     <tr><td>9</td><td>Ibar</td><td><span class="us">8,732 ft</span><span class="me">2,662 m</span></td><td><a href="https://www.openstreetmap.org/?mlat=42.17326&amp;mlon=23.71133#map=14/42.17326/23.71133" rel="noopener">42.1733° N, 23.7113° E</a></td></tr>
     <tr><td>10</td><td><span class="none">No name documented</span></td><td><span class="us">8,661 ft</span><span class="me">2,640 m</span></td><td><a href="https://www.openstreetmap.org/?mlat=42.15112&amp;mlon=23.46551#map=14/42.15112/23.46551" rel="noopener">42.1511° N, 23.4655° E</a></td></tr>
   </table></div>
-  <p class="note">Each is at least 1 kilometer (0.6 mile) from any higher ground in Sofia. Heights are measured from the elevation data, so they can differ from surveyed ones, most on sharp summits, and a mine's heap or a landfill can be among them.<sup><a href="#ref-4">[4]</a></sup> The outline is simplified, so a summit right on the border can fall outside it. Names: OpenStreetMap<sup><a href="#ref-5">[5]</a></sup> and Wikidata.<sup><a href="#ref-1">[1]</a></sup></p>
+  <p class="note">To keep one mountain from filling the whole table, we only list points at least 1 kilometer (0.6 mile) from higher ground in Sofia. Heights are measured in the elevation data<sup><a href="#ref-4">[4]</a></sup>, not surveyed, so expect small differences, and the odd landfill or mine heap. OpenStreetMap<sup><a href="#ref-5">[5]</a></sup> and Wikidata<sup><a href="#ref-1">[1]</a></sup> supplied the names. The outline is simplified, so a summit right on the border can fall outside it.</p>
   <h2>Municipality of Sofia</h2>
   <p>Anton, Botevgrad, Bozhurishte, Chavdar, Chelopech, Dolna Banya, Dragoman, Elin Pelin, Etropole, Godech, Gorna Malina, Ihtiman, Koprivshtitsa, Kostenets, Kostinbrod, Mirkovo, Pirdop, Pravets, Samokov, Slivnitsa, Svoge, and Zlatitsa.<sup><a href="#ref-3">[3]</a></sup></p>
   <p>We believe fundamental information about the Earth should be free. If Contournado has been useful to you, please support the work with a donation on <a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener">Ko-fi</a>.</p>
@@ -140,7 +144,7 @@
     <li id="ref-4">Measured from the elevation data in this download: <a href="https://mapterhorn.com/attribution" rel="noopener">Mapterhorn and its sources</a>.</li>
     <li id="ref-5">© <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>, data of 2026-12-25. Open Database License.</li>
   </ol>
-  <p class="note">The contour lines are CC BY 4.0, with credit: <em>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data</em>.</p>
+  <p class="note">The contour lines are free to use under CC BY 4.0. Please give credit: <em>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data</em>.</p>
 </main>
 <footer><p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="/about/">About</a> · <a href="https://github.com/Contournado/contournado">GitHub</a></p></footer>
 <script src="/district.js" defer></script>

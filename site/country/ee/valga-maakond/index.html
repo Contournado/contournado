@@ -69,17 +69,21 @@
   #live { height: 26em; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: grid; place-items: center; background: var(--card); color: var(--soft); }
   #live.maplibregl-map { display: block; color: #222; }
 </style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/country/ee/valga-maakond/">
+<script src="/lang.js"></script>
+<!-- /languages -->
 </head>
 <body>
 <header class="page">
   <p class="back"><a href="/">Contournado</a> › <a href="/countries/">Countries</a> › <a href="../">Estonia</a></p>
   <h1>Valga maakond</h1>
-  <p class="tag">Contour lines, elevation, and facts. Free to download, 36 MB in all.</p>
-  <a class="btn" href="#download">Download</a>
+  <p class="tag">Contour lines, elevation, and facts.</p>
+  <a class="btn" href="#download">Download, 36 MB</a>
 </header>
 <main>
   <img class="map" src="/img/map/ee-82.jpg" width="1200" height="630" alt="Relief map of Valga maakond with contour lines, showing the highest point, Kuutsemägi.">
-  <p>Valga maakond is a district of Estonia. It borders <a href="/country/ee/polva-maakond/">Põlva maakond</a>, <a href="/country/ee/tartu-maakond/">Tartu maakond</a>, <a href="/country/ee/viljandi-maakond/">Viljandi maakond</a>, and <a href="/country/ee/voru-maakond/">Võru maakond</a>, and also Latvia (Smiltenes novads, Valkas novads, and Valmieras novads). Its land rises from <span class="us">113 ft above sea level</span><span class="me">34 m above sea level</span> to <span class="us">712 ft above sea level</span><span class="me">217 m above sea level</span> at Kuutsemägi. The contour lines here are every 10 meters, with every 50 meters marked, and carry their heights in meters and in feet.</p>
+  <p>Valga maakond is part of Estonia. It borders <a href="/country/ee/polva-maakond/">Põlva maakond</a>, <a href="/country/ee/tartu-maakond/">Tartu maakond</a>, <a href="/country/ee/viljandi-maakond/">Viljandi maakond</a>, <a href="/country/ee/voru-maakond/">Võru maakond</a>, and Latvia (Smiltenes novads, Valkas novads, and Valmieras novads). The land rises from <span class="us">113 ft above sea level</span><span class="me">34 m above sea level</span> to <span class="us">712 ft above sea level</span><span class="me">217 m above sea level</span> at Kuutsemägi.</p>
   <div class="units" role="group" aria-label="Units"><button type="button" data-set-units="us">Imperial</button><button type="button" data-set-units="metric">Metric</button></div>
   <h2>Valga maakond in numbers</h2>
   <div class="scroll"><table class="facts">
@@ -104,16 +108,16 @@
     <tr><th scope="row"><span class="us">Documented miles of railways</span><span class="me">Documented kilometers of railways</span></th><td><span class="us">45</span><span class="me">72</span><sup><a href="#ref-4">[4]</a></sup></td></tr>
     <tr><th scope="row">Named peaks</th><td>3<sup><a href="#ref-4">[4]</a></sup></td></tr>
   </table></div>
-  <p class="note">Documented roads, trails, and tracks are the ones mapped in OpenStreetMap. Roads run from motorways to residential streets, with a divided highway counted once; driveways and service roads are not counted. Trails are paths, footpaths, bridleways, and cycleways, not sidewalks.</p>
+  <p class="note">“Documented” means that somebody has put it in OpenStreetMap. We count roads from highways to residential streets, divided highways once, and leave out driveways and service roads. Trails are footpaths, bridleways, and cycleways, but not sidewalks.</p>
   <h2>See the contour lines</h2>
-  <p>The released contour lines around Kuutsemägi, live: zoom in for every line. The download covers all of Valga maakond like this.</p>
-  <div id="live" data-at="26.32728,58.02896" data-tiles="/data/ee-82.pmtiles">Loading the map…</div>
+  <p>These are the contour lines around Kuutsemägi. It's a small sample. The files below cover the whole of Valga maakond.</p>
+  <div id="live" data-at="26.32728,58.02896" data-tiles="/data/ee-82.pmtiles" data-failed="The map could not be loaded.">Loading the map…</div>
   <h2 id="download">Download</h2>
   <div class="scroll"><table>
     <tr><th>Area</th><th>Vector tiles</th><th>GeoPackage</th><th>Elevation</th></tr>
     <tr><td>Valga maakond</td><td><a href="https://github.com/Contournado/contournado/releases/download/ee-v1/ee-82-contours.pmtiles">2 MB</a></td><td><a href="https://github.com/Contournado/contournado/releases/download/ee-v1/ee-82-contours.gpkg.zip">6 MB</a></td><td><a href="https://github.com/Contournado/contournado/releases/download/ee-v1/ee-82-elevation.pmtiles">28 MB</a></td></tr>
   </table></div>
-  <p>Vector tiles (PMTiles) are for web maps and apps, the GeoPackage is for QGIS and other GIS programs, and the elevation file is what the lines were made from. See <a href="/examples/">examples of the layers over common maps</a>. Made 2026-12-25.</p>
+  <p>If you work in QGIS or another GIS program, you want the GeoPackage. For a web map or an app, it's the vector tiles (PMTiles). The elevation file is the terrain itself, for drawing lines of your own. Ours come every 10 meters, with every 50 meters marked, and carry their heights in feet and in meters. The <a href="/examples/">examples</a> show them on common maps. These files were made on 2026-12-25.</p>
   <h2>Highest 10 points</h2>
   <div class="scroll"><table>
     <tr><th></th><th>Name</th><th>Height above sea level</th><th>Coordinates</th></tr>
@@ -128,7 +132,7 @@
     <tr><td>9</td><td><span class="none">No name documented</span></td><td><span class="us">661 ft</span><span class="me">202 m</span></td><td><a href="https://www.openstreetmap.org/?mlat=58.05885&amp;mlon=26.34719#map=14/58.05885/26.34719" rel="noopener">58.0588° N, 26.3472° E</a></td></tr>
     <tr><td>10</td><td><span class="none">No name documented</span></td><td><span class="us">650 ft</span><span class="me">198 m</span></td><td><a href="https://www.openstreetmap.org/?mlat=58.0722&amp;mlon=26.34633#map=14/58.0722/26.34633" rel="noopener">58.0722° N, 26.3463° E</a></td></tr>
   </table></div>
-  <p class="note">Each is at least 1 kilometer (0.6 mile) from any higher ground in Valga maakond. Heights are measured from the elevation data, so they can differ from surveyed ones, most on sharp summits, and a mine's heap or a landfill can be among them.<sup><a href="#ref-3">[3]</a></sup> The outline is simplified, so a summit right on the border can fall outside it. Names: OpenStreetMap<sup><a href="#ref-4">[4]</a></sup> and Wikidata.</p>
+  <p class="note">Each of these stands at least 1 kilometer (0.6 mile) from anything higher in Valga maakond. The heights come from our elevation data<sup><a href="#ref-3">[3]</a></sup> and may differ a little from surveyed ones, mostly on sharp summits. Now and then a mine heap or a landfill gets in. Names: OpenStreetMap<sup><a href="#ref-4">[4]</a></sup> and Wikidata. The outline is simplified, so a summit right on the border can fall outside it.</p>
   <h2>Subdivisions of Valga maakond</h2>
   <p>Helme vald, Hummuli vald, Karula vald, Oru vald, Otepaa vald, Palupera vald, Podrala vald, Puka vald, Sangaste vald, Taheva vald, Tolliste vald, Torva, and Valga linn.<sup><a href="#ref-2">[2]</a></sup></p>
   <p>We believe fundamental information about the Earth should be free. If Contournado has been useful to you, please support the work with a donation on <a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener">Ko-fi</a>.</p>
@@ -139,7 +143,7 @@
     <li id="ref-3">Measured from the elevation data in this download: <a href="https://mapterhorn.com/attribution" rel="noopener">Mapterhorn and its sources</a>.</li>
     <li id="ref-4">© <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>, data of 2026-12-25. Open Database License.</li>
   </ol>
-  <p class="note">The contour lines are CC BY 4.0, with credit: <em>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data</em>.</p>
+  <p class="note">The contour lines are free to use under CC BY 4.0. Please give credit: <em>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data</em>.</p>
 </main>
 <footer><p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="/about/">About</a> · <a href="https://github.com/Contournado/contournado">GitHub</a></p></footer>
 <script src="/district.js" defer></script>

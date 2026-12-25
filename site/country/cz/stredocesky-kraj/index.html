@@ -69,17 +69,21 @@
   #live { height: 26em; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: grid; place-items: center; background: var(--card); color: var(--soft); }
   #live.maplibregl-map { display: block; color: #222; }
 </style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/country/cz/stredocesky-kraj/">
+<script src="/lang.js"></script>
+<!-- /languages -->
 </head>
 <body>
 <header class="page">
   <p class="back"><a href="/">Contournado</a> › <a href="/countries/">Countries</a> › <a href="../">Czechia</a></p>
   <h1>Středočeský kraj</h1>
-  <p class="tag">Contour lines, elevation, and facts. Free to download, 107 MB in all.</p>
-  <a class="btn" href="#download">Download</a>
+  <p class="tag">Contour lines, elevation, and facts.</p>
+  <a class="btn" href="#download">Download, 107 MB</a>
 </header>
 <main>
   <img class="map" src="/img/map/cz-20.jpg" width="1200" height="630" alt="Relief map of Středočeský kraj with contour lines, showing the highest point, Tok.">
-  <p>Středočeský kraj, also called Central Bohemian Region, is a district of Czechia. It borders <a href="/country/cz/hlavni-mesto-praha/">Hlavní město Praha</a>, <a href="/country/cz/jihocesky-kraj/">Jihočeský kraj</a>, <a href="/country/cz/kraj-vysocina/">Kraj Vysočina</a>, <a href="/country/cz/kralovehradecky-kraj/">Královéhradecký kraj</a>, <a href="/country/cz/liberecky-kraj/">Liberecký kraj</a>, <a href="/country/cz/pardubicky-kraj/">Pardubický kraj</a>, <a href="/country/cz/plzensky-kraj/">Plzeňský kraj</a>, and <a href="/country/cz/ustecky-kraj/">Ústecký kraj</a>. Its land rises from <span class="us">502 ft above sea level</span><span class="me">153 m above sea level</span> to <span class="us">2,838 ft above sea level</span><span class="me">865 m above sea level</span> at Tok. The contour lines here are every 10 meters, with every 50 meters marked, and carry their heights in meters and in feet.</p>
+  <p>Středočeský kraj, also called Central Bohemian Region, is part of Czechia. It borders <a href="/country/cz/hlavni-mesto-praha/">Hlavní město Praha</a>, <a href="/country/cz/jihocesky-kraj/">Jihočeský kraj</a>, <a href="/country/cz/kraj-vysocina/">Kraj Vysočina</a>, <a href="/country/cz/kralovehradecky-kraj/">Královéhradecký kraj</a>, <a href="/country/cz/liberecky-kraj/">Liberecký kraj</a>, <a href="/country/cz/pardubicky-kraj/">Pardubický kraj</a>, <a href="/country/cz/plzensky-kraj/">Plzeňský kraj</a>, and <a href="/country/cz/ustecky-kraj/">Ústecký kraj</a>. The land rises from <span class="us">502 ft above sea level</span><span class="me">153 m above sea level</span> to <span class="us">2,838 ft above sea level</span><span class="me">865 m above sea level</span> at Tok.</p>
   <div class="units" role="group" aria-label="Units"><button type="button" data-set-units="us">Imperial</button><button type="button" data-set-units="metric">Metric</button></div>
   <h2>Středočeský kraj in numbers</h2>
   <div class="scroll"><table class="facts">
@@ -104,16 +108,16 @@
     <tr><th scope="row"><span class="us">Documented miles of railways</span><span class="me">Documented kilometers of railways</span></th><td><span class="us">1,169</span><span class="me">1,882</span><sup><a href="#ref-5">[5]</a></sup></td></tr>
     <tr><th scope="row">Named peaks</th><td>870<sup><a href="#ref-5">[5]</a></sup></td></tr>
   </table></div>
-  <p class="note">Documented roads, trails, and tracks are the ones mapped in OpenStreetMap. Roads run from motorways to residential streets, with a divided highway counted once; driveways and service roads are not counted. Trails are paths, footpaths, bridleways, and cycleways, not sidewalks.</p>
+  <p class="note">Roads and trails are counted from OpenStreetMap, and only what people have mapped there is in the totals. Driveways, service roads, and sidewalks are left out, and a divided highway counts once. Footpaths, bridleways, and cycleways all count as trails.</p>
   <h2>See the contour lines</h2>
-  <p>The released contour lines around Tok, live: zoom in for every line. The download covers all of Středočeský kraj like this.</p>
-  <div id="live" data-at="13.87685,49.70455" data-tiles="/data/cz-20.pmtiles">Loading the map…</div>
+  <p>These are the contour lines around Tok. It's a small sample. The files below cover the whole of Středočeský kraj.</p>
+  <div id="live" data-at="13.87685,49.70455" data-tiles="/data/cz-20.pmtiles" data-failed="The map could not be loaded.">Loading the map…</div>
   <h2 id="download">Download</h2>
   <div class="scroll"><table>
     <tr><th>Area</th><th>Vector tiles</th><th>GeoPackage</th><th>Elevation</th></tr>
     <tr><td>Středočeský kraj</td><td><a href="https://github.com/Contournado/contournado/releases/download/cz-v1/cz-20-contours.pmtiles">14 MB</a></td><td><a href="https://github.com/Contournado/contournado/releases/download/cz-v1/cz-20-contours.gpkg.zip">17 MB</a></td><td><a href="https://github.com/Contournado/contournado/releases/download/cz-v1/cz-20-elevation.pmtiles">76 MB</a></td></tr>
   </table></div>
-  <p>Vector tiles (PMTiles) are for web maps and apps, the GeoPackage is for QGIS and other GIS programs, and the elevation file is what the lines were made from. See <a href="/examples/">examples of the layers over common maps</a>. Made 2026-12-25.</p>
+  <p>The lines are 10 meters apart, with a marked one every 50 meters, and each has its height in feet and in meters. The vector tiles (PMTiles) are for web maps and apps. The GeoPackage opens in QGIS and most other GIS programs. The elevation file is what the lines were drawn from. The <a href="/examples/">examples</a> show them on common maps. These files were made on 2026-12-25.</p>
   <h2>Highest 10 points</h2>
   <div class="scroll"><table>
     <tr><th></th><th>Name</th><th>Height above sea level</th><th>Coordinates</th></tr>
@@ -128,7 +132,7 @@
     <tr><td>9</td><td>Plešec</td><td><span class="us">2,592 ft</span><span class="me">790 m</span></td><td><a href="https://www.openstreetmap.org/?mlat=49.6499&amp;mlon=13.865#map=14/49.6499/13.865" rel="noopener">49.6499° N, 13.8650° E</a></td></tr>
     <tr><td>10</td><td>Březový vrch</td><td><span class="us">2,589 ft</span><span class="me">789 m</span></td><td><a href="https://www.openstreetmap.org/?mlat=49.68156&amp;mlon=13.78741#map=14/49.68156/13.78741" rel="noopener">49.6816° N, 13.7874° E</a></td></tr>
   </table></div>
-  <p class="note">Each is at least 1 kilometer (0.6 mile) from any higher ground in Středočeský kraj. Heights are measured from the elevation data, so they can differ from surveyed ones, most on sharp summits, and a mine's heap or a landfill can be among them.<sup><a href="#ref-4">[4]</a></sup> The outline is simplified, so a summit right on the border can fall outside it. Names: OpenStreetMap<sup><a href="#ref-5">[5]</a></sup> and Wikidata.<sup><a href="#ref-1">[1]</a></sup></p>
+  <p class="note">To keep one mountain from filling the whole table, we only list points at least 1 kilometer (0.6 mile) from higher ground in Středočeský kraj. Heights are measured in the elevation data<sup><a href="#ref-4">[4]</a></sup>, not surveyed, so expect small differences, and the odd landfill or mine heap. OpenStreetMap<sup><a href="#ref-5">[5]</a></sup> and Wikidata<sup><a href="#ref-1">[1]</a></sup> supplied the names. The outline is simplified, so a summit right on the border can fall outside it.</p>
   <h2>District of Středočeský kraj</h2>
   <p>Benešov, Beroun, Kladno, Kolín, Kutná Hora, Mladá Boleslav, Mělník, Nymburk, Prague-East, Prague-West, Příbram, and Rakovnik.<sup><a href="#ref-3">[3]</a></sup></p>
   <p>We believe fundamental information about the Earth should be free. If Contournado has been useful to you, please support the work with a donation on <a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener">Ko-fi</a>.</p>
@@ -140,7 +144,7 @@
     <li id="ref-4">Measured from the elevation data in this download: <a href="https://mapterhorn.com/attribution" rel="noopener">Mapterhorn and its sources</a>.</li>
     <li id="ref-5">© <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>, data of 2026-12-25. Open Database License.</li>
   </ol>
-  <p class="note">The contour lines are CC BY 4.0, with credit: <em>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data</em>.</p>
+  <p class="note">The contour lines are free to use under CC BY 4.0. Please give credit: <em>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data</em>.</p>
 </main>
 <footer><p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="/about/">About</a> · <a href="https://github.com/Contournado/contournado">GitHub</a></p></footer>
 <script src="/district.js" defer></script>

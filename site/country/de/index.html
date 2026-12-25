@@ -67,17 +67,21 @@
   .find { width: 100%; max-width: 24em; padding: 0.55em 0.7em; font: inherit; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); }
   .scroll { overflow-x: auto; }
 </style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/country/de/">
+<script src="/lang.js"></script>
+<!-- /languages -->
 </head>
 <body>
 <header class="page">
-  <p class="back"><a href="../../">Contournado</a> › <a href="/countries/">Countries</a></p>
+  <p class="back"><a href="/">Contournado</a> › <a href="/countries/">Countries</a></p>
   <h1>Germany</h1>
-  <p class="tag">Contour lines for 17 districts, 2.7 GB in all. Updated 2026-12-25.</p>
+  <p class="tag">Contour lines for 17 districts, 2.7 GB in all.</p>
   <a class="btn" href="https://github.com/Contournado/contournado/releases/tag/de-v1">All files on GitHub</a>
-  <a class="btn alt" href="https://github.com/Contournado/contournado/releases/download/de-v1/de.json">The list, for programs (de.json)</a>
+  <a class="btn alt" href="https://github.com/Contournado/contournado/releases/download/de-v1/de.json">File list for programs (de.json)</a>
 </header>
 <main>
-  <p>Each area has its vector tiles, its GeoPackage and the elevation the lines were made from. The lines are every 10 meters, with every 50 meters marked, and each line has its height in meters and in feet. Large ones come in pieces.</p>
+  <p>There are three files for each area: vector tiles for web maps and apps, a GeoPackage for GIS programs, and the elevation the lines were made from. The lines are 10 meters apart, with every 50 meters marked, and have their heights in meters and in feet. Last updated 2026-12-25.</p>
   <p><input class="find" type="search" placeholder="Type to find one" aria-label="Find an area" oninput="var q=this.value.toLowerCase();document.querySelectorAll('tr[data-q]').forEach(function(r){r.hidden=r.dataset.q.indexOf(q)<0})"></p>
   <div class="scroll"><table>
     <tr><th>Area</th><th>Vector tiles</th><th>GeoPackage</th><th>Elevation</th><th>Made</th></tr>
@@ -100,8 +104,8 @@
     <tr data-q="thüringen de-th"><td><a href="thuringen/">Thüringen</a> <span class="code">de-th</span></td><td><a href="https://github.com/Contournado/contournado/releases/download/de-v1/de-th-contours.pmtiles">27 MB</a></td><td><a href="https://github.com/Contournado/contournado/releases/download/de-v1/de-th-contours.gpkg.zip">35 MB</a></td><td><a href="https://github.com/Contournado/contournado/releases/download/de-v1/de-th-elevation.pmtiles">109 MB</a></td><td>2026-12-25</td></tr>
   </table></div>
   <p>We believe fundamental information about the Earth should be free. If Contournado has been useful to you, please support the work with a donation on <a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener">Ko-fi</a>.</p>
-  <p>Contour lines: CC BY 4.0, with credit: <em>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data</em>. The elevation files keep their sources' terms, listed in each area's description (.json).</p>
-  <p>Also: <a href="../al/">Albania contour lines</a> · <a href="../ad/">Andorra contour lines</a> · <a href="../at/">Austria contour lines</a> · <a href="../by/">Belarus contour lines</a> · <a href="../be/">Belgium contour lines</a> · <a href="../../#hillshade">hillshade</a> · <a href="../../examples/">examples of the layers over common maps</a> · <a href="../../examples/serving.html">hosting the files and cutting your own area</a> · <a href="../../#faq">questions and answers</a>.</p>
+  <p>The contour lines are free to use under CC BY 4.0. Please give credit: <em>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data</em>. The elevation files keep the terms of their sources, which are listed in each area's description (.json).</p>
+  <p>More: <a href="../al/">Albania contour lines</a> · <a href="../ad/">Andorra contour lines</a> · <a href="../at/">Austria contour lines</a> · <a href="../by/">Belarus contour lines</a> · <a href="../be/">Belgium contour lines</a> · <a href="/#hillshade">hillshade</a> · <a href="/examples/">examples of the layers over common maps</a> · <a href="/examples/serving.html">hosting the files and cutting your own area</a> · <a href="/#faq">questions and answers</a></p>
 </main>
 <footer><p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="/about/">About</a> · <a href="https://github.com/Contournado/contournado">GitHub</a></p></footer>
 </body>

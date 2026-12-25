@@ -885,10 +885,10 @@ def by_name(parts, peaks, tops, name, height, apart=1000):
     for p in peaks:
         if plain(p[2]) == plain(name):
             near = [t for x in parts for t in x["tops"] if meters(t[1:], p) < apart and t[0] <= height + 8]
-            found.append(max(near) if near else [height if not found else -1e9, p[0], p[1]])
+            found.append((abs(max(near)[0] - height), max(near)) if near else (1e9, [height, p[0], p[1]]))
     if not found:
         return tops
-    m, lon, lat = max(found)
+    m, lon, lat = min(found, key=lambda x: x[0])[1]      # many mountains share a name: the one whose height agrees
     rest = [x for x in summits(parts, peaks, height, 12) if meters(x["at"], (lon, lat)) >= apart and plain(x["name"]) != plain(name)]
     return [{"name": name, "m": float(m), "at": [float(lon), float(lat)]}] + rest[:9]
 

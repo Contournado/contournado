@@ -1,0 +1,60 @@
+# The text of the pages of Canada. How this file is written is explained at the top of us.txt.
+@ca
+when: 9
+lead: Nine of the ten provinces. {total} of contour lines and elevation.
+British Columbia is the missing one. It's on the list, and so are Yukon, the Northwest Territories, and Nunavut.
+Pick a province to see its map, its highest points, and some figures, or take the files straight from the table. Most provinces come in pieces because of their size. Quebec has twelve.
+@ca-ab
+lead: Prairie, forest, and the Rockies along the edge.
+Alberta's mountains are all on one side. They follow the British Columbia border in a narrow band, and Mount Columbia, the highest at {high}, stands right on it. East of the foothills the prairie begins, and it slopes down gently all the way to Saskatchewan.
+The northern half is forest and muskeg, with few roads. The lowest ground, {low}, is up there, near the Northwest Territories. The province is large, so the files come in five pieces.
+live: The North Twin and part of the Columbia Icefield. The wide, smooth areas are ice.
+peaks: Several of these stand around the Columbia Icefield, among them the North Twin, Mount Kitchener, and Mount Athabasca.
+@ca-mb
+lead: Big lakes, very flat farmland, and a coast on Hudson Bay.
+Much of southern Manitoba was once the floor of a glacial lake far larger than any lake today. Lake Winnipeg and Lake Manitoba are what's left of it. The land around Winnipeg is still so level that floods spread for miles.
+The ground steps up in the west, along the old lakeshore, to Riding Mountain and Duck Mountain. Baldy Mountain, in the second of those, is the highest point at {high}. The north is rock, forest, and water, and it ends at Hudson Bay.
+live: Baldy Mountain, in Duck Mountain Provincial Park.
+peaks: You may notice that the second one is higher than the first. Our elevation data says so, but the official tables give the title to Baldy Mountain, so we've left it on top.
+@ca-nb
+lead: Forested hills, long rivers, and the tides of the Bay of Fundy.
+Most of New Brunswick is woods. The hills are at the northern end of the Appalachians, and Mount Carleton, {high}, is the highest in the Maritimes. The Saint John River comes down the west side and swings across the south to the sea.
+Along the Bay of Fundy the tide is among the highest in the world, so where the shoreline is depends on when you ask. The eastern side, facing Prince Edward Island, is low and sandy.
+live: Mount Carleton and the mountains around it.
+peaks: Most of the named ones are in or near Mount Carleton Provincial Park.
+@ca-nl
+lead: An island, a very large piece of the mainland, and a range of mountains with no road to it.
+Labrador is more than twice the size of the island of Newfoundland. At its northern tip are the Torngat Mountains, bare and steep, with fjords between them. Mount Caubvick, the highest at {high}, is on the border there. On the Quebec side it's called Mont D'Iberville.
+On the island the high ground is in the west, along the Long Range Mountains and Gros Morne. The two small islands off the south coast, Saint-Pierre and Miquelon, belong to France. The files come in three pieces.
+live: Torngarsoak Mountain, near Mount Caubvick in the Torngats.
+peaks: These are all in the Torngats, and quite a few have no name that we could find.
+@ca-ns
+lead: Nearly an island, with an actual island at the end of it.
+Nova Scotia hangs on to New Brunswick by a narrow neck of land. The mainland is mostly low hills, with the Annapolis Valley tucked between two long ridges beside the Bay of Fundy.
+Cape Breton is higher. The Highlands at its northern end are a plateau with steep sides, and the famous road goes around the edge. White Hill, the highest point at {high}, is in the middle, a gentle rise in open, boggy country a long way from any road.
+live: White Hill and the Cape Breton Highlands. Level on top, steep at the rim.
+peaks: The top of a plateau makes for a close race. The ten are within {ft:57} of each other.
+@ca-on
+lead: From the Great Lakes to Hudson Bay, in seven pieces.
+Most people in Ontario live in the far south, on good farmland between the lakes. The Niagara Escarpment crosses it, a long cliff that goes from Niagara Falls up to the Bruce Peninsula, and it's easy to follow on the contour map.
+North of that is the Canadian Shield, a huge spread of old rock, forest, and lakes. It never gets very high. Ishpatina Ridge, the top of the province, is {high}. Farther north still the land flattens into the swampy lowlands around Hudson Bay.
+live: Ishpatina Ridge, northwest of Lake Temagami. No road goes there.
+peaks: Nothing here would pass for a mountain out west. The top ten are all between {ft:2151} and {ft:2274}.
+@ca-pe
+lead: Red soil, low hills, and no point far from the sea.
+Prince Edward Island is the smallest province. It's made of soft red sandstone, worn into gentle, rolling farmland, and the sea cuts into it from both sides. You won't find a cliff of any size away from the shore.
+The highest ground is in the hills in the middle of the island, at {high}. It has no name that we could find, so the table leaves it blank. The island has no land borders, though you can drive over from New Brunswick on the bridge.
+live: The hills in the middle of the island, around its highest point.
+peaks: None of them has a name on our maps. They're the tops of farm fields and woodlots, for the most part.
+@ca-qc
+lead: More than twice the size of Texas, and most of it is the North.
+Quebec is so big that its files come in twelve pieces. Nearly everyone lives along the Saint Lawrence River. The lowland beside it is flat, apart from a string of lone hills that ends in Mount Royal, in the middle of Montréal. South of the river are the Appalachians, out to the tip of Gaspé.
+North of it is the Canadian Shield: the Laurentians first, then forest and lakes for hundreds of miles, then tundra. The highest point is at the far end, on the Labrador border. Mont D'Iberville is {high}, and on the other side it's called Mount Caubvick.
+live: Mont D'Iberville, in the Torngat Mountains.
+peaks: All ten are in the Torngats. Apart from Mont D'Iberville, none of them has a name on the maps we use.
+@ca-sk
+lead: Straight borders, open prairie in the south, and forest and lakes in the north.
+Saskatchewan is the only province with no natural borders at all. Every side is a surveyed line. The southern half is prairie and farmland, less flat than its reputation, with river valleys cut deep into it.
+The highest point is in the southwest corner, in the Cypress Hills, at {high}. They stick up because the glaciers never quite covered them. The northern half is forest and rock, going down to Lake Athabasca at {low}, where there are sand dunes along the south shore. A good share of the roads in the table are farm roads, laid out on a grid a mile or two apart.
+live: The Cypress Hills, close to the Alberta line.
+peaks: All ten are in the Cypress Hills, on one long, level top.

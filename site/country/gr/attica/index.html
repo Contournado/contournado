@@ -69,17 +69,21 @@
   #live { height: 26em; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: grid; place-items: center; background: var(--card); color: var(--soft); }
   #live.maplibregl-map { display: block; color: #222; }
 </style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/country/gr/attica/">
+<script src="/lang.js"></script>
+<!-- /languages -->
 </head>
 <body>
 <header class="page">
   <p class="back"><a href="/">Contournado</a> › <a href="/countries/">Countries</a> › <a href="../">Greece</a></p>
   <h1>Attica</h1>
-  <p class="tag">Contour lines, elevation, and facts. Free to download, 53 MB in all.</p>
-  <a class="btn" href="#download">Download</a>
+  <p class="tag">Contour lines, elevation, and facts.</p>
+  <a class="btn" href="#download">Download, 53 MB</a>
 </header>
 <main>
   <img class="map" src="/img/map/gr-at.jpg" width="1200" height="630" alt="Relief map of Attica with contour lines, showing the highest point, Elatias.">
-  <p>Attica is a district of Greece. It borders <a href="/country/gr/peloponisos-w-greece-ionian/">Peloponisos-W. Greece &amp; Ionian</a> and <a href="/country/gr/thessalia-central-greece/">Thessalia-Central Greece</a>. Its land rises from <span class="us">3 ft below sea level</span><span class="me">1 m below sea level</span> to <span class="us">4,605 ft above sea level</span><span class="me">1,404 m above sea level</span> at Elatias. The contour lines here are every 10 meters, with every 50 meters marked, and carry their heights in meters and in feet.</p>
+  <p>Attica is part of Greece. It borders <a href="/country/gr/peloponisos-w-greece-ionian/">Peloponisos-W. Greece &amp; Ionian</a> and <a href="/country/gr/thessalia-central-greece/">Thessalia-Central Greece</a>. The land rises from <span class="us">3 ft below sea level</span><span class="me">1 m below sea level</span> to <span class="us">4,605 ft above sea level</span><span class="me">1,404 m above sea level</span> at Elatias.</p>
   <div class="units" role="group" aria-label="Units"><button type="button" data-set-units="us">Imperial</button><button type="button" data-set-units="metric">Metric</button></div>
   <h2>Attica in numbers</h2>
   <div class="scroll"><table class="facts">
@@ -104,16 +108,16 @@
     <tr><th scope="row"><span class="us">Documented miles of railways</span><span class="me">Documented kilometers of railways</span></th><td><span class="us">309</span><span class="me">497</span><sup><a href="#ref-3">[3]</a></sup></td></tr>
     <tr><th scope="row">Named peaks</th><td>300<sup><a href="#ref-3">[3]</a></sup></td></tr>
   </table></div>
-  <p class="note">Documented roads, trails, and tracks are the ones mapped in OpenStreetMap. Roads run from motorways to residential streets, with a divided highway counted once; driveways and service roads are not counted. Trails are paths, footpaths, bridleways, and cycleways, not sidewalks.</p>
+  <p class="note">“Documented” means that somebody has put it in OpenStreetMap. We count roads from highways to residential streets, divided highways once, and leave out driveways and service roads. Trails are footpaths, bridleways, and cycleways, but not sidewalks.</p>
   <h2>See the contour lines</h2>
-  <p>The released contour lines around Karavola, live: zoom in for every line. The download covers all of Attica like this.</p>
-  <div id="live" data-at="23.71682,38.17471" data-tiles="/data/gr-at.pmtiles">Loading the map…</div>
+  <p>These are the contour lines around Karavola. You can zoom and look around a little here, and the download has the rest of Attica.</p>
+  <div id="live" data-at="23.71682,38.17471" data-tiles="/data/gr-at.pmtiles" data-failed="The map could not be loaded.">Loading the map…</div>
   <h2 id="download">Download</h2>
   <div class="scroll"><table>
     <tr><th>Area</th><th>Vector tiles</th><th>GeoPackage</th><th>Elevation</th></tr>
     <tr><td>Attica</td><td><a href="https://github.com/Contournado/contournado/releases/download/gr-v1/gr-at-contours.pmtiles">10 MB</a></td><td><a href="https://github.com/Contournado/contournado/releases/download/gr-v1/gr-at-contours.gpkg.zip">13 MB</a></td><td><a href="https://github.com/Contournado/contournado/releases/download/gr-v1/gr-at-elevation.pmtiles">30 MB</a></td></tr>
   </table></div>
-  <p>Vector tiles (PMTiles) are for web maps and apps, the GeoPackage is for QGIS and other GIS programs, and the elevation file is what the lines were made from. See <a href="/examples/">examples of the layers over common maps</a>. Made 2026-12-25.</p>
+  <p>The lines are 10 meters apart, with a marked one every 50 meters, and each has its height in feet and in meters. The vector tiles (PMTiles) are for web maps and apps. The GeoPackage opens in QGIS and most other GIS programs. The elevation file is what the lines were drawn from. The <a href="/examples/">examples</a> show them on common maps. These files were made on 2026-12-25.</p>
   <h2>Highest 10 points</h2>
   <div class="scroll"><table>
     <tr><th></th><th>Name</th><th>Height above sea level</th><th>Coordinates</th></tr>
@@ -128,7 +132,7 @@
     <tr><td>9</td><td>Xerovouni</td><td><span class="us">3,658 ft</span><span class="me">1,115 m</span></td><td><a href="https://www.openstreetmap.org/?mlat=38.17471&amp;mlon=23.75699#map=14/38.17471/23.75699" rel="noopener">38.1747° N, 23.7570° E</a></td></tr>
     <tr><td>10</td><td>Pyrgari</td><td><span class="us">3,617 ft</span><span class="me">1,102 m</span></td><td><a href="https://www.openstreetmap.org/?mlat=38.0814&amp;mlon=23.88265#map=14/38.0814/23.88265" rel="noopener">38.0814° N, 23.8827° E</a></td></tr>
   </table></div>
-  <p class="note">Each is at least 1 kilometer (0.6 mile) from any higher ground in Attica. Heights are measured from the elevation data, so they can differ from surveyed ones, most on sharp summits, and a mine's heap or a landfill can be among them.<sup><a href="#ref-2">[2]</a></sup> The outline is simplified, so a summit right on the border can fall outside it. Names: OpenStreetMap<sup><a href="#ref-3">[3]</a></sup> and Wikidata.</p>
+  <p class="note">We looked for the highest ground in the elevation data<sup><a href="#ref-2">[2]</a></sup> and skipped anything within 1 kilometer (0.6 mile) of a higher point in Attica. That can catch a mine heap or a landfill, and it can miss a few feet on a sharp summit. The names come from OpenStreetMap<sup><a href="#ref-3">[3]</a></sup> and Wikidata. The outline is simplified, so a summit right on the border can fall outside it.</p>
   <p>We believe fundamental information about the Earth should be free. If Contournado has been useful to you, please support the work with a donation on <a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener">Ko-fi</a>.</p>
   <h2 id="references">References</h2>
   <ol class="refs">
@@ -136,7 +140,7 @@
     <li id="ref-2">Measured from the elevation data in this download: <a href="https://mapterhorn.com/attribution" rel="noopener">Mapterhorn and its sources</a>.</li>
     <li id="ref-3">© <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>, data of 2026-12-25. Open Database License.</li>
   </ol>
-  <p class="note">The contour lines are CC BY 4.0, with credit: <em>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data</em>.</p>
+  <p class="note">The contour lines are free to use under CC BY 4.0. Please give credit: <em>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data</em>.</p>
 </main>
 <footer><p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="/about/">About</a> · <a href="https://github.com/Contournado/contournado">GitHub</a></p></footer>
 <script src="/district.js" defer></script>

@@ -52,6 +52,13 @@ Each country has its own folder, named by its two-letter code: `country/us/`, `c
 
 Canada's provinces are built after the United States: Yukon, the Northwest Territories and Nunavut come later.
 
+## The website's text and languages
+
+`tools/site.py` makes the pages. Its sentences are in English in the code, and the longer texts of the districts are in
+`text/en/<cc>.txt`. To add a language, `python3 tools/site.py --strings fr` writes `text/fr.json` with everything there is
+to translate; with `"_ready": true` in it the pages are made at contournado.com/fr/ and every page gets a language picker.
+What has no translation is shown in English. More in `tools/words.py`.
+
 ## Building
 
     docker build -t contournado-tools -f docker/Dockerfile .

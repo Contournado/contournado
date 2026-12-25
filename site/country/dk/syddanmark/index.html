@@ -69,17 +69,21 @@
   #live { height: 26em; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: grid; place-items: center; background: var(--card); color: var(--soft); }
   #live.maplibregl-map { display: block; color: #222; }
 </style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/country/dk/syddanmark/">
+<script src="/lang.js"></script>
+<!-- /languages -->
 </head>
 <body>
 <header class="page">
   <p class="back"><a href="/">Contournado</a> › <a href="/countries/">Countries</a> › <a href="../">Denmark</a></p>
   <h1>Syddanmark</h1>
-  <p class="tag">Contour lines, elevation, and facts. Free to download, 64 MB in all.</p>
-  <a class="btn" href="#download">Download</a>
+  <p class="tag">Contour lines, elevation, and facts.</p>
+  <a class="btn" href="#download">Download, 64 MB</a>
 </header>
 <main>
   <img class="map" src="/img/map/dk-83.jpg" width="1200" height="630" alt="Relief map of Syddanmark with contour lines, showing the highest point.">
-  <p>Syddanmark is a district of Denmark. It borders <a href="/country/dk/midtjylland/">Midtjylland</a>, and also <a href="/country/de/">Germany</a> (<a href="/country/de/schleswig-holstein/">Schleswig-Holstein</a>). Its land rises from <span class="us">10 ft below sea level</span><span class="me">3 m below sea level</span> to <span class="us">453 ft above sea level</span><span class="me">138 m above sea level</span>. The contour lines here are every 10 meters, with every 50 meters marked, and carry their heights in meters and in feet.</p>
+  <p>Syddanmark is part of Denmark. It borders <a href="/country/dk/midtjylland/">Midtjylland</a> and <a href="/country/de/">Germany</a> (<a href="/country/de/schleswig-holstein/">Schleswig-Holstein</a>). The land rises from <span class="us">10 ft below sea level</span><span class="me">3 m below sea level</span> to <span class="us">453 ft above sea level</span><span class="me">138 m above sea level</span>.</p>
   <div class="units" role="group" aria-label="Units"><button type="button" data-set-units="us">Imperial</button><button type="button" data-set-units="metric">Metric</button></div>
   <h2>Syddanmark in numbers</h2>
   <div class="scroll"><table class="facts">
@@ -104,16 +108,16 @@
     <tr><th scope="row"><span class="us">Documented miles of railways</span><span class="me">Documented kilometers of railways</span></th><td><span class="us">552</span><span class="me">888</span><sup><a href="#ref-4">[4]</a></sup></td></tr>
     <tr><th scope="row">Named peaks</th><td>366<sup><a href="#ref-4">[4]</a></sup></td></tr>
   </table></div>
-  <p class="note">Documented roads, trails, and tracks are the ones mapped in OpenStreetMap. Roads run from motorways to residential streets, with a divided highway counted once; driveways and service roads are not counted. Trails are paths, footpaths, bridleways, and cycleways, not sidewalks.</p>
+  <p class="note">We added up the roads and trails in OpenStreetMap. For roads that's everything from highways to residential streets, with divided highways counted once and no driveways or service roads. For trails it's footpaths, bridleways, and cycleways, without sidewalks.</p>
   <h2>See the contour lines</h2>
-  <p>The released contour lines, live: zoom in for every line. The download covers all of Syddanmark like this.</p>
-  <div id="live" data-at="9.25607,55.75633" data-tiles="/data/dk-83.pmtiles">Loading the map…</div>
+  <p>These are some of the contour lines. You can zoom and look around a little here, and the download has the rest of Syddanmark.</p>
+  <div id="live" data-at="9.25607,55.75633" data-tiles="/data/dk-83.pmtiles" data-failed="The map could not be loaded.">Loading the map…</div>
   <h2 id="download">Download</h2>
   <div class="scroll"><table>
     <tr><th>Area</th><th>Vector tiles</th><th>GeoPackage</th><th>Elevation</th></tr>
     <tr><td>Syddanmark</td><td><a href="https://github.com/Contournado/contournado/releases/download/dk-v1/dk-83-contours.pmtiles">7 MB</a></td><td><a href="https://github.com/Contournado/contournado/releases/download/dk-v1/dk-83-contours.gpkg.zip">10 MB</a></td><td><a href="https://github.com/Contournado/contournado/releases/download/dk-v1/dk-83-elevation.pmtiles">48 MB</a></td></tr>
   </table></div>
-  <p>Vector tiles (PMTiles) are for web maps and apps, the GeoPackage is for QGIS and other GIS programs, and the elevation file is what the lines were made from. See <a href="/examples/">examples of the layers over common maps</a>. Made 2026-12-25.</p>
+  <p>Take the vector tiles (PMTiles) for a web map or an app, and the GeoPackage for QGIS or other GIS software. The elevation file is the terrain the lines were drawn from, useful if you'd rather draw your own. There's a line every 10 meters, and every 50 meters one is marked, so you can make it heavier. Each line has its height in feet and in meters. The <a href="/examples/">examples</a> show them on common maps. These files were made on 2026-12-25.</p>
   <h2>Highest 10 points</h2>
   <div class="scroll"><table>
     <tr><th></th><th>Name</th><th>Height above sea level</th><th>Coordinates</th></tr>
@@ -128,7 +132,7 @@
     <tr><td>9</td><td><span class="none">No name documented</span></td><td><span class="us">420 ft</span><span class="me">128 m</span></td><td><a href="https://www.openstreetmap.org/?mlat=55.83354&amp;mlon=9.30224#map=14/55.83354/9.30224" rel="noopener">55.8335° N, 9.3022° E</a></td></tr>
     <tr><td>10</td><td><span class="none">No name documented</span></td><td><span class="us">420 ft</span><span class="me">128 m</span></td><td><a href="https://www.openstreetmap.org/?mlat=55.87025&amp;mlon=9.38567#map=14/55.87025/9.38567" rel="noopener">55.8702° N, 9.3857° E</a></td></tr>
   </table></div>
-  <p class="note">Each is at least 1 kilometer (0.6 mile) from any higher ground in Syddanmark. Heights are measured from the elevation data, so they can differ from surveyed ones, most on sharp summits, and a mine's heap or a landfill can be among them.<sup><a href="#ref-3">[3]</a></sup> The outline is simplified, so a summit right on the border can fall outside it. Names: OpenStreetMap<sup><a href="#ref-4">[4]</a></sup> and Wikidata.</p>
+  <p class="note">A point makes this list if nothing within 1 kilometer (0.6 mile) of it in Syddanmark is higher. We measured the heights in the elevation data<sup><a href="#ref-3">[3]</a></sup>, so a sharp summit can come out a little lower than its surveyed height, and a landfill or a mine heap can slip in. The names are from OpenStreetMap<sup><a href="#ref-4">[4]</a></sup> and Wikidata. The outline is simplified, so a summit right on the border can fall outside it.</p>
   <h2>Kommune of Syddanmark</h2>
   <p>Aabenraa, Assens, Billund, Esbjerg, Faaborg-Midtfyn, Fredericia, Haderslev, Kolding, Langeland, Middelfart, Nordfyn, Nyborg, Odense, Svendborg, Sønderborg, Tønder, Varde, Vejen, Vejle, and Ærø.<sup><a href="#ref-2">[2]</a></sup></p>
   <p>We believe fundamental information about the Earth should be free. If Contournado has been useful to you, please support the work with a donation on <a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener">Ko-fi</a>.</p>
@@ -139,7 +143,7 @@
     <li id="ref-3">Measured from the elevation data in this download: <a href="https://mapterhorn.com/attribution" rel="noopener">Mapterhorn and its sources</a>.</li>
     <li id="ref-4">© <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>, data of 2026-12-25. Open Database License.</li>
   </ol>
-  <p class="note">The contour lines are CC BY 4.0, with credit: <em>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data</em>.</p>
+  <p class="note">The contour lines are free to use under CC BY 4.0. Please give credit: <em>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data</em>.</p>
 </main>
 <footer><p>Contournado · data CC BY 4.0 · code GPL-3.0 · <a href="/about/">About</a> · <a href="https://github.com/Contournado/contournado">GitHub</a></p></footer>
 <script src="/district.js" defer></script>
