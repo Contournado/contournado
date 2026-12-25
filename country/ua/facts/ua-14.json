@@ -1,0 +1,184 @@
+{
+ "code": "ua-14",
+ "name": "Donetsk Oblast",
+ "wikidata": "Q2012050",
+ "capital": [
+  "Donetsk",
+  "Kramatorsk"
+ ],
+ "area_km2": 28936.6,
+ "population": 4200461,
+ "population_year": "2018",
+ "density_km2": 145.16,
+ "subdivisions": [
+  [
+   "Raions",
+   [
+    "Amvrosiivka",
+    "Bakhmut",
+    "Boikivske",
+    "Dobropillia",
+    "Kostiantynivka",
+    "Lyman\t",
+    "Manhush",
+    "Marinka",
+    "Nikolske",
+    "Novoazovsk",
+    "Oleksandrivka",
+    "Pokrovsk",
+    "Shakhtarsk",
+    "Sloviansk",
+    "Starobesheve",
+    "Velyka Novosilka",
+    "Volnovakha",
+    "Yasynuvata"
+   ]
+  ]
+ ],
+ "mean_m": 138.8,
+ "high": {
+  "m": 369.5,
+  "at": [
+   38.07286,
+   48.3514
+  ]
+ },
+ "low": {
+  "m": -18.5
+ },
+ "km": {
+  "roads": 29360.9,
+  "trails": 3193.0,
+  "tracks": 28136.5,
+  "streams": 13572.7,
+  "rail": 1420.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 95,
+ "summits": [
+  {
+   "name": null,
+   "m": 369.5,
+   "at": [
+    38.07286,
+    48.3514
+   ]
+  },
+  {
+   "name": null,
+   "m": 363.5,
+   "at": [
+    38.60106,
+    48.09499
+   ]
+  },
+  {
+   "name": null,
+   "m": 361.5,
+   "at": [
+    38.19234,
+    48.31156
+   ]
+  },
+  {
+   "name": null,
+   "m": 359.5,
+   "at": [
+    38.76929,
+    48.02776
+   ]
+  },
+  {
+   "name": null,
+   "m": 359.0,
+   "at": [
+    38.09913,
+    48.33873
+   ]
+  },
+  {
+   "name": null,
+   "m": 353.5,
+   "at": [
+    38.45103,
+    48.35676
+   ]
+  },
+  {
+   "name": null,
+   "m": 351.5,
+   "at": [
+    38.6275,
+    48.06517
+   ]
+  },
+  {
+   "name": null,
+   "m": 351.0,
+   "at": [
+    38.11767,
+    48.33383
+   ]
+  },
+  {
+   "name": null,
+   "m": 347.5,
+   "at": [
+    37.99476,
+    48.37477
+   ]
+  },
+  {
+   "name": null,
+   "m": 345.5,
+   "at": [
+    38.52845,
+    48.27239
+   ]
+  }
+ ],
+ "extent_km": [
+  283.1,
+  190.0
+ ],
+ "bounds": [
+  36.542,
+  46.6877,
+  39.0914,
+  49.2339
+ ],
+ "neighbors": [
+  [
+   "ua-12",
+   "Dnipropetrovsk Oblast",
+   "ua"
+  ],
+  [
+   "ua-63",
+   "Kharkiv Oblast",
+   "ua"
+  ],
+  [
+   "ua-09",
+   "Luhansk Oblast",
+   "ua"
+  ],
+  [
+   "ua-23",
+   "Zaporizhia Oblast",
+   "ua"
+  ],
+  [
+   "ru-ros",
+   "Rostov Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   38.07286,
+   48.3514
+  ]
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "code": "ua-59",
+ "name": "Sumy Oblast",
+ "wikidata": "Q170446",
+ "capital": [
+  "Sumy"
+ ],
+ "area_km2": 23840.7,
+ "population": 1035772,
+ "population_year": "2022",
+ "density_km2": 43.45,
+ "subdivisions": [
+  [
+   "Raions",
+   [
+    "Bilopillia",
+    "Buryn",
+    "Hlukhiv",
+    "Konotop",
+    "Krasnopillia",
+    "Krolevets",
+    "Lebedyn",
+    "Lypova Dolyna",
+    "Nedryhailiv",
+    "Okhtyrka",
+    "Putyvl",
+    "Romny",
+    "Seredyna-Buda",
+    "Shostka",
+    "Sumy",
+    "Trostianets",
+    "Velyka Pysarivka",
+    "Yampil"
+   ]
+  ]
+ ],
+ "mean_m": 164.7,
+ "high": {
+  "m": 268.0,
+  "at": [
+   35.46636,
+   50.73162
+  ]
+ },
+ "low": {
+  "m": 96.5
+ },
+ "km": {
+  "roads": 18546.0,
+  "trails": 1050.1,
+  "tracks": 10981.6,
+  "streams": 6041.6,
+  "rail": 741.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 268.0,
+   "at": [
+    35.46636,
+    50.73162
+   ]
+  },
+  {
+   "name": null,
+   "m": 265.5,
+   "at": [
+    35.04785,
+    50.92483
+   ]
+  },
+  {
+   "name": null,
+   "m": 264.5,
+   "at": [
+    35.08098,
+    50.87427
+   ]
+  },
+  {
+   "name": null,
+   "m": 263.5,
+   "at": [
+    35.40507,
+    50.77668
+   ]
+  },
+  {
+   "name": null,
+   "m": 262.5,
+   "at": [
+    35.05128,
+    50.89106
+   ]
+  },
+  {
+   "name": null,
+   "m": 262.0,
+   "at": [
+    35.08183,
+    50.88532
+   ]
+  },
+  {
+   "name": null,
+   "m": 261.5,
+   "at": [
+    34.95378,
+    51.05623
+   ]
+  },
+  {
+   "name": null,
+   "m": 261.5,
+   "at": [
+    35.05729,
+    50.9125
+   ]
+  },
+  {
+   "name": null,
+   "m": 260.5,
+   "at": [
+    34.84906,
+    51.04068
+   ]
+  },
+  {
+   "name": null,
+   "m": 260.0,
+   "at": [
+    35.43563,
+    50.76843
+   ]
+  }
+ ],
+ "extent_km": [
+  250.9,
+  191.6
+ ],
+ "bounds": [
+  32.9437,
+  50.1102,
+  35.6927,
+  52.3663
+ ],
+ "neighbors": [
+  [
+   "ua-74",
+   "Chernihiv Oblast",
+   "ua"
+  ],
+  [
+   "ua-63",
+   "Kharkiv Oblast",
+   "ua"
+  ],
+  [
+   "ua-53",
+   "Poltava Oblast",
+   "ua"
+  ],
+  [
+   "ru-bel",
+   "Belgorod Oblast",
+   "ru"
+  ],
+  [
+   "ru-bry",
+   "Bryansk Oblast",
+   "ru"
+  ],
+  [
+   "ru-krs",
+   "Kursk Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   35.04785,
+   50.92483
+  ]
+ }
+}
