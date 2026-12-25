@@ -1,0 +1,163 @@
+{
+ "code": "dk-83",
+ "name": "Syddanmark",
+ "area_km2": 11857.5,
+ "subdivisions": [
+  [
+   "kommune",
+   [
+    "Aabenraa",
+    "Assens",
+    "Billund",
+    "Esbjerg",
+    "Faaborg-Midtfyn",
+    "Fredericia",
+    "Haderslev",
+    "Kolding",
+    "Langeland",
+    "Middelfart",
+    "Nordfyn",
+    "Nyborg",
+    "Odense",
+    "Svendborg",
+    "Sønderborg",
+    "Tønder",
+    "Varde",
+    "Vejen",
+    "Vejle",
+    "Ærø"
+   ]
+  ]
+ ],
+ "mean_m": 31.9,
+ "high": {
+  "m": 138.0,
+  "at": [
+   9.34894,
+   55.86543
+  ]
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 23851.1,
+  "trails": 10235.3,
+  "tracks": 9276.4,
+  "streams": 5178.6,
+  "rail": 888.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 366,
+ "summits": [
+  {
+   "name": null,
+   "m": 138.0,
+   "at": [
+    9.34756,
+    55.87565
+   ]
+  },
+  {
+   "name": null,
+   "m": 138.0,
+   "at": [
+    9.34894,
+    55.86543
+   ]
+  },
+  {
+   "name": null,
+   "m": 137.0,
+   "at": [
+    9.25607,
+    55.75633
+   ]
+  },
+  {
+   "name": null,
+   "m": 133.0,
+   "at": [
+    9.22328,
+    55.75933
+   ]
+  },
+  {
+   "name": null,
+   "m": 130.5,
+   "at": [
+    9.28422,
+    55.7631
+   ]
+  },
+  {
+   "name": null,
+   "m": 129.5,
+   "at": [
+    9.2686,
+    55.74841
+   ]
+  },
+  {
+   "name": null,
+   "m": 129.5,
+   "at": [
+    10.11781,
+    55.33915
+   ]
+  },
+  {
+   "name": null,
+   "m": 128.5,
+   "at": [
+    9.36748,
+    55.87969
+   ]
+  },
+  {
+   "name": null,
+   "m": 128.0,
+   "at": [
+    9.30224,
+    55.83354
+   ]
+  },
+  {
+   "name": null,
+   "m": 128.0,
+   "at": [
+    9.38567,
+    55.87025
+   ]
+  }
+ ],
+ "extent_km": [
+  130.9,
+  184.0
+ ],
+ "bounds": [
+  8.0783,
+  54.7355,
+  10.984,
+  55.9125
+ ],
+ "neighbors": [
+  [
+   "dk-82",
+   "Midtjylland",
+   "dk"
+  ],
+  [
+   "de-sh",
+   "Schleswig-Holstein",
+   "de"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   9.25607,
+   55.75633
+  ]
+ }
+}

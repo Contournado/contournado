@@ -1,0 +1,170 @@
+{
+ "code": "dk-82",
+ "name": "Midtjylland",
+ "wikidata": "Q26586",
+ "capital": [
+  "Viborg"
+ ],
+ "area_km2": 13160.5,
+ "population": 1326913,
+ "population_year": "2019",
+ "density_km2": 100.83,
+ "subdivisions": [
+  [
+   "kommune",
+   [
+    "Aarhus",
+    "Favrskov",
+    "Hedensted",
+    "Herning",
+    "Holstebro",
+    "Horsens",
+    "Ikast-Brande",
+    "Lemvig",
+    "Norddjurs",
+    "Odder",
+    "Randers",
+    "Ringkøbing-Skjern",
+    "Samsø",
+    "Silkeborg",
+    "Skanderborg",
+    "Skive",
+    "Struer",
+    "Syddjurs",
+    "Viborg"
+   ]
+  ]
+ ],
+ "mean_m": 38.5,
+ "high": {
+  "m": 171.5,
+  "at": [
+   9.7956,
+   55.99276
+  ],
+  "name": "Yding Skovhøj"
+ },
+ "low": {
+  "m": -4.0
+ },
+ "km": {
+  "roads": 25917.5,
+  "trails": 12007.3,
+  "tracks": 10445.2,
+  "streams": 5583.3,
+  "rail": 927.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 209,
+ "summits": [
+  {
+   "name": "Yding Skovhøj",
+   "m": 171.5,
+   "at": [
+    9.7956,
+    55.99276
+   ]
+  },
+  {
+   "name": "Møllehøj",
+   "m": 171.0,
+   "at": [
+    9.82633,
+    55.97749
+   ]
+  },
+  {
+   "name": "Rye sønderskov",
+   "m": 162.5,
+   "at": [
+    9.66805,
+    56.08357
+   ]
+  },
+  {
+   "name": null,
+   "m": 157.5,
+   "at": [
+    9.68093,
+    56.10062
+   ]
+  },
+  {
+   "name": "Stagehøj",
+   "m": 153.0,
+   "at": [
+    9.49862,
+    56.08013
+   ]
+  },
+  {
+   "name": "Sorring Loddenhøj",
+   "m": 147.0,
+   "at": [
+    9.79028,
+    56.18134
+   ]
+  },
+  {
+   "name": null,
+   "m": 144.5,
+   "at": [
+    9.58308,
+    56.03076
+   ]
+  },
+  {
+   "name": "Rævebakke",
+   "m": 142.5,
+   "at": [
+    9.48987,
+    56.09564
+   ]
+  },
+  {
+   "name": "Tranebjerg",
+   "m": 138.5,
+   "at": [
+    9.36919,
+    55.89855
+   ]
+  },
+  {
+   "name": "Elbjerg",
+   "m": 138.0,
+   "at": [
+    9.92366,
+    55.96991
+   ]
+  }
+ ],
+ "extent_km": [
+  132.1,
+  219.1
+ ],
+ "bounds": [
+  8.1067,
+  55.6308,
+  11.6474,
+  56.8187
+ ],
+ "neighbors": [
+  [
+   "dk-81",
+   "Nordjylland",
+   "dk"
+  ],
+  [
+   "dk-83",
+   "Syddanmark",
+   "dk"
+  ]
+ ],
+ "sample": {
+  "name": "Yding Skovhøj",
+  "at": [
+   9.7956,
+   55.99276
+  ]
+ }
+}

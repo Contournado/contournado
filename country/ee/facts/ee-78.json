@@ -1,0 +1,175 @@
+{
+ "code": "ee-78",
+ "name": "Tartu maakond",
+ "area_km2": 2994.9,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Alatskivi vald",
+    "Elva linn",
+    "Haaslava vald",
+    "Kallaste linn",
+    "Kambja vald",
+    "Konguta vald",
+    "Laeva vald",
+    "Luunja vald",
+    "Maksa vald",
+    "Meeksi vald",
+    "Noo vald",
+    "Peipsinare vald",
+    "Piirissaare vald",
+    "Puhja vald",
+    "Rannu vald",
+    "Rongu vald",
+    "Tahtvere vald",
+    "Tartu linn",
+    "Tartu vald",
+    "Ulenurme vald",
+    "Vara vald",
+    "Vonnu vald"
+   ]
+  ]
+ ],
+ "mean_m": 52.2,
+ "high": {
+  "m": 190.0,
+  "at": [
+   26.61069,
+   58.1519
+  ]
+ },
+ "low": {
+  "m": 30.0
+ },
+ "km": {
+  "roads": 3898.9,
+  "trails": 963.3,
+  "tracks": 1199.2,
+  "streams": 881.9,
+  "rail": 77.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 190.0,
+   "at": [
+    26.61069,
+    58.1519
+   ]
+  },
+  {
+   "name": null,
+   "m": 189.0,
+   "at": [
+    26.57636,
+    58.14855
+   ]
+  },
+  {
+   "name": null,
+   "m": 182.0,
+   "at": [
+    26.6294,
+    58.13678
+   ]
+  },
+  {
+   "name": null,
+   "m": 173.0,
+   "at": [
+    26.59524,
+    58.16051
+   ]
+  },
+  {
+   "name": null,
+   "m": 171.5,
+   "at": [
+    26.66596,
+    58.14357
+   ]
+  },
+  {
+   "name": null,
+   "m": 168.5,
+   "at": [
+    26.67249,
+    58.15598
+   ]
+  },
+  {
+   "name": null,
+   "m": 151.5,
+   "at": [
+    26.5973,
+    58.21019
+   ]
+  },
+  {
+   "name": null,
+   "m": 147.5,
+   "at": [
+    26.57035,
+    58.1892
+   ]
+  },
+  {
+   "name": null,
+   "m": 145.0,
+   "at": [
+    26.63901,
+    58.17201
+   ]
+  },
+  {
+   "name": null,
+   "m": 143.5,
+   "at": [
+    26.63026,
+    58.21607
+   ]
+  }
+ ],
+ "extent_km": [
+  63.4,
+  84.9
+ ],
+ "bounds": [
+  26.0785,
+  58.113,
+  27.5343,
+  58.6828
+ ],
+ "neighbors": [
+  [
+   "ee-49",
+   "Jõgeva maakond",
+   "ee"
+  ],
+  [
+   "ee-65",
+   "Põlva maakond",
+   "ee"
+  ],
+  [
+   "ee-82",
+   "Valga maakond",
+   "ee"
+  ],
+  [
+   "ee-84",
+   "Viljandi maakond",
+   "ee"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   26.61069,
+   58.1519
+  ]
+ }
+}

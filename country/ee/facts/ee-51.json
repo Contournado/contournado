@@ -1,0 +1,175 @@
+{
+ "code": "ee-51",
+ "name": "Järva maakond",
+ "area_km2": 2459.6,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Albu vald",
+    "Ambla vald",
+    "Imavere vald",
+    "Jaarva-Jaani",
+    "Kareda vald",
+    "Koeru vald",
+    "Koigi vald",
+    "Paide linn",
+    "Paide vald",
+    "Roosna-Alliku vald",
+    "Turi vald",
+    "Vaatsa"
+   ]
+  ]
+ ],
+ "mean_m": 72.6,
+ "high": {
+  "m": 135.0,
+  "at": [
+   25.94962,
+   59.19012
+  ]
+ },
+ "low": {
+  "m": 31.0
+ },
+ "km": {
+  "roads": 2211.7,
+  "trails": 339.4,
+  "tracks": 1018.2,
+  "streams": 638.3,
+  "rail": 31.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 135.0,
+   "at": [
+    25.94962,
+    59.19012
+   ]
+  },
+  {
+   "name": null,
+   "m": 127.0,
+   "at": [
+    26.00301,
+    59.18485
+   ]
+  },
+  {
+   "name": null,
+   "m": 127.0,
+   "at": [
+    25.9728,
+    59.18423
+   ]
+  },
+  {
+   "name": null,
+   "m": 121.5,
+   "at": [
+    25.97709,
+    59.1523
+   ]
+  },
+  {
+   "name": null,
+   "m": 121.0,
+   "at": [
+    25.96507,
+    59.16347
+   ]
+  },
+  {
+   "name": null,
+   "m": 119.0,
+   "at": [
+    25.86379,
+    59.16163
+   ]
+  },
+  {
+   "name": null,
+   "m": 119.0,
+   "at": [
+    25.9522,
+    59.12932
+   ]
+  },
+  {
+   "name": null,
+   "m": 119.0,
+   "at": [
+    25.94773,
+    59.05437
+   ]
+  },
+  {
+   "name": null,
+   "m": 118.5,
+   "at": [
+    25.90121,
+    59.13531
+   ]
+  },
+  {
+   "name": null,
+   "m": 118.5,
+   "at": [
+    25.9352,
+    59.16655
+   ]
+  }
+ ],
+ "extent_km": [
+  73.8,
+  55.9
+ ],
+ "bounds": [
+  25.195,
+  58.6061,
+  26.1688,
+  59.2697
+ ],
+ "neighbors": [
+  [
+   "ee-37",
+   "Harju maakond",
+   "ee"
+  ],
+  [
+   "ee-49",
+   "Jõgeva maakond",
+   "ee"
+  ],
+  [
+   "ee-59",
+   "Lääne-Viru maakond",
+   "ee"
+  ],
+  [
+   "ee-67",
+   "Pärnu maakond",
+   "ee"
+  ],
+  [
+   "ee-70",
+   "Rapla maakond",
+   "ee"
+  ],
+  [
+   "ee-84",
+   "Viljandi maakond",
+   "ee"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.94962,
+   59.19012
+  ]
+ }
+}

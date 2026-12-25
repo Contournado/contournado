@@ -1,0 +1,162 @@
+{
+ "code": "dk-85",
+ "name": "Sjælland",
+ "wikidata": "Q26589",
+ "capital": [
+  "Sorø"
+ ],
+ "area_km2": 7168.6,
+ "population": 837087,
+ "population_year": "2019",
+ "density_km2": 116.77,
+ "subdivisions": [
+  [
+   "kommune",
+   [
+    "Faxe",
+    "Greve",
+    "Guldborgsund",
+    "Holbæk",
+    "Kalundborg",
+    "Køge",
+    "Lejre",
+    "Lolland",
+    "Næstved",
+    "Odsherred",
+    "Ringsted",
+    "Roskilde",
+    "Slagelse",
+    "Solrød",
+    "Sorø",
+    "Stevns",
+    "Vordingborg"
+   ]
+  ]
+ ],
+ "mean_m": 21.4,
+ "high": {
+  "m": 142.0,
+  "at": [
+   12.53188,
+   54.98022
+  ]
+ },
+ "low": {
+  "m": -7.5
+ },
+ "km": {
+  "roads": 15478.9,
+  "trails": 6520.5,
+  "tracks": 4261.2,
+  "streams": 2004.2,
+  "rail": 908.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 251,
+ "summits": [
+  {
+   "name": null,
+   "m": 142.0,
+   "at": [
+    12.53188,
+    54.98022
+   ]
+  },
+  {
+   "name": "Lollikebakke",
+   "m": 133.0,
+   "at": [
+    12.50854,
+    54.96702
+   ]
+  },
+  {
+   "name": "Gyldenløveshøj",
+   "m": 124.0,
+   "at": [
+    11.85605,
+    55.54858
+   ]
+  },
+  {
+   "name": "Kobanke",
+   "m": 122.5,
+   "at": [
+    12.01055,
+    55.22417
+   ]
+  },
+  {
+   "name": "Mørkebjerg",
+   "m": 120.0,
+   "at": [
+    11.97621,
+    55.2231
+   ]
+  },
+  {
+   "name": "Vejrhøj",
+   "m": 119.5,
+   "at": [
+    11.396,
+    55.79312
+   ]
+  },
+  {
+   "name": "Højbjerg",
+   "m": 118.0,
+   "at": [
+    11.83837,
+    55.55111
+   ]
+  },
+  {
+   "name": null,
+   "m": 117.5,
+   "at": [
+    11.96729,
+    55.23387
+   ]
+  },
+  {
+   "name": "Mørkebjerg",
+   "m": 116.5,
+   "at": [
+    12.02703,
+    55.21986
+   ]
+  },
+  {
+   "name": null,
+   "m": 116.0,
+   "at": [
+    11.93175,
+    55.26009
+   ]
+  }
+ ],
+ "extent_km": [
+  157.6,
+  106.6
+ ],
+ "bounds": [
+  10.8761,
+  54.5937,
+  12.5575,
+  56.0105
+ ],
+ "neighbors": [
+  [
+   "dk-84",
+   "Hovedstaden",
+   "dk"
+  ]
+ ],
+ "sample": {
+  "name": "Gyldenløveshøj",
+  "at": [
+   11.85605,
+   55.54858
+  ]
+ }
+}

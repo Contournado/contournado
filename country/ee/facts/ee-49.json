@@ -1,0 +1,171 @@
+{
+ "code": "ee-49",
+ "name": "Jõgeva maakond",
+ "area_km2": 2604.6,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Jogeva",
+    "Jogeva vald",
+    "Kasepem vald",
+    "Mustvee linn",
+    "Pajusi vald",
+    "Pala vald",
+    "Palamuse vald",
+    "Poltsamaa",
+    "Poltsamaa vald",
+    "Puurmani vald",
+    "Saare vald",
+    "Tabivere vald",
+    "Torma vald"
+   ]
+  ]
+ ],
+ "mean_m": 64.3,
+ "high": {
+  "m": 145.5,
+  "at": [
+   26.48126,
+   58.77812
+  ]
+ },
+ "low": {
+  "m": 30.5
+ },
+ "km": {
+  "roads": 2276.9,
+  "trails": 258.7,
+  "tracks": 1119.1,
+  "streams": 699.6,
+  "rail": 49.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 145.5,
+   "at": [
+    26.48126,
+    58.77812
+   ]
+  },
+  {
+   "name": null,
+   "m": 130.5,
+   "at": [
+    26.52074,
+    58.74402
+   ]
+  },
+  {
+   "name": null,
+   "m": 126.0,
+   "at": [
+    26.56159,
+    58.88074
+   ]
+  },
+  {
+   "name": null,
+   "m": 120.0,
+   "at": [
+    26.60502,
+    58.84719
+   ]
+  },
+  {
+   "name": null,
+   "m": 119.0,
+   "at": [
+    26.46203,
+    58.70106
+   ]
+  },
+  {
+   "name": null,
+   "m": 114.5,
+   "at": [
+    26.63661,
+    58.81547
+   ]
+  },
+  {
+   "name": null,
+   "m": 112.0,
+   "at": [
+    26.30754,
+    58.83821
+   ]
+  },
+  {
+   "name": null,
+   "m": 111.5,
+   "at": [
+    26.29071,
+    58.8479
+   ]
+  },
+  {
+   "name": null,
+   "m": 111.5,
+   "at": [
+    26.33466,
+    58.8264
+   ]
+  },
+  {
+   "name": null,
+   "m": 110.0,
+   "at": [
+    26.60726,
+    58.72487
+   ]
+  }
+ ],
+ "extent_km": [
+  55.4,
+  81.7
+ ],
+ "bounds": [
+  25.7503,
+  58.4709,
+  27.1634,
+  58.9689
+ ],
+ "neighbors": [
+  [
+   "ee-44",
+   "Ida-Viru maakond",
+   "ee"
+  ],
+  [
+   "ee-51",
+   "Järva maakond",
+   "ee"
+  ],
+  [
+   "ee-59",
+   "Lääne-Viru maakond",
+   "ee"
+  ],
+  [
+   "ee-78",
+   "Tartu maakond",
+   "ee"
+  ],
+  [
+   "ee-84",
+   "Viljandi maakond",
+   "ee"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   26.48126,
+   58.77812
+  ]
+ }
+}

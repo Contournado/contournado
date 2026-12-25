@@ -1,0 +1,172 @@
+{
+ "code": "ee-86",
+ "name": "Võru maakond",
+ "area_km2": 2305.2,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Antsla vald",
+    "Haanja vald",
+    "Lasva vald",
+    "Meremae vald",
+    "Misso vald",
+    "Moniste vald",
+    "Rouge vald",
+    "Somerpalu vald",
+    "Urvaste vald",
+    "Varstu vald",
+    "Vastseliina vald",
+    "Voru",
+    "Voru vald"
+   ]
+  ]
+ ],
+ "mean_m": 120.2,
+ "high": {
+  "m": 317.0,
+  "at": [
+   27.05993,
+   57.714
+  ],
+  "name": "Suur Munamägi"
+ },
+ "low": {
+  "m": 46.0
+ },
+ "km": {
+  "roads": 2739.1,
+  "trails": 536.3,
+  "tracks": 1514.3,
+  "streams": 1173.0,
+  "rail": 53.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 18,
+ "summits": [
+  {
+   "name": "Suur Munamägi",
+   "m": 317.0,
+   "at": [
+    27.05993,
+    57.714
+   ]
+  },
+  {
+   "name": "Vällämägi",
+   "m": 301.0,
+   "at": [
+    27.06645,
+    57.73554
+   ]
+  },
+  {
+   "name": null,
+   "m": 296.0,
+   "at": [
+    27.068,
+    57.69841
+   ]
+  },
+  {
+   "name": null,
+   "m": 289.5,
+   "at": [
+    27.06731,
+    57.72362
+   ]
+  },
+  {
+   "name": null,
+   "m": 281.0,
+   "at": [
+    27.06559,
+    57.67492
+   ]
+  },
+  {
+   "name": null,
+   "m": 278.5,
+   "at": [
+    27.09065,
+    57.69547
+   ]
+  },
+  {
+   "name": null,
+   "m": 273.5,
+   "at": [
+    27.08962,
+    57.6784
+   ]
+  },
+  {
+   "name": "Hardomägi",
+   "m": 273.0,
+   "at": [
+    27.09186,
+    57.73902
+   ]
+  },
+  {
+   "name": null,
+   "m": 269.0,
+   "at": [
+    27.01993,
+    57.71831
+   ]
+  },
+  {
+   "name": null,
+   "m": 269.0,
+   "at": [
+    27.01787,
+    57.69713
+   ]
+  }
+ ],
+ "extent_km": [
+  49.8,
+  70.4
+ ],
+ "bounds": [
+  26.3709,
+  57.5094,
+  27.5549,
+  57.9572
+ ],
+ "neighbors": [
+  [
+   "ee-65",
+   "Põlva maakond",
+   "ee"
+  ],
+  [
+   "ee-82",
+   "Valga maakond",
+   "ee"
+  ],
+  [
+   "lv-aluksnesnovads",
+   "Alūksnes novads",
+   "lv"
+  ],
+  [
+   "ru-psk",
+   "Pskov Oblast",
+   "ru"
+  ],
+  [
+   "lv-smiltenesnovads",
+   "Smiltenes novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": "Suur Munamägi",
+  "at": [
+   27.05993,
+   57.714
+  ]
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "code": "ee-44",
+ "name": "Ida-Viru maakond",
+ "area_km2": 3354.0,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Alaj",
+    "Aseri vald",
+    "Avinurme vald",
+    "Iisaku vald",
+    "Illuka vald",
+    "Johvi",
+    "Kivi",
+    "Kohtla vald",
+    "Kohtla-Jlrve linn",
+    "Kohtla-Nlmme vald",
+    "Lohusuu vald",
+    "M",
+    "Maidla vald",
+    "Narva linn",
+    "Narva-Jvesuu linn",
+    "Sillamae linn",
+    "Sonda vald",
+    "Toila vald",
+    "Tudulinna vald",
+    "Vaivara vald"
+   ]
+  ]
+ ],
+ "mean_m": 46.4,
+ "high": {
+  "m": 168.0,
+  "at": [
+   27.22455,
+   59.38869
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2596.6,
+  "trails": 813.6,
+  "tracks": 2206.8,
+  "streams": 947.4,
+  "rail": 179.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 168.0,
+   "at": [
+    27.22455,
+    59.38869
+   ]
+  },
+  {
+   "name": null,
+   "m": 137.5,
+   "at": [
+    26.95298,
+    59.36141
+   ]
+  },
+  {
+   "name": null,
+   "m": 134.5,
+   "at": [
+    26.92843,
+    59.36089
+   ]
+  },
+  {
+   "name": null,
+   "m": 132.5,
+   "at": [
+    27.36566,
+    59.29714
+   ]
+  },
+  {
+   "name": null,
+   "m": 124.5,
+   "at": [
+    27.37681,
+    59.19628
+   ]
+  },
+  {
+   "name": null,
+   "m": 118.5,
+   "at": [
+    27.28721,
+    59.37864
+   ]
+  },
+  {
+   "name": null,
+   "m": 117.5,
+   "at": [
+    27.47346,
+    59.31484
+   ]
+  },
+  {
+   "name": null,
+   "m": 113.5,
+   "at": [
+    27.27588,
+    59.32657
+   ]
+  },
+  {
+   "name": null,
+   "m": 110.5,
+   "at": [
+    27.37716,
+    59.34461
+   ]
+  },
+  {
+   "name": null,
+   "m": 109.5,
+   "at": [
+    27.33991,
+    59.39394
+   ]
+  }
+ ],
+ "extent_km": [
+  70.6,
+  86.0
+ ],
+ "bounds": [
+  26.7023,
+  58.8657,
+  28.21,
+  59.5006
+ ],
+ "neighbors": [
+  [
+   "ee-49",
+   "Jõgeva maakond",
+   "ee"
+  ],
+  [
+   "ee-59",
+   "Lääne-Viru maakond",
+   "ee"
+  ],
+  [
+   "ru-len",
+   "Leningrad oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   27.22455,
+   59.38869
+  ]
+ }
+}

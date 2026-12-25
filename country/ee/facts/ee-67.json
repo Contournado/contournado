@@ -1,0 +1,182 @@
+{
+ "code": "ee-67",
+ "name": "Pärnu maakond",
+ "area_km2": 4812.2,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Are vald",
+    "Audru vald",
+    "Haademeeste",
+    "Halinga vald",
+    "Kihnu vald",
+    "Koonga vald",
+    "Paikuse vald",
+    "Parnu",
+    "Saarde vald",
+    "Sauga vald",
+    "Sindi linn",
+    "Surju vald",
+    "Tahkuranna vald",
+    "Tootsi vald",
+    "Tori vald",
+    "Tostamaa vald",
+    "Vandra",
+    "Vandra alev",
+    "Varbla vald"
+   ]
+  ]
+ ],
+ "mean_m": 24.9,
+ "high": {
+  "m": 80.5,
+  "at": [
+   25.05115,
+   58.10822
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4154.9,
+  "trails": 654.5,
+  "tracks": 2285.1,
+  "streams": 1525.2,
+  "rail": 67.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 80.5,
+   "at": [
+    25.05115,
+    58.10822
+   ]
+  },
+  {
+   "name": null,
+   "m": 78.0,
+   "at": [
+    25.029,
+    58.10414
+   ]
+  },
+  {
+   "name": null,
+   "m": 77.0,
+   "at": [
+    25.03364,
+    58.12155
+   ]
+  },
+  {
+   "name": null,
+   "m": 77.0,
+   "at": [
+    25.00857,
+    58.12119
+   ]
+  },
+  {
+   "name": null,
+   "m": 74.0,
+   "at": [
+    25.02522,
+    58.16223
+   ]
+  },
+  {
+   "name": null,
+   "m": 74.0,
+   "at": [
+    25.02231,
+    58.14873
+   ]
+  },
+  {
+   "name": null,
+   "m": 74.0,
+   "at": [
+    25.00377,
+    58.09543
+   ]
+  },
+  {
+   "name": null,
+   "m": 73.5,
+   "at": [
+    25.06076,
+    58.13062
+   ]
+  },
+  {
+   "name": null,
+   "m": 73.0,
+   "at": [
+    25.04771,
+    58.14574
+   ]
+  },
+  {
+   "name": null,
+   "m": 72.5,
+   "at": [
+    25.02814,
+    58.18812
+   ]
+  }
+ ],
+ "extent_km": [
+  99.2,
+  99.2
+ ],
+ "bounds": [
+  23.6105,
+  57.8645,
+  25.3072,
+  58.757
+ ],
+ "neighbors": [
+  [
+   "ee-51",
+   "Järva maakond",
+   "ee"
+  ],
+  [
+   "ee-57",
+   "Lääne maakond",
+   "ee"
+  ],
+  [
+   "ee-70",
+   "Rapla maakond",
+   "ee"
+  ],
+  [
+   "ee-84",
+   "Viljandi maakond",
+   "ee"
+  ],
+  [
+   "lv-limbazunovads",
+   "Limbažu novads",
+   "lv"
+  ],
+  [
+   "lv-valmierasnovads",
+   "Valmieras novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.02814,
+   58.18812
+  ]
+ }
+}

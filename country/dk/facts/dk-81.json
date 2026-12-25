@@ -1,0 +1,157 @@
+{
+ "code": "dk-81",
+ "name": "Nordjylland",
+ "wikidata": "Q26067",
+ "capital": [
+  "Aalborg"
+ ],
+ "area_km2": 8202.5,
+ "population": 590580,
+ "population_year": "2019",
+ "density_km2": 72.0,
+ "subdivisions": [
+  [
+   "kommune",
+   [
+    "Aalborg",
+    "Brønderslev",
+    "Frederikshavn",
+    "Hjørring",
+    "Jammerbugt",
+    "Læsø",
+    "Mariagerfjord",
+    "Morsø",
+    "Rebild",
+    "Thisted",
+    "Vesthimmerland"
+   ]
+  ]
+ ],
+ "mean_m": 22.4,
+ "high": {
+  "m": 135.0,
+  "at": [
+   10.29204,
+   57.19501
+  ],
+  "name": "Knøsen"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 14357.3,
+  "trails": 5578.4,
+  "tracks": 5411.8,
+  "streams": 2906.4,
+  "rail": 346.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 62,
+ "summits": [
+  {
+   "name": "Knøsen",
+   "m": 135.0,
+   "at": [
+    10.29204,
+    57.19501
+   ]
+  },
+  {
+   "name": null,
+   "m": 120.5,
+   "at": [
+    10.44637,
+    57.41857
+   ]
+  },
+  {
+   "name": "Rævebakke",
+   "m": 115.0,
+   "at": [
+    9.82324,
+    56.77769
+   ]
+  },
+  {
+   "name": null,
+   "m": 114.5,
+   "at": [
+    9.83663,
+    56.80083
+   ]
+  },
+  {
+   "name": null,
+   "m": 114.0,
+   "at": [
+    9.82255,
+    56.76725
+   ]
+  },
+  {
+   "name": null,
+   "m": 113.5,
+   "at": [
+    10.17995,
+    57.29624
+   ]
+  },
+  {
+   "name": null,
+   "m": 111.5,
+   "at": [
+    9.87851,
+    56.70634
+   ]
+  },
+  {
+   "name": null,
+   "m": 111.0,
+   "at": [
+    10.25599,
+    57.20412
+   ]
+  },
+  {
+   "name": null,
+   "m": 110.5,
+   "at": [
+    9.83457,
+    56.8106
+   ]
+  },
+  {
+   "name": null,
+   "m": 109.5,
+   "at": [
+    10.22149,
+    57.23944
+   ]
+  }
+ ],
+ "extent_km": [
+  139.5,
+  179.8
+ ],
+ "bounds": [
+  8.2151,
+  56.4943,
+  11.1902,
+  57.7492
+ ],
+ "neighbors": [
+  [
+   "dk-82",
+   "Midtjylland",
+   "dk"
+  ]
+ ],
+ "sample": {
+  "name": "Knøsen",
+  "at": [
+   10.29204,
+   57.19501
+  ]
+ }
+}

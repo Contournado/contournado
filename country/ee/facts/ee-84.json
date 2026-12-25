@@ -1,0 +1,182 @@
+{
+ "code": "ee-84",
+ "name": "Viljandi maakond",
+ "wikidata": "Q192061",
+ "capital": [
+  "Viljandi"
+ ],
+ "area_km2": 3420.1,
+ "population": 45637,
+ "population_year": "2023",
+ "density_km2": 13.34,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Abja vald",
+    "Halliste vald",
+    "Karksi vald",
+    "Kolga-Jaani vald",
+    "Koo vald",
+    "Kopu vald",
+    "Moisakula",
+    "Suure-Jaani vald",
+    "Tarvastu vald",
+    "Viljandi linn",
+    "Viljandi vald",
+    "Vohma"
+   ]
+  ]
+ ],
+ "mean_m": 59.6,
+ "high": {
+  "m": 146.5,
+  "at": [
+   25.70277,
+   58.08463
+  ]
+ },
+ "low": {
+  "m": 19.0
+ },
+ "km": {
+  "roads": 2667.4,
+  "trails": 474.3,
+  "tracks": 2098.3,
+  "streams": 1378.4,
+  "rail": 33.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 146.5,
+   "at": [
+    25.70277,
+    58.08463
+   ]
+  },
+  {
+   "name": null,
+   "m": 145.0,
+   "at": [
+    25.65608,
+    58.04323
+   ]
+  },
+  {
+   "name": null,
+   "m": 138.0,
+   "at": [
+    25.78414,
+    58.14203
+   ]
+  },
+  {
+   "name": null,
+   "m": 134.0,
+   "at": [
+    25.75101,
+    58.14112
+   ]
+  },
+  {
+   "name": null,
+   "m": 131.5,
+   "at": [
+    25.5675,
+    58.06066
+   ]
+  },
+  {
+   "name": null,
+   "m": 130.0,
+   "at": [
+    25.51824,
+    58.48234
+   ]
+  },
+  {
+   "name": null,
+   "m": 129.0,
+   "at": [
+    25.64921,
+    58.09888
+   ]
+  },
+  {
+   "name": null,
+   "m": 128.5,
+   "at": [
+    25.7002,
+    58.18721
+   ]
+  },
+  {
+   "name": null,
+   "m": 126.0,
+   "at": [
+    25.70792,
+    58.17147
+   ]
+  },
+  {
+   "name": null,
+   "m": 126.0,
+   "at": [
+    25.61711,
+    57.9994
+   ]
+  }
+ ],
+ "extent_km": [
+  81.6,
+  71.3
+ ],
+ "bounds": [
+  24.9719,
+  57.9559,
+  26.1908,
+  58.6901
+ ],
+ "neighbors": [
+  [
+   "ee-51",
+   "Järva maakond",
+   "ee"
+  ],
+  [
+   "ee-49",
+   "Jõgeva maakond",
+   "ee"
+  ],
+  [
+   "ee-67",
+   "Pärnu maakond",
+   "ee"
+  ],
+  [
+   "ee-78",
+   "Tartu maakond",
+   "ee"
+  ],
+  [
+   "ee-82",
+   "Valga maakond",
+   "ee"
+  ],
+  [
+   "lv-valmierasnovads",
+   "Valmieras novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.75101,
+   58.14112
+  ]
+ }
+}

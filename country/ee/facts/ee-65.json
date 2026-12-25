@@ -1,0 +1,166 @@
+{
+ "code": "ee-65",
+ "name": "Põlva maakond",
+ "area_km2": 2164.8,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Ahja vald",
+    "Kanepi vald",
+    "Kolleste",
+    "Laheda vald",
+    "Mikitamie vald",
+    "Mooste vald",
+    "Orava vald",
+    "Polva vald",
+    "Rapina",
+    "Valgjhrve vald",
+    "Varska vald",
+    "Vastse-Kuuste vald",
+    "Veriora vald"
+   ]
+  ]
+ ],
+ "mean_m": 74.5,
+ "high": {
+  "m": 212.0,
+  "at": [
+   26.58837,
+   58.05249
+  ]
+ },
+ "low": {
+  "m": 30.0
+ },
+ "km": {
+  "roads": 2791.3,
+  "trails": 341.9,
+  "tracks": 1218.0,
+  "streams": 941.0,
+  "rail": 82.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 212.0,
+   "at": [
+    26.58837,
+    58.05249
+   ]
+  },
+  {
+   "name": null,
+   "m": 205.0,
+   "at": [
+    26.65154,
+    58.08518
+   ]
+  },
+  {
+   "name": null,
+   "m": 204.0,
+   "at": [
+    26.65996,
+    58.09543
+   ]
+  },
+  {
+   "name": null,
+   "m": 202.0,
+   "at": [
+    26.63678,
+    58.06348
+   ]
+  },
+  {
+   "name": null,
+   "m": 200.0,
+   "at": [
+    26.62597,
+    58.0346
+   ]
+  },
+  {
+   "name": null,
+   "m": 200.0,
+   "at": [
+    26.62665,
+    58.02169
+   ]
+  },
+  {
+   "name": null,
+   "m": 199.0,
+   "at": [
+    26.64176,
+    58.09661
+   ]
+  },
+  {
+   "name": null,
+   "m": 198.0,
+   "at": [
+    26.63815,
+    58.07429
+   ]
+  },
+  {
+   "name": null,
+   "m": 196.5,
+   "at": [
+    26.60623,
+    58.0801
+   ]
+  },
+  {
+   "name": null,
+   "m": 196.0,
+   "at": [
+    26.61035,
+    58.06784
+   ]
+  }
+ ],
+ "extent_km": [
+  50.1,
+  73.8
+ ],
+ "bounds": [
+  26.5663,
+  57.8173,
+  27.819,
+  58.2682
+ ],
+ "neighbors": [
+  [
+   "ee-78",
+   "Tartu maakond",
+   "ee"
+  ],
+  [
+   "ee-82",
+   "Valga maakond",
+   "ee"
+  ],
+  [
+   "ee-86",
+   "Võru maakond",
+   "ee"
+  ],
+  [
+   "ru-psk",
+   "Pskov Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   26.58837,
+   58.05249
+  ]
+ }
+}
