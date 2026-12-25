@@ -1,0 +1,206 @@
+{
+ "code": "ru-kem",
+ "name": "Kemerovo Oblast",
+ "wikidata": "Q6076",
+ "capital": [
+  "Kemerovo"
+ ],
+ "area_km2": 95813.2,
+ "population": 2527219,
+ "population_year": "2025",
+ "density_km2": 26.38,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Belovsky District",
+    "Chebulinsky District",
+    "Guryevsky District",
+    "Izhmorsky District",
+    "Kemerovo",
+    "Kemerovsky District",
+    "Kiselyovsk",
+    "Mariinsky District",
+    "Mezhdurechensky Urban Okrug",
+    "Novokuznetsk",
+    "Novokuznetsky District",
+    "Prokopyevsk",
+    "Prokopyevsky District",
+    "Promyshlennovsky District",
+    "Tashtagolsky District",
+    "Tisulsky District",
+    "Topkinsky District",
+    "Yashkinsky District",
+    "Yaysky District",
+    "Yurga",
+    "Анжеро-Судженский городско",
+    "Беловский городской округ",
+    "Берёзовский городской окру",
+    "Калтанский городской округ",
+    "Крапивинский район",
+    "Краснобродский городской о",
+    "Ленинск-Кузнецкий городско",
+    "Ленинск-Кузнецкий район",
+    "Мысковский городской округ",
+    "Осинниковский городской ок",
+    "Полысаевский городской окр",
+    "Тайгинский городской округ",
+    "Тяжинский район",
+    "Юргинский район"
+   ]
+  ]
+ ],
+ "mean_m": 382.5,
+ "high": {
+  "m": 2178.0,
+  "at": [
+   89.23482,
+   53.8391
+  ],
+  "name": "Verkhny Zub",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 9.5
+ },
+ "km": {
+  "roads": 25064.4,
+  "trails": 1498.5,
+  "tracks": 16199.7,
+  "streams": 18508.4,
+  "rail": 2992.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 261,
+ "summits": [
+  {
+   "name": "Verkhny Zub",
+   "m": 2178.0,
+   "at": [
+    89.23482,
+    53.8391
+   ]
+  },
+  {
+   "name": null,
+   "m": 2119.5,
+   "at": [
+    89.23877,
+    53.81924
+   ]
+  },
+  {
+   "name": "pik Serebryanyy",
+   "m": 2059.5,
+   "at": [
+    89.22315,
+    53.8084
+   ]
+  },
+  {
+   "name": null,
+   "m": 2004.5,
+   "at": [
+    89.04479,
+    53.79198
+   ]
+  },
+  {
+   "name": null,
+   "m": 1997.5,
+   "at": [
+    89.15551,
+    53.80232
+   ]
+  },
+  {
+   "name": "Malyy Zub",
+   "m": 1959.0,
+   "at": [
+    89.12066,
+    53.79096
+   ]
+  },
+  {
+   "name": null,
+   "m": 1918.5,
+   "at": [
+    89.0417,
+    53.93997
+   ]
+  },
+  {
+   "name": null,
+   "m": 1903.0,
+   "at": [
+    89.18778,
+    53.79614
+   ]
+  },
+  {
+   "name": "Dvuglavaya",
+   "m": 1889.0,
+   "at": [
+    89.06075,
+    53.90702
+   ]
+  },
+  {
+   "name": "pik Zapsib",
+   "m": 1875.0,
+   "at": [
+    89.04548,
+    53.7657
+   ]
+  }
+ ],
+ "extent_km": [
+  519.5,
+  320.3
+ ],
+ "bounds": [
+  84.4479,
+  52.1627,
+  89.4026,
+  56.8344
+ ],
+ "neighbors": [
+  [
+   "ru-alt",
+   "Altai Krai",
+   "ru"
+  ],
+  [
+   "ru-al",
+   "Altai Republic",
+   "ru"
+  ],
+  [
+   "ru-kk",
+   "Khakassia",
+   "ru"
+  ],
+  [
+   "ru-kya",
+   "Krasnoyarsk Krai",
+   "ru"
+  ],
+  [
+   "ru-nvs",
+   "Novosibirsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-tom",
+   "Tomsk Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Kemerovo",
+  "at": [
+   86.06667,
+   55.33333
+  ]
+ }
+}

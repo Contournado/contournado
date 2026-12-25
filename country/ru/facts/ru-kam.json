@@ -1,0 +1,166 @@
+{
+ "code": "ru-kam",
+ "name": "Kamchatka Krai",
+ "wikidata": "Q7948",
+ "capital": [
+  "Petropavlovsk-Kamchatsky"
+ ],
+ "area_km2": 464363.6,
+ "population": 288947,
+ "population_year": "2024",
+ "density_km2": 0.62,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Aleutsky District",
+    "Bystrinsky District",
+    "Karaginsky District",
+    "Milkovsky District",
+    "Olyutorsky District",
+    "Penzhinsky District",
+    "Petropavlovsk-Kamchatsky",
+    "Sobolevsky District",
+    "Tigilsky District",
+    "Ust-Bolsheretsky District",
+    "Ust-Kamchatsky District",
+    "Vilyuchinsk",
+    "Yelizovsky District",
+    "городской округ Палана"
+   ]
+  ]
+ ],
+ "mean_m": 395.7,
+ "high": {
+  "m": 4800.0,
+  "at": [
+   160.64389,
+   56.0578
+  ],
+  "name": "Klyuchevskaya Sopka",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 5501.9,
+  "trails": 2713.2,
+  "tracks": 14027.1,
+  "streams": 53744.4,
+  "rail": 0.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 925,
+ "summits": [
+  {
+   "name": "Klyuchevskaya Sopka",
+   "m": 4800.0,
+   "at": [
+    160.64389,
+    56.0578
+   ]
+  },
+  {
+   "name": "Kamen",
+   "m": 4434.0,
+   "at": [
+    160.59342,
+    56.01858
+   ]
+  },
+  {
+   "name": "Krestovskiy",
+   "m": 4047.0,
+   "at": [
+    160.50776,
+    56.11326
+   ]
+  },
+  {
+   "name": "Ploskaya Dalnyaya",
+   "m": 3900.0,
+   "at": [
+    160.47086,
+    56.06997
+   ]
+  },
+  {
+   "name": "Ostry Tolbachik",
+   "m": 3667.0,
+   "at": [
+    160.32649,
+    55.83113
+   ]
+  },
+  {
+   "name": "Ichinsky",
+   "m": 3614.5,
+   "at": [
+    157.71827,
+    55.67802
+   ]
+  },
+  {
+   "name": "Kronotsky",
+   "m": 3510.0,
+   "at": [
+    160.53248,
+    54.75291
+   ]
+  },
+  {
+   "name": null,
+   "m": 3478.5,
+   "at": [
+    160.43275,
+    56.10406
+   ]
+  },
+  {
+   "name": "Koryaksky",
+   "m": 3443.0,
+   "at": [
+    158.71184,
+    53.32077
+   ]
+  },
+  {
+   "name": "Shiveluch",
+   "m": 3270.5,
+   "at": [
+    161.3635,
+    56.65354
+   ]
+  }
+ ],
+ "extent_km": [
+  1564.9,
+  1121.9
+ ],
+ "bounds": [
+  155.5525,
+  50.8647,
+  174.5189,
+  64.9375
+ ],
+ "neighbors": [
+  [
+   "ru-chu",
+   "Chukotka Autonomous Okrug",
+   "ru"
+  ],
+  [
+   "ru-mag",
+   "Magadan Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Klyuchevskaya Sopka",
+  "at": [
+   160.64389,
+   56.0578
+  ]
+ }
+}

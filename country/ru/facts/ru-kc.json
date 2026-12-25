@@ -1,0 +1,179 @@
+{
+ "code": "ru-kc",
+ "name": "Karachay-Cherkessia",
+ "wikidata": "Q5328",
+ "capital": [
+  "Cherkessk"
+ ],
+ "area_km2": 14287.3,
+ "population": 468322,
+ "population_year": "2024",
+ "density_km2": 32.78,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Abazinsky District",
+    "Adyge-Khablsky District",
+    "Cherkessk",
+    "Karachayevsk City District",
+    "Karachayevsky District",
+    "Khabezsky District",
+    "Malokarachayevsky District",
+    "Nogaysky District",
+    "Prikubansky District",
+    "Urupsky District",
+    "Ust-Dzhegutinsky District",
+    "Zelenchuksky District"
+   ]
+  ]
+ ],
+ "mean_m": 1620.7,
+ "high": {
+  "m": 5642.0,
+  "at": [
+   42.4377,
+   43.35245
+  ],
+  "name": "Mount Elbrus",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 364.5
+ },
+ "km": {
+  "roads": 4536.0,
+  "trails": 2753.4,
+  "tracks": 5836.6,
+  "streams": 12568.1,
+  "rail": 51.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 350,
+ "summits": [
+  {
+   "name": "Mount Elbrus",
+   "m": 5642.0,
+   "at": [
+    42.4377,
+    43.35245
+   ]
+  },
+  {
+   "name": "Gvandra",
+   "m": 3964.5,
+   "at": [
+    42.07961,
+    43.20498
+   ]
+  },
+  {
+   "name": "Dzhalauchat",
+   "m": 3808.5,
+   "at": [
+    41.50678,
+    43.28313
+   ]
+  },
+  {
+   "name": "Dombay-Ulgen",
+   "m": 3794.0,
+   "at": [
+    41.72582,
+    43.24401
+   ]
+  },
+  {
+   "name": "Trapetsiya",
+   "m": 3782.0,
+   "at": [
+    42.18793,
+    43.21924
+   ]
+  },
+  {
+   "name": "Dalar",
+   "m": 3780.5,
+   "at": [
+    42.16544,
+    43.22287
+   ]
+  },
+  {
+   "name": "Kursho",
+   "m": 3774.0,
+   "at": [
+    42.09918,
+    43.30637
+   ]
+  },
+  {
+   "name": "Dzhuguturlyuchat",
+   "m": 3771.0,
+   "at": [
+    41.65887,
+    43.23838
+   ]
+  },
+  {
+   "name": "Sofrudzhu",
+   "m": 3763.0,
+   "at": [
+    41.58883,
+    43.23488
+   ]
+  },
+  {
+   "name": null,
+   "m": 3762.0,
+   "at": [
+    42.15291,
+    43.23775
+   ]
+  }
+ ],
+ "extent_km": [
+  145.8,
+  161.1
+ ],
+ "bounds": [
+  40.6752,
+  43.1868,
+  42.6814,
+  44.4976
+ ],
+ "neighbors": [
+  [
+   "ru-kb",
+   "Kabardino-Balkaria",
+   "ru"
+  ],
+  [
+   "ru-kda",
+   "Krasnodar Krai",
+   "ru"
+  ],
+  [
+   "ru-sta",
+   "Stavropol Krai",
+   "ru"
+  ],
+  [
+   "ge-ab",
+   "Abkhazia",
+   "ge"
+  ],
+  [
+   "ge-sz",
+   "Samegrelo-Zemo Svaneti",
+   "ge"
+  ]
+ ],
+ "sample": {
+  "name": "Kursho",
+  "at": [
+   42.09918,
+   43.30637
+  ]
+ }
+}
