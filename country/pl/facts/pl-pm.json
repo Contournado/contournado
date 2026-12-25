@@ -1,0 +1,181 @@
+{
+ "code": "pl-pm",
+ "name": "Pomeranian Voivodeship",
+ "wikidata": "Q54180",
+ "capital": [
+  "Gdańsk"
+ ],
+ "area_km2": 18165.1,
+ "population": 2300000,
+ "population_year": "2019",
+ "density_km2": 126.62,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Gdańsk",
+    "Gdynia",
+    "powiat bytowski",
+    "powiat chojnicki",
+    "powiat człuchowski",
+    "powiat gdański",
+    "powiat kartuski",
+    "powiat kościerski",
+    "powiat kwidzyński",
+    "powiat lęborski",
+    "powiat malborski",
+    "powiat nowodworski",
+    "powiat pucki",
+    "powiat starogardzki",
+    "powiat sztumski",
+    "powiat słupski",
+    "powiat tczewski",
+    "powiat wejherowski",
+    "Sopot",
+    "Słupsk"
+   ]
+  ]
+ ],
+ "mean_m": 102.5,
+ "high": {
+  "m": 329.5,
+  "at": [
+   18.12306,
+   54.22404
+  ],
+  "name": "Wieżyca"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 22867.5,
+  "trails": 11485.7,
+  "tracks": 29483.8,
+  "streams": 6386.7,
+  "rail": 1666.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 199,
+ "summits": [
+  {
+   "name": "Wieżyca",
+   "m": 329.5,
+   "at": [
+    18.12306,
+    54.22404
+   ]
+  },
+  {
+   "name": null,
+   "m": 296.0,
+   "at": [
+    18.1701,
+    54.20889
+   ]
+  },
+  {
+   "name": null,
+   "m": 274.0,
+   "at": [
+    18.3191,
+    54.2107
+   ]
+  },
+  {
+   "name": null,
+   "m": 271.0,
+   "at": [
+    17.95793,
+    54.32768
+   ]
+  },
+  {
+   "name": null,
+   "m": 270.0,
+   "at": [
+    18.37558,
+    54.19201
+   ]
+  },
+  {
+   "name": null,
+   "m": 268.0,
+   "at": [
+    17.96908,
+    54.34669
+   ]
+  },
+  {
+   "name": null,
+   "m": 267.0,
+   "at": [
+    17.89458,
+    54.30565
+   ]
+  },
+  {
+   "name": null,
+   "m": 266.5,
+   "at": [
+    17.93818,
+    54.31587
+   ]
+  },
+  {
+   "name": null,
+   "m": 265.0,
+   "at": [
+    18.17851,
+    54.34019
+   ]
+  },
+  {
+   "name": "Zielona Góra",
+   "m": 265.0,
+   "at": [
+    18.16134,
+    54.32638
+   ]
+  }
+ ],
+ "extent_km": [
+  149.5,
+  192.2
+ ],
+ "bounds": [
+  16.6991,
+  53.491,
+  19.6486,
+  54.8357
+ ],
+ "neighbors": [
+  [
+   "pl-wp",
+   "Greater Poland Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-kp",
+   "Kuyavian-Pomeranian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-wn",
+   "Warmian-Masurian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-zp",
+   "West Pomeranian Voivodeship",
+   "pl"
+  ]
+ ],
+ "sample": {
+  "name": "Wieżyca",
+  "at": [
+   18.12306,
+   54.22404
+  ]
+ }
+}

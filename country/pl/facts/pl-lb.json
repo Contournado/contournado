@@ -1,0 +1,180 @@
+{
+ "code": "pl-lb",
+ "name": "Lubusz Voivodeship",
+ "wikidata": "Q54157",
+ "capital": [
+  "Gorzów Wielkopolski"
+ ],
+ "area_km2": 13987.4,
+ "population": 1020767,
+ "population_year": "2014",
+ "density_km2": 72.98,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Gorzów Wielkopolski",
+    "powiat gorzowski",
+    "powiat krośnieński",
+    "powiat międzyrzecki",
+    "powiat nowosolski",
+    "powiat strzelecko-drezdenecki",
+    "powiat sulęciński",
+    "powiat słubicki",
+    "powiat wschowski",
+    "powiat zielonogórski",
+    "powiat świebodziński",
+    "powiat żagański",
+    "powiat żarski",
+    "Zielona Góra"
+   ]
+  ]
+ ],
+ "mean_m": 79.1,
+ "high": {
+  "m": 232.5,
+  "at": [
+   15.45854,
+   51.91531
+  ],
+  "name": "Góra Wilkanowska"
+ },
+ "low": {
+  "m": 10.0
+ },
+ "km": {
+  "roads": 11899.7,
+  "trails": 4773.1,
+  "tracks": 30318.9,
+  "streams": 3973.2,
+  "rail": 1349.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 154,
+ "summits": [
+  {
+   "name": "Góra Wilkanowska",
+   "m": 232.5,
+   "at": [
+    15.45854,
+    51.91531
+   ]
+  },
+  {
+   "name": "Bukowiec",
+   "m": 229.0,
+   "at": [
+    15.81851,
+    51.66611
+   ]
+  },
+  {
+   "name": null,
+   "m": 228.0,
+   "at": [
+    15.44257,
+    51.91075
+   ]
+  },
+  {
+   "name": "Góra Żarska",
+   "m": 227.0,
+   "at": [
+    15.12877,
+    51.59941
+   ]
+  },
+  {
+   "name": null,
+   "m": 225.0,
+   "at": [
+    15.3231,
+    52.3834
+   ]
+  },
+  {
+   "name": "Zimnica",
+   "m": 223.5,
+   "at": [
+    15.8034,
+    51.65525
+   ]
+  },
+  {
+   "name": "Trześniowska Góra",
+   "m": 221.0,
+   "at": [
+    15.27709,
+    52.39304
+   ]
+  },
+  {
+   "name": "Kłąb",
+   "m": 220.5,
+   "at": [
+    15.2601,
+    52.39325
+   ]
+  },
+  {
+   "name": null,
+   "m": 218.5,
+   "at": [
+    15.28069,
+    52.40592
+   ]
+  },
+  {
+   "name": null,
+   "m": 216.0,
+   "at": [
+    15.10697,
+    51.59119
+   ]
+  }
+ ],
+ "extent_km": [
+  195.8,
+  128.3
+ ],
+ "bounds": [
+  14.5341,
+  51.3632,
+  16.4168,
+  53.1239
+ ],
+ "neighbors": [
+  [
+   "pl-wp",
+   "Greater Poland Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-ds",
+   "Lower Silesian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-zp",
+   "West Pomeranian Voivodeship",
+   "pl"
+  ],
+  [
+   "de-bb",
+   "Brandenburg",
+   "de"
+  ],
+  [
+   "de-sn",
+   "Sachsen",
+   "de"
+  ]
+ ],
+ "sample": {
+  "name": "Góra Wilkanowska",
+  "at": [
+   15.45854,
+   51.91531
+  ]
+ }
+}

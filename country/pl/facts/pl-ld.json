@@ -1,0 +1,195 @@
+{
+ "code": "pl-ld",
+ "name": "Łódź Voivodeship",
+ "wikidata": "Q54158",
+ "capital": [
+  "Łódź"
+ ],
+ "area_km2": 18218.5,
+ "population": 2508464,
+ "population_year": "2014",
+ "density_km2": 137.69,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Kutno County",
+    "Piotrków Trybunalski",
+    "powiat bełchatowski",
+    "powiat brzeziński",
+    "powiat opoczyński",
+    "powiat pabianicki",
+    "powiat pajęczański",
+    "powiat piotrkowski",
+    "powiat poddębicki",
+    "powiat radomszczański",
+    "powiat rawski",
+    "powiat sieradzki",
+    "powiat skierniewicki",
+    "powiat tomaszowski",
+    "powiat wieluński",
+    "powiat wieruszowski",
+    "powiat zduńskowolski",
+    "powiat zgierski",
+    "powiat łaski",
+    "powiat łowicki",
+    "powiat łódzki wschodni",
+    "powiat łęczycki",
+    "Skierniewice",
+    "Łódź"
+   ]
+  ]
+ ],
+ "mean_m": 171.0,
+ "high": {
+  "m": 405.0,
+  "at": [
+   19.42821,
+   51.20273
+  ],
+  "name": "Góra Kamieńska"
+ },
+ "low": {
+  "m": -53.5
+ },
+ "km": {
+  "roads": 28949.1,
+  "trails": 7654.4,
+  "tracks": 28281.1,
+  "streams": 5762.9,
+  "rail": 1865.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 164,
+ "summits": [
+  {
+   "name": "Góra Kamieńska",
+   "m": 405.0,
+   "at": [
+    19.42821,
+    51.20273
+   ]
+  },
+  {
+   "name": "Fajna Ryba",
+   "m": 347.0,
+   "at": [
+    19.96877,
+    51.02741
+   ]
+  },
+  {
+   "name": null,
+   "m": 338.0,
+   "at": [
+    19.04798,
+    51.26432
+   ]
+  },
+  {
+   "name": "Kozłowa Góra",
+   "m": 337.5,
+   "at": [
+    19.98319,
+    51.00981
+   ]
+  },
+  {
+   "name": "Chełmo",
+   "m": 322.0,
+   "at": [
+    19.74389,
+    51.06054
+   ]
+  },
+  {
+   "name": null,
+   "m": 313.0,
+   "at": [
+    19.93598,
+    51.03388
+   ]
+  },
+  {
+   "name": null,
+   "m": 308.0,
+   "at": [
+    19.95727,
+    50.99998
+   ]
+  },
+  {
+   "name": null,
+   "m": 307.5,
+   "at": [
+    19.93735,
+    51.01305
+   ]
+  },
+  {
+   "name": null,
+   "m": 298.0,
+   "at": [
+    19.99606,
+    50.98949
+   ]
+  },
+  {
+   "name": null,
+   "m": 288.0,
+   "at": [
+    19.51816,
+    51.56208
+   ]
+  }
+ ],
+ "extent_km": [
+  172.4,
+  178.6
+ ],
+ "bounds": [
+  18.0746,
+  50.8433,
+  20.6593,
+  52.394
+ ],
+ "neighbors": [
+  [
+   "pl-wp",
+   "Greater Poland Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-kp",
+   "Kuyavian-Pomeranian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-mz",
+   "Masovian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-op",
+   "Opole Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-sl",
+   "Silesian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-sk",
+   "Świętokrzyskie Voivodeship",
+   "pl"
+  ]
+ ],
+ "sample": {
+  "name": "Góra Kamieńska",
+  "at": [
+   19.42821,
+   51.20273
+  ]
+ }
+}

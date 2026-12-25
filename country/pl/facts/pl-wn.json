@@ -1,0 +1,187 @@
+{
+ "code": "pl-wn",
+ "name": "Warmian-Masurian Voivodeship",
+ "wikidata": "Q54184",
+ "capital": [
+  "Olsztyn"
+ ],
+ "area_km2": 24013.4,
+ "population": 1437812,
+ "population_year": "2016",
+ "density_km2": 59.88,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Elbląg",
+    "Olsztyn",
+    "powiat bartoszycki",
+    "powiat braniewski",
+    "powiat działdowski",
+    "powiat elbląski",
+    "powiat ełcki",
+    "powiat giżycki",
+    "powiat gołdapski",
+    "powiat iławski",
+    "powiat kętrzyński",
+    "powiat lidzbarski",
+    "powiat mrągowski",
+    "powiat nidzicki",
+    "powiat nowomiejski",
+    "powiat olecki",
+    "powiat olsztyński",
+    "powiat ostródzki",
+    "powiat piski",
+    "powiat szczycieński",
+    "powiat węgorzewski"
+   ]
+  ]
+ ],
+ "mean_m": 125.4,
+ "high": {
+  "m": 312.0,
+  "at": [
+   19.93993,
+   53.55055
+  ],
+  "name": "Dylewska Góra"
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 26654.3,
+  "trails": 5104.6,
+  "tracks": 24746.8,
+  "streams": 5925.9,
+  "rail": 1507.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 54,
+ "summits": [
+  {
+   "name": "Dylewska Góra",
+   "m": 312.0,
+   "at": [
+    19.93993,
+    53.55055
+   ]
+  },
+  {
+   "name": "Szeska Góra",
+   "m": 308.5,
+   "at": [
+    22.3334,
+    54.18378
+   ]
+  },
+  {
+   "name": "Tatarska Góra",
+   "m": 308.0,
+   "at": [
+    22.32396,
+    54.24401
+   ]
+  },
+  {
+   "name": null,
+   "m": 306.0,
+   "at": [
+    19.94267,
+    53.53842
+   ]
+  },
+  {
+   "name": null,
+   "m": 295.0,
+   "at": [
+    19.92396,
+    53.52096
+   ]
+  },
+  {
+   "name": null,
+   "m": 295.0,
+   "at": [
+    22.72548,
+    54.28682
+   ]
+  },
+  {
+   "name": null,
+   "m": 294.0,
+   "at": [
+    19.93169,
+    53.52964
+   ]
+  },
+  {
+   "name": null,
+   "m": 288.0,
+   "at": [
+    22.30199,
+    54.22475
+   ]
+  },
+  {
+   "name": null,
+   "m": 286.5,
+   "at": [
+    22.76753,
+    54.29503
+   ]
+  },
+  {
+   "name": null,
+   "m": 284.5,
+   "at": [
+    22.31606,
+    54.19884
+   ]
+  }
+ ],
+ "extent_km": [
+  144.9,
+  241.9
+ ],
+ "bounds": [
+  19.1276,
+  53.1391,
+  22.8058,
+  54.4424
+ ],
+ "neighbors": [
+  [
+   "pl-kp",
+   "Kuyavian-Pomeranian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-mz",
+   "Masovian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-pd",
+   "Podlaskie Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-pm",
+   "Pomeranian Voivodeship",
+   "pl"
+  ],
+  [
+   "ru-kgd",
+   "Kaliningrad",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Dylewska Góra",
+  "at": [
+   19.93993,
+   53.55055
+  ]
+ }
+}

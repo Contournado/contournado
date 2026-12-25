@@ -1,0 +1,182 @@
+{
+ "code": "pl-op",
+ "name": "Opole Voivodeship",
+ "wikidata": "Q54171",
+ "capital": [
+  "Opole"
+ ],
+ "area_km2": 9411.7,
+ "population": 990069,
+ "population_year": "2017",
+ "density_km2": 105.2,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Opole",
+    "powiat brzeski",
+    "powiat głubczycki",
+    "powiat kluczborski",
+    "powiat krapkowicki",
+    "powiat kędzierzyńsko-kozielski",
+    "powiat namysłowski",
+    "powiat nyski",
+    "powiat oleski",
+    "powiat opolski",
+    "powiat prudnicki",
+    "powiat strzelecki"
+   ]
+  ]
+ ],
+ "mean_m": 203.5,
+ "high": {
+  "m": 884.0,
+  "at": [
+   17.42904,
+   50.25658
+  ]
+ },
+ "low": {
+  "m": 127.0
+ },
+ "km": {
+  "roads": 11046.2,
+  "trails": 2608.2,
+  "tracks": 24880.6,
+  "streams": 5421.5,
+  "rail": 1242.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 153,
+ "summits": [
+  {
+   "name": null,
+   "m": 884.0,
+   "at": [
+    17.42904,
+    50.25658
+   ]
+  },
+  {
+   "name": null,
+   "m": 783.5,
+   "at": [
+    17.45479,
+    50.2568
+   ]
+  },
+  {
+   "name": "Średnia Kopa",
+   "m": 542.5,
+   "at": [
+    17.3566,
+    50.29312
+   ]
+  },
+  {
+   "name": "Na hranici / Na Granicy",
+   "m": 542.0,
+   "at": [
+    17.60327,
+    50.1698
+   ]
+  },
+  {
+   "name": "Gołąbki",
+   "m": 485.0,
+   "at": [
+    17.64173,
+    50.16386
+   ]
+  },
+  {
+   "name": "Cygańska Góra",
+   "m": 474.5,
+   "at": [
+    17.67743,
+    50.15946
+   ]
+  },
+  {
+   "name": "Skalna Góra",
+   "m": 465.0,
+   "at": [
+    17.35316,
+    50.26788
+   ]
+  },
+  {
+   "name": "Masłowiec",
+   "m": 462.5,
+   "at": [
+    17.67417,
+    50.13053
+   ]
+  },
+  {
+   "name": "Długota",
+   "m": 457.0,
+   "at": [
+    17.52706,
+    50.27974
+   ]
+  },
+  {
+   "name": "Czapka",
+   "m": 439.5,
+   "at": [
+    17.41256,
+    50.28983
+   ]
+  }
+ ],
+ "extent_km": [
+  135.9,
+  126.4
+ ],
+ "bounds": [
+  16.9079,
+  49.9725,
+  18.6955,
+  51.1946
+ ],
+ "neighbors": [
+  [
+   "pl-wp",
+   "Greater Poland Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-ds",
+   "Lower Silesian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-sl",
+   "Silesian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-ld",
+   "Łódź Voivodeship",
+   "pl"
+  ],
+  [
+   "cz-80",
+   "Moravskoslezský kraj",
+   "cz"
+  ],
+  [
+   "cz-71",
+   "Olomoucký kraj",
+   "cz"
+  ]
+ ],
+ "sample": {
+  "name": "Opole",
+  "at": [
+   17.92417,
+   50.66667
+  ]
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "code": "pl-ds",
+ "name": "Lower Silesian Voivodeship",
+ "wikidata": "Q54150",
+ "capital": [
+  "Wrocław"
+ ],
+ "area_km2": 19946.9,
+ "population": 2915245,
+ "population_year": "2012",
+ "density_km2": 146.15,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Jelenia Góra",
+    "Legnica",
+    "powiat bolesławiecki",
+    "powiat dzierżoniowski",
+    "powiat górowski",
+    "powiat głogowski",
+    "powiat jaworski",
+    "powiat jeleniogórski",
+    "powiat kamiennogórski",
+    "powiat kłodzki",
+    "powiat legnicki",
+    "powiat lubański",
+    "powiat lubiński",
+    "powiat lwówecki",
+    "powiat milicki",
+    "powiat oleśnicki",
+    "powiat oławski",
+    "powiat polkowicki",
+    "powiat strzeliński",
+    "powiat trzebnicki",
+    "powiat wałbrzyski",
+    "powiat wołowski",
+    "powiat wrocławski",
+    "powiat zgorzelecki",
+    "powiat ząbkowicki",
+    "powiat złotoryjski",
+    "powiat średzki",
+    "powiat świdnicki",
+    "Wałbrzych",
+    "Wrocław"
+   ]
+  ]
+ ],
+ "mean_m": 247.5,
+ "high": {
+  "m": 1603.0,
+  "at": [
+   15.73937,
+   50.73607
+  ]
+ },
+ "low": {
+  "m": 11.0
+ },
+ "km": {
+  "roads": 25434.4,
+  "trails": 14169.4,
+  "tracks": 51652.8,
+  "streams": 14278.1,
+  "rail": 2656.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2408,
+ "summits": [
+  {
+   "name": null,
+   "m": 1603.0,
+   "at": [
+    15.73937,
+    50.73607
+   ]
+  },
+  {
+   "name": null,
+   "m": 1508.5,
+   "at": [
+    15.56771,
+    50.7769
+   ]
+  },
+  {
+   "name": "Smogornia / Stříbrný hřbet",
+   "m": 1490.5,
+   "at": [
+    15.675,
+    50.75594
+   ]
+  },
+  {
+   "name": null,
+   "m": 1442.5,
+   "at": [
+    15.71345,
+    50.74031
+   ]
+  },
+  {
+   "name": "Stříbrné návrší",
+   "m": 1436.0,
+   "at": [
+    15.64874,
+    50.75953
+   ]
+  },
+  {
+   "name": "Králický Sněžník / Śnieżnik",
+   "m": 1423.5,
+   "at": [
+    16.84711,
+    50.20761
+   ]
+  },
+  {
+   "name": null,
+   "m": 1415.0,
+   "at": [
+    15.59415,
+    50.77701
+   ]
+  },
+  {
+   "name": null,
+   "m": 1410.5,
+   "at": [
+    15.76959,
+    50.74281
+   ]
+  },
+  {
+   "name": "Szrenica",
+   "m": 1359.0,
+   "at": [
+    15.51415,
+    50.79156
+   ]
+  },
+  {
+   "name": "Mały Śnieżnik",
+   "m": 1326.5,
+   "at": [
+    16.815,
+    50.19244
+   ]
+  }
+ ],
+ "extent_km": [
+  190.0,
+  208.8
+ ],
+ "bounds": [
+  14.8174,
+  50.0963,
+  17.7953,
+  51.8048
+ ],
+ "neighbors": [
+  [
+   "pl-wp",
+   "Greater Poland Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-lb",
+   "Lubusz Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-op",
+   "Opole Voivodeship",
+   "pl"
+  ],
+  [
+   "cz-52",
+   "Královéhradecký kraj",
+   "cz"
+  ],
+  [
+   "cz-51",
+   "Liberecký kraj",
+   "cz"
+  ],
+  [
+   "cz-71",
+   "Olomoucký kraj",
+   "cz"
+  ],
+  [
+   "cz-53",
+   "Pardubický kraj",
+   "cz"
+  ],
+  [
+   "de-sn",
+   "Sachsen",
+   "de"
+  ]
+ ],
+ "sample": {
+  "name": "Wrocław",
+  "at": [
+   17.0325,
+   51.11
+  ]
+ }
+}

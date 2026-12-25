@@ -1,0 +1,211 @@
+{
+ "code": "pl-wp",
+ "name": "Greater Poland Voivodeship",
+ "wikidata": "Q54187",
+ "capital": [
+  "Poznań"
+ ],
+ "area_km2": 29824.8,
+ "population": 3495470,
+ "population_year": "2019",
+ "density_km2": 117.2,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Kalisz",
+    "Konin",
+    "Leszno",
+    "powiat chodzieski",
+    "powiat czarnkowsko-trzcianecki",
+    "powiat gnieźnieński",
+    "powiat gostyński",
+    "powiat grodziski",
+    "powiat jarociński",
+    "powiat kaliski",
+    "powiat kolski",
+    "powiat koniński",
+    "powiat kościański",
+    "powiat krotoszyński",
+    "powiat kępiński",
+    "powiat leszczyński",
+    "powiat międzychodzki",
+    "powiat nowotomyski",
+    "powiat obornicki",
+    "powiat ostrowski",
+    "powiat ostrzeszowski",
+    "powiat pilski",
+    "powiat pleszewski",
+    "powiat poznański",
+    "powiat rawicki",
+    "powiat szamotulski",
+    "powiat słupecki",
+    "powiat turecki",
+    "powiat wolsztyński",
+    "powiat wrzesiński",
+    "powiat wągrowiecki",
+    "powiat złotowski",
+    "powiat średzki",
+    "powiat śremski",
+    "Poznań"
+   ]
+  ]
+ ],
+ "mean_m": 101.1,
+ "high": {
+  "m": 282.5,
+  "at": [
+   17.88257,
+   51.35382
+  ],
+  "name": "Kobyla Góra"
+ },
+ "low": {
+  "m": 28.0
+ },
+ "km": {
+  "roads": 40143.6,
+  "trails": 11627.5,
+  "tracks": 44192.8,
+  "streams": 7856.5,
+  "rail": 3226.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 127,
+ "summits": [
+  {
+   "name": "Kobyla Góra",
+   "m": 282.5,
+   "at": [
+    17.88257,
+    51.35382
+   ]
+  },
+  {
+   "name": "Bałczyna",
+   "m": 278.0,
+   "at": [
+    17.92651,
+    51.3969
+   ]
+  },
+  {
+   "name": null,
+   "m": 278.0,
+   "at": [
+    17.88033,
+    51.36861
+   ]
+  },
+  {
+   "name": null,
+   "m": 269.0,
+   "at": [
+    17.90317,
+    51.38126
+   ]
+  },
+  {
+   "name": null,
+   "m": 268.0,
+   "at": [
+    17.87536,
+    51.38533
+   ]
+  },
+  {
+   "name": null,
+   "m": 262.0,
+   "at": [
+    17.93012,
+    51.38126
+   ]
+  },
+  {
+   "name": null,
+   "m": 261.5,
+   "at": [
+    17.8575,
+    51.35136
+   ]
+  },
+  {
+   "name": null,
+   "m": 256.0,
+   "at": [
+    17.83347,
+    51.36004
+   ]
+  },
+  {
+   "name": null,
+   "m": 253.5,
+   "at": [
+    17.81871,
+    51.3684
+   ]
+  },
+  {
+   "name": "Diabla Góra",
+   "m": 249.5,
+   "at": [
+    17.83519,
+    51.33549
+   ]
+  }
+ ],
+ "extent_km": [
+  283.8,
+  226.2
+ ],
+ "bounds": [
+  15.7763,
+  51.1038,
+  19.105,
+  53.6559
+ ],
+ "neighbors": [
+  [
+   "pl-kp",
+   "Kuyavian-Pomeranian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-ds",
+   "Lower Silesian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-lb",
+   "Lubusz Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-op",
+   "Opole Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-pm",
+   "Pomeranian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-zp",
+   "West Pomeranian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-ld",
+   "Łódź Voivodeship",
+   "pl"
+  ]
+ ],
+ "sample": {
+  "name": "Kobyla Góra",
+  "at": [
+   17.88257,
+   51.35382
+  ]
+ }
+}

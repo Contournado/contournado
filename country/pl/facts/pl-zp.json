@@ -1,0 +1,187 @@
+{
+ "code": "pl-zp",
+ "name": "West Pomeranian Voivodeship",
+ "wikidata": "Q54188",
+ "capital": [
+  "Szczecin"
+ ],
+ "area_km2": 22509.9,
+ "population": 1622760,
+ "population_year": "2024",
+ "density_km2": 72.09,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Colberg County",
+    "Koszalin",
+    "powiat białogardzki",
+    "powiat choszczeński",
+    "powiat drawski",
+    "powiat goleniowski",
+    "powiat gryficki",
+    "powiat gryfiński",
+    "powiat kamieński",
+    "powiat koszaliński",
+    "powiat myśliborski",
+    "powiat policki",
+    "powiat pyrzycki",
+    "powiat stargardzki",
+    "powiat szczecinecki",
+    "powiat sławieński",
+    "powiat wałecki",
+    "powiat łobeski",
+    "powiat świdwiński",
+    "Szczecin",
+    "Świnoujście"
+   ]
+  ]
+ ],
+ "mean_m": 70.6,
+ "high": {
+  "m": 244.5,
+  "at": [
+   16.83475,
+   53.97572
+  ],
+  "name": "Góra Krajoznawców"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 19117.2,
+  "trails": 7808.1,
+  "tracks": 36622.3,
+  "streams": 6813.2,
+  "rail": 1765.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 262,
+ "summits": [
+  {
+   "name": "Góra Krajoznawców",
+   "m": 244.5,
+   "at": [
+    16.83475,
+    53.97572
+   ]
+  },
+  {
+   "name": null,
+   "m": 239.0,
+   "at": [
+    16.8217,
+    53.98793
+   ]
+  },
+  {
+   "name": "Złocień",
+   "m": 232.5,
+   "at": [
+    16.75664,
+    53.99793
+   ]
+  },
+  {
+   "name": null,
+   "m": 232.5,
+   "at": [
+    16.85706,
+    53.98147
+   ]
+  },
+  {
+   "name": "Góra Kaliska",
+   "m": 231.5,
+   "at": [
+    16.86513,
+    53.97087
+   ]
+  },
+  {
+   "name": null,
+   "m": 231.5,
+   "at": [
+    16.87835,
+    53.96542
+   ]
+  },
+  {
+   "name": null,
+   "m": 230.5,
+   "at": [
+    16.87268,
+    53.95593
+   ]
+  },
+  {
+   "name": "Pomorska Góra Piasku",
+   "m": 230.0,
+   "at": [
+    16.79526,
+    53.92299
+   ]
+  },
+  {
+   "name": null,
+   "m": 227.5,
+   "at": [
+    16.84951,
+    53.94512
+   ]
+  },
+  {
+   "name": "Czarnkowie",
+   "m": 223.5,
+   "at": [
+    16.19359,
+    53.69421
+   ]
+  }
+ ],
+ "extent_km": [
+  216.4,
+  188.9
+ ],
+ "bounds": [
+  14.123,
+  52.6243,
+  16.9821,
+  54.57
+ ],
+ "neighbors": [
+  [
+   "pl-wp",
+   "Greater Poland Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-lb",
+   "Lubusz Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-pm",
+   "Pomeranian Voivodeship",
+   "pl"
+  ],
+  [
+   "de-bb",
+   "Brandenburg",
+   "de"
+  ],
+  [
+   "de-mv",
+   "Mecklenburg-Vorpommern",
+   "de"
+  ]
+ ],
+ "sample": {
+  "name": "Pomorska Góra Piasku",
+  "at": [
+   16.79526,
+   53.92299
+  ]
+ }
+}

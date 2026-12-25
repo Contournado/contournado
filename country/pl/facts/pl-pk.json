@@ -1,0 +1,189 @@
+{
+ "code": "pl-pk",
+ "name": "Subcarpathian Voivodeship",
+ "area_km2": 17846.1,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Krosno",
+    "powiat bieszczadzki",
+    "powiat brzozowski",
+    "powiat dębicki",
+    "powiat jarosławski",
+    "powiat jasielski",
+    "powiat kolbuszowski",
+    "powiat krośnieński",
+    "powiat leski",
+    "powiat leżajski",
+    "powiat lubaczowski",
+    "powiat mielecki",
+    "powiat niżański",
+    "powiat przemyski",
+    "powiat przeworski",
+    "powiat ropczycko-sędziszowski",
+    "powiat rzeszowski",
+    "powiat sanocki",
+    "powiat stalowowolski",
+    "powiat strzyżowski",
+    "powiat tarnobrzeski",
+    "powiat łańcucki",
+    "Przemyśl",
+    "Rzeszów",
+    "Tarnobrzeg"
+   ]
+  ]
+ ],
+ "mean_m": 307.8,
+ "high": {
+  "m": 1345.0,
+  "at": [
+   22.72634,
+   49.07481
+  ],
+  "name": "Tarnica"
+ },
+ "low": {
+  "m": 137.5
+ },
+ "km": {
+  "roads": 22052.0,
+  "trails": 12081.9,
+  "tracks": 40268.9,
+  "streams": 30288.1,
+  "rail": 1240.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1933,
+ "summits": [
+  {
+   "name": "Tarnica",
+   "m": 1345.0,
+   "at": [
+    22.72634,
+    49.07481
+   ]
+  },
+  {
+   "name": "Krzemień",
+   "m": 1333.0,
+   "at": [
+    22.73852,
+    49.08595
+   ]
+  },
+  {
+   "name": "Halicz",
+   "m": 1332.0,
+   "at": [
+    22.76874,
+    49.07211
+   ]
+  },
+  {
+   "name": "Kopa Bukowska",
+   "m": 1317.0,
+   "at": [
+    22.75689,
+    49.08224
+   ]
+  },
+  {
+   "name": "Wielka Rawka",
+   "m": 1304.0,
+   "at": [
+    22.57768,
+    49.09888
+   ]
+  },
+  {
+   "name": "Kruhly Wierch",
+   "m": 1295.0,
+   "at": [
+    22.60291,
+    49.13842
+   ]
+  },
+  {
+   "name": "Roh",
+   "m": 1253.0,
+   "at": [
+    22.52824,
+    49.16773
+   ]
+  },
+  {
+   "name": null,
+   "m": 1249.0,
+   "at": [
+    22.80805,
+    49.035
+   ]
+  },
+  {
+   "name": "Hasiakowa Skała",
+   "m": 1230.0,
+   "at": [
+    22.55141,
+    49.15819
+   ]
+  },
+  {
+   "name": "Smerek",
+   "m": 1221.0,
+   "at": [
+    22.48017,
+    49.18624
+   ]
+  }
+ ],
+ "extent_km": [
+  202.2,
+  172.6
+ ],
+ "bounds": [
+  21.14,
+  49.002,
+  23.5479,
+  50.8205
+ ],
+ "neighbors": [
+  [
+   "pl-ma",
+   "Lesser Poland Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-lu",
+   "Lublin Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-sk",
+   "Świętokrzyskie Voivodeship",
+   "pl"
+  ],
+  [
+   "ua-46",
+   "Lviv Oblast",
+   "ua"
+  ],
+  [
+   "sk-pv",
+   "Region of Prešov",
+   "sk"
+  ],
+  [
+   "ua-21",
+   "Zakarpattia Oblast",
+   "ua"
+  ]
+ ],
+ "sample": {
+  "name": "Roh",
+  "at": [
+   22.52824,
+   49.16773
+  ]
+ }
+}

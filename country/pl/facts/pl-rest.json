@@ -1,0 +1,53 @@
+{
+ "code": "pl-rest",
+ "name": "Other parts of Poland",
+ "area_km2": 0.9,
+ "mean_m": 0.0,
+ "high": {
+  "m": 0.0,
+  "at": [
+   18.77469,
+   54.59846
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 0.0,
+  "trails": 0.0,
+  "tracks": 0.0,
+  "streams": 0.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 0.0,
+   "at": [
+    18.76388,
+    54.59757
+   ]
+  }
+ ],
+ "extent_km": [
+  1.5,
+  1.9
+ ],
+ "bounds": [
+  18.7571,
+  54.5853,
+  18.7867,
+  54.5985
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": null,
+  "at": [
+   18.77469,
+   54.59846
+  ]
+ }
+}

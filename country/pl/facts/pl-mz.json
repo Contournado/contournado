@@ -1,0 +1,213 @@
+{
+ "code": "pl-mz",
+ "name": "Masovian Voivodeship",
+ "wikidata": "Q54169",
+ "capital": [
+  "Warsaw"
+ ],
+ "area_km2": 35558.4,
+ "population": 5492000,
+ "population_year": "2011",
+ "density_km2": 154.45,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Grodzisk Mazowiecki County",
+    "Ostrołęka",
+    "powiat białobrzeski",
+    "powiat ciechanowski",
+    "powiat garwoliński",
+    "powiat gostyniński",
+    "powiat grójecki",
+    "powiat kozienicki",
+    "powiat legionowski",
+    "powiat lipski",
+    "powiat makowski",
+    "powiat miński",
+    "powiat mławski",
+    "powiat nowodworski",
+    "powiat ostrowski",
+    "powiat ostrołęcki",
+    "powiat otwocki",
+    "powiat piaseczyński",
+    "powiat pruszkowski",
+    "powiat przasnyski",
+    "powiat przysuski",
+    "powiat pułtuski",
+    "powiat płocki",
+    "powiat płoński",
+    "powiat radomski",
+    "powiat sierpecki",
+    "powiat sochaczewski",
+    "powiat sokołowski",
+    "powiat szydłowiecki",
+    "powiat warszawski zachodni",
+    "powiat wołomiński",
+    "powiat wyszkowski",
+    "powiat węgrowski",
+    "powiat zwoleński",
+    "powiat łosicki",
+    "powiat żuromiński",
+    "Płock",
+    "Radom",
+    "Siedlce",
+    "Siedlce County",
+    "Warszawa",
+    "Żyrardów County"
+   ]
+  ]
+ ],
+ "mean_m": 129.2,
+ "high": {
+  "m": 408.0,
+  "at": [
+   20.75463,
+   51.17649
+  ],
+  "name": "Altana"
+ },
+ "low": {
+  "m": 55.0
+ },
+ "km": {
+  "roads": 59042.3,
+  "trails": 20992.5,
+  "tracks": 46350.4,
+  "streams": 11099.4,
+  "rail": 3112.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 183,
+ "summits": [
+  {
+   "name": "Altana",
+   "m": 408.0,
+   "at": [
+    20.75463,
+    51.17649
+   ]
+  },
+  {
+   "name": "Góra Romanów",
+   "m": 388.5,
+   "at": [
+    20.727,
+    51.19144
+   ]
+  },
+  {
+   "name": null,
+   "m": 384.0,
+   "at": [
+    20.76837,
+    51.14936
+   ]
+  },
+  {
+   "name": "Góra Cymbra",
+   "m": 378.5,
+   "at": [
+    20.75789,
+    51.19252
+   ]
+  },
+  {
+   "name": "Podlesie",
+   "m": 376.5,
+   "at": [
+    20.69249,
+    51.21338
+   ]
+  },
+  {
+   "name": null,
+   "m": 375.0,
+   "at": [
+    20.70176,
+    51.22306
+   ]
+  },
+  {
+   "name": null,
+   "m": 374.0,
+   "at": [
+    20.71652,
+    51.20532
+   ]
+  },
+  {
+   "name": "Góra Motyki",
+   "m": 356.5,
+   "at": [
+    20.63001,
+    51.23564
+   ]
+  },
+  {
+   "name": null,
+   "m": 355.0,
+   "at": [
+    20.64597,
+    51.23446
+   ]
+  },
+  {
+   "name": null,
+   "m": 355.0,
+   "at": [
+    20.67327,
+    51.22994
+   ]
+  }
+ ],
+ "extent_km": [
+  274.5,
+  263.7
+ ],
+ "bounds": [
+  19.2592,
+  51.0131,
+  23.1284,
+  53.4818
+ ],
+ "neighbors": [
+  [
+   "pl-kp",
+   "Kuyavian-Pomeranian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-lu",
+   "Lublin Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-pd",
+   "Podlaskie Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-wn",
+   "Warmian-Masurian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-ld",
+   "Łódź Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-sk",
+   "Świętokrzyskie Voivodeship",
+   "pl"
+  ]
+ ],
+ "sample": {
+  "name": "Warsaw",
+  "at": [
+   21.01111,
+   52.23
+  ]
+ }
+}

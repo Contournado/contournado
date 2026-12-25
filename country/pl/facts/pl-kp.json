@@ -1,0 +1,190 @@
+{
+ "code": "pl-kp",
+ "name": "Kuyavian-Pomeranian Voivodeship",
+ "wikidata": "Q54153",
+ "capital": [
+  "Toruń",
+  "Bydgoszcz"
+ ],
+ "area_km2": 17972.4,
+ "population": 2090836,
+ "population_year": "2014",
+ "density_km2": 116.34,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Bydgoszcz",
+    "Grudziądz",
+    "Lipno County",
+    "powiat aleksandrowski",
+    "powiat brodnicki",
+    "powiat bydgoski",
+    "powiat chełmiński",
+    "powiat golubsko-dobrzyński",
+    "powiat grudziądzki",
+    "powiat inowrocławski",
+    "powiat mogileński",
+    "powiat nakielski",
+    "powiat radziejowski",
+    "powiat rypiński",
+    "powiat sępoleński",
+    "powiat toruński",
+    "powiat tucholski",
+    "powiat wąbrzeski",
+    "powiat włocławski",
+    "powiat świecki",
+    "powiat żniński",
+    "Toruń",
+    "Włocławek"
+   ]
+  ]
+ ],
+ "mean_m": 93.0,
+ "high": {
+  "m": 191.0,
+  "at": [
+   17.58662,
+   53.57125
+  ],
+  "name": "Czarna Góra"
+ },
+ "low": {
+  "m": 8.0
+ },
+ "km": {
+  "roads": 26856.7,
+  "trails": 8603.9,
+  "tracks": 26276.5,
+  "streams": 4408.5,
+  "rail": 1789.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 38,
+ "summits": [
+  {
+   "name": "Czarna Góra",
+   "m": 191.0,
+   "at": [
+    17.58662,
+    53.57125
+   ]
+  },
+  {
+   "name": null,
+   "m": 179.0,
+   "at": [
+    19.7111,
+    53.30313
+   ]
+  },
+  {
+   "name": null,
+   "m": 173.0,
+   "at": [
+    17.60053,
+    53.59449
+   ]
+  },
+  {
+   "name": null,
+   "m": 172.0,
+   "at": [
+    19.69171,
+    53.30466
+   ]
+  },
+  {
+   "name": null,
+   "m": 171.5,
+   "at": [
+    19.67471,
+    53.30651
+   ]
+  },
+  {
+   "name": "Wzgórze Wilhelma",
+   "m": 170.5,
+   "at": [
+    17.71743,
+    53.51504
+   ]
+  },
+  {
+   "name": null,
+   "m": 170.5,
+   "at": [
+    19.70132,
+    53.29051
+   ]
+  },
+  {
+   "name": null,
+   "m": 168.5,
+   "at": [
+    19.7087,
+    53.2708
+   ]
+  },
+  {
+   "name": null,
+   "m": 167.5,
+   "at": [
+    17.48466,
+    53.57206
+   ]
+  },
+  {
+   "name": null,
+   "m": 167.5,
+   "at": [
+    17.46354,
+    53.56319
+   ]
+  }
+ ],
+ "extent_km": [
+  161.3,
+  168.2
+ ],
+ "bounds": [
+  17.2473,
+  52.3306,
+  19.7616,
+  53.7811
+ ],
+ "neighbors": [
+  [
+   "pl-wp",
+   "Greater Poland Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-mz",
+   "Masovian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-pm",
+   "Pomeranian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-wn",
+   "Warmian-Masurian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-ld",
+   "Łódź Voivodeship",
+   "pl"
+  ]
+ ],
+ "sample": {
+  "name": "Wzgórze Wilhelma",
+  "at": [
+   17.71743,
+   53.51504
+  ]
+ }
+}

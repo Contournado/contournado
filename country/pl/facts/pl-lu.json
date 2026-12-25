@@ -1,0 +1,195 @@
+{
+ "code": "pl-lu",
+ "name": "Lublin Voivodeship",
+ "wikidata": "Q54155",
+ "capital": [
+  "Lublin"
+ ],
+ "area_km2": 25122.2,
+ "population": 2151836,
+ "population_year": "2014",
+ "density_km2": 85.65,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Biała Podlaska",
+    "Chełm",
+    "Lublin",
+    "powiat bialski",
+    "powiat biłgorajski",
+    "powiat chełmski",
+    "powiat hrubieszowski",
+    "powiat janowski",
+    "powiat krasnostawski",
+    "powiat kraśnicki",
+    "powiat lubartowski",
+    "powiat lubelski",
+    "powiat opolski",
+    "powiat parczewski",
+    "powiat puławski",
+    "powiat radzyński",
+    "powiat rycki",
+    "powiat tomaszowski",
+    "powiat włodawski",
+    "powiat zamojski",
+    "powiat łukowski",
+    "powiat łęczyński",
+    "powiat świdnicki",
+    "Zamość"
+   ]
+  ]
+ ],
+ "mean_m": 194.4,
+ "high": {
+  "m": 388.5,
+  "at": [
+   23.4571,
+   50.30321
+  ],
+  "name": "Krągły Goraj"
+ },
+ "low": {
+  "m": 106.5
+ },
+ "km": {
+  "roads": 29847.2,
+  "trails": 7486.8,
+  "tracks": 41509.6,
+  "streams": 7026.9,
+  "rail": 1557.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 267,
+ "summits": [
+  {
+   "name": "Krągły Goraj",
+   "m": 388.5,
+   "at": [
+    23.4571,
+    50.30321
+   ]
+  },
+  {
+   "name": "Wapielnia",
+   "m": 386.0,
+   "at": [
+    23.26793,
+    50.47613
+   ]
+  },
+  {
+   "name": "Góra Dach",
+   "m": 365.5,
+   "at": [
+    23.06468,
+    50.56432
+   ]
+  },
+  {
+   "name": null,
+   "m": 364.0,
+   "at": [
+    23.24407,
+    50.49087
+   ]
+  },
+  {
+   "name": null,
+   "m": 363.0,
+   "at": [
+    23.23291,
+    50.50289
+   ]
+  },
+  {
+   "name": "Święty Roch",
+   "m": 361.5,
+   "at": [
+    23.17163,
+    50.53323
+   ]
+  },
+  {
+   "name": null,
+   "m": 361.0,
+   "at": [
+    23.04374,
+    50.57239
+   ]
+  },
+  {
+   "name": "Góra Gilimowizna",
+   "m": 360.0,
+   "at": [
+    23.10176,
+    50.55286
+   ]
+  },
+  {
+   "name": null,
+   "m": 359.5,
+   "at": [
+    23.17334,
+    50.52297
+   ]
+  },
+  {
+   "name": null,
+   "m": 358.0,
+   "at": [
+    23.22621,
+    50.48301
+   ]
+  }
+ ],
+ "extent_km": [
+  226.4,
+  176.2
+ ],
+ "bounds": [
+  21.6155,
+  50.2518,
+  24.1458,
+  52.2878
+ ],
+ "neighbors": [
+  [
+   "pl-mz",
+   "Masovian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-pk",
+   "Subcarpathian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-sk",
+   "Świętokrzyskie Voivodeship",
+   "pl"
+  ],
+  [
+   "by-br",
+   "Brest",
+   "by"
+  ],
+  [
+   "ua-46",
+   "Lviv Oblast",
+   "ua"
+  ],
+  [
+   "ua-07",
+   "Volyn Oblast",
+   "ua"
+  ]
+ ],
+ "sample": {
+  "name": "Wapielnia",
+  "at": [
+   23.26793,
+   50.47613
+  ]
+ }
+}

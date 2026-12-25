@@ -1,0 +1,187 @@
+{
+ "code": "pl-ma",
+ "name": "Lesser Poland Voivodeship",
+ "wikidata": "Q54159",
+ "capital": [
+  "Kraków"
+ ],
+ "area_km2": 15183.0,
+ "population": 3360581,
+ "population_year": "2013",
+ "density_km2": 221.34,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Krakow",
+    "Nowy Sącz",
+    "powiat bocheński",
+    "powiat brzeski",
+    "powiat chrzanowski",
+    "powiat dąbrowski",
+    "powiat gorlicki",
+    "powiat krakowski",
+    "powiat limanowski",
+    "powiat miechowski",
+    "powiat myślenicki",
+    "powiat nowosądecki",
+    "powiat nowotarski",
+    "powiat olkuski",
+    "powiat oświęcimski",
+    "powiat proszowicki",
+    "powiat suski",
+    "powiat tarnowski",
+    "powiat tatrzański",
+    "powiat wadowicki",
+    "powiat wielicki",
+    "Tarnów"
+   ]
+  ]
+ ],
+ "mean_m": 422.4,
+ "high": {
+  "m": 2489.5,
+  "at": [
+   20.0879,
+   49.17962
+  ]
+ },
+ "low": {
+  "m": 158.0
+ },
+ "km": {
+  "roads": 29456.0,
+  "trails": 12898.9,
+  "tracks": 27645.1,
+  "streams": 27050.8,
+  "rail": 1523.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2080,
+ "summits": [
+  {
+   "name": null,
+   "m": 2489.5,
+   "at": [
+    20.0879,
+    49.17962
+   ]
+  },
+  {
+   "name": "Mięguszowiecka Baszta",
+   "m": 2422.5,
+   "at": [
+    20.05992,
+    49.18714
+   ]
+  },
+  {
+   "name": "Svinica / Świnica",
+   "m": 2298.0,
+   "at": [
+    20.00928,
+    49.21944
+   ]
+  },
+  {
+   "name": "Kozi Wierch",
+   "m": 2288.0,
+   "at": [
+    20.02868,
+    49.21832
+   ]
+  },
+  {
+   "name": "Miedziane",
+   "m": 2234.0,
+   "at": [
+    20.05082,
+    49.20195
+   ]
+  },
+  {
+   "name": "Wielka Koszysta",
+   "m": 2191.0,
+   "at": [
+    20.04945,
+    49.23536
+   ]
+  },
+  {
+   "name": null,
+   "m": 2171.5,
+   "at": [
+    19.81977,
+    49.19959
+   ]
+  },
+  {
+   "name": null,
+   "m": 2150.0,
+   "at": [
+    19.84105,
+    49.19275
+   ]
+  },
+  {
+   "name": null,
+   "m": 2119.5,
+   "at": [
+    19.90937,
+    49.23166
+   ]
+  },
+  {
+   "name": null,
+   "m": 2116.0,
+   "at": [
+    19.86938,
+    49.19589
+   ]
+  }
+ ],
+ "extent_km": [
+  149.2,
+  167.9
+ ],
+ "bounds": [
+  19.0832,
+  49.1785,
+  21.4217,
+  50.5205
+ ],
+ "neighbors": [
+  [
+   "pl-sl",
+   "Silesian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-pk",
+   "Subcarpathian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-sk",
+   "Świętokrzyskie Voivodeship",
+   "pl"
+  ],
+  [
+   "sk-pv",
+   "Region of Prešov",
+   "sk"
+  ],
+  [
+   "sk-zi",
+   "Region of Žilina",
+   "sk"
+  ]
+ ],
+ "sample": {
+  "name": "Kraków",
+  "at": [
+   19.93722,
+   50.06139
+  ]
+ }
+}

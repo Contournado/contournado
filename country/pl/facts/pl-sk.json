@@ -1,0 +1,185 @@
+{
+ "code": "pl-sk",
+ "name": "Świętokrzyskie Voivodeship",
+ "wikidata": "Q54183",
+ "capital": [
+  "Kielce"
+ ],
+ "area_km2": 11708.6,
+ "population": 1241546,
+ "population_year": "2018",
+ "density_km2": 106.04,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Kielce",
+    "powiat buski",
+    "powiat jędrzejowski",
+    "powiat kazimierski",
+    "powiat kielecki",
+    "powiat konecki",
+    "powiat opatowski",
+    "powiat ostrowiecki",
+    "powiat pińczowski",
+    "powiat sandomierski",
+    "powiat skarżyski",
+    "powiat starachowicki",
+    "powiat staszowski",
+    "powiat włoszczowski"
+   ]
+  ]
+ ],
+ "mean_m": 244.0,
+ "high": {
+  "m": 612.5,
+  "at": [
+   20.8966,
+   50.89161
+  ],
+  "name": "Łysica"
+ },
+ "low": {
+  "m": 128.5
+ },
+ "km": {
+  "roads": 17012.5,
+  "trails": 8266.9,
+  "tracks": 21491.6,
+  "streams": 4455.0,
+  "rail": 1141.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 362,
+ "summits": [
+  {
+   "name": "Łysica",
+   "m": 612.5,
+   "at": [
+    20.8966,
+    50.89161
+   ]
+  },
+  {
+   "name": "The Holy Cross",
+   "m": 596.0,
+   "at": [
+    21.04543,
+    50.86073
+   ]
+  },
+  {
+   "name": "Szczytniak",
+   "m": 553.5,
+   "at": [
+    21.15993,
+    50.82615
+   ]
+  },
+  {
+   "name": "Księża Skała",
+   "m": 550.0,
+   "at": [
+    20.9802,
+    50.87492
+   ]
+  },
+  {
+   "name": "Widna Skała",
+   "m": 549.0,
+   "at": [
+    20.92698,
+    50.88511
+   ]
+  },
+  {
+   "name": "Hucka Góra",
+   "m": 547.0,
+   "at": [
+    21.002,
+    50.87167
+   ]
+  },
+  {
+   "name": "Jeleniowska",
+   "m": 534.0,
+   "at": [
+    21.11049,
+    50.8268
+   ]
+  },
+  {
+   "name": "Bukowa Góra",
+   "m": 483.0,
+   "at": [
+    20.83377,
+    50.95653
+   ]
+  },
+  {
+   "name": "Klonówka",
+   "m": 472.5,
+   "at": [
+    20.75,
+    50.9099
+   ]
+  },
+  {
+   "name": "Wesołówka",
+   "m": 468.5,
+   "at": [
+    21.22499,
+    50.82073
+   ]
+  }
+ ],
+ "extent_km": [
+  128.7,
+  152.4
+ ],
+ "bounds": [
+  19.7043,
+  50.1855,
+  21.8693,
+  51.3425
+ ],
+ "neighbors": [
+  [
+   "pl-ma",
+   "Lesser Poland Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-lu",
+   "Lublin Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-mz",
+   "Masovian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-sl",
+   "Silesian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-pk",
+   "Subcarpathian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-ld",
+   "Łódź Voivodeship",
+   "pl"
+  ]
+ ],
+ "sample": {
+  "name": "Łysica",
+  "at": [
+   20.8966,
+   50.89161
+  ]
+ }
+}
