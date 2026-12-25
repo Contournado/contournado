@@ -1,0 +1,173 @@
+{
+ "code": "nl-dr",
+ "name": "Drenthe",
+ "wikidata": "Q772",
+ "capital": [
+  "Assen"
+ ],
+ "area_km2": 2680.2,
+ "population": 491792,
+ "population_year": "2017",
+ "density_km2": 183.49,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Aa en Hunze",
+    "Assen",
+    "Borger-Odoorn",
+    "Coevorden",
+    "De Wolden",
+    "Emmen",
+    "Hoogeveen",
+    "Meppel",
+    "Midden-Drenthe",
+    "Noordenveld",
+    "Tynaarlo",
+    "Westerveld"
+   ]
+  ]
+ ],
+ "mean_m": 12.5,
+ "high": {
+  "m": 54.5,
+  "at": [
+   6.52167,
+   52.78879
+  ],
+  "name": "Dak van Drenthe"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 7122.2,
+  "trails": 6426.6,
+  "tracks": 3816.9,
+  "streams": 1022.3,
+  "rail": 195.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 24,
+ "summits": [
+  {
+   "name": "Dak van Drenthe",
+   "m": 54.5,
+   "at": [
+    6.52167,
+    52.78879
+   ]
+  },
+  {
+   "name": null,
+   "m": 51.0,
+   "at": [
+    6.84663,
+    52.86918
+   ]
+  },
+  {
+   "name": null,
+   "m": 50.5,
+   "at": [
+    6.70827,
+    52.8987
+   ]
+  },
+  {
+   "name": null,
+   "m": 50.5,
+   "at": [
+    6.92405,
+    52.78838
+   ]
+  },
+  {
+   "name": null,
+   "m": 49.5,
+   "at": [
+    6.88096,
+    52.86752
+   ]
+  },
+  {
+   "name": "De Muur van Emmen",
+   "m": 49.0,
+   "at": [
+    6.92834,
+    52.79897
+   ]
+  },
+  {
+   "name": null,
+   "m": 48.0,
+   "at": [
+    6.89143,
+    52.81889
+   ]
+  },
+  {
+   "name": null,
+   "m": 47.5,
+   "at": [
+    6.82431,
+    52.91299
+   ]
+  },
+  {
+   "name": null,
+   "m": 47.5,
+   "at": [
+    6.77178,
+    52.81609
+   ]
+  },
+  {
+   "name": null,
+   "m": 47.0,
+   "at": [
+    6.71393,
+    52.88502
+   ]
+  }
+ ],
+ "extent_km": [
+  65.8,
+  65.3
+ ],
+ "bounds": [
+  6.1198,
+  52.6122,
+  7.0927,
+  53.2038
+ ],
+ "neighbors": [
+  [
+   "nl-fr",
+   "Fryslân",
+   "nl"
+  ],
+  [
+   "nl-gr",
+   "Groningen",
+   "nl"
+  ],
+  [
+   "nl-ov",
+   "Overijssel",
+   "nl"
+  ],
+  [
+   "de-ni",
+   "Niedersachsen",
+   "de"
+  ]
+ ],
+ "sample": {
+  "name": "Dak van Drenthe",
+  "at": [
+   6.52167,
+   52.78879
+  ]
+ }
+}

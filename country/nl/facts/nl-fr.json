@@ -1,0 +1,186 @@
+{
+ "code": "nl-fr",
+ "name": "Fryslân",
+ "wikidata": "Q770",
+ "capital": [
+  "Leeuwarden"
+ ],
+ "also": "Friesland",
+ "area_km2": 5753.7,
+ "population": 649944,
+ "population_year": "2020",
+ "density_km2": 112.96,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Achtkarspelen",
+    "Ameland",
+    "Dantumadiel",
+    "De Fryske Marren",
+    "Harlingen",
+    "Heerenveen",
+    "Leeuwarden",
+    "Noardeast-Fryslân",
+    "Ooststellingwerf",
+    "Opsterland",
+    "Schiermonnikoog",
+    "Smallingerland",
+    "Súdwest-Fryslân",
+    "Terschelling",
+    "Tytsjerksteradiel",
+    "Vlieland",
+    "Waadhoeke",
+    "Weststellingwerf"
+   ]
+  ]
+ ],
+ "mean_m": 0.5,
+ "high": {
+  "m": 45.0,
+  "at": [
+   5.05672,
+   53.29574
+  ],
+  "name": "Vuurboetsduin",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 8489.9,
+  "trails": 5759.3,
+  "tracks": 2227.7,
+  "streams": 1991.1,
+  "rail": 221.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 24,
+ "summits": [
+  {
+   "name": "Vuurboetsduin",
+   "m": 45.0,
+   "at": [
+    5.05672,
+    53.29574
+   ]
+  },
+  {
+   "name": "Kaapsduin",
+   "m": 35.0,
+   "at": [
+    5.18014,
+    53.37785
+   ]
+  },
+  {
+   "name": null,
+   "m": 31.0,
+   "at": [
+    5.21121,
+    53.36074
+   ]
+  },
+  {
+   "name": "Seinpaalduin",
+   "m": 29.0,
+   "at": [
+    5.23078,
+    53.37272
+   ]
+  },
+  {
+   "name": null,
+   "m": 29.0,
+   "at": [
+    5.87726,
+    52.97608
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.5,
+   "at": [
+    5.42493,
+    53.43004
+   ]
+  },
+  {
+   "name": null,
+   "m": 26.5,
+   "at": [
+    5.39472,
+    53.42349
+   ]
+  },
+  {
+   "name": "Weperbult",
+   "m": 25.0,
+   "at": [
+    6.338,
+    53.01494
+   ]
+  },
+  {
+   "name": "Arjensduin",
+   "m": 24.5,
+   "at": [
+    5.25327,
+    53.38461
+   ]
+  },
+  {
+   "name": "Bosberg",
+   "m": 24.5,
+   "at": [
+    6.34143,
+    52.95127
+   ]
+  }
+ ],
+ "extent_km": [
+  86.2,
+  107.4
+ ],
+ "bounds": [
+  4.8184,
+  52.7648,
+  6.4276,
+  53.5397
+ ],
+ "neighbors": [
+  [
+   "nl-dr",
+   "Drenthe",
+   "nl"
+  ],
+  [
+   "nl-fl",
+   "Flevoland",
+   "nl"
+  ],
+  [
+   "nl-gr",
+   "Groningen",
+   "nl"
+  ],
+  [
+   "nl-nh",
+   "Noord-Holland",
+   "nl"
+  ],
+  [
+   "nl-ov",
+   "Overijssel",
+   "nl"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   5.87726,
+   52.97608
+  ]
+ }
+}

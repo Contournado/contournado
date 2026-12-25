@@ -1,0 +1,286 @@
+{
+ "code": "mk-all",
+ "name": "North Macedonia",
+ "wikidata": "Q221",
+ "capital": [
+  "Skopje"
+ ],
+ "area_km2": 24959.0,
+ "population": 1836713,
+ "population_year": "2021",
+ "density_km2": 73.59,
+ "subdivisions": [
+  [
+   "Opštini",
+   [
+    "Aerodrom",
+    "Arachinovo",
+    "Berovo",
+    "Bitola",
+    "Bogdantsi",
+    "Bogovinje",
+    "Bosilovo",
+    "Brvenitsa",
+    "Butel",
+    "Centar",
+    "Centar Zhupa",
+    "Chair",
+    "Chashka",
+    "Cheshinovo - Obleshevo",
+    "Chucher - Sandevo",
+    "Debar",
+    "Debartsa",
+    "Delchevo",
+    "Demir Hisar",
+    "Demir Kapija",
+    "Dojran",
+    "Dolneni",
+    "Drugovo",
+    "Gazi Baba",
+    "Gevgelija",
+    "Gjorche Petrov",
+    "Gostivar",
+    "Gradsko",
+    "Ilinden",
+    "Jegunovtse",
+    "Karbintsi",
+    "Karposh",
+    "Kavadartsi",
+    "Kichevo",
+    "Kisela Voda",
+    "Kochani",
+    "Konche",
+    "Kratovo",
+    "Kriva Palanka",
+    "Krivogashtani",
+    "Krushevo",
+    "Kumanovo",
+    "Lipkovo",
+    "Lozovo",
+    "Makedonska Kamenitsa",
+    "Makedonski Brod",
+    "Mavrovo and Rostusha",
+    "Mogila",
+    "Negotino",
+    "Novatsi",
+    "Novo Selo",
+    "Ohrid",
+    "Oslomej",
+    "Pehchevo",
+    "Petrovets",
+    "Plasnitsa",
+    "Prilep",
+    "Probishtip",
+    "Radovish",
+    "Rankovtse",
+    "Resen",
+    "Rosoman",
+    "Saraj",
+    "Shtip",
+    "Shuto Orizari",
+    "Sopishte",
+    "Staro Nagorichane",
+    "Struga",
+    "Strumitsa",
+    "Studenichani",
+    "Sveti Nikole",
+    "Teartse",
+    "Tetovo",
+    "Valandovo",
+    "Vasilevo",
+    "Veles",
+    "Vevchani",
+    "Vinitsa",
+    "Vraneshtitsa",
+    "Vrapchishte",
+    "Zajas",
+    "Zelenikovo",
+    "Zhelino",
+    "Zrnovtsi"
+   ]
+  ]
+ ],
+ "mean_m": 831.7,
+ "high": {
+  "m": 2764.0,
+  "at": [
+   20.79823,
+   41.99209
+  ],
+  "name": "Korab",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 44.5
+ },
+ "km": {
+  "roads": 18671.5,
+  "trails": 3622.3,
+  "tracks": 12683.5,
+  "streams": 6000.0,
+  "rail": 669.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 481,
+ "summits": [
+  {
+   "name": "Korab",
+   "m": 2764.0,
+   "at": [
+    20.79823,
+    41.99209
+   ]
+  },
+  {
+   "name": null,
+   "m": 2724.5,
+   "at": [
+    20.54709,
+    41.78955
+   ]
+  },
+  {
+   "name": "Bakardan",
+   "m": 2695.0,
+   "at": [
+    20.81677,
+    41.98839
+   ]
+  },
+  {
+   "name": "Mal Korab",
+   "m": 2686.0,
+   "at": [
+    20.53336,
+    41.77445
+   ]
+  },
+  {
+   "name": "Bristavec",
+   "m": 2668.0,
+   "at": [
+    20.79858,
+    41.93452
+   ]
+  },
+  {
+   "name": "Rudoka / Rudoka",
+   "m": 2654.0,
+   "at": [
+    20.77626,
+    41.91843
+   ]
+  },
+  {
+   "name": null,
+   "m": 2631.5,
+   "at": [
+    20.76545,
+    41.91179
+   ]
+  },
+  {
+   "name": null,
+   "m": 2624.5,
+   "at": [
+    20.9802,
+    42.13941
+   ]
+  },
+  {
+   "name": "Trpeznica Trpeznica",
+   "m": 2603.0,
+   "at": [
+    20.76596,
+    41.96338
+   ]
+  },
+  {
+   "name": "Pelister",
+   "m": 2595.5,
+   "at": [
+    21.18396,
+    41.00328
+   ]
+  }
+ ],
+ "extent_km": [
+  168.9,
+  214.7
+ ],
+ "bounds": [
+  20.4531,
+  40.8547,
+  23.0325,
+  42.3738
+ ],
+ "neighbors": [
+  [
+   "bg-01",
+   "Blagoevgrad",
+   "bg"
+  ],
+  [
+   "al-09",
+   "Dibër",
+   "al"
+  ],
+  [
+   "xk-ferizaj",
+   "District of Ferizaj",
+   "xk"
+  ],
+  [
+   "xk-gjilan",
+   "District of Gjilan",
+   "xk"
+  ],
+  [
+   "xk-prizren",
+   "District of Prizren",
+   "xk"
+  ],
+  [
+   "al-03",
+   "Elbasan",
+   "al"
+  ],
+  [
+   "gr-em",
+   "Epirus-Western Macedonia",
+   "gr"
+  ],
+  [
+   "al-06",
+   "Korçë",
+   "al"
+  ],
+  [
+   "al-07",
+   "Kukës",
+   "al"
+  ],
+  [
+   "bg-10",
+   "Kyustendil",
+   "bg"
+  ],
+  [
+   "gr-mh",
+   "Macedonia-Thrace",
+   "gr"
+  ],
+  [
+   "rs-24",
+   "Pcinja District",
+   "rs"
+  ]
+ ],
+ "sample": {
+  "name": "Pelister",
+  "at": [
+   21.18396,
+   41.00328
+  ]
+ }
+}

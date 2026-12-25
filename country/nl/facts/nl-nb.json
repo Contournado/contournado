@@ -1,0 +1,223 @@
+{
+ "code": "nl-nb",
+ "name": "Noord-Brabant",
+ "wikidata": "Q1101",
+ "capital": [
+  "'s-Hertogenbosch"
+ ],
+ "also": "North Brabant",
+ "area_km2": 5082.8,
+ "population": 2256848,
+ "population_year": "2015",
+ "density_km2": 444.01,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "'s-Hertogenbosch",
+    "Alphen-Chaam",
+    "Altena",
+    "Asten",
+    "Baarle-Nassau",
+    "Bergeijk",
+    "Bergen op Zoom",
+    "Bernheze",
+    "Best",
+    "Bladel",
+    "Boekel",
+    "Boxtel",
+    "Breda",
+    "Cranendonck",
+    "Deurne",
+    "Dongen",
+    "Drimmelen",
+    "Eersel",
+    "Eindhoven",
+    "Etten-Leur",
+    "Geertruidenberg",
+    "Geldrop-Mierlo",
+    "Gemert-Bakel",
+    "Gilze en Rijen",
+    "Goirle",
+    "Halderberge",
+    "Heeze-Leende",
+    "Helmond",
+    "Heusden",
+    "Hilvarenbeek",
+    "Laarbeek",
+    "Land van Cuijk",
+    "Loon op Zand",
+    "Maashorst",
+    "Meierijstad",
+    "Moerdijk",
+    "Nuenen, Gerwen en Nederwetten",
+    "Oirschot",
+    "Oisterwijk",
+    "Oosterhout",
+    "Oss",
+    "Reusel-De Mierden",
+    "Roosendaal",
+    "Rucphen",
+    "Sint-Michielsgestel",
+    "Someren",
+    "Son en Breugel",
+    "Steenbergen",
+    "Tilburg",
+    "Valkenswaard",
+    "Veldhoven",
+    "Vught",
+    "Waalre",
+    "Waalwijk",
+    "Woensdrecht",
+    "Zundert"
+   ]
+  ]
+ ],
+ "mean_m": 12.9,
+ "high": {
+  "m": 62.0,
+  "at": [
+   5.57685,
+   51.44978
+  ],
+  "name": "Roof of Brabant"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 21092.9,
+  "trails": 16004.3,
+  "tracks": 6473.4,
+  "streams": 2870.9,
+  "rail": 703.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": "Roof of Brabant",
+   "m": 62.0,
+   "at": [
+    5.57685,
+    51.44978
+   ]
+  },
+  {
+   "name": null,
+   "m": 54.5,
+   "at": [
+    5.05551,
+    51.60154
+   ]
+  },
+  {
+   "name": null,
+   "m": 49.5,
+   "at": [
+    5.61255,
+    51.23929
+   ]
+  },
+  {
+   "name": "Venakkerbosch",
+   "m": 49.0,
+   "at": [
+    5.29618,
+    51.26153
+   ]
+  },
+  {
+   "name": null,
+   "m": 48.5,
+   "at": [
+    5.28657,
+    51.28269
+   ]
+  },
+  {
+   "name": null,
+   "m": 47.5,
+   "at": [
+    5.23387,
+    51.27958
+   ]
+  },
+  {
+   "name": null,
+   "m": 47.0,
+   "at": [
+    5.24159,
+    51.26293
+   ]
+  },
+  {
+   "name": null,
+   "m": 46.0,
+   "at": [
+    5.6474,
+    51.66963
+   ]
+  },
+  {
+   "name": null,
+   "m": 45.5,
+   "at": [
+    5.16109,
+    51.34568
+   ]
+  },
+  {
+   "name": null,
+   "m": 45.5,
+   "at": [
+    5.4215,
+    51.33399
+   ]
+  }
+ ],
+ "extent_km": [
+  67.8,
+  128.7
+ ],
+ "bounds": [
+  4.1902,
+  51.2209,
+  6.0481,
+  51.8307
+ ],
+ "neighbors": [
+  [
+   "nl-ge",
+   "Gelderland",
+   "nl"
+  ],
+  [
+   "nl-li",
+   "Limburg",
+   "nl"
+  ],
+  [
+   "nl-ze",
+   "Zeeland",
+   "nl"
+  ],
+  [
+   "nl-zh",
+   "Zuid-Holland",
+   "nl"
+  ],
+  [
+   "be-vlaamsgewest",
+   "Flanders",
+   "be"
+  ]
+ ],
+ "sample": {
+  "name": "Roof of Brabant",
+  "at": [
+   5.57685,
+   51.44978
+  ]
+ }
+}

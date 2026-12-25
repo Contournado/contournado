@@ -1,0 +1,171 @@
+{
+ "code": "nl-fl",
+ "name": "Flevoland",
+ "wikidata": "Q707",
+ "capital": [
+  "Lelystad"
+ ],
+ "area_km2": 2412.6,
+ "population": 399893,
+ "population_year": "2013",
+ "density_km2": 165.75,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Almere",
+    "Dronten",
+    "Lelystad",
+    "Noordoostpolder",
+    "Urk",
+    "Zeewolde"
+   ]
+  ]
+ ],
+ "mean_m": -2.1,
+ "high": {
+  "m": 29.5,
+  "at": [
+   5.91039,
+   52.67039
+  ]
+ },
+ "low": {
+  "m": -6.0
+ },
+ "km": {
+  "roads": 3786.9,
+  "trails": 3791.6,
+  "tracks": 986.2,
+  "streams": 501.8,
+  "rail": 131.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 29.5,
+   "at": [
+    5.91039,
+    52.67039
+   ]
+  },
+  {
+   "name": null,
+   "m": 27.5,
+   "at": [
+    5.88601,
+    52.67372
+   ]
+  },
+  {
+   "name": null,
+   "m": 26.5,
+   "at": [
+    5.62629,
+    52.67663
+   ]
+  },
+  {
+   "name": null,
+   "m": 24.0,
+   "at": [
+    5.60105,
+    52.67434
+   ]
+  },
+  {
+   "name": null,
+   "m": 24.0,
+   "at": [
+    5.89597,
+    52.66612
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.0,
+   "at": [
+    5.83949,
+    52.78464
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.0,
+   "at": [
+    5.83108,
+    52.64114
+   ]
+  },
+  {
+   "name": "Almere Boven",
+   "m": 21.5,
+   "at": [
+    5.2912,
+    52.32354
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.5,
+   "at": [
+    5.75641,
+    52.72376
+   ]
+  },
+  {
+   "name": null,
+   "m": 20.5,
+   "at": [
+    5.81271,
+    52.789
+   ]
+  }
+ ],
+ "extent_km": [
+  66.1,
+  64.8
+ ],
+ "bounds": [
+  5.0604,
+  52.2495,
+  6.0173,
+  52.844
+ ],
+ "neighbors": [
+  [
+   "nl-fr",
+   "Fryslân",
+   "nl"
+  ],
+  [
+   "nl-ge",
+   "Gelderland",
+   "nl"
+  ],
+  [
+   "nl-nh",
+   "Noord-Holland",
+   "nl"
+  ],
+  [
+   "nl-ov",
+   "Overijssel",
+   "nl"
+  ],
+  [
+   "nl-ut",
+   "Utrecht",
+   "nl"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   5.62629,
+   52.67663
+  ]
+ }
+}

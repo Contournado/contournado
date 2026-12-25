@@ -1,0 +1,177 @@
+{
+ "code": "me-all",
+ "name": "Montenegro",
+ "wikidata": "Q236",
+ "capital": [
+  "Podgorica"
+ ],
+ "area_km2": 13886.2,
+ "population": 617213,
+ "population_year": "2022",
+ "density_km2": 44.45,
+ "mean_m": 1031.6,
+ "high": {
+  "m": 2534.0,
+  "at": [
+   19.03459,
+   43.12798
+  ],
+  "name": "Zla Kolata",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Adriatic Sea",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 15998.0,
+  "trails": 5457.5,
+  "tracks": 7528.6,
+  "streams": 5849.6,
+  "rail": 250.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2455,
+ "summits": [
+  {
+   "name": "Zla Kolata",
+   "m": 2534.0,
+   "at": [
+    19.03459,
+    43.12798
+   ]
+  },
+  {
+   "name": null,
+   "m": 2482.5,
+   "at": [
+    19.85066,
+    42.47963
+   ]
+  },
+  {
+   "name": "Dobra Kolata / Kollate e Mires",
+   "m": 2459.0,
+   "at": [
+    19.89993,
+    42.489
+   ]
+  },
+  {
+   "name": "Šljeme (Istočni vrh)",
+   "m": 2450.0,
+   "at": [
+    19.0648,
+    43.11407
+   ]
+  },
+  {
+   "name": "Kom Kučki",
+   "m": 2438.5,
+   "at": [
+    19.64158,
+    42.68073
+   ]
+  },
+  {
+   "name": "Kom vasojevićki (Božićki Kom)",
+   "m": 2436.5,
+   "at": [
+    19.66802,
+    42.68767
+   ]
+  },
+  {
+   "name": "Bandera od Starca (Crni krš)",
+   "m": 2414.5,
+   "at": [
+    20.05408,
+    42.62998
+   ]
+  },
+  {
+   "name": "Maja Shpine Bukur 2464m",
+   "m": 2410.5,
+   "at": [
+    19.87229,
+    42.4852
+   ]
+  },
+  {
+   "name": null,
+   "m": 2409.5,
+   "at": [
+    20.11159,
+    42.6551
+   ]
+  },
+  {
+   "name": "Maja e Qenit / Pasji vrh",
+   "m": 2397.5,
+   "at": [
+    20.07794,
+    42.59826
+   ]
+  }
+ ],
+ "extent_km": [
+  190.4,
+  157.1
+ ],
+ "bounds": [
+  18.4334,
+  41.8464,
+  20.354,
+  43.5584
+ ],
+ "neighbors": [
+  [
+   "xk-gjakova",
+   "District of Gjakova",
+   "xk"
+  ],
+  [
+   "xk-peja",
+   "District of Peja",
+   "xk"
+  ],
+  [
+   "hr-19",
+   "Dubrovnik-Neretva",
+   "hr"
+  ],
+  [
+   "al-07",
+   "Kukës",
+   "al"
+  ],
+  [
+   "rs-18",
+   "Raska District",
+   "rs"
+  ],
+  [
+   "ba-republikasrpska",
+   "Republika Srpska",
+   "ba"
+  ],
+  [
+   "al-10",
+   "Shkodër",
+   "al"
+  ],
+  [
+   "rs-16",
+   "Zlatibor District",
+   "rs"
+  ]
+ ],
+ "sample": {
+  "name": "Zla Kolata",
+  "at": [
+   19.03459,
+   43.12798
+  ]
+ }
+}

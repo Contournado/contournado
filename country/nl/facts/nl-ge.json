@@ -1,0 +1,228 @@
+{
+ "code": "nl-ge",
+ "name": "Gelderland",
+ "wikidata": "Q775",
+ "capital": [
+  "Arnhem"
+ ],
+ "area_km2": 5137.2,
+ "population": 2019692,
+ "population_year": "2013",
+ "density_km2": 393.15,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Aalten",
+    "Apeldoorn",
+    "Arnhem",
+    "Barneveld",
+    "Berg en Dal",
+    "Berkelland",
+    "Beuningen",
+    "Bronckhorst",
+    "Brummen",
+    "Buren",
+    "Culemborg",
+    "Doesburg",
+    "Doetinchem",
+    "Druten",
+    "Duiven",
+    "Ede",
+    "Elburg",
+    "Epe",
+    "Ermelo",
+    "Harderwijk",
+    "Hattem",
+    "Heerde",
+    "Heumen",
+    "Lingewaard",
+    "Lochem",
+    "Maasdriel",
+    "Montferland",
+    "Neder-Betuwe",
+    "Nijkerk",
+    "Nijmegen",
+    "Nunspeet",
+    "Oldebroek",
+    "Oost Gelre",
+    "Oude IJsselstreek",
+    "Overbetuwe",
+    "Putten",
+    "Renkum",
+    "Rheden",
+    "Rozendaal",
+    "Scherpenzeel",
+    "Tiel",
+    "Voorst",
+    "Wageningen",
+    "West Betuwe",
+    "West Maas en Waal",
+    "Westervoort",
+    "Wijchen",
+    "Winterswijk",
+    "Zaltbommel",
+    "Zevenaar",
+    "Zutphen"
+   ]
+  ]
+ ],
+ "mean_m": 18.8,
+ "high": {
+  "m": 109.9,
+  "at": [
+   5.84327,
+   52.22637
+  ],
+  "name": "Signaal Imbosch",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 18830.8,
+  "trails": 14823.1,
+  "tracks": 7926.0,
+  "streams": 3315.3,
+  "rail": 982.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 133,
+ "summits": [
+  {
+   "name": "Signaal Imbosch",
+   "m": 109.9,
+   "at": [
+    5.84327,
+    52.22637
+   ]
+  },
+  {
+   "name": null,
+   "m": 125.0,
+   "at": [
+    5.85958,
+    52.23016
+   ]
+  },
+  {
+   "name": null,
+   "m": 124.0,
+   "at": [
+    5.86387,
+    52.24099
+   ]
+  },
+  {
+   "name": "Zijpenberg",
+   "m": 118.5,
+   "at": [
+    6.00051,
+    52.02445
+   ]
+  },
+  {
+   "name": null,
+   "m": 115.5,
+   "at": [
+    5.99965,
+    52.03892
+   ]
+  },
+  {
+   "name": null,
+   "m": 113.5,
+   "at": [
+    6.02695,
+    52.03828
+   ]
+  },
+  {
+   "name": "Torenberg",
+   "m": 112.0,
+   "at": [
+    5.87365,
+    52.24908
+   ]
+  },
+  {
+   "name": null,
+   "m": 112.0,
+   "at": [
+    5.90816,
+    52.15682
+   ]
+  },
+  {
+   "name": null,
+   "m": 110.5,
+   "at": [
+    5.96583,
+    52.09348
+   ]
+  },
+  {
+   "name": "Rouwenberg",
+   "m": 109.0,
+   "at": [
+    6.04222,
+    52.02814
+   ]
+  }
+ ],
+ "extent_km": [
+  87.7,
+  125.7
+ ],
+ "bounds": [
+  4.9939,
+  51.7336,
+  6.8328,
+  52.522
+ ],
+ "neighbors": [
+  [
+   "nl-fl",
+   "Flevoland",
+   "nl"
+  ],
+  [
+   "nl-li",
+   "Limburg",
+   "nl"
+  ],
+  [
+   "nl-nb",
+   "Noord-Brabant",
+   "nl"
+  ],
+  [
+   "nl-ov",
+   "Overijssel",
+   "nl"
+  ],
+  [
+   "nl-ut",
+   "Utrecht",
+   "nl"
+  ],
+  [
+   "nl-zh",
+   "Zuid-Holland",
+   "nl"
+  ],
+  [
+   "de-nw",
+   "Nordrhein-Westfalen",
+   "de"
+  ]
+ ],
+ "sample": {
+  "name": "Signaal Imbosch",
+  "at": [
+   5.84327,
+   52.22637
+  ]
+ }
+}

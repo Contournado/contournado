@@ -1,0 +1,198 @@
+{
+ "code": "nl-li",
+ "name": "Limburg",
+ "wikidata": "Q1093",
+ "capital": [
+  "Maastricht"
+ ],
+ "area_km2": 2209.8,
+ "population": 1120006,
+ "population_year": "2013",
+ "density_km2": 506.84,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Beek",
+    "Beekdaelen",
+    "Beesel",
+    "Bergen (L)",
+    "Brunssum",
+    "Echt-Susteren",
+    "Eijsden-Margraten",
+    "Gennep",
+    "Gulpen-Wittem",
+    "Heerlen",
+    "Horst aan de Maas",
+    "Kerkrade",
+    "Landgraaf",
+    "Leudal",
+    "Maasgouw",
+    "Maastricht",
+    "Meerssen",
+    "Mook en Middelaar",
+    "Nederweert",
+    "Peel en Maas",
+    "Roerdalen",
+    "Roermond",
+    "Simpelveld",
+    "Sittard-Geleen",
+    "Stein",
+    "Vaals",
+    "Valkenburg aan de Geul",
+    "Venlo",
+    "Venray",
+    "Voerendaal",
+    "Weert"
+   ]
+  ]
+ ],
+ "mean_m": 50.9,
+ "high": {
+  "m": 322.0,
+  "at": [
+   6.01699,
+   50.75518
+  ],
+  "name": "Vaalserberg",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 8.0
+ },
+ "km": {
+  "roads": 9652.6,
+  "trails": 6945.9,
+  "tracks": 4102.8,
+  "streams": 2017.8,
+  "rail": 432.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 37,
+ "summits": [
+  {
+   "name": "Vaalserberg",
+   "m": 322.0,
+   "at": [
+    6.01699,
+    50.75518
+   ]
+  },
+  {
+   "name": null,
+   "m": 243.5,
+   "at": [
+    5.8915,
+    50.75562
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.0,
+   "at": [
+    5.84893,
+    50.75464
+   ]
+  },
+  {
+   "name": "Wilhelminaberg",
+   "m": 224.5,
+   "at": [
+    6.0254,
+    50.87568
+   ]
+  },
+  {
+   "name": null,
+   "m": 222.0,
+   "at": [
+    5.83142,
+    50.7592
+   ]
+  },
+  {
+   "name": "Vrouwenheide",
+   "m": 216.5,
+   "at": [
+    5.95296,
+    50.84622
+   ]
+  },
+  {
+   "name": null,
+   "m": 215.0,
+   "at": [
+    5.97373,
+    50.8422
+   ]
+  },
+  {
+   "name": null,
+   "m": 204.0,
+   "at": [
+    5.91571,
+    50.75084
+   ]
+  },
+  {
+   "name": null,
+   "m": 202.0,
+   "at": [
+    5.99141,
+    50.85293
+   ]
+  },
+  {
+   "name": null,
+   "m": 201.5,
+   "at": [
+    6.01544,
+    50.80902
+   ]
+  }
+ ],
+ "extent_km": [
+  114.3,
+  46.0
+ ],
+ "bounds": [
+  5.566,
+  50.7504,
+  6.2268,
+  51.7786
+ ],
+ "neighbors": [
+  [
+   "nl-ge",
+   "Gelderland",
+   "nl"
+  ],
+  [
+   "nl-nb",
+   "Noord-Brabant",
+   "nl"
+  ],
+  [
+   "be-vlaamsgewest",
+   "Flanders",
+   "be"
+  ],
+  [
+   "de-nw",
+   "Nordrhein-Westfalen",
+   "de"
+  ],
+  [
+   "be-wallonnegewest",
+   "Wallonia",
+   "be"
+  ]
+ ],
+ "sample": {
+  "name": "Vaalserberg",
+  "at": [
+   6.01699,
+   50.75518
+  ]
+ }
+}
