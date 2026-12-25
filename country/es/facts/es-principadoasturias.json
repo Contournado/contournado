@@ -1,0 +1,142 @@
+{
+ "code": "es-principadoasturias",
+ "name": "Principado de Asturias",
+ "area_km2": 10603.7,
+ "mean_m": 625.4,
+ "high": {
+  "m": 2644.5,
+  "at": [
+   -4.85278,
+   43.19773
+  ],
+  "name": "Torre Labrouche"
+ },
+ "low": {
+  "m": -13.0
+ },
+ "km": {
+  "roads": 17489.8,
+  "trails": 6107.8,
+  "tracks": 12848.4,
+  "streams": 4332.1,
+  "rail": 873.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1759,
+ "summits": [
+  {
+   "name": "Torre Labrouche",
+   "m": 2644.5,
+   "at": [
+    -4.85278,
+    43.19773
+   ]
+  },
+  {
+   "name": "Tiro Navarro Norte",
+   "m": 2595.0,
+   "at": [
+    -4.8169,
+    43.18396
+   ]
+  },
+  {
+   "name": "Torre de la Párdida",
+   "m": 2588.5,
+   "at": [
+    -4.83991,
+    43.19923
+   ]
+  },
+  {
+   "name": "Peñas Urrieles",
+   "m": 2558.0,
+   "at": [
+    -4.84094,
+    43.18083
+   ]
+  },
+  {
+   "name": "Torre de Santa María",
+   "m": 2472.0,
+   "at": [
+    -4.97466,
+    43.21249
+   ]
+  },
+  {
+   "name": "Peña Castil",
+   "m": 2441.5,
+   "at": [
+    -4.80197,
+    43.20248
+   ]
+  },
+  {
+   "name": "Pica del Jierru",
+   "m": 2428.0,
+   "at": [
+    -4.73365,
+    43.19097
+   ]
+  },
+  {
+   "name": "Fontán Sur",
+   "m": 2410.5,
+   "at": [
+    -5.96051,
+    43.03369
+   ]
+  },
+  {
+   "name": null,
+   "m": 2407.5,
+   "at": [
+    -5.95674,
+    43.01839
+   ]
+  },
+  {
+   "name": null,
+   "m": 2384.0,
+   "at": [
+    -4.95681,
+    43.21374
+   ]
+  }
+ ],
+ "extent_km": [
+  87.2,
+  216.6
+ ],
+ "bounds": [
+  -7.1825,
+  42.8826,
+  -4.5106,
+  43.6665
+ ],
+ "neighbors": [
+  [
+   "es-cantabria",
+   "Cantabria",
+   "es"
+  ],
+  [
+   "es-castillaleon",
+   "Castilla y León",
+   "es"
+  ],
+  [
+   "es-galicia",
+   "Galicia",
+   "es"
+  ]
+ ],
+ "sample": {
+  "name": "Torre Labrouche",
+  "at": [
+   -4.85278,
+   43.19773
+  ]
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "code": "es-catalunacatalunya",
+ "name": "Cataluña/Catalunya",
+ "area_km2": 32115.4,
+ "subdivisions": [
+  [
+   "Province",
+   [
+    "Barcelona",
+    "Girona",
+    "Lleida",
+    "Tarragona"
+   ]
+  ]
+ ],
+ "mean_m": 637.4,
+ "high": {
+  "m": 3139.5,
+  "at": [
+   1.39775,
+   42.6671
+  ],
+  "name": "Pica d'Estats / Pique d'Estats"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 49108.3,
+  "trails": 46215.2,
+  "tracks": 99125.3,
+  "streams": 44507.6,
+  "rail": 3218.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 6880,
+ "summits": [
+  {
+   "name": "Pica d'Estats / Pique d'Estats",
+   "m": 3139.5,
+   "at": [
+    1.39775,
+    42.6671
+   ]
+  },
+  {
+   "name": "Pic de Comaloforno",
+   "m": 3022.5,
+   "at": [
+    0.82784,
+    42.59131
+   ]
+  },
+  {
+   "name": "Punta Alta de Comalesbienes",
+   "m": 3010.5,
+   "at": [
+    0.88037,
+    42.58575
+   ]
+  },
+  {
+   "name": "Besiberri Nord",
+   "m": 3004.0,
+   "at": [
+    0.82629,
+    42.60522
+   ]
+  },
+  {
+   "name": "Cap deth Hòro de Moilères",
+   "m": 2986.5,
+   "at": [
+    0.69875,
+    42.6296
+   ]
+  },
+  {
+   "name": "Pic de la Pala Alta de Sarradé",
+   "m": 2976.5,
+   "at": [
+    0.89101,
+    42.57476
+   ]
+  },
+  {
+   "name": "Pic de Peguera",
+   "m": 2976.5,
+   "at": [
+    1.01203,
+    42.54049
+   ]
+  },
+  {
+   "name": "Pic dels Estanys",
+   "m": 2951.0,
+   "at": [
+    1.3708,
+    42.66634
+   ]
+  },
+  {
+   "name": "Punta Senyalada",
+   "m": 2949.0,
+   "at": [
+    0.80844,
+    42.59131
+   ]
+  },
+  {
+   "name": null,
+   "m": 2948.0,
+   "at": [
+    0.72364,
+    42.61684
+   ]
+  }
+ ],
+ "extent_km": [
+  260.0,
+  263.8
+ ],
+ "bounds": [
+  0.1592,
+  40.523,
+  3.3325,
+  42.8615
+ ],
+ "neighbors": [
+  [
+   "es-aragon",
+   "Aragón",
+   "es"
+  ],
+  [
+   "es-comunitatvalenciana",
+   "Comunitat Valenciana",
+   "es"
+  ],
+  [
+   "ad-all",
+   "Andorra",
+   "ad"
+  ],
+  [
+   "fr-occ",
+   "Occitanie",
+   "fr"
+  ]
+ ],
+ "sample": {
+  "name": "Punta Alta de Comalesbienes",
+  "at": [
+   0.88037,
+   42.58575
+  ]
+ }
+}

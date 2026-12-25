@@ -1,0 +1,142 @@
+{
+ "code": "es-murcia",
+ "name": "Región de Murcia",
+ "area_km2": 11316.9,
+ "mean_m": 501.9,
+ "high": {
+  "m": 2012.5,
+  "at": [
+   -2.26258,
+   38.06816
+  ],
+  "name": "Obispo"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 18194.1,
+  "trails": 5226.2,
+  "tracks": 23048.1,
+  "streams": 4798.6,
+  "rail": 187.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 621,
+ "summits": [
+  {
+   "name": "Obispo",
+   "m": 2012.5,
+   "at": [
+    -2.26258,
+    38.06816
+   ]
+  },
+  {
+   "name": null,
+   "m": 1962.5,
+   "at": [
+    -2.32507,
+    38.06965
+   ]
+  },
+  {
+   "name": null,
+   "m": 1948.0,
+   "at": [
+    -2.24662,
+    38.06762
+   ]
+  },
+  {
+   "name": "Los Odres",
+   "m": 1876.5,
+   "at": [
+    -2.22636,
+    38.05261
+   ]
+  },
+  {
+   "name": null,
+   "m": 1848.0,
+   "at": [
+    -2.29194,
+    38.08869
+   ]
+  },
+  {
+   "name": "Cerro de Villafuerte",
+   "m": 1745.0,
+   "at": [
+    -2.15615,
+    38.14461
+   ]
+  },
+  {
+   "name": "Cerro de las Doblas",
+   "m": 1699.0,
+   "at": [
+    -2.16748,
+    38.13557
+   ]
+  },
+  {
+   "name": "Puntal del Mojón",
+   "m": 1697.0,
+   "at": [
+    -2.1347,
+    38.16067
+   ]
+  },
+  {
+   "name": null,
+   "m": 1676.0,
+   "at": [
+    -2.26533,
+    38.11031
+   ]
+  },
+  {
+   "name": "Calar Blanco",
+   "m": 1676.0,
+   "at": [
+    -2.19357,
+    38.10626
+   ]
+  }
+ ],
+ "extent_km": [
+  153.6,
+  148.7
+ ],
+ "bounds": [
+  -2.3444,
+  37.3738,
+  -0.6481,
+  38.7551
+ ],
+ "neighbors": [
+  [
+   "es-andalucia",
+   "Andalucía",
+   "es"
+  ],
+  [
+   "es-castillamancha",
+   "Castilla-La Mancha",
+   "es"
+  ],
+  [
+   "es-comunitatvalenciana",
+   "Comunitat Valenciana",
+   "es"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro de Villafuerte",
+  "at": [
+   -2.15615,
+   38.14461
+  ]
+ }
+}

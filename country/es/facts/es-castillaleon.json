@@ -1,0 +1,198 @@
+{
+ "code": "es-castillaleon",
+ "name": "Castilla y León",
+ "area_km2": 94223.6,
+ "subdivisions": [
+  [
+   "Province",
+   [
+    "Avila",
+    "Burgos",
+    "Leon",
+    "Palencia",
+    "Salamanca",
+    "Segovia",
+    "Soria",
+    "Valladolid",
+    "Zamora"
+   ]
+  ]
+ ],
+ "mean_m": 955.9,
+ "high": {
+  "m": 2645.0,
+  "at": [
+   -4.85295,
+   43.19773
+  ],
+  "name": "Torre Cerredo"
+ },
+ "low": {
+  "m": 125.0
+ },
+ "km": {
+  "roads": 62727.5,
+  "trails": 27138.1,
+  "tracks": 195442.9,
+  "streams": 44485.0,
+  "rail": 3692.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 4121,
+ "summits": [
+  {
+   "name": "Torre Cerredo",
+   "m": 2645.0,
+   "at": [
+    -4.85295,
+    43.19773
+   ]
+  },
+  {
+   "name": "Torre de Llambrión",
+   "m": 2641.0,
+   "at": [
+    -4.85707,
+    43.17332
+   ]
+  },
+  {
+   "name": "Peña Santa",
+   "m": 2592.0,
+   "at": [
+    -4.96213,
+    43.20198
+   ]
+  },
+  {
+   "name": "Pico Almanzor",
+   "m": 2584.0,
+   "at": [
+    -5.29756,
+    40.24619
+   ]
+  },
+  {
+   "name": "Tiro Llago",
+   "m": 2563.0,
+   "at": [
+    -4.84128,
+    43.18083
+   ]
+  },
+  {
+   "name": "La Galana",
+   "m": 2557.0,
+   "at": [
+    -5.29944,
+    40.25627
+   ]
+  },
+  {
+   "name": "Peña del Infierno",
+   "m": 2534.5,
+   "at": [
+    -4.73107,
+    43.02202
+   ]
+  },
+  {
+   "name": "Curavacas",
+   "m": 2518.0,
+   "at": [
+    -4.67374,
+    42.97658
+   ]
+  },
+  {
+   "name": "Torre de Llordes",
+   "m": 2472.5,
+   "at": [
+    -4.86566,
+    43.15078
+   ]
+  },
+  {
+   "name": "Espigüete",
+   "m": 2443.0,
+   "at": [
+    -4.79648,
+    42.94467
+   ]
+  }
+ ],
+ "extent_km": [
+  350.9,
+  440.9
+ ],
+ "bounds": [
+  -7.0771,
+  40.0825,
+  -1.7754,
+  43.2382
+ ],
+ "neighbors": [
+  [
+   "es-aragon",
+   "Aragón",
+   "es"
+  ],
+  [
+   "es-cantabria",
+   "Cantabria",
+   "es"
+  ],
+  [
+   "es-castillamancha",
+   "Castilla-La Mancha",
+   "es"
+  ],
+  [
+   "es-comunidadmadrid",
+   "Comunidad de Madrid",
+   "es"
+  ],
+  [
+   "es-extremadura",
+   "Extremadura",
+   "es"
+  ],
+  [
+   "es-galicia",
+   "Galicia",
+   "es"
+  ],
+  [
+   "es-rioja",
+   "La Rioja",
+   "es"
+  ],
+  [
+   "es-paisvascoeuskadi",
+   "País Vasco/Euskadi",
+   "es"
+  ],
+  [
+   "es-principadoasturias",
+   "Principado de Asturias",
+   "es"
+  ],
+  [
+   "pt-04",
+   "Bragança",
+   "pt"
+  ],
+  [
+   "pt-09",
+   "Guarda",
+   "pt"
+  ]
+ ],
+ "sample": {
+  "name": "Espigüete",
+  "at": [
+   -4.79648,
+   42.94467
+  ]
+ }
+}

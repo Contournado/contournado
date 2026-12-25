@@ -1,0 +1,182 @@
+{
+ "code": "es-castillamancha",
+ "name": "Castilla-La Mancha",
+ "wikidata": "Q5748",
+ "capital": [
+  "Toledo"
+ ],
+ "area_km2": 79458.6,
+ "population": 2098853,
+ "population_year": "2024",
+ "density_km2": 26.41,
+ "subdivisions": [
+  [
+   "Province",
+   [
+    "Albacete",
+    "Ciudad Real",
+    "Cuenca",
+    "Guadalajara",
+    "Toledo"
+   ]
+  ]
+ ],
+ "mean_m": 830.0,
+ "high": {
+  "m": 2274.0,
+  "at": [
+   -3.46627,
+   41.18324
+  ],
+  "name": "Pico del Lobo",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 279.5
+ },
+ "km": {
+  "roads": 46148.4,
+  "trails": 11705.6,
+  "tracks": 125405.0,
+  "streams": 25311.0,
+  "rail": 3077.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1937,
+ "summits": [
+  {
+   "name": "Pico del Lobo",
+   "m": 2274.0,
+   "at": [
+    -3.46627,
+    41.18324
+   ]
+  },
+  {
+   "name": "Cerrón",
+   "m": 2195.0,
+   "at": [
+    -3.47417,
+    41.15403
+   ]
+  },
+  {
+   "name": null,
+   "m": 2126.5,
+   "at": [
+    -3.53957,
+    41.16489
+   ]
+  },
+  {
+   "name": "Torre del Rayo",
+   "m": 2086.0,
+   "at": [
+    -3.44636,
+    41.18053
+   ]
+  },
+  {
+   "name": "La Atalaya",
+   "m": 2082.5,
+   "at": [
+    -2.39133,
+    38.06059
+   ]
+  },
+  {
+   "name": "Ocejón",
+   "m": 2045.5,
+   "at": [
+    -3.2553,
+    41.10451
+   ]
+  },
+  {
+   "name": "Cerro Rocín",
+   "m": 2045.0,
+   "at": [
+    -3.4376,
+    41.16437
+   ]
+  },
+  {
+   "name": "Cerro de La Cebosa",
+   "m": 2043.0,
+   "at": [
+    -3.45855,
+    41.14058
+   ]
+  },
+  {
+   "name": "El Cagasero",
+   "m": 2041.0,
+   "at": [
+    -2.4042,
+    38.07059
+   ]
+  },
+  {
+   "name": null,
+   "m": 2034.0,
+   "at": [
+    -2.37193,
+    38.07262
+   ]
+  }
+ ],
+ "extent_km": [
+  367.5,
+  384.7
+ ],
+ "bounds": [
+  -5.4062,
+  38.0224,
+  -0.9158,
+  41.3276
+ ],
+ "neighbors": [
+  [
+   "es-andalucia",
+   "Andalucía",
+   "es"
+  ],
+  [
+   "es-aragon",
+   "Aragón",
+   "es"
+  ],
+  [
+   "es-castillaleon",
+   "Castilla y León",
+   "es"
+  ],
+  [
+   "es-comunidadmadrid",
+   "Comunidad de Madrid",
+   "es"
+  ],
+  [
+   "es-comunitatvalenciana",
+   "Comunitat Valenciana",
+   "es"
+  ],
+  [
+   "es-extremadura",
+   "Extremadura",
+   "es"
+  ],
+  [
+   "es-murcia",
+   "Región de Murcia",
+   "es"
+  ]
+ ],
+ "sample": {
+  "name": "Ocejón",
+  "at": [
+   -3.2553,
+   41.10451
+  ]
+ }
+}

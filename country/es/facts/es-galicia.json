@@ -1,0 +1,176 @@
+{
+ "code": "es-galicia",
+ "name": "Galicia",
+ "wikidata": "Q3908",
+ "capital": [
+  "Santiago de Compostela"
+ ],
+ "area_km2": 29588.0,
+ "population": 2703353,
+ "population_year": "2024",
+ "density_km2": 91.37,
+ "subdivisions": [
+  [
+   "Province",
+   [
+    "Coruna",
+    "Lugo",
+    "Ourense",
+    "Pontevedra"
+   ]
+  ]
+ ],
+ "mean_m": 502.1,
+ "high": {
+  "m": 2127.0,
+  "at": [
+   -6.79599,
+   42.2423
+  ],
+  "name": "Trevinca",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 72070.1,
+  "trails": 15439.7,
+  "tracks": 57468.3,
+  "streams": 13609.9,
+  "rail": 1608.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 3027,
+ "summits": [
+  {
+   "name": "Trevinca",
+   "m": 2127.0,
+   "at": [
+    -6.79599,
+    42.2423
+   ]
+  },
+  {
+   "name": "Pena Surbia",
+   "m": 2112.0,
+   "at": [
+    -6.7759,
+    42.25564
+   ]
+  },
+  {
+   "name": "Pena Trevinca Norte",
+   "m": 2043.0,
+   "at": [
+    -6.80079,
+    42.23303
+   ]
+  },
+  {
+   "name": null,
+   "m": 1944.0,
+   "at": [
+    -6.78723,
+    42.21574
+   ]
+  },
+  {
+   "name": null,
+   "m": 1936.0,
+   "at": [
+    -6.8135,
+    42.27012
+   ]
+  },
+  {
+   "name": "Pico Maluro",
+   "m": 1926.5,
+   "at": [
+    -6.8329,
+    42.27711
+   ]
+  },
+  {
+   "name": "A Pena de Portilín",
+   "m": 1926.0,
+   "at": [
+    -6.84182,
+    42.82279
+   ]
+  },
+  {
+   "name": null,
+   "m": 1896.0,
+   "at": [
+    -6.76028,
+    42.27864
+   ]
+  },
+  {
+   "name": "Pena Longa",
+   "m": 1891.0,
+   "at": [
+    -6.84216,
+    42.83248
+   ]
+  },
+  {
+   "name": null,
+   "m": 1882.5,
+   "at": [
+    -6.73419,
+    42.35911
+   ]
+  }
+ ],
+ "extent_km": [
+  220.7,
+  209.7
+ ],
+ "bounds": [
+  -9.3015,
+  41.8072,
+  -6.734,
+  43.7924
+ ],
+ "neighbors": [
+  [
+   "es-castillaleon",
+   "Castilla y León",
+   "es"
+  ],
+  [
+   "es-principadoasturias",
+   "Principado de Asturias",
+   "es"
+  ],
+  [
+   "pt-03",
+   "Braga",
+   "pt"
+  ],
+  [
+   "pt-04",
+   "Bragança",
+   "pt"
+  ],
+  [
+   "pt-16",
+   "Viana Do Castelo",
+   "pt"
+  ],
+  [
+   "pt-17",
+   "Vila Real",
+   "pt"
+  ]
+ ],
+ "sample": {
+  "name": "Santiago de Compostela",
+  "at": [
+   -8.53333,
+   42.88333
+  ]
+ }
+}

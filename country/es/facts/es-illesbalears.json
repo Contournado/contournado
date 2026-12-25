@@ -1,0 +1,126 @@
+{
+ "code": "es-illesbalears",
+ "name": "Illes Balears",
+ "area_km2": 4990.8,
+ "mean_m": 138.2,
+ "high": {
+  "m": 1436.5,
+  "at": [
+   2.79405,
+   39.80754
+  ],
+  "name": "Puig Major"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 10981.6,
+  "trails": 5284.7,
+  "tracks": 9115.2,
+  "streams": 2219.5,
+  "rail": 156.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 780,
+ "summits": [
+  {
+   "name": "Puig Major",
+   "m": 1436.5,
+   "at": [
+    2.79405,
+    39.80754
+   ]
+  },
+  {
+   "name": "Penyal des Migdia",
+   "m": 1396.5,
+   "at": [
+    2.78409,
+    39.802
+   ]
+  },
+  {
+   "name": "Puig de Massanella",
+   "m": 1359.0,
+   "at": [
+    2.85293,
+    39.80596
+   ]
+  },
+  {
+   "name": "Puig dels Tossals Verds",
+   "m": 1114.5,
+   "at": [
+    2.82048,
+    39.78407
+   ]
+  },
+  {
+   "name": "Puig de sa Rateta",
+   "m": 1111.0,
+   "at": [
+    2.78306,
+    39.77404
+   ]
+  },
+  {
+   "name": "Puig Tomir",
+   "m": 1099.5,
+   "at": [
+    2.92571,
+    39.84327
+   ]
+  },
+  {
+   "name": "Puig de l'Ofre",
+   "m": 1087.5,
+   "at": [
+    2.7671,
+    39.76335
+   ]
+  },
+  {
+   "name": "puig de sa Font",
+   "m": 1070.5,
+   "at": [
+    2.80847,
+    39.7871
+   ]
+  },
+  {
+   "name": "Puig d'Alfàbia",
+   "m": 1067.0,
+   "at": [
+    2.73517,
+    39.74434
+   ]
+  },
+  {
+   "name": "Puig Teixot",
+   "m": 1063.0,
+   "at": [
+    2.66461,
+    39.73207
+   ]
+  }
+ ],
+ "extent_km": [
+  161.7,
+  272.7
+ ],
+ "bounds": [
+  1.1587,
+  38.6404,
+  4.3278,
+  40.0946
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Puig de Massanella",
+  "at": [
+   2.85293,
+   39.80596
+  ]
+ }
+}

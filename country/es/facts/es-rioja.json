@@ -1,0 +1,155 @@
+{
+ "code": "es-rioja",
+ "name": "La Rioja",
+ "wikidata": "Q5727",
+ "capital": [
+  "Logroño"
+ ],
+ "area_km2": 5045.0,
+ "population": 324399,
+ "population_year": "2024",
+ "density_km2": 64.3,
+ "mean_m": 860.1,
+ "high": {
+  "m": 2271.0,
+  "at": [
+   -2.97257,
+   42.24256
+  ],
+  "name": "Mount San Lorenzo",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 262.0
+ },
+ "km": {
+  "roads": 4043.3,
+  "trails": 2943.4,
+  "tracks": 10151.0,
+  "streams": 3273.7,
+  "rail": 128.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 498,
+ "summits": [
+  {
+   "name": "Mount San Lorenzo",
+   "m": 2271.0,
+   "at": [
+    -2.97257,
+    42.24256
+   ]
+  },
+  {
+   "name": null,
+   "m": 2222.5,
+   "at": [
+    -2.8785,
+    42.01148
+   ]
+  },
+  {
+   "name": "Alto de la Mesa Sur",
+   "m": 2164.5,
+   "at": [
+    -2.65792,
+    42.01046
+   ]
+  },
+  {
+   "name": "La Mesa de Cebollera",
+   "m": 2162.5,
+   "at": [
+    -2.6459,
+    42.01607
+   ]
+  },
+  {
+   "name": null,
+   "m": 2138.0,
+   "at": [
+    -2.67354,
+    41.99808
+   ]
+  },
+  {
+   "name": "Cabeza Parda",
+   "m": 2116.0,
+   "at": [
+    -2.95609,
+    42.25018
+   ]
+  },
+  {
+   "name": "Pico Salineros",
+   "m": 2099.5,
+   "at": [
+    -2.9827,
+    42.21103
+   ]
+  },
+  {
+   "name": "Castillo de Vinuesa",
+   "m": 2081.0,
+   "at": [
+    -2.74804,
+    42.0111
+   ]
+  },
+  {
+   "name": "Pancrudo Norte",
+   "m": 2078.5,
+   "at": [
+    -2.93,
+    42.23239
+   ]
+  },
+  {
+   "name": "Pancrudo Sur",
+   "m": 2060.5,
+   "at": [
+    -2.91833,
+    42.21904
+   ]
+  }
+ ],
+ "extent_km": [
+  80.6,
+  119.9
+ ],
+ "bounds": [
+  -3.1343,
+  41.919,
+  -1.6787,
+  42.6443
+ ],
+ "neighbors": [
+  [
+   "es-aragon",
+   "Aragón",
+   "es"
+  ],
+  [
+   "es-castillaleon",
+   "Castilla y León",
+   "es"
+  ],
+  [
+   "es-comunidadforalnavarra",
+   "Comunidad Foral de Navarra",
+   "es"
+  ],
+  [
+   "es-paisvascoeuskadi",
+   "País Vasco/Euskadi",
+   "es"
+  ]
+ ],
+ "sample": {
+  "name": "Mount San Lorenzo",
+  "at": [
+   -2.97257,
+   42.24256
+  ]
+ }
+}

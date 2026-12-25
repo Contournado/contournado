@@ -1,0 +1,185 @@
+{
+ "code": "es-aragon",
+ "name": "Aragón",
+ "wikidata": "Q4040",
+ "capital": [
+  "Zaragoza"
+ ],
+ "area_km2": 47721.2,
+ "population": 1347834,
+ "population_year": "2024",
+ "density_km2": 28.24,
+ "subdivisions": [
+  [
+   "Province",
+   [
+    "Huesca",
+    "Teruel",
+    "Zaragoza"
+   ]
+  ]
+ ],
+ "mean_m": 805.4,
+ "high": {
+  "m": 3404.0,
+  "at": [
+   0.65669,
+   42.63111
+  ],
+  "name": "Aneto",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 70.0
+ },
+ "km": {
+  "roads": 25288.1,
+  "trails": 18152.8,
+  "tracks": 80182.2,
+  "streams": 25196.5,
+  "rail": 1711.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 3389,
+ "summits": [
+  {
+   "name": "Aneto",
+   "m": 3404.0,
+   "at": [
+    0.65669,
+    42.63111
+   ]
+  },
+  {
+   "name": "Tuca de Posets",
+   "m": 3365.5,
+   "at": [
+    0.43525,
+    42.6546
+   ]
+  },
+  {
+   "name": "Pico Maldito",
+   "m": 3346.5,
+   "at": [
+    0.64141,
+    42.63957
+   ]
+  },
+  {
+   "name": "Punta de Treserols / Monte Perdido",
+   "m": 3346.0,
+   "at": [
+    0.03442,
+    42.67555
+   ]
+  },
+  {
+   "name": "Mallo de Marmorés / Cilindro de Marboré",
+   "m": 3322.0,
+   "at": [
+    0.02395,
+    42.68464
+   ]
+  },
+  {
+   "name": "Vignemale",
+   "m": 3294.0,
+   "at": [
+    -0.14737,
+    42.77404
+   ]
+  },
+  {
+   "name": null,
+   "m": 3249.0,
+   "at": [
+    0.01159,
+    42.69271
+   ]
+  },
+  {
+   "name": "Fita d'el Perdiguero",
+   "m": 3219.0,
+   "at": [
+    0.51885,
+    42.69196
+   ]
+  },
+  {
+   "name": "Bachimala / Schrader",
+   "m": 3175.5,
+   "at": [
+    0.39439,
+    42.69852
+   ]
+  },
+  {
+   "name": null,
+   "m": 3142.5,
+   "at": [
+    -0.29037,
+    42.8389
+   ]
+  }
+ ],
+ "extent_km": [
+  342.2,
+  246.0
+ ],
+ "bounds": [
+  -2.1737,
+  39.8468,
+  0.7713,
+  42.9245
+ ],
+ "neighbors": [
+  [
+   "es-castillaleon",
+   "Castilla y León",
+   "es"
+  ],
+  [
+   "es-castillamancha",
+   "Castilla-La Mancha",
+   "es"
+  ],
+  [
+   "es-catalunacatalunya",
+   "Cataluña/Catalunya",
+   "es"
+  ],
+  [
+   "es-comunidadforalnavarra",
+   "Comunidad Foral de Navarra",
+   "es"
+  ],
+  [
+   "es-comunitatvalenciana",
+   "Comunitat Valenciana",
+   "es"
+  ],
+  [
+   "es-rioja",
+   "La Rioja",
+   "es"
+  ],
+  [
+   "fr-naq",
+   "Nouvelle-Aquitaine",
+   "fr"
+  ],
+  [
+   "fr-occ",
+   "Occitanie",
+   "fr"
+  ]
+ ],
+ "sample": {
+  "name": "Zaragoza",
+  "at": [
+   -0.88333,
+   41.65
+  ]
+ }
+}

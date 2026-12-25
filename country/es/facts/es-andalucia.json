@@ -1,0 +1,167 @@
+{
+ "code": "es-andalucia",
+ "name": "Andalucía",
+ "area_km2": 87595.3,
+ "subdivisions": [
+  [
+   "Province",
+   [
+    "Almeria",
+    "Cadiz",
+    "Cordoba",
+    "Granada",
+    "Huelva",
+    "Jaen",
+    "Malaga",
+    "Sevilla"
+   ]
+  ]
+ ],
+ "mean_m": 525.5,
+ "high": {
+  "m": 3476.0,
+  "at": [
+   -3.31161,
+   37.05332
+  ],
+  "name": "Pico de Mulhacén"
+ },
+ "low": {
+  "m": -82.0
+ },
+ "km": {
+  "roads": 76579.9,
+  "trails": 31775.9,
+  "tracks": 116651.3,
+  "streams": 43943.2,
+  "rail": 3056.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 4151,
+ "summits": [
+  {
+   "name": "Pico de Mulhacén",
+   "m": 3476.0,
+   "at": [
+    -3.31161,
+    37.05332
+   ]
+  },
+  {
+   "name": "Pico del Veleta",
+   "m": 3390.0,
+   "at": [
+    -3.36585,
+    37.05606
+   ]
+  },
+  {
+   "name": "La Alcazaba",
+   "m": 3365.5,
+   "at": [
+    -3.30113,
+    37.06784
+   ]
+  },
+  {
+   "name": "Tajos de la Virgen",
+   "m": 3237.5,
+   "at": [
+    -3.37838,
+    37.04647
+   ]
+  },
+  {
+   "name": "Cerro Pelado",
+   "m": 3180.5,
+   "at": [
+    -3.25358,
+    37.10331
+   ]
+  },
+  {
+   "name": "Puntal de los Cuartos",
+   "m": 3152.0,
+   "at": [
+    -3.27453,
+    37.1107
+   ]
+  },
+  {
+   "name": "Tozal del Cartujo",
+   "m": 3150.0,
+   "at": [
+    -3.40482,
+    37.03989
+   ]
+  },
+  {
+   "name": "Pico del Cuervo",
+   "m": 3144.5,
+   "at": [
+    -3.28637,
+    37.09743
+   ]
+  },
+  {
+   "name": "Puntal de Juntillas",
+   "m": 3141.0,
+   "at": [
+    -3.2577,
+    37.11467
+   ]
+  },
+  {
+   "name": "Puntal de Vacares",
+   "m": 3139.5,
+   "at": [
+    -3.2886,
+    37.08072
+   ]
+  }
+ ],
+ "extent_km": [
+  310.4,
+  521.6
+ ],
+ "bounds": [
+  -7.5229,
+  35.9377,
+  -1.6301,
+  38.7291
+ ],
+ "neighbors": [
+  [
+   "es-castillamancha",
+   "Castilla-La Mancha",
+   "es"
+  ],
+  [
+   "es-extremadura",
+   "Extremadura",
+   "es"
+  ],
+  [
+   "es-murcia",
+   "Región de Murcia",
+   "es"
+  ],
+  [
+   "pt-02",
+   "Beja",
+   "pt"
+  ],
+  [
+   "pt-08",
+   "Faro",
+   "pt"
+  ]
+ ],
+ "sample": {
+  "name": "Pico de Mulhacén",
+  "at": [
+   -3.31161,
+   37.05332
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "code": "es-ciudadceuta",
+ "name": "Ciudad Autónoma de Ceuta",
+ "area_km2": 20.0,
+ "mean_m": 94.7,
+ "high": {
+  "m": 347.5,
+  "at": [
+   -5.37309,
+   35.89857
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 163.9,
+  "trails": 46.9,
+  "tracks": 45.5,
+  "streams": 10.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 347.5,
+   "at": [
+    -5.37309,
+    35.89857
+   ]
+  },
+  {
+   "name": "Monte Hacho",
+   "m": 191.5,
+   "at": [
+    -5.2888,
+    35.89551
+   ]
+  },
+  {
+   "name": null,
+   "m": 72.0,
+   "at": [
+    -5.41806,
+    35.91484
+   ]
+  }
+ ],
+ "extent_km": [
+  5.3,
+  12.9
+ ],
+ "bounds": [
+  -5.4218,
+  35.8707,
+  -5.2783,
+  35.918
+ ],
+ "neighbors": [
+  [
+   "ma-01",
+   "Tangier-Tetouan-Al Hoceima",
+   "ma"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -5.37309,
+   35.89857
+  ]
+ }
+}

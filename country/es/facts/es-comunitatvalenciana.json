@@ -1,0 +1,156 @@
+{
+ "code": "es-comunitatvalenciana",
+ "name": "Comunitat Valenciana",
+ "area_km2": 23262.4,
+ "subdivisions": [
+  [
+   "Province",
+   [
+    "Alicante",
+    "Castellon",
+    "Valencia"
+   ]
+  ]
+ ],
+ "mean_m": 504.0,
+ "high": {
+  "m": 1835.0,
+  "at": [
+   -1.09082,
+   40.0776
+  ]
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 45822.9,
+  "trails": 22137.6,
+  "tracks": 53039.5,
+  "streams": 24309.0,
+  "rail": 1760.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2935,
+ "summits": [
+  {
+   "name": null,
+   "m": 1835.0,
+   "at": [
+    -1.09082,
+    40.0776
+   ]
+  },
+  {
+   "name": "Penyagolosa",
+   "m": 1811.0,
+   "at": [
+    -0.34976,
+    40.22272
+   ]
+  },
+  {
+   "name": null,
+   "m": 1787.0,
+   "at": [
+    -1.07331,
+    40.05041
+   ]
+  },
+  {
+   "name": null,
+   "m": 1709.0,
+   "at": [
+    -0.54786,
+    40.24422
+   ]
+  },
+  {
+   "name": null,
+   "m": 1650.0,
+   "at": [
+    -0.33156,
+    40.42453
+   ]
+  },
+  {
+   "name": "La Fita",
+   "m": 1649.5,
+   "at": [
+    -0.38323,
+    40.264
+   ]
+  },
+  {
+   "name": "La Cruz del Herrero",
+   "m": 1639.0,
+   "at": [
+    -0.53241,
+    40.23845
+   ]
+  },
+  {
+   "name": null,
+   "m": 1621.0,
+   "at": [
+    -0.36418,
+    40.23596
+   ]
+  },
+  {
+   "name": "Puntal de Magaña",
+   "m": 1614.0,
+   "at": [
+    -0.83161,
+    39.93125
+   ]
+  },
+  {
+   "name": "Puntal del Agrillar",
+   "m": 1613.5,
+   "at": [
+    -0.82166,
+    39.91888
+   ]
+  }
+ ],
+ "extent_km": [
+  327.5,
+  191.2
+ ],
+ "bounds": [
+  -1.5289,
+  37.8438,
+  0.6912,
+  40.7886
+ ],
+ "neighbors": [
+  [
+   "es-aragon",
+   "Aragón",
+   "es"
+  ],
+  [
+   "es-castillamancha",
+   "Castilla-La Mancha",
+   "es"
+  ],
+  [
+   "es-catalunacatalunya",
+   "Cataluña/Catalunya",
+   "es"
+  ],
+  [
+   "es-murcia",
+   "Región de Murcia",
+   "es"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -1.09082,
+   40.0776
+  ]
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "code": "es-comunidadmadrid",
+ "name": "Comunidad de Madrid",
+ "area_km2": 8030.9,
+ "mean_m": 816.8,
+ "high": {
+  "m": 2426.0,
+  "at": [
+   -3.95602,
+   40.84998
+  ]
+ },
+ "low": {
+  "m": 436.0
+ },
+ "km": {
+  "roads": 19751.7,
+  "trails": 13014.8,
+  "tracks": 18147.6,
+  "streams": 5830.6,
+  "rail": 1929.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 495,
+ "summits": [
+  {
+   "name": null,
+   "m": 2426.0,
+   "at": [
+    -3.95602,
+    40.84998
+   ]
+  },
+  {
+   "name": "Cabeza de Hierro Mayor",
+   "m": 2377.5,
+   "at": [
+    -3.93302,
+    40.79944
+   ]
+  },
+  {
+   "name": "Cerro de Valdemartín",
+   "m": 2278.5,
+   "at": [
+    -3.96237,
+    40.79295
+   ]
+  },
+  {
+   "name": null,
+   "m": 2268.0,
+   "at": [
+    -3.97937,
+    40.78502
+   ]
+  },
+  {
+   "name": "Loma de Pandasco",
+   "m": 2243.0,
+   "at": [
+    -3.91208,
+    40.80139
+   ]
+  },
+  {
+   "name": "Asomate de Hoyos",
+   "m": 2238.5,
+   "at": [
+    -3.88289,
+    40.80581
+   ]
+  },
+  {
+   "name": "La Maliciosa",
+   "m": 2224.5,
+   "at": [
+    -3.96855,
+    40.76708
+   ]
+  },
+  {
+   "name": "Pico El Nevero",
+   "m": 2208.0,
+   "at": [
+    -3.84667,
+    40.97996
+   ]
+  },
+  {
+   "name": null,
+   "m": 2173.5,
+   "at": [
+    -3.86453,
+    40.97426
+   ]
+  },
+  {
+   "name": "Peñacabra",
+   "m": 2156.5,
+   "at": [
+    -3.88375,
+    40.97115
+   ]
+  }
+ ],
+ "extent_km": [
+  142.5,
+  129.1
+ ],
+ "bounds": [
+  -4.5791,
+  39.8847,
+  -3.053,
+  41.1658
+ ],
+ "neighbors": [
+  [
+   "es-castillaleon",
+   "Castilla y León",
+   "es"
+  ],
+  [
+   "es-castillamancha",
+   "Castilla-La Mancha",
+   "es"
+  ]
+ ],
+ "sample": {
+  "name": "Asomate de Hoyos",
+  "at": [
+   -3.88289,
+   40.80581
+  ]
+ }
+}
