@@ -1,0 +1,195 @@
+{
+ "code": "lv-dienvidkurzemesnovads",
+ "name": "Dienvidkurzemes novads",
+ "area_km2": 3591.3,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Aizpute",
+    "Aizputes pag.",
+    "Bunkas pag.",
+    "Bārtas pag.",
+    "Cīravas pag.",
+    "Dunalkas pag.",
+    "Dunikas pag.",
+    "Durbe",
+    "Durbes pag.",
+    "Embūtes pag.",
+    "Gaviezes pag.",
+    "Gramzdas pag.",
+    "Grobiņa",
+    "Grobiņas pag.",
+    "Kalvenes pag.",
+    "Kalētu pag.",
+    "Kazdangas pag.",
+    "Lažas pag.",
+    "Medzes pag.",
+    "Nīcas pag.",
+    "Otaņķu pag.",
+    "Priekule",
+    "Priekules pag.",
+    "Pāvilosta",
+    "Rucavas pag.",
+    "Sakas pag.",
+    "Tadaiķu pag.",
+    "Vaiņodes pag.",
+    "Vecpils pag.",
+    "Virgas pag.",
+    "Vērgales pag."
+   ]
+  ]
+ ],
+ "mean_m": 41.1,
+ "high": {
+  "m": 189.5,
+  "at": [
+   21.78168,
+   56.48652
+  ],
+  "name": "Krievukalns"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 3907.9,
+  "trails": 408.0,
+  "tracks": 1142.3,
+  "streams": 1147.2,
+  "rail": 57.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": "Krievukalns",
+   "m": 189.5,
+   "at": [
+    21.78168,
+    56.48652
+   ]
+  },
+  {
+   "name": "Mušu kalns",
+   "m": 186.5,
+   "at": [
+    21.77138,
+    56.47334
+   ]
+  },
+  {
+   "name": null,
+   "m": 173.5,
+   "at": [
+    21.79645,
+    56.45912
+   ]
+  },
+  {
+   "name": null,
+   "m": 167.0,
+   "at": [
+    21.75902,
+    56.50272
+   ]
+  },
+  {
+   "name": null,
+   "m": 164.0,
+   "at": [
+    21.84245,
+    56.4278
+   ]
+  },
+  {
+   "name": null,
+   "m": 162.5,
+   "at": [
+    21.83919,
+    56.45115
+   ]
+  },
+  {
+   "name": null,
+   "m": 162.5,
+   "at": [
+    21.81584,
+    56.44119
+   ]
+  },
+  {
+   "name": null,
+   "m": 161.0,
+   "at": [
+    21.85962,
+    56.41252
+   ]
+  },
+  {
+   "name": null,
+   "m": 159.5,
+   "at": [
+    21.84554,
+    56.47969
+   ]
+  },
+  {
+   "name": null,
+   "m": 157.0,
+   "at": [
+    21.83181,
+    56.50528
+   ]
+  }
+ ],
+ "extent_km": [
+  100.8,
+  63.9
+ ],
+ "bounds": [
+  20.9712,
+  56.0692,
+  22.0116,
+  56.9756
+ ],
+ "neighbors": [
+  [
+   "lv-kuldigasnovads",
+   "Kuldīgas novads",
+   "lv"
+  ],
+  [
+   "lv-liepajas",
+   "Liepājas",
+   "lv"
+  ],
+  [
+   "lv-saldusnovads",
+   "Saldus novads",
+   "lv"
+  ],
+  [
+   "lv-ventspilsnovads",
+   "Ventspils novads",
+   "lv"
+  ],
+  [
+   "lt-kl",
+   "Klaipeda County",
+   "lt"
+  ],
+  [
+   "lt-te",
+   "Telsiai County",
+   "lt"
+  ]
+ ],
+ "sample": {
+  "name": "Mušu kalns",
+  "at": [
+   21.77138,
+   56.47334
+  ]
+ }
+}

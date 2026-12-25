@@ -1,0 +1,149 @@
+{
+ "code": "lv-livanunovads",
+ "name": "Līvānu novads",
+ "area_km2": 622.5,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Jersikas pag.",
+    "Līvāni",
+    "Rožupes pag.",
+    "Rudzātu pag.",
+    "Sutru pag.",
+    "Turku pag."
+   ]
+  ]
+ ],
+ "mean_m": 98.5,
+ "high": {
+  "m": 115.0,
+  "at": [
+   26.61086,
+   56.28629
+  ]
+ },
+ "low": {
+  "m": 82.0
+ },
+ "km": {
+  "roads": 515.1,
+  "trails": 39.4,
+  "tracks": 70.2,
+  "streams": 144.6,
+  "rail": 37.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 115.0,
+   "at": [
+    26.61086,
+    56.28629
+   ]
+  },
+  {
+   "name": null,
+   "m": 113.5,
+   "at": [
+    26.25381,
+    56.30077
+   ]
+  },
+  {
+   "name": null,
+   "m": 113.5,
+   "at": [
+    26.59009,
+    56.30744
+   ]
+  },
+  {
+   "name": null,
+   "m": 112.5,
+   "at": [
+    26.58511,
+    56.31811
+   ]
+  },
+  {
+   "name": null,
+   "m": 111.5,
+   "at": [
+    26.56932,
+    56.26933
+   ]
+  },
+  {
+   "name": null,
+   "m": 111.0,
+   "at": [
+    26.5549,
+    56.27876
+   ]
+  },
+  {
+   "name": null,
+   "m": 110.0,
+   "at": [
+    26.46855,
+    56.49486
+   ]
+  },
+  {
+   "name": null,
+   "m": 110.0,
+   "at": [
+    26.54649,
+    56.49505
+   ]
+  },
+  {
+   "name": null,
+   "m": 109.5,
+   "at": [
+    26.54254,
+    56.42799
+   ]
+  },
+  {
+   "name": null,
+   "m": 109.5,
+   "at": [
+    26.27646,
+    56.25112
+   ]
+  }
+ ],
+ "extent_km": [
+  37.9,
+  32.6
+ ],
+ "bounds": [
+  26.0821,
+  56.1812,
+  26.611,
+  56.5218
+ ],
+ "neighbors": [
+  [
+   "lv-jekabpilsnovads",
+   "Jēkabpils novads",
+   "lv"
+  ],
+  [
+   "lv-preilunovads",
+   "Preiļu novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   26.61086,
+   56.28629
+  ]
+ }
+}

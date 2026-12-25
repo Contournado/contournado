@@ -1,0 +1,162 @@
+{
+ "code": "lv-ropazunovads",
+ "name": "Ropažu novads",
+ "area_km2": 535.9,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Garkalnes pag.",
+    "Ropažu pag.",
+    "Stopiņu pag.",
+    "Vangaži"
+   ]
+  ]
+ ],
+ "mean_m": 25.3,
+ "high": {
+  "m": 72.0,
+  "at": [
+   24.8043,
+   56.9671
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 857.3,
+  "trails": 385.1,
+  "tracks": 1203.3,
+  "streams": 241.0,
+  "rail": 47.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 72.0,
+   "at": [
+    24.8043,
+    56.9671
+   ]
+  },
+  {
+   "name": null,
+   "m": 72.0,
+   "at": [
+    24.73374,
+    56.91935
+   ]
+  },
+  {
+   "name": null,
+   "m": 69.0,
+   "at": [
+    24.69306,
+    56.92075
+   ]
+  },
+  {
+   "name": null,
+   "m": 67.5,
+   "at": [
+    24.7437,
+    56.99031
+   ]
+  },
+  {
+   "name": null,
+   "m": 67.0,
+   "at": [
+    24.76893,
+    56.99704
+   ]
+  },
+  {
+   "name": null,
+   "m": 67.0,
+   "at": [
+    24.78456,
+    56.99293
+   ]
+  },
+  {
+   "name": null,
+   "m": 66.5,
+   "at": [
+    24.78799,
+    56.98301
+   ]
+  },
+  {
+   "name": null,
+   "m": 65.5,
+   "at": [
+    24.81185,
+    56.98881
+   ]
+  },
+  {
+   "name": null,
+   "m": 64.0,
+   "at": [
+    24.75297,
+    56.94043
+   ]
+  },
+  {
+   "name": null,
+   "m": 63.5,
+   "at": [
+    24.67898,
+    57.00274
+   ]
+  }
+ ],
+ "extent_km": [
+  26.2,
+  40.5
+ ],
+ "bounds": [
+  24.1531,
+  56.8702,
+  24.8209,
+  57.1056
+ ],
+ "neighbors": [
+  [
+   "lv-ogresnovads",
+   "Ogres novads",
+   "lv"
+  ],
+  [
+   "lv-riga",
+   "Rīga",
+   "lv"
+  ],
+  [
+   "lv-salaspilsnovads",
+   "Salaspils novads",
+   "lv"
+  ],
+  [
+   "lv-siguldasnovads",
+   "Siguldas novads",
+   "lv"
+  ],
+  [
+   "lv-adazunovads",
+   "Ādažu novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   24.8043,
+   56.9671
+  ]
+ }
+}

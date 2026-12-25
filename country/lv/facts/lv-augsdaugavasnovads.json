@@ -1,0 +1,201 @@
+{
+ "code": "lv-augsdaugavasnovads",
+ "name": "Augšdaugavas novads",
+ "area_km2": 2523.6,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Ambeļu pag.",
+    "Bebrenes pag.",
+    "Biķernieku pag.",
+    "Demenes pag.",
+    "Dubnas pag.",
+    "Dvietes pag.",
+    "Eglaines pag.",
+    "Ilūkste",
+    "Kalkūnes pag.",
+    "Kalupes pag.",
+    "Laucesas pag.",
+    "Līksnas pag.",
+    "Maļinovas pag.",
+    "Medumu pag.",
+    "Naujenes pag.",
+    "Nīcgales pag.",
+    "Pilskalnes pag.",
+    "Prodes pag.",
+    "Salienas pag.",
+    "Skrudalienas pag.",
+    "Subate",
+    "Sventes pag.",
+    "Tabores pag.",
+    "Vaboles pag.",
+    "Vecsalienas pag.",
+    "Višķu pag.",
+    "Šēderes pag."
+   ]
+  ]
+ ],
+ "mean_m": 129.7,
+ "high": {
+  "m": 219.0,
+  "at": [
+   26.32693,
+   55.87305
+  ],
+  "name": "Egļukalns"
+ },
+ "low": {
+  "m": 86.0
+ },
+ "km": {
+  "roads": 2785.6,
+  "trails": 178.5,
+  "tracks": 1284.1,
+  "streams": 739.0,
+  "rail": 145.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": "Egļukalns",
+   "m": 219.0,
+   "at": [
+    26.32693,
+    55.87305
+   ]
+  },
+  {
+   "name": null,
+   "m": 209.0,
+   "at": [
+    26.30633,
+    55.87623
+   ]
+  },
+  {
+   "name": null,
+   "m": 200.5,
+   "at": [
+    26.15458,
+    56.01032
+   ]
+  },
+  {
+   "name": null,
+   "m": 198.5,
+   "at": [
+    26.69875,
+    55.82226
+   ]
+  },
+  {
+   "name": null,
+   "m": 193.5,
+   "at": [
+    26.75797,
+    55.83045
+   ]
+  },
+  {
+   "name": null,
+   "m": 193.0,
+   "at": [
+    26.77875,
+    55.8556
+   ]
+  },
+  {
+   "name": null,
+   "m": 192.0,
+   "at": [
+    26.18943,
+    56.00389
+   ]
+  },
+  {
+   "name": null,
+   "m": 190.0,
+   "at": [
+    26.72965,
+    55.82602
+   ]
+  },
+  {
+   "name": null,
+   "m": 189.5,
+   "at": [
+    26.15888,
+    55.98681
+   ]
+  },
+  {
+   "name": null,
+   "m": 189.0,
+   "at": [
+    26.75883,
+    55.78695
+   ]
+  }
+ ],
+ "extent_km": [
+  59.3,
+  72.6
+ ],
+ "bounds": [
+  25.8204,
+  55.6747,
+  26.9846,
+  56.2082
+ ],
+ "neighbors": [
+  [
+   "lv-daugavpils",
+   "Daugavpils",
+   "lv"
+  ],
+  [
+   "lv-jekabpilsnovads",
+   "Jēkabpils novads",
+   "lv"
+  ],
+  [
+   "lv-kraslavasnovads",
+   "Krāslavas novads",
+   "lv"
+  ],
+  [
+   "lv-livanunovads",
+   "Līvānu novads",
+   "lv"
+  ],
+  [
+   "lv-preilunovads",
+   "Preiļu novads",
+   "lv"
+  ],
+  [
+   "lt-pn",
+   "Panevezys County",
+   "lt"
+  ],
+  [
+   "lt-ut",
+   "Utena County",
+   "lt"
+  ],
+  [
+   "by-vi",
+   "Vitebsk",
+   "by"
+  ]
+ ],
+ "sample": {
+  "name": "Egļukalns",
+  "at": [
+   26.32693,
+   55.87305
+  ]
+ }
+}

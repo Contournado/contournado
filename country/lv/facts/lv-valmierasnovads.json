@@ -1,0 +1,200 @@
+{
+ "code": "lv-valmierasnovads",
+ "name": "Valmieras novads",
+ "area_km2": 2947.9,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Brenguļu pag.",
+    "Burtnieku pag.",
+    "Bērzaines pag.",
+    "Dikļu pag.",
+    "Ipiķu pag.",
+    "Jeru pag.",
+    "Jērcēnu pag.",
+    "Kauguru pag.",
+    "Kocēnu pag.",
+    "Lodes pag.",
+    "Matīšu pag.",
+    "Mazsalaca",
+    "Mazsalacas pag.",
+    "Naukšēnu pag.",
+    "Plāņu pag.",
+    "Ramatas pag.",
+    "Rencēnu pag.",
+    "Rūjiena",
+    "Seda",
+    "Skaņkalnes pag.",
+    "Strenči",
+    "Sēļu pag.",
+    "Trikātas pag.",
+    "Vaidavas pag.",
+    "Valmiera",
+    "Valmieras pag.",
+    "Vecates pag.",
+    "Vilpulkas pag.",
+    "Zilākalna pag.",
+    "Ēveles pag.",
+    "Ķoņu pag."
+   ]
+  ]
+ ],
+ "mean_m": 59.5,
+ "high": {
+  "m": 126.0,
+  "at": [
+   25.21646,
+   57.55318
+  ],
+  "name": "Imanta kalniņš"
+ },
+ "low": {
+  "m": 27.5
+ },
+ "km": {
+  "roads": 2982.5,
+  "trails": 399.8,
+  "tracks": 958.9,
+  "streams": 1008.7,
+  "rail": 65.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": "Imanta kalniņš",
+   "m": 126.0,
+   "at": [
+    25.21646,
+    57.55318
+   ]
+  },
+  {
+   "name": null,
+   "m": 114.0,
+   "at": [
+    25.05166,
+    57.53715
+   ]
+  },
+  {
+   "name": null,
+   "m": 109.0,
+   "at": [
+    25.10436,
+    57.51107
+   ]
+  },
+  {
+   "name": null,
+   "m": 107.5,
+   "at": [
+    25.04462,
+    57.55936
+   ]
+  },
+  {
+   "name": "Pikas kalns",
+   "m": 105.5,
+   "at": [
+    25.54896,
+    57.96345
+   ]
+  },
+  {
+   "name": null,
+   "m": 103.0,
+   "at": [
+    25.58347,
+    57.96345
+   ]
+  },
+  {
+   "name": "Jēņu kalns",
+   "m": 100.5,
+   "at": [
+    25.64956,
+    57.52573
+   ]
+  },
+  {
+   "name": null,
+   "m": 100.0,
+   "at": [
+    24.99038,
+    57.6198
+   ]
+  },
+  {
+   "name": "Uguns stihijas kalns",
+   "m": 100.0,
+   "at": [
+    25.09715,
+    57.50166
+   ]
+  },
+  {
+   "name": null,
+   "m": 100.0,
+   "at": [
+    25.62587,
+    57.9178
+   ]
+  }
+ ],
+ "extent_km": [
+  78.1,
+  69.0
+ ],
+ "bounds": [
+  24.834,
+  57.3835,
+  25.9944,
+  58.0856
+ ],
+ "neighbors": [
+  [
+   "lv-cesunovads",
+   "Cēsu novads",
+   "lv"
+  ],
+  [
+   "lv-limbazunovads",
+   "Limbažu novads",
+   "lv"
+  ],
+  [
+   "lv-smiltenesnovads",
+   "Smiltenes novads",
+   "lv"
+  ],
+  [
+   "lv-valkasnovads",
+   "Valkas novads",
+   "lv"
+  ],
+  [
+   "ee-67",
+   "Pärnu maakond",
+   "ee"
+  ],
+  [
+   "ee-82",
+   "Valga maakond",
+   "ee"
+  ],
+  [
+   "ee-84",
+   "Viljandi maakond",
+   "ee"
+  ]
+ ],
+ "sample": {
+  "name": "Imanta kalniņš",
+  "at": [
+   25.21646,
+   57.55318
+  ]
+ }
+}

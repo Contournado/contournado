@@ -1,0 +1,184 @@
+{
+ "code": "lv-saldusnovads",
+ "name": "Saldus novads",
+ "area_km2": 2179.3,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Blīdenes pag.",
+    "Brocēni",
+    "Cieceres pag.",
+    "Ezeres pag.",
+    "Gaiķu pag.",
+    "Jaunauces pag.",
+    "Jaunlutriņu pag.",
+    "Kursīšu pag.",
+    "Lutriņu pag.",
+    "Novadnieku pag.",
+    "Nīgrandes pag.",
+    "Pampāļu pag.",
+    "Remtes pag.",
+    "Rubas pag.",
+    "Saldus",
+    "Saldus pag.",
+    "Vadakstes pag.",
+    "Zaņas pag.",
+    "Zirņu pag.",
+    "Zvārdes pag.",
+    "Šķēdes pag."
+   ]
+  ]
+ ],
+ "mean_m": 93.6,
+ "high": {
+  "m": 151.0,
+  "at": [
+   22.72513,
+   56.50822
+  ]
+ },
+ "low": {
+  "m": 34.0
+ },
+ "km": {
+  "roads": 2071.0,
+  "trails": 137.9,
+  "tracks": 347.2,
+  "streams": 889.8,
+  "rail": 51.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 151.0,
+   "at": [
+    22.72513,
+    56.50822
+   ]
+  },
+  {
+   "name": null,
+   "m": 147.5,
+   "at": [
+    22.71981,
+    56.68673
+   ]
+  },
+  {
+   "name": null,
+   "m": 147.0,
+   "at": [
+    22.42816,
+    56.60103
+   ]
+  },
+  {
+   "name": null,
+   "m": 146.0,
+   "at": [
+    22.53596,
+    56.59961
+   ]
+  },
+  {
+   "name": null,
+   "m": 145.5,
+   "at": [
+    22.46043,
+    56.71049
+   ]
+  },
+  {
+   "name": null,
+   "m": 144.5,
+   "at": [
+    22.55296,
+    56.58808
+   ]
+  },
+  {
+   "name": null,
+   "m": 144.0,
+   "at": [
+    22.64308,
+    56.66514
+   ]
+  },
+  {
+   "name": null,
+   "m": 142.5,
+   "at": [
+    22.7229,
+    56.79585
+   ]
+  },
+  {
+   "name": null,
+   "m": 141.5,
+   "at": [
+    22.68239,
+    56.69833
+   ]
+  },
+  {
+   "name": null,
+   "m": 141.5,
+   "at": [
+    22.65372,
+    56.53009
+   ]
+  }
+ ],
+ "extent_km": [
+  64.1,
+  61.0
+ ],
+ "bounds": [
+  21.9321,
+  56.3516,
+  22.9286,
+  56.9279
+ ],
+ "neighbors": [
+  [
+   "lv-dienvidkurzemesnovads",
+   "Dienvidkurzemes novads",
+   "lv"
+  ],
+  [
+   "lv-dobelesnovads",
+   "Dobeles novads",
+   "lv"
+  ],
+  [
+   "lv-kuldigasnovads",
+   "Kuldīgas novads",
+   "lv"
+  ],
+  [
+   "lv-tukumanovads",
+   "Tukuma novads",
+   "lv"
+  ],
+  [
+   "lt-sa",
+   "Siauliai County",
+   "lt"
+  ],
+  [
+   "lt-te",
+   "Telsiai County",
+   "lt"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   22.71981,
+   56.68673
+  ]
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "code": "lv-talsunovads",
+ "name": "Talsu novads",
+ "area_km2": 2750.8,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Abavas pag.",
+    "Balgales pag.",
+    "Dundagas pag.",
+    "Kolkas pag.",
+    "Laidzes pag.",
+    "Laucienes pag.",
+    "Lubes pag.",
+    "Lībagu pag.",
+    "Mērsraga pag.",
+    "Rojas pag.",
+    "Sabile",
+    "Stende",
+    "Strazdes pag.",
+    "Talsi",
+    "Valdemārpils",
+    "Valdgales pag.",
+    "Vandzenes pag.",
+    "Virbu pag.",
+    "Ārlavas pag.",
+    "Ģibuļu pag.",
+    "Īves pag.",
+    "Ķūļciema pag."
+   ]
+  ]
+ ],
+ "mean_m": 45.5,
+ "high": {
+  "m": 173.0,
+  "at": [
+   22.64377,
+   57.21435
+  ],
+  "name": "Kamparkalns"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3182.1,
+  "trails": 439.6,
+  "tracks": 918.0,
+  "streams": 843.7,
+  "rail": 47.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": "Kamparkalns",
+   "m": 173.0,
+   "at": [
+    22.64377,
+    57.21435
+   ]
+  },
+  {
+   "name": null,
+   "m": 158.0,
+   "at": [
+    22.63484,
+    57.23359
+   ]
+  },
+  {
+   "name": null,
+   "m": 158.0,
+   "at": [
+    22.75329,
+    57.16105
+   ]
+  },
+  {
+   "name": null,
+   "m": 158.0,
+   "at": [
+    22.76444,
+    57.16775
+   ]
+  },
+  {
+   "name": null,
+   "m": 155.5,
+   "at": [
+    22.7847,
+    57.16477
+   ]
+  },
+  {
+   "name": null,
+   "m": 154.5,
+   "at": [
+    22.77526,
+    57.15705
+   ]
+  },
+  {
+   "name": null,
+   "m": 154.0,
+   "at": [
+    22.67209,
+    57.18897
+   ]
+  },
+  {
+   "name": "Vanagkalns",
+   "m": 148.5,
+   "at": [
+    22.67329,
+    57.22718
+   ]
+  },
+  {
+   "name": null,
+   "m": 148.5,
+   "at": [
+    22.71243,
+    57.18162
+   ]
+  },
+  {
+   "name": null,
+   "m": 145.5,
+   "at": [
+    22.72067,
+    57.19603
+   ]
+  }
+ ],
+ "extent_km": [
+  84.0,
+  64.2
+ ],
+ "bounds": [
+  22.0766,
+  57.0038,
+  23.147,
+  57.7589
+ ],
+ "neighbors": [
+  [
+   "lv-kuldigasnovads",
+   "Kuldīgas novads",
+   "lv"
+  ],
+  [
+   "lv-tukumanovads",
+   "Tukuma novads",
+   "lv"
+  ],
+  [
+   "lv-ventspilsnovads",
+   "Ventspils novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": "Kamparkalns",
+  "at": [
+   22.64377,
+   57.21435
+  ]
+ }
+}

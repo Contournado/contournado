@@ -1,0 +1,136 @@
+{
+ "code": "lv-daugavpils",
+ "name": "Daugavpils",
+ "wikidata": "Q80021",
+ "area_km2": 72.3,
+ "population": 77486,
+ "population_year": "2026",
+ "density_km2": 1071.34,
+ "mean_m": 103.7,
+ "high": {
+  "m": 137.0,
+  "at": [
+   26.57481,
+   55.88979
+  ],
+  "name": "Alu kalns"
+ },
+ "low": {
+  "m": 87.5
+ },
+ "km": {
+  "roads": 383.8,
+  "trails": 328.4,
+  "tracks": 148.8,
+  "streams": 25.6,
+  "rail": 48.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": "Alu kalns",
+   "m": 137.0,
+   "at": [
+    26.57481,
+    55.88979
+   ]
+  },
+  {
+   "name": "Zilais kalns",
+   "m": 136.5,
+   "at": [
+    26.56159,
+    55.9076
+   ]
+  },
+  {
+   "name": "Skarbovka",
+   "m": 132.5,
+   "at": [
+    26.56812,
+    55.92232
+   ]
+  },
+  {
+   "name": null,
+   "m": 127.0,
+   "at": [
+    26.58031,
+    55.90154
+   ]
+  },
+  {
+   "name": null,
+   "m": 125.0,
+   "at": [
+    26.60176,
+    55.93819
+   ]
+  },
+  {
+   "name": null,
+   "m": 125.0,
+   "at": [
+    26.59764,
+    55.88325
+   ]
+  },
+  {
+   "name": null,
+   "m": 124.0,
+   "at": [
+    26.59284,
+    55.94636
+   ]
+  },
+  {
+   "name": null,
+   "m": 124.0,
+   "at": [
+    26.61086,
+    55.89249
+   ]
+  },
+  {
+   "name": null,
+   "m": 113.5,
+   "at": [
+    26.54683,
+    55.845
+   ]
+  },
+  {
+   "name": null,
+   "m": 112.0,
+   "at": [
+    26.48675,
+    55.83787
+   ]
+  }
+ ],
+ "extent_km": [
+  13.7,
+  12.4
+ ],
+ "bounds": [
+  26.438,
+  55.8348,
+  26.6362,
+  55.9576
+ ],
+ "neighbors": [
+  [
+   "lv-augsdaugavasnovads",
+   "Augšdaugavas novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": "Alu kalns",
+  "at": [
+   26.57481,
+   55.88979
+  ]
+ }
+}

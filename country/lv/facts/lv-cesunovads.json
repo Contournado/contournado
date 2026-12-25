@@ -1,0 +1,192 @@
+{
+ "code": "lv-cesunovads",
+ "name": "Cēsu novads",
+ "area_km2": 2668.1,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Amatas pag.",
+    "Cēsis",
+    "Drabešu pag.",
+    "Dzērbenes pag.",
+    "Inešu pag.",
+    "Jaunpiebalgas pag.",
+    "Kaives pag.",
+    "Liepas pag.",
+    "Līgatne",
+    "Līgatnes pag.",
+    "Mārsnēnu pag.",
+    "Nītaures pag.",
+    "Priekuļu pag.",
+    "Raiskuma pag.",
+    "Skujenes pag.",
+    "Stalbes pag.",
+    "Straupes pag.",
+    "Taurenes pag.",
+    "Vaives pag.",
+    "Vecpiebalgas pag.",
+    "Veselavas pag.",
+    "Zaubes pag.",
+    "Zosēnu pag."
+   ]
+  ]
+ ],
+ "mean_m": 147.3,
+ "high": {
+  "m": 268.0,
+  "at": [
+   25.85864,
+   57.07363
+  ],
+  "name": "Bākaskalns"
+ },
+ "low": {
+  "m": 16.0
+ },
+ "km": {
+  "roads": 2948.6,
+  "trails": 536.9,
+  "tracks": 810.8,
+  "streams": 1025.8,
+  "rail": 56.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 17,
+ "summits": [
+  {
+   "name": "Bākaskalns",
+   "m": 268.0,
+   "at": [
+    25.85864,
+    57.07363
+   ]
+  },
+  {
+   "name": null,
+   "m": 262.5,
+   "at": [
+    25.61934,
+    57.19845
+   ]
+  },
+  {
+   "name": "Elkas kalns",
+   "m": 260.5,
+   "at": [
+    25.59119,
+    57.08324
+   ]
+  },
+  {
+   "name": null,
+   "m": 259.0,
+   "at": [
+    25.8425,
+    57.07802
+   ]
+  },
+  {
+   "name": null,
+   "m": 256.5,
+   "at": [
+    25.88422,
+    57.06038
+   ]
+  },
+  {
+   "name": "Brežģa kalns",
+   "m": 255.0,
+   "at": [
+    25.69299,
+    57.11447
+   ]
+  },
+  {
+   "name": null,
+   "m": 255.0,
+   "at": [
+    25.8504,
+    57.0516
+   ]
+  },
+  {
+   "name": null,
+   "m": 254.5,
+   "at": [
+    25.31722,
+    57.10133
+   ]
+  },
+  {
+   "name": null,
+   "m": 254.5,
+   "at": [
+    25.91409,
+    57.09015
+   ]
+  },
+  {
+   "name": null,
+   "m": 254.0,
+   "at": [
+    25.62879,
+    57.17436
+   ]
+  }
+ ],
+ "extent_km": [
+  64.4,
+  83.2
+ ],
+ "bounds": [
+  24.7851,
+  56.9261,
+  26.1661,
+  57.5056
+ ],
+ "neighbors": [
+  [
+   "lv-gulbenesnovads",
+   "Gulbenes novads",
+   "lv"
+  ],
+  [
+   "lv-limbazunovads",
+   "Limbažu novads",
+   "lv"
+  ],
+  [
+   "lv-madonasnovads",
+   "Madonas novads",
+   "lv"
+  ],
+  [
+   "lv-ogresnovads",
+   "Ogres novads",
+   "lv"
+  ],
+  [
+   "lv-siguldasnovads",
+   "Siguldas novads",
+   "lv"
+  ],
+  [
+   "lv-smiltenesnovads",
+   "Smiltenes novads",
+   "lv"
+  ],
+  [
+   "lv-valmierasnovads",
+   "Valmieras novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.61934,
+   57.19845
+  ]
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "code": "lv-gulbenesnovads",
+ "name": "Gulbenes novads",
+ "area_km2": 1872.2,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Beļavas pag.",
+    "Daukstu pag.",
+    "Druvienas pag.",
+    "Galgauskas pag.",
+    "Gulbene",
+    "Jaungulbenes pag.",
+    "Lejasciema pag.",
+    "Litenes pag.",
+    "Lizuma pag.",
+    "Līgo pag.",
+    "Rankas pag.",
+    "Stradu pag.",
+    "Stāmerienas pag.",
+    "Tirzas pag."
+   ]
+  ]
+ ],
+ "mean_m": 123.5,
+ "high": {
+  "m": 234.0,
+  "at": [
+   26.15012,
+   57.17417
+  ]
+ },
+ "low": {
+  "m": 79.5
+ },
+ "km": {
+  "roads": 1875.4,
+  "trails": 69.2,
+  "tracks": 339.6,
+  "streams": 591.9,
+  "rail": 43.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 234.0,
+   "at": [
+    26.15012,
+    57.17417
+   ]
+  },
+  {
+   "name": null,
+   "m": 203.5,
+   "at": [
+    26.16385,
+    57.14783
+   ]
+  },
+  {
+   "name": null,
+   "m": 198.5,
+   "at": [
+    26.1939,
+    57.15528
+   ]
+  },
+  {
+   "name": null,
+   "m": 197.5,
+   "at": [
+    26.02103,
+    57.22114
+   ]
+  },
+  {
+   "name": null,
+   "m": 191.5,
+   "at": [
+    26.2102,
+    57.1738
+   ]
+  },
+  {
+   "name": null,
+   "m": 191.0,
+   "at": [
+    26.12197,
+    57.20561
+   ]
+  },
+  {
+   "name": null,
+   "m": 189.0,
+   "at": [
+    26.18188,
+    57.13694
+   ]
+  },
+  {
+   "name": null,
+   "m": 189.0,
+   "at": [
+    26.3671,
+    57.16077
+   ]
+  },
+  {
+   "name": null,
+   "m": 184.5,
+   "at": [
+    26.05245,
+    57.23248
+   ]
+  },
+  {
+   "name": null,
+   "m": 184.0,
+   "at": [
+    26.20505,
+    57.20849
+   ]
+  }
+ ],
+ "extent_km": [
+  51.7,
+  70.4
+ ],
+ "bounds": [
+  25.9962,
+  56.9439,
+  27.1631,
+  57.4089
+ ],
+ "neighbors": [
+  [
+   "lv-aluksnesnovads",
+   "Alūksnes novads",
+   "lv"
+  ],
+  [
+   "lv-balvunovads",
+   "Balvu novads",
+   "lv"
+  ],
+  [
+   "lv-cesunovads",
+   "Cēsu novads",
+   "lv"
+  ],
+  [
+   "lv-madonasnovads",
+   "Madonas novads",
+   "lv"
+  ],
+  [
+   "lv-smiltenesnovads",
+   "Smiltenes novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   26.3671,
+   57.16077
+  ]
+ }
+}

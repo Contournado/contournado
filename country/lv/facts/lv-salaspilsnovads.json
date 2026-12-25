@@ -1,0 +1,155 @@
+{
+ "code": "lv-salaspilsnovads",
+ "name": "Salaspils novads",
+ "area_km2": 122.8,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Salaspils",
+    "Salaspils pag."
+   ]
+  ]
+ ],
+ "mean_m": 14.3,
+ "high": {
+  "m": 43.5,
+  "at": [
+   24.37789,
+   56.88026
+  ]
+ },
+ "low": {
+  "m": 0.5
+ },
+ "km": {
+  "roads": 320.4,
+  "trails": 159.9,
+  "tracks": 153.3,
+  "streams": 60.9,
+  "rail": 22.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 43.5,
+   "at": [
+    24.37789,
+    56.88026
+   ]
+  },
+  {
+   "name": null,
+   "m": 36.0,
+   "at": [
+    24.50509,
+    56.88467
+   ]
+  },
+  {
+   "name": null,
+   "m": 32.5,
+   "at": [
+    24.4299,
+    56.84686
+   ]
+  },
+  {
+   "name": null,
+   "m": 31.0,
+   "at": [
+    24.44432,
+    56.86675
+   ]
+  },
+  {
+   "name": null,
+   "m": 30.0,
+   "at": [
+    24.39935,
+    56.86694
+   ]
+  },
+  {
+   "name": null,
+   "m": 29.5,
+   "at": [
+    24.40021,
+    56.85211
+   ]
+  },
+  {
+   "name": null,
+   "m": 27.0,
+   "at": [
+    24.37583,
+    56.8569
+   ]
+  },
+  {
+   "name": null,
+   "m": 27.0,
+   "at": [
+    24.47848,
+    56.89377
+   ]
+  },
+  {
+   "name": null,
+   "m": 24.5,
+   "at": [
+    24.33738,
+    56.83521
+   ]
+  },
+  {
+   "name": null,
+   "m": 24.0,
+   "at": [
+    24.49771,
+    56.89902
+   ]
+  }
+ ],
+ "extent_km": [
+  11.5,
+  19.9
+ ],
+ "bounds": [
+  24.1912,
+  56.8217,
+  24.5179,
+  56.9247
+ ],
+ "neighbors": [
+  [
+   "lv-ogresnovads",
+   "Ogres novads",
+   "lv"
+  ],
+  [
+   "lv-ropazunovads",
+   "Ropažu novads",
+   "lv"
+  ],
+  [
+   "lv-riga",
+   "Rīga",
+   "lv"
+  ],
+  [
+   "lv-kekavasnovads",
+   "Ķekavas novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   24.37789,
+   56.88026
+  ]
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "code": "lv-limbazunovads",
+ "name": "Limbažu novads",
+ "area_km2": 2440.8,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Ainaži",
+    "Ainažu pag.",
+    "Aloja",
+    "Alojas pag.",
+    "Braslavas pag.",
+    "Brīvzemnieku pag.",
+    "Katvaru pag.",
+    "Liepupes pag.",
+    "Limbaži",
+    "Limbažu pag.",
+    "Pāles pag.",
+    "Salacgrīva",
+    "Salacgrīvas pag.",
+    "Skultes pag.",
+    "Staicele",
+    "Staiceles pag.",
+    "Umurgas pag.",
+    "Vidrižu pag.",
+    "Viļķenes pag."
+   ]
+  ]
+ ],
+ "mean_m": 50.4,
+ "high": {
+  "m": 127.5,
+  "at": [
+   25.04994,
+   57.50028
+  ],
+  "name": "Gulotnes kalns"
+ },
+ "low": {
+  "m": 0.5
+ },
+ "km": {
+  "roads": 2488.8,
+  "trails": 253.9,
+  "tracks": 395.8,
+  "streams": 710.4,
+  "rail": 5.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": "Gulotnes kalns",
+   "m": 127.5,
+   "at": [
+    25.04994,
+    57.50028
+   ]
+  },
+  {
+   "name": null,
+   "m": 123.0,
+   "at": [
+    25.04085,
+    57.51227
+   ]
+  },
+  {
+   "name": null,
+   "m": 121.5,
+   "at": [
+    25.02746,
+    57.52121
+   ]
+  },
+  {
+   "name": null,
+   "m": 120.0,
+   "at": [
+    24.87554,
+    57.61401
+   ]
+  },
+  {
+   "name": null,
+   "m": 119.0,
+   "at": [
+    25.00188,
+    57.48995
+   ]
+  },
+  {
+   "name": null,
+   "m": 118.0,
+   "at": [
+    24.89476,
+    57.61622
+   ]
+  },
+  {
+   "name": null,
+   "m": 118.0,
+   "at": [
+    25.02248,
+    57.49797
+   ]
+  },
+  {
+   "name": null,
+   "m": 115.5,
+   "at": [
+    24.9854,
+    57.54397
+   ]
+  },
+  {
+   "name": null,
+   "m": 115.0,
+   "at": [
+    25.04497,
+    57.53411
+   ]
+  },
+  {
+   "name": null,
+   "m": 114.5,
+   "at": [
+    24.83108,
+    57.59589
+   ]
+  }
+ ],
+ "extent_km": [
+  85.5,
+  45.7
+ ],
+ "bounds": [
+  24.3332,
+  57.2214,
+  25.1,
+  57.9905
+ ],
+ "neighbors": [
+  [
+   "lv-cesunovads",
+   "Cēsu novads",
+   "lv"
+  ],
+  [
+   "lv-saulkrastunovads",
+   "Saulkrastu novads",
+   "lv"
+  ],
+  [
+   "lv-siguldasnovads",
+   "Siguldas novads",
+   "lv"
+  ],
+  [
+   "lv-valmierasnovads",
+   "Valmieras novads",
+   "lv"
+  ],
+  [
+   "ee-67",
+   "Pärnu maakond",
+   "ee"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   24.83108,
+   57.59589
+  ]
+ }
+}

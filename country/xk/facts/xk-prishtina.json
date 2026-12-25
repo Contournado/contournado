@@ -1,0 +1,162 @@
+{
+ "code": "xk-prishtina",
+ "name": "District of Prishtina",
+ "area_km2": 2285.5,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Municipality of Drenas",
+    "Municipality of Fushë Kosovë",
+    "Municipality of Gracanica",
+    "Municipality of Lipjan",
+    "Municipality of Novobërdë",
+    "Municipality of Obiliq",
+    "Municipality of Podujeva",
+    "Municipality of Pristina"
+   ]
+  ]
+ ],
+ "mean_m": 739.1,
+ "high": {
+  "m": 1748.5,
+  "at": [
+   20.97487,
+   43.11119
+  ]
+ },
+ "low": {
+  "m": 471.0
+ },
+ "summits": [
+  {
+   "name": null,
+   "m": 1748.5,
+   "at": [
+    20.97487,
+    43.11119
+   ]
+  },
+  {
+   "name": null,
+   "m": 1697.0,
+   "at": [
+    20.96801,
+    43.13062
+   ]
+  },
+  {
+   "name": null,
+   "m": 1633.5,
+   "at": [
+    21.00303,
+    43.08951
+   ]
+  },
+  {
+   "name": null,
+   "m": 1609.0,
+   "at": [
+    21.00097,
+    43.07259
+   ]
+  },
+  {
+   "name": null,
+   "m": 1545.0,
+   "at": [
+    21.01041,
+    43.06343
+   ]
+  },
+  {
+   "name": null,
+   "m": 1538.0,
+   "at": [
+    21.0274,
+    43.03244
+   ]
+  },
+  {
+   "name": null,
+   "m": 1531.0,
+   "at": [
+    21.04354,
+    43.02529
+   ]
+  },
+  {
+   "name": null,
+   "m": 1527.0,
+   "at": [
+    21.03702,
+    43.05239
+   ]
+  },
+  {
+   "name": null,
+   "m": 1518.5,
+   "at": [
+    21.06345,
+    43.00534
+   ]
+  },
+  {
+   "name": null,
+   "m": 1487.0,
+   "at": [
+    21.01521,
+    43.13137
+   ]
+  }
+ ],
+ "extent_km": [
+  77.1,
+  64.7
+ ],
+ "bounds": [
+  20.7608,
+  42.4451,
+  21.5528,
+  43.1383
+ ],
+ "neighbors": [
+  [
+   "xk-ferizaj",
+   "District of Ferizaj",
+   "xk"
+  ],
+  [
+   "xk-gjilan",
+   "District of Gjilan",
+   "xk"
+  ],
+  [
+   "xk-mitrovica",
+   "District of Mitrovica",
+   "xk"
+  ],
+  [
+   "xk-prizren",
+   "District of Prizren",
+   "xk"
+  ],
+  [
+   "rs-23",
+   "Jablanica District",
+   "rs"
+  ],
+  [
+   "rs-21",
+   "Toplica District",
+   "rs"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   20.97487,
+   43.11119
+  ]
+ }
+}

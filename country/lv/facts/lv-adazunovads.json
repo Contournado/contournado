@@ -1,0 +1,150 @@
+{
+ "code": "lv-adazunovads",
+ "name": "Ādažu novads",
+ "area_km2": 243.3,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Carnikavas pag.",
+    "Ādažu pag."
+   ]
+  ]
+ ],
+ "mean_m": 7.6,
+ "high": {
+  "m": 35.0,
+  "at": [
+   24.34167,
+   57.15099
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 502.8,
+  "trails": 585.7,
+  "tracks": 519.1,
+  "streams": 112.2,
+  "rail": 36.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": null,
+   "m": 35.0,
+   "at": [
+    24.34167,
+    57.15099
+   ]
+  },
+  {
+   "name": "Legzdiņu kalns",
+   "m": 27.0,
+   "at": [
+    24.18357,
+    57.10674
+   ]
+  },
+  {
+   "name": null,
+   "m": 27.0,
+   "at": [
+    24.3348,
+    57.12836
+   ]
+  },
+  {
+   "name": null,
+   "m": 27.0,
+   "at": [
+    24.25876,
+    57.09313
+   ]
+  },
+  {
+   "name": "Utu kalns",
+   "m": 26.5,
+   "at": [
+    24.35025,
+    57.06131
+   ]
+  },
+  {
+   "name": "Franču kurgāns",
+   "m": 26.5,
+   "at": [
+    24.4457,
+    57.10469
+   ]
+  },
+  {
+   "name": null,
+   "m": 25.5,
+   "at": [
+    24.17962,
+    57.06598
+   ]
+  },
+  {
+   "name": "Langas kāpa",
+   "m": 24.0,
+   "at": [
+    24.28519,
+    57.15351
+   ]
+  },
+  {
+   "name": "Kurgāns",
+   "m": 24.0,
+   "at": [
+    24.49222,
+    57.12193
+   ]
+  },
+  {
+   "name": null,
+   "m": 23.5,
+   "at": [
+    24.34081,
+    57.18534
+   ]
+  }
+ ],
+ "extent_km": [
+  18.8,
+  23.7
+ ],
+ "bounds": [
+  24.117,
+  57.0267,
+  24.5091,
+  57.196
+ ],
+ "neighbors": [
+  [
+   "lv-ropazunovads",
+   "Ropažu novads",
+   "lv"
+  ],
+  [
+   "lv-riga",
+   "Rīga",
+   "lv"
+  ],
+  [
+   "lv-saulkrastunovads",
+   "Saulkrastu novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   24.34167,
+   57.15099
+  ]
+ }
+}

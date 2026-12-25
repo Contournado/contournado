@@ -1,0 +1,196 @@
+{
+ "code": "lv-madonasnovads",
+ "name": "Madonas novads",
+ "area_km2": 3076.7,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Aronas pag.",
+    "Barkavas pag.",
+    "Bērzaunes pag.",
+    "Cesvaine",
+    "Cesvaines pag.",
+    "Dzelzavas pag.",
+    "Indrānu pag.",
+    "Jumurdas pag.",
+    "Kalsnavas pag.",
+    "Lazdonas pag.",
+    "Liezēres pag.",
+    "Lubāna",
+    "Madona",
+    "Mārcienas pag.",
+    "Mētrienas pag.",
+    "Ošupes pag.",
+    "Praulienas pag.",
+    "Sarkaņu pag.",
+    "Sausnējas pag.",
+    "Vestienas pag.",
+    "Ērgļu pag.",
+    "Ļaudonas pag."
+   ]
+  ]
+ ],
+ "mean_m": 140.8,
+ "high": {
+  "m": 311.0,
+  "at": [
+   25.96009,
+   56.87022
+  ],
+  "name": "Gaiziņkalns"
+ },
+ "low": {
+  "m": 83.0
+ },
+ "km": {
+  "roads": 2915.6,
+  "trails": 177.6,
+  "tracks": 815.7,
+  "streams": 989.2,
+  "rail": 66.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 62,
+ "summits": [
+  {
+   "name": "Gaiziņkalns",
+   "m": 311.0,
+   "at": [
+    25.96009,
+    56.87022
+   ]
+  },
+  {
+   "name": "Sirdskalns",
+   "m": 295.5,
+   "at": [
+    25.93469,
+    56.85784
+   ]
+  },
+  {
+   "name": "Abrienas kalns",
+   "m": 293.5,
+   "at": [
+    25.98413,
+    56.87425
+   ]
+  },
+  {
+   "name": "Ķelēnu kalns",
+   "m": 291.0,
+   "at": [
+    25.98275,
+    56.88936
+   ]
+  },
+  {
+   "name": "Āriņu kalns",
+   "m": 285.0,
+   "at": [
+    26.00884,
+    56.87341
+   ]
+  },
+  {
+   "name": "Augstumkalns",
+   "m": 284.0,
+   "at": [
+    26.01005,
+    56.89874
+   ]
+  },
+  {
+   "name": "Nesaules kalns",
+   "m": 283.5,
+   "at": [
+    26.18497,
+    56.96009
+   ]
+  },
+  {
+   "name": "Bākūžu kalns",
+   "m": 278.0,
+   "at": [
+    25.92834,
+    56.91504
+   ]
+  },
+  {
+   "name": "Boķu kalns",
+   "m": 276.5,
+   "at": [
+    25.92851,
+    56.87275
+   ]
+  },
+  {
+   "name": "Zlaugotņu kalns",
+   "m": 274.0,
+   "at": [
+    25.90825,
+    56.84583
+   ]
+  }
+ ],
+ "extent_km": [
+  57.5,
+  92.1
+ ],
+ "bounds": [
+  25.4796,
+  56.5853,
+  26.9916,
+  57.1021
+ ],
+ "neighbors": [
+  [
+   "lv-aizkrauklesnovads",
+   "Aizkraukles novads",
+   "lv"
+  ],
+  [
+   "lv-balvunovads",
+   "Balvu novads",
+   "lv"
+  ],
+  [
+   "lv-cesunovads",
+   "Cēsu novads",
+   "lv"
+  ],
+  [
+   "lv-gulbenesnovads",
+   "Gulbenes novads",
+   "lv"
+  ],
+  [
+   "lv-jekabpilsnovads",
+   "Jēkabpils novads",
+   "lv"
+  ],
+  [
+   "lv-ogresnovads",
+   "Ogres novads",
+   "lv"
+  ],
+  [
+   "lv-rezeknesnovads",
+   "Rēzeknes novads",
+   "lv"
+  ],
+  [
+   "lv-varaklanunovads",
+   "Varakļānu novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": "Gaiziņkalns",
+  "at": [
+   25.96009,
+   56.87022
+  ]
+ }
+}

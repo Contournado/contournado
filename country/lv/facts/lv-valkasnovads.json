@@ -1,0 +1,154 @@
+{
+ "code": "lv-valkasnovads",
+ "name": "Valkas novads",
+ "area_km2": 908.8,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Kārķu pag.",
+    "Valka",
+    "Valkas pag.",
+    "Vijciema pag.",
+    "Zvārtavas pag.",
+    "Ērģemes pag."
+   ]
+  ]
+ ],
+ "mean_m": 63.8,
+ "high": {
+  "m": 104.0,
+  "at": [
+   25.73487,
+   57.87721
+  ]
+ },
+ "low": {
+  "m": 43.0
+ },
+ "km": {
+  "roads": 876.1,
+  "trails": 65.9,
+  "tracks": 283.8,
+  "streams": 256.2,
+  "rail": 12.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 104.0,
+   "at": [
+    25.73487,
+    57.87721
+   ]
+  },
+  {
+   "name": null,
+   "m": 104.0,
+   "at": [
+    25.72423,
+    57.78133
+   ]
+  },
+  {
+   "name": null,
+   "m": 102.5,
+   "at": [
+    25.7414,
+    57.92017
+   ]
+  },
+  {
+   "name": null,
+   "m": 102.0,
+   "at": [
+    25.70449,
+    57.77858
+   ]
+  },
+  {
+   "name": null,
+   "m": 102.0,
+   "at": [
+    26.13587,
+    57.74388
+   ]
+  },
+  {
+   "name": null,
+   "m": 101.0,
+   "at": [
+    25.82877,
+    57.84169
+   ]
+  },
+  {
+   "name": null,
+   "m": 101.0,
+   "at": [
+    25.68389,
+    57.7751
+   ]
+  },
+  {
+   "name": null,
+   "m": 99.0,
+   "at": [
+    25.78689,
+    57.89318
+   ]
+  },
+  {
+   "name": null,
+   "m": 98.5,
+   "at": [
+    25.74328,
+    57.79213
+   ]
+  },
+  {
+   "name": null,
+   "m": 98.0,
+   "at": [
+    26.01691,
+    57.80997
+   ]
+  }
+ ],
+ "extent_km": [
+  47.3,
+  53.2
+ ],
+ "bounds": [
+  25.4763,
+  57.499,
+  26.3717,
+  57.9242
+ ],
+ "neighbors": [
+  [
+   "lv-smiltenesnovads",
+   "Smiltenes novads",
+   "lv"
+  ],
+  [
+   "lv-valmierasnovads",
+   "Valmieras novads",
+   "lv"
+  ],
+  [
+   "ee-82",
+   "Valga maakond",
+   "ee"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.74328,
+   57.79213
+  ]
+ }
+}

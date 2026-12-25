@@ -1,0 +1,156 @@
+{
+ "code": "lv-varaklanunovads",
+ "name": "Varakļānu novads",
+ "area_km2": 278.0,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Murmastienes pag.",
+    "Varakļāni",
+    "Varakļānu pag."
+   ]
+  ]
+ ],
+ "mean_m": 103.1,
+ "high": {
+  "m": 116.0,
+  "at": [
+   26.41276,
+   56.65014
+  ]
+ },
+ "low": {
+  "m": 92.5
+ },
+ "km": {
+  "roads": 198.3,
+  "trails": 13.6,
+  "tracks": 22.0,
+  "streams": 53.6,
+  "rail": 9.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 116.0,
+   "at": [
+    26.41276,
+    56.65014
+   ]
+  },
+  {
+   "name": null,
+   "m": 115.5,
+   "at": [
+    26.65721,
+    56.54609
+   ]
+  },
+  {
+   "name": null,
+   "m": 115.0,
+   "at": [
+    26.48829,
+    56.65306
+   ]
+  },
+  {
+   "name": null,
+   "m": 115.0,
+   "at": [
+    26.64845,
+    56.56993
+   ]
+  },
+  {
+   "name": null,
+   "m": 114.5,
+   "at": [
+    26.62511,
+    56.56445
+   ]
+  },
+  {
+   "name": null,
+   "m": 114.0,
+   "at": [
+    26.43868,
+    56.62455
+   ]
+  },
+  {
+   "name": null,
+   "m": 113.5,
+   "at": [
+    26.6924,
+    56.58543
+   ]
+  },
+  {
+   "name": null,
+   "m": 113.0,
+   "at": [
+    26.42907,
+    56.64003
+   ]
+  },
+  {
+   "name": null,
+   "m": 113.0,
+   "at": [
+    26.67832,
+    56.57929
+   ]
+  },
+  {
+   "name": null,
+   "m": 113.0,
+   "at": [
+    26.61618,
+    56.54552
+   ]
+  }
+ ],
+ "extent_km": [
+  20.0,
+  25.5
+ ],
+ "bounds": [
+  26.376,
+  56.5349,
+  26.7919,
+  56.7146
+ ],
+ "neighbors": [
+  [
+   "lv-jekabpilsnovads",
+   "Jēkabpils novads",
+   "lv"
+  ],
+  [
+   "lv-madonasnovads",
+   "Madonas novads",
+   "lv"
+  ],
+  [
+   "lv-preilunovads",
+   "Preiļu novads",
+   "lv"
+  ],
+  [
+   "lv-rezeknesnovads",
+   "Rēzeknes novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   26.41276,
+   56.65014
+  ]
+ }
+}

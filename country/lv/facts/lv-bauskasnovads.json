@@ -1,0 +1,188 @@
+{
+ "code": "lv-bauskasnovads",
+ "name": "Bauskas novads",
+ "area_km2": 2174.9,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Bauska",
+    "Brunavas pag.",
+    "Bārbeles pag.",
+    "Ceraukstes pag.",
+    "Codes pag.",
+    "Dāviņu pag.",
+    "Gailīšu pag.",
+    "Iecava",
+    "Iecavas pag.",
+    "Kurmenes pag.",
+    "Mežotnes pag.",
+    "Rundāles pag.",
+    "Skaistkalnes pag.",
+    "Stelpes pag.",
+    "Svitenes pag.",
+    "Valles pag.",
+    "Vecsaules pag.",
+    "Vecumnieku pag.",
+    "Viesturu pag.",
+    "Īslīces pag."
+   ]
+  ]
+ ],
+ "mean_m": 32.4,
+ "high": {
+  "m": 90.0,
+  "at": [
+   24.91897,
+   56.52384
+  ]
+ },
+ "low": {
+  "m": 2.0
+ },
+ "km": {
+  "roads": 2414.3,
+  "trails": 194.3,
+  "tracks": 1032.0,
+  "streams": 980.0,
+  "rail": 68.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 90.0,
+   "at": [
+    24.91897,
+    56.52384
+   ]
+  },
+  {
+   "name": null,
+   "m": 90.0,
+   "at": [
+    24.91244,
+    56.50538
+   ]
+  },
+  {
+   "name": null,
+   "m": 87.5,
+   "at": [
+    24.94334,
+    56.55603
+   ]
+  },
+  {
+   "name": null,
+   "m": 83.0,
+   "at": [
+    24.95948,
+    56.56823
+   ]
+  },
+  {
+   "name": null,
+   "m": 82.0,
+   "at": [
+    24.94592,
+    56.57863
+   ]
+  },
+  {
+   "name": null,
+   "m": 78.0,
+   "at": [
+    24.85168,
+    56.56312
+   ]
+  },
+  {
+   "name": null,
+   "m": 72.5,
+   "at": [
+    24.82953,
+    56.55186
+   ]
+  },
+  {
+   "name": null,
+   "m": 71.5,
+   "at": [
+    24.88412,
+    56.56133
+   ]
+  },
+  {
+   "name": null,
+   "m": 70.5,
+   "at": [
+    24.97716,
+    56.50073
+   ]
+  },
+  {
+   "name": null,
+   "m": 69.5,
+   "at": [
+    24.47951,
+    56.66099
+   ]
+  }
+ ],
+ "extent_km": [
+  52.2,
+  74.2
+ ],
+ "bounds": [
+  23.828,
+  56.2489,
+  25.0357,
+  56.7181
+ ],
+ "neighbors": [
+  [
+   "lv-aizkrauklesnovads",
+   "Aizkraukles novads",
+   "lv"
+  ],
+  [
+   "lv-jelgavasnovads",
+   "Jelgavas novads",
+   "lv"
+  ],
+  [
+   "lv-ogresnovads",
+   "Ogres novads",
+   "lv"
+  ],
+  [
+   "lv-olainesnovads",
+   "Olaines novads",
+   "lv"
+  ],
+  [
+   "lv-kekavasnovads",
+   "Ķekavas novads",
+   "lv"
+  ],
+  [
+   "lt-pn",
+   "Panevezys County",
+   "lt"
+  ],
+  [
+   "lt-sa",
+   "Siauliai County",
+   "lt"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   24.91897,
+   56.52384
+  ]
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "code": "xk-peja",
+ "name": "District of Peja",
+ "area_km2": 1366.2,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Municipality of Istog",
+    "Municipality of Klina",
+    "Municipality of Peja"
+   ]
+  ]
+ ],
+ "mean_m": 861.7,
+ "high": {
+  "m": 2517.5,
+  "at": [
+   20.13408,
+   42.66305
+  ]
+ },
+ "low": {
+  "m": 355.0
+ },
+ "summits": [
+  {
+   "name": null,
+   "m": 2517.5,
+   "at": [
+    20.13408,
+    42.66305
+   ]
+  },
+  {
+   "name": null,
+   "m": 2445.5,
+   "at": [
+    20.20841,
+    42.62038
+   ]
+  },
+  {
+   "name": null,
+   "m": 2390.5,
+   "at": [
+    20.13871,
+    42.75741
+   ]
+  },
+  {
+   "name": null,
+   "m": 2375.0,
+   "at": [
+    20.24514,
+    42.74997
+   ]
+  },
+  {
+   "name": null,
+   "m": 2361.5,
+   "at": [
+    20.25407,
+    42.76673
+   ]
+  },
+  {
+   "name": null,
+   "m": 2323.5,
+   "at": [
+    20.21905,
+    42.60357
+   ]
+  },
+  {
+   "name": null,
+   "m": 2203.0,
+   "at": [
+    20.16549,
+    42.66129
+   ]
+  },
+  {
+   "name": null,
+   "m": 2177.0,
+   "at": [
+    20.18283,
+    42.7535
+   ]
+  },
+  {
+   "name": null,
+   "m": 2149.5,
+   "at": [
+    20.36342,
+    42.83235
+   ]
+  },
+  {
+   "name": null,
+   "m": 2134.0,
+   "at": [
+    20.09116,
+    42.76736
+   ]
+  }
+ ],
+ "extent_km": [
+  41.7,
+  61.6
+ ],
+ "bounds": [
+  20.0143,
+  42.5161,
+  20.7672,
+  42.8909
+ ],
+ "neighbors": [
+  [
+   "xk-gjakova",
+   "District of Gjakova",
+   "xk"
+  ],
+  [
+   "xk-mitrovica",
+   "District of Mitrovica",
+   "xk"
+  ],
+  [
+   "xk-prizren",
+   "District of Prizren",
+   "xk"
+  ],
+  [
+   "me-all",
+   "Montenegro",
+   "me"
+  ],
+  [
+   "rs-18",
+   "Raska District",
+   "rs"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   20.13408,
+   42.66305
+  ]
+ }
+}

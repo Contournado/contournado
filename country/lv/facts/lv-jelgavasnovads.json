@@ -1,0 +1,184 @@
+{
+ "code": "lv-jelgavasnovads",
+ "name": "Jelgavas novads",
+ "area_km2": 1604.1,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Cenu pag.",
+    "Elejas pag.",
+    "Glūdas pag.",
+    "Jaunsvirlaukas pag.",
+    "Kalnciema pag.",
+    "Lielplatones pag.",
+    "Līvbērzes pag.",
+    "Ozolnieku pag.",
+    "Platones pag.",
+    "Salgales pag.",
+    "Sesavas pag.",
+    "Svētes pag.",
+    "Valgundes pag.",
+    "Vilces pag.",
+    "Vircavas pag.",
+    "Zaļenieku pag."
+   ]
+  ]
+ ],
+ "mean_m": 14.0,
+ "high": {
+  "m": 65.0,
+  "at": [
+   23.42465,
+   56.37556
+  ]
+ },
+ "low": {
+  "m": -4.5
+ },
+ "km": {
+  "roads": 1945.5,
+  "trails": 238.5,
+  "tracks": 452.8,
+  "streams": 853.9,
+  "rail": 104.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 65.0,
+   "at": [
+    23.42465,
+    56.37556
+   ]
+  },
+  {
+   "name": null,
+   "m": 52.5,
+   "at": [
+    23.41779,
+    56.46661
+   ]
+  },
+  {
+   "name": null,
+   "m": 51.5,
+   "at": [
+    23.43667,
+    56.35597
+   ]
+  },
+  {
+   "name": null,
+   "m": 47.5,
+   "at": [
+    23.42809,
+    56.48784
+   ]
+  },
+  {
+   "name": null,
+   "m": 47.5,
+   "at": [
+    23.45933,
+    56.35065
+   ]
+  },
+  {
+   "name": null,
+   "m": 47.0,
+   "at": [
+    23.54722,
+    56.34408
+   ]
+  },
+  {
+   "name": null,
+   "m": 45.5,
+   "at": [
+    23.78205,
+    56.3299
+   ]
+  },
+  {
+   "name": null,
+   "m": 45.0,
+   "at": [
+    23.50173,
+    56.34132
+   ]
+  },
+  {
+   "name": null,
+   "m": 45.0,
+   "at": [
+    23.51735,
+    56.33704
+   ]
+  },
+  {
+   "name": null,
+   "m": 45.0,
+   "at": [
+    23.55906,
+    56.3358
+   ]
+  }
+ ],
+ "extent_km": [
+  64.0,
+  44.8
+ ],
+ "bounds": [
+  23.3925,
+  56.3205,
+  24.123,
+  56.8957
+ ],
+ "neighbors": [
+  [
+   "lv-bauskasnovads",
+   "Bauskas novads",
+   "lv"
+  ],
+  [
+   "lv-dobelesnovads",
+   "Dobeles novads",
+   "lv"
+  ],
+  [
+   "lv-jelgavas",
+   "Jelgavas",
+   "lv"
+  ],
+  [
+   "lv-marupesnovads",
+   "Mārupes novads",
+   "lv"
+  ],
+  [
+   "lv-olainesnovads",
+   "Olaines novads",
+   "lv"
+  ],
+  [
+   "lv-tukumanovads",
+   "Tukuma novads",
+   "lv"
+  ],
+  [
+   "lt-sa",
+   "Siauliai County",
+   "lt"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   23.42465,
+   56.37556
+  ]
+ }
+}

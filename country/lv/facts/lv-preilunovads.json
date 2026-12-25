@@ -1,0 +1,178 @@
+{
+ "code": "lv-preilunovads",
+ "name": "Preiļu novads",
+ "area_km2": 1413.5,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Aglonas pag.",
+    "Aizkalnes pag.",
+    "Galēnu pag.",
+    "Pelēču pag.",
+    "Preiļi",
+    "Preiļu pag.",
+    "Riebiņu pag.",
+    "Rožkalnu pag.",
+    "Rušonas pag.",
+    "Saunas pag.",
+    "Silajāņu pag.",
+    "Stabulnieku pag.",
+    "Sīļukalna pag.",
+    "Upmalas pag.",
+    "Vārkavas pag."
+   ]
+  ]
+ ],
+ "mean_m": 128.7,
+ "high": {
+  "m": 198.5,
+  "at": [
+   27.00826,
+   56.25646
+  ]
+ },
+ "low": {
+  "m": 93.0
+ },
+ "km": {
+  "roads": 1387.4,
+  "trails": 46.3,
+  "tracks": 275.3,
+  "streams": 312.7,
+  "rail": 27.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 198.5,
+   "at": [
+    27.00826,
+    56.25646
+   ]
+  },
+  {
+   "name": null,
+   "m": 194.0,
+   "at": [
+    26.82389,
+    56.26628
+   ]
+  },
+  {
+   "name": null,
+   "m": 193.5,
+   "at": [
+    26.84209,
+    56.25169
+   ]
+  },
+  {
+   "name": null,
+   "m": 184.0,
+   "at": [
+    26.87488,
+    56.18965
+   ]
+  },
+  {
+   "name": null,
+   "m": 183.0,
+   "at": [
+    27.04293,
+    56.09286
+   ]
+  },
+  {
+   "name": null,
+   "m": 182.5,
+   "at": [
+    26.86183,
+    56.27981
+   ]
+  },
+  {
+   "name": null,
+   "m": 182.0,
+   "at": [
+    27.12979,
+    56.10732
+   ]
+  },
+  {
+   "name": null,
+   "m": 181.5,
+   "at": [
+    26.86784,
+    56.26561
+   ]
+  },
+  {
+   "name": null,
+   "m": 181.5,
+   "at": [
+    26.92466,
+    56.1821
+   ]
+  },
+  {
+   "name": null,
+   "m": 181.5,
+   "at": [
+    27.03641,
+    56.13603
+   ]
+  }
+ ],
+ "extent_km": [
+  55.9,
+  52.7
+ ],
+ "bounds": [
+  26.2908,
+  56.0577,
+  27.1441,
+  56.5605
+ ],
+ "neighbors": [
+  [
+   "lv-augsdaugavasnovads",
+   "Augšdaugavas novads",
+   "lv"
+  ],
+  [
+   "lv-jekabpilsnovads",
+   "Jēkabpils novads",
+   "lv"
+  ],
+  [
+   "lv-kraslavasnovads",
+   "Krāslavas novads",
+   "lv"
+  ],
+  [
+   "lv-livanunovads",
+   "Līvānu novads",
+   "lv"
+  ],
+  [
+   "lv-rezeknesnovads",
+   "Rēzeknes novads",
+   "lv"
+  ],
+  [
+   "lv-varaklanunovads",
+   "Varakļānu novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   26.82389,
+   56.26628
+  ]
+ }
+}

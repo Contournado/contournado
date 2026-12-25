@@ -1,0 +1,156 @@
+{
+ "code": "lv-marupesnovads",
+ "name": "Mārupes novads",
+ "area_km2": 347.2,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Babītes pag.",
+    "Mārupes pag.",
+    "Salas pag."
+   ]
+  ]
+ ],
+ "mean_m": 6.7,
+ "high": {
+  "m": 33.0,
+  "at": [
+   23.98993,
+   56.8553
+  ]
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 631.9,
+  "trails": 272.0,
+  "tracks": 427.4,
+  "streams": 110.1,
+  "rail": 12.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 33.0,
+   "at": [
+    23.98993,
+    56.8553
+   ]
+  },
+  {
+   "name": null,
+   "m": 24.0,
+   "at": [
+    24.01362,
+    56.88185
+   ]
+  },
+  {
+   "name": null,
+   "m": 23.0,
+   "at": [
+    23.78875,
+    56.88917
+   ]
+  },
+  {
+   "name": null,
+   "m": 23.0,
+   "at": [
+    23.93037,
+    56.93734
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.5,
+   "at": [
+    23.5328,
+    56.89752
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.5,
+   "at": [
+    23.71991,
+    56.87416
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.5,
+   "at": [
+    23.81536,
+    56.89593
+   ]
+  },
+  {
+   "name": null,
+   "m": 19.0,
+   "at": [
+    23.50654,
+    56.90408
+   ]
+  },
+  {
+   "name": null,
+   "m": 18.0,
+   "at": [
+    23.90788,
+    56.92741
+   ]
+  },
+  {
+   "name": null,
+   "m": 17.5,
+   "at": [
+    23.95801,
+    56.94895
+   ]
+  }
+ ],
+ "extent_km": [
+  20.9,
+  35.7
+ ],
+ "bounds": [
+  23.4944,
+  56.8008,
+  24.0821,
+  56.9891
+ ],
+ "neighbors": [
+  [
+   "lv-jelgavasnovads",
+   "Jelgavas novads",
+   "lv"
+  ],
+  [
+   "lv-jurmalas",
+   "Jūrmalas",
+   "lv"
+  ],
+  [
+   "lv-olainesnovads",
+   "Olaines novads",
+   "lv"
+  ],
+  [
+   "lv-riga",
+   "Rīga",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   23.78875,
+   56.88917
+  ]
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "code": "xk-mitrovica",
+ "name": "District of Mitrovica",
+ "area_km2": 2052.2,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Municipality of Leposaviq",
+    "Municipality of Mitrovica",
+    "Municipality of North Mitrovica",
+    "Municipality of Skenderaj",
+    "Municipality of Vushtrri",
+    "Municipality of Zubin Potok",
+    "Municipality of Zveçan"
+   ]
+  ]
+ ],
+ "mean_m": 821.6,
+ "high": {
+  "m": 2009.0,
+  "at": [
+   20.8269,
+   43.26764
+  ]
+ },
+ "low": {
+  "m": 420.5
+ },
+ "summits": [
+  {
+   "name": null,
+   "m": 2009.0,
+   "at": [
+    20.8269,
+    43.26764
+   ]
+  },
+  {
+   "name": null,
+   "m": 1837.5,
+   "at": [
+    20.53885,
+    42.88533
+   ]
+  },
+  {
+   "name": null,
+   "m": 1783.5,
+   "at": [
+    21.01607,
+    43.01914
+   ]
+  },
+  {
+   "name": null,
+   "m": 1748.0,
+   "at": [
+    20.97487,
+    43.11081
+   ]
+  },
+  {
+   "name": null,
+   "m": 1747.0,
+   "at": [
+    20.58709,
+    42.88558
+   ]
+  },
+  {
+   "name": null,
+   "m": 1745.5,
+   "at": [
+    21.02345,
+    43.00534
+   ]
+  },
+  {
+   "name": null,
+   "m": 1739.0,
+   "at": [
+    20.55327,
+    42.89803
+   ]
+  },
+  {
+   "name": null,
+   "m": 1731.0,
+   "at": [
+    20.57748,
+    42.89929
+   ]
+  },
+  {
+   "name": null,
+   "m": 1726.0,
+   "at": [
+    20.50796,
+    42.90583
+   ]
+  },
+  {
+   "name": null,
+   "m": 1711.5,
+   "at": [
+    20.52066,
+    42.89816
+   ]
+  }
+ ],
+ "extent_km": [
+  74.6,
+  51.7
+ ],
+ "bounds": [
+  20.4846,
+  42.6029,
+  21.1184,
+  43.2733
+ ],
+ "neighbors": [
+  [
+   "xk-peja",
+   "District of Peja",
+   "xk"
+  ],
+  [
+   "xk-prishtina",
+   "District of Prishtina",
+   "xk"
+  ],
+  [
+   "rs-19",
+   "Rasina District",
+   "rs"
+  ],
+  [
+   "rs-18",
+   "Raska District",
+   "rs"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   20.8269,
+   43.26764
+  ]
+ }
+}

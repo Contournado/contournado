@@ -1,0 +1,178 @@
+{
+ "code": "lv-kuldigasnovads",
+ "name": "Kuldīgas novads",
+ "area_km2": 2505.3,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Alsungas pag.",
+    "Gudenieku pag.",
+    "Kabiles pag.",
+    "Kuldīga",
+    "Kurmāles pag.",
+    "Laidu pag.",
+    "Nīkrāces pag.",
+    "Padures pag.",
+    "Pelču pag.",
+    "Raņķu pag.",
+    "Rendas pag.",
+    "Rudbāržu pag.",
+    "Rumbas pag.",
+    "Skrunda",
+    "Skrundas pag.",
+    "Snēpeles pag.",
+    "Turlavas pag.",
+    "Vārmes pag.",
+    "Ēdoles pag.",
+    "Īvandes pag."
+   ]
+  ]
+ ],
+ "mean_m": 52.9,
+ "high": {
+  "m": 143.0,
+  "at": [
+   21.81619,
+   56.53757
+  ]
+ },
+ "low": {
+  "m": 2.0
+ },
+ "km": {
+  "roads": 2835.7,
+  "trails": 231.0,
+  "tracks": 1087.0,
+  "streams": 1099.0,
+  "rail": 28.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 143.0,
+   "at": [
+    21.81602,
+    56.53738
+   ]
+  },
+  {
+   "name": null,
+   "m": 139.0,
+   "at": [
+    21.86803,
+    56.85802
+   ]
+  },
+  {
+   "name": null,
+   "m": 131.5,
+   "at": [
+    21.8064,
+    56.60746
+   ]
+  },
+  {
+   "name": null,
+   "m": 129.5,
+   "at": [
+    21.81876,
+    56.67504
+   ]
+  },
+  {
+   "name": null,
+   "m": 128.5,
+   "at": [
+    21.80778,
+    56.56322
+   ]
+  },
+  {
+   "name": null,
+   "m": 127.5,
+   "at": [
+    21.85515,
+    56.88795
+   ]
+  },
+  {
+   "name": null,
+   "m": 127.0,
+   "at": [
+    21.91661,
+    56.8509
+   ]
+  },
+  {
+   "name": null,
+   "m": 126.0,
+   "at": [
+    21.84142,
+    56.67777
+   ]
+  },
+  {
+   "name": null,
+   "m": 126.0,
+   "at": [
+    21.80915,
+    56.58127
+   ]
+  },
+  {
+   "name": null,
+   "m": 125.0,
+   "at": [
+    21.88176,
+    56.53236
+   ]
+  }
+ ],
+ "extent_km": [
+  76.5,
+  67.6
+ ],
+ "bounds": [
+  21.3942,
+  56.4976,
+  22.5043,
+  57.186
+ ],
+ "neighbors": [
+  [
+   "lv-dienvidkurzemesnovads",
+   "Dienvidkurzemes novads",
+   "lv"
+  ],
+  [
+   "lv-saldusnovads",
+   "Saldus novads",
+   "lv"
+  ],
+  [
+   "lv-talsunovads",
+   "Talsu novads",
+   "lv"
+  ],
+  [
+   "lv-tukumanovads",
+   "Tukuma novads",
+   "lv"
+  ],
+  [
+   "lv-ventspilsnovads",
+   "Ventspils novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   21.86803,
+   56.85802
+  ]
+ }
+}

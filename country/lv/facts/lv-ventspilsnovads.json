@@ -1,0 +1,166 @@
+{
+ "code": "lv-ventspilsnovads",
+ "name": "Ventspils novads",
+ "area_km2": 2458.6,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Ances pag.",
+    "Jūrkalnes pag.",
+    "Piltene",
+    "Piltenes pag.",
+    "Popes pag.",
+    "Puzes pag.",
+    "Tārgales pag.",
+    "Ugāles pag.",
+    "Usmas pag.",
+    "Užavas pag.",
+    "Vārves pag.",
+    "Ziru pag.",
+    "Zlēku pag."
+   ]
+  ]
+ ],
+ "mean_m": 20.4,
+ "high": {
+  "m": 74.0,
+  "at": [
+   22.02596,
+   57.21435
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2277.0,
+  "trails": 229.9,
+  "tracks": 1121.7,
+  "streams": 675.4,
+  "rail": 44.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 74.0,
+   "at": [
+    22.02596,
+    57.21435
+   ]
+  },
+  {
+   "name": null,
+   "m": 70.5,
+   "at": [
+    21.85292,
+    57.40358
+   ]
+  },
+  {
+   "name": null,
+   "m": 66.5,
+   "at": [
+    21.98853,
+    57.16244
+   ]
+  },
+  {
+   "name": null,
+   "m": 63.5,
+   "at": [
+    22.03849,
+    57.25031
+   ]
+  },
+  {
+   "name": null,
+   "m": 63.5,
+   "at": [
+    21.92725,
+    57.1872
+   ]
+  },
+  {
+   "name": null,
+   "m": 62.0,
+   "at": [
+    21.98596,
+    57.17622
+   ]
+  },
+  {
+   "name": null,
+   "m": 61.0,
+   "at": [
+    22.01446,
+    57.25903
+   ]
+  },
+  {
+   "name": null,
+   "m": 59.5,
+   "at": [
+    22.00398,
+    57.16933
+   ]
+  },
+  {
+   "name": null,
+   "m": 57.5,
+   "at": [
+    21.9748,
+    57.25383
+   ]
+  },
+  {
+   "name": null,
+   "m": 57.0,
+   "at": [
+    22.19092,
+    57.37648
+   ]
+  }
+ ],
+ "extent_km": [
+  79.9,
+  59.3
+ ],
+ "bounds": [
+  21.3338,
+  56.9388,
+  22.32,
+  57.6571
+ ],
+ "neighbors": [
+  [
+   "lv-dienvidkurzemesnovads",
+   "Dienvidkurzemes novads",
+   "lv"
+  ],
+  [
+   "lv-kuldigasnovads",
+   "Kuldīgas novads",
+   "lv"
+  ],
+  [
+   "lv-talsunovads",
+   "Talsu novads",
+   "lv"
+  ],
+  [
+   "lv-ventspils",
+   "Ventspils",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   22.02596,
+   57.21435
+  ]
+ }
+}

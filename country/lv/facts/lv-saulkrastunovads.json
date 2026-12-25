@@ -1,0 +1,151 @@
+{
+ "code": "lv-saulkrastunovads",
+ "name": "Saulkrastu novads",
+ "area_km2": 277.8,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Saulkrasti",
+    "Saulkrastu pag.",
+    "Sējas pag."
+   ]
+  ]
+ ],
+ "mean_m": 25.2,
+ "high": {
+  "m": 68.5,
+  "at": [
+   24.64774,
+   57.15509
+  ]
+ },
+ "low": {
+  "m": 0.5
+ },
+ "km": {
+  "roads": 436.3,
+  "trails": 180.4,
+  "tracks": 198.1,
+  "streams": 176.1,
+  "rail": 19.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 68.5,
+   "at": [
+    24.64774,
+    57.15509
+   ]
+  },
+  {
+   "name": null,
+   "m": 62.5,
+   "at": [
+    24.6201,
+    57.19557
+   ]
+  },
+  {
+   "name": null,
+   "m": 61.5,
+   "at": [
+    24.58526,
+    57.2177
+   ]
+  },
+  {
+   "name": null,
+   "m": 61.5,
+   "at": [
+    24.6244,
+    57.15826
+   ]
+  },
+  {
+   "name": null,
+   "m": 60.5,
+   "at": [
+    24.68431,
+    57.16887
+   ]
+  },
+  {
+   "name": null,
+   "m": 57.0,
+   "at": [
+    24.65444,
+    57.2269
+   ]
+  },
+  {
+   "name": null,
+   "m": 55.0,
+   "at": [
+    24.63058,
+    57.25913
+   ]
+  },
+  {
+   "name": null,
+   "m": 55.0,
+   "at": [
+    24.62508,
+    57.22551
+   ]
+  },
+  {
+   "name": null,
+   "m": 54.0,
+   "at": [
+    24.60328,
+    57.25356
+   ]
+  },
+  {
+   "name": null,
+   "m": 52.0,
+   "at": [
+    24.59315,
+    57.27138
+   ]
+  }
+ ],
+ "extent_km": [
+  26.9,
+  21.0
+ ],
+ "bounds": [
+  24.3369,
+  57.1081,
+  24.6847,
+  57.3503
+ ],
+ "neighbors": [
+  [
+   "lv-limbazunovads",
+   "Limbažu novads",
+   "lv"
+  ],
+  [
+   "lv-siguldasnovads",
+   "Siguldas novads",
+   "lv"
+  ],
+  [
+   "lv-adazunovads",
+   "Ādažu novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   24.64774,
+   57.15509
+  ]
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "code": "xk-ferizaj",
+ "name": "District of Ferizaj",
+ "area_km2": 1021.3,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Municipality of Ferizaj",
+    "Municipality of Han i Elezit",
+    "Municipality of Kaçanik",
+    "Municipality of Shtime",
+    "Municipality of Shtërpcë"
+   ]
+  ]
+ ],
+ "mean_m": 882.2,
+ "high": {
+  "m": 2587.5,
+  "at": [
+   20.98638,
+   42.14233
+  ]
+ },
+ "low": {
+  "m": 349.5
+ },
+ "summits": [
+  {
+   "name": null,
+   "m": 2587.5,
+   "at": [
+    20.98638,
+    42.14233
+   ]
+  },
+  {
+   "name": null,
+   "m": 2585.0,
+   "at": [
+    21.00303,
+    42.14679
+   ]
+  },
+  {
+   "name": null,
+   "m": 2522.5,
+   "at": [
+    21.02757,
+    42.15392
+   ]
+  },
+  {
+   "name": null,
+   "m": 2515.0,
+   "at": [
+    21.04903,
+    42.16614
+   ]
+  },
+  {
+   "name": null,
+   "m": 2494.0,
+   "at": [
+    21.06688,
+    42.18496
+   ]
+  },
+  {
+   "name": null,
+   "m": 2488.5,
+   "at": [
+    21.11907,
+    42.20683
+   ]
+  },
+  {
+   "name": null,
+   "m": 2315.5,
+   "at": [
+    21.08869,
+    42.19373
+   ]
+  },
+  {
+   "name": null,
+   "m": 2202.5,
+   "at": [
+    20.89179,
+    42.19679
+   ]
+  },
+  {
+   "name": null,
+   "m": 2078.0,
+   "at": [
+    20.91016,
+    42.24027
+   ]
+  },
+  {
+   "name": null,
+   "m": 2029.5,
+   "at": [
+    20.87205,
+    42.21688
+   ]
+  }
+ ],
+ "extent_km": [
+  44.8,
+  42.2
+ ],
+ "bounds": [
+  20.8644,
+  42.0923,
+  21.3773,
+  42.4954
+ ],
+ "neighbors": [
+  [
+   "xk-gjilan",
+   "District of Gjilan",
+   "xk"
+  ],
+  [
+   "xk-prishtina",
+   "District of Prishtina",
+   "xk"
+  ],
+  [
+   "xk-prizren",
+   "District of Prizren",
+   "xk"
+  ],
+  [
+   "mk-all",
+   "North Macedonia",
+   "mk"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   20.98638,
+   42.14233
+  ]
+ }
+}

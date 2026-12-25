@@ -1,0 +1,148 @@
+{
+ "code": "xk-gjakova",
+ "name": "District of Gjakova",
+ "area_km2": 1234.4,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Municipality of Deçan",
+    "Municipality of Gjakova",
+    "Municipality of Junik",
+    "Municipality of Rahovec"
+   ]
+  ]
+ ],
+ "mean_m": 700.6,
+ "high": {
+  "m": 2644.0,
+  "at": [
+   20.14077,
+   42.53277
+  ]
+ },
+ "low": {
+  "m": 298.0
+ },
+ "summits": [
+  {
+   "name": null,
+   "m": 2644.0,
+   "at": [
+    20.14077,
+    42.53277
+   ]
+  },
+  {
+   "name": null,
+   "m": 2518.5,
+   "at": [
+    20.10009,
+    42.61267
+   ]
+  },
+  {
+   "name": null,
+   "m": 2516.5,
+   "at": [
+    20.12618,
+    42.52873
+   ]
+  },
+  {
+   "name": null,
+   "m": 2493.0,
+   "at": [
+    20.10833,
+    42.57425
+   ]
+  },
+  {
+   "name": null,
+   "m": 2463.0,
+   "at": [
+    20.12601,
+    42.65826
+   ]
+  },
+  {
+   "name": null,
+   "m": 2444.5,
+   "at": [
+    20.20823,
+    42.62038
+   ]
+  },
+  {
+   "name": null,
+   "m": 2416.0,
+   "at": [
+    20.09803,
+    42.53429
+   ]
+  },
+  {
+   "name": null,
+   "m": 2405.0,
+   "at": [
+    20.18197,
+    42.62758
+   ]
+  },
+  {
+   "name": null,
+   "m": 2397.5,
+   "at": [
+    20.07794,
+    42.59826
+   ]
+  },
+  {
+   "name": null,
+   "m": 2388.5,
+   "at": [
+    20.08824,
+    42.55074
+   ]
+  }
+ ],
+ "extent_km": [
+  45.3,
+  54.3
+ ],
+ "bounds": [
+  20.0728,
+  42.2513,
+  20.7338,
+  42.6584
+ ],
+ "neighbors": [
+  [
+   "xk-peja",
+   "District of Peja",
+   "xk"
+  ],
+  [
+   "xk-prizren",
+   "District of Prizren",
+   "xk"
+  ],
+  [
+   "al-07",
+   "Kukës",
+   "al"
+  ],
+  [
+   "me-all",
+   "Montenegro",
+   "me"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   20.14077,
+   42.53277
+  ]
+ }
+}

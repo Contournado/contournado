@@ -1,0 +1,184 @@
+{
+ "code": "lv-balvunovads",
+ "name": "Balvu novads",
+ "area_km2": 2386.3,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Baltinavas pag.",
+    "Balvi",
+    "Balvu pag.",
+    "Briežuciema pag.",
+    "Bērzkalnes pag.",
+    "Bērzpils pag.",
+    "Krišjāņu pag.",
+    "Kubulu pag.",
+    "Kupravas pag.",
+    "Lazdukalna pag.",
+    "Lazdulejas pag.",
+    "Medņevas pag.",
+    "Rugāju pag.",
+    "Susāju pag.",
+    "Tilžas pag.",
+    "Vectilžas pag.",
+    "Vecumu pag.",
+    "Viļaka",
+    "Vīksnas pag.",
+    "Šķilbēnu pag.",
+    "Žīguru pag."
+   ]
+  ]
+ ],
+ "mean_m": 108.7,
+ "high": {
+  "m": 149.0,
+  "at": [
+   27.57131,
+   56.88842
+  ]
+ },
+ "low": {
+  "m": 78.5
+ },
+ "km": {
+  "roads": 2389.3,
+  "trails": 35.9,
+  "tracks": 223.6,
+  "streams": 708.2,
+  "rail": 1.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 149.0,
+   "at": [
+    27.57131,
+    56.88842
+   ]
+  },
+  {
+   "name": null,
+   "m": 147.5,
+   "at": [
+    27.50093,
+    56.8524
+   ]
+  },
+  {
+   "name": null,
+   "m": 145.5,
+   "at": [
+    27.47621,
+    57.27482
+   ]
+  },
+  {
+   "name": null,
+   "m": 143.0,
+   "at": [
+    27.59397,
+    57.09471
+   ]
+  },
+  {
+   "name": null,
+   "m": 141.5,
+   "at": [
+    27.58092,
+    57.06952
+   ]
+  },
+  {
+   "name": null,
+   "m": 139.5,
+   "at": [
+    27.37681,
+    57.27036
+   ]
+  },
+  {
+   "name": null,
+   "m": 139.0,
+   "at": [
+    27.61559,
+    57.18106
+   ]
+  },
+  {
+   "name": null,
+   "m": 137.0,
+   "at": [
+    27.68031,
+    57.2981
+   ]
+  },
+  {
+   "name": null,
+   "m": 137.0,
+   "at": [
+    27.58384,
+    57.01583
+   ]
+  },
+  {
+   "name": null,
+   "m": 136.5,
+   "at": [
+    27.40342,
+    57.03816
+   ]
+  }
+ ],
+ "extent_km": [
+  65.6,
+  61.4
+ ],
+ "bounds": [
+  26.8564,
+  56.7804,
+  27.8704,
+  57.3705
+ ],
+ "neighbors": [
+  [
+   "lv-aluksnesnovads",
+   "Alūksnes novads",
+   "lv"
+  ],
+  [
+   "lv-gulbenesnovads",
+   "Gulbenes novads",
+   "lv"
+  ],
+  [
+   "lv-ludzasnovads",
+   "Ludzas novads",
+   "lv"
+  ],
+  [
+   "lv-madonasnovads",
+   "Madonas novads",
+   "lv"
+  ],
+  [
+   "lv-rezeknesnovads",
+   "Rēzeknes novads",
+   "lv"
+  ],
+  [
+   "ru-psk",
+   "Pskov Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   27.59397,
+   57.09471
+  ]
+ }
+}

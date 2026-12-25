@@ -1,0 +1,164 @@
+{
+ "code": "lv-kekavasnovads",
+ "name": "Ķekavas novads",
+ "area_km2": 444.3,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Baldone",
+    "Baldones pag.",
+    "Baloži",
+    "Daugmales pag.",
+    "Ķekavas pag."
+   ]
+  ]
+ ],
+ "mean_m": 20.6,
+ "high": {
+  "m": 82.5,
+  "at": [
+   24.40381,
+   56.7713
+  ],
+  "name": "Riekstukalns"
+ },
+ "low": {
+  "m": 0.5
+ },
+ "km": {
+  "roads": 843.2,
+  "trails": 239.4,
+  "tracks": 594.0,
+  "streams": 186.4,
+  "rail": 0.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": "Riekstukalns",
+   "m": 82.5,
+   "at": [
+    24.40381,
+    56.7713
+   ]
+  },
+  {
+   "name": "Morisonkalns",
+   "m": 80.0,
+   "at": [
+    24.39557,
+    56.73224
+   ]
+  },
+  {
+   "name": "Atomkalns",
+   "m": 69.0,
+   "at": [
+    24.32965,
+    56.76396
+   ]
+  },
+  {
+   "name": null,
+   "m": 66.0,
+   "at": [
+    24.37566,
+    56.7998
+   ]
+  },
+  {
+   "name": "Kazu kalni",
+   "m": 65.5,
+   "at": [
+    24.38785,
+    56.76566
+   ]
+  },
+  {
+   "name": "Doļkalns",
+   "m": 62.0,
+   "at": [
+    24.41789,
+    56.75183
+   ]
+  },
+  {
+   "name": null,
+   "m": 62.0,
+   "at": [
+    24.49616,
+    56.71877
+   ]
+  },
+  {
+   "name": "Pakalnu kalns",
+   "m": 60.0,
+   "at": [
+    24.31214,
+    56.795
+   ]
+  },
+  {
+   "name": "Jēzīškalns",
+   "m": 58.0,
+   "at": [
+    24.43883,
+    56.74665
+   ]
+  },
+  {
+   "name": "Vanagkalns",
+   "m": 53.0,
+   "at": [
+    24.36553,
+    56.73638
+   ]
+  }
+ ],
+ "extent_km": [
+  27.9,
+  32.7
+ ],
+ "bounds": [
+  24.0076,
+  56.6595,
+  24.544,
+  56.9101
+ ],
+ "neighbors": [
+  [
+   "lv-bauskasnovads",
+   "Bauskas novads",
+   "lv"
+  ],
+  [
+   "lv-ogresnovads",
+   "Ogres novads",
+   "lv"
+  ],
+  [
+   "lv-olainesnovads",
+   "Olaines novads",
+   "lv"
+  ],
+  [
+   "lv-riga",
+   "Rīga",
+   "lv"
+  ],
+  [
+   "lv-salaspilsnovads",
+   "Salaspils novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": "Riekstukalns",
+  "at": [
+   24.40381,
+   56.7713
+  ]
+ }
+}

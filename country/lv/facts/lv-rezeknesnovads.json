@@ -1,0 +1,198 @@
+{
+ "code": "lv-rezeknesnovads",
+ "name": "Rēzeknes novads",
+ "area_km2": 2810.9,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Audriņu pag.",
+    "Bērzgales pag.",
+    "Dekšāres pag.",
+    "Dricānu pag.",
+    "Feimaņu pag.",
+    "Gaigalavas pag.",
+    "Griškānu pag.",
+    "Ilzeskalna pag.",
+    "Kantinieku pag.",
+    "Kaunatas pag.",
+    "Lendžu pag.",
+    "Lūznavas pag.",
+    "Maltas pag.",
+    "Mākoņkalna pag.",
+    "Nagļu pag.",
+    "Nautrēnu pag.",
+    "Ozolaines pag.",
+    "Ozolmuižas pag.",
+    "Pušas pag.",
+    "Rikavas pag.",
+    "Sakstagala pag.",
+    "Silmalas pag.",
+    "Sokolku pag.",
+    "Stoļerovas pag.",
+    "Stružānu pag.",
+    "Viļāni",
+    "Viļānu pag.",
+    "Vērēmu pag.",
+    "Čornajas pag."
+   ]
+  ]
+ ],
+ "mean_m": 141.4,
+ "high": {
+  "m": 285.5,
+  "at": [
+   27.65491,
+   56.27067
+  ],
+  "name": "Lielais Liepukalns"
+ },
+ "low": {
+  "m": 91.5
+ },
+ "km": {
+  "roads": 2773.5,
+  "trails": 76.2,
+  "tracks": 522.8,
+  "streams": 753.1,
+  "rail": 115.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": "Lielais Liepukalns",
+   "m": 285.5,
+   "at": [
+    27.65491,
+    56.27067
+   ]
+  },
+  {
+   "name": "Dubuļu kalns",
+   "m": 272.5,
+   "at": [
+    27.61182,
+    56.26247
+   ]
+  },
+  {
+   "name": "Širinu kalns",
+   "m": 268.0,
+   "at": [
+    27.62607,
+    56.25741
+   ]
+  },
+  {
+   "name": null,
+   "m": 257.5,
+   "at": [
+    27.60066,
+    56.24825
+   ]
+  },
+  {
+   "name": "Mākoņkalns",
+   "m": 247.0,
+   "at": [
+    27.41406,
+    56.27762
+   ]
+  },
+  {
+   "name": null,
+   "m": 244.5,
+   "at": [
+    27.58384,
+    56.28305
+   ]
+  },
+  {
+   "name": null,
+   "m": 244.0,
+   "at": [
+    27.60633,
+    56.27848
+   ]
+  },
+  {
+   "name": null,
+   "m": 239.5,
+   "at": [
+    27.52479,
+    56.24434
+   ]
+  },
+  {
+   "name": null,
+   "m": 238.0,
+   "at": [
+    27.65851,
+    56.25093
+   ]
+  },
+  {
+   "name": null,
+   "m": 230.5,
+   "at": [
+    27.48427,
+    56.23671
+   ]
+  }
+ ],
+ "extent_km": [
+  73.3,
+  61.5
+ ],
+ "bounds": [
+  26.7228,
+  56.1712,
+  27.7231,
+  56.8308
+ ],
+ "neighbors": [
+  [
+   "lv-balvunovads",
+   "Balvu novads",
+   "lv"
+  ],
+  [
+   "lv-kraslavasnovads",
+   "Krāslavas novads",
+   "lv"
+  ],
+  [
+   "lv-ludzasnovads",
+   "Ludzas novads",
+   "lv"
+  ],
+  [
+   "lv-madonasnovads",
+   "Madonas novads",
+   "lv"
+  ],
+  [
+   "lv-preilunovads",
+   "Preiļu novads",
+   "lv"
+  ],
+  [
+   "lv-rezeknes",
+   "Rēzeknes",
+   "lv"
+  ],
+  [
+   "lv-varaklanunovads",
+   "Varakļānu novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": "Lielais Liepukalns",
+  "at": [
+   27.65491,
+   56.27067
+  ]
+ }
+}

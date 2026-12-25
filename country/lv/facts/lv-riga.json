@@ -1,0 +1,169 @@
+{
+ "code": "lv-riga",
+ "name": "Rīga",
+ "wikidata": "Q1773",
+ "capital": [
+  "Riga"
+ ],
+ "area_km2": 304.1,
+ "population": 588911,
+ "population_year": "2026",
+ "density_km2": 1936.77,
+ "mean_m": 5.6,
+ "high": {
+  "m": 34.0,
+  "at": [
+   24.21121,
+   56.94848
+  ],
+  "name": "Dreiliņkalns"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1639.4,
+  "trails": 2442.4,
+  "tracks": 420.7,
+  "streams": 145.9,
+  "rail": 163.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": "Dreiliņkalns",
+   "m": 34.0,
+   "at": [
+    24.21121,
+    56.94848
+   ]
+  },
+  {
+   "name": "Dzegužkalns",
+   "m": 27.0,
+   "at": [
+    24.06976,
+    56.96214
+   ]
+  },
+  {
+   "name": null,
+   "m": 26.0,
+   "at": [
+    23.96333,
+    56.99012
+   ]
+  },
+  {
+   "name": "Grīziņkalns",
+   "m": 24.0,
+   "at": [
+    24.15507,
+    56.9584
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.5,
+   "at": [
+    23.99869,
+    57.00041
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.0,
+   "at": [
+    24.28468,
+    56.98778
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.5,
+   "at": [
+    24.10392,
+    57.0348
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.5,
+   "at": [
+    24.12297,
+    57.0047
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.0,
+   "at": [
+    24.12932,
+    57.05851
+   ]
+  },
+  {
+   "name": "Sudrabkalniņš",
+   "m": 21.0,
+   "at": [
+    24.02753,
+    56.97749
+   ]
+  }
+ ],
+ "extent_km": [
+  25.4,
+  23.7
+ ],
+ "bounds": [
+  23.9336,
+  56.8574,
+  24.3245,
+  57.0862
+ ],
+ "neighbors": [
+  [
+   "lv-jurmalas",
+   "Jūrmalas",
+   "lv"
+  ],
+  [
+   "lv-marupesnovads",
+   "Mārupes novads",
+   "lv"
+  ],
+  [
+   "lv-olainesnovads",
+   "Olaines novads",
+   "lv"
+  ],
+  [
+   "lv-ropazunovads",
+   "Ropažu novads",
+   "lv"
+  ],
+  [
+   "lv-salaspilsnovads",
+   "Salaspils novads",
+   "lv"
+  ],
+  [
+   "lv-adazunovads",
+   "Ādažu novads",
+   "lv"
+  ],
+  [
+   "lv-kekavasnovads",
+   "Ķekavas novads",
+   "lv"
+  ]
+ ],
+ "sample": {
+  "name": "Grīziņkalns",
+  "at": [
+   24.15507,
+   56.9584
+  ]
+ }
+}

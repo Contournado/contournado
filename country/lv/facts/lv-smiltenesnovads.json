@@ -1,0 +1,184 @@
+{
+ "code": "lv-smiltenesnovads",
+ "name": "Smiltenes novads",
+ "area_km2": 1801.4,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Ape",
+    "Apes pag.",
+    "Bilskas pag.",
+    "Blomes pag.",
+    "Brantu pag.",
+    "Drustu pag.",
+    "Gaujienas pag.",
+    "Grundzāles pag.",
+    "Launkalnes pag.",
+    "Palsmanes pag.",
+    "Raunas pag.",
+    "Smiltene",
+    "Smiltenes pag.",
+    "Trapenes pag.",
+    "Variņu pag.",
+    "Virešu pag."
+   ]
+  ]
+ ],
+ "mean_m": 119.8,
+ "high": {
+  "m": 246.5,
+  "at": [
+   25.75976,
+   57.2751
+  ]
+ },
+ "low": {
+  "m": 54.0
+ },
+ "km": {
+  "roads": 1889.9,
+  "trails": 207.3,
+  "tracks": 291.0,
+  "streams": 610.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 246.5,
+   "at": [
+    25.75976,
+    57.2751
+   ]
+  },
+  {
+   "name": null,
+   "m": 244.0,
+   "at": [
+    25.78122,
+    57.26581
+   ]
+  },
+  {
+   "name": null,
+   "m": 243.0,
+   "at": [
+    25.75049,
+    57.28688
+   ]
+  },
+  {
+   "name": null,
+   "m": 241.5,
+   "at": [
+    25.76251,
+    57.25615
+   ]
+  },
+  {
+   "name": null,
+   "m": 241.0,
+   "at": [
+    25.80251,
+    57.2607
+   ]
+  },
+  {
+   "name": null,
+   "m": 239.5,
+   "at": [
+    25.77418,
+    57.29383
+   ]
+  },
+  {
+   "name": null,
+   "m": 239.0,
+   "at": [
+    25.74912,
+    57.25058
+   ]
+  },
+  {
+   "name": null,
+   "m": 235.0,
+   "at": [
+    25.79598,
+    57.29291
+   ]
+  },
+  {
+   "name": null,
+   "m": 232.5,
+   "at": [
+    25.79513,
+    57.27556
+   ]
+  },
+  {
+   "name": null,
+   "m": 232.0,
+   "at": [
+    25.81504,
+    57.28159
+   ]
+  }
+ ],
+ "extent_km": [
+  45.1,
+  80.1
+ ],
+ "bounds": [
+  25.5076,
+  57.1825,
+  26.8426,
+  57.5877
+ ],
+ "neighbors": [
+  [
+   "lv-aluksnesnovads",
+   "Alūksnes novads",
+   "lv"
+  ],
+  [
+   "lv-cesunovads",
+   "Cēsu novads",
+   "lv"
+  ],
+  [
+   "lv-gulbenesnovads",
+   "Gulbenes novads",
+   "lv"
+  ],
+  [
+   "lv-valkasnovads",
+   "Valkas novads",
+   "lv"
+  ],
+  [
+   "lv-valmierasnovads",
+   "Valmieras novads",
+   "lv"
+  ],
+  [
+   "ee-82",
+   "Valga maakond",
+   "ee"
+  ],
+  [
+   "ee-86",
+   "Võru maakond",
+   "ee"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.75976,
+   57.2751
+  ]
+ }
+}

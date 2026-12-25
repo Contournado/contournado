@@ -1,0 +1,155 @@
+{
+ "code": "xk-gjilan",
+ "name": "District of Gjilan",
+ "area_km2": 1208.0,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Municipality of Gjilan",
+    "Municipality of Kamenica",
+    "Municipality of Kllokot",
+    "Municipality of Partesh",
+    "Municipality of Ranillug",
+    "Municipality of Viti"
+   ]
+  ]
+ ],
+ "mean_m": 680.4,
+ "high": {
+  "m": 1489.0,
+  "at": [
+   21.44059,
+   42.23442
+  ]
+ },
+ "low": {
+  "m": 423.5
+ },
+ "summits": [
+  {
+   "name": null,
+   "m": 1489.0,
+   "at": [
+    21.44059,
+    42.23442
+   ]
+  },
+  {
+   "name": null,
+   "m": 1240.5,
+   "at": [
+    21.77567,
+    42.63881
+   ]
+  },
+  {
+   "name": null,
+   "m": 1229.5,
+   "at": [
+    21.78718,
+    42.65434
+   ]
+  },
+  {
+   "name": null,
+   "m": 1180.5,
+   "at": [
+    21.68933,
+    42.69133
+   ]
+  },
+  {
+   "name": null,
+   "m": 1176.5,
+   "at": [
+    21.51544,
+    42.26733
+   ]
+  },
+  {
+   "name": null,
+   "m": 1160.0,
+   "at": [
+    21.73705,
+    42.68527
+   ]
+  },
+  {
+   "name": null,
+   "m": 1158.0,
+   "at": [
+    21.57947,
+    42.28613
+   ]
+  },
+  {
+   "name": null,
+   "m": 1154.5,
+   "at": [
+    21.57638,
+    42.2559
+   ]
+  },
+  {
+   "name": null,
+   "m": 1150.5,
+   "at": [
+    21.67079,
+    42.67454
+   ]
+  },
+  {
+   "name": null,
+   "m": 1149.5,
+   "at": [
+    21.65929,
+    42.66495
+   ]
+  }
+ ],
+ "extent_km": [
+  56.3,
+  44.8
+ ],
+ "bounds": [
+  21.2439,
+  42.2317,
+  21.7899,
+  42.7377
+ ],
+ "neighbors": [
+  [
+   "xk-ferizaj",
+   "District of Ferizaj",
+   "xk"
+  ],
+  [
+   "xk-prishtina",
+   "District of Prishtina",
+   "xk"
+  ],
+  [
+   "rs-23",
+   "Jablanica District",
+   "rs"
+  ],
+  [
+   "mk-all",
+   "North Macedonia",
+   "mk"
+  ],
+  [
+   "rs-24",
+   "Pcinja District",
+   "rs"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   21.44059,
+   42.23442
+  ]
+ }
+}

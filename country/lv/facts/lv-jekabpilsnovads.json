@@ -1,0 +1,193 @@
+{
+ "code": "lv-jekabpilsnovads",
+ "name": "Jēkabpils novads",
+ "area_km2": 2996.0,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Aknīste",
+    "Aknīstes pag.",
+    "Asares pag.",
+    "Atašienes pag.",
+    "Dignājas pag.",
+    "Dunavas pag.",
+    "Elkšņu pag.",
+    "Gārsenes pag.",
+    "Jēkabpils",
+    "Kalna pag.",
+    "Krustpils pag.",
+    "Kūku pag.",
+    "Leimaņu pag.",
+    "Mežāres pag.",
+    "Rites pag.",
+    "Rubenes pag.",
+    "Salas pag.",
+    "Saukas pag.",
+    "Sēlpils pag.",
+    "Variešu pag.",
+    "Viesīte",
+    "Viesītes pag.",
+    "Vīpes pag.",
+    "Zasas pag.",
+    "Ābeļu pag."
+   ]
+  ]
+ ],
+ "mean_m": 100.7,
+ "high": {
+  "m": 165.0,
+  "at": [
+   25.53952,
+   56.25617
+  ]
+ },
+ "low": {
+  "m": 70.5
+ },
+ "km": {
+  "roads": 2892.7,
+  "trails": 248.5,
+  "tracks": 475.1,
+  "streams": 743.0,
+  "rail": 112.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 31,
+ "summits": [
+  {
+   "name": null,
+   "m": 165.0,
+   "at": [
+    25.53952,
+    56.25617
+   ]
+  },
+  {
+   "name": "Podkalni",
+   "m": 158.5,
+   "at": [
+    26.07682,
+    56.55111
+   ]
+  },
+  {
+   "name": "Taborkalns",
+   "m": 156.0,
+   "at": [
+    25.69247,
+    56.58383
+   ]
+  },
+  {
+   "name": null,
+   "m": 153.0,
+   "at": [
+    26.05811,
+    56.52612
+   ]
+  },
+  {
+   "name": null,
+   "m": 153.0,
+   "at": [
+    25.91975,
+    56.10311
+   ]
+  },
+  {
+   "name": null,
+   "m": 152.0,
+   "at": [
+    26.07511,
+    56.56359
+   ]
+  },
+  {
+   "name": null,
+   "m": 152.0,
+   "at": [
+    26.11287,
+    56.59801
+   ]
+  },
+  {
+   "name": null,
+   "m": 151.0,
+   "at": [
+    26.13038,
+    56.60831
+   ]
+  },
+  {
+   "name": null,
+   "m": 150.5,
+   "at": [
+    26.05348,
+    56.55262
+   ]
+  },
+  {
+   "name": null,
+   "m": 149.5,
+   "at": [
+    26.16094,
+    56.61624
+   ]
+  }
+ ],
+ "extent_km": [
+  68.2,
+  82.3
+ ],
+ "bounds": [
+  25.2901,
+  56.052,
+  26.6249,
+  56.6654
+ ],
+ "neighbors": [
+  [
+   "lv-aizkrauklesnovads",
+   "Aizkraukles novads",
+   "lv"
+  ],
+  [
+   "lv-augsdaugavasnovads",
+   "Augšdaugavas novads",
+   "lv"
+  ],
+  [
+   "lv-livanunovads",
+   "Līvānu novads",
+   "lv"
+  ],
+  [
+   "lv-madonasnovads",
+   "Madonas novads",
+   "lv"
+  ],
+  [
+   "lv-preilunovads",
+   "Preiļu novads",
+   "lv"
+  ],
+  [
+   "lv-varaklanunovads",
+   "Varakļānu novads",
+   "lv"
+  ],
+  [
+   "lt-pn",
+   "Panevezys County",
+   "lt"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.53952,
+   56.25617
+  ]
+ }
+}

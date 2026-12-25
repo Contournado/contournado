@@ -1,0 +1,180 @@
+{
+ "code": "lv-aizkrauklesnovads",
+ "name": "Aizkraukles novads",
+ "area_km2": 2274.2,
+ "subdivisions": [
+  [
+   "pilsētās un pagastos",
+   [
+    "Aiviekstes pag.",
+    "Aizkraukle",
+    "Aizkraukles pag.",
+    "Bebru pag.",
+    "Daudzeses pag.",
+    "Iršu pag.",
+    "Jaunjelgava",
+    "Jaunjelgavas pag.",
+    "Klintaines pag.",
+    "Koknese",
+    "Kokneses pag.",
+    "Mazzalves pag.",
+    "Neretas pag.",
+    "Pilskalnes pag.",
+    "Pļaviņas",
+    "Seces pag.",
+    "Skrīveru pag.",
+    "Staburaga pag.",
+    "Sunākstes pag.",
+    "Sērenes pag.",
+    "Vietalvas pag.",
+    "Zalves pag."
+   ]
+  ]
+ ],
+ "mean_m": 85.7,
+ "high": {
+  "m": 211.5,
+  "at": [
+   25.76577,
+   56.81332
+  ]
+ },
+ "low": {
+  "m": 31.5
+ },
+ "km": {
+  "roads": 2483.9,
+  "trails": 191.9,
+  "tracks": 490.3,
+  "streams": 688.5,
+  "rail": 165.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 211.5,
+   "at": [
+    25.76577,
+    56.81332
+   ]
+  },
+  {
+   "name": null,
+   "m": 210.5,
+   "at": [
+    25.7965,
+    56.80694
+   ]
+  },
+  {
+   "name": "Birznieku kalns",
+   "m": 205.5,
+   "at": [
+    25.7644,
+    56.74561
+   ]
+  },
+  {
+   "name": null,
+   "m": 202.0,
+   "at": [
+    25.75633,
+    56.73695
+   ]
+  },
+  {
+   "name": null,
+   "m": 192.5,
+   "at": [
+    25.84508,
+    56.77986
+   ]
+  },
+  {
+   "name": null,
+   "m": 188.0,
+   "at": [
+    25.82242,
+    56.79622
+   ]
+  },
+  {
+   "name": null,
+   "m": 174.5,
+   "at": [
+    25.8001,
+    56.75173
+   ]
+  },
+  {
+   "name": null,
+   "m": 168.0,
+   "at": [
+    25.71015,
+    56.75926
+   ]
+  },
+  {
+   "name": null,
+   "m": 166.5,
+   "at": [
+    25.54862,
+    56.79425
+   ]
+  },
+  {
+   "name": null,
+   "m": 163.0,
+   "at": [
+    25.76337,
+    56.71303
+   ]
+  }
+ ],
+ "extent_km": [
+  76.1,
+  64.9
+ ],
+ "bounds": [
+  24.8918,
+  56.1449,
+  25.9485,
+  56.8294
+ ],
+ "neighbors": [
+  [
+   "lv-bauskasnovads",
+   "Bauskas novads",
+   "lv"
+  ],
+  [
+   "lv-jekabpilsnovads",
+   "Jēkabpils novads",
+   "lv"
+  ],
+  [
+   "lv-madonasnovads",
+   "Madonas novads",
+   "lv"
+  ],
+  [
+   "lv-ogresnovads",
+   "Ogres novads",
+   "lv"
+  ],
+  [
+   "lt-pn",
+   "Panevezys County",
+   "lt"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.76577,
+   56.81332
+  ]
+ }
+}

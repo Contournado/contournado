@@ -1,0 +1,159 @@
+{
+ "code": "xk-prizren",
+ "name": "District of Prizren",
+ "area_km2": 1739.3,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Municipality of Dragash",
+    "Municipality of Malisheva",
+    "Municipality of Mamusha",
+    "Municipality of Prizren",
+    "Municipality of Suhareka"
+   ]
+  ]
+ ],
+ "mean_m": 970.8,
+ "high": {
+  "m": 2654.0,
+  "at": [
+   20.77626,
+   41.91843
+  ]
+ },
+ "low": {
+  "m": 281.5
+ },
+ "summits": [
+  {
+   "name": null,
+   "m": 2654.0,
+   "at": [
+    20.77626,
+    41.91843
+   ]
+  },
+  {
+   "name": null,
+   "m": 2636.5,
+   "at": [
+    20.97917,
+    42.13979
+   ]
+  },
+  {
+   "name": null,
+   "m": 2631.5,
+   "at": [
+    20.76545,
+    41.91179
+   ]
+  },
+  {
+   "name": null,
+   "m": 2603.0,
+   "at": [
+    20.76579,
+    41.96338
+   ]
+  },
+  {
+   "name": null,
+   "m": 2578.5,
+   "at": [
+    20.76596,
+    41.95368
+   ]
+  },
+  {
+   "name": null,
+   "m": 2572.0,
+   "at": [
+    20.75154,
+    41.89684
+   ]
+  },
+  {
+   "name": null,
+   "m": 2570.5,
+   "at": [
+    20.91994,
+    42.12859
+   ]
+  },
+  {
+   "name": null,
+   "m": 2562.0,
+   "at": [
+    20.94483,
+    42.13813
+   ]
+  },
+  {
+   "name": null,
+   "m": 2547.5,
+   "at": [
+    20.7548,
+    41.94665
+   ]
+  },
+  {
+   "name": null,
+   "m": 2546.5,
+   "at": [
+    20.84338,
+    42.09867
+   ]
+  }
+ ],
+ "extent_km": [
+  83.4,
+  41.7
+ ],
+ "bounds": [
+  20.4802,
+  41.8576,
+  20.986,
+  42.608
+ ],
+ "neighbors": [
+  [
+   "xk-ferizaj",
+   "District of Ferizaj",
+   "xk"
+  ],
+  [
+   "xk-gjakova",
+   "District of Gjakova",
+   "xk"
+  ],
+  [
+   "xk-peja",
+   "District of Peja",
+   "xk"
+  ],
+  [
+   "xk-prishtina",
+   "District of Prishtina",
+   "xk"
+  ],
+  [
+   "al-07",
+   "Kukës",
+   "al"
+  ],
+  [
+   "mk-all",
+   "North Macedonia",
+   "mk"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   20.77626,
+   41.91843
+  ]
+ }
+}
