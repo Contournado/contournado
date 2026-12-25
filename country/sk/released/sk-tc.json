@@ -1,0 +1,73 @@
+{
+ "code": "sk-tc",
+ "name": "Region of Tren\u010d\u00edn",
+ "bounds": [
+  17.35304,
+  48.48568,
+  18.82687,
+  49.3197
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "sk-tc-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 14985805,
+   "sha256": "5441464dc4938ae33445beb477963184c06b99197ccd7cf2d3891a5c4cf6f2a7"
+  },
+  {
+   "name": "sk-tc-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 40844821,
+   "sha256": "85917b6139980ab7cca00e0ce1d9db2ef3d69c6420177762a5f37faa271b0231"
+  },
+  {
+   "name": "sk-tc-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 55514337,
+   "sha256": "e6354b6b41f460d1e92a339d0a1127e004a600462d3dce1f0a96dafa159ecf17"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "\u00daGKK SR, DMR v 5.0",
+   "license": "CC BY Creative Commons Attribution (\u201euvedenie autora\u201c) 4.0",
+   "url": "https://geoportal.gov.sk/gallery/datasets/detail/c310bf1e-68a0-43b9-9955-c7dad13a93aa?csrt=4917832570778447195",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SVK/ADM1/geoBoundaries-SVK-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
