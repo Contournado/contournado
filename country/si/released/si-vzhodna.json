@@ -1,0 +1,73 @@
+{
+ "code": "si-vzhodna",
+ "name": "Eastern Slovenia",
+ "bounds": [
+  14.04237,
+  45.42149,
+  16.59671,
+  46.87668
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "si-vzhodna-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 49245630,
+   "sha256": "93e9bdc5cae985fafb00784b38d25c5718f72bc80186511c2a78799ce5626adc"
+  },
+  {
+   "name": "si-vzhodna-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 126964324,
+   "sha256": "0f715523b38740ff5648e166981026a4bda290239ca4e33d47a258db3cd3bf4d"
+  },
+  {
+   "name": "si-vzhodna-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 119280183,
+   "sha256": "017d0d73f28b0d534c7292dc05c61717ee1ceac68f8cfb48d9c3fbf5533c3c81"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Slovenian Environment Agency (ARSO), DMR - digitalni model reliefa",
+   "license": "Creative Commons Attribution 4.0",
+   "url": "http://www.evode.gov.si/index.php?id=87",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}

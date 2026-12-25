@@ -1,0 +1,73 @@
+{
+ "code": "si-zahodnaslovenija",
+ "name": "Western Slovenia",
+ "bounds": [
+  13.37547,
+  45.42509,
+  14.94905,
+  46.52346
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "si-zahodnaslovenija-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 43500250,
+   "sha256": "6d599b51fcfd4855b2dba78b05a4ad7c943530257c3df4ee8ce8735c43819471"
+  },
+  {
+   "name": "si-zahodnaslovenija-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 103916683,
+   "sha256": "9679a2f15f96efba2ae4ef70a780c5dc3ed627d093722cc6c1bf36a2eb471de5"
+  },
+  {
+   "name": "si-zahodnaslovenija-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 80714328,
+   "sha256": "c6646239a141580cd322c92c1af89e0092183f8c4b92f952a840edf4c5101143"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Slovenian Environment Agency (ARSO), DMR - digitalni model reliefa",
+   "license": "Creative Commons Attribution 4.0",
+   "url": "http://www.evode.gov.si/index.php?id=87",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
