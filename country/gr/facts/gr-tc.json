@@ -1,0 +1,156 @@
+{
+ "code": "gr-tc",
+ "name": "Thessalia-Central Greece",
+ "area_km2": 29580.5,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Stereas Elladas",
+    "Thessalias"
+   ]
+  ]
+ ],
+ "mean_m": 519.0,
+ "high": {
+  "m": 2894.5,
+  "at": [
+   22.34937,
+   40.08194
+  ],
+  "name": "Skolio"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 40528.5,
+  "trails": 3700.5,
+  "tracks": 52266.4,
+  "streams": 10309.6,
+  "rail": 838.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 901,
+ "summits": [
+  {
+   "name": "Skolio",
+   "m": 2894.5,
+   "at": [
+    22.34937,
+    40.08194
+   ]
+  },
+  {
+   "name": null,
+   "m": 2758.0,
+   "at": [
+    22.36379,
+    40.09744
+   ]
+  },
+  {
+   "name": "Christakis",
+   "m": 2698.5,
+   "at": [
+    22.33048,
+    40.07905
+   ]
+  },
+  {
+   "name": "Metamorfosi",
+   "m": 2696.5,
+   "at": [
+    22.37803,
+    40.03898
+   ]
+  },
+  {
+   "name": "Fragou Aloni",
+   "m": 2676.0,
+   "at": [
+    22.39554,
+    40.03951
+   ]
+  },
+  {
+   "name": null,
+   "m": 2641.5,
+   "at": [
+    22.39829,
+    40.04949
+   ]
+  },
+  {
+   "name": "Kakavrakas",
+   "m": 2615.0,
+   "at": [
+    22.36465,
+    40.03504
+   ]
+  },
+  {
+   "name": "Hotza",
+   "m": 2586.5,
+   "at": [
+    22.31778,
+    40.0558
+   ]
+  },
+  {
+   "name": "Pyramida",
+   "m": 2500.5,
+   "at": [
+    22.25204,
+    38.64697
+   ]
+  },
+  {
+   "name": "Flambouro",
+   "m": 2467.5,
+   "at": [
+    22.29718,
+    40.07537
+   ]
+  }
+ ],
+ "extent_km": [
+  250.0,
+  307.9
+ ],
+ "bounds": [
+  21.1204,
+  37.9488,
+  24.6835,
+  40.1967
+ ],
+ "neighbors": [
+  [
+   "gr-at",
+   "Attica",
+   "gr"
+  ],
+  [
+   "gr-em",
+   "Epirus-Western Macedonia",
+   "gr"
+  ],
+  [
+   "gr-mh",
+   "Macedonia-Thrace",
+   "gr"
+  ],
+  [
+   "gr-pw",
+   "Peloponisos-W. Greece & Ionian",
+   "gr"
+  ]
+ ],
+ "sample": {
+  "name": "Pyramida",
+  "at": [
+   22.25204,
+   38.64697
+  ]
+ }
+}

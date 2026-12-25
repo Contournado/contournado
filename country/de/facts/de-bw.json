@@ -1,0 +1,196 @@
+{
+ "code": "de-bw",
+ "name": "Baden-Württemberg",
+ "wikidata": "Q985",
+ "capital": [
+  "Stuttgart"
+ ],
+ "area_km2": 35748.9,
+ "population": 11104040,
+ "population_year": "2022",
+ "density_km2": 310.61,
+ "subdivisions": [
+  [
+   "Government District",
+   [
+    "Freiburg",
+    "Karlsruhe",
+    "Stuttgart",
+    "Tübingen"
+   ]
+  ]
+ ],
+ "mean_m": 490.6,
+ "high": {
+  "m": 1494.2,
+  "at": [
+   8.00363,
+   47.87381
+  ],
+  "name": "Feldberg",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 87.0
+ },
+ "km": {
+  "roads": 88321.9,
+  "trails": 42618.9,
+  "tracks": 196274.1,
+  "streams": 31279.1,
+  "rail": 6618.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2353,
+ "summits": [
+  {
+   "name": "Feldberg",
+   "m": 1494.2,
+   "at": [
+    8.00363,
+    47.87381
+   ]
+  },
+  {
+   "name": "Herzogenhorn",
+   "m": 1415.5,
+   "at": [
+    8.01942,
+    47.83533
+   ]
+  },
+  {
+   "name": "Belchen",
+   "m": 1414.0,
+   "at": [
+    7.83299,
+    47.82254
+   ]
+  },
+  {
+   "name": "Stübenwasen",
+   "m": 1389.0,
+   "at": [
+    7.97427,
+    47.86736
+   ]
+  },
+  {
+   "name": "Grafenmatt",
+   "m": 1376.0,
+   "at": [
+    8.01925,
+    47.84824
+   ]
+  },
+  {
+   "name": "Silberberg",
+   "m": 1358.5,
+   "at": [
+    7.99659,
+    47.83798
+   ]
+  },
+  {
+   "name": "Spießhorn",
+   "m": 1351.0,
+   "at": [
+    8.04122,
+    47.83084
+   ]
+  },
+  {
+   "name": "Toter Mann",
+   "m": 1321.5,
+   "at": [
+    7.99006,
+    47.89223
+   ]
+  },
+  {
+   "name": "Bärhalde",
+   "m": 1318.5,
+   "at": [
+    8.07572,
+    47.8502
+   ]
+  },
+  {
+   "name": "Hochkopf",
+   "m": 1309.0,
+   "at": [
+    8.05787,
+    47.85745
+   ]
+  }
+ ],
+ "extent_km": [
+  251.2,
+  219.4
+ ],
+ "bounds": [
+  7.5119,
+  47.5324,
+  10.4957,
+  49.7915
+ ],
+ "neighbors": [
+  [
+   "de-by",
+   "Bayern",
+   "de"
+  ],
+  [
+   "de-he",
+   "Hessen",
+   "de"
+  ],
+  [
+   "de-rp",
+   "Rheinland-Pfalz",
+   "de"
+  ],
+  [
+   "ch-ag",
+   "Aargau",
+   "ch"
+  ],
+  [
+   "ch-bl",
+   "Basel-Landschaft",
+   "ch"
+  ],
+  [
+   "ch-bs",
+   "Basel-Stadt",
+   "ch"
+  ],
+  [
+   "fr-ges",
+   "Grand Est",
+   "fr"
+  ],
+  [
+   "ch-sh",
+   "Schaffhausen",
+   "ch"
+  ],
+  [
+   "ch-tg",
+   "Thurgau",
+   "ch"
+  ],
+  [
+   "ch-zh",
+   "Zürich",
+   "ch"
+  ]
+ ],
+ "sample": {
+  "name": "Feldberg",
+  "at": [
+   8.00363,
+   47.87381
+  ]
+ }
+}

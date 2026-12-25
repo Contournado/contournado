@@ -1,0 +1,161 @@
+{
+ "code": "de-th",
+ "name": "Thüringen",
+ "wikidata": "Q1205",
+ "capital": [
+  "Erfurt"
+ ],
+ "also": "Thuringia",
+ "area_km2": 16200.9,
+ "population": 2110396,
+ "population_year": "2022",
+ "density_km2": 130.26,
+ "mean_m": 360.5,
+ "high": {
+  "m": 982.9,
+  "at": [
+   10.74351,
+   50.65898
+  ],
+  "name": "Großer Beerberg",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 114.0
+ },
+ "km": {
+  "roads": 22677.7,
+  "trails": 13625.9,
+  "tracks": 51628.2,
+  "streams": 9857.4,
+  "rail": 2343.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2724,
+ "summits": [
+  {
+   "name": "Großer Beerberg",
+   "m": 982.9,
+   "at": [
+    10.74351,
+    50.65898
+   ]
+  },
+  {
+   "name": "Schneekopf",
+   "m": 978.0,
+   "at": [
+    10.7636,
+    50.66605
+   ]
+  },
+  {
+   "name": "Großer Finsterberg",
+   "m": 944.0,
+   "at": [
+    10.80016,
+    50.63688
+   ]
+  },
+  {
+   "name": "Sachsenstein",
+   "m": 917.0,
+   "at": [
+    10.79192,
+    50.65223
+   ]
+  },
+  {
+   "name": "Großer Inselsberg",
+   "m": 916.0,
+   "at": [
+    10.46645,
+    50.8512
+   ]
+  },
+  {
+   "name": "Großer Eisenberg",
+   "m": 908.0,
+   "at": [
+    10.78145,
+    50.6224
+   ]
+  },
+  {
+   "name": "Schützenberg",
+   "m": 905.0,
+   "at": [
+    10.70643,
+    50.70085
+   ]
+  },
+  {
+   "name": "Greifenberg",
+   "m": 901.0,
+   "at": [
+    10.67433,
+    50.71346
+   ]
+  },
+  {
+   "name": "Brand",
+   "m": 901.0,
+   "at": [
+    10.65494,
+    50.71031
+   ]
+  },
+  {
+   "name": "Donnershauk",
+   "m": 893.5,
+   "at": [
+    10.6388,
+    50.72249
+   ]
+  }
+ ],
+ "extent_km": [
+  160.6,
+  194.9
+ ],
+ "bounds": [
+  9.877,
+  50.2048,
+  12.6541,
+  51.649
+ ],
+ "neighbors": [
+  [
+   "de-by",
+   "Bayern",
+   "de"
+  ],
+  [
+   "de-he",
+   "Hessen",
+   "de"
+  ],
+  [
+   "de-ni",
+   "Niedersachsen",
+   "de"
+  ],
+  [
+   "de-sn",
+   "Sachsen",
+   "de"
+  ],
+  [
+   "de-st",
+   "Sachsen-Anhalt",
+   "de"
+  ]
+ ],
+ "sample": {
+  "name": "Großer Beerberg",
+  "at": [
+   10.74351,
+   50.65898
+  ]
+ }
+}

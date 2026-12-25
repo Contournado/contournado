@@ -1,0 +1,207 @@
+{
+ "code": "de-by",
+ "name": "Bayern",
+ "wikidata": "Q980",
+ "capital": [
+  "Munich"
+ ],
+ "also": "Bavaria",
+ "area_km2": 70545.0,
+ "population": 13038724,
+ "population_year": "2022",
+ "density_km2": 184.83,
+ "subdivisions": [
+  [
+   "Government District",
+   [
+    "Mittelfranken",
+    "Niederbayern",
+    "Oberbayern",
+    "Oberfranken",
+    "Oberpfalz",
+    "Schwaben",
+    "Unterfranken"
+   ]
+  ]
+ ],
+ "mean_m": 510.8,
+ "high": {
+  "m": 2962.06,
+  "at": [
+   10.98641,
+   47.42117
+  ],
+  "name": "Zugspitze",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 110.0,
+  "name": "Kahl am Main",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 145137.0,
+  "trails": 66140.5,
+  "tracks": 276002.4,
+  "streams": 49667.9,
+  "rail": 9930.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 5411,
+ "summits": [
+  {
+   "name": "Zugspitze",
+   "m": 2962.06,
+   "at": [
+    10.98641,
+    47.42117
+   ]
+  },
+  {
+   "name": null,
+   "m": 2864.5,
+   "at": [
+    10.96993,
+    47.41002
+   ]
+  },
+  {
+   "name": null,
+   "m": 2741.5,
+   "at": [
+    11.05542,
+    47.39597
+   ]
+  },
+  {
+   "name": "Mittlere Höllentalspitze",
+   "m": 2740.0,
+   "at": [
+    11.01954,
+    47.42059
+   ]
+  },
+  {
+   "name": "Watzmann-Südspitze",
+   "m": 2709.0,
+   "at": [
+    12.91692,
+    47.54796
+   ]
+  },
+  {
+   "name": "Hochblassen",
+   "m": 2699.5,
+   "at": [
+    11.04323,
+    47.42268
+   ]
+  },
+  {
+   "name": "Östliche Plattspitze",
+   "m": 2673.5,
+   "at": [
+    10.99259,
+    47.39655
+   ]
+  },
+  {
+   "name": null,
+   "m": 2671.0,
+   "at": [
+    11.12306,
+    47.40073
+   ]
+  },
+  {
+   "name": null,
+   "m": 2663.5,
+   "at": [
+    11.07654,
+    47.39608
+   ]
+  },
+  {
+   "name": "Hochfrottspitze",
+   "m": 2642.5,
+   "at": [
+    10.29307,
+    47.29686
+   ]
+  }
+ ],
+ "extent_km": [
+  366.3,
+  355.8
+ ],
+ "bounds": [
+  8.9759,
+  47.2701,
+  13.8395,
+  50.5642
+ ],
+ "neighbors": [
+  [
+   "de-bw",
+   "Baden-Württemberg",
+   "de"
+  ],
+  [
+   "de-he",
+   "Hessen",
+   "de"
+  ],
+  [
+   "de-sn",
+   "Sachsen",
+   "de"
+  ],
+  [
+   "de-th",
+   "Thüringen",
+   "de"
+  ],
+  [
+   "cz-31",
+   "Jihočeský kraj",
+   "cz"
+  ],
+  [
+   "cz-41",
+   "Karlovarský kraj",
+   "cz"
+  ],
+  [
+   "at-4",
+   "Oberösterreich",
+   "at"
+  ],
+  [
+   "cz-32",
+   "Plzeňský kraj",
+   "cz"
+  ],
+  [
+   "at-5",
+   "Salzburg",
+   "at"
+  ],
+  [
+   "at-7",
+   "Tirol",
+   "at"
+  ],
+  [
+   "at-8",
+   "Vorarlberg",
+   "at"
+  ]
+ ],
+ "sample": {
+  "name": "Munich",
+  "at": [
+   11.575,
+   48.1375
+  ]
+ }
+}

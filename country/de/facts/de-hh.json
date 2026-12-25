@@ -1,0 +1,142 @@
+{
+ "code": "de-hh",
+ "name": "Hamburg",
+ "wikidata": "Q1055",
+ "area_km2": 752.4,
+ "population": 1869473,
+ "population_year": "2025",
+ "density_km2": 2484.74,
+ "mean_m": 15.1,
+ "high": {
+  "m": 116.2,
+  "at": [
+   9.86255,
+   53.43014
+  ],
+  "name": "Hasselbrack",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 4106.8,
+  "trails": 5090.4,
+  "tracks": 710.8,
+  "streams": 629.9,
+  "rail": 751.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 23,
+ "summits": [
+  {
+   "name": "Hasselbrack",
+   "m": 116.2,
+   "at": [
+    9.86255,
+    53.43014
+   ]
+  },
+  {
+   "name": null,
+   "m": 99.0,
+   "at": [
+    9.91988,
+    53.43393
+   ]
+  },
+  {
+   "name": null,
+   "m": 96.0,
+   "at": [
+    9.91387,
+    53.42237
+   ]
+  },
+  {
+   "name": "Baurs-Berg",
+   "m": 91.0,
+   "at": [
+    9.78719,
+    53.56615
+   ]
+  },
+  {
+   "name": "Reiherberg",
+   "m": 82.5,
+   "at": [
+    9.88315,
+    53.45049
+   ]
+  },
+  {
+   "name": null,
+   "m": 79.5,
+   "at": [
+    10.19248,
+    53.62555
+   ]
+  },
+  {
+   "name": null,
+   "m": 79.0,
+   "at": [
+    10.05137,
+    53.67398
+   ]
+  },
+  {
+   "name": null,
+   "m": 78.5,
+   "at": [
+    9.91336,
+    53.46602
+   ]
+  },
+  {
+   "name": "Bredenberg",
+   "m": 74.0,
+   "at": [
+    9.83731,
+    53.45263
+   ]
+  },
+  {
+   "name": "Mellenberg",
+   "m": 63.0,
+   "at": [
+    10.17755,
+    53.63888
+   ]
+  }
+ ],
+ "extent_km": [
+  63.3,
+  125.7
+ ],
+ "bounds": [
+  8.4199,
+  53.3951,
+  10.326,
+  53.9643
+ ],
+ "neighbors": [
+  [
+   "de-ni",
+   "Niedersachsen",
+   "de"
+  ],
+  [
+   "de-sh",
+   "Schleswig-Holstein",
+   "de"
+  ]
+ ],
+ "sample": {
+  "name": "Hasselbrack",
+  "at": [
+   9.86255,
+   53.43014
+  ]
+ }
+}

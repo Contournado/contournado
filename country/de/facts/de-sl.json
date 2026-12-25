@@ -1,0 +1,150 @@
+{
+ "code": "de-sl",
+ "name": "Saarland",
+ "wikidata": "Q1201",
+ "capital": [
+  "Saarbrücken"
+ ],
+ "area_km2": 2571.0,
+ "population": 1006864,
+ "population_year": "2022",
+ "density_km2": 391.62,
+ "mean_m": 306.7,
+ "high": {
+  "m": 695.4,
+  "at": [
+   6.80663,
+   49.58951
+  ],
+  "name": "Dollberg",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 141.0
+ },
+ "km": {
+  "roads": 7016.6,
+  "trails": 4284.5,
+  "tracks": 8451.7,
+  "streams": 1824.0,
+  "rail": 609.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 363,
+ "summits": [
+  {
+   "name": "Dollberg",
+   "m": 695.4,
+   "at": [
+    6.80663,
+    49.58951
+   ]
+  },
+  {
+   "name": null,
+   "m": 694.0,
+   "at": [
+    7.01743,
+    49.63133
+   ]
+  },
+  {
+   "name": null,
+   "m": 623.0,
+   "at": [
+    6.76749,
+    49.56903
+   ]
+  },
+  {
+   "name": "Trautzberg",
+   "m": 604.5,
+   "at": [
+    7.27269,
+    49.55222
+   ]
+  },
+  {
+   "name": "Füsselberg",
+   "m": 597.0,
+   "at": [
+    7.23493,
+    49.53462
+   ]
+  },
+  {
+   "name": null,
+   "m": 588.0,
+   "at": [
+    6.72561,
+    49.55757
+   ]
+  },
+  {
+   "name": null,
+   "m": 585.5,
+   "at": [
+    7.26497,
+    49.56647
+   ]
+  },
+  {
+   "name": "Peterberg",
+   "m": 584.0,
+   "at": [
+    7.00421,
+    49.57237
+   ]
+  },
+  {
+   "name": null,
+   "m": 580.5,
+   "at": [
+    6.74655,
+    49.55779
+   ]
+  },
+  {
+   "name": null,
+   "m": 570.5,
+   "at": [
+    6.95563,
+    49.62822
+   ]
+  }
+ ],
+ "extent_km": [
+  58.7,
+  75.9
+ ],
+ "bounds": [
+  6.357,
+  49.1119,
+  7.4038,
+  49.6394
+ ],
+ "neighbors": [
+  [
+   "de-rp",
+   "Rheinland-Pfalz",
+   "de"
+  ],
+  [
+   "fr-ges",
+   "Grand Est",
+   "fr"
+  ],
+  [
+   "lu-all",
+   "Luxembourg",
+   "lu"
+  ]
+ ],
+ "sample": {
+  "name": "Peterberg",
+  "at": [
+   7.00421,
+   49.57237
+  ]
+ }
+}

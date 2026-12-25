@@ -1,0 +1,175 @@
+{
+ "code": "de-he",
+ "name": "Hessen",
+ "wikidata": "Q1199",
+ "capital": [
+  "Wiesbaden"
+ ],
+ "area_km2": 21115.2,
+ "population": 6207278,
+ "population_year": "2022",
+ "density_km2": 293.97,
+ "subdivisions": [
+  [
+   "Government District",
+   [
+    "Darmstadt",
+    "Gießen",
+    "Kassel"
+   ]
+  ]
+ ],
+ "mean_m": 297.5,
+ "high": {
+  "m": 950.0,
+  "at": [
+   9.93619,
+   50.49808
+  ],
+  "name": "Wasserkuppe",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 70.5
+ },
+ "km": {
+  "roads": 45279.8,
+  "trails": 21175.2,
+  "tracks": 116766.0,
+  "streams": 16218.2,
+  "rail": 4412.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2802,
+ "summits": [
+  {
+   "name": "Wasserkuppe",
+   "m": 950.0,
+   "at": [
+    9.93619,
+    50.49808
+   ]
+  },
+  {
+   "name": "Eierhauckberg",
+   "m": 914.0,
+   "at": [
+    9.86426,
+    50.40157
+   ]
+  },
+  {
+   "name": null,
+   "m": 908.0,
+   "at": [
+    9.90117,
+    50.40605
+   ]
+  },
+  {
+   "name": null,
+   "m": 900.5,
+   "at": [
+    10.00331,
+    50.46269
+   ]
+  },
+  {
+   "name": null,
+   "m": 899.0,
+   "at": [
+    10.03816,
+    50.49185
+   ]
+  },
+  {
+   "name": "Hohe Hölle",
+   "m": 893.5,
+   "at": [
+    9.9616,
+    50.42869
+   ]
+  },
+  {
+   "name": "Steinkopf",
+   "m": 890.0,
+   "at": [
+    10.01756,
+    50.47842
+   ]
+  },
+  {
+   "name": "Großer Feldberg",
+   "m": 880.0,
+   "at": [
+    8.45733,
+    50.23189
+   ]
+  },
+  {
+   "name": "Reesberg",
+   "m": 854.0,
+   "at": [
+    9.92126,
+    50.41983
+   ]
+  },
+  {
+   "name": "Langenberg",
+   "m": 843.0,
+   "at": [
+    8.55809,
+    51.27657
+   ]
+  }
+ ],
+ "extent_km": [
+  251.5,
+  174.3
+ ],
+ "bounds": [
+  7.7725,
+  49.3954,
+  10.236,
+  51.6574
+ ],
+ "neighbors": [
+  [
+   "de-bw",
+   "Baden-Württemberg",
+   "de"
+  ],
+  [
+   "de-by",
+   "Bayern",
+   "de"
+  ],
+  [
+   "de-ni",
+   "Niedersachsen",
+   "de"
+  ],
+  [
+   "de-nw",
+   "Nordrhein-Westfalen",
+   "de"
+  ],
+  [
+   "de-rp",
+   "Rheinland-Pfalz",
+   "de"
+  ],
+  [
+   "de-th",
+   "Thüringen",
+   "de"
+  ]
+ ],
+ "sample": {
+  "name": "Großer Feldberg",
+  "at": [
+   8.45733,
+   50.23189
+  ]
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "code": "de-nw",
+ "name": "Nordrhein-Westfalen",
+ "wikidata": "Q1198",
+ "capital": [
+  "Düsseldorf"
+ ],
+ "also": "North Rhine-Westphalia",
+ "area_km2": 34110.9,
+ "population": 17890489,
+ "population_year": "2022",
+ "density_km2": 524.48,
+ "subdivisions": [
+  [
+   "Government District",
+   [
+    "Arnsberg",
+    "Detmold",
+    "Düsseldorf",
+    "Köln",
+    "Münster"
+   ]
+  ]
+ ],
+ "mean_m": 172.2,
+ "high": {
+  "m": 843.5,
+  "at": [
+   8.55792,
+   51.27646
+  ],
+  "name": "Langenberg",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -293.5
+ },
+ "km": {
+  "roads": 116540.2,
+  "trails": 65000.1,
+  "tracks": 99440.7,
+  "streams": 34115.2,
+  "rail": 9673.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2965,
+ "summits": [
+  {
+   "name": "Langenberg",
+   "m": 843.5,
+   "at": [
+    8.55792,
+    51.27646
+   ]
+  },
+  {
+   "name": "Kahler Asten",
+   "m": 840.0,
+   "at": [
+    8.48874,
+    51.17972
+   ]
+  },
+  {
+   "name": "Neuer Clemensberg",
+   "m": 836.0,
+   "at": [
+    8.57268,
+    51.25541
+   ]
+  },
+  {
+   "name": null,
+   "m": 832.5,
+   "at": [
+    8.59809,
+    51.24724
+   ]
+  },
+  {
+   "name": "Hunau",
+   "m": 818.5,
+   "at": [
+    8.39484,
+    51.21048
+   ]
+  },
+  {
+   "name": "Ziegenhelle",
+   "m": 816.0,
+   "at": [
+    8.52977,
+    51.12577
+   ]
+  },
+  {
+   "name": "Bremberg",
+   "m": 813.0,
+   "at": [
+    8.49475,
+    51.18983
+   ]
+  },
+  {
+   "name": null,
+   "m": 812.0,
+   "at": [
+    8.41252,
+    51.21252
+   ]
+  },
+  {
+   "name": "Hoppernkopf",
+   "m": 806.0,
+   "at": [
+    8.60049,
+    51.31221
+   ]
+  },
+  {
+   "name": null,
+   "m": 805.0,
+   "at": [
+    8.5732,
+    51.29568
+   ]
+  }
+ ],
+ "extent_km": [
+  245.6,
+  249.5
+ ],
+ "bounds": [
+  5.8663,
+  50.323,
+  9.4614,
+  52.5314
+ ],
+ "neighbors": [
+  [
+   "de-he",
+   "Hessen",
+   "de"
+  ],
+  [
+   "de-ni",
+   "Niedersachsen",
+   "de"
+  ],
+  [
+   "de-rp",
+   "Rheinland-Pfalz",
+   "de"
+  ],
+  [
+   "nl-ge",
+   "Gelderland",
+   "nl"
+  ],
+  [
+   "nl-li",
+   "Limburg",
+   "nl"
+  ],
+  [
+   "nl-ov",
+   "Overijssel",
+   "nl"
+  ],
+  [
+   "be-wallonnegewest",
+   "Wallonia",
+   "be"
+  ]
+ ],
+ "sample": {
+  "name": "Kahler Asten",
+  "at": [
+   8.48874,
+   51.17972
+  ]
+ }
+}

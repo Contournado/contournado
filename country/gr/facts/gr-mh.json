@@ -1,0 +1,180 @@
+{
+ "code": "gr-mh",
+ "name": "Macedonia-Thrace",
+ "area_km2": 33006.7,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Anatolikis Makedonias kai Thr*",
+    "Kentrikis Makedonias"
+   ]
+  ]
+ ],
+ "mean_m": 364.3,
+ "high": {
+  "m": 2873.0,
+  "at": [
+   22.34954,
+   40.08141
+  ]
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 43612.1,
+  "trails": 5767.7,
+  "tracks": 68774.0,
+  "streams": 14512.1,
+  "rail": 1117.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 543,
+ "summits": [
+  {
+   "name": null,
+   "m": 2873.0,
+   "at": [
+    22.34954,
+    40.08141
+   ]
+  },
+  {
+   "name": "Agios antonios",
+   "m": 2810.5,
+   "at": [
+    22.35108,
+    40.06775
+   ]
+  },
+  {
+   "name": "Profitis Ilias",
+   "m": 2777.5,
+   "at": [
+    22.36447,
+    40.09783
+   ]
+  },
+  {
+   "name": "Kalogeros",
+   "m": 2693.0,
+   "at": [
+    22.39537,
+    40.05107
+   ]
+  },
+  {
+   "name": "Pagos",
+   "m": 2672.0,
+   "at": [
+    22.37889,
+    40.03924
+   ]
+  },
+  {
+   "name": null,
+   "m": 2514.5,
+   "at": [
+    21.78735,
+    40.93108
+   ]
+  },
+  {
+   "name": "Skourta",
+   "m": 2469.0,
+   "at": [
+    22.38799,
+    40.10453
+   ]
+  },
+  {
+   "name": null,
+   "m": 2434.0,
+   "at": [
+    21.80417,
+    40.9447
+   ]
+  },
+  {
+   "name": "Nidje",
+   "m": 2356.0,
+   "at": [
+    21.80572,
+    40.97906
+   ]
+  },
+  {
+   "name": null,
+   "m": 2222.5,
+   "at": [
+    24.09448,
+    41.2936
+   ]
+  }
+ ],
+ "extent_km": [
+  204.6,
+  415.3
+ ],
+ "bounds": [
+  21.7045,
+  39.9087,
+  26.6352,
+  41.7491
+ ],
+ "neighbors": [
+  [
+   "gr-ma",
+   "Agion Oros",
+   "gr"
+  ],
+  [
+   "gr-em",
+   "Epirus-Western Macedonia",
+   "gr"
+  ],
+  [
+   "gr-tc",
+   "Thessalia-Central Greece",
+   "gr"
+  ],
+  [
+   "bg-01",
+   "Blagoevgrad",
+   "bg"
+  ],
+  [
+   "tr-22",
+   "Edirne",
+   "tr"
+  ],
+  [
+   "bg-26",
+   "Haskovo",
+   "bg"
+  ],
+  [
+   "bg-09",
+   "Kardzhali",
+   "bg"
+  ],
+  [
+   "mk-all",
+   "North Macedonia",
+   "mk"
+  ],
+  [
+   "bg-21",
+   "Smolyan",
+   "bg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   24.09448,
+   41.2936
+  ]
+ }
+}

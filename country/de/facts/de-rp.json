@@ -1,0 +1,183 @@
+{
+ "code": "de-rp",
+ "name": "Rheinland-Pfalz",
+ "wikidata": "Q1200",
+ "capital": [
+  "Mainz"
+ ],
+ "also": "Rhineland-Palatinate",
+ "area_km2": 19856.5,
+ "population": 4094169,
+ "population_year": "2022",
+ "density_km2": 206.19,
+ "subdivisions": [
+  [
+   "Government District",
+   [
+    "Koblenz",
+    "Rheinhessen-Pfalz",
+    "Trier"
+   ]
+  ]
+ ],
+ "mean_m": 318.8,
+ "high": {
+  "m": 816.32,
+  "at": [
+   7.09107,
+   49.73019
+  ],
+  "name": "Erbeskopf",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 53.0,
+  "name": "Nonnenwerth",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 40374.9,
+  "trails": 18487.2,
+  "tracks": 110752.8,
+  "streams": 15041.4,
+  "rail": 3113.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2202,
+ "summits": [
+  {
+   "name": "Erbeskopf",
+   "m": 816.32,
+   "at": [
+    7.09107,
+    49.73019
+   ]
+  },
+  {
+   "name": "An den zwei Steinen",
+   "m": 766.0,
+   "at": [
+    7.22669,
+    49.83494
+   ]
+  },
+  {
+   "name": "Kahlheid",
+   "m": 763.0,
+   "at": [
+    7.11339,
+    49.74849
+   ]
+  },
+  {
+   "name": "Ruppelstein",
+   "m": 763.0,
+   "at": [
+    7.05966,
+    49.70111
+   ]
+  },
+  {
+   "name": "Sandkopf",
+   "m": 757.5,
+   "at": [
+    7.02704,
+    49.67768
+   ]
+  },
+  {
+   "name": "Steingerüttelkopf",
+   "m": 756.5,
+   "at": [
+    7.18394,
+    49.81012
+   ]
+  },
+  {
+   "name": null,
+   "m": 747.5,
+   "at": [
+    7.04352,
+    49.69078
+   ]
+  },
+  {
+   "name": "Idarkopf",
+   "m": 746.5,
+   "at": [
+    7.27063,
+    49.86127
+   ]
+  },
+  {
+   "name": "Hohe Acht",
+   "m": 744.0,
+   "at": [
+    7.01108,
+    50.38613
+   ]
+  },
+  {
+   "name": "Diebskopf",
+   "m": 739.0,
+   "at": [
+    7.00233,
+    49.67179
+   ]
+  }
+ ],
+ "extent_km": [
+  219.7,
+  171.6
+ ],
+ "bounds": [
+  6.1124,
+  48.9666,
+  8.5084,
+  50.9423
+ ],
+ "neighbors": [
+  [
+   "de-bw",
+   "Baden-Württemberg",
+   "de"
+  ],
+  [
+   "de-he",
+   "Hessen",
+   "de"
+  ],
+  [
+   "de-nw",
+   "Nordrhein-Westfalen",
+   "de"
+  ],
+  [
+   "de-sl",
+   "Saarland",
+   "de"
+  ],
+  [
+   "fr-ges",
+   "Grand Est",
+   "fr"
+  ],
+  [
+   "lu-all",
+   "Luxembourg",
+   "lu"
+  ],
+  [
+   "be-wallonnegewest",
+   "Wallonia",
+   "be"
+  ]
+ ],
+ "sample": {
+  "name": "Erbeskopf",
+  "at": [
+   7.09107,
+   49.73019
+  ]
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "code": "gr-pw",
+ "name": "Peloponisos-W. Greece & Ionian",
+ "area_km2": 29080.8,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Dytikis Elladas",
+    "Ionion Nison",
+    "Peloponnisoy"
+   ]
+  ]
+ ],
+ "mean_m": 485.9,
+ "high": {
+  "m": 2397.0,
+  "at": [
+   22.35005,
+   36.95298
+  ],
+  "name": "Profitis Ilias"
+ },
+ "low": {
+  "m": -4.0
+ },
+ "km": {
+  "roads": 51805.2,
+  "trails": 3989.1,
+  "tracks": 38431.9,
+  "streams": 9040.1,
+  "rail": 304.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 372,
+ "summits": [
+  {
+   "name": "Profitis Ilias",
+   "m": 2397.0,
+   "at": [
+    22.35005,
+    36.95298
+   ]
+  },
+  {
+   "name": "Kyllini (Ziria)",
+   "m": 2368.0,
+   "at": [
+    22.39657,
+    37.9402
+   ]
+  },
+  {
+   "name": "Psili Korifi",
+   "m": 2332.5,
+   "at": [
+    22.20037,
+    37.97214
+   ]
+  },
+  {
+   "name": "Neraidorachi",
+   "m": 2330.0,
+   "at": [
+    22.20243,
+    37.99028
+   ]
+  },
+  {
+   "name": null,
+   "m": 2261.0,
+   "at": [
+    22.38971,
+    37.92301
+   ]
+  },
+  {
+   "name": null,
+   "m": 2220.0,
+   "at": [
+    22.35108,
+    36.97793
+   ]
+  },
+  {
+   "name": "Olenos",
+   "m": 2212.5,
+   "at": [
+    21.83455,
+    37.98825
+   ]
+  },
+  {
+   "name": "Gardiki",
+   "m": 2174.5,
+   "at": [
+    22.22938,
+    37.96267
+   ]
+  },
+  {
+   "name": "Halasmeno (Taygetos)",
+   "m": 2170.5,
+   "at": [
+    22.32173,
+    36.95654
+   ]
+  },
+  {
+   "name": "Erymanthos",
+   "m": 2158.5,
+   "at": [
+    21.84846,
+    37.98243
+   ]
+  }
+ ],
+ "extent_km": [
+  390.7,
+  357.3
+ ],
+ "bounds": [
+  19.3738,
+  36.3855,
+  23.4544,
+  39.8993
+ ],
+ "neighbors": [
+  [
+   "gr-at",
+   "Attica",
+   "gr"
+  ],
+  [
+   "gr-em",
+   "Epirus-Western Macedonia",
+   "gr"
+  ],
+  [
+   "gr-tc",
+   "Thessalia-Central Greece",
+   "gr"
+  ]
+ ],
+ "sample": {
+  "name": "Profitis Ilias",
+  "at": [
+   22.35005,
+   36.95298
+  ]
+ }
+}

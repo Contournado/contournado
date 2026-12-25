@@ -1,0 +1,156 @@
+{
+ "code": "de-st",
+ "name": "Sachsen-Anhalt",
+ "wikidata": "Q1206",
+ "capital": [
+  "Magdeburg"
+ ],
+ "also": "Saxony-Anhalt",
+ "area_km2": 20552.2,
+ "population": 2146443,
+ "population_year": "2022",
+ "density_km2": 104.44,
+ "mean_m": 117.4,
+ "high": {
+  "m": 1141.0,
+  "at": [
+   10.61563,
+   51.79921
+  ],
+  "name": "Brocken",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 5.5
+ },
+ "km": {
+  "roads": 25132.6,
+  "trails": 11392.8,
+  "tracks": 43667.3,
+  "streams": 8701.1,
+  "rail": 3445.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1071,
+ "summits": [
+  {
+   "name": "Brocken",
+   "m": 1141.0,
+   "at": [
+    10.61545,
+    51.79911
+   ]
+  },
+  {
+   "name": "Königsberg",
+   "m": 1034.0,
+   "at": [
+    10.59846,
+    51.78902
+   ]
+  },
+  {
+   "name": "Grenzklippe",
+   "m": 908.5,
+   "at": [
+    10.68995,
+    51.78276
+   ]
+  },
+  {
+   "name": "Großer Winterberg",
+   "m": 906.5,
+   "at": [
+    10.6249,
+    51.76077
+   ]
+  },
+  {
+   "name": null,
+   "m": 850.0,
+   "at": [
+    10.60601,
+    51.76247
+   ]
+  },
+  {
+   "name": "Erdbeerkopf",
+   "m": 849.0,
+   "at": [
+    10.67828,
+    51.77405
+   ]
+  },
+  {
+   "name": "Barenberg",
+   "m": 695.5,
+   "at": [
+    10.67073,
+    51.75365
+   ]
+  },
+  {
+   "name": null,
+   "m": 642.0,
+   "at": [
+    10.67451,
+    51.66505
+   ]
+  },
+  {
+   "name": "Carlshaushöhe",
+   "m": 626.0,
+   "at": [
+    10.79638,
+    51.65652
+   ]
+  },
+  {
+   "name": null,
+   "m": 603.5,
+   "at": [
+    10.69339,
+    51.64523
+   ]
+  }
+ ],
+ "extent_km": [
+  233.9,
+  180.0
+ ],
+ "bounds": [
+  10.5612,
+  50.938,
+  13.1871,
+  53.0417
+ ],
+ "neighbors": [
+  [
+   "de-bb",
+   "Brandenburg",
+   "de"
+  ],
+  [
+   "de-ni",
+   "Niedersachsen",
+   "de"
+  ],
+  [
+   "de-sn",
+   "Sachsen",
+   "de"
+  ],
+  [
+   "de-th",
+   "Thüringen",
+   "de"
+  ]
+ ],
+ "sample": {
+  "name": "Magdeburg",
+  "at": [
+   11.63996,
+   52.13159
+  ]
+ }
+}

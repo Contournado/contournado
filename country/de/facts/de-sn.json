@@ -1,0 +1,191 @@
+{
+ "code": "de-sn",
+ "name": "Sachsen",
+ "wikidata": "Q1202",
+ "capital": [
+  "Dresden"
+ ],
+ "also": "Saxony",
+ "area_km2": 18449.0,
+ "population": 4089467,
+ "population_year": "2023",
+ "density_km2": 221.66,
+ "subdivisions": [
+  [
+   "Government District",
+   [
+    "Chemnitz",
+    "Dresden",
+    "Leipzig"
+   ]
+  ]
+ ],
+ "mean_m": 291.5,
+ "high": {
+  "m": 1214.88,
+  "at": [
+   12.95417,
+   50.4288
+  ],
+  "name": "Fichtelberg",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 41.5
+ },
+ "km": {
+  "roads": 36046.8,
+  "trails": 22078.3,
+  "tracks": 48112.2,
+  "streams": 13948.0,
+  "rail": 3830.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 3383,
+ "summits": [
+  {
+   "name": "Fichtelberg",
+   "m": 1214.88,
+   "at": [
+    12.95417,
+    50.4288
+   ]
+  },
+  {
+   "name": null,
+   "m": 1165.0,
+   "at": [
+    12.94782,
+    50.40441
+   ]
+  },
+  {
+   "name": "Wurzelberg",
+   "m": 1059.5,
+   "at": [
+    12.9176,
+    50.42924
+   ]
+  },
+  {
+   "name": "Eisenberg",
+   "m": 1028.5,
+   "at": [
+    12.97151,
+    50.44192
+   ]
+  },
+  {
+   "name": "Auersberg",
+   "m": 1018.5,
+   "at": [
+    12.64672,
+    50.45614
+   ]
+  },
+  {
+   "name": null,
+   "m": 981.0,
+   "at": [
+    12.6953,
+    50.40244
+   ]
+  },
+  {
+   "name": "Schneehübel",
+   "m": 974.0,
+   "at": [
+    12.57394,
+    50.42639
+   ]
+  },
+  {
+   "name": "Buchschachtelberg",
+   "m": 973.0,
+   "at": [
+    12.68106,
+    50.41054
+   ]
+  },
+  {
+   "name": null,
+   "m": 971.0,
+   "at": [
+    12.5693,
+    50.41655
+   ]
+  },
+  {
+   "name": null,
+   "m": 964.5,
+   "at": [
+    12.60175,
+    50.40627
+   ]
+  }
+ ],
+ "extent_km": [
+  168.3,
+  222.4
+ ],
+ "bounds": [
+  11.8715,
+  50.1716,
+  15.0418,
+  51.685
+ ],
+ "neighbors": [
+  [
+   "de-by",
+   "Bayern",
+   "de"
+  ],
+  [
+   "de-bb",
+   "Brandenburg",
+   "de"
+  ],
+  [
+   "de-st",
+   "Sachsen-Anhalt",
+   "de"
+  ],
+  [
+   "de-th",
+   "Thüringen",
+   "de"
+  ],
+  [
+   "cz-41",
+   "Karlovarský kraj",
+   "cz"
+  ],
+  [
+   "cz-51",
+   "Liberecký kraj",
+   "cz"
+  ],
+  [
+   "pl-ds",
+   "Lower Silesian Voivodeship",
+   "pl"
+  ],
+  [
+   "pl-lb",
+   "Lubusz Voivodeship",
+   "pl"
+  ],
+  [
+   "cz-42",
+   "Ústecký kraj",
+   "cz"
+  ]
+ ],
+ "sample": {
+  "name": "Dresden",
+  "at": [
+   13.73814,
+   51.04933
+  ]
+ }
+}

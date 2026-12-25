@@ -1,0 +1,171 @@
+{
+ "code": "gr-em",
+ "name": "Epirus-Western Macedonia",
+ "area_km2": 18606.0,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Dytikis Makedonias",
+    "Ipeiroy"
+   ]
+  ]
+ ],
+ "mean_m": 802.8,
+ "high": {
+  "m": 2620.0,
+  "at": [
+   20.92509,
+   40.0889
+  ],
+  "name": "Smolikas"
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 22724.2,
+  "trails": 3115.0,
+  "tracks": 23444.2,
+  "streams": 8628.9,
+  "rail": 48.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 492,
+ "summits": [
+  {
+   "name": "Smolikas",
+   "m": 2620.0,
+   "at": [
+    20.92509,
+    40.0889
+   ]
+  },
+  {
+   "name": "Mosia",
+   "m": 2586.0,
+   "at": [
+    20.94998,
+    40.08522
+   ]
+  },
+  {
+   "name": null,
+   "m": 2515.0,
+   "at": [
+    21.78718,
+    40.93095
+   ]
+  },
+  {
+   "name": "Tsouka Petsik",
+   "m": 2507.0,
+   "at": [
+    20.77935,
+    40.34817
+   ]
+  },
+  {
+   "name": null,
+   "m": 2474.5,
+   "at": [
+    20.8372,
+    39.97126
+   ]
+  },
+  {
+   "name": "Karteros",
+   "m": 2470.5,
+   "at": [
+    20.82519,
+    39.97561
+   ]
+  },
+  {
+   "name": "Stoma",
+   "m": 2470.0,
+   "at": [
+    20.81025,
+    39.98152
+   ]
+  },
+  {
+   "name": "Goura (Tsouka)",
+   "m": 2446.5,
+   "at": [
+    20.86244,
+    39.95771
+   ]
+  },
+  {
+   "name": "Astraka",
+   "m": 2432.0,
+   "at": [
+    20.7706,
+    39.97087
+   ]
+  },
+  {
+   "name": "Perifano",
+   "m": 2428.5,
+   "at": [
+    20.8166,
+    40.3364
+   ]
+  }
+ ],
+ "extent_km": [
+  222.2,
+  186.6
+ ],
+ "bounds": [
+  20.0088,
+  38.9452,
+  22.1951,
+  40.9435
+ ],
+ "neighbors": [
+  [
+   "gr-mh",
+   "Macedonia-Thrace",
+   "gr"
+  ],
+  [
+   "gr-pw",
+   "Peloponisos-W. Greece & Ionian",
+   "gr"
+  ],
+  [
+   "gr-tc",
+   "Thessalia-Central Greece",
+   "gr"
+  ],
+  [
+   "al-05",
+   "Gjirokastër",
+   "al"
+  ],
+  [
+   "al-06",
+   "Korçë",
+   "al"
+  ],
+  [
+   "mk-all",
+   "North Macedonia",
+   "mk"
+  ],
+  [
+   "al-12",
+   "Vlorë",
+   "al"
+  ]
+ ],
+ "sample": {
+  "name": "Smolikas",
+  "at": [
+   20.92509,
+   40.0889
+  ]
+ }
+}

@@ -1,0 +1,207 @@
+{
+ "code": "de-ni",
+ "name": "Niedersachsen",
+ "wikidata": "Q1197",
+ "capital": [
+  "Hanover"
+ ],
+ "also": "Lower Saxony",
+ "area_km2": 47745.3,
+ "population": 7943265,
+ "population_year": "2022",
+ "density_km2": 166.37,
+ "subdivisions": [
+  [
+   "Government District",
+   [
+    "Braunschweig",
+    "Hannover",
+    "Lüneburg",
+    "Weser-Ems"
+   ]
+  ]
+ ],
+ "mean_m": 69.2,
+ "high": {
+  "m": 971.3,
+  "at": [
+   10.6182,
+   51.75673
+  ],
+  "name": "Wurmberg",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -9.5
+ },
+ "km": {
+  "roads": 96403.6,
+  "trails": 47323.8,
+  "tracks": 111074.4,
+  "streams": 24475.5,
+  "rail": 7165.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2031,
+ "summits": [
+  {
+   "name": "Wurmberg",
+   "m": 971.3,
+   "at": [
+    10.6182,
+    51.75673
+   ]
+  },
+  {
+   "name": "Bruchberg",
+   "m": 929.0,
+   "at": [
+    10.4989,
+    51.78372
+   ]
+  },
+  {
+   "name": "Achtermannshöhe",
+   "m": 923.5,
+   "at": [
+    10.56911,
+    51.76087
+   ]
+  },
+  {
+   "name": null,
+   "m": 896.0,
+   "at": [
+    10.58335,
+    51.78786
+   ]
+  },
+  {
+   "name": "Rehberg",
+   "m": 894.0,
+   "at": [
+    10.53615,
+    51.73983
+   ]
+  },
+  {
+   "name": null,
+   "m": 890.0,
+   "at": [
+    10.55984,
+    51.78849
+   ]
+  },
+  {
+   "name": "Auf dem Acker",
+   "m": 866.0,
+   "at": [
+    10.44482,
+    51.74887
+   ]
+  },
+  {
+   "name": null,
+   "m": 862.0,
+   "at": [
+    10.42714,
+    51.73983
+   ]
+  },
+  {
+   "name": "Großer Sonnenberg",
+   "m": 854.5,
+   "at": [
+    10.51349,
+    51.75556
+   ]
+  },
+  {
+   "name": "Abbenstein",
+   "m": 765.0,
+   "at": [
+    10.56241,
+    51.81354
+   ]
+  }
+ ],
+ "extent_km": [
+  288.8,
+  335.3
+ ],
+ "bounds": [
+  6.6393,
+  51.2952,
+  11.5981,
+  53.8923
+ ],
+ "neighbors": [
+  [
+   "de-bb",
+   "Brandenburg",
+   "de"
+  ],
+  [
+   "de-hb",
+   "Bremen",
+   "de"
+  ],
+  [
+   "de-hh",
+   "Hamburg",
+   "de"
+  ],
+  [
+   "de-he",
+   "Hessen",
+   "de"
+  ],
+  [
+   "de-mv",
+   "Mecklenburg-Vorpommern",
+   "de"
+  ],
+  [
+   "de-nw",
+   "Nordrhein-Westfalen",
+   "de"
+  ],
+  [
+   "de-st",
+   "Sachsen-Anhalt",
+   "de"
+  ],
+  [
+   "de-sh",
+   "Schleswig-Holstein",
+   "de"
+  ],
+  [
+   "de-th",
+   "Thüringen",
+   "de"
+  ],
+  [
+   "nl-dr",
+   "Drenthe",
+   "nl"
+  ],
+  [
+   "nl-gr",
+   "Groningen",
+   "nl"
+  ],
+  [
+   "nl-ov",
+   "Overijssel",
+   "nl"
+  ]
+ ],
+ "sample": {
+  "name": "Bruchberg",
+  "at": [
+   10.4989,
+   51.78372
+  ]
+ }
+}
