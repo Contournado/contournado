@@ -1,0 +1,197 @@
+{
+ "code": "ru-kos",
+ "name": "Kostroma Oblast",
+ "wikidata": "Q2596",
+ "capital": [
+  "Kostroma"
+ ],
+ "area_km2": 60252.0,
+ "population": 566266,
+ "population_year": "2024",
+ "density_km2": 9.4,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Antropovsky District",
+    "Buysky District",
+    "Chukhlomsky District",
+    "Galichsky District",
+    "Kadyysky District",
+    "Kologrivsky District",
+    "Kostroma",
+    "Kostromskoy District",
+    "Krasnoselsky District",
+    "Makaryevsky District",
+    "Manturovo",
+    "Manturovsky District",
+    "Mezhevskoy District",
+    "Nerekhtsky District",
+    "Neysky District",
+    "Oktyabrsky District",
+    "Ostrovsky District",
+    "Parfenyevsky District",
+    "Pavinsky District",
+    "Ponazyrevsky District",
+    "Pyshchugsky District",
+    "Sharya",
+    "Sharyinsky District",
+    "Soligalichsky District",
+    "Sudislavsky District",
+    "Susaninsky District",
+    "Vokhomsky District",
+    "Volgorechensk",
+    "городской округ Буй",
+    "городской округ Галич"
+   ]
+  ]
+ ],
+ "mean_m": 154.7,
+ "high": {
+  "m": 293.3,
+  "at": [
+   42.20029,
+   58.79208
+  ],
+  "name": "Sondoba",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 75.5
+ },
+ "km": {
+  "roads": 13227.2,
+  "trails": 1378.2,
+  "tracks": 13283.5,
+  "streams": 15021.5,
+  "rail": 1070.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": "Sondoba",
+   "m": 293.3,
+   "at": [
+    42.20029,
+    58.79208
+   ]
+  },
+  {
+   "name": null,
+   "m": 303.0,
+   "at": [
+    42.32543,
+    58.80774
+   ]
+  },
+  {
+   "name": "Sharya",
+   "m": 290.0,
+   "at": [
+    42.09781,
+    58.83422
+   ]
+  },
+  {
+   "name": null,
+   "m": 286.5,
+   "at": [
+    42.55494,
+    59.20384
+   ]
+  },
+  {
+   "name": null,
+   "m": 284.5,
+   "at": [
+    42.26878,
+    58.7895
+   ]
+  },
+  {
+   "name": null,
+   "m": 284.0,
+   "at": [
+    42.53554,
+    59.21869
+   ]
+  },
+  {
+   "name": null,
+   "m": 284.0,
+   "at": [
+    42.25522,
+    58.796
+   ]
+  },
+  {
+   "name": null,
+   "m": 282.0,
+   "at": [
+    42.27204,
+    58.81067
+   ]
+  },
+  {
+   "name": null,
+   "m": 276.5,
+   "at": [
+    42.22363,
+    58.81503
+   ]
+  },
+  {
+   "name": null,
+   "m": 276.0,
+   "at": [
+    42.1639,
+    58.81156
+   ]
+  }
+ ],
+ "extent_km": [
+  261.5,
+  422.3
+ ],
+ "bounds": [
+  40.3901,
+  57.2722,
+  47.6395,
+  59.6236
+ ],
+ "neighbors": [
+  [
+   "ru-iva",
+   "Ivanovo Oblast",
+   "ru"
+  ],
+  [
+   "ru-kir",
+   "Kirov Oblast",
+   "ru"
+  ],
+  [
+   "ru-niz",
+   "Nizhny Novgorod Oblast",
+   "ru"
+  ],
+  [
+   "ru-vlg",
+   "Vologda Oblast",
+   "ru"
+  ],
+  [
+   "ru-yar",
+   "Yaroslavl Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Sondoba",
+  "at": [
+   42.20029,
+   58.79208
+  ]
+ }
+}

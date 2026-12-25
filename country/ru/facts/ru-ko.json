@@ -1,0 +1,197 @@
+{
+ "code": "ru-ko",
+ "name": "Komi Republic",
+ "wikidata": "Q2073",
+ "capital": [
+  "Syktyvkar"
+ ],
+ "area_km2": 417182.3,
+ "population": 714785,
+ "population_year": "2025",
+ "density_km2": 1.71,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Inta Urban Okrug",
+    "Izhemsky District",
+    "Knyazhpogostsky District",
+    "Kortkerossky District",
+    "Koygorodsky District",
+    "Pechora Municipal District",
+    "Priluzsky District",
+    "Sosnogorsk Municipal District",
+    "Syktyvdinsky District",
+    "Syktyvkar Urban Okrug",
+    "Sysolsky District",
+    "Troitsko-Pechorsky District",
+    "Udorsky District",
+    "Ukhta Urban Okrug",
+    "Usinsk Urban Okrug",
+    "Ust-Kulomsky District",
+    "Ust-Tsilemsky District",
+    "Ust-Vymsky District",
+    "Vorkuta Urban Okrug",
+    "Vuktyl Municipal District"
+   ]
+  ]
+ ],
+ "mean_m": 167.9,
+ "high": {
+  "m": 1803.4,
+  "at": [
+   60.19212,
+   65.06551
+  ],
+  "name": "Mount Karpinsky",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 1.0
+ },
+ "km": {
+  "roads": 25345.0,
+  "trails": 4934.1,
+  "tracks": 28416.0,
+  "streams": 99464.6,
+  "rail": 2939.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 227,
+ "summits": [
+  {
+   "name": "Mount Karpinsky",
+   "m": 1803.4,
+   "at": [
+    60.19212,
+    65.06551
+   ]
+  },
+  {
+   "name": null,
+   "m": 1765.0,
+   "at": [
+    60.10045,
+    65.03785
+   ]
+  },
+  {
+   "name": null,
+   "m": 1753.0,
+   "at": [
+    60.0093,
+    64.95491
+   ]
+  },
+  {
+   "name": null,
+   "m": 1731.0,
+   "at": [
+    60.03488,
+    65.02922
+   ]
+  },
+  {
+   "name": null,
+   "m": 1726.5,
+   "at": [
+    60.05273,
+    64.98396
+   ]
+  },
+  {
+   "name": null,
+   "m": 1694.5,
+   "at": [
+    59.87987,
+    64.91506
+   ]
+  },
+  {
+   "name": "gora Blyukhera",
+   "m": 1659.0,
+   "at": [
+    60.02749,
+    64.97619
+   ]
+  },
+  {
+   "name": "Neroyka",
+   "m": 1632.5,
+   "at": [
+    59.55491,
+    64.56012
+   ]
+  },
+  {
+   "name": "Manaraga",
+   "m": 1628.0,
+   "at": [
+    59.75867,
+    65.04509
+   ]
+  },
+  {
+   "name": null,
+   "m": 1625.0,
+   "at": [
+    59.88862,
+    64.90254
+   ]
+  }
+ ],
+ "extent_km": [
+  1025.8,
+  1024.5
+ ],
+ "bounds": [
+  45.3993,
+  59.1983,
+  66.2517,
+  68.4227
+ ],
+ "neighbors": [
+  [
+   "ru-ark",
+   "Arkhangelsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-khm",
+   "Khanty-Mansiysk Autonomous Okrug – Ugra",
+   "ru"
+  ],
+  [
+   "ru-kir",
+   "Kirov Oblast",
+   "ru"
+  ],
+  [
+   "ru-nen",
+   "Nenets Autonomous Okrug",
+   "ru"
+  ],
+  [
+   "ru-per",
+   "Perm Krai",
+   "ru"
+  ],
+  [
+   "ru-sve",
+   "Sverdlovsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-yan",
+   "Yamalo-Nenets Autonomous Okrug",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Manaraga",
+  "at": [
+   59.75867,
+   65.04509
+  ]
+ }
+}
