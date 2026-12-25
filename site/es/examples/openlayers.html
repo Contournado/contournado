@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curvas de nivel y sombreado del relieve en OpenLayers a partir de PMTiles</title>
+<meta name="description" content="Curvas de nivel y sombreado del relieve a partir de archivos PMTiles en un mapa de OpenLayers: el sombreado como capa ráster, las curvas de nivel como teselas vectoriales y las curvas maestras con etiquetas.">
+<link rel="canonical" href="https://contournado.com/es/examples/openlayers.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="Curvas de nivel y sombreado del relieve en OpenLayers a partir de PMTiles">
+<meta property="og:description" content="Curvas de nivel y sombreado del relieve a partir de archivos PMTiles en un mapa de OpenLayers: el sombreado como capa ráster, las curvas de nivel como teselas vectoriales y las curvas maestras con etiquetas.">
+<meta property="og:url" content="https://contournado.com/es/examples/openlayers.html">
+<meta property="og:locale" content="es_LA">
+<meta property="og:image" content="https://contournado.com/img/og/openlayers.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ejemplo de Contournado: OpenLayers. Un mapa de OpenLayers del monte Mansfield, Vermont, con sombreado del relieve, curvas de nivel marrones y curvas maestras con etiquetas a lo largo de la línea.">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Curvas de nivel y sombreado del relieve en OpenLayers a partir de PMTiles">
+<meta name="twitter:description" content="Curvas de nivel y sombreado del relieve a partir de archivos PMTiles en un mapa de OpenLayers: el sombreado como capa ráster, las curvas de nivel como teselas vectoriales y las curvas maestras con etiquetas.">
+<meta name="twitter:image" content="https://contournado.com/img/og/openlayers.png">
+<meta name="twitter:image:alt" content="Ejemplo de Contournado: OpenLayers. Un mapa de OpenLayers del monte Mansfield, Vermont, con sombreado del relieve, curvas de nivel marrones y curvas maestras con etiquetas a lo largo de la línea.">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/examples/examples.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@9.2.4/ol.css" integrity="sha384-PpyAaiUdY+s8ycCAmYsYkyq9cQgPWrtjtiv4/NzjY5FHo+7R5wdgdpqPAOl+No0J" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/ol@9.2.4/dist/ol.js" integrity="sha384-ginU7U5lJ0DtYjPE3de0rz6w4YtkmQDW3pbsZBFbOzhX+Hnd9kY4K2vrL2iiqXed" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/ol-pmtiles@2.0.2/dist/olpmtiles.js" integrity="sha384-JSqJeS/TRL9RrI8Iq2J+zl8OpdLzcnDUNVBcsD+uEd17/9JqMvE2mI5su5foVJSV" crossorigin="anonymous"></script>
+<style>.ol-attribution { font-size: 0.75em; } .ol-attribution ul { color: #333; }</style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/examples/openlayers.html">
+<link rel="alternate" hreflang="es" href="https://contournado.com/es/examples/openlayers.html">
+<link rel="alternate" hreflang="x-default" href="https://contournado.com/examples/openlayers.html">
+<script src="/lang.js"></script>
+<!-- /languages -->
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>OpenLayers</h1>
+  <p class="tag">Sombreado del relieve como capa ráster y curvas de nivel como capa de teselas vectoriales, ambos leídos de PMTiles, sobre OpenStreetMap.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="/es/">Contournado</a> › <a href="/es/examples/">Ejemplos</a> › OpenLayers</p>
+
+  <div class="controls">
+    <label><input type="checkbox" id="hs-on" checked> Sombreado del relieve</label>
+    <label>Opacidad <input type="range" id="hs-op" min="0" max="1" step="0.05" value="0.8" aria-label="Opacidad del sombreado del relieve"></label>
+    <label><input type="checkbox" id="ct-on" checked> Curvas de nivel</label>
+  </div>
+  <div id="map" class="map"></div>
+  <p class="note">El ejemplo cubre solo el monte Mansfield y Stowe, Vermont, así que el mapa se queda cerca de ahí. Las curvas maestras (cada 100 pies) son más gruesas y llevan su altura en pies.</p>
+
+  <h2>Cómo funciona</h2>
+  <p>OpenLayers no tiene un lector de PMTiles propio. El paquete <a href="https://www.npmjs.com/package/ol-pmtiles">ol-pmtiles</a> agrega dos fuentes que leen un archivo <code>.pmtiles</code> con solicitudes de rango HTTP: <code>PMTilesRasterSource</code> para el sombreado del relieve y <code>PMTilesVectorSource</code> para las curvas de nivel. La página carga OpenLayers 9.2.4 y ol-pmtiles 2.0.2 como archivos de script simples, sin empaquetador. En esa compilación, OpenLayers vive bajo <code>ol</code> y el paquete bajo <code>olpmtiles</code>.</p>
+  <ol class="steps">
+    <li><strong>Sombreado del relieve.</strong> Una capa <code>WebGLTile</code> con un <code>PMTilesRasterSource</code>. Las teselas del sombreado son transparentes donde el terreno es plano, así que se ve el mapa base, y la <code>opacity</code> de la capa fija la intensidad del sombreado.</li>
+    <li><strong>Curvas de nivel.</strong> Una capa <code>VectorTile</code> con un <code>PMTilesVectorSource</code>. Una función de estilo da a cada línea un grosor según su campo <code>idx</code>: gruesa cuando <code>idx</code> es verdadero, fina cuando no. Solo las curvas maestras llevan etiqueta de texto, con <code>placement: 'line'</code> para que la altura siga la línea. Al poner <code>declutter: true</code> en la capa se descartan las etiquetas que se superpondrían.</li>
+    <li><strong>Orden.</strong> Las capas se dibujan en el orden en que las enumeras: mapa base, luego sombreado del relieve, luego líneas.</li>
+  </ol>
+
+  <h2>Errores fáciles de cometer</h2>
+  <ul>
+    <li><strong>La versión de OpenLayers.</strong> Usa 9.2.4 con ol-pmtiles 2.0.2. El script de ol-pmtiles lleva su propia copia de parte de OpenLayers, y junto a OpenLayers 10.11.0 la capa de curvas de nivel dejó de dibujarse con el error <code>Cannot read properties of undefined (reading 'ol_uid')</code>. 9.2.4 es la última versión 9.x.</li>
+    <li><strong>Tamaño de tesela del sombreado del relieve.</strong> Las teselas del sombreado miden 256 píxeles, así que indícalo: <code>tileSize: [256, 256]</code> en la fuente y <code>tileSize: 256</code> en la cuadrícula. El ejemplo ráster de ol-pmtiles usa <code>[512, 512]</code> para las teselas de elevación de 512 px, así que copiarlo de ahí es una trampa.</li>
+    <li><strong>Área fuera del archivo.</strong> Donde el archivo no tiene tesela, <code>PMTilesRasterSource</code> entrega a la capa una tesela vacía, y <code>WebGLTile</code> la dibuja en negro. Un archivo que cubre un distrito administrativo hace esto en su borde y más allá. Dale a la fuente un <code>tileGrid</code> cuyo <code>extent</code> sea los límites del archivo (los <code>bounds</code> de su manifiesto <code>.json</code>) en Web Mercator, como hace el código de abajo, y no se pedirá ninguna tesela fuera de ellos. Construye la cuadrícula con el mismo <code>origin</code> y los mismos <code>resolutions</code> que la estándar: <code>createXYZ({ extent })</code> mueve el origen a la esquina de la extensión, y entonces cada tesela cae en el lugar equivocado. No uses para esto la opción <code>extent</code> de la propia capa: con <code>useGeographic()</code> activado, recorta el dibujo pero se compara en Web Mercator para la atribución, de modo que el crédito del sombreado del relieve desaparecería (visto con OpenLayers 9.2.4).</li>
+    <li><strong>Atribución.</strong> Las fuentes PMTiles no muestran nada si no les das <code>attributions</code>. Añade la línea de crédito de cada capa de Contournado, como en el código de abajo.</li>
+    <li><strong>Coordenadas.</strong> <code>ol.proj.useGeographic()</code> te permite escribir centros y extensiones como longitud y latitud. Sin él, OpenLayers espera metros de Web Mercator, y un centro de <code>[-72.80, 44.54]</code> se lee como metros desde el punto de longitud 0, latitud 0, así que el mapa se abre en el lugar equivocado.</li>
+    <li><strong>El archivo debe poder alcanzarse con solicitudes de rango.</strong> El servidor de la página tiene que responder a solicitudes de rango de bytes y permitir lecturas de origen cruzado si es otro sitio. Véase más abajo.</li>
+  </ul>
+
+  <h2>El código</h2>
+  <p>Este es el script de la propia página, con los archivos de ejemplo reemplazados por URL de ejemplo. Ponlo después de las dos etiquetas de script y del enlace a la hoja de estilos, y dale a la página un <code>&lt;div id="map"&gt;</code> con altura.</p>
+<pre><code>&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@9.2.4/ol.css"&gt;
+&lt;script src="https://cdn.jsdelivr.net/npm/ol@9.2.4/dist/ol.js"&gt;&lt;/script&gt;
+&lt;script src="https://cdn.jsdelivr.net/npm/ol-pmtiles@2.0.2/dist/olpmtiles.js"&gt;&lt;/script&gt;
+
+&lt;script&gt;
+ol.proj.useGeographic();
+
+// Hillshade: raster tiles, 256 px, transparent where the ground is flat.
+// The grid is the usual web map grid (same origin and resolutions), limited to
+// the file's bounds (west, south, east, north) and its zoom range, 1 to 15.
+const xyz = ol.tilegrid.createXYZ({ tileSize: 256, maxZoom: 15 });
+const fileGrid = new ol.tilegrid.TileGrid({
+  extent: ol.proj.transformExtent([-72.86, 44.50, -72.74, 44.58], 'EPSG:4326', 'EPSG:3857'),
+  origin: xyz.getOrigin(0),
+  resolutions: xyz.getResolutions(),
+  tileSize: 256,
+  minZoom: 1
+});
+const hillshade = new ol.layer.WebGLTile({
+  opacity: 0.8,
+  source: new olpmtiles.PMTilesRasterSource({
+    url: 'https://example.org/us-vt-1-hillshade.pmtiles',
+    tileSize: [256, 256],
+    tileGrid: fileGrid,
+    attributions: ['Hillshade: &lt;a href="https://contournado.com"&gt;Contournado&lt;/a&gt;, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)']
+  })
+});
+
+// Contour lines: vector tiles, layer "contours", fields ele (feet) and idx
+const thin = new ol.style.Style({ stroke: new ol.style.Stroke({ color: 'rgba(138,90,53,0.75)', width: 0.5 }) });
+const heavy = new ol.style.Style({ stroke: new ol.style.Stroke({ color: '#6b3d1c', width: 1.3 }) });
+const labels = {};  // one label style per height, made on first use
+function contourStyle(feature) {
+  if (!feature.get('idx')) return thin;
+  const ele = feature.get('ele');
+  labels[ele] = labels[ele] || new ol.style.Style({
+    stroke: heavy.getStroke(),
+    text: new ol.style.Text({
+      text: String(ele),
+      placement: 'line',
+      font: '12px sans-serif',
+      fill: new ol.style.Fill({ color: '#4a2a10' }),
+      stroke: new ol.style.Stroke({ color: 'rgba(255,255,255,0.85)', width: 3 })
+    })
+  });
+  return labels[ele];
+}
+
+const contours = new ol.layer.VectorTile({
+  declutter: true,
+  style: contourStyle,
+  source: new olpmtiles.PMTilesVectorSource({
+    url: 'https://example.org/us-vt-contours.pmtiles',
+    attributions: ['Contour lines: &lt;a href="https://contournado.com"&gt;Contournado&lt;/a&gt;, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)']
+  })
+});
+
+const map = new ol.Map({
+  target: 'map',
+  layers: [new ol.layer.Tile({ source: new ol.source.OSM() }), hillshade, contours],
+  view: new ol.View({ center: [-72.80, 44.54], zoom: 13 })
+});
+
+// To switch layers from your own controls, call these:
+// hillshade.setVisible(false);       // hillshade off
+// hillshade.setOpacity(0.5);         // hillshade opacity, 0 to 1
+// contours.setVisible(false);        // contours off
+&lt;/script&gt;</code></pre>
+
+  <h2>Con tus propios archivos</h2>
+  <p>Descarga los archivos del distrito desde la <a href="https://contournado.com/#download">sección de descargas</a>: <code>us-vt-contours.pmtiles</code> y una pieza del sombreado del relieve, como <code>us-vt-1-hillshade.pmtiles</code>. Una página web no puede leer directamente las descargas de las versiones de GitHub, así que coloca los archivos en un host que sirva rangos de bytes y permita lecturas entre orígenes, o pon un servidor de teselas delante. <a href="/es/examples/serving.html">Cómo servirlos</a> tiene los detalles.</p>
+
+  <h2>Crédito</h2>
+  <p class="credit">Base de OpenStreetMap: © OpenStreetMap contributors. Curvas de nivel: Contournado (contournado.com), CC BY 4.0, a partir de datos de elevación de Mapterhorn (USGS 3DEP). Sombreado del relieve: Contournado (contournado.com), CC BY 4.0, a partir de datos de elevación de Mapterhorn (USGS 3DEP).</p>
+
+  <script>
+  (function () {
+    ol.proj.useGeographic();
+    const base = (p) => new URL(p, location.href).href;
+
+    const xyz = ol.tilegrid.createXYZ({ tileSize: 256, maxZoom: 15 });
+    const fileGrid = new ol.tilegrid.TileGrid({
+      extent: ol.proj.transformExtent([-72.86, 44.50, -72.74, 44.58], 'EPSG:4326', 'EPSG:3857'),
+      origin: xyz.getOrigin(0),
+      resolutions: xyz.getResolutions(),
+      tileSize: 256,
+      minZoom: 1
+    });
+    const hillshade = new ol.layer.WebGLTile({
+      opacity: 0.8,
+      source: new olpmtiles.PMTilesRasterSource({
+        url: base('/examples/data/mansfield-hillshade.pmtiles'),
+        tileSize: [256, 256],
+        tileGrid: fileGrid,
+        attributions: ['Hillshade: <a href="https://contournado.com">Contournado</a>, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)']
+      })
+    });
+
+    const thin = new ol.style.Style({ stroke: new ol.style.Stroke({ color: 'rgba(138,90,53,0.75)', width: 0.5 }) });
+    const heavy = new ol.style.Style({ stroke: new ol.style.Stroke({ color: '#6b3d1c', width: 1.3 }) });
+    const labels = {};
+    function contourStyle(feature) {
+      if (!feature.get('idx')) return thin;
+      const ele = feature.get('ele');
+      labels[ele] = labels[ele] || new ol.style.Style({
+        stroke: heavy.getStroke(),
+        text: new ol.style.Text({
+          text: String(ele),
+          placement: 'line',
+          font: '12px sans-serif',
+          fill: new ol.style.Fill({ color: '#4a2a10' }),
+          stroke: new ol.style.Stroke({ color: 'rgba(255,255,255,0.85)', width: 3 })
+        })
+      });
+      return labels[ele];
+    }
+
+    const contours = new ol.layer.VectorTile({
+      declutter: true,
+      style: contourStyle,
+      source: new olpmtiles.PMTilesVectorSource({
+        url: base('/examples/data/mansfield-contours.pmtiles'),
+        attributions: ['Contour lines: <a href="https://contournado.com">Contournado</a>, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)']
+      })
+    });
+
+    const map = new ol.Map({
+      target: 'map',
+      layers: [new ol.layer.Tile({ source: new ol.source.OSM() }), hillshade, contours],
+      view: new ol.View({ center: [-72.80, 44.54], zoom: 13, minZoom: 11, maxZoom: 17, extent: [-72.90, 44.46, -72.70, 44.62] })
+    });
+    window.map = map;
+
+    document.getElementById('hs-on').addEventListener('change', (e) => hillshade.setVisible(e.target.checked));
+    document.getElementById('hs-op').addEventListener('input', (e) => hillshade.setOpacity(+e.target.value));
+    document.getElementById('ct-on').addEventListener('change', (e) => contours.setVisible(e.target.checked));
+  })();
+  </script>
+  <h2>Páginas relacionadas</h2>
+  <p>Consulta también: <a href="/es/examples/leaflet.html">Leaflet</a>, <a href="/es/examples/maplibre-osm.html">Sobre OpenStreetMap, con MapLibre</a>, <a href="/es/examples/serving.html">Alojar los archivos y recortar tu propia área</a>. Todos están en la lista de <a href="/es/examples/">ejemplos</a>. Obtén los archivos de tu distrito administrativo en las páginas de <a href="/es/country/us/">Estados Unidos</a> o <a href="/es/country/ca/">Canadá</a>.</p>
+</main>
+<footer>
+  <p>Contournado es gratuito. Si te sirve, puedes apoyarlo:</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img width="143" height="36" loading="lazy" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Apoya este proyecto en ko-fi.com"></a></p>
+  <p>Contournado · datos CC BY 4.0 · código GPL-3.0 · <a href="/es/about/">Acerca de</a> · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+<p class="machine">Esta página se tradujo automáticamente y puede tener errores. Si encuentras alguno, avísanos a <a href="mailto:incognati@incognati.com">incognati@incognati.com</a>. Si quieres ayudar a mejorar la calidad del idioma, escríbenos y podemos colaborar. En el equipo no tenemos hablantes nativos de la mayoría de los idiomas.</p></footer>
+</body>
+</html>

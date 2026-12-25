@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curvas de nivel sobre OpenStreetMap con MapLibre GL JS</title>
+<meta name="description" content="Un mapa de MapLibre GL JS con OpenStreetMap como base, el sombreado del relieve de Contournado encima y curvas de nivel con etiquetas arriba de todo, todo leído de archivos PMTiles.">
+<link rel="canonical" href="https://contournado.com/es/examples/maplibre-osm.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="Curvas de nivel sobre OpenStreetMap con MapLibre GL JS">
+<meta property="og:description" content="Un mapa de MapLibre GL JS con OpenStreetMap como base, el sombreado del relieve de Contournado encima y curvas de nivel con etiquetas arriba de todo, todo leído de archivos PMTiles.">
+<meta property="og:url" content="https://contournado.com/es/examples/maplibre-osm.html">
+<meta property="og:locale" content="es_LA">
+<meta property="og:image" content="https://contournado.com/img/og/maplibre-osm.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ejemplo de Contournado: sobre OpenStreetMap, con MapLibre. Un mapa de MapLibre del monte Mansfield, Vermont: OpenStreetMap debajo, el sombreado del relieve encima y curvas de nivel marrones con etiquetas de altura en pies arriba de todo.">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Curvas de nivel sobre OpenStreetMap con MapLibre GL JS">
+<meta name="twitter:description" content="Un mapa de MapLibre GL JS con OpenStreetMap como base, el sombreado del relieve de Contournado encima y curvas de nivel con etiquetas arriba de todo, todo leído de archivos PMTiles.">
+<meta name="twitter:image" content="https://contournado.com/img/og/maplibre-osm.png">
+<meta name="twitter:image:alt" content="Ejemplo de Contournado: sobre OpenStreetMap, con MapLibre. Un mapa de MapLibre del monte Mansfield, Vermont: OpenStreetMap debajo, el sombreado del relieve encima y curvas de nivel marrones con etiquetas de altura en pies arriba de todo.">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/examples/examples.css">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<script src="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js" integrity="sha384-X6kbdejl82fAIaiA17OIV7LfhWyT6rQvwuUjE6h1+vcrMM+DMjVkzy6lgHDrNksF" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/pmtiles@4.5.0/dist/pmtiles.js" integrity="sha384-pbKNZbDshUsLnZMIVsn/t+j3xEY9PGfuX5Z22l5rcy/obXz3EwaMx1F5d9sRsJMn" crossorigin="anonymous"></script>
+<style>
+  .controls input[type=range] { width: 8em; }
+  main li code, main p code { overflow-wrap: anywhere; }
+  .maplibregl-popup-content, .maplibregl-ctrl-attrib { color: #222; }
+</style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/examples/maplibre-osm.html">
+<link rel="alternate" hreflang="es" href="https://contournado.com/es/examples/maplibre-osm.html">
+<link rel="alternate" hreflang="x-default" href="https://contournado.com/examples/maplibre-osm.html">
+<script src="/lang.js"></script>
+<!-- /languages -->
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>Sobre OpenStreetMap, con MapLibre</h1>
+  <p class="tag">Las teselas estándar de OpenStreetMap debajo, el sombreado del relieve de Contournado encima y, arriba de todo, las curvas de nivel con etiquetas de altura. Todo leído de archivos PMTiles.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="/es/">Contournado</a> › <a href="/es/examples/">Ejemplos</a> › Sobre OpenStreetMap, con MapLibre</p>
+
+  <div class="controls">
+    <label><input type="checkbox" id="hs-on" checked> Sombreado del relieve</label>
+    <label>Opacidad <input type="range" id="hs-opacity" min="0" max="1" step="0.05" value="0.6" aria-label="Opacidad del sombreado del relieve"></label>
+    <label><input type="checkbox" id="ct-on" checked> Curvas de nivel</label>
+    <label>Labels in <select id="units"><option value="ele">pies</option><option value="ele_m">metros</option></select></label>
+  </div>
+  <div id="map" class="map"></div>
+  <p class="note">Monte Mansfield y Stowe, Vermont. Los archivos de muestra cubren solo esta área pequeña, por eso el mapa se queda cerca de ella. Acércate más allá del zoom 15 para ver el sobrezoom que se describe abajo. Las teselas de sombreado del relieve y de curvas de nivel se leen directamente de archivos de este sitio.</p>
+
+  <h2>Cómo funciona</h2>
+  <p>Tres fuentes, tres capas, apiladas en este orden, de abajo hacia arriba:</p>
+  <ol class="steps">
+    <li><strong>Base:</strong> las teselas ráster estándar de OpenStreetMap. Son gratuitas para uso moderado, con crédito; consulta la <a href="https://operations.osmfoundation.org/policies/tiles/">política de uso de teselas</a>.</li>
+    <li><strong>Sombreado del relieve:</strong> una fuente ráster a partir de <code>us-vt-1-hillshade.pmtiles</code>.</li>
+    <li><strong>Curvas de nivel:</strong> una fuente vectorial a partir de <code>us-vt-contours.pmtiles</code>, dibujada como capa de líneas.</li>
+    <li><strong>Etiquetas:</strong> una capa de símbolos sobre la misma fuente vectorial, de modo que el texto de la altura quede encima de las líneas.</li>
+  </ol>
+  <p>Lo que es fácil hacer mal:</p>
+  <ul>
+    <li><strong>Registra primero el protocolo.</strong> El prefijo <code>pmtiles://</code> en la URL de una fuente no significa nada para MapLibre hasta que se llama a <code>addProtocol</code>, así que llámalo antes de <code>new Map</code>. La URL que sigue al prefijo debe ser absoluta, y su servidor debe atender rangos de bytes y permitir solicitudes de origen cruzado (véase más abajo).</li>
+    <li><strong>Pon <code>tileSize: 256</code> en el sombreado del relieve.</strong> La especificación de estilo de MapLibre da a las fuentes ráster un tamaño de tesela predeterminado de 512 píxeles. Las teselas del sombreado miden 256 píxeles, así que sin este ajuste cada tesela se dibujaría al doble de su tamaño.</li>
+    <li><strong>No hace falta ningún modo de fusión.</strong> El sombreado del relieve es de sombras negras y luces blancas, cada una tan opaca como fuerte es la pendiente, y el terreno plano es totalmente transparente. Ya es una superposición. Ponlo sobre la base como una capa ráster común, y usa <code>raster-opacity</code> si lo quieres más discreto.</li>
+    <li><strong>El sobrezoom es automático.</strong> Las teselas de curvas de nivel terminan en el zoom 14 y las del sombreado del relieve en el 15. El protocolo pmtiles informa esos límites a MapLibre desde el encabezado del archivo, así que más allá de ellos MapLibre sigue ampliando el último nivel en lugar de pedir teselas que no existen. Las líneas se mantienen nítidas; el sombreado del relieve se vuelve borroso, como cualquier ráster. No pongas un <code>maxzoom</code> mayor que el del archivo. Y deja también <code>minzoom</code> como está: las teselas de curvas de nivel empiezan en el zoom 9, y el zoom 9 solo muestra las líneas de 500 pies.</li>
+    <li><strong>Las etiquetas necesitan una URL de glifos y un nombre de fuente que exista allí.</strong> Un estilo con texto debe indicar de dónde obtener los glifos (las formas de las letras). Esta página usa los de OpenFreeMap, <code>https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf</code>, que no requieren clave. OpenFreeMap dice que su instancia pública es gratuita, sin registro, claves de API ni límites de solicitudes. Sirve la fuente <code>Noto Sans Regular</code>, que es el nombre en <code>text-font</code>. Otro servidor tiene otros nombres de fuente.</li>
+    <li><strong>Pies o metros:</strong> cada línea lleva tanto <code>ele</code> (pies) como <code>ele_m</code> (metros, con una décima). Cambiar de unidades solo cambia qué campo lee la expresión <code>text-field</code>. Las curvas maestras van cada 100 pies, así que las etiquetas en metros dicen 304.8, 335.3, 365.8, y así sucesivamente.</li>
+    <li><strong>Curvas maestras:</strong> el campo <code>idx</code> es verdadero en cada línea de 100 pies. El grosor de la línea y el filtro de etiquetas lo usan, así que las curvas maestras son más gruesas y solo ellas llevan etiqueta.</li>
+  </ul>
+
+  <h2>El código</h2>
+  <p>Este es el mapa completo, tal como funciona arriba (con las URL del ejemplo reemplazadas por marcadores). Primero va el marcado.</p>
+<pre><code>&lt;link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css"&gt;
+&lt;script src="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js"&gt;&lt;/script&gt;
+&lt;script src="https://unpkg.com/pmtiles@4.5.0/dist/pmtiles.js"&gt;&lt;/script&gt;
+
+&lt;label&gt;&lt;input type="checkbox" id="hs-on" checked&gt; Hillshade&lt;/label&gt;
+&lt;label&gt;Opacity &lt;input type="range" id="hs-opacity" min="0" max="1" step="0.05" value="0.6"&gt;&lt;/label&gt;
+&lt;label&gt;&lt;input type="checkbox" id="ct-on" checked&gt; Contours&lt;/label&gt;
+&lt;label&gt;Labels in &lt;select id="units"&gt;&lt;option value="ele"&gt;feet&lt;/option&gt;&lt;option value="ele_m"&gt;meters&lt;/option&gt;&lt;/select&gt;&lt;/label&gt;
+&lt;div id="map" style="height: 30em"&gt;&lt;/div&gt;
+
+&lt;script&gt;
+  /* the JavaScript below goes here */
+&lt;/script&gt;</code></pre>
+<pre><code>const contoursUrl  = 'pmtiles://https://example.org/us-vt-contours.pmtiles';
+const hillshadeUrl = 'pmtiles://https://example.org/us-vt-1-hillshade.pmtiles';
+
+// 1. Teach MapLibre the pmtiles:// protocol, before the map is created.
+maplibregl.addProtocol('pmtiles', new pmtiles.Protocol().tile);
+
+const map = new maplibregl.Map({
+  container: 'map',
+  center: [-72.80, 44.54],
+  zoom: 13,
+  minZoom: 11, maxBounds: [[-72.95, 44.45], [-72.65, 44.63]],  // sample only: delete with your own files
+  style: {
+    version: 8,
+    glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
+    sources: {
+      osm: {
+        type: 'raster',
+        tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
+        tileSize: 256,
+        maxzoom: 19,
+        attribution: '&amp;copy; &lt;a href="https://www.openstreetmap.org/copyright"&gt;OpenStreetMap&lt;/a&gt; contributors'
+      },
+      hillshade: {
+        type: 'raster',
+        url: hillshadeUrl,
+        tileSize: 256,   // the tiles are 256 px; MapLibre assumes 512 for raster sources
+        attribution: 'Hillshade: &lt;a href="https://contournado.com"&gt;Contournado&lt;/a&gt;, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)'
+      },
+      contours: {
+        type: 'vector',
+        url: contoursUrl,
+        attribution: 'Contour lines: &lt;a href="https://contournado.com"&gt;Contournado&lt;/a&gt;, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)'
+      }
+    },
+    // 2. Order matters: the last layer is on top.
+    layers: [
+      { id: 'osm', type: 'raster', source: 'osm' },
+      { id: 'hillshade', type: 'raster', source: 'hillshade',
+        paint: { 'raster-opacity': 0.6 } },
+      { id: 'contour-lines', type: 'line', source: 'contours', 'source-layer': 'contours',
+        layout: { 'line-join': 'round' },
+        paint: {
+          'line-color': '#8a4b17',
+          'line-opacity': 0.8,
+          // index lines (idx is true every 100 ft) heavier than the rest
+          'line-width': ['interpolate', ['linear'], ['zoom'],
+            11, ['case', ['get', 'idx'], 0.9, 0.3],
+            16, ['case', ['get', 'idx'], 2.2, 0.9]]
+        } },
+      { id: 'contour-labels', type: 'symbol', source: 'contours', 'source-layer': 'contours',
+        minzoom: 12,
+        filter: ['==', ['get', 'idx'], true],  // label index lines only
+        layout: {
+          'symbol-placement': 'line',
+          'symbol-spacing': 350,
+          'text-field': ['concat', ['to-string', ['get', 'ele']], ' ft'],
+          'text-font': ['Noto Sans Regular'],  // must exist on the glyphs server
+          'text-size': 11
+        },
+        paint: { 'text-color': '#5a2f0a', 'text-halo-color': 'rgba(255,255,255,0.9)', 'text-halo-width': 1.5 } }
+    ]
+  }
+});
+map.addControl(new maplibregl.NavigationControl());
+map.addControl(new maplibregl.ScaleControl({ unit: 'imperial' }));
+
+// Controls: three checkboxes-or-sliders and one select, each changing one property.
+const show = (id, on) =&gt; map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none');
+document.getElementById('hs-on').onchange = e =&gt; show('hillshade', e.target.checked);
+document.getElementById('hs-opacity').oninput = e =&gt; map.setPaintProperty('hillshade', 'raster-opacity', +e.target.value);
+document.getElementById('ct-on').onchange = e =&gt; { show('contour-lines', e.target.checked); show('contour-labels', e.target.checked); };
+document.getElementById('units').onchange = e =&gt; map.setLayoutProperty('contour-labels', 'text-field',
+  e.target.value === 'ele'
+    ? ['concat', ['to-string', ['get', 'ele']], ' ft']
+    : ['concat', ['to-string', ['get', 'ele_m']], ' m']);</code></pre>
+
+  <h2>Con tus propios archivos</h2>
+  <p>Obtén los archivos de tu distrito administrativo en la <a href="https://contournado.com/#download">lista de descargas</a>: el archivo <code>-contours.pmtiles</code> y el archivo <code>-hillshade.pmtiles</code> (el sombreado del relieve es una versión preliminar; los primeros distritos de Estados Unidos ya están listos). Un enlace de versión de GitHub no funciona tal cual en un mapa web: el navegador necesita el archivo en un host que sirva rangos de bytes y permita lecturas entre orígenes, o detrás de un servidor de teselas. <a href="/es/examples/serving.html">Servir los archivos</a> explica cómo. Luego reemplaza las dos URL <code>example.org</code> y borra <code>minZoom</code> y <code>maxBounds</code> (solo mantienen el mapa de esta página cerca de su pequeña muestra). Para varios distritos a la vez se necesita una fuente por cada uno; agrega sus capas en el mismo orden.</p>
+
+  <h2>Con MapLibre GL JS 6</h2>
+  <p>Esta página usa la versión 5.24.2. La versión 6 se publica como módulo ES. Solo cambia la carga: el código del mapa de arriba se queda igual. En lugar de la etiqueta <code>maplibre-gl.js</code>, agrega un import map con el valor de integridad del módulo, e importa el módulo en tu script:</p>
+<pre><code>&lt;link rel="stylesheet" href="https://unpkg.com/maplibre-gl@6.23.1/dist/maplibre-gl.css"&gt;
+&lt;script src="https://unpkg.com/pmtiles@4.5.0/dist/pmtiles.js"&gt;&lt;/script&gt;
+&lt;script type="importmap"&gt;{"integrity":{"https://unpkg.com/maplibre-gl@6.23.1/dist/maplibre-gl.mjs":"sha384-5JKYOf952FMbke/L/yT2gDmThpALZY9TcxlRgcdksJ1g0GtVdCIq46Jn7EqDZqmY"}}&lt;/script&gt;
+
+&lt;script type="module"&gt;
+import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.23.1/dist/maplibre-gl.mjs';
+// ... the same code as above
+&lt;/script&gt;</code></pre>
+
+  <h2>Crédito</h2>
+  <p class="credit">El mapa muestra estas líneas en su control de atribución. Consérvalas cuando reutilices el código:<br> © OpenStreetMap contributors<br> Hillshade: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)<br> Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)</p>
+  <h2>Páginas relacionadas</h2>
+  <p>Mira también: <a href="/es/examples/maplibre-vector.html">Dentro de un mapa base vectorial: OpenFreeMap</a>, <a href="/es/examples/maplibre-imagery.html">Sobre imágenes aéreas y el mapa topográfico del USGS</a>, <a href="/es/examples/leaflet.html">Leaflet</a>, <a href="/es/examples/serving.html">Alojar los archivos y recortar tu propia área</a>. Todos están en los <a href="/es/examples/">ejemplos</a>. Descarga los archivos de tu distrito administrativo en las páginas de <a href="/es/country/us/">Estados Unidos</a> o <a href="/es/country/ca/">Canadá</a>.</p>
+</main>
+<footer>
+  <p>Contournado es gratuito. Si te sirve, puedes apoyarlo:</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img width="143" height="36" loading="lazy" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Apoya este proyecto en ko-fi.com"></a></p>
+  <p>Contournado · datos CC BY 4.0 · código GPL-3.0 · <a href="/es/about/">Acerca de</a> · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+<p class="machine">Esta página se tradujo automáticamente y puede tener errores. Si encuentras alguno, avísanos a <a href="mailto:incognati@incognati.com">incognati@incognati.com</a>. Si quieres ayudar a mejorar la calidad del idioma, escríbenos y podemos colaborar. En el equipo no tenemos hablantes nativos de la mayoría de los idiomas.</p></footer>
+<script>
+const contoursUrl  = 'pmtiles://' + new URL('/examples/data/mansfield-contours.pmtiles', location.href).href;
+const hillshadeUrl = 'pmtiles://' + new URL('/examples/data/mansfield-hillshade.pmtiles', location.href).href;
+
+// 1. Teach MapLibre the pmtiles:// protocol, before the map is created.
+maplibregl.addProtocol('pmtiles', new pmtiles.Protocol().tile);
+
+const map = new maplibregl.Map({
+  container: 'map',
+  center: [-72.80, 44.54],
+  zoom: 13,
+  minZoom: 11, maxBounds: [[-72.95, 44.45], [-72.65, 44.63]],  // sample only: delete with your own files
+  style: {
+    version: 8,
+    glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
+    sources: {
+      osm: {
+        type: 'raster',
+        tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
+        tileSize: 256,
+        maxzoom: 19,
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+      },
+      hillshade: {
+        type: 'raster',
+        url: hillshadeUrl,
+        tileSize: 256,   // the tiles are 256 px; MapLibre assumes 512 for raster sources
+        attribution: 'Hillshade: <a href="https://contournado.com">Contournado</a>, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)'
+      },
+      contours: {
+        type: 'vector',
+        url: contoursUrl,
+        attribution: 'Contour lines: <a href="https://contournado.com">Contournado</a>, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)'
+      }
+    },
+    // 2. Order matters: the last layer is on top.
+    layers: [
+      { id: 'osm', type: 'raster', source: 'osm' },
+      { id: 'hillshade', type: 'raster', source: 'hillshade',
+        paint: { 'raster-opacity': 0.6 } },
+      { id: 'contour-lines', type: 'line', source: 'contours', 'source-layer': 'contours',
+        layout: { 'line-join': 'round' },
+        paint: {
+          'line-color': '#8a4b17',
+          'line-opacity': 0.8,
+          // index lines (idx is true every 100 ft) heavier than the rest
+          'line-width': ['interpolate', ['linear'], ['zoom'],
+            11, ['case', ['get', 'idx'], 0.9, 0.3],
+            16, ['case', ['get', 'idx'], 2.2, 0.9]]
+        } },
+      { id: 'contour-labels', type: 'symbol', source: 'contours', 'source-layer': 'contours',
+        minzoom: 12,
+        filter: ['==', ['get', 'idx'], true],  // label index lines only
+        layout: {
+          'symbol-placement': 'line',
+          'symbol-spacing': 350,
+          'text-field': ['concat', ['to-string', ['get', 'ele']], ' ft'],
+          'text-font': ['Noto Sans Regular'],  // must exist on the glyphs server
+          'text-size': 11
+        },
+        paint: { 'text-color': '#5a2f0a', 'text-halo-color': 'rgba(255,255,255,0.9)', 'text-halo-width': 1.5 } }
+    ]
+  }
+});
+map.addControl(new maplibregl.NavigationControl());
+map.addControl(new maplibregl.ScaleControl({ unit: 'imperial' }));
+
+// Controls: three checkboxes-or-sliders and one select, each changing one property.
+const show = (id, on) => map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none');
+document.getElementById('hs-on').onchange = e => show('hillshade', e.target.checked);
+document.getElementById('hs-opacity').oninput = e => map.setPaintProperty('hillshade', 'raster-opacity', +e.target.value);
+document.getElementById('ct-on').onchange = e => { show('contour-lines', e.target.checked); show('contour-labels', e.target.checked); };
+document.getElementById('units').onchange = e => map.setLayoutProperty('contour-labels', 'text-field',
+  e.target.value === 'ele'
+    ? ['concat', ['to-string', ['get', 'ele']], ' ft']
+    : ['concat', ['to-string', ['get', 'ele_m']], ' m']);
+</script>
+</body>
+</html>

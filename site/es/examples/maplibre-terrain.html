@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terreno 3D y sombreado del relieve en vivo a partir del archivo de elevación</title>
+<meta name="description" content="Un mapa de MapLibre GL JS que lee el archivo de elevación de Contournado para el terreno 3D y el sombreado del relieve en vivo, y lo compara con las teselas de sombreado ya hechas.">
+<link rel="canonical" href="https://contournado.com/es/examples/maplibre-terrain.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="Terreno 3D y sombreado del relieve en vivo a partir del archivo de elevación">
+<meta property="og:description" content="Un mapa de MapLibre GL JS que lee el archivo de elevación de Contournado para el terreno 3D y el sombreado del relieve en vivo, y lo compara con las teselas de sombreado ya hechas.">
+<meta property="og:url" content="https://contournado.com/es/examples/maplibre-terrain.html">
+<meta property="og:locale" content="es_LA">
+<meta property="og:image" content="https://contournado.com/img/og/maplibre-terrain.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ejemplo de Contournado: terreno 3D y tu propio sombreado. Una vista 3D inclinada del monte Mansfield, Vermont, como terreno con sombreado y curvas de nivel marrones acomodadas sobre las pendientes.">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Terreno 3D y sombreado del relieve en vivo a partir del archivo de elevación">
+<meta name="twitter:description" content="Un mapa de MapLibre GL JS que lee el archivo de elevación de Contournado para el terreno 3D y el sombreado del relieve en vivo, y lo compara con las teselas de sombreado ya hechas.">
+<meta name="twitter:image" content="https://contournado.com/img/og/maplibre-terrain.png">
+<meta name="twitter:image:alt" content="Ejemplo de Contournado: terreno 3D y tu propio sombreado. Una vista 3D inclinada del monte Mansfield, Vermont, como terreno con sombreado y curvas de nivel marrones acomodadas sobre las pendientes.">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/examples/examples.css">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<script src="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js" integrity="sha384-X6kbdejl82fAIaiA17OIV7LfhWyT6rQvwuUjE6h1+vcrMM+DMjVkzy6lgHDrNksF" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/pmtiles@4.5.0/dist/pmtiles.js" integrity="sha384-pbKNZbDshUsLnZMIVsn/t+j3xEY9PGfuX5Z22l5rcy/obXz3EwaMx1F5d9sRsJMn" crossorigin="anonymous"></script>
+<style>
+  .controls.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(20em, 1fr)); gap: 0.5em 1.5em; }
+  .controls.grid > div { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3em 1em; }
+  .controls label { white-space: nowrap; }
+  .controls input[type=range] { width: 8em; }
+  .controls output { min-width: 3em; color: var(--soft); font-variant-numeric: tabular-nums; }
+  .controls button { font: inherit; padding: 0.2em 0.7em; border: 1px solid var(--brown); border-radius: 6px; background: var(--card); color: var(--brown); cursor: pointer; }
+  .readout { display: flex; flex-wrap: wrap; gap: 0.3em 2em; margin: 0.7em 0; padding: 0.6em 0.9em; background: var(--card); border: 1px solid var(--line); border-radius: 8px; font-size: 0.95em; }
+  .readout b { font-variant-numeric: tabular-nums; }
+  #map { height: 36em; }
+</style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/examples/maplibre-terrain.html">
+<link rel="alternate" hreflang="es" href="https://contournado.com/es/examples/maplibre-terrain.html">
+<link rel="alternate" hreflang="x-default" href="https://contournado.com/examples/maplibre-terrain.html">
+<script src="/lang.js"></script>
+<!-- /languages -->
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>Terreno 3D y tu propio sombreado, a partir del archivo de elevación</h1>
+  <p class="tag">El archivo de elevación permite a MapLibre inclinar el terreno en 3D y sombrearlo para cualquier dirección de luz. El sombreado del relieve ya preparado es más nítido. Cambia entre ambos en el mapa.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="/es/">Contournado</a> › <a href="/es/examples/">Ejemplos</a> › Terreno 3D y tu propio sombreado</p>
+
+  <div class="controls grid">
+    <div><label><input type="checkbox" id="terrain" checked> Terreno 3D</label>
+      <label>Exageración <input type="range" id="exag" min="0.5" max="3" step="0.1" value="1" aria-describedby="exag-val"> <output id="exag-val">1.0×</output></label></div>
+    <div><label>Shading <select id="shading"><option value="ready" selected>Teselas ya hechas</option><option value="computed">Calculado por MapLibre</option><option value="none">Ninguno</option></select></label></div>
+    <div><label>Opacidad de las teselas <input type="range" id="opacity" min="0" max="1" step="0.05" value="1"></label></div>
+    <div><label>Luz desde <input type="range" id="light" min="0" max="359" step="1" value="315" disabled> <output id="light-val">315°</output></label></div>
+    <div><label><input type="checkbox" id="contours-on" checked> Curvas de nivel</label>
+      <button type="button" id="summit">Ir a la cumbre</button></div>
+  </div>
+  <div id="map" class="map"></div>
+  <div class="readout" aria-live="off">
+    <span>Height under the map center: <b id="h-center">…</b></span>
+    <span>Height under the pointer: <b id="h-pointer">move the pointer over the map</b></span>
+  </div>
+  <p class="note">El ejemplo cubre solo el monte Mansfield y Stowe, Vermont; el mapa no se puede mover lejos de ahí. Arrastra para desplazarte; arrastra con el botón derecho, o con <kbd>Ctrl</kbd> + arrastrar, para girar e inclinar. Pulsa «Go to the summit»: la lectura del centro debería salir cerca de 1,340 m (4,395 ft), la altura de la cima del monte Mansfield (44.5437, -72.8143). En una prueba leyó 1,331 m (4,366 ft) ahí, dentro de unos 10 m; las teselas de elevación terminan en el zoom 12, así que una cima puede leerse un poco más baja.</p>
+
+  <h2>Cómo funciona</h2>
+  <p>El archivo de elevación, <code>us-vt-elevation.pmtiles</code>, es el terreno a partir del cual se hicieron las curvas de nivel. Son las teselas de Mapterhorn, sin cambios: WebP sin pérdida, 512 px, zoom 0 a 12, con la codificación Terrarium (altura en metros = R &times; 256 + G + B / 256 &minus; 32768). MapLibre puede leerlo como una fuente <code>raster-dem</code>, y aquí lo usa de dos maneras.</p>
+  <ul class="steps">
+    <li><b>Terreno 3D.</b> <code>terrain</code> en el estilo apunta a la fuente de elevación. Todas las demás capas (las teselas de OpenStreetMap, el sombreado del relieve y las curvas de nivel) se acomodan sobre el terreno, así que las líneas siguen las pendientes sin que haya que cambiarlas.</li>
+    <li><b>Sombreado del relieve calculado.</b> Una capa <code>hillshade</code> sombrea la misma elevación, en vivo, con la dirección de luz que elijas. Usa el control deslizante «Light from» (0 es norte, 90 es este).</li>
+    <li><b>Sombreado del relieve ya hecho.</b> Una simple capa <code>raster</code> sobre <code>us-vt-1-hillshade.pmtiles</code>. No se calcula nada; el sombreado ya está en las teselas. La luz viene del noroeste.</li>
+  </ul>
+  <p>Las dos lecturas de altura bajo el mapa prueban la decodificación. Llaman a <code>queryTerrainElevation</code>, que lee la altura de las teselas de elevación que cargaste. La lectura es la altura una vez decodificado el terreno, así que una codificación incorrecta se nota como una altura incorrecta.</p>
+
+  <h3>Tres cosas que es fácil hacer mal</h3>
+  <ol class="steps">
+    <li><b>Indica <code>encoding: 'terrarium'</code> y <code>tileSize: 512</code>.</b> La codificación predeterminada de MapLibre es <code>mapbox</code>, que convierte los mismos colores en alturas distintas. Ninguno de los dos ajustes se lee del archivo, así que indica ambos. El tamaño de tesela de la muestra es de 512 px.</li>
+    <li><b>Divide entre la exageración.</b> La documentación dice que <code>queryTerrainElevation</code> devuelve la altura multiplicada por la exageración. Con 1&times; es la altura real; con 2&times; la misma cumbre da 2,680 m. La página lo divide.</li>
+    <li><b>Muestra un solo sombreado a la vez.</b> El sombreado del relieve ya hecho y el calculado sombrean cada pendiente, así que juntos la sombrean dos veces. Esta página alterna entre ellos. Si quieres ambos para comparar, baja la opacidad de uno.</li>
+  </ol>
+
+  <h2>Cuál usar</h2>
+  <table>
+    <tr><th></th><th>Teselas de sombreado del relieve ya hechas</th><th>El archivo de elevación</th></tr>
+    <tr><td>Detalle</td><td>Más nítido: zoom 1 a 15, teselas de 256 px</td><td>Zoom 0 a 12; con más zoom, MapLibre amplía las teselas del zoom 12</td></tr>
+    <tr><td>Costo de dibujo</td><td>Ninguno: el navegador dibuja una imagen</td><td>El navegador calcula el sombreado y la superficie 3D a partir de la elevación</td></tr>
+    <tr><td>Terreno 3D</td><td>No</td><td>Sí</td></tr>
+    <tr><td>Dirección de la luz</td><td>Fija, desde el noroeste</td><td>Cualquiera</td></tr>
+    <tr><td>Alturas bajo un punto</td><td>No</td><td>Sí, con <code>queryTerrainElevation</code></td></tr>
+    <tr><td>Dónde funciona</td><td>Cualquier programa que lea teselas ráster</td><td>Programas que leen un DEM ráster (aquí, MapLibre)</td></tr>
+  </table>
+  <p>Para un mapa plano que se vea bien y cargue rápido, usa las teselas ya hechas. Para un mapa inclinado, otra dirección de la luz o alturas, usa el archivo de elevación. Puedes usar ambos: el archivo de elevación para el terreno en 3D y las teselas ya hechas encima. Presiona "Go to the summit" y cambia el sombreado para ver la diferencia de nitidez.</p>
+
+  <h2>El código</h2>
+  <p>Un mapa completo: añade las bibliotecas y luego este script. La demostración de arriba también limita la vista al área de la muestra con <code>maxBounds</code>, algo que no necesitas con tus propios archivos.</p>
+<pre><code>&lt;link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css"&gt;
+&lt;script src="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js"&gt;&lt;/script&gt;
+&lt;script src="https://unpkg.com/pmtiles@4.5.0/dist/pmtiles.js"&gt;&lt;/script&gt;
+&lt;div id="map" style="height: 480px"&gt;&lt;/div&gt;
+&lt;script&gt;
+const CONTOURS  = 'pmtiles://https://example.org/us-vt-contours.pmtiles';
+const HILLSHADE = 'pmtiles://https://example.org/us-vt-1-hillshade.pmtiles';
+const ELEVATION = 'pmtiles://https://example.org/us-vt-elevation.pmtiles';
+
+maplibregl.addProtocol('pmtiles', new pmtiles.Protocol().tile);
+
+const elevationSource = {            // the same file twice: one source for the 3D terrain, one for shading
+  type: 'raster-dem',
+  url: ELEVATION,
+  encoding: 'terrarium',             // Mapterhorn's encoding. MapLibre's default is 'mapbox', which is wrong here
+  tileSize: 512,                     // the tiles are 512 px, not 256
+  attribution: '&lt;a href="https://mapterhorn.com/attribution">&amp;copy; Mapterhorn&lt;/a>'
+};
+
+const map = new maplibregl.Map({
+  container: 'map',
+  center: [-72.80, 44.54], zoom: 12.5, pitch: 60, bearing: 20, maxPitch: 80,
+  style: {
+    version: 8,
+    glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
+    sources: {
+      osm: {
+        type: 'raster', tileSize: 256, maxzoom: 19,
+        tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
+        attribution: '&amp;copy; &lt;a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors&lt;/a>'
+      },
+      dem: elevationSource,
+      'dem-shade': elevationSource,
+      hillshade: {
+        type: 'raster', url: HILLSHADE, tileSize: 256,
+        attribution: 'Hillshade: &lt;a href="https://contournado.com">Contournado&lt;/a>, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)'
+      },
+      contours: {
+        type: 'vector', url: CONTOURS,
+        attribution: 'Contour lines: &lt;a href="https://contournado.com">Contournado&lt;/a>, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)'
+      }
+    },
+    terrain: { source: 'dem', exaggeration: 1 },
+    layers: [
+      { id: 'osm', type: 'raster', source: 'osm' },
+      { id: 'shade-ready', type: 'raster', source: 'hillshade' },
+      { id: 'shade-computed', type: 'hillshade', source: 'dem-shade', layout: { visibility: 'none' },
+        paint: { 'hillshade-illumination-anchor': 'map', 'hillshade-illumination-direction': 315,
+                 'hillshade-exaggeration': 0.6 } },
+      { id: 'contours', type: 'line', source: 'contours', 'source-layer': 'contours',
+        paint: { 'line-color': '#7a4a25', 'line-opacity': 0.8,
+                 'line-width': ['case', ['get', 'idx'], 1.4, 0.6] } },
+      { id: 'contour-labels', type: 'symbol', source: 'contours', 'source-layer': 'contours',
+        filter: ['==', ['get', 'idx'], true], minzoom: 12,
+        layout: { 'symbol-placement': 'line', 'text-field': ['concat', ['get', 'ele'], ' ft'],
+                  'text-font': ['Noto Sans Regular'], 'text-size': 11 },
+        paint: { 'text-color': '#5a3516', 'text-halo-color': 'rgba(255,255,255,0.85)', 'text-halo-width': 1.5 } }
+    ]
+  }
+});
+map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }));
+map.addControl(new maplibregl.ScaleControl());
+&lt;/script&gt;</code></pre>
+  <p>Para activar y desactivar cosas más adelante, y para leer una altura:</p>
+<pre><code>// The switches: each one changes one layer or the terrain.
+function setShading(which) {         // 'ready' | 'computed' | 'none'
+  map.setLayoutProperty('shade-ready', 'visibility', which === 'ready' ? 'visible' : 'none');
+  map.setLayoutProperty('shade-computed', 'visibility', which === 'computed' ? 'visible' : 'none');
+}
+function setTerrain(on, exaggeration) {
+  map.setTerrain(on ? { source: 'dem', exaggeration: exaggeration } : null);
+}
+
+// The height under a point, in meters. queryTerrainElevation() includes the exaggeration, so divide it out.
+function heightAt(lngLat, exaggeration) {
+  const h = map.queryTerrainElevation(lngLat);
+  return h === null ? null : h / exaggeration;
+}</code></pre>
+  <p>Las bibliotecas son MapLibre GL JS 5.24.2 y PMTiles 4.5.0 (el protocolo <code>pmtiles://</code>). MapLibre GL JS 6 se publica solo como módulo, sin script de un solo archivo, por lo que esta página usa la serie 5.x.</p>
+
+  <h2>Con tus propios archivos</h2>
+  <p>Descarga los tres archivos de tu distrito desde la <a href="https://contournado.com/#download">sección de descargas</a> y colócalos en un host que sirva rangos de bytes y envíe encabezados CORS, o detrás de un servidor de teselas; <a href="/es/examples/serving.html">cómo servirlos</a> está en su propia página. Una página web no puede leer directamente las descargas de las versiones de GitHub. Luego reemplaza las tres direcciones de ejemplo en el código. En un distrito grande, el sombreado del relieve viene en piezas; agrega una fuente y una capa <code>raster</code> por pieza, cada una con su propio archivo.</p>
+
+  <h2>Crédito</h2>
+  <p class="credit">Muestra estos créditos, como lo hace arriba el control de atribución del mapa:<br> Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)<br> Hillshade: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)<br> Elevation tiles: <a href="https://mapterhorn.com/attribution">&copy; Mapterhorn</a><br> El mapa base es &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>; su servidor de teselas estándar es solo para uso ligero.</p>
+  <script>
+const SAMPLE = (name) => new URL('/examples/data/' + name, location.href).href;
+const CONTOURS  = 'pmtiles://' + SAMPLE('mansfield-contours.pmtiles');
+const HILLSHADE = 'pmtiles://' + SAMPLE('mansfield-hillshade.pmtiles');
+const ELEVATION = 'pmtiles://' + SAMPLE('mansfield-elevation.pmtiles');
+maplibregl.addProtocol('pmtiles', new pmtiles.Protocol().tile);
+
+const elevationSource = {            // the same file twice: one source for the 3D terrain, one for shading
+  type: 'raster-dem',
+  url: ELEVATION,
+  encoding: 'terrarium',             // Mapterhorn's encoding. MapLibre's default is 'mapbox', which is wrong here
+  tileSize: 512,                     // the tiles are 512 px, not 256
+  attribution: '<a href="https://mapterhorn.com/attribution">&copy; Mapterhorn</a>'
+};
+
+const map = new maplibregl.Map({
+  container: 'map',
+  center: [-72.80, 44.54], zoom: 12.5, pitch: 60, bearing: 20, maxPitch: 80,
+  maxBounds: [[-72.90, 44.47], [-72.70, 44.61]],
+  style: {
+    version: 8,
+    glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
+    sources: {
+      osm: {
+        type: 'raster', tileSize: 256, maxzoom: 19,
+        tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'],
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'
+      },
+      dem: elevationSource,
+      'dem-shade': elevationSource,
+      hillshade: {
+        type: 'raster', url: HILLSHADE, tileSize: 256,
+        attribution: 'Hillshade: <a href="https://contournado.com">Contournado</a>, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)'
+      },
+      contours: {
+        type: 'vector', url: CONTOURS,
+        attribution: 'Contour lines: <a href="https://contournado.com">Contournado</a>, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)'
+      }
+    },
+    terrain: { source: 'dem', exaggeration: 1 },
+    layers: [
+      { id: 'osm', type: 'raster', source: 'osm' },
+      { id: 'shade-ready', type: 'raster', source: 'hillshade' },
+      { id: 'shade-computed', type: 'hillshade', source: 'dem-shade', layout: { visibility: 'none' },
+        paint: { 'hillshade-illumination-anchor': 'map', 'hillshade-illumination-direction': 315,
+                 'hillshade-exaggeration': 0.6 } },
+      { id: 'contours', type: 'line', source: 'contours', 'source-layer': 'contours',
+        paint: { 'line-color': '#7a4a25', 'line-opacity': 0.8,
+                 'line-width': ['case', ['get', 'idx'], 1.4, 0.6] } },
+      { id: 'contour-labels', type: 'symbol', source: 'contours', 'source-layer': 'contours',
+        filter: ['==', ['get', 'idx'], true], minzoom: 12,
+        layout: { 'symbol-placement': 'line', 'text-field': ['concat', ['get', 'ele'], ' ft'],
+                  'text-font': ['Noto Sans Regular'], 'text-size': 11 },
+        paint: { 'text-color': '#5a3516', 'text-halo-color': 'rgba(255,255,255,0.85)', 'text-halo-width': 1.5 } }
+    ]
+  }
+});
+map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }));
+map.addControl(new maplibregl.ScaleControl());
+// The switches: each one changes one layer or the terrain.
+function setShading(which) {         // 'ready' | 'computed' | 'none'
+  map.setLayoutProperty('shade-ready', 'visibility', which === 'ready' ? 'visible' : 'none');
+  map.setLayoutProperty('shade-computed', 'visibility', which === 'computed' ? 'visible' : 'none');
+}
+function setTerrain(on, exaggeration) {
+  map.setTerrain(on ? { source: 'dem', exaggeration: exaggeration } : null);
+}
+
+// The height under a point, in meters. queryTerrainElevation() includes the exaggeration, so divide it out.
+function heightAt(lngLat, exaggeration) {
+  const h = map.queryTerrainElevation(lngLat);
+  return h === null ? null : h / exaggeration;
+}
+
+const $ = (id) => document.getElementById(id);
+const fmt = (n) => Math.round(n).toLocaleString('en-US');
+const exaggeration = () => parseFloat($('exag').value);
+
+function show(id, lngLat) {
+  const h = lngLat && $('terrain').checked ? heightAt(lngLat, exaggeration()) : null;
+  $(id).textContent = h === null ? ($('terrain').checked ? 'loading…' : 'terrain is off') : fmt(h) + ' m (' + fmt(h * 3.28084) + ' ft)';
+}
+function readCenter() { show('h-center', map.getCenter()); }
+map.on('move', readCenter);
+map.on('idle', readCenter);
+map.on('mousemove', (e) => show('h-pointer', e.lngLat));
+map.on('mouseout', () => { $('h-pointer').textContent = 'move the pointer over the map'; });
+
+function applyTerrain() {
+  setTerrain($('terrain').checked, exaggeration());
+  $('exag').disabled = !$('terrain').checked;
+  $('exag-val').textContent = exaggeration().toFixed(1) + '×';
+  readCenter();
+}
+$('terrain').addEventListener('change', applyTerrain);
+$('exag').addEventListener('input', applyTerrain);
+
+function applyShading() {
+  const which = $('shading').value;
+  setShading(which);
+  $('opacity').disabled = which !== 'ready';
+  $('light').disabled = which !== 'computed';
+}
+$('shading').addEventListener('change', applyShading);
+$('opacity').addEventListener('input', () => map.setPaintProperty('shade-ready', 'raster-opacity', parseFloat($('opacity').value)));
+$('light').addEventListener('input', () => {
+  map.setPaintProperty('shade-computed', 'hillshade-illumination-direction', parseFloat($('light').value));
+  $('light-val').textContent = $('light').value + '°';
+});
+$('contours-on').addEventListener('change', () => {
+  const v = $('contours-on').checked ? 'visible' : 'none';
+  map.setLayoutProperty('contours', 'visibility', v);
+  map.setLayoutProperty('contour-labels', 'visibility', v);
+});
+$('summit').addEventListener('click', () => {
+  $('terrain').checked = true; applyTerrain();
+  map.flyTo({ center: [-72.8143, 44.5437], zoom: 14.5, pitch: 60, bearing: 20 });
+});
+map.on('load', () => { applyTerrain(); applyShading(); });
+
+  </script>
+
+
+  <h2>Páginas relacionadas</h2>
+  <p>Mira también: <a href="/es/examples/maplibre-osm.html">Sobre OpenStreetMap, con MapLibre</a>, <a href="/es/examples/pieces.html">Un distrito en varias partes</a>, <a href="/es/examples/serving.html">Alojar los archivos y recortar tu propia área</a>. Todos están en los <a href="/es/examples/">ejemplos</a>. Descarga los archivos de tu distrito administrativo en las páginas de <a href="/es/country/us/">Estados Unidos</a> o <a href="/es/country/ca/">Canadá</a>.</p>
+</main>
+<footer>
+  <p>Contournado es gratuito. Si te sirve, puedes apoyarlo:</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img width="143" height="36" loading="lazy" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Apoya este proyecto en ko-fi.com"></a></p>
+  <p>Contournado · datos CC BY 4.0 · código GPL-3.0 · <a href="/es/about/">Acerca de</a> · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+<p class="machine">Esta página se tradujo automáticamente y puede tener errores. Si encuentras alguno, avísanos a <a href="mailto:incognati@incognati.com">incognati@incognati.com</a>. Si quieres ayudar a mejorar la calidad del idioma, escríbenos y podemos colaborar. En el equipo no tenemos hablantes nativos de la mayoría de los idiomas.</p></footer>
+</body>
+</html>

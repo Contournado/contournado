@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curvas de nivel y sombreado del relieve sin conexión en un teléfono: guía de aplicaciones</title>
+<meta name="description" content="Cómo colocar el sombreado del relieve y las curvas de nivel de Contournado sobre los mapas sin conexión de las aplicaciones de teléfono, con pasos comprobados contra la documentación de cada aplicación.">
+<link rel="canonical" href="https://contournado.com/es/examples/phone-apps.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="Curvas de nivel y sombreado del relieve sin conexión en un teléfono: guía de aplicaciones">
+<meta property="og:description" content="Cómo colocar el sombreado del relieve y las curvas de nivel de Contournado sobre los mapas sin conexión de las aplicaciones de teléfono, con pasos comprobados contra la documentación de cada aplicación.">
+<meta property="og:url" content="https://contournado.com/es/examples/phone-apps.html">
+<meta property="og:locale" content="es_LA">
+<meta property="og:image" content="https://contournado.com/img/og/phone-apps.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contournado: mapas sin conexión en el teléfono, sobre un fondo crema con curvas de nivel marrones.">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Curvas de nivel y sombreado del relieve sin conexión en un teléfono: guía de aplicaciones">
+<meta name="twitter:description" content="Cómo colocar el sombreado del relieve y las curvas de nivel de Contournado sobre los mapas sin conexión de las aplicaciones de teléfono, con pasos comprobados contra la documentación de cada aplicación.">
+<meta name="twitter:image" content="https://contournado.com/img/og/phone-apps.png">
+<meta name="twitter:image:alt" content="Contournado: mapas sin conexión en el teléfono, sobre un fondo crema con curvas de nivel marrones.">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/examples/examples.css">
+<style>
+  .wide { overflow-x: auto; }
+  .wide table { min-width: 40em; }
+  .app { border-top: 1px solid var(--line); margin-top: 2em; }
+  .app h3 { margin-bottom: 0.2em; }
+</style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/examples/phone-apps.html">
+<link rel="alternate" hreflang="es" href="https://contournado.com/es/examples/phone-apps.html">
+<link rel="alternate" hreflang="x-default" href="https://contournado.com/examples/phone-apps.html">
+<script src="/lang.js"></script>
+<!-- /languages -->
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>Mapas sin conexión en el teléfono</h1>
+  <p class="tag">El sombreado del relieve de Contournado como superposición sobre los mapas sin conexión que ya llevas contigo, y qué aplicaciones pueden mostrar también las curvas de nivel.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="/es/">Contournado</a> › <a href="/es/examples/">Ejemplos</a> › Mapas sin conexión en el teléfono</p>
+  <p>Esta página es un conjunto de instrucciones, no un mapa en vivo. Dice qué aplicaciones para teléfono pueden mostrar el sombreado del relieve de Contournado sobre su propio mapa sin conexión, y cómo. Cada nombre de menú y cada formato de abajo viene de la documentación de la propia aplicación tal como estaba el 2026-12-23, enlazada en cada paso. Nada de esto se ejecutó en un teléfono. Las aplicaciones cuya documentación no dice que puedan hacerlo se enumeran después de la tabla.</p>
+
+  <h2>Lo que pones en el mapa</h2>
+  <ul>
+    <li><strong>Sombreado del relieve:</strong> <code>us-vt-1-hillshade.mbtiles</code> (Vermont, parte 1, como ejemplo), de la <a href="https://github.com/Contournado/contournado/releases/tag/us-hillshade-v1">versión publicada del sombreado del relieve</a>. Contiene teselas PNG con transparencia, del zoom 1 al 15. Las sombras son negras, las luces blancas y el terreno plano está totalmente claro, así que solo funciona como <strong>superposición</strong>. Usado como mapa base, muestra un sombreado en blanco y negro sobre la nada.</li>
+    <li><strong>Curvas de nivel:</strong> <code>us-vt-contours.pmtiles</code> (teselas vectoriales, capa <code>contours</code>) y <code>us-vt-contours.gpkg.zip</code> (GeoPackage). Consíguelos en <a href="https://contournado.com/#download">la página de descargas</a>.</li>
+  </ul>
+
+  <h2>Tres cosas que conviene saber primero</h2>
+  <ol>
+    <li><strong>Debe ser una superposición.</strong> Elige la opción de superposición de la aplicación, no la de mapa base, y mantén debajo tu propio mapa.</li>
+    <li><strong>Los archivos son grandes.</strong> Una parte de Vermont pesa 695 MB como MBTiles; el Distrito de Columbia, uno pequeño, 124 MB. Revisa el espacio libre en el teléfono y toma solo las partes que necesites. El manifiesto <code>.json</code> de cada parte indica su tamaño.</li>
+    <li><strong>No hace falta corregir el orden de las filas.</strong> La <a href="https://github.com/mapbox/mbtiles-spec/blob/master/1.3/spec.md">especificación MBTiles</a> numera las filas de teselas en orden TMS (la fila 0 al sur), y el archivo de Contournado la sigue. Comprobado con el archivo del Distrito de Columbia, <code>us-dc-hillshade.mbtiles</code>: su tabla <code>metadata</code> dice <code>format</code> <code>png</code>, <code>type</code> <code>overlay</code>, zoom 1 a 15. En el zoom 12 la tesela sobre el Monumento a Washington está en la columna 1171, y está guardada en la fila 2528, que es 4095 &minus; 1567, donde 1567 es su fila XYZ. La fila XYZ 1567 no contiene ninguna tesela.</li>
+  </ol>
+
+  <h2>Qué aplicaciones</h2>
+  <div class="wide"><table>
+    <tr><th>Aplicación</th><th>Superposición de sombreado del relieve (.mbtiles)</th><th>Curvas de nivel</th><th>Notas</th></tr>
+    <tr><td><a href="#osmand">OsmAnd</a> (Android, iOS)</td><td>Sí, después de convertirlo a <code>.sqlitedb</code>. La documentación lee archivos <code>.sqlitedb</code> y usa mapas ráster como mapas Main, Underlay u Overlay. No menciona que se lean directamente archivos <code>.mbtiles</code></td><td>No documentado para GeoPackage ni PMTiles</td><td>La documentación menciona un conversor, <code>mbtiles2osmand.py</code>. No dice si se conserva la transparencia</td></tr>
+    <tr><td><a href="#locus">Locus Map</a> (Android)</td><td>Sí, con Premium: su documentación enumera MBT entre los tipos de mapas sin conexión y tiene una herramienta Map overlays con control de transparencia</td><td>No documentado para GeoPackage ni PMTiles en las páginas leídas</td><td>La documentación llama semitransparente a la superposición y no dice si se conserva la transparencia propia del archivo</td></tr>
+    <tr><td><a href="#guru">Guru Maps</a> (iOS, Android)</td><td>Sí: un archivo <code>.mbtiles</code> ráster puede volverse una superposición con un pequeño archivo <code>.ms</code>, con opacidad y rango de zoom</td><td>No tal cual. Su formato de superposición vectorial es <code>.geojson</code>; Contournado no ofrece GeoJSON</td><td>Los pasos de importación de su documentación son para iOS. La documentación no dice cómo hacer llegar el archivo <code>.ms</code> junto al archivo ráster</td></tr>
+    <tr><td><a href="#qfield">QField</a> (Android, iOS) con QGIS</td><td>MBTiles está en la lista de formatos admitidos de QField; la superposición se crea como una capa en un proyecto de QGIS, con un ajuste de Global opacity</td><td>Sí, desde el GeoPackage (figura como compatible). Su documentación no menciona los PMTiles vectoriales</td><td>Preparas un proyecto en QGIS y lo empaquetas con QFieldSync. La documentación no da notas sobre MBTiles</td></tr>
+    <tr><td><a href="#gaia">Gaia GPS</a> (Android, iOS)</td><td>Sí, con una membresía Premium: importa el archivo <code>.mbtiles</code> como capa y luego apílalo sobre un mapa con Layered Maps y un control deslizante de opacidad</td><td>No tal cual. La documentación no menciona importación de GeoPackage ni de PMTiles vectoriales</td><td>Solo se importan teselas PNG o JPEG; este archivo es PNG. Hasta 4 GB; los archivos de más de 100 MB no se sincronizan. La documentación no dice que las teselas transparentes sigan siendo transparentes</td></tr>
+  </table></div>
+  <p><strong>Aplicaciones cuya compatibilidad no está documentada.</strong> Su documentación, leída el 2026-12-23, no dice que puedan mostrar MBTiles u otra superposición ráster con transparencia:</p>
+  <ul>
+    <li>Organic Maps: su <a href="https://organicmaps.app/faq/">FAQ</a> no menciona mapas ráster, MBTiles ni superposiciones.</li>
+    <li>CoMaps: su <a href="https://comaps.app/">sitio web</a> no menciona mapas ráster, MBTiles ni superposiciones, y no enlaza a ninguna documentación para usuarios.</li>
+    <li>ATAK y CivTAC: el <a href="https://static1.squarespace.com/static/5404b7d2e4b0feb6e5d9636b/t/6756e0a435922f074199ba09/1733746857539/ATAK+5.3+Software+User+Manual.pdf">manual de ATAK 5.3</a> dice que las imágenes van en la carpeta <code>atak/imagery</code> o entran por el Import Manager, y remite a unas «ATAK Dataset Instructions» dentro de la aplicación para los tipos de archivo admitidos. No nombra MBTiles, y su control deslizante de transparencia se describe solo para imágenes de mapa en general.</li>
+  </ul>
+
+  <div class="app" id="osmand"></div>
+  <h2>OsmAnd</h2>
+  <p>Documentación: <a href="https://osmand.net/docs/user/map/raster-maps">Raster maps</a>, <a href="https://osmand.net/docs/user/plugins/online-map">Online maps plugin</a> y <a href="https://osmand.net/docs/technical/map-creation/create-offline-maps-yourself">Create offline raster and vector maps</a>. La página de mapas ráster dice: "Typically raster maps are distributed as files with <code>.sqlitedb</code> extension." No menciona <code>.mbtiles</code>. La página sobre cómo crear mapas sin conexión muestra cómo convertir, con un script que nombra.</p>
+  <ol class="steps">
+    <li>Convierte en una computadora con Python: <code>python3 mbtiles2osmand.py us-vt-1-hillshade.mbtiles us-vt-1-hillshade.sqlitedb</code>. El script es <a href="https://github.com/tarwirdur/mbtiles2osmand">mbtiles2osmand</a>, el mismo que ejecuta el paso de la documentación "Convert mbtiles format to sqlitedb (suitable for OsmAnd and RMaps)". Su README dice que también tiene una opción <code>--jpg</code>, que aquí no debes usar: JPEG no admite transparencia.</li>
+    <li>Coloca el archivo <code>.sqlitedb</code> en el teléfono. La documentación del complemento Online maps dice que en Android lo copias a la carpeta <code>osmand/tiles/</code>. En iOS, abre el archivo desde la app Archivos u otra aplicación, y OsmAnd ofrece agregarlo. La página de mapas ráster también enumera <em>Import from documents</em> en los menús Overlay y Underlay de iOS.</li>
+    <li>En Android, activa el complemento: <strong>Menu &rarr; Plugins &rarr; Online maps</strong>, luego los tres puntos y <strong>Enable</strong>. La documentación dice que iOS no necesita nada.</li>
+    <li>Abre <strong>Menu &rarr; Configure map &rarr; Overlay map&hellip;</strong> (en iOS, <strong>Overlay</strong>) y elige el archivo. La documentación dice que 0 % oculta la superposición y 100 % la muestra por completo; ajústala con el control deslizante.</li>
+  </ol>
+  <p>La documentación no dice si la transparencia de los PNG en un archivo <code>.sqlitedb</code> se conserva, y el README del conversor no menciona la transparencia ni el orden de las filas. Comprueba que tu mapa base se vea a través.</p>
+
+  <div class="app" id="locus"></div>
+  <h2>Locus Map</h2>
+  <p>Documentación: <a href="https://docs.locusmap.app/doku.php?id=manual:user_guide:maps_tools:overlays">Map Overlays</a>, <a href="https://docs.locusmap.app/doku.php?id=manual:user_guide:maps_external">External maps</a> y <a href="https://docs.locusmap.app/doku.php?id=manual:user_guide:maps_offline">Offline maps</a>. La página de superposiciones dice que la función requiere Premium y enumera MBT entre los tipos de mapa sin conexión admitidos.</p>
+  <ol class="steps">
+    <li>Copia <code>us-vt-1-hillshade.mbtiles</code> en la carpeta <code>Maps</code> de Locus. La página de mapas externos indica que los mapas en formato MBT van en el directorio Maps, en el almacenamiento interno o en la tarjeta SD. También puedes abrir el administrador de mapas, ir a la pestaña <strong>Offline</strong>, tocar el botón de agregar y elegir <strong>External maps</strong> para añadir un archivo del dispositivo, como describe la página de mapas sin conexión.</li>
+    <li>Abre el panel Content y toca <strong>Map overlays</strong>, luego activa la superposición. La documentación dice que la última superposición usada se activa sola, y que eliges otro mapa de la lista de mapas recientes, que enlaza con el administrador de mapas.</li>
+    <li>Usa el control de transparencia para ajustar cuánto se ve del mapa de abajo. La documentación menciona como opciones avanzadas un modo de fusión (desactivado por defecto), un límite máximo de reescalado y la selección de superposición por zoom.</li>
+  </ol>
+  <p>Las páginas dicen que la superposición es semitransparente. No dicen si las partes transparentes de una tesela PNG siguen siendo transparentes, así que comprueba que tu mapa base se vea a través.</p>
+
+  <div class="app" id="guru"></div>
+  <h2>Guru Maps</h2>
+  <p>Documentación: <a href="https://gurumaps.app/docs/manual/map-sources">Map sources</a> y <a href="https://gurumaps.app/docs/manual/tips-and-tricks-and-troubleshooting">Offline Maps Import</a>. La documentación dice que admite <code>.sqlitedb</code> y <code>.mbtiles</code> para mapas ráster sin conexión, y que importarlos es gratis.</p>
+  <ol class="steps">
+    <li>Copia <code>us-vt-1-hillshade.mbtiles</code> en el teléfono. En iOS, ponlo en la app Archivos (o en iCloud Drive), ábrela, toca el ícono de compartir del archivo y elige <strong>Copy to Guru Maps</strong>. La documentación también describe el uso compartido de archivos de iTunes (Guru Documents).</li>
+    <li>Crea un archivo de texto con el mismo nombre base, <code>us-vt-1-hillshade.ms</code>. La documentación dice que el archivo ráster y el archivo <code>.ms</code> "share the common name". Esto convierte el mapa ráster en una superposición: <pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;customMapSource overlay="true" overzoom="true"&gt;
+  &lt;name&gt;Contournado hillshade&lt;/name&gt;
+  &lt;minZoom&gt;1&lt;/minZoom&gt;
+  &lt;maxZoom&gt;15&lt;/maxZoom&gt;
+  &lt;opacity&gt;0.7&lt;/opacity&gt;
+&lt;/customMapSource&gt;</code></pre></li>
+    <li>Importa el archivo <code>.ms</code> en la aplicación de la misma manera que el archivo ráster. (La documentación muestra el contenido del <code>.ms</code>, pero no cómo llega a la aplicación junto con un archivo ráster local. Si la superposición no aparece, este es el paso que conviene probar de otra manera.)</li>
+    <li>En la configuración de la aplicación, abre <strong>Map Source</strong> y selecciona el mapa importado. La documentación da las etiquetas de superposición y opacidad mencionadas arriba: <code>overlay</code> muestra la fuente como superposición, y <code>opacity</code> va de 0.0 (transparente) a 1.0 (opaco).</li>
+  </ol>
+  <p>La documentación dice que los mapas ráster personales usan mucho más almacenamiento que los mapas vectoriales. También dice que Guru Maps tiene sus propias superposiciones sin conexión para curvas de nivel, sombreado del relieve y pendientes.</p>
+
+  <div class="app" id="qfield"></div>
+  <h2>QField, con QGIS</h2>
+  <p>Documentación: QField <a href="https://docs.qfield.org/reference/data-format/">Supported Data Formats</a> (enumera GeoPackage y MBTiles) y <a href="https://docs.qfield.org/get-started/tutorials/get-started-qfs/">Get started with QFieldSync</a>; QGIS <a href="https://docs.qgis.org/latest/en/docs/user_manual/managing_data_source/opening_data.html">Opening data</a> y <a href="https://docs.qgis.org/latest/en/docs/user_manual/working_with_raster/raster_properties.html">Raster properties</a>, y <a href="https://docs.qgis.org/latest/en/docs/user_manual/introduction/general_tools.html">General tools</a> (orden de las capas).</p>
+  <ol class="steps">
+    <li>En QGIS, abre o inicia un proyecto con tu propio mapa base o tus propios datos.</li>
+    <li>Elige <strong>Layer ► Add Layer ► Add Raster Layer</strong>, selecciona <code>us-vt-1-hillshade.mbtiles</code> y pulsa <strong>Add</strong>. En el panel de capas, arrástrala por encima del mapa base: la documentación de QGIS dice que las capas más cercanas al principio de la lista se dibujan sobre las de abajo.</li>
+    <li>Abre la pestaña <strong>Properties ► Transparency</strong> de la capa y ajusta <strong>Global opacity</strong> a tu gusto.</li>
+    <li>Para las curvas de nivel, descomprime <code>us-vt-contours.gpkg.zip</code> y usa <strong>Layer ► Add Layer ► Add Vector Layer</strong> con el <code>.gpkg</code>. Aplica al campo <code>idx</code> (verdadero en cada línea de 100 pies) una línea más gruesa.</li>
+    <li>Elige <strong>Plugins ► QFieldSync ► Package for QField</strong> (instala antes QFieldSync en <strong>Plugins ► Manage and Install Plugins</strong>) y copia el proyecto empaquetado al teléfono como describe la documentación de QFieldSync.</li>
+  </ol>
+  <p>Límites: la página de QField enumera MBTiles y GeoPackage pero no da notas, y la página de QFieldSync nombra GeoPackage, Shapefile y TIFF, no MBTiles, como capas basadas en archivos que puede copiar. Después de empaquetar, comprueba que el archivo <code>.mbtiles</code> esté en la carpeta empaquetada. El GeoPackage de un distrito entero es grande; la documentación no dice nada sobre los límites del teléfono.</p>
+
+  <div class="app" id="gaia"></div>
+  <h2>Gaia GPS</h2>
+  <p>Documentación: centro de ayuda de Gaia GPS, <a href="https://help.gaiagps.com/hc/en-us/articles/115003640608-Import-maps-using-MBtiles-or-GeoTIFF-in-the-Android-app">Import maps using MBtiles or GeoTIFF (Android)</a>, <a href="https://help.gaiagps.com/hc/en-us/articles/360024366293-Import-Maps-Using-MBtiles-or-GeoTiff-into-the-iOS-app">(iOS)</a>, y <a href="https://help.gaiagps.com/hc/en-us/articles/115003525027-Add-Layer-and-Change-Map-Sources-in-the-Android-app">Add, Layer, and Change Map Sources (Android)</a>, <a href="https://help.gaiagps.com/hc/en-us/articles/115003640128-Add-Layer-and-Change-Map-Sources-in-the-iOS-app">(iOS)</a>. Ambas funciones requieren una membresía Premium.</p>
+  <ol class="steps">
+    <li>Copia <code>us-vt-1-hillshade.mbtiles</code> en el teléfono, donde la aplicación pueda elegirlo desde el almacenamiento del dispositivo o desde iCloud.</li>
+    <li>Toca el ícono de carpeta <strong>Saved</strong>, toca los tres puntos de la esquina superior derecha, elige <strong>Import File</strong> y toca el archivo. El archivo importado aparece en el menú Layers.</li>
+    <li>Activa las capas. En Android: toca el ícono de Settings en la esquina inferior derecha, toca <strong>Map Controls</strong> y activa <strong>Layered Maps</strong>. En iOS: toca el ícono de Map Menu, luego el ícono de círculo con tres puntos, luego <strong>Overlays Menu</strong>, y activa <strong>Layered Maps</strong> al final de la lista. Usa el modo <strong>Custom</strong>, no un Adventure Mode.</li>
+    <li>Activa la capa importada, arrastra su control deslizante para ajustar la opacidad y mantenla presionada para arrastrarla por encima de tu mapa base.</li>
+  </ol>
+  <p>Límites según la documentación: la importación de MBTiles solo funciona cuando las teselas son JPEG o PNG; la aplicación admite hasta 4 GB de MBTiles; los archivos de más de 100 MB no se sincronizan. La documentación llama superposición a un mapa hecho para colocarse en capas y dice que los demás mapas son mapas base. No dice si un archivo importado cuenta como superposición ni si conserva su transparencia, así que comprueba que se vea el mapa base a través de él.</p>
+
+  <h2>Programas que traen las capas por su cuenta</h2>
+  <ul>
+    <li><a href="https://jinxmesh.com/">JinxMesh</a> es el firmware del equipo de mano Elecrow ThinkNode M9. En las compilaciones del 2026-12-23 en adelante, <strong>Settings &rarr; Maps &rarr; Download a region</strong> muestra los países y distritos administrativos de Contournado. Descarga por Wi-Fi a la tarjeta SD las curvas de nivel de un distrito, su elevación y, cuando está listo, el sombreado del relieve, y comprueba el tamaño y el SHA-256 de cada archivo. La opción se lee así: «Contours + hillshade, 88 MB». No hay que convertir nada.</li>
+    <li><a href="https://counterbind.com/">Counterbind</a> es un servidor de mensajería por radio en malla, sin conexión a la red. Dentro de él, activa el complemento de curvas de nivel y descarga los conjuntos de datos que necesites.</li>
+  </ul>
+
+  <h2>Con tus propios archivos</h2>
+  <p>Obtén los archivos en <a href="https://contournado.com/#download">la página de descargas</a>; las piezas del sombreado del relieve están en la <a href="https://github.com/Contournado/contournado/releases/tag/us-hillshade-v1">versión del sombreado del relieve</a>. En las aplicaciones de teléfono los archivos se copian al teléfono, así que no necesitan servidor web. Para un mapa web con los mismos datos, consulta <a href="/es/examples/serving.html">cómo servir los archivos</a>.</p>
+
+  <h2>Crédito</h2>
+  <p>Donde la aplicación lo permita, muestra:</p>
+  <p class="credit">Sombreado del relieve: Contournado (contournado.com), CC BY 4.0, a partir de datos de elevación de Mapterhorn (USGS 3DEP)<br>Curvas de nivel: Contournado (contournado.com), CC BY 4.0, a partir de datos de elevación de Mapterhorn (USGS 3DEP)</p>
+  <p class="note">El archivo de sombreado del relieve lleva su línea de crédito en los metadatos <code>attribution</code>. Es posible que las aplicaciones para teléfono no la muestren, así que agrégala a tus propias notas o capturas de pantalla.</p>
+
+  <h2>Páginas relacionadas</h2>
+  <p>Mira también: <a href="/es/examples/qgis.html">QGIS y GDAL</a>, <a href="/es/examples/serving.html">Alojar los archivos y recortar tu propia área</a>, <a href="/es/examples/pieces.html">Un distrito en varias partes</a>. Todos están en los <a href="/es/examples/">ejemplos</a>. Descarga los archivos de tu distrito administrativo en las páginas de <a href="/es/country/us/">Estados Unidos</a> o <a href="/es/country/ca/">Canadá</a>.</p>
+</main>
+<footer>
+  <p>Contournado es gratuito. Si te sirve, puedes apoyarlo:</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img width="143" height="36" loading="lazy" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Apoya este proyecto en ko-fi.com"></a></p>
+  <p>Contournado · datos CC BY 4.0 · código GPL-3.0 · <a href="/es/about/">Acerca de</a> · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+<p class="machine">Esta página se tradujo automáticamente y puede tener errores. Si encuentras alguno, avísanos a <a href="mailto:incognati@incognati.com">incognati@incognati.com</a>. Si quieres ayudar a mejorar la calidad del idioma, escríbenos y podemos colaborar. En el equipo no tenemos hablantes nativos de la mayoría de los idiomas.</p></footer>
+</body>
+</html>

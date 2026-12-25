@@ -11,6 +11,9 @@ to date: every English sentence the pages use, with "" where there is no transla
 taken out. A sentence without a translation is shown in English. With "_ready": true the pages of the language are made at
 contournado.com/fr/..., and every page gets the links between its languages and the picker (site/lang.js), which keeps the
 reader's choice. Words in braces are filled in and stay as they are.
+
+A regional version, such as text/es-es.json for Spain beside text/es.json, has "_base": "es" and only what is different there;
+everything else, also in text/es-es/us.txt, comes from its base.
 """
 import glob, html, json, os, re
 
@@ -18,7 +21,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEXT = os.path.join(ROOT, "text")
 BASE = "https://contournado.com"
 RTL = ("ar", "fa", "he", "ur")
-LOCALES = {"en": "en_US", "fr": "fr_FR", "de": "de_DE", "es": "es_ES", "it": "it_IT", "pt": "pt_PT", "nl": "nl_NL"}
+LOCALES = {"en": "en_US", "es": "es_LA", "es-es": "es_ES", "fr": "fr_FR", "fr-ca": "fr_CA", "pt": "pt_BR", "pt-pt": "pt_PT", "zh-hans": "zh_CN", "zh-hant": "zh_TW",
+           "hi": "hi_IN", "bn": "bn_IN", "ur": "ur_PK", "ar": "ar_AR", "ru": "ru_RU", "id": "id_ID"}
+MACHINE = ('This page was translated by machine and may have mistakes. If you find one, please tell us at '
+           '<a href="mailto:incognati@incognati.com">incognati@incognati.com</a>. If you want to help improve the language quality please '
+           'let us know and we can collaborate. We do not have native speakers of most languages on the team.')
 
 lang = "en"             # the language being made
 said = {}               # every English sentence asked for: {"sentences": {...}, "names": {...}}
@@ -33,6 +40,16 @@ def book(code=None):
     return _books[code]
 
 
+def look(part, text):
+    """The translation of a sentence or a name, from the language or the one it is a version of; the English without one."""
+    b = book()
+    while True:
+        found = b.get(part, {}).get(text)
+        if found or not b.get("_base"):
+            return found or text
+        b = book(b["_base"])
+
+
 def languages():
     """English, and the languages whose file says they are ready."""
     more = sorted(os.path.basename(p)[:-5] for p in glob.glob(os.path.join(TEXT, "*.json")))
@@ -42,14 +59,18 @@ def languages():
 def T(sentence, **fill):
     """The sentence in the language being made, with what is in braces filled in."""
     said.setdefault("sentences", {})[sentence] = 1
-    out = book().get("sentences", {}).get(sentence) or sentence
+    out = look("sentences", sentence)
     return re.sub(r"\{(\w+)\}", lambda m: str(fill[m[1]]) if m[1] in fill else m[0], out) if fill else out
 
 
 def N(name):
     """The name of a country or a district."""
+    for sentence, part in (("{name}, part {n}", r"(?P<name>.+), part (?P<n>\d+)"), ("Other parts of {name}", r"Other parts of (?P<name>.+)")):
+        m = re.fullmatch(part, name)
+        if m:
+            return T(sentence, **{**m.groupdict(), "name": N(m["name"])})
     said.setdefault("names", {})[name] = 1
-    return book().get("names", {}).get(name) or name
+    return look("names", name)
 
 
 def number(text):
@@ -71,7 +92,11 @@ _entries = {}
 
 def entry(code):
     """What text/<language>/<cc>.txt says about a country or a district: {"lead", "live", "peaks", "when", "body": [...]}, or {}."""
-    path = os.path.join(TEXT, lang, code.split("-")[0] + ".txt")
+    return _entry(lang, code) or (_entry(book()["_base"], code) if book().get("_base") else {})
+
+
+def _entry(of, code):
+    path = os.path.join(TEXT, of, code.split("-")[0] + ".txt")
     if path not in _entries:
         out, now = {}, None
         if os.path.exists(path):
@@ -106,7 +131,9 @@ def finish(page, path, codes, mine=None):
     page = page.replace("</head>", '<!-- languages -->\n%s<script src="/lang.js"></script>\n<!-- /languages -->\n</head>' % links, 1).replace("\n\n<!-- languages -->", "\n<!-- languages -->")
     if lang == "en":
         return page
-    page = re.sub(r'<html lang="en"', '<html lang="%s"%s' % (lang, ' dir="rtl"' if lang in RTL else ""), page, count=1)
+    page = page.replace("</footer>", '<p class="machine">%s</p></footer>' % T(MACHINE), 1)
+    page = re.sub(r'<html lang="en" data-units="us"', '<html lang="en" data-units="metric"', page, count=1)      # feet first only in English
+    page = re.sub(r'<html lang="en"', '<html lang="%s"%s' % (lang, ' dir="rtl"' if lang.split("-")[0] in RTL else ""), page, count=1)
     here = BASE + address(path, lang)
     page = page.replace('<link rel="canonical" href="%s%s">' % (BASE, path), '<link rel="canonical" href="%s">' % here)
     page = page.replace('<meta property="og:url" content="%s%s">' % (BASE, path), '<meta property="og:url" content="%s">' % here)
@@ -143,6 +170,7 @@ def translated(page):
         text = re.sub(r"\s+", " ", inner).strip()
         return m[0] if not re.search(r"[^\W\d_]{2}", re.sub(r"<[^>]*>|\0\d+\0", "", text)) else "<%s%s>%s</%s>" % (m[1], m[2], T(text), m[1])
     page = re.sub(BLOCK, block, page, flags=re.S)
+    page = re.sub(r'(<a class="btn[^>]*>)([^<]+)(</a>)', lambda m: m[1] + T(m[2]) + m[3], page)       # the buttons that stand by themselves
     page = re.sub(r'(<meta (?:name|property)="(?:description|og:description|og:title|og:image:alt|twitter:title|twitter:description|twitter:image:alt)" content=")([^"]*)(")',
                   lambda m: m[1] + html.escape(T(html.unescape(m[2]))) + m[3], page)
     page = re.sub(r'( (?:aria-label|placeholder|alt|title)=")([^"]+)(")', lambda m: m[1] + html.escape(T(html.unescape(m[2]))) + m[3], page)
@@ -152,10 +180,11 @@ def translated(page):
 def write(code):
     """text/<code>.json with every sentence and name asked for since the start."""
     path = os.path.join(TEXT, code + ".json")
+    T(MACHINE)
     b = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {"_name": code, "_number": [",", "."], "_ready": False}
     for part in ("sentences", "names"):
         had = b.get(part, {})
-        b[part] = {k: had.get(k, "") for k in sorted(said.get(part, {}))}
+        b[part] = {k: had.get(k, "") for k in sorted(said.get(part, {})) if had.get(k) or not b.get("_base")}
     with open(path, "w", encoding="utf-8") as fh:
         json.dump(b, fh, ensure_ascii=False, indent=1)
         fh.write("\n")

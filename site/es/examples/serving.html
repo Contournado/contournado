@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo alojar archivos PMTiles de Contournado y recortar tu propia área</title>
+<meta name="description" content="Cómo colocar los archivos de teselas de Contournado donde un mapa web pueda leerlos, con rangos de bytes, y cómo recortar un área pequeña de un archivo PMTiles grande.">
+<link rel="canonical" href="https://contournado.com/es/examples/serving.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="Cómo alojar archivos PMTiles de Contournado y recortar tu propia área">
+<meta property="og:description" content="Cómo colocar los archivos de teselas de Contournado donde un mapa web pueda leerlos, con rangos de bytes, y cómo recortar un área pequeña de un archivo PMTiles grande.">
+<meta property="og:url" content="https://contournado.com/es/examples/serving.html">
+<meta property="og:locale" content="es_LA">
+<meta property="og:image" content="https://contournado.com/img/og/serving.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contournado: alojar los archivos y recortar tu propia área, sobre un fondo crema con curvas de nivel marrones.">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cómo alojar archivos PMTiles de Contournado y recortar tu propia área">
+<meta name="twitter:description" content="Cómo colocar los archivos de teselas de Contournado donde un mapa web pueda leerlos, con rangos de bytes, y cómo recortar un área pequeña de un archivo PMTiles grande.">
+<meta name="twitter:image" content="https://contournado.com/img/og/serving.png">
+<meta name="twitter:image:alt" content="Contournado: alojar los archivos y recortar tu propia área, sobre un fondo crema con curvas de nivel marrones.">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/examples/examples.css">
+<style>
+  td.n, th.n { text-align: right; white-space: nowrap; }
+  .ok { color: var(--brown); font-weight: 600; }
+</style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/examples/serving.html">
+<link rel="alternate" hreflang="es" href="https://contournado.com/es/examples/serving.html">
+<link rel="alternate" hreflang="x-default" href="https://contournado.com/examples/serving.html">
+<script src="/lang.js"></script>
+<!-- /languages -->
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>Alojar los archivos y recortar tu propia área</h1>
+  <p class="tag">Un mapa en un navegador no puede leer directamente los archivos de la versión publicada. Aquí se explica qué necesita un servidor, cómo cortar solo tu área y cómo encontrar y comprobar las partes.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="/es/">Contournado</a> › <a href="/es/examples/">Ejemplos</a> › Cómo alojar los archivos y cortar tu propia área</p>
+
+  <p>Los demás ejemplos leen archivos <code>.pmtiles</code> por URL. Esta página trata de dónde pueden estar esos archivos. Cada comando de abajo se ejecutó, y la salida es real (abreviada). La herramienta es <a href="https://github.com/protomaps/go-pmtiles/releases">go-pmtiles</a>, el comando <code>pmtiles</code>; la versión usada aquí fue la 1.31.2.</p>
+
+  <h2>1. Por qué un navegador no puede leer la URL de la versión publicada</h2>
+  <p>Una biblioteca de mapas lee un archivo PMTiles pidiendo pequeños rangos de bytes. Para que una página de tu sitio haga eso con un archivo de otro sitio, el otro sitio debe permitirlo con encabezados CORS. Una URL de una versión publicada en GitHub no lo hace:</p>
+<pre><code>$ curl -sI -H 'Origin: https://example.org' \
+    https://github.com/Contournado/contournado/releases/download/us-v1/us-vt-contours.pmtiles
+HTTP/2 302
+location: https://release-assets.githubusercontent.com/github-production-release-asset/...
+content-length: 0
+(no access-control-* header)
+
+$ curl -s -D - -o /dev/null -H 'Origin: https://example.org' -H 'Range: bytes=0-99' "$LOCATION"
+HTTP/2 206
+accept-ranges: bytes
+content-range: bytes 0-99/81245607
+content-length: 100
+(no access-control-* header)
+
+$ curl -s -o /dev/null -D - -X OPTIONS -H 'Origin: https://example.org' \
+    -H 'Access-Control-Request-Method: GET' -H 'Access-Control-Request-Headers: range' "$LOCATION"
+HTTP/2 405</code></pre>
+  <p>Así que hay dos cosas ciertas al 2026-12-23. La URL redirige a un segundo host, y ninguno de los dos envía <code>Access-Control-Allow-Origin</code>. El segundo host sí responde a rangos de bytes, por eso herramientas de línea de comandos como <code>pmtiles</code> pueden leer el archivo. Una página del navegador no puede: sin el encabezado CORS, el navegador bloquea la respuesta. (El segundo host respondió 405 a una solicitud previa <code>OPTIONS</code>, como la que puede enviar un navegador.) Lo mismo pasa con los archivos de lista (<code>us.json</code>, <code>us-vt-hillshade-list.json</code>): sin encabezado CORS, así que obtenlos desde un servidor, un script o una copia en tu propio host.</p>
+  <p>Un servidor que un mapa web pueda usar debe hacer dos cosas:</p>
+  <ol class="steps">
+    <li><strong>Responde a rangos de bytes.</strong> Una solicitud con <code>Range: bytes=0-99</code> recibe el estado <code>206</code> y un encabezado <code>Content-Range</code>.</li>
+    <li><strong>Envía encabezados CORS</strong> cuando el mapa esté en otro origen: <code>Access-Control-Allow-Origin</code> y, según la documentación de Protomaps, el servidor debe permitir el encabezado de solicitud <code>Range</code>. Esa documentación indica los ajustes para el almacenamiento de objetos: métodos permitidos <code>GET</code> y <code>HEAD</code>, encabezados permitidos <code>range</code> e <code>if-match</code>, y encabezado expuesto <code>etag</code>.</li>
+  </ol>
+  <p>Si la página del mapa y el archivo están en el mismo sitio (mismo esquema, host y puerto), no hace falta configurar CORS.</p>
+  <p>Prueba cualquier host de la misma manera, con tu propia URL:</p>
+<pre><code>$ curl -s -D - -o /dev/null -H 'Origin: https://example.org' -H 'Range: bytes=0-99' \
+    https://example.org/us-vt-contours.pmtiles
+HTTP/2 206
+access-control-allow-origin: *
+content-range: bytes 0-99/781331
+content-length: 100</code></pre>
+  <p>Busca <code>206</code>, <code>content-range</code> y <code>access-control-allow-origin</code>. Muchos servidores (Cloudflare R2, por ejemplo) envían encabezados CORS solo cuando la solicitud lleva un encabezado <code>Origin</code>, así que envía uno, como arriba.</p>
+
+  <h2>2. Servidores que funcionan</h2>
+  <p>Comprueba primero el tamaño del archivo; estos son los tamaños de las listas del 2026-12-23:</p>
+  <ul>
+    <li>Archivos de curvas de nivel de un distrito administrativo completo (<code>*-contours.pmtiles</code>): 55 archivos de Estados Unidos, 40 de ellos de más de 100 MiB, el mayor de 1.07 GiB. El de Vermont pesa 81 MB (77.5 MiB) y su archivo de elevación, 102 MB.</li>
+    <li>Piezas de sombreado del relieve (<code>*-hillshade.pmtiles</code>): 277 piezas de Estados Unidos, 276 de más de 100 MiB; la más pequeña pesa 82 MB. Las cuatro piezas de Vermont pesan de 454 a 627 MB cada una.</li>
+  </ul>
+  <table>
+    <tr><th>Host</th><th>Qué hay que saber</th></tr>
+    <tr><td>GitHub Pages</td><td>Verificado: el sitio contournado.com, que está en GitHub Pages, responde a una solicitud por rangos con <code>206</code> y envía <code>access-control-allow-origin: *</code>. Límites según la documentación de GitHub: un sitio publicado no puede pasar de 1 GB, y GitHub bloquea los archivos de más de 100 MiB en un repositorio. Así que un sitio de Pages puede contener un área recortada (como los ejemplos de este sitio) o un distrito pequeño, pero no un archivo grande completo.</td></tr>
+    <tr><td>Cloudflare R2</td><td>De la documentación: un bucket acepta una política CORS en su configuración o con <code>wrangler r2 bucket cors set BUCKET --file cors.json</code>. La página de límites de R2 da 5 TiB como el objeto más grande, así que cualquier archivo de Contournado cabe. Si el bucket se sirve mediante un dominio personalizado, purga la caché después de cambiar la política (Cloudflare lo indica).</td></tr>
+    <tr><td>Amazon S3</td><td>De la documentación: define una configuración CORS con <code>aws s3api put-bucket-cors</code> o en la pestaña Permissions del bucket. Esta página no indica el tamaño máximo de objeto de S3.</td></tr>
+    <tr><td>Tu propio servidor web</td><td>Caddy (probado aquí) y nginx (no se ejecutó aquí); véase más abajo.</td></tr>
+  </table>
+  <p>La documentación de Protomaps recomienda esta configuración CORS: métodos permitidos <code>GET</code> y <code>HEAD</code>, encabezados permitidos <code>range</code> y <code>if-match</code>, encabezado expuesto <code>etag</code>. Reemplaza el origen por el de tu sitio. Los dos servicios la reciben en formas distintas. Para R2, el archivo de <code>wrangler r2 bucket cors set</code> envuelve la política en <code>rules</code>:</p>
+<pre><code>{
+  "rules": [
+    {
+      "allowed": {
+        "origins": ["https://example.com"],
+        "methods": ["GET", "HEAD"],
+        "headers": ["range", "if-match"]
+      },
+      "exposeHeaders": ["etag"],
+      "maxAgeSeconds": 3000
+    }
+  ]
+}</code></pre>
+  <p>Para S3, el editor de CORS de la consola acepta una lista; <code>aws s3api put-bucket-cors</code> quiere la misma lista dentro de <code>{"CORSRules": [ ... ]}</code>:</p>
+<pre><code>[
+  {
+    "AllowedOrigins": ["https://example.com"],
+    "AllowedMethods": ["GET", "HEAD"],
+    "AllowedHeaders": ["range", "if-match"],
+    "ExposeHeaders": ["etag"],
+    "MaxAgeSeconds": 3000
+  }
+]</code></pre>
+  <p>Esos servicios no se ejecutaron aquí, así que esta configuración viene de la documentación (<a href="https://docs.protomaps.com/pmtiles/cloud-storage">docs.protomaps.com/pmtiles/cloud-storage</a>, <a href="https://developers.cloudflare.com/r2/buckets/cors/">Cloudflare R2 CORS</a>, <a href="https://docs.aws.amazon.com/cli/latest/reference/s3api/put-bucket-cors.html">put-bucket-cors</a>), no de una prueba.</p>
+
+  <h3>Caddy</h3>
+  <p>Probado con Caddy 2.11.9. Un Caddyfile que sirve una carpeta con CORS. La línea <code>OPTIONS</code> importa: el encabezado <code>If-Match</code> que envían los lectores de PMTiles una vez que conocen el <code>ETag</code> de un archivo hace que el navegador envíe primero una solicitud previa, y el servidor de archivos de Caddy por sí solo la responde con 405, lo que el navegador trata como un fallo (probado en Chromium):</p>
+<pre><code>:8094 {
+	root * /srv/tiles
+	header {
+		Access-Control-Allow-Origin "*"
+		Access-Control-Allow-Headers "range, if-match"
+		Access-Control-Expose-Headers "etag"
+	}
+	@preflight method OPTIONS
+	respond @preflight 204
+	file_server
+}</code></pre>
+<pre><code>$ curl -s -D - -o /dev/null -H 'Origin: https://example.org' -H 'Range: bytes=0-99' \
+    http://127.0.0.1:8094/us-vt-contours.pmtiles
+HTTP/1.1 206 Partial Content
+Accept-Ranges: bytes
+Access-Control-Allow-Headers: range, if-match
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: etag
+Content-Range: bytes 0-99/781331</code></pre>
+  <p>Usa tu propio origen en lugar de <code>*</code> si los archivos no deben usarse desde otros sitios.</p>
+
+  <h3>nginx</h3>
+  <p>No se ejecutó aquí; tomado de la documentación de nginx. El bloque <code>server</code> necesita tus <code>listen</code> y <code>server_name</code> habituales. Los rangos de bytes están activados por defecto (la directiva <code>max_ranges</code> los limita y <code>max_ranges 0</code> los desactiva, así que no la definas). <code>add_header</code> se aplica a los estados 200 y 206, entre otros, de modo que una respuesta por rangos también recibe el encabezado:</p>
+<pre><code>server {
+    root /srv/tiles;
+    add_header Access-Control-Allow-Origin "*";
+}</code></pre>
+
+  <h2>3. Corta tu propia área: <code>pmtiles extract</code></h2>
+  <p>Rara vez necesitas un distrito completo. <code>pmtiles extract</code> lee la URL de la versión publicada con rangos de bytes, descarga solo las teselas de tu área y escribe un archivo pequeño. Así se hicieron los ejemplos de este sitio (monte Mansfield y Stowe):</p>
+<pre><code>$ pmtiles extract \
+    https://github.com/Contournado/contournado/releases/download/us-v1/us-vt-contours.pmtiles \
+    mansfield-contours.pmtiles --bbox=-72.86,44.50,-72.74,44.58
+extract.go:441: Region tiles 54, result tile entries 54
+extract.go:450: fetching 54 tiles, 13 chunks, 12 requests
+extract.go:606: Completed in 834ms with 4 download threads (64.7 tiles/s).
+extract.go:612: Extract transferred 809 kB (overfetch 0.05) for an archive size of 781 kB
+
+$ ls -l mansfield-contours.pmtiles
+-rw-r--r-- 1 user user 781331 ... mansfield-contours.pmtiles</code></pre>
+  <p>La misma caja a partir de los otros dos archivos:</p>
+<pre><code>$ pmtiles extract https://github.com/Contournado/contournado/releases/download/us-hillshade-v1/us-vt-1-hillshade.pmtiles \
+    mansfield-hillshade.pmtiles --bbox=-72.86,44.50,-72.74,44.58
+$ pmtiles extract https://github.com/Contournado/contournado/releases/download/us-v1/us-vt-elevation.pmtiles \
+    mansfield-elevation.pmtiles --bbox=-72.86,44.50,-72.74,44.58
+
+  us-vt-contours.pmtiles          81,245,607 bytes  ->  mansfield-contours.pmtiles     781,331 bytes
+  us-vt-1-hillshade.pmtiles      454,182,301 bytes  ->  mansfield-hillshade.pmtiles  7,878,666 bytes
+  us-vt-elevation.pmtiles        102,278,065 bytes  ->  mansfield-elevation.pmtiles  2,430,170 bytes</code></pre>
+  <p>Los tres resultados son, byte por byte, los archivos de ejemplo que usan los ejemplos de este sitio (comprobado con <code>cmp</code>).</p>
+  <ul>
+    <li><strong><code>--bbox=west,south,east,north</code></strong> en grados, primero la longitud.</li>
+    <li><strong><code>--region=area.geojson</code></strong> toma un archivo GeoJSON de tipo Polygon o MultiPolygon en lugar de un recuadro, para un pueblo, un parque o una cuenca. Con este archivo, <code>area.geojson</code>, que recorta una esquina del recuadro de arriba, el resultado fue de 758 kB en lugar de 781 kB: <code>{"type":"Polygon","coordinates":[[[-72.84,44.50],[-72.74,44.50],[-72.74,44.58],[-72.80,44.58],[-72.84,44.54],[-72.84,44.50]]]}</code>. El resultado sigue conteniendo teselas completas, así que no se recorta exactamente en tu borde.</li>
+    <li><strong><code>--maxzoom=12</code></strong> (y <code>--minzoom</code>) descartan los niveles de zoom más finos. El mismo recuadro con <code>--maxzoom=12</code> dio un archivo de curvas de nivel de 222 kB (9 teselas) en lugar de 781 kB. El sombreado del relieve llega al zoom 15 y es el grande, así que aquí ayuda más.</li>
+    <li><strong><code>--dry-run</code></strong> hace el conteo y no descarga nada. Para el recuadro de sombreado del relieve de arriba informó 194 teselas y unos 8.2 MB por transferir para un resultado de 7.9 MB.</li>
+    <li>La entrada también puede ser un archivo local.</li>
+  </ul>
+  <p class="note">Un recuadro que cruza el límite entre dos partes del sombreado del relieve (véase la sección 5) debe cortarse de cada parte, y da dos archivos.</p>
+
+  <h2>4. Un servidor de teselas: <code>pmtiles serve</code></h2>
+  <p>Algunos programas quieren URL <code>{z}/{x}/{y}</code> normales o un TileJSON, no un archivo <code>.pmtiles</code>. <code>pmtiles serve</code> sirve así todos los archivos <code>.pmtiles</code> de una carpeta:</p>
+<pre><code>$ pmtiles serve ./tiles --port=8091 --cors='*' --public-url=http://127.0.0.1:8091
+$ curl -s http://127.0.0.1:8091/us-vt-contours.json
+{
+  "attribution": "Contours: Contournado (CC BY 4.0), from Mapterhorn elevation (USGS 3DEP)",
+  "bounds": [-72.86, 44.5, -72.74, 44.58],
+  "maxzoom": 14,
+  "minzoom": 9,
+  "scheme": "xyz",
+  "tilejson": "3.0.0",
+  "tiles": ["http://127.0.0.1:8091/us-vt-contours/{z}/{x}/{y}.mvt"],
+  "vector_layers": [{ "id": "contours", "fields": {"ele": "Number", "ele_m": "Number", "idx": "Boolean"}, ... }]
+}
+$ curl -s http://127.0.0.1:8091/us-vt-1-hillshade.json | grep tiles
+  "tiles": ["http://127.0.0.1:8091/us-vt-1-hillshade/{z}/{x}/{y}.webp"]</code></pre>
+  <p>A este servidor se le dio el ejemplo recortado, así que los límites son los del ejemplo.</p>
+  <ul>
+    <li>La dirección de una capa es el nombre del archivo sin <code>.pmtiles</code>. Las teselas de curvas de nivel terminan en <code>.mvt</code>, las de sombreado en <code>.webp</code>. Pedir otra terminación (<code>.pbf</code>) dio 400.</li>
+    <li><strong><code>--cors='*'</code></strong> (o una lista de orígenes separados por comas) añade <code>Access-Control-Allow-Origin</code>. Sin él, en una prueba con un encabezado <code>Origin</code> no se envió ningún encabezado CORS. Úsalo cuando la página del mapa esté en otro origen.</li>
+    <li>El <code>attribution</code> del TileJSON es el texto corto guardado en el archivo. Donde una biblioteca lo muestre, usa en su lugar las líneas de crédito completas del final de esta página.</li>
+    <li><strong><code>--public-url</code></strong> es la dirección que el TileJSON debe dar para las teselas. Ponle la dirección con la que tus usuarios llegan al servidor, o el TileJSON apuntará al lugar equivocado.</li>
+    <li>Una tesela de curvas de nivel se respondió con <code>Content-Encoding: gzip</code>, que un navegador o una biblioteca de mapas deshace por sí solo. Una tesela que el archivo no tiene se responde con <code>204 No Content</code>.</li>
+    <li><code>--interface=127.0.0.1</code> mantiene el servidor solo en tu propio equipo mientras lo pruebas; de manera predeterminada atiende todas las interfaces.</li>
+  </ul>
+
+  <h2>5. Un distrito cuyo sombreado del relieve viene en partes</h2>
+  <p>Los archivos de sombreado del relieve son grandes, por eso el de un distrito se corta en piezas. Vermont tiene cuatro, de <code>us-vt-1</code> a <code>us-vt-4</code>. En un mapa, <strong>agrega cada pieza como su propia fuente y su propia capa</strong>; no busques un solo archivo. Las piezas se unen en los bordes de las teselas: una tesela que cruza el borde está en ambas piezas. La tesela 12/1222/1479, en el borde de las partes 1 y 2, está presente en los dos archivos, y las dos copias son idénticas (comprobado con <code>pmtiles tile</code>). Si dibujas ambas piezas, esa tesela del borde se dibuja dos veces.</p>
+  <p>Algunos distritos grandes también tienen curvas de nivel en varias áreas, por ejemplo <code>us-ca-north</code> y <code>us-ca-south</code>, y <code>us-tx-north</code>, <code>us-tx-south</code>, <code>us-tx-west</code>; la misma lista, <code>us.json</code>, las nombra.</p>
+  <h3>La lista de las partes de un área</h3>
+<pre><code>$ curl -sL https://github.com/Contournado/contournado/releases/download/us-hillshade-v1/us-vt-hillshade-list.json | jq -c '.areas[] | {code, bounds}'
+{"code":"us-vt-1","bounds":[-73.56445,44.21371,-72.50977,45.15105]}
+{"code":"us-vt-2","bounds":[-72.50977,44.21371,-71.2793,45.15105]}
+{"code":"us-vt-3","bounds":[-73.56445,43.58039,-71.89453,44.21371]}
+{"code":"us-vt-4","bounds":[-73.56445,42.61779,-72.1582,43.58039]}</code></pre>
+  <p>El archivo completo, abreviado:</p>
+<pre><code>{
+  "country": "us",
+  "area": "us-vt",
+  "name": "Vermont",
+  "license": "Hillshade: CC BY 4.0; elevation: as its sources",
+  "pieces": 4,
+  "areas": [
+    {
+      "code": "us-vt-1",
+      "name": "Vermont, part 1",
+      "bounds": [-73.56445, 44.21371, -72.50977, 45.15105],   // west, south, east, north
+      "made": "2026-12-21",
+      "files": [
+        { "name": "us-vt-1-hillshade.pmtiles", "bytes": 454182301,
+          "sha256": "443110899dae762f73fd71785fb2bcb3e2ca4d2fd3ae6d69f0e9e700e16ef235",
+          "url": "https://github.com/Contournado/contournado/releases/download/us-hillshade-v1/us-vt-1-hillshade.pmtiles" },
+        { "name": "us-vt-1-hillshade.mbtiles", "bytes": 694693888, "sha256": "...", "url": "..." }
+      ]
+    },
+    ... three more
+  ]
+}</code></pre>
+  <p>(Aquí se añadió el comentario <code>//</code>; el archivo es JSON simple.) La lista de todo, <code>us-hillshade-v1/us-hillshade.json</code>, tiene la misma forma para todas las áreas, y las curvas de nivel de los distritos están igual en <code>us-v1/us.json</code> (<code>areas[].files[]</code> con <code>name</code>, <code>what</code>, <code>bytes</code>, <code>sha256</code>, <code>url</code>). El catálogo de países es <code>catalog/countries.json</code>.</p>
+  <h3>Cómo encontrar las piezas que cubren la pantalla</h3>
+  <p>Un programa elige las partes cuyos <code>bounds</code> se superponen con el área que quiere. Esto se ejecutó en Node 22 e imprimió las dos partes:</p>
+<pre><code>const list = 'https://github.com/Contournado/contournado/releases/download/us-hillshade-v1/us-vt-hillshade-list.json';
+const [w, s, e, n] = [-72.9, 44.4, -72.4, 44.7];   // the area on screen
+
+const { areas } = await (await fetch(list)).json();
+const hit = areas.filter(a => a.bounds[0] &lt; e &amp;&amp; a.bounds[2] &gt; w &amp;&amp; a.bounds[1] &lt; n &amp;&amp; a.bounds[3] &gt; s);
+for (const a of hit) {
+  const f = a.files.find(f => f.name.endsWith('.pmtiles'));
+  console.log(a.code, f.url);
+}
+// us-vt-1 https://github.com/.../us-vt-1-hillshade.pmtiles
+// us-vt-2 https://github.com/.../us-vt-2-hillshade.pmtiles</code></pre>
+  <p>Node no tiene límite de CORS. En un navegador, ejecuta esto al compilar, o copia la lista a tu propio host y usa <em>tus</em> copias de los archivos como URL.</p>
+
+  <h2>6. Comprueba una descarga</h2>
+  <p>Cada archivo de una lista tiene un <code>sha256</code>. Arma una línea de suma de verificación y deja que <code>sha256sum</code> la compare (el archivo de curvas de nivel más pequeño, Washington, D. C.):</p>
+<pre><code>$ curl -sLO https://github.com/Contournado/contournado/releases/download/us-v1/us.json
+$ jq -r '.areas[] | select(.code=="us-dc") | .files[] | select(.name=="us-dc-contours.pmtiles")
+         | "\(.sha256)  \(.name)"' us.json > dc.sha
+$ cat dc.sha
+1b1ee360e75070c9e1021bec7ce32fc5ca76f5321e502e0e4eef7629d5e3ca94  us-dc-contours.pmtiles
+$ curl -sLO https://github.com/Contournado/contournado/releases/download/us-v1/us-dc-contours.pmtiles
+$ sha256sum -c dc.sha
+us-dc-contours.pmtiles: OK</code></pre>
+  <p>Después de cambiar un byte de una copia, la misma comprobación imprimió <code>FAILED</code> y <code>WARNING: 1 computed checksum did NOT match</code>. Los dos espacios entre la suma y el nombre los exige <code>sha256sum -c</code>.</p>
+  <p class="note">Un archivo cortado con <code>pmtiles extract</code> es un archivo nuevo; las sumas de comprobación de la lista valen solo para las descargas.</p>
+
+  <h2>Con tus propios archivos</h2>
+  <p>Obtén los archivos en <a href="https://contournado.com/#download">contournado.com</a>, o recorta tu área como se explicó arriba, luego colócalos en un host de la sección 2 y usa esa URL en el código del mapa de los otros <a href="/es/examples/">ejemplos</a>.</p>
+
+  <h2>Crédito</h2>
+  <p class="credit">Muestra esto en tu mapa: <br><code>Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)</code><br><code>Hillshade: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)</code><br>Elevation tiles: © <a href="https://mapterhorn.com/attribution">Mapterhorn</a>.</p>
+
+  <h2>Páginas relacionadas</h2>
+  <p>Mira también: <a href="/es/examples/pieces.html">Un distrito en varias partes</a>, <a href="/es/examples/qgis.html">QGIS y GDAL</a>, <a href="/es/examples/maplibre-osm.html">Sobre OpenStreetMap, con MapLibre</a>. Todos están en los <a href="/es/examples/">ejemplos</a>. Descarga los archivos de tu distrito administrativo en las páginas de <a href="/es/country/us/">Estados Unidos</a> o <a href="/es/country/ca/">Canadá</a>.</p>
+</main>
+<footer>
+  <p>Contournado es gratuito. Si te sirve, puedes apoyarlo:</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img width="143" height="36" loading="lazy" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Apoya este proyecto en ko-fi.com"></a></p>
+  <p>Contournado · datos CC BY 4.0 · código GPL-3.0 · <a href="/es/about/">Acerca de</a> · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+<p class="machine">Esta página se tradujo automáticamente y puede tener errores. Si encuentras alguno, avísanos a <a href="mailto:incognati@incognati.com">incognati@incognati.com</a>. Si quieres ayudar a mejorar la calidad del idioma, escríbenos y podemos colaborar. En el equipo no tenemos hablantes nativos de la mayoría de los idiomas.</p></footer>
+</body>
+</html>

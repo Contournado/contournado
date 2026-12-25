@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curvas de nivel y sombreado del relieve en QGIS y GDAL, paso a paso</title>
+<meta name="description" content="Probado en QGIS 4.4 y 3.44: curvas de nivel desde GeoPackage o PMTiles, sombreado del relieve desde MBTiles sobre OpenStreetMap, y comandos de GDAL para listar, recortar y convertir.">
+<link rel="canonical" href="https://contournado.com/es/examples/qgis.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="Curvas de nivel y sombreado del relieve en QGIS y GDAL, paso a paso">
+<meta property="og:description" content="Probado en QGIS 4.4 y 3.44: curvas de nivel desde GeoPackage o PMTiles, sombreado del relieve desde MBTiles sobre OpenStreetMap, y comandos de GDAL para listar, recortar y convertir.">
+<meta property="og:url" content="https://contournado.com/es/examples/qgis.html">
+<meta property="og:locale" content="es_LA">
+<meta property="og:image" content="https://contournado.com/img/og/qgis.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contournado: QGIS y GDAL, sobre un fondo crema con curvas de nivel marrones.">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Curvas de nivel y sombreado del relieve en QGIS y GDAL, paso a paso">
+<meta name="twitter:description" content="Probado en QGIS 4.4 y 3.44: curvas de nivel desde GeoPackage o PMTiles, sombreado del relieve desde MBTiles sobre OpenStreetMap, y comandos de GDAL para listar, recortar y convertir.">
+<meta name="twitter:image" content="https://contournado.com/img/og/qgis.png">
+<meta name="twitter:image:alt" content="Contournado: QGIS y GDAL, sobre un fondo crema con curvas de nivel marrones.">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/examples/examples.css">
+<style>
+  table.fmt td:first-child, table.fmt th:first-child { white-space: nowrap; }
+  .steps ol, ol.steps { padding-inline-start: 1.4em; }
+  .steps li { margin: 0.6em 0; }
+  :not(pre) > code { overflow-wrap: anywhere; }
+  table.fmt code { overflow-wrap: normal; }
+  .tablewrap { overflow-x: auto; }
+  table.fmt { min-width: 36em; }
+  .warn { border-left: 4px solid var(--brown); padding: 0.1em 1em; background: var(--card); border-radius: 0 8px 8px 0; }
+</style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/examples/qgis.html">
+<link rel="alternate" hreflang="es" href="https://contournado.com/es/examples/qgis.html">
+<link rel="alternate" hreflang="x-default" href="https://contournado.com/examples/qgis.html">
+<script src="/lang.js"></script>
+<!-- /languages -->
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>QGIS y GDAL</h1>
+  <p class="tag">Curvas de nivel, sombreado del relieve y una base de OpenStreetMap en QGIS, paso a paso y probado en QGIS 4.4 y 3.44, y los comandos de GDAL que listan, recortan y convierten los archivos.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="/es/">Contournado</a> › <a href="/es/examples/">Ejemplos</a> › QGIS y GDAL</p>
+
+  <p>Esta página no tiene mapa en vivo. Tiene pasos numerados para QGIS y comandos para GDAL. La parte de QGIS se probó en el propio QGIS, con scripts (PyQGIS, sin ventana) en las imágenes oficiales de Docker: QGIS 4.4.1, la versión actual, y QGIS 3.44.17, la de soporte a largo plazo, cada una con GDAL 3.12.2. Cada capa de abajo se cargó, se comprobó y se dibujó sobre una capa de OpenStreetMap, y se miraron las imágenes. Las dos versiones dieron los mismos resultados en todas las pruebas. Los archivos de prueba fueron los archivos reales del Distrito de Columbia de las versiones publicadas (<code>us-dc-…</code>) y los archivos de ejemplo del monte Mansfield de este sitio. Los nombres de menús y pestañas están citados del <a href="https://docs.qgis.org/4.4/en/docs/user_manual/">manual de usuario de QGIS 4.4</a>. Los clics en los menús no se ejecutaron; sí se ejecutó aquello a lo que lleva cada clic. Los comandos de GDAL de la sección 6 se ejecutaron con GDAL 3.13.4 sobre los archivos reales de Vermont, y la salida citada ahí es lo que imprimieron.</p>
+
+  <h2>Qué archivo se abre dónde</h2>
+  <p>No todos los archivos de Contournado se abren igual en QGIS. Revisa primero esta tabla.</p>
+  <div class="tablewrap"><table class="fmt">
+    <tr><th>Archivo</th><th>QGIS 4.4.1 y 3.44.17</th><th>GDAL</th></tr>
+    <tr><td><code>-contours.gpkg.zip</code></td><td>Sí, descomprimido, o directamente desde el zip con <code>/vsizip/</code>. Paso 1.</td><td>Sí, también directamente desde el zip con <code>/vsizip/</code>.</td></tr>
+    <tr><td><code>-contours.pmtiles</code></td><td>Como capa vectorial común, sí, desde un archivo local o una dirección https (el controlador PMTiles de GDAL, paso 2). <b>No como capa de teselas vectoriales:</b> QGIS no tiene una fuente PMTiles para esas. A través de <code>pmtiles serve</code> como teselas vectoriales XYZ, sí (paso 2).</td><td>Sí, como datos vectoriales. El controlador se agregó en GDAL 3.8.</td></tr>
+    <tr><td><code>-hillshade.mbtiles</code></td><td>Sí, como capa ráster. Paso 3.</td><td>Sí.</td></tr>
+    <tr><td><code>-hillshade.pmtiles</code></td><td>No como archivo. A través de <code>pmtiles serve</code> como capa ráster XYZ, sí, si tu QGIS puede decodificar WebP (paso 3). Si no, usa el archivo MBTiles.</td><td>No. <code>gdalinfo</code> dice "not recognized as being in a supported file format", <code>ogrinfo</code> dice "Tile type WEBP not handled by the driver".</td></tr>
+    <tr><td><code>-elevation.pmtiles</code></td><td>No como archivo. A través de <code>pmtiles serve</code> como capa XYZ con el ajuste Terrarium, sí, si tu QGIS puede decodificar WebP (paso 4).</td><td>No, mismas respuestas que para el sombreado del relieve.</td></tr>
+  </table></div>
+  <p class="note">El sombreado del relieve de un distrito administrativo viene en partes, y una parte como <code>us-vt-1-hillshade.mbtiles</code> es grande (la parte de Vermont pesa 695 MB). Descarga solo las partes que cubren tu área.</p>
+
+  <h2>1. Las curvas de nivel desde el GeoPackage</h2>
+  <ol class="steps">
+    <li>Descarga <code>us-vt-contours.gpkg.zip</code> (o el archivo de tu distrito administrativo) desde <a href="https://contournado.com/#download">la lista de descargas</a> y descomprímelo. El zip contiene un solo archivo, <code>us-vt-contours.gpkg</code> (210 MB para Vermont). QGIS también abrió el archivo dentro del zip, con el origen <code>/vsizip/<i>path</i>/us-dc-contours.gpkg.zip/us-dc-contours.gpkg</code>, pero lo más directo es descomprimir primero.</li>
+    <li>En QGIS elige <b>Layer ► Add Layer ► Add Vector Layer</b> (<kbd>Ctrl+Shift+V</kbd>), selecciona el archivo <code>.gpkg</code> como conjunto de datos vectorial y presiona <b>Add</b>. Arrastrar el archivo desde el panel Browser al lienzo del mapa también funciona, como describe el manual. QGIS puede preguntar qué capa agregar. Hay una, <code>contours</code>.</li>
+    <li>La capa está en WGS 84 (EPSG:4326), y QGIS la reproyecta por sí solo al sistema de referencia de coordenadas de tu proyecto. Tiene los campos <code>ele</code> (pies, múltiplo de 20, tipo Integer), <code>ele_m</code> (metros, con una décima, Real) e <code>idx</code> (Integer: 1 en las curvas maestras, que van cada 100 pies, y 0 en las demás). El archivo del Distrito de Columbia, abierto en QGIS, tenía 520 líneas, 99 de ellas curvas maestras. El archivo de Vermont tiene 121,513.</li>
+    <li>Haz doble clic en la capa para abrir <b>Layer Properties</b>, ve a la pestaña <b>Symbology</b> y cambia <b>Single Symbol</b> por <b>Rule-based</b>. Haz doble clic en la fila predeterminada (o presiona <b>Edit rule</b>) y crea dos reglas, cada una con un <b>Filter</b>, un <b>Label</b> y un símbolo de línea: <ul> <li>Etiqueta <i>Índice</i>, filtro <code>"idx" = 1</code>, un marrón más oscuro, de unos 0.5 mm de ancho.</li>
+        <li>Etiqueta <i>Intermedia</i>, filtro <code>"idx" = 0</code>, un marrón más claro, de unos 0.2 mm de ancho.</li>
+      </ul>
+      Press <b>OK</b>.</li>
+    <li>Para etiquetar con alturas solo las curvas índice, abre la pestaña <b>Labels</b>, elige <b>Rule-based labeling</b> y agrega una regla con <b>Filter</b> <code>"idx" = 1</code>. En el grupo <b>Labels</b> del diálogo de la regla, establece <b>Value</b> en <code>"ele"</code> (o <code>"ele_m"</code> para metros). En la pestaña <b>Placement</b> elige <b>Curved</b>, que, según el manual, "draws the label following the curvature of the line feature". Define <b>Repeating Labels Distance</b> si quieres una altura cada cierto tramo en las líneas largas. Dibujadas así, las etiquetas siguieron las curvas índice y decían 100, 200 y 300.</li>
+    <li>En un distrito entero y a escalas pequeñas, el mapa se dibuja con lentitud. En el diálogo de cada regla, <b>Scale Range</b> limita la regla a las escalas que elijas. Por ejemplo, dale a la regla <i>Intermedia</i> un rango de escala para que solo se dibujen las curvas índice cuando estás muy alejado.</li>
+  </ol>
+  <div class="warn">
+    <p><b>Es fácil equivocarse.</b> <code>ele</code> está en pies, así que una etiqueta de <code>1000</code> son 1,000 pies, 304.8 m. En el GeoPackage <code>idx</code> es un entero: 1 en 24,314 de las 121,513 líneas de Vermont y 0 en el resto. En los archivos PMTiles es un valor verdadero o falso (paso 2). Los filtros <code>"idx"</code> (curvas maestras) y <code>NOT "idx"</code> (las demás) dieron las mismas líneas en los tres tipos de capa, y lo mismo <code>"idx" = 1</code> y <code>"idx" = 0</code>. Esas mismas líneas son las que cumplen <code>"ele" % 100 = 0</code>; en las expresiones de QGIS <code>%</code> es el resto de una división (<a href="https://docs.qgis.org/4.4/en/docs/user_manual/expressions/functions_list.html">lista de funciones</a>).</p>
+  </div>
+
+  <h2>2. El archivo PMTiles de curvas de nivel (<code>-contours.pmtiles</code>)</h2>
+  <p>Hay dos maneras, y son distintas.</p>
+  <h3>Capa vectorial simple (no hay nada que instalar)</h3>
+  <p>QGIS lee cualquier formato que lea su GDAL, y GDAL tiene un controlador PMTiles desde la versión 3.8 (<a href="https://gdal.org/en/stable/drivers/vector/pmtiles.html">controlador PMTiles de GDAL</a>). Las dos versiones de QGIS probadas incluyen GDAL 3.12.2. Para ver la tuya, abre <b>Help ► About</b>. Un QGIS compilado con un GDAL más antiguo no puede hacer esto.</p>
+  <ol class="steps">
+    <li>Elige <b>Layer ► Add Layer ► Add Vector Layer</b> (<kbd>Ctrl+Shift+V</kbd>) y selecciona el archivo <code>.pmtiles</code>. Si no se ofrece, elige <b>All files</b> en el filtro, como dice el manual para los formatos que no figuran. QGIS también reconoció el archivo cuando se encontró en el panel del Explorador.</li>
+    <li>Para un archivo en la web, usa el tipo de fuente <b>Protocol: HTTP(S), cloud, etc.</b>, el tipo <b>HTTP/HTTPS/FTP</b> y la dirección, por ejemplo la dirección de la versión del archivo. Se probó con la dirección de la versión de GitHub de <code>us-dc-contours.pmtiles</code>, y se abrió, tanto como dirección simple como con <code>/vsicurl/</code> delante.</li>
+    <li>La capa se llama <code>contours</code> y está en Web Mercator (EPSG:3857). Sus campos son <code>mvt_id</code> (vacío), <code>ele</code> (Real), <code>ele_m</code> (Real) e <code>idx</code> (<b>Boolean</b>, verdadero en las curvas maestras). Dale estilo como en el paso 1. Tanto <code>"idx"</code> como <code>"idx" = 1</code> seleccionan las curvas maestras, y <code>NOT "idx"</code> o <code>"idx" = 0</code> las demás.</li>
+  </ol>
+  <p>El inconveniente: el controlador lee un solo nivel de zoom del archivo, por defecto el más alto (14), y corta cada línea en los bordes de su tesela, así que las líneas llegan en pedazos. En el archivo de ejemplo la capa informó 3,987 elementos en el nivel por defecto, 2,419 con la fuente de la capa terminada en <code>|option:ZOOM_LEVEL=13</code> y 666 con <code>|option:ZOOM_LEVEL=11</code>. Estas cifras son solo una guía: leer los elementos uno por uno devuelve menos (en el archivo del Distrito de Columbia, 1,339 contra 1,630 informados, y lo mismo en GDAL a secas). Para análisis usa el GeoPackage. Para un mapa con zoom, usa la ruta siguiente.</p>
+
+  <h3>Capa de teselas vectoriales, mediante <code>pmtiles serve</code></h3>
+  <p>La <a href="https://docs.qgis.org/4.4/en/docs/user_manual/working_with_vector_tiles/vector_tiles.html">lista del manual de fuentes de teselas vectoriales</a> es: una plantilla XYZ remota, una plantilla XYZ local y una base de datos MBTiles local. PMTiles no figura, y se confirmó probándolo: QGIS 4.4.1, QGIS 3.44.17 y una versión de desarrollo 4.5 (la imagen <code>latest</code>) rechazaron una capa de teselas vectoriales creada con el uri <code>type=pmtiles&amp;url=…</code>, ya fuera que la url fuera una ruta simple, una dirección <code>file://</code> o la dirección de la versión publicada en GitHub. La capa resulta inválida. Los registros de cambios visuales desde QGIS 3.14, que introdujo las capas de teselas vectoriales, hasta la 4.4 no mencionan PMTiles, y una solicitud de PMTiles nativo sigue abierta en el rastreador de QGIS (<a href="https://github.com/qgis/QGIS/issues/68415">#68415</a>, abierta el 2026-12-23). Por eso entre el archivo y QGIS va un servidor de teselas.</p>
+  <ol class="steps">
+    <li>Obtén el programa de línea de comandos <code>pmtiles</code> en <a href="https://github.com/protomaps/go-pmtiles/releases">github.com/protomaps/go-pmtiles/releases</a> (estos pasos se ejecutaron con la versión 1.31.2).</li>
+    <li>Coloca el archivo <code>.pmtiles</code> en una carpeta y sirve esa carpeta: <code>pmtiles serve . --port=8080</code>. Cada archivo de la carpeta se convierte en una fuente de teselas XYZ, con el nombre del archivo sin <code>.pmtiles</code>: <code>http://localhost:8080/us-vt-contours/{z}/{x}/{y}.mvt</code>. La extensión debe coincidir con el tipo de tesela del archivo, que en el caso de las curvas de nivel es <code>mvt</code> (<a href="https://docs.protomaps.com/pmtiles/cli">documentación de la CLI de pmtiles</a>). El servidor responde con un error a una dirección <code>.pbf</code>.</li>
+    <li>Un archivo que está en un servidor web puede quedarse ahí: <code>pmtiles serve . --bucket=https://example.org/folder</code> lo lee con solicitudes de rango de bytes y sigue sirviendo teselas en <code>localhost</code>. Con <code>--bucket=https://github.com/Contournado/contournado/releases/download/us-v1</code>, QGIS dibujó <code>us-dc-contours</code> directamente desde la versión publicada. Si usas un servidor propio, debe admitir solicitudes de rango de bytes; consulta <a href="/es/examples/serving.html">cómo servir los archivos</a>.</li>
+    <li>En QGIS presiona el botón <b>Open Data Source Manager</b> (<kbd>Ctrl+L</kbd>), ve a la pestaña <b>Vector Tiles</b>, presiona <b>New</b> y elige <b>New Generic Connection…</b>. Completa un <b>Name</b>, la <b>Source URL</b> de arriba (que termina en <code>.mvt</code>), <b>Min. Zoom Level</b> 9 y <b>Max. Zoom Level</b> 14 (el rango de zoom del archivo de curvas de nivel), y presiona <b>OK</b> y luego <b>Add</b>. La dirección de ejemplo del manual termina en <code>.pbf</code> y dice que el servicio "must provide tiles in .pbf format", pero QGIS dibujó teselas desde una dirección que termina en <code>.mvt</code>, que es lo que son estas teselas. En un script, la misma capa es <code>QgsVectorTileLayer("type=xyz&amp;url=http://localhost:8080/us-vt-contours/{z}/{x}/{y}.mvt&amp;zmin=9&amp;zmax=14", "contours")</code>.</li>
+    <li>La capa llega con un símbolo por defecto. Dale estilo en <b>Layer Properties ► Symbology</b>. El diálogo de teselas vectoriales acepta reglas: cada una tiene una <b>Layer</b> (<code>contours</code>), un <b>Filter</b> y un símbolo. Usa los filtros <code>"idx"</code> (curvas maestras) y <code>NOT "idx"</code> (las demás). En las teselas, <code>idx</code> llega como valor verdadero o falso, y ambos filtros seleccionaron exactamente las líneas correctas. <code>"ele" % 100 = 0</code> y <code>"ele" % 100 &lt;> 0</code> dan la misma división. Las etiquetas van en la pestaña <b>Labels</b> de la misma forma, con el filtro <code>"idx"</code>, el campo <code>"ele"</code> y la ubicación <b>Curved</b>: se dibujaron a lo largo de las líneas.</li>
+  </ol>
+  <div class="warn">
+    <p><b>Es fácil equivocarse.</b> Las teselas traen líneas solo del zoom 9 al 14, y las líneas de 100 pies solo desde el zoom 11, así que fija el rango de zoom de la conexión de 9 a 14. El servidor de teselas debe seguir funcionando mientras QGIS muestra la capa. Un proyecto guardado con la dirección <code>localhost</code> no muestra nada en un equipo donde no hay ningún servidor.</p>
+  </div>
+
+  <h2>3. El sombreado del relieve, dibujado sobre el mapa base</h2>
+  <p>QGIS abre el archivo <b>MBTiles</b> (teselas PNG) como una capa ráster. En la prueba entró a través de GDAL como cuatro bandas (rojo, verde, azul y alfa, de 8 bits cada una) en Web Mercator (EPSG:3857), y al dibujarlo sobre OpenStreetMap con el modo de fusión predeterminado, el mapa base se veía a través del terreno transparente.</p>
+  <ol class="steps">
+    <li>Descarga <code>us-vt-1-hillshade.mbtiles</code> (o la pieza que cubra tu área) desde la <a href="https://contournado.com/#download">lista de descargas</a>.</li>
+    <li>Elige <b>Layer ► Add Layer ► Add Raster Layer</b> (<kbd>Ctrl+Shift+R</kbd>), deja el tipo de origen como archivo, elige el archivo <code>.mbtiles</code> y pulsa <b>Add</b>. Si tienes varias partes de un distrito, añade cada una. (Cuando QGIS encuentra el archivo por su cuenta, por ejemplo en el panel del Explorador, puede leerlo con su propio lector de MBTiles en lugar de GDAL. La imagen fue la misma.)</li>
+    <li>En el panel <b>Layers</b> arrastra el sombreado del relieve por encima del mapa base y por debajo de las curvas de nivel. Orden, de arriba abajo: curvas de nivel, sombreado del relieve, OpenStreetMap.</li>
+    <li>Deja el modo de fusión como está. El predeterminado es el normal. Para un aspecto más suave usa <b>Layer Properties ► Transparency</b> y baja el control deslizante <b>Global opacity</b>.</li>
+  </ol>
+  <div class="warn">
+    <p><b>Es fácil equivocarse.</b> No uses un modo de fusión como Multiplicar para «que parezca sombreado». Las teselas ya traen su propia transparencia: sombras negras y luces blancas, cada una tan opaca como empinada es la pendiente, y el terreno plano totalmente claro. Un modo de fusión que oscurece (Multiplicar) no puede dibujar las luces blancas, y el sombreado queda desequilibrado. El sombreado del relieve se dibuja con luz del noroeste, así que las pendientes que miran al noroeste se ven claras.</p>
+  </div>
+  <h3>El sombreado del relieve en <code>.pmtiles</code></h3>
+  <p>QGIS no puede abrir <code>-hillshade.pmtiles</code> como archivo: ambas versiones de QGIS respondieron "Cannot open GDAL dataset", porque las teselas son WebP y el controlador PMTiles de GDAL solo lee teselas vectoriales. Usa el archivo <code>.mbtiles</code>. A través de un servidor de teselas funciona, con una condición:</p>
+  <ol class="steps">
+    <li>Sirve el archivo como en el paso 2. Las teselas están en <code>http://localhost:8080/us-vt-1-hillshade/{z}/{x}/{y}.webp</code>.</li>
+    <li>Abre el <b>Data Source Manager</b> (<kbd>Ctrl+L</kbd>), ve a la pestaña <b>XYZ</b>, presiona <b>New</b>, escribe un <b>Name</b> y la URL, <b>Min. Zoom level</b> 1 y <b>Max. Zoom level</b> 15, deja <b>Tile Resolution</b> en <i>Unknown</i> e <b>Interpretation</b> en <b>Default</b>. Presiona <b>OK</b> y luego <b>Add</b>.</li>
+  </ol>
+  <div class="warn">
+    <p><b>Es fácil equivocarse.</b> QGIS necesita la compatibilidad de Qt con imágenes WebP para dibujar esas teselas. Las imágenes oficiales de Docker <code>qgis/qgis</code> no la tienen: la capa era válida, pero el mapa seguía vacío, sin ningún error. Tras instalar los complementos de formatos de imagen de Qt (el paquete de Debian y Ubuntu <code>qt6-image-formats-plugins</code> para QGIS 4.4.1, <code>qt5-image-formats-plugins</code> para 3.44.17), la misma capa se dibujó, con transparencia, sobre OpenStreetMap (con finas líneas en algunos bordes de teselas, que la imagen de MBTiles no mostraba). No se probaron los paquetes de QGIS para Windows, macOS ni los de las distribuciones. Si la capa sigue vacía en tu equipo, esto es lo primero que hay que sospechar, y el archivo MBTiles es la salida.</p>
+  </div>
+
+  <h2>4. El archivo de elevación</h2>
+  <p>Las teselas de elevación (<code>-elevation.pmtiles</code>) son las teselas de terreno de Mapterhorn, sin cambios: WebP, 512 px, zoom 0 a 12, con codificación Terrarium, altura en metros = R × 256 + G + B / 256 − 32768. Al decodificar de este modo la tesela de ejemplo 12/1219/1480 se obtuvieron alturas de 201.0 a 1,338.5 m, lo que concuerda con el monte Mansfield (unos 1,339 m).</p>
+  <p>QGIS no abre el archivo por sí mismo (ambas versiones: "Cannot open GDAL dataset"). Lo que funciona es el servidor de teselas del paso 2 y una capa <b>XYZ</b>. El manual dice que una conexión XYZ tiene un ajuste <b>Interpretation</b> que "converts WMTS/XYZ raster datasets to a raster layer of single band float type", con los esquemas <b>Default</b>, <b>MapTiler Terrain RGB</b> y <b>Terrarium Terrain RGB</b>. El esquema Terrarium apareció en QGIS 3.24 (<a href="https://qgis.org/project/visual-changelogs/visualchangelog324/">visual changelog</a>).</p>
+  <ol class="steps">
+    <li>Sirve la carpeta con <code>pmtiles serve . --port=8080</code>. Las teselas de elevación están en <code>http://localhost:8080/us-vt-elevation/{z}/{x}/{y}.webp</code>.</li>
+    <li>Abre el <b>Data Source Manager</b> (<kbd>Ctrl+L</kbd>), ve a la pestaña <b>XYZ</b>, presiona <b>New</b>, escribe un <b>Name</b> y la URL, <b>Min. Zoom level</b> 0 y <b>Max. Zoom level</b> 12, <b>Tile Resolution</b> <i>High (512x512 / 192DPI)</i> e <b>Interpretation</b> <i>Terrarium Terrain RGB</i>. Presiona <b>OK</b> y luego <b>Add</b>.</li>
+  </ol>
+  <p>Probado con el ejemplo de Mansfield: la capa entró como una banda de flotantes de 32 bits, y el valor leído en la cima del monte Mansfield fue 1,338.5 m. Esto necesita el mismo soporte de WebP que el sombreado de arriba. Las otras dos opciones no dieron alturas utilizables: <b>MapTiler Terrain RGB</b> leyó 863,126 en el mismo punto, y <b>Default</b> no dio ningún valor. Usa la capa para dar estilo según la altura, muestrear alturas o alimentar las herramientas de Processing. Para las curvas de nivel no la necesitas: salen del archivo de curvas.</p>
+
+  <h2>5. Una base de OpenStreetMap debajo</h2>
+  <ol class="steps">
+    <li>Presiona <b>Open Data Source Manager</b> (<kbd>Ctrl+L</kbd>) y ve a la pestaña <b>XYZ</b>. El manual dice que QGIS incluye de forma predeterminada una conexión <b>OpenStreetMap</b> (junto a <b>Mapzen Global Terrain</b>). En el panel Browser está en <b>XYZ Tiles</b>; con doble clic se agrega.</li>
+    <li>Si falta, créala con <b>New</b>: URL <code>https://tile.openstreetmap.org/{z}/{x}/{y}.png</code>, <b>Min. Zoom level</b> 0 y <b>Max. Zoom level</b> 19 (los valores del ejemplo del propio manual). Esta dirección cargó en la prueba.</li>
+    <li>Arrastra la capa al final del panel <b>Layers</b>.</li>
+  </ol>
+  <p>La pila terminada, de arriba abajo en el panel <b>Layers</b>: <i>contours</i>, <i>hillshade</i>, <i>OpenStreetMap</i>. Dibujadas en ese orden, con curvas maestras en marrón oscuro, curvas intermedias en marrón claro, etiquetas de altura curvas y el sombreado del relieve a plena opacidad, tanto el GeoPackage con el sombreado en MBTiles (Distrito de Columbia) como las curvas servidas por teselas con el sombreado servido por teselas (monte Mansfield) dieron un mapa limpio.</p>
+  <p class="note">El servidor de teselas estándar de OpenStreetMap es para uso ligero. Su <a href="https://operations.osmfoundation.org/policies/tiles/">política de uso de teselas</a> pide un crédito: © OpenStreetMap contributors.</p>
+
+  <h2>6. Comandos breves de GDAL</h2>
+  <p>Estos necesitan los programas de línea de comandos de GDAL (<code>ogrinfo</code>, <code>ogr2ogr</code>, <code>gdalinfo</code>, <code>gdal_translate</code>). Todo lo de esta sección se ejecutó, con GDAL 3.13.4 (QGIS 4.4.1 y 3.44.17 incluyen GDAL 3.12.2), con el GeoPackage de Vermont (<code>us-vt-contours.gpkg</code>) y la parte de sombreado del relieve de Vermont (<code>us-vt-1-hillshade.mbtiles</code>).</p>
+  <ol class="steps">
+    <li>Lista las capas del GeoPackage: <pre><code>ogrinfo us-vt-contours.gpkg</code></pre> Imprimió <code>1: contours (Multi Line String)</code>. Agrega <code>-so</code> y el nombre de la capa para obtener un resumen sin los elementos: <pre><code>ogrinfo -so us-vt-contours.gpkg contours</code></pre> Imprimió Feature Count 121513, extent (-73.426751, 42.726893) to (-71.465775, 45.016648), y los campos <code>ele: Integer</code>, <code>ele_m: Real</code> e <code>idx: Integer</code>. Lo mismo funciona sin descomprimir: <code>ogrinfo -so /vsizip/us-vt-contours.gpkg.zip/us-vt-contours.gpkg contours</code>.</li>
+    <li>Recorta un área como GeoJSON. El orden de longitud y latitud es oeste, sur, este, norte: <pre><code>ogr2ogr -f GeoJSON mansfield.geojson us-vt-contours.gpkg -clipsrc -72.86 44.50 -72.74 44.58 contours</code></pre> Esto dio 773 líneas (3 MB) cuya extensión coincide exactamente con el recuadro. Con <code>-spat</code> en lugar de <code>-clipsrc</code> obtienes las líneas que tocan el recuadro, enteras, por lo que sobresalen de él.</li>
+    <li>Lo mismo como Shapefile (una carpeta con <code>contours.shp</code> y sus archivos acompañantes): <pre><code>ogr2ogr -f "ESRI Shapefile" mansfield-shp us-vt-contours.gpkg -clipsrc -72.86 44.50 -72.74 44.58 -nln contours</code></pre> También 773 líneas, con los campos <code>ele</code>, <code>ele_m</code> e <code>idx</code> conservados.</li>
+    <li>Solo las curvas índice, con un filtro: <pre><code>ogr2ogr -f GeoJSON index.geojson us-vt-contours.gpkg -clipsrc -72.86 44.50 -72.74 44.58 -where "idx = 1" contours</code></pre> Esto dio 155 líneas en el recuadro.</li>
+    <li>Mira el MBTiles del sombreado del relieve: <pre><code>gdalinfo us-vt-1-hillshade.mbtiles</code></pre> Mostró el controlador <code>MBTiles</code>, un tamaño de 24576 × 30720 píxeles (zoom 15, el zoom más alto del archivo, que el controlador elige cuando no se indica ninguno, ya que el manual dice que selecciona el nivel de zoom máximo), el sistema de coordenadas WGS 84 / Pseudo-Mercator y cuatro bandas, ColorInterp Red, Green, Blue y Alpha.</li>
+    <li>Convierte una ventana del sombreado del relieve en un GeoTIFF: <pre><code>gdal_translate -oo ZOOM_LEVEL=13 -projwin_srs EPSG:4326 -projwin -72.86 44.58 -72.74 44.50 -co COMPRESS=DEFLATE -co TILED=YES us-vt-1-hillshade.mbtiles mansfield-hillshade.tif</code></pre> Aquí el orden de la ventana es oeste, norte, este, sur. <code>ZOOM_LEVEL</code> es una opción de apertura del controlador MBTiles («Integer value between 0 and the maximum filled in the tiles table»). Con <code>ZOOM_LEVEL=13</code> esta ventana mide 700 × 655 píxeles y el archivo pesó 0.5 MB. Cada nivel de zoom adicional duplica el ancho y el alto. El manifiesto del sombreado da el rango de zoom, de 1 a 15.</li>
+  </ol>
+  <div class="warn">
+    <p><b>Es fácil equivocarse.</b> Sin <code>-projwin</code>, <code>gdal_translate</code> convierte la parte completa. En el zoom 15 son 24576 × 30720 píxeles de cuatro bytes cada uno, unos 3 GB antes de comprimir. Corta una ventana o baja el zoom. El GeoTIFF conserva la banda alfa, así que sigue siendo transparente. La documentación de GDAL dice que desde GDAL 3.11 se transforma toda la extensión de <code>-projwin</code> al sistema de coordenadas del conjunto de datos, mientras que antes solo se transformaban sus dos esquinas, así que la ventana puede variar un poco en versiones anteriores.</p>
+    <p>También puedes abrir las teselas de curvas de nivel con GDAL (<code>ogrinfo -so /vsicurl/https://example.org/us-vt-contours.pmtiles</code>, capa <code>contours</code>, campos <code>ele</code>, <code>ele_m</code>, <code>idx</code>), pero las teselas se cortan en sus bordes, así que las líneas llegan en pedazos. El archivo de ejemplo (monte Mansfield) informó 3,987 elementos en su zoom por defecto (el más alto, 14) y 2,419 con <code>-oo ZOOM_LEVEL=13</code>, frente a 773 líneas en el recorte GeoPackage de la misma caja (las teselas llegan un poco más allá de la caja). QGIS, que usa el mismo controlador, informó las mismas dos cifras. Leer los elementos uno por uno devuelve menos que la cifra informada. Para análisis usa el GeoPackage.</p>
+  </div>
+
+  <h2>Lo que no se probó</h2>
+  <p class="note">No se abrió ninguna ventana de QGIS: los nombres de menús y pestañas de arriba vienen del manual, y las capas se cargaron y dibujaron mediante un script. No se ejecutaron los instaladores de Windows y macOS ni los paquetes de distribución de QGIS, lo cual importa para WebP (pasos 3 y 4) y para la versión de GDAL (paso 2). No se ejecutaron versiones de QGIS distintas de la 4.4.1 y la 3.44.17, salvo una compilación de desarrollo 4.5 para la cuestión de las teselas vectoriales. No se abrieron en QGIS archivos de distritos completos (del tamaño de Vermont); sí se abrieron los del Distrito de Columbia y la muestra del monte Mansfield.</p>
+
+  <h2>Crédito</h2>
+  <p class="credit">Muestra las líneas de crédito en los mapas y diseños que publiques:<br> Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)<br> Hillshade: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)<br> Elevation tiles: © <a href="https://mapterhorn.com/attribution">Mapterhorn</a><br> Base map: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></p>
+
+  <h2>Páginas relacionadas</h2>
+  <p>Mira también: <a href="/es/examples/phone-apps.html">Mapas sin conexión en el teléfono</a>, <a href="/es/examples/serving.html">Alojar los archivos y recortar tu propia área</a>, <a href="/es/examples/pieces.html">Un distrito en varias partes</a>. Todos están en los <a href="/es/examples/">ejemplos</a>. Descarga los archivos de tu distrito administrativo en las páginas de <a href="/es/country/us/">Estados Unidos</a> o <a href="/es/country/ca/">Canadá</a>.</p>
+</main>
+<footer>
+  <p>Contournado es gratuito. Si te sirve, puedes apoyarlo:</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img width="143" height="36" loading="lazy" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Apoya este proyecto en ko-fi.com"></a></p>
+  <p>Contournado · datos CC BY 4.0 · código GPL-3.0 · <a href="/es/about/">Acerca de</a> · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+<p class="machine">Esta página se tradujo automáticamente y puede tener errores. Si encuentras alguno, avísanos a <a href="mailto:incognati@incognati.com">incognati@incognati.com</a>. Si quieres ayudar a mejorar la calidad del idioma, escríbenos y podemos colaborar. En el equipo no tenemos hablantes nativos de la mayoría de los idiomas.</p></footer>
+</body>
+</html>

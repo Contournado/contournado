@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curvas de nivel en un estilo de OpenFreeMap con MapLibre GL JS</title>
+<meta name="description" content="Inserta el sombreado del relieve y las curvas de nivel de Contournado dentro de un estilo de OpenFreeMap en MapLibre GL JS: el sombreado del relieve debajo de las carreteras, las curvas de nivel debajo de las etiquetas.">
+<link rel="canonical" href="https://contournado.com/es/examples/maplibre-vector.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="Curvas de nivel en un estilo de OpenFreeMap con MapLibre GL JS">
+<meta property="og:description" content="Inserta el sombreado del relieve y las curvas de nivel de Contournado dentro de un estilo de OpenFreeMap en MapLibre GL JS: el sombreado del relieve debajo de las carreteras, las curvas de nivel debajo de las etiquetas.">
+<meta property="og:url" content="https://contournado.com/es/examples/maplibre-vector.html">
+<meta property="og:locale" content="es_LA">
+<meta property="og:image" content="https://contournado.com/img/og/maplibre-vector.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ejemplo de Contournado: dentro de un mapa base vectorial, OpenFreeMap. Un mapa de MapLibre del monte Mansfield, Vermont, en un estilo de OpenFreeMap, con el sombreado del relieve debajo de las calles y curvas de nivel marrones con etiquetas de altura debajo de los nombres de lugares.">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Curvas de nivel en un estilo de OpenFreeMap con MapLibre GL JS">
+<meta name="twitter:description" content="Inserta el sombreado del relieve y las curvas de nivel de Contournado dentro de un estilo de OpenFreeMap en MapLibre GL JS: el sombreado del relieve debajo de las carreteras, las curvas de nivel debajo de las etiquetas.">
+<meta name="twitter:image" content="https://contournado.com/img/og/maplibre-vector.png">
+<meta name="twitter:image:alt" content="Ejemplo de Contournado: dentro de un mapa base vectorial, OpenFreeMap. Un mapa de MapLibre del monte Mansfield, Vermont, en un estilo de OpenFreeMap, con el sombreado del relieve debajo de las calles y curvas de nivel marrones con etiquetas de altura debajo de los nombres de lugares.">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/examples/examples.css">
+<style>
+  pre.out { margin: 0.4em 0 0; font-size: 0.8em; }
+  .controls input[type=range] { width: 8em; }
+</style>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<script src="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js" integrity="sha384-X6kbdejl82fAIaiA17OIV7LfhWyT6rQvwuUjE6h1+vcrMM+DMjVkzy6lgHDrNksF" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/pmtiles@4.5.0/dist/pmtiles.js" integrity="sha384-pbKNZbDshUsLnZMIVsn/t+j3xEY9PGfuX5Z22l5rcy/obXz3EwaMx1F5d9sRsJMn" crossorigin="anonymous"></script>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/examples/maplibre-vector.html">
+<link rel="alternate" hreflang="es" href="https://contournado.com/es/examples/maplibre-vector.html">
+<link rel="alternate" hreflang="x-default" href="https://contournado.com/examples/maplibre-vector.html">
+<script src="/lang.js"></script>
+<!-- /languages -->
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>Dentro de un mapa base vectorial: OpenFreeMap</h1>
+  <p class="tag">Coloca el sombreado del relieve debajo de las carreteras y las curvas de nivel debajo de las etiquetas, dentro del estilo, con MapLibre GL JS.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="/es/">Contournado</a> › <a href="/es/examples/">Ejemplos</a> › Dentro de un mapa base vectorial: OpenFreeMap</p>
+
+  <div class="controls">
+    <label>Base map
+      <select id="base"><option value="liberty">liberty</option><option value="bright">bright</option><option value="positron">positron</option></select>
+    </label>
+    <label><input type="checkbox" id="hill-on" checked> Sombreado del relieve</label>
+    <label>Opacidad <input type="range" id="hill-opacity" min="0" max="1" step="0.05" value="0.7" aria-label="Opacidad del sombreado del relieve"></label>
+    <label><input type="checkbox" id="contour-on" checked> Curvas de nivel</label>
+  </div>
+  <div id="map" class="map"></div>
+  <p class="note">El ejemplo cubre solo el monte Mansfield y Stowe, Vermont, así que el mapa no puede salir de esa área. Acércate para ver las etiquetas de altura en las líneas de 100 pies. Lo que el código encontró en el estilo que elegiste:</p>
+  <pre class="out" id="anchors">loading</pre>
+
+  <h2>Cómo funciona</h2>
+  <p>Un estilo es una lista de capas, dibujadas de la primera a la última. Una capa que añades con <code>map.addLayer(layer, beforeId)</code> va justo debajo de la capa llamada <code>beforeId</code>. Sin <code>beforeId</code> va encima de todo, sobre los nombres de las calles, que es el error que esta página evita.</p>
+  <ol class="steps">
+    <li><b>Encuentra las etiquetas.</b> Las curvas de nivel y sus etiquetas de altura van antes de la primera capa de tipo <code>symbol</code>. En liberty es <code>road_one_way_arrow</code>, en bright <code>road_oneway</code> y en positron <code>waterway_line_label</code>: los nombres cambian, la regla no. Todos los nombres de lugares y de calles quedan por encima de las líneas. En liberty y bright las líneas quedan sobre las propias calles, porque la primera capa de símbolos viene justo después.</li>
+    <li><b>Encuentra las calles.</b> Un estilo que no escribiste tú tiene sus propios nombres de capa, y varían de un estilo a otro, así que el código no usa nombres. Todos los estilos de OpenFreeMap leen datos de OpenMapTiles, por lo que el código mira el <code>source-layer</code> de cada capa y toma la primera que dibuja <code>waterway</code>, <code>transportation</code>, <code>building</code> o <code>boundary</code>. La cobertura del suelo y los parques van antes. El sombreado del relieve va justo debajo.</li>
+    <li><b>Vuelve a añadirlas después de <code>setStyle</code>.</b> Llamar a <code>map.setStyle()</code> lo reemplaza todo, también tus fuentes y capas. El evento <code>style.load</code> se dispara cada vez que se carga un estilo, la primera vez incluida, así que pon todo lo que añadas en una sola función y llámala desde ese evento. Lee el estado actual de los interruptores dentro de esa función, para que las opciones se conserven al cambiar de mapa base.</li>
+    <li><b>Reutiliza los glifos del estilo.</b> Una capa <code>symbol</code> necesita una fuente de la URL <code>glyphs</code> del estilo. No inventes un nombre: reúne los valores de <code>text-font</code> de las propias capas del estilo. Los tres estilos de OpenFreeMap usan <code>Noto Sans Regular</code>, <code>Noto Sans Italic</code> y <code>Noto Sans Bold</code>, así que aquí las etiquetas usan <code>Noto Sans Regular</code>.</li>
+  </ol>
+  <p>El sombreado del relieve es una superposición con transparencia: sombras negras, luces blancas, terreno plano transparente. No necesita modo de fusión. La capa de curvas de nivel lleva los campos <code>ele</code> (pies), <code>ele_m</code> (metros) e <code>idx</code> (verdadero en cada línea de 100 pies); las etiquetas muestran <code>ele</code> solo en las líneas <code>idx</code>.</p>
+  <p>Para recorrer un estilo en la consola del navegador, ejecuta <code>map.getStyle().layers.map(l => l.id + ' ' + l.type)</code>.</p>
+
+  <h2>El código</h2>
+  <p>Con <code>maplibre-gl@5.24.2</code> y <code>pmtiles@4.5.0</code> cargados, y con un elemento de mapa y los interruptores (<code>hill-on</code>, <code>hill-opacity</code>, <code>contour-on</code>, <code>base</code>) en la página:</p>
+<pre><code>const OFM = 'https://tiles.openfreemap.org/styles/';  // liberty, bright, or positron
+const CONTOURS = 'https://example.org/us-vt-contours.pmtiles';
+const HILLSHADE = 'https://example.org/us-vt-1-hillshade.pmtiles';
+
+const hillOn = document.getElementById('hill-on');
+const hillOpacity = document.getElementById('hill-opacity');
+const contourOn = document.getElementById('contour-on');
+
+maplibregl.addProtocol('pmtiles', new pmtiles.Protocol().tile);
+
+const map = new maplibregl.Map({
+  container: 'map',
+  style: OFM + 'liberty',
+  center: [-72.80, 44.54],
+  zoom: 12.5,
+  maxZoom: 16,
+  minZoom: 10,
+  maxBounds: [[-73.10, 44.38], [-72.50, 44.70]]
+});
+map.addControl(new maplibregl.NavigationControl());
+
+// Find the "before" layers in a style you did not write.
+function findAnchors(layers) {
+  // Contours and their labels go under the first label (symbol) layer.
+  const firstSymbol = layers.find(l =&gt; l.type === 'symbol');
+  // The hillshade goes under the first layer that draws water lines, roads,
+  // buildings, or boundaries (OpenMapTiles source layers), so land cover
+  // stays below it and the roads stay above it.
+  const roadLike = ['waterway', 'transportation', 'building', 'boundary'];
+  const firstRoad = layers.find(l =&gt; roadLike.includes(l['source-layer']));
+  return { symbolId: firstSymbol &amp;&amp; firstSymbol.id, roadId: firstRoad &amp;&amp; firstRoad.id };
+}
+
+// Runs after every style load, so the layers come back after setStyle().
+function addContournado() {
+  const layers = map.getStyle().layers;
+  const { symbolId, roadId } = findAnchors(layers);
+  // The fonts this style's glyph server has: the ones its own labels use.
+  const fonts = [...new Set(layers.flatMap(l =&gt; (l.layout &amp;&amp; l.layout['text-font']) || []))];
+  const font = fonts.includes('Noto Sans Regular') ? ['Noto Sans Regular'] : [fonts[0]];
+
+  map.addSource('hillshade', {
+    type: 'raster', url: 'pmtiles://' + HILLSHADE, tileSize: 256,
+    attribution: 'Hillshade: &lt;a href="https://contournado.com"&gt;Contournado&lt;/a&gt;, CC BY 4.0, from &lt;a href="https://mapterhorn.com/attribution"&gt;Mapterhorn&lt;/a&gt; elevation data (USGS 3DEP)'
+  });
+  map.addSource('contours', {
+    type: 'vector', url: 'pmtiles://' + CONTOURS,
+    attribution: 'Contour lines: &lt;a href="https://contournado.com"&gt;Contournado&lt;/a&gt;, CC BY 4.0, from &lt;a href="https://mapterhorn.com/attribution"&gt;Mapterhorn&lt;/a&gt; elevation data (USGS 3DEP)'
+  });
+
+  map.addLayer({
+    id: 'hillshade', type: 'raster', source: 'hillshade',
+    layout: { visibility: hillOn.checked ? 'visible' : 'none' },
+    paint: { 'raster-opacity': Number(hillOpacity.value) }
+  }, roadId);
+
+  map.addLayer({
+    id: 'contours', type: 'line', source: 'contours', 'source-layer': 'contours',
+    layout: { visibility: contourOn.checked ? 'visible' : 'none' },
+    paint: {
+      'line-color': '#8a5a35',
+      'line-width': ['case', ['get', 'idx'], 1.4, 0.6],
+      'line-opacity': 0.8
+    }
+  }, symbolId);
+
+  map.addLayer({
+    id: 'contour-labels', type: 'symbol', source: 'contours', 'source-layer': 'contours',
+    filter: ['==', ['get', 'idx'], true],
+    layout: {
+      visibility: contourOn.checked ? 'visible' : 'none',
+      'symbol-placement': 'line',
+      'text-field': ['concat', ['to-string', ['get', 'ele']], ' ft'],
+      'text-font': font,
+      'text-size': 11
+    },
+    paint: { 'text-color': '#5c3a1e', 'text-halo-color': 'rgba(255,255,255,0.85)', 'text-halo-width': 1.5 }
+  }, symbolId);
+}
+map.on('style.load', addContournado);
+
+// Controls
+document.getElementById('base').addEventListener('change', e =&gt; map.setStyle(OFM + e.target.value));
+hillOn.addEventListener('change', () =&gt;
+  map.setLayoutProperty('hillshade', 'visibility', hillOn.checked ? 'visible' : 'none'));
+hillOpacity.addEventListener('input', () =&gt;
+  map.setPaintProperty('hillshade', 'raster-opacity', Number(hillOpacity.value)));
+contourOn.addEventListener('change', () =&gt; {
+  const v = contourOn.checked ? 'visible' : 'none';
+  map.setLayoutProperty('contours', 'visibility', v);
+  map.setLayoutProperty('contour-labels', 'visibility', v);
+});
+</code></pre>
+
+  <h2>Con tus propios archivos</h2>
+  <p>Obtén los archivos reales en <a href="https://contournado.com/#download">contournado.com</a>: <code>us-vt-contours.pmtiles</code> y una pieza del sombreado del relieve, como <code>us-vt-1-hillshade.pmtiles</code>. Un navegador no puede leerlos directamente desde la página de la versión. Colócalos en un host que sirva rangos de bytes con encabezados CORS, o detrás de un servidor de teselas; <a href="/es/examples/serving.html">Servir los archivos</a> muestra cómo. Luego reemplaza las dos URL de ejemplo. Las curvas de nivel cubren del zoom 9 al 14 y el sombreado del relieve del zoom 1 al 15; MapLibre los amplía más allá de eso.</p>
+
+  <h2>Crédito</h2>
+  <p>Las dos fuentes llevan sus líneas de crédito, así que el control de atribución del mapa las muestra junto a la propia de OpenFreeMap. Conserva ambas en tu mapa:</p>
+  <p class="credit">Curvas de nivel: Contournado (contournado.com), CC BY 4.0, a partir de datos de elevación de Mapterhorn (USGS 3DEP)<br>Sombreado del relieve: Contournado (contournado.com), CC BY 4.0, a partir de datos de elevación de Mapterhorn (USGS 3DEP)</p>
+  <p>El crédito del mapa base viene del estilo de OpenFreeMap.</p>
+  <h2>Páginas relacionadas</h2>
+  <p>Consulta también: <a href="/es/examples/maplibre-osm.html">Sobre OpenStreetMap, con MapLibre</a>, <a href="/es/examples/maplibre-imagery.html">Sobre imágenes aéreas y mapa topográfico del USGS</a>, <a href="/es/examples/serving.html">Alojar los archivos y recortar tu propia área</a>. Todos están en la lista de <a href="/es/examples/">ejemplos</a>. Obtén los archivos de tu distrito administrativo en las páginas de <a href="/es/country/us/">Estados Unidos</a> o <a href="/es/country/ca/">Canadá</a>.</p>
+</main>
+<footer>
+  <p>Contournado es gratuito. Si te sirve, puedes apoyarlo:</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img width="143" height="36" loading="lazy" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Apoya este proyecto en ko-fi.com"></a></p>
+  <p>Contournado · datos CC BY 4.0 · código GPL-3.0 · <a href="/es/about/">Acerca de</a> · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+<p class="machine">Esta página se tradujo automáticamente y puede tener errores. Si encuentras alguno, avísanos a <a href="mailto:incognati@incognati.com">incognati@incognati.com</a>. Si quieres ayudar a mejorar la calidad del idioma, escríbenos y podemos colaborar. En el equipo no tenemos hablantes nativos de la mayoría de los idiomas.</p></footer>
+<script>
+const OFM = 'https://tiles.openfreemap.org/styles/';
+const CONTOURS = new URL('/examples/data/mansfield-contours.pmtiles', location.href).href;
+const HILLSHADE = new URL('/examples/data/mansfield-hillshade.pmtiles', location.href).href;
+
+const hillOn = document.getElementById('hill-on');
+const hillOpacity = document.getElementById('hill-opacity');
+const contourOn = document.getElementById('contour-on');
+
+maplibregl.addProtocol('pmtiles', new pmtiles.Protocol().tile);
+
+const map = new maplibregl.Map({
+  container: 'map',
+  style: OFM + 'liberty',
+  center: [-72.80, 44.54],
+  zoom: 12.5,
+  maxZoom: 16,
+  minZoom: 10,
+  maxBounds: [[-73.10, 44.38], [-72.50, 44.70]]
+});
+map.addControl(new maplibregl.NavigationControl());
+
+// Find the "before" layers in a style you did not write.
+function findAnchors(layers) {
+  // Contours and their labels go under the first label (symbol) layer.
+  const firstSymbol = layers.find(l => l.type === 'symbol');
+  // The hillshade goes under the first layer that draws water lines, roads,
+  // buildings, or boundaries (OpenMapTiles source layers), so land cover
+  // stays below it and the roads stay above it.
+  const roadLike = ['waterway', 'transportation', 'building', 'boundary'];
+  const firstRoad = layers.find(l => roadLike.includes(l['source-layer']));
+  return { symbolId: firstSymbol && firstSymbol.id, roadId: firstRoad && firstRoad.id };
+}
+
+// Runs after every style load, so the layers come back after setStyle().
+function addContournado() {
+  const layers = map.getStyle().layers;
+  const { symbolId, roadId } = findAnchors(layers);
+  // The fonts this style's glyph server has: the ones its own labels use.
+  const fonts = [...new Set(layers.flatMap(l => (l.layout && l.layout['text-font']) || []))];
+  const font = fonts.includes('Noto Sans Regular') ? ['Noto Sans Regular'] : [fonts[0]];
+
+  map.addSource('hillshade', {
+    type: 'raster', url: 'pmtiles://' + HILLSHADE, tileSize: 256,
+    attribution: 'Hillshade: <a href="https://contournado.com">Contournado</a>, CC BY 4.0, from <a href="https://mapterhorn.com/attribution">Mapterhorn</a> elevation data (USGS 3DEP)'
+  });
+  map.addSource('contours', {
+    type: 'vector', url: 'pmtiles://' + CONTOURS,
+    attribution: 'Contour lines: <a href="https://contournado.com">Contournado</a>, CC BY 4.0, from <a href="https://mapterhorn.com/attribution">Mapterhorn</a> elevation data (USGS 3DEP)'
+  });
+
+  map.addLayer({
+    id: 'hillshade', type: 'raster', source: 'hillshade',
+    layout: { visibility: hillOn.checked ? 'visible' : 'none' },
+    paint: { 'raster-opacity': Number(hillOpacity.value) }
+  }, roadId);
+
+  map.addLayer({
+    id: 'contours', type: 'line', source: 'contours', 'source-layer': 'contours',
+    layout: { visibility: contourOn.checked ? 'visible' : 'none' },
+    paint: {
+      'line-color': '#8a5a35',
+      'line-width': ['case', ['get', 'idx'], 1.4, 0.6],
+      'line-opacity': 0.8
+    }
+  }, symbolId);
+
+  map.addLayer({
+    id: 'contour-labels', type: 'symbol', source: 'contours', 'source-layer': 'contours',
+    filter: ['==', ['get', 'idx'], true],
+    layout: {
+      visibility: contourOn.checked ? 'visible' : 'none',
+      'symbol-placement': 'line',
+      'text-field': ['concat', ['to-string', ['get', 'ele']], ' ft'],
+      'text-font': font,
+      'text-size': 11
+    },
+    paint: { 'text-color': '#5c3a1e', 'text-halo-color': 'rgba(255,255,255,0.85)', 'text-halo-width': 1.5 }
+  }, symbolId);
+
+  report(symbolId, roadId, font);
+}
+map.on('style.load', addContournado);
+
+// Controls
+document.getElementById('base').addEventListener('change', e => map.setStyle(OFM + e.target.value));
+hillOn.addEventListener('change', () =>
+  map.setLayoutProperty('hillshade', 'visibility', hillOn.checked ? 'visible' : 'none'));
+hillOpacity.addEventListener('input', () =>
+  map.setPaintProperty('hillshade', 'raster-opacity', Number(hillOpacity.value)));
+contourOn.addEventListener('change', () => {
+  const v = contourOn.checked ? 'visible' : 'none';
+  map.setLayoutProperty('contours', 'visibility', v);
+  map.setLayoutProperty('contour-labels', 'visibility', v);
+});
+
+function report(symbolId, roadId, font) {
+  document.getElementById('anchors').textContent =
+    'hillshade before: ' + roadId + '\ncontours and labels before: ' + symbolId + '\nlabel font: ' + font[0];
+}
+
+</script>
+</body>
+</html>

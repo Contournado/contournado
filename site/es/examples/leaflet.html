@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curvas de nivel y sombreado del relieve en un mapa de Leaflet a partir de PMTiles</title>
+<meta name="description" content="Sombreado del relieve y curvas de nivel con etiquetas desde archivos PMTiles sobre OpenStreetMap en un mapa de Leaflet, qué hace cada complemento y tres errores fáciles de cometer.">
+<link rel="canonical" href="https://contournado.com/es/examples/leaflet.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="Curvas de nivel y sombreado del relieve en un mapa de Leaflet a partir de PMTiles">
+<meta property="og:description" content="Sombreado del relieve y curvas de nivel con etiquetas desde archivos PMTiles sobre OpenStreetMap en un mapa de Leaflet, qué hace cada complemento y tres errores fáciles de cometer.">
+<meta property="og:url" content="https://contournado.com/es/examples/leaflet.html">
+<meta property="og:locale" content="es_LA">
+<meta property="og:image" content="https://contournado.com/img/og/leaflet.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ejemplo de Contournado: Leaflet. Un mapa de Leaflet del monte Mansfield, Vermont, con sombreado del relieve y curvas de nivel marrones con etiquetas sobre OpenStreetMap.">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Curvas de nivel y sombreado del relieve en un mapa de Leaflet a partir de PMTiles">
+<meta name="twitter:description" content="Sombreado del relieve y curvas de nivel con etiquetas desde archivos PMTiles sobre OpenStreetMap en un mapa de Leaflet, qué hace cada complemento y tres errores fáciles de cometer.">
+<meta name="twitter:image" content="https://contournado.com/img/og/leaflet.png">
+<meta name="twitter:image:alt" content="Ejemplo de Contournado: Leaflet. Un mapa de Leaflet del monte Mansfield, Vermont, con sombreado del relieve y curvas de nivel marrones con etiquetas sobre OpenStreetMap.">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/examples/examples.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+<style>
+  .map .leaflet-control-layers { font-size: 0.9em; }
+  .leaflet-container { font-family: inherit; }
+  .controls input[type=range] { width: 10em; }
+  .map { touch-action: pan-y; }
+</style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/examples/leaflet.html">
+<link rel="alternate" hreflang="es" href="https://contournado.com/es/examples/leaflet.html">
+<link rel="alternate" hreflang="x-default" href="https://contournado.com/examples/leaflet.html">
+<script src="/lang.js"></script>
+<!-- /languages -->
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>Leaflet</h1>
+  <p class="tag">Sombreado del relieve y curvas de nivel de Contournado, con etiquetas de altura, sobre OpenStreetMap en Leaflet.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="/es/">Contournado</a> › <a href="/es/examples/">Ejemplos</a> › Leaflet</p>
+
+  <div class="controls">
+    <label>Opacidad del sombreado del relieve <input type="range" id="opacity" min="0" max="100" value="80" aria-label="Opacidad del sombreado del relieve"></label>
+    <p class="note" style="margin: 0">Usa el cuadro de capas (arriba a la derecha del mapa; un ícono en pantallas angostas) para cambiar de capa.</p>
+  </div>
+  <div id="map" class="map" role="region" aria-label="Mapa del monte Mansfield con sombreado del relieve, curvas de nivel y etiquetas de altura"></div>
+  <p class="note">El ejemplo cubre solo el monte Mansfield y Stowe, Vermont; el mapa se queda cerca de ahí. Acércate para ver las líneas de 100 pies (desde el zoom 11) y todas las de 20 pies (desde el zoom 13). Las etiquetas de altura se dibujan a lo largo de las curvas maestras de 100 pies.</p>
+
+  <h2>Cómo funciona</h2>
+  <p>Leaflet dibuja teselas a partir de direcciones. Un archivo PMTiles es un único archivo que contiene todas las teselas, así que Leaflet necesita ayuda para leerlo. Dos bibliotecas pequeñas lo hacen, una para cada tipo de tesela:</p>
+  <table>
+    <tr><th>Capa</th><th>Biblioteca</th><th>Lo que hace</th><th>Lo que no puede hacer</th></tr>
+    <tr><td>Sombreado del relieve (ráster)</td><td><a href="https://github.com/protomaps/PMTiles/tree/main/js">pmtiles</a> 4.5.0, <code>pmtiles.leafletRasterLayer</code></td><td>Lee teselas ráster (WebP, PNG, JPEG, AVIF) de un archivo PMTiles y le da a Leaflet una capa de teselas normal, así que <code>setOpacity</code>, <code>zIndex</code> y el control de capas funcionan.</td><td>Nada vectorial: su README remite las teselas vectoriales a protomaps-leaflet.</td></tr>
+    <tr><td>Curvas de nivel y etiquetas (vectorial)</td><td><a href="https://github.com/protomaps/protomaps-leaflet">protomaps-leaflet</a> 5.1.0, <code>protomapsL.leafletLayer</code></td><td>Lee teselas vectoriales de un archivo PMTiles y las dibuja en canvas con reglas que tú escribes: color y ancho de línea por elemento, filtros sobre campos como <code>idx</code> y texto colocado a lo largo de las líneas.</td><td>No lee archivos de estilo de MapLibre: las reglas se escriben en JavaScript. Pinta las líneas en teselas de canvas, así que no se puede hacer clic en líneas individuales. Su README dice que está en modo de mantenimiento y recomienda MapLibre GL JS para mapas nuevos.</td></tr>
+  </table>
+  <p>El control de capas es el <code>L.control.layers</code> propio de Leaflet. Los mapas base son botones de opción, las tres capas de Contournado son casillas de verificación. El control deslizante ajusta la opacidad del sombreado con <code>setOpacity</code>.</p>
+  <h3>Etiquetas de altura</h3>
+  <p>Son posibles, con un poco de código. La biblioteca tiene un simbolizador de etiquetas de línea, <code>LineLabelSymbolizer</code>, que coloca el texto a lo largo de una línea y evita que las etiquetas se superpongan. Aquí se ejecuta solo en las curvas maestras (<code>idx</code> es verdadero), de modo que cada línea de 100 pies lleva su altura, repetida a lo largo de la línea. Para las líneas de 20 pies, que están demasiado juntas para llevar etiquetas, no hay ninguna. Las etiquetas son una capa aparte de las líneas, así que puedes apagarlas por separado.</p>
+  <p>Para un mapa WebGL con archivos de estilo, consulta el <a href="/es/examples/maplibre-osm.html">ejemplo de MapLibre</a>.</p>
+
+  <h2>Tres cosas que es fácil hacer mal</h2>
+  <ol class="steps">
+    <li><strong>El archivo debe estar en un servidor que responda a solicitudes de rango de bytes y permita lecturas de origen cruzado (CORS).</strong> El navegador lee solo las partes del archivo que necesita. Un enlace de descarga de una versión publicada en GitHub no sirve para esto (redirige y no envía encabezados CORS), así que pon tu copia en tu propio servidor o almacenamiento; consulta <a href="/es/examples/serving.html">cómo servir los archivos</a>.</li>
+    <li><strong>El texto de la etiqueta debe ser una cadena.</strong> El campo de curvas de nivel <code>ele</code> es un número, y el código de etiquetas de la biblioteca solo usa campos de cadena. La subclase <code>HeightLabel</code> de arriba escribe <code>feature.props.label = ele + ' ft'</code> antes de que la biblioteca busque texto. Sin ella no aparece ninguna etiqueta y no hay ningún error.</li>
+    <li><strong>Indica a cada capa el zoom máximo del archivo.</strong> El archivo del sombreado del relieve termina en el zoom 15; con <code>maxNativeZoom: 15</code> Leaflet estira esas teselas cuando te acercas más, en lugar de pedir teselas que no existen. El archivo de curvas de nivel termina en el zoom 14: protomaps-leaflet supone 15 a menos que pongas <code>maxDataZoom: 14</code>, y sin él las líneas desaparecen más allá del zoom 14. Da a cada capa un <code>zIndex</code> (aquí 2, 3 y 4) para fijar el apilamiento: el sombreado del relieve debajo de las líneas, las líneas debajo de las etiquetas. Pon también tú mismo una <code>attribution</code> en cada capa: protomaps-leaflet añade su propio crédito si la omites.</li>
+  </ol>
+
+  <h2>El código</h2>
+  <p>La página de arriba ejecuta este código, con los archivos de ejemplo en lugar de <code>example.org</code>. Carga estos archivos en el <code>&lt;head&gt;</code>, con los números de versión escritos explícitamente:</p>
+<pre><code>&lt;link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"&gt;
+&lt;script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"&gt;&lt;/script&gt;
+&lt;script src="https://unpkg.com/pmtiles@4.5.0/dist/pmtiles.js"&gt;&lt;/script&gt;
+&lt;script src="https://unpkg.com/protomaps-leaflet@5.1.0/dist/protomaps-leaflet.js"&gt;&lt;/script&gt;
+
+&lt;div id="map" style="height: 30em"&gt;&lt;/div&gt;
+&lt;input type="range" id="opacity" min="0" max="100" value="80"&gt;</code></pre>
+  <p>Luego, el script:</p>
+<pre><code>// Files: replace with the addresses of your own copies (they must allow byte-range requests and CORS).
+const HILLSHADE = 'https://example.org/us-vt-1-hillshade.pmtiles';
+const CONTOURS = 'https://example.org/us-vt-contours.pmtiles';
+
+const map = L.map('map', {
+  center: [44.54, -72.80], zoom: 13, minZoom: 11, maxZoom: 17,
+  maxBounds: [[44.49, -72.87], [44.59, -72.73]]   // the sample covers only this area
+});
+
+// 1. Base map
+const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '© &lt;a href="https://www.openstreetmap.org/copyright"&gt;OpenStreetMap&lt;/a&gt; contributors'
+}).addTo(map);
+
+// 2. Hillshade: raster PMTiles, drawn by the pmtiles library
+const hillshade = pmtiles.leafletRasterLayer(new pmtiles.PMTiles(HILLSHADE), {
+  maxNativeZoom: 15,            // the file's highest zoom; deeper views stretch it
+  opacity: 0.8,
+  zIndex: 2,
+  attribution: 'Hillshade: &lt;a href="https://contournado.com"&gt;Contournado&lt;/a&gt;, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)'
+}).addTo(map);
+
+// 3. Contour lines: vector PMTiles, drawn on canvas by protomaps-leaflet
+const source = new pmtiles.PMTiles(CONTOURS);   // one object, shared by both layers below
+const brown = '#7a4a28';
+const contours = protomapsL.leafletLayer({
+  url: source,
+  maxDataZoom: 14,              // the file's highest zoom (the library assumes 15)
+  zIndex: 3,
+  attribution: 'Contour lines: &lt;a href="https://contournado.com"&gt;Contournado&lt;/a&gt;, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)',
+  paintRules: [
+    { dataLayer: 'contours', filter: (z, f) =&gt; !f.props.idx,
+      symbolizer: new protomapsL.LineSymbolizer({ color: brown, width: 0.5, opacity: 0.85 }) },
+    { dataLayer: 'contours', filter: (z, f) =&gt; f.props.idx,
+      symbolizer: new protomapsL.LineSymbolizer({ color: brown, width: 1.3 }) }
+  ],
+  labelRules: []
+}).addTo(map);
+
+// 4. Height labels along index lines. The text must be a string, but "ele" is a number,
+//    so this subclass makes the string first.
+class HeightLabel extends protomapsL.LineLabelSymbolizer {
+  place(layout, geom, feature) {
+    feature.props.label = feature.props.ele + ' ft';
+    return super.place(layout, geom, feature);
+  }
+}
+const labels = protomapsL.leafletLayer({
+  url: source,
+  maxDataZoom: 14,
+  zIndex: 4,
+  attribution: '',               // already credited by the lines
+  paintRules: [],
+  labelRules: [{
+    dataLayer: 'contours',
+    filter: (z, f) =&gt; f.props.idx,
+    symbolizer: new HeightLabel({
+      labelProps: ['label'], fontSize: 11, fontWeight: 600,
+      fill: '#3b2412', stroke: 'white', width: 3, repeatDistance: 200
+    })
+  }]
+}).addTo(map);
+
+// 5. Switches
+L.control.layers(
+  { 'OpenStreetMap': osm, 'No base map': L.layerGroup() },
+  { 'Hillshade': hillshade, 'Contour lines': contours, 'Height labels': labels },
+  { collapsed: matchMedia('(max-width: 600px)').matches }   // open on wide screens
+).addTo(map);
+
+// 6. Hillshade opacity slider (an &lt;input type="range" id="opacity"&gt; in the page)
+document.getElementById('opacity').addEventListener('input', e =&gt; hillshade.setOpacity(e.target.value / 100));
+</code></pre>
+  <p>Leaflet 1.9.4 es la versión estable actual. Leaflet 2.0 sigue en alfa y beta; esta página no se ha probado con él.</p>
+
+  <h2>Con tus propios archivos</h2>
+  <p>Descarga de la <a href="https://contournado.com/#download">sección de descargas</a> de la página principal las piezas <code>-hillshade.pmtiles</code> y el archivo <code>-contours.pmtiles</code> del distrito, y colócalos donde un navegador pueda leer partes de ellos: un host que sirva rangos de bytes y envíe encabezados CORS, o detrás de un servidor de teselas. <a href="/es/examples/serving.html">Servir los archivos</a> explica cómo. Luego reemplaza las dos direcciones <code>example.org</code>. El sombreado del relieve de un distrito viene en piezas; cada pieza es su propio archivo y su propia capa. Haz que el mapa empiece donde están tus datos, y cambia <code>maxBounds</code> o quítalo.</p>
+
+  <h2>Crédito</h2>
+  <div class="credit">
+    <p>El cuadro de créditos del mapa muestra estas líneas; consérvalas cuando reutilices las capas.</p>
+    <p>Curvas de nivel: Contournado (contournado.com), CC BY 4.0, a partir de datos de elevación de Mapterhorn (USGS 3DEP)<br>Sombreado del relieve: Contournado (contournado.com), CC BY 4.0, a partir de datos de elevación de Mapterhorn (USGS 3DEP)<br>© colaboradores de OpenStreetMap</p>
+  </div>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/pmtiles@4.5.0/dist/pmtiles.js" integrity="sha384-pbKNZbDshUsLnZMIVsn/t+j3xEY9PGfuX5Z22l5rcy/obXz3EwaMx1F5d9sRsJMn" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/protomaps-leaflet@5.1.0/dist/protomaps-leaflet.js" integrity="sha384-pAKrddYWxjFAIJwatOtmmtq9ebz3ZwluHCEg3pqOMpOporUofLqz/l5hs+0LAWaH" crossorigin="anonymous"></script>
+  <script>
+// The sample files of this site:
+const HILLSHADE = new URL('/examples/data/mansfield-hillshade.pmtiles', location.href).href;
+const CONTOURS = new URL('/examples/data/mansfield-contours.pmtiles', location.href).href;
+
+const map = L.map('map', {
+  center: [44.54, -72.80], zoom: 13, minZoom: 11, maxZoom: 17,
+  maxBounds: [[44.49, -72.87], [44.59, -72.73]]   // the sample covers only this area
+});
+
+// 1. Base map
+const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19,
+  attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+}).addTo(map);
+
+// 2. Hillshade: raster PMTiles, drawn by the pmtiles library
+const hillshade = pmtiles.leafletRasterLayer(new pmtiles.PMTiles(HILLSHADE), {
+  maxNativeZoom: 15,            // the file's highest zoom; deeper views stretch it
+  opacity: 0.8,
+  zIndex: 2,
+  attribution: 'Hillshade: <a href="https://contournado.com">Contournado</a>, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)'
+}).addTo(map);
+
+// 3. Contour lines: vector PMTiles, drawn on canvas by protomaps-leaflet
+const source = new pmtiles.PMTiles(CONTOURS);   // one object, shared by both layers below
+const brown = '#7a4a28';
+const contours = protomapsL.leafletLayer({
+  url: source,
+  maxDataZoom: 14,              // the file's highest zoom (the library assumes 15)
+  zIndex: 3,
+  attribution: 'Contour lines: <a href="https://contournado.com">Contournado</a>, CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)',
+  paintRules: [
+    { dataLayer: 'contours', filter: (z, f) => !f.props.idx,
+      symbolizer: new protomapsL.LineSymbolizer({ color: brown, width: 0.5, opacity: 0.85 }) },
+    { dataLayer: 'contours', filter: (z, f) => f.props.idx,
+      symbolizer: new protomapsL.LineSymbolizer({ color: brown, width: 1.3 }) }
+  ],
+  labelRules: []
+}).addTo(map);
+
+// 4. Height labels along index lines. The text must be a string, but "ele" is a number,
+//    so this subclass makes the string first.
+class HeightLabel extends protomapsL.LineLabelSymbolizer {
+  place(layout, geom, feature) {
+    feature.props.label = feature.props.ele + ' ft';
+    return super.place(layout, geom, feature);
+  }
+}
+const labels = protomapsL.leafletLayer({
+  url: source,
+  maxDataZoom: 14,
+  zIndex: 4,
+  attribution: '',               // already credited by the lines
+  paintRules: [],
+  labelRules: [{
+    dataLayer: 'contours',
+    filter: (z, f) => f.props.idx,
+    symbolizer: new HeightLabel({
+      labelProps: ['label'], fontSize: 11, fontWeight: 600,
+      fill: '#3b2412', stroke: 'white', width: 3, repeatDistance: 200
+    })
+  }]
+}).addTo(map);
+
+// 5. Switches
+L.control.layers(
+  { 'OpenStreetMap': osm, 'No base map': L.layerGroup() },
+  { 'Hillshade': hillshade, 'Contour lines': contours, 'Height labels': labels },
+  { collapsed: matchMedia('(max-width: 600px)').matches }   // open on wide screens
+).addTo(map);
+
+// 6. Hillshade opacity slider (an <input type="range" id="opacity"> in the page)
+document.getElementById('opacity').addEventListener('input', e => hillshade.setOpacity(e.target.value / 100));
+  </script>
+  <h2>Páginas relacionadas</h2>
+  <p>Mira también: <a href="/es/examples/openlayers.html">OpenLayers</a>, <a href="/es/examples/maplibre-osm.html">Sobre OpenStreetMap, con MapLibre</a>, <a href="/es/examples/serving.html">Alojar los archivos y recortar tu propia área</a>. Todos están en los <a href="/es/examples/">ejemplos</a>. Descarga los archivos de tu distrito administrativo en las páginas de <a href="/es/country/us/">Estados Unidos</a> o <a href="/es/country/ca/">Canadá</a>.</p>
+</main>
+<footer>
+  <p>Contournado es gratuito. Si te sirve, puedes apoyarlo:</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img width="143" height="36" loading="lazy" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Apoya este proyecto en ko-fi.com"></a></p>
+  <p>Contournado · datos CC BY 4.0 · código GPL-3.0 · <a href="/es/about/">Acerca de</a> · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+<p class="machine">Esta página se tradujo automáticamente y puede tener errores. Si encuentras alguno, avísanos a <a href="mailto:incognati@incognati.com">incognati@incognati.com</a>. Si quieres ayudar a mejorar la calidad del idioma, escríbenos y podemos colaborar. En el equipo no tenemos hablantes nativos de la mayoría de los idiomas.</p></footer>
+</body>
+</html>

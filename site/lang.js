@@ -1,7 +1,7 @@
 // The language of the site. A page lists itself in every language it has as <link rel="alternate" hreflang>; with two or
 // more, a picker goes into its head, and the choice is kept for the next pages. Without a choice nothing is changed.
 (function () {
-  const here = document.documentElement.lang.split('-')[0];
+  const here = document.documentElement.lang.toLowerCase();
   const pages = {};
   document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(l => {
     if (l.hreflang !== 'x-default') pages[l.hreflang] = new URL(l.href).pathname;
@@ -17,7 +17,10 @@
   }
 
   document.addEventListener('DOMContentLoaded', () => {
+    const named = { es: 'Español (Latinoamérica)', 'es-es': 'Español (España)', fr: 'Français (France)', 'fr-ca': 'Français (Québec)',
+      pt: 'Português (Brasil)', 'pt-pt': 'Português (Portugal)', 'zh-hans': '简体中文', 'zh-hant': '繁體中文' };
     const own = code => {
+      if (named[code]) return named[code];
       try { const n = new Intl.DisplayNames([code], { type: 'language' }).of(code); return n.charAt(0).toLocaleUpperCase(code) + n.slice(1); } catch (e) { return code; }
     };
     const pick = document.createElement('select');

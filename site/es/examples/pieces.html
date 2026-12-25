@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sombreado del relieve de un distrito en varias piezas, en MapLibre</title>
+<meta name="description" content="Dibuja las piezas de sombreado del relieve de un distrito como una sola fuente de MapLibre, de modo que las teselas que comparten dos piezas se dibujen una vez y el sombreado se vea parejo.">
+<link rel="canonical" href="https://contournado.com/es/examples/pieces.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="Sombreado del relieve de un distrito en varias piezas, en MapLibre">
+<meta property="og:description" content="Dibuja las piezas de sombreado del relieve de un distrito como una sola fuente de MapLibre, de modo que las teselas que comparten dos piezas se dibujen una vez y el sombreado se vea parejo.">
+<meta property="og:url" content="https://contournado.com/es/examples/pieces.html">
+<meta property="og:locale" content="es_LA">
+<meta property="og:image" content="https://contournado.com/img/og/pieces.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ejemplo de Contournado: un distrito en varias partes. Un mapa de MapLibre cerca de Morrisville y el Parque Estatal Elmore, Vermont, con un suave sombreado del relieve gris sobre OpenStreetMap, dibujado a partir de varias partes del sombreado como una sola capa.">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sombreado del relieve de un distrito en varias piezas, en MapLibre">
+<meta name="twitter:description" content="Dibuja las piezas de sombreado del relieve de un distrito como una sola fuente de MapLibre, de modo que las teselas que comparten dos piezas se dibujen una vez y el sombreado se vea parejo.">
+<meta name="twitter:image" content="https://contournado.com/img/og/pieces.png">
+<meta name="twitter:image:alt" content="Ejemplo de Contournado: un distrito en varias partes. Un mapa de MapLibre cerca de Morrisville y el Parque Estatal Elmore, Vermont, con un suave sombreado del relieve gris sobre OpenStreetMap, dibujado a partir de varias partes del sombreado como una sola capa.">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/examples/examples.css">
+<style>
+  .controls fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.2em 1.2em; }
+  .controls input[type=range] { width: 8em; }
+  .controls button { font: inherit; padding: 0.2em 0.7em; border: 1px solid var(--brown); border-radius: 6px; background: transparent; color: var(--brown); cursor: pointer; }
+  .controls button:hover { background: var(--card); }
+  pre.out { margin: 0.4em 0 0; font-size: 0.85em; white-space: pre-wrap; }
+  p code { overflow-wrap: anywhere; }
+  td.n, th.n { text-align: right; }
+  tr.dbl td { background: var(--card); }
+  .key i { display: inline-block; width: 0.9em; height: 0.9em; border: 2px solid; border-radius: 2px; vertical-align: -0.1em; margin-right: 0.2em; }
+</style>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<script src="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js" integrity="sha384-X6kbdejl82fAIaiA17OIV7LfhWyT6rQvwuUjE6h1+vcrMM+DMjVkzy6lgHDrNksF" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/pmtiles@4.5.0/dist/pmtiles.js" integrity="sha384-pbKNZbDshUsLnZMIVsn/t+j3xEY9PGfuX5Z22l5rcy/obXz3EwaMx1F5d9sRsJMn" crossorigin="anonymous"></script>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/examples/pieces.html">
+<link rel="alternate" hreflang="es" href="https://contournado.com/es/examples/pieces.html">
+<link rel="alternate" hreflang="x-default" href="https://contournado.com/examples/pieces.html">
+<script src="/lang.js"></script>
+<!-- /languages -->
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>Un distrito en varias partes</h1>
+  <p class="tag">El sombreado del relieve de un distrito grande viene en varios archivos. Ponlos en una sola fuente de MapLibre, para que las teselas que dos archivos comparten se dibujen una sola vez.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="/es/">Contournado</a> › <a href="/es/examples/">Ejemplos</a> › Un distrito en varias partes</p>
+
+  <div class="controls">
+    <fieldset>
+      <legend class="note">How the two pieces are added</legend>
+      <label><input type="radio" name="mode" value="layers"> Cada parte como capa propia (las teselas compartidas se dibujan dos veces)</label>
+      <label><input type="radio" name="mode" value="one" checked> Una sola fuente para todas las partes (cada tesela una vez)</label>
+    </fieldset>
+  </div>
+  <div class="controls">
+    <label>Opacidad <input type="range" id="hill-opacity" min="0" max="1" step="0.05" value="0.7" aria-label="Opacidad del sombreado del relieve"></label>
+    <label><input type="checkbox" id="grid-on"> Marcar el contorno de las teselas</label>
+    <label><input type="checkbox" id="show-1" checked disabled> Capa de la parte 1</label>
+    <label><input type="checkbox" id="show-2" checked disabled> Capa de la parte 2</label>
+    <button type="button" id="z-low">Zoom 11 del mapa</button>
+    <button type="button" id="z-high">Zoom 12 del mapa</button>
+  </div>
+  <div id="map" class="map"></div>
+  <p class="note key">Contornos de las teselas, si están activados: <span style="color:#1f6fd1"><i></i>solo en la parte 1</span> <span style="color:#d97400"><i></i>solo en la parte 2</span> <span style="color:#c0392b"><i></i>en ambas partes</span>. El ejemplo es una pequeña área alrededor de Elmore Mountain y Lake Elmore, Vermont, así que no hay sombreado fuera de ella y el mapa no puede alejarse mucho. Ambas partes se cortan de los archivos de Vermont; el borde entre la parte 1 y la parte 2 corre de norte a sur cerca de la longitud -72.51.</p>
+  <pre class="out" id="readout">loading</pre>
+
+  <h2>Dónde mirar</h2>
+  <ol class="steps">
+    <li><b>Zoom 11, cambia los modos.</b> El mapa empieza en el zoom 11, con el segundo modo activado. Elige el primer modo: el sombreado se vuelve más oscuro y pesado sobre el área sombreada. Elige otra vez el segundo modo y se suaviza. En este zoom el mapa dibuja teselas del zoom 12 (véase más abajo), y cuatro de ellas, en el centro, las tienen ambas partes; con dos capas, cada una se dibuja dos veces. Activa <b>Outline the tiles</b>: las rojas son esas cuatro.</li>
+    <li><b>Zoom 12.</b> Pulsa <b>Map zoom 12</b>. Los contornos se vuelven azules y naranjas: en este zoom ninguna tesela está en las dos partes, y el límite entre las partes se ve como la línea entre el azul y el naranja. El primer modo sigue siendo más pesado que el segundo, aunque ninguna tesela se dibuja dos veces. Para ver una parte de la razón, desmarca <b>Piece 2 layer</b> (está disponible en el primer modo) y mira al este del límite, en las teselas naranjas que solo tiene la parte 2: la capa de la parte 1 sigue sombreando ese terreno, pero borrosa. No tiene tesela para ese lugar en este zoom, y MapLibre parece llenar el hueco con una tesela mayor que la capa sí tiene, ampliada. Ambas partes tienen esas teselas mayores, así que con las dos capas activas, cada lado del límite probablemente recibe una segunda copia borrosa del sombreado debajo de la nítida. Esta explicación se deduce de lo que se ve en pantalla; no se aisló con una prueba aparte. En el segundo modo hay una sola fuente y el mapa no muestra esa borrosidad.</li>
+    <li><b>Zoom 13 y más.</b> Ahí las partes no comparten teselas, y aun así el primer modo sigue un poco más pesado (el gris promedio de toda la imagen del mapa, medido en Chromium sin interfaz en los dos modos con zoom 11, 12, 12.6 y 14, fue más bajo en el primer modo cada vez, por 3.2, 4.3, 4.5 y 1.9 de 255; las partes sin sombreado de la imagen diluyen esta diferencia). En el zoom 12.6, cada capa tiene cuatro teselas del zoom 12 junto a sus nueve del zoom 14.</li>
+  </ol>
+  <p>El zoom del mapa no es el zoom de las teselas. MapLibre pide teselas de 256 px un nivel de zoom por encima del zoom del mapa, redondeado: un mapa en zoom 11 dibuja teselas de zoom 12, y un mapa en zoom 12 dibuja teselas de zoom 13. La línea bajo el mapa dice qué zoom de teselas se ve en pantalla y cuántas teselas a la vista tienen ambas partes.</p>
+  <p>Este ejemplo es un área pequeña, así que los dos efectos la cubren toda. En un distrito completo las partes comparten teselas solo a lo largo de sus bordes (y del borde con el distrito siguiente), de modo que la duplicación se ve como una banda más oscura o como bloques a lo largo del borde con zoom bajo, y los sustitutos borrosos también deberían aparecer solo cerca de los bordes.</p>
+
+  <h2>Cómo se cortan las piezas</h2>
+  <p>Cada pieza de un distrito es un conjunto de teselas completas. Del zoom 13 en adelante, las piezas de un mismo distrito no comparten teselas. Del zoom 12 hacia abajo, cada pieza lleva las teselas padre completas que cubren su área, así que dos piezas vecinas contienen la misma tesela donde sus áreas comparten un padre. Dos distritos administrativos vecinos, como Vermont y New Hampshire, también contienen ambos las teselas a lo largo de su frontera, en todos los niveles de zoom. Las teselas compartidas son idénticas en los archivos que las contienen.</p>
+  <p>La tabla cuenta las teselas de los dos archivos de ejemplo, que se cortan de <code>us-vt-1-hillshade.pmtiles</code> y <code>us-vt-2-hillshade.pmtiles</code>. Se contaron pidiendo al directorio PMTiles de cada archivo todas las teselas dentro y alrededor del área, con la biblioteca pmtiles 4.5.0 en Node. Los totales coinciden con los encabezados de los archivos: 57 teselas en la parte 1 y 46 en la parte 2. Se compararon los bytes de las 16 teselas compartidas, y son idénticos.</p>
+  <table>
+    <thead><tr><th>Zoom de teselas</th><th class="n">Teselas en la parte 1</th><th class="n">Teselas en la parte 2</th><th class="n">Teselas en ambas</th></tr></thead>
+    <tbody>
+      <tr class="dbl"><td>1 a 10 (cada uno)</td><td class="n">1</td><td class="n">1</td><td class="n">1</td></tr>
+      <tr class="dbl"><td>11</td><td class="n">2</td><td class="n">2</td><td class="n">2</td></tr>
+      <tr class="dbl"><td>12</td><td class="n">6</td><td class="n">4</td><td class="n">4</td></tr>
+      <tr><td>13</td><td class="n">9</td><td class="n">6</td><td class="n">0</td></tr>
+      <tr><td>14</td><td class="n">30</td><td class="n">24</td><td class="n">0</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Los archivos contienen aquí del zoom 1 al 14 (los del distrito completo llegan al 15). En el zoom 12, la parte 1 tiene dos teselas que la parte 2 no tiene: las dos que están justo al oeste de las cuatro compartidas. Cada una toca el área solo por su borde occidental, pero es una tesela entera con su propio sombreado, y se ve en el borde izquierdo del mapa en el zoom 11 (el contorno azul). Con zoom bajo una tesela es más grande que el área del ejemplo, así que el sombreado se extiende más allá de los límites: en el zoom 9 del mapa cubre también el monte Mansfield. Ambos archivos tienen los mismos límites, <code>-72.60,44.50,-72.44,44.58</code>, porque los dos se cortaron con la misma caja; en un distrito real, los límites del encabezado de cada parte son los suyos.</p>
+  <p>Así que, si cada parte es su propia capa ráster, una tesela de la columna «ambas» se dibuja dos veces: todo el ejemplo en teselas de zoom 12 o menos, nada en 13 y más. Por debajo del 12 ninguna tesela se comparte, que es como se cortan las partes, así que vale para todos los distritos.</p>
+
+  <h2>La solución: una sola fuente, consultada parte por parte</h2>
+  <p>Registra un protocolo pequeño con <code>maplibregl.addProtocol</code>. Contiene un objeto <code>PMTiles</code> por pieza. Para cada tesela que pide MapLibre, recorre las piezas por turno, omite una pieza cuyos límites de encabezado no tocan la tesela y devuelve la primera tesela que encuentra. Así cada tesela se dibuja una sola vez, porque hay una fuente y una capa. Cuando ninguna pieza tiene la tesela (el mar, o fuera del distrito), devuelve un PNG transparente de un píxel, de modo que MapLibre tenga una tesela real que no dibuja nada (se probaron ambas alternativas en MapLibre 5.24.2). Devolver nada es peor. El propio protocolo de la biblioteca pmtiles devuelve <code>{ data: null }</code> para una tesela ráster faltante en la versión 4.5.0; en MapLibre 5.24.2 eso deja la tesela en estado "loading" para siempre, y <code>map.loaded()</code> nunca llega a ser verdadero. Lanzar un error con <code>status: 404</code> marca la tesela como vacía, pero entonces MapLibre parece poner en su lugar una tesela más grande de la misma fuente, un parche borroso en el borde de tus datos. Una imagen vacía evita ambos problemas. El argumento <code>abort</code> es el <code>AbortController</code> de MapLibre: se dispara cuando la tesela sale de la vista, y el código pasa su señal a la biblioteca, que detiene la solicitud.</p>
+
+  <h2>El código</h2>
+  <p>Esto es lo que ejecuta el mapa de arriba para el segundo modo, con las direcciones del ejemplo reemplazadas por otras <code>example.org</code>. El primer modo, para comparar, es la versión que la mayoría escribe primero: una fuente y una capa por cada parte.</p>
+  <pre><code>// What not to do for a district with several pieces:
+// each piece as its own source and layer. Shared tiles are drawn twice.
+maplibregl.addProtocol('pmtiles', new pmtiles.Protocol().tile);
+map.addSource('piece-1', { type: 'raster', url: 'pmtiles://https://example.org/us-vt-1-hillshade.pmtiles', tileSize: 256 });
+map.addSource('piece-2', { type: 'raster', url: 'pmtiles://https://example.org/us-vt-2-hillshade.pmtiles', tileSize: 256 });
+map.addLayer({ id: 'hillshade-1', type: 'raster', source: 'piece-1', paint: { 'raster-opacity': 0.7 } });
+map.addLayer({ id: 'hillshade-2', type: 'raster', source: 'piece-2', paint: { 'raster-opacity': 0.7 } });</code></pre>
+  <pre><code>// One source for all pieces: every tile comes from the first piece that has it.
+const PIECES = [
+  'https://example.org/us-vt-1-hillshade.pmtiles',
+  'https://example.org/us-vt-2-hillshade.pmtiles'
+];
+const pieces = PIECES.map(url => new pmtiles.PMTiles(url));
+// A transparent 1 px PNG: the answer for a tile that no piece has.
+const EMPTY = Uint8Array.from(atob('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAC0lEQVR4nGNgAAIAAAUAAXpeqz8AAAAASUVORK5CYII='), c => c.charCodeAt(0));
+
+maplibregl.addProtocol('pieces', async (params, abort) => {
+  const [z, x, y] = params.url.replace('pieces://', '').split('/').map(Number);
+  const n = 2 ** z;
+  const lat = t => Math.atan(Math.sinh(Math.PI * (1 - 2 * t / n))) * 180 / Math.PI;
+  const west = x / n * 360 - 180, east = (x + 1) / n * 360 - 180;
+  const north = lat(y), south = lat(y + 1);
+  for (const piece of pieces) {
+    const h = await piece.getHeader();   // cached after the first call
+    if (h.maxLon &lt; west || h.minLon &gt; east || h.maxLat &lt; south || h.minLat &gt; north) continue;
+    const tile = await piece.getZxy(z, x, y, abort.signal);
+    if (tile) return { data: new Uint8Array(tile.data) };
+  }
+  return { data: EMPTY };                // no piece has this tile: draw nothing
+});
+
+map.addSource('hillshade', {
+  type: 'raster', tiles: ['pieces://{z}/{x}/{y}'], tileSize: 256,
+  minzoom: 1, maxzoom: 14,               // the samples stop at 14; the district files go to 15
+  attribution: 'Hillshade: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)'
+});
+map.addLayer({ id: 'hillshade', type: 'raster', source: 'hillshade', paint: { 'raster-opacity': 0.7 } });</code></pre>
+  <p>Añade la capa antes de las etiquetas de tu mapa base, como hace el <a href="/es/examples/maplibre-vector.html">ejemplo del mapa base vectorial</a>. Si puede faltar una parte (una que no descargaste), deja su dirección fuera de <code>PIECES</code>; el código no necesita ningún otro cambio. Al código no le importa cuántas partes haya ni de qué distrito vengan, así que un distrito con más de diez partes, como el norte de California, funciona igual.</p>
+
+  <h2>Cómo encontrar las piezas de un distrito desde un programa</h2>
+  <p>Cada distrito administrativo tiene una lista de sus piezas en <code>https://github.com/Contournado/contournado/releases/download/us-hillshade-v1/us-vt-hillshade-list.json</code> (el nombre es <code>&lt;district&gt;-hillshade-list.json</code>). Obtenida el 2026-12-23 con <code>curl -sL</code>, pesa 2,555 bytes. Su forma, abreviada a la primera pieza (la lista real tiene cuatro, de <code>us-vt-1</code> a <code>us-vt-4</code>; valores de <code>sha256</code> recortados):</p>
+  <pre><code>{
+  "country": "us",
+  "area": "us-vt",
+  "name": "Vermont",
+  "license": "Hillshade: CC BY 4.0; elevation: as its sources",
+  "pieces": 4,
+  "areas": [
+    {
+      "code": "us-vt-1",
+      "name": "Vermont, part 1",
+      "bounds": [-73.56445, 44.21371, -72.50977, 45.15105],   // west, south, east, north
+      "made": "2026-12-21",
+      "files": [
+        { "name": "us-vt-1-hillshade.pmtiles", "bytes": 454182301, "sha256": "443110…", "url": "https://github.com/Contournado/contournado/releases/download/us-hillshade-v1/us-vt-1-hillshade.pmtiles" },
+        { "name": "us-vt-1-hillshade.mbtiles", "bytes": 694693888, "sha256": "f71389…", "url": "https://github.com/Contournado/contournado/releases/download/us-hillshade-v1/us-vt-1-hillshade.mbtiles" }
+      ]
+    },
+    { "code": "us-vt-2", … }
+  ]
+}</code></pre>
+  <p>Para obtener las direcciones de los archivos PMTiles, toma <code>areas[].files[]</code> y quédate con los cuyo <code>name</code> termina en <code>.pmtiles</code>. La versión de una línea con <code>jq</code> es <code>jq -r '.areas[].files[].url | select(endswith(".pmtiles"))' us-vt-hillshade-list.json</code>. (Los <code>bounds</code> de la parte 1 y la parte 2 se encuentran en -72.50977, el borde en el que está centrado el mapa de ejemplo.) Una página del navegador no puede obtener esta dirección por sí misma: la dirección de la versión publicada redirige a otro host, y ninguno de los dos envía encabezados CORS. Obtén la lista en un script o en tu servidor, o guarda una copia junto a tu mapa. <a href="/es/examples/serving.html">Servir los archivos</a> explica esto, y cómo alojar las partes para que una página pueda leerlas.</p>
+
+  <h2>Otras formas</h2>
+  <ul>
+    <li><b>Sirve las partes detrás de un solo servidor de teselas.</b> El servidor responde cada tesela con el archivo que la tenga, y el mapa ve una sola dirección de teselas, así que no hace falta código propio. Aquí no se muestra, y para esta página no se probó ninguno; <a href="/es/examples/serving.html">Cómo servir los archivos</a> enumera formas de servir archivos PMTiles.</li>
+    <li><b>Aplicaciones y QGIS.</b> El efecto doble se debe a un mapa que dibuja varias capas de imágenes semitransparentes una sobre otra. Un programa que dibuja cada tesela desde un solo archivo no duplicaría una tesela compartida, pero esta página solo se probó con MapLibre GL JS, y no se probó cómo tratan varias partes las aplicaciones de teléfono o QGIS. Consulta <a href="/es/examples/phone-apps.html">Aplicaciones para el teléfono</a> y <a href="/es/examples/qgis.html">QGIS</a>.</li>
+  </ul>
+
+  <h2>Crédito</h2>
+  <p>La fuente del sombreado lleva su línea de crédito, y el control de atribución del mapa la muestra junto a la de OpenStreetMap. Conserva ambas en tu mapa:</p>
+  <p class="credit">Sombreado del relieve: Contournado (contournado.com), CC BY 4.0, a partir de datos de elevación de Mapterhorn (USGS 3DEP)<br>© OpenStreetMap contributors</p>
+  <p>El mapa base es la capa de teselas estándar de OpenStreetMap, que pide un uso ligero: no apuntes a ella un sitio con mucho tráfico.</p>
+  <h2>Páginas relacionadas</h2>
+  <p>Mira también: <a href="/es/examples/maplibre-osm.html">Sobre OpenStreetMap, con MapLibre</a>, <a href="/es/examples/serving.html">Alojar los archivos y recortar tu propia área</a>, <a href="/es/examples/maplibre-terrain.html">Terreno 3D y tu propio sombreado</a>. Todos están en los <a href="/es/examples/">ejemplos</a>. Descarga los archivos de tu distrito administrativo en las páginas de <a href="/es/country/us/">Estados Unidos</a> o <a href="/es/country/ca/">Canadá</a>.</p>
+</main>
+<footer>
+  <p>Contournado es gratuito. Si te sirve, puedes apoyarlo:</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img width="143" height="36" loading="lazy" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Apoya este proyecto en ko-fi.com"></a></p>
+  <p>Contournado · datos CC BY 4.0 · código GPL-3.0 · <a href="/es/about/">Acerca de</a> · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+<p class="machine">Esta página se tradujo automáticamente y puede tener errores. Si encuentras alguno, avísanos a <a href="mailto:incognati@incognati.com">incognati@incognati.com</a>. Si quieres ayudar a mejorar la calidad del idioma, escríbenos y podemos colaborar. En el equipo no tenemos hablantes nativos de la mayoría de los idiomas.</p></footer>
+<script>
+const PIECES = ['/examples/data/elmore-1-hillshade.pmtiles', '/examples/data/elmore-2-hillshade.pmtiles']
+  .map(p => new URL(p, location.href).href);
+const CREDIT = 'Hillshade: Contournado (<a href="https://contournado.com">contournado.com</a>), CC BY 4.0, from <a href="https://mapterhorn.com/attribution">Mapterhorn</a> elevation data (USGS 3DEP)';
+const opacity = document.getElementById('hill-opacity');
+const gridOn = document.getElementById('grid-on');
+
+maplibregl.addProtocol('pmtiles', new pmtiles.Protocol().tile);
+
+const pieces = PIECES.map(url => new pmtiles.PMTiles(url));
+// A transparent 1 px PNG: the answer for a tile that no piece has.
+const EMPTY = Uint8Array.from(atob('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAC0lEQVR4nGNgAAIAAAUAAXpeqz8AAAAASUVORK5CYII='), c => c.charCodeAt(0));
+
+maplibregl.addProtocol('pieces', async (params, abort) => {
+  const [z, x, y] = params.url.replace('pieces://', '').split('/').map(Number);
+  const n = 2 ** z;
+  const lat = t => Math.atan(Math.sinh(Math.PI * (1 - 2 * t / n))) * 180 / Math.PI;
+  const west = x / n * 360 - 180, east = (x + 1) / n * 360 - 180;
+  const north = lat(y), south = lat(y + 1);
+  for (const piece of pieces) {
+    const h = await piece.getHeader();   // cached after the first call
+    if (h.maxLon < west || h.minLon > east || h.maxLat < south || h.minLat > north) continue;
+    const tile = await piece.getZxy(z, x, y, abort.signal);
+    if (tile) return { data: new Uint8Array(tile.data) };
+  }
+  return { data: EMPTY };                // no piece has this tile: draw nothing
+});
+
+const map = new maplibregl.Map({
+  container: 'map',
+  style: {
+    version: 8,
+    sources: {
+      osm: { type: 'raster', tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'], tileSize: 256, maxzoom: 19,
+             attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' },
+      'piece-1': { type: 'raster', url: 'pmtiles://' + PIECES[0], tileSize: 256, attribution: CREDIT },
+      'piece-2': { type: 'raster', url: 'pmtiles://' + PIECES[1], tileSize: 256, attribution: CREDIT },
+      hillshade: { type: 'raster', tiles: ['pieces://{z}/{x}/{y}'], tileSize: 256, minzoom: 1, maxzoom: 14, attribution: CREDIT },
+      grid: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } }
+    },
+    layers: [
+      { id: 'osm', type: 'raster', source: 'osm' },
+      { id: 'hillshade-1', type: 'raster', source: 'piece-1', layout: { visibility: 'none' }, paint: { 'raster-opacity': 0.7 } },
+      { id: 'hillshade-2', type: 'raster', source: 'piece-2', layout: { visibility: 'none' }, paint: { 'raster-opacity': 0.7 } },
+      { id: 'hillshade', type: 'raster', source: 'hillshade', paint: { 'raster-opacity': 0.7 } },
+      { id: 'grid-fill', type: 'fill', source: 'grid', layout: { visibility: 'none' },
+        paint: { 'fill-color': ['get', 'color'], 'fill-opacity': 0.12 } },
+      { id: 'grid-line', type: 'line', source: 'grid', layout: { visibility: 'none' },
+        paint: { 'line-color': ['get', 'color'], 'line-width': 2.5 } }
+    ]
+  },
+  center: [-72.51, 44.54],
+  zoom: 11,
+  minZoom: 9,
+  maxZoom: 16,
+  maxBounds: [[-73.2, 44.2], [-71.8, 44.9]]
+});
+map.addControl(new maplibregl.NavigationControl());
+map.addControl(new maplibregl.ScaleControl());
+
+// Controls
+const show1 = document.getElementById('show-1'), show2 = document.getElementById('show-2');
+function setMode(mode) {
+  const layers = mode === 'layers';
+  show1.disabled = show2.disabled = !layers;
+  map.setLayoutProperty('hillshade-1', 'visibility', layers && show1.checked ? 'visible' : 'none');
+  map.setLayoutProperty('hillshade-2', 'visibility', layers && show2.checked ? 'visible' : 'none');
+  map.setLayoutProperty('hillshade', 'visibility', layers ? 'none' : 'visible');
+  later();
+}
+[show1, show2].forEach(c => c.addEventListener('change', () => setMode('layers')));
+document.querySelectorAll('input[name=mode]').forEach(r => r.addEventListener('change', () => setMode(r.value)));
+opacity.addEventListener('input', () =>
+  ['hillshade-1', 'hillshade-2', 'hillshade'].forEach(id => map.setPaintProperty(id, 'raster-opacity', Number(opacity.value))));
+gridOn.addEventListener('change', () => {
+  ['grid-fill', 'grid-line'].forEach(id => map.setLayoutProperty(id, 'visibility', gridOn.checked ? 'visible' : 'none'));
+});
+document.getElementById('z-low').addEventListener('click', () => map.easeTo({ zoom: 11, duration: 0 }));
+document.getElementById('z-high').addEventListener('click', () => map.easeTo({ zoom: 12, duration: 0 }));
+
+// Readout and tile outlines: which tiles in view are in which piece (asked of the same files, once each, then kept)
+const known = new Map();                  // 'z/x/y' -> 1 (piece 1), 2 (piece 2), 3 (both), 0 (neither)
+const COLORS = { 1: '#1f6fd1', 2: '#d97400', 3: '#c0392b' };
+async function holders(z, x, y) {
+  const key = z + '/' + x + '/' + y;
+  if (!known.has(key)) {
+    const r = await Promise.all(pieces.map(p => p.getZxy(z, x, y)));
+    known.set(key, (r[0] ? 1 : 0) + (r[1] ? 2 : 0));
+  }
+  return known.get(key);
+}
+const lon2x = (lon, z) => Math.floor((lon + 180) / 360 * 2 ** z);
+const lat2y = (lat, z) => Math.floor((1 - Math.log(Math.tan(lat * Math.PI / 180) + 1 / Math.cos(lat * Math.PI / 180)) / Math.PI) / 2 * 2 ** z);
+const x2lon = (x, z) => x / 2 ** z * 360 - 180;
+const y2lat = (y, z) => Math.atan(Math.sinh(Math.PI * (1 - 2 * y / 2 ** z))) * 180 / Math.PI;
+
+let busy = false, again = false;
+async function update() {
+  if (busy) { again = true; return; }
+  busy = true;
+  try {
+    do {
+      again = false;
+      const zoom = map.getZoom();
+      const z = Math.max(1, Math.min(14, Math.round(zoom) + 1));   // 256 px tiles, raster source: the map zoom rounded, plus one
+      const b = map.getBounds(), n = 2 ** z;
+      const x0 = Math.max(0, lon2x(b.getWest(), z)), x1 = Math.min(n - 1, lon2x(b.getEast(), z));
+      const y0 = Math.max(0, lat2y(b.getNorth(), z)), y1 = Math.min(n - 1, lat2y(b.getSouth(), z));
+      let c = [0, 0, 0, 0], features = [];
+      if ((x1 - x0 + 1) * (y1 - y0 + 1) <= 400) {
+        for (let x = x0; x <= x1; x++) for (let y = y0; y <= y1; y++) {
+          const h = await holders(z, x, y);
+          c[h]++;
+          if (h) features.push({ type: 'Feature', properties: { color: COLORS[h] }, geometry: { type: 'Polygon', coordinates: [[
+            [x2lon(x, z), y2lat(y, z)], [x2lon(x + 1, z), y2lat(y, z)], [x2lon(x + 1, z), y2lat(y + 1, z)], [x2lon(x, z), y2lat(y + 1, z)], [x2lon(x, z), y2lat(y, z)]]] } });
+        }
+      }
+      map.getSource('grid').setData({ type: 'FeatureCollection', features });
+      document.getElementById('readout').textContent =
+        'Map zoom ' + zoom.toFixed(2) + ', so tile zoom ' + z + '. Tiles in view: ' + (c[1] + c[3]) + ' in piece 1, ' + (c[2] + c[3]) + ' in piece 2, ' +
+        c[3] + ' in both (' + (c[3] ? 'two layers draw these twice' : 'none shared at this zoom') + ').';
+    } while (again);
+  } finally { busy = false; }
+}
+let timer;
+const later = () => { clearTimeout(timer); timer = setTimeout(update, 700); };
+map.on('moveend', later);
+map.on('style.load', update);
+</script>
+</body>
+</html>

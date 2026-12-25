@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ejemplos de mapas con curvas de nivel y sombreado del relieve, con código</title>
+<meta name="description" content="Mapas con código: curvas de nivel y sombreado del relieve sobre OpenStreetMap, OpenFreeMap e imágenes del USGS en MapLibre, Leaflet, OpenLayers, QGIS y aplicaciones de teléfono.">
+<link rel="canonical" href="https://contournado.com/es/examples/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="Ejemplos de mapas con curvas de nivel y sombreado del relieve, con código">
+<meta property="og:description" content="Mapas con código: curvas de nivel y sombreado del relieve sobre OpenStreetMap, OpenFreeMap e imágenes del USGS en MapLibre, Leaflet, OpenLayers, QGIS y aplicaciones de teléfono.">
+<meta property="og:url" content="https://contournado.com/es/examples/">
+<meta property="og:locale" content="es_LA">
+<meta property="og:image" content="https://contournado.com/img/og/examples.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contournado: Ejemplos de mapas con curvas de nivel y sombreado del relieve, sobre fondo crema con curvas de nivel marrones.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ejemplos de mapas con curvas de nivel y sombreado del relieve, con código">
+<meta name="twitter:description" content="Mapas con código: curvas de nivel y sombreado del relieve sobre OpenStreetMap, OpenFreeMap e imágenes del USGS en MapLibre, Leaflet, OpenLayers, QGIS y aplicaciones de teléfono.">
+<meta name="twitter:image" content="https://contournado.com/img/og/examples.png">
+<meta name="twitter:image:alt" content="Contournado: Ejemplos de mapas con curvas de nivel y sombreado del relieve, sobre fondo crema con curvas de nivel marrones.">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/examples/examples.css">
+<style>
+  a.card.ex img { display: block; width: calc(100% + 2.2em); max-width: none; height: auto; margin: -1em -1.1em 0.8em; border-radius: 9px 9px 0 0; border-bottom: 1px solid var(--line); }
+  .wide { overflow-x: auto; }
+  td code { white-space: nowrap; }
+</style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/examples/">
+<link rel="alternate" hreflang="es" href="https://contournado.com/es/examples/">
+<link rel="alternate" hreflang="x-default" href="https://contournado.com/examples/">
+<script src="/lang.js"></script>
+<!-- /languages -->
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>Ejemplos</h1>
+  <p class="tag">Curvas de nivel y sombreado del relieve como capas sobre los mapas que la gente ya usa.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="/es/">Contournado</a> › Ejemplos</p>
+
+  <h2>Mapas en vivo</h2>
+  <p>Cada página es un mapa funcional con su código al lado. Todas muestran la misma muestra pequeña, el monte Mansfield y Stowe, en Vermont, recortada de los archivos reales, para que puedas comparar directamente las bibliotecas y los mapas base.</p>
+  <div class="cards">
+    <a class="card ex" href="/es/examples/maplibre-osm.html"><img src="/examples/img/maplibre-osm.jpg" width="560" height="320" alt="Un mapa de MapLibre del monte Mansfield, Vermont: OpenStreetMap debajo, el sombreado del relieve encima y curvas de nivel marrones con etiquetas de altura en pies arriba de todo." loading="lazy"><h3>Sobre OpenStreetMap, con MapLibre</h3><p>La receta básica: OpenStreetMap debajo, el sombreado del relieve encima y, arriba de todo, las curvas de nivel con etiquetas de altura.</p></a>
+    <a class="card ex" href="/es/examples/maplibre-vector.html"><img src="/examples/img/maplibre-vector.jpg" width="560" height="320" alt="Un mapa de MapLibre del monte Mansfield, Vermont, en un estilo de OpenFreeMap, con el sombreado del relieve debajo de las calles y curvas de nivel marrones con etiquetas de altura debajo de los nombres de lugares." loading="lazy"><h3>Dentro de un mapa base vectorial: OpenFreeMap</h3><p>El sombreado del relieve debajo de las carreteras y las curvas de nivel debajo de los nombres de lugares de un estilo que tú no escribiste.</p></a>
+    <a class="card ex" href="/es/examples/maplibre-imagery.html"><img src="/examples/img/maplibre-imagery.jpg" width="560" height="320" alt="Curvas de nivel claras con etiquetas de altura, dibujadas sobre imágenes aéreas verde oscuro del monte Mansfield y de la estación de esquí de Stowe, en Vermont." loading="lazy"><h3>Sobre imágenes aéreas y mapa topográfico del USGS</h3><p>Líneas y sombreado que se leen bien sobre imágenes oscuras y sobre un mapa topográfico claro.</p></a>
+    <a class="card ex" href="/es/examples/maplibre-terrain.html"><img src="/examples/img/maplibre-terrain.jpg" width="560" height="320" alt="Una vista 3D inclinada del monte Mansfield, Vermont, como terreno con sombreado y curvas de nivel marrones acomodadas sobre las pendientes." loading="lazy"><h3>Terreno 3D y tu propio sombreado</h3><p>El archivo de elevación como terreno 3D, con el sombreado calculado en vivo junto a las teselas ya preparadas.</p></a>
+    <a class="card ex" href="/es/examples/pieces.html"><img src="/examples/img/pieces.jpg" width="560" height="320" alt="Un mapa de MapLibre cerca de Morrisville y el Parque Estatal Elmore, Vermont, con un suave sombreado del relieve gris sobre OpenStreetMap, dibujado a partir de varias partes del sombreado como una sola capa." loading="lazy"><h3>Un distrito en varias partes</h3><p>Una capa de mapa a partir de varios archivos de sombreado del relieve, de modo que las teselas que comparten dos piezas se dibujen una vez.</p></a>
+    <a class="card ex" href="/es/examples/leaflet.html"><img src="/examples/img/leaflet.jpg" width="560" height="320" alt="Un mapa de Leaflet del monte Mansfield, Vermont, con sombreado del relieve y curvas de nivel marrones con etiquetas sobre OpenStreetMap." loading="lazy"><h3>Leaflet</h3><p>Sombreado del relieve y curvas de nivel con etiquetas en Leaflet, y qué hace cada complemento.</p></a>
+    <a class="card ex" href="/es/examples/openlayers.html"><img src="/examples/img/openlayers.jpg" width="560" height="320" alt="Un mapa de OpenLayers del monte Mansfield, Vermont, con sombreado del relieve, curvas de nivel marrones y curvas maestras con etiquetas a lo largo de la línea." loading="lazy"><h3>OpenLayers</h3><p>Sombreado del relieve como capa ráster y curvas de nivel como teselas vectoriales en OpenLayers.</p></a>
+  </div>
+
+  <h2>Guías</h2>
+  <p>Páginas paso a paso para SIG de escritorio, teléfonos y alojamiento.</p>
+  <div class="cards">
+    <a class="card ex" href="/es/examples/qgis.html"><h3>QGIS y GDAL</h3><p>Abre en QGIS las curvas de nivel, el sombreado del relieve y la elevación, dales estilo y etiquetas, y conviértelos con GDAL.</p></a>
+    <a class="card ex" href="/es/examples/phone-apps.html"><h3>Mapas sin conexión en el teléfono</h3><p>Qué aplicaciones para teléfono pueden superponer el sombreado del relieve a sus propios mapas sin conexión, y cómo.</p></a>
+    <a class="card ex" href="/es/examples/serving.html"><h3>Alojar los archivos y recortar tu propia área</h3><p>Dónde pueden estar los archivos para que un mapa web los lea, y cómo recortar solo el área que necesitas.</p></a>
+  </div>
+
+  <h2>Las capas</h2>
+  <div class="wide"><table>
+    <tr><th>Archivo</th><th>Qué es</th><th>Úsalo como</th></tr>
+    <tr><td><code>-contours.pmtiles</code></td><td>Curvas de nivel como teselas vectoriales, del zoom 9 al 14, con los campos <code>ele</code> (pies), <code>ele_m</code> (metros) e <code>idx</code> (curvas maestras)</td><td>Una capa de líneas, más una capa de etiquetas en las curvas maestras</td></tr>
+    <tr><td><code>-hillshade.pmtiles</code></td><td>Sombreado del relieve como teselas ráster transparentes, 256 px, zoom 1 a 15</td><td>Una capa ráster sobre el mapa base; no hace falta modo de fusión</td></tr>
+    <tr><td><code>-hillshade.mbtiles</code></td><td>Las mismas teselas como PNG</td><td>Una superposición en aplicaciones de teléfono sin conexión y en SIG de escritorio</td></tr>
+    <tr><td><code>-elevation.pmtiles</code></td><td>El terreno mismo, como teselas con codificación Terrarium, zoom 0 a 12</td><td>Terreno 3D, o sombreado y líneas propios</td></tr>
+    <tr><td><code>-contours.gpkg.zip</code></td><td>Las curvas de nivel como GeoPackage</td><td>Una capa vectorial en QGIS y otras herramientas SIG</td></tr>
+  </table></div>
+  <p>Obtén los archivos de tu distrito administrativo en la <a href="/es/#download">sección de descargas</a>. Todo es de uso gratuito con crédito (CC BY 4.0); cada ejemplo muestra las líneas de crédito en su mapa.</p>
+</main>
+<footer>
+  <p>Contournado es gratuito. Si te sirve, puedes apoyarlo:</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img width="143" height="36" loading="lazy" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Apoya este proyecto en ko-fi.com"></a></p>
+  <p>Contournado · datos CC BY 4.0 · código GPL-3.0 · <a href="/es/about/">Acerca de</a> · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+<p class="machine">Esta página se tradujo automáticamente y puede tener errores. Si encuentras alguno, avísanos a <a href="mailto:incognati@incognati.com">incognati@incognati.com</a>. Si quieres ayudar a mejorar la calidad del idioma, escríbenos y podemos colaborar. En el equipo no tenemos hablantes nativos de la mayoría de los idiomas.</p></footer>
+</body>
+</html>

@@ -1,0 +1,308 @@
+@us
+when: 51
+lead: 49 estados, Washington D. C. y Puerto Rico. {total} de curvas de nivel y elevación.
+Están todos los estados menos Alaska. Alaska todavía falta, igual que Guam, Samoa Americana, las Islas Marianas del Norte y las Islas Vírgenes de los Estados Unidos.
+Elige un estado para ver su mapa, sus puntos más altos y algunas cifras, o descarga los archivos directamente de la tabla. California, Montana y Texas son tan grandes que se dividen en partes.
+@us-al
+lead: Todo el estado, desde las últimas sierras de los Apalaches hasta la bahía de Mobile.
+Los Apalaches terminan en Alabama. Llegan desde Georgia y Tennessee como crestas largas y angostas que corren de noreste a suroeste, y pasado Birmingham se hunden bajo la llanura costera. El monte Cheaha, el más alto de ellas con {high}, queda cerca del extremo sur.
+Al sur de Montgomery el terreno es bajo y ondulado, y el último tramo antes del Golfo es casi plano.
+live: Este es el monte Cheaha. Sigue acercándote y aparecerán las curvas de 20 pies.
+peaks: Nueve de los diez están a menos de {mi:35|55} del Cheaha.
+@us-az
+lead: Desierto bajo, meseta alta y el Gran Cañón tallado en ella.
+Arizona sube por escalones. La esquina suroeste es un desierto bajo y caluroso, a solo {low} sobre el nivel del mar, donde el río Colorado sale hacia México. Por el centro corre el Mogollon Rim, una línea de acantilados, y por encima de él la meseta del Colorado sigue hasta Utah.
+El Gran Cañón está tallado en esa meseta. Búscalo en el mapa de curvas de nivel y verás las líneas tan apretadas que casi se tocan.
+live: Los picos de San Francisco, con el pico Humphreys en lo más alto. Los anillos son lo que queda de un antiguo volcán.
+peaks: Los primeros cinco son partes de ese mismo volcán, justo al norte de Flagstaff. La mayoría de los demás están en las montañas Blancas, hacia Nuevo México.
+@us-ar
+lead: Dos tipos de montañas, un río entre ellas y el Delta plano.
+El río Arkansas divide en dos las tierras altas. Al norte están los Ozarks, una meseta que los arroyos han cortado en hondonadas empinadas. Al sur están los Ouachita, largas crestas plegadas que corren de este a oeste. El monte Magazine, el punto más alto con {high}, se alza solo en el valle que queda entre ambos.
+El lado oriental del estado es llanura aluvial del Misisipi, y grandes partes casi no tienen curvas de nivel.
+live: El monte Magazine: una cima plana rodeada de riscos, por eso las curvas se aprietan en el borde.
+peaks: La competencia está reñida. Entre el primer lugar y el décimo hay solo {ft:137}.
+@us-ca
+lead: El punto más alto de los 48 estados contiguos y el más bajo de Norteamérica.
+El monte Whitney, con {high}, y la cuenca de Badwater, en el Valle de la Muerte, con {low}, están a solo unos {mi:85|137} de distancia y se llevan casi {ft:14800|4500} de diferencia.
+Entre la Sierra Nevada y la Cordillera de la Costa se extiende el Valle Central, tan llano que en el mapa de curvas de nivel casi queda en blanco. El estado es demasiado grande para un solo juego de archivos, así que se ofrece en una mitad norte y una mitad sur. Encajan sin ninguna costura.
+live: El monte Whitney y la pared oriental de la Sierra. El lado empinado da al valle de Owens.
+peaks: Ocho de los diez están en la Sierra Nevada. White Mountain Peak queda al otro lado del valle de Owens, y el monte Shasta es un volcán muy al norte.
+@us-co
+lead: Hasta el rincón más bajo de Colorado está a {low} de altura.
+Ese punto bajo es donde el río Arikaree entra en Kansas, y aun así está más alto que el punto más alto de otros dieciocho estados. Desde allí las llanuras suben lentamente unos {mi:150|240} hasta que chocan con la Front Range.
+Al oeste de esa línea están las montañas, con más de cincuenta cumbres por encima de {ft:14000|4270}. El Elbert es la más alta con {high}, y el Massive, justo al lado, es apenas {ft:20} más bajo.
+live: El monte Elbert, cerca de Leadville. Para su altura es una montaña ancha y redondeada, y las curvas lo muestran.
+peaks: Diez montañas a no más de {ft:163} unas de otras.
+@us-ct
+lead: Colinas bajas, un valle fluvial ancho y un punto más alto que no es una cumbre.
+La cima del monte Frissell está en Massachusetts. La línea estatal cruza su ladera sur a {high}, y ese trozo de ladera es el terreno más alto de Connecticut. La cumbre verdadera más alta es el monte Bear, cerca de allí, en Salisbury, con {h2}.
+Las colinas están sobre todo en el noroeste. De allí el terreno baja hacia el río Connecticut y el estrecho de Long Island. Desde 1960 aquí los condados no tienen gobierno, así que la Oficina del Censo cuenta nueve regiones de planificación en su lugar, y nosotros también.
+live: El monte Bradford, en las colinas de la esquina noroeste.
+peaks: Varios de estos, hasta donde sabemos, no tienen nombre. Si sabes cómo llaman los vecinos a alguno, a OpenStreetMap le encantará enterarse.
+@us-de
+lead: Tres condados y muy poca subida.
+Delaware tiene una altura media de {mean} sobre el nivel del mar. Su punto más alto, Ebright Azimuth, con {high}, es un lugar junto a una carretera suburbana cerca del límite con Pensilvania, y podrías pasar por encima sin darte cuenta.
+Las colinas, si se les puede llamar así, terminan cerca de Wilmington. Al sur de allí todo es llanura costera, y con curvas separadas por 20 pies quizá veas apenas unas pocas entre un pueblo y el siguiente. Si necesitas más detalle, el archivo de elevación te permite trazar tus propias curvas más juntas.
+live: Dover, en la llanura costera. Así se ve la mayor parte de Delaware: unas pocas curvas que siguen los arroyos.
+peaks: Todos están en el extremo norte del estado, y ninguno es una montaña.
+@us-dc
+lead: Una ciudad, dos ríos y más colinas de las que uno espera.
+El Mall y el centro histórico son terreno bajo, casi al nivel del Potomac. Si vas hacia el norte, las calles empiezan a subir cerca de Florida Avenue y siguen subiendo hasta Tenleytown, donde el depósito Reno se alza sobre el punto natural más alto de la ciudad, a {high}.
+Rock Creek es lo más fácil de reconocer en el mapa de curvas de nivel. Su valle atraviesa de lado a lado el Northwest.
+live: Tenleytown y el depósito Reno. Si te acercas lo suficiente, puedes contar las curvas manzana por manzana.
+@us-fl
+lead: En ningún otro estado el punto más alto es tan bajo, y casi toda Florida está bastante más abajo todavía.
+La cima de Florida es Britton Hill, con {high}, en el Panhandle y a pocas millas de Alabama.
+Península abajo hay una cresta arenosa por el centro, cerca de Lake Wales, y poco más que subir. El sur de Florida es tan llano que puedes avanzar millas sin cruzar una curva de 20 pies. Allí es mejor el archivo de elevación, porque puedes trazar tus propias curvas tan juntas como quieras.
+live: Uno de los altos montones de la mina cerca de Bartow. No verás curvas tan juntas en muchos otros lugares de Florida.
+peaks: Algunos de estos no son naturales. Los cinco cercanos a los 27.8° N están en la zona de fosfatos de Bartow y casi con seguridad son montones de desechos mineros, y el que queda al oeste de Jacksonville parece un relleno sanitario.
+@us-ga
+lead: El final de la Blue Ridge y luego un largo descenso hasta las islas del mar.
+Las montañas de Georgia están todas en el norte. Brasstown Bald es la más alta con {high}, y Springer Mountain, no muy lejos, es donde empieza el Sendero de los Apalaches.
+Debajo de las montañas vienen las colinas rojizas del Piedmont. Terminan en una línea que pasa por Columbus, Macon y Augusta, donde los ríos caen por sus últimos rápidos. Todo lo que queda al sur es llanura costera, casi plana cuando llegas al pantano de Okefenokee. Georgia tiene 159 condados, más que cualquier otro estado salvo Texas.
+live: Brasstown Bald y sus vecinas, cerca del límite con Carolina del Norte.
+peaks: Blood Mountain, con {h6}, es la más alta del tramo del Sendero de los Apalaches que cruza Georgia.
+@us-hi
+lead: Volcanes, desde la playa hasta {high}.
+Cada isla es la cima de un volcán. Los dos más grandes están lado a lado en la isla de Hawaiʻi: el Mauna Kea con {high} y el Mauna Loa con {h2}. Las laderas del Mauna Loa son largas y parejas, así que sus curvas de nivel quedan muy separadas, en curvas suaves. En las islas más antiguas, sobre todo Kauaʻi, la lluvia ha tallado las laderas en acantilados y valles profundos, y las curvas se amontonan.
+En Hawái los gobiernos locales son los condados. No hay gobiernos municipales separados, por eso la tabla no tiene municipios.
+live: La cima del Mauna Kea. Los pequeños anillos cerrados son conos de ceniza.
+peaks: Todos están en la Isla Grande, en el Mauna Kea o el Mauna Loa.
+@us-id
+lead: Una llanura de lava en el sur y montañas casi en todo lo demás.
+El río Snake cruza el sur de Idaho por una amplia llanura de lava antigua, y casi toda la gente del estado vive a lo largo de él. Al norte de la llanura empiezan las montañas, que siguen casi hasta Canadá, con muy pocas carreteras. En el oeste el Snake gira hacia el norte, hacia el Cañón del Infierno. Sale del estado en Lewiston, el punto más bajo, a {low}.
+El pico Borah es el más alto con {high}. Un terremoto en 1983 dejó un escalón reciente en el suelo al pie de la montaña.
+live: El pico Borah, en la cresta de la sierra Lost River.
+peaks: La mayoría están en una sola línea, la sierra Lost River. El Diamond Peak queda un valle más allá, en la sierra Lemhi.
+@us-il
+lead: Sobre todo pradera, con colinas de verdad en dos rincones.
+Los glaciares allanaron casi todo Illinois. Se saltaron la esquina noroeste, cerca de Galena, y allí se alza Charles Mound, el punto más alto del estado con {high}. También se detuvieron antes de las colinas Shawnee, en el extremo sur, que son más bajas pero más empinadas.
+En medio, fíjate en las curvas largas y bajas alrededor del extremo sur del lago Míchigan. Son morrenas, la grava que quedó donde estuvo el borde del hielo.
+live: Las colinas al este de Galena, en el rincón que los glaciares no tocaron.
+peaks: Siete están en la esquina noroeste. Los otros tres están cerca de Harvard, hacia Lake Geneva.
+@us-in
+lead: Campos llanos en el norte y pequeñas colinas empinadas en el sur.
+El punto más alto de Indiana es Hoosier Hill, con {high}, una leve elevación entre campos cerca del límite con Ohio. No parece gran cosa. Para ver terreno empinado, ve al condado de Brown y las colinas alrededor de Bloomington, adonde el hielo nunca llegó. Son más bajas que Hoosier Hill y mucho más difíciles de caminar.
+El borde norte del estado es el lago Míchigan y sus dunas de arena. El borde sur es el río Ohio, donde Indiana llega a su punto más bajo, a {low}.
+live: Tierras de cultivo altas al oeste de Hoosier Hill. Las curvas están muy separadas porque el terreno es muy parejo.
+peaks: El primero y el décimo están a {ft:32} de diferencia, así que no le des demasiada importancia al orden.
+@us-ia
+lead: Más empinado de lo que dice su fama, sobre todo a lo largo de los dos grandes ríos.
+El punto más alto de Iowa es Hawkeye Point, una elevación baja cerca de Sibley, en el noroeste, con {high}. Durante casi toda su historia fue parte de una granja familiar.
+El terreno empinado está en los bordes del estado. En el noreste los arroyos han cortado valles profundos hasta el Misisipi. En el oeste, las colinas de Loess se alzan sobre el río Misuri, formadas con el polvo que el viento levantó del fondo del valle. Ambas son fáciles de encontrar en el mapa de curvas de nivel.
+live: Campos cerca de Hawkeye Point, casi lo más alto que llega Iowa.
+peaks: Solo el primero tiene nombre en nuestros mapas. Los demás son puntos altos en campos de cultivo, todos a menos de {ft:23} de él.
+@us-ks
+lead: Una larga inclinación, desde el río Verdigris hasta Colorado.
+El río Verdigris sale de Kansas a {low}. El monte Sunflower, junto al límite con Colorado, está a {high}. Eso da una subida de {ft:3360|1024} de un extremo al otro del estado, repartida tan finamente que desde un auto nunca la notarías.
+Las Flint Hills, en el este, tienen las mejores formas del mapa: redondeadas, pedregosas y demasiado ásperas para arar, y por eso la pradera sigue ahí.
+live: Topeka y el río Kansas. Las colinas a ambos lados son suaves, pero se notan.
+peaks: Los diez están a lo largo del límite con Colorado. Ser el más alto de Kansas tiene mucho que ver con qué tan al oeste estés.
+@us-ky
+lead: Montañas en un extremo, el Misisipi en el otro.
+El este de Kentucky es una meseta que los arroyos han hecho pedazos. Casi no hay terreno plano, y las curvas de nivel serpentean alrededor de cada hondonada. Black Mountain, justo en el límite con Virginia, es el punto más alto con {high}.
+La región del Bluegrass, alrededor de Lexington, es mucho más suave. En el extremo oeste el estado termina en el Misisipi, a {low} sobre el nivel del mar, y un pequeño trozo, el Kentucky Bend, queda aislado del resto por un meandro del río.
+live: Frankfort, donde el río Kentucky da una vuelta por la ciudad entre orillas empinadas.
+peaks: Los diez están en la larga cresta de Black Mountain o cerca de ella. Solo la cumbre tiene nombre en nuestros mapas.
+@us-la
+lead: Colinas de pinos en el norte y una costa apenas por encima del agua.
+Driskill Mountain, con {high}, es el punto más alto de Luisiana. Es una colina boscosa en el norte del estado, y la gente sí la sube.
+Al sur de Baton Rouge las curvas de 20 pies casi se acaban. La mayor parte de la costa está a pocos pies del mar, y partes de Nueva Orleans están todavía más bajas, a {low}. Para trabajar allí, usa el archivo de elevación y traza curvas con una separación menor. Luisiana tiene parroquias donde otros estados tienen condados.
+live: Driskill Mountain y las colinas de pinos que la rodean.
+peaks: Dos de los diez se llaman montañas, lo cual es generoso.
+@us-me
+lead: Katahdin, muchísimo bosque y una costa muy recortada.
+Maine es el único estado que limita con un solo estado. Canadá rodea todo el extremo norte. El monte Katahdin, con {high}, es el punto más alto y el extremo norte del Sendero de los Apalaches, y se alza bien apartado de las otras grandes montañas, que están hacia New Hampshire.
+El tercio norte es bosque, lagos y caminos madereros, casi sin pueblos. La costa es un enredo de largas puntas e islas.
+live: Katahdin. Las hondonadas en forma de cuenco de sus costados fueron talladas por glaciares.
+peaks: El pico Hamlin también es parte del Katahdin. La mayoría de los demás están en las montañas del oeste, cerca de Rangeley y Carrabassett Valley.
+@us-md
+lead: Playas del Atlántico, marismas de la bahía de Chesapeake y crestas de los Apalaches, todo en un estado pequeño.
+Maryland aprovecha mucho su forma rara. La Costa Este es tierra de cultivo plana y marisma. Al oeste de la bahía de Chesapeake el terreno empieza a ondularse, y pasado Hagerstown se pliega en una cresta tras otra. En Hancock todo el estado mide menos de {mi:2|3} de norte a sur.
+Hoye Crest, en Backbone Mountain, es el punto más alto con {high}. Virginia Occidental queda a unos pasos.
+live: La larga cresta de Backbone Mountain, unas millas al norte de Hoye Crest.
+peaks: Los diez están en el condado de Garrett, el extremo occidental.
+@us-ma
+lead: Los Berkshires, las colinas del centro y un cabo hecho de arena.
+El monte Greylock, con {high}, está en la esquina noroeste. Al sur, los Berkshires bajan hasta Connecticut. Luego viene el valle del río Connecticut, ancho y llano, luego las colinas gastadas alrededor de Worcester y después la costa.
+Cape Cod es la excepción. Es arena y grava que dejaron los glaciares, y muy poco de él llega siquiera a {ft:300|90}. Para su tamaño, el estado tiene una cantidad notable de senderos mapeados: {trails} en total.
+live: El monte Greylock y la cresta a la que pertenece.
+peaks: Los primeros cuatro son vecinos en esa misma cresta, así que puedes recorrerlos todos en un día si las piernas aguantan.
+@us-mi
+lead: Dos penínsulas, cuatro Grandes Lagos y una disputa de un pie por la cima.
+El monte Arvon es el punto más alto de Míchigan con {high}. El monte Curwood es aproximadamente un pie más bajo. Durante años se creyó que ganaba el Curwood, hasta que un nuevo estudio en 1982 lo aclaró. Ambos están en la Península Superior, en el terreno áspero al este de L'Anse.
+La Península Inferior es más suave, sobre todo colinas de grava y arena que dejó el hielo, con grandes dunas a lo largo del lago Míchigan. El estado nunca se acerca al nivel del mar: su punto más bajo es la orilla del lago Erie, a {low}.
+live: El monte Arvon, en el bosque al este de L'Anse.
+peaks: El segundo lugar pierde por cerca de un pie.
+@us-mn
+lead: Tierra de lagos, con su punto más alto y el más bajo casi uno al lado del otro.
+Eagle Mountain, con {high}, es la cima de Minnesota. El punto más bajo es el lago Superior, a {low}, y apenas los separan unos {mi:15|24}.
+El resto del estado es más suave. El valle del río Rojo, en el noroeste, fue el fondo de un enorme lago glaciar y es casi lo más plano que puede ser la tierra. El agua sale de Minnesota en tres direcciones: al norte hacia la bahía de Hudson, al este por los Grandes Lagos y al sur por el Misisipi.
+live: Eagle Mountain, en el bosque sobre el lago Superior.
+peaks: Peak 2266 recibe su nombre de una altura en pies de un estudio anterior. Nuestros datos de elevación le dan {h3}.
+@us-ms
+lead: El Delta, los riscos junto a él y colinas bajas hasta {high}.
+Misisipi tiene uno de los bordes más nítidos de cualquier mapa de curvas de nivel. El Delta, en el noroeste, es llanura aluvial y casi perfectamente plano. Se detiene de golpe en una línea de riscos empinados que va de Memphis a Vicksburg.
+Al este de los riscos es región de colinas, boscosa y suave. Woodall Mountain, en la esquina noreste, es el punto más alto con {high}.
+live: Woodall Mountain, cerca de Iuka y el límite con Tennessee.
+@us-mo
+lead: Colinas de los Ozarks en el sur, tierras de cultivo alisadas por glaciares en el norte.
+El río Misuri es una buena línea divisoria. Al norte pasó el hielo y dejó tierras de cultivo onduladas. Al sur están los Ozarks, una meseta alta llena de manantiales y cuevas, con ríos que serpentean en meandros profundos.
+Taum Sauk Mountain, con {high}, es el punto más alto. Pertenece a las montañas Saint Francois, cuya roca es mucho más antigua que la caliza de los Ozarks que las rodea. El Bootheel, en la esquina sureste, es tierra baja plana del Misisipi y tiene el punto más bajo del estado, {low}.
+live: Taum Sauk Mountain. La cima es ancha y casi llana.
+peaks: Lead Hill, segunda con {h2}, está en la meseta de los Ozarks, bastante al suroeste. Los demás con nombre están todos en las montañas Saint Francois o cerca de ellas.
+@us-mt
+lead: Llanuras al este, montañas al oeste y un juego de archivos para cada una.
+Más de Montana es pradera de lo que la gente piensa. La mitad oriental es campo abierto con cerros aislados y quebradas de ríos. Las montañas llenan el oeste, y en el Parque Nacional de los Glaciares hay un pico, Triple Divide, que envía agua al Pacífico, al golfo de México y a la bahía de Hudson.
+Granite Peak, el más alto con {high}, no está en Glacier. Está abajo, cerca de Wyoming. El punto bajo, {low}, es donde el río Kootenai cruza hacia Idaho.
+live: Granite Peak, uno de los puntos más altos estatales más difíciles de alcanzar a pie.
+peaks: Los diez están en las montañas Beartooth, justo al norte de Yellowstone.
+@us-ne
+lead: Una subida larga y lenta hacia el oeste, con un mar de dunas cubiertas de hierba en el medio.
+Nebraska empieza a {low} en el río Misuri y termina a {high} en Panorama Point, una leve elevación en un pastizal donde se juntan Nebraska, Colorado y Wyoming. El estado sube unos {ft:4600|1400} y casi nadie lo nota.
+Los Sandhills cubren aproximadamente una cuarta parte. Son dunas de arena sujetadas por la hierba y en el mapa de curvas de nivel parecen papel arrugado. Monowi, el pueblo más pequeño de la tabla, tiene un habitante.
+live: Lincoln y los arroyos que la rodean.
+peaks: Panorama Point es el único con nombre en nuestros mapas. Todos están cerca del límite con Wyoming.
+@us-nv
+lead: Sierra, valle, sierra, valle, de un lado a otro.
+Si cruzas Nevada en auto, pasas un puerto de montaña tras otro, con un valle desértico plano entre cada par. Las sierras corren de norte a sur, y en el mapa de curvas de nivel parecen rayas. Mucha del agua que cae aquí nunca llega al mar. Se filtra o se seca en el fondo de los valles.
+Boundary Peak es el punto más alto con {high}, aunque en realidad es un hombro de una montaña más grande que está en California. Wheeler Peak, en el Parque Nacional Great Basin, es el más alto que es todo de Nevada, con {h2}. El estado tiene solo {count} ciudades constituidas.
+live: Wheeler Peak, en el Parque Nacional Great Basin.
+peaks: Doso Doyabi está cerca de Wheeler Peak, en la sierra Snake. Los diez se reparten entre cinco sierras distintas.
+@us-nh
+lead: Las Montañas Blancas, los lagos y una costa muy corta.
+El monte Washington, con {high}, es la montaña más alta del noreste. Se alza en una larga cresta junto con Adams, Jefferson, Clay y Monroe, y los glaciares han mordido profundos barrancos en su lado este.
+Al sur de las Montañas Blancas el terreno se suaviza en lagos y colinas bajas, con montañas sueltas como Monadnock que se alzan entre ellos. La costa mide unas {mi:18|29}, la más corta de todos los estados que tienen una.
+live: El monte Washington y la cordillera Presidencial. Las curvas apretadas del lado este son los grandes barrancos.
+peaks: Los primeros cinco están en fila a lo largo de una misma cresta. Lafayette y Lincoln están al otro lado, en Franconia.
+@us-nj
+lead: Una larga cresta en la esquina y playas en el otro extremo.
+High Point de veras es el punto más alto, con {high}, allí donde Nueva Jersey se une con Nueva York y Pensilvania. Está en Kittatinny Mountain, una cresta que corre junto al río Delaware tan recta como una muralla hasta que el río la atraviesa en el Water Gap.
+De allí el estado baja por escalones, por las Highlands y los suburbios, hasta la llanura costera. La mitad sur es baja y arenosa, Pine Barrens y costa, con pocas curvas que ver. Ningún estado está más poblado, y aun así tiene {trails} de senderos mapeados.
+live: Sunrise Mountain, en la cresta Kittatinny, unas millas al sur de High Point.
+peaks: Todos están a lo largo de esa misma cresta.
+@us-nm
+lead: Tierras altas de principio a fin. Hasta el punto más bajo está a {low}.
+El Río Grande corre por el centro de Nuevo México en un largo valle, con montañas a ambos lados. Las más grandes están en el norte: la sierra Sangre de Cristo, con Wheeler Peak a {high}. Más al sur las sierras son más pequeñas y están aisladas, con desierto entre ellas.
+El este son llanuras, una continuación del oeste de Texas. El punto más bajo es el embalse Red Bluff, donde el río Pecos sale del estado.
+live: Wheeler Peak, sobre Taos.
+peaks: Todos están en las montañas Sangre de Cristo, entre Pecos y el límite con Colorado.
+@us-ny
+lead: Los Adirondacks, los Catskills, los Finger Lakes y Long Island.
+Los Adirondacks son una gran cúpula de roca antigua y dura en el noreste, y el monte Marcy es la cima con {high}. Los Catskills son otra cosa: una meseta alta que los arroyos han tallado hasta que parece montañas.
+Más al oeste el hielo hizo casi todo el trabajo. Ahondó los valles que contienen los Finger Lakes y, entre Rochester y Syracuse, dejó miles de colinas pequeñas y angostas, todas apuntando en la misma dirección. Se ven maravillosas en forma de curvas de nivel. Long Island es en gran parte lo que los glaciares dejaron al final.
+live: El monte Marcy y los High Peaks. Aleja un poco la vista para ver con qué brusquedad empiezan.
+peaks: Todos en los Adirondacks. Los Catskills no entran en la lista.
+@us-nc
+lead: De {high} en el monte Mitchell hasta los Outer Banks.
+El monte Mitchell es la montaña más alta al este del Misisipi. Todo el oeste del estado es así, lleno de crestas y valles, y la Blue Ridge cae por su borde oriental tan de golpe que puedes seguirla con el dedo.
+El centro del estado es el Piedmont ondulado. El este es llanura costera, que desciende hacia anchos estuarios poco profundos y la delgada franja de arena que hay más allá.
+live: El monte Mitchell y las Montañas Negras.
+peaks: La mayoría pertenecen a las Montañas Negras, una sierra corta con el monte Mitchell en el medio. Kuwohi, en el límite con Tennessee, se llamó Clingmans Dome hasta 2024.
+@us-nd
+lead: Un lecho de lago, una pradera y las Badlands.
+El valle del río Rojo, en el borde oriental, fue el fondo de un lago glaciar y todavía es casi igual de plano. El punto más bajo está allí, a {low}, donde el río fluye hacia el norte, hacia Manitoba.
+Hacia el oeste el terreno sube en amplios escalones, pasado el río Misuri, hasta las Badlands del Little Missouri, donde de repente las curvas de nivel tienen mucho que hacer. White Butte, al sur de allí, es el punto más alto con {high}.
+live: White Butte, en la esquina suroeste del estado.
+peaks: Todos en el suroeste. Los que tienen nombre son cerros aislados en la pradera.
+@us-oh
+lead: Alisado por el hielo en el oeste, empinado y boscoso en el sureste.
+Los glaciares se detuvieron en una línea que va, muy a grandes rasgos, de Canton a Cincinnati. Al norte y al oeste está la región del maíz. Al sureste hay colinas empinadas y boscosas que bajan hasta el río Ohio, y las curvas de nivel están el doble de ocupadas.
+Campbell Hill, el punto más alto con {high}, está en el lado suave, en Bellefontaine. En la cima hay una escuela.
+live: Campbell Hill y la ciudad de Bellefontaine.
+peaks: Mount Miserable es la sexta, con {h6}. El nombre no lo inventamos nosotros.
+@us-or
+lead: Volcanes por el centro, lluvia a un lado y desierto al otro.
+Las Cascadas dividen Oregón en dos. Al oeste están el valle de Willamette, la Cordillera de la Costa y la mayor parte de la gente. Al este todo es seco, alto y vacío. El monte Hood, con {high}, es el más alto de los volcanes, y se ve desde la mitad del estado.
+Dos lugares del este merecen una mirada en el mapa de curvas de nivel. Uno es el Cañón del Infierno, en el límite con Idaho. El otro es Steens Mountain, que sube suavemente desde el oeste durante millas y luego cae casi una milla en vertical hasta el desierto de Alvord.
+live: El monte Hood. Los tramos lisos cerca de la cima son glaciares.
+peaks: Los primeros cinco son volcanes de las Cascadas. Sacajawea Peak, el Matterhorn y la Hurwal Divide están en los Wallowas, en el extremo noreste.
+@us-ok
+lead: Llanuras, una mesa coronada de lava y más montañas de las que se le reconocen a Oklahoma.
+Black Mesa, en la punta del Panhandle, es el punto más alto con {high}. Es una lámina de lava antigua que llegó fluyendo desde el oeste y ha conservado su cima plana mientras el terreno más blando alrededor se desgastaba. El punto más bajo, {low}, está en el otro extremo del estado, donde el río Little se interna en Arkansas.
+En el medio están las montañas Wichita, granito antiguo que sobresale de las llanuras, luego las Arbuckle y luego las Ouachita en el sureste, con largas crestas y bosques de pinos.
+live: Oklahoma City. Aquí el terreno es ondulado, cortado por pequeños arroyos.
+peaks: Los diez están en el extremo lejano del Panhandle.
+@us-pa
+lead: Crestas largas y curvas con ríos que las atraviesan de lado a lado.
+Mira el centro de Pensilvania en un mapa de curvas de nivel y entenderás por qué es famoso entre quienes aman los mapas. Las crestas corren una junto a otra por cien millas y más, curvándose juntas, y de vez en cuando un río ha aserrado una de lado a lado.
+Al norte y al oeste de las crestas hay una meseta alta, cortada por arroyos. El punto más alto, Mount Davis, con {high}, está en el suroeste, en una cresta tan ancha que necesitas el letrero para saber que llegaste. El punto bajo es el Delaware con marea en Filadelfia. Centralia, el municipio más pequeño, tiene un incendio de carbón ardiendo debajo desde 1962.
+live: Mount Davis, en las Laurel Highlands. Plano en la cima.
+peaks: El segundo lugar se queda a {ft:4}.
+@us-pr
+lead: Montañas por el centro, caliza en el norte y playas por todo el contorno.
+La Cordillera Central recorre casi todo el largo de la isla, más cerca de la costa sur que de la norte. Por eso los ríos que van al norte son largos y los que van al sur son cortos y empinados. El Cerro de Punta, el punto más alto con {high}, está en medio de la cordillera.
+En el noroeste el terreno es de caliza, lleno de sumideros y pequeñas colinas redondas llamadas mogotes. En el mapa de curvas de nivel aparecen como cientos de circulitos. Los 78 municipios hacen el trabajo de condado y de pueblo a la vez, así que no hay un conteo aparte de municipios.
+live: El Cerro de Punta, en la cresta de la Cordillera Central.
+peaks: El Yunque, el que todo el mundo conoce, es demasiado bajo para entrar en esta lista.
+@us-ri
+lead: El estado más pequeño: colinas bajas y pedregosas alrededor de una gran bahía.
+Jerimoth Hill, con {high}, es el punto más alto de Rhode Island, y es difícil darse cuenta de que estás en él, porque la cima es plana y boscosa. Está en Foster, cerca del límite con Connecticut. Durfee Hill, en Glocester, es solo {ft:3} más baja.
+Colinas como estas forman el lado oeste del estado. El lado este es la bahía de Narragansett y sus islas. New Shoreham, el pueblo más pequeño, es Block Island.
+live: Jerimoth Hill y los bosques de Foster.
+peaks: Toda la lista cabe entre {ft:738} y {ft:812}.
+@us-sc
+lead: Un rincón de la Blue Ridge y luego cuesta abajo hasta Charleston.
+Las montañas apenas rozan la esquina noroeste de Carolina del Sur, pero lo hacen de forma dramática: el borde de la Blue Ridge cae unos {ft:2000|600} hasta las estribaciones. Sassafras Mountain, justo en el límite con Carolina del Norte, es la cima con {high}.
+Debajo está el Piedmont y luego una franja de colinas arenosas que pasa por Columbia y que marca una antigua línea de costa de hace millones de años. Más allá, el Lowcountry es justo eso, tierra baja. Entre las marismas y las islas casi no hay una curva de nivel que encontrar.
+live: Columbia, donde termina el Piedmont y empiezan las colinas arenosas.
+peaks: Todos están en la esquina noroeste, a lo largo de la Blue Ridge.
+@us-sd
+lead: Las Colinas Negras en el oeste y pradera el resto del camino.
+El río Misuri divide Dakota del Sur más o menos por la mitad. Al este hay tierras de cultivo que los glaciares alisaron, salpicadas de lagos pequeños. El punto más bajo es el lago Big Stone, en el límite con Minnesota, a {low}. Al oeste hay pastizales abiertos, cerros aislados y las Badlands.
+Luego vienen las Colinas Negras, una isla de montañas en medio de las llanuras. Black Elk Peak es el más alto con {high}. Hasta 2016 se llamaba Harney Peak.
+live: Black Elk Peak. Las curvas abultadas a su alrededor son agujas de granito.
+peaks: Las Colinas Negras se llevan los diez lugares.
+@us-tn
+lead: Las Smokies en un extremo y el Misisipi en el otro, a {ew} de distancia.
+Tennessee cruza casi todos los tipos de terreno que tiene el sureste. Las Grandes Montañas Humeantes están en la frontera oriental. Después vienen las crestas largas y angostas de los alrededores de Knoxville, luego la meseta de Cumberland con su filoso borde oriental, luego la cuenca en la que se asienta Nashville y por fin las tierras planas junto al Misisipi, a {low}.
+El punto más alto es Kuwohi, con {high}, en el límite con Carolina del Norte. Se llamó Clingmans Dome hasta 2024. Tennessee limita con ocho estados, y solo Misuri iguala eso.
+live: Nashville, con el río Cumberland serpenteando por la ciudad.
+peaks: Los que tienen nombre están todos en las Grandes Montañas Humeantes, y Mount Le Conte es la que se ve desde Gatlinburg. Los dos cercanos a los 36.1° N están en Roan Mountain.
+@us-tx
+lead: Tan grande que se ofrece en tres partes.
+La mayor parte de Texas es una larga pendiente que sube desde el Golfo. La costa es plana, el centro ondula y el Hill Country, alrededor de Austin y San Antonio, se rompe en crestas de caliza. En el Panhandle subes por el Caprock, una línea de acantilados, hasta el Llano Estacado, tan plano que las curvas de nivel casi desaparecen.
+Las montañas están más allá del Pecos. Guadalupe Peak es el más alto con {high}, cerca de Nuevo México y a un largo día de viaje desde Houston. Los tres juegos de archivos encajan sin costura.
+live: Guadalupe Peak y El Capitan, el acantilado al final de la sierra.
+peaks: Mount Livermore, con {h6}, está en las montañas Davis. Los demás con nombre están todos en las Guadalupe.
+@us-ut
+lead: Montañas nevadas, salares y tierra de cañones.
+Utah tiene tres partes. El noreste es de montañas: la Wasatch, justo detrás de Salt Lake City, y las Uinta, que corren de este a oeste cuando casi todas las demás sierras de las Rocosas corren de norte a sur. El oeste son cuencas desérticas, y los Bonneville Salt Flats son tan planos como cualquier lugar de la Tierra. El sur y el este son cañones.
+Kings Peak, en las Uinta, es el más alto con {high}. El terreno más bajo está en la esquina suroeste, a lo largo de Beaver Dam Wash, a {low}.
+live: Kings Peak y las cuencas altas de las Uinta.
+peaks: Las Uinta tienen los diez primeros lugares para ellas solas. Las cumbres de la Wasatch que ves desde Salt Lake City son más bajas.
+@us-vt
+lead: Las Montañas Verdes, con un gran lago a un lado y un largo río al otro.
+Las Montañas Verdes recorren todo el largo de Vermont. El monte Mansfield, con {high}, es el más alto. Al oeste el terreno cae hacia el valle de Champlain y el lago, que con {low} es el lugar más bajo del estado. Al este desciende más despacio, por granjas de colina y bosques, hasta el río Connecticut.
+El Northeast Kingdom, en la esquina de arriba, es una región con carácter propio, con colinas más redondeadas, más turberas y menos gente. Victory, el pueblo más pequeño, está allí.
+live: El monte Mansfield. Desde el este parece un rostro acostado, y las curvas muestran la larga cresta llana que lo forma.
+peaks: The Nose es parte del monte Mansfield, cuya verdadera cumbre es The Chin. Déjalo fuera y quedan las cinco montañas que los habitantes de Vermont cuentan por encima de {ft:4000|1220}.
+@us-va
+lead: De la costa a los Apalaches, con el valle de Shenandoah en medio.
+Virginia sube de este a oeste en franjas. Primero vienen los ríos con marea y la llanura costera, luego el Piedmont, luego la Blue Ridge, que se alza como una muralla. Detrás está el Gran Valle, con el Shenandoah en su parte norte, y luego más crestas hasta Virginia Occidental.
+El monte Rogers, en el suroeste, es el punto más alto con {high}. La cima está en un denso bosque de abetos sin vista, así que la mayoría se toma las fotos en los calvares de más abajo. Las 38 ciudades independientes no pertenecen a ningún condado, así que la tabla las cuenta aparte.
+live: El monte Rogers y Whitetop, cerca de donde se juntan Virginia, Carolina del Norte y Tennessee.
+@us-wa
+lead: Cinco grandes volcanes, una selva lluviosa y un desierto.
+El monte Rainier mide {high} de altura y se ve desde Seattle, a {mi:60|95} de distancia. Las Cascadas, a las que pertenece, dividen el estado. Al oeste están Puget Sound y las montañas Olímpicas, algunos de los lugares más lluviosos del país. Al este es seco, y los canales de roca desnuda al oeste de Spokane los cavaron enormes inundaciones al final de la última edad de hielo.
+Aquí lo más alto y lo más bajo quedan cerca: los glaciares del Rainier se derriten en ríos que llegan al agua salada en Tacoma.
+live: El monte Rainier. Esas líneas lisas cerca de la cima son hielo.
+peaks: Liberty Cap y Little Tahoma son parte del Rainier, y Colfax Peak es parte del monte Baker. El monte Saint Helens quizá habría entrado en la lista antes de 1980. Ese mayo perdió unos {ft:1300|400}.
+@us-wv
+lead: Empinado casi en todas partes y, en promedio, el estado más alto al este del Misisipi.
+La altura promedio aquí es {mean}, y casi no hay terreno plano en ningún lado. Los dos tercios occidentales son un laberinto de valles empinados y angostos. El este tiene las crestas largas y rectas de los Apalaches, con Spruce Knob como el punto más alto con {high}.
+En el mapa de curvas de nivel es uno de los estados más cargados de todos. El punto más bajo, {low}, está en Harpers Ferry, donde el Potomac recibe al Shenandoah y parte hacia Washington.
+live: Spruce Knob. La cumbre es una cresta ancha y ventosa.
+peaks: El segundo y el tercer lugar están {ft:14} por debajo de Spruce Knob.
+@us-wi
+lead: Lagos y colinas de grava de la edad de hielo, y un rincón que el hielo no tocó.
+Los glaciares cubrieron casi todo Wisconsin y dejaron los lagos, los pantanos y las largas crestas de grava de la Kettle Moraine. Rodearon el suroeste. Esa zona, la Driftless, tiene valles empinados y crestas sinuosas, y las curvas de nivel cambian por completo cuando entras en ella.
+Timms Hill, en el norte, es el punto más alto con {high}. Pearson Hill, un poco más allá en la misma carretera, es solo {ft:2} más baja.
+live: Timms Hill, con Pearson Hill justo al este.
+peaks: Rib Mountain es la que parece una montaña. Es cuarcita dura y se alza sola sobre Wausau.
+@us-wy
+lead: El estado con menos gente y una altura promedio de {mean}.
+Wyoming son altas llanuras con cordilleras plantadas aquí y allá: los Bighorn, los Wind River, los Absaroka, los Tetons. Solo Colorado es más alto en promedio. En el sur, la cuenca Great Divide está justo sobre la Divisoria Continental, y la lluvia que cae en ella no corre hacia ninguno de los dos océanos.
+Gannett Peak es el más alto con {high}. Grand Teton se lleva las fotografías, pero es {ft:49} más bajo.
+live: Gannett Peak, en la sierra Wind River. Queda lejos de cualquier camino.
+peaks: Nueve de los diez están en la sierra Wind River. Grand Teton es la excepción.

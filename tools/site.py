@@ -382,7 +382,7 @@ def countries_page(every, all_, style):
   .letters { display: flex; flex-wrap: wrap; gap: 0.2em; } .letters a { padding: 0.3em 0.55em; text-decoration: none; font-weight: 600; }
   .az { list-style: none; margin: 0; padding: 0; } .az li { display: flex; flex-wrap: wrap; gap: 0 0.7em; align-items: baseline; padding: 0.4em 0; border-bottom: 1px solid var(--line); }
   .az li:target { background: var(--card); outline: 2px solid var(--brown); outline-offset: 0.2em; scroll-margin-top: 6em; }
-  .az li[hidden] { display: none; } .what, .size { color: var(--soft); font-size: 0.9em; } .size { margin-left: auto; }
+  .az li[hidden] { display: none; } .what, .size { color: var(--soft); font-size: 0.9em; } .size { margin-inline-start: auto; }
   section h2 { margin: 1.4em 0 0.2em; }
 </style>
 </head>
@@ -792,8 +792,8 @@ def district_page(c, code, d, all_, every, style):
   .units { display: inline-flex; border: 1.5px solid var(--brown); border-radius: 8px; overflow: hidden; margin: 0.6em 0; }
   .units button { font: inherit; padding: 0.35em 0.9em; border: 0; background: transparent; color: var(--brown); cursor: pointer; }
   .units button[aria-pressed="true"] { background: var(--brown); color: var(--bg); }
-  .facts th { text-align: left; font-weight: 600; width: 45%%; } .note, .refs { color: var(--soft); font-size: 0.9em; } .none { color: var(--soft); }
-  sup { font-size: 0.7em; line-height: 0; margin-left: 0.15em; } sup a { text-decoration: none; }
+  .facts th { text-align: start; font-weight: 600; width: 45%%; } .note, .refs { color: var(--soft); font-size: 0.9em; } .none { color: var(--soft); }
+  sup { font-size: 0.7em; line-height: 0; margin-inline-start: 0.15em; } sup a { text-decoration: none; }
   #live { height: 26em; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: grid; place-items: center; background: var(--card); color: var(--soft); }
   #live.maplibregl-map { display: block; color: #222; }
 </style>

@@ -51,7 +51,7 @@
   pre { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1em; overflow-x: auto; font-size: 0.85em; line-height: 1.45; }
   pre code { border: 0; padding: 0; background: none; }
   table { border-collapse: collapse; width: 100%; font-size: 0.95em; }
-  td, th { text-align: left; padding: 0.45em 0.6em; border-bottom: 1px solid var(--line); vertical-align: top; }
+  td, th { text-align: start; padding: 0.45em 0.6em; border-bottom: 1px solid var(--line); vertical-align: top; }
   .credit { background: var(--card); border-left: 4px solid var(--brown); padding: 0.8em 1em; border-radius: 0 8px 8px 0; }
   a { color: var(--brown); }
   footer { border-top: 1px solid var(--line); text-align: center; color: var(--soft); font-size: 0.9em; padding: 2em 1em; }
@@ -64,13 +64,15 @@
   .units { display: inline-flex; border: 1.5px solid var(--brown); border-radius: 8px; overflow: hidden; margin: 0.6em 0; }
   .units button { font: inherit; padding: 0.35em 0.9em; border: 0; background: transparent; color: var(--brown); cursor: pointer; }
   .units button[aria-pressed="true"] { background: var(--brown); color: var(--bg); }
-  .facts th { text-align: left; font-weight: 600; width: 45%; } .note, .refs { color: var(--soft); font-size: 0.9em; } .none { color: var(--soft); }
-  sup { font-size: 0.7em; line-height: 0; margin-left: 0.15em; } sup a { text-decoration: none; }
+  .facts th { text-align: start; font-weight: 600; width: 45%; } .note, .refs { color: var(--soft); font-size: 0.9em; } .none { color: var(--soft); }
+  sup { font-size: 0.7em; line-height: 0; margin-inline-start: 0.15em; } sup a { text-decoration: none; }
   #live { height: 26em; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: grid; place-items: center; background: var(--card); color: var(--soft); }
   #live.maplibregl-map { display: block; color: #222; }
 </style>
 <!-- languages -->
 <link rel="alternate" hreflang="en" href="https://contournado.com/country/de/schleswig-holstein/">
+<link rel="alternate" hreflang="es" href="https://contournado.com/es/country/de/schleswig-holstein/">
+<link rel="alternate" hreflang="x-default" href="https://contournado.com/country/de/schleswig-holstein/">
 <script src="/lang.js"></script>
 <!-- /languages -->
 </head>
