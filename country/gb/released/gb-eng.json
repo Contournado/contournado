@@ -1,0 +1,85 @@
+{
+ "code": "gb-eng",
+ "name": "England",
+ "bounds": [
+  -6.41862,
+  49.86471,
+  1.7632,
+  55.81109
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "gb-eng-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 125137087,
+   "sha256": "fe7c11b3495e59951d7d43353815abac92b86fa781da9bc80ca2600c6da3d903"
+  },
+  {
+   "name": "gb-eng-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 186012337,
+   "sha256": "2a8980edd3c85ec26a63ee3ac607fe68f391ba9ded8f02d7bd49ffbdee5c4352"
+  },
+  {
+   "name": "gb-eng-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 377890900,
+   "sha256": "6b0d1374eecf46b65effbcdd4386870b2cedf8e28d84269ece9566e56144e3f5"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "\u00a9 Environment Agency, LIDAR Composite Digital Terrain Model (DTM) - 1m",
+   "license": "Open Government Licence",
+   "url": "https://environment.data.gov.uk/dataset/13787b9a-26a4-4775-8523-806d13af58fc",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Scottish Government, LiDAR for Scotland Phase 1 - DTM",
+   "license": "Open Government Licence",
+   "url": "https://www.spatialdata.gov.scot/geonetwork/srv/eng/catalog.search#/metadata/40017f89-2857-49cb-a913-e0784f250769",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Welsh Government and NRW, Wales DTM 1m",
+   "license": "Open Government License",
+   "url": "https://datamap.gov.wales/maps/lidar-data-download/",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
