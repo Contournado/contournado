@@ -1,0 +1,115 @@
+{
+ "code": "it-rest",
+ "name": "Other parts of Italy",
+ "bounds": [
+  8.15013,
+  35.55051,
+  17.99158,
+  43.5484
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "it-rest-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 805094,
+   "sha256": "9a0d064cb4cf79320fb8faf7d6f5d89b9a6346e15c6ab80f62066cc521a2d871"
+  },
+  {
+   "name": "it-rest-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 16733,
+   "sha256": "448f4706f526c6784d856cdcd595a0dbe88f8a30cc590b9cd44b89a84554438f"
+  },
+  {
+   "name": "it-rest-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 78473375,
+   "sha256": "9e9002f0b3d0310aa52a53d962719bf492ab14b7ce1db220179cc6dc19e89a23"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Dati estratti dal Modello Digitale del Terreno (DTM) della Regione Autonoma Valle d'Aosta, Modello Digitale del Terreno (DTM)",
+   "license": "CC BY 4.0",
+   "url": "https://geoportale.regione.vda.it/download/dtm/",
+   "note": "2 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Amt f\u00fcr Landesplanung und Kartografie, Autonome Provinz Bozen, Digitales Gel\u00e4ndemodell (DGM 2,5m)",
+   "license": "Creative Commons CCZero",
+   "url": "https://natur-raum.provinz.bz.it/de/digitale-hohenmodelle",
+   "note": "2.5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Regione Lombardia, DTM 5X5 - Modello digitale del terreno (ed. 2015)",
+   "license": "CC BY 4.0",
+   "url": "https://geodati.gov.it/geoportale/eng/metadata-search-results?keyword=dfc98d60-5f02-4a2b-8113-5ad24cc53a9c",
+   "note": "5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Regione Piemonte - A1613B - Sistema informativo territoriale e ambientale, RIPRESA AEREA ICE 2009-2011 - DTM 5",
+   "license": "CC BY 4.0",
+   "url": "https://www.geoportale.piemonte.it/geonetwork/srv/api/records/r_piemon:224de2ac-023e-441c-9ae0-ea493b217a8e",
+   "note": "5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Regione Autonoma della Sardegna, DTM e DSM passo 1 m fascia costiera 2008",
+   "license": "CC-BY 4.0",
+   "url": "https://webgis2.regione.sardegna.it/geonetwork/srv/ita/catalog.search#/metadata/R_SARDEG:BFPNM",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Regione Siciliana - Assessorato del Territorio e dell'Ambiente - Area 2 Interdipartimentale - Nodo Regionale S.I.T.R, Modello digitale del terreno (MDT) 2m - Volo ATA 2012 2013",
+   "license": "CC-BY 4.0",
+   "url": "https://www.sitr.regione.sicilia.it/geoportale/it/Metadata/Details/946",
+   "note": "2 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Provincia Autonoma di Trento - Ufficio Sistemi Informativi - Servizio autorizzazioni e valutazioni ambientali, LiDAR PAT 2014 integrato con voli 2018 ed il LiDAR 2011 di Campolongo",
+   "license": "CC BY 2.5",
+   "url": "http://www.territorio.provincia.tn.it/portal/server.pt?open=514&objID=23954&mode=2",
+   "note": "5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Istituto Nazionale di Geofisica e Vulcanologia (INGV), TINITALY, a digital elevation model of Italy with a 10 meters cell size (Version 1.1)",
+   "license": "Creative Commons Namensnennung 4.0 International (CC BY 4.0)",
+   "url": "https://tinitaly.pi.ingv.it/Download_Area1_1.html",
+   "note": "10 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "ISTAT, National Institute of Statistics, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution 3.0 License",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ITA/ADM1/geoBoundaries-ITA-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
