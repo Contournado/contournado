@@ -7,7 +7,7 @@ over 100 MB in a repository.
 - The web page: https://contournado.com/country/ru/
 - For programs: [ru.json](https://github.com/Contournado/contournado/releases/download/ru-v1/ru.json), every area and file with its size and SHA-256
 
-27 districts, 47.2 GB in all, updated 2026-12-25, in alphabetical order (large ones come in pieces):
+27 districts, 50.9 GB in all, updated 2026-12-25, in alphabetical order (large ones come in pieces):
 
 | Area | Vector tiles | GeoPackage | Elevation | Made |
 |---|---|---|---|---|
@@ -68,6 +68,9 @@ over 100 MB in a repository.
 | Khabarovsk Krai, part 1 (`ru-kha-1`) | [ru-kha-1-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-kha-1-contours.pmtiles) (165 MB) | [ru-kha-1-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-kha-1-contours.gpkg.zip) (287 MB) | [ru-kha-1-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-kha-1-elevation.pmtiles) (439 MB) | 2026-12-25 |
 | Khabarovsk Krai, part 2 (`ru-kha-2`) | [ru-kha-2-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-kha-2-contours.pmtiles) (259 MB) | [ru-kha-2-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-kha-2-contours.gpkg.zip) (419 MB) | [ru-kha-2-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-kha-2-elevation.pmtiles) (480 MB) | 2026-12-25 |
 | Khabarovsk Krai, part 3 (`ru-kha-3`) | [ru-kha-3-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-kha-3-contours.pmtiles) (377 MB) | [ru-kha-3-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-kha-3-contours.gpkg.zip) (628 MB) | [ru-kha-3-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-kha-3-elevation.pmtiles) (547 MB) | 2026-12-25 |
+| Khabarovsk Krai, part 4 (`ru-kha-4`) | [ru-kha-4-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-kha-4-contours.pmtiles) (295 MB) | [ru-kha-4-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-kha-4-contours.gpkg.zip) (479 MB) | [ru-kha-4-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-kha-4-elevation.pmtiles) (487 MB) | 2026-12-25 |
+| Khabarovsk Krai, part 5 (`ru-kha-5`) | [ru-kha-5-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-kha-5-contours.pmtiles) (368 MB) | [ru-kha-5-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-kha-5-contours.gpkg.zip) (663 MB) | [ru-kha-5-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-kha-5-elevation.pmtiles) (542 MB) | 2026-12-25 |
+| Khabarovsk Krai, part 6 (`ru-kha-6`) | [ru-kha-6-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-kha-6-contours.pmtiles) (193 MB) | [ru-kha-6-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-kha-6-contours.gpkg.zip) (344 MB) | [ru-kha-6-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-kha-6-elevation.pmtiles) (384 MB) | 2026-12-25 |
 
 Contour lines: CC BY 4.0, with credit: *Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data*. The elevation files keep their sources' terms,
 listed in each area's description (`.json`) and in [DATA-LICENSE.md](../../DATA-LICENSE.md).
