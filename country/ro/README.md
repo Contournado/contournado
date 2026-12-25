@@ -7,7 +7,7 @@ over 100 MB in a repository.
 - The web page: https://contournado.com/country/ro/
 - For programs: [ro.json](https://github.com/Contournado/contournado/releases/download/ro-v1/ro.json), every area and file with its size and SHA-256
 
-38 districts, 3.0 GB in all, updated 2026-12-25, in alphabetical order (large ones come in pieces):
+42 districts, 3.2 GB in all, updated 2026-12-25, in alphabetical order (large ones come in pieces):
 
 | Area | Vector tiles | GeoPackage | Elevation | Made |
 |---|---|---|---|---|
@@ -49,6 +49,10 @@ over 100 MB in a repository.
 | Suceava (`ro-suceava`) | [ro-suceava-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-suceava-contours.pmtiles) (28 MB) | [ro-suceava-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-suceava-contours.gpkg.zip) (37 MB) | [ro-suceava-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-suceava-elevation.pmtiles) (69 MB) | 2026-12-25 |
 | Teleorman (`ro-teleorman`) | [ro-teleorman-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-teleorman-contours.pmtiles) (2 MB) | [ro-teleorman-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-teleorman-contours.gpkg.zip) (2 MB) | [ro-teleorman-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-teleorman-elevation.pmtiles) (31 MB) | 2026-12-25 |
 | Timis (`ro-timis`) | [ro-timis-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-timis-contours.pmtiles) (8 MB) | [ro-timis-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-timis-contours.gpkg.zip) (10 MB) | [ro-timis-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-timis-elevation.pmtiles) (57 MB) | 2026-12-25 |
+| Tulcea (`ro-tulcea`) | [ro-tulcea-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-tulcea-contours.pmtiles) (4 MB) | [ro-tulcea-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-tulcea-contours.gpkg.zip) (5 MB) | [ro-tulcea-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-tulcea-elevation.pmtiles) (28 MB) | 2026-12-25 |
+| Valcea (`ro-valcea`) | [ro-valcea-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-valcea-contours.pmtiles) (21 MB) | [ro-valcea-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-valcea-contours.gpkg.zip) (28 MB) | [ro-valcea-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-valcea-elevation.pmtiles) (53 MB) | 2026-12-25 |
+| Vaslui (`ro-vaslui`) | [ro-vaslui-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-vaslui-contours.pmtiles) (7 MB) | [ro-vaslui-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-vaslui-contours.gpkg.zip) (9 MB) | [ro-vaslui-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-vaslui-elevation.pmtiles) (43 MB) | 2026-12-25 |
+| Vrancea (`ro-vrancea`) | [ro-vrancea-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-vrancea-contours.pmtiles) (12 MB) | [ro-vrancea-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-vrancea-contours.gpkg.zip) (16 MB) | [ro-vrancea-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ro-v1/ro-vrancea-elevation.pmtiles) (44 MB) | 2026-12-25 |
 
 Contour lines: CC BY 4.0, with credit: *Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data*. The elevation files keep their sources' terms,
 listed in each area's description (`.json`) and in [DATA-LICENSE.md](../../DATA-LICENSE.md).
