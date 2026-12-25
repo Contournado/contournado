@@ -32,6 +32,11 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [je](je/) | Jersey | the whole country | 3 MB | [je-v1](https://github.com/Contournado/contournado/releases/tag/je-v1) | https://contournado.com/country/je/ |
 | [xk](xk/) | Kosovo | 7 districts | 442 MB | [xk-v1](https://github.com/Contournado/contournado/releases/tag/xk-v1) | https://contournado.com/country/xk/ |
 | [lv](lv/) | Latvia | 43 districts | 925 MB | [lv-v1](https://github.com/Contournado/contournado/releases/tag/lv-v1) | https://contournado.com/country/lv/ |
+| [li](li/) | Liechtenstein | the whole country | 37 MB | [li-v1](https://github.com/Contournado/contournado/releases/tag/li-v1) | https://contournado.com/country/li/ |
+| [lt](lt/) | Lithuania | 10 districts | 840 MB | [lt-v1](https://github.com/Contournado/contournado/releases/tag/lt-v1) | https://contournado.com/country/lt/ |
+| [lu](lu/) | Luxembourg | the whole country | 50 MB | [lu-v1](https://github.com/Contournado/contournado/releases/tag/lu-v1) | https://contournado.com/country/lu/ |
+| [mt](mt/) | Malta | the whole country | 2 MB | [mt-v1](https://github.com/Contournado/contournado/releases/tag/mt-v1) | https://contournado.com/country/mt/ |
+| [md](md/) | Moldova | the whole country | 217 MB | [md-v1](https://github.com/Contournado/contournado/releases/tag/md-v1) | https://contournado.com/country/md/ |
 | [us](us/) | United States of America | 51 states and territories | 61.8 GB | [us-v1](https://github.com/Contournado/contournado/releases/tag/us-v1) | https://contournado.com/country/us/ |
 
 For programs: the catalog [countries.json](https://github.com/Contournado/contournado/releases/download/catalog/countries.json) lists every
