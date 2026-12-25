@@ -1,0 +1,73 @@
+{
+ "code": "fo-all",
+ "name": "Faroe Islands",
+ "bounds": [
+  -7.68854,
+  61.39109,
+  -6.25663,
+  62.3933
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "fo-all-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 8508774,
+   "sha256": "7536dd2ea558304cd63d6baa2f618c8527793b3584f27363f72594a600091f0d"
+  },
+  {
+   "name": "fo-all-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 10317694,
+   "sha256": "5c50d09ebc80d3156f9b878236a7677665f28f15899329eecafe75071d418efe"
+  },
+  {
+   "name": "fo-all-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 9210368,
+   "sha256": "3ae00be2b9240e779e88c40b7193506a3a1e625d91fe914b57e0ecb2c0fe652e"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "The Faroese Environment Agency, Umhv\u00f8rvisstovan, DTM h\u00e6ddarmodell",
+   "license": "Open Government Data",
+   "url": "https://www.foroyakort.fo/tak-datur-nidur/dtm-og-dsm-haeddarmodell",
+   "note": "10 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "raster2polygon from Sentinel-2 10m Land Cover where Image Year = 2021 / exclude gridcode = 1 (water) / dissolve / processed by IMB, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/FRO/ADM0/geoBoundaries-FRO-ADM0.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
