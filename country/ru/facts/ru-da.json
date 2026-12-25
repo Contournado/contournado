@@ -1,0 +1,223 @@
+{
+ "code": "ru-da",
+ "name": "Dagestan",
+ "wikidata": "Q5118",
+ "capital": [
+  "Makhachkala"
+ ],
+ "area_km2": 52081.3,
+ "population": 3232224,
+ "population_year": "2024",
+ "density_km2": 62.06,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Agulsky District",
+    "Akhtynsky District",
+    "Akhvakhsky District",
+    "Akushinsky District",
+    "Babayurtovsky District",
+    "Botlikhsky District",
+    "Buynaksky District",
+    "Charodinsky District",
+    "Dagestanskiye Ogni",
+    "Dakhadayevsky District",
+    "Derbentsky District",
+    "Dokuzparinsky District",
+    "Gergebilsky District",
+    "Gumbetovsky District",
+    "Gunibsky District",
+    "Karabudakhkentsky District",
+    "Kayakentsky District",
+    "Kaytagsky District",
+    "Kazbekovsky District",
+    "Khasavyurtovsky District",
+    "Khivsky District",
+    "Khunzakhsky District",
+    "Kizilyurtovsky District",
+    "Kizlyarsky District",
+    "Kulinsky District",
+    "Kumtorkalinsky District",
+    "Kurakhsky District",
+    "Laksky District",
+    "Levashinsky District",
+    "Magaramkentsky District",
+    "Makhachkala Urban Okrug",
+    "Nogaysky District",
+    "Novolaksky District",
+    "Rutulsky District",
+    "Sergokalinsky District",
+    "Shamilsky District",
+    "Suleyman-Stalsky District",
+    "Tabasaransky District",
+    "Tarumovsky District",
+    "Tlyaratinsky District",
+    "Tsumadinsky District",
+    "Tsuntinsky District",
+    "Untsukulsky District",
+    "urban okrug of Derbent",
+    "городской округ Буйнакск",
+    "городской округ Избербаш",
+    "городской округ Каспийск",
+    "городской округ Кизилюрт",
+    "городской округ Кизляр",
+    "городской округ Хасавюрт",
+    "городской округ Южно-Сухок"
+   ]
+  ]
+ ],
+ "mean_m": 875.3,
+ "high": {
+  "m": 4466.0,
+  "at": [
+   47.85808,
+   41.22082
+  ],
+  "name": "Mount Bazardüzü",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -29.5
+ },
+ "km": {
+  "roads": 25511.1,
+  "trails": 3129.6,
+  "tracks": 10495.8,
+  "streams": 14238.7,
+  "rail": 770.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 554,
+ "summits": [
+  {
+   "name": "Mount Bazardüzü",
+   "m": 4466.0,
+   "at": [
+    47.85808,
+    41.22082
+   ]
+  },
+  {
+   "name": null,
+   "m": 4237.5,
+   "at": [
+    45.77926,
+    42.49039
+   ]
+  },
+  {
+   "name": "Gora Addala Shukgelmezr",
+   "m": 4125.5,
+   "at": [
+    46.24944,
+    42.33906
+   ]
+  },
+  {
+   "name": "Dyultydag",
+   "m": 4120.0,
+   "at": [
+    46.92201,
+    41.95917
+   ]
+  },
+  {
+   "name": "Bichuga",
+   "m": 4092.0,
+   "at": [
+    46.21202,
+    42.31406
+   ]
+  },
+  {
+   "name": "Anchobala",
+   "m": 4068.5,
+   "at": [
+    46.20172,
+    42.33868
+   ]
+  },
+  {
+   "name": "Kosaraku",
+   "m": 4068.0,
+   "at": [
+    46.21648,
+    42.32485
+   ]
+  },
+  {
+   "name": "Çarundaq 4080metr",
+   "m": 4066.5,
+   "at": [
+    47.72607,
+    41.20687
+   ]
+  },
+  {
+   "name": "Kupol Bishineya",
+   "m": 4051.0,
+   "at": [
+    46.79566,
+    41.96364
+   ]
+  },
+  {
+   "name": "Bishiney-Dzhenolshob",
+   "m": 4048.0,
+   "at": [
+    46.8027,
+    41.9741
+   ]
+  }
+ ],
+ "extent_km": [
+  491.0,
+  282.2
+ ],
+ "bounds": [
+  45.1034,
+  41.1859,
+  48.5921,
+  45.6014
+ ],
+ "neighbors": [
+  [
+   "ru-ast",
+   "Astrakhan Oblast",
+   "ru"
+  ],
+  [
+   "ru-ce",
+   "Chechnya",
+   "ru"
+  ],
+  [
+   "ru-kl",
+   "Kalmykia",
+   "ru"
+  ],
+  [
+   "ru-sta",
+   "Stavropol Krai",
+   "ru"
+  ],
+  [
+   "az-contiguousazerbaijan",
+   "Contiguous Azerbaijan",
+   "az"
+  ],
+  [
+   "ge-ka",
+   "Kakheti",
+   "ge"
+  ]
+ ],
+ "sample": {
+  "name": "Gora Addala Shukgelmezr",
+  "at": [
+   46.24944,
+   42.33906
+  ]
+ }
+}

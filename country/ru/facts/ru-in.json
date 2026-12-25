@@ -1,0 +1,165 @@
+{
+ "code": "ru-in",
+ "name": "Ingushetia",
+ "wikidata": "Q5219",
+ "capital": [
+  "Magas"
+ ],
+ "area_km2": 3414.5,
+ "population": 527200,
+ "population_year": "2024",
+ "density_km2": 154.4,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Dzheyrakhsky District",
+    "Malgobek",
+    "Malgobeksky District",
+    "Nazranovsky District",
+    "Sunzhensky District",
+    "городской округ Карабулак",
+    "городской округ Магас",
+    "городской округ Назрань",
+    "городской округ Сунжа"
+   ]
+  ]
+ ],
+ "mean_m": 950.8,
+ "high": {
+  "m": 4336.5,
+  "at": [
+   44.75633,
+   42.67631
+  ],
+  "name": "Shan"
+ },
+ "low": {
+  "m": 211.0
+ },
+ "km": {
+  "roads": 2838.5,
+  "trails": 110.1,
+  "tracks": 695.7,
+  "streams": 771.3,
+  "rail": 33.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 33,
+ "summits": [
+  {
+   "name": "Shan",
+   "m": 4336.5,
+   "at": [
+    44.75633,
+    42.67631
+   ]
+  },
+  {
+   "name": null,
+   "m": 4302.0,
+   "at": [
+    44.76233,
+    42.66002
+   ]
+  },
+  {
+   "name": null,
+   "m": 4235.0,
+   "at": [
+    44.83701,
+    42.66697
+   ]
+  },
+  {
+   "name": null,
+   "m": 4041.5,
+   "at": [
+    44.74603,
+    42.70293
+   ]
+  },
+  {
+   "name": "Arzi",
+   "m": 3957.5,
+   "at": [
+    44.73847,
+    42.72891
+   ]
+  },
+  {
+   "name": null,
+   "m": 3923.0,
+   "at": [
+    45.08128,
+    42.7105
+   ]
+  },
+  {
+   "name": null,
+   "m": 3912.0,
+   "at": [
+    45.05073,
+    42.69335
+   ]
+  },
+  {
+   "name": null,
+   "m": 3911.0,
+   "at": [
+    44.82739,
+    42.61596
+   ]
+  },
+  {
+   "name": null,
+   "m": 3908.5,
+   "at": [
+    44.75238,
+    42.71453
+   ]
+  },
+  {
+   "name": "Sakharismaghali",
+   "m": 3874.5,
+   "at": [
+    44.82242,
+    42.64146
+   ]
+  }
+ ],
+ "extent_km": [
+  111.1,
+  62.5
+ ],
+ "bounds": [
+  44.4784,
+  42.6147,
+  45.2472,
+  43.6141
+ ],
+ "neighbors": [
+  [
+   "ru-ce",
+   "Chechnya",
+   "ru"
+  ],
+  [
+   "ru-se",
+   "North Ossetia–Alania",
+   "ru"
+  ],
+  [
+   "ge-mm",
+   "Mtskheta-Mtianeti",
+   "ge"
+  ]
+ ],
+ "sample": {
+  "name": "Shan",
+  "at": [
+   44.75633,
+   42.67631
+  ]
+ }
+}

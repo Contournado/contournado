@@ -1,0 +1,160 @@
+{
+ "code": "ru-chu",
+ "name": "Chukotka Autonomous Okrug",
+ "wikidata": "Q7984",
+ "capital": [
+  "Anadyr"
+ ],
+ "area_km2": 719270.4,
+ "population": 47778,
+ "population_year": "2025",
+ "density_km2": 0.07,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Anadyr Urban Okrug",
+    "Anadyrsky District",
+    "Bilibinsky District",
+    "Chukotsky District",
+    "Iultinsky District‎",
+    "Pevek urban district",
+    "Providensky urban district"
+   ]
+  ]
+ ],
+ "mean_m": 350.4,
+ "high": {
+  "m": 1843.0,
+  "at": [
+   178.2936,
+   67.81692
+  ],
+  "name": "Iskhodnaya",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -5.5
+ },
+ "km": {
+  "roads": 6269.2,
+  "trails": 3803.8,
+  "tracks": 18061.2,
+  "streams": 111871.0,
+  "rail": 1.7
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 701,
+ "summits": [
+  {
+   "name": "Iskhodnaya",
+   "m": 1843.0,
+   "at": [
+    178.2936,
+    67.81692
+   ]
+  },
+  {
+   "name": null,
+   "m": 1831.5,
+   "at": [
+    177.74102,
+    68.02456
+   ]
+  },
+  {
+   "name": null,
+   "m": 1808.5,
+   "at": [
+    163.23821,
+    66.02475
+   ]
+  },
+  {
+   "name": null,
+   "m": 1808.0,
+   "at": [
+    177.65433,
+    67.99795
+   ]
+  },
+  {
+   "name": null,
+   "m": 1807.5,
+   "at": [
+    178.39402,
+    67.83137
+   ]
+  },
+  {
+   "name": null,
+   "m": 1799.5,
+   "at": [
+    177.64729,
+    68.0453
+   ]
+  },
+  {
+   "name": "Kapitanskaya",
+   "m": 1799.0,
+   "at": [
+    178.62971,
+    67.80487
+   ]
+  },
+  {
+   "name": null,
+   "m": 1795.5,
+   "at": [
+    177.71356,
+    68.02585
+   ]
+  },
+  {
+   "name": null,
+   "m": 1778.0,
+   "at": [
+    165.61177,
+    65.36079
+   ]
+  },
+  {
+   "name": "g. Dvukh Tsirkov",
+   "m": 1777.5,
+   "at": [
+    168.13828,
+    67.53872
+   ]
+  }
+ ],
+ "bounds": [
+  -180.0,
+  61.7415,
+  180.0,
+  71.6062
+ ],
+ "neighbors": [
+  [
+   "ru-kam",
+   "Kamchatka Krai",
+   "ru"
+  ],
+  [
+   "ru-mag",
+   "Magadan Oblast",
+   "ru"
+  ],
+  [
+   "ru-sa",
+   "Sakha Republic",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Iskhodnaya",
+  "at": [
+   178.2936,
+   67.81692
+  ]
+ }
+}
