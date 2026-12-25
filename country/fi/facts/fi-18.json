@@ -1,0 +1,165 @@
+{
+ "code": "fi-18",
+ "name": "Uusimaa",
+ "wikidata": "Q5711",
+ "capital": [
+  "Helsinki"
+ ],
+ "area_km2": 9387.9,
+ "population": 1799629,
+ "population_year": "2025",
+ "density_km2": 191.7,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Helsinki sub-region",
+    "Loviisan seutukunta",
+    "Porvoon seutukunta",
+    "Raseborgs ekonomiska region"
+   ]
+  ]
+ ],
+ "mean_m": 47.4,
+ "high": {
+  "m": 174.5,
+  "at": [
+   24.10924,
+   60.55014
+  ],
+  "name": "Loukkumäki"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 19110.0,
+  "trails": 17238.4,
+  "tracks": 8918.3,
+  "streams": 3863.4,
+  "rail": 942.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 560,
+ "summits": [
+  {
+   "name": "Loukkumäki",
+   "m": 174.5,
+   "at": [
+    24.10924,
+    60.55014
+   ]
+  },
+  {
+   "name": null,
+   "m": 169.5,
+   "at": [
+    24.15851,
+    60.62593
+   ]
+  },
+  {
+   "name": null,
+   "m": 163.5,
+   "at": [
+    24.82249,
+    60.65387
+   ]
+  },
+  {
+   "name": null,
+   "m": 163.0,
+   "at": [
+    23.93312,
+    60.61944
+   ]
+  },
+  {
+   "name": null,
+   "m": 163.0,
+   "at": [
+    23.97294,
+    60.62054
+   ]
+  },
+  {
+   "name": null,
+   "m": 162.5,
+   "at": [
+    24.11216,
+    60.57385
+   ]
+  },
+  {
+   "name": null,
+   "m": 162.0,
+   "at": [
+    24.35266,
+    60.54289
+   ]
+  },
+  {
+   "name": null,
+   "m": 161.0,
+   "at": [
+    24.37531,
+    60.59737
+   ]
+  },
+  {
+   "name": null,
+   "m": 160.0,
+   "at": [
+    24.12606,
+    60.56246
+   ]
+  },
+  {
+   "name": null,
+   "m": 159.5,
+   "at": [
+    23.872,
+    60.55698
+   ]
+  }
+ ],
+ "extent_km": [
+  114.9,
+  205.9
+ ],
+ "bounds": [
+  22.8098,
+  59.808,
+  26.5454,
+  60.8409
+ ],
+ "neighbors": [
+  [
+   "fi-19",
+   "Finland Proper",
+   "fi"
+  ],
+  [
+   "fi-09",
+   "Kymenlaakso",
+   "fi"
+  ],
+  [
+   "fi-16",
+   "Päijät-Häme",
+   "fi"
+  ],
+  [
+   "fi-06",
+   "Tavastia Proper",
+   "fi"
+  ]
+ ],
+ "sample": {
+  "name": "Loukkumäki",
+  "at": [
+   24.10924,
+   60.55014
+  ]
+ }
+}

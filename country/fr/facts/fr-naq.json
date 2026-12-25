@@ -1,0 +1,189 @@
+{
+ "code": "fr-naq",
+ "name": "Nouvelle-Aquitaine",
+ "wikidata": "Q18678082",
+ "capital": [
+  "Bordeaux"
+ ],
+ "area_km2": 85184.1,
+ "population": 6208615,
+ "population_year": "2025",
+ "density_km2": 72.88,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Charente",
+    "Charente-Maritime",
+    "Corrèze",
+    "Creuse",
+    "Deux-Sèvres",
+    "Dordogne",
+    "Gironde",
+    "Haute-Vienne",
+    "Landes",
+    "Lot-et-Garonne",
+    "Pyrénées-Atlantiques",
+    "Vienne"
+   ]
+  ]
+ ],
+ "mean_m": 196.7,
+ "high": {
+  "m": 2974.0,
+  "at": [
+   -0.31302,
+   42.8496
+  ],
+  "name": "Pic Palas",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -7.0
+ },
+ "km": {
+  "roads": 185294.4,
+  "trails": 37367.7,
+  "tracks": 113719.7,
+  "streams": 50534.9,
+  "rail": 5371.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 2754,
+ "summits": [
+  {
+   "name": "Pic Palas",
+   "m": 2974.0,
+   "at": [
+    -0.31302,
+    42.8496
+   ]
+  },
+  {
+   "name": "Pic du Midi d'Ossau",
+   "m": 2878.5,
+   "at": [
+    -0.43817,
+    42.84292
+   ]
+  },
+  {
+   "name": "Le Lurien",
+   "m": 2823.0,
+   "at": [
+    -0.35045,
+    42.85727
+   ]
+  },
+  {
+   "name": null,
+   "m": 2821.5,
+   "at": [
+    -0.33122,
+    42.83424
+   ]
+  },
+  {
+   "name": "Pic Sarroa",
+   "m": 2764.0,
+   "at": [
+    -0.31543,
+    42.88973
+   ]
+  },
+  {
+   "name": "Pic de Soques",
+   "m": 2714.0,
+   "at": [
+    -0.36263,
+    42.82115
+   ]
+  },
+  {
+   "name": null,
+   "m": 2669.5,
+   "at": [
+    -0.28556,
+    42.92997
+   ]
+  },
+  {
+   "name": "Pico de Soba",
+   "m": 2629.0,
+   "at": [
+    -0.35577,
+    42.83009
+   ]
+  },
+  {
+   "name": "Arre-Sourins",
+   "m": 2615.5,
+   "at": [
+    -0.33534,
+    42.92619
+   ]
+  },
+  {
+   "name": "Géougue d'Arre",
+   "m": 2612.0,
+   "at": [
+    -0.32796,
+    42.91752
+   ]
+  }
+ ],
+ "extent_km": [
+  489.1,
+  346.8
+ ],
+ "bounds": [
+  -1.7924,
+  42.7779,
+  2.6113,
+  47.176
+ ],
+ "neighbors": [
+  [
+   "fr-ara",
+   "Auvergne-Rhône-Alpes",
+   "fr"
+  ],
+  [
+   "fr-cvl",
+   "Centre-Val de Loire",
+   "fr"
+  ],
+  [
+   "fr-occ",
+   "Occitanie",
+   "fr"
+  ],
+  [
+   "fr-pdl",
+   "Pays de la Loire",
+   "fr"
+  ],
+  [
+   "es-aragon",
+   "Aragón",
+   "es"
+  ],
+  [
+   "es-comunidadforalnavarra",
+   "Comunidad Foral de Navarra",
+   "es"
+  ],
+  [
+   "es-paisvascoeuskadi",
+   "País Vasco/Euskadi",
+   "es"
+  ]
+ ],
+ "sample": {
+  "name": "Bordeaux",
+  "at": [
+   -0.57944,
+   44.83778
+  ]
+ }
+}

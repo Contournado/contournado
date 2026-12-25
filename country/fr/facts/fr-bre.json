@@ -1,0 +1,157 @@
+{
+ "code": "fr-bre",
+ "name": "Bretagne",
+ "wikidata": "Q12130",
+ "capital": [
+  "Rennes"
+ ],
+ "also": "Brittany",
+ "area_km2": 27475.1,
+ "population": 3498502,
+ "population_year": "2025",
+ "density_km2": 127.33,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Côtes d'Armor",
+    "Finistère",
+    "Ille-et-Vilaine",
+    "Morbihan"
+   ]
+  ]
+ ],
+ "mean_m": 97.6,
+ "high": {
+  "m": 385.0,
+  "at": [
+   -3.9531,
+   48.37249
+  ],
+  "name": "Roc'h Ruz",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -7.0
+ },
+ "km": {
+  "roads": 86604.2,
+  "trails": 27266.4,
+  "tracks": 28882.6,
+  "streams": 17890.5,
+  "rail": 1820.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 90,
+ "summits": [
+  {
+   "name": "Roc'h Ruz",
+   "m": 385.0,
+   "at": [
+    -3.9531,
+    48.37249
+   ]
+  },
+  {
+   "name": "Roc'h Trevezel",
+   "m": 382.5,
+   "at": [
+    -3.90967,
+    48.40658
+   ]
+  },
+  {
+   "name": "Roc’h Ruz",
+   "m": 382.0,
+   "at": [
+    -3.88015,
+    48.41649
+   ]
+  },
+  {
+   "name": "Montagne Saint-Michel",
+   "m": 380.5,
+   "at": [
+    -3.94572,
+    48.35026
+   ]
+  },
+  {
+   "name": "Roc'h ar Feunteun",
+   "m": 372.0,
+   "at": [
+    -3.85491,
+    48.41809
+   ]
+  },
+  {
+   "name": null,
+   "m": 369.5,
+   "at": [
+    -3.93559,
+    48.39553
+   ]
+  },
+  {
+   "name": null,
+   "m": 365.0,
+   "at": [
+    -3.84255,
+    48.42538
+   ]
+  },
+  {
+   "name": "Mont Bel-Air",
+   "m": 338.0,
+   "at": [
+    -2.58359,
+    48.32355
+   ]
+  },
+  {
+   "name": "Roc'h-Kleger_Killi-Vihan",
+   "m": 332.0,
+   "at": [
+    -3.95963,
+    48.33554
+   ]
+  },
+  {
+   "name": "Ménez-Hom",
+   "m": 329.0,
+   "at": [
+    -4.23377,
+    48.22015
+   ]
+  }
+ ],
+ "extent_km": [
+  180.5,
+  306.8
+ ],
+ "bounds": [
+  -5.1413,
+  47.2779,
+  -1.0156,
+  48.901
+ ],
+ "neighbors": [
+  [
+   "fr-nor",
+   "Normandie",
+   "fr"
+  ],
+  [
+   "fr-pdl",
+   "Pays de la Loire",
+   "fr"
+  ]
+ ],
+ "sample": {
+  "name": "Roc'h Ruz",
+  "at": [
+   -3.9531,
+   48.37249
+  ]
+ }
+}

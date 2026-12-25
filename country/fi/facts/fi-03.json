@@ -1,0 +1,170 @@
+{
+ "code": "fi-03",
+ "name": "South Ostrobothnia",
+ "wikidata": "Q5692",
+ "capital": [
+  "Seinäjoki"
+ ],
+ "area_km2": 13992.6,
+ "population": 189474,
+ "population_year": "2025",
+ "density_km2": 13.54,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Järviseudun seutukunta",
+    "Kuusiokuntien seutukunta",
+    "Seinäjoen seutukunta",
+    "Suupohjan seutukunta"
+   ]
+  ]
+ ],
+ "mean_m": 107.8,
+ "high": {
+  "m": 241.0,
+  "at": [
+   24.39025,
+   62.76309
+  ],
+  "name": "Raitamäki"
+ },
+ "low": {
+  "m": 20.0
+ },
+ "km": {
+  "roads": 13679.8,
+  "trails": 3392.7,
+  "tracks": 9853.7,
+  "streams": 4828.5,
+  "rail": 284.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 128,
+ "summits": [
+  {
+   "name": "Raitamäki",
+   "m": 241.0,
+   "at": [
+    24.39025,
+    62.76309
+   ]
+  },
+  {
+   "name": null,
+   "m": 239.0,
+   "at": [
+    24.46904,
+    62.73165
+   ]
+  },
+  {
+   "name": null,
+   "m": 237.0,
+   "at": [
+    24.34133,
+    62.7649
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.5,
+   "at": [
+    24.45359,
+    62.72158
+   ]
+  },
+  {
+   "name": null,
+   "m": 234.0,
+   "at": [
+    24.52209,
+    62.68135
+   ]
+  },
+  {
+   "name": null,
+   "m": 233.0,
+   "at": [
+    24.50904,
+    62.69812
+   ]
+  },
+  {
+   "name": null,
+   "m": 233.0,
+   "at": [
+    24.54715,
+    62.66488
+   ]
+  },
+  {
+   "name": null,
+   "m": 232.0,
+   "at": [
+    24.273,
+    62.70214
+   ]
+  },
+  {
+   "name": null,
+   "m": 232.0,
+   "at": [
+    24.50046,
+    62.68088
+   ]
+  },
+  {
+   "name": null,
+   "m": 231.5,
+   "at": [
+    24.52912,
+    62.59314
+   ]
+  }
+ ],
+ "extent_km": [
+  168.8,
+  156.7
+ ],
+ "bounds": [
+  21.5116,
+  61.9799,
+  24.5843,
+  63.498
+ ],
+ "neighbors": [
+  [
+   "fi-08",
+   "Central Finland",
+   "fi"
+  ],
+  [
+   "fi-07",
+   "Keski-Pohjanmaa",
+   "fi"
+  ],
+  [
+   "fi-12",
+   "Ostrobothnia",
+   "fi"
+  ],
+  [
+   "fi-11",
+   "Pirkanmaa",
+   "fi"
+  ],
+  [
+   "fi-17",
+   "Satakunta",
+   "fi"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   24.34133,
+   62.7649
+  ]
+ }
+}

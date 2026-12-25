@@ -1,0 +1,168 @@
+{
+ "code": "fi-02",
+ "name": "South Karelia",
+ "wikidata": "Q5691",
+ "capital": [
+  "Lappeenranta"
+ ],
+ "area_km2": 6871.5,
+ "population": 124238,
+ "population_year": "2025",
+ "density_km2": 18.08,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Imatran seutukunta",
+    "Lappeenrannan seutukunta"
+   ]
+  ]
+ ],
+ "mean_m": 83.6,
+ "high": {
+  "m": 174.0,
+  "at": [
+   29.21823,
+   61.48727
+  ],
+  "name": "Haukkavuori"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 7950.9,
+  "trails": 2124.9,
+  "tracks": 5701.2,
+  "streams": 1054.4,
+  "rail": 305.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 56,
+ "summits": [
+  {
+   "name": "Haukkavuori",
+   "m": 174.0,
+   "at": [
+    29.21823,
+    61.48727
+   ]
+  },
+  {
+   "name": null,
+   "m": 162.0,
+   "at": [
+    28.9022,
+    61.3423
+   ]
+  },
+  {
+   "name": null,
+   "m": 160.5,
+   "at": [
+    29.1487,
+    61.51029
+   ]
+  },
+  {
+   "name": null,
+   "m": 160.5,
+   "at": [
+    29.19642,
+    61.55619
+   ]
+  },
+  {
+   "name": null,
+   "m": 160.0,
+   "at": [
+    29.21565,
+    61.55652
+   ]
+  },
+  {
+   "name": null,
+   "m": 160.0,
+   "at": [
+    29.30474,
+    61.53509
+   ]
+  },
+  {
+   "name": null,
+   "m": 159.0,
+   "at": [
+    29.25736,
+    61.53689
+   ]
+  },
+  {
+   "name": null,
+   "m": 158.0,
+   "at": [
+    29.29908,
+    61.50955
+   ]
+  },
+  {
+   "name": null,
+   "m": 158.0,
+   "at": [
+    29.20312,
+    61.45045
+   ]
+  },
+  {
+   "name": null,
+   "m": 157.5,
+   "at": [
+    29.28569,
+    61.46653
+   ]
+  }
+ ],
+ "extent_km": [
+  133.2,
+  161.8
+ ],
+ "bounds": [
+  27.1211,
+  60.6667,
+  30.144,
+  61.8643
+ ],
+ "neighbors": [
+  [
+   "fi-09",
+   "Kymenlaakso",
+   "fi"
+  ],
+  [
+   "fi-13",
+   "North Karelia",
+   "fi"
+  ],
+  [
+   "fi-04",
+   "Southern Savonia",
+   "fi"
+  ],
+  [
+   "ru-len",
+   "Leningrad oblast",
+   "ru"
+  ],
+  [
+   "ru-kr",
+   "Republic of Karelia",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Haukkavuori",
+  "at": [
+   29.21823,
+   61.48727
+  ]
+ }
+}

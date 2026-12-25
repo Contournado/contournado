@@ -1,0 +1,176 @@
+{
+ "code": "fr-cvl",
+ "name": "Centre-Val de Loire",
+ "wikidata": "Q13947",
+ "capital": [
+  "Orléans"
+ ],
+ "area_km2": 39529.8,
+ "population": 2590082,
+ "population_year": "2025",
+ "density_km2": 65.52,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Cher",
+    "Eure-et-Loir",
+    "Indre",
+    "Indre-et-Loire ",
+    "Loir-et-Cher",
+    "Loiret"
+   ]
+  ]
+ ],
+ "mean_m": 145.4,
+ "high": {
+  "m": 501.0,
+  "at": [
+   2.19941,
+   46.4288
+  ]
+ },
+ "low": {
+  "m": 27.0
+ },
+ "km": {
+  "roads": 69064.9,
+  "trails": 10552.3,
+  "tracks": 68568.4,
+  "streams": 20619.2,
+  "rail": 3205.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 137,
+ "summits": [
+  {
+   "name": null,
+   "m": 501.0,
+   "at": [
+    2.19941,
+    46.4288
+   ]
+  },
+  {
+   "name": null,
+   "m": 497.0,
+   "at": [
+    2.21709,
+    46.44359
+   ]
+  },
+  {
+   "name": null,
+   "m": 469.5,
+   "at": [
+    2.23992,
+    46.4243
+   ]
+  },
+  {
+   "name": null,
+   "m": 468.5,
+   "at": [
+    1.93145,
+    46.43235
+   ]
+  },
+  {
+   "name": null,
+   "m": 458.0,
+   "at": [
+    1.90415,
+    46.43898
+   ]
+  },
+  {
+   "name": "Terrier Randoin",
+   "m": 456.5,
+   "at": [
+    1.98329,
+    46.45199
+   ]
+  },
+  {
+   "name": null,
+   "m": 452.0,
+   "at": [
+    2.13744,
+    46.42217
+   ]
+  },
+  {
+   "name": null,
+   "m": 443.5,
+   "at": [
+    2.13418,
+    46.43472
+   ]
+  },
+  {
+   "name": null,
+   "m": 440.5,
+   "at": [
+    1.82639,
+    46.43484
+   ]
+  },
+  {
+   "name": null,
+   "m": 439.5,
+   "at": [
+    1.93505,
+    46.44891
+   ]
+  }
+ ],
+ "extent_km": [
+  288.5,
+  230.7
+ ],
+ "bounds": [
+  0.0527,
+  46.3469,
+  3.1286,
+  48.941
+ ],
+ "neighbors": [
+  [
+   "fr-ara",
+   "Auvergne-Rhône-Alpes",
+   "fr"
+  ],
+  [
+   "fr-bfc",
+   "Bourgogne-Franche-Comté",
+   "fr"
+  ],
+  [
+   "fr-nor",
+   "Normandie",
+   "fr"
+  ],
+  [
+   "fr-naq",
+   "Nouvelle-Aquitaine",
+   "fr"
+  ],
+  [
+   "fr-pdl",
+   "Pays de la Loire",
+   "fr"
+  ],
+  [
+   "fr-idf",
+   "Île-de-France",
+   "fr"
+  ]
+ ],
+ "sample": {
+  "name": "Orléans",
+  "at": [
+   1.90417,
+   47.90222
+  ]
+ }
+}

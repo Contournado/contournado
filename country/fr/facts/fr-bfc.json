@@ -1,0 +1,186 @@
+{
+ "code": "fr-bfc",
+ "name": "Bourgogne-Franche-Comté",
+ "wikidata": "Q18578267",
+ "capital": [
+  "Besançon",
+  "Dijon"
+ ],
+ "area_km2": 48060.9,
+ "population": 2798492,
+ "population_year": "2025",
+ "density_km2": 58.23,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Côte-d'Or",
+    "Doubs",
+    "Haute-Saône",
+    "Jura",
+    "Nièvre",
+    "Saône-et-Loire",
+    "Territoire de Belfort",
+    "Yonne"
+   ]
+  ]
+ ],
+ "mean_m": 350.1,
+ "high": {
+  "m": 1495.0,
+  "at": [
+   6.0218,
+   46.41389
+  ],
+  "name": "Crêt Pela",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 52.0
+ },
+ "km": {
+  "roads": 82613.6,
+  "trails": 24694.3,
+  "tracks": 86985.9,
+  "streams": 33258.8,
+  "rail": 4725.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 809,
+ "summits": [
+  {
+   "name": "Crêt Pela",
+   "m": 1495.0,
+   "at": [
+    6.0218,
+    46.41389
+   ]
+  },
+  {
+   "name": "Le Mont d'Or",
+   "m": 1462.5,
+   "at": [
+    6.35688,
+    46.72756
+   ]
+  },
+  {
+   "name": "Crêt au Merle",
+   "m": 1445.0,
+   "at": [
+    5.87949,
+    46.27038
+   ]
+  },
+  {
+   "name": "Les Tuffes",
+   "m": 1423.0,
+   "at": [
+    6.06746,
+    46.4456
+   ]
+  },
+  {
+   "name": "Le Morond",
+   "m": 1420.0,
+   "at": [
+    6.35362,
+    46.75132
+   ]
+  },
+  {
+   "name": "Gros Crêt",
+   "m": 1419.0,
+   "at": [
+    6.24221,
+    46.66092
+   ]
+  },
+  {
+   "name": null,
+   "m": 1414.0,
+   "at": [
+    6.01888,
+    46.44288
+   ]
+  },
+  {
+   "name": null,
+   "m": 1405.0,
+   "at": [
+    5.89065,
+    46.282
+   ]
+  },
+  {
+   "name": null,
+   "m": 1388.5,
+   "at": [
+    6.43704,
+    46.76273
+   ]
+  },
+  {
+   "name": null,
+   "m": 1384.0,
+   "at": [
+    6.17887,
+    46.61578
+   ]
+  }
+ ],
+ "extent_km": [
+  249.5,
+  324.6
+ ],
+ "bounds": [
+  2.8449,
+  46.1561,
+  7.1434,
+  48.4001
+ ],
+ "neighbors": [
+  [
+   "fr-ara",
+   "Auvergne-Rhône-Alpes",
+   "fr"
+  ],
+  [
+   "fr-cvl",
+   "Centre-Val de Loire",
+   "fr"
+  ],
+  [
+   "fr-ges",
+   "Grand Est",
+   "fr"
+  ],
+  [
+   "fr-idf",
+   "Île-de-France",
+   "fr"
+  ],
+  [
+   "ch-ju",
+   "Jura",
+   "ch"
+  ],
+  [
+   "ch-ne",
+   "Neuchâtel",
+   "ch"
+  ],
+  [
+   "ch-vd",
+   "Vaud",
+   "ch"
+  ]
+ ],
+ "sample": {
+  "name": "Besançon",
+  "at": [
+   6.02139,
+   47.24222
+  ]
+ }
+}

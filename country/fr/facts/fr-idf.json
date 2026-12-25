@@ -1,0 +1,175 @@
+{
+ "code": "fr-idf",
+ "name": "Île-de-France",
+ "wikidata": "Q13917",
+ "capital": [
+  "Paris"
+ ],
+ "area_km2": 12069.9,
+ "population": 12617251,
+ "population_year": "2025",
+ "density_km2": 1045.35,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Essonne",
+    "Hauts-de-Seine",
+    "Paris",
+    "Seine-et-Marne",
+    "Seine-Saint-Denis",
+    "Val-d'Oise",
+    "Val-de-Marne",
+    "Yvelines"
+   ]
+  ]
+ ],
+ "mean_m": 109.0,
+ "high": {
+  "m": 231.0,
+  "at": [
+   1.96801,
+   48.78848
+  ],
+  "name": "Colline d'Élancourt",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 12.5
+ },
+ "km": {
+  "roads": 40942.3,
+  "trails": 20799.0,
+  "tracks": 23628.8,
+  "streams": 4240.8,
+  "rail": 5207.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 183,
+ "summits": [
+  {
+   "name": "Colline d'Élancourt",
+   "m": 231.0,
+   "at": [
+    1.96801,
+    48.78848
+   ]
+  },
+  {
+   "name": "Buttes de Rosne",
+   "m": 216.0,
+   "at": [
+    2.025,
+    49.18882
+   ]
+  },
+  {
+   "name": "Butte Saint-Georges",
+   "m": 216.0,
+   "at": [
+    3.35057,
+    48.91533
+   ]
+  },
+  {
+   "name": null,
+   "m": 213.0,
+   "at": [
+    3.36774,
+    48.9054
+   ]
+  },
+  {
+   "name": null,
+   "m": 212.0,
+   "at": [
+    3.32603,
+    48.91319
+   ]
+  },
+  {
+   "name": null,
+   "m": 211.5,
+   "at": [
+    2.31803,
+    49.12449
+   ]
+  },
+  {
+   "name": null,
+   "m": 211.5,
+   "at": [
+    3.1899,
+    49.04625
+   ]
+  },
+  {
+   "name": null,
+   "m": 209.0,
+   "at": [
+    3.14012,
+    49.02543
+   ]
+  },
+  {
+   "name": null,
+   "m": 208.0,
+   "at": [
+    3.22955,
+    48.93529
+   ]
+  },
+  {
+   "name": null,
+   "m": 206.5,
+   "at": [
+    3.37255,
+    48.85528
+   ]
+  }
+ ],
+ "extent_km": [
+  124.7,
+  155.3
+ ],
+ "bounds": [
+  1.4463,
+  48.1201,
+  3.559,
+  49.2415
+ ],
+ "neighbors": [
+  [
+   "fr-bfc",
+   "Bourgogne-Franche-Comté",
+   "fr"
+  ],
+  [
+   "fr-cvl",
+   "Centre-Val de Loire",
+   "fr"
+  ],
+  [
+   "fr-ges",
+   "Grand Est",
+   "fr"
+  ],
+  [
+   "fr-hdf",
+   "Hauts-de-France",
+   "fr"
+  ],
+  [
+   "fr-nor",
+   "Normandie",
+   "fr"
+  ]
+ ],
+ "sample": {
+  "name": "Colline d'Élancourt",
+  "at": [
+   1.96801,
+   48.78848
+  ]
+ }
+}

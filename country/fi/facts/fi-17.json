@@ -1,0 +1,165 @@
+{
+ "code": "fi-17",
+ "name": "Satakunta",
+ "wikidata": "Q5709",
+ "capital": [
+  "Pori"
+ ],
+ "area_km2": 8233.1,
+ "population": 210112,
+ "population_year": "2025",
+ "density_km2": 25.52,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Pohjois-Satakunnan seutukunta",
+    "Porin seutukunta",
+    "Rauman seutukunta"
+   ]
+  ]
+ ],
+ "mean_m": 60.2,
+ "high": {
+  "m": 185.4,
+  "at": [
+   22.72616,
+   61.77487
+  ],
+  "name": "Soininharju",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 9103.2,
+  "trails": 3385.4,
+  "tracks": 9436.8,
+  "streams": 2555.3,
+  "rail": 156.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 47,
+ "summits": [
+  {
+   "name": "Soininharju",
+   "m": 185.4,
+   "at": [
+    22.72616,
+    61.77487
+   ]
+  },
+  {
+   "name": null,
+   "m": 179.0,
+   "at": [
+    22.46318,
+    62.16417
+   ]
+  },
+  {
+   "name": null,
+   "m": 178.5,
+   "at": [
+    22.46301,
+    62.17403
+   ]
+  },
+  {
+   "name": null,
+   "m": 177.0,
+   "at": [
+    22.83414,
+    62.23263
+   ]
+  },
+  {
+   "name": null,
+   "m": 176.5,
+   "at": [
+    22.8168,
+    62.24734
+   ]
+  },
+  {
+   "name": null,
+   "m": 176.0,
+   "at": [
+    22.76771,
+    62.11957
+   ]
+  },
+  {
+   "name": null,
+   "m": 175.0,
+   "at": [
+    22.4503,
+    62.18822
+   ]
+  },
+  {
+   "name": null,
+   "m": 173.0,
+   "at": [
+    22.73835,
+    62.22391
+   ]
+  },
+  {
+   "name": null,
+   "m": 172.5,
+   "at": [
+    22.79449,
+    62.25469
+   ]
+  },
+  {
+   "name": null,
+   "m": 172.0,
+   "at": [
+    22.77371,
+    62.07459
+   ]
+  }
+ ],
+ "extent_km": [
+  160.1,
+  88.6
+ ],
+ "bounds": [
+  21.3337,
+  60.872,
+  23.0059,
+  62.3113
+ ],
+ "neighbors": [
+  [
+   "fi-19",
+   "Finland Proper",
+   "fi"
+  ],
+  [
+   "fi-12",
+   "Ostrobothnia",
+   "fi"
+  ],
+  [
+   "fi-11",
+   "Pirkanmaa",
+   "fi"
+  ],
+  [
+   "fi-03",
+   "South Ostrobothnia",
+   "fi"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   22.73835,
+   62.22391
+  ]
+ }
+}

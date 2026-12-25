@@ -1,0 +1,173 @@
+{
+ "code": "fr-nor",
+ "name": "Normandie",
+ "wikidata": "Q18677875",
+ "capital": [
+  "Rouen"
+ ],
+ "also": "Normandy",
+ "area_km2": 30093.3,
+ "population": 3358719,
+ "population_year": "2025",
+ "density_km2": 111.61,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Calvados",
+    "Eure",
+    "Manche",
+    "Orne",
+    "Seine-Maritime"
+   ]
+  ]
+ ],
+ "mean_m": 129.8,
+ "high": {
+  "m": 413.0,
+  "at": [
+   -0.03528,
+   48.5553
+  ],
+  "name": "Signal d’Écouves",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -7.0
+ },
+ "km": {
+  "roads": 76131.3,
+  "trails": 16258.3,
+  "tracks": 29020.4,
+  "streams": 11108.6,
+  "rail": 2509.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 157,
+ "summits": [
+  {
+   "name": "Signal d’Écouves",
+   "m": 413.0,
+   "at": [
+    -0.03528,
+    48.5553
+   ]
+  },
+  {
+   "name": "Signal d'Ecouves",
+   "m": 413.0,
+   "at": [
+    0.03373,
+    48.55019
+   ]
+  },
+  {
+   "name": null,
+   "m": 411.0,
+   "at": [
+    0.02875,
+    48.52632
+   ]
+  },
+  {
+   "name": null,
+   "m": 411.0,
+   "at": [
+    0.01142,
+    48.51188
+   ]
+  },
+  {
+   "name": null,
+   "m": 403.0,
+   "at": [
+    -0.0727,
+    48.57598
+   ]
+  },
+  {
+   "name": null,
+   "m": 390.0,
+   "at": [
+    0.07167,
+    48.55848
+   ]
+  },
+  {
+   "name": null,
+   "m": 389.5,
+   "at": [
+    -0.12918,
+    48.45066
+   ]
+  },
+  {
+   "name": "Butte Chaumont",
+   "m": 377.5,
+   "at": [
+    -0.0291,
+    48.48071
+   ]
+  },
+  {
+   "name": null,
+   "m": 372.0,
+   "at": [
+    -0.18926,
+    48.55132
+   ]
+  },
+  {
+   "name": null,
+   "m": 370.5,
+   "at": [
+    -0.09347,
+    48.44861
+   ]
+  }
+ ],
+ "extent_km": [
+  210.4,
+  273.3
+ ],
+ "bounds": [
+  -1.9485,
+  48.1799,
+  1.8029,
+  50.0722
+ ],
+ "neighbors": [
+  [
+   "fr-bre",
+   "Bretagne",
+   "fr"
+  ],
+  [
+   "fr-cvl",
+   "Centre-Val de Loire",
+   "fr"
+  ],
+  [
+   "fr-hdf",
+   "Hauts-de-France",
+   "fr"
+  ],
+  [
+   "fr-pdl",
+   "Pays de la Loire",
+   "fr"
+  ],
+  [
+   "fr-idf",
+   "Île-de-France",
+   "fr"
+  ]
+ ],
+ "sample": {
+  "name": "Signal d’Écouves",
+  "at": [
+   -0.03528,
+   48.5553
+  ]
+ }
+}

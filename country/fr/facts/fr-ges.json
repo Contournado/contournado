@@ -1,0 +1,212 @@
+{
+ "code": "fr-ges",
+ "name": "Grand Est",
+ "wikidata": "Q18677983",
+ "capital": [
+  "Strasbourg"
+ ],
+ "area_km2": 57725.3,
+ "population": 5576256,
+ "population_year": "2025",
+ "density_km2": 96.6,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Ardennes",
+    "Aube",
+    "Bas-Rhin",
+    "Haut-Rhin",
+    "Haute-Marne",
+    "Marne",
+    "Meurthe-et-Moselle",
+    "Meuse",
+    "Moselle",
+    "Vosges"
+   ]
+  ]
+ ],
+ "mean_m": 267.0,
+ "high": {
+  "m": 1424.0,
+  "at": [
+   7.09846,
+   47.90109
+  ],
+  "name": "Grand Ballon",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 51.0
+ },
+ "km": {
+  "roads": 85759.5,
+  "trails": 33555.8,
+  "tracks": 134026.6,
+  "streams": 31531.8,
+  "rail": 6763.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 1924,
+ "summits": [
+  {
+   "name": "Grand Ballon",
+   "m": 1424.0,
+   "at": [
+    7.09846,
+    47.90109
+   ]
+  },
+  {
+   "name": "Storkenkopf",
+   "m": 1363.5,
+   "at": [
+    7.08215,
+    47.90489
+   ]
+  },
+  {
+   "name": "Hohneck",
+   "m": 1362.5,
+   "at": [
+    7.0164,
+    48.03763
+   ]
+  },
+  {
+   "name": "Kastelberg",
+   "m": 1351.0,
+   "at": [
+    7.00044,
+    48.02121
+   ]
+  },
+  {
+   "name": "Klinzkopf",
+   "m": 1328.5,
+   "at": [
+    7.05606,
+    47.9494
+   ]
+  },
+  {
+   "name": "Rothenbachkopf",
+   "m": 1314.0,
+   "at": [
+    6.98104,
+    48.00077
+   ]
+  },
+  {
+   "name": "Lauchenkopf",
+   "m": 1314.0,
+   "at": [
+    7.0394,
+    47.95618
+   ]
+  },
+  {
+   "name": "Gazon du Faing",
+   "m": 1305.5,
+   "at": [
+    7.0794,
+    48.11402
+   ]
+  },
+  {
+   "name": "Ringbuhlkopf",
+   "m": 1304.0,
+   "at": [
+    7.06824,
+    48.10187
+   ]
+  },
+  {
+   "name": "Le Tanet",
+   "m": 1292.5,
+   "at": [
+    7.05211,
+    48.08363
+   ]
+  }
+ ],
+ "extent_km": [
+  305.7,
+  355.6
+ ],
+ "bounds": [
+  3.3837,
+  47.4203,
+  8.2325,
+  50.1693
+ ],
+ "neighbors": [
+  [
+   "fr-bfc",
+   "Bourgogne-Franche-Comté",
+   "fr"
+  ],
+  [
+   "fr-hdf",
+   "Hauts-de-France",
+   "fr"
+  ],
+  [
+   "fr-idf",
+   "Île-de-France",
+   "fr"
+  ],
+  [
+   "de-bw",
+   "Baden-Württemberg",
+   "de"
+  ],
+  [
+   "ch-bl",
+   "Basel-Landschaft",
+   "ch"
+  ],
+  [
+   "ch-bs",
+   "Basel-Stadt",
+   "ch"
+  ],
+  [
+   "ch-ju",
+   "Jura",
+   "ch"
+  ],
+  [
+   "lu-all",
+   "Luxembourg",
+   "lu"
+  ],
+  [
+   "de-rp",
+   "Rheinland-Pfalz",
+   "de"
+  ],
+  [
+   "de-sl",
+   "Saarland",
+   "de"
+  ],
+  [
+   "ch-so",
+   "Solothurn",
+   "ch"
+  ],
+  [
+   "be-wallonnegewest",
+   "Wallonia",
+   "be"
+  ]
+ ],
+ "sample": {
+  "name": "Grand Ballon",
+  "at": [
+   7.09846,
+   47.90109
+  ]
+ }
+}

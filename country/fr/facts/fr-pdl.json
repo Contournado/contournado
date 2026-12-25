@@ -1,0 +1,167 @@
+{
+ "code": "fr-pdl",
+ "name": "Pays de la Loire",
+ "wikidata": "Q16994",
+ "capital": [
+  "Nantes"
+ ],
+ "area_km2": 32408.7,
+ "population": 3948631,
+ "population_year": "2025",
+ "density_km2": 121.84,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Loire-Atlantique",
+    "Maine-et-Loire",
+    "Mayenne",
+    "Sarthe",
+    "Vendée"
+   ]
+  ]
+ ],
+ "mean_m": 75.2,
+ "high": {
+  "m": 416.0,
+  "at": [
+   -0.14462,
+   48.45055
+  ],
+  "name": "Mont des Avaloirs",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -7.0
+ },
+ "km": {
+  "roads": 84597.8,
+  "trails": 18359.9,
+  "tracks": 37625.5,
+  "streams": 19641.7,
+  "rail": 2464.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 43,
+ "summits": [
+  {
+   "name": "Mont des Avaloirs",
+   "m": 416.0,
+   "at": [
+    -0.14462,
+    48.45055
+   ]
+  },
+  {
+   "name": null,
+   "m": 383.5,
+   "at": [
+    -0.09553,
+    48.44702
+   ]
+  },
+  {
+   "name": "Corniche de Pail",
+   "m": 383.0,
+   "at": [
+    -0.21466,
+    48.41364
+   ]
+  },
+  {
+   "name": null,
+   "m": 361.5,
+   "at": [
+    -0.19114,
+    48.55075
+   ]
+  },
+  {
+   "name": "Mont Rochard",
+   "m": 356.5,
+   "at": [
+    -0.35371,
+    48.21958
+   ]
+  },
+  {
+   "name": "Signal de Villepail",
+   "m": 356.0,
+   "at": [
+    -0.26582,
+    48.38823
+   ]
+  },
+  {
+   "name": null,
+   "m": 353.0,
+   "at": [
+    -0.34015,
+    48.21672
+   ]
+  },
+  {
+   "name": "Belvédère de Perseigne",
+   "m": 343.0,
+   "at": [
+    0.28659,
+    48.42412
+   ]
+  },
+  {
+   "name": null,
+   "m": 336.5,
+   "at": [
+    -0.27715,
+    48.23742
+   ]
+  },
+  {
+   "name": null,
+   "m": 336.0,
+   "at": [
+    -0.15098,
+    48.522
+   ]
+  }
+ ],
+ "extent_km": [
+  255.9,
+  266.8
+ ],
+ "bounds": [
+  -2.6257,
+  46.2667,
+  0.9167,
+  48.568
+ ],
+ "neighbors": [
+  [
+   "fr-bre",
+   "Bretagne",
+   "fr"
+  ],
+  [
+   "fr-cvl",
+   "Centre-Val de Loire",
+   "fr"
+  ],
+  [
+   "fr-nor",
+   "Normandie",
+   "fr"
+  ],
+  [
+   "fr-naq",
+   "Nouvelle-Aquitaine",
+   "fr"
+  ]
+ ],
+ "sample": {
+  "name": "Corniche de Pail",
+  "at": [
+   -0.21466,
+   48.41364
+  ]
+ }
+}

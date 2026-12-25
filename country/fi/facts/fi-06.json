@@ -1,0 +1,164 @@
+{
+ "code": "fi-06",
+ "name": "Tavastia Proper",
+ "wikidata": "Q5695",
+ "capital": [
+  "Hämeenlinna"
+ ],
+ "also": "Kanta-Häme",
+ "area_km2": 5710.9,
+ "population": 168957,
+ "population_year": "2025",
+ "density_km2": 29.59,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Forssan seutukunta",
+    "Hämeenlinnan seutukunta",
+    "Riihimäen seutukunta"
+   ]
+  ]
+ ],
+ "mean_m": 113.5,
+ "high": {
+  "m": 191.5,
+  "at": [
+   25.1998,
+   61.23328
+  ]
+ },
+ "low": {
+  "m": 78.5
+ },
+ "km": {
+  "roads": 7980.9,
+  "trails": 3005.3,
+  "tracks": 5940.0,
+  "streams": 1029.5,
+  "rail": 244.1
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 304,
+ "summits": [
+  {
+   "name": null,
+   "m": 191.5,
+   "at": [
+    25.1998,
+    61.23328
+   ]
+  },
+  {
+   "name": null,
+   "m": 190.0,
+   "at": [
+    25.20736,
+    61.21535
+   ]
+  },
+  {
+   "name": null,
+   "m": 190.0,
+   "at": [
+    25.20478,
+    61.18558
+   ]
+  },
+  {
+   "name": null,
+   "m": 186.5,
+   "at": [
+    24.77305,
+    61.13457
+   ]
+  },
+  {
+   "name": null,
+   "m": 186.0,
+   "at": [
+    25.06248,
+    61.23708
+   ]
+  },
+  {
+   "name": null,
+   "m": 186.0,
+   "at": [
+    25.17989,
+    61.22676
+   ]
+  },
+  {
+   "name": null,
+   "m": 185.5,
+   "at": [
+    25.08548,
+    61.2498
+   ]
+  },
+  {
+   "name": null,
+   "m": 185.5,
+   "at": [
+    25.04548,
+    61.22626
+   ]
+  },
+  {
+   "name": null,
+   "m": 185.5,
+   "at": [
+    25.22349,
+    61.19749
+   ]
+  },
+  {
+   "name": null,
+   "m": 185.5,
+   "at": [
+    25.17835,
+    61.16099
+   ]
+  }
+ ],
+ "extent_km": [
+  85.9,
+  115.4
+ ],
+ "bounds": [
+  23.1351,
+  60.5525,
+  25.2691,
+  61.3248
+ ],
+ "neighbors": [
+  [
+   "fi-19",
+   "Finland Proper",
+   "fi"
+  ],
+  [
+   "fi-11",
+   "Pirkanmaa",
+   "fi"
+  ],
+  [
+   "fi-16",
+   "Päijät-Häme",
+   "fi"
+  ],
+  [
+   "fi-18",
+   "Uusimaa",
+   "fi"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   24.77305,
+   61.13457
+  ]
+ }
+}

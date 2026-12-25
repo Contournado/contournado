@@ -1,0 +1,201 @@
+{
+ "code": "fr-ara",
+ "name": "Auvergne-Rhône-Alpes",
+ "wikidata": "Q18338206",
+ "capital": [
+  "Lyon"
+ ],
+ "area_km2": 70902.7,
+ "population": 8280599,
+ "population_year": "2025",
+ "density_km2": 116.79,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Ain",
+    "Allier",
+    "Ardèche",
+    "Cantal",
+    "Drôme",
+    "Haute-Loire",
+    "Haute-Savoie",
+    "Isère",
+    "Loire",
+    "Puy-de-Dôme",
+    "Rhône",
+    "Savoie"
+   ]
+  ]
+ ],
+ "mean_m": 747.4,
+ "high": {
+  "m": 4805.59,
+  "at": [
+   6.86517,
+   45.83268
+  ],
+  "name": "Mont Blanc",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 49.0,
+  "name": "Saint-Paul-Trois-Châteaux",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 157685.5,
+  "trails": 72332.0,
+  "tracks": 120803.4,
+  "streams": 72536.9,
+  "rail": 6138.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 4574,
+ "summits": [
+  {
+   "name": "Mont Blanc",
+   "m": 4805.59,
+   "at": [
+    6.86517,
+    45.83268
+   ]
+  },
+  {
+   "name": "Pointe Mieulet",
+   "m": 4455.0,
+   "at": [
+    6.87581,
+    45.84739
+   ]
+  },
+  {
+   "name": "Pointe Walker / Punta Walker",
+   "m": 4197.5,
+   "at": [
+    6.98808,
+    45.86879
+   ]
+  },
+  {
+   "name": "Aiguille Verte",
+   "m": 4115.5,
+   "at": [
+    6.97005,
+    45.93461
+   ]
+  },
+  {
+   "name": "Pic Lory",
+   "m": 4053.5,
+   "at": [
+    6.35722,
+    44.92196
+   ]
+  },
+  {
+   "name": "Aiguille de Bionnassay",
+   "m": 4039.0,
+   "at": [
+    6.81813,
+    45.83603
+   ]
+  },
+  {
+   "name": "Dent du Géant / Pointe Graham",
+   "m": 3998.5,
+   "at": [
+    6.95168,
+    45.86185
+   ]
+  },
+  {
+   "name": "Les Droites",
+   "m": 3993.5,
+   "at": [
+    6.98894,
+    45.93067
+   ]
+  },
+  {
+   "name": null,
+   "m": 3963.5,
+   "at": [
+    6.31448,
+    45.00383
+   ]
+  },
+  {
+   "name": "L'Ailefroide Occidentale",
+   "m": 3940.0,
+   "at": [
+    6.35602,
+    44.88488
+   ]
+  }
+ ],
+ "extent_km": [
+  299.0,
+  400.0
+ ],
+ "bounds": [
+  2.0629,
+  44.1155,
+  7.1856,
+  46.8043
+ ],
+ "neighbors": [
+  [
+   "fr-bfc",
+   "Bourgogne-Franche-Comté",
+   "fr"
+  ],
+  [
+   "fr-cvl",
+   "Centre-Val de Loire",
+   "fr"
+  ],
+  [
+   "fr-naq",
+   "Nouvelle-Aquitaine",
+   "fr"
+  ],
+  [
+   "fr-occ",
+   "Occitanie",
+   "fr"
+  ],
+  [
+   "fr-pac",
+   "Provence-Alpes-Côte d'Azur",
+   "fr"
+  ],
+  [
+   "ch-ge",
+   "Genève",
+   "ch"
+  ],
+  [
+   "it-nordovest",
+   "Nord-Ovest",
+   "it"
+  ],
+  [
+   "ch-vs",
+   "Valais",
+   "ch"
+  ],
+  [
+   "ch-vd",
+   "Vaud",
+   "ch"
+  ]
+ ],
+ "sample": {
+  "name": "Lyon",
+  "at": [
+   4.835,
+   45.7675
+  ]
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "code": "fr-20r",
+ "name": "Corse",
+ "wikidata": "Q14112",
+ "capital": [
+  "Ajaccio"
+ ],
+ "also": "Corsica",
+ "area_km2": 8721.8,
+ "population": 361655,
+ "population_year": "2025",
+ "density_km2": 41.47,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Corse-du-Sud",
+    "Haute-Corse"
+   ]
+  ]
+ ],
+ "mean_m": 564.1,
+ "high": {
+  "m": 2706.0,
+  "at": [
+   8.9457,
+   42.37965
+  ],
+  "name": "Monte Cinto",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 7772.2,
+  "trails": 6362.5,
+  "tracks": 7536.9,
+  "streams": 11592.9,
+  "rail": 230.8
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 966,
+ "summits": [
+  {
+   "name": "Monte Cinto",
+   "m": 2706.0,
+   "at": [
+    8.9457,
+    42.37965
+   ]
+  },
+  {
+   "name": "Monte Rotondo",
+   "m": 2617.0,
+   "at": [
+    9.05797,
+    42.21612
+   ]
+  },
+  {
+   "name": "Capo al Berdato",
+   "m": 2578.5,
+   "at": [
+    8.97883,
+    42.3917
+   ]
+  },
+  {
+   "name": "Capo Bianco",
+   "m": 2560.0,
+   "at": [
+    8.98845,
+    42.40311
+   ]
+  },
+  {
+   "name": "Punta Minuta",
+   "m": 2554.0,
+   "at": [
+    8.91395,
+    42.37522
+   ]
+  },
+  {
+   "name": "Paglia Orba",
+   "m": 2522.0,
+   "at": [
+    8.87876,
+    42.343
+   ]
+  },
+  {
+   "name": "Monte Cardo",
+   "m": 2452.5,
+   "at": [
+    9.12011,
+    42.23049
+   ]
+  },
+  {
+   "name": "Punta Felicina",
+   "m": 2435.0,
+   "at": [
+    9.08784,
+    42.21497
+   ]
+  },
+  {
+   "name": "Monte Padro",
+   "m": 2388.0,
+   "at": [
+    8.98879,
+    42.46671
+   ]
+  },
+  {
+   "name": "Monte d'Oro",
+   "m": 2387.5,
+   "at": [
+    9.09865,
+    42.1375
+   ]
+  }
+ ],
+ "extent_km": [
+  188.4,
+  84.6
+ ],
+ "bounds": [
+  8.5347,
+  41.3336,
+  9.5601,
+  43.0276
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Monte Cinto",
+  "at": [
+   8.9457,
+   42.37965
+  ]
+ }
+}

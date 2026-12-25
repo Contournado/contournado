@@ -1,0 +1,174 @@
+{
+ "code": "fi-04",
+ "name": "Southern Savonia",
+ "wikidata": "Q5693",
+ "capital": [
+  "Mikkeli"
+ ],
+ "also": "South Savo",
+ "area_km2": 19130.4,
+ "population": 128144,
+ "population_year": "2025",
+ "density_km2": 6.7,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Mikkelin seutukunta",
+    "Pieksämäen seutukunta",
+    "Savonlinnan seutukunta"
+   ]
+  ]
+ ],
+ "mean_m": 103.3,
+ "high": {
+  "m": 231.5,
+  "at": [
+   26.29878,
+   62.12375
+  ]
+ },
+ "low": {
+  "m": 75.5
+ },
+ "km": {
+  "roads": 17847.8,
+  "trails": 2298.0,
+  "tracks": 13492.2,
+  "streams": 619.1,
+  "rail": 382.0
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 90,
+ "summits": [
+  {
+   "name": null,
+   "m": 231.5,
+   "at": [
+    26.29878,
+    62.12375
+   ]
+  },
+  {
+   "name": null,
+   "m": 225.5,
+   "at": [
+    26.25621,
+    62.09605
+   ]
+  },
+  {
+   "name": null,
+   "m": 223.5,
+   "at": [
+    26.27835,
+    62.12744
+   ]
+  },
+  {
+   "name": null,
+   "m": 221.5,
+   "at": [
+    26.33105,
+    62.12736
+   ]
+  },
+  {
+   "name": null,
+   "m": 219.0,
+   "at": [
+    26.69652,
+    62.24974
+   ]
+  },
+  {
+   "name": "Tornikangas",
+   "m": 218.5,
+   "at": [
+    26.72965,
+    62.34869
+   ]
+  },
+  {
+   "name": null,
+   "m": 218.5,
+   "at": [
+    26.42495,
+    62.16113
+   ]
+  },
+  {
+   "name": null,
+   "m": 218.0,
+   "at": [
+    26.29827,
+    62.13667
+   ]
+  },
+  {
+   "name": null,
+   "m": 216.5,
+   "at": [
+    26.28711,
+    62.06952
+   ]
+  },
+  {
+   "name": null,
+   "m": 214.5,
+   "at": [
+    26.45293,
+    62.18477
+   ]
+  }
+ ],
+ "extent_km": [
+  167.1,
+  182.5
+ ],
+ "bounds": [
+  26.2155,
+  61.1513,
+  29.6968,
+  62.6541
+ ],
+ "neighbors": [
+  [
+   "fi-08",
+   "Central Finland",
+   "fi"
+  ],
+  [
+   "fi-09",
+   "Kymenlaakso",
+   "fi"
+  ],
+  [
+   "fi-13",
+   "North Karelia",
+   "fi"
+  ],
+  [
+   "fi-15",
+   "Northern Savonia",
+   "fi"
+  ],
+  [
+   "fi-16",
+   "Päijät-Häme",
+   "fi"
+  ],
+  [
+   "fi-02",
+   "South Karelia",
+   "fi"
+  ]
+ ],
+ "sample": {
+  "name": "Mikkeli",
+  "at": [
+   27.27361,
+   61.6875
+  ]
+ }
+}
