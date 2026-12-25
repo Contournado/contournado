@@ -1,0 +1,195 @@
+{
+ "code": "ru-bu",
+ "name": "Buryatia",
+ "wikidata": "Q6809",
+ "capital": [
+  "Ulan-Ude"
+ ],
+ "area_km2": 351803.9,
+ "population": 971139,
+ "population_year": "2025",
+ "density_km2": 2.76,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Barguzinsky Rayon",
+    "Bauntovsky Rayon",
+    "Bichursky Rayon",
+    "Dzhidinsky Rayon",
+    "Ivolginsky District",
+    "Kabansky District",
+    "Khorinsky Rayon",
+    "Kizhinginsky Rayon",
+    "Kurumkansky Rayon",
+    "Kyakhtinsky Rayon",
+    "Mukhorshibirsky Rayon",
+    "Muysky Rayon",
+    "Okinsky Rayon",
+    "Pribaykalsky Rayon",
+    "Selenginsky Rayon",
+    "Severo-Baykalsky Rayon",
+    "Tarbagataysky Rayon",
+    "Tunkinsky District",
+    "Yeravninsky Rayon",
+    "Zaigrayevsky Rayon",
+    "Zakamensky Rayon",
+    "городской округ Северобайк",
+    "городской округ Улан-Удэ"
+   ]
+  ]
+ ],
+ "mean_m": 1153.1,
+ "high": {
+  "m": 3491.0,
+  "at": [
+   100.59726,
+   51.71889
+  ],
+  "name": "Monkh Saridag",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 363.5
+ },
+ "km": {
+  "roads": 18412.5,
+  "trails": 2523.7,
+  "tracks": 10092.3,
+  "streams": 47094.2,
+  "rail": 1810.3
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 322,
+ "summits": [
+  {
+   "name": "Monkh Saridag",
+   "m": 3491.0,
+   "at": [
+    100.59726,
+    51.71889
+   ]
+  },
+  {
+   "name": "Pogranichnyy",
+   "m": 3397.0,
+   "at": [
+    100.53168,
+    51.73813
+   ]
+  },
+  {
+   "name": null,
+   "m": 3310.5,
+   "at": [
+    100.44311,
+    51.72719
+   ]
+  },
+  {
+   "name": null,
+   "m": 3271.5,
+   "at": [
+    100.40998,
+    51.73048
+   ]
+  },
+  {
+   "name": "Kashkarova",
+   "m": 3268.0,
+   "at": [
+    99.50944,
+    51.97985
+   ]
+  },
+  {
+   "name": "Ara-Oshey",
+   "m": 3229.0,
+   "at": [
+    101.38759,
+    51.80548
+   ]
+  },
+  {
+   "name": "Strelnikova",
+   "m": 3228.5,
+   "at": [
+    101.98102,
+    51.88799
+   ]
+  },
+  {
+   "name": null,
+   "m": 3215.5,
+   "at": [
+    100.53168,
+    51.74982
+   ]
+  },
+  {
+   "name": null,
+   "m": 3207.5,
+   "at": [
+    99.38876,
+    51.96452
+   ]
+  },
+  {
+   "name": null,
+   "m": 3204.0,
+   "at": [
+    99.41949,
+    51.95648
+   ]
+  }
+ ],
+ "extent_km": [
+  809.5,
+  1208.1
+ ],
+ "bounds": [
+  98.6299,
+  49.9698,
+  116.9217,
+  57.2499
+ ],
+ "neighbors": [
+  [
+   "ru-irk",
+   "Irkutsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-ty",
+   "Tuva",
+   "ru"
+  ],
+  [
+   "ru-zab",
+   "Zabaykalsky Krai",
+   "ru"
+  ],
+  [
+   "mn-067",
+   "Bulgan",
+   "mn"
+  ],
+  [
+   "mn-041",
+   "Hovsgel",
+   "mn"
+  ],
+  [
+   "mn-049",
+   "Selenge",
+   "mn"
+  ]
+ ],
+ "sample": {
+  "name": "Ara-Oshey",
+  "at": [
+   101.38759,
+   51.80548
+  ]
+ }
+}

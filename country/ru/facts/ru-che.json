@@ -1,0 +1,210 @@
+{
+ "code": "ru-che",
+ "name": "Chelyabinsk Oblast",
+ "wikidata": "Q5714",
+ "capital": [
+  "Chelyabinsk"
+ ],
+ "area_km2": 88628.8,
+ "population": 3385124,
+ "population_year": "2025",
+ "density_km2": 38.19,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Agapovsky District",
+    "Argayashsky District",
+    "Ashinsky District",
+    "Bredinsky District",
+    "Chebarkul",
+    "Chebarkulsky District",
+    "Chelyabinsk",
+    "Chesmensky District",
+    "Karabash",
+    "Kaslinsky District",
+    "Katav-Ivanovsky District",
+    "Kizilsky District",
+    "Kopeysk",
+    "Korkinsky District",
+    "Krasnoarmeysky District",
+    "Kunashaksky District",
+    "Kusinsky District",
+    "Kyshtym",
+    "Magnitogorsk",
+    "Miass",
+    "Nyazepetrovsky District",
+    "Oktyabrsky District",
+    "Plastovsky District",
+    "Satkinsky District",
+    "Snezhinsk",
+    "Sosnovsky District",
+    "Troitsk",
+    "Troitsky district",
+    "Ust-Katav",
+    "Uysky District",
+    "Varnensky District",
+    "Verkhneuralsky District",
+    "Verkhny Ufaley",
+    "Yemanzhelinsky District",
+    "Yetkulsky District",
+    "Yuzhnouralsk",
+    "Zlatoust",
+    "Карталинский район",
+    "Локомотивный городской окр",
+    "Нагайбакский район",
+    "Озёрский городской округ",
+    "Трёхгорный городской округ",
+    "Увельский район"
+   ]
+  ]
+ ],
+ "mean_m": 338.1,
+ "high": {
+  "m": 1406.2,
+  "at": [
+   59.14859,
+   54.81992
+  ],
+  "name": "Nurgush",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -175.5
+ },
+ "km": {
+  "roads": 29209.9,
+  "trails": 6869.1,
+  "tracks": 52264.5,
+  "streams": 17741.3,
+  "rail": 3010.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 845,
+ "summits": [
+  {
+   "name": "Nurgush",
+   "m": 1406.2,
+   "at": [
+    59.14859,
+    54.81992
+   ]
+  },
+  {
+   "name": null,
+   "m": 1388.5,
+   "at": [
+    59.12713,
+    54.81408
+   ]
+  },
+  {
+   "name": "Poperechnaya",
+   "m": 1387.0,
+   "at": [
+    58.65232,
+    54.64915
+   ]
+  },
+  {
+   "name": "Kruglaya",
+   "m": 1370.5,
+   "at": [
+    58.63446,
+    54.64627
+   ]
+  },
+  {
+   "name": null,
+   "m": 1343.0,
+   "at": [
+    59.08679,
+    54.78935
+   ]
+  },
+  {
+   "name": "Evlakhta",
+   "m": 1306.5,
+   "at": [
+    58.6827,
+    54.67457
+   ]
+  },
+  {
+   "name": null,
+   "m": 1257.5,
+   "at": [
+    58.92371,
+    54.72467
+   ]
+  },
+  {
+   "name": "Mokhnatyy Dol",
+   "m": 1246.5,
+   "at": [
+    58.60168,
+    54.63763
+   ]
+  },
+  {
+   "name": null,
+   "m": 1240.0,
+   "at": [
+    59.00079,
+    54.75003
+   ]
+  },
+  {
+   "name": "Myorzlyy Utyos",
+   "m": 1234.0,
+   "at": [
+    58.56357,
+    54.61438
+   ]
+  }
+ ],
+ "extent_km": [
+  486.5,
+  405.3
+ ],
+ "bounds": [
+  57.1313,
+  51.9908,
+  63.352,
+  56.3658
+ ],
+ "neighbors": [
+  [
+   "ru-ba",
+   "Bashkortostan",
+   "ru"
+  ],
+  [
+   "ru-kgn",
+   "Kurgan Oblast",
+   "ru"
+  ],
+  [
+   "ru-ore",
+   "Orenburg Oblast",
+   "ru"
+  ],
+  [
+   "ru-sve",
+   "Sverdlovsk Oblast",
+   "ru"
+  ],
+  [
+   "kz-kus",
+   "Kostanay Region",
+   "kz"
+  ]
+ ],
+ "sample": {
+  "name": "Nurgush",
+  "at": [
+   59.14859,
+   54.81992
+  ]
+ }
+}

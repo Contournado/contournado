@@ -1,0 +1,189 @@
+{
+ "code": "ru-ce",
+ "name": "Chechnya",
+ "wikidata": "Q5187",
+ "capital": [
+  "Grozny"
+ ],
+ "area_km2": 15821.0,
+ "population": 1492992,
+ "population_year": "2021",
+ "density_km2": 94.37,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Achkhoy-Martanovsky District",
+    "Groznensky District",
+    "Grozny",
+    "Gudermessky District",
+    "Itum-Kalinsky District",
+    "Kurchaloyevsky District",
+    "Nadterechny District",
+    "Naursky District",
+    "Nozhay-Yurtovsky District",
+    "Shalinsky District",
+    "Sharoysky District",
+    "Shatoysky District",
+    "Shelkovskoy District",
+    "Sunzhensky District",
+    "Urus-Martanovsky District",
+    "Vedensky District",
+    "городской округ Аргун"
+   ]
+  ]
+ ],
+ "mean_m": 570.7,
+ "high": {
+  "m": 4493.0,
+  "at": [
+   45.31526,
+   42.57476
+  ],
+  "name": "Tebulosmta",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -14.5
+ },
+ "km": {
+  "roads": 11555.6,
+  "trails": 561.2,
+  "tracks": 2277.5,
+  "streams": 3693.4,
+  "rail": 375.2
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 73,
+ "summits": [
+  {
+   "name": "Tebulosmta",
+   "m": 4493.0,
+   "at": [
+    45.31526,
+    42.57476
+   ]
+  },
+  {
+   "name": "Diklosmta Vostochnaya",
+   "m": 4262.0,
+   "at": [
+    45.77943,
+    42.4909
+   ]
+  },
+  {
+   "name": "Komito",
+   "m": 4230.0,
+   "at": [
+    45.59918,
+    42.53265
+   ]
+  },
+  {
+   "name": null,
+   "m": 4223.0,
+   "at": [
+    45.33706,
+    42.57299
+   ]
+  },
+  {
+   "name": "Donosmta",
+   "m": 4124.0,
+   "at": [
+    45.68828,
+    42.50507
+   ]
+  },
+  {
+   "name": "Donosmta Severnaya",
+   "m": 4095.0,
+   "at": [
+    45.696,
+    42.51215
+   ]
+  },
+  {
+   "name": "Maistismta",
+   "m": 4050.5,
+   "at": [
+    45.28453,
+    42.6061
+   ]
+  },
+  {
+   "name": null,
+   "m": 4027.0,
+   "at": [
+    45.35457,
+    42.59321
+   ]
+  },
+  {
+   "name": "Kiterchiya",
+   "m": 3967.5,
+   "at": [
+    45.52194,
+    42.55327
+   ]
+  },
+  {
+   "name": null,
+   "m": 3953.5,
+   "at": [
+    45.28728,
+    42.59612
+   ]
+  }
+ ],
+ "extent_km": [
+  170.2,
+  148.3
+ ],
+ "bounds": [
+  44.8332,
+  42.4782,
+  46.662,
+  44.0086
+ ],
+ "neighbors": [
+  [
+   "ru-da",
+   "Dagestan",
+   "ru"
+  ],
+  [
+   "ru-in",
+   "Ingushetia",
+   "ru"
+  ],
+  [
+   "ru-se",
+   "North Ossetia–Alania",
+   "ru"
+  ],
+  [
+   "ru-sta",
+   "Stavropol Krai",
+   "ru"
+  ],
+  [
+   "ge-ka",
+   "Kakheti",
+   "ge"
+  ],
+  [
+   "ge-mm",
+   "Mtskheta-Mtianeti",
+   "ge"
+  ]
+ ],
+ "sample": {
+  "name": "Grozny",
+  "at": [
+   45.69861,
+   43.3125
+  ]
+ }
+}
