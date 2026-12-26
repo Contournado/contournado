@@ -1,0 +1,87 @@
+{
+ "code": "gl-qe",
+ "name": "Qeqqata",
+ "wikidata": "Q476233",
+ "capital": [
+  "Sisimiut"
+ ],
+ "area_km2": 94680.2,
+ "population": 9179,
+ "population_year": "2025",
+ "density_km2": 0.1,
+ "mean_m": 1342.3,
+ "high": {
+  "m": 2524.0,
+  "at": [
+   -44.55789,
+   65.45758
+  ]
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 107.2,
+  "trails": 363.1,
+  "tracks": 206.2,
+  "streams": 2146.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 303,
+ "summits": [
+  {
+   "name": null,
+   "m": 2524.0,
+   "at": [
+    -44.59291,
+    65.45879
+   ]
+  },
+  {
+   "name": null,
+   "m": 2520.5,
+   "at": [
+    -44.5366,
+    65.49498
+   ]
+  },
+  {
+   "name": null,
+   "m": 2514.5,
+   "at": [
+    -44.5172,
+    65.5403
+   ]
+  }
+ ],
+ "extent_km": [
+  303.5,
+  430.4
+ ],
+ "bounds": [
+  -53.9916,
+  65.043,
+  -44.3302,
+  67.7724
+ ],
+ "neighbors": [
+  [
+   "gl-qt",
+   "Qeqertalik",
+   "gl"
+  ],
+  [
+   "gl-sm",
+   "Sermersooq",
+   "gl"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -44.5172,
+   65.5403
+  ]
+ }
+}
