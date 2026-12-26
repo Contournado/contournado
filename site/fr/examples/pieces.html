@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ombrage du relief d'un district en plusieurs parties, dans MapLibre</title>
+<meta name="description" content="Dessinez les morceaux de l&#x27;ombrage du relief d&#x27;un district comme une source MapLibre unique, afin que les tuiles partagées par deux morceaux ne soient dessinées qu&#x27;une seule fois et que l&#x27;ombrage reste uniforme.">
+<link rel="canonical" href="https://contournado.com/fr/examples/pieces.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="Ombrage du relief d&#x27;un district en plusieurs parties, dans MapLibre">
+<meta property="og:description" content="Dessinez les morceaux de l&#x27;ombrage du relief d&#x27;un district comme une source MapLibre unique, afin que les tuiles partagées par deux morceaux ne soient dessinées qu&#x27;une seule fois et que l&#x27;ombrage reste uniforme.">
+<meta property="og:url" content="https://contournado.com/fr/examples/pieces.html">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://contournado.com/img/og/pieces.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Exemple Contournado : un district en plusieurs morceaux. Une carte MapLibre près de Morrisville et du parc d&#x27;État d&#x27;Elmore, au Vermont, avec un ombrage du relief gris clair sur OpenStreetMap, généré à partir de plusieurs morceaux d&#x27;ombrage réunis en une seule couche.">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ombrage du relief d&#x27;un district en plusieurs parties, dans MapLibre">
+<meta name="twitter:description" content="Dessinez les morceaux de l&#x27;ombrage du relief d&#x27;un district comme une source MapLibre unique, afin que les tuiles partagées par deux morceaux ne soient dessinées qu&#x27;une seule fois et que l&#x27;ombrage reste uniforme.">
+<meta name="twitter:image" content="https://contournado.com/img/og/pieces.png">
+<meta name="twitter:image:alt" content="Exemple Contournado : un district en plusieurs morceaux. Une carte MapLibre près de Morrisville et du parc d&#x27;État d&#x27;Elmore, au Vermont, avec un ombrage du relief gris clair sur OpenStreetMap, généré à partir de plusieurs morceaux d&#x27;ombrage réunis en une seule couche.">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/examples/examples.css">
+<style>
+  .controls fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 0.2em 1.2em; }
+  .controls input[type=range] { width: 8em; }
+  .controls button { font: inherit; padding: 0.2em 0.7em; border: 1px solid var(--brown); border-radius: 6px; background: transparent; color: var(--brown); cursor: pointer; }
+  .controls button:hover { background: var(--card); }
+  pre.out { margin: 0.4em 0 0; font-size: 0.85em; white-space: pre-wrap; }
+  p code { overflow-wrap: anywhere; }
+  td.n, th.n { text-align: right; }
+  tr.dbl td { background: var(--card); }
+  .key i { display: inline-block; width: 0.9em; height: 0.9em; border: 2px solid; border-radius: 2px; vertical-align: -0.1em; margin-right: 0.2em; }
+</style>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<script src="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js" integrity="sha384-X6kbdejl82fAIaiA17OIV7LfhWyT6rQvwuUjE6h1+vcrMM+DMjVkzy6lgHDrNksF" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/pmtiles@4.5.0/dist/pmtiles.js" integrity="sha384-pbKNZbDshUsLnZMIVsn/t+j3xEY9PGfuX5Z22l5rcy/obXz3EwaMx1F5d9sRsJMn" crossorigin="anonymous"></script>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/examples/pieces.html">
+<link rel="alternate" hreflang="es" href="https://contournado.com/es/examples/pieces.html">
+<link rel="alternate" hreflang="fr" href="https://contournado.com/fr/examples/pieces.html">
+<link rel="alternate" hreflang="x-default" href="https://contournado.com/examples/pieces.html">
+<script src="/lang.js"></script>
+<!-- /languages -->
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>Un district en plusieurs morceaux</h1>
+  <p class="tag">L'ombrage du relief d'un district de grande taille est composé de plusieurs fichiers. Regroupez-les dans une seule source MapLibre afin que les tuiles partagées par deux fichiers ne soient dessinées qu'une seule fois.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="/fr/">Contournado</a> › <a href="/fr/examples/">Exemples</a> › Un district en plusieurs morceaux</p>
+
+  <div class="controls">
+    <fieldset>
+      <legend class="note">How the two pieces are added</legend>
+      <label><input type="radio" name="mode" value="layers"> Chaque morceau dans sa propre couche (tuiles partagées dessinées deux fois)</label>
+      <label><input type="radio" name="mode" value="one" checked> Une seule source pour tous les morceaux (chaque tuile une seule fois)</label>
+    </fieldset>
+  </div>
+  <div class="controls">
+    <label>Opacité <input type="range" id="hill-opacity" min="0" max="1" step="0.05" value="0.7" aria-label="Opacité de l&#x27;ombrage du relief"></label>
+    <label><input type="checkbox" id="grid-on"> Afficher le contour des tuiles</label>
+    <label><input type="checkbox" id="show-1" checked disabled> Couche du morceau 1</label>
+    <label><input type="checkbox" id="show-2" checked disabled> Couche du morceau 2</label>
+    <button type="button" id="z-low">Zoom de la carte : 11</button>
+    <button type="button" id="z-high">Zoom de la carte : 12</button>
+  </div>
+  <div id="map" class="map"></div>
+  <p class="note key">Contours des tuiles, si activés : <span style="color:#1f6fd1"><i></i>uniquement dans la partie 1</span> <span style="color:#d97400"><i></i>uniquement dans la partie 2</span> <span style="color:#c0392b"><i></i>dans les deux parties</span>. L'échantillon est une petite zone autour du mont Elmore et du lac Elmore, au Vermont ; il n'y a donc pas d'ombrage du relief en dehors de celle-ci, et la carte ne peut pas s'en éloigner. Les deux parties sont extraites des fichiers : Vermont ; la limite entre la partie 1 et la partie 2 s'étend du nord au sud près de la longitude -72,51.</p>
+  <pre class="out" id="readout">loading</pre>
+
+  <h2>Où chercher</h2>
+  <ol class="steps">
+    <li><b>Zoom 11, changez de mode.</b> La carte commence au zoom 11, avec le second mode activé. Choisissez le premier mode : l'ombrage devient plus sombre et plus dense sur la zone ombrée. Choisissez à nouveau le second mode et l'effet s'atténue. À ce niveau de zoom, la carte dessine des tuiles de zoom 12 (voir ci-dessous), et quatre d'entre elles, au centre, sont détenues par les deux parties ; avec deux couches, chacune d'elles est dessinée deux fois. Activez <b>Outline the tiles</b> : les tuiles rouges sont ces quatre-là.</li>
+    <li><b>Zoom 12.</b> Appuyez sur <b>Map zoom 12</b>. Les contours deviennent bleus et orange : à ce niveau de zoom, aucune tuile n'appartient aux deux parties, et la limite entre les parties se manifeste par la ligne entre le bleu et l'orange. Le premier mode est toujours plus marqué que le second, bien qu'aucune tuile ne soit dessinée deux fois. Pour comprendre une partie de la raison, décochez <b>Piece 2 layer</b> (disponible en premier mode) et regardez à l'est de la limite, dans les tuiles orange que seule la partie 2 détient : la couche de la partie 1 ombrage toujours ce sol, mais de manière floue. Elle ne possède pas de tuile pour cet endroit à ce niveau de zoom, et MapLibre semble combler le vide avec une tuile plus grande dont la couche dispose, en l'étirant. Les deux parties détiennent ces tuiles plus grandes, donc avec les deux couches activées, chaque côté de la limite reçoit probablement une seconde copie floue de l'ombrage sous la version nette. Cette explication est déduite de ce qui apparaît à l'écran, et non isolée par un test distinct. Dans le second mode, il n'y a qu'une seule source et la carte ne présente aucun flou de ce type.</li>
+    <li><b>Zoom 13 et au-delà.</b> Les morceaux n'y partagent aucune tuile, mais le premier mode reste un peu plus sombre (le gris moyen de l'image entière de la carte, mesuré dans Chromium sans interface dans les deux modes aux zooms 11, 12, 12,6 et 14, était chaque fois plus bas dans le premier mode, de 3,2, 4,3, 4,5 et 1,9 sur 255 ; les parties non ombrées de l'image atténuent cet écart). Au zoom 12,6, chaque couche contient quatre tuiles de zoom 12 à côté de ses neuf tuiles de zoom 14.</li>
+  </ol>
+  <p>Le niveau de zoom de la carte n'est pas celui des tuiles. MapLibre demande des tuiles de 256 px à un niveau de zoom supérieur à celui de la carte, arrondi à l'entier : une carte au zoom 11 affiche des tuiles de zoom 12, et une carte au zoom 12 affiche des tuiles de zoom 13. La ligne sous la carte indique le niveau de zoom des tuiles à l'écran ainsi que le nombre de tuiles visibles pour ces deux éléments.</p>
+  <p>Cet échantillon est une zone restreinte, les deux effets couvrent donc l'intégralité de celle-ci. Dans un district complet, les morceaux ne partagent des tuiles qu'au niveau de leurs bordures (et de la bordure avec le district suivant) ; le doublement apparaît alors sous la forme d'une bande plus sombre ou de blocs le long de la bordure à faible niveau de zoom, et les substituts flous ne devraient également apparaître qu'à proximité des bordures.</p>
+
+  <h2>Comment les morceaux sont découpés</h2>
+  <p>Chaque partie d'un district est composée d'un ensemble de tuiles complètes. Au niveau de zoom 13 et au-delà, les parties d'un même district ne partagent pas de tuiles. Au niveau de zoom 12 et inférieur, chaque partie inclut l'intégralité des tuiles parentes couvrant sa zone ; ainsi, deux parties voisines possèdent toutes deux la même tuile dès lors que leurs zones partagent une tuile parente. Deux districts administratifs voisins, comme le Vermont et le New Hampshire, possèdent également tous deux les tuiles situées le long de leur frontière, à tous les niveaux de zoom. Les tuiles partagées sont identiques dans les fichiers qui les contiennent.</p>
+  <p>Le tableau compte les tuiles dans les deux fichiers d'échantillon, extraits de <code>us-vt-1-hillshade.pmtiles</code> et <code>us-vt-2-hillshade.pmtiles</code>. Le comptage a été effectué en interrogeant le répertoire PMTiles de chaque fichier pour obtenir toutes les tuiles dans la zone et ses environs, avec la bibliothèque pmtiles 4.5.0 sous Node. Les totaux correspondent aux en-têtes des fichiers : 57 tuiles pour la partie 1 et 46 pour la partie 2. Les octets des 16 tuiles communes ont été comparés, et ils sont identiques.</p>
+  <table>
+    <thead><tr><th>Zoom des tuiles</th><th class="n">Tuiles dans la partie 1</th><th class="n">Tuiles dans la partie 2</th><th class="n">Tuiles dans les deux parties</th></tr></thead>
+    <tbody>
+      <tr class="dbl"><td>1 à 10 (chacun)</td><td class="n">1</td><td class="n">1</td><td class="n">1</td></tr>
+      <tr class="dbl"><td>11</td><td class="n">2</td><td class="n">2</td><td class="n">2</td></tr>
+      <tr class="dbl"><td>12</td><td class="n">6</td><td class="n">4</td><td class="n">4</td></tr>
+      <tr><td>13</td><td class="n">9</td><td class="n">6</td><td class="n">0</td></tr>
+      <tr><td>14</td><td class="n">30</td><td class="n">24</td><td class="n">0</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Les fichiers proposent ici les zooms 1 à 14 (les fichiers de l'ensemble du district vont jusqu'au zoom 15). Au zoom 12, la partie 1 possède deux tuiles que la partie 2 n'a pas : les deux situées juste à l'ouest des quatre tuiles communes. Chacune ne touche la zone que par sa bordure ouest, mais il s'agit d'une tuile entière avec son propre ombrage du relief, et elle apparaît sur le bord gauche de la carte au zoom 11 (le contour bleu). À faible zoom, une tuile est plus grande que la zone d'exemple, l'ombrage du relief dépasse donc les limites : au zoom 9, il couvre également le mont Mansfield. Les deux fichiers ont les mêmes limites, <code>-72.60,44.50,-72.44,44.58</code>, car ils ont tous deux été découpés avec le même cadre ; dans un district réel, les limites d'en-tête de chaque partie sont les siennes.</p>
+  <p>Ainsi, si chaque élément constitue sa propre couche raster, une tuile de la colonne « both » est dessinée deux fois : l'intégralité de l'échantillon pour le niveau de zoom 12 et inférieur, et rien du tout pour le niveau 13 et plus profond. Au-delà du niveau 12, aucune tuile n'est partagée, car c'est ainsi que les morceaux sont découpés ; cette règle s'applique donc à chaque district administratif.</p>
+
+  <h2>La solution : une seule source, demandée partie par partie</h2>
+  <p>Enregistrez un protocole léger avec <code>maplibregl.addProtocol</code>. Il contient un objet <code>PMTiles</code> par fragment. Pour chaque tuile demandée par MapLibre, il parcourt les fragments successivement, ignore ceux dont l'emprise de l'en-tête ne touche pas la tuile, et renvoie la première tuile trouvée. Chaque tuile est alors dessinée une seule fois, car il n'y a qu'une source et une couche. Lorsqu'aucun fragment ne possède la tuile (la mer, ou l'extérieur du district), il renvoie un PNG transparent d'un pixel, afin que MapLibre reçoive une véritable tuile qui ne dessine rien (deux alternatives ont été testées dans MapLibre 5.24.2). Ne rien renvoyer est une moins bonne solution. Le propre protocole de la bibliothèque pmtiles renvoie <code>{ data: null }</code> pour une tuile raster manquante dans la version 4.5.0 ; dans MapLibre 5.24.2, cela laisse la tuile indéfiniment en état de chargement, et <code>map.loaded()</code> ne devient jamais vrai. Lever une erreur avec <code>status: 404</code> marque la tuile comme vide, mais MapLibre semble alors afficher à sa place une tuile plus grande de la même source, une zone floue à la limite de vos données. Une image vide permet d'éviter ces deux problèmes. L'argument <code>abort</code> est l'<code>AbortController</code> de MapLibre : il est déclenché lorsque la tuile sort de l'écran, et le code transmet son signal à la bibliothèque, qui interrompt la requête.</p>
+
+  <h2>Le code</h2>
+  <p>Voici le résultat de la carte ci-dessus pour le second mode, les adresses de l'échantillon ayant été remplacées par celles de <code>example.org</code>. Le premier mode, à titre de comparaison, est la version que la plupart des gens écrivent en premier : une source et une couche pour chaque élément.</p>
+  <pre><code>// What not to do for a district with several pieces:
+// each piece as its own source and layer. Shared tiles are drawn twice.
+maplibregl.addProtocol('pmtiles', new pmtiles.Protocol().tile);
+map.addSource('piece-1', { type: 'raster', url: 'pmtiles://https://example.org/us-vt-1-hillshade.pmtiles', tileSize: 256 });
+map.addSource('piece-2', { type: 'raster', url: 'pmtiles://https://example.org/us-vt-2-hillshade.pmtiles', tileSize: 256 });
+map.addLayer({ id: 'hillshade-1', type: 'raster', source: 'piece-1', paint: { 'raster-opacity': 0.7 } });
+map.addLayer({ id: 'hillshade-2', type: 'raster', source: 'piece-2', paint: { 'raster-opacity': 0.7 } });</code></pre>
+  <pre><code>// One source for all pieces: every tile comes from the first piece that has it.
+const PIECES = [
+  'https://example.org/us-vt-1-hillshade.pmtiles',
+  'https://example.org/us-vt-2-hillshade.pmtiles'
+];
+const pieces = PIECES.map(url => new pmtiles.PMTiles(url));
+// A transparent 1 px PNG: the answer for a tile that no piece has.
+const EMPTY = Uint8Array.from(atob('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAC0lEQVR4nGNgAAIAAAUAAXpeqz8AAAAASUVORK5CYII='), c => c.charCodeAt(0));
+
+maplibregl.addProtocol('pieces', async (params, abort) => {
+  const [z, x, y] = params.url.replace('pieces://', '').split('/').map(Number);
+  const n = 2 ** z;
+  const lat = t => Math.atan(Math.sinh(Math.PI * (1 - 2 * t / n))) * 180 / Math.PI;
+  const west = x / n * 360 - 180, east = (x + 1) / n * 360 - 180;
+  const north = lat(y), south = lat(y + 1);
+  for (const piece of pieces) {
+    const h = await piece.getHeader();   // cached after the first call
+    if (h.maxLon &lt; west || h.minLon &gt; east || h.maxLat &lt; south || h.minLat &gt; north) continue;
+    const tile = await piece.getZxy(z, x, y, abort.signal);
+    if (tile) return { data: new Uint8Array(tile.data) };
+  }
+  return { data: EMPTY };                // no piece has this tile: draw nothing
+});
+
+map.addSource('hillshade', {
+  type: 'raster', tiles: ['pieces://{z}/{x}/{y}'], tileSize: 256,
+  minzoom: 1, maxzoom: 14,               // the samples stop at 14; the district files go to 15
+  attribution: 'Hillshade: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data (USGS 3DEP)'
+});
+map.addLayer({ id: 'hillshade', type: 'raster', source: 'hillshade', paint: { 'raster-opacity': 0.7 } });</code></pre>
+  <p>Ajoutez la couche avant les étiquettes de votre carte de base, comme dans l'<a href="/fr/examples/maplibre-vector.html">exemple de carte de base vectorielle</a>. S'il manque un morceau (que vous n'avez pas téléchargé), ne mentionnez pas son adresse dans <code>PIECES</code> ; le code n'a pas besoin d'autre modification. Le code ne tient pas compte du nombre de morceaux ou du district d'origine ; ainsi, un district comprenant plus de dix morceaux, comme le nord de la Californie, fonctionne de la même manière.</p>
+
+  <h2>Trouver les morceaux d'un district depuis un programme</h2>
+  <p>Chaque district administratif dispose d'une liste de ses morceaux à l'adresse <code>https://github.com/Contournado/contournado/releases/download/us-hillshade-v1/us-vt-hillshade-list.json</code> (le nom est <code>&lt;district&gt;-hillshade-list.json</code>). Récupéré le 2026-12-23 avec <code>curl -sL</code>, il pèse 2 555 octets. Sa forme, abrégée au premier morceau (la liste réelle en contient quatre, de <code>us-vt-1</code> à <code>us-vt-4</code> ; valeurs <code>sha256</code> tronquées) :</p>
+  <pre><code>{
+  "country": "us",
+  "area": "us-vt",
+  "name": "Vermont",
+  "license": "Hillshade: CC BY 4.0; elevation: as its sources",
+  "pieces": 4,
+  "areas": [
+    {
+      "code": "us-vt-1",
+      "name": "Vermont, part 1",
+      "bounds": [-73.56445, 44.21371, -72.50977, 45.15105],   // west, south, east, north
+      "made": "2026-12-21",
+      "files": [
+        { "name": "us-vt-1-hillshade.pmtiles", "bytes": 454182301, "sha256": "443110…", "url": "https://github.com/Contournado/contournado/releases/download/us-hillshade-v1/us-vt-1-hillshade.pmtiles" },
+        { "name": "us-vt-1-hillshade.mbtiles", "bytes": 694693888, "sha256": "f71389…", "url": "https://github.com/Contournado/contournado/releases/download/us-hillshade-v1/us-vt-1-hillshade.mbtiles" }
+      ]
+    },
+    { "code": "us-vt-2", … }
+  ]
+}</code></pre>
+  <p>Pour obtenir les adresses des fichiers PMTiles, utilisez <code>areas[].files[]</code> et conservez ceux dont le <code>name</code> se termine par <code>.pmtiles</code>. La version en une ligne avec <code>jq</code> est <code>jq -r '.areas[].files[].url | select(endswith(".pmtiles"))' us-vt-hillshade-list.json</code>. (Les <code>bounds</code> des parties 1 et 2 se rejoignent à -72,50977, la limite sur laquelle l'échantillon de carte est centré.) Une page de navigateur ne peut pas récupérer cette adresse elle-même : l'adresse de la version publiée redirige vers un autre hôte, et aucun des deux hôtes n'envoie d'en-têtes CORS. Récupérez la liste via un script ou sur votre serveur, ou conservez-en une copie à côté de votre carte. <a href="/fr/examples/serving.html">La diffusion des fichiers</a> explique cela, ainsi que la manière d'héberger les parties pour qu'une page puisse les lire.</p>
+
+  <h2>Autres méthodes</h2>
+  <ul>
+    <li><b>Distribuez les éléments via un seul serveur de tuiles.</b> Le serveur répond à chaque requête de tuile en allant chercher le fichier qui la contient, et la carte ne voit qu'une seule adresse de tuile ; aucun code personnalisé n'est donc nécessaire. Ce processus n'est pas illustré ici et n'a pas été testé pour cette page ; <a href="/fr/examples/serving.html">la diffusion des fichiers</a> répertorie les méthodes pour servir des fichiers PMTiles.</li>
+    <li><b>Applications et QGIS.</b> Ici, le doublement vient d'une carte qui superpose plusieurs couches d'images semi-transparentes. Un programme qui dessine chaque tuile à partir d'un seul fichier ne doublerait pas une tuile partagée, mais cette page n'a testé que MapLibre GL JS ; le comportement des applications de téléphone ou de QGIS avec plusieurs morceaux n'a pas été testé. Voir <a href="/fr/examples/phone-apps.html">Applications de téléphone</a> et <a href="/fr/examples/qgis.html">QGIS</a>.</li>
+  </ul>
+
+  <h2>Crédits</h2>
+  <p>La source de l'ombrage du relief contient sa mention de crédit, et le contrôle d'attribution de la carte l'affiche à côté de celui d'OpenStreetMap. Conservez les deux sur votre carte :</p>
+  <p class="credit">Ombrage du relief : Contournado (contournado.com), CC BY 4.0, à partir de données d'altitude Mapterhorn (USGS 3DEP)<br>© OpenStreetMap contributors</p>
+  <p>La carte de base est la couche de tuiles standard d'OpenStreetMap, qui ne doit être utilisée que de manière légère : ne pointez pas un site à fort trafic vers elle.</p>
+  <h2>Pages connexes</h2>
+  <p>Voir aussi : <a href="/fr/examples/maplibre-osm.html">Sur OpenStreetMap, avec MapLibre</a>, <a href="/fr/examples/serving.html">Hébergement des fichiers et découpage de votre propre zone</a>, <a href="/fr/examples/maplibre-terrain.html">Terrain 3D et votre propre ombrage</a>. Tous sont répertoriés dans les <a href="/fr/examples/">exemples</a>. Obtenez les fichiers pour votre district administratif sur les pages : <a href="/fr/country/us/">États-Unis</a> ou <a href="/fr/country/ca/">Canada</a>.</p>
+</main>
+<footer>
+  <p>Contournado est gratuit. Si cela vous est utile, vous pouvez le soutenir :</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img width="143" height="36" loading="lazy" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Soutenez ce projet sur ko-fi.com"></a></p>
+  <p>Contournado · données CC BY 4.0 · code GPL-3.0 · <a href="/fr/about/">À propos</a> · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+<p class="machine">Cette page a été traduite par une machine et peut contenir des erreurs. Si vous en trouvez une, merci de nous le signaler à l'adresse <a href="mailto:incognati@incognati.com">incognati@incognati.com</a>. Si vous souhaitez aider à améliorer la qualité de la langue, faites-le nous savoir pour que nous puissions collaborer. Notre équipe ne compte pas de locuteurs natifs pour la plupart des langues.</p></footer>
+<script>
+const PIECES = ['/examples/data/elmore-1-hillshade.pmtiles', '/examples/data/elmore-2-hillshade.pmtiles']
+  .map(p => new URL(p, location.href).href);
+const CREDIT = 'Hillshade: Contournado (<a href="https://contournado.com">contournado.com</a>), CC BY 4.0, from <a href="https://mapterhorn.com/attribution">Mapterhorn</a> elevation data (USGS 3DEP)';
+const opacity = document.getElementById('hill-opacity');
+const gridOn = document.getElementById('grid-on');
+
+maplibregl.addProtocol('pmtiles', new pmtiles.Protocol().tile);
+
+const pieces = PIECES.map(url => new pmtiles.PMTiles(url));
+// A transparent 1 px PNG: the answer for a tile that no piece has.
+const EMPTY = Uint8Array.from(atob('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAC0lEQVR4nGNgAAIAAAUAAXpeqz8AAAAASUVORK5CYII='), c => c.charCodeAt(0));
+
+maplibregl.addProtocol('pieces', async (params, abort) => {
+  const [z, x, y] = params.url.replace('pieces://', '').split('/').map(Number);
+  const n = 2 ** z;
+  const lat = t => Math.atan(Math.sinh(Math.PI * (1 - 2 * t / n))) * 180 / Math.PI;
+  const west = x / n * 360 - 180, east = (x + 1) / n * 360 - 180;
+  const north = lat(y), south = lat(y + 1);
+  for (const piece of pieces) {
+    const h = await piece.getHeader();   // cached after the first call
+    if (h.maxLon < west || h.minLon > east || h.maxLat < south || h.minLat > north) continue;
+    const tile = await piece.getZxy(z, x, y, abort.signal);
+    if (tile) return { data: new Uint8Array(tile.data) };
+  }
+  return { data: EMPTY };                // no piece has this tile: draw nothing
+});
+
+const map = new maplibregl.Map({
+  container: 'map',
+  style: {
+    version: 8,
+    sources: {
+      osm: { type: 'raster', tiles: ['https://tile.openstreetmap.org/{z}/{x}/{y}.png'], tileSize: 256, maxzoom: 19,
+             attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' },
+      'piece-1': { type: 'raster', url: 'pmtiles://' + PIECES[0], tileSize: 256, attribution: CREDIT },
+      'piece-2': { type: 'raster', url: 'pmtiles://' + PIECES[1], tileSize: 256, attribution: CREDIT },
+      hillshade: { type: 'raster', tiles: ['pieces://{z}/{x}/{y}'], tileSize: 256, minzoom: 1, maxzoom: 14, attribution: CREDIT },
+      grid: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } }
+    },
+    layers: [
+      { id: 'osm', type: 'raster', source: 'osm' },
+      { id: 'hillshade-1', type: 'raster', source: 'piece-1', layout: { visibility: 'none' }, paint: { 'raster-opacity': 0.7 } },
+      { id: 'hillshade-2', type: 'raster', source: 'piece-2', layout: { visibility: 'none' }, paint: { 'raster-opacity': 0.7 } },
+      { id: 'hillshade', type: 'raster', source: 'hillshade', paint: { 'raster-opacity': 0.7 } },
+      { id: 'grid-fill', type: 'fill', source: 'grid', layout: { visibility: 'none' },
+        paint: { 'fill-color': ['get', 'color'], 'fill-opacity': 0.12 } },
+      { id: 'grid-line', type: 'line', source: 'grid', layout: { visibility: 'none' },
+        paint: { 'line-color': ['get', 'color'], 'line-width': 2.5 } }
+    ]
+  },
+  center: [-72.51, 44.54],
+  zoom: 11,
+  minZoom: 9,
+  maxZoom: 16,
+  maxBounds: [[-73.2, 44.2], [-71.8, 44.9]]
+});
+map.addControl(new maplibregl.NavigationControl());
+map.addControl(new maplibregl.ScaleControl());
+
+// Controls
+const show1 = document.getElementById('show-1'), show2 = document.getElementById('show-2');
+function setMode(mode) {
+  const layers = mode === 'layers';
+  show1.disabled = show2.disabled = !layers;
+  map.setLayoutProperty('hillshade-1', 'visibility', layers && show1.checked ? 'visible' : 'none');
+  map.setLayoutProperty('hillshade-2', 'visibility', layers && show2.checked ? 'visible' : 'none');
+  map.setLayoutProperty('hillshade', 'visibility', layers ? 'none' : 'visible');
+  later();
+}
+[show1, show2].forEach(c => c.addEventListener('change', () => setMode('layers')));
+document.querySelectorAll('input[name=mode]').forEach(r => r.addEventListener('change', () => setMode(r.value)));
+opacity.addEventListener('input', () =>
+  ['hillshade-1', 'hillshade-2', 'hillshade'].forEach(id => map.setPaintProperty(id, 'raster-opacity', Number(opacity.value))));
+gridOn.addEventListener('change', () => {
+  ['grid-fill', 'grid-line'].forEach(id => map.setLayoutProperty(id, 'visibility', gridOn.checked ? 'visible' : 'none'));
+});
+document.getElementById('z-low').addEventListener('click', () => map.easeTo({ zoom: 11, duration: 0 }));
+document.getElementById('z-high').addEventListener('click', () => map.easeTo({ zoom: 12, duration: 0 }));
+
+// Readout and tile outlines: which tiles in view are in which piece (asked of the same files, once each, then kept)
+const known = new Map();                  // 'z/x/y' -> 1 (piece 1), 2 (piece 2), 3 (both), 0 (neither)
+const COLORS = { 1: '#1f6fd1', 2: '#d97400', 3: '#c0392b' };
+async function holders(z, x, y) {
+  const key = z + '/' + x + '/' + y;
+  if (!known.has(key)) {
+    const r = await Promise.all(pieces.map(p => p.getZxy(z, x, y)));
+    known.set(key, (r[0] ? 1 : 0) + (r[1] ? 2 : 0));
+  }
+  return known.get(key);
+}
+const lon2x = (lon, z) => Math.floor((lon + 180) / 360 * 2 ** z);
+const lat2y = (lat, z) => Math.floor((1 - Math.log(Math.tan(lat * Math.PI / 180) + 1 / Math.cos(lat * Math.PI / 180)) / Math.PI) / 2 * 2 ** z);
+const x2lon = (x, z) => x / 2 ** z * 360 - 180;
+const y2lat = (y, z) => Math.atan(Math.sinh(Math.PI * (1 - 2 * y / 2 ** z))) * 180 / Math.PI;
+
+let busy = false, again = false;
+async function update() {
+  if (busy) { again = true; return; }
+  busy = true;
+  try {
+    do {
+      again = false;
+      const zoom = map.getZoom();
+      const z = Math.max(1, Math.min(14, Math.round(zoom) + 1));   // 256 px tiles, raster source: the map zoom rounded, plus one
+      const b = map.getBounds(), n = 2 ** z;
+      const x0 = Math.max(0, lon2x(b.getWest(), z)), x1 = Math.min(n - 1, lon2x(b.getEast(), z));
+      const y0 = Math.max(0, lat2y(b.getNorth(), z)), y1 = Math.min(n - 1, lat2y(b.getSouth(), z));
+      let c = [0, 0, 0, 0], features = [];
+      if ((x1 - x0 + 1) * (y1 - y0 + 1) <= 400) {
+        for (let x = x0; x <= x1; x++) for (let y = y0; y <= y1; y++) {
+          const h = await holders(z, x, y);
+          c[h]++;
+          if (h) features.push({ type: 'Feature', properties: { color: COLORS[h] }, geometry: { type: 'Polygon', coordinates: [[
+            [x2lon(x, z), y2lat(y, z)], [x2lon(x + 1, z), y2lat(y, z)], [x2lon(x + 1, z), y2lat(y + 1, z)], [x2lon(x, z), y2lat(y + 1, z)], [x2lon(x, z), y2lat(y, z)]]] } });
+        }
+      }
+      map.getSource('grid').setData({ type: 'FeatureCollection', features });
+      document.getElementById('readout').textContent =
+        'Map zoom ' + zoom.toFixed(2) + ', so tile zoom ' + z + '. Tiles in view: ' + (c[1] + c[3]) + ' in piece 1, ' + (c[2] + c[3]) + ' in piece 2, ' +
+        c[3] + ' in both (' + (c[3] ? 'two layers draw these twice' : 'none shared at this zoom') + ').';
+    } while (again);
+  } finally { busy = false; }
+}
+let timer;
+const later = () => { clearTimeout(timer); timer = setTimeout(update, 700); };
+map.on('moveend', later);
+map.on('style.load', update);
+</script>
+</body>
+</html>

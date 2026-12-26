@@ -1,0 +1,59 @@
+@ca
+when: 9
+lead: Neuf des dix provinces. {total} de courbes de niveau et de données d'altitude.
+La Colombie-Britannique est la seule manquante. Elle figure sur la liste, tout comme le Yukon, les Territoires du Nord-Ouest et le Nunavut.
+Choisissez une province pour voir sa carte, ses points culminants et quelques chiffres, ou téléchargez les fichiers directement depuis le tableau. La plupart des provinces sont divisées en plusieurs parties en raison de leur taille. Le Québec en possède douze.
+@ca-ab
+lead: Prairies, forêts et Rocheuses en bordure.
+Les montagnes de l'Alberta se trouvent toutes d'un seul côté. Elles suivent la frontière avec la Colombie-Britannique dans une bande étroite, et le mont Columbia, culminant à {high}, se situe précisément sur celle-ci. À l'est des contreforts débute la prairie, qui descend doucement jusqu'à la Saskatchewan.
+La moitié nord est composée de forêts et de tourbières, avec peu de routes. Le point le plus bas, {low}, se trouve là-haut, près des Territoires du Nord-Ouest. La province est vaste, les fichiers sont donc divisés en cinq parties.
+live: North Twin et une partie du Columbia Icefield. Les zones larges et lisses sont constituées de glace.
+peaks: Plusieurs de ces sommets entourent le Columbia Icefield, dont le North Twin, le mont Kitchener et le mont Athabasca.
+@ca-mb
+lead: Grands lacs, terres agricoles très plates et côte sur la baie d'Hudson.
+Une grande partie du sud du Manitoba était autrefois le fond d'un lac glaciaire bien plus vaste que n'importe quel lac actuel. Le lac Winnipeg et le lac Manitoba en sont les vestiges. Les terres autour de Winnipeg sont si planes que les inondations s'étendent sur des miles.
+Le terrain s'élève à l'ouest, le long de l'ancien rivage, vers Riding Mountain et Duck Mountain. Baldy Mountain, dans la seconde de ces montagnes, est le point culminant à {high}. Le nord est fait de roche, de forêt et d'eau, et se termine par la baie d'Hudson.
+live: Baldy Mountain, dans le parc provincial Duck Mountain.
+peaks: Vous remarquerez peut-être que le second est plus élevé que le premier. Nos données d'altitude l'indiquent, mais les tables officielles attribuent le titre au mont Baldy, nous l'avons donc laissé en tête.
+@ca-nb
+lead: Collines boisées, longs fleuves et marées de la baie de Fundy.
+La majeure partie du Nouveau-Brunswick est boisée. Les collines se situent à l'extrémité nord des Appalaches, et le mont Carleton, {high}, est le point culminant des Maritimes. Le fleuve Saint John descend par le versant ouest, puis traverse le sud pour rejoindre la mer.
+Le long de la baie de Fundy, la marée est l'une des plus hautes au monde ; l'emplacement du rivage dépend donc du moment où on l'observe. Le côté est, face à l'Île-du-Prince-Édouard, est bas et sablonneux.
+live: Mont Carleton et les montagnes environnantes.
+peaks: La plupart des sommets nommés se trouvent dans ou près du parc provincial Mount Carleton.
+@ca-nl
+lead: Une île, une très grande partie du continent et une chaîne de montagnes sans route pour y accéder.
+Le Labrador est plus de deux fois plus vaste que l'île de Terre-Neuve. À sa pointe nord se trouvent les montagnes Torngat, nues et escarpées, entrecoupées de fjords. Le mont Caubvick, point culminant à {high}, se situe à la frontière. Du côté du Québec, il est appelé Mont D'Iberville.
+Sur l'île, les hautes terres se trouvent à l'ouest, le long des montagnes Long Range et de Gros Morne. Les deux petites îles au large de la côte sud, Saint-Pierre et Miquelon, appartiennent à la France. Les fichiers sont divisés en trois parties.
+live: Mont Torngarsoak, près du mont Caubvick dans les Torngat.
+peaks: Tous ces sommets se trouvent dans les Torngat, et beaucoup n'ont aucun nom que nous ayons pu identifier.
+@ca-ns
+lead: Presque une île, avec une véritable île à son extrémité.
+La Nouvelle-Écosse est reliée au Nouveau-Brunswick par un étroit isthme. Le continent est principalement constitué de collines basses, avec la vallée d'Annapolis nichée entre deux longues crêtes le long de la baie de Fundy.
+L'île du Cap-Breton est plus élevée. Les Highlands, à son extrémité nord, forment un plateau aux versants abrupts, bordé par la célèbre route. White Hill, point culminant à {high}, se situe au centre : une légère élévation dans un paysage ouvert et marécageux, loin de toute route.
+live: White Hill et les Cape Breton Highlands. Sommet plat, bordures abruptes.
+peaks: Le sommet d'un plateau rend la compétition serrée. Les dix sommets sont à moins de {ft:57} les uns des autres.
+@ca-on
+lead: Des Grands Lacs à la baie d'Hudson, en sept parties.
+La majeure partie de la population de l'Ontario vit dans l'extrême sud, sur de bonnes terres agricoles entre les lacs. L'escarpement du Niagara traverse la région, une longue falaise s'étendant des chutes du Niagara jusqu'à la péninsule Bruce, facile à suivre sur une carte de courbes de niveau.
+Au nord de cette zone se trouve le Bouclier canadien, une vaste étendue de roches anciennes, de forêts et de lacs. L'altitude n'y est jamais très élevée. Ishpatina Ridge, le point le plus haut de la province, culmine à {high}. Plus au nord encore, le terrain s'aplanit dans les basses terres marécageuses autour de la baie d'Hudson.
+live: Ishpatina Ridge, au nord-ouest du lac Temagami. Aucune route ne s'y rend.
+peaks: Rien ici ne passerait pour une montagne dans l'Ouest. Les dix plus hauts sommets se situent tous entre {ft:2151} et {ft:2274}.
+@ca-pe
+lead: Sol rouge, collines basses et aucun point éloigné de la mer.
+L'Île-du-Prince-Édouard est la plus petite province. Elle est composée de grès rouge tendre, érodé en des terres agricoles douces et vallonnées, et la mer la découpe des deux côtés. Vous ne trouverez aucune falaise, quelle que soit sa taille, loin du rivage.
+Le point culminant se situe dans les collines au centre de l'île, à {high}. Aucun nom n'a pu être trouvé, le tableau reste donc vide. L'île n'a pas de frontières terrestres, bien qu'un pont permette de venir du Nouveau-Brunswick par la route.
+live: Les collines au centre de l'île, autour de son point culminant.
+peaks: Aucun d'entre eux ne porte de nom sur nos cartes. Il s'agit, pour la plupart, de sommets de champs agricoles ou de bois.
+@ca-qc
+lead: Plus de deux fois la taille du Texas, et la majeure partie se trouve au Nord.
+Le Québec est si vaste que ses fichiers sont divisés en douze parties. La quasi-totalité de la population vit le long du fleuve Saint-Laurent. La plaine adjacente est plate, à l'exception d'une série de collines isolées qui s'achève sur le mont Royal, au centre de Montréal. Au sud du fleuve se trouvent les Appalaches, s'étendant jusqu'à la pointe de la Gaspésie.
+Au nord se trouve le Bouclier canadien : d'abord les Laurentides, puis la forêt et les lacs sur des centaines de miles, et enfin la toundra. Le point culminant se situe à l'extrémité, à la frontière du Labrador. Le mont D'Iberville culmine à {high}, et de l'autre côté, il est appelé mont Caubvick.
+live: Mont D'Iberville, dans les montagnes Torngat.
+peaks: Les dix se trouvent dans les Torngat. Hormis Mont D'Iberville, aucun ne porte de nom sur les cartes que nous utilisons.
+@ca-sk
+lead: Des frontières rectilignes, des prairies ouvertes au sud, et de la forêt et des lacs au nord.
+La Saskatchewan est la seule province n'ayant aucune frontière naturelle. Chaque côté est une ligne tracée par arpentage. La moitié sud est composée de prairies et de terres agricoles, moins plates qu'on ne le dit, avec des vallées fluviales profondément creusées dans le relief.
+Le point culminant se situe dans le coin sud-ouest, dans les Cypress Hills, à {high}. Ces reliefs s'élèvent car les glaciers ne les ont jamais tout à fait recouverts. La moitié nord est composée de forêts et de roche, descendant jusqu'au lac Athabasca à {low}, où l'on trouve des dunes de sable le long de la rive sud. Une bonne partie des routes du tableau sont des routes agricoles, disposées selon un quadrillage espacé d'un ou deux miles.
+live: Cypress Hills, près de la limite de l'Alberta.
+peaks: Les dix se trouvent dans les Cypress Hills, sur un seul sommet long et plat.

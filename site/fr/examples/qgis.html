@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courbes de niveau et ombrage du relief dans une carte Leaflet à partir de PMTiles</title>
+<meta name="description" content="Testé dans QGIS 4.4 et 3.44 : courbes de niveau issues de GeoPackage ou PMTiles, ombrage du relief issu de MBTiles sur OpenStreetMap, et commandes GDAL pour lister, découper et convertir.">
+<link rel="canonical" href="https://contournado.com/fr/examples/qgis.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="Courbes de niveau et ombrage du relief dans une carte Leaflet à partir de PMTiles">
+<meta property="og:description" content="Testé dans QGIS 4.4 et 3.44 : courbes de niveau issues de GeoPackage ou PMTiles, ombrage du relief issu de MBTiles sur OpenStreetMap, et commandes GDAL pour lister, découper et convertir.">
+<meta property="og:url" content="https://contournado.com/fr/examples/qgis.html">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://contournado.com/img/og/qgis.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contournado : QGIS et GDAL, sur un fond crème avec des courbes de niveau brunes.">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Courbes de niveau et ombrage du relief dans une carte Leaflet à partir de PMTiles">
+<meta name="twitter:description" content="Testé dans QGIS 4.4 et 3.44 : courbes de niveau issues de GeoPackage ou PMTiles, ombrage du relief issu de MBTiles sur OpenStreetMap, et commandes GDAL pour lister, découper et convertir.">
+<meta name="twitter:image" content="https://contournado.com/img/og/qgis.png">
+<meta name="twitter:image:alt" content="Contournado : QGIS et GDAL, sur un fond crème avec des courbes de niveau brunes.">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/examples/examples.css">
+<style>
+  table.fmt td:first-child, table.fmt th:first-child { white-space: nowrap; }
+  .steps ol, ol.steps { padding-inline-start: 1.4em; }
+  .steps li { margin: 0.6em 0; }
+  :not(pre) > code { overflow-wrap: anywhere; }
+  table.fmt code { overflow-wrap: normal; }
+  .tablewrap { overflow-x: auto; }
+  table.fmt { min-width: 36em; }
+  .warn { border-left: 4px solid var(--brown); padding: 0.1em 1em; background: var(--card); border-radius: 0 8px 8px 0; }
+</style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/examples/qgis.html">
+<link rel="alternate" hreflang="es" href="https://contournado.com/es/examples/qgis.html">
+<link rel="alternate" hreflang="fr" href="https://contournado.com/fr/examples/qgis.html">
+<link rel="alternate" hreflang="x-default" href="https://contournado.com/examples/qgis.html">
+<script src="/lang.js"></script>
+<!-- /languages -->
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>QGIS et GDAL</h1>
+  <p class="tag">Courbes de niveau, ombrage du relief et base OpenStreetMap dans QGIS, étape par étape et testé dans QGIS 4.4 et 3.44, ainsi que les commandes GDAL pour lister, découper et convertir les fichiers.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="/fr/">Contournado</a> › <a href="/fr/examples/">Exemples</a> › QGIS et GDAL</p>
+
+  <p>Cette page ne contient pas de carte interactive. Elle propose des étapes numérotées pour QGIS et des commandes pour GDAL. La partie QGIS a été testée dans QGIS lui-même, avec des scripts (PyQGIS, sans fenêtre) dans les images Docker officielles : QGIS 4.4.1, la version actuelle, et QGIS 3.44.17, la version à long terme, chacune avec GDAL 3.12.2. Chaque couche ci-dessous a été chargée, vérifiée et dessinée sur une couche OpenStreetMap, puis les images ont été examinées. Les deux versions ont donné les mêmes résultats à chaque test. Les fichiers de test étaient les fichiers réels du District de Columbia provenant des versions (<code>us-dc-…</code>) et les fichiers d'exemple de Mount Mansfield de ce site. Les noms des menus et des onglets sont cités du <a href="https://docs.qgis.org/4.4/en/docs/user_manual/">manuel de l'utilisateur QGIS 4.4</a>. Les clics de menu eux-mêmes n'ont pas été exécutés ; c'est le résultat de chaque clic qui l'a été. Les commandes GDAL de la section 6 ont été exécutées avec GDAL 3.13.4 sur les fichiers réels du Vermont, et les résultats cités là-bas sont ceux qui ont été affichés.</p>
+
+  <h2>Quel fichier ouvre quoi</h2>
+  <p>Tous les fichiers Contournado ne s'ouvrent pas de la même manière dans QGIS. Consultez ce tableau au préalable.</p>
+  <div class="tablewrap"><table class="fmt">
+    <tr><th>Fichier</th><th>QGIS 4.4.1 et 3.44.17</th><th>GDAL</th></tr>
+    <tr><td><code>-contours.gpkg.zip</code></td><td>Oui, une fois décompressé, ou directement depuis le zip avec <code>/vsizip/</code>. Étape 1.</td><td>Oui, également directement depuis le zip avec <code>/vsizip/</code>.</td></tr>
+    <tr><td><code>-contours.pmtiles</code></td><td>En tant que couche vectorielle ordinaire, oui, à partir d'un fichier local ou d'une adresse https (pilote PMTiles de GDAL, étape 2). <b>Pas en tant que couche de tuiles vectorielles :</b> QGIS ne possède pas de source PMTiles pour celles-ci. Via <code>pmtiles serve</code> en tant que tuiles vectorielles XYZ, oui (étape 2).</td><td>Oui, en tant que données vectorielles. Le pilote a été ajouté dans GDAL 3.8.</td></tr>
+    <tr><td><code>-hillshade.mbtiles</code></td><td>Oui, en tant que couche raster. Étape 3.</td><td>Oui.</td></tr>
+    <tr><td><code>-hillshade.pmtiles</code></td><td>Pas sous forme de fichier. Via <code>pmtiles serve</code> en tant que couche raster XYZ, oui, si votre QGIS peut décoder le WebP (étape 3). Sinon, utilisez le fichier MBTiles.</td><td>Non. <code>gdalinfo</code> répond « not recognized as being in a supported file format », <code>ogrinfo</code> répond « Tile type WEBP not handled by the driver ».</td></tr>
+    <tr><td><code>-elevation.pmtiles</code></td><td>Pas sous forme de fichier. Via <code>pmtiles serve</code> en tant que couche XYZ avec le paramètre Terrarium, oui, si votre QGIS peut décoder le WebP (étape 4).</td><td>Non, mêmes réponses que pour l'ombrage du relief.</td></tr>
+  </table></div>
+  <p class="note">L'ombrage du relief d'un district administratif est fourni par morceaux, et un morceau tel que <code>us-vt-1-hillshade.mbtiles</code> est volumineux (le morceau pour le Vermont pèse 695 MB). Ne téléchargez que les morceaux couvrant votre zone.</p>
+
+  <h2>1. Les courbes de niveau du GeoPackage</h2>
+  <ol class="steps">
+    <li>Téléchargez <code>us-vt-contours.gpkg.zip</code> (ou le fichier de votre district administratif) depuis la <a href="https://contournado.com/#download">liste de téléchargement</a> et décompressez-le. Le fichier zip contient un fichier, <code>us-vt-contours.gpkg</code> (210 MB pour le Vermont). QGIS peut également ouvrir le fichier directement dans le zip, avec la source <code>/vsizip/<i>path</i>/us-dc-contours.gpkg.zip/us-dc-contours.gpkg</code>, mais la méthode classique consiste à le décompresser au préalable.</li>
+    <li>Dans QGIS, choisissez <b>Couche ► Ajouter une couche ► Ajouter une couche vecteur</b> (<kbd>Ctrl+Shift+V</kbd>), sélectionnez le fichier <code>.gpkg</code> comme jeu de données vectorielles, puis appuyez sur <b>Ajouter</b>. Faire glisser le fichier depuis le panneau Explorateur vers le canevas de la carte fonctionne également, comme le décrit le manuel. QGIS peut vous demander quelle couche ajouter. Il y en a une : <code>contours</code>.</li>
+    <li>La couche est en WGS 84 (EPSG:4326), et QGIS la reprojette automatiquement selon le système de coordonnées de votre projet. Elle contient les champs <code>ele</code> (pieds, multiples de 20, type Integer), <code>ele_m</code> (mètres, au dixième, Real), et <code>idx</code> (Integer : 1 pour les lignes de référence, toutes les 100 pieds, et 0 pour les autres). Le fichier : District de Columbia, ouvert dans QGIS, contenait 520 lignes, dont 99 lignes de référence. Le fichier : Vermont en contient 121 513.</li>
+    <li>Double-cliquez sur la couche pour ouvrir <b>Layer Properties</b>, allez dans l'onglet <b>Symbology</b>, et changez <b>Single Symbol</b> en <b>Rule-based</b>. Double-cliquez sur la ligne par défaut (ou appuyez sur <b>Edit rule</b>) et créez deux règles, chacune avec un <b>Filter</b>, un <b>Label</b> et un symbole de ligne : <ul> <li>Label <i>Index</i>, filtre <code>"idx" = 1</code>, un brun plus foncé, environ 0,5 mm de large.</li>
+        <li>Étiquette <i>Intermédiaire</i>, filtre <code>"idx" = 0</code>, un brun plus clair, environ 0,2 mm de large.</li>
+      </ul>
+      Press <b>OK</b>.</li>
+    <li>Pour n'afficher les étiquettes de hauteur que sur les courbes maîtresses, ouvrez l'onglet <b>Labels</b>, choisissez <b>Rule-based labeling</b>, et ajoutez une règle avec le <b>Filter</b> <code>"idx" = 1</code>. Dans le groupe <b>Labels</b> de la boîte de dialogue de la règle, réglez <b>Value</b> sur <code>"ele"</code> (ou <code>"ele_m"</code> pour les mètres). Dans l'onglet <b>Placement</b>, choisissez <b>Curved</b> qui, selon le manuel, « trace l'étiquette en suivant la courbure de l'entité ligne ». Réglez <b>Repeating Labels Distance</b> si vous souhaitez une indication de hauteur à intervalles réguliers le long des lignes longues. Tracées ainsi, les étiquettes suivaient les courbes maîtresses et indiquaient 100, 200 et 300.</li>
+    <li>Sur un district administratif complet à petite échelle, la carte s'affiche lentement. Dans la boîte de dialogue de chaque règle, l'option <b>Scale Range</b> limite la règle aux échelles que vous choisissez. Par exemple, attribuez une plage d'échelle à la règle <i>Intermediate</i> pour que seules les courbes maîtresses s'affichent lorsque vous êtes très dézoomé.</li>
+  </ol>
+  <div class="warn">
+    <p><b>Erreur facile à commettre.</b> <code>ele</code> est en pieds : une étiquette <code>1000</code> signifie donc 1 000 pieds, soit 304,8 m. Dans le GeoPackage, <code>idx</code> est un entier, égal à 1 pour 24 314 des 121 513 courbes du Vermont et à 0 pour les autres. Dans les fichiers PMTiles, c'est une valeur vrai ou faux (étape 2). Les filtres <code>"idx"</code> (courbes maîtresses) et <code>NOT "idx"</code> (les autres) ont donné les mêmes courbes sur les trois types de couche, tout comme <code>"idx" = 1</code> et <code>"idx" = 0</code>. Ce sont aussi les courbes pour lesquelles <code>"ele" % 100 = 0</code> ; dans les expressions de QGIS, <code>%</code> est le reste d'une division (<a href="https://docs.qgis.org/4.4/en/docs/user_manual/expressions/functions_list.html">liste des fonctions</a>).</p>
+  </div>
+
+  <h2>2. Le fichier PMTiles des courbes de niveau (<code>-contours.pmtiles</code>)</h2>
+  <p>Il existe deux méthodes, et elles diffèrent.</p>
+  <h3>Couche vectorielle simple (aucune installation requise)</h3>
+  <p>QGIS lit n'importe quel format compatible avec GDAL, et GDAL dispose d'un pilote PMTiles depuis la version 3.8 (<a href="https://gdal.org/en/stable/drivers/vector/pmtiles.html">pilote GDAL PMTiles</a>). Les deux versions de QGIS testées incluent GDAL 3.12.2. Pour vérifier votre version, allez dans <b>Aide ► À propos</b>. Une version de QGIS compilée avec un GDAL plus ancien ne pourra pas le faire.</p>
+  <ol class="steps">
+    <li>Choisissez <b>Layer ► Add Layer ► Add Vector Layer</b> (<kbd>Ctrl+Shift+V</kbd>) et sélectionnez le fichier <code>.pmtiles</code>. S'il n'est pas proposé, choisissez <b>All files</b> dans le filtre, comme l'indique le manuel pour les formats absents de la liste. QGIS a aussi reconnu le fichier lorsqu'il a été trouvé dans le panneau Browser.</li>
+    <li>Pour un fichier sur le web, utilisez le type de source <b>Protocole : HTTP(S), cloud, etc.</b>, le type <b>HTTP/HTTPS/FTP</b>, et l'adresse, par exemple l'adresse de téléchargement du fichier. Cela a été testé avec l'adresse de téléchargement GitHub de <code>us-dc-contours.pmtiles</code>, et le fichier s'est ouvert, aussi bien avec l'adresse directe qu'avec <code>/vsicurl/</code> devant.</li>
+    <li>La couche est nommée <code>contours</code> et utilise le système Web Mercator (EPSG:3857). Ses champs sont <code>mvt_id</code> (vide), <code>ele</code> (Real), <code>ele_m</code> (Real) et <code>idx</code> (<b>Boolean</b>, vrai sur les lignes d'indice). Personnalisez-la comme à l'étape 1. <code>"idx"</code> et <code>"idx" = 1</code> sélectionnent tous deux les lignes d'indice, tandis que <code>NOT "idx"</code> ou <code>"idx" = 0</code> sélectionnent les autres.</li>
+  </ol>
+  <p>L'inconvénient : le pilote lit un seul niveau de zoom du fichier, par défaut le plus élevé (14), et coupe chaque courbe aux bords de sa tuile ; les courbes arrivent donc en morceaux. Sur le fichier d'exemple, la couche a indiqué 3 987 entités au niveau par défaut, 2 419 avec une source se terminant par <code>|option:ZOOM_LEVEL=13</code> et 666 avec <code>|option:ZOOM_LEVEL=11</code>. Ces nombres ne sont qu'indicatifs : lire les entités une par une en donne moins (sur le fichier du district de Columbia, 1 339 pour 1 630 annoncées, et de même avec GDAL seul). Pour l'analyse, utilisez le GeoPackage. Pour une carte où l'on peut zoomer, utilisez la méthode suivante.</p>
+
+  <h3>Couche de tuiles vectorielles, via <code>pmtiles serve</code></h3>
+  <p>La <a href="https://docs.qgis.org/4.4/en/docs/user_manual/working_with_vector_tiles/vector_tiles.html">liste des sources de tuiles vectorielles du manuel</a> est la suivante : un modèle XYZ distant, un modèle XYZ local et une base MBTiles locale. PMTiles n'y figure pas, et un essai l'a confirmé : QGIS 4.4.1, QGIS 3.44.17 et une version de développement 4.5 (l'image <code>latest</code>) ont tous refusé une couche de tuiles vectorielles créée à partir de l'uri <code>type=pmtiles&amp;url=…</code>, que l'url soit un simple chemin, une adresse <code>file://</code> ou l'adresse de la version GitHub. La couche obtenue est invalide. Les journaux visuels des nouveautés, de QGIS 3.14, qui a introduit les couches de tuiles vectorielles, à 4.4, ne mentionnent pas PMTiles, et une demande de prise en charge native est toujours ouverte dans le suivi de QGIS (<a href="https://github.com/qgis/QGIS/issues/68415">#68415</a>, ouverte au 2026-12-23). Un serveur de tuiles se place donc entre le fichier et QGIS.</p>
+  <ol class="steps">
+    <li>Récupérez le programme en ligne de commande <code>pmtiles</code> sur <a href="https://github.com/protomaps/go-pmtiles/releases">github.com/protomaps/go-pmtiles/releases</a> (ces étapes ont été réalisées avec la version 1.31.2).</li>
+    <li>Placez le fichier <code>.pmtiles</code> dans un dossier et servez ce dossier : <code>pmtiles serve . --port=8080</code>. Chaque fichier du dossier devient une source de tuiles XYZ, nommée comme le fichier sans l'extension <code>.pmtiles</code> : <code>http://localhost:8080/us-vt-contours/{z}/{x}/{y}.mvt</code>. L'extension doit correspondre au type de tuile de l'archive, qui est <code>mvt</code> pour les courbes de niveau (<a href="https://docs.protomaps.com/pmtiles/cli">documentation pmtiles CLI</a>). Le serveur renvoie une erreur pour une adresse en <code>.pbf</code>.</li>
+    <li>Un fichier hébergé sur un serveur web peut y rester : <code>pmtiles serve . --bucket=https://example.org/folder</code> le lit via des requêtes par plage d'octets (byte-range requests) et sert toujours les tuiles sur <code>localhost</code>. Avec <code>--bucket=https://github.com/Contournado/contournado/releases/download/us-v1</code>, QGIS a dessiné <code>us-dc-contours</code> directement depuis la version publiée. Pour votre propre hébergeur, celui-ci doit supporter les requêtes par plage d'octets ; voir <a href="/fr/examples/serving.html">la diffusion des fichiers</a>.</li>
+    <li>Dans QGIS, appuyez sur le bouton <b>Open Data Source Manager</b> (<kbd>Ctrl+L</kbd>), allez dans l'onglet <b>Vector Tiles</b>, appuyez sur <b>New</b>, puis choisissez <b>New Generic Connection…</b>. Remplissez le champ <b>Name</b>, l'URL <b>Source URL</b> ci-dessus (se terminant par <code>.mvt</code>), réglez <b>Min. Zoom Level</b> sur 9 et <b>Max. Zoom Level</b> sur 14 (la plage de zoom du fichier de courbes de niveau), puis appuyez sur <b>OK</b>, et enfin sur <b>Add</b>. L'adresse de l'exemple du manuel se termine par <code>.pbf</code> et indique que le service « doit fournir des tuiles au format .pbf », mais QGIS a tracé des tuiles à partir d'une adresse se terminant par <code>.mvt</code>, ce qui est le cas de ces tuiles. Dans un script, la même couche est <code>QgsVectorTileLayer("type=xyz&amp;url=http://localhost:8080/us-vt-contours/{z}/{x}/{y}.mvt&amp;zmin=9&amp;zmax=14", "contours")</code>.</li>
+    <li>La couche arrive avec un symbole par défaut. Personnalisez-la dans <b>Propriétés de la couche ► Symbologie</b>. La boîte de dialogue des tuiles vectorielles utilise des règles : chacune comprend une <b>Couche</b> (<code>contours</code>), un <b>Filtre</b> et un symbole. Utilisez les filtres <code>"idx"</code> (lignes d'indice) et <code>NOT "idx"</code> (les autres). Dans les tuiles, <code>idx</code> est une valeur booléenne (vrai ou faux), et les deux filtres sélectionnent exactement les bonnes lignes. <code>"ele" % 100 = 0</code> et <code>"ele" % 100 &lt;> 0</code> produisent la même séparation. Les étiquettes se configurent de la même manière dans l'onglet <b>Étiquettes</b>, avec un filtre <code>"idx"</code>, le champ <code>"ele"</code> et un placement <b>Curved</b> : elles sont tracées le long des lignes.</li>
+  </ol>
+  <div class="warn">
+    <p><b>Une erreur facile à commettre.</b> Les tuiles ne portent des lignes que du zoom 9 au zoom 14, et les lignes de 100 pieds uniquement à partir du zoom 11 ; réglez donc la plage de zoom de la connexion de 9 à 14. Le serveur de tuiles doit rester en cours d'exécution pendant que QGIS affiche la couche. Un projet enregistré avec l'adresse <code>localhost</code> n'affiche rien sur une machine où aucun serveur ne tourne.</p>
+  </div>
+
+  <h2>3. L'ombrage du relief, dessiné sur la carte de base</h2>
+  <p>QGIS ouvre le fichier <b>MBTiles</b> (tuiles PNG) en tant que couche raster. Lors du test, le fichier a été chargé via GDAL avec quatre bandes (rouge, vert, bleu et alpha, de 8 bits chacune) en Web Mercator (EPSG:3857), et superposé à OpenStreetMap avec le mode de fusion par défaut, laissant apparaître le fond de carte à travers le sol transparent.</p>
+  <ol class="steps">
+    <li>Téléchargez <code>us-vt-1-hillshade.mbtiles</code> (ou la partie couvrant votre zone) depuis la <a href="https://contournado.com/#download">liste de téléchargement</a>.</li>
+    <li>Choisissez <b>Layer ► Add Layer ► Add Raster Layer</b> (<kbd>Ctrl+Shift+R</kbd>), laissez le type de source sur fichier, sélectionnez le fichier <code>.mbtiles</code> et appuyez sur <b>Add</b>. Si vous avez plusieurs morceaux d'un district, ajoutez-les un par un. (Quand QGIS trouve le fichier lui-même, par exemple dans le panneau Browser, il peut le lire avec son propre lecteur MBTiles au lieu de GDAL. L'image était la même.)</li>
+    <li>Dans le panneau <b>Layers</b>, faites glisser l'ombrage du relief au-dessus du fond de carte et en dessous des courbes de niveau. L'ordre, de haut en bas, est le suivant : courbes de niveau, ombrage du relief, OpenStreetMap.</li>
+    <li>Ne modifiez pas le mode de fusion. Le mode par défaut est le mode normal. Pour un rendu plus doux, utilisez <b>Propriétés de la couche ► Transparence</b> et réduisez le curseur <b>Opacité globale</b>.</li>
+  </ol>
+  <div class="warn">
+    <p><b>Attention à ne pas se tromper.</b> Ne réglez pas un mode de fusion tel que Produit pour « donner un aspect d'ombrage ». Les tuiles possèdent déjà leur propre transparence : les ombres noires et les rehauts blancs sont aussi opaques que la pente est raide, tandis que le terrain plat est totalement transparent. Un mode de fusion qui assombrit (Produit) ne peut pas restituer les rehauts blancs, ce qui rend l'ombrage déséquilibré. L'ombrage du relief est généré avec une lumière provenant du nord-ouest ; les pentes orientées vers le nord-ouest sont donc claires.</p>
+  </div>
+  <h3>L'ombrage du relief <code>.pmtiles</code></h3>
+  <p>QGIS ne peut pas ouvrir le fichier <code>-hillshade.pmtiles</code> : les deux versions de QGIS ont répondu « Cannot open GDAL dataset », car les tuiles sont au format WebP et le pilote PMTiles de GDAL ne lit que les tuiles vectorielles. Utilisez le fichier <code>.mbtiles</code>. Via un serveur de tuiles, cela fonctionne, à une condition :</p>
+  <ol class="steps">
+    <li>Servez le fichier comme à l'étape 2. Les tuiles se trouvent à l'adresse <code>http://localhost:8080/us-vt-1-hillshade/{z}/{x}/{y}.webp</code>.</li>
+    <li>Ouvrez le <b>Gestionnaire de sources de données</b> (<kbd>Ctrl+L</kbd>), allez dans l'onglet <b>XYZ</b>, cliquez sur <b>Nouveau</b>, saisissez un <b>Nom</b> et l'URL, réglez le <b>Niveau de zoom min.</b> sur 1, le <b>Niveau de zoom max.</b> sur 15, laissez la <b>Résolution des tuiles</b> sur <i>Inconnue</i> et l'<b>Interprétation</b> sur <b>Par défaut</b>. Cliquez sur <b>OK</b>, puis sur <b>Ajouter</b>.</li>
+  </ol>
+  <div class="warn">
+    <p><b>Une erreur facile à commettre.</b> QGIS nécessite le support WebP de Qt pour afficher ces tuiles. Les images Docker officielles <code>qgis/qgis</code> ne le possèdent pas : la couche était valide, mais la carte restait vide, sans erreur. Après l'installation des plugins de format d'image de Qt (le paquet Debian et Ubuntu <code>qt6-image-formats-plugins</code> pour QGIS 4.4.1, <code>qt5-image-formats-plugins</code> pour 3.44.17), la même couche s'est affichée, avec transparence, sur OpenStreetMap (avec de légers traits aux bords de certaines tuiles, ce que l'image MBTiles ne montrait pas). Les paquets QGIS pour Windows, macOS et les distributions n'ont pas été testés. Si la couche reste vide sur votre système, c'est la première chose à suspecter, et le fichier MBTiles est la solution.</p>
+  </div>
+
+  <h2>4. Le fichier d'altitude</h2>
+  <p>Les tuiles d'altitude (<code>-elevation.pmtiles</code>) sont les tuiles de terrain de Mapterhorn, inchangées : WebP, 512 px, zoom 0 à 12, avec encodage Terrarium, hauteur en mètres = R × 256 + G + B / 256 − 32768. Le décodage de la tuile d'exemple 12/1219/1480 de cette manière a donné des hauteurs allant de 201,0 à 1 338,5 m, ce qui correspond au mont Mansfield (environ 1 339 m).</p>
+  <p>QGIS n'ouvre pas le fichier directement (les deux versions affichent « Cannot open GDAL dataset »). Ce qui fonctionne, c'est le serveur de tuiles de l'étape 2 avec une couche <b>XYZ</b>. Le manuel indique qu'une connexion XYZ possède un paramètre <b>Interpretation</b> qui « convertit les jeux de données raster WMTS/XYZ en une couche raster de type float à bande unique », avec les schémas <b>Default</b>, <b>MapTiler Terrain RGB</b> et <b>Terrarium Terrain RGB</b>. Le schéma Terrarium est apparu dans QGIS 3.24 (<a href="https://qgis.org/project/visual-changelogs/visualchangelog324/">journal des modifications visuelles</a>).</p>
+  <ol class="steps">
+    <li>Servez le dossier avec <code>pmtiles serve . --port=8080</code>. Les tuiles d'altitude se trouvent à <code>http://localhost:8080/us-vt-elevation/{z}/{x}/{y}.webp</code>.</li>
+    <li>Ouvrez le <b>Gestionnaire de sources de données</b> (<kbd>Ctrl+L</kbd>), allez dans l'onglet <b>XYZ</b>, cliquez sur <b>Nouveau</b>, saisissez un <b>Nom</b> et l'URL, réglez le <b>Niveau de zoom min.</b> sur 0 et le <b>Niveau de zoom max.</b> sur 12, la <b>Résolution des tuiles</b> sur <i>Haute (512x512 / 192DPI)</i>, et l'<b>Interprétation</b> sur <i>Terrarium Terrain RGB</i>. Cliquez sur <b>OK</b>, puis sur <b>Ajouter</b>.</li>
+  </ol>
+  <p>Testé sur l'échantillon du mont Mansfield : la couche est apparue sous la forme d'une bande de flottants 32 bits, et la valeur lue au sommet du mont Mansfield était de 1 338,5 m. Cela nécessite le même support WebP que l'ombrage du relief ci-dessus. Les deux autres paramètres n'ont donné aucune altitude exploitable : <b>MapTiler Terrain RGB</b> a lu 863,126 au même endroit, et <b>Default</b> n'a donné aucune valeur. Utilisez la couche pour styliser par altitude, échantillonner des hauteurs ou alimenter les outils Processing. Pour les courbes de niveau, cela n'est pas nécessaire : elles proviennent du fichier des courbes de niveau.</p>
+
+  <h2>5. Une base OpenStreetMap en dessous</h2>
+  <ol class="steps">
+    <li>Appuyez sur <b>Open Data Source Manager</b> (<kbd>Ctrl+L</kbd>) et allez dans l'onglet <b>XYZ</b>. Le manuel indique que QGIS fournit par défaut une connexion <b>OpenStreetMap</b> (à côté de <b>Mapzen Global Terrain</b>). Dans le panneau Browser, elle se trouve sous <b>XYZ Tiles</b> ; un double-clic permet de l'ajouter.</li>
+    <li>S'il manque, créez-le avec <b>New</b> : URL <code>https://tile.openstreetmap.org/{z}/{x}/{y}.png</code>, <b>Min. Zoom level</b> 0 et <b>Max. Zoom level</b> 19 (les valeurs de l'exemple du manuel). Cette adresse a été chargée lors du test.</li>
+    <li>Faites glisser la couche au bas du panneau <b>Layers</b>.</li>
+  </ol>
+  <p>L'empilement final, de haut en bas dans le panneau <b>Layers</b> : <i>contours</i>, <i>hillshade</i>, <i>OpenStreetMap</i>. Dessinés dans cet ordre, avec des courbes maîtresses brun foncé, des courbes intermédiaires brun clair, des étiquettes d'altitude courbées et l'ombrage à pleine opacité, le GeoPackage avec l'ombrage MBTiles (district de Columbia) comme les courbes et l'ombrage servis en tuiles (mont Mansfield) ont donné une carte nette.</p>
+  <p class="note">Le serveur de tuiles standard d'OpenStreetMap est destiné à un usage léger. Sa <a href="https://operations.osmfoundation.org/policies/tiles/">politique d'utilisation des tuiles</a> demande de citer la source : © OpenStreetMap contributors.</p>
+
+  <h2>6. Commandes GDAL en une ligne</h2>
+  <p>Celles-ci nécessitent les programmes en ligne de commande GDAL (<code>ogrinfo</code>, <code>ogr2ogr</code>, <code>gdalinfo</code>, <code>gdal_translate</code>). Tout ce qui figure dans cette section a été exécuté avec GDAL 3.13.4 (QGIS 4.4.1 et 3.44.17 incluent GDAL 3.12.2), sur le GeoPackage : Vermont (<code>us-vt-contours.gpkg</code>) et sur la partie ombrage du relief : Vermont (<code>us-vt-1-hillshade.mbtiles</code>).</p>
+  <ol class="steps">
+    <li>Listez les couches du GeoPackage : <pre><code>ogrinfo us-vt-contours.gpkg</code></pre> Il a affiché <code>1: contours (Multi Line String)</code>. Ajoutez <code>-so</code> et le nom de la couche pour obtenir un résumé sans les entités : <pre><code>ogrinfo -so us-vt-contours.gpkg contours</code></pre> Il a affiché Feature Count 121513, extent (-73.426751, 42.726893) to (-71.465775, 45.016648), et les champs <code>ele: Integer</code>, <code>ele_m: Real</code>, et <code>idx: Integer</code>. La même méthode fonctionne sans décompresser : <code>ogrinfo -so /vsizip/us-vt-contours.gpkg.zip/us-vt-contours.gpkg contours</code>.</li>
+    <li>Découpez une zone au format GeoJSON. L'ordre de la longitude et de la latitude est ouest, sud, est, nord : <pre><code>ogr2ogr -f GeoJSON mansfield.geojson us-vt-contours.gpkg -clipsrc -72.86 44.50 -72.74 44.58 contours</code></pre> Cela a produit 773 lignes (3 MB) dont l'étendue correspond exactement au rectangle. Avec <code>-spat</code> au lieu de <code>-clipsrc</code>, vous obtenez les lignes qui touchent le rectangle, entières, elles dépassent donc de celui-ci.</li>
+    <li>Identique à un Shapefile (un dossier contenant <code>contours.shp</code> et ses fichiers associés) : <pre><code>ogr2ogr -f "ESRI Shapefile" mansfield-shp us-vt-contours.gpkg -clipsrc -72.86 44.50 -72.74 44.58 -nln contours</code></pre> Comprend également 773 lignes, avec conservation des champs <code>ele</code>, <code>ele_m</code> et <code>idx</code>.</li>
+    <li>Uniquement les courbes maîtresses, avec un filtre : <pre><code>ogr2ogr -f GeoJSON index.geojson us-vt-contours.gpkg -clipsrc -72.86 44.50 -72.74 44.58 -where "idx = 1" contours</code></pre> Cela a donné 155 courbes dans la zone.</li>
+    <li>Examinez l'ombrage du relief MBTiles : <pre><code>gdalinfo us-vt-1-hillshade.mbtiles</code></pre> Il a indiqué le pilote <code>MBTiles</code>, une taille de 24576 × 30720 pixels (zoom 15, le niveau de zoom le plus élevé du fichier, que le pilote sélectionne si vous n'en précisez aucun, car la documentation indique qu'il choisit le niveau de zoom maximal), le système de coordonnées WGS 84 / Pseudo-Mercator, et quatre bandes : ColorInterp Red, Green, Blue et Alpha.</li>
+    <li>Convertir une fenêtre de l'ombrage du relief en GeoTIFF : <pre><code>gdal_translate -oo ZOOM_LEVEL=13 -projwin_srs EPSG:4326 -projwin -72.86 44.58 -72.74 44.50 -co COMPRESS=DEFLATE -co TILED=YES us-vt-1-hillshade.mbtiles mansfield-hillshade.tif</code></pre> Ici, l'ordre de la fenêtre est ouest, nord, est, sud. <code>ZOOM_LEVEL</code> est une option d'ouverture du pilote MBTiles (« Valeur entière comprise entre 0 et le maximum renseigné dans la table des tuiles »). À <code>ZOOM_LEVEL=13</code>, cette fenêtre fait 700 × 655 pixels et le fichier pesait 0,5 MB. Chaque palier de zoom supplémentaire double la largeur et la hauteur. Le manifeste de l'ombrage du relief indique la plage de zoom, de 1 à 15.</li>
+  </ol>
+  <div class="warn">
+    <p><b>Erreur facile à commettre.</b> Sans <code>-projwin</code>, <code>gdal_translate</code> convertit le morceau entier. Au zoom 15, cela fait 24576 × 30720 pixels de quatre octets chacun, soit environ 3 Go avant compression. Découpez une fenêtre ou réduisez le zoom. Le GeoTIFF conserve la bande alpha, il reste donc transparent. D'après la documentation de GDAL, à partir de GDAL 3.11 toute l'étendue de <code>-projwin</code> est transformée dans le système de coordonnées du jeu de données, alors qu'auparavant seuls ses deux coins l'étaient ; la fenêtre peut donc différer un peu avec les versions plus anciennes.</p>
+    <p>Vous pouvez également ouvrir les tuiles de courbes de niveau avec GDAL (<code>ogrinfo -so /vsicurl/https://example.org/us-vt-contours.pmtiles</code>, couche <code>contours</code>, champs <code>ele</code>, <code>ele_m</code>, <code>idx</code>), mais les tuiles étant découpées à leurs bordures, les lignes apparaissent par morceaux. Le fichier d'exemple (Mont Mansfield) indiquait 3 987 entités à son zoom par défaut (le plus élevé, 14) et 2 419 avec <code>-oo ZOOM_LEVEL=13</code>, contre 773 lignes dans la version GeoPackage de la même zone (les tuiles dépassant légèrement les limites de la zone). QGIS, qui utilise le même pilote, indiquait les deux mêmes valeurs. La lecture des entités une par une renvoie un nombre inférieur au total indiqué. Pour vos analyses, utilisez le GeoPackage.</p>
+  </div>
+
+  <h2>Ce qui n'a pas été testé</h2>
+  <p class="note">Aucune fenêtre QGIS n'a été ouverte : les noms des menus et des onglets ci-dessus proviennent du manuel, et les couches ont été chargées et dessinées par script. Les installateurs Windows et macOS ainsi que les paquets de distribution de QGIS n'ont pas été exécutés, ce qui est important pour le WebP (étapes 3 et 4) et pour la version de GDAL (étape 2). Les versions de QGIS autres que 4.4.1 et 3.44.17 n'ont pas été utilisées, à l'exception d'une version de développement 4.5 pour la question sur les tuiles vectorielles. Des fichiers couvrant un district entier (de la taille du Vermont) n'ont pas été ouverts dans QGIS ; les fichiers du District de Columbia et l'échantillon du Mount Mansfield l'ont été.</p>
+
+  <h2>Crédits</h2>
+  <p class="credit">Affichez les mentions de crédit sur les cartes et mises en page que vous publiez :<br> Courbes de niveau : Contournado (contournado.com), CC BY 4.0, à partir de données d'altitude Mapterhorn (USGS 3DEP)<br> Ombrage du relief : Contournado (contournado.com), CC BY 4.0, à partir de données d'altitude Mapterhorn (USGS 3DEP)<br> Tuiles d'altitude : © <a href="https://mapterhorn.com/attribution">Mapterhorn</a><br> Fond de carte : © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></p>
+
+  <h2>Pages connexes</h2>
+  <p>Voir aussi : <a href="/fr/examples/phone-apps.html">Cartes hors ligne sur téléphone</a>, <a href="/fr/examples/serving.html">Hébergement des fichiers et découpage de votre propre zone</a>, <a href="/fr/examples/pieces.html">Un district en plusieurs morceaux</a>. Tous sont répertoriés dans les <a href="/fr/examples/">exemples</a>. Obtenez les fichiers pour votre district administratif sur les pages : <a href="/fr/country/us/">États-Unis</a> ou <a href="/fr/country/ca/">Canada</a>.</p>
+</main>
+<footer>
+  <p>Contournado est gratuit. Si cela vous est utile, vous pouvez le soutenir :</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img width="143" height="36" loading="lazy" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Soutenez ce projet sur ko-fi.com"></a></p>
+  <p>Contournado · données CC BY 4.0 · code GPL-3.0 · <a href="/fr/about/">À propos</a> · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+<p class="machine">Cette page a été traduite par une machine et peut contenir des erreurs. Si vous en trouvez une, merci de nous le signaler à l'adresse <a href="mailto:incognati@incognati.com">incognati@incognati.com</a>. Si vous souhaitez aider à améliorer la qualité de la langue, faites-le nous savoir pour que nous puissions collaborer. Notre équipe ne compte pas de locuteurs natifs pour la plupart des langues.</p></footer>
+</body>
+</html>

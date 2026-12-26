@@ -57,9 +57,10 @@ def languages():
 
 
 def T(sentence, **fill):
-    """The sentence in the language being made, with what is in braces filled in."""
+    """The sentence in the language being made, with what is in braces filled in. What follows " // " is a note to
+    the translator, for a word that has two meanings: "Area // how large it is"."""
     said.setdefault("sentences", {})[sentence] = 1
-    out = look("sentences", sentence)
+    out = look("sentences", sentence).split(" // ")[0]
     return re.sub(r"\{(\w+)\}", lambda m: str(fill[m[1]]) if m[1] in fill else m[0], out) if fill else out
 
 

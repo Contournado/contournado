@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courbes de niveau sur imagerie aérienne et cartes topographiques de l'USGS</title>
+<meta name="description" content="Courbes de niveau et étiquettes (vectoriel)">
+<link rel="canonical" href="https://contournado.com/fr/examples/maplibre-imagery.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="Courbes de niveau sur imagerie aérienne et cartes topographiques de l&#x27;USGS">
+<meta property="og:description" content="Courbes de niveau et étiquettes (vectoriel)">
+<meta property="og:url" content="https://contournado.com/fr/examples/maplibre-imagery.html">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://contournado.com/img/og/maplibre-imagery.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Exemple Contournado : sur imagerie aérienne et topo de l&#x27;USGS. Des courbes de niveau pâles avec étiquettes d&#x27;altitude dessinées sur une imagerie aérienne vert foncé du mont Mansfield et de la zone de ski de Stowe, au Vermont.">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Courbes de niveau sur imagerie aérienne et cartes topographiques de l&#x27;USGS">
+<meta name="twitter:description" content="Courbes de niveau et étiquettes (vectoriel)">
+<meta name="twitter:image" content="https://contournado.com/img/og/maplibre-imagery.png">
+<meta name="twitter:image:alt" content="Exemple Contournado : sur imagerie aérienne et topo de l&#x27;USGS. Des courbes de niveau pâles avec étiquettes d&#x27;altitude dessinées sur une imagerie aérienne vert foncé du mont Mansfield et de la zone de ski de Stowe, au Vermont.">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/examples/examples.css">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<script src="https://unpkg.com/maplibre-gl@5.24.2/dist/maplibre-gl.js" integrity="sha384-X6kbdejl82fAIaiA17OIV7LfhWyT6rQvwuUjE6h1+vcrMM+DMjVkzy6lgHDrNksF" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/pmtiles@4.5.0/dist/pmtiles.js" integrity="sha384-pbKNZbDshUsLnZMIVsn/t+j3xEY9PGfuX5Z22l5rcy/obXz3EwaMx1F5d9sRsJMn" crossorigin="anonymous"></script>
+<style>
+  .map { height: 32em; }
+  .controls .hsgrp { display: inline-flex; align-items: center; gap: 0.5em; }
+  .controls input[type=range] { width: 8em; }
+  .maplibregl-ctrl-attrib { font-size: 11px; }
+</style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/examples/maplibre-imagery.html">
+<link rel="alternate" hreflang="es" href="https://contournado.com/es/examples/maplibre-imagery.html">
+<link rel="alternate" hreflang="fr" href="https://contournado.com/fr/examples/maplibre-imagery.html">
+<link rel="alternate" hreflang="x-default" href="https://contournado.com/examples/maplibre-imagery.html">
+<script src="/lang.js"></script>
+<!-- /languages -->
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>Par-dessus l'imagerie aérienne et les cartes topo de l'USGS</h1>
+  <p class="tag">Courbes de niveau et ombrage du relief Contournado sur deux fonds gratuits de l'USGS dans MapLibre GL JS. La couleur des lignes change selon le fond, et l'ombrage du relief s'éclaircit sur l'imagerie.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="/fr/">Contournado</a> › <a href="/fr/examples/">Exemples</a> › Par-dessus l'imagerie aérienne et les cartes topo de l'USGS</p>
+
+  <div class="controls">
+    <label>Base
+      <select id="base" aria-label="Carte de base">
+        <option value="imagery">Imagerie aérienne : USGS</option>
+        <option value="topo">Carte topographique : USGS</option>
+      </select></label>
+    <span class="hsgrp"><label><input type="checkbox" id="hs" checked> Ombrage du relief</label>
+      <label>opacité <input type="range" id="op" min="0" max="1" step="0.05" value="0.35" aria-label="Opacité de l&#x27;ombrage du relief"> <output id="opv">35%</output></label></span>
+    <label><input type="checkbox" id="ct" checked> Courbes</label>
+  </div>
+  <div id="map" class="map"></div>
+  <p class="note">L'échantillon couvre uniquement le mont Mansfield et Stowe, au Vermont. Si vous zoomez au-delà du niveau 16, l'imagerie s'étire car l'USGS ne dispose pas de tuiles au-delà de ce niveau. Les courbes de niveau restent nettes, mais l'ombrage du relief, qui s'arrête au niveau 15, s'étire également.</p>
+
+  <h2>Fonctionnement</h2>
+  <p>Les deux bases de l'USGS sont de simples tuiles raster que MapLibre charge à partir d'un modèle d'URL. Les deux couches Contournado se superposent : l'ombrage du relief en tant que couche raster, les courbes de niveau en tant que couche vectorielle, toutes deux lues à partir de fichiers PMTiles. La page dessine quatre éléments dans cet ordre : la base, l'ombrage du relief, les courbes de niveau, les étiquettes d'index. Trois de ces éléments sont faciles à mal paramétrer.</p>
+  <ol class="steps">
+    <li><strong>Une même couleur de courbe ne convient pas à tous les fonds.</strong> Une courbe jaune pâle est nette sur les photos de forêt sombre et disparaît sur le crème d'une carte topographique. Une courbe violet foncé fait l'inverse. La carte topographique de l'USGS a aussi ses propres courbes de niveau brunes ; la page y utilise donc le violet pour distinguer les deux séries. Sous chaque courbe se trouve une ligne de <em>contour</em> plus large et translucide (noire sur les photos, blanche sur la carte topographique), et les étiquettes ont un halo assorti. MapLibre n'a pas de halo pour les lignes, ce contour est donc une deuxième couche de lignes. Quand le fond change, <code>setBase</code> échange les couleurs avec <code>setPaintProperty</code> ; rien n'est rechargé.</li>
+    <li><strong>Les photos aériennes ont déjà des ombres.</strong> Elles ont été prises avec le soleil dans le ciel ; un ombrage par-dessus ajoute donc une deuxième série d'ombres venant d'une autre direction (la lumière de Contournado vient du nord-ouest, à 45 degrés). La page commence à 35 % sur les photos et à 60 % sur la carte topographique, et le curseur revient à ces valeurs quand vous changez de fond. Ces deux chiffres sont affaire de goût : choisissez les vôtres. La carte topographique de l'USGS comprend elle aussi un relief ombré (la description du service le cite parmi ses thèmes de données), elle en demande donc moins qu'une carte simple.</li>
+    <li><strong>Le fond s'arrête avant vos surcouches.</strong> Les services de tuiles de l'USGS ont des tuiles jusqu'au zoom 16 et renvoient une erreur HTTP 404 au zoom 17 (vérifié le 2026-12-23 au-dessus du Vermont et de Washington). Si vous ne le précisez pas, MapLibre demande des tuiles de zoom 17, n'obtient rien, et le fond devient vide quand vous zoomez. Indiquez <code>maxzoom: 16</code> pour la source raster : MapLibre continue alors d'afficher les tuiles de zoom 16, agrandies. Les sources de Contournado portent leur plage de zoom dans l'en-tête PMTiles (14 pour les courbes, 15 pour l'ombrage), elles s'agrandissent donc d'elles-mêmes au-delà. Donnez à la carte un <code>maxZoom</code> supérieur à toutes ces valeurs ; la page utilise 19.</li>
+  </ol>
+  <p>Les URL de tuiles de l'USGS placent la ligne avant la colonne : <code>.../tile/{z}/{y}/{x}</code>, et non <code>{z}/{x}/{y}</code>. Les deux services envoient <code>access-control-allow-origin: *</code>, une page web peut donc les charger sans clé ni proxy.</p>
+  <p class="note">Un troisième service de l'USGS, <code>USGSImageryTopo</code>, n'est pas disponible : le 2026-12-23, il ne figurait pas dans la liste des services de basemap.nationalmap.gov et les URL de ses tuiles renvoyaient une erreur 404. Cette page propose les deux bases qui fonctionnent. Pour les étiquettes sur l'imagerie, ajoutez une couche d'étiquettes provenant d'une autre source.</p>
+
+  <h2>Le code</h2>
+  <p>Chargez d'abord MapLibre GL JS 5.24.2 et PMTiles 4.5.0. Il s'agit de la carte ci-dessus, où les fichiers d'exemple ont été remplacés par des adresses fictives. La page limite également la vue à la zone d'exemple avec <code>map.setMaxBounds</code> ; vous n'en aurez pas besoin pour vos propres fichiers.</p>
+  <pre><code>const protocol = new pmtiles.Protocol();
+maplibregl.addProtocol('pmtiles', protocol.tile);
+
+const usgs = (name) =&gt;
+  'https://basemap.nationalmap.gov/arcgis/rest/services/' + name + '/MapServer/tile/{z}/{y}/{x}';
+
+// Two looks for the same lines: one for dark imagery, one for a light map.
+const LOOK = {
+  dark:  { line: '#ffe08a', index: '#fff3c4', casing: '#000000', casingOpacity: 0.5,
+           text: '#fff3c4', halo: '#000000' },
+  light: { line: '#6a2c91', index: '#4a1670', casing: '#ffffff', casingOpacity: 0.7,
+           text: '#4a1670', halo: '#ffffff' }
+};
+// maxzoom is the last zoom the server really has. MapLibre stretches that zoom's tiles beyond it.
+const BASES = {
+  imagery: { layer: 'base-imagery', look: LOOK.dark,  hillshade: 0.35 },
+  topo:    { layer: 'base-topo',    look: LOOK.light, hillshade: 0.6 }
+};
+
+const map = new maplibregl.Map({
+  container: 'map',
+  center: [-72.80, 44.54],
+  zoom: 12.5,
+  minZoom: 10,
+  maxZoom: 19,
+  style: {
+    version: 8,
+    glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
+    sources: {
+      imagery: {
+        type: 'raster', tileSize: 256, maxzoom: 16,
+        tiles: [usgs('USGSImageryOnly')],
+        attribution: 'Imagery: USGS The National Map (USDA, USGS)'
+      },
+      topo: {
+        type: 'raster', tileSize: 256, maxzoom: 16,
+        tiles: [usgs('USGSTopo')],
+        attribution: 'Topo map: USGS The National Map'
+      },
+      hillshade: {
+        type: 'raster', tileSize: 256,
+        url: 'pmtiles://https://example.org/us-vt-hillshade.pmtiles',
+        attribution: 'Hillshade: &lt;a href="https://contournado.com"&gt;Contournado&lt;/a&gt; (CC BY 4.0), from Mapterhorn elevation data (USGS 3DEP)'
+      },
+      contours: {
+        type: 'vector',
+        url: 'pmtiles://https://example.org/us-vt-contours.pmtiles',
+        attribution: 'Contour lines: &lt;a href="https://contournado.com"&gt;Contournado&lt;/a&gt; (CC BY 4.0), from Mapterhorn elevation data (USGS 3DEP)'
+      }
+    },
+    layers: [
+      { id: 'base-imagery', type: 'raster', source: 'imagery' },
+      { id: 'base-topo', type: 'raster', source: 'topo', layout: { visibility: 'none' } },
+      { id: 'hillshade', type: 'raster', source: 'hillshade',
+        paint: { 'raster-opacity': BASES.imagery.hillshade } },
+      { id: 'contours-casing', type: 'line', source: 'contours', 'source-layer': 'contours',
+        paint: { 'line-color': LOOK.dark.casing, 'line-opacity': LOOK.dark.casingOpacity,
+                 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 1.6, 16, 3.4] } },
+      { id: 'contours', type: 'line', source: 'contours', 'source-layer': 'contours',
+        paint: { 'line-color': LOOK.dark.line,
+                 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 0.5, 16, 1.2] } },
+      { id: 'contours-index', type: 'line', source: 'contours', 'source-layer': 'contours',
+        filter: ['==', ['get', 'idx'], true],
+        paint: { 'line-color': LOOK.dark.index,
+                 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 1, 16, 2.2] } },
+      { id: 'contours-labels', type: 'symbol', source: 'contours', 'source-layer': 'contours',
+        minzoom: 12, filter: ['==', ['get', 'idx'], true],
+        layout: { 'symbol-placement': 'line', 'text-field': ['to-string', ['get', 'ele']],
+                  'text-font': ['Noto Sans Regular'], 'text-size': 11 },
+        paint: { 'text-color': LOOK.dark.text, 'text-halo-color': LOOK.dark.halo, 'text-halo-width': 1.6 } }
+    ]
+  }
+});
+map.addControl(new maplibregl.NavigationControl());
+map.addControl(new maplibregl.ScaleControl({ unit: 'imperial' }));
+
+// Switch the base and, with it, the look of the overlays.
+function setBase(name) {
+  const look = BASES[name].look;
+  for (const key in BASES) {
+    map.setLayoutProperty(BASES[key].layer, 'visibility', key === name ? 'visible' : 'none');
+  }
+  map.setPaintProperty('contours-casing', 'line-color', look.casing);
+  map.setPaintProperty('contours-casing', 'line-opacity', look.casingOpacity);
+  map.setPaintProperty('contours', 'line-color', look.line);
+  map.setPaintProperty('contours-index', 'line-color', look.index);
+  map.setPaintProperty('contours-labels', 'text-color', look.text);
+  map.setPaintProperty('contours-labels', 'text-halo-color', look.halo);
+  map.setPaintProperty('hillshade', 'raster-opacity', BASES[name].hillshade);
+}</code></pre>
+  <p>Les commandes de la page appellent ces fonctions. Opacité de l'ombrage du relief et interrupteur des courbes de niveau :</p>
+  <pre><code>map.setPaintProperty('hillshade', 'raster-opacity', 0.4);
+for (const id of ['contours-casing', 'contours', 'contours-index', 'contours-labels']) {
+  map.setLayoutProperty(id, 'visibility', 'none');   // or 'visible'
+}</code></pre>
+
+  <h2>Avec vos propres fichiers</h2>
+  <p>Récupérez les fichiers de courbes de niveau et d'ombrage du relief de votre district administratif sur la <a href="https://contournado.com/#download">page de téléchargement</a> : <code>us-vt-contours.pmtiles</code> et une portion telle que <code>us-vt-1-hillshade.pmtiles</code>. Une page web ne peut pas les lire directement depuis l'adresse de téléchargement. Placez-les sur un hôte qui gère les plages d'octets (byte ranges) et envoie les en-têtes CORS, ou servez-les via un serveur de tuiles ; <a href="/fr/examples/serving.html">Hébergement des fichiers</a> explique comment faire. Remplacez ensuite les deux adresses <code>example.org</code>. Un district comprenant plusieurs portions d'ombrage du relief nécessite une source raster et une couche pour chaque portion.</p>
+  <p>L'imagerie et les tuiles topo proviennent des serveurs de l'USGS, et non de Contournado. Leurs conditions et leur disponibilité dépendent de l'USGS ; un site public fréquenté devrait prévoir un plan pour le jour où elles changeront.</p>
+
+  <h2>Crédits</h2>
+  <p class="credit">L'attribution de la carte affiche les éléments suivants : Courbes de niveau : Contournado (contournado.com), CC BY 4.0, à partir de données d'altitude Mapterhorn (USGS 3DEP). Ombrage du relief : Contournado (contournado.com), CC BY 4.0, à partir de données d'altitude Mapterhorn (USGS 3DEP). Imagerie et topo : USGS The National Map. MapLibre n'affiche que les crédits des couches visibles ; chaque élément apparaît donc avec sa couche respective.</p>
+  <h2>Pages connexes</h2>
+  <p>Voir aussi : <a href="/fr/examples/maplibre-osm.html">Sur OpenStreetMap, avec MapLibre</a>, <a href="/fr/examples/maplibre-terrain.html">Terrain 3D et votre propre ombrage</a>, <a href="/fr/examples/serving.html">Hébergement des fichiers et découpage de votre propre zone</a>. Tous sont répertoriés dans les <a href="/fr/examples/">exemples</a>. Obtenez les fichiers pour votre district administratif sur les pages : <a href="/fr/country/us/">États-Unis</a> ou <a href="/fr/country/ca/">Canada</a>.</p>
+</main>
+<footer>
+  <p>Contournado est gratuit. Si cela vous est utile, vous pouvez le soutenir :</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img width="143" height="36" loading="lazy" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Soutenez ce projet sur ko-fi.com"></a></p>
+  <p>Contournado · données CC BY 4.0 · code GPL-3.0 · <a href="/fr/about/">À propos</a> · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+<p class="machine">Cette page a été traduite par une machine et peut contenir des erreurs. Si vous en trouvez une, merci de nous le signaler à l'adresse <a href="mailto:incognati@incognati.com">incognati@incognati.com</a>. Si vous souhaitez aider à améliorer la qualité de la langue, faites-le nous savoir pour que nous puissions collaborer. Notre équipe ne compte pas de locuteurs natifs pour la plupart des langues.</p></footer>
+<script>
+const protocol = new pmtiles.Protocol();
+maplibregl.addProtocol('pmtiles', protocol.tile);
+
+const usgs = (name) =>
+  'https://basemap.nationalmap.gov/arcgis/rest/services/' + name + '/MapServer/tile/{z}/{y}/{x}';
+
+// Two looks for the same lines: one for dark imagery, one for a light map.
+const LOOK = {
+  dark:  { line: '#ffe08a', index: '#fff3c4', casing: '#000000', casingOpacity: 0.5,
+           text: '#fff3c4', halo: '#000000' },
+  light: { line: '#6a2c91', index: '#4a1670', casing: '#ffffff', casingOpacity: 0.7,
+           text: '#4a1670', halo: '#ffffff' }
+};
+// maxzoom is the last zoom the server really has. MapLibre stretches that zoom's tiles beyond it.
+const BASES = {
+  imagery: { layer: 'base-imagery', look: LOOK.dark,  hillshade: 0.35 },
+  topo:    { layer: 'base-topo',    look: LOOK.light, hillshade: 0.6 }
+};
+
+const map = new maplibregl.Map({
+  container: 'map',
+  center: [-72.80, 44.54],
+  zoom: 12.5,
+  minZoom: 10,
+  maxZoom: 19,
+  style: {
+    version: 8,
+    glyphs: 'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
+    sources: {
+      imagery: {
+        type: 'raster', tileSize: 256, maxzoom: 16,
+        tiles: [usgs('USGSImageryOnly')],
+        attribution: 'Imagery: USGS The National Map (USDA, USGS)'
+      },
+      topo: {
+        type: 'raster', tileSize: 256, maxzoom: 16,
+        tiles: [usgs('USGSTopo')],
+        attribution: 'Topo map: USGS The National Map'
+      },
+      hillshade: {
+        type: 'raster', tileSize: 256,
+        url: 'pmtiles://' + new URL('/examples/data/mansfield-hillshade.pmtiles', location.href).href,
+        attribution: 'Hillshade: <a href="https://contournado.com">Contournado</a> (CC BY 4.0), from Mapterhorn elevation data (USGS 3DEP)'
+      },
+      contours: {
+        type: 'vector',
+        url: 'pmtiles://' + new URL('/examples/data/mansfield-contours.pmtiles', location.href).href,
+        attribution: 'Contour lines: <a href="https://contournado.com">Contournado</a> (CC BY 4.0), from Mapterhorn elevation data (USGS 3DEP)'
+      }
+    },
+    layers: [
+      { id: 'base-imagery', type: 'raster', source: 'imagery' },
+      { id: 'base-topo', type: 'raster', source: 'topo', layout: { visibility: 'none' } },
+      { id: 'hillshade', type: 'raster', source: 'hillshade',
+        paint: { 'raster-opacity': BASES.imagery.hillshade } },
+      { id: 'contours-casing', type: 'line', source: 'contours', 'source-layer': 'contours',
+        paint: { 'line-color': LOOK.dark.casing, 'line-opacity': LOOK.dark.casingOpacity,
+                 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 1.6, 16, 3.4] } },
+      { id: 'contours', type: 'line', source: 'contours', 'source-layer': 'contours',
+        paint: { 'line-color': LOOK.dark.line,
+                 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 0.5, 16, 1.2] } },
+      { id: 'contours-index', type: 'line', source: 'contours', 'source-layer': 'contours',
+        filter: ['==', ['get', 'idx'], true],
+        paint: { 'line-color': LOOK.dark.index,
+                 'line-width': ['interpolate', ['linear'], ['zoom'], 11, 1, 16, 2.2] } },
+      { id: 'contours-labels', type: 'symbol', source: 'contours', 'source-layer': 'contours',
+        minzoom: 12, filter: ['==', ['get', 'idx'], true],
+        layout: { 'symbol-placement': 'line', 'text-field': ['to-string', ['get', 'ele']],
+                  'text-font': ['Noto Sans Regular'], 'text-size': 11 },
+        paint: { 'text-color': LOOK.dark.text, 'text-halo-color': LOOK.dark.halo, 'text-halo-width': 1.6 } }
+    ]
+  }
+});
+map.addControl(new maplibregl.NavigationControl());
+map.addControl(new maplibregl.ScaleControl({ unit: 'imperial' }));
+
+// Switch the base and, with it, the look of the overlays.
+function setBase(name) {
+  const look = BASES[name].look;
+  for (const key in BASES) {
+    map.setLayoutProperty(BASES[key].layer, 'visibility', key === name ? 'visible' : 'none');
+  }
+  map.setPaintProperty('contours-casing', 'line-color', look.casing);
+  map.setPaintProperty('contours-casing', 'line-opacity', look.casingOpacity);
+  map.setPaintProperty('contours', 'line-color', look.line);
+  map.setPaintProperty('contours-index', 'line-color', look.index);
+  map.setPaintProperty('contours-labels', 'text-color', look.text);
+  map.setPaintProperty('contours-labels', 'text-halo-color', look.halo);
+  map.setPaintProperty('hillshade', 'raster-opacity', BASES[name].hillshade);
+}
+
+map.setMaxBounds([[-72.92, 44.46], [-72.68, 44.62]]);   // the sample covers only this area
+const $ = (id) => document.getElementById(id);
+const show = (ids, on) => ids.forEach((id) =>
+  map.setLayoutProperty(id, 'visibility', on ? 'visible' : 'none'));
+function sync() { $('opv').textContent = Math.round($('op').value * 100) + '%'; }
+$('base').onchange = () => {
+  setBase($('base').value);
+  $('op').value = BASES[$('base').value].hillshade;   // each base starts at its own opacity
+  sync();
+};
+$('hs').onchange = () => show(['hillshade'], $('hs').checked);
+$('op').oninput = () => { map.setPaintProperty('hillshade', 'raster-opacity', +$('op').value); sync(); };
+$('ct').onchange = () => show(['contours-casing', 'contours', 'contours-index', 'contours-labels'], $('ct').checked);
+sync();
+</script>
+</body>
+</html>

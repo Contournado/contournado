@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courbes de niveau</title>
+<meta name="description" content="Cartes avec code : courbes de niveau et ombrage du relief sur OpenStreetMap, OpenFreeMap et imagerie USGS dans MapLibre, Leaflet, OpenLayers, QGIS et applications mobiles.">
+<link rel="canonical" href="https://contournado.com/fr/examples/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="Courbes de niveau">
+<meta property="og:description" content="Cartes avec code : courbes de niveau et ombrage du relief sur OpenStreetMap, OpenFreeMap et imagerie USGS dans MapLibre, Leaflet, OpenLayers, QGIS et applications mobiles.">
+<meta property="og:url" content="https://contournado.com/fr/examples/">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://contournado.com/img/og/examples.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contournado : exemples de cartes avec courbes de niveau et ombrage du relief, sur fond crème avec des courbes de niveau brunes.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Courbes de niveau">
+<meta name="twitter:description" content="Cartes avec code : courbes de niveau et ombrage du relief sur OpenStreetMap, OpenFreeMap et imagerie USGS dans MapLibre, Leaflet, OpenLayers, QGIS et applications mobiles.">
+<meta name="twitter:image" content="https://contournado.com/img/og/examples.png">
+<meta name="twitter:image:alt" content="Contournado : exemples de cartes avec courbes de niveau et ombrage du relief, sur fond crème avec des courbes de niveau brunes.">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/examples/examples.css">
+<style>
+  a.card.ex img { display: block; width: calc(100% + 2.2em); max-width: none; height: auto; margin: -1em -1.1em 0.8em; border-radius: 9px 9px 0 0; border-bottom: 1px solid var(--line); }
+  .wide { overflow-x: auto; }
+  td code { white-space: nowrap; }
+</style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/examples/">
+<link rel="alternate" hreflang="es" href="https://contournado.com/es/examples/">
+<link rel="alternate" hreflang="fr" href="https://contournado.com/fr/examples/">
+<link rel="alternate" hreflang="x-default" href="https://contournado.com/examples/">
+<script src="/lang.js"></script>
+<!-- /languages -->
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>Exemples</h1>
+  <p class="tag">Courbes de niveau et ombrage du relief issus de fichiers PMTiles sur une carte OpenLayers : l'ombrage du relief en couche raster, les courbes de niveau en tuiles vectorielles, et les courbes maîtresses étiquetées.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="/fr/">Contournado</a> › Exemples</p>
+
+  <h2>Cartes en direct</h2>
+  <p>Chaque page est une carte opérationnelle accompagnée de son code. Elles présentent toutes le même échantillon réduit, le mont Mansfield et Stowe au Vermont, extrait des fichiers réels, afin que vous puissiez comparer directement les bibliothèques et les cartes de base.</p>
+  <div class="cards">
+    <a class="card ex" href="/fr/examples/maplibre-osm.html"><img src="/examples/img/maplibre-osm.jpg" width="560" height="320" alt="Une carte MapLibre du mont Mansfield, au Vermont : OpenStreetMap en fond, un ombrage du relief par-dessus, et des courbes de niveau brunes avec des étiquettes d&#x27;altitude en pieds sur le dessus." loading="lazy"><h3>Par-dessus OpenStreetMap, avec MapLibre</h3><p>La recette de base : OpenStreetMap en fond, l'ombrage du relief par-dessus, et les courbes de niveau avec les étiquettes d'altitude au premier plan.</p></a>
+    <a class="card ex" href="/fr/examples/maplibre-vector.html"><img src="/examples/img/maplibre-vector.jpg" width="560" height="320" alt="Une carte MapLibre du mont Mansfield, au Vermont, dans un style OpenFreeMap, avec l&#x27;ombrage du relief sous les routes et des courbes de niveau brunes avec étiquettes d&#x27;altitude sous les noms de lieux." loading="lazy"><h3>À l'intérieur d'un fond de carte vectoriel : OpenFreeMap</h3><p>Ombrage du relief sous les routes et courbes de niveau sous les noms de lieux d'un style que vous n'avez pas conçu.</p></a>
+    <a class="card ex" href="/fr/examples/maplibre-imagery.html"><img src="/examples/img/maplibre-imagery.jpg" width="560" height="320" alt="Courbes de niveau claires avec étiquettes d&#x27;altitude dessinées sur l&#x27;imagerie aérienne vert foncé du mont Mansfield et de la zone de ski de Stowe, au Vermont." loading="lazy"><h3>Par-dessus l'imagerie aérienne et les cartes topo de l'USGS</h3><p>Lignes et ombrage du relief lisibles aussi bien sur une imagerie sombre que sur une carte topographique claire.</p></a>
+    <a class="card ex" href="/fr/examples/maplibre-terrain.html"><img src="/examples/img/maplibre-terrain.jpg" width="560" height="320" alt="Une vue 3D inclinée du mont Mansfield, au Vermont, présentant le terrain avec ombrage du relief et courbes de niveau brunes drapées sur les pentes." loading="lazy"><h3>Terrain 3D et votre propre ombrage</h3><p>Le fichier d'altitude sous forme de sol en 3D, avec un ombrage du relief calculé en temps réel à côté des tuiles prêtes à l'emploi.</p></a>
+    <a class="card ex" href="/fr/examples/pieces.html"><img src="/examples/img/pieces.jpg" width="560" height="320" alt="Une carte MapLibre près de Morrisville et du parc d&#x27;État d&#x27;Elmore, au Vermont, avec un ombrage du relief gris clair sur OpenStreetMap, généré à partir de plusieurs morceaux d&#x27;ombrage réunis en une seule couche." loading="lazy"><h3>Un district en plusieurs morceaux</h3><p>Une seule couche de carte issue de plusieurs fichiers d'ombrage du relief, de sorte que les tuiles partagées entre deux éléments ne sont dessinées qu'une seule fois.</p></a>
+    <a class="card ex" href="/fr/examples/leaflet.html"><img src="/examples/img/leaflet.jpg" width="560" height="320" alt="Une carte Leaflet du mont Mansfield, au Vermont, avec ombrage du relief et courbes de niveau brunes étiquetées sur OpenStreetMap." loading="lazy"><h3>Leaflet</h3><p>Ombrage du relief et courbes de niveau avec étiquettes dans Leaflet, et rôle de chaque plugin.</p></a>
+    <a class="card ex" href="/fr/examples/openlayers.html"><img src="/examples/img/openlayers.jpg" width="560" height="320" alt="Une carte OpenLayers du mont Mansfield, au Vermont, avec ombrage du relief, courbes de niveau brunes et courbes maîtresses étiquetées le long de la ligne." loading="lazy"><h3>OpenLayers</h3><p>Ombrage du relief en couche raster et courbes de niveau en tuiles vectorielles dans OpenLayers.</p></a>
+  </div>
+
+  <h2>Guides</h2>
+  <p>Pages étape par étape pour SIG sur ordinateur, téléphones et hébergement.</p>
+  <div class="cards">
+    <a class="card ex" href="/fr/examples/qgis.html"><h3>QGIS et GDAL</h3><p>Ouvrez les courbes de niveau, l'ombrage du relief et les données d'altitude dans QGIS, appliquez un style et des étiquettes, puis convertissez-les avec GDAL.</p></a>
+    <a class="card ex" href="/fr/examples/phone-apps.html"><h3>Cartes hors ligne sur téléphone</h3><p>Quelles applications mobiles peuvent superposer l'ombrage du relief sur leurs propres cartes hors ligne, et comment.</p></a>
+    <a class="card ex" href="/fr/examples/serving.html"><h3>Hébergement des fichiers et découpage de votre propre zone</h3><p>Où stocker les fichiers pour qu'une carte web puisse les lire, et comment découper uniquement la zone dont vous avez besoin.</p></a>
+  </div>
+
+  <h2>Les couches</h2>
+  <div class="wide"><table>
+    <tr><th>Fichier</th><th>Ce que c'est</th><th>Utilisation comme</th></tr>
+    <tr><td><code>-contours.pmtiles</code></td><td>Tuiles vectorielles : courbes de niveau, zoom 9 à 14, avec les champs <code>ele</code> (pieds), <code>ele_m</code> (mètres) et <code>idx</code> (courbes maîtresses)</td><td>Une couche de lignes, ainsi qu'une couche d'étiquettes sur les courbes maîtresses</td></tr>
+    <tr><td><code>-hillshade.pmtiles</code></td><td>Ombrage du relief en tuiles raster transparentes, 256 px, zoom 1 à 15</td><td>Une couche raster sur la carte de base ; aucun mode de fusion n'est nécessaire</td></tr>
+    <tr><td><code>-hillshade.mbtiles</code></td><td>Mêmes tuiles que le format PNG</td><td>Une superposition dans les applications mobiles hors ligne et les SIG de bureau</td></tr>
+    <tr><td><code>-elevation.pmtiles</code></td><td>Le terrain lui-même, sous forme de tuiles encodées par Terrarium, zoom 0 à 12</td><td>Terrain 3D, ou ombrage et courbes de niveau personnalisés</td></tr>
+    <tr><td><code>-contours.gpkg.zip</code></td><td>Les courbes de niveau au format GeoPackage</td><td>Une tuile vectorielle dans QGIS et d'autres outils SIG</td></tr>
+  </table></div>
+  <p>Récupérez les fichiers de votre district administratif dans la <a href="/fr/#download">section de téléchargement</a>. Tout est gratuit avec mention de la source (CC BY 4.0) ; chaque exemple affiche les mentions de crédit sur sa carte.</p>
+</main>
+<footer>
+  <p>Contournado est gratuit. Si cela vous est utile, vous pouvez le soutenir :</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img width="143" height="36" loading="lazy" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Soutenez ce projet sur ko-fi.com"></a></p>
+  <p>Contournado · données CC BY 4.0 · code GPL-3.0 · <a href="/fr/about/">À propos</a> · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+<p class="machine">Cette page a été traduite par une machine et peut contenir des erreurs. Si vous en trouvez une, merci de nous le signaler à l'adresse <a href="mailto:incognati@incognati.com">incognati@incognati.com</a>. Si vous souhaitez aider à améliorer la qualité de la langue, faites-le nous savoir pour que nous puissions collaborer. Notre équipe ne compte pas de locuteurs natifs pour la plupart des langues.</p></footer>
+</body>
+</html>

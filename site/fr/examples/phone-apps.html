@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Courbes de niveau et ombrage du relief hors ligne sur téléphone : guide de l'application</title>
+<meta name="description" content="Comment superposer l&#x27;ombrage du relief et les courbes de niveau de Contournado aux cartes hors ligne des applications de téléphone, avec des étapes vérifiées dans la documentation de chaque application.">
+<link rel="canonical" href="https://contournado.com/fr/examples/phone-apps.html">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Contournado">
+<meta property="og:title" content="Courbes de niveau et ombrage du relief hors ligne sur téléphone : guide de l&#x27;application">
+<meta property="og:description" content="Comment superposer l&#x27;ombrage du relief et les courbes de niveau de Contournado aux cartes hors ligne des applications de téléphone, avec des étapes vérifiées dans la documentation de chaque application.">
+<meta property="og:url" content="https://contournado.com/fr/examples/phone-apps.html">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="https://contournado.com/img/og/phone-apps.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contournado : cartes hors ligne sur téléphone, sur un fond crème avec des courbes de niveau brunes.">
+<meta property="article:published_time" content="2026-12-23">
+<meta property="article:modified_time" content="2026-12-23">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Courbes de niveau et ombrage du relief hors ligne sur téléphone : guide de l&#x27;application">
+<meta name="twitter:description" content="Comment superposer l&#x27;ombrage du relief et les courbes de niveau de Contournado aux cartes hors ligne des applications de téléphone, avec des étapes vérifiées dans la documentation de chaque application.">
+<meta name="twitter:image" content="https://contournado.com/img/og/phone-apps.png">
+<meta name="twitter:image:alt" content="Contournado : cartes hors ligne sur téléphone, sur un fond crème avec des courbes de niveau brunes.">
+<meta name="theme-color" content="#f6f1e9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1c1915" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/examples/examples.css">
+<style>
+  .wide { overflow-x: auto; }
+  .wide table { min-width: 40em; }
+  .app { border-top: 1px solid var(--line); margin-top: 2em; }
+  .app h3 { margin-bottom: 0.2em; }
+</style>
+<!-- languages -->
+<link rel="alternate" hreflang="en" href="https://contournado.com/examples/phone-apps.html">
+<link rel="alternate" hreflang="es" href="https://contournado.com/es/examples/phone-apps.html">
+<link rel="alternate" hreflang="fr" href="https://contournado.com/fr/examples/phone-apps.html">
+<link rel="alternate" hreflang="x-default" href="https://contournado.com/examples/phone-apps.html">
+<script src="/lang.js"></script>
+<!-- /languages -->
+</head>
+<body>
+<header class="small">
+  <svg class="bg" viewBox="0 0 800 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#8a5a35" stroke-width="1.2">
+    <path d="M-20 260 C120 200 200 120 330 110 S560 170 820 90"/><path d="M-20 280 C140 230 220 160 340 150 S560 200 820 130"/>
+    <path d="M-20 300 C150 260 240 200 350 190 S570 230 820 170"/><path d="M-20 240 C110 170 190 80 320 70 S550 140 820 50"/>
+    <path d="M250 110 C290 60 380 50 420 90 S380 160 300 150 S220 150 250 110Z"/><path d="M290 110 C310 85 370 80 390 100 S360 130 320 128 S275 125 290 110Z"/>
+    <path d="M560 60 C600 30 680 40 690 80 S630 120 590 110 S530 90 560 60Z"/></g></svg>
+  <h1>Cartes hors ligne sur téléphone</h1>
+  <p class="tag">L'ombrage du relief de Contournado par-dessus les cartes hors ligne que vous avez déjà, et les applications qui peuvent aussi afficher les courbes de niveau.</p>
+</header>
+<main>
+  <p class="crumbs"><a href="/fr/">Contournado</a> › <a href="/fr/examples/">Exemples</a> › Cartes hors ligne sur téléphone</p>
+  <p>Cette page est un ensemble d'instructions, pas une carte interactive. Elle indique quelles applications mobiles peuvent afficher l'ombrage du relief de Contournado sur leur propre carte hors ligne, et comment. Chaque nom de menu et format ci-dessous provient de la documentation propre de l'application telle qu'elle était le 2026-12-23, avec un lien à chaque étape. Rien ici n'a été exécuté sur un téléphone. Les applications dont la documentation n'indique pas qu'elles peuvent le faire sont listées après le tableau.</p>
+
+  <h2>Ce que vous ajoutez à la carte</h2>
+  <ul>
+    <li><strong>Ombrage du relief :</strong> <code>us-vt-1-hillshade.mbtiles</code> (Vermont, partie 1, à titre d'exemple), issu de la <a href="https://github.com/Contournado/contournado/releases/tag/us-hillshade-v1">version hillshade</a>. Il contient des tuiles PNG avec transparence, du zoom 1 au zoom 15. Les ombres sont noires, les zones de lumière sont blanches et les terrains plats sont totalement transparents ; il ne peut donc être utilisé que comme <strong>superposition</strong>. Utilisé comme carte de base, il n'affiche que des ombrages en noir et blanc sur un fond vide.</li>
+    <li><strong>Courbes de niveau :</strong> <code>us-vt-contours.pmtiles</code> (tuiles vectorielles, couche <code>contours</code>) et <code>us-vt-contours.gpkg.zip</code> (GeoPackage). Vous les trouverez sur <a href="https://contournado.com/#download">la page de téléchargement</a>.</li>
+  </ul>
+
+  <h2>Trois choses à savoir avant tout</h2>
+  <ol>
+    <li><strong>Ce doit être une surcouche.</strong> Choisissez le réglage de surcouche de l'application, pas celui du fond de carte, et gardez votre propre carte en dessous.</li>
+    <li><strong>Les fichiers sont gros.</strong> Un morceau du Vermont pèse 695 Mo en MBTiles ; le district de Columbia, petit, pèse 124 Mo. Vérifiez l'espace libre du téléphone et ne prenez que les morceaux dont vous avez besoin. Le manifeste <code>.json</code> de chaque morceau indique sa taille.</li>
+    <li><strong>L'ordre des lignes ne nécessite aucune correction.</strong> La <a href="https://github.com/mapbox/mbtiles-spec/blob/master/1.3/spec.md">spécification MBTiles</a> numérote les lignes de tuiles selon l'ordre TMS (ligne 0 au sud), et le fichier Contournado suit cette règle. Vérifié sur le fichier : District de Columbia, <code>us-dc-hillshade.mbtiles</code> : sa table <code>metadata</code> indique un <code>format</code> <code>png</code>, un <code>type</code> <code>overlay</code>, et un zoom de 1 à 15. Au zoom 12, la tuile située sur le monument de Washington est la colonne 1171, et elle est stockée à la ligne 2528, soit 4095 &minus; 1567, où 1567 est sa ligne XYZ. La ligne XYZ 1567 ne contient aucune tuile.</li>
+  </ol>
+
+  <h2>Quelles applications</h2>
+  <div class="wide"><table>
+    <tr><th>App</th><th>Superposition d'ombrage du relief (.mbtiles)</th><th>Courbes de niveau et ombrage du relief en tant que couches superposées aux cartes déjà utilisées.</th><th>Notes</th></tr>
+    <tr><td><a href="#osmand">OsmAnd</a> (Android, iOS)</td><td>Oui, après conversion au format <code>.sqlitedb</code>. La documentation indique que les fichiers <code>.sqlitedb</code> sont lus et que les cartes raster sont utilisées comme cartes principales, de sous-couche ou de superposition. Il n'est pas mentionné que les fichiers <code>.mbtiles</code> soient lus directement</td><td>Non documenté pour GeoPackage ou PMTiles</td><td>La documentation mentionne un convertisseur, <code>mbtiles2osmand.py</code>. Elle ne précise pas si la transparence est conservée</td></tr>
+    <tr><td><a href="#locus">Locus Map</a> (Android)</td><td>Oui, avec la version Premium : sa documentation liste le MBT parmi les types de cartes hors ligne et dispose d'un outil de superposition de cartes avec un contrôle de la transparence</td><td>Non documenté pour GeoPackage ou PMTiles sur les pages consultées</td><td>La documentation qualifie la superposition de semi-transparente et ne précise pas si la propre transparence d'un fichier est conservée</td></tr>
+    <tr><td><a href="#guru">Guru Maps</a> (iOS, Android)</td><td>Oui : un fichier raster <code>.mbtiles</code> peut être utilisé comme superposition à l'aide d'un petit fichier <code>.ms</code>, avec réglage de l'opacité et de la plage de zoom.</td><td>Pas tel quel. Son format de surcouche vectorielle est <code>.geojson</code> ; Contournado ne propose pas de GeoJSON</td><td>Les étapes d'importation dans sa documentation concernent iOS. La documentation n'indique pas comment obtenir le fichier <code>.ms</code> à côté du fichier raster</td></tr>
+    <tr><td><a href="#qfield">QField</a> (Android, iOS) avec QGIS</td><td>MBTiles figure sur la liste des formats supportés par QField ; vous créez la superposition sous forme de couche dans un projet QGIS, avec un réglage d'opacité globale.</td><td>Oui, à partir du GeoPackage (indiqué comme pris en charge). Les PMTiles vectorielles ne sont pas mentionnées dans sa documentation</td><td>Vous préparez un projet dans QGIS et vous l'emballez avec QFieldSync. La documentation ne donne aucune indication pour les MBTiles.</td></tr>
+    <tr><td><a href="#gaia">Gaia GPS</a> (Android, iOS)</td><td>Oui, avec un abonnement Premium : importez le fichier <code>.mbtiles</code> comme une couche, puis superposez-le à une carte avec l'outil Cartes en couches et un curseur d'opacité</td><td>Pas tel que fourni. La documentation ne mentionne aucun import de GeoPackage ou de PMTiles vectoriels</td><td>Seules les tuiles PNG ou JPEG sont importées ; ce fichier est un PNG. Jusqu'à 4 Go ; les fichiers de plus de 100 Mo ne se synchronisent pas. La documentation ne précise pas que la transparence des tuiles est conservée.</td></tr>
+  </table></div>
+  <p><strong>Applications dont la prise en charge n'est pas documentée.</strong> Leur documentation, consultée le 2026-12-23, n'indique pas qu'elles peuvent afficher un fichier MBTiles ou une autre superposition raster avec transparence :</p>
+  <ul>
+    <li>Organic Maps : sa <a href="https://organicmaps.app/faq/">FAQ</a> ne mentionne pas les cartes raster, les MBTiles ou les superpositions.</li>
+    <li>CoMaps : son <a href="https://comaps.app/">site web</a> ne mentionne ni cartes raster, ni MBTiles, ni superpositions, et ne propose aucun lien vers une documentation utilisateur.</li>
+    <li>ATAK et CivTAC : le <a href="https://static1.squarespace.com/static/5404b7d2e4b0feb6e5d9636b/t/6756e0a435922f074199ba09/1733746857539/ATAK+5.3+Software+User+Manual.pdf">manuel ATAK 5.3</a> indique que l'imagerie doit se trouver dans le dossier <code>atak/imagery</code> ou être intégrée via l'Import Manager, et renvoie aux « ATAK Dataset Instructions » de l'application pour les types de fichiers pris en charge. Il ne mentionne pas les MBTiles, et son curseur de transparence n'est décrit que pour l'imagerie cartographique en général.</li>
+  </ul>
+
+  <div class="app" id="osmand"></div>
+  <h2>OsmAnd</h2>
+  <p>Docs : <a href="https://osmand.net/docs/user/map/raster-maps">Cartes raster</a>, <a href="https://osmand.net/docs/user/plugins/online-map">Plugin de cartes en ligne</a> et <a href="https://osmand.net/docs/technical/map-creation/create-offline-maps-yourself">Créer des cartes raster et vectorielles hors ligne</a>. La page sur les cartes raster indique : « Généralement, les cartes raster sont distribuées sous forme de fichiers avec l'extension <code>.sqlitedb</code>. » Elle ne mentionne pas le format <code>.mbtiles</code>. La page sur la création de cartes hors ligne explique comment effectuer la conversion à l'aide d'un script nommé.</p>
+  <ol class="steps">
+    <li>Conversion sur ordinateur avec Python : <code>python3 mbtiles2osmand.py us-vt-1-hillshade.mbtiles us-vt-1-hillshade.sqlitedb</code>. Le script est <a href="https://github.com/tarwirdur/mbtiles2osmand">mbtiles2osmand</a>, le script utilisé par l'étape « Convert mbtiles format to sqlitedb (suitable for OsmAnd and RMaps) » de la documentation. Son fichier README indique qu'il possède également une option <code>--jpg</code>, qu'il ne faut pas utiliser ici : le format JPEG ne gère pas la transparence.</li>
+    <li>Placez le fichier <code>.sqlitedb</code> sur le téléphone. La documentation du plugin Cartes en ligne indique que sur Android, il faut le copier dans le dossier <code>osmand/tiles/</code>. Sur iOS, ouvrez le fichier depuis l'application Fichiers ou une autre application, et OsmAnd vous proposera de l'ajouter. La page des cartes raster liste également l'option <em>Importer depuis les documents</em> dans les menus Overlay et Underlay d'iOS.</li>
+    <li>Sur Android, activez le plugin : <strong>Menu &rarr; Plugins &rarr; Online maps</strong>, puis les trois points et <strong>Enable</strong>. La documentation indique qu'aucune configuration n'est nécessaire sur iOS.</li>
+    <li>Ouvrez <strong>Menu &rarr; Configurer la carte &rarr; Superposer la carte&hellip;</strong> (sur iOS, <strong>Superposer</strong>) et choisissez le fichier. La documentation indique que 0 % masque la superposition et 100 % l'affiche entièrement ; réglez ce paramètre avec le curseur.</li>
+  </ol>
+  <p>La documentation ne précise pas si la transparence PNG est conservée dans un fichier <code>.sqlitedb</code>, et le README du convertisseur ne mentionne ni la transparence ni l'ordre des lignes. Vérifiez que votre carte de base est bien visible en transparence.</p>
+
+  <div class="app" id="locus"></div>
+  <h2>Locus Map</h2>
+  <p>Docs : <a href="https://docs.locusmap.app/doku.php?id=manual:user_guide:maps_tools:overlays">Superpositions de cartes</a>, <a href="https://docs.locusmap.app/doku.php?id=manual:user_guide:maps_external">Cartes externes</a> et <a href="https://docs.locusmap.app/doku.php?id=manual:user_guide:maps_offline">Cartes hors ligne</a>. La page sur les superpositions indique que la fonctionnalité nécessite la version Premium et mentionne le format MBT parmi les types de cartes hors ligne pris en charge.</p>
+  <ol class="steps">
+    <li>Copiez <code>us-vt-1-hillshade.mbtiles</code> dans le dossier <code>Maps</code> de Locus. La page des cartes externes indique que les cartes au format MBT se placent dans le répertoire Maps, sur le stockage interne ou la carte SD. Vous pouvez aussi ouvrir le gestionnaire de cartes, aller dans l'onglet <strong>Offline</strong>, appuyer sur le bouton d'ajout et choisir <strong>External maps</strong> pour ajouter un fichier depuis l'appareil, comme décrit sur la page des cartes hors ligne.</li>
+    <li>Ouvrez le panneau Contenu et appuyez sur <strong>Superpositions de carte</strong>, puis activez la superposition. La documentation indique que la dernière superposition utilisée s'active automatiquement et que vous pouvez choisir une autre carte dans la liste des cartes récentes, laquelle renvoie au Gestionnaire de cartes.</li>
+    <li>Utilisez le contrôle de la transparence pour régler la visibilité de la carte située en dessous. La documentation propose, en options avancées, un mode de fusion (désactivé par défaut), une limite de remise à l'échelle maximale et une sélection de superposition par niveau de zoom.</li>
+  </ol>
+  <p>Les pages indiquent que la superposition est semi-transparente. Elles ne précisent pas si les parties transparentes d'une tuile PNG restent claires ; vérifiez donc que votre carte de base est bien visible à travers.</p>
+
+  <div class="app" id="guru"></div>
+  <h2>Guru Maps</h2>
+  <p>Docs : <a href="https://gurumaps.app/docs/manual/map-sources">Sources de cartes</a> et <a href="https://gurumaps.app/docs/manual/tips-and-tricks-and-troubleshooting">Importation de cartes hors ligne</a>. La documentation précise que les formats <code>.sqlitedb</code> et <code>.mbtiles</code> sont pris en charge pour les cartes raster hors ligne, et que leur importation est gratuite.</p>
+  <ol class="steps">
+    <li>Copiez <code>us-vt-1-hillshade.mbtiles</code> sur votre téléphone. Sur iOS, placez le fichier dans l'application Fichiers (ou iCloud Drive), ouvrez l'application Fichiers, appuyez sur l'icône de partage du fichier et choisissez <strong>Copier vers Guru Maps</strong>. La documentation décrit également le partage de fichiers via iTunes (Guru Documents).</li>
+    <li>Créez un fichier texte portant le même nom de base, <code>us-vt-1-hillshade.ms</code>. La documentation indique que le fichier raster et le fichier <code>.ms</code> « partagent le même nom ». Cela transforme la carte raster en superposition : <pre><code>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;customMapSource overlay="true" overzoom="true"&gt;
+  &lt;name&gt;Contournado hillshade&lt;/name&gt;
+  &lt;minZoom&gt;1&lt;/minZoom&gt;
+  &lt;maxZoom&gt;15&lt;/maxZoom&gt;
+  &lt;opacity&gt;0.7&lt;/opacity&gt;
+&lt;/customMapSource&gt;</code></pre></li>
+    <li>Importez le fichier <code>.ms</code> dans l'application de la même manière que le fichier raster. (La documentation montre le contenu du <code>.ms</code> mais pas comment il arrive dans l'application aux côtés d'un fichier raster local. Si la superposition n'apparaît pas, c'est cette étape qu'il faut essayer différemment.)</li>
+    <li>Dans les paramètres de l'application, ouvrez <strong>Map Source</strong> et sélectionnez la carte importée. La documentation fournit les balises d'overlay et d'opacity ci-dessus : <code>overlay</code> affiche la source en superposition, et <code>opacity</code> varie de 0,0 (transparent) à 1,0 (opaque).</li>
+  </ol>
+  <p>La documentation indique que les cartes raster personnelles occupent beaucoup plus d'espace de stockage que les cartes vectorielles. Elle précise également que Guru Maps possède ses propres superpositions hors ligne pour les courbes de niveau, l'ombrage du relief et les pentes.</p>
+
+  <div class="app" id="qfield"></div>
+  <h2>QField, avec QGIS</h2>
+  <p>Docs : QField <a href="https://docs.qfield.org/reference/data-format/">Formats de données pris en charge</a> (incluant GeoPackage et MBTiles) et <a href="https://docs.qfield.org/get-started/tutorials/get-started-qfs/">Démarrer avec QFieldSync</a> ; QGIS <a href="https://docs.qgis.org/latest/en/docs/user_manual/managing_data_source/opening_data.html">Ouverture de données</a> et <a href="https://docs.qgis.org/latest/en/docs/user_manual/working_with_raster/raster_properties.html">Propriétés du raster</a>, et <a href="https://docs.qgis.org/latest/en/docs/user_manual/introduction/general_tools.html">Outils généraux</a> (ordre des couches).</p>
+  <ol class="steps">
+    <li>Dans QGIS, ouvrez ou commencez un projet avec votre propre fond de carte ou vos propres données.</li>
+    <li>Choisissez <strong>Layer ► Add Layer ► Add Raster Layer</strong>, sélectionnez <code>us-vt-1-hillshade.mbtiles</code> et appuyez sur <strong>Add</strong>. Dans le panneau Layers, faites-le glisser au-dessus du fond de carte : d'après la documentation de QGIS, les couches placées plus haut dans la liste sont dessinées par-dessus celles du dessous.</li>
+    <li>Ouvrez l'onglet <strong>Propriétés de la couche ► Transparence</strong> et réglez l'<strong>Opacité globale</strong> selon vos préférences.</li>
+    <li>Pour les courbes de niveau, décompressez <code>us-vt-contours.gpkg.zip</code> et utilisez <strong>Layer ► Add Layer ► Add Vector Layer</strong> sur le fichier <code>.gpkg</code>. Appliquez un style au champ <code>idx</code> (vrai sur chaque ligne de 100 pieds) avec un trait plus épais.</li>
+    <li>Choisissez <strong>Plugins ► QFieldSync ► Package for QField</strong> (installez d'abord QFieldSync via <strong>Plugins ► Manage and Install Plugins</strong>), puis copiez le projet emballé sur le téléphone en suivant la documentation de QFieldSync.</li>
+  </ol>
+  <p>Limites : la page QField liste les formats MBTiles et GeoPackage sans donner de précisions, tandis que la page QFieldSync mentionne GeoPackage, Shapefile et TIFF, mais pas MBTiles, comme couches de fichiers pouvant être copiées. Après le packaging, vérifiez que le fichier <code>.mbtiles</code> se trouve bien dans le dossier packagé. Le GeoPackage d'un district entier est volumineux ; la documentation ne mentionne aucune limite liée aux téléphones.</p>
+
+  <div class="app" id="gaia"></div>
+  <h2>Gaia GPS</h2>
+  <p>Docs : centre d'aide Gaia GPS, <a href="https://help.gaiagps.com/hc/en-us/articles/115003640608-Import-maps-using-MBtiles-or-GeoTIFF-in-the-Android-app">Importer des cartes avec MBtiles ou GeoTIFF (Android)</a>, <a href="https://help.gaiagps.com/hc/en-us/articles/360024366293-Import-Maps-Using-MBtiles-or-GeoTiff-into-the-iOS-app">(iOS)</a>, et <a href="https://help.gaiagps.com/hc/en-us/articles/115003525027-Add-Layer-and-Change-Map-Sources-in-the-Android-app">Ajouter, gérer les couches et changer les sources de cartes (Android)</a>, <a href="https://help.gaiagps.com/hc/en-us/articles/115003640128-Add-Layer-and-Change-Map-Sources-in-the-iOS-app">(iOS)</a>. Ces deux fonctionnalités nécessitent un abonnement Premium.</p>
+  <ol class="steps">
+    <li>Copiez <code>us-vt-1-hillshade.mbtiles</code> sur le téléphone, afin que l'application puisse le récupérer depuis le stockage de l'appareil ou iCloud.</li>
+    <li>Appuyez sur l'icône du dossier <strong>Saved</strong>, appuyez sur les trois points en haut à droite, choisissez <strong>Import File</strong>, puis appuyez sur le fichier. Le fichier importé apparaît dans le menu Layers.</li>
+    <li>Activer les couches. Sur Android : appuyez sur l'icône Paramètres en bas à droite, appuyez sur <strong>Map Controls</strong>, puis activez <strong>Layered Maps</strong>. Sur iOS : appuyez sur l'icône Menu de la carte, puis sur l'icône circulaire avec trois points, puis sur <strong>Overlays Menu</strong>, et activez <strong>Layered Maps</strong> en bas de la liste. Utilisez le mode <strong>Custom</strong>, et non le mode Adventure.</li>
+    <li>Activez la couche importée, déplacez son curseur pour régler l'opacité, puis maintenez le clic pour la faire glisser au-dessus de votre carte de base.</li>
+  </ol>
+  <p>Limites selon la documentation : l'importation de MBTiles ne fonctionne que si les tuiles sont au format JPEG ou PNG ; l'application peut utiliser jusqu'à 4 Go de MBTiles ; les fichiers de plus de 100 Mo ne se synchronisent pas. La documentation désigne une carte conçue pour la superposition comme une couche de recouvrement (overlay) et considère les autres cartes comme des fonds de carte (basemaps). Elle ne précise pas si un fichier importé est considéré comme une couche de recouvrement ou s'il conserve sa transparence ; vérifiez donc que le fond de carte est bien visible à travers.</p>
+
+  <h2>Programmes qui intègrent les couches directement</h2>
+  <ul>
+    <li><a href="https://jinxmesh.com/">JinxMesh</a> est le micrologiciel de l'appareil portable Elecrow ThinkNode M9. Dans les versions à partir du 2026-12-23, <strong>Paramètres &rarr; Cartes &rarr; Télécharger une région</strong> répertorie les pays et les districts administratifs de Contournado. L'appareil télécharge via Wi-Fi sur la carte SD les courbes de niveau, les données d'altitude et, dès qu'elles sont disponibles, l'ombrage du relief d'un district, puis vérifie la taille et le SHA-256 de chaque fichier. L'option s'affiche ainsi : « Courbes de niveau + ombrage du relief, 88 MB ». Aucune conversion n'est nécessaire.</li>
+    <li><a href="https://counterbind.com/">Counterbind</a> est un serveur de messagerie radio maillé hors réseau. Activez le plugin Courbes de niveau et téléchargez les jeux de données dont vous avez besoin.</li>
+  </ul>
+
+  <h2>Avec vos propres fichiers</h2>
+  <p>Récupérez les fichiers sur <a href="https://contournado.com/#download">la page de téléchargement</a> ; les éléments d'ombrage du relief se trouvent dans la <a href="https://github.com/Contournado/contournado/releases/tag/us-hillshade-v1">version hillshade</a>. Pour les applications mobiles, les fichiers sont copiés sur le téléphone, ils ne nécessitent donc pas de serveur web. Pour une carte web utilisant les mêmes données, consultez <a href="/fr/examples/serving.html">la diffusion des fichiers</a>.</p>
+
+  <h2>Crédits</h2>
+  <p>Partout où l'application le permet, affichez :</p>
+  <p class="credit">Ombrage du relief : Contournado (contournado.com), CC BY 4.0, à partir de données d'altitude Mapterhorn (USGS 3DEP)<br>Courbes de niveau : Contournado (contournado.com), CC BY 4.0, à partir de données d'altitude Mapterhorn (USGS 3DEP)</p>
+  <p class="note">Le fichier d'ombrage du relief contient sa mention de crédit dans ses métadonnées <code>attribution</code>. Les applications mobiles peuvent ne pas l'afficher ; ajoutez-la donc à vos propres notes ou captures d'écran.</p>
+
+  <h2>Pages connexes</h2>
+  <p>Voir aussi : <a href="/fr/examples/qgis.html">QGIS et GDAL</a>, <a href="/fr/examples/serving.html">Héberger les fichiers et découper votre propre zone</a>, <a href="/fr/examples/pieces.html">Un district en plusieurs morceaux</a>. Tous sont répertoriés dans les <a href="/fr/examples/">exemples</a>. Obtenez les fichiers pour votre district administratif sur les pages : <a href="/fr/country/us/">États-Unis</a> ou <a href="/fr/country/ca/">Canada</a>.</p>
+</main>
+<footer>
+  <p>Contournado est gratuit. Si cela vous est utile, vous pouvez le soutenir :</p>
+  <p><a href="https://ko-fi.com/X3U521F6CP" target="_blank" rel="noopener"><img width="143" height="36" loading="lazy" style="border:0;height:36px" src="https://storage.ko-fi.com/cdn/kofi5.png?v=6" alt="Soutenez ce projet sur ko-fi.com"></a></p>
+  <p>Contournado · données CC BY 4.0 · code GPL-3.0 · <a href="/fr/about/">À propos</a> · <a href="https://github.com/Contournado/contournado">GitHub</a> · <a href="mailto:incognati@incognati.com">incognati@incognati.com</a></p>
+<p class="machine">Cette page a été traduite par une machine et peut contenir des erreurs. Si vous en trouvez une, merci de nous le signaler à l'adresse <a href="mailto:incognati@incognati.com">incognati@incognati.com</a>. Si vous souhaitez aider à améliorer la qualité de la langue, faites-le nous savoir pour que nous puissions collaborer. Notre équipe ne compte pas de locuteurs natifs pour la plupart des langues.</p></footer>
+</body>
+</html>

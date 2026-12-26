@@ -660,7 +660,7 @@ def fact_rows(f, c, all_):
     add(T("Population"), num(f["population"]) + (" (%s)" % f["population_year"] if f.get("population_year") else "") if f.get("population") else "", office)
     d = f.get("density_km2")
     add(T("Population density"), two(T("{n} per sq mi", n=few(d * KM2)), T("{n} per km²", n=few(d))) if d else "", office, "outline")
-    add(T("Land area") if "land_km2" in f else T("Area"), square(f["area_km2"]), "outline")
+    add(T("Land area") if "land_km2" in f else T("Area // how large it is"), square(f["area_km2"]), "outline")
     if f.get("water_km2"):
         add(T("Water area"), square(f["water_km2"]), "outline")
     for key, label in (("high", T("Highest point")), ("low", T("Lowest point"))):
