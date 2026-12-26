@@ -1,0 +1,212 @@
+{
+ "code": "ru-sa",
+ "name": "Sakha Republic",
+ "wikidata": "Q6605",
+ "capital": [
+  "Yakutsk"
+ ],
+ "area_km2": 3070433.1,
+ "population": 1001664,
+ "population_year": "2024",
+ "density_km2": 0.33,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Abyysky Ulus",
+    "Aldansky Ulus",
+    "Allaikhovsky Ulus",
+    "Amginsky Ulus",
+    "Anabarsky Ulus",
+    "Bulunsky Ulus",
+    "Churapchinsky Ulus",
+    "Eveno-Bytantaysky National Ulus",
+    "Gorny Ulus",
+    "Khangalassky Ulus",
+    "Kobyaysky Ulus",
+    "Lensky Ulus",
+    "Megino-Kangalassky Ulus",
+    "Mirninsky Ulus",
+    "Momsky Ulus",
+    "Namsky Ulus",
+    "Neryungrinsky Municipal District",
+    "Nizhnekolymsky Ulus",
+    "Nyurbinsky Ulus",
+    "Olenyoksky Ulus",
+    "Olyokminsky Ulus",
+    "Oymyakonsky Ulus",
+    "Srednekolymsky Ulus",
+    "Suntarsky Ulus",
+    "Tattinsky Ulus",
+    "Tomponsky Ulus",
+    "Ust-Aldansky Ulus",
+    "Ust-Maysky Ulus",
+    "Ust-Yansky Ulus",
+    "Verkhnekolymsky Ulus",
+    "Verkhnevilyuysky Ulus",
+    "Verkhoyansky Ulus",
+    "Vilyuysky Ulus",
+    "Yakutsk Urban District",
+    "Zhigansky Ulus",
+    "городской округ Жатай"
+   ]
+  ]
+ ],
+ "mean_m": 413.4,
+ "high": {
+  "m": 2971.0,
+  "at": [
+   146.01165,
+   65.17723
+  ],
+  "name": "Peak Pobeda"
+ },
+ "low": {
+  "m": -7.5
+ },
+ "km": {
+  "roads": 47756.2,
+  "trails": 19491.1,
+  "tracks": 29337.7,
+  "streams": 239140.3,
+  "rail": 1249.4
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 483,
+ "summits": [
+  {
+   "name": "Peak Pobeda",
+   "m": 2971.0,
+   "at": [
+    146.01165,
+    65.17723
+   ]
+  },
+  {
+   "name": "Mus-Khaya",
+   "m": 2944.0,
+   "at": [
+    140.94111,
+    62.60459
+   ]
+  },
+  {
+   "name": null,
+   "m": 2910.0,
+   "at": [
+    140.96137,
+    62.60744
+   ]
+  },
+  {
+   "name": null,
+   "m": 2908.5,
+   "at": [
+    146.02366,
+    65.20099
+   ]
+  },
+  {
+   "name": null,
+   "m": 2900.0,
+   "at": [
+    141.32787,
+    62.39772
+   ]
+  },
+  {
+   "name": null,
+   "m": 2898.0,
+   "at": [
+    141.31791,
+    62.41513
+   ]
+  },
+  {
+   "name": "Oyun",
+   "m": 2865.5,
+   "at": [
+    145.99998,
+    65.23675
+   ]
+  },
+  {
+   "name": null,
+   "m": 2864.5,
+   "at": [
+    141.01441,
+    62.61494
+   ]
+  },
+  {
+   "name": null,
+   "m": 2856.0,
+   "at": [
+    146.05456,
+    65.21165
+   ]
+  },
+  {
+   "name": null,
+   "m": 2837.5,
+   "at": [
+    141.31619,
+    62.42618
+   ]
+  }
+ ],
+ "extent_km": [
+  2404.6,
+  2566.0
+ ],
+ "bounds": [
+  105.5083,
+  55.4877,
+  162.8552,
+  77.1119
+ ],
+ "neighbors": [
+  [
+   "ru-amu",
+   "Amur Oblast",
+   "ru"
+  ],
+  [
+   "ru-chu",
+   "Chukotka Autonomous Okrug",
+   "ru"
+  ],
+  [
+   "ru-irk",
+   "Irkutsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-kha",
+   "Khabarovsk Krai",
+   "ru"
+  ],
+  [
+   "ru-kya",
+   "Krasnoyarsk Krai",
+   "ru"
+  ],
+  [
+   "ru-mag",
+   "Magadan Oblast",
+   "ru"
+  ],
+  [
+   "ru-zab",
+   "Zabaykalsky Krai",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Peak Pobeda",
+  "at": [
+   146.01165,
+   65.17723
+  ]
+ }
+}

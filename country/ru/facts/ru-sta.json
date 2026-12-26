@@ -1,0 +1,214 @@
+{
+ "code": "ru-sta",
+ "name": "Stavropol Krai",
+ "wikidata": "Q5207",
+ "capital": [
+  "Stavropol"
+ ],
+ "area_km2": 66182.0,
+ "population": 2884363,
+ "population_year": "2025",
+ "density_km2": 43.58,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Alexandrovsky District",
+    "Andropovsky District",
+    "Apanasenkovsky District",
+    "Arzgirsky District",
+    "Blagodarnensky District",
+    "Budyonnovsky District",
+    "Georgiyevsk",
+    "Georgiyevsky District",
+    "Grachyovsky District",
+    "Ipatovsky District",
+    "Izobilnensky District",
+    "Kirovsky District",
+    "Kochubeyevsky District",
+    "Krasnogvardeysky District",
+    "Kursky District",
+    "Levokumsky District",
+    "Mineralovodsky District",
+    "Neftekumsky District",
+    "Novoalexandrovsky District",
+    "Novoselitsky District",
+    "Petrovsky District",
+    "Predgorny District",
+    "Pyatigorsk",
+    "Shpakovsky District",
+    "Sovetsky District",
+    "Stavropol",
+    "Stepnovsky District",
+    "Trunovsky District",
+    "Turkmensky District",
+    "городской округ Ессентуки",
+    "городской округ Железновод",
+    "городской округ Кисловодск",
+    "городской округ Лермонтов",
+    "городской округ Невинномыс"
+   ]
+  ]
+ ],
+ "mean_m": 217.2,
+ "high": {
+  "m": 1614.0,
+  "at": [
+   42.66326,
+   43.81799
+  ]
+ },
+ "low": {
+  "m": 5.0
+ },
+ "km": {
+  "roads": 23967.6,
+  "trails": 2272.6,
+  "tracks": 20276.6,
+  "streams": 11714.8,
+  "rail": 1243.2
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 94,
+ "summits": [
+  {
+   "name": null,
+   "m": 1614.0,
+   "at": [
+    42.66326,
+    43.81799
+   ]
+  },
+  {
+   "name": null,
+   "m": 1596.5,
+   "at": [
+    42.67905,
+    43.8165
+   ]
+  },
+  {
+   "name": "Verkhniy Dzhinal",
+   "m": 1538.0,
+   "at": [
+    42.85449,
+    43.84127
+   ]
+  },
+  {
+   "name": "Malyy Dzhinal",
+   "m": 1483.5,
+   "at": [
+    42.8205,
+    43.85427
+   ]
+  },
+  {
+   "name": null,
+   "m": 1466.5,
+   "at": [
+    42.38019,
+    43.97237
+   ]
+  },
+  {
+   "name": null,
+   "m": 1462.0,
+   "at": [
+    42.75681,
+    43.82121
+   ]
+  },
+  {
+   "name": null,
+   "m": 1418.0,
+   "at": [
+    42.43546,
+    43.97484
+   ]
+  },
+  {
+   "name": "Bolshoe Sedlo",
+   "m": 1403.5,
+   "at": [
+    42.78874,
+    43.88706
+   ]
+  },
+  {
+   "name": "Mount Beshtau",
+   "m": 1391.5,
+   "at": [
+    43.0222,
+    44.09812
+   ]
+  },
+  {
+   "name": null,
+   "m": 1390.0,
+   "at": [
+    42.78874,
+    43.89993
+   ]
+  }
+ ],
+ "extent_km": [
+  286.7,
+  383.7
+ ],
+ "bounds": [
+  40.846,
+  43.6586,
+  45.716,
+  46.2365
+ ],
+ "neighbors": [
+  [
+   "ru-ce",
+   "Chechnya",
+   "ru"
+  ],
+  [
+   "ru-da",
+   "Dagestan",
+   "ru"
+  ],
+  [
+   "ru-kb",
+   "Kabardino-Balkaria",
+   "ru"
+  ],
+  [
+   "ru-kl",
+   "Kalmykia",
+   "ru"
+  ],
+  [
+   "ru-kc",
+   "Karachay-Cherkessia",
+   "ru"
+  ],
+  [
+   "ru-kda",
+   "Krasnodar Krai",
+   "ru"
+  ],
+  [
+   "ru-se",
+   "North Ossetia–Alania",
+   "ru"
+  ],
+  [
+   "ru-ros",
+   "Rostov Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Bolshoe Sedlo",
+  "at": [
+   42.78874,
+   43.88706
+  ]
+ }
+}

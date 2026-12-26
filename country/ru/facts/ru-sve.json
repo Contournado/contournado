@@ -1,0 +1,250 @@
+{
+ "code": "ru-sve",
+ "name": "Sverdlovsk Oblast",
+ "wikidata": "Q5462",
+ "capital": [
+  "Yekaterinburg"
+ ],
+ "area_km2": 194204.0,
+ "population": 4221452,
+ "population_year": "2025",
+ "density_km2": 21.74,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Achitsky District",
+    "Artinsky District",
+    "Baykalovsky District",
+    "Irbitsky District",
+    "Kamensky District",
+    "Kamyshlov",
+    "Kamyshlovsky District",
+    "Krasnoufimsky District",
+    "Nevyansky District",
+    "Nizhneserginsky District",
+    "Novolyalinsky District",
+    "Pelym",
+    "Pyshminsky District",
+    "Reftinsky",
+    "Rezhevskoy District",
+    "Shalinsky District",
+    "Slobodo-Turinsky District",
+    "Sysertsky District",
+    "Taborinsky District",
+    "Talitsky District",
+    "Tugulymsky District",
+    "Turinsky District",
+    "Uralsky",
+    "Verkh-Neyvinsky",
+    "Verkhnesaldinsky Urban Okrug",
+    "Verkhneye Dubrovo",
+    "Verkhotursky District",
+    "Yekaterinburg Municipality",
+    "Арамильский городской окру",
+    "Артёмовский городской окру",
+    "Асбестовский городской окр",
+    "Белоярский городской округ",
+    "Берёзовский городской окру",
+    "Бисертский городской округ",
+    "Волчанский городской округ",
+    "Гаринский городской округ",
+    "Горноуральский городской о",
+    "городской округ Алапаевск",
+    "городской округ Алапаевско",
+    "городской округ Богданович",
+    "городской округ Верхний Та",
+    "городской округ Верхняя Пы",
+    "городской округ Верхняя Ту",
+    "городской округ Дегтярск",
+    "городской округ Заречный",
+    "городской округ Ирбит",
+    "городской округ Каменск-Ур",
+    "городской округ Карпинск",
+    "городской округ Краснотурь",
+    "городской округ Красноурал",
+    "городской округ Красноуфим",
+    "городской округ Лесной",
+    "городской округ Махнёвское",
+    "городской округ Нижний Таг",
+    "городской округ Нижняя Сал",
+    "городской округ Первоураль",
+    "городской округ Ревда",
+    "городской округ Среднеурал",
+    "городской округ Староуткин",
+    "городской округ Сухой Лог",
+    "ЗАТО Свободный",
+    "Ивдельский городской округ",
+    "Качканарский городской окр",
+    "Кировградский городской ок",
+    "Кушвинский городской округ",
+    "Малышевский городской окру",
+    "Нижнетуринский городской о",
+    "Новоуральский городской ок",
+    "Полевской городской округ",
+    "Североуральский городской",
+    "Серовский городской округ",
+    "Сосьвинский городской окру",
+    "Тавдинский городской округ"
+   ]
+  ]
+ ],
+ "mean_m": 193.8,
+ "high": {
+  "m": 1569.0,
+  "at": [
+   59.13451,
+   59.63196
+  ],
+  "name": "Konzhakovsky Kamen",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -69.5
+ },
+ "km": {
+  "roads": 37843.7,
+  "trails": 13885.9,
+  "tracks": 53747.0,
+  "streams": 45247.1,
+  "rail": 5120.2
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 1043,
+ "summits": [
+  {
+   "name": "Konzhakovsky Kamen",
+   "m": 1569.0,
+   "at": [
+    59.13451,
+    59.63196
+   ]
+  },
+  {
+   "name": "Kos'vinsky Kamen'",
+   "m": 1513.5,
+   "at": [
+    59.06053,
+    59.51686
+   ]
+  },
+  {
+   "name": "Denezhkin Kamen",
+   "m": 1485.5,
+   "at": [
+    59.53311,
+    60.41932
+   ]
+  },
+  {
+   "name": "Tylayskiy Kamen",
+   "m": 1461.5,
+   "at": [
+    59.09383,
+    59.61156
+   ]
+  },
+  {
+   "name": null,
+   "m": 1407.0,
+   "at": [
+    59.19288,
+    60.37649
+   ]
+  },
+  {
+   "name": "Ostraya Kosva",
+   "m": 1400.5,
+   "at": [
+    59.10516,
+    59.60157
+   ]
+  },
+  {
+   "name": null,
+   "m": 1397.5,
+   "at": [
+    59.20026,
+    60.38633
+   ]
+  },
+  {
+   "name": null,
+   "m": 1323.0,
+   "at": [
+    59.22292,
+    60.43541
+   ]
+  },
+  {
+   "name": null,
+   "m": 1316.0,
+   "at": [
+    59.22275,
+    60.4454
+   ]
+  },
+  {
+   "name": null,
+   "m": 1313.0,
+   "at": [
+    59.15769,
+    60.28719
+   ]
+  }
+ ],
+ "extent_km": [
+  655.3,
+  513.5
+ ],
+ "bounds": [
+  57.2294,
+  56.0532,
+  66.1849,
+  61.9466
+ ],
+ "neighbors": [
+  [
+   "ru-ba",
+   "Bashkortostan",
+   "ru"
+  ],
+  [
+   "ru-che",
+   "Chelyabinsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-khm",
+   "Khanty-Mansiysk Autonomous Okrug – Ugra",
+   "ru"
+  ],
+  [
+   "ru-ko",
+   "Komi Republic",
+   "ru"
+  ],
+  [
+   "ru-kgn",
+   "Kurgan Oblast",
+   "ru"
+  ],
+  [
+   "ru-per",
+   "Perm Krai",
+   "ru"
+  ],
+  [
+   "ru-tyu",
+   "Tyumen Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Konzhakovsky Kamen",
+  "at": [
+   59.13451,
+   59.63196
+  ]
+ }
+}

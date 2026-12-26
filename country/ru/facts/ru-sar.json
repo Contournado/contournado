@@ -1,0 +1,217 @@
+{
+ "code": "ru-sar",
+ "name": "Saratov Oblast",
+ "wikidata": "Q5334",
+ "capital": [
+  "Saratov"
+ ],
+ "area_km2": 101184.2,
+ "population": 2369405,
+ "population_year": "2025",
+ "density_km2": 23.42,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Alexandrovo-Gaysky District",
+    "Arkadaksky District",
+    "Atkarsky District",
+    "Balakovsky District",
+    "Balashovsky District",
+    "Baltaysky District",
+    "Bazarno-Karabulaksky District",
+    "Dergachyovsky District",
+    "Dukhovnitsky District",
+    "Engelssky District",
+    "Fyodorovsky District",
+    "Ivanteyevsky District",
+    "Kalininsky District",
+    "Khvalynsky District",
+    "Krasnoarmeysky District",
+    "Krasnokutsky",
+    "Krasnopartizansky District",
+    "Lysogorsky District",
+    "Marksovsky District",
+    "Mikhaylovsky",
+    "Novoburassky District",
+    "Novouzensky District",
+    "Ozinsky District",
+    "Perelyubsky District",
+    "Petrovsky District",
+    "Pitersky District",
+    "Pugachyovsky District",
+    "Romanovsky District",
+    "Rovensky District",
+    "Rtishchevsky District",
+    "Samoylovsky District",
+    "Saratov",
+    "Saratovsky District",
+    "Shikhany",
+    "Sovetsky District",
+    "Svetly",
+    "Tatishchevsky District",
+    "Turkovsky District",
+    "Volsky District",
+    "Voskresensky District",
+    "Yekaterinovsky District",
+    "Yershovsky District"
+   ]
+  ]
+ ],
+ "mean_m": 118.8,
+ "high": {
+  "m": 387.5,
+  "at": [
+   48.0227,
+   52.47645
+  ]
+ },
+ "low": {
+  "m": 8.5
+ },
+ "km": {
+  "roads": 28217.2,
+  "trails": 1723.8,
+  "tracks": 39373.2,
+  "streams": 15855.5,
+  "rail": 3509.2
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 40,
+ "summits": [
+  {
+   "name": null,
+   "m": 387.5,
+   "at": [
+    48.0227,
+    52.47645
+   ]
+  },
+  {
+   "name": null,
+   "m": 380.5,
+   "at": [
+    47.9985,
+    52.38602
+   ]
+  },
+  {
+   "name": null,
+   "m": 378.5,
+   "at": [
+    47.97807,
+    52.47687
+   ]
+  },
+  {
+   "name": null,
+   "m": 376.5,
+   "at": [
+    48.00056,
+    52.36517
+   ]
+  },
+  {
+   "name": null,
+   "m": 375.5,
+   "at": [
+    48.02201,
+    52.40403
+   ]
+  },
+  {
+   "name": null,
+   "m": 374.0,
+   "at": [
+    48.0148,
+    52.45365
+   ]
+  },
+  {
+   "name": null,
+   "m": 370.5,
+   "at": [
+    47.97635,
+    52.35069
+   ]
+  },
+  {
+   "name": null,
+   "m": 370.0,
+   "at": [
+    47.95438,
+    52.45815
+   ]
+  },
+  {
+   "name": null,
+   "m": 366.0,
+   "at": [
+    47.96863,
+    52.46662
+   ]
+  },
+  {
+   "name": null,
+   "m": 360.5,
+   "at": [
+    48.00296,
+    52.42582
+   ]
+  }
+ ],
+ "extent_km": [
+  335.6,
+  579.6
+ ],
+ "bounds": [
+  42.5037,
+  49.8012,
+  50.8326,
+  52.8194
+ ],
+ "neighbors": [
+  [
+   "ru-pnz",
+   "Penza Oblast",
+   "ru"
+  ],
+  [
+   "ru-sam",
+   "Samara Oblast",
+   "ru"
+  ],
+  [
+   "ru-tam",
+   "Tambov Oblast",
+   "ru"
+  ],
+  [
+   "ru-uly",
+   "Ulyanovsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-vgg",
+   "Volgograd Oblast",
+   "ru"
+  ],
+  [
+   "ru-vor",
+   "Voronezh Oblast",
+   "ru"
+  ],
+  [
+   "kz-zap",
+   "West Kazakhstan Region",
+   "kz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   48.0227,
+   52.47645
+  ]
+ }
+}

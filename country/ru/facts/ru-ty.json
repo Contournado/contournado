@@ -1,0 +1,206 @@
+{
+ "code": "ru-ty",
+ "name": "Tuva",
+ "wikidata": "Q960",
+ "capital": [
+  "Kyzyl"
+ ],
+ "area_km2": 168580.5,
+ "population": 338483,
+ "population_year": "2025",
+ "density_km2": 2.01,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Barun-Khemchiksky Kozhuun",
+    "Bay-Tayginsky Kozhuun",
+    "Chaa-Kholsky Kozhuun",
+    "Chedi-Kholsky Kozhuun",
+    "Dzun-Khemchiksky Kozhuun",
+    "Erzinsky Kozhuun",
+    "Kaa-Khemsky District",
+    "Mongun-Tayginsky Kozhuun",
+    "Ovyursky Kozhuun",
+    "Piy-Khemsky Kozhuun",
+    "Sut-Kholsky Kozhuun",
+    "Tandinsky Kozhuun",
+    "Tere-Kholsky Kozhuun",
+    "Tes-Khemsky Kozhuun",
+    "Todzhinsky Kozhuun",
+    "Ulug-Khemsky Kozhuun",
+    "городской округ Ак-Довурак",
+    "городской округ Кызыл",
+    "Кызылский кожуун"
+   ]
+  ]
+ ],
+ "mean_m": 1552.4,
+ "high": {
+  "m": 3970.0,
+  "at": [
+   90.12008,
+   50.27985
+  ],
+  "name": "Mongun-Taiga",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 525.0
+ },
+ "km": {
+  "roads": 5970.7,
+  "trails": 527.5,
+  "tracks": 7472.8,
+  "streams": 19150.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 97,
+ "summits": [
+  {
+   "name": "Mongun-Taiga",
+   "m": 3970.0,
+   "at": [
+    90.12008,
+    50.27985
+   ]
+  },
+  {
+   "name": null,
+   "m": 3793.0,
+   "at": [
+    90.13724,
+    50.26701
+   ]
+  },
+  {
+   "name": null,
+   "m": 3704.5,
+   "at": [
+    89.81435,
+    49.9951
+   ]
+  },
+  {
+   "name": null,
+   "m": 3654.5,
+   "at": [
+    90.04283,
+    50.23035
+   ]
+  },
+  {
+   "name": null,
+   "m": 3640.5,
+   "at": [
+    90.06738,
+    50.27293
+   ]
+  },
+  {
+   "name": null,
+   "m": 3601.5,
+   "at": [
+    90.1611,
+    50.27502
+   ]
+  },
+  {
+   "name": null,
+   "m": 3595.5,
+   "at": [
+    90.06429,
+    50.28808
+   ]
+  },
+  {
+   "name": "Ak-Oyuk",
+   "m": 3589.0,
+   "at": [
+    89.82671,
+    50.65745
+   ]
+  },
+  {
+   "name": null,
+   "m": 3570.0,
+   "at": [
+    89.77229,
+    49.98152
+   ]
+  },
+  {
+   "name": null,
+   "m": 3566.0,
+   "at": [
+    89.97279,
+    50.60551
+   ]
+  }
+ ],
+ "extent_km": [
+  443.2,
+  722.6
+ ],
+ "bounds": [
+  88.7915,
+  49.7429,
+  99.2737,
+  53.7289
+ ],
+ "neighbors": [
+  [
+   "ru-al",
+   "Altai Republic",
+   "ru"
+  ],
+  [
+   "ru-bu",
+   "Buryatia",
+   "ru"
+  ],
+  [
+   "ru-irk",
+   "Irkutsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-kk",
+   "Khakassia",
+   "ru"
+  ],
+  [
+   "ru-kya",
+   "Krasnoyarsk Krai",
+   "ru"
+  ],
+  [
+   "mn-071",
+   "Bayan-Ölgii",
+   "mn"
+  ],
+  [
+   "mn-041",
+   "Hovsgel",
+   "mn"
+  ],
+  [
+   "mn-046",
+   "Uvs",
+   "mn"
+  ],
+  [
+   "mn-057",
+   "Zavkhan",
+   "mn"
+  ]
+ ],
+ "sample": {
+  "name": "Mongun-Taiga",
+  "at": [
+   90.12008,
+   50.27985
+  ]
+ }
+}

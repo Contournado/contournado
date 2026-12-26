@@ -1,0 +1,197 @@
+{
+ "code": "ru-sam",
+ "name": "Samara Oblast",
+ "wikidata": "Q1727",
+ "capital": [
+  "Samara"
+ ],
+ "area_km2": 53580.5,
+ "population": 3112566,
+ "population_year": "2025",
+ "density_km2": 58.09,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Alexeyevsky District",
+    "Bezenchuksky District",
+    "Bogatovsky District",
+    "Bolshechernigovsky District",
+    "Bolsheglushitsky District",
+    "Borsky District",
+    "Chapayevsk",
+    "Chelno-Vershinsky District",
+    "Isaklinsky District",
+    "Kamyshlinsky District",
+    "Khvorostyansky District",
+    "Kinel-Cherkassky District",
+    "Klyavlinsky District",
+    "Koshkinsky District",
+    "Krasnoarmeysky District",
+    "Krasnoyarsky District",
+    "Neftegorsky District",
+    "Oktyabrsk",
+    "Pestravsky District",
+    "Pokhvistnevsky District",
+    "Privolzhsky District",
+    "Samara",
+    "Sergiyevsky District",
+    "Shentalinsky District",
+    "Shigonsky District",
+    "Stavropolsky District",
+    "Syzran",
+    "Syzransky District",
+    "Tolyatti",
+    "Volzhsky District",
+    "Yelkhovsky District",
+    "Zhigulyovsk",
+    "городской округ Кинель",
+    "городской округ Новокуйбыш",
+    "городской округ Отрадный",
+    "городской округ Похвистнев",
+    "Кинельский район"
+   ]
+  ]
+ ],
+ "mean_m": 119.3,
+ "high": {
+  "m": 389.0,
+  "at": [
+   49.83235,
+   53.43239
+  ]
+ },
+ "low": {
+  "m": 25.0
+ },
+ "km": {
+  "roads": 24567.5,
+  "trails": 2947.9,
+  "tracks": 20374.9,
+  "streams": 9351.1,
+  "rail": 2270.6
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 62,
+ "summits": [
+  {
+   "name": null,
+   "m": 389.0,
+   "at": [
+    49.83235,
+    53.43239
+   ]
+  },
+  {
+   "name": null,
+   "m": 385.0,
+   "at": [
+    49.76798,
+    53.42717
+   ]
+  },
+  {
+   "name": "Nablyudatel",
+   "m": 382.5,
+   "at": [
+    49.8545,
+    53.42687
+   ]
+  },
+  {
+   "name": null,
+   "m": 369.0,
+   "at": [
+    49.74412,
+    53.42595
+   ]
+  },
+  {
+   "name": null,
+   "m": 367.5,
+   "at": [
+    49.79751,
+    53.42339
+   ]
+  },
+  {
+   "name": null,
+   "m": 359.5,
+   "at": [
+    49.38415,
+    53.41295
+   ]
+  },
+  {
+   "name": null,
+   "m": 355.5,
+   "at": [
+    52.34427,
+    54.1884
+   ]
+  },
+  {
+   "name": null,
+   "m": 351.0,
+   "at": [
+    52.39371,
+    54.33969
+   ]
+  },
+  {
+   "name": "Strelnaya",
+   "m": 350.5,
+   "at": [
+    49.76747,
+    53.4062
+   ]
+  },
+  {
+   "name": null,
+   "m": 347.5,
+   "at": [
+    49.82858,
+    53.4018
+   ]
+  }
+ ],
+ "extent_km": [
+  322.9,
+  309.1
+ ],
+ "bounds": [
+  47.9304,
+  51.773,
+  52.5683,
+  54.6772
+ ],
+ "neighbors": [
+  [
+   "ru-ore",
+   "Orenburg Oblast",
+   "ru"
+  ],
+  [
+   "ru-sar",
+   "Saratov Oblast",
+   "ru"
+  ],
+  [
+   "ru-ta",
+   "Tatarstan",
+   "ru"
+  ],
+  [
+   "ru-uly",
+   "Ulyanovsk Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   49.83235,
+   53.43239
+  ]
+ }
+}

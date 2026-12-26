@@ -1,0 +1,204 @@
+{
+ "code": "ru-smo",
+ "name": "Smolensk Oblast",
+ "wikidata": "Q2347",
+ "capital": [
+  "Smolensk"
+ ],
+ "area_km2": 49830.8,
+ "population": 863987,
+ "population_year": "2024",
+ "density_km2": 17.34,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Demidovsky District",
+    "Dorogobuzhsky District",
+    "Dukhovshchinsky District",
+    "Gagarinsky District",
+    "Glinkovsky District",
+    "Kardymovsky District",
+    "Khislavichsky District",
+    "Kholm-Zhirkovsky",
+    "Krasninsky District",
+    "Monastyrshchinsky District",
+    "Novoduginsky District",
+    "Pochinkovsky District",
+    "Roslavlsky District",
+    "Rudnyansky District",
+    "Safonovsky District",
+    "Shumyachsky District",
+    "Smolensk",
+    "Smolensky District",
+    "Sychyovsky District",
+    "Tyomkinsky District",
+    "Ugransky District",
+    "Velizhsky District",
+    "Vyazemsky District",
+    "Yartsevsky District",
+    "Yelninsky District",
+    "Yershichsky District",
+    "городской округ Десногорск"
+   ]
+  ]
+ ],
+ "mean_m": 214.5,
+ "high": {
+  "m": 320.0,
+  "at": [
+   34.15177,
+   55.12497
+  ],
+  "name": "Maryino",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 136.0
+ },
+ "km": {
+  "roads": 21765.8,
+  "trails": 1404.6,
+  "tracks": 12741.1,
+  "streams": 16906.5,
+  "rail": 1486.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 29,
+ "summits": [
+  {
+   "name": "Maryino",
+   "m": 320.0,
+   "at": [
+    34.15177,
+    55.12497
+   ]
+  },
+  {
+   "name": null,
+   "m": 330.0,
+   "at": [
+    33.95127,
+    55.38286
+   ]
+  },
+  {
+   "name": null,
+   "m": 327.5,
+   "at": [
+    34.15641,
+    55.11456
+   ]
+  },
+  {
+   "name": null,
+   "m": 326.5,
+   "at": [
+    34.1686,
+    55.10277
+   ]
+  },
+  {
+   "name": null,
+   "m": 321.0,
+   "at": [
+    33.93222,
+    55.40703
+   ]
+  },
+  {
+   "name": null,
+   "m": 317.0,
+   "at": [
+    33.92364,
+    55.36794
+   ]
+  },
+  {
+   "name": null,
+   "m": 315.0,
+   "at": [
+    34.05478,
+    55.36862
+   ]
+  },
+  {
+   "name": null,
+   "m": 315.0,
+   "at": [
+    34.20842,
+    55.08696
+   ]
+  },
+  {
+   "name": null,
+   "m": 314.5,
+   "at": [
+    34.22164,
+    55.15597
+   ]
+  },
+  {
+   "name": null,
+   "m": 314.5,
+   "at": [
+    34.17855,
+    55.12467
+   ]
+  }
+ ],
+ "extent_km": [
+  295.6,
+  298.4
+ ],
+ "bounds": [
+  30.7516,
+  53.4087,
+  35.395,
+  56.0671
+ ],
+ "neighbors": [
+  [
+   "ru-bry",
+   "Bryansk Oblast",
+   "ru"
+  ],
+  [
+   "ru-klu",
+   "Kaluga Oblast",
+   "ru"
+  ],
+  [
+   "ru-mos",
+   "Moscow Oblast",
+   "ru"
+  ],
+  [
+   "ru-psk",
+   "Pskov Oblast",
+   "ru"
+  ],
+  [
+   "ru-tve",
+   "Tver Oblast",
+   "ru"
+  ],
+  [
+   "by-ma",
+   "Mogilev",
+   "by"
+  ],
+  [
+   "by-vi",
+   "Vitebsk",
+   "by"
+  ]
+ ],
+ "sample": {
+  "name": "Maryino",
+  "at": [
+   34.15177,
+   55.12497
+  ]
+ }
+}

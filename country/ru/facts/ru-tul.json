@@ -1,0 +1,191 @@
+{
+ "code": "ru-tul",
+ "name": "Tula Oblast",
+ "wikidata": "Q2792",
+ "capital": [
+  "Tula"
+ ],
+ "area_km2": 25719.6,
+ "population": 1471140,
+ "population_year": "2024",
+ "density_km2": 57.2,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Aleksinsky District",
+    "Arsenyevsky District",
+    "Belyovsky District",
+    "Bogoroditsky District",
+    "Chernsky District",
+    "Donskoy",
+    "Dubensky District",
+    "Kamensky District",
+    "Kimovsky District",
+    "Kireyevsky District",
+    "Kurkinsky District",
+    "Novogurovsky",
+    "Novomoskovsky District",
+    "Odoyevsky District",
+    "Plavsky District",
+    "Slavny",
+    "Suvorovsky District",
+    "Tyoplo-Ogaryovsky District",
+    "Uzlovsky District",
+    "Venyovsky District",
+    "Volovsky District",
+    "Yasnogorsky District",
+    "Zaoksky District",
+    "городской округ Ефремов",
+    "городской округ Тула",
+    "Щёкинский район"
+   ]
+  ]
+ ],
+ "mean_m": 215.3,
+ "high": {
+  "m": 314.0,
+  "at": [
+   36.8587,
+   54.10576
+  ]
+ },
+ "low": {
+  "m": 101.5
+ },
+ "km": {
+  "roads": 16933.1,
+  "trails": 2087.9,
+  "tracks": 18036.9,
+  "streams": 9417.5,
+  "rail": 1317.3
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 314.0,
+   "at": [
+    36.8587,
+    54.10576
+   ]
+  },
+  {
+   "name": null,
+   "m": 312.5,
+   "at": [
+    36.88909,
+    54.10747
+   ]
+  },
+  {
+   "name": null,
+   "m": 303.5,
+   "at": [
+    37.22022,
+    53.48043
+   ]
+  },
+  {
+   "name": null,
+   "m": 303.5,
+   "at": [
+    37.4669,
+    53.44722
+   ]
+  },
+  {
+   "name": null,
+   "m": 303.0,
+   "at": [
+    36.83656,
+    54.13945
+   ]
+  },
+  {
+   "name": null,
+   "m": 302.0,
+   "at": [
+    37.22623,
+    53.41162
+   ]
+  },
+  {
+   "name": null,
+   "m": 301.0,
+   "at": [
+    36.8436,
+    54.15172
+   ]
+  },
+  {
+   "name": "Mine #9",
+   "m": 301.0,
+   "at": [
+    37.75426,
+    53.92228
+   ]
+  },
+  {
+   "name": null,
+   "m": 301.0,
+   "at": [
+    37.29472,
+    53.5423
+   ]
+  },
+  {
+   "name": null,
+   "m": 299.5,
+   "at": [
+    37.03483,
+    53.4741
+   ]
+  }
+ ],
+ "extent_km": [
+  211.9,
+  200.2
+ ],
+ "bounds": [
+  35.8986,
+  52.9464,
+  38.9515,
+  54.8518
+ ],
+ "neighbors": [
+  [
+   "ru-klu",
+   "Kaluga Oblast",
+   "ru"
+  ],
+  [
+   "ru-lip",
+   "Lipetsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-mos",
+   "Moscow Oblast",
+   "ru"
+  ],
+  [
+   "ru-orl",
+   "Oryol Oblast",
+   "ru"
+  ],
+  [
+   "ru-rya",
+   "Ryazan Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   36.8587,
+   54.10576
+  ]
+ }
+}

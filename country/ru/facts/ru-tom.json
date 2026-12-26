@@ -1,0 +1,190 @@
+{
+ "code": "ru-tom",
+ "name": "Tomsk Oblast",
+ "wikidata": "Q5884",
+ "capital": [
+  "Tomsk"
+ ],
+ "area_km2": 314521.5,
+ "population": 1039728,
+ "population_year": "2025",
+ "density_km2": 3.31,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Alexandrovsky District",
+    "Asino region",
+    "Bakcharsky District",
+    "Chainsky District",
+    "Kargasok region",
+    "Kolpashevsky District",
+    "Kozhevnikovsky District",
+    "Krivosheinsky District",
+    "Molchanovsky District",
+    "Parabelsky District",
+    "Pervomay region",
+    "Shegarsky District",
+    "Teguldetsky District",
+    "Tomsk municipal region",
+    "Upper Ket region",
+    "Zyryansky District",
+    "городской округ Кедровый",
+    "городской округ Стрежевой",
+    "городской округ Томск",
+    "ЗАТО Северск"
+   ]
+  ]
+ ],
+ "mean_m": 113.6,
+ "high": {
+  "m": 299.0,
+  "at": [
+   85.65328,
+   56.60822
+  ]
+ },
+ "low": {
+  "m": 31.0
+ },
+ "km": {
+  "roads": 18445.3,
+  "trails": 1937.0,
+  "tracks": 19316.4,
+  "streams": 29496.1,
+  "rail": 372.8
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": null,
+   "m": 299.0,
+   "at": [
+    85.65328,
+    56.60822
+   ]
+  },
+  {
+   "name": null,
+   "m": 293.0,
+   "at": [
+    85.6162,
+    56.56322
+   ]
+  },
+  {
+   "name": null,
+   "m": 290.0,
+   "at": [
+    85.62839,
+    56.59668
+   ]
+  },
+  {
+   "name": null,
+   "m": 287.5,
+   "at": [
+    85.60796,
+    56.54117
+   ]
+  },
+  {
+   "name": null,
+   "m": 276.5,
+   "at": [
+    85.73258,
+    56.55281
+   ]
+  },
+  {
+   "name": null,
+   "m": 276.0,
+   "at": [
+    85.56075,
+    56.48585
+   ]
+  },
+  {
+   "name": null,
+   "m": 275.5,
+   "at": [
+    85.56659,
+    56.51201
+   ]
+  },
+  {
+   "name": null,
+   "m": 273.5,
+   "at": [
+    85.57071,
+    56.49723
+   ]
+  },
+  {
+   "name": null,
+   "m": 273.0,
+   "at": [
+    85.67971,
+    56.64872
+   ]
+  },
+  {
+   "name": null,
+   "m": 273.0,
+   "at": [
+    85.60058,
+    56.50794
+   ]
+  }
+ ],
+ "extent_km": [
+  603.8,
+  837.3
+ ],
+ "bounds": [
+  75.0567,
+  55.6058,
+  89.379,
+  61.0357
+ ],
+ "neighbors": [
+  [
+   "ru-kem",
+   "Kemerovo Oblast",
+   "ru"
+  ],
+  [
+   "ru-khm",
+   "Khanty-Mansiysk Autonomous Okrug – Ugra",
+   "ru"
+  ],
+  [
+   "ru-kya",
+   "Krasnoyarsk Krai",
+   "ru"
+  ],
+  [
+   "ru-nvs",
+   "Novosibirsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-oms",
+   "Omsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-tyu",
+   "Tyumen Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   85.65328,
+   56.60822
+  ]
+ }
+}
