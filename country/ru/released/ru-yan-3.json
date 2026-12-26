@@ -1,0 +1,71 @@
+{
+ "code": "ru-yan-3",
+ "name": "Yamalo-Nenets Autonomous Okrug, part 3",
+ "bounds": [
+  73.47656,
+  69.90012,
+  80.88942,
+  73.52293
+ ],
+ "made": "2026-12-26",
+ "files": [
+  {
+   "name": "ru-yan-3-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 49729482,
+   "sha256": "464828b2afd27106e2df8d72fbdd0f23d66f03f4600cc09142d3dcae393531ec"
+  },
+  {
+   "name": "ru-yan-3-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 70150049,
+   "sha256": "c1d7cfc442162ae0c1f50d28d639d650dfeafd6404c72ccf443a9c020183bf3a"
+  },
+  {
+   "name": "ru-yan-3-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 304584199,
+   "sha256": "5106e7c100783360a661d40d371944d029e3bf05e828e2a7838aa8a593080aa5"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries; small islands from Natural Earth",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/RUS/ADM1/geoBoundaries-RUS-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "part_of": {
+  "code": "ru-yan",
+  "name": "Yamalo-Nenets Autonomous Okrug"
+ }
+}
