@@ -1,0 +1,146 @@
+{
+ "code": "ht-ga",
+ "name": "Département de la Grande-Anse",
+ "area_km2": 1912.3,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Arrondissement d'Anse d'Hainault",
+    "Arrondissement de Corail",
+    "Arrondissement de Jérémie"
+   ]
+  ]
+ ],
+ "mean_m": 409.8,
+ "high": {
+  "m": 2339.5,
+  "at": [
+   -74.02476,
+   18.38263
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 999.2,
+  "trails": 806.7,
+  "tracks": 755.3,
+  "streams": 2042.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 49,
+ "summits": [
+  {
+   "name": null,
+   "m": 2339.5,
+   "at": [
+    -74.02476,
+    18.38263
+   ]
+  },
+  {
+   "name": null,
+   "m": 2018.5,
+   "at": [
+    -74.10081,
+    18.40266
+   ]
+  },
+  {
+   "name": "Morne Desbarrières",
+   "m": 1841.0,
+   "at": [
+    -74.10235,
+    18.41374
+   ]
+  },
+  {
+   "name": null,
+   "m": 1788.5,
+   "at": [
+    -74.11265,
+    18.39957
+   ]
+  },
+  {
+   "name": null,
+   "m": 1703.0,
+   "at": [
+    -74.12398,
+    18.39631
+   ]
+  },
+  {
+   "name": null,
+   "m": 1618.5,
+   "at": [
+    -74.08004,
+    18.42123
+   ]
+  },
+  {
+   "name": null,
+   "m": 1617.5,
+   "at": [
+    -74.11077,
+    18.4266
+   ]
+  },
+  {
+   "name": null,
+   "m": 1557.0,
+   "at": [
+    -74.10167,
+    18.43458
+   ]
+  },
+  {
+   "name": null,
+   "m": 1514.5,
+   "at": [
+    -73.97309,
+    18.38393
+   ]
+  },
+  {
+   "name": null,
+   "m": 1504.5,
+   "at": [
+    -74.14836,
+    18.41097
+   ]
+  }
+ ],
+ "extent_km": [
+  35.4,
+  82.6
+ ],
+ "bounds": [
+  -74.4809,
+  18.3569,
+  -73.6987,
+  18.6756
+ ],
+ "neighbors": [
+  [
+   "ht-ni",
+   "Département des Nippes",
+   "ht"
+  ],
+  [
+   "ht-sd",
+   "Sud Department",
+   "ht"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -74.02476,
+   18.38263
+  ]
+ }
+}

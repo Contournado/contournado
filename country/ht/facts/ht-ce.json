@@ -1,0 +1,171 @@
+{
+ "code": "ht-ce",
+ "name": "Centre Department",
+ "wikidata": "Q844528",
+ "capital": [
+  "Hinche"
+ ],
+ "area_km2": 3461.9,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Arrondissement Cerca La Source",
+    "Arrondissement de Hinche",
+    "Arrondissement de Mirebalais",
+    "Arrondissement Lascahobas"
+   ]
+  ]
+ ],
+ "mean_m": 445.4,
+ "high": {
+  "m": 1962.0,
+  "at": [
+   -71.78819,
+   18.69007
+  ]
+ },
+ "low": {
+  "m": 70.0
+ },
+ "km": {
+  "roads": 1830.4,
+  "trails": 399.7,
+  "tracks": 540.1,
+  "streams": 1209.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 15,
+ "summits": [
+  {
+   "name": null,
+   "m": 1962.0,
+   "at": [
+    -71.78819,
+    18.69007
+   ]
+  },
+  {
+   "name": null,
+   "m": 1871.0,
+   "at": [
+    -71.81548,
+    18.69527
+   ]
+  },
+  {
+   "name": null,
+   "m": 1640.5,
+   "at": [
+    -71.73068,
+    18.76193
+   ]
+  },
+  {
+   "name": null,
+   "m": 1540.5,
+   "at": [
+    -72.22867,
+    19.0635
+   ]
+  },
+  {
+   "name": null,
+   "m": 1436.5,
+   "at": [
+    -72.20378,
+    19.05311
+   ]
+  },
+  {
+   "name": null,
+   "m": 1435.5,
+   "at": [
+    -72.16842,
+    19.04402
+   ]
+  },
+  {
+   "name": null,
+   "m": 1431.0,
+   "at": [
+    -72.18781,
+    19.05246
+   ]
+  },
+  {
+   "name": null,
+   "m": 1403.0,
+   "at": [
+    -71.87179,
+    18.71853
+   ]
+  },
+  {
+   "name": null,
+   "m": 1395.5,
+   "at": [
+    -72.19983,
+    19.06317
+   ]
+  },
+  {
+   "name": null,
+   "m": 1382.5,
+   "at": [
+    -71.89376,
+    18.72048
+   ]
+  }
+ ],
+ "extent_km": [
+  72.2,
+  78.2
+ ],
+ "bounds": [
+  -72.3647,
+  18.6853,
+  -71.6221,
+  19.3346
+ ],
+ "neighbors": [
+  [
+   "ht-ar",
+   "Artibonite Department",
+   "ht"
+  ],
+  [
+   "ht-ou",
+   "Département de l'Ouest",
+   "ht"
+  ],
+  [
+   "ht-nd",
+   "Département du Nord",
+   "ht"
+  ],
+  [
+   "ht-ne",
+   "Nord-Est Department",
+   "ht"
+  ],
+  [
+   "do-05",
+   "Dajabón",
+   "do"
+  ],
+  [
+   "do-07",
+   "La Estrelleta",
+   "do"
+  ]
+ ],
+ "sample": {
+  "name": "Hinche",
+  "at": [
+   -72.01667,
+   19.15
+  ]
+ }
+}

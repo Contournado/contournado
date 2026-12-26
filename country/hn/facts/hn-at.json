@@ -1,0 +1,164 @@
+{
+ "code": "hn-at",
+ "name": "Atlántida",
+ "wikidata": "Q622619",
+ "capital": [
+  "La Ceiba"
+ ],
+ "area_km2": 4365.8,
+ "population": 436252,
+ "population_year": "2013",
+ "density_km2": 99.93,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Arizona",
+    "El Porvenir",
+    "Esparta",
+    "Jutiapa",
+    "La Ceiba",
+    "La Masica",
+    "San Francisco",
+    "Tela"
+   ]
+  ]
+ ],
+ "mean_m": 372.6,
+ "high": {
+  "m": 2451.5,
+  "at": [
+   -86.87396,
+   15.55847
+  ],
+  "name": "Montaña de Corozal"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 2723.9,
+  "trails": 33.1,
+  "tracks": 373.7,
+  "streams": 1764.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": "Montaña de Corozal",
+   "m": 2451.5,
+   "at": [
+    -86.87396,
+    15.55847
+   ]
+  },
+  {
+   "name": "Pico Bonito",
+   "m": 2385.5,
+   "at": [
+    -86.88237,
+    15.63552
+   ]
+  },
+  {
+   "name": null,
+   "m": 2316.5,
+   "at": [
+    -86.84409,
+    15.54606
+   ]
+  },
+  {
+   "name": null,
+   "m": 2310.5,
+   "at": [
+    -86.8937,
+    15.55549
+   ]
+  },
+  {
+   "name": null,
+   "m": 2271.5,
+   "at": [
+    -86.90297,
+    15.58013
+   ]
+  },
+  {
+   "name": null,
+   "m": 2243.0,
+   "at": [
+    -86.91241,
+    15.617
+   ]
+  },
+  {
+   "name": null,
+   "m": 2219.0,
+   "at": [
+    -87.29642,
+    15.45806
+   ]
+  },
+  {
+   "name": null,
+   "m": 2213.5,
+   "at": [
+    -86.90761,
+    15.56111
+   ]
+  },
+  {
+   "name": "Cerro del Hornito",
+   "m": 2205.0,
+   "at": [
+    -86.79963,
+    15.66609
+   ]
+  },
+  {
+   "name": null,
+   "m": 2187.0,
+   "at": [
+    -86.85628,
+    15.57715
+   ]
+  }
+ ],
+ "extent_km": [
+  56.6,
+  154.4
+ ],
+ "bounds": [
+  -87.8023,
+  15.4192,
+  -86.3619,
+  15.9281
+ ],
+ "neighbors": [
+  [
+   "hn-cl",
+   "Colón",
+   "hn"
+  ],
+  [
+   "hn-cr",
+   "Cortés",
+   "hn"
+  ],
+  [
+   "hn-yo",
+   "Yoro",
+   "hn"
+  ]
+ ],
+ "sample": {
+  "name": "Pico Bonito",
+  "at": [
+   -86.88237,
+   15.63552
+  ]
+ }
+}

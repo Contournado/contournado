@@ -1,0 +1,189 @@
+{
+ "code": "hn-lp",
+ "name": "La Paz",
+ "wikidata": "Q866886",
+ "capital": [
+  "La Paz"
+ ],
+ "area_km2": 2561.0,
+ "population": 198926,
+ "population_year": "2013",
+ "density_km2": 77.67,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Aguanqueterique",
+    "Cabanas",
+    "Cane",
+    "Chinacla",
+    "Guajiquiro",
+    "La Paz",
+    "Lauterique",
+    "Marcala",
+    "Mercedes de Oriente",
+    "Opatoro",
+    "San Antonio del Norte",
+    "San Jose",
+    "San Juan",
+    "San Pedro de Tutule",
+    "Santa Ana",
+    "Santa Elena",
+    "Santa Maria",
+    "Santiago de Puringla",
+    "Yarula"
+   ]
+  ]
+ ],
+ "mean_m": 1222.2,
+ "high": {
+  "m": 2408.5,
+  "at": [
+   -87.80471,
+   14.36443
+  ]
+ },
+ "low": {
+  "m": 191.0
+ },
+ "km": {
+  "roads": 2236.0,
+  "trails": 93.6,
+  "tracks": 228.0,
+  "streams": 697.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 2408.5,
+   "at": [
+    -87.80471,
+    14.36443
+   ]
+  },
+  {
+   "name": null,
+   "m": 2395.0,
+   "at": [
+    -87.81707,
+    14.37308
+   ]
+  },
+  {
+   "name": null,
+   "m": 2289.5,
+   "at": [
+    -87.78394,
+    14.35163
+   ]
+  },
+  {
+   "name": null,
+   "m": 2279.0,
+   "at": [
+    -87.82325,
+    14.39203
+   ]
+  },
+  {
+   "name": null,
+   "m": 2274.0,
+   "at": [
+    -87.83612,
+    14.19192
+   ]
+  },
+  {
+   "name": null,
+   "m": 2268.5,
+   "at": [
+    -87.83011,
+    14.16945
+   ]
+  },
+  {
+   "name": null,
+   "m": 2261.5,
+   "at": [
+    -87.83475,
+    14.15879
+   ]
+  },
+  {
+   "name": null,
+   "m": 2249.5,
+   "at": [
+    -87.84471,
+    14.14931
+   ]
+  },
+  {
+   "name": null,
+   "m": 2247.0,
+   "at": [
+    -87.83595,
+    14.39486
+   ]
+  },
+  {
+   "name": null,
+   "m": 2203.5,
+   "at": [
+    -87.85518,
+    14.42711
+   ]
+  }
+ ],
+ "extent_km": [
+  66.4,
+  69.7
+ ],
+ "bounds": [
+  -88.2369,
+  13.8302,
+  -87.5912,
+  14.4273
+ ],
+ "neighbors": [
+  [
+   "hn-cm",
+   "Comayagua",
+   "hn"
+  ],
+  [
+   "hn-fm",
+   "Francisco Morazán",
+   "hn"
+  ],
+  [
+   "hn-in",
+   "Intibucá",
+   "hn"
+  ],
+  [
+   "hn-va",
+   "Valle",
+   "hn"
+  ],
+  [
+   "sv-union",
+   "Departamento de La Unión",
+   "sv"
+  ],
+  [
+   "sv-morazan",
+   "Departamento de Morazán",
+   "sv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -87.80471,
+   14.36443
+  ]
+ }
+}

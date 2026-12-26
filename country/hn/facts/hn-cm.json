@@ -1,0 +1,191 @@
+{
+ "code": "hn-cm",
+ "name": "Comayagua",
+ "wikidata": "Q823443",
+ "capital": [
+  "Comayagua"
+ ],
+ "area_km2": 5045.7,
+ "population": 493466,
+ "population_year": "2013",
+ "density_km2": 97.8,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Ajuterique",
+    "Comayagua",
+    "El Rosario",
+    "Esquias",
+    "Humuya",
+    "La Libertad",
+    "La Trinidad",
+    "Lamani",
+    "Las Lajas",
+    "Lejamani",
+    "Meambar",
+    "Minas de Oro",
+    "Ojos de Agua",
+    "San Jerónimo",
+    "San Jose de Comayagua",
+    "San Jose del Potrero",
+    "San Luis",
+    "San Sebastian",
+    "Siguatepeque",
+    "Taulabe",
+    "Villa de San Antonio"
+   ]
+  ]
+ ],
+ "mean_m": 920.6,
+ "high": {
+  "m": 2410.5,
+  "at": [
+   -87.50825,
+   14.4951
+  ]
+ },
+ "low": {
+  "m": 269.0
+ },
+ "km": {
+  "roads": 5034.6,
+  "trails": 967.8,
+  "tracks": 272.2,
+  "streams": 2066.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 14,
+ "summits": [
+  {
+   "name": null,
+   "m": 2410.5,
+   "at": [
+    -87.50825,
+    14.4951
+   ]
+  },
+  {
+   "name": null,
+   "m": 2387.5,
+   "at": [
+    -87.52456,
+    14.50706
+   ]
+  },
+  {
+   "name": null,
+   "m": 2375.5,
+   "at": [
+    -87.84968,
+    14.44125
+   ]
+  },
+  {
+   "name": null,
+   "m": 2355.0,
+   "at": [
+    -87.51494,
+    14.47864
+   ]
+  },
+  {
+   "name": null,
+   "m": 2353.0,
+   "at": [
+    -87.52318,
+    14.49576
+   ]
+  },
+  {
+   "name": null,
+   "m": 2328.5,
+   "at": [
+    -87.86805,
+    14.46385
+   ]
+  },
+  {
+   "name": null,
+   "m": 2286.0,
+   "at": [
+    -87.82308,
+    14.39519
+   ]
+  },
+  {
+   "name": null,
+   "m": 2263.5,
+   "at": [
+    -87.52748,
+    14.55193
+   ]
+  },
+  {
+   "name": null,
+   "m": 2213.5,
+   "at": [
+    -87.88436,
+    14.48213
+   ]
+  },
+  {
+   "name": null,
+   "m": 2206.5,
+   "at": [
+    -87.52902,
+    14.53216
+   ]
+  }
+ ],
+ "extent_km": [
+  111.2,
+  92.7
+ ],
+ "bounds": [
+  -88.0691,
+  14.0552,
+  -87.2091,
+  15.0552
+ ],
+ "neighbors": [
+  [
+   "hn-cr",
+   "Cortés",
+   "hn"
+  ],
+  [
+   "hn-fm",
+   "Francisco Morazán",
+   "hn"
+  ],
+  [
+   "hn-in",
+   "Intibucá",
+   "hn"
+  ],
+  [
+   "hn-lp",
+   "La Paz",
+   "hn"
+  ],
+  [
+   "hn-sb",
+   "Santa Bárbara",
+   "hn"
+  ],
+  [
+   "hn-yo",
+   "Yoro",
+   "hn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -87.52902,
+   14.53216
+  ]
+ }
+}

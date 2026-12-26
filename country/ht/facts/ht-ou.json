@@ -1,0 +1,169 @@
+{
+ "code": "ht-ou",
+ "name": "Département de l'Ouest",
+ "wikidata": "Q1434621",
+ "capital": [
+  "Port-au-Prince"
+ ],
+ "also": "Ouest",
+ "area_km2": 4977.0,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Arrondissement de Croix-des-Bouquets",
+    "Arrondissement de La Gonâve",
+    "Arrondissement de Léogâne",
+    "Arrondissement de l’Arcahaie",
+    "Port-au-Prince"
+   ]
+  ]
+ ],
+ "mean_m": 570.4,
+ "high": {
+  "m": 2670.5,
+  "at": [
+   -71.97667,
+   18.36014
+  ],
+  "name": "Pic la Selle"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 6855.8,
+  "trails": 2148.5,
+  "tracks": 3462.6,
+  "streams": 3200.8,
+  "rail": 0.2
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 53,
+ "summits": [
+  {
+   "name": "Pic la Selle",
+   "m": 2670.5,
+   "at": [
+    -71.97667,
+    18.36014
+   ]
+  },
+  {
+   "name": null,
+   "m": 2268.0,
+   "at": [
+    -72.02783,
+    18.34971
+   ]
+  },
+  {
+   "name": null,
+   "m": 2248.0,
+   "at": [
+    -71.72811,
+    18.2917
+   ]
+  },
+  {
+   "name": null,
+   "m": 2244.0,
+   "at": [
+    -72.25888,
+    18.35753
+   ]
+  },
+  {
+   "name": null,
+   "m": 2231.5,
+   "at": [
+    -72.22747,
+    18.35167
+   ]
+  },
+  {
+   "name": null,
+   "m": 2211.5,
+   "at": [
+    -71.91659,
+    18.36047
+   ]
+  },
+  {
+   "name": null,
+   "m": 2174.5,
+   "at": [
+    -71.92037,
+    18.34597
+   ]
+  },
+  {
+   "name": "Morne Kadeneau",
+   "m": 2143.5,
+   "at": [
+    -72.19314,
+    18.35265
+   ]
+  },
+  {
+   "name": null,
+   "m": 2106.0,
+   "at": [
+    -71.92843,
+    18.33603
+   ]
+  },
+  {
+   "name": null,
+   "m": 2089.0,
+   "at": [
+    -72.24498,
+    18.35379
+   ]
+  }
+ ],
+ "extent_km": [
+  79.9,
+  169.4
+ ],
+ "bounds": [
+  -73.3014,
+  18.2582,
+  -71.6952,
+  18.9771
+ ],
+ "neighbors": [
+  [
+   "ht-ar",
+   "Artibonite Department",
+   "ht"
+  ],
+  [
+   "ht-ce",
+   "Centre Department",
+   "ht"
+  ],
+  [
+   "ht-ni",
+   "Département des Nippes",
+   "ht"
+  ],
+  [
+   "ht-se",
+   "Département du Sud-Est",
+   "ht"
+  ],
+  [
+   "do-10",
+   "Independencia",
+   "do"
+  ]
+ ],
+ "sample": {
+  "name": "Pic la Selle",
+  "at": [
+   -71.97667,
+   18.36014
+  ]
+ }
+}

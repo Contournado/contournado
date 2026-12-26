@@ -1,0 +1,176 @@
+{
+ "code": "hn-oc",
+ "name": "Ocotepeque",
+ "wikidata": "Q867084",
+ "capital": [
+  "Ocotepeque"
+ ],
+ "area_km2": 1632.8,
+ "population": 146030,
+ "population_year": "2013",
+ "density_km2": 89.44,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Belen Gualcho",
+    "Concepcion",
+    "Dolores Merendon",
+    "Fraternidad",
+    "La Encarnacion",
+    "La Labor",
+    "Lucerna",
+    "Mercedes",
+    "Ocotepeque",
+    "San Fernando",
+    "San Francisco del Valle",
+    "San Jorge",
+    "San Marcos",
+    "Santa Fe",
+    "Sensenti",
+    "Sinuapa"
+   ]
+  ]
+ ],
+ "mean_m": 1359.9,
+ "high": {
+  "m": 2723.0,
+  "at": [
+   -89.12925,
+   14.38455
+  ]
+ },
+ "low": {
+  "m": 640.0
+ },
+ "km": {
+  "roads": 1698.0,
+  "trails": 42.7,
+  "tracks": 869.0,
+  "streams": 459.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 27,
+ "summits": [
+  {
+   "name": null,
+   "m": 2723.0,
+   "at": [
+    -89.12925,
+    14.38455
+   ]
+  },
+  {
+   "name": null,
+   "m": 2446.5,
+   "at": [
+    -88.72018,
+    14.5413
+   ]
+  },
+  {
+   "name": null,
+   "m": 2423.0,
+   "at": [
+    -88.82541,
+    14.4173
+   ]
+  },
+  {
+   "name": null,
+   "m": 2408.0,
+   "at": [
+    -88.72378,
+    14.52485
+   ]
+  },
+  {
+   "name": null,
+   "m": 2404.0,
+   "at": [
+    -89.35584,
+    14.42063
+   ]
+  },
+  {
+   "name": null,
+   "m": 2388.0,
+   "at": [
+    -88.82798,
+    14.40284
+   ]
+  },
+  {
+   "name": null,
+   "m": 2368.5,
+   "at": [
+    -88.72172,
+    14.51554
+   ]
+  },
+  {
+   "name": null,
+   "m": 2351.0,
+   "at": [
+    -88.99518,
+    14.65442
+   ]
+  },
+  {
+   "name": null,
+   "m": 2341.5,
+   "at": [
+    -89.07672,
+    14.41265
+   ]
+  },
+  {
+   "name": null,
+   "m": 2325.0,
+   "at": [
+    -89.06659,
+    14.42595
+   ]
+  }
+ ],
+ "extent_km": [
+  55.8,
+  69.2
+ ],
+ "bounds": [
+  -89.3568,
+  14.2252,
+  -88.7145,
+  14.7268
+ ],
+ "neighbors": [
+  [
+   "hn-cp",
+   "Copán",
+   "hn"
+  ],
+  [
+   "hn-le",
+   "Lempira",
+   "hn"
+  ],
+  [
+   "gt-cq",
+   "Chiquimula",
+   "gt"
+  ],
+  [
+   "sv-chalatenango",
+   "Departamento de Chalatenango",
+   "sv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -89.12925,
+   14.38455
+  ]
+ }
+}

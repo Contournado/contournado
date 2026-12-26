@@ -1,0 +1,192 @@
+{
+ "code": "hn-in",
+ "name": "Intibucá",
+ "wikidata": "Q262125",
+ "capital": [
+  "La Esperanza"
+ ],
+ "area_km2": 3131.8,
+ "population": 232553,
+ "population_year": "2013",
+ "density_km2": 74.25,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Camasca",
+    "Colomoncagua",
+    "Concepcion",
+    "Dolores",
+    "Intibuca",
+    "Jesus de Otoro",
+    "La Esperanza",
+    "Magdalena",
+    "Masaguara",
+    "San Antonio",
+    "San Francisco de Opalaca",
+    "San Isidro",
+    "San Juan",
+    "San Marcos de Sierra",
+    "San Miguelito",
+    "Santa Lucia",
+    "Yamaranguila"
+   ]
+  ]
+ ],
+ "mean_m": 1213.4,
+ "high": {
+  "m": 2397.5,
+  "at": [
+   -87.85106,
+   14.44224
+  ]
+ },
+ "low": {
+  "m": 53.0
+ },
+ "km": {
+  "roads": 2880.6,
+  "trails": 85.9,
+  "tracks": 357.0,
+  "streams": 713.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 2397.5,
+   "at": [
+    -87.85106,
+    14.44224
+   ]
+  },
+  {
+   "name": null,
+   "m": 2350.0,
+   "at": [
+    -88.37411,
+    14.47881
+   ]
+  },
+  {
+   "name": null,
+   "m": 2317.5,
+   "at": [
+    -87.86839,
+    14.46368
+   ]
+  },
+  {
+   "name": null,
+   "m": 2317.0,
+   "at": [
+    -88.14288,
+    14.4449
+   ]
+  },
+  {
+   "name": null,
+   "m": 2296.0,
+   "at": [
+    -88.14872,
+    14.45637
+   ]
+  },
+  {
+   "name": null,
+   "m": 2295.0,
+   "at": [
+    -88.15541,
+    14.47449
+   ]
+  },
+  {
+   "name": null,
+   "m": 2272.5,
+   "at": [
+    -88.24056,
+    14.34331
+   ]
+  },
+  {
+   "name": null,
+   "m": 2270.5,
+   "at": [
+    -88.37565,
+    14.43776
+   ]
+  },
+  {
+   "name": null,
+   "m": 2263.5,
+   "at": [
+    -88.25652,
+    14.35163
+   ]
+  },
+  {
+   "name": null,
+   "m": 2262.0,
+   "at": [
+    -88.35214,
+    14.47316
+   ]
+  }
+ ],
+ "extent_km": [
+  90.0,
+  71.6
+ ],
+ "bounds": [
+  -88.5111,
+  13.8486,
+  -87.8477,
+  14.6578
+ ],
+ "neighbors": [
+  [
+   "hn-cm",
+   "Comayagua",
+   "hn"
+  ],
+  [
+   "hn-lp",
+   "La Paz",
+   "hn"
+  ],
+  [
+   "hn-le",
+   "Lempira",
+   "hn"
+  ],
+  [
+   "hn-sb",
+   "Santa Bárbara",
+   "hn"
+  ],
+  [
+   "sv-cabanas",
+   "Departamento de Cabañas",
+   "sv"
+  ],
+  [
+   "sv-morazan",
+   "Departamento de Morazán",
+   "sv"
+  ],
+  [
+   "sv-sanmiguel",
+   "Departamento de San Miguel",
+   "sv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -88.14288,
+   14.4449
+  ]
+ }
+}

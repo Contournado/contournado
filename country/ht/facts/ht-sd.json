@@ -1,0 +1,158 @@
+{
+ "code": "ht-sd",
+ "name": "Sud Department",
+ "wikidata": "Q936704",
+ "capital": [
+  "Les Cayes"
+ ],
+ "area_km2": 2647.2,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Arrondissement des Cayes",
+    "Arrondissement des Chardonnières",
+    "Arrondissement des Côteaux",
+    "Arrondissement d’Aquin",
+    "Arrondissement Port-Salut"
+   ]
+  ]
+ ],
+ "mean_m": 299.2,
+ "high": {
+  "m": 2343.0,
+  "at": [
+   -74.02459,
+   18.38246
+  ],
+  "name": "Pic Macaya"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3157.5,
+  "trails": 685.6,
+  "tracks": 1050.8,
+  "streams": 2147.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 52,
+ "summits": [
+  {
+   "name": "Pic Macaya",
+   "m": 2343.0,
+   "at": [
+    -74.02459,
+    18.38246
+   ]
+  },
+  {
+   "name": null,
+   "m": 2217.5,
+   "at": [
+    -74.03129,
+    18.36421
+   ]
+  },
+  {
+   "name": "La Grande Colline",
+   "m": 2030.5,
+   "at": [
+    -74.10098,
+    18.40217
+   ]
+  },
+  {
+   "name": "Morne Grenouille",
+   "m": 1997.0,
+   "at": [
+    -74.11368,
+    18.39224
+   ]
+  },
+  {
+   "name": null,
+   "m": 1881.5,
+   "at": [
+    -73.99541,
+    18.35167
+   ]
+  },
+  {
+   "name": null,
+   "m": 1879.0,
+   "at": [
+    -73.98185,
+    18.35509
+   ]
+  },
+  {
+   "name": "Platon Mombin",
+   "m": 1834.5,
+   "at": [
+    -74.09686,
+    18.38556
+   ]
+  },
+  {
+   "name": null,
+   "m": 1831.0,
+   "at": [
+    -73.9688,
+    18.34939
+   ]
+  },
+  {
+   "name": "Morne Bellevue",
+   "m": 1484.5,
+   "at": [
+    -74.16535,
+    18.388
+   ]
+  },
+  {
+   "name": null,
+   "m": 1454.0,
+   "at": [
+    -74.0706,
+    18.37415
+   ]
+  }
+ ],
+ "extent_km": [
+  45.8,
+  153.3
+ ],
+ "bounds": [
+  -74.4506,
+  18.0218,
+  -73.0012,
+  18.4332
+ ],
+ "neighbors": [
+  [
+   "ht-ga",
+   "Département de la Grande-Anse",
+   "ht"
+  ],
+  [
+   "ht-ni",
+   "Département des Nippes",
+   "ht"
+  ],
+  [
+   "ht-se",
+   "Département du Sud-Est",
+   "ht"
+  ]
+ ],
+ "sample": {
+  "name": "Pic Macaya",
+  "at": [
+   -74.02459,
+   18.38246
+  ]
+ }
+}

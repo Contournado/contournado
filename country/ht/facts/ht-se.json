@@ -1,0 +1,161 @@
+{
+ "code": "ht-se",
+ "name": "Département du Sud-Est",
+ "wikidata": "Q936717",
+ "capital": [
+  "Jacmel"
+ ],
+ "also": "Sud-Est",
+ "area_km2": 2036.9,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Arrondissement Belle-Anse",
+    "Arrondissement de Bainet",
+    "Arrondissement de Jacmel"
+   ]
+  ]
+ ],
+ "mean_m": 558.4,
+ "high": {
+  "m": 2270.5,
+  "at": [
+   -71.7269,
+   18.29056
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1730.7,
+  "trails": 777.0,
+  "tracks": 873.5,
+  "streams": 1543.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 38,
+ "summits": [
+  {
+   "name": null,
+   "m": 2270.5,
+   "at": [
+    -71.7269,
+    18.29056
+   ]
+  },
+  {
+   "name": "Morne La Visite",
+   "m": 2268.0,
+   "at": [
+    -72.25768,
+    18.35705
+   ]
+  },
+  {
+   "name": "Morne Bois Pin",
+   "m": 2258.0,
+   "at": [
+    -72.23142,
+    18.35053
+   ]
+  },
+  {
+   "name": null,
+   "m": 2218.0,
+   "at": [
+    -72.24034,
+    18.33978
+   ]
+  },
+  {
+   "name": null,
+   "m": 2175.0,
+   "at": [
+    -72.20704,
+    18.3502
+   ]
+  },
+  {
+   "name": null,
+   "m": 2096.0,
+   "at": [
+    -72.16945,
+    18.34271
+   ]
+  },
+  {
+   "name": null,
+   "m": 2075.5,
+   "at": [
+    -72.15949,
+    18.34597
+   ]
+  },
+  {
+   "name": null,
+   "m": 1972.0,
+   "at": [
+    -72.13872,
+    18.33587
+   ]
+  },
+  {
+   "name": null,
+   "m": 1949.5,
+   "at": [
+    -72.36068,
+    18.35216
+   ]
+  },
+  {
+   "name": "Morne Nacel",
+   "m": 1934.0,
+   "at": [
+    -72.30077,
+    18.34157
+   ]
+  }
+ ],
+ "extent_km": [
+  41.6,
+  136.5
+ ],
+ "bounds": [
+  -73.0156,
+  18.0316,
+  -71.7249,
+  18.4056
+ ],
+ "neighbors": [
+  [
+   "ht-ou",
+   "Département de l'Ouest",
+   "ht"
+  ],
+  [
+   "ht-ni",
+   "Département des Nippes",
+   "ht"
+  ],
+  [
+   "ht-sd",
+   "Sud Department",
+   "ht"
+  ],
+  [
+   "do-16",
+   "Pedernales",
+   "do"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -71.7269,
+   18.29056
+  ]
+ }
+}

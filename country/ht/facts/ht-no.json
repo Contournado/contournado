@@ -1,0 +1,150 @@
+{
+ "code": "ht-no",
+ "name": "Nord-Ouest Department",
+ "wikidata": "Q608361",
+ "capital": [
+  "Port-de-Paix"
+ ],
+ "area_km2": 2091.7,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Arrondissement Môle-Saint-Nicolas",
+    "Arrondissement Port-de-Paix",
+    "Arrondissement Saint-Louis du Nord"
+   ]
+  ]
+ ],
+ "mean_m": 267.6,
+ "high": {
+  "m": 1177.0,
+  "at": [
+   -72.75704,
+   19.85932
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1679.2,
+  "trails": 487.9,
+  "tracks": 520.0,
+  "streams": 1478.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": null,
+   "m": 1177.0,
+   "at": [
+    -72.75704,
+    19.85932
+   ]
+  },
+  {
+   "name": null,
+   "m": 1073.5,
+   "at": [
+    -72.74915,
+    19.85044
+   ]
+  },
+  {
+   "name": null,
+   "m": 923.0,
+   "at": [
+    -72.7052,
+    19.81427
+   ]
+  },
+  {
+   "name": null,
+   "m": 918.0,
+   "at": [
+    -72.74159,
+    19.88128
+   ]
+  },
+  {
+   "name": null,
+   "m": 898.5,
+   "at": [
+    -73.19392,
+    19.77098
+   ]
+  },
+  {
+   "name": "Bellevue",
+   "m": 895.5,
+   "at": [
+    -72.88733,
+    19.70942
+   ]
+  },
+  {
+   "name": null,
+   "m": 882.0,
+   "at": [
+    -73.15736,
+    19.77486
+   ]
+  },
+  {
+   "name": null,
+   "m": 877.0,
+   "at": [
+    -72.95445,
+    19.72849
+   ]
+  },
+  {
+   "name": null,
+   "m": 874.0,
+   "at": [
+    -73.19976,
+    19.78649
+   ]
+  },
+  {
+   "name": null,
+   "m": 863.5,
+   "at": [
+    -72.63825,
+    19.8259
+   ]
+  }
+ ],
+ "extent_km": [
+  52.0,
+  93.7
+ ],
+ "bounds": [
+  -73.4556,
+  19.622,
+  -72.5606,
+  20.0896
+ ],
+ "neighbors": [
+  [
+   "ht-ar",
+   "Artibonite Department",
+   "ht"
+  ],
+  [
+   "ht-nd",
+   "Département du Nord",
+   "ht"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -73.19392,
+   19.77098
+  ]
+ }
+}

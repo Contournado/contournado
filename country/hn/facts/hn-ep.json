@@ -1,0 +1,184 @@
+{
+ "code": "hn-ep",
+ "name": "El Paraíso",
+ "wikidata": "Q867108",
+ "capital": [
+  "Yuscarán"
+ ],
+ "area_km2": 7397.3,
+ "population": 444507,
+ "population_year": "2013",
+ "density_km2": 60.09,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Alauca",
+    "Danli",
+    "El Paraiso",
+    "Guinope",
+    "Jacaleapa",
+    "Liure",
+    "Moroceli",
+    "Oropoli",
+    "Potrerillos",
+    "San Antonio de Flores",
+    "San Lucas",
+    "San Matias",
+    "Soledad",
+    "Teupasenti",
+    "Texiguat",
+    "Trojes",
+    "Vado Ancho",
+    "Yauyupe",
+    "Yuscaran"
+   ]
+  ]
+ ],
+ "mean_m": 829.6,
+ "high": {
+  "m": 2162.5,
+  "at": [
+   -86.83105,
+   14.33233
+  ]
+ },
+ "low": {
+  "m": 181.0
+ },
+ "km": {
+  "roads": 5889.1,
+  "trails": 147.5,
+  "tracks": 834.7,
+  "streams": 1554.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 83,
+ "summits": [
+  {
+   "name": null,
+   "m": 2162.5,
+   "at": [
+    -86.83105,
+    14.33233
+   ]
+  },
+  {
+   "name": "Cerro Mogotón",
+   "m": 2108.5,
+   "at": [
+    -86.3988,
+    13.76314
+   ]
+  },
+  {
+   "name": null,
+   "m": 2055.5,
+   "at": [
+    -86.42524,
+    13.76564
+   ]
+  },
+  {
+   "name": null,
+   "m": 1979.5,
+   "at": [
+    -86.89576,
+    13.93148
+   ]
+  },
+  {
+   "name": null,
+   "m": 1885.0,
+   "at": [
+    -86.88958,
+    13.92349
+   ]
+  },
+  {
+   "name": null,
+   "m": 1880.0,
+   "at": [
+    -86.87465,
+    13.91649
+   ]
+  },
+  {
+   "name": null,
+   "m": 1879.0,
+   "at": [
+    -86.9452,
+    13.8475
+   ]
+  },
+  {
+   "name": null,
+   "m": 1857.0,
+   "at": [
+    -86.42764,
+    14.23867
+   ]
+  },
+  {
+   "name": null,
+   "m": 1852.5,
+   "at": [
+    -86.38232,
+    13.76664
+   ]
+  },
+  {
+   "name": "Cerro Jesús",
+   "m": 1807.5,
+   "at": [
+    -86.1904,
+    13.98629
+   ]
+  }
+ ],
+ "extent_km": [
+  102.4,
+  178.9
+ ],
+ "bounds": [
+  -87.2247,
+  13.5013,
+  -85.5688,
+  14.4225
+ ],
+ "neighbors": [
+  [
+   "hn-ch",
+   "Choluteca",
+   "hn"
+  ],
+  [
+   "hn-fm",
+   "Francisco Morazán",
+   "hn"
+  ],
+  [
+   "hn-ol",
+   "Olancho",
+   "hn"
+  ],
+  [
+   "ni-ji",
+   "Jinotega (Departamento)",
+   "ni"
+  ],
+  [
+   "ni-ns",
+   "Nueva Segovia",
+   "ni"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -86.87465,
+   13.91649
+  ]
+ }
+}

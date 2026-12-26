@@ -1,0 +1,193 @@
+{
+ "code": "hn-cp",
+ "name": "Copán",
+ "wikidata": "Q843984",
+ "capital": [
+  "Santa Rosa de Copán"
+ ],
+ "area_km2": 3252.8,
+ "population": 371057,
+ "population_year": "2013",
+ "density_km2": 114.07,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Cabana",
+    "Concepción",
+    "Copan Ruinas",
+    "Corquin",
+    "Cucuyagua",
+    "Dolores",
+    "Dulce Nombre",
+    "El Paraiso",
+    "Florida",
+    "La Jigua",
+    "La Union",
+    "Nueva Arcadia",
+    "San Agustin",
+    "San Antonio",
+    "San Jeronimo",
+    "San Jose",
+    "San Juan de Opoa",
+    "San Nicolas",
+    "San Pedro",
+    "Santa Rita",
+    "Santa Rosa de Copan",
+    "Trinidad de Copan",
+    "Veracruz"
+   ]
+  ]
+ ],
+ "mean_m": 915.2,
+ "high": {
+  "m": 2442.0,
+  "at": [
+   -88.98162,
+   14.66489
+  ]
+ },
+ "low": {
+  "m": 170.0
+ },
+ "km": {
+  "roads": 3835.4,
+  "trails": 497.3,
+  "tracks": 856.9,
+  "streams": 903.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 2442.0,
+   "at": [
+    -88.98162,
+    14.66489
+   ]
+  },
+  {
+   "name": null,
+   "m": 2347.5,
+   "at": [
+    -88.99484,
+    14.65459
+   ]
+  },
+  {
+   "name": "Cerro Azul",
+   "m": 2270.0,
+   "at": [
+    -88.91828,
+    15.1085
+   ]
+  },
+  {
+   "name": null,
+   "m": 2231.5,
+   "at": [
+    -88.90626,
+    15.11331
+   ]
+  },
+  {
+   "name": null,
+   "m": 2120.0,
+   "at": [
+    -89.00428,
+    14.66721
+   ]
+  },
+  {
+   "name": null,
+   "m": 1950.0,
+   "at": [
+    -88.96857,
+    14.78924
+   ]
+  },
+  {
+   "name": null,
+   "m": 1938.5,
+   "at": [
+    -88.90283,
+    15.08049
+   ]
+  },
+  {
+   "name": null,
+   "m": 1903.5,
+   "at": [
+    -88.77751,
+    14.54977
+   ]
+  },
+  {
+   "name": null,
+   "m": 1879.0,
+   "at": [
+    -88.76035,
+    14.64678
+   ]
+  },
+  {
+   "name": null,
+   "m": 1877.0,
+   "at": [
+    -89.02951,
+    14.71968
+   ]
+  }
+ ],
+ "extent_km": [
+  88.9,
+  63.6
+ ],
+ "bounds": [
+  -89.2281,
+  14.4946,
+  -88.6369,
+  15.2943
+ ],
+ "neighbors": [
+  [
+   "hn-le",
+   "Lempira",
+   "hn"
+  ],
+  [
+   "hn-oc",
+   "Ocotepeque",
+   "hn"
+  ],
+  [
+   "hn-sb",
+   "Santa Bárbara",
+   "hn"
+  ],
+  [
+   "gt-cq",
+   "Chiquimula",
+   "gt"
+  ],
+  [
+   "gt-iz",
+   "Izabal",
+   "gt"
+  ],
+  [
+   "gt-za",
+   "Zacapa",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -88.96857,
+   14.78924
+  ]
+ }
+}

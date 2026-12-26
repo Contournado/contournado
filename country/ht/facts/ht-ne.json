@@ -1,0 +1,161 @@
+{
+ "code": "ht-ne",
+ "name": "Nord-Est Department",
+ "wikidata": "Q928694",
+ "capital": [
+  "Fort-Liberté"
+ ],
+ "area_km2": 1626.7,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Arrondissement de Fort-Liberté",
+    "Arrondissement Ouanaminthe",
+    "Arrondissement Trou-Du-Nord",
+    "Arrondissement Vallières"
+   ]
+  ]
+ ],
+ "mean_m": 309.5,
+ "high": {
+  "m": 1190.0,
+  "at": [
+   -71.86131,
+   19.28724
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1133.2,
+  "trails": 488.4,
+  "tracks": 352.6,
+  "streams": 556.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 1190.0,
+   "at": [
+    -71.86131,
+    19.28724
+   ]
+  },
+  {
+   "name": null,
+   "m": 1173.5,
+   "at": [
+    -71.879,
+    19.3684
+   ]
+  },
+  {
+   "name": null,
+   "m": 1165.0,
+   "at": [
+    -71.8711,
+    19.43268
+   ]
+  },
+  {
+   "name": null,
+   "m": 1126.5,
+   "at": [
+    -71.96723,
+    19.40095
+   ]
+  },
+  {
+   "name": null,
+   "m": 1110.5,
+   "at": [
+    -71.88209,
+    19.44045
+   ]
+  },
+  {
+   "name": null,
+   "m": 1090.0,
+   "at": [
+    -71.85256,
+    19.45
+   ]
+  },
+  {
+   "name": null,
+   "m": 1085.5,
+   "at": [
+    -71.86973,
+    19.37617
+   ]
+  },
+  {
+   "name": null,
+   "m": 1069.0,
+   "at": [
+    -71.753,
+    19.34022
+   ]
+  },
+  {
+   "name": null,
+   "m": 1059.0,
+   "at": [
+    -71.96637,
+    19.50648
+   ]
+  },
+  {
+   "name": null,
+   "m": 1049.5,
+   "at": [
+    -71.72467,
+    19.37698
+   ]
+  }
+ ],
+ "extent_km": [
+  52.9,
+  46.6
+ ],
+ "bounds": [
+  -72.1221,
+  19.2593,
+  -71.6785,
+  19.7347
+ ],
+ "neighbors": [
+  [
+   "ht-ce",
+   "Centre Department",
+   "ht"
+  ],
+  [
+   "ht-nd",
+   "Département du Nord",
+   "ht"
+  ],
+  [
+   "do-05",
+   "Dajabón",
+   "do"
+  ],
+  [
+   "do-15",
+   "Monte Cristi",
+   "do"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -71.879,
+   19.3684
+  ]
+ }
+}

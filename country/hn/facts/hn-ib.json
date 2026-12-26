@@ -1,0 +1,144 @@
+{
+ "code": "hn-ib",
+ "name": "Bay Islands",
+ "wikidata": "Q751725",
+ "capital": [
+  "Coxen Hole"
+ ],
+ "area_km2": 223.5,
+ "population": 62557,
+ "population_year": "2013",
+ "density_km2": 279.84,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Guanaja",
+    "Jose Santos Guardiola",
+    "Roatan",
+    "Utila"
+   ]
+  ]
+ ],
+ "mean_m": 47.3,
+ "high": {
+  "m": 408.0,
+  "at": [
+   -85.88948,
+   16.47568
+  ],
+  "name": "Michaels Peak"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 383.2,
+  "trails": 56.5,
+  "tracks": 68.6,
+  "streams": 12.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": "Michaels Peak",
+   "m": 408.0,
+   "at": [
+    -85.88948,
+    16.47568
+   ]
+  },
+  {
+   "name": null,
+   "m": 373.0,
+   "at": [
+    -85.87695,
+    16.4788
+   ]
+  },
+  {
+   "name": null,
+   "m": 310.0,
+   "at": [
+    -85.89429,
+    16.45856
+   ]
+  },
+  {
+   "name": null,
+   "m": 264.0,
+   "at": [
+    -85.83919,
+    16.49674
+   ]
+  },
+  {
+   "name": null,
+   "m": 264.0,
+   "at": [
+    -85.86322,
+    16.46926
+   ]
+  },
+  {
+   "name": null,
+   "m": 239.0,
+   "at": [
+    -85.92433,
+    16.44407
+   ]
+  },
+  {
+   "name": "Dixon Hill",
+   "m": 227.5,
+   "at": [
+    -86.52257,
+    16.3357
+   ]
+  },
+  {
+   "name": "Picacho Hill",
+   "m": 224.0,
+   "at": [
+    -86.31228,
+    16.41393
+   ]
+  },
+  {
+   "name": null,
+   "m": 203.0,
+   "at": [
+    -86.55793,
+    16.32565
+   ]
+  },
+  {
+   "name": null,
+   "m": 185.0,
+   "at": [
+    -86.56377,
+    16.31478
+   ]
+  }
+ ],
+ "extent_km": [
+  161.6,
+  330.6
+ ],
+ "bounds": [
+  -86.9901,
+  15.9644,
+  -83.8897,
+  17.4175
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Michaels Peak",
+  "at": [
+   -85.88948,
+   16.47568
+  ]
+ }
+}

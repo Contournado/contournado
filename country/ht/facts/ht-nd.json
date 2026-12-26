@@ -1,0 +1,165 @@
+{
+ "code": "ht-nd",
+ "name": "Département du Nord",
+ "wikidata": "Q943932",
+ "capital": [
+  "Cap-Haïtien"
+ ],
+ "also": "Nord",
+ "area_km2": 2100.0,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Arrondissement Borgne",
+    "Arrondissement d'Acul-du-Nord",
+    "Arrondissement de Cap-Haïtien",
+    "Arrondissement Grande-Rivière-Du-Nord",
+    "Arrondissement Limbé",
+    "Arrondissement Plaisance",
+    "Arrondissement Saint-Raphaël"
+   ]
+  ]
+ ],
+ "mean_m": 328.5,
+ "high": {
+  "m": 1186.5,
+  "at": [
+   -72.6113,
+   19.76791
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1879.9,
+  "trails": 471.2,
+  "tracks": 433.0,
+  "streams": 862.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 1186.5,
+   "at": [
+    -72.6113,
+    19.76791
+   ]
+  },
+  {
+   "name": null,
+   "m": 1174.0,
+   "at": [
+    -72.50247,
+    19.79133
+   ]
+  },
+  {
+   "name": null,
+   "m": 1157.0,
+   "at": [
+    -72.59997,
+    19.74239
+   ]
+  },
+  {
+   "name": null,
+   "m": 1134.5,
+   "at": [
+    -72.61388,
+    19.75757
+   ]
+  },
+  {
+   "name": null,
+   "m": 1131.0,
+   "at": [
+    -72.64049,
+    19.77066
+   ]
+  },
+  {
+   "name": null,
+   "m": 1123.5,
+   "at": [
+    -72.17837,
+    19.47784
+   ]
+  },
+  {
+   "name": null,
+   "m": 1095.0,
+   "at": [
+    -72.65182,
+    19.78552
+   ]
+  },
+  {
+   "name": null,
+   "m": 1092.0,
+   "at": [
+    -72.46058,
+    19.67693
+   ]
+  },
+  {
+   "name": null,
+   "m": 1089.5,
+   "at": [
+    -72.24807,
+    19.46894
+   ]
+  },
+  {
+   "name": null,
+   "m": 1078.0,
+   "at": [
+    -72.28086,
+    19.47525
+   ]
+  }
+ ],
+ "extent_km": [
+  69.5,
+  75.2
+ ],
+ "bounds": [
+  -72.6874,
+  19.2549,
+  -71.9702,
+  19.8797
+ ],
+ "neighbors": [
+  [
+   "ht-ar",
+   "Artibonite Department",
+   "ht"
+  ],
+  [
+   "ht-ce",
+   "Centre Department",
+   "ht"
+  ],
+  [
+   "ht-ne",
+   "Nord-Est Department",
+   "ht"
+  ],
+  [
+   "ht-no",
+   "Nord-Ouest Department",
+   "ht"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -72.46058,
+   19.67693
+  ]
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "code": "ht-ar",
+ "name": "Artibonite Department",
+ "wikidata": "Q844024",
+ "capital": [
+  "Gonaïves"
+ ],
+ "area_km2": 4856.2,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Arrondissement de Dessalines",
+    "Arrondissement de Marmelade",
+    "Arrondissement de Saint-Marc",
+    "Arrondissement des Gonaïves",
+    "Arrondissement Gros Morne"
+   ]
+  ]
+ ],
+ "mean_m": 351.5,
+ "high": {
+  "m": 1782.5,
+  "at": [
+   -72.2503,
+   19.07193
+  ],
+  "name": "Station Bonhamme"
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 4491.4,
+  "trails": 1752.8,
+  "tracks": 1832.8,
+  "streams": 2462.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 36,
+ "summits": [
+  {
+   "name": "Station Bonhamme",
+   "m": 1782.5,
+   "at": [
+    -72.2503,
+    19.07193
+   ]
+  },
+  {
+   "name": "Morne Boeuf",
+   "m": 1728.0,
+   "at": [
+    -72.26197,
+    19.07469
+   ]
+  },
+  {
+   "name": null,
+   "m": 1473.0,
+   "at": [
+    -72.45475,
+    19.40127
+   ]
+  },
+  {
+   "name": null,
+   "m": 1464.5,
+   "at": [
+    -72.4429,
+    19.38654
+   ]
+  },
+  {
+   "name": null,
+   "m": 1432.0,
+   "at": [
+    -72.46385,
+    18.9351
+   ]
+  },
+  {
+   "name": null,
+   "m": 1425.0,
+   "at": [
+    -72.49166,
+    18.96547
+   ]
+  },
+  {
+   "name": null,
+   "m": 1390.5,
+   "at": [
+    -72.47174,
+    18.94988
+   ]
+  },
+  {
+   "name": null,
+   "m": 1390.5,
+   "at": [
+    -72.25236,
+    19.04857
+   ]
+  },
+  {
+   "name": null,
+   "m": 1381.5,
+   "at": [
+    -72.23674,
+    19.09302
+   ]
+  },
+  {
+   "name": null,
+   "m": 1364.0,
+   "at": [
+    -72.39741,
+    18.895
+   ]
+  }
+ ],
+ "extent_km": [
+  106.6,
+  98.3
+ ],
+ "bounds": [
+  -73.1363,
+  18.8572,
+  -72.2007,
+  19.8156
+ ],
+ "neighbors": [
+  [
+   "ht-ce",
+   "Centre Department",
+   "ht"
+  ],
+  [
+   "ht-ou",
+   "Département de l'Ouest",
+   "ht"
+  ],
+  [
+   "ht-nd",
+   "Département du Nord",
+   "ht"
+  ],
+  [
+   "ht-no",
+   "Nord-Ouest Department",
+   "ht"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -72.45475,
+   19.40127
+  ]
+ }
+}

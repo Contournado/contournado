@@ -1,0 +1,169 @@
+{
+ "code": "hn-va",
+ "name": "Valle",
+ "wikidata": "Q867097",
+ "capital": [
+  "Nacaome"
+ ],
+ "area_km2": 1599.0,
+ "population": 174511,
+ "population_year": "2013",
+ "density_km2": 109.14,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Alianza",
+    "Amapala",
+    "Aramecina",
+    "Caridad",
+    "Goascoran",
+    "Langue",
+    "Nacaome",
+    "San Francisco de Coray",
+    "San Lorenzo"
+   ]
+  ]
+ ],
+ "mean_m": 137.3,
+ "high": {
+  "m": 1305.5,
+  "at": [
+   -87.64472,
+   13.83016
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1505.6,
+  "trails": 40.9,
+  "tracks": 134.2,
+  "streams": 294.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": null,
+   "m": 1305.5,
+   "at": [
+    -87.64472,
+    13.83016
+   ]
+  },
+  {
+   "name": null,
+   "m": 1114.0,
+   "at": [
+    -87.61605,
+    13.73296
+   ]
+  },
+  {
+   "name": null,
+   "m": 997.0,
+   "at": [
+    -87.64935,
+    13.7438
+   ]
+  },
+  {
+   "name": null,
+   "m": 993.0,
+   "at": [
+    -87.62738,
+    13.73913
+   ]
+  },
+  {
+   "name": null,
+   "m": 979.5,
+   "at": [
+    -87.45933,
+    13.66842
+   ]
+  },
+  {
+   "name": null,
+   "m": 966.5,
+   "at": [
+    -87.64318,
+    13.79482
+   ]
+  },
+  {
+   "name": null,
+   "m": 922.5,
+   "at": [
+    -87.45109,
+    13.65574
+   ]
+  },
+  {
+   "name": null,
+   "m": 913.0,
+   "at": [
+    -87.44027,
+    13.6499
+   ]
+  },
+  {
+   "name": null,
+   "m": 868.5,
+   "at": [
+    -87.66206,
+    13.80515
+   ]
+  },
+  {
+   "name": null,
+   "m": 825.5,
+   "at": [
+    -87.45881,
+    13.64156
+   ]
+  }
+ ],
+ "extent_km": [
+  67.0,
+  51.7
+ ],
+ "bounds": [
+  -87.8199,
+  13.2488,
+  -87.3423,
+  13.8516
+ ],
+ "neighbors": [
+  [
+   "hn-ch",
+   "Choluteca",
+   "hn"
+  ],
+  [
+   "hn-fm",
+   "Francisco Morazán",
+   "hn"
+  ],
+  [
+   "hn-lp",
+   "La Paz",
+   "hn"
+  ],
+  [
+   "sv-union",
+   "Departamento de La Unión",
+   "sv"
+  ]
+ ],
+ "sample": {
+  "name": "Nacaome",
+  "at": [
+   -87.48814,
+   13.53252
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "code": "ht-ni",
+ "name": "Département des Nippes",
+ "area_km2": 1210.1,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Arrondissement de Baradères",
+    "Arrondissement de l’Anse-à-Veau",
+    "Arrondissement de Miragoâne"
+   ]
+  ]
+ ],
+ "mean_m": 299.8,
+ "high": {
+  "m": 1364.0,
+  "at": [
+   -73.51596,
+   18.33587
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1657.7,
+  "trails": 347.7,
+  "tracks": 346.0,
+  "streams": 695.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 30,
+ "summits": [
+  {
+   "name": null,
+   "m": 1364.0,
+   "at": [
+    -73.51596,
+    18.33587
+   ]
+  },
+  {
+   "name": null,
+   "m": 1261.5,
+   "at": [
+    -73.50377,
+    18.33652
+   ]
+  },
+  {
+   "name": null,
+   "m": 1260.0,
+   "at": [
+    -73.77757,
+    18.4209
+   ]
+  },
+  {
+   "name": null,
+   "m": 1237.0,
+   "at": [
+    -73.48866,
+    18.34092
+   ]
+  },
+  {
+   "name": null,
+   "m": 1223.0,
+   "at": [
+    -73.47236,
+    18.34075
+   ]
+  },
+  {
+   "name": null,
+   "m": 1189.0,
+   "at": [
+    -73.52677,
+    18.34401
+   ]
+  },
+  {
+   "name": null,
+   "m": 1155.0,
+   "at": [
+    -73.77757,
+    18.4323
+   ]
+  },
+  {
+   "name": null,
+   "m": 1048.5,
+   "at": [
+    -73.23529,
+    18.40755
+   ]
+  },
+  {
+   "name": null,
+   "m": 1041.5,
+   "at": [
+    -73.22516,
+    18.41064
+   ]
+  },
+  {
+   "name": null,
+   "m": 1014.5,
+   "at": [
+    -73.21074,
+    18.41683
+   ]
+  }
+ ],
+ "extent_km": [
+  40.8,
+  82.9
+ ],
+ "bounds": [
+  -73.78,
+  18.2212,
+  -72.9949,
+  18.5879
+ ],
+ "neighbors": [
+  [
+   "ht-ou",
+   "Département de l'Ouest",
+   "ht"
+  ],
+  [
+   "ht-ga",
+   "Département de la Grande-Anse",
+   "ht"
+  ],
+  [
+   "ht-se",
+   "Département du Sud-Est",
+   "ht"
+  ],
+  [
+   "ht-sd",
+   "Sud Department",
+   "ht"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -73.21074,
+   18.41683
+  ]
+ }
+}

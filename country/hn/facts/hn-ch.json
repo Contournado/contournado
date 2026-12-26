@@ -1,0 +1,187 @@
+{
+ "code": "hn-ch",
+ "name": "Choluteca",
+ "wikidata": "Q899272",
+ "capital": [
+  "Choluteca"
+ ],
+ "area_km2": 4429.4,
+ "population": 437618,
+ "population_year": "2013",
+ "density_km2": 98.8,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Apacilagua",
+    "Choluteca",
+    "Concepcion de Maria",
+    "Duyure",
+    "El Corpus",
+    "El Triunfo",
+    "Marcovia",
+    "Morolica",
+    "Namasigue",
+    "Orocuina",
+    "Pespire",
+    "San Antonio de Flores",
+    "San Isidro",
+    "San Jose",
+    "San Marcos de Colon",
+    "Santa Ana de Yusguare"
+   ]
+  ]
+ ],
+ "mean_m": 345.4,
+ "high": {
+  "m": 1679.0,
+  "at": [
+   -86.82281,
+   13.31254
+  ],
+  "name": "Cerro El Alto del Cedro"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3722.0,
+  "trails": 53.4,
+  "tracks": 404.4,
+  "streams": 975.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 44,
+ "summits": [
+  {
+   "name": "Cerro El Alto del Cedro",
+   "m": 1679.0,
+   "at": [
+    -86.82281,
+    13.31254
+   ]
+  },
+  {
+   "name": null,
+   "m": 1676.0,
+   "at": [
+    -86.81834,
+    13.32256
+   ]
+  },
+  {
+   "name": null,
+   "m": 1647.5,
+   "at": [
+    -86.83825,
+    13.31571
+   ]
+  },
+  {
+   "name": null,
+   "m": 1640.0,
+   "at": [
+    -86.75672,
+    13.35463
+   ]
+  },
+  {
+   "name": "Cerro Peña Grande del Gualiquemito",
+   "m": 1612.0,
+   "at": [
+    -86.80873,
+    13.30869
+   ]
+  },
+  {
+   "name": null,
+   "m": 1521.0,
+   "at": [
+    -86.8604,
+    13.32607
+   ]
+  },
+  {
+   "name": "Montaña de Colón",
+   "m": 1506.0,
+   "at": [
+    -86.86212,
+    13.46634
+   ]
+  },
+  {
+   "name": null,
+   "m": 1494.0,
+   "at": [
+    -86.79105,
+    13.29433
+   ]
+  },
+  {
+   "name": null,
+   "m": 1492.0,
+   "at": [
+    -86.87825,
+    13.44964
+   ]
+  },
+  {
+   "name": null,
+   "m": 1462.5,
+   "at": [
+    -86.89593,
+    13.45883
+   ]
+  }
+ ],
+ "extent_km": [
+  86.6,
+  87.8
+ ],
+ "bounds": [
+  -87.5149,
+  12.9809,
+  -86.7039,
+  13.7596
+ ],
+ "neighbors": [
+  [
+   "hn-ep",
+   "El Paraíso",
+   "hn"
+  ],
+  [
+   "hn-fm",
+   "Francisco Morazán",
+   "hn"
+  ],
+  [
+   "hn-va",
+   "Valle",
+   "hn"
+  ],
+  [
+   "ni-ci",
+   "Chinandega",
+   "ni"
+  ],
+  [
+   "ni-md",
+   "Madriz",
+   "ni"
+  ],
+  [
+   "ni-ns",
+   "Nueva Segovia",
+   "ni"
+  ]
+ ],
+ "sample": {
+  "name": "Montaña de Colón",
+  "at": [
+   -86.86212,
+   13.46634
+  ]
+ }
+}
