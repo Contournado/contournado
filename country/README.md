@@ -45,12 +45,13 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [pl](pl/) | Poland | 17 districts | 2.2 GB | [pl-v1](https://github.com/Contournado/contournado/releases/tag/pl-v1) | https://contournado.com/country/pl/ |
 | [pt](pt/) | Portugal | 20 districts | 1.7 GB | [pt-v1](https://github.com/Contournado/contournado/releases/tag/pt-v1) | https://contournado.com/country/pt/ |
 | [ro](ro/) | Romania | 42 districts | 3.2 GB | [ro-v1](https://github.com/Contournado/contournado/releases/tag/ro-v1) | https://contournado.com/country/ro/ |
-| [ru](ru/) | Russia | 84 districts | 171.4 GB | [ru-v1](https://github.com/Contournado/contournado/releases/tag/ru-v1) | https://contournado.com/country/ru/ |
+| [ru](ru/) | Russia | 84 districts | 171.9 GB | [ru-v1](https://github.com/Contournado/contournado/releases/tag/ru-v1) | https://contournado.com/country/ru/ |
 | [sm](sm/) | San Marino | the whole country | 11 MB | [sm-v1](https://github.com/Contournado/contournado/releases/tag/sm-v1) | https://contournado.com/country/sm/ |
 | [rs](rs/) | Serbia | 25 districts | 1.8 GB | [rs-v1](https://github.com/Contournado/contournado/releases/tag/rs-v1) | https://contournado.com/country/rs/ |
 | [sk](sk/) | Slovakia | 8 districts | 1.0 GB | [sk-v1](https://github.com/Contournado/contournado/releases/tag/sk-v1) | https://contournado.com/country/sk/ |
 | [si](si/) | Slovenia | 2 districts | 524 MB | [si-v1](https://github.com/Contournado/contournado/releases/tag/si-v1) | https://contournado.com/country/si/ |
 | [es](es/) | Spain | 20 districts | 5.4 GB | [es-v1](https://github.com/Contournado/contournado/releases/tag/es-v1) | https://contournado.com/country/es/ |
+| [sj](sj/) | Svalbard and Jan Mayen | the whole country | 1.7 GB | [sj-v1](https://github.com/Contournado/contournado/releases/tag/sj-v1) | https://contournado.com/country/sj/ |
 | [se](se/) | Sweden | 22 districts | 5.4 GB | [se-v1](https://github.com/Contournado/contournado/releases/tag/se-v1) | https://contournado.com/country/se/ |
 | [ch](ch/) | Switzerland | 26 districts | 1.7 GB | [ch-v1](https://github.com/Contournado/contournado/releases/tag/ch-v1) | https://contournado.com/country/ch/ |
 | [xt](xt/) | Transnistria | the whole country | 55 MB | [xt-v1](https://github.com/Contournado/contournado/releases/tag/xt-v1) | https://contournado.com/country/xt/ |
