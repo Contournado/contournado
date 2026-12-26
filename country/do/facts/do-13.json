@@ -1,0 +1,186 @@
+{
+ "code": "do-13",
+ "name": "La Vega",
+ "wikidata": "Q594405",
+ "capital": [
+  "La Vega"
+ ],
+ "area_km2": 2290.8,
+ "population": 442720,
+ "population_year": "2022",
+ "density_km2": 193.26,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Concepción de la Vega",
+    "Constanza",
+    "Jarabacoa",
+    "Jima Abajo",
+    "Sabana Iglesia"
+   ]
+  ]
+ ],
+ "mean_m": 992.0,
+ "high": {
+  "m": 2830.0,
+  "at": [
+   -70.62673,
+   18.81247
+  ],
+  "name": "Alto Bandera"
+ },
+ "low": {
+  "m": 44.5
+ },
+ "km": {
+  "roads": 2980.1,
+  "trails": 72.8,
+  "tracks": 141.5,
+  "streams": 828.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": "Alto Bandera",
+   "m": 2830.0,
+   "at": [
+    -70.62673,
+    18.81247
+   ]
+  },
+  {
+   "name": null,
+   "m": 2735.0,
+   "at": [
+    -70.63771,
+    18.8102
+   ]
+  },
+  {
+   "name": null,
+   "m": 2662.5,
+   "at": [
+    -70.59274,
+    18.73934
+   ]
+  },
+  {
+   "name": null,
+   "m": 2647.0,
+   "at": [
+    -70.69814,
+    18.77672
+   ]
+  },
+  {
+   "name": null,
+   "m": 2646.0,
+   "at": [
+    -70.65368,
+    18.81426
+   ]
+  },
+  {
+   "name": null,
+   "m": 2629.0,
+   "at": [
+    -70.68337,
+    18.79541
+   ]
+  },
+  {
+   "name": null,
+   "m": 2616.5,
+   "at": [
+    -70.68475,
+    18.78614
+   ]
+  },
+  {
+   "name": null,
+   "m": 2605.5,
+   "at": [
+    -70.63531,
+    18.79281
+   ]
+  },
+  {
+   "name": null,
+   "m": 2473.5,
+   "at": [
+    -70.70157,
+    18.81784
+   ]
+  },
+  {
+   "name": null,
+   "m": 2462.0,
+   "at": [
+    -70.68852,
+    18.80939
+   ]
+  }
+ ],
+ "extent_km": [
+  77.0,
+  67.5
+ ],
+ "bounds": [
+  -70.9192,
+  18.6768,
+  -70.2776,
+  19.3688
+ ],
+ "neighbors": [
+  [
+   "do-02",
+   "Azua",
+   "do"
+  ],
+  [
+   "do-06",
+   "Duarte",
+   "do"
+  ],
+  [
+   "do-09",
+   "Espaillat",
+   "do"
+  ],
+  [
+   "do-19",
+   "Hermanas",
+   "do"
+  ],
+  [
+   "do-28",
+   "Monseñor Nouel",
+   "do"
+  ],
+  [
+   "do-31",
+   "San José de Ocoa",
+   "do"
+  ],
+  [
+   "do-25",
+   "Santiago",
+   "do"
+  ],
+  [
+   "do-24",
+   "Sánchez Ramírez",
+   "do"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -70.65368,
+   18.81426
+  ]
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "code": "do-03",
+ "name": "Bahoruco",
+ "wikidata": "Q807079",
+ "capital": [
+  "Neiba"
+ ],
+ "also": "Baoruco Province",
+ "area_km2": 1300.9,
+ "population": 108717,
+ "population_year": "2022",
+ "density_km2": 83.57,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Galvan",
+    "Los Rios",
+    "Neyba",
+    "Tamayo",
+    "Villa Jaragua"
+   ]
+  ]
+ ],
+ "mean_m": 377.4,
+ "high": {
+  "m": 2258.5,
+  "at": [
+   -71.52194,
+   18.63591
+  ],
+  "name": "Loma Gajo en Medio"
+ },
+ "low": {
+  "m": -37.0
+ },
+ "km": {
+  "roads": 752.3,
+  "trails": 2.5,
+  "tracks": 138.9,
+  "streams": 293.5,
+  "rail": 11.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": "Loma Gajo en Medio",
+   "m": 2258.5,
+   "at": [
+    -71.52194,
+    18.63591
+   ]
+  },
+  {
+   "name": null,
+   "m": 2249.5,
+   "at": [
+    -71.51078,
+    18.62973
+   ]
+  },
+  {
+   "name": null,
+   "m": 2149.0,
+   "at": [
+    -71.5434,
+    18.64828
+   ]
+  },
+  {
+   "name": null,
+   "m": 2093.0,
+   "at": [
+    -71.49207,
+    18.63201
+   ]
+  },
+  {
+   "name": null,
+   "m": 1915.5,
+   "at": [
+    -71.44984,
+    18.62632
+   ]
+  },
+  {
+   "name": null,
+   "m": 1818.5,
+   "at": [
+    -71.38598,
+    18.59671
+   ]
+  },
+  {
+   "name": null,
+   "m": 1748.5,
+   "at": [
+    -71.53172,
+    18.59833
+   ]
+  },
+  {
+   "name": null,
+   "m": 1715.0,
+   "at": [
+    -71.41946,
+    18.60891
+   ]
+  },
+  {
+   "name": null,
+   "m": 1652.5,
+   "at": [
+    -71.35406,
+    18.59508
+   ]
+  },
+  {
+   "name": null,
+   "m": 1569.5,
+   "at": [
+    -71.51353,
+    18.5902
+   ]
+  }
+ ],
+ "extent_km": [
+  35.0,
+  66.2
+ ],
+ "bounds": [
+  -71.6207,
+  18.336,
+  -70.9933,
+  18.6508
+ ],
+ "neighbors": [
+  [
+   "do-02",
+   "Azua",
+   "do"
+  ],
+  [
+   "do-04",
+   "Barahona",
+   "do"
+  ],
+  [
+   "do-10",
+   "Independencia",
+   "do"
+  ],
+  [
+   "do-22",
+   "San Juan",
+   "do"
+  ]
+ ],
+ "sample": {
+  "name": "Neiba",
+  "at": [
+   -71.42,
+   18.49
+  ]
+ }
+}

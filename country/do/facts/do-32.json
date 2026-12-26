@@ -1,0 +1,167 @@
+{
+ "code": "do-32",
+ "name": "Santo Domingo",
+ "wikidata": "Q1352536",
+ "capital": [
+  "Santo Domingo Este"
+ ],
+ "area_km2": 1260.0,
+ "population": 2769589,
+ "population_year": "2022",
+ "density_km2": 2198.05,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Boca Chica",
+    "Guerra",
+    "Los Alcarrizos",
+    "Pedro Brand",
+    "Santo Domingo Este",
+    "Santo Domingo Norte",
+    "Santo Domingo Oeste"
+   ]
+  ]
+ ],
+ "mean_m": 55.3,
+ "high": {
+  "m": 888.0,
+  "at": [
+   -70.16273,
+   18.72893
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 6986.6,
+  "trails": 256.0,
+  "tracks": 161.9,
+  "streams": 360.4,
+  "rail": 27.4
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 888.0,
+   "at": [
+    -70.16273,
+    18.72893
+   ]
+  },
+  {
+   "name": null,
+   "m": 801.0,
+   "at": [
+    -70.13955,
+    18.68161
+   ]
+  },
+  {
+   "name": null,
+   "m": 665.5,
+   "at": [
+    -70.14745,
+    18.69722
+   ]
+  },
+  {
+   "name": null,
+   "m": 627.5,
+   "at": [
+    -70.11981,
+    18.65999
+   ]
+  },
+  {
+   "name": null,
+   "m": 608.0,
+   "at": [
+    -70.10745,
+    18.64519
+   ]
+  },
+  {
+   "name": null,
+   "m": 574.0,
+   "at": [
+    -70.09406,
+    18.68096
+   ]
+  },
+  {
+   "name": null,
+   "m": 553.5,
+   "at": [
+    -70.14161,
+    18.71609
+   ]
+  },
+  {
+   "name": null,
+   "m": 502.0,
+   "at": [
+    -70.12771,
+    18.70259
+   ]
+  },
+  {
+   "name": null,
+   "m": 437.5,
+   "at": [
+    -70.16616,
+    18.69852
+   ]
+  },
+  {
+   "name": null,
+   "m": 435.5,
+   "at": [
+    -70.08805,
+    18.65104
+   ]
+  }
+ ],
+ "extent_km": [
+  35.7,
+  68.5
+ ],
+ "bounds": [
+  -70.1672,
+  18.4103,
+  -69.5183,
+  18.7317
+ ],
+ "neighbors": [
+  [
+   "do-01",
+   "Distrito Nacional",
+   "do"
+  ],
+  [
+   "do-29",
+   "Monte Plata",
+   "do"
+  ],
+  [
+   "do-21",
+   "San Cristóbal",
+   "do"
+  ],
+  [
+   "do-23",
+   "San Pedro de Macorís",
+   "do"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -70.16273,
+   18.72893
+  ]
+ }
+}

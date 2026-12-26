@@ -1,0 +1,172 @@
+{
+ "code": "do-04",
+ "name": "Barahona",
+ "wikidata": "Q1137551",
+ "capital": [
+  "Santa Cruz de Barahona"
+ ],
+ "area_km2": 1617.7,
+ "population": 226898,
+ "population_year": "2024",
+ "density_km2": 140.26,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Cabral",
+    "El Peñón",
+    "Enriquillo",
+    "Fundación",
+    "Jaquimeyes",
+    "La Cienaga",
+    "Las Salinas",
+    "Paraiso",
+    "Polo",
+    "Santa Cruz de Barahona",
+    "Vicente Noble"
+   ]
+  ]
+ ],
+ "mean_m": 462.7,
+ "high": {
+  "m": 1667.0,
+  "at": [
+   -71.28161,
+   18.16616
+  ],
+  "name": "Loma La Jo"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 1053.0,
+  "trails": 32.6,
+  "tracks": 166.7,
+  "streams": 259.7,
+  "rail": 22.1
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": "Loma La Jo",
+   "m": 1667.0,
+   "at": [
+    -71.28161,
+    18.16616
+   ]
+  },
+  {
+   "name": null,
+   "m": 1607.5,
+   "at": [
+    -71.20437,
+    18.12015
+   ]
+  },
+  {
+   "name": null,
+   "m": 1574.0,
+   "at": [
+    -71.42118,
+    18.14055
+   ]
+  },
+  {
+   "name": null,
+   "m": 1545.0,
+   "at": [
+    -71.41929,
+    18.15213
+   ]
+  },
+  {
+   "name": null,
+   "m": 1521.5,
+   "at": [
+    -71.16677,
+    18.12603
+   ]
+  },
+  {
+   "name": null,
+   "m": 1469.5,
+   "at": [
+    -71.23956,
+    18.1195
+   ]
+  },
+  {
+   "name": null,
+   "m": 1450.5,
+   "at": [
+    -71.21449,
+    18.13549
+   ]
+  },
+  {
+   "name": null,
+   "m": 1445.0,
+   "at": [
+    -71.3029,
+    18.10759
+   ]
+  },
+  {
+   "name": null,
+   "m": 1443.5,
+   "at": [
+    -71.26136,
+    18.02109
+   ]
+  },
+  {
+   "name": null,
+   "m": 1437.0,
+   "at": [
+    -71.3168,
+    18.10367
+   ]
+  }
+ ],
+ "extent_km": [
+  75.5,
+  50.0
+ ],
+ "bounds": [
+  -71.4237,
+  17.8466,
+  -70.9507,
+  18.5259
+ ],
+ "neighbors": [
+  [
+   "do-02",
+   "Azua",
+   "do"
+  ],
+  [
+   "do-03",
+   "Bahoruco",
+   "do"
+  ],
+  [
+   "do-10",
+   "Independencia",
+   "do"
+  ],
+  [
+   "do-16",
+   "Pedernales",
+   "do"
+  ]
+ ],
+ "sample": {
+  "name": "Loma La Jo",
+  "at": [
+   -71.28161,
+   18.16616
+  ]
+ }
+}

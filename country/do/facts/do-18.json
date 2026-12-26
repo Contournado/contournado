@@ -1,0 +1,169 @@
+{
+ "code": "do-18",
+ "name": "Puerto Plata",
+ "wikidata": "Q693487",
+ "capital": [
+  "Puerto Plata"
+ ],
+ "area_km2": 1813.9,
+ "population": 388354,
+ "population_year": "2022",
+ "density_km2": 214.1,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Altamira",
+    "Guananico",
+    "Imbert",
+    "La Isabela",
+    "Los Hidalgos",
+    "Luperon",
+    "Montellano",
+    "San Felipe de Puerto Plata",
+    "Sosua"
+   ]
+  ]
+ ],
+ "mean_m": 207.2,
+ "high": {
+  "m": 1169.5,
+  "at": [
+   -70.75358,
+   19.59448
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1886.7,
+  "trails": 65.8,
+  "tracks": 411.3,
+  "streams": 436.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1169.5,
+   "at": [
+    -70.75358,
+    19.59448
+   ]
+  },
+  {
+   "name": null,
+   "m": 1072.0,
+   "at": [
+    -70.58862,
+    19.54256
+   ]
+  },
+  {
+   "name": null,
+   "m": 1069.0,
+   "at": [
+    -70.94602,
+    19.67209
+   ]
+  },
+  {
+   "name": null,
+   "m": 1053.5,
+   "at": [
+    -70.57231,
+    19.5356
+   ]
+  },
+  {
+   "name": null,
+   "m": 1000.0,
+   "at": [
+    -70.55583,
+    19.5267
+   ]
+  },
+  {
+   "name": null,
+   "m": 970.5,
+   "at": [
+    -70.9158,
+    19.65382
+   ]
+  },
+  {
+   "name": null,
+   "m": 952.0,
+   "at": [
+    -70.63205,
+    19.61388
+   ]
+  },
+  {
+   "name": null,
+   "m": 951.5,
+   "at": [
+    -70.95923,
+    19.68049
+   ]
+  },
+  {
+   "name": null,
+   "m": 951.5,
+   "at": [
+    -70.77693,
+    19.61016
+   ]
+  },
+  {
+   "name": null,
+   "m": 938.5,
+   "at": [
+    -70.89795,
+    19.6514
+   ]
+  }
+ ],
+ "extent_km": [
+  46.7,
+  89.0
+ ],
+ "bounds": [
+  -71.2218,
+  19.5178,
+  -70.3727,
+  19.9377
+ ],
+ "neighbors": [
+  [
+   "do-09",
+   "Espaillat",
+   "do"
+  ],
+  [
+   "do-15",
+   "Monte Cristi",
+   "do"
+  ],
+  [
+   "do-25",
+   "Santiago",
+   "do"
+  ],
+  [
+   "do-27",
+   "Valverde",
+   "do"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -70.75358,
+   19.59448
+  ]
+ }
+}

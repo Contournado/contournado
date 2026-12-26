@@ -1,0 +1,163 @@
+{
+ "code": "do-20",
+ "name": "Samaná",
+ "wikidata": "Q1145487",
+ "capital": [
+  "Samaná"
+ ],
+ "area_km2": 963.6,
+ "population": 111990,
+ "population_year": "2022",
+ "density_km2": 116.22,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Las Terrenas",
+    "Santa Bárbara de Samaná",
+    "Sánchez"
+   ]
+  ]
+ ],
+ "mean_m": 124.8,
+ "high": {
+  "m": 600.0,
+  "at": [
+   -69.29378,
+   19.31236
+  ]
+ },
+ "low": {
+  "m": -6.0
+ },
+ "km": {
+  "roads": 639.4,
+  "trails": 103.1,
+  "tracks": 138.0,
+  "streams": 139.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 600.0,
+   "at": [
+    -69.29378,
+    19.31236
+   ]
+  },
+  {
+   "name": null,
+   "m": 532.0,
+   "at": [
+    -69.30064,
+    19.2827
+   ]
+  },
+  {
+   "name": null,
+   "m": 527.5,
+   "at": [
+    -69.54354,
+    19.25094
+   ]
+  },
+  {
+   "name": null,
+   "m": 520.0,
+   "at": [
+    -69.6256,
+    19.25726
+   ]
+  },
+  {
+   "name": null,
+   "m": 508.0,
+   "at": [
+    -69.64311,
+    19.26002
+   ]
+  },
+  {
+   "name": null,
+   "m": 503.5,
+   "at": [
+    -69.52844,
+    19.25386
+   ]
+  },
+  {
+   "name": null,
+   "m": 502.0,
+   "at": [
+    -69.57736,
+    19.2443
+   ]
+  },
+  {
+   "name": null,
+   "m": 490.5,
+   "at": [
+    -69.60706,
+    19.25354
+   ]
+  },
+  {
+   "name": null,
+   "m": 486.5,
+   "at": [
+    -69.29927,
+    19.26002
+   ]
+  },
+  {
+   "name": null,
+   "m": 480.5,
+   "at": [
+    -69.26888,
+    19.31268
+   ]
+  }
+ ],
+ "extent_km": [
+  39.4,
+  66.7
+ ],
+ "bounds": [
+  -69.7928,
+  19.0089,
+  -69.1584,
+  19.3633
+ ],
+ "neighbors": [
+  [
+   "do-06",
+   "Duarte",
+   "do"
+  ],
+  [
+   "do-30",
+   "Hato Mayor",
+   "do"
+  ],
+  [
+   "do-14",
+   "María Trinidad Sánchez",
+   "do"
+  ],
+  [
+   "do-29",
+   "Monte Plata",
+   "do"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -69.29378,
+   19.31236
+  ]
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "code": "do-25",
+ "name": "Santiago",
+ "wikidata": "Q1772983",
+ "capital": [
+  "Santiago de los Caballeros"
+ ],
+ "area_km2": 2789.4,
+ "population": 1000087,
+ "population_year": "2023",
+ "density_km2": 358.53,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Janico\r\n",
+    "Licey al Medio",
+    "Monción",
+    "Puñal",
+    "San José de Las Matas",
+    "Santiago de los Caballeros\r\n",
+    "Tamboril",
+    "Villa Bisonó\r\n",
+    "Villa Gonzalez"
+   ]
+  ]
+ ],
+ "mean_m": 765.9,
+ "high": {
+  "m": 3092.5,
+  "at": [
+   -71.00541,
+   19.03201
+  ],
+  "name": "Loma La Pelona"
+ },
+ "low": {
+  "m": 80.5
+ },
+ "km": {
+  "roads": 4903.0,
+  "trails": 100.7,
+  "tracks": 239.7,
+  "streams": 923.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": "Loma La Pelona",
+   "m": 3092.5,
+   "at": [
+    -71.00541,
+    19.03201
+   ]
+  },
+  {
+   "name": "Loma La Rucilla",
+   "m": 3037.5,
+   "at": [
+    -70.95855,
+    19.04548
+   ]
+  },
+  {
+   "name": "Pico Yaque",
+   "m": 2776.5,
+   "at": [
+    -70.93194,
+    19.0312
+   ]
+  },
+  {
+   "name": "Loma Frias",
+   "m": 2714.0,
+   "at": [
+    -71.1309,
+    19.11881
+   ]
+  },
+  {
+   "name": null,
+   "m": 2652.0,
+   "at": [
+    -71.05622,
+    19.04857
+   ]
+  },
+  {
+   "name": null,
+   "m": 2617.5,
+   "at": [
+    -71.12128,
+    19.08004
+   ]
+  },
+  {
+   "name": null,
+   "m": 2613.0,
+   "at": [
+    -71.10566,
+    19.11703
+   ]
+  },
+  {
+   "name": null,
+   "m": 2598.5,
+   "at": [
+    -71.06618,
+    19.05457
+   ]
+  },
+  {
+   "name": null,
+   "m": 2595.0,
+   "at": [
+    -71.14875,
+    19.12838
+   ]
+  },
+  {
+   "name": null,
+   "m": 2557.5,
+   "at": [
+    -71.07579,
+    19.08199
+   ]
+  }
+ ],
+ "extent_km": [
+  69.6,
+  73.5
+ ],
+ "bounds": [
+  -71.247,
+  19.0256,
+  -70.5477,
+  19.6511
+ ],
+ "neighbors": [
+  [
+   "do-09",
+   "Espaillat",
+   "do"
+  ],
+  [
+   "do-13",
+   "La Vega",
+   "do"
+  ],
+  [
+   "do-18",
+   "Puerto Plata",
+   "do"
+  ],
+  [
+   "do-22",
+   "San Juan",
+   "do"
+  ],
+  [
+   "do-26",
+   "Santiago Rodríguez",
+   "do"
+  ],
+  [
+   "do-27",
+   "Valverde",
+   "do"
+  ]
+ ],
+ "sample": {
+  "name": "Santiago de los Caballeros",
+  "at": [
+   -70.7,
+   19.45
+  ]
+ }
+}

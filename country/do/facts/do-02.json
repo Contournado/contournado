@@ -1,0 +1,180 @@
+{
+ "code": "do-02",
+ "name": "Azua",
+ "wikidata": "Q794239",
+ "capital": [
+  "Azua"
+ ],
+ "area_km2": 2596.6,
+ "population": 236478,
+ "population_year": "2022",
+ "density_km2": 91.07,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Azua de Compostela",
+    "Estebania",
+    "Guayabal",
+    "Las Charcas",
+    "Las Yayas de Viajama",
+    "Padre Las Casas",
+    "Peralta",
+    "Pueblo Viejo",
+    "Sabana Yegua",
+    "Villa Tabara Arriba"
+   ]
+  ]
+ ],
+ "mean_m": 611.1,
+ "high": {
+  "m": 2473.5,
+  "at": [
+   -70.7129,
+   18.76404
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1477.7,
+  "trails": 20.0,
+  "tracks": 193.3,
+  "streams": 903.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 2473.5,
+   "at": [
+    -70.7129,
+    18.76404
+   ]
+  },
+  {
+   "name": null,
+   "m": 2348.0,
+   "at": [
+    -70.88456,
+    18.97131
+   ]
+  },
+  {
+   "name": null,
+   "m": 2291.5,
+   "at": [
+    -70.89108,
+    18.98836
+   ]
+  },
+  {
+   "name": null,
+   "m": 2184.0,
+   "at": [
+    -70.82328,
+    18.84886
+   ]
+  },
+  {
+   "name": null,
+   "m": 2114.0,
+   "at": [
+    -70.73401,
+    18.78273
+   ]
+  },
+  {
+   "name": null,
+   "m": 2101.5,
+   "at": [
+    -70.92078,
+    18.93299
+   ]
+  },
+  {
+   "name": null,
+   "m": 2042.0,
+   "at": [
+    -70.68921,
+    18.73657
+   ]
+  },
+  {
+   "name": null,
+   "m": 2041.0,
+   "at": [
+    -70.9546,
+    18.91237
+   ]
+  },
+  {
+   "name": null,
+   "m": 2005.5,
+   "at": [
+    -70.80422,
+    18.82563
+   ]
+  },
+  {
+   "name": null,
+   "m": 1997.0,
+   "at": [
+    -70.68938,
+    18.71983
+   ]
+  }
+ ],
+ "extent_km": [
+  81.1,
+  72.7
+ ],
+ "bounds": [
+  -71.1613,
+  18.2587,
+  -70.4725,
+  18.9885
+ ],
+ "neighbors": [
+  [
+   "do-03",
+   "Bahoruco",
+   "do"
+  ],
+  [
+   "do-04",
+   "Barahona",
+   "do"
+  ],
+  [
+   "do-13",
+   "La Vega",
+   "do"
+  ],
+  [
+   "do-17",
+   "Peravia",
+   "do"
+  ],
+  [
+   "do-31",
+   "San José de Ocoa",
+   "do"
+  ],
+  [
+   "do-22",
+   "San Juan",
+   "do"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -70.7129,
+   18.76404
+  ]
+ }
+}

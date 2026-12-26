@@ -1,0 +1,172 @@
+{
+ "code": "do-22",
+ "name": "San Juan",
+ "wikidata": "Q2001793",
+ "capital": [
+  "San Juan de la Maguana"
+ ],
+ "area_km2": 3325.0,
+ "population": 244668,
+ "population_year": "2022",
+ "density_km2": 73.58,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Bohechio\r\n",
+    "El Cercado",
+    "Juan de Herrera",
+    "Las Matas de Farfan",
+    "San Juan de la Maguana\r\n",
+    "Vallejuelo"
+   ]
+  ]
+ ],
+ "mean_m": 944.6,
+ "high": {
+  "m": 3089.0,
+  "at": [
+   -70.99803,
+   19.02325
+  ],
+  "name": "Pico Duarte"
+ },
+ "low": {
+  "m": 289.5
+ },
+ "km": {
+  "roads": 1800.3,
+  "trails": 87.0,
+  "tracks": 318.9,
+  "streams": 1131.3,
+  "rail": 0.1
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": "Pico Duarte",
+   "m": 3089.0,
+   "at": [
+    -70.99803,
+    19.02325
+   ]
+  },
+  {
+   "name": null,
+   "m": 3061.0,
+   "at": [
+    -71.00472,
+    19.03055
+   ]
+  },
+  {
+   "name": "Pico de la Viuda",
+   "m": 2792.5,
+   "at": [
+    -71.13261,
+    19.08572
+   ]
+  },
+  {
+   "name": null,
+   "m": 2763.5,
+   "at": [
+    -70.93228,
+    19.03071
+   ]
+  },
+  {
+   "name": null,
+   "m": 2745.0,
+   "at": [
+    -70.98636,
+    18.99193
+   ]
+  },
+  {
+   "name": null,
+   "m": 2737.5,
+   "at": [
+    -70.95288,
+    19.03688
+   ]
+  },
+  {
+   "name": "Loma de la Mediania",
+   "m": 2691.5,
+   "at": [
+    -71.12008,
+    19.07258
+   ]
+  },
+  {
+   "name": null,
+   "m": 2665.0,
+   "at": [
+    -71.13467,
+    19.12011
+   ]
+  },
+  {
+   "name": "Pico del Barraco",
+   "m": 2652.5,
+   "at": [
+    -71.04592,
+    19.0239
+   ]
+  },
+  {
+   "name": null,
+   "m": 2632.0,
+   "at": [
+    -71.03305,
+    19.0226
+   ]
+  }
+ ],
+ "extent_km": [
+  65.8,
+  78.2
+ ],
+ "bounds": [
+  -71.6332,
+  18.5996,
+  -70.8912,
+  19.1911
+ ],
+ "neighbors": [
+  [
+   "do-02",
+   "Azua",
+   "do"
+  ],
+  [
+   "do-03",
+   "Bahoruco",
+   "do"
+  ],
+  [
+   "do-07",
+   "La Estrelleta",
+   "do"
+  ],
+  [
+   "do-25",
+   "Santiago",
+   "do"
+  ],
+  [
+   "do-26",
+   "Santiago Rodríguez",
+   "do"
+  ]
+ ],
+ "sample": {
+  "name": "San Juan de la Maguana",
+  "at": [
+   -71.23,
+   18.81
+  ]
+ }
+}

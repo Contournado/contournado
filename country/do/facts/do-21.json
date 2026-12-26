@@ -1,0 +1,173 @@
+{
+ "code": "do-21",
+ "name": "San Cristóbal",
+ "wikidata": "Q1366107",
+ "capital": [
+  "San Cristóbal"
+ ],
+ "area_km2": 1201.6,
+ "population": 688828,
+ "population_year": "2022",
+ "density_km2": 573.26,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Bajos de Haina",
+    "Cambita Garabito",
+    "Los Cacaos",
+    "Nigua",
+    "Sabana Grande de Palenque",
+    "San Cristóbal",
+    "San Gregorio de Yaguate",
+    "Villa Altagracia"
+   ]
+  ]
+ ],
+ "mean_m": 377.0,
+ "high": {
+  "m": 1522.5,
+  "at": [
+   -70.34606,
+   18.63461
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2151.8,
+  "trails": 137.3,
+  "tracks": 91.8,
+  "streams": 400.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 1522.5,
+   "at": [
+    -70.34606,
+    18.63461
+   ]
+  },
+  {
+   "name": null,
+   "m": 1494.5,
+   "at": [
+    -70.31705,
+    18.67901
+   ]
+  },
+  {
+   "name": null,
+   "m": 1469.0,
+   "at": [
+    -70.32598,
+    18.69169
+   ]
+  },
+  {
+   "name": null,
+   "m": 1427.5,
+   "at": [
+    -70.34108,
+    18.65592
+   ]
+  },
+  {
+   "name": null,
+   "m": 1397.0,
+   "at": [
+    -70.32477,
+    18.63754
+   ]
+  },
+  {
+   "name": "Loma La Humeadora",
+   "m": 1300.5,
+   "at": [
+    -70.27036,
+    18.63705
+   ]
+  },
+  {
+   "name": null,
+   "m": 1284.0,
+   "at": [
+    -70.29834,
+    18.61167
+   ]
+  },
+  {
+   "name": null,
+   "m": 1281.0,
+   "at": [
+    -70.30503,
+    18.6647
+   ]
+  },
+  {
+   "name": null,
+   "m": 1271.0,
+   "at": [
+    -70.27328,
+    18.4875
+   ]
+  },
+  {
+   "name": null,
+   "m": 1221.0,
+   "at": [
+    -70.28306,
+    18.49483
+   ]
+  }
+ ],
+ "extent_km": [
+  63.4,
+  39.6
+ ],
+ "bounds": [
+  -70.3788,
+  18.2314,
+  -70.004,
+  18.8017
+ ],
+ "neighbors": [
+  [
+   "do-28",
+   "Monseñor Nouel",
+   "do"
+  ],
+  [
+   "do-29",
+   "Monte Plata",
+   "do"
+  ],
+  [
+   "do-17",
+   "Peravia",
+   "do"
+  ],
+  [
+   "do-31",
+   "San José de Ocoa",
+   "do"
+  ],
+  [
+   "do-32",
+   "Santo Domingo",
+   "do"
+  ]
+ ],
+ "sample": {
+  "name": "Loma La Humeadora",
+  "at": [
+   -70.27036,
+   18.63705
+  ]
+ }
+}
