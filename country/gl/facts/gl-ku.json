@@ -1,0 +1,82 @@
+{
+ "code": "gl-ku",
+ "name": "Kujalleq",
+ "wikidata": "Q478813",
+ "capital": [
+  "Qaqortoq"
+ ],
+ "area_km2": 55539.3,
+ "population": 6292,
+ "population_year": "2022",
+ "density_km2": 0.11,
+ "mean_m": 1290.2,
+ "high": {
+  "m": 2771.0,
+  "at": [
+   -44.91769,
+   62.38866
+  ]
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 154.6,
+  "trails": 182.6,
+  "tracks": 188.6,
+  "streams": 1854.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 171,
+ "summits": [
+  {
+   "name": null,
+   "m": 2771.0,
+   "at": [
+    -44.92061,
+    62.38786
+   ]
+  },
+  {
+   "name": null,
+   "m": 2770.5,
+   "at": [
+    -44.82551,
+    62.61928
+   ]
+  },
+  {
+   "name": null,
+   "m": 2767.5,
+   "at": [
+    -44.89846,
+    62.58959
+   ]
+  }
+ ],
+ "extent_km": [
+  321.5,
+  335.8
+ ],
+ "bounds": [
+  -48.4183,
+  59.9767,
+  -42.1121,
+  62.8682
+ ],
+ "neighbors": [
+  [
+   "gl-sm",
+   "Sermersooq",
+   "gl"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -44.91769,
+   62.38866
+  ]
+ }
+}
