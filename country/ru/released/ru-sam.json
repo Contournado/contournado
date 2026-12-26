@@ -1,0 +1,67 @@
+{
+ "code": "ru-sam",
+ "name": "Samara Oblast",
+ "bounds": [
+  47.93044,
+  51.77304,
+  52.56828,
+  54.67716
+ ],
+ "made": "2026-12-26",
+ "files": [
+  {
+   "name": "ru-sam-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 38313460,
+   "sha256": "ef0b782314ffe6f6acb3ac631ad0683bb4c314366c29ac250843644889642251"
+  },
+  {
+   "name": "ru-sam-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 70255103,
+   "sha256": "151697facbd42e603c10f0680bf870734b90e97d68805f779d5abdbeec0bed1a"
+  },
+  {
+   "name": "ru-sam-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 190743690,
+   "sha256": "e66815cb3dbc591b63297c3a7aad4da0dc09aa6481a4029e51718d5b9d949f0b"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries; small islands from Natural Earth",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/RUS/ADM1/geoBoundaries-RUS-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
