@@ -1,0 +1,68 @@
+{
+ "code": "ru-yar",
+ "name": "Yaroslavl Oblast",
+ "bounds": [
+  37.32791,
+  56.53434,
+  41.1935,
+  58.95601
+ ],
+ "made": "2026-12-26",
+ "files": [
+  {
+   "name": "ru-yar-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 47948700,
+   "sha256": "d7caf5e0b362a955accae07b1b428a1897127764ce4cffd0af682e9c7a69a8dc"
+  },
+  {
+   "name": "ru-yar-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 95565403,
+   "sha256": "ec47de341fbbee8aca2e347046a880de8ae819a13274a5634451460b1fe35949"
+  },
+  {
+   "name": "ru-yar-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 202623347,
+   "sha256": "4f3d213cdc65c7e066ff730094aef83cf65611721f7aa35d16d610a7b4956b8d"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries; small islands from Natural Earth",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/RUS/ADM1/geoBoundaries-RUS-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "release": "ru-v1b"
+}

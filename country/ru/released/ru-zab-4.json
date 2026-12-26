@@ -1,0 +1,72 @@
+{
+ "code": "ru-zab-4",
+ "name": "Zabaykalsky Krai, part 4",
+ "bounds": [
+  114.25781,
+  49.50832,
+  120.77955,
+  52.69636
+ ],
+ "made": "2026-12-26",
+ "files": [
+  {
+   "name": "ru-zab-4-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 191972933,
+   "sha256": "74c602967eeeef35bff2ca4c6d489f74e4e84ef3d03171ca807940fa699b9115"
+  },
+  {
+   "name": "ru-zab-4-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 333360855,
+   "sha256": "279edfc1a92d4842631a2594da8e005b32c58fe001a96286b76e5a6896b834d1"
+  },
+  {
+   "name": "ru-zab-4-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 448942091,
+   "sha256": "d8b0520157c7e105af5db39b0fa9f6931367a90ed54d77ed423982a9a63196e4"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries; small islands from Natural Earth",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/RUS/ADM1/geoBoundaries-RUS-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "part_of": {
+  "code": "ru-zab",
+  "name": "Zabaykalsky Krai"
+ },
+ "release": "ru-v1b"
+}
