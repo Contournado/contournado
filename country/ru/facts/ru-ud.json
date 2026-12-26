@@ -1,0 +1,190 @@
+{
+ "code": "ru-ud",
+ "name": "Udmurtia",
+ "wikidata": "Q5422",
+ "capital": [
+  "Izhevsk"
+ ],
+ "area_km2": 42148.0,
+ "population": 1493356,
+ "population_year": "2021",
+ "density_km2": 35.43,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Alnashsky District",
+    "Balezinsky District",
+    "Debyossky District",
+    "Glazov",
+    "Glazovsky District",
+    "Grakhovsky District",
+    "Igrinsky District",
+    "Kambarsky District",
+    "Karakulinsky District",
+    "Kezsky District",
+    "Kiyasovsky District",
+    "Kiznersky District",
+    "Krasnogorsky District",
+    "Malopurginsky District",
+    "Mozhga",
+    "Mozhginsky District",
+    "Sarapul",
+    "Sarapulsky District",
+    "Seltinsky District",
+    "Sharkansky District",
+    "Syumsinsky District",
+    "Uvinsky District",
+    "Vavozhsky District",
+    "Votkinsk",
+    "Votkinsky District",
+    "Yakshur-Bodyinsky District",
+    "Yarsky District",
+    "Yukamensky District",
+    "Zavyalovsky District",
+    "городской округ Ижевск"
+   ]
+  ]
+ ],
+ "mean_m": 175.2,
+ "high": {
+  "m": 343.5,
+  "at": [
+   53.16413,
+   58.32107
+  ]
+ },
+ "low": {
+  "m": 53.0
+ },
+ "km": {
+  "roads": 20823.5,
+  "trails": 2677.4,
+  "tracks": 29906.2,
+  "streams": 26289.2,
+  "rail": 1248.5
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 21,
+ "summits": [
+  {
+   "name": null,
+   "m": 343.5,
+   "at": [
+    53.16413,
+    58.32107
+   ]
+  },
+  {
+   "name": null,
+   "m": 342.0,
+   "at": [
+    53.65405,
+    58.16468
+   ]
+  },
+  {
+   "name": null,
+   "m": 341.5,
+   "at": [
+    53.18473,
+    58.31972
+   ]
+  },
+  {
+   "name": null,
+   "m": 340.5,
+   "at": [
+    53.79601,
+    58.22791
+   ]
+  },
+  {
+   "name": null,
+   "m": 340.0,
+   "at": [
+    53.51054,
+    58.31007
+   ]
+  },
+  {
+   "name": null,
+   "m": 340.0,
+   "at": [
+    53.53887,
+    58.3015
+   ]
+  },
+  {
+   "name": null,
+   "m": 339.0,
+   "at": [
+    53.77473,
+    58.24129
+   ]
+  },
+  {
+   "name": null,
+   "m": 337.5,
+   "at": [
+    53.7531,
+    58.2318
+   ]
+  },
+  {
+   "name": null,
+   "m": 337.5,
+   "at": [
+    53.64392,
+    58.18378
+   ]
+  },
+  {
+   "name": null,
+   "m": 335.5,
+   "at": [
+    53.49029,
+    58.32224
+   ]
+  }
+ ],
+ "extent_km": [
+  299.7,
+  199.7
+ ],
+ "bounds": [
+  51.1242,
+  55.8506,
+  54.4361,
+  58.5458
+ ],
+ "neighbors": [
+  [
+   "ru-ba",
+   "Bashkortostan",
+   "ru"
+  ],
+  [
+   "ru-kir",
+   "Kirov Oblast",
+   "ru"
+  ],
+  [
+   "ru-per",
+   "Perm Krai",
+   "ru"
+  ],
+  [
+   "ru-ta",
+   "Tatarstan",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   53.16413,
+   58.32107
+  ]
+ }
+}

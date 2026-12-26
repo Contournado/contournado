@@ -1,0 +1,215 @@
+{
+ "code": "ru-tve",
+ "name": "Tver Oblast",
+ "wikidata": "Q2292",
+ "capital": [
+  "Tver"
+ ],
+ "area_km2": 84477.8,
+ "population": 1190574,
+ "population_year": "2025",
+ "density_km2": 14.09,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Andreapolsky District",
+    "Bezhetsky District",
+    "Bologovsky District",
+    "Firovsky District",
+    "Kalininsky District",
+    "Kalyazinsky District",
+    "Kashinsky District",
+    "Kesovogorsky District",
+    "Kimrsky District",
+    "Kimry",
+    "Konakovsky District",
+    "Krasnokholmsky District",
+    "Kuvshinovsky District",
+    "Lesnoy District",
+    "Likhoslavlsky District",
+    "Maksatikhinsky District",
+    "Molokovsky District",
+    "Nelidovsky District",
+    "Oleninsky District",
+    "Ostashkovsky District",
+    "Penovsky District",
+    "Rameshkovsky District",
+    "Rzhevsky District",
+    "Sandovsky District",
+    "Selizharovsky District",
+    "Sonkovsky District",
+    "Spirovsky District",
+    "Staritsky District",
+    "Toropetsky District",
+    "Torzhoksky District",
+    "Tver",
+    "Udomelsky District",
+    "Vesyegonsky District",
+    "Vyshnevolotsky District",
+    "Vyshny Volochyok",
+    "Zapadnodvinsky District",
+    "Zubtsovsky District",
+    "Бельский район",
+    "городской округ Ржев",
+    "городской округ Торжок",
+    "Жарковский район",
+    "ЗАТО Озёрный",
+    "ЗАТО Солнечный"
+   ]
+  ]
+ ],
+ "mean_m": 191.6,
+ "high": {
+  "m": 346.9,
+  "at": [
+   33.95162,
+   57.28836
+  ],
+  "name": "Makushka Valdaya",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 64.0
+ },
+ "km": {
+  "roads": 34055.6,
+  "trails": 4533.7,
+  "tracks": 28416.4,
+  "streams": 26214.8,
+  "rail": 2056.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": "Makushka Valdaya",
+   "m": 346.9,
+   "at": [
+    33.95162,
+    57.28836
+   ]
+  },
+  {
+   "name": null,
+   "m": 360.0,
+   "at": [
+    33.93651,
+    57.28094
+   ]
+  },
+  {
+   "name": null,
+   "m": 359.0,
+   "at": [
+    33.29518,
+    56.49126
+   ]
+  },
+  {
+   "name": null,
+   "m": 349.5,
+   "at": [
+    33.34788,
+    56.47353
+   ]
+  },
+  {
+   "name": null,
+   "m": 349.0,
+   "at": [
+    33.93634,
+    57.31776
+   ]
+  },
+  {
+   "name": null,
+   "m": 349.0,
+   "at": [
+    33.99144,
+    57.30589
+   ]
+  },
+  {
+   "name": null,
+   "m": 349.0,
+   "at": [
+    33.92982,
+    57.29921
+   ]
+  },
+  {
+   "name": null,
+   "m": 346.0,
+   "at": [
+    33.88947,
+    57.28261
+   ]
+  },
+  {
+   "name": null,
+   "m": 343.5,
+   "at": [
+    33.89703,
+    57.30774
+   ]
+  },
+  {
+   "name": null,
+   "m": 342.5,
+   "at": [
+    33.89462,
+    57.25504
+   ]
+  }
+ ],
+ "extent_km": [
+  359.3,
+  457.6
+ ],
+ "bounds": [
+  30.7284,
+  55.632,
+  38.3269,
+  58.8631
+ ],
+ "neighbors": [
+  [
+   "ru-mos",
+   "Moscow Oblast",
+   "ru"
+  ],
+  [
+   "ru-ngr",
+   "Novgorod Oblast",
+   "ru"
+  ],
+  [
+   "ru-psk",
+   "Pskov Oblast",
+   "ru"
+  ],
+  [
+   "ru-smo",
+   "Smolensk Oblast",
+   "ru"
+  ],
+  [
+   "ru-vlg",
+   "Vologda Oblast",
+   "ru"
+  ],
+  [
+   "ru-yar",
+   "Yaroslavl Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Makushka Valdaya",
+  "at": [
+   33.95162,
+   57.28836
+  ]
+ }
+}

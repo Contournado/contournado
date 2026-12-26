@@ -1,0 +1,186 @@
+{
+ "code": "ru-vla",
+ "name": "Vladimir Oblast",
+ "wikidata": "Q2702",
+ "capital": [
+  "Vladimir"
+ ],
+ "area_km2": 29145.2,
+ "population": 1309942,
+ "population_year": "2024",
+ "density_km2": 44.95,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Alexandrovsky District",
+    "Gorokhovetsky District",
+    "Gus-Khrustalny District",
+    "Kameshkovsky District",
+    "Kirzhachsky District",
+    "Kolchuginsky District",
+    "Kovrov",
+    "Kovrovsky District",
+    "Melenkovsky District",
+    "Muromsky District",
+    "Petushinsky District",
+    "Raduzhny",
+    "Selivanovsky District",
+    "Sobinsky District",
+    "Sudogodsky District",
+    "Suzdalsky District",
+    "Vyaznikovsky District",
+    "Yuryev-Polsky",
+    "городской округ Владимир",
+    "городской округ Гусь-Хруст",
+    "городской округ Муром"
+   ]
+  ]
+ ],
+ "mean_m": 142.4,
+ "high": {
+  "m": 292.5,
+  "at": [
+   38.37207,
+   56.57513
+  ]
+ },
+ "low": {
+  "m": 68.5
+ },
+ "km": {
+  "roads": 15773.1,
+  "trails": 4331.0,
+  "tracks": 23552.0,
+  "streams": 11039.3,
+  "rail": 1387.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 292.5,
+   "at": [
+    38.37207,
+    56.57513
+   ]
+  },
+  {
+   "name": null,
+   "m": 290.5,
+   "at": [
+    38.39061,
+    56.58865
+   ]
+  },
+  {
+   "name": null,
+   "m": 288.0,
+   "at": [
+    38.40194,
+    56.57286
+   ]
+  },
+  {
+   "name": null,
+   "m": 283.0,
+   "at": [
+    38.3434,
+    56.56416
+   ]
+  },
+  {
+   "name": null,
+   "m": 281.5,
+   "at": [
+    38.42237,
+    56.60283
+   ]
+  },
+  {
+   "name": null,
+   "m": 275.0,
+   "at": [
+    38.85203,
+    56.58874
+   ]
+  },
+  {
+   "name": null,
+   "m": 271.5,
+   "at": [
+    38.40709,
+    56.61048
+   ]
+  },
+  {
+   "name": null,
+   "m": 271.5,
+   "at": [
+    38.47129,
+    56.47211
+   ]
+  },
+  {
+   "name": null,
+   "m": 271.0,
+   "at": [
+    38.84191,
+    56.57967
+   ]
+  },
+  {
+   "name": null,
+   "m": 269.0,
+   "at": [
+    38.77805,
+    56.5998
+   ]
+  }
+ ],
+ "extent_km": [
+  190.3,
+  293.4
+ ],
+ "bounds": [
+  38.2681,
+  55.1014,
+  42.9761,
+  56.8127
+ ],
+ "neighbors": [
+  [
+   "ru-iva",
+   "Ivanovo Oblast",
+   "ru"
+  ],
+  [
+   "ru-mos",
+   "Moscow Oblast",
+   "ru"
+  ],
+  [
+   "ru-niz",
+   "Nizhny Novgorod Oblast",
+   "ru"
+  ],
+  [
+   "ru-rya",
+   "Ryazan Oblast",
+   "ru"
+  ],
+  [
+   "ru-yar",
+   "Yaroslavl Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Vladimir",
+  "at": [
+   40.40583,
+   56.12861
+  ]
+ }
+}

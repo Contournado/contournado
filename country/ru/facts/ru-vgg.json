@@ -1,0 +1,210 @@
+{
+ "code": "ru-vgg",
+ "name": "Volgograd Oblast",
+ "wikidata": "Q3819",
+ "capital": [
+  "Volgograd"
+ ],
+ "area_km2": 112890.4,
+ "population": 2434046,
+ "population_year": "2025",
+ "density_km2": 21.56,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Alexeyevsky district",
+    "Bykovsky District",
+    "Danilovsky District",
+    "Dubovsky District",
+    "Frolovo",
+    "Frolovsky District",
+    "Gorodishchensky District",
+    "Ilovlinsky District",
+    "Kalachyovsky District",
+    "Kamyshin",
+    "Kamyshinsky District",
+    "Kikvidzensky District",
+    "Kletsky District",
+    "Kotelnikovsky District",
+    "Kotovsky District",
+    "Kumylzhensky District",
+    "Leninsky District",
+    "Nekhayevsky District",
+    "Nikolayevsky District",
+    "Oktyabrsky District",
+    "Olkhovsky District",
+    "Pallasovsky District",
+    "Rudnyansky District",
+    "Serafimovichsky District",
+    "Sredneakhtubinsky District",
+    "Staropoltavsky District",
+    "Surovikinsky District",
+    "Svetloyarsky District",
+    "Uryupinsky District",
+    "Volgograd",
+    "Volzhsky",
+    "Yelansky District",
+    "Zhirnovsky District",
+    "городской округ Михайловка",
+    "городской округ Урюпинск",
+    "Новоаннинский район",
+    "Новониколаевский район",
+    "Чернышковский район"
+   ]
+  ]
+ ],
+ "mean_m": 97.6,
+ "high": {
+  "m": 358.6,
+  "at": [
+   45.14016,
+   50.56836
+  ],
+  "name": "Serpokrylovskaya",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -17.5
+ },
+ "km": {
+  "roads": 34868.1,
+  "trails": 1520.3,
+  "tracks": 92060.7,
+  "streams": 17030.8,
+  "rail": 2418.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 19,
+ "summits": [
+  {
+   "name": "Serpokrylovskaya",
+   "m": 358.6,
+   "at": [
+    45.13999,
+    50.56825
+   ]
+  },
+  {
+   "name": null,
+   "m": 345.5,
+   "at": [
+    45.17312,
+    50.61478
+   ]
+  },
+  {
+   "name": null,
+   "m": 345.0,
+   "at": [
+    45.16265,
+    50.62131
+   ]
+  },
+  {
+   "name": null,
+   "m": 342.5,
+   "at": [
+    45.15544,
+    50.59287
+   ]
+  },
+  {
+   "name": null,
+   "m": 341.0,
+   "at": [
+    45.1333,
+    50.53126
+   ]
+  },
+  {
+   "name": null,
+   "m": 338.0,
+   "at": [
+    45.17432,
+    50.66561
+   ]
+  },
+  {
+   "name": null,
+   "m": 338.0,
+   "at": [
+    45.14462,
+    50.54905
+   ]
+  },
+  {
+   "name": null,
+   "m": 337.5,
+   "at": [
+    45.14857,
+    50.60421
+   ]
+  },
+  {
+   "name": null,
+   "m": 337.0,
+   "at": [
+    45.15922,
+    50.64504
+   ]
+  },
+  {
+   "name": null,
+   "m": 334.5,
+   "at": [
+    45.19698,
+    50.6642
+   ]
+  }
+ ],
+ "extent_km": [
+  423.0,
+  454.2
+ ],
+ "bounds": [
+  41.1681,
+  47.4438,
+  47.4315,
+  51.2476
+ ],
+ "neighbors": [
+  [
+   "ru-ast",
+   "Astrakhan Oblast",
+   "ru"
+  ],
+  [
+   "ru-kl",
+   "Kalmykia",
+   "ru"
+  ],
+  [
+   "ru-ros",
+   "Rostov Oblast",
+   "ru"
+  ],
+  [
+   "ru-sar",
+   "Saratov Oblast",
+   "ru"
+  ],
+  [
+   "ru-vor",
+   "Voronezh Oblast",
+   "ru"
+  ],
+  [
+   "kz-zap",
+   "West Kazakhstan Region",
+   "kz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   45.1333,
+   50.53126
+  ]
+ }
+}
