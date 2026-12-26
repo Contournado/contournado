@@ -1,0 +1,206 @@
+{
+ "code": "mx-guanajuato",
+ "name": "Guanajuato",
+ "wikidata": "Q46475",
+ "capital": [
+  "Guanajuato"
+ ],
+ "area_km2": 30606.9,
+ "population": 5853677,
+ "population_year": "2015",
+ "density_km2": 191.25,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Abasolo",
+    "Acámbaro",
+    "Apaseo el Alto",
+    "Apaseo el Grande",
+    "Atarjea",
+    "Celaya",
+    "Comonfort",
+    "Coroneo",
+    "Cortazar",
+    "Cuerámaro",
+    "Doctor Mora",
+    "Dolores Hidalgo Cuna de la Independencia Nacional",
+    "Guanajuato",
+    "Huanímaro",
+    "Irapuato",
+    "Jaral del Progreso",
+    "Jerécuaro",
+    "León",
+    "Manuel Doblado",
+    "Moroleón",
+    "Ocampo",
+    "Pueblo Nuevo",
+    "Purísima del Rincón",
+    "Pénjamo",
+    "Romita",
+    "Salamanca",
+    "Salvatierra",
+    "San Diego de la Unión",
+    "San Felipe",
+    "San Francisco del Rincón",
+    "San José Iturbide",
+    "San Luis de la Paz",
+    "San Miguel de Allende",
+    "Santa Catarina",
+    "Santa Cruz de Juventino Rosas",
+    "Santiago Maravatío",
+    "Silao de la Victoria",
+    "Tarandacuao",
+    "Tarimoro",
+    "Tierra Blanca",
+    "Uriangato",
+    "Valle de Santiago",
+    "Victoria",
+    "Villagrán",
+    "Xichú",
+    "Yuriria"
+   ]
+  ]
+ ],
+ "mean_m": 1976.9,
+ "high": {
+  "m": 3338.0,
+  "at": [
+   -100.18098,
+   20.93394
+  ]
+ },
+ "low": {
+  "m": 659.5
+ },
+ "km": {
+  "roads": 56923.7,
+  "trails": 675.6,
+  "tracks": 2028.8,
+  "streams": 2139.8,
+  "rail": 755.1
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 40,
+ "summits": [
+  {
+   "name": null,
+   "m": 3338.0,
+   "at": [
+    -100.18098,
+    20.93394
+   ]
+  },
+  {
+   "name": null,
+   "m": 3169.5,
+   "at": [
+    -100.18167,
+    20.94549
+   ]
+  },
+  {
+   "name": null,
+   "m": 3121.0,
+   "at": [
+    -100.64155,
+    20.21412
+   ]
+  },
+  {
+   "name": "Las Siete Cruces",
+   "m": 3055.5,
+   "at": [
+    -100.40088,
+    20.12243
+   ]
+  },
+  {
+   "name": null,
+   "m": 3053.0,
+   "at": [
+    -100.38234,
+    20.07374
+   ]
+  },
+  {
+   "name": null,
+   "m": 3033.0,
+   "at": [
+    -100.16725,
+    20.94805
+   ]
+  },
+  {
+   "name": null,
+   "m": 2996.0,
+   "at": [
+    -100.62987,
+    20.19865
+   ]
+  },
+  {
+   "name": null,
+   "m": 2984.5,
+   "at": [
+    -100.41976,
+    20.27805
+   ]
+  },
+  {
+   "name": null,
+   "m": 2965.5,
+   "at": [
+    -101.23481,
+    21.24658
+   ]
+  },
+  {
+   "name": "Cerro La Giganta",
+   "m": 2963.5,
+   "at": [
+    -101.32699,
+    21.14351
+   ]
+  }
+ ],
+ "extent_km": [
+  214.2,
+  252.3
+ ],
+ "bounds": [
+  -102.097,
+  19.9128,
+  -99.6713,
+  21.8394
+ ],
+ "neighbors": [
+  [
+   "mx-jalisco",
+   "Jalisco",
+   "mx"
+  ],
+  [
+   "mx-michoacanocampo",
+   "Michoacan de Ocampo",
+   "mx"
+  ],
+  [
+   "mx-queretaroarteaga",
+   "Queretaro de Arteaga",
+   "mx"
+  ],
+  [
+   "mx-sanluispotosi",
+   "San Luis Potosi",
+   "mx"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -100.64155,
+   20.21412
+  ]
+ }
+}

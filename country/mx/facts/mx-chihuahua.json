@@ -1,0 +1,238 @@
+{
+ "code": "mx-chihuahua",
+ "name": "Chihuahua",
+ "wikidata": "Q655",
+ "capital": [
+  "Chihuahua City"
+ ],
+ "area_km2": 247394.0,
+ "population": 3556574,
+ "population_year": "2015",
+ "density_km2": 14.38,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Ahumada",
+    "Aldama",
+    "Allende",
+    "Aquiles Serdán",
+    "Ascensión",
+    "Bachíniva",
+    "Balleza",
+    "Batopilas",
+    "Bocoyna",
+    "Buenaventura",
+    "Camargo",
+    "Carichí",
+    "Casas Grandes",
+    "Chihuahua",
+    "Chínipas",
+    "Coronado",
+    "Coyame del Sotol",
+    "Cuauhtémoc",
+    "Cusihuiriachi",
+    "Delicias",
+    "Dr. Belisario Domínguez",
+    "El Tule",
+    "Galeana",
+    "Gran Morelos",
+    "Guachochi",
+    "Guadalupe",
+    "Guadalupe y Calvo",
+    "Guazapares",
+    "Guerrero",
+    "Gómez Farías",
+    "Hidalgo del Parral",
+    "Huejotitán",
+    "Ignacio Zaragoza",
+    "Janos",
+    "Jiménez",
+    "Julimes",
+    "Juárez",
+    "La Cruz",
+    "López",
+    "Madera",
+    "Maguarichi",
+    "Manuel Benavides",
+    "Matachí",
+    "Matamoros",
+    "Meoqui",
+    "Morelos",
+    "Moris",
+    "Namiquipa",
+    "Nonoava",
+    "Nuevo Casas Grandes",
+    "Ocampo",
+    "Ojinaga",
+    "Praxedis G. Guerrero",
+    "Riva Palacio",
+    "Rosales",
+    "Rosario",
+    "San Francisco de Borja",
+    "San Francisco de Conchos",
+    "San Francisco del Oro",
+    "Santa Bárbara",
+    "Santa Isabel",
+    "Satevó",
+    "Saucillo",
+    "Temósachic",
+    "Urique",
+    "Uruachi",
+    "Valle de Zaragoza"
+   ]
+  ]
+ ],
+ "mean_m": 1629.2,
+ "high": {
+  "m": 3297.0,
+  "at": [
+   -107.04761,
+   25.95611
+  ],
+  "name": "Cerro Mohinora"
+ },
+ "low": {
+  "m": 249.0
+ },
+ "km": {
+  "roads": 65209.9,
+  "trails": 1956.8,
+  "tracks": 52453.1,
+  "streams": 113802.4,
+  "rail": 1491.8
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 1302,
+ "summits": [
+  {
+   "name": "Cerro Mohinora",
+   "m": 3297.0,
+   "at": [
+    -107.04761,
+    25.95611
+   ]
+  },
+  {
+   "name": null,
+   "m": 3187.5,
+   "at": [
+    -107.02804,
+    25.95642
+   ]
+  },
+  {
+   "name": null,
+   "m": 3108.5,
+   "at": [
+    -106.62189,
+    26.26132
+   ]
+  },
+  {
+   "name": "Gasachi",
+   "m": 3080.0,
+   "at": [
+    -107.59469,
+    28.25275
+   ]
+  },
+  {
+   "name": null,
+   "m": 3044.0,
+   "at": [
+    -107.58576,
+    29.2381
+   ]
+  },
+  {
+   "name": null,
+   "m": 3039.5,
+   "at": [
+    -107.60533,
+    28.26499
+   ]
+  },
+  {
+   "name": null,
+   "m": 3031.0,
+   "at": [
+    -107.54233,
+    29.24484
+   ]
+  },
+  {
+   "name": null,
+   "m": 3022.0,
+   "at": [
+    -107.05035,
+    25.97432
+   ]
+  },
+  {
+   "name": null,
+   "m": 3006.0,
+   "at": [
+    -106.62789,
+    26.28087
+   ]
+  },
+  {
+   "name": "Rumurachi",
+   "m": 2989.0,
+   "at": [
+    -107.41925,
+    27.98796
+   ]
+  }
+ ],
+ "extent_km": [
+  692.2,
+  563.4
+ ],
+ "bounds": [
+  -109.0749,
+  25.5588,
+  -103.3068,
+  31.7841
+ ],
+ "neighbors": [
+  [
+   "mx-coahuilazaragoza",
+   "Coahuila de Zaragoza",
+   "mx"
+  ],
+  [
+   "mx-durango",
+   "Durango",
+   "mx"
+  ],
+  [
+   "mx-sinaloa",
+   "Sinaloa",
+   "mx"
+  ],
+  [
+   "mx-sonora",
+   "Sonora",
+   "mx"
+  ],
+  [
+   "us-nm",
+   "New Mexico",
+   "us"
+  ],
+  [
+   "us-tx",
+   "Texas",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Mohinora",
+  "at": [
+   -107.04761,
+   25.95611
+  ]
+ }
+}

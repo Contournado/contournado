@@ -1,0 +1,166 @@
+{
+ "code": "mx-bajacalifornia",
+ "name": "Baja California",
+ "wikidata": "Q58731",
+ "capital": [
+  "Mexicali"
+ ],
+ "area_km2": 72854.9,
+ "population": 3315766,
+ "population_year": "2015",
+ "density_km2": 45.51,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Ensenada",
+    "Mexicali",
+    "Playas de Rosarito",
+    "Tecate",
+    "Tijuana"
+   ]
+  ]
+ ],
+ "mean_m": 514.4,
+ "high": {
+  "m": 3048.5,
+  "at": [
+   -115.37387,
+   30.99048
+  ],
+  "name": "Picacho del Diablo"
+ },
+ "low": {
+  "m": -6.5
+ },
+ "km": {
+  "roads": 30250.7,
+  "trails": 1033.7,
+  "tracks": 3851.8,
+  "streams": 4164.2,
+  "rail": 144.7
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 613,
+ "summits": [
+  {
+   "name": "Picacho del Diablo",
+   "m": 3048.5,
+   "at": [
+    -115.37387,
+    30.99048
+   ]
+  },
+  {
+   "name": "Cerro Botella Azul",
+   "m": 2928.0,
+   "at": [
+    -115.39447,
+    30.9715
+   ]
+  },
+  {
+   "name": null,
+   "m": 2818.5,
+   "at": [
+    -115.45009,
+    31.03432
+   ]
+  },
+  {
+   "name": "Cerro Cerpula",
+   "m": 2811.0,
+   "at": [
+    -115.46451,
+    31.04477
+   ]
+  },
+  {
+   "name": null,
+   "m": 2809.5,
+   "at": [
+    -115.48871,
+    31.09196
+   ]
+  },
+  {
+   "name": "Cerro Pico del Diablo",
+   "m": 2758.0,
+   "at": [
+    -115.37782,
+    30.95147
+   ]
+  },
+  {
+   "name": null,
+   "m": 2756.0,
+   "at": [
+    -115.42794,
+    30.99387
+   ]
+  },
+  {
+   "name": null,
+   "m": 2740.5,
+   "at": [
+    -115.43893,
+    31.01078
+   ]
+  },
+  {
+   "name": "Cerro Venado Blanco",
+   "m": 2716.0,
+   "at": [
+    -115.46948,
+    31.05565
+   ]
+  },
+  {
+   "name": null,
+   "m": 2681.5,
+   "at": [
+    -115.41644,
+    30.95265
+   ]
+  }
+ ],
+ "extent_km": [
+  524.7,
+  539.0
+ ],
+ "bounds": [
+  -118.3665,
+  28.0,
+  -112.7556,
+  32.7186
+ ],
+ "neighbors": [
+  [
+   "mx-bajacaliforniasur",
+   "Baja California Sur",
+   "mx"
+  ],
+  [
+   "mx-sonora",
+   "Sonora",
+   "mx"
+  ],
+  [
+   "us-az",
+   "Arizona",
+   "us"
+  ],
+  [
+   "us-ca",
+   "California",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Picacho del Diablo",
+  "at": [
+   -115.37387,
+   30.99048
+  ]
+ }
+}

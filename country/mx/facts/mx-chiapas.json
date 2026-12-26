@@ -1,0 +1,295 @@
+{
+ "code": "mx-chiapas",
+ "name": "Chiapas",
+ "wikidata": "Q60123",
+ "capital": [
+  "Tuxtla Gutiérrez"
+ ],
+ "area_km2": 72669.2,
+ "population": 5217908,
+ "population_year": "2015",
+ "density_km2": 71.8,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Acacoyagua",
+    "Acala",
+    "Acapetahua",
+    "Aldama",
+    "Altamirano",
+    "Amatenango de la Frontera",
+    "Amatenango del Valle",
+    "Amatán",
+    "Angel Albino Corzo",
+    "Arriaga",
+    "Bejucal de Ocampo",
+    "Bella Vista",
+    "Benemérito de las Américas",
+    "Berriozábal",
+    "Bochil",
+    "Cacahoatán",
+    "Catazajá",
+    "Chalchihuitán",
+    "Chamula",
+    "Chanal",
+    "Chapultenango",
+    "Chenalhó",
+    "Chiapa de Corzo",
+    "Chiapilla",
+    "Chicoasén",
+    "Chicomuselo",
+    "Chilón",
+    "Cintalapa",
+    "Coapilla",
+    "Comitán de Domínguez",
+    "Copainalá",
+    "El Bosque",
+    "El Porvenir",
+    "Escuintla",
+    "Francisco León",
+    "Frontera Comalapa",
+    "Frontera Hidalgo",
+    "Huehuetán",
+    "Huitiupán",
+    "Huixtla",
+    "Huixtán",
+    "Ixhuatán",
+    "Ixtacomitán",
+    "Ixtapa",
+    "Ixtapangajoya",
+    "Jiquipilas",
+    "Jitotol",
+    "Juárez",
+    "La Concordia",
+    "La Grandeza",
+    "La Independencia",
+    "La Libertad",
+    "La Trinitaria",
+    "Larráinzar",
+    "Las Margaritas",
+    "Las Rosas",
+    "Mapastepec",
+    "Maravilla Tenejapa",
+    "Marqués de Comillas",
+    "Mazapa de Madero",
+    "Mazatán",
+    "Metapa",
+    "Mitontic",
+    "Montecristo de Guerrero",
+    "Motozintla",
+    "Nicolás Ruíz",
+    "Ocosingo",
+    "Ocotepec",
+    "Ocozocoautla de Espinosa",
+    "Ostuacán",
+    "Osumacinta",
+    "Oxchuc",
+    "Palenque",
+    "Pantelhó",
+    "Pantepec",
+    "Pichucalco",
+    "Pijijiapan",
+    "Pueblo Nuevo Solistahuacán",
+    "Rayón",
+    "Reforma",
+    "Sabanilla",
+    "Salto de Agua",
+    "San Andrés Duraznal",
+    "San Cristóbal de las Casas",
+    "San Fernando",
+    "San Juan Cancuc",
+    "San Lucas",
+    "Santiago el Pinar",
+    "Siltepec",
+    "Simojovel",
+    "Sitalá",
+    "Socoltenango",
+    "Solosuchiapa",
+    "Soyaló",
+    "Suchiapa",
+    "Suchiate",
+    "Sunuapa",
+    "Tapachula",
+    "Tapalapa",
+    "Tapilula",
+    "Tecpatán",
+    "Tenejapa",
+    "Teopisca",
+    "Tila",
+    "Tonalá",
+    "Totolapa",
+    "Tumbalá",
+    "Tuxtla Chico",
+    "Tuxtla Gutiérrez",
+    "Tuzantán",
+    "Tzimol",
+    "Unión Juárez",
+    "Venustiano Carranza",
+    "Villa Comaltitlán",
+    "Villa Corzo",
+    "Villaflores",
+    "Yajalón",
+    "Zinacantán"
+   ]
+  ]
+ ],
+ "mean_m": 767.0,
+ "high": {
+  "m": 4064.0,
+  "at": [
+   -92.1086,
+   15.1322
+  ],
+  "name": "Volcán Tacaná",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 60266.1,
+  "trails": 852.2,
+  "tracks": 2575.3,
+  "streams": 8999.5,
+  "rail": 473.4
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": "Volcán Tacaná",
+   "m": 4064.0,
+   "at": [
+    -92.1086,
+    15.1322
+   ]
+  },
+  {
+   "name": null,
+   "m": 3095.5,
+   "at": [
+    -92.32455,
+    15.44797
+   ]
+  },
+  {
+   "name": null,
+   "m": 3062.0,
+   "at": [
+    -92.34258,
+    15.42613
+   ]
+  },
+  {
+   "name": null,
+   "m": 3055.0,
+   "at": [
+    -92.26533,
+    15.44615
+   ]
+  },
+  {
+   "name": null,
+   "m": 3046.5,
+   "at": [
+    -92.23941,
+    15.43076
+   ]
+  },
+  {
+   "name": null,
+   "m": 3042.0,
+   "at": [
+    -92.28576,
+    15.45095
+   ]
+  },
+  {
+   "name": null,
+   "m": 3028.0,
+   "at": [
+    -92.33365,
+    15.44152
+   ]
+  },
+  {
+   "name": null,
+   "m": 3015.0,
+   "at": [
+    -92.27305,
+    15.48006
+   ]
+  },
+  {
+   "name": null,
+   "m": 3004.5,
+   "at": [
+    -92.27494,
+    15.46766
+   ]
+  },
+  {
+   "name": null,
+   "m": 2971.0,
+   "at": [
+    -92.2952,
+    15.44946
+   ]
+  }
+ ],
+ "extent_km": [
+  383.7,
+  402.6
+ ],
+ "bounds": [
+  -94.1392,
+  14.5351,
+  -90.3717,
+  17.9853
+ ],
+ "neighbors": [
+  [
+   "mx-oaxaca",
+   "Oaxaca",
+   "mx"
+  ],
+  [
+   "mx-tabasco",
+   "Tabasco",
+   "mx"
+  ],
+  [
+   "mx-veracruzignaciollave",
+   "Veracruz de Ignacio de la Llave",
+   "mx"
+  ],
+  [
+   "gt-hu",
+   "Huehuetenango",
+   "gt"
+  ],
+  [
+   "gt-pe",
+   "Petén",
+   "gt"
+  ],
+  [
+   "gt-qc",
+   "Quiché",
+   "gt"
+  ],
+  [
+   "gt-sm",
+   "San Marcos",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -92.32455,
+   15.44797
+  ]
+ }
+}

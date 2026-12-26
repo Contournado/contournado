@@ -1,0 +1,151 @@
+{
+ "code": "mx-bajacaliforniasur",
+ "name": "Baja California Sur",
+ "wikidata": "Q46508",
+ "capital": [
+  "La Paz"
+ ],
+ "area_km2": 71968.5,
+ "population": 637026,
+ "population_year": "2010",
+ "density_km2": 8.85,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Comondú",
+    "La Paz",
+    "Loreto",
+    "Los Cabos",
+    "Mulegé"
+   ]
+  ]
+ ],
+ "mean_m": 243.9,
+ "high": {
+  "m": 2077.0,
+  "at": [
+   -109.95435,
+   23.53904
+  ],
+  "name": "Sierra de la Laguna"
+ },
+ "low": {
+  "m": -4.5
+ },
+ "km": {
+  "roads": 14835.5,
+  "trails": 796.4,
+  "tracks": 5245.6,
+  "streams": 5385.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 458,
+ "summits": [
+  {
+   "name": "Sierra de la Laguna",
+   "m": 2077.0,
+   "at": [
+    -109.95435,
+    23.53904
+   ]
+  },
+  {
+   "name": "Cerro Picacho la Laguna",
+   "m": 1978.5,
+   "at": [
+    -109.99846,
+    23.55588
+   ]
+  },
+  {
+   "name": null,
+   "m": 1978.0,
+   "at": [
+    -110.01357,
+    23.56344
+   ]
+  },
+  {
+   "name": "Tres Virgenes Volcanic Complex",
+   "m": 1943.0,
+   "at": [
+    -112.59192,
+    27.46997
+   ]
+  },
+  {
+   "name": null,
+   "m": 1907.0,
+   "at": [
+    -109.95555,
+    23.60072
+   ]
+  },
+  {
+   "name": "Cerro Verde",
+   "m": 1895.0,
+   "at": [
+    -109.97855,
+    23.5691
+   ]
+  },
+  {
+   "name": null,
+   "m": 1893.0,
+   "at": [
+    -109.9389,
+    23.50772
+   ]
+  },
+  {
+   "name": null,
+   "m": 1891.0,
+   "at": [
+    -109.89598,
+    23.5222
+   ]
+  },
+  {
+   "name": "Cerro el Candelero",
+   "m": 1874.5,
+   "at": [
+    -109.97254,
+    23.57744
+   ]
+  },
+  {
+   "name": null,
+   "m": 1862.5,
+   "at": [
+    -109.92997,
+    23.29062
+   ]
+  }
+ ],
+ "extent_km": [
+  570.2,
+  584.1
+ ],
+ "bounds": [
+  -115.2236,
+  22.872,
+  -109.4132,
+  28.0
+ ],
+ "neighbors": [
+  [
+   "mx-bajacalifornia",
+   "Baja California",
+   "mx"
+  ]
+ ],
+ "sample": {
+  "name": "Sierra de la Laguna",
+  "at": [
+   -109.95435,
+   23.53904
+  ]
+ }
+}

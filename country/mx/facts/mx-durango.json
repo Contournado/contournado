@@ -1,0 +1,205 @@
+{
+ "code": "mx-durango",
+ "name": "Durango",
+ "wikidata": "Q79918",
+ "capital": [
+  "Durango"
+ ],
+ "area_km2": 123363.3,
+ "population": 1754754,
+ "population_year": "2015",
+ "density_km2": 14.22,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Canatlán",
+    "Canelas",
+    "Coneto de Comonfort",
+    "Cuencamé",
+    "Durango",
+    "El Oro",
+    "General Simón Bolívar",
+    "Guadalupe Victoria",
+    "Guanaceví",
+    "Gómez Palacio",
+    "Hidalgo",
+    "Indé",
+    "Lerdo",
+    "Mapimí",
+    "Mezquital",
+    "Nazas",
+    "Nombre de Dios",
+    "Nuevo Ideal",
+    "Ocampo",
+    "Otáez",
+    "Peñón Blanco",
+    "Poanas",
+    "Pueblo Nuevo",
+    "Pánuco de Coronado",
+    "Rodeo",
+    "San Bernardo",
+    "San Dimas",
+    "San Juan de Guadalupe",
+    "San Juan del Río",
+    "San Luis del Cordero",
+    "San Pedro del Gallo",
+    "Santa Clara",
+    "Santiago Papasquiaro",
+    "Súchil",
+    "Tamazula",
+    "Tepehuanes",
+    "Tlahualilo",
+    "Topia",
+    "Vicente Guerrero"
+   ]
+  ]
+ ],
+ "mean_m": 1882.5,
+ "high": {
+  "m": 3329.5,
+  "at": [
+   -104.94407,
+   23.20608
+  ],
+  "name": "Cerro Gordo"
+ },
+ "low": {
+  "m": 135.5
+ },
+ "km": {
+  "roads": 32274.5,
+  "trails": 362.4,
+  "tracks": 6883.9,
+  "streams": 26135.5,
+  "rail": 639.8
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 79,
+ "summits": [
+  {
+   "name": "Cerro Gordo",
+   "m": 3329.5,
+   "at": [
+    -104.94407,
+    23.20608
+   ]
+  },
+  {
+   "name": "Cerro Barajas",
+   "m": 3285.5,
+   "at": [
+    -106.08287,
+    26.39255
+   ]
+  },
+  {
+   "name": null,
+   "m": 3224.0,
+   "at": [
+    -105.74058,
+    24.076
+   ]
+  },
+  {
+   "name": null,
+   "m": 3223.0,
+   "at": [
+    -105.11041,
+    24.6034
+   ]
+  },
+  {
+   "name": null,
+   "m": 3223.0,
+   "at": [
+    -104.95299,
+    23.21366
+   ]
+  },
+  {
+   "name": null,
+   "m": 3217.0,
+   "at": [
+    -104.92621,
+    23.19914
+   ]
+  },
+  {
+   "name": null,
+   "m": 3189.5,
+   "at": [
+    -104.6325,
+    23.46757
+   ]
+  },
+  {
+   "name": null,
+   "m": 3188.5,
+   "at": [
+    -105.55707,
+    25.47187
+   ]
+  },
+  {
+   "name": null,
+   "m": 3184.0,
+   "at": [
+    -104.62976,
+    23.47891
+   ]
+  },
+  {
+   "name": null,
+   "m": 3181.0,
+   "at": [
+    -106.39203,
+    26.02694
+   ]
+  }
+ ],
+ "extent_km": [
+  500.4,
+  479.5
+ ],
+ "bounds": [
+  -107.2101,
+  22.3451,
+  -102.4727,
+  26.8449
+ ],
+ "neighbors": [
+  [
+   "mx-chihuahua",
+   "Chihuahua",
+   "mx"
+  ],
+  [
+   "mx-coahuilazaragoza",
+   "Coahuila de Zaragoza",
+   "mx"
+  ],
+  [
+   "mx-nayarit",
+   "Nayarit",
+   "mx"
+  ],
+  [
+   "mx-sinaloa",
+   "Sinaloa",
+   "mx"
+  ],
+  [
+   "mx-zacatecas",
+   "Zacatecas",
+   "mx"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Gordo",
+  "at": [
+   -104.94407,
+   23.20608
+  ]
+ }
+}

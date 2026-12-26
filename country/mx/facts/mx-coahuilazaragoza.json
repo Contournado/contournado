@@ -1,0 +1,197 @@
+{
+ "code": "mx-coahuilazaragoza",
+ "name": "Coahuila de Zaragoza",
+ "area_km2": 151583.4,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Abasolo",
+    "Acuña",
+    "Allende",
+    "Arteaga",
+    "Candela",
+    "Castaños",
+    "Cuatro Ciénegas",
+    "Escobedo",
+    "Francisco I. Madero",
+    "Frontera",
+    "General Cepeda",
+    "Guerrero",
+    "Hidalgo",
+    "Jiménez",
+    "Juárez",
+    "Lamadrid",
+    "Matamoros",
+    "Monclova",
+    "Morelos",
+    "Múzquiz",
+    "Nadadores",
+    "Nava",
+    "Ocampo",
+    "Parras",
+    "Piedras Negras",
+    "Progreso",
+    "Ramos Arizpe",
+    "Sabinas",
+    "Sacramento",
+    "Saltillo",
+    "San Buenaventura",
+    "San Juan de Sabinas",
+    "San Pedro",
+    "Sierra Mojada",
+    "Torreón",
+    "Viesca",
+    "Villa Unión",
+    "Zaragoza"
+   ]
+  ]
+ ],
+ "mean_m": 1090.0,
+ "high": {
+  "m": 3712.0,
+  "at": [
+   -100.55675,
+   25.36364
+  ],
+  "name": "La Viga"
+ },
+ "low": {
+  "m": 134.0
+ },
+ "km": {
+  "roads": 34607.2,
+  "trails": 476.6,
+  "tracks": 9382.9,
+  "streams": 20844.3,
+  "rail": 1368.1
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 120,
+ "summits": [
+  {
+   "name": "La Viga",
+   "m": 3712.0,
+   "at": [
+    -100.55675,
+    25.36364
+   ]
+  },
+  {
+   "name": "Sierra de la Marta",
+   "m": 3710.0,
+   "at": [
+    -100.37805,
+    25.20051
+   ]
+  },
+  {
+   "name": null,
+   "m": 3689.0,
+   "at": [
+    -100.39058,
+    25.2047
+   ]
+  },
+  {
+   "name": "Coahuilón",
+   "m": 3566.5,
+   "at": [
+    -100.35539,
+    25.24726
+   ]
+  },
+  {
+   "name": null,
+   "m": 3545.5,
+   "at": [
+    -100.33942,
+    25.2426
+   ]
+  },
+  {
+   "name": null,
+   "m": 3480.5,
+   "at": [
+    -100.37856,
+    25.33029
+   ]
+  },
+  {
+   "name": null,
+   "m": 3449.5,
+   "at": [
+    -101.37746,
+    25.18995
+   ]
+  },
+  {
+   "name": null,
+   "m": 3435.5,
+   "at": [
+    -100.49426,
+    25.34425
+   ]
+  },
+  {
+   "name": null,
+   "m": 3427.5,
+   "at": [
+    -100.35951,
+    25.33355
+   ]
+  },
+  {
+   "name": null,
+   "m": 3417.5,
+   "at": [
+    -100.4613,
+    25.27442
+   ]
+  }
+ ],
+ "extent_km": [
+  593.5,
+  407.6
+ ],
+ "bounds": [
+  -103.96,
+  24.5427,
+  -99.8432,
+  29.88
+ ],
+ "neighbors": [
+  [
+   "mx-chihuahua",
+   "Chihuahua",
+   "mx"
+  ],
+  [
+   "mx-durango",
+   "Durango",
+   "mx"
+  ],
+  [
+   "mx-nuevoleon",
+   "Nuevo Leon",
+   "mx"
+  ],
+  [
+   "mx-zacatecas",
+   "Zacatecas",
+   "mx"
+  ],
+  [
+   "us-tx",
+   "Texas",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "La Viga",
+  "at": [
+   -100.55675,
+   25.36364
+  ]
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "code": "mx-aguascalientes",
+ "name": "Aguascalientes",
+ "wikidata": "Q79952",
+ "capital": [
+  "Aguascalientes"
+ ],
+ "area_km2": 5615.8,
+ "population": 1312544,
+ "population_year": "2015",
+ "density_km2": 233.72,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Aguascalientes",
+    "Asientos",
+    "Calvillo",
+    "Cosío",
+    "El Llano",
+    "Jesús María",
+    "Pabellón de Arteaga",
+    "Rincón de Romos",
+    "San Francisco de los Romo",
+    "San José de Gracia",
+    "Tepezalá"
+   ]
+  ]
+ ],
+ "mean_m": 2062.6,
+ "high": {
+  "m": 3047.5,
+  "at": [
+   -102.60724,
+   22.27393
+  ],
+  "name": "Cerro de La Ardilla"
+ },
+ "low": {
+  "m": 1536.0
+ },
+ "km": {
+  "roads": 10933.4,
+  "trails": 306.3,
+  "tracks": 596.6,
+  "streams": 517.5,
+  "rail": 142.5
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 107,
+ "summits": [
+  {
+   "name": "Cerro de La Ardilla",
+   "m": 3047.5,
+   "at": [
+    -102.60724,
+    22.27393
+   ]
+  },
+  {
+   "name": null,
+   "m": 3005.0,
+   "at": [
+    -102.62269,
+    22.28838
+   ]
+  },
+  {
+   "name": null,
+   "m": 2981.0,
+   "at": [
+    -102.58149,
+    22.2771
+   ]
+  },
+  {
+   "name": null,
+   "m": 2959.0,
+   "at": [
+    -102.64037,
+    22.25518
+   ]
+  },
+  {
+   "name": "El Pujido",
+   "m": 2906.0,
+   "at": [
+    -102.64277,
+    22.23929
+   ]
+  },
+  {
+   "name": null,
+   "m": 2874.5,
+   "at": [
+    -102.56347,
+    22.29076
+   ]
+  },
+  {
+   "name": null,
+   "m": 2868.5,
+   "at": [
+    -102.73908,
+    22.08126
+   ]
+  },
+  {
+   "name": null,
+   "m": 2864.0,
+   "at": [
+    -102.74852,
+    22.0741
+   ]
+  },
+  {
+   "name": null,
+   "m": 2802.0,
+   "at": [
+    -102.64844,
+    22.15966
+   ]
+  },
+  {
+   "name": null,
+   "m": 2773.0,
+   "at": [
+    -102.6438,
+    21.76213
+   ]
+  }
+ ],
+ "extent_km": [
+  93.1,
+  107.2
+ ],
+ "bounds": [
+  -102.8742,
+  21.6223,
+  -101.8353,
+  22.4596
+ ],
+ "neighbors": [
+  [
+   "mx-jalisco",
+   "Jalisco",
+   "mx"
+  ],
+  [
+   "mx-zacatecas",
+   "Zacatecas",
+   "mx"
+  ]
+ ],
+ "sample": {
+  "name": "Aguascalientes",
+  "at": [
+   -102.29611,
+   21.88083
+  ]
+ }
+}

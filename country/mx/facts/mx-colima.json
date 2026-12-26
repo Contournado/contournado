@@ -1,0 +1,160 @@
+{
+ "code": "mx-colima",
+ "name": "Colima",
+ "wikidata": "Q61309",
+ "capital": [
+  "Colima"
+ ],
+ "area_km2": 5763.7,
+ "population": 731391,
+ "population_year": "2020",
+ "density_km2": 126.9,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Armería",
+    "Colima",
+    "Comala",
+    "Coquimatlán",
+    "Cuauhtémoc",
+    "Ixtlahuacán",
+    "Manzanillo",
+    "Minatitlán",
+    "Tecomán",
+    "Villa de Álvarez"
+   ]
+  ]
+ ],
+ "mean_m": 510.2,
+ "high": {
+  "m": 3883.0,
+  "at": [
+   -103.61798,
+   19.51214
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 7559.4,
+  "trails": 378.9,
+  "tracks": 1284.7,
+  "streams": 3451.2,
+  "rail": 144.5
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 102,
+ "summits": [
+  {
+   "name": null,
+   "m": 3883.0,
+   "at": [
+    -103.61798,
+    19.51214
+   ]
+  },
+  {
+   "name": null,
+   "m": 2423.5,
+   "at": [
+    -103.89951,
+    19.40386
+   ]
+  },
+  {
+   "name": null,
+   "m": 2402.5,
+   "at": [
+    -103.93161,
+    19.44563
+   ]
+  },
+  {
+   "name": null,
+   "m": 2381.0,
+   "at": [
+    -103.92268,
+    19.43948
+   ]
+  },
+  {
+   "name": null,
+   "m": 2380.0,
+   "at": [
+    -103.89384,
+    19.41827
+   ]
+  },
+  {
+   "name": null,
+   "m": 2377.0,
+   "at": [
+    -103.90363,
+    19.45744
+   ]
+  },
+  {
+   "name": null,
+   "m": 2327.5,
+   "at": [
+    -103.90054,
+    19.44223
+   ]
+  },
+  {
+   "name": null,
+   "m": 2287.0,
+   "at": [
+    -103.92474,
+    19.41665
+   ]
+  },
+  {
+   "name": null,
+   "m": 2281.5,
+   "at": [
+    -103.88835,
+    19.42895
+   ]
+  },
+  {
+   "name": null,
+   "m": 2253.5,
+   "at": [
+    -103.9577,
+    19.45032
+   ]
+  }
+ ],
+ "extent_km": [
+  130.5,
+  1187.1
+ ],
+ "bounds": [
+  -114.7593,
+  18.339,
+  -103.4864,
+  19.5125
+ ],
+ "neighbors": [
+  [
+   "mx-jalisco",
+   "Jalisco",
+   "mx"
+  ],
+  [
+   "mx-michoacanocampo",
+   "Michoacan de Ocampo",
+   "mx"
+  ]
+ ],
+ "sample": {
+  "name": "Colima",
+  "at": [
+   -103.72812,
+   19.24292
+  ]
+ }
+}
