@@ -364,7 +364,7 @@ def offline_page(c, style):
 %s
 </body>
 </html>
-""" % (E(name), E(T(c["offline"])), url, style, T("Countries"), E(name), E(T(c["offline"])), contact, picture, foot())
+""" % (E(name), E(T(c["offline"])), url, style, T("Countries"), E(name), E(T(c["offline"])), contact, picture, foot().replace("<footer>", '<footer class="noaddress">'))
 
 
 def countries_page(every, all_, style):

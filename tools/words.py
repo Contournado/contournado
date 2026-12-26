@@ -27,6 +27,9 @@ MACHINE = ('This page was translated by machine and may have mistakes. If you fi
            '<a href="mailto:incognati@incognati.com">incognati@incognati.com</a>. If you want to help improve the language quality please '
            'let us know and we can collaborate. We do not have native speakers of most languages on the team.')
 
+# the same without the address, for a page whose footer says so (class="noaddress")
+MACHINE_PLAIN = MACHINE.replace(' at <a href="mailto:incognati@incognati.com">incognati@incognati.com</a>', '')
+
 lang = "en"             # the language being made
 said = {}               # every English sentence asked for: {"sentences": {...}, "names": {...}}
 _books = {"en": {}}
@@ -132,7 +135,7 @@ def finish(page, path, codes, mine=None):
     page = page.replace("</head>", '<!-- languages -->\n%s<script src="/lang.js"></script>\n<!-- /languages -->\n</head>' % links, 1).replace("\n\n<!-- languages -->", "\n<!-- languages -->")
     if lang == "en":
         return page
-    page = page.replace("</footer>", '<p class="machine">%s</p></footer>' % T(MACHINE), 1)
+    page = page.replace("</footer>", '<p class="machine">%s</p></footer>' % T(MACHINE_PLAIN if '<footer class="noaddress">' in page else MACHINE), 1)
     page = re.sub(r'<html lang="en" data-units="us"', '<html lang="en" data-units="metric"', page, count=1)      # feet first only in English
     page = re.sub(r'<html lang="en"', '<html lang="%s"%s' % (lang, ' dir="rtl"' if lang.split("-")[0] in RTL else ""), page, count=1)
     here = BASE + address(path, lang)
@@ -182,6 +185,7 @@ def write(code):
     """text/<code>.json with every sentence and name asked for since the start."""
     path = os.path.join(TEXT, code + ".json")
     T(MACHINE)
+    T(MACHINE_PLAIN)
     b = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {"_name": code, "_number": [",", "."], "_ready": False}
     for part in ("sentences", "names"):
         had = b.get(part, {})
