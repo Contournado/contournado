@@ -1,0 +1,183 @@
+{
+ "code": "cr-a",
+ "name": "Provincia Alajuela",
+ "wikidata": "Q502188",
+ "capital": [
+  "Alajuela"
+ ],
+ "also": "Alajuela Province",
+ "area_km2": 9737.6,
+ "population": 1035464,
+ "population_year": "2022",
+ "density_km2": 106.34,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Alajuela",
+    "Atenas",
+    "Grecia",
+    "Guatuso",
+    "Los Chiles",
+    "Naranjo",
+    "Orotina",
+    "Palmeras",
+    "Poas",
+    "Rio Cuarto",
+    "San Carlos",
+    "San Mateo",
+    "San Ramon",
+    "Sarchi",
+    "Upala",
+    "Zarcero"
+   ]
+  ]
+ ],
+ "mean_m": 421.1,
+ "high": {
+  "m": 2708.5,
+  "at": [
+   -84.22385,
+   10.18865
+  ],
+  "name": "Cima del Volcán Poás"
+ },
+ "low": {
+  "m": 2.5
+ },
+ "km": {
+  "roads": 10489.0,
+  "trails": 360.4,
+  "tracks": 766.4,
+  "streams": 5463.1,
+  "rail": 7.7
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 80,
+ "summits": [
+  {
+   "name": "Cima del Volcán Poás",
+   "m": 2708.5,
+   "at": [
+    -84.22385,
+    10.18865
+   ]
+  },
+  {
+   "name": null,
+   "m": 2629.0,
+   "at": [
+    -84.22694,
+    10.21264
+   ]
+  },
+  {
+   "name": null,
+   "m": 2616.0,
+   "at": [
+    -84.24205,
+    10.17936
+   ]
+  },
+  {
+   "name": "Cerro Pelón",
+   "m": 2314.0,
+   "at": [
+    -84.35569,
+    10.24693
+   ]
+  },
+  {
+   "name": "Volcán Porvenir",
+   "m": 2264.0,
+   "at": [
+    -84.36084,
+    10.26957
+   ]
+  },
+  {
+   "name": "Cerro El Siete",
+   "m": 2257.5,
+   "at": [
+    -84.36427,
+    10.24322
+   ]
+  },
+  {
+   "name": null,
+   "m": 2249.5,
+   "at": [
+    -84.33749,
+    10.23274
+   ]
+  },
+  {
+   "name": null,
+   "m": 2246.0,
+   "at": [
+    -84.34436,
+    10.25352
+   ]
+  },
+  {
+   "name": null,
+   "m": 2212.0,
+   "at": [
+    -84.36994,
+    10.20081
+   ]
+  },
+  {
+   "name": "Cerro Volcán Viejo",
+   "m": 2204.5,
+   "at": [
+    -84.33509,
+    10.25859
+   ]
+  }
+ ],
+ "extent_km": [
+  139.8,
+  139.7
+ ],
+ "bounds": [
+  -85.432,
+  9.8273,
+  -84.1556,
+  11.0844
+ ],
+ "neighbors": [
+  [
+   "cr-g",
+   "Provincia Guanacaste",
+   "cr"
+  ],
+  [
+   "cr-h",
+   "Provincia Heredia",
+   "cr"
+  ],
+  [
+   "cr-p",
+   "Provincia Puntarenas",
+   "cr"
+  ],
+  [
+   "cr-sj",
+   "Provincia San José",
+   "cr"
+  ],
+  [
+   "ni-as",
+   "South Atlantic Autonomous Region",
+   "ni"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -84.22694,
+   10.21264
+  ]
+ }
+}

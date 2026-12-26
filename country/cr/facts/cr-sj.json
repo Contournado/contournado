@@ -1,0 +1,187 @@
+{
+ "code": "cr-sj",
+ "name": "Provincia San José",
+ "wikidata": "Q647808",
+ "capital": [
+  "San José"
+ ],
+ "also": "San José Province",
+ "area_km2": 4959.7,
+ "population": 1601167,
+ "population_year": "2022",
+ "density_km2": 322.83,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Acosta",
+    "Alajuelita",
+    "Aserri",
+    "Curridabat",
+    "Desamparados",
+    "Dota",
+    "Escazu",
+    "Goicoechea",
+    "Leon Cortes Castro",
+    "Montes de Oca",
+    "Mora",
+    "Moravia",
+    "Perez Zeledon",
+    "Puriscal",
+    "San Jose",
+    "Santa Ana",
+    "Tarrazu",
+    "Tibas",
+    "Turrubares",
+    "Vazquez de Coronado"
+   ]
+  ]
+ ],
+ "mean_m": 1145.2,
+ "high": {
+  "m": 3803.0,
+  "at": [
+   -83.48863,
+   9.48419
+  ],
+  "name": "Cerro Pirámide"
+ },
+ "low": {
+  "m": 8.0
+ },
+ "km": {
+  "roads": 8464.6,
+  "trails": 583.8,
+  "tracks": 777.0,
+  "streams": 3252.0,
+  "rail": 26.8
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 110,
+ "summits": [
+  {
+   "name": "Cerro Pirámide",
+   "m": 3803.0,
+   "at": [
+    -83.48863,
+    9.48419
+   ]
+  },
+  {
+   "name": "Cerro Ventisqueros",
+   "m": 3802.5,
+   "at": [
+    -83.51008,
+    9.47556
+   ]
+  },
+  {
+   "name": null,
+   "m": 3782.0,
+   "at": [
+    -83.4991,
+    9.47234
+   ]
+  },
+  {
+   "name": "Cerro Terbi",
+   "m": 3753.5,
+   "at": [
+    -83.49395,
+    9.45643
+   ]
+  },
+  {
+   "name": null,
+   "m": 3753.0,
+   "at": [
+    -83.50631,
+    9.49689
+   ]
+  },
+  {
+   "name": null,
+   "m": 3630.5,
+   "at": [
+    -83.53154,
+    9.50841
+   ]
+  },
+  {
+   "name": "Cerro Buenavista",
+   "m": 3483.5,
+   "at": [
+    -83.75659,
+    9.55411
+   ]
+  },
+  {
+   "name": "Cerro Amó",
+   "m": 3439.0,
+   "at": [
+    -83.48262,
+    9.42933
+   ]
+  },
+  {
+   "name": "Cerro Sákira",
+   "m": 3413.0,
+   "at": [
+    -83.75796,
+    9.5922
+   ]
+  },
+  {
+   "name": null,
+   "m": 3376.0,
+   "at": [
+    -83.86388,
+    9.97384
+   ]
+  }
+ ],
+ "extent_km": [
+  123.1,
+  128.2
+ ],
+ "bounds": [
+  -84.5928,
+  9.08,
+  -83.4251,
+  10.1873
+ ],
+ "neighbors": [
+  [
+   "cr-a",
+   "Provincia Alajuela",
+   "cr"
+  ],
+  [
+   "cr-c",
+   "Provincia Cartago",
+   "cr"
+  ],
+  [
+   "cr-h",
+   "Provincia Heredia",
+   "cr"
+  ],
+  [
+   "cr-l",
+   "Provincia Limón",
+   "cr"
+  ],
+  [
+   "cr-p",
+   "Provincia Puntarenas",
+   "cr"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Pirámide",
+  "at": [
+   -83.48863,
+   9.48419
+  ]
+ }
+}

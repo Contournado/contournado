@@ -1,0 +1,171 @@
+{
+ "code": "bz-cy",
+ "name": "Cayo",
+ "wikidata": "Q508773",
+ "capital": [
+  "San Ignacio"
+ ],
+ "area_km2": 5281.5,
+ "population": 99105,
+ "population_year": "2022",
+ "density_km2": 18.76,
+ "subdivisions": [
+  [
+   "Constituencies",
+   [
+    "Belmopan",
+    "Cayo Central",
+    "Cayo North",
+    "Cayo North East",
+    "Cayo South",
+    "Cayo West"
+   ]
+  ]
+ ],
+ "mean_m": 381.8,
+ "high": {
+  "m": 1094.0,
+  "at": [
+   -89.04822,
+   16.49724
+  ]
+ },
+ "low": {
+  "m": 11.5
+ },
+ "km": {
+  "roads": 2410.7,
+  "trails": 271.5,
+  "tracks": 1396.1,
+  "streams": 7232.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 16,
+ "summits": [
+  {
+   "name": null,
+   "m": 1094.0,
+   "at": [
+    -89.04822,
+    16.49724
+   ]
+  },
+  {
+   "name": null,
+   "m": 1061.0,
+   "at": [
+    -89.01217,
+    16.5053
+   ]
+  },
+  {
+   "name": null,
+   "m": 1052.5,
+   "at": [
+    -88.95879,
+    16.51501
+   ]
+  },
+  {
+   "name": null,
+   "m": 1052.0,
+   "at": [
+    -89.03689,
+    16.50958
+   ]
+  },
+  {
+   "name": null,
+   "m": 1052.0,
+   "at": [
+    -89.01647,
+    16.52505
+   ]
+  },
+  {
+   "name": null,
+   "m": 1042.5,
+   "at": [
+    -89.03054,
+    16.51798
+   ]
+  },
+  {
+   "name": null,
+   "m": 1028.5,
+   "at": [
+    -88.9969,
+    16.50497
+   ]
+  },
+  {
+   "name": null,
+   "m": 1028.0,
+   "at": [
+    -88.67572,
+    16.81087
+   ]
+  },
+  {
+   "name": "Baldy Beacon",
+   "m": 1017.0,
+   "at": [
+    -88.79125,
+    17.0045
+   ]
+  },
+  {
+   "name": null,
+   "m": 1012.0,
+   "at": [
+    -88.99501,
+    16.54184
+   ]
+  }
+ ],
+ "extent_km": [
+  122.2,
+  69.8
+ ],
+ "bounds": [
+  -89.1976,
+  16.3985,
+  -88.5422,
+  17.4971
+ ],
+ "neighbors": [
+  [
+   "bz-bz",
+   "Belize",
+   "bz"
+  ],
+  [
+   "bz-ow",
+   "Orange Walk",
+   "bz"
+  ],
+  [
+   "bz-sc",
+   "Stann Creek",
+   "bz"
+  ],
+  [
+   "bz-tol",
+   "Toledo",
+   "bz"
+  ],
+  [
+   "gt-pe",
+   "Petén",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": "Baldy Beacon",
+  "at": [
+   -88.79125,
+   17.0045
+  ]
+ }
+}

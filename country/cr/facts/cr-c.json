@@ -1,0 +1,159 @@
+{
+ "code": "cr-c",
+ "name": "Provincia Cartago",
+ "wikidata": "Q502181",
+ "capital": [
+  "Cartago"
+ ],
+ "also": "Cartago Province",
+ "area_km2": 3067.4,
+ "population": 545092,
+ "population_year": "2022",
+ "density_km2": 177.71,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Alvarado",
+    "Cartago",
+    "El Guarco",
+    "Jimenez",
+    "La Union",
+    "Oreamuno",
+    "Paraiso",
+    "Turrialba"
+   ]
+  ]
+ ],
+ "mean_m": 1535.6,
+ "high": {
+  "m": 3694.5,
+  "at": [
+   -83.51317,
+   9.50214
+  ]
+ },
+ "low": {
+  "m": 50.5
+ },
+ "km": {
+  "roads": 3372.3,
+  "trails": 202.9,
+  "tracks": 259.3,
+  "streams": 1638.5,
+  "rail": 20.1
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 42,
+ "summits": [
+  {
+   "name": null,
+   "m": 3694.5,
+   "at": [
+    -83.51317,
+    9.50214
+   ]
+  },
+  {
+   "name": "Cerro Uran",
+   "m": 3617.5,
+   "at": [
+    -83.53498,
+    9.50993
+   ]
+  },
+  {
+   "name": "Volcán Irazú",
+   "m": 3428.0,
+   "at": [
+    -83.85444,
+    9.97637
+   ]
+  },
+  {
+   "name": null,
+   "m": 3411.0,
+   "at": [
+    -83.75779,
+    9.5922
+   ]
+  },
+  {
+   "name": "Cerro Asunción",
+   "m": 3395.0,
+   "at": [
+    -83.74921,
+    9.56579
+   ]
+  },
+  {
+   "name": null,
+   "m": 3392.5,
+   "at": [
+    -83.84259,
+    9.97908
+   ]
+  },
+  {
+   "name": null,
+   "m": 3388.5,
+   "at": [
+    -83.75745,
+    9.57493
+   ]
+  },
+  {
+   "name": "Cerros Cuericí (Cerro Chirripocito)",
+   "m": 3384.0,
+   "at": [
+    -83.62939,
+    9.57527
+   ]
+  },
+  {
+   "name": "Cerro Urán",
+   "m": 3331.0,
+   "at": [
+    -83.54922,
+    9.53143
+   ]
+  },
+  {
+   "name": null,
+   "m": 3318.0,
+   "at": [
+    -83.75642,
+    10.01914
+   ]
+  }
+ ],
+ "extent_km": [
+  71.9,
+  85.3
+ ],
+ "bounds": [
+  -84.0881,
+  9.5005,
+  -83.3107,
+  10.1467
+ ],
+ "neighbors": [
+  [
+   "cr-l",
+   "Provincia Limón",
+   "cr"
+  ],
+  [
+   "cr-sj",
+   "Provincia San José",
+   "cr"
+  ]
+ ],
+ "sample": {
+  "name": "Cartago",
+  "at": [
+   -83.92071,
+   9.86429
+  ]
+ }
+}

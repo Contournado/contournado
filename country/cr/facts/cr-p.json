@@ -1,0 +1,184 @@
+{
+ "code": "cr-p",
+ "name": "Provincia Puntarenas",
+ "wikidata": "Q502170",
+ "capital": [
+  "Puntarenas"
+ ],
+ "also": "Puntarenas Province",
+ "area_km2": 11351.9,
+ "population": 500166,
+ "population_year": "2022",
+ "density_km2": 44.06,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Buenos Aires",
+    "Corredores",
+    "Coto Brus",
+    "Esparza",
+    "Garabito",
+    "Golfito",
+    "Montes de Oro",
+    "Osa",
+    "Parrita",
+    "Puerto Jimenez",
+    "Puntarenas",
+    "Quepos"
+   ]
+  ]
+ ],
+ "mean_m": 455.8,
+ "high": {
+  "m": 3274.5,
+  "at": [
+   -83.30478,
+   9.37565
+  ],
+  "name": "Cerro Dúrika"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 9799.7,
+  "trails": 594.2,
+  "tracks": 1610.3,
+  "streams": 5794.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 151,
+ "summits": [
+  {
+   "name": "Cerro Dúrika",
+   "m": 3274.5,
+   "at": [
+    -83.30478,
+    9.37565
+   ]
+  },
+  {
+   "name": "Cerro Bine",
+   "m": 3257.0,
+   "at": [
+    -82.89124,
+    9.08896
+   ]
+  },
+  {
+   "name": "Cerro Echandi",
+   "m": 3163.5,
+   "at": [
+    -82.81983,
+    9.03064
+   ]
+  },
+  {
+   "name": "Cerro Shurivo",
+   "m": 3135.5,
+   "at": [
+    -82.9079,
+    9.08252
+   ]
+  },
+  {
+   "name": "Cerro Naí",
+   "m": 3119.5,
+   "at": [
+    -83.07424,
+    9.21725
+   ]
+  },
+  {
+   "name": "Cerro Eli",
+   "m": 3090.5,
+   "at": [
+    -83.33396,
+    9.38564
+   ]
+  },
+  {
+   "name": null,
+   "m": 3082.0,
+   "at": [
+    -82.87974,
+    9.06997
+   ]
+  },
+  {
+   "name": "Cerro Utyum",
+   "m": 3072.5,
+   "at": [
+    -83.17878,
+    9.32686
+   ]
+  },
+  {
+   "name": null,
+   "m": 3062.0,
+   "at": [
+    -83.427,
+    9.36667
+   ]
+  },
+  {
+   "name": "Cerro Dudu",
+   "m": 3057.0,
+   "at": [
+    -83.07149,
+    9.24267
+   ]
+  }
+ ],
+ "extent_km": [
+  537.9,
+  483.2
+ ],
+ "bounds": [
+  -87.0947,
+  5.4991,
+  -82.7118,
+  10.3361
+ ],
+ "neighbors": [
+  [
+   "cr-a",
+   "Provincia Alajuela",
+   "cr"
+  ],
+  [
+   "cr-g",
+   "Provincia Guanacaste",
+   "cr"
+  ],
+  [
+   "cr-l",
+   "Provincia Limón",
+   "cr"
+  ],
+  [
+   "cr-sj",
+   "Provincia San José",
+   "cr"
+  ],
+  [
+   "pa-1",
+   "Provincia de Bocas del Toro",
+   "pa"
+  ],
+  [
+   "pa-4",
+   "Provincia de Chiriquí",
+   "pa"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Dúrika",
+  "at": [
+   -83.30478,
+   9.37565
+  ]
+ }
+}

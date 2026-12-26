@@ -1,0 +1,172 @@
+{
+ "code": "cr-h",
+ "name": "Provincia Heredia",
+ "wikidata": "Q502192",
+ "capital": [
+  "Heredia"
+ ],
+ "also": "Heredia Province",
+ "area_km2": 2671.5,
+ "population": 479117,
+ "population_year": "2022",
+ "density_km2": 179.34,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Barva",
+    "Belen",
+    "Flores",
+    "Heredia",
+    "San Isidro",
+    "San Pablo",
+    "San Rafael",
+    "Santa Barbara",
+    "Santo Domingo",
+    "Sarapiqui"
+   ]
+  ]
+ ],
+ "mean_m": 436.2,
+ "high": {
+  "m": 2904.5,
+  "at": [
+   -84.10077,
+   10.13103
+  ],
+  "name": "Volcán Barva"
+ },
+ "low": {
+  "m": 2.5
+ },
+ "km": {
+  "roads": 2803.9,
+  "trails": 147.6,
+  "tracks": 325.4,
+  "streams": 1320.2,
+  "rail": 16.2
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 18,
+ "summits": [
+  {
+   "name": "Volcán Barva",
+   "m": 2904.5,
+   "at": [
+    -84.10077,
+    10.13103
+   ]
+  },
+  {
+   "name": "Cerro Delicias",
+   "m": 2294.0,
+   "at": [
+    -84.06301,
+    10.08101
+   ]
+  },
+  {
+   "name": "Cerro Turú",
+   "m": 2143.5,
+   "at": [
+    -84.04429,
+    10.0636
+   ]
+  },
+  {
+   "name": null,
+   "m": 2123.5,
+   "at": [
+    -84.04275,
+    10.19253
+   ]
+  },
+  {
+   "name": "Cerro Zurquí",
+   "m": 2106.5,
+   "at": [
+    -84.02833,
+    10.06039
+   ]
+  },
+  {
+   "name": null,
+   "m": 2093.0,
+   "at": [
+    -84.02867,
+    10.13137
+   ]
+  },
+  {
+   "name": null,
+   "m": 1948.5,
+   "at": [
+    -84.05133,
+    10.17479
+   ]
+  },
+  {
+   "name": null,
+   "m": 1930.0,
+   "at": [
+    -84.01837,
+    10.12309
+   ]
+  },
+  {
+   "name": "Cerro Achiotillal",
+   "m": 1881.5,
+   "at": [
+    -84.02284,
+    10.09892
+   ]
+  },
+  {
+   "name": null,
+   "m": 1573.0,
+   "at": [
+    -84.02884,
+    10.17783
+   ]
+  }
+ ],
+ "extent_km": [
+  92.6,
+  53.6
+ ],
+ "bounds": [
+  -84.2,
+  9.9593,
+  -83.7107,
+  10.7925
+ ],
+ "neighbors": [
+  [
+   "cr-a",
+   "Provincia Alajuela",
+   "cr"
+  ],
+  [
+   "cr-l",
+   "Provincia Limón",
+   "cr"
+  ],
+  [
+   "cr-sj",
+   "Provincia San José",
+   "cr"
+  ],
+  [
+   "ni-as",
+   "South Atlantic Autonomous Region",
+   "ni"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -84.04275,
+   10.19253
+  ]
+ }
+}

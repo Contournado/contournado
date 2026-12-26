@@ -1,0 +1,158 @@
+{
+ "code": "bz-sc",
+ "name": "Stann Creek",
+ "wikidata": "Q502652",
+ "capital": [
+  "Dangriga"
+ ],
+ "area_km2": 2368.1,
+ "population": 46342,
+ "population_year": "2022",
+ "density_km2": 19.57,
+ "subdivisions": [
+  [
+   "Constituencies",
+   [
+    "Dangriga",
+    "Stann Creek West"
+   ]
+  ]
+ ],
+ "mean_m": 178.6,
+ "high": {
+  "m": 1075.0,
+  "at": [
+   -88.61976,
+   16.81251
+  ],
+  "name": "Victoria Peak"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 951.7,
+  "trails": 52.0,
+  "tracks": 787.1,
+  "streams": 4489.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 18,
+ "summits": [
+  {
+   "name": "Victoria Peak",
+   "m": 1075.0,
+   "at": [
+    -88.61976,
+    16.81251
+   ]
+  },
+  {
+   "name": null,
+   "m": 1037.0,
+   "at": [
+    -88.67589,
+    16.81054
+   ]
+  },
+  {
+   "name": null,
+   "m": 1036.0,
+   "at": [
+    -88.77116,
+    16.68725
+   ]
+  },
+  {
+   "name": null,
+   "m": 1009.5,
+   "at": [
+    -88.72705,
+    16.68577
+   ]
+  },
+  {
+   "name": null,
+   "m": 1002.5,
+   "at": [
+    -88.7394,
+    16.68709
+   ]
+  },
+  {
+   "name": null,
+   "m": 954.5,
+   "at": [
+    -88.69632,
+    16.68906
+   ]
+  },
+  {
+   "name": null,
+   "m": 945.5,
+   "at": [
+    -88.71142,
+    16.68791
+   ]
+  },
+  {
+   "name": null,
+   "m": 942.5,
+   "at": [
+    -88.62885,
+    16.95115
+   ]
+  },
+  {
+   "name": "Mount Copetilla",
+   "m": 931.0,
+   "at": [
+    -88.68499,
+    16.7895
+   ]
+  },
+  {
+   "name": "Mount Mossy",
+   "m": 918.5,
+   "at": [
+    -88.54903,
+    16.97135
+   ]
+  }
+ ],
+ "extent_km": [
+  68.2,
+  60.0
+ ],
+ "bounds": [
+  -88.7822,
+  16.5076,
+  -88.219,
+  17.1213
+ ],
+ "neighbors": [
+  [
+   "bz-bz",
+   "Belize",
+   "bz"
+  ],
+  [
+   "bz-cy",
+   "Cayo",
+   "bz"
+  ],
+  [
+   "bz-tol",
+   "Toledo",
+   "bz"
+  ]
+ ],
+ "sample": {
+  "name": "Victoria Peak",
+  "at": [
+   -88.61976,
+   16.81251
+  ]
+ }
+}

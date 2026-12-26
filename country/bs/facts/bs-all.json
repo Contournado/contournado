@@ -1,0 +1,175 @@
+{
+ "code": "bs-all",
+ "name": "Bahamas",
+ "wikidata": "Q778",
+ "capital": [
+  "Nassau"
+ ],
+ "area_km2": 13106.9,
+ "population": 399440,
+ "population_year": "2023",
+ "density_km2": 30.48,
+ "subdivisions": [
+  [
+   "Second Schedule Districts & Third Schedule Districts",
+   [
+    "Acklins",
+    "Berry Islands",
+    "Bimini",
+    "Cat Island",
+    "Central Abaco",
+    "Central Andros",
+    "Central Eleuthera",
+    "City of Freeport",
+    "Crooked Island and Long Cay",
+    "East Grand Bahama",
+    "Exuma",
+    "Grand Cay",
+    "Green Turtle Cay",
+    "Harbour Island",
+    "Hope Town",
+    "Inagua",
+    "Long Island",
+    "Mangrove Cay",
+    "Mayaguana",
+    "Moore's Island",
+    "New Providence",
+    "North Abaco",
+    "North Andros",
+    "North Eleuthera",
+    "Ragged Island",
+    "Rum Cay",
+    "San Salvador",
+    "South Abaco",
+    "South Andros",
+    "South Eleuthera",
+    "Spanish Wells",
+    "West Grand Bahama"
+   ]
+  ]
+ ],
+ "mean_m": 2.7,
+ "high": {
+  "m": 63.0,
+  "at": [
+   -75.37042,
+   24.23232
+  ],
+  "name": "Mount Alvernia",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 4859.4,
+  "trails": 407.7,
+  "tracks": 3891.5,
+  "streams": 138.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": "Mount Alvernia",
+   "m": 63.0,
+   "at": [
+    -75.37042,
+    24.23232
+   ]
+  },
+  {
+   "name": null,
+   "m": 60.5,
+   "at": [
+    -75.45213,
+    24.34044
+   ]
+  },
+  {
+   "name": null,
+   "m": 60.5,
+   "at": [
+    -75.40801,
+    24.29524
+   ]
+  },
+  {
+   "name": null,
+   "m": 58.5,
+   "at": [
+    -75.39737,
+    24.27724
+   ]
+  },
+  {
+   "name": null,
+   "m": 58.0,
+   "at": [
+    -75.42174,
+    24.31964
+   ]
+  },
+  {
+   "name": null,
+   "m": 57.5,
+   "at": [
+    -76.53239,
+    25.37853
+   ]
+  },
+  {
+   "name": null,
+   "m": 57.0,
+   "at": [
+    -75.35634,
+    24.19867
+   ]
+  },
+  {
+   "name": null,
+   "m": 53.5,
+   "at": [
+    -75.74292,
+    24.67517
+   ]
+  },
+  {
+   "name": null,
+   "m": 52.5,
+   "at": [
+    -74.85715,
+    22.92211
+   ]
+  },
+  {
+   "name": null,
+   "m": 51.0,
+   "at": [
+    -75.68936,
+    24.65739
+   ]
+  }
+ ],
+ "extent_km": [
+  707.1,
+  789.0
+ ],
+ "bounds": [
+  -80.476,
+  20.9124,
+  -72.7121,
+  27.2714
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Mount Alvernia",
+  "at": [
+   -75.37042,
+   24.23232
+  ]
+ }
+}

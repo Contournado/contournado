@@ -1,0 +1,163 @@
+{
+ "code": "bz-tol",
+ "name": "Toledo",
+ "wikidata": "Q506049",
+ "capital": [
+  "Punta Gorda"
+ ],
+ "area_km2": 4299.7,
+ "population": 38944,
+ "population_year": "2022",
+ "density_km2": 9.06,
+ "subdivisions": [
+  [
+   "Constituencies",
+   [
+    "Toledo East",
+    "Toledo West"
+   ]
+  ]
+ ],
+ "mean_m": 183.6,
+ "high": {
+  "m": 1128.0,
+  "at": [
+   -89.04565,
+   16.49378
+  ],
+  "name": "Doyle's Delight"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 725.9,
+  "trails": 101.5,
+  "tracks": 790.0,
+  "streams": 3848.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 25,
+ "summits": [
+  {
+   "name": "Doyle's Delight",
+   "m": 1128.0,
+   "at": [
+    -89.04565,
+    16.49378
+   ]
+  },
+  {
+   "name": null,
+   "m": 1080.0,
+   "at": [
+    -89.01063,
+    16.49954
+   ]
+  },
+  {
+   "name": null,
+   "m": 1075.0,
+   "at": [
+    -88.99449,
+    16.49938
+   ]
+  },
+  {
+   "name": null,
+   "m": 1070.0,
+   "at": [
+    -89.09543,
+    16.41163
+   ]
+  },
+  {
+   "name": null,
+   "m": 1048.5,
+   "at": [
+    -88.95913,
+    16.51452
+   ]
+  },
+  {
+   "name": null,
+   "m": 1025.0,
+   "at": [
+    -88.76927,
+    16.68297
+   ]
+  },
+  {
+   "name": null,
+   "m": 1008.5,
+   "at": [
+    -88.73202,
+    16.67706
+   ]
+  },
+  {
+   "name": null,
+   "m": 994.0,
+   "at": [
+    -89.07809,
+    16.4197
+   ]
+  },
+  {
+   "name": null,
+   "m": 993.5,
+   "at": [
+    -88.93407,
+    16.52752
+   ]
+  },
+  {
+   "name": null,
+   "m": 985.0,
+   "at": [
+    -88.95347,
+    16.52999
+   ]
+  }
+ ],
+ "extent_km": [
+  90.1,
+  90.4
+ ],
+ "bounds": [
+  -89.2272,
+  15.8854,
+  -88.3814,
+  16.6955
+ ],
+ "neighbors": [
+  [
+   "bz-cy",
+   "Cayo",
+   "bz"
+  ],
+  [
+   "bz-sc",
+   "Stann Creek",
+   "bz"
+  ],
+  [
+   "gt-iz",
+   "Izabal",
+   "gt"
+  ],
+  [
+   "gt-pe",
+   "Petén",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -89.07809,
+   16.4197
+  ]
+ }
+}

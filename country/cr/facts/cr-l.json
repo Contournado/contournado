@@ -1,0 +1,178 @@
+{
+ "code": "cr-l",
+ "name": "Provincia Limón",
+ "wikidata": "Q642644",
+ "capital": [
+  "Limón"
+ ],
+ "also": "Limón Province",
+ "area_km2": 9160.3,
+ "population": 470383,
+ "population_year": "2022",
+ "density_km2": 51.35,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Guacimo",
+    "Limon",
+    "Matina",
+    "Pococi",
+    "Siquirres",
+    "Talamanca"
+   ]
+  ]
+ ],
+ "mean_m": 592.8,
+ "high": {
+  "m": 3798.0,
+  "at": [
+   -83.48845,
+   9.48419
+  ],
+  "name": "Cerro Chirripó"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5204.4,
+  "trails": 153.0,
+  "tracks": 304.8,
+  "streams": 4238.7,
+  "rail": 186.2
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 53,
+ "summits": [
+  {
+   "name": "Cerro Chirripó",
+   "m": 3798.0,
+   "at": [
+    -83.48845,
+    9.48419
+   ]
+  },
+  {
+   "name": "Cerro Segundo",
+   "m": 3752.0,
+   "at": [
+    -83.50614,
+    9.49689
+   ]
+  },
+  {
+   "name": "Cerro Laguna",
+   "m": 3749.0,
+   "at": [
+    -83.48193,
+    9.50248
+   ]
+  },
+  {
+   "name": "Cerro Sureste",
+   "m": 3729.5,
+   "at": [
+    -83.48125,
+    9.461
+   ]
+  },
+  {
+   "name": "Lomo Larga",
+   "m": 3726.0,
+   "at": [
+    -83.49944,
+    9.50434
+   ]
+  },
+  {
+   "name": "Cerro Weber",
+   "m": 3615.0,
+   "at": [
+    -83.47026,
+    9.52584
+   ]
+  },
+  {
+   "name": "Cerro Sandner",
+   "m": 3597.5,
+   "at": [
+    -83.47713,
+    9.536
+   ]
+  },
+  {
+   "name": "Kamuk",
+   "m": 3539.5,
+   "at": [
+    -83.03235,
+    9.27079
+   ]
+  },
+  {
+   "name": null,
+   "m": 3125.5,
+   "at": [
+    -83.31267,
+    9.38581
+   ]
+  },
+  {
+   "name": null,
+   "m": 3125.0,
+   "at": [
+    -83.30083,
+    9.37599
+   ]
+  }
+ ],
+ "extent_km": [
+  208.0,
+  153.0
+ ],
+ "bounds": [
+  -83.9472,
+  9.0697,
+  -82.5515,
+  10.9399
+ ],
+ "neighbors": [
+  [
+   "cr-c",
+   "Provincia Cartago",
+   "cr"
+  ],
+  [
+   "cr-h",
+   "Provincia Heredia",
+   "cr"
+  ],
+  [
+   "cr-p",
+   "Provincia Puntarenas",
+   "cr"
+  ],
+  [
+   "cr-sj",
+   "Provincia San José",
+   "cr"
+  ],
+  [
+   "pa-1",
+   "Provincia de Bocas del Toro",
+   "pa"
+  ],
+  [
+   "ni-as",
+   "South Atlantic Autonomous Region",
+   "ni"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Chirripó",
+  "at": [
+   -83.48845,
+   9.48419
+  ]
+ }
+}

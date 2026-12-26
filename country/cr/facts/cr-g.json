@@ -1,0 +1,168 @@
+{
+ "code": "cr-g",
+ "name": "Provincia Guanacaste",
+ "wikidata": "Q690026",
+ "capital": [
+  "Liberia"
+ ],
+ "also": "Guanacaste Province",
+ "area_km2": 10139.4,
+ "population": 412808,
+ "population_year": "2022",
+ "density_km2": 40.71,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Abangares",
+    "Bagaces",
+    "Canas",
+    "Carrillo",
+    "Hojancha",
+    "La Cruz",
+    "Liberia",
+    "Nandayure",
+    "Nicoya",
+    "Santa Cruz",
+    "Tilaran"
+   ]
+  ]
+ ],
+ "mean_m": 242.0,
+ "high": {
+  "m": 1973.0,
+  "at": [
+   -85.15168,
+   10.74604
+  ],
+  "name": "Volcán Miravalles"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 8911.9,
+  "trails": 496.8,
+  "tracks": 1613.3,
+  "streams": 5014.9,
+  "rail": 2.5
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 188,
+ "summits": [
+  {
+   "name": "Volcán Miravalles",
+   "m": 1973.0,
+   "at": [
+    -85.15168,
+    10.74604
+   ]
+  },
+  {
+   "name": "Volcán Tenorio",
+   "m": 1912.0,
+   "at": [
+    -85.01195,
+    10.66828
+   ]
+  },
+  {
+   "name": null,
+   "m": 1897.5,
+   "at": [
+    -85.31905,
+    10.80894
+   ]
+  },
+  {
+   "name": "Cráter Von Seebach",
+   "m": 1884.5,
+   "at": [
+    -85.3515,
+    10.82799
+   ]
+  },
+  {
+   "name": null,
+   "m": 1833.5,
+   "at": [
+    -84.79411,
+    10.32024
+   ]
+  },
+  {
+   "name": null,
+   "m": 1821.5,
+   "at": [
+    -84.80407,
+    10.32699
+   ]
+  },
+  {
+   "name": null,
+   "m": 1772.0,
+   "at": [
+    -85.33845,
+    10.81939
+   ]
+  },
+  {
+   "name": "Volcán Cacao",
+   "m": 1654.0,
+   "at": [
+    -85.44728,
+    10.93251
+   ]
+  },
+  {
+   "name": null,
+   "m": 1557.0,
+   "at": [
+    -85.12902,
+    10.72175
+   ]
+  },
+  {
+   "name": null,
+   "m": 1547.5,
+   "at": [
+    -84.83222,
+    10.34439
+   ]
+  }
+ ],
+ "extent_km": [
+  165.3,
+  129.5
+ ],
+ "bounds": [
+  -85.9497,
+  9.7329,
+  -84.767,
+  11.2196
+ ],
+ "neighbors": [
+  [
+   "cr-a",
+   "Provincia Alajuela",
+   "cr"
+  ],
+  [
+   "cr-p",
+   "Provincia Puntarenas",
+   "cr"
+  ],
+  [
+   "ni-as",
+   "South Atlantic Autonomous Region",
+   "ni"
+  ]
+ ],
+ "sample": {
+  "name": "Liberia",
+  "at": [
+   -85.43825,
+   10.62964
+  ]
+ }
+}

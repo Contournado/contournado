@@ -1,0 +1,171 @@
+{
+ "code": "bz-bz",
+ "name": "Belize",
+ "wikidata": "Q506056",
+ "capital": [
+  "Belize City"
+ ],
+ "area_km2": 3636.3,
+ "population": 113630,
+ "population_year": "2022",
+ "density_km2": 31.25,
+ "subdivisions": [
+  [
+   "Constituencies",
+   [
+    "Albert",
+    "Belize Rural North",
+    "Caribbean Shores",
+    "Collet",
+    "Fort George",
+    "Freetown",
+    "Lake Independence",
+    "Mesopotamia",
+    "Pickstock",
+    "Port Loyola",
+    "Queen Square"
+   ]
+  ]
+ ],
+ "mean_m": 17.5,
+ "high": {
+  "m": 400.5,
+  "at": [
+   -88.42114,
+   17.10149
+  ]
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 1260.5,
+  "trails": 75.1,
+  "tracks": 599.3,
+  "streams": 1366.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 400.5,
+   "at": [
+    -88.42114,
+    17.10149
+   ]
+  },
+  {
+   "name": null,
+   "m": 375.5,
+   "at": [
+    -88.39849,
+    17.10182
+   ]
+  },
+  {
+   "name": null,
+   "m": 370.0,
+   "at": [
+    -88.49462,
+    17.10199
+   ]
+  },
+  {
+   "name": null,
+   "m": 362.0,
+   "at": [
+    -88.46784,
+    17.10117
+   ]
+  },
+  {
+   "name": null,
+   "m": 361.5,
+   "at": [
+    -88.44964,
+    17.10921
+   ]
+  },
+  {
+   "name": null,
+   "m": 351.0,
+   "at": [
+    -88.46097,
+    17.10839
+   ]
+  },
+  {
+   "name": null,
+   "m": 310.0,
+   "at": [
+    -88.43505,
+    17.11856
+   ]
+  },
+  {
+   "name": null,
+   "m": 302.0,
+   "at": [
+    -88.48243,
+    17.11511
+   ]
+  },
+  {
+   "name": null,
+   "m": 290.0,
+   "at": [
+    -88.46938,
+    17.12135
+   ]
+  },
+  {
+   "name": null,
+   "m": 273.5,
+   "at": [
+    -88.44295,
+    17.13201
+   ]
+  }
+ ],
+ "extent_km": [
+  120.8,
+  94.2
+ ],
+ "bounds": [
+  -88.6483,
+  17.1007,
+  -87.7599,
+  18.1867
+ ],
+ "neighbors": [
+  [
+   "bz-cy",
+   "Cayo",
+   "bz"
+  ],
+  [
+   "bz-czl",
+   "Corozal",
+   "bz"
+  ],
+  [
+   "bz-ow",
+   "Orange Walk",
+   "bz"
+  ],
+  [
+   "bz-sc",
+   "Stann Creek",
+   "bz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -88.42114,
+   17.10149
+  ]
+ }
+}
