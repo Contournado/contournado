@@ -3,11 +3,11 @@
 The data files are downloads from this country's GitHub release, not files in this folder: GitHub does not keep files
 over 100 MB in a repository.
 
-- All the files: release [ru-v1](https://github.com/Contournado/contournado/releases/tag/ru-v1)
+- All the files: release [ru-v1](https://github.com/Contournado/contournado/releases/tag/ru-v1), and [ru-v1b](https://github.com/Contournado/contournado/releases/tag/ru-v1b)
 - The web page: https://contournado.com/country/ru/
 - For programs: [ru.json](https://github.com/Contournado/contournado/releases/download/ru-v1/ru.json), every area and file with its size and SHA-256
 
-81 districts, 163.5 GB in all, updated 2026-12-26, in alphabetical order (large ones come in pieces):
+81 districts, 163.9 GB in all, updated 2026-12-26, in alphabetical order (large ones come in pieces):
 
 | Area | Vector tiles | GeoPackage | Elevation | Made |
 |---|---|---|---|---|
@@ -260,6 +260,7 @@ over 100 MB in a repository.
 | Yamalo-Nenets Autonomous Okrug, part 4 (`ru-yan-4`) | [ru-yan-4-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-yan-4-contours.pmtiles) (25 MB) | [ru-yan-4-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-yan-4-contours.gpkg.zip) (39 MB) | [ru-yan-4-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-yan-4-elevation.pmtiles) (178 MB) | 2026-12-26 |
 | Yamalo-Nenets Autonomous Okrug, part 5 (`ru-yan-5`) | [ru-yan-5-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-yan-5-contours.pmtiles) (28 MB) | [ru-yan-5-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-yan-5-contours.gpkg.zip) (41 MB) | [ru-yan-5-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-yan-5-elevation.pmtiles) (218 MB) | 2026-12-26 |
 | Yamalo-Nenets Autonomous Okrug, part 6 (`ru-yan-6`) | [ru-yan-6-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-yan-6-contours.pmtiles) (53 MB) | [ru-yan-6-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-yan-6-contours.gpkg.zip) (84 MB) | [ru-yan-6-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1/ru-yan-6-elevation.pmtiles) (275 MB) | 2026-12-26 |
+| Yamalo-Nenets Autonomous Okrug, part 7 (`ru-yan-7`) | [ru-yan-7-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1b/ru-yan-7-contours.pmtiles) (43 MB) | [ru-yan-7-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ru-v1b/ru-yan-7-contours.gpkg.zip) (74 MB) | [ru-yan-7-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ru-v1b/ru-yan-7-elevation.pmtiles) (287 MB) | 2026-12-26 |
 
 Contour lines: CC BY 4.0, with credit: *Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data*. The elevation files keep their sources' terms,
 listed in each area's description (`.json`) and in [DATA-LICENSE.md](../../DATA-LICENSE.md).
