@@ -1,0 +1,159 @@
+{
+ "code": "gl-sm",
+ "name": "Sermersooq",
+ "wikidata": "Q695387",
+ "capital": [
+  "Nuuk"
+ ],
+ "area_km2": 542345.0,
+ "population": 24643,
+ "population_year": "2026",
+ "density_km2": 0.05,
+ "mean_m": 1995.6,
+ "high": {
+  "m": 3664.5,
+  "at": [
+   -29.92375,
+   68.83951
+  ],
+  "name": "Qaqqaq Kershaw"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 72.7,
+  "trails": 463.1,
+  "tracks": 48.6,
+  "streams": 3490.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 859,
+ "summits": [
+  {
+   "name": "Qaqqaq Kershaw",
+   "m": 3664.5,
+   "at": [
+    -29.92375,
+    68.83951
+   ]
+  },
+  {
+   "name": "Gunnbjørn Fjeld",
+   "m": 3659.0,
+   "at": [
+    -29.89869,
+    68.9182
+   ]
+  },
+  {
+   "name": "Qaqqaq Johnson",
+   "m": 3654.5,
+   "at": [
+    -29.94985,
+    68.87184
+   ]
+  },
+  {
+   "name": null,
+   "m": 3595.0,
+   "at": [
+    -29.55537,
+    68.8118
+   ]
+  },
+  {
+   "name": null,
+   "m": 3564.5,
+   "at": [
+    -29.5279,
+    68.81403
+   ]
+  },
+  {
+   "name": null,
+   "m": 3512.5,
+   "at": [
+    -29.90573,
+    68.89249
+   ]
+  },
+  {
+   "name": null,
+   "m": 3487.0,
+   "at": [
+    -29.9174,
+    68.87759
+   ]
+  },
+  {
+   "name": null,
+   "m": 3485.0,
+   "at": [
+    -29.40946,
+    68.7764
+   ]
+  },
+  {
+   "name": null,
+   "m": 3484.0,
+   "at": [
+    -29.60155,
+    68.83214
+   ]
+  },
+  {
+   "name": "Styggehorn",
+   "m": 3465.0,
+   "at": [
+    -30.00289,
+    68.86825
+   ]
+  }
+ ],
+ "extent_km": [
+  1204.1,
+  1361.3
+ ],
+ "bounds": [
+  -52.239,
+  61.1636,
+  -21.4755,
+  71.9922
+ ],
+ "neighbors": [
+  [
+   "gl-av",
+   "Avannaata",
+   "gl"
+  ],
+  [
+   "gl-ku",
+   "Kujalleq",
+   "gl"
+  ],
+  [
+   "gl-uo",
+   "Northeast Greenland National Park",
+   "gl"
+  ],
+  [
+   "gl-qt",
+   "Qeqertalik",
+   "gl"
+  ],
+  [
+   "gl-qe",
+   "Qeqqata",
+   "gl"
+  ]
+ ],
+ "sample": {
+  "name": "Qaqqaq Kershaw",
+  "at": [
+   -29.92375,
+   68.83951
+  ]
+ }
+}
