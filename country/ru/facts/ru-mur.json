@@ -1,0 +1,174 @@
+{
+ "code": "ru-mur",
+ "name": "Murmansk Oblast",
+ "wikidata": "Q1759",
+ "capital": [
+  "Murmansk"
+ ],
+ "area_km2": 143606.8,
+ "population": 656438,
+ "population_year": "2024",
+ "density_km2": 4.57,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Alexandrovsk, Murmansk Oblast",
+    "Kantalahti District",
+    "Koutero District",
+    "Kuola District",
+    "Luujärvi District",
+    "Murmansk",
+    "Olenegorsk",
+    "Petsamo District",
+    "Polyarnye Zori Urban Okrug",
+    "Turja District",
+    "Vidyayevo",
+    "городской округ Апатиты",
+    "городской округ Кировск",
+    "городской округ Мончегорск",
+    "ЗАТО Заозёрск",
+    "ЗАТО Островной",
+    "ЗАТО Североморск"
+   ]
+  ]
+ ],
+ "mean_m": 197.2,
+ "high": {
+  "m": 1201.0,
+  "at": [
+   33.47371,
+   67.72568
+  ],
+  "name": "Yudychvumchorr",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -131.0
+ },
+ "km": {
+  "roads": 8124.8,
+  "trails": 1924.7,
+  "tracks": 12617.7,
+  "streams": 34224.5,
+  "rail": 1388.7
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 984,
+ "summits": [
+  {
+   "name": "Yudychvumchorr",
+   "m": 1201.0,
+   "at": [
+    33.47371,
+    67.72568
+   ]
+  },
+  {
+   "name": null,
+   "m": 1196.0,
+   "at": [
+    33.47165,
+    67.74903
+   ]
+  },
+  {
+   "name": "Lyavochorr",
+   "m": 1190.0,
+   "at": [
+    33.85154,
+    67.83416
+   ]
+  },
+  {
+   "name": "Krestovaya",
+   "m": 1180.0,
+   "at": [
+    33.4514,
+    67.74038
+   ]
+  },
+  {
+   "name": "Indivichvumchorr",
+   "m": 1179.0,
+   "at": [
+    33.4895,
+    67.78099
+   ]
+  },
+  {
+   "name": "pik Fersmana",
+   "m": 1174.5,
+   "at": [
+    33.4162,
+    67.7383
+   ]
+  },
+  {
+   "name": null,
+   "m": 1167.5,
+   "at": [
+    33.81137,
+    67.82716
+   ]
+  },
+  {
+   "name": "Tahtarvumchorr",
+   "m": 1152.0,
+   "at": [
+    33.52212,
+    67.68974
+   ]
+  },
+  {
+   "name": "Kukisvumchorr",
+   "m": 1143.0,
+   "at": [
+    33.65979,
+    67.72854
+   ]
+  },
+  {
+   "name": "Takhtarvumchorr Tsentralnaya",
+   "m": 1141.0,
+   "at": [
+    33.52727,
+    67.67188
+   ]
+  }
+ ],
+ "extent_km": [
+  433.4,
+  541.0
+ ],
+ "bounds": [
+  28.4158,
+  66.0564,
+  41.3932,
+  69.9542
+ ],
+ "neighbors": [
+  [
+   "ru-kr",
+   "Republic of Karelia",
+   "ru"
+  ],
+  [
+   "fi-10",
+   "Lapland",
+   "fi"
+  ],
+  [
+   "no-54",
+   "Troms og Finnmark",
+   "no"
+  ]
+ ],
+ "sample": {
+  "name": "Yudychvumchorr",
+  "at": [
+   33.47371,
+   67.72568
+  ]
+ }
+}

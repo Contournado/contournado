@@ -1,0 +1,200 @@
+{
+ "code": "ru-nvs",
+ "name": "Novosibirsk Oblast",
+ "wikidata": "Q5851",
+ "capital": [
+  "Novosibirsk"
+ ],
+ "area_km2": 177853.1,
+ "population": 2786540,
+ "population_year": "2025",
+ "density_km2": 15.67,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Bagansky District",
+    "Barabinsky District",
+    "Berdsk municipality",
+    "Bolotninsky District",
+    "Chanovsky District",
+    "Cherepanovsky District",
+    "Chistoozyorny District",
+    "Chulymsky District",
+    "Dovolensky District",
+    "Iskitim",
+    "Iskitimsky District",
+    "Karasuksky District",
+    "Kargatsky District",
+    "Kochenyovsky District",
+    "Kochkovsky District",
+    "Koltsovo",
+    "Kolyvansky District",
+    "Krasnozyorsky District",
+    "Kupinsky District",
+    "Kuybyshevsky District",
+    "Kyshtovsky District",
+    "Maslyaninsky District",
+    "Moshkovsky District",
+    "Novosibirsk",
+    "Novosibirsky District",
+    "Ob",
+    "Ordynsky District",
+    "Severny District",
+    "Suzunsky District",
+    "Tatarsky District",
+    "Toguchinsky District",
+    "Ubinsky District",
+    "Ust-Tarksky District",
+    "Vengerovsky District",
+    "Zdvinsky District"
+   ]
+  ]
+ ],
+ "mean_m": 146.0,
+ "high": {
+  "m": 514.0,
+  "at": [
+   85.02173,
+   54.48454
+  ]
+ },
+ "low": {
+  "m": 62.0
+ },
+ "km": {
+  "roads": 30930.0,
+  "trails": 2876.6,
+  "tracks": 28160.4,
+  "streams": 18797.7,
+  "rail": 2914.3
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 42,
+ "summits": [
+  {
+   "name": null,
+   "m": 514.0,
+   "at": [
+    85.02173,
+    54.48454
+   ]
+  },
+  {
+   "name": null,
+   "m": 510.0,
+   "at": [
+    84.756,
+    54.66276
+   ]
+  },
+  {
+   "name": null,
+   "m": 508.5,
+   "at": [
+    84.65352,
+    54.67765
+   ]
+  },
+  {
+   "name": null,
+   "m": 507.5,
+   "at": [
+    84.80029,
+    54.63743
+   ]
+  },
+  {
+   "name": null,
+   "m": 506.0,
+   "at": [
+    84.98603,
+    54.6419
+   ]
+  },
+  {
+   "name": null,
+   "m": 506.0,
+   "at": [
+    85.0413,
+    54.49431
+   ]
+  },
+  {
+   "name": null,
+   "m": 504.5,
+   "at": [
+    84.99701,
+    54.4985
+   ]
+  },
+  {
+   "name": null,
+   "m": 503.0,
+   "at": [
+    84.7893,
+    54.66991
+   ]
+  },
+  {
+   "name": null,
+   "m": 501.5,
+   "at": [
+    84.61129,
+    54.6841
+   ]
+  },
+  {
+   "name": null,
+   "m": 500.0,
+   "at": [
+    84.70983,
+    54.64081
+   ]
+  }
+ ],
+ "extent_km": [
+  438.8,
+  636.1
+ ],
+ "bounds": [
+  75.088,
+  53.2914,
+  85.116,
+  57.2378
+ ],
+ "neighbors": [
+  [
+   "ru-alt",
+   "Altai Krai",
+   "ru"
+  ],
+  [
+   "ru-kem",
+   "Kemerovo Oblast",
+   "ru"
+  ],
+  [
+   "ru-oms",
+   "Omsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-tom",
+   "Tomsk Oblast",
+   "ru"
+  ],
+  [
+   "kz-pav",
+   "Pavlodar Region",
+   "kz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   84.756,
+   54.66276
+  ]
+ }
+}

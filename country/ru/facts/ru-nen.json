@@ -1,0 +1,159 @@
+{
+ "code": "ru-nen",
+ "name": "Nenets Autonomous Okrug",
+ "wikidata": "Q2164",
+ "capital": [
+  "Naryan-Mar"
+ ],
+ "area_km2": 176483.3,
+ "population": 42224,
+ "population_year": "2024",
+ "density_km2": 0.24,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Naryan-Mar",
+    "Zapolyarny District"
+   ]
+  ]
+ ],
+ "mean_m": 78.4,
+ "high": {
+  "m": 423.0,
+  "at": [
+   62.20862,
+   69.4284
+  ],
+  "name": "Gora Moreiz",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -7.5
+ },
+ "km": {
+  "roads": 2788.5,
+  "trails": 2048.6,
+  "tracks": 2322.1,
+  "streams": 40807.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 142,
+ "summits": [
+  {
+   "name": "Gora Moreiz",
+   "m": 423.0,
+   "at": [
+    62.20725,
+    69.42768
+   ]
+  },
+  {
+   "name": "Bolshaya Padeya",
+   "m": 417.5,
+   "at": [
+    61.88418,
+    69.1261
+   ]
+  },
+  {
+   "name": null,
+   "m": 400.5,
+   "at": [
+    61.84007,
+    69.10719
+   ]
+  },
+  {
+   "name": null,
+   "m": 378.5,
+   "at": [
+    62.70507,
+    68.96292
+   ]
+  },
+  {
+   "name": null,
+   "m": 362.5,
+   "at": [
+    62.47865,
+    68.99389
+   ]
+  },
+  {
+   "name": null,
+   "m": 361.0,
+   "at": [
+    62.45238,
+    69.00964
+   ]
+  },
+  {
+   "name": null,
+   "m": 355.5,
+   "at": [
+    61.98976,
+    69.33295
+   ]
+  },
+  {
+   "name": null,
+   "m": 355.0,
+   "at": [
+    62.60585,
+    68.97653
+   ]
+  },
+  {
+   "name": "Tyonderpe",
+   "m": 350.0,
+   "at": [
+    61.83063,
+    69.35941
+   ]
+  },
+  {
+   "name": "Peyumtir",
+   "m": 337.0,
+   "at": [
+    62.11387,
+    69.47691
+   ]
+  }
+ ],
+ "extent_km": [
+  516.6,
+  928.4
+ ],
+ "bounds": [
+  43.2685,
+  65.821,
+  65.6705,
+  70.4664
+ ],
+ "neighbors": [
+  [
+   "ru-ark",
+   "Arkhangelsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-ko",
+   "Komi Republic",
+   "ru"
+  ],
+  [
+   "ru-yan",
+   "Yamalo-Nenets Autonomous Okrug",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Gora Moreiz",
+  "at": [
+   62.20862,
+   69.4284
+  ]
+ }
+}

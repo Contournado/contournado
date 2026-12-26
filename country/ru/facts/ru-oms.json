@@ -1,0 +1,199 @@
+{
+ "code": "ru-oms",
+ "name": "Omsk Oblast",
+ "wikidata": "Q5835",
+ "capital": [
+  "Omsk"
+ ],
+ "area_km2": 141254.8,
+ "population": 1805806,
+ "population_year": "2025",
+ "density_km2": 12.78,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Azovsky Nemetsky National District",
+    "Bolsherechensky District",
+    "Bolsheukovsky District",
+    "Cherlaksky District",
+    "Gorkovsky District",
+    "Isilkulsky District",
+    "Kalachinsky District",
+    "Kolosovsky District",
+    "Kormilovsky District",
+    "Krutinsky District",
+    "Lyubinsky District",
+    "Maryanovsky District",
+    "Moskalensky District",
+    "Muromtsevsky District",
+    "Nazyvayevsky District",
+    "Nizhneomsky District",
+    "Novovarshavsky District",
+    "Odessky District",
+    "Okoneshnikovsky District",
+    "Omsky District",
+    "Pavlogradsky District",
+    "Poltavsky District",
+    "Russko-Polyansky District",
+    "Sargatsky District",
+    "Sedelnikovsky District",
+    "Sherbakulsky District",
+    "Tarsky District",
+    "Tavrichesky District",
+    "Tevrizsky District",
+    "Tyukalinsky District",
+    "Ust-Ishimsky District",
+    "Znamensky District",
+    "городской округ Омск"
+   ]
+  ]
+ ],
+ "mean_m": 109.9,
+ "high": {
+  "m": 173.5,
+  "at": [
+   74.92822,
+   56.67061
+  ],
+  "name": "Local H.P."
+ },
+ "low": {
+  "m": 41.5
+ },
+ "km": {
+  "roads": 30364.0,
+  "trails": 1926.0,
+  "tracks": 45124.4,
+  "streams": 14317.7,
+  "rail": 1516.9
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": "Local H.P.",
+   "m": 173.5,
+   "at": [
+    74.92822,
+    56.67061
+   ]
+  },
+  {
+   "name": null,
+   "m": 173.0,
+   "at": [
+    75.04409,
+    56.68928
+   ]
+  },
+  {
+   "name": null,
+   "m": 172.5,
+   "at": [
+    75.00426,
+    56.66042
+   ]
+  },
+  {
+   "name": null,
+   "m": 171.5,
+   "at": [
+    75.13799,
+    56.73874
+   ]
+  },
+  {
+   "name": null,
+   "m": 171.0,
+   "at": [
+    74.09446,
+    57.46004
+   ]
+  },
+  {
+   "name": null,
+   "m": 171.0,
+   "at": [
+    75.09095,
+    56.67287
+   ]
+  },
+  {
+   "name": null,
+   "m": 170.5,
+   "at": [
+    75.37248,
+    56.76236
+   ]
+  },
+  {
+   "name": null,
+   "m": 170.0,
+   "at": [
+    74.06819,
+    57.41699
+   ]
+  },
+  {
+   "name": null,
+   "m": 169.5,
+   "at": [
+    74.08982,
+    57.43815
+   ]
+  },
+  {
+   "name": null,
+   "m": 169.5,
+   "at": [
+    74.97972,
+    56.78052
+   ]
+  }
+ ],
+ "extent_km": [
+  571.6,
+  370.0
+ ],
+ "bounds": [
+  70.3583,
+  53.4355,
+  76.3036,
+  58.5757
+ ],
+ "neighbors": [
+  [
+   "ru-nvs",
+   "Novosibirsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-tom",
+   "Tomsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-tyu",
+   "Tyumen Oblast",
+   "ru"
+  ],
+  [
+   "kz-sev",
+   "North Kazakhstan Region",
+   "kz"
+  ],
+  [
+   "kz-pav",
+   "Pavlodar Region",
+   "kz"
+  ]
+ ],
+ "sample": {
+  "name": "Local H.P.",
+  "at": [
+   74.92822,
+   56.67061
+  ]
+ }
+}

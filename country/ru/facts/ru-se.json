@@ -1,0 +1,191 @@
+{
+ "code": "ru-se",
+ "name": "North Ossetia–Alania",
+ "wikidata": "Q5237",
+ "capital": [
+  "Vladikavkaz"
+ ],
+ "area_km2": 7993.1,
+ "population": 678879,
+ "population_year": "2024",
+ "density_km2": 84.93,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Alagirsky District",
+    "Ardonsky District",
+    "Digorsky District",
+    "Irafsky District",
+    "Kirovsky District",
+    "Mozdoksky District",
+    "Pravoberezhny District",
+    "Prigorodny District",
+    "Vladikavkaz City District"
+   ]
+  ]
+ ],
+ "mean_m": 1271.5,
+ "high": {
+  "m": 5033.0,
+  "at": [
+   44.51806,
+   42.69713
+  ],
+  "name": "Mount Kazbek",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 108.0
+ },
+ "km": {
+  "roads": 4766.1,
+  "trails": 553.9,
+  "tracks": 1161.2,
+  "streams": 2699.1,
+  "rail": 151.7
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 305,
+ "summits": [
+  {
+   "name": "Mount Kazbek",
+   "m": 5033.0,
+   "at": [
+    44.51806,
+    42.69713
+   ]
+  },
+  {
+   "name": "Djimara",
+   "m": 4749.5,
+   "at": [
+    44.41627,
+    42.71958
+   ]
+  },
+  {
+   "name": "Uilpata",
+   "m": 4587.5,
+   "at": [
+    43.80498,
+    42.77517
+   ]
+  },
+  {
+   "name": "Maili-khokh",
+   "m": 4580.0,
+   "at": [
+    44.47721,
+    42.70886
+   ]
+  },
+  {
+   "name": "Shaukhokh",
+   "m": 4530.0,
+   "at": [
+    44.40442,
+    42.74228
+   ]
+  },
+  {
+   "name": null,
+   "m": 4522.5,
+   "at": [
+    44.49368,
+    42.70268
+   ]
+  },
+  {
+   "name": "Dubl-pik",
+   "m": 4417.5,
+   "at": [
+    43.78386,
+    42.76232
+   ]
+  },
+  {
+   "name": null,
+   "m": 4411.0,
+   "at": [
+    44.39309,
+    42.70533
+   ]
+  },
+  {
+   "name": "Karaugom Vostochnaya",
+   "m": 4372.0,
+   "at": [
+    43.76876,
+    42.79533
+   ]
+  },
+  {
+   "name": "Adaykhokh",
+   "m": 4370.5,
+   "at": [
+    43.86935,
+    42.74619
+   ]
+  }
+ ],
+ "extent_km": [
+  143.2,
+  126.8
+ ],
+ "bounds": [
+  43.3985,
+  42.5469,
+  44.9604,
+  43.8351
+ ],
+ "neighbors": [
+  [
+   "ru-ce",
+   "Chechnya",
+   "ru"
+  ],
+  [
+   "ru-in",
+   "Ingushetia",
+   "ru"
+  ],
+  [
+   "ru-kb",
+   "Kabardino-Balkaria",
+   "ru"
+  ],
+  [
+   "ru-sta",
+   "Stavropol Krai",
+   "ru"
+  ],
+  [
+   "ge-mm",
+   "Mtskheta-Mtianeti",
+   "ge"
+  ],
+  [
+   "ge-rl",
+   "Racha-Lechkhumi and Kvemo Svaneti",
+   "ge"
+  ],
+  [
+   "ge-sk",
+   "Shida Kartli",
+   "ge"
+  ],
+  [
+   "xo-all",
+   "South Ossetia",
+   "xo"
+  ]
+ ],
+ "sample": {
+  "name": "Adaykhokh",
+  "at": [
+   43.86935,
+   42.74619
+  ]
+ }
+}

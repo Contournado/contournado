@@ -1,0 +1,182 @@
+{
+ "code": "ru-ngr",
+ "name": "Novgorod Oblast",
+ "wikidata": "Q2240",
+ "capital": [
+  "Veliky Novgorod"
+ ],
+ "area_km2": 55078.4,
+ "population": 566960,
+ "population_year": "2025",
+ "density_km2": 10.29,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Batetsky District",
+    "Borovichsky District",
+    "Chudovsky District",
+    "Demyansky District",
+    "Kholmsky District",
+    "Khvoyninsky District",
+    "Krestetsky District",
+    "Lyubytinsky District",
+    "Malovishersky District",
+    "Maryovsky District",
+    "Moshenskoy District",
+    "Novgorodsky District",
+    "Okulovsky District",
+    "Parfinsky District",
+    "Pestovsky District",
+    "Poddorsky District",
+    "Shimsky District",
+    "Soletsky District",
+    "Starorussky District",
+    "Valdaysky District",
+    "Veliky Novgorod",
+    "Volotovsky District"
+   ]
+  ]
+ ],
+ "mean_m": 109.0,
+ "high": {
+  "m": 320.0,
+  "at": [
+   32.2465,
+   57.20496
+  ]
+ },
+ "low": {
+  "m": 15.5
+ },
+ "km": {
+  "roads": 16071.5,
+  "trails": 1875.9,
+  "tracks": 9215.9,
+  "streams": 15104.7,
+  "rail": 1315.9
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 16,
+ "summits": [
+  {
+   "name": null,
+   "m": 320.0,
+   "at": [
+    32.2465,
+    57.20496
+   ]
+  },
+  {
+   "name": null,
+   "m": 316.5,
+   "at": [
+    32.34229,
+    57.23099
+   ]
+  },
+  {
+   "name": null,
+   "m": 302.5,
+   "at": [
+    32.97967,
+    57.78279
+   ]
+  },
+  {
+   "name": null,
+   "m": 301.0,
+   "at": [
+    32.3828,
+    57.22895
+   ]
+  },
+  {
+   "name": null,
+   "m": 299.0,
+   "at": [
+    32.93847,
+    57.71464
+   ]
+  },
+  {
+   "name": null,
+   "m": 298.5,
+   "at": [
+    33.3175,
+    57.89355
+   ]
+  },
+  {
+   "name": null,
+   "m": 298.0,
+   "at": [
+    32.36701,
+    57.24668
+   ]
+  },
+  {
+   "name": null,
+   "m": 293.5,
+   "at": [
+    32.75187,
+    57.46503
+   ]
+  },
+  {
+   "name": null,
+   "m": 293.0,
+   "at": [
+    32.80955,
+    57.51596
+   ]
+  },
+  {
+   "name": null,
+   "m": 293.0,
+   "at": [
+    32.72956,
+    57.46928
+   ]
+  }
+ ],
+ "extent_km": [
+  280.6,
+  388.1
+ ],
+ "bounds": [
+  29.6187,
+  56.9091,
+  36.2289,
+  59.4328
+ ],
+ "neighbors": [
+  [
+   "ru-len",
+   "Leningrad oblast",
+   "ru"
+  ],
+  [
+   "ru-psk",
+   "Pskov Oblast",
+   "ru"
+  ],
+  [
+   "ru-tve",
+   "Tver Oblast",
+   "ru"
+  ],
+  [
+   "ru-vlg",
+   "Vologda Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   32.97967,
+   57.78279
+  ]
+ }
+}

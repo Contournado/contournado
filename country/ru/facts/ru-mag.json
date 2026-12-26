@@ -1,0 +1,169 @@
+{
+ "code": "ru-mag",
+ "name": "Magadan Oblast",
+ "wikidata": "Q7971",
+ "capital": [
+  "Magadan"
+ ],
+ "area_km2": 462446.9,
+ "population": 133387,
+ "population_year": "2024",
+ "density_km2": 0.29,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Khasynsky Urban District",
+    "Magadan Urban District",
+    "Olsky Urban District",
+    "Omsukchansky Urban District",
+    "Severo-Evensky Urban District",
+    "Srednekansky Urban District",
+    "Susumansky Urban District",
+    "Tenkinsky Urban District",
+    "Yagodninsky Urban District"
+   ]
+  ]
+ ],
+ "mean_m": 631.7,
+ "high": {
+  "m": 2417.5,
+  "at": [
+   147.7329,
+   64.1164
+  ]
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 5667.1,
+  "trails": 3416.6,
+  "tracks": 5670.9,
+  "streams": 48344.6,
+  "rail": 0.3
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 313,
+ "summits": [
+  {
+   "name": null,
+   "m": 2417.5,
+   "at": [
+    147.7329,
+    64.1164
+   ]
+  },
+  {
+   "name": null,
+   "m": 2417.0,
+   "at": [
+    147.69908,
+    64.13805
+   ]
+  },
+  {
+   "name": null,
+   "m": 2392.0,
+   "at": [
+    147.66286,
+    64.16208
+   ]
+  },
+  {
+   "name": null,
+   "m": 2376.5,
+   "at": [
+    147.67282,
+    64.15355
+   ]
+  },
+  {
+   "name": null,
+   "m": 2369.0,
+   "at": [
+    147.64363,
+    64.17801
+   ]
+  },
+  {
+   "name": null,
+   "m": 2328.0,
+   "at": [
+    147.7959,
+    63.73546
+   ]
+  },
+  {
+   "name": null,
+   "m": 2322.5,
+   "at": [
+    147.71865,
+    64.10179
+   ]
+  },
+  {
+   "name": null,
+   "m": 2295.5,
+   "at": [
+    145.3583,
+    62.7627
+   ]
+  },
+  {
+   "name": null,
+   "m": 2281.0,
+   "at": [
+    147.85666,
+    63.67858
+   ]
+  },
+  {
+   "name": null,
+   "m": 2281.0,
+   "at": [
+    149.11614,
+    62.17652
+   ]
+  }
+ ],
+ "extent_km": [
+  834.3,
+  961.8
+ ],
+ "bounds": [
+  144.7286,
+  58.8367,
+  163.4957,
+  66.3391
+ ],
+ "neighbors": [
+  [
+   "ru-chu",
+   "Chukotka Autonomous Okrug",
+   "ru"
+  ],
+  [
+   "ru-kam",
+   "Kamchatka Krai",
+   "ru"
+  ],
+  [
+   "ru-kha",
+   "Khabarovsk Krai",
+   "ru"
+  ],
+  [
+   "ru-sa",
+   "Sakha Republic",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   147.7959,
+   63.73546
+  ]
+ }
+}

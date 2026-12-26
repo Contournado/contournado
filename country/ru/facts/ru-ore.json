@@ -1,0 +1,217 @@
+{
+ "code": "ru-ore",
+ "name": "Orenburg Oblast",
+ "wikidata": "Q5338",
+ "capital": [
+  "Orenburg"
+ ],
+ "area_km2": 124321.4,
+ "population": 1828655,
+ "population_year": "2024",
+ "density_km2": 14.71,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Abdulinsky District",
+    "Adamovsky District",
+    "Akbulaksky District",
+    "Alexandrovsky District",
+    "Asekeyevsky District",
+    "Belyayevsky District",
+    "Buguruslan",
+    "Buguruslansky District",
+    "Buzuluksky District",
+    "Gaysky District",
+    "Grachyovsky District",
+    "Ileksky District",
+    "Komarovsky",
+    "Krasnogvardeysky District",
+    "Kurmanayevsky District",
+    "Kuvandyksky District",
+    "Kvarkensky District",
+    "Matveyevsky District",
+    "Novoorsky District",
+    "Novosergiyevsky District",
+    "Oktyabrsky District",
+    "Orenburgsky District",
+    "Orsk",
+    "Ponomaryovsky District",
+    "Sakmarsky District",
+    "Saraktashsky District",
+    "Severny District",
+    "Sharlyksky District",
+    "Sol-Iletsky District",
+    "Sorochinsky District",
+    "Svetlinsky District",
+    "Tashlinsky District",
+    "Totsky District",
+    "Tyulgansky District",
+    "Yasnensky District",
+    "городской округ Бузулук",
+    "городской округ Медногорск",
+    "городской округ Новотроицк",
+    "городской округ Оренбург",
+    "Домбаровский район",
+    "Первомайский район",
+    "Переволоцкий район"
+   ]
+  ]
+ ],
+ "mean_m": 218.3,
+ "high": {
+  "m": 669.5,
+  "at": [
+   56.25815,
+   52.54446
+  ]
+ },
+ "low": {
+  "m": 34.0
+ },
+ "km": {
+  "roads": 28517.3,
+  "trails": 1172.7,
+  "tracks": 33122.9,
+  "streams": 19581.3,
+  "rail": 2557.2
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 194,
+ "summits": [
+  {
+   "name": null,
+   "m": 669.5,
+   "at": [
+    56.25815,
+    52.54446
+   ]
+  },
+  {
+   "name": null,
+   "m": 638.5,
+   "at": [
+    56.23773,
+    52.52609
+   ]
+  },
+  {
+   "name": null,
+   "m": 633.0,
+   "at": [
+    56.28957,
+    52.54582
+   ]
+  },
+  {
+   "name": null,
+   "m": 623.0,
+   "at": [
+    56.24871,
+    52.50279
+   ]
+  },
+  {
+   "name": null,
+   "m": 620.5,
+   "at": [
+    56.24288,
+    52.48388
+   ]
+  },
+  {
+   "name": null,
+   "m": 620.0,
+   "at": [
+    56.21593,
+    52.51553
+   ]
+  },
+  {
+   "name": null,
+   "m": 616.0,
+   "at": [
+    56.20528,
+    52.56189
+   ]
+  },
+  {
+   "name": null,
+   "m": 615.0,
+   "at": [
+    56.21043,
+    52.54551
+   ]
+  },
+  {
+   "name": null,
+   "m": 611.0,
+   "at": [
+    56.26863,
+    52.49892
+   ]
+  },
+  {
+   "name": null,
+   "m": 609.0,
+   "at": [
+    56.19567,
+    52.57483
+   ]
+  }
+ ],
+ "extent_km": [
+  430.4,
+  741.3
+ ],
+ "bounds": [
+  50.7682,
+  50.4948,
+  61.6896,
+  54.3656
+ ],
+ "neighbors": [
+  [
+   "ru-ba",
+   "Bashkortostan",
+   "ru"
+  ],
+  [
+   "ru-che",
+   "Chelyabinsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-sam",
+   "Samara Oblast",
+   "ru"
+  ],
+  [
+   "ru-ta",
+   "Tatarstan",
+   "ru"
+  ],
+  [
+   "kz-akt",
+   "Aktobe Region",
+   "kz"
+  ],
+  [
+   "kz-kus",
+   "Kostanay Region",
+   "kz"
+  ],
+  [
+   "kz-zap",
+   "West Kazakhstan Region",
+   "kz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   56.24288,
+   52.48388
+  ]
+ }
+}

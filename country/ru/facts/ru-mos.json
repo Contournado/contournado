@@ -1,0 +1,250 @@
+{
+ "code": "ru-mos",
+ "name": "Moscow Oblast",
+ "wikidata": "Q1697",
+ "capital": [
+  "Krasnogorsk"
+ ],
+ "area_km2": 44435.6,
+ "population": 7708499,
+ "population_year": "2021",
+ "density_km2": 173.48,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Balashikhinsky District",
+    "Chekhovsky District",
+    "Dmitrovsky District",
+    "Dolgoprudny",
+    "Domodedovsky District",
+    "Dubna",
+    "Dzerzhinsky",
+    "Elektrogorsk",
+    "Elektrostal",
+    "Istrinsky District",
+    "Ivanteyevka",
+    "Kashira Urban Okrug",
+    "Khimki Urban Okrug",
+    "Klinsky District",
+    "Kolomensky District",
+    "Kolomna urban okrug",
+    "Korolyov",
+    "Kotelniki",
+    "Krasnogorsky District",
+    "Krasnoznamensk",
+    "Leninsky District",
+    "Lobnya",
+    "Losino-Petrovsky",
+    "Lotoshinsky District",
+    "Lukhovitsky District",
+    "Lytkarino",
+    "Lyuberetsky District",
+    "Mozhaysky District",
+    "Mytishchi Urban Okrug",
+    "Naro-Fominsky District",
+    "Noginsky District",
+    "Orekhovo-Zuyevsky District",
+    "Podolsk Urban Okrug",
+    "Protvino urban okrug",
+    "Pushchino",
+    "Pushkinsky District",
+    "Ramensky District",
+    "Reutov",
+    "Roshal urban okrug",
+    "Ruzsky District",
+    "Sergiyevo-Posadsky District",
+    "Serpukhovsky District",
+    "Shakhovskaya Urban Okrug",
+    "Shatursky District",
+    "Shchyolkovsky District",
+    "Solnechnogorsky District",
+    "Star City",
+    "Stupinsky District",
+    "Taldomsky District",
+    "Vlasikha",
+    "Volokolamsky District",
+    "Voskhod, Moscow Oblast",
+    "Voskresensky District",
+    "Yegoryevsk Urban Okrug",
+    "Zhukovsky",
+    "Zvenigorod",
+    "городской округ Бронницы",
+    "городской округ Зарайск",
+    "городской округ Красноарме",
+    "городской округ Молодёжный",
+    "городской округ Озёры",
+    "городской округ Орехово-Зу",
+    "городской округ Павловский",
+    "городской округ Серебряные",
+    "городской округ Серпухов",
+    "городской округ Фрязино",
+    "городской округ Черноголов",
+    "Одинцовский район"
+   ]
+  ]
+ ],
+ "mean_m": 175.7,
+ "high": {
+  "m": 310.0,
+  "at": [
+   35.47597,
+   55.49397
+  ],
+  "name": "Zamri-Gora",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 95.5
+ },
+ "km": {
+  "roads": 57051.4,
+  "trails": 23205.4,
+  "tracks": 37450.2,
+  "streams": 20268.8,
+  "rail": 4082.4
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 34,
+ "summits": [
+  {
+   "name": "Zamri-Gora",
+   "m": 310.0,
+   "at": [
+    35.47597,
+    55.49397
+   ]
+  },
+  {
+   "name": null,
+   "m": 328.0,
+   "at": [
+    36.41719,
+    56.00936
+   ]
+  },
+  {
+   "name": null,
+   "m": 325.0,
+   "at": [
+    35.47545,
+    55.51273
+   ]
+  },
+  {
+   "name": null,
+   "m": 324.5,
+   "at": [
+    36.39899,
+    56.05511
+   ]
+  },
+  {
+   "name": null,
+   "m": 324.5,
+   "at": [
+    35.47906,
+    55.47842
+   ]
+  },
+  {
+   "name": null,
+   "m": 321.0,
+   "at": [
+    36.42182,
+    55.99497
+   ]
+  },
+  {
+   "name": null,
+   "m": 318.0,
+   "at": [
+    35.37641,
+    55.49912
+   ]
+  },
+  {
+   "name": null,
+   "m": 317.5,
+   "at": [
+    36.42354,
+    56.02568
+   ]
+  },
+  {
+   "name": null,
+   "m": 315.5,
+   "at": [
+    35.49005,
+    55.46596
+   ]
+  },
+  {
+   "name": null,
+   "m": 314.5,
+   "at": [
+    35.42996,
+    55.48172
+   ]
+  }
+ ],
+ "extent_km": [
+  300.6,
+  318.0
+ ],
+ "bounds": [
+  35.1485,
+  54.2557,
+  40.2057,
+  56.9585
+ ],
+ "neighbors": [
+  [
+   "ru-klu",
+   "Kaluga Oblast",
+   "ru"
+  ],
+  [
+   "ru-mow",
+   "Moscow",
+   "ru"
+  ],
+  [
+   "ru-rya",
+   "Ryazan Oblast",
+   "ru"
+  ],
+  [
+   "ru-smo",
+   "Smolensk Oblast",
+   "ru"
+  ],
+  [
+   "ru-tul",
+   "Tula Oblast",
+   "ru"
+  ],
+  [
+   "ru-tve",
+   "Tver Oblast",
+   "ru"
+  ],
+  [
+   "ru-vla",
+   "Vladimir Oblast",
+   "ru"
+  ],
+  [
+   "ru-yar",
+   "Yaroslavl Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Zamri-Gora",
+  "at": [
+   35.47597,
+   55.49397
+  ]
+ }
+}
