@@ -1,0 +1,199 @@
+{
+ "code": "ua-32",
+ "name": "Kyiv Oblast",
+ "wikidata": "Q170036",
+ "capital": [
+  "Kyiv"
+ ],
+ "capital_outside": true,
+ "area_km2": 28139.8,
+ "population": 1795079,
+ "population_year": "2022",
+ "density_km2": 63.79,
+ "subdivisions": [
+  [
+   "Raions",
+   [
+    "Baryshivka",
+    "Bila Tserkva",
+    "Bohuslav",
+    "Borodianka",
+    "Boryspil",
+    "Brovary",
+    "Fastiv",
+    "Ivankiv",
+    "Kaharlyk",
+    "Kyiv-Sviatoshyn",
+    "Makariv",
+    "Obukhiv",
+    "Pereiaslav-Khmelnytskyi",
+    "Poliske",
+    "Rokytne",
+    "Skvyra",
+    "Stavyshche",
+    "Tarashcha",
+    "Tetiiv",
+    "Vasylkiv",
+    "Volodarka",
+    "Vyshhorod",
+    "Zghurivka"
+   ]
+  ]
+ ],
+ "mean_m": 153.2,
+ "high": {
+  "m": 292.5,
+  "at": [
+   29.80926,
+   49.27715
+  ]
+ },
+ "low": {
+  "m": 85.0
+ },
+ "km": {
+  "roads": 28406.0,
+  "trails": 4274.5,
+  "tracks": 32267.3,
+  "streams": 7159.1,
+  "rail": 1138.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 25,
+ "summits": [
+  {
+   "name": null,
+   "m": 292.5,
+   "at": [
+    29.80926,
+    49.27715
+   ]
+  },
+  {
+   "name": null,
+   "m": 291.5,
+   "at": [
+    30.07962,
+    49.35895
+   ]
+  },
+  {
+   "name": null,
+   "m": 290.5,
+   "at": [
+    30.06932,
+    49.36789
+   ]
+  },
+  {
+   "name": null,
+   "m": 289.5,
+   "at": [
+    30.15086,
+    49.34162
+   ]
+  },
+  {
+   "name": null,
+   "m": 289.0,
+   "at": [
+    30.15069,
+    49.36062
+   ]
+  },
+  {
+   "name": null,
+   "m": 287.0,
+   "at": [
+    30.10365,
+    49.38946
+   ]
+  },
+  {
+   "name": null,
+   "m": 285.0,
+   "at": [
+    30.08632,
+    49.38153
+   ]
+  },
+  {
+   "name": null,
+   "m": 283.5,
+   "at": [
+    29.94023,
+    49.38198
+   ]
+  },
+  {
+   "name": null,
+   "m": 282.5,
+   "at": [
+    29.54541,
+    49.34307
+   ]
+  },
+  {
+   "name": null,
+   "m": 281.0,
+   "at": [
+    29.9459,
+    49.3946
+   ]
+  }
+ ],
+ "extent_km": [
+  264.2,
+  205.4
+ ],
+ "bounds": [
+  29.2683,
+  49.1781,
+  32.161,
+  51.5538
+ ],
+ "neighbors": [
+  [
+   "ua-71",
+   "Cherkasy Oblast",
+   "ua"
+  ],
+  [
+   "ua-74",
+   "Chernihiv Oblast",
+   "ua"
+  ],
+  [
+   "ua-30",
+   "Kyiv",
+   "ua"
+  ],
+  [
+   "ua-53",
+   "Poltava Oblast",
+   "ua"
+  ],
+  [
+   "ua-05",
+   "Vinnytsia Oblast",
+   "ua"
+  ],
+  [
+   "ua-18",
+   "Zhytomyr Oblast",
+   "ua"
+  ],
+  [
+   "by-ho",
+   "Gomel",
+   "by"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   29.80926,
+   49.27715
+  ]
+ }
+}

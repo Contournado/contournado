@@ -282,7 +282,7 @@ STATUS = {**{c: "overseas department of " + FRANCE for c in ("gp", "mq", "gf", "
 # places people look for that are in another list, as their source has them
 WITHIN = {"Åland Islands": "fi", "American Samoa": "us", "Christmas Island": "au", "Cocos (Keeling) Islands": "au", "Guam": "us", "Hong Kong": "cn",
           "Macau": "cn", "Norfolk Island": "au", "Northern Mariana Islands": "us", "Puerto Rico": "us", "Sint Maarten": "mf",
-          "United States Virgin Islands": "us", "Occupied Ukraine": "ua", "Crimea": "ua"}
+          "United States Virgin Islands": "us", "Crimea": "ua"}
 
 
 def plain(name):

@@ -1,0 +1,187 @@
+{
+ "code": "ua-74",
+ "name": "Chernihiv Oblast",
+ "wikidata": "Q167874",
+ "capital": [
+  "Chernihiv"
+ ],
+ "area_km2": 31878.5,
+ "population": 959315,
+ "population_year": "2022",
+ "density_km2": 30.09,
+ "subdivisions": [
+  [
+   "Raions",
+   [
+    "Bakhmach",
+    "Bobrovytsia",
+    "Borzna",
+    "Chernihiv",
+    "Horodnia",
+    "Ichnia",
+    "Koriukivka",
+    "Korop",
+    "Kozelets",
+    "Kulykivka",
+    "Mena",
+    "Nizhyn",
+    "Nosivka",
+    "Novhorod-Siverskyi",
+    "Pryluky",
+    "Ripky",
+    "Semenivka",
+    "Snovsk",
+    "Sosnytsia",
+    "Sribne",
+    "Talalaivka",
+    "Varva"
+   ]
+  ]
+ ],
+ "mean_m": 138.7,
+ "high": {
+  "m": 245.5,
+  "at": [
+   32.95753,
+   51.94971
+  ]
+ },
+ "low": {
+  "m": 95.0
+ },
+ "km": {
+  "roads": 21946.2,
+  "trails": 1292.3,
+  "tracks": 18106.2,
+  "streams": 5123.6,
+  "rail": 902.4
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 245.5,
+   "at": [
+    32.95753,
+    51.94971
+   ]
+  },
+  {
+   "name": null,
+   "m": 234.5,
+   "at": [
+    32.88697,
+    51.68804
+   ]
+  },
+  {
+   "name": null,
+   "m": 231.5,
+   "at": [
+    32.86672,
+    51.68186
+   ]
+  },
+  {
+   "name": null,
+   "m": 230.0,
+   "at": [
+    32.98671,
+    51.95373
+   ]
+  },
+  {
+   "name": null,
+   "m": 229.0,
+   "at": [
+    33.05211,
+    51.69729
+   ]
+  },
+  {
+   "name": null,
+   "m": 228.0,
+   "at": [
+    33.07666,
+    52.01959
+   ]
+  },
+  {
+   "name": null,
+   "m": 227.0,
+   "at": [
+    32.88045,
+    52.14491
+   ]
+  },
+  {
+   "name": null,
+   "m": 225.5,
+   "at": [
+    33.03872,
+    51.70325
+   ]
+  },
+  {
+   "name": null,
+   "m": 225.0,
+   "at": [
+    32.93572,
+    51.96642
+   ]
+  },
+  {
+   "name": null,
+   "m": 225.0,
+   "at": [
+    32.8468,
+    51.6907
+   ]
+  }
+ ],
+ "extent_km": [
+  226.1,
+  209.7
+ ],
+ "bounds": [
+  30.4842,
+  50.3456,
+  33.5007,
+  52.3791
+ ],
+ "neighbors": [
+  [
+   "ua-32",
+   "Kyiv Oblast",
+   "ua"
+  ],
+  [
+   "ua-53",
+   "Poltava Oblast",
+   "ua"
+  ],
+  [
+   "ua-59",
+   "Sumy Oblast",
+   "ua"
+  ],
+  [
+   "ru-bry",
+   "Bryansk Oblast",
+   "ru"
+  ],
+  [
+   "by-ho",
+   "Gomel",
+   "by"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   32.95753,
+   51.94971
+  ]
+ }
+}

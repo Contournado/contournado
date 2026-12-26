@@ -1,0 +1,197 @@
+{
+ "code": "ua-12",
+ "name": "Dnipropetrovsk Oblast",
+ "wikidata": "Q170672",
+ "capital": [
+  "Dnipro"
+ ],
+ "area_km2": 31912.2,
+ "population": 3096485,
+ "population_year": "2022",
+ "density_km2": 97.03,
+ "subdivisions": [
+  [
+   "Raions",
+   [
+    "Apostolove",
+    "Dnipro",
+    "Krynychky",
+    "Kryvyi Rih",
+    "Mahdalynivka",
+    "Mezhova",
+    "Nikopol",
+    "Novomoskovsk",
+    "Pavlohrad",
+    "Petropavlivka",
+    "Petrykivka",
+    "Piatykhatky",
+    "Pokrovske",
+    "Shyroke",
+    "Sofiyivka",
+    "Solone",
+    "Synelnykove",
+    "Tomakivka",
+    "Tsarychanka",
+    "Vasylkivka",
+    "Verkhnodniprovsk",
+    "Yurivka"
+   ]
+  ]
+ ],
+ "mean_m": 106.3,
+ "high": {
+  "m": 229.5,
+  "at": [
+   33.51079,
+   48.15469
+  ]
+ },
+ "low": {
+  "m": -317.0
+ },
+ "km": {
+  "roads": 27418.9,
+  "trails": 3509.6,
+  "tracks": 31226.5,
+  "streams": 8988.6,
+  "rail": 1590.9
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 229.5,
+   "at": [
+    33.51079,
+    48.15469
+   ]
+  },
+  {
+   "name": null,
+   "m": 227.0,
+   "at": [
+    36.29977,
+    48.09568
+   ]
+  },
+  {
+   "name": null,
+   "m": 224.0,
+   "at": [
+    36.32226,
+    48.09912
+   ]
+  },
+  {
+   "name": null,
+   "m": 214.5,
+   "at": [
+    36.38715,
+    48.11677
+   ]
+  },
+  {
+   "name": null,
+   "m": 213.0,
+   "at": [
+    36.3626,
+    48.11768
+   ]
+  },
+  {
+   "name": null,
+   "m": 212.0,
+   "at": [
+    36.4129,
+    48.11688
+   ]
+  },
+  {
+   "name": null,
+   "m": 208.0,
+   "at": [
+    36.86042,
+    48.24267
+   ]
+  },
+  {
+   "name": null,
+   "m": 205.0,
+   "at": [
+    36.37599,
+    48.10256
+   ]
+  },
+  {
+   "name": null,
+   "m": 204.5,
+   "at": [
+    36.43075,
+    48.10909
+   ]
+  },
+  {
+   "name": null,
+   "m": 203.0,
+   "at": [
+    34.98553,
+    48.43996
+   ]
+  }
+ ],
+ "extent_km": [
+  193.2,
+  294.4
+ ],
+ "bounds": [
+  32.9596,
+  47.4566,
+  36.9369,
+  49.1939
+ ],
+ "neighbors": [
+  [
+   "ua-14",
+   "Donetsk Oblast",
+   "ua"
+  ],
+  [
+   "ua-63",
+   "Kharkiv Oblast",
+   "ua"
+  ],
+  [
+   "ua-65",
+   "Kherson Oblast",
+   "ua"
+  ],
+  [
+   "ua-35",
+   "Kirovohrad Oblast",
+   "ua"
+  ],
+  [
+   "ua-48",
+   "Mykolaiv Oblast",
+   "ua"
+  ],
+  [
+   "ua-53",
+   "Poltava Oblast",
+   "ua"
+  ],
+  [
+   "ua-23",
+   "Zaporizhia Oblast",
+   "ua"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   36.29977,
+   48.09568
+  ]
+ }
+}

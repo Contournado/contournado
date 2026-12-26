@@ -1,0 +1,184 @@
+{
+ "code": "ua-77",
+ "name": "Chernivtsi Oblast",
+ "wikidata": "Q168856",
+ "capital": [
+  "Chernivtsi"
+ ],
+ "area_km2": 8102.4,
+ "population": 890457,
+ "population_year": "2022",
+ "density_km2": 109.9,
+ "subdivisions": [
+  [
+   "Raions",
+   [
+    "Hertsa",
+    "Hlyboka",
+    "Khotyn",
+    "Kitsman",
+    "Novoselytsia",
+    "Putyla",
+    "Storozhynets",
+    "Vyzhnytsia",
+    "Zastavna"
+   ]
+  ]
+ ],
+ "mean_m": 392.1,
+ "high": {
+  "m": 1575.0,
+  "at": [
+   25.01441,
+   47.80664
+  ]
+ },
+ "low": {
+  "m": 70.5
+ },
+ "km": {
+  "roads": 10258.4,
+  "trails": 1107.4,
+  "tracks": 9499.7,
+  "streams": 4764.4,
+  "rail": 390.6
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 117,
+ "summits": [
+  {
+   "name": null,
+   "m": 1575.0,
+   "at": [
+    25.01441,
+    47.80664
+   ]
+  },
+  {
+   "name": "Yarovytsia",
+   "m": 1567.0,
+   "at": [
+    25.02969,
+    47.79372
+   ]
+  },
+  {
+   "name": "Tomnatyk",
+   "m": 1567.0,
+   "at": [
+    25.03381,
+    47.76454
+   ]
+  },
+  {
+   "name": null,
+   "m": 1525.0,
+   "at": [
+    25.04617,
+    47.75739
+   ]
+  },
+  {
+   "name": "Zmiievona",
+   "m": 1498.5,
+   "at": [
+    24.95793,
+    47.76846
+   ]
+  },
+  {
+   "name": null,
+   "m": 1485.0,
+   "at": [
+    24.9466,
+    47.72944
+   ]
+  },
+  {
+   "name": "Dvorelets Verkhnii",
+   "m": 1468.0,
+   "at": [
+    25.03037,
+    47.86368
+   ]
+  },
+  {
+   "name": null,
+   "m": 1465.5,
+   "at": [
+    25.06351,
+    47.74065
+   ]
+  },
+  {
+   "name": null,
+   "m": 1463.0,
+   "at": [
+    24.94025,
+    47.74319
+   ]
+  },
+  {
+   "name": "Losova",
+   "m": 1439.5,
+   "at": [
+    25.07449,
+    47.88475
+   ]
+  }
+ ],
+ "extent_km": [
+  105.7,
+  194.8
+ ],
+ "bounds": [
+  24.9084,
+  47.725,
+  27.5332,
+  48.6757
+ ],
+ "neighbors": [
+  [
+   "ua-26",
+   "Ivano-Frankivsk Oblast",
+   "ua"
+  ],
+  [
+   "ua-68",
+   "Khmelnytskyi Oblast",
+   "ua"
+  ],
+  [
+   "ua-61",
+   "Ternopil Oblast",
+   "ua"
+  ],
+  [
+   "ua-05",
+   "Vinnytsia Oblast",
+   "ua"
+  ],
+  [
+   "ro-botosani",
+   "Botosani",
+   "ro"
+  ],
+  [
+   "md-all",
+   "Moldova",
+   "md"
+  ],
+  [
+   "ro-suceava",
+   "Suceava",
+   "ro"
+  ]
+ ],
+ "sample": {
+  "name": "Losova",
+  "at": [
+   25.07449,
+   47.88475
+  ]
+ }
+}

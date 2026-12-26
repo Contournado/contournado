@@ -1,0 +1,176 @@
+{
+ "code": "ua-07",
+ "name": "Volyn Oblast",
+ "wikidata": "Q167859",
+ "capital": [
+  "Lutsk"
+ ],
+ "area_km2": 20149.3,
+ "population": 1021356,
+ "population_year": "2022",
+ "density_km2": 50.69,
+ "subdivisions": [
+  [
+   "Raions",
+   [
+    "Horokhiv",
+    "Ivanychi",
+    "Kamin-Kashyrskyi",
+    "Kivertsi",
+    "Kovel",
+    "Liubeshiv",
+    "Liuboml",
+    "Lokachi",
+    "Lutsk\t",
+    "Manevychi",
+    "Ratne",
+    "Rozhyshche",
+    "Shatsk",
+    "Stara Vyzhivka",
+    "Turiisk",
+    "Volodymyr"
+   ]
+  ]
+ ],
+ "mean_m": 186.7,
+ "high": {
+  "m": 310.5,
+  "at": [
+   24.81133,
+   50.39478
+  ]
+ },
+ "low": {
+  "m": 139.5
+ },
+ "km": {
+  "roads": 13616.9,
+  "trails": 1246.3,
+  "tracks": 16133.7,
+  "streams": 3370.2,
+  "rail": 751.5
+ },
+ "osm_date": "2026-12-25",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 310.5,
+   "at": [
+    24.81133,
+    50.39478
+   ]
+  },
+  {
+   "name": null,
+   "m": 307.0,
+   "at": [
+    24.73958,
+    50.3904
+   ]
+  },
+  {
+   "name": null,
+   "m": 304.5,
+   "at": [
+    24.84309,
+    50.72651
+   ]
+  },
+  {
+   "name": null,
+   "m": 302.0,
+   "at": [
+    24.99913,
+    50.38898
+   ]
+  },
+  {
+   "name": null,
+   "m": 287.5,
+   "at": [
+    24.96428,
+    50.39675
+   ]
+  },
+  {
+   "name": null,
+   "m": 287.5,
+   "at": [
+    25.01853,
+    50.38099
+   ]
+  },
+  {
+   "name": null,
+   "m": 286.5,
+   "at": [
+    24.78473,
+    50.74454
+   ]
+  },
+  {
+   "name": null,
+   "m": 286.5,
+   "at": [
+    24.7964,
+    50.60366
+   ]
+  },
+  {
+   "name": null,
+   "m": 284.0,
+   "at": [
+    24.83708,
+    50.62328
+   ]
+  },
+  {
+   "name": null,
+   "m": 283.5,
+   "at": [
+    25.01012,
+    50.40748
+   ]
+  }
+ ],
+ "extent_km": [
+  187.0,
+  174.8
+ ],
+ "bounds": [
+  23.6054,
+  50.2873,
+  26.1073,
+  51.9692
+ ],
+ "neighbors": [
+  [
+   "ua-46",
+   "Lviv Oblast",
+   "ua"
+  ],
+  [
+   "ua-56",
+   "Rivne Oblast",
+   "ua"
+  ],
+  [
+   "by-br",
+   "Brest",
+   "by"
+  ],
+  [
+   "pl-lu",
+   "Lublin Voivodeship",
+   "pl"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   24.84309,
+   50.72651
+  ]
+ }
+}
