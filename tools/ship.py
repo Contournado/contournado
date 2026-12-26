@@ -169,6 +169,8 @@ def main(code):
     c = countries().get(cc)
     if not c:
         raise SystemExit("no folder country/%s/" % cc)
+    if c.get("offline"):
+        raise SystemExit("%s is offline; nothing is released" % c["name"])
     tag = tag_of(c)
     release(tag, "Contour lines: " + c["name"], notes(c))
     files = [os.path.join(folder, f["name"]) for f in meta["files"]] + [meta_path]

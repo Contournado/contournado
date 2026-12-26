@@ -54,7 +54,6 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [se](se/) | Sweden | 22 districts | 5.4 GB | [se-v1](https://github.com/Contournado/contournado/releases/tag/se-v1) | https://contournado.com/country/se/ |
 | [ch](ch/) | Switzerland | 26 districts | 1.7 GB | [ch-v1](https://github.com/Contournado/contournado/releases/tag/ch-v1) | https://contournado.com/country/ch/ |
 | [xt](xt/) | Transnistria | the whole country | 55 MB | [xt-v1](https://github.com/Contournado/contournado/releases/tag/xt-v1) | https://contournado.com/country/xt/ |
-| [ua](ua/) | Ukraine | 27 districts | 4.1 GB | [ua-v1](https://github.com/Contournado/contournado/releases/tag/ua-v1) | https://contournado.com/country/ua/ |
 | [gb](gb/) | United Kingdom | 4 districts | 1.7 GB | [gb-v1](https://github.com/Contournado/contournado/releases/tag/gb-v1) | https://contournado.com/country/gb/ |
 | [us](us/) | United States of America | 51 states and territories | 61.8 GB | [us-v1](https://github.com/Contournado/contournado/releases/tag/us-v1) | https://contournado.com/country/us/ |
 | [va](va/) | Vatican City | the whole country | 9 MB | [va-v1](https://github.com/Contournado/contournado/releases/tag/va-v1) | https://contournado.com/country/va/ |

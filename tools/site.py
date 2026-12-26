@@ -59,7 +59,7 @@ def countries():
     for f in sorted(glob.glob(os.path.join(ROOT, "country", "*", "country.json"))):
         c = json.load(open(f))
         rows = [json.load(open(p)) for p in glob.glob(os.path.join(os.path.dirname(f), "released", "*.json"))]
-        if rows:
+        if rows and not c.get("offline"):
             # pieces of an area (Eastern Montana) sort with the area they are part of
             c["rows"] = sorted(rows, key=lambda r: (((r.get("part_of") or {}).get("name") or r["name"]).lower(), r["name"].lower(), r["code"]))
             out.append(c)
@@ -289,12 +289,13 @@ def world_map(every):
     done = {c["prefix"]: c for c in every}
     shapes = []
     for cc, x in sorted(w["lands"].items(), key=lambda l: "dot" in l[1]):          # the small ones on top
-        name = N(json.load(open(os.path.join(ROOT, "country", cc, "country.json")))["name"])
+        about = json.load(open(os.path.join(ROOT, "country", cc, "country.json")))
+        name = N(about["name"])
         if cc in done:
             n, total, _ = summary(done[cc])
             to, say, more = "/country/%s/" % cc, "%s: %s, %s" % (name, count(n, done[cc]), size(total)), ' class="c%d"' % x["c"]
         else:
-            to, say, more = "/countries/#%s" % cc, T("{name}: not released yet", name=name), ' class="h%d" tabindex="-1"' % x["c"]
+            to, say, more = "/countries/#%s" % cc, T("{name}: not available", name=name) if about.get("offline") else T("{name}: not released yet", name=name), ' class="h%d" tabindex="-1"' % x["c"]
         shapes.append('<a data-cc="%s" href="%s"%s aria-label="%s"><title>%s</title>%s%s</a>' % (
             cc, to, more, E(say), E(say), '<path d="%s"/>' % x["d"] if x["d"] else "", '<circle cx="%d" cy="%d" r="6"/>' % tuple(x["dot"]) if "dot" in x else ""))
     page = """<!-- map -->
@@ -318,10 +319,12 @@ def world_map(every):
 
 def countries_page(every, all_, style):
     done = {c["prefix"]: c for c in every}
-    names = {}
+    names, off = {}, set()
     for f in glob.glob(os.path.join(ROOT, "country", "*", "country.json")):
         c = json.load(open(f))
         names[c["prefix"]] = N(c["name"])
+        if c.get("offline"):
+            off.add(c["prefix"])
     items = []
     for cc, name in names.items():
         note = '<span class="what">%s</span>' % E(T(STATUS[cc])) if cc in STATUS else ""
@@ -329,7 +332,7 @@ def countries_page(every, all_, style):
             n, total, _ = summary(done[cc])
             items.append((plain(name), '<a href="/country/%s/">%s</a>%s<span class="size">%s · %s</span>' % (cc, E(name), note, E(count(n, done[cc])), size(total)), cc))
         else:
-            items.append((plain(name), '%s%s<span class="size">%s</span>' % (E(name), note, T("Not released yet")), cc))
+            items.append((plain(name), '%s%s<span class="size">%s</span>' % (E(name), note, T("Not available") if cc in off else T("Not released yet")), cc))
     for name, cc in WITHIN.items():
         own = next((d for d in all_.get(cc, {}).values() if plain(d["facts"]["name"]) == plain(name)), None)
         to = "/country/%s/" % cc + (own["slug"] + "/" if own and own["slug"] else "")
@@ -411,7 +414,7 @@ def countries_page(every, all_, style):
        "tag": T("Every country and territory, A to Z. Contour lines for {n} can be downloaded now; the others are added as they are finished.", n=len(every)),
        "letters": "".join('<a href="#%s">%s</a>' % (x, x) for x in sorted(letters)),
        "sections": "\n  ".join('<section id="%s"><h2>%s</h2><ul class="az">\n    %s\n  </ul></section>' % (
-           x, x, "\n    ".join('<li%s data-q="%s">%s</li>' % (' id="%s"' % cc if cc else "", E(plain(re.sub(r"<[^>]+>", " ", h).split(T("Not released yet"))[0])), h) for h, cc in letters[x])) for x in sorted(letters))}
+           x, x, "\n    ".join('<li%s data-q="%s">%s</li>' % (' id="%s"' % cc if cc else "", E(plain(re.sub(r"<[^>]+>", " ", h).split(T("Not released yet"))[0].split(T("Not available"))[0])), h) for h, cc in letters[x])) for x in sorted(letters))}
 
 
 # ---------- the districts' pages ----------

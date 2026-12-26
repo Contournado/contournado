@@ -40,10 +40,11 @@ def note(name, word):
 
 
 def order(only=None):
-    """Every country folder's districts: countries by "rank", districts in their "order"; "later" ones are left out."""
+    """Every country folder's districts: countries by "rank", districts in their "order"; "later" ones and countries
+    that are "offline" (taken down, not to be built again) are left out."""
     found = [json.load(open(f)) for f in glob.glob(os.path.join(ROOT, "country", "*", "country.json"))]
     return [(c["prefix"], c["prefix"] + "-" + a) for c in sorted(found, key=lambda c: (c.get("rank", 9999), c["name"]))
-            if not only or c["prefix"] in only for a in c["order"]]
+            if (not only or c["prefix"] in only) and not c.get("offline") for a in c["order"]]
 
 
 def released(cc):
