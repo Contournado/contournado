@@ -1,0 +1,77 @@
+{
+ "code": "sj-all-1",
+ "name": "Svalbard and Jan Mayen, part 1",
+ "bounds": [
+  10.48439,
+  78.76779,
+  17.92969,
+  80.16772
+ ],
+ "made": "2026-12-26",
+ "files": [
+  {
+   "name": "sj-all-1-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 129383260,
+   "sha256": "207ea8d09db35e4c08d9bafcd3b195afa810afec60553a9d1b27b61b59eac078"
+  },
+  {
+   "name": "sj-all-1-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 125062940,
+   "sha256": "4254210cbf08f7273ddb87719c1625b6ece80439a0a5df8fd325f50e540ebc3d"
+  },
+  {
+   "name": "sj-all-1-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 315084130,
+   "sha256": "8a4fd4a65c093e1a2cc9e3135523dab572a9645a377cfa23cf12efa5187b52d6"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Norwegian Polar Institute, Terrengmodell Svalbard (S0 Terrengmodell)",
+   "license": "CC BY 4.0",
+   "url": "https://data.npolar.no/dataset/dce53a47-c726-4845-85c3-a65b46fe2fea",
+   "note": "20 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Natural Earth",
+   "license": "Public domain",
+   "url": "https://www.naturalearthdata.com/",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "part_of": {
+  "code": "sj-all",
+  "name": "Svalbard and Jan Mayen"
+ }
+}
