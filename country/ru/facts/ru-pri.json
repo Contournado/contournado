@@ -1,0 +1,186 @@
+{
+ "code": "ru-pri",
+ "name": "Primorsky Krai",
+ "wikidata": "Q4341",
+ "capital": [
+  "Vladivostok"
+ ],
+ "area_km2": 161602.0,
+ "population": 1799659,
+ "population_year": "2025",
+ "density_km2": 11.14,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Anuchinsky District",
+    "Chernigovsky District",
+    "Chuguyevsky District",
+    "Dalnerechensky District",
+    "Kavalerovsky District",
+    "Khankaysky District",
+    "Khasansky District",
+    "Khorolsky District",
+    "Krasnoarmeysky District",
+    "Lazovsky District",
+    "Mikhaylovsky District",
+    "Nadezhdinsky District",
+    "Oktyabrsky District",
+    "Olginsky District",
+    "Partizansk",
+    "Partizansky District",
+    "Pozharsky District",
+    "Shkotovsky District",
+    "Spassk-Dalny",
+    "Spassky District",
+    "Terneysky District",
+    "Yakovlevsky District",
+    "Арсеньевский городской окр",
+    "Артёмовский городской окру",
+    "Владивостокский городской",
+    "городской округ Большой Ка",
+    "Дальнегорский городской ок",
+    "Дальнереченский городской",
+    "ЗАТО Фокино",
+    "Кировский район",
+    "Лесозаводский городской ок",
+    "Находкинский городской окр",
+    "Пограничный район",
+    "Уссурийский городской окру"
+   ]
+  ]
+ ],
+ "mean_m": 431.9,
+ "high": {
+  "m": 1933.0,
+  "at": [
+   137.02706,
+   47.25959
+  ],
+  "name": "Anik Mountain",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -47.5
+ },
+ "km": {
+  "roads": 19012.2,
+  "trails": 3610.4,
+  "tracks": 20108.8,
+  "streams": 28410.1,
+  "rail": 2276.3
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 915,
+ "summits": [
+  {
+   "name": "Anik Mountain",
+   "m": 1933.0,
+   "at": [
+    137.02689,
+    47.25913
+   ]
+  },
+  {
+   "name": "Gora Oblachnaya",
+   "m": 1853.0,
+   "at": [
+    134.19911,
+    43.69549
+   ]
+  },
+  {
+   "name": null,
+   "m": 1815.0,
+   "at": [
+    137.07084,
+    47.24072
+   ]
+  },
+  {
+   "name": null,
+   "m": 1793.5,
+   "at": [
+    137.04268,
+    47.27964
+   ]
+  },
+  {
+   "name": null,
+   "m": 1758.5,
+   "at": [
+    137.02071,
+    46.11554
+   ]
+  },
+  {
+   "name": null,
+   "m": 1758.0,
+   "at": [
+    134.20032,
+    43.6832
+   ]
+  },
+  {
+   "name": "g. Arseneva",
+   "m": 1753.0,
+   "at": [
+    136.70468,
+    46.84357
+   ]
+  },
+  {
+   "name": null,
+   "m": 1747.0,
+   "at": [
+    137.05247,
+    46.11316
+   ]
+  },
+  {
+   "name": "g. Sukhopadnaya",
+   "m": 1743.5,
+   "at": [
+    137.02123,
+    46.97094
+   ]
+  },
+  {
+   "name": "g. Vysokaya",
+   "m": 1742.5,
+   "at": [
+    136.61988,
+    45.9691
+   ]
+  }
+ ],
+ "extent_km": [
+  686.1,
+  675.4
+ ],
+ "bounds": [
+  130.3948,
+  42.2947,
+  139.033,
+  48.4645
+ ],
+ "neighbors": [
+  [
+   "ru-kha",
+   "Khabarovsk Krai",
+   "ru"
+  ],
+  [
+   "kp-northhamgyong",
+   "North Hamgyong",
+   "kp"
+  ]
+ ],
+ "sample": {
+  "name": "Gora Oblachnaya",
+  "at": [
+   134.19911,
+   43.69549
+  ]
+ }
+}

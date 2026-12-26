@@ -1,0 +1,205 @@
+{
+ "code": "ru-kr",
+ "name": "Republic of Karelia",
+ "wikidata": "Q1914",
+ "capital": [
+  "Petrozavodsk"
+ ],
+ "area_km2": 165364.8,
+ "population": 518950,
+ "population_year": "2025",
+ "density_km2": 3.14,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Aunus District",
+    "Kalevala District",
+    "Kemsky District",
+    "Kontupohja District",
+    "Kostamus City District",
+    "Lahdenpohja District",
+    "Louhi District",
+    "Medvezhyegorsky District",
+    "Mujejärvi District",
+    "Petroskoi District",
+    "Pitkäranta District",
+    "Prääsä District",
+    "Puutoisten District",
+    "Segezhsky District",
+    "Sorokka District",
+    "Sortavala District",
+    "Suojärvi District",
+    "Äänisenranta District"
+   ]
+  ]
+ ],
+ "mean_m": 128.4,
+ "high": {
+  "m": 577.0,
+  "at": [
+   29.52825,
+   66.66008
+  ],
+  "name": "Nuorunen",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -9.0
+ },
+ "km": {
+  "roads": 23192.0,
+  "trails": 6818.6,
+  "tracks": 39062.0,
+  "streams": 45510.9,
+  "rail": 2739.9
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 278,
+ "summits": [
+  {
+   "name": "Nuorunen",
+   "m": 577.0,
+   "at": [
+    29.52825,
+    66.66008
+   ]
+  },
+  {
+   "name": null,
+   "m": 573.5,
+   "at": [
+    30.24425,
+    66.14312
+   ]
+  },
+  {
+   "name": null,
+   "m": 549.5,
+   "at": [
+    30.07344,
+    66.32334
+   ]
+  },
+  {
+   "name": "Sieppitunturi",
+   "m": 536.0,
+   "at": [
+    29.97062,
+    66.4731
+   ]
+  },
+  {
+   "name": "Tervatunturi",
+   "m": 524.0,
+   "at": [
+    29.97834,
+    66.51076
+   ]
+  },
+  {
+   "name": null,
+   "m": 508.0,
+   "at": [
+    30.06263,
+    66.34649
+   ]
+  },
+  {
+   "name": null,
+   "m": 506.0,
+   "at": [
+    29.97113,
+    66.49721
+   ]
+  },
+  {
+   "name": null,
+   "m": 498.0,
+   "at": [
+    30.28459,
+    66.07673
+   ]
+  },
+  {
+   "name": "Kivakka",
+   "m": 496.5,
+   "at": [
+    30.55066,
+    66.20567
+   ]
+  },
+  {
+   "name": null,
+   "m": 494.0,
+   "at": [
+    30.26175,
+    66.43792
+   ]
+  }
+ ],
+ "extent_km": [
+  665.8,
+  426.6
+ ],
+ "bounds": [
+  29.3059,
+  60.6796,
+  37.9466,
+  66.6673
+ ],
+ "neighbors": [
+  [
+   "ru-ark",
+   "Arkhangelsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-len",
+   "Leningrad oblast",
+   "ru"
+  ],
+  [
+   "ru-mur",
+   "Murmansk Oblast",
+   "ru"
+  ],
+  [
+   "ru-vlg",
+   "Vologda Oblast",
+   "ru"
+  ],
+  [
+   "fi-05",
+   "Kainuu",
+   "fi"
+  ],
+  [
+   "fi-10",
+   "Lapland",
+   "fi"
+  ],
+  [
+   "fi-13",
+   "North Karelia",
+   "fi"
+  ],
+  [
+   "fi-14",
+   "Northern Ostrobothnia",
+   "fi"
+  ],
+  [
+   "fi-02",
+   "South Karelia",
+   "fi"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   30.24425,
+   66.14312
+  ]
+ }
+}

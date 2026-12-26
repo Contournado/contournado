@@ -1,0 +1,222 @@
+{
+ "code": "ru-psk",
+ "name": "Pskov Oblast",
+ "wikidata": "Q2218",
+ "capital": [
+  "Pskov"
+ ],
+ "area_km2": 55257.4,
+ "population": 574480,
+ "population_year": "2025",
+ "density_km2": 10.4,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Bezhanitsky District",
+    "Dedovichsky District",
+    "Dnovsky District",
+    "Gdovsky District",
+    "Krasnogorodsky District",
+    "Kunyinsky District",
+    "Loknyansky District",
+    "Nevelsky District",
+    "Novorzhevsky District",
+    "Novosokolnichesky District",
+    "Opochetsky District",
+    "Ostrovsky District",
+    "Palkinsky District",
+    "Pechorsky District",
+    "Plyussky District",
+    "Porkhovsky District",
+    "Pskov",
+    "Pskovsky District",
+    "Pushkinogorsky District",
+    "Pustoshkinsky District",
+    "Pytalovsky District",
+    "Sebezhsky District",
+    "Strugo-Krasnensky District",
+    "Usvyatsky District",
+    "Velikiye Luki",
+    "Velikoluksky District"
+   ]
+  ]
+ ],
+ "mean_m": 114.0,
+ "high": {
+  "m": 342.0,
+  "at": [
+   29.38268,
+   56.8508
+  ],
+  "name": "Lipnitskaya"
+ },
+ "low": {
+  "m": 27.0
+ },
+ "km": {
+  "roads": 23868.4,
+  "trails": 1957.7,
+  "tracks": 16209.6,
+  "streams": 15303.1,
+  "rail": 1172.8
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 180,
+ "summits": [
+  {
+   "name": "Lipnitskaya",
+   "m": 342.0,
+   "at": [
+    29.38268,
+    56.8508
+   ]
+  },
+  {
+   "name": "Lobno",
+   "m": 338.5,
+   "at": [
+    29.40705,
+    56.84911
+   ]
+  },
+  {
+   "name": null,
+   "m": 324.5,
+   "at": [
+    29.34148,
+    56.88776
+   ]
+  },
+  {
+   "name": null,
+   "m": 323.5,
+   "at": [
+    29.3444,
+    56.86853
+   ]
+  },
+  {
+   "name": null,
+   "m": 323.0,
+   "at": [
+    29.35676,
+    56.92591
+   ]
+  },
+  {
+   "name": null,
+   "m": 310.5,
+   "at": [
+    29.35418,
+    56.83747
+   ]
+  },
+  {
+   "name": null,
+   "m": 306.0,
+   "at": [
+    29.33118,
+    56.9097
+   ]
+  },
+  {
+   "name": null,
+   "m": 303.5,
+   "at": [
+    29.39675,
+    56.90136
+   ]
+  },
+  {
+   "name": null,
+   "m": 301.0,
+   "at": [
+    29.30337,
+    56.87275
+   ]
+  },
+  {
+   "name": null,
+   "m": 298.0,
+   "at": [
+    29.36397,
+    56.91082
+   ]
+  }
+ ],
+ "extent_km": [
+  381.7,
+  252.6
+ ],
+ "bounds": [
+  27.3175,
+  55.5883,
+  31.5179,
+  59.0212
+ ],
+ "neighbors": [
+  [
+   "ru-len",
+   "Leningrad oblast",
+   "ru"
+  ],
+  [
+   "ru-ngr",
+   "Novgorod Oblast",
+   "ru"
+  ],
+  [
+   "ru-smo",
+   "Smolensk Oblast",
+   "ru"
+  ],
+  [
+   "ru-tve",
+   "Tver Oblast",
+   "ru"
+  ],
+  [
+   "lv-aluksnesnovads",
+   "Alūksnes novads",
+   "lv"
+  ],
+  [
+   "lv-balvunovads",
+   "Balvu novads",
+   "lv"
+  ],
+  [
+   "lv-ludzasnovads",
+   "Ludzas novads",
+   "lv"
+  ],
+  [
+   "ee-65",
+   "Põlva maakond",
+   "ee"
+  ],
+  [
+   "ee-78",
+   "Tartu maakond",
+   "ee"
+  ],
+  [
+   "by-vi",
+   "Vitebsk",
+   "by"
+  ],
+  [
+   "ee-86",
+   "Võru maakond",
+   "ee"
+  ]
+ ],
+ "sample": {
+  "name": "Lipnitskaya",
+  "at": [
+   29.38268,
+   56.8508
+  ]
+ }
+}

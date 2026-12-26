@@ -1,0 +1,214 @@
+{
+ "code": "ru-per",
+ "name": "Perm Krai",
+ "wikidata": "Q5400",
+ "capital": [
+  "Perm"
+ ],
+ "area_km2": 160989.4,
+ "population": 2483633,
+ "population_year": "2025",
+ "density_km2": 15.43,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Bardymsky District",
+    "Berezniki",
+    "Beryozovsky District",
+    "Bolshesosnovsky District",
+    "Chastinsky District",
+    "Cherdynsky District",
+    "Chernushinsky District",
+    "Dobryansky District",
+    "Gaynsky District",
+    "Gornozavodsky District",
+    "Karagaysky District",
+    "Kishertsky District",
+    "Kochyovsky District",
+    "Kosinsky District",
+    "Krasnokamsk District",
+    "Krasnovishersky District",
+    "Kudymkar",
+    "Kudymkarsky District",
+    "Kungursky District",
+    "Kuyedinsky District",
+    "Nytvensky District",
+    "Ochyorsky District",
+    "Okhansky District",
+    "Oktyabrsky District",
+    "Ordinsky District",
+    "Osinsky District",
+    "Perm",
+    "Permsky District",
+    "Sivinsky District",
+    "Solikamsk",
+    "Solikamsky District",
+    "Suksunsky District",
+    "Uinsky District",
+    "Usolsky District",
+    "Vereshchaginsky District",
+    "Yelovsky District",
+    "Yurlinsky District",
+    "Yusvinsky District",
+    "Александровский район",
+    "городской округ Губаха",
+    "Гремячинский район",
+    "ЗАТО Звёздный",
+    "Ильинский район",
+    "Кизеловский район",
+    "Кунгурский городской округ",
+    "Лысьвенский городской окру",
+    "Чайковский район",
+    "Чусовской район"
+   ]
+  ]
+ ],
+ "mean_m": 234.2,
+ "high": {
+  "m": 1454.0,
+  "at": [
+   58.92989,
+   61.13159
+  ],
+  "name": "Tulymsky stone (main peak)"
+ },
+ "low": {
+  "m": 66.0
+ },
+ "km": {
+  "roads": 40887.6,
+  "trails": 9886.4,
+  "tracks": 65046.4,
+  "streams": 58432.1,
+  "rail": 2315.3
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 315,
+ "summits": [
+  {
+   "name": "Tulymsky stone (main peak)",
+   "m": 1454.0,
+   "at": [
+    58.92989,
+    61.13159
+   ]
+  },
+  {
+   "name": "Tulymsky stone (sharp peak)",
+   "m": 1423.0,
+   "at": [
+    58.92869,
+    61.11948
+   ]
+  },
+  {
+   "name": null,
+   "m": 1405.5,
+   "at": [
+    59.19957,
+    60.38659
+   ]
+  },
+  {
+   "name": null,
+   "m": 1402.0,
+   "at": [
+    59.18326,
+    60.37336
+   ]
+  },
+  {
+   "name": "Khusoyk",
+   "m": 1338.5,
+   "at": [
+    59.17983,
+    61.30837
+   ]
+  },
+  {
+   "name": "Solva",
+   "m": 1334.0,
+   "at": [
+    59.22257,
+    60.44608
+   ]
+  },
+  {
+   "name": "Khrebet",
+   "m": 1333.0,
+   "at": [
+    59.15666,
+    60.28702
+   ]
+  },
+  {
+   "name": "Gora Isherim",
+   "m": 1325.5,
+   "at": [
+    59.13434,
+    61.14129
+   ]
+  },
+  {
+   "name": null,
+   "m": 1315.5,
+   "at": [
+    58.89779,
+    61.09959
+   ]
+  },
+  {
+   "name": null,
+   "m": 1313.0,
+   "at": [
+    59.26326,
+    61.24707
+   ]
+  }
+ ],
+ "extent_km": [
+  618.2,
+  443.6
+ ],
+ "bounds": [
+  51.7715,
+  56.1039,
+  59.4827,
+  61.6631
+ ],
+ "neighbors": [
+  [
+   "ru-ba",
+   "Bashkortostan",
+   "ru"
+  ],
+  [
+   "ru-kir",
+   "Kirov Oblast",
+   "ru"
+  ],
+  [
+   "ru-ko",
+   "Komi Republic",
+   "ru"
+  ],
+  [
+   "ru-sve",
+   "Sverdlovsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-ud",
+   "Udmurtia",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Tulymsky stone (main peak)",
+  "at": [
+   58.92989,
+   61.13159
+  ]
+ }
+}

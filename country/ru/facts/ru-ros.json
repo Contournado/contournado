@@ -1,0 +1,230 @@
+{
+ "code": "ru-ros",
+ "name": "Rostov Oblast",
+ "wikidata": "Q3573",
+ "capital": [
+  "Rostov-on-Don"
+ ],
+ "area_km2": 100992.5,
+ "population": 4137335,
+ "population_year": "2025",
+ "density_km2": 40.97,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Aksaysky District",
+    "Azov",
+    "Azovsky District",
+    "Bagayevsky District",
+    "Bataysk",
+    "Belokalitvinsky District",
+    "Bokovsky District",
+    "Chertkovsky District",
+    "Kagalnitsky District",
+    "Kamensky District",
+    "Konstantinovsky District",
+    "Krasnosulinsky District",
+    "Kuybyshevsky District",
+    "Matveyevo-Kurgansky District",
+    "Millerovsky District",
+    "Milyutinsky District",
+    "Morozovsky District",
+    "Myasnikovsky District",
+    "Neklinovsky District",
+    "Novocherkassk",
+    "Oblivsky District",
+    "Oktyabrsky District",
+    "Peschanokopsky District",
+    "Remontnensky District",
+    "Rodionovo-Nesvetaysky District",
+    "Rostov-on-Don",
+    "Shakhty City District",
+    "Sovetsky District",
+    "Taganrog City District",
+    "Tatsinsky District",
+    "Tsimlyansky District",
+    "Verkhnedonskoy District",
+    "Vesyolovsky District",
+    "Volgodonsk",
+    "Zavetinsky District",
+    "Zernogradsky District",
+    "Волгодонской район",
+    "городской округ Гуково",
+    "городской округ Донецк",
+    "городской округ Зверево",
+    "городской округ Каменск-Ша",
+    "городской округ Новошахтин",
+    "Дубовский район",
+    "Егорлыкский район",
+    "Зимовниковский район",
+    "Кашарский район",
+    "Мартыновский район",
+    "Орловский район",
+    "Пролетарский район",
+    "Сальский район",
+    "Семикаракорский район",
+    "Тарасовский район",
+    "Усть-Донецкий район",
+    "Целинский район",
+    "Шолоховский район"
+   ]
+  ]
+ ],
+ "mean_m": 92.8,
+ "high": {
+  "m": 327.0,
+  "at": [
+   39.88063,
+   48.04153
+  ]
+ },
+ "low": {
+  "m": -4.0
+ },
+ "km": {
+  "roads": 41112.3,
+  "trails": 2396.1,
+  "tracks": 77942.0,
+  "streams": 28480.3,
+  "rail": 2922.5
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 98,
+ "summits": [
+  {
+   "name": null,
+   "m": 327.0,
+   "at": [
+    39.88063,
+    48.04153
+   ]
+  },
+  {
+   "name": null,
+   "m": 317.0,
+   "at": [
+    39.98328,
+    48.04475
+   ]
+  },
+  {
+   "name": null,
+   "m": 313.0,
+   "at": [
+    39.86758,
+    48.05611
+   ]
+  },
+  {
+   "name": null,
+   "m": 311.5,
+   "at": [
+    40.13143,
+    48.05783
+   ]
+  },
+  {
+   "name": null,
+   "m": 310.0,
+   "at": [
+    39.8396,
+    48.06895
+   ]
+  },
+  {
+   "name": null,
+   "m": 310.0,
+   "at": [
+    39.8475,
+    48.0592
+   ]
+  },
+  {
+   "name": null,
+   "m": 308.5,
+   "at": [
+    39.90758,
+    48.04831
+   ]
+  },
+  {
+   "name": null,
+   "m": 306.5,
+   "at": [
+    40.02036,
+    48.04509
+   ]
+  },
+  {
+   "name": null,
+   "m": 304.5,
+   "at": [
+    40.11323,
+    48.067
+   ]
+  },
+  {
+   "name": null,
+   "m": 298.5,
+   "at": [
+    39.86466,
+    48.07721
+   ]
+  }
+ ],
+ "extent_km": [
+  474.0,
+  453.9
+ ],
+ "bounds": [
+  38.2209,
+  45.9517,
+  44.3242,
+  50.2145
+ ],
+ "neighbors": [
+  [
+   "ru-kl",
+   "Kalmykia",
+   "ru"
+  ],
+  [
+   "ru-kda",
+   "Krasnodar Krai",
+   "ru"
+  ],
+  [
+   "ru-sta",
+   "Stavropol Krai",
+   "ru"
+  ],
+  [
+   "ru-vgg",
+   "Volgograd Oblast",
+   "ru"
+  ],
+  [
+   "ru-vor",
+   "Voronezh Oblast",
+   "ru"
+  ],
+  [
+   "ua-14",
+   "Donetsk Oblast",
+   "ua"
+  ],
+  [
+   "ua-09",
+   "Luhansk Oblast",
+   "ua"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   39.98328,
+   48.04475
+  ]
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "code": "ru-rya",
+ "name": "Ryazan Oblast",
+ "wikidata": "Q2753",
+ "capital": [
+  "Ryazan"
+ ],
+ "area_km2": 39710.7,
+ "population": 1043231,
+ "population_year": "2024",
+ "density_km2": 26.27,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Chuchkovsky District",
+    "Kadomsky District",
+    "Kasimov",
+    "Kasimovsky District",
+    "Klepikovsky District",
+    "Korablinsky District",
+    "Mikhaylovsky District",
+    "Miloslavsky District",
+    "Pitelinsky District",
+    "Pronsky District",
+    "Putyatinsky District",
+    "Ryazansky District",
+    "Ryazhsky District",
+    "Rybnovsky District",
+    "Sapozhkovsky District",
+    "Sarayevsky District",
+    "Sasovo",
+    "Sasovsky District",
+    "Shatsky District",
+    "Shilovsky District",
+    "Skopinsky District",
+    "Spassky District",
+    "Starozhilovsky District",
+    "Ukholovsky District",
+    "Yermishinsky District",
+    "Zakharovsky District",
+    "Александро-Невский район",
+    "городской округ Рязань",
+    "городской округ Скопин"
+   ]
+  ]
+ ],
+ "mean_m": 139.8,
+ "high": {
+  "m": 268.5,
+  "at": [
+   38.90302,
+   54.62611
+  ]
+ },
+ "low": {
+  "m": 75.0
+ },
+ "km": {
+  "roads": 16412.1,
+  "trails": 1355.8,
+  "tracks": 28006.8,
+  "streams": 11395.7,
+  "rail": 1417.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 37,
+ "summits": [
+  {
+   "name": null,
+   "m": 268.5,
+   "at": [
+    38.90302,
+    54.62611
+   ]
+  },
+  {
+   "name": null,
+   "m": 252.5,
+   "at": [
+    38.99159,
+    54.11049
+   ]
+  },
+  {
+   "name": null,
+   "m": 252.5,
+   "at": [
+    39.01202,
+    54.098
+   ]
+  },
+  {
+   "name": null,
+   "m": 250.0,
+   "at": [
+    39.01666,
+    54.08733
+   ]
+  },
+  {
+   "name": null,
+   "m": 249.5,
+   "at": [
+    39.29664,
+    53.75972
+   ]
+  },
+  {
+   "name": null,
+   "m": 246.5,
+   "at": [
+    39.36873,
+    53.7655
+   ]
+  },
+  {
+   "name": null,
+   "m": 243.5,
+   "at": [
+    39.20239,
+    53.76814
+   ]
+  },
+  {
+   "name": null,
+   "m": 242.5,
+   "at": [
+    39.09802,
+    54.08874
+   ]
+  },
+  {
+   "name": null,
+   "m": 242.5,
+   "at": [
+    39.28428,
+    54.15192
+   ]
+  },
+  {
+   "name": null,
+   "m": 242.5,
+   "at": [
+    39.28514,
+    53.953
+   ]
+  }
+ ],
+ "extent_km": [
+  228.8,
+  261.3
+ ],
+ "bounds": [
+  38.666,
+  53.3091,
+  42.6921,
+  55.3665
+ ],
+ "neighbors": [
+  [
+   "ru-lip",
+   "Lipetsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-mos",
+   "Moscow Oblast",
+   "ru"
+  ],
+  [
+   "ru-niz",
+   "Nizhny Novgorod Oblast",
+   "ru"
+  ],
+  [
+   "ru-pnz",
+   "Penza Oblast",
+   "ru"
+  ],
+  [
+   "ru-mo",
+   "Republic of Mordovia",
+   "ru"
+  ],
+  [
+   "ru-tam",
+   "Tambov Oblast",
+   "ru"
+  ],
+  [
+   "ru-tul",
+   "Tula Oblast",
+   "ru"
+  ],
+  [
+   "ru-vla",
+   "Vladimir Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   38.99159,
+   54.11049
+  ]
+ }
+}

@@ -1,0 +1,137 @@
+{
+ "code": "ru-spe",
+ "name": "Saint Petersburg",
+ "wikidata": "Q656",
+ "area_km2": 1445.6,
+ "population": 5652922,
+ "population_year": "2025",
+ "density_km2": 3910.42,
+ "mean_m": 24.4,
+ "high": {
+  "m": 175.9,
+  "at": [
+   30.13335,
+   59.69776
+  ],
+  "name": "Orekhovaya Mountain",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 5222.7,
+  "trails": 8316.4,
+  "tracks": 572.6,
+  "streams": 808.6,
+  "rail": 1072.4
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": "Orekhovaya Mountain",
+   "m": 175.9,
+   "at": [
+    30.13335,
+    59.69776
+   ]
+  },
+  {
+   "name": null,
+   "m": 121.5,
+   "at": [
+    30.06795,
+    59.6729
+   ]
+  },
+  {
+   "name": null,
+   "m": 119.5,
+   "at": [
+    30.05971,
+    59.72867
+   ]
+  },
+  {
+   "name": null,
+   "m": 118.5,
+   "at": [
+    30.0549,
+    59.71975
+   ]
+  },
+  {
+   "name": null,
+   "m": 115.5,
+   "at": [
+    30.08323,
+    59.73723
+   ]
+  },
+  {
+   "name": null,
+   "m": 106.5,
+   "at": [
+    30.25523,
+    59.66622
+   ]
+  },
+  {
+   "name": null,
+   "m": 103.5,
+   "at": [
+    30.28235,
+    59.72391
+   ]
+  },
+  {
+   "name": null,
+   "m": 101.0,
+   "at": [
+    30.24098,
+    59.67809
+   ]
+  },
+  {
+   "name": "Pukhtolova gora",
+   "m": 99.5,
+   "at": [
+    29.67914,
+    60.23022
+   ]
+  },
+  {
+   "name": null,
+   "m": 97.0,
+   "at": [
+    29.73115,
+    60.23892
+   ]
+  }
+ ],
+ "extent_km": [
+  67.9,
+  74.2
+ ],
+ "bounds": [
+  29.4298,
+  59.6338,
+  30.7597,
+  60.2448
+ ],
+ "neighbors": [
+  [
+   "ru-len",
+   "Leningrad oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Orekhovaya Mountain",
+  "at": [
+   30.13335,
+   59.69776
+  ]
+ }
+}

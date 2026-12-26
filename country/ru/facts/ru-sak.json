@@ -1,0 +1,159 @@
+{
+ "code": "ru-sak",
+ "name": "Sakhalin Oblast",
+ "wikidata": "Q7797",
+ "capital": [
+  "Yuzhno-Sakhalinsk"
+ ],
+ "area_km2": 85198.3,
+ "population": 457590,
+ "population_year": "2024",
+ "density_km2": 5.37,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Anivsky District",
+    "Dolinsky District",
+    "Kholmsky District",
+    "Korsakovsky District",
+    "Kurilsky District",
+    "Makarovsky District",
+    "Nevelsky District",
+    "Nogliksky District",
+    "Okhinsky District",
+    "Poronaysky District",
+    "Severo-Kurilsky District",
+    "Smirnykhovsky District",
+    "Tomarinsky District",
+    "Tymovsky District",
+    "Uglegorsky District",
+    "Yuzhno-Kurilsky District",
+    "Александровск-Сахалинский",
+    "городской округ Южно-Сахал"
+   ]
+  ]
+ ],
+ "mean_m": 206.7,
+ "high": {
+  "m": 2285.0,
+  "at": [
+   155.5646,
+   50.86106
+  ],
+  "name": "Alaid",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 7730.6,
+  "trails": 994.9,
+  "tracks": 10804.9,
+  "streams": 63610.9,
+  "rail": 846.1
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 1572,
+ "summits": [
+  {
+   "name": "Alaid",
+   "m": 2285.0,
+   "at": [
+    155.5646,
+    50.86106
+   ]
+  },
+  {
+   "name": "Chikurachki",
+   "m": 1800.0,
+   "at": [
+    155.46075,
+    50.32348
+   ]
+  },
+  {
+   "name": "Tyatya",
+   "m": 1769.5,
+   "at": [
+    146.25318,
+    44.35362
+   ]
+  },
+  {
+   "name": "Fuss Peak",
+   "m": 1765.0,
+   "at": [
+    155.24617,
+    50.26756
+   ]
+  },
+  {
+   "name": "Lomonosova",
+   "m": 1668.5,
+   "at": [
+    155.4326,
+    50.25164
+   ]
+  },
+  {
+   "name": "Stokap (vershina)",
+   "m": 1625.0,
+   "at": [
+    147.34426,
+    44.83962
+   ]
+  },
+  {
+   "name": "Gora Lopatina",
+   "m": 1604.0,
+   "at": [
+    143.14181,
+    50.85174
+   ]
+  },
+  {
+   "name": "Bogdan Khmelnitskiy",
+   "m": 1580.0,
+   "at": [
+    147.92001,
+    45.33749
+   ]
+  },
+  {
+   "name": "Chirip",
+   "m": 1560.0,
+   "at": [
+    147.91383,
+    45.37728
+   ]
+  },
+  {
+   "name": "Milne",
+   "m": 1513.0,
+   "at": [
+    151.78737,
+    46.81456
+   ]
+  }
+ ],
+ "extent_km": [
+  1230.5,
+  1120.1
+ ],
+ "bounds": [
+  141.2103,
+  43.3602,
+  156.5141,
+  54.4259
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Tyatya",
+  "at": [
+   146.25318,
+   44.35362
+  ]
+ }
+}

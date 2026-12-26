@@ -1,0 +1,192 @@
+{
+ "code": "ru-orl",
+ "name": "Oryol Oblast",
+ "wikidata": "Q3129",
+ "capital": [
+  "Oryol"
+ ],
+ "area_km2": 24647.8,
+ "population": 692486,
+ "population_year": "2024",
+ "density_km2": 28.1,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Bolkhovsky District",
+    "Dolzhansky District",
+    "Khotynetsky District",
+    "Kolpnyansky District",
+    "Krasnozorensky District",
+    "Livensky District",
+    "Livny",
+    "Mtsensky District",
+    "Novoderevenkovsky District",
+    "Oryol",
+    "Uritsky District",
+    "Verkhovsky District",
+    "Znamensky District",
+    "Глазуновский район",
+    "городской округ Мценск",
+    "Дмитровский район",
+    "Залегощенский район",
+    "Корсаковский район",
+    "Кромской район",
+    "Малоархангельский район",
+    "Новосильский район",
+    "Орловский район",
+    "Покровский район",
+    "Свердловский район",
+    "Сосковский район",
+    "Троснянский район",
+    "Шаблыкинский район"
+   ]
+  ]
+ ],
+ "mean_m": 218.1,
+ "high": {
+  "m": 302.5,
+  "at": [
+   37.54741,
+   53.00615
+  ]
+ },
+ "low": {
+  "m": 120.0
+ },
+ "km": {
+  "roads": 14433.1,
+  "trails": 822.0,
+  "tracks": 8475.3,
+  "streams": 5414.6,
+  "rail": 750.8
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 302.5,
+   "at": [
+    37.54741,
+    53.00615
+   ]
+  },
+  {
+   "name": null,
+   "m": 300.0,
+   "at": [
+    36.70403,
+    53.08118
+   ]
+  },
+  {
+   "name": null,
+   "m": 299.0,
+   "at": [
+    37.11808,
+    53.13436
+   ]
+  },
+  {
+   "name": null,
+   "m": 299.0,
+   "at": [
+    37.53402,
+    53.04188
+   ]
+  },
+  {
+   "name": null,
+   "m": 297.0,
+   "at": [
+    37.36648,
+    53.1394
+   ]
+  },
+  {
+   "name": null,
+   "m": 296.5,
+   "at": [
+    35.2159,
+    52.66654
+   ]
+  },
+  {
+   "name": null,
+   "m": 295.0,
+   "at": [
+    37.10469,
+    53.2366
+   ]
+  },
+  {
+   "name": null,
+   "m": 295.0,
+   "at": [
+    37.39034,
+    53.1151
+   ]
+  },
+  {
+   "name": null,
+   "m": 295.0,
+   "at": [
+    37.59513,
+    53.05158
+   ]
+  },
+  {
+   "name": null,
+   "m": 294.5,
+   "at": [
+    37.57522,
+    53.01008
+   ]
+  }
+ ],
+ "extent_km": [
+  191.0,
+  220.5
+ ],
+ "bounds": [
+  34.792,
+  51.935,
+  38.0672,
+  53.6524
+ ],
+ "neighbors": [
+  [
+   "ru-bry",
+   "Bryansk Oblast",
+   "ru"
+  ],
+  [
+   "ru-klu",
+   "Kaluga Oblast",
+   "ru"
+  ],
+  [
+   "ru-krs",
+   "Kursk Oblast",
+   "ru"
+  ],
+  [
+   "ru-lip",
+   "Lipetsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-tul",
+   "Tula Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   37.54741,
+   53.00615
+  ]
+ }
+}
