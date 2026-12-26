@@ -1,0 +1,162 @@
+{
+ "code": "ru-rest",
+ "name": "Other parts of Russia",
+ "area_km2": 454.3,
+ "mean_m": 2.7,
+ "high": {
+  "m": 252.5,
+  "at": [
+   162.99994,
+   61.48375
+  ]
+ },
+ "low": {
+  "m": -28.0
+ },
+ "km": {
+  "roads": 2.3,
+  "trails": 1.5,
+  "tracks": 0.6,
+  "streams": 1.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 252.5,
+   "at": [
+    162.99994,
+    61.48375
+   ]
+  },
+  {
+   "name": null,
+   "m": 231.0,
+   "at": [
+    162.15966,
+    60.54626
+   ]
+  },
+  {
+   "name": null,
+   "m": 203.0,
+   "at": [
+    159.54474,
+    53.21893
+   ]
+  },
+  {
+   "name": null,
+   "m": 175.5,
+   "at": [
+    137.19701,
+    54.68767
+   ]
+  },
+  {
+   "name": null,
+   "m": 165.0,
+   "at": [
+    172.10143,
+    60.84855
+   ]
+  },
+  {
+   "name": null,
+   "m": 158.5,
+   "at": [
+    146.97656,
+    44.65211
+   ]
+  },
+  {
+   "name": null,
+   "m": 154.5,
+   "at": [
+    136.31364,
+    54.8224
+   ]
+  },
+  {
+   "name": null,
+   "m": 148.5,
+   "at": [
+    136.92647,
+    54.90528
+   ]
+  },
+  {
+   "name": null,
+   "m": 140.0,
+   "at": [
+    158.61743,
+    52.77831
+   ]
+  },
+  {
+   "name": null,
+   "m": 126.5,
+   "at": [
+    136.35724,
+    54.79103
+   ]
+  }
+ ],
+ "bounds": [
+  -179.8989,
+  42.5947,
+  179.8384,
+  81.6596
+ ],
+ "neighbors": [
+  [
+   "ru-ark",
+   "Arkhangelsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-chu",
+   "Chukotka Autonomous Okrug",
+   "ru"
+  ],
+  [
+   "ru-kya",
+   "Krasnoyarsk Krai",
+   "ru"
+  ],
+  [
+   "ru-mur",
+   "Murmansk Oblast",
+   "ru"
+  ],
+  [
+   "ru-nen",
+   "Nenets Autonomous Okrug",
+   "ru"
+  ],
+  [
+   "ru-kr",
+   "Republic of Karelia",
+   "ru"
+  ],
+  [
+   "ru-sa",
+   "Sakha Republic",
+   "ru"
+  ],
+  [
+   "ru-yan",
+   "Yamalo-Nenets Autonomous Okrug",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   162.99994,
+   61.48375
+  ]
+ }
+}
