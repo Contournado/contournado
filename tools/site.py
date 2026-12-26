@@ -329,6 +329,7 @@ def offline():
 def offline_page(c, style):
     """A country that is taken down: its name and the reason, nothing else."""
     name, url, i = N(c["name"]), "%s/country/%s/" % (BASE, c["prefix"]), c.get("picture")
+    contact = "\n  <p>%s</p>" % T(c["contact"]) if c.get("contact") else ""
     picture = ('<figure class="stamp"><img src="%s" width="%d" height="%d" alt="%s"><figcaption>%s</figcaption></figure>'
                % (i["src"], i["width"], i["height"], E(T(i["alt"])), E(T(i["credit"])))) if i else ""
     if c.get("occupied"):
@@ -351,13 +352,13 @@ def offline_page(c, style):
 <header class="page">
   <p class="back"><a href="/countries/">%s</a></p>
   <h1>%s</h1>
-  <p class="tag">%s</p>
+  <p class="tag">%s</p>%s
 </header>
 <main>%s</main>
 %s
 </body>
 </html>
-""" % (E(name), E(T(c["offline"])), url, style, T("Countries"), E(name), E(T(c["offline"])), picture, foot())
+""" % (E(name), E(T(c["offline"])), url, style, T("Countries"), E(name), E(T(c["offline"])), contact, picture, foot())
 
 
 def countries_page(every, all_, style):
