@@ -1,0 +1,177 @@
+{
+ "code": "mx-sinaloa",
+ "name": "Sinaloa",
+ "wikidata": "Q80252",
+ "capital": [
+  "Culiacán"
+ ],
+ "area_km2": 55516.2,
+ "population": 2966700,
+ "population_year": "2015",
+ "density_km2": 53.44,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Ahome",
+    "Angostura",
+    "Badiraguato",
+    "Choix",
+    "Concordia",
+    "Cosalá",
+    "Culiacán",
+    "El Fuerte",
+    "Elota",
+    "Guasave",
+    "Mazatlán",
+    "Mocorito",
+    "Navolato",
+    "Rosario",
+    "Salvador Alvarado",
+    "San Ignacio",
+    "Sinaloa"
+   ]
+  ]
+ ],
+ "mean_m": 333.5,
+ "high": {
+  "m": 2940.5,
+  "at": [
+   -106.15256,
+   24.33872
+  ]
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 38839.3,
+  "trails": 723.2,
+  "tracks": 4494.1,
+  "streams": 16135.4,
+  "rail": 881.2
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 399,
+ "summits": [
+  {
+   "name": null,
+   "m": 2940.5,
+   "at": [
+    -106.15256,
+    24.33872
+   ]
+  },
+  {
+   "name": null,
+   "m": 2815.5,
+   "at": [
+    -107.04228,
+    25.63773
+   ]
+  },
+  {
+   "name": null,
+   "m": 2808.5,
+   "at": [
+    -106.99439,
+    25.66218
+   ]
+  },
+  {
+   "name": null,
+   "m": 2786.0,
+   "at": [
+    -106.08321,
+    24.19131
+   ]
+  },
+  {
+   "name": null,
+   "m": 2774.5,
+   "at": [
+    -106.20629,
+    24.35077
+   ]
+  },
+  {
+   "name": null,
+   "m": 2766.0,
+   "at": [
+    -106.99679,
+    25.67193
+   ]
+  },
+  {
+   "name": null,
+   "m": 2765.0,
+   "at": [
+    -106.06896,
+    24.21965
+   ]
+  },
+  {
+   "name": null,
+   "m": 2740.5,
+   "at": [
+    -106.15153,
+    24.32199
+   ]
+  },
+  {
+   "name": null,
+   "m": 2739.5,
+   "at": [
+    -106.07085,
+    24.22982
+   ]
+  },
+  {
+   "name": null,
+   "m": 2727.5,
+   "at": [
+    -107.01327,
+    25.66496
+   ]
+  }
+ ],
+ "extent_km": [
+  508.2,
+  410.0
+ ],
+ "bounds": [
+  -109.4477,
+  22.4723,
+  -105.3922,
+  27.0423
+ ],
+ "neighbors": [
+  [
+   "mx-chihuahua",
+   "Chihuahua",
+   "mx"
+  ],
+  [
+   "mx-durango",
+   "Durango",
+   "mx"
+  ],
+  [
+   "mx-nayarit",
+   "Nayarit",
+   "mx"
+  ],
+  [
+   "mx-sonora",
+   "Sonora",
+   "mx"
+  ]
+ ],
+ "sample": {
+  "name": "Culiacán",
+  "at": [
+   -107.38778,
+   24.79028
+  ]
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "code": "mx-sanluispotosi",
+ "name": "San Luis Potosi",
+ "wikidata": "Q78980",
+ "capital": [
+  "San Luis Potosí"
+ ],
+ "area_km2": 61137.3,
+ "population": 2717820,
+ "population_year": "2015",
+ "density_km2": 44.45,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Ahualulco",
+    "Alaquines",
+    "Aquismón",
+    "Armadillo de los Infante",
+    "Axtla de Terrazas",
+    "Catorce",
+    "Cedral",
+    "Cerritos",
+    "Cerro de San Pedro",
+    "Charcas",
+    "Ciudad del Maíz",
+    "Ciudad Fernández",
+    "Ciudad Valles",
+    "Coxcatlán",
+    "Cárdenas",
+    "Ebano",
+    "El Naranjo",
+    "Guadalcázar",
+    "Huehuetlán",
+    "Lagunillas",
+    "Matehuala",
+    "Matlapa",
+    "Mexquitic de Carmona",
+    "Moctezuma",
+    "Rayón",
+    "Rioverde",
+    "Salinas",
+    "San Antonio",
+    "San Ciro de Acosta",
+    "San Luis Potosí",
+    "San Martín Chalchicuautla",
+    "San Nicolás Tolentino",
+    "San Vicente Tancuayalab",
+    "Santa Catarina",
+    "Santa María del Río",
+    "Santo Domingo",
+    "Soledad de Graciano Sánchez",
+    "Tamasopo",
+    "Tamazunchale",
+    "Tampacán",
+    "Tampamolón Corona",
+    "Tamuín",
+    "Tancanhuitz",
+    "Tanlajás",
+    "Tanquián de Escobedo",
+    "Tierra Nueva",
+    "Vanegas",
+    "Venado",
+    "Villa de Arista",
+    "Villa de Arriaga",
+    "Villa de Guadalupe",
+    "Villa de la Paz",
+    "Villa de Ramos",
+    "Villa de Reyes",
+    "Villa Hidalgo",
+    "Villa Juárez",
+    "Xilitla",
+    "Zaragoza"
+   ]
+  ]
+ ],
+ "mean_m": 1470.0,
+ "high": {
+  "m": 3168.0,
+  "at": [
+   -100.88737,
+   23.66677
+  ],
+  "name": "Cerro Grande"
+ },
+ "low": {
+  "m": 2.5
+ },
+ "km": {
+  "roads": 41337.8,
+  "trails": 1025.5,
+  "tracks": 1830.8,
+  "streams": 2817.9,
+  "rail": 951.4
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 140,
+ "summits": [
+  {
+   "name": "Cerro Grande",
+   "m": 3168.0,
+   "at": [
+    -100.88737,
+    23.66677
+   ]
+  },
+  {
+   "name": null,
+   "m": 3120.5,
+   "at": [
+    -100.87071,
+    23.6652
+   ]
+  },
+  {
+   "name": null,
+   "m": 3095.0,
+   "at": [
+    -100.85492,
+    23.66394
+   ]
+  },
+  {
+   "name": null,
+   "m": 3084.5,
+   "at": [
+    -100.89921,
+    23.51464
+   ]
+  },
+  {
+   "name": null,
+   "m": 3044.5,
+   "at": [
+    -100.88634,
+    23.51795
+   ]
+  },
+  {
+   "name": null,
+   "m": 3036.0,
+   "at": [
+    -100.87878,
+    23.7177
+   ]
+  },
+  {
+   "name": null,
+   "m": 3032.5,
+   "at": [
+    -100.87192,
+    23.69066
+   ]
+  },
+  {
+   "name": null,
+   "m": 3000.5,
+   "at": [
+    -100.82454,
+    23.6155
+   ]
+  },
+  {
+   "name": null,
+   "m": 2997.0,
+   "at": [
+    -100.84085,
+    23.60654
+   ]
+  },
+  {
+   "name": null,
+   "m": 2978.0,
+   "at": [
+    -100.85784,
+    23.5886
+   ]
+  }
+ ],
+ "extent_km": [
+  370.4,
+  407.3
+ ],
+ "bounds": [
+  -102.296,
+  21.1602,
+  -98.326,
+  24.4915
+ ],
+ "neighbors": [
+  [
+   "mx-guanajuato",
+   "Guanajuato",
+   "mx"
+  ],
+  [
+   "mx-hidalgo",
+   "Hidalgo",
+   "mx"
+  ],
+  [
+   "mx-nuevoleon",
+   "Nuevo Leon",
+   "mx"
+  ],
+  [
+   "mx-queretaroarteaga",
+   "Queretaro de Arteaga",
+   "mx"
+  ],
+  [
+   "mx-tamaulipas",
+   "Tamaulipas",
+   "mx"
+  ],
+  [
+   "mx-veracruzignaciollave",
+   "Veracruz de Ignacio de la Llave",
+   "mx"
+  ],
+  [
+   "mx-zacatecas",
+   "Zacatecas",
+   "mx"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Grande",
+  "at": [
+   -100.88737,
+   23.66677
+  ]
+ }
+}

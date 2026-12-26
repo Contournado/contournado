@@ -1,0 +1,193 @@
+{
+ "code": "mx-morelos",
+ "name": "Morelos",
+ "wikidata": "Q66117",
+ "capital": [
+  "Cuernavaca"
+ ],
+ "area_km2": 4878.8,
+ "population": 1971520,
+ "population_year": "2020",
+ "density_km2": 404.1,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Amacuzac",
+    "Atlatlahucan",
+    "Axochiapan",
+    "Ayala",
+    "Coatlán del Río",
+    "Cuautla",
+    "Cuernavaca",
+    "Emiliano Zapata",
+    "Huitzilac",
+    "Jantetelco",
+    "Jiutepec",
+    "Jojutla",
+    "Jonacatepec",
+    "Mazatepec",
+    "Miacatlán",
+    "Ocuituco",
+    "Puente de Ixtla",
+    "Temixco",
+    "Temoac",
+    "Tepalcingo",
+    "Tepoztlán",
+    "Tetecala",
+    "Tetela del Volcán",
+    "Tlalnepantla",
+    "Tlaltizapán de Zapata",
+    "Tlaquiltenango",
+    "Tlayacapan",
+    "Totolapan",
+    "Xochitepec",
+    "Yautepec",
+    "Yecapixtla",
+    "Zacatepec",
+    "Zacualpan"
+   ]
+  ]
+ ],
+ "mean_m": 1410.9,
+ "high": {
+  "m": 4925.0,
+  "at": [
+   -98.63311,
+   19.01546
+  ]
+ },
+ "low": {
+  "m": 704.0
+ },
+ "km": {
+  "roads": 15310.9,
+  "trails": 334.5,
+  "tracks": 816.6,
+  "streams": 958.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 28,
+ "summits": [
+  {
+   "name": null,
+   "m": 4925.0,
+   "at": [
+    -98.63311,
+    19.01546
+   ]
+  },
+  {
+   "name": null,
+   "m": 3478.5,
+   "at": [
+    -99.02913,
+    19.08523
+   ]
+  },
+  {
+   "name": null,
+   "m": 3476.5,
+   "at": [
+    -99.31323,
+    19.09805
+   ]
+  },
+  {
+   "name": null,
+   "m": 3466.5,
+   "at": [
+    -99.13556,
+    19.0888
+   ]
+  },
+  {
+   "name": null,
+   "m": 3414.0,
+   "at": [
+    -99.29744,
+    19.10129
+   ]
+  },
+  {
+   "name": null,
+   "m": 3286.0,
+   "at": [
+    -99.036,
+    19.06236
+   ]
+  },
+  {
+   "name": null,
+   "m": 3283.5,
+   "at": [
+    -99.21418,
+    19.06561
+   ]
+  },
+  {
+   "name": null,
+   "m": 3269.5,
+   "at": [
+    -99.18397,
+    19.0888
+   ]
+  },
+  {
+   "name": null,
+   "m": 3265.5,
+   "at": [
+    -99.2892,
+    19.11946
+   ]
+  },
+  {
+   "name": null,
+   "m": 3201.5,
+   "at": [
+    -99.30379,
+    19.0338
+   ]
+  }
+ ],
+ "extent_km": [
+  88.9,
+  90.8
+ ],
+ "bounds": [
+  -99.4944,
+  18.3324,
+  -98.6329,
+  19.1317
+ ],
+ "neighbors": [
+  [
+   "mx-distritofederal",
+   "Distrito Federal",
+   "mx"
+  ],
+  [
+   "mx-guerrero",
+   "Guerrero",
+   "mx"
+  ],
+  [
+   "mx-mexico",
+   "Mexico",
+   "mx"
+  ],
+  [
+   "mx-puebla",
+   "Puebla",
+   "mx"
+  ]
+ ],
+ "sample": {
+  "name": "Cuernavaca",
+  "at": [
+   -99.23417,
+   18.91861
+  ]
+ }
+}

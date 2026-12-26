@@ -1,0 +1,177 @@
+{
+ "code": "mx-queretaroarteaga",
+ "name": "Queretaro de Arteaga",
+ "area_km2": 11690.6,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Amealco de Bonfil",
+    "Arroyo Seco",
+    "Cadereyta de Montes",
+    "Colón",
+    "Corregidora",
+    "El Marqués",
+    "Ezequiel Montes",
+    "Huimilpan",
+    "Jalpan de Serra",
+    "Landa de Matamoros",
+    "Pedro Escobedo",
+    "Peñamiller",
+    "Pinal de Amoles",
+    "Querétaro",
+    "San Joaquín",
+    "San Juan del Río",
+    "Tequisquiapan",
+    "Tolimán"
+   ]
+  ]
+ ],
+ "mean_m": 1844.1,
+ "high": {
+  "m": 3358.5,
+  "at": [
+   -100.18046,
+   20.93362
+  ],
+  "name": "El Zamorano"
+ },
+ "low": {
+  "m": 188.0
+ },
+ "km": {
+  "roads": 23873.0,
+  "trails": 1079.6,
+  "tracks": 1188.0,
+  "streams": 1312.6,
+  "rail": 365.6
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 23,
+ "summits": [
+  {
+   "name": "El Zamorano",
+   "m": 3358.5,
+   "at": [
+    -100.18046,
+    20.93362
+   ]
+  },
+  {
+   "name": null,
+   "m": 3319.0,
+   "at": [
+    -99.9264,
+    20.06439
+   ]
+  },
+  {
+   "name": null,
+   "m": 3253.5,
+   "at": [
+    -99.56489,
+    20.79086
+   ]
+  },
+  {
+   "name": null,
+   "m": 3163.5,
+   "at": [
+    -99.70067,
+    21.15983
+   ]
+  },
+  {
+   "name": null,
+   "m": 3134.5,
+   "at": [
+    -99.64248,
+    20.82423
+   ]
+  },
+  {
+   "name": null,
+   "m": 3107.0,
+   "at": [
+    -99.6914,
+    21.16816
+   ]
+  },
+  {
+   "name": null,
+   "m": 3088.5,
+   "at": [
+    -99.60334,
+    20.79471
+   ]
+  },
+  {
+   "name": null,
+   "m": 3087.5,
+   "at": [
+    -99.95782,
+    20.06149
+   ]
+  },
+  {
+   "name": null,
+   "m": 3078.0,
+   "at": [
+    -99.58926,
+    20.84172
+   ]
+  },
+  {
+   "name": null,
+   "m": 3067.0,
+   "at": [
+    -99.67629,
+    21.13374
+   ]
+  }
+ ],
+ "extent_km": [
+  184.0,
+  161.6
+ ],
+ "bounds": [
+  -100.5965,
+  20.015,
+  -99.0431,
+  21.67
+ ],
+ "neighbors": [
+  [
+   "mx-guanajuato",
+   "Guanajuato",
+   "mx"
+  ],
+  [
+   "mx-hidalgo",
+   "Hidalgo",
+   "mx"
+  ],
+  [
+   "mx-mexico",
+   "Mexico",
+   "mx"
+  ],
+  [
+   "mx-michoacanocampo",
+   "Michoacan de Ocampo",
+   "mx"
+  ],
+  [
+   "mx-sanluispotosi",
+   "San Luis Potosi",
+   "mx"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -99.70067,
+   21.15983
+  ]
+ }
+}

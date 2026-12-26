@@ -1,0 +1,277 @@
+{
+ "code": "mx-michoacanocampo",
+ "name": "Michoacan de Ocampo",
+ "area_km2": 58586.7,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Acuitzio",
+    "Aguililla",
+    "Angamacutiro",
+    "Angangueo",
+    "Apatzingán",
+    "Aporo",
+    "Aquila",
+    "Ario",
+    "Arteaga",
+    "Briseñas",
+    "Buenavista",
+    "Carácuaro",
+    "Charapan",
+    "Charo",
+    "Chavinda",
+    "Cherán",
+    "Chilchota",
+    "Chinicuila",
+    "Chucándiro",
+    "Churintzio",
+    "Churumuco",
+    "Coahuayana",
+    "Coalcomán de Vázquez Pallares",
+    "Coeneo",
+    "Cojumatlán de Régules",
+    "Contepec",
+    "Copándaro",
+    "Cotija",
+    "Cuitzeo",
+    "Ecuandureo",
+    "Epitacio Huerta",
+    "Erongarícuaro",
+    "Gabriel Zamora",
+    "Hidalgo",
+    "Huandacareo",
+    "Huaniqueo",
+    "Huetamo",
+    "Huiramba",
+    "Indaparapeo",
+    "Irimbo",
+    "Ixtlán",
+    "Jacona",
+    "Jiménez",
+    "Jiquilpan",
+    "José Sixto Verduzco",
+    "Jungapeo",
+    "Juárez",
+    "La Huacana",
+    "La Piedad",
+    "Lagunillas",
+    "Los Reyes",
+    "Lázaro Cárdenas",
+    "Madero",
+    "Maravatío",
+    "Marcos Castellanos",
+    "Morelia",
+    "Morelos",
+    "Múgica",
+    "Nahuatzen",
+    "Nocupétaro",
+    "Nuevo Parangaricutiro",
+    "Nuevo Urecho",
+    "Numarán",
+    "Ocampo",
+    "Pajacuarán",
+    "Panindícuaro",
+    "Paracho",
+    "Parácuaro",
+    "Penjamillo",
+    "Peribán",
+    "Puruándiro",
+    "Purépero",
+    "Pátzcuaro",
+    "Queréndaro",
+    "Quiroga",
+    "Sahuayo",
+    "Salvador Escalante",
+    "San Lucas",
+    "Santa Ana Maya",
+    "Senguio",
+    "Susupuato",
+    "Tacámbaro",
+    "Tancítaro",
+    "Tangamandapio",
+    "Tangancícuaro",
+    "Tanhuato",
+    "Taretan",
+    "Tarímbaro",
+    "Tepalcatepec",
+    "Tingambato",
+    "Tingüindín",
+    "Tiquicheo de Nicolás Romero",
+    "Tlalpujahua",
+    "Tlazazalca",
+    "Tocumbo",
+    "Tumbiscatío",
+    "Turicato",
+    "Tuxpan",
+    "Tuzantla",
+    "Tzintzuntzan",
+    "Tzitzio",
+    "Uruapan",
+    "Venustiano Carranza",
+    "Villamar",
+    "Vista Hermosa",
+    "Yurécuaro",
+    "Zacapu",
+    "Zamora",
+    "Zinapécuaro",
+    "Zináparo",
+    "Ziracuaretiro",
+    "Zitácuaro",
+    "Álvaro Obregón"
+   ]
+  ]
+ ],
+ "mean_m": 1344.9,
+ "high": {
+  "m": 3841.0,
+  "at": [
+   -102.31971,
+   19.41665
+  ],
+  "name": "Pico de Tancítaro"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 62474.2,
+  "trails": 846.4,
+  "tracks": 3651.1,
+  "streams": 7546.0,
+  "rail": 741.6
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 159,
+ "summits": [
+  {
+   "name": "Pico de Tancítaro",
+   "m": 3841.0,
+   "at": [
+    -102.31971,
+    19.41665
+   ]
+  },
+  {
+   "name": null,
+   "m": 3712.5,
+   "at": [
+    -102.30683,
+    19.40499
+   ]
+  },
+  {
+   "name": null,
+   "m": 3701.0,
+   "at": [
+    -102.33876,
+    19.42264
+   ]
+  },
+  {
+   "name": null,
+   "m": 3648.5,
+   "at": [
+    -102.30237,
+    19.43786
+   ]
+  },
+  {
+   "name": null,
+   "m": 3635.5,
+   "at": [
+    -100.2493,
+    19.59318
+   ]
+  },
+  {
+   "name": "Cerro San Andrés",
+   "m": 3593.0,
+   "at": [
+    -100.5964,
+    19.80555
+   ]
+  },
+  {
+   "name": null,
+   "m": 3566.0,
+   "at": [
+    -102.33893,
+    19.40095
+   ]
+  },
+  {
+   "name": null,
+   "m": 3505.0,
+   "at": [
+    -102.3058,
+    19.44789
+   ]
+  },
+  {
+   "name": "Cerro Patamban",
+   "m": 3503.5,
+   "at": [
+    -102.33859,
+    19.75369
+   ]
+  },
+  {
+   "name": null,
+   "m": 3454.5,
+   "at": [
+    -100.24776,
+    19.63474
+   ]
+  }
+ ],
+ "extent_km": [
+  275.7,
+  386.5
+ ],
+ "bounds": [
+  -103.7383,
+  17.915,
+  -100.063,
+  20.3946
+ ],
+ "neighbors": [
+  [
+   "mx-colima",
+   "Colima",
+   "mx"
+  ],
+  [
+   "mx-guanajuato",
+   "Guanajuato",
+   "mx"
+  ],
+  [
+   "mx-guerrero",
+   "Guerrero",
+   "mx"
+  ],
+  [
+   "mx-jalisco",
+   "Jalisco",
+   "mx"
+  ],
+  [
+   "mx-mexico",
+   "Mexico",
+   "mx"
+  ],
+  [
+   "mx-queretaroarteaga",
+   "Queretaro de Arteaga",
+   "mx"
+  ]
+ ],
+ "sample": {
+  "name": "Pico de Tancítaro",
+  "at": [
+   -102.31971,
+   19.41665
+  ]
+ }
+}

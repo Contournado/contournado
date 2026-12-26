@@ -1,0 +1,175 @@
+{
+ "code": "mx-quintanaroo",
+ "name": "Quintana Roo",
+ "wikidata": "Q80245",
+ "capital": [
+  "Chetumal"
+ ],
+ "area_km2": 43332.0,
+ "population": 1857985,
+ "population_year": "2020",
+ "density_km2": 42.88,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Bacalar",
+    "Benito Juárez",
+    "Cozumel",
+    "Felipe Carrillo Puerto",
+    "Isla Mujeres",
+    "José María Morelos",
+    "Lázaro Cárdenas",
+    "Othón P. Blanco",
+    "Solidaridad",
+    "Tulum"
+   ]
+  ]
+ ],
+ "mean_m": 35.9,
+ "high": {
+  "m": 242.0,
+  "at": [
+   -89.07088,
+   18.24802
+  ]
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 14983.5,
+  "trails": 795.0,
+  "tracks": 2515.6,
+  "streams": 321.4,
+  "rail": 563.4
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 242.0,
+   "at": [
+    -89.07088,
+    18.24802
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.5,
+   "at": [
+    -89.14933,
+    18.6325
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.5,
+   "at": [
+    -89.14865,
+    18.56368
+   ]
+  },
+  {
+   "name": null,
+   "m": 235.5,
+   "at": [
+    -89.06625,
+    18.25926
+   ]
+  },
+  {
+   "name": null,
+   "m": 234.5,
+   "at": [
+    -89.1344,
+    18.57865
+   ]
+  },
+  {
+   "name": null,
+   "m": 233.0,
+   "at": [
+    -88.89321,
+    18.10253
+   ]
+  },
+  {
+   "name": null,
+   "m": 231.5,
+   "at": [
+    -89.06779,
+    18.28176
+   ]
+  },
+  {
+   "name": null,
+   "m": 229.0,
+   "at": [
+    -89.14779,
+    18.64665
+   ]
+  },
+  {
+   "name": null,
+   "m": 229.0,
+   "at": [
+    -89.14968,
+    18.52022
+   ]
+  },
+  {
+   "name": null,
+   "m": 228.0,
+   "at": [
+    -89.13182,
+    18.63266
+   ]
+  }
+ ],
+ "extent_km": [
+  412.7,
+  270.9
+ ],
+ "bounds": [
+  -89.2966,
+  17.894,
+  -86.7107,
+  21.6053
+ ],
+ "neighbors": [
+  [
+   "mx-campeche",
+   "Campeche",
+   "mx"
+  ],
+  [
+   "mx-yucatan",
+   "Yucatan",
+   "mx"
+  ],
+  [
+   "bz-bz",
+   "Belize",
+   "bz"
+  ],
+  [
+   "bz-czl",
+   "Corozal",
+   "bz"
+  ],
+  [
+   "bz-ow",
+   "Orange Walk",
+   "bz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -89.07088,
+   18.24802
+  ]
+ }
+}

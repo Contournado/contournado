@@ -1,0 +1,180 @@
+{
+ "code": "mx-nayarit",
+ "name": "Nayarit",
+ "wikidata": "Q79920",
+ "capital": [
+  "Tepic"
+ ],
+ "area_km2": 27911.0,
+ "population": 1223797,
+ "population_year": "2015",
+ "density_km2": 43.85,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Acaponeta",
+    "Ahuacatlán",
+    "Amatlán de Cañas",
+    "Bahía de Banderas",
+    "Compostela",
+    "Del Nayar",
+    "Huajicori",
+    "Ixtlán del Río",
+    "Jala",
+    "La Yesca",
+    "Rosamorada",
+    "Ruíz",
+    "San Blas",
+    "San Pedro Lagunillas",
+    "Santa María del Oro",
+    "Santiago Ixcuintla",
+    "Tecuala",
+    "Tepic",
+    "Tuxpan",
+    "Xalisco"
+   ]
+  ]
+ ],
+ "mean_m": 801.2,
+ "high": {
+  "m": 2783.0,
+  "at": [
+   -104.04954,
+   21.31072
+  ]
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 11340.3,
+  "trails": 614.7,
+  "tracks": 9895.9,
+  "streams": 7414.7,
+  "rail": 310.6
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 63,
+ "summits": [
+  {
+   "name": null,
+   "m": 2783.0,
+   "at": [
+    -104.04954,
+    21.31072
+   ]
+  },
+  {
+   "name": null,
+   "m": 2767.0,
+   "at": [
+    -104.0595,
+    21.30576
+   ]
+  },
+  {
+   "name": null,
+   "m": 2674.0,
+   "at": [
+    -103.90311,
+    21.70727
+   ]
+  },
+  {
+   "name": null,
+   "m": 2620.0,
+   "at": [
+    -103.92749,
+    21.65447
+   ]
+  },
+  {
+   "name": null,
+   "m": 2603.0,
+   "at": [
+    -103.91702,
+    21.67043
+   ]
+  },
+  {
+   "name": null,
+   "m": 2541.5,
+   "at": [
+    -104.05898,
+    21.39386
+   ]
+  },
+  {
+   "name": null,
+   "m": 2538.5,
+   "at": [
+    -104.33913,
+    21.17632
+   ]
+  },
+  {
+   "name": null,
+   "m": 2537.0,
+   "at": [
+    -103.89745,
+    21.22674
+   ]
+  },
+  {
+   "name": null,
+   "m": 2508.0,
+   "at": [
+    -104.21983,
+    21.30736
+   ]
+  },
+  {
+   "name": null,
+   "m": 2507.5,
+   "at": [
+    -103.84423,
+    21.27921
+   ]
+  }
+ ],
+ "extent_km": [
+  275.9,
+  306.5
+ ],
+ "bounds": [
+  -106.6875,
+  20.6032,
+  -103.721,
+  23.0841
+ ],
+ "neighbors": [
+  [
+   "mx-durango",
+   "Durango",
+   "mx"
+  ],
+  [
+   "mx-jalisco",
+   "Jalisco",
+   "mx"
+  ],
+  [
+   "mx-sinaloa",
+   "Sinaloa",
+   "mx"
+  ],
+  [
+   "mx-zacatecas",
+   "Zacatecas",
+   "mx"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -104.04954,
+   21.31072
+  ]
+ }
+}

@@ -1,0 +1,247 @@
+{
+ "code": "mx-guerrero",
+ "name": "Guerrero",
+ "wikidata": "Q60158",
+ "capital": [
+  "Chilpancingo"
+ ],
+ "area_km2": 63531.8,
+ "population": 3533251,
+ "population_year": "2015",
+ "density_km2": 55.61,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Acapulco de Juárez",
+    "Acatepec",
+    "Ahuacuotzingo",
+    "Ajuchitlán del Progreso",
+    "Alcozauca de Guerrero",
+    "Alpoyeca",
+    "Apaxtla",
+    "Arcelia",
+    "Atenango del Río",
+    "Atlamajalcingo del Monte",
+    "Atlixtac",
+    "Atoyac de Álvarez",
+    "Ayutla de los Libres",
+    "Azoyú",
+    "Benito Juárez",
+    "Buenavista de Cuéllar",
+    "Chilapa de Álvarez",
+    "Chilpancingo de los Bravo",
+    "Coahuayutla de José María Izazaga",
+    "Cochoapa el Grande",
+    "Cocula",
+    "Copala",
+    "Copalillo",
+    "Copanatoyac",
+    "Coyuca de Benítez",
+    "Coyuca de Catalán",
+    "Cuajinicuilapa",
+    "Cualác",
+    "Cuautepec",
+    "Cuetzala del Progreso",
+    "Cutzamala de Pinzón",
+    "Eduardo Neri",
+    "Florencio Villarreal",
+    "General Canuto A. Neri",
+    "General Heliodoro Castillo",
+    "Huamuxtitlán",
+    "Huitzuco de los Figueroa",
+    "Iguala de la Independencia",
+    "Igualapa",
+    "Iliatenco",
+    "Ixcateopan de Cuauhtémoc",
+    "José Joaquín de Herrera",
+    "Juan R. Escudero",
+    "Juchitán",
+    "La Unión de Isidoro Montes de Oca",
+    "Leonardo Bravo",
+    "Malinaltepec",
+    "Marquelia",
+    "Metlatónoc",
+    "Mochitlán",
+    "Mártir de Cuilapan",
+    "Olinalá",
+    "Ometepec",
+    "Pedro Ascencio Alquisiras",
+    "Petatlán",
+    "Pilcaya",
+    "Pungarabato",
+    "Quechultenango",
+    "San Luis Acatlán",
+    "San Marcos",
+    "San Miguel Totolapan",
+    "Taxco de Alarcón",
+    "Tecoanapa",
+    "Teloloapan",
+    "Tepecoacuilco de Trujano",
+    "Tetipac",
+    "Tixtla de Guerrero",
+    "Tlacoachistlahuaca",
+    "Tlacoapa",
+    "Tlalchapa",
+    "Tlalixtaquilla de Maldonado",
+    "Tlapa de Comonfort",
+    "Tlapehuala",
+    "Técpan de Galeana",
+    "Xalpatláhuac",
+    "Xochihuehuetlán",
+    "Xochistlahuaca",
+    "Zapotitlán Tablas",
+    "Zihuatanejo de Azueta",
+    "Zirándaro",
+    "Zitlala"
+   ]
+  ]
+ ],
+ "mean_m": 973.4,
+ "high": {
+  "m": 3550.0,
+  "at": [
+   -100.13652,
+   17.468
+  ],
+  "name": "Cerro Teotepec"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 54471.9,
+  "trails": 857.2,
+  "tracks": 2320.7,
+  "streams": 9388.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 160,
+ "summits": [
+  {
+   "name": "Cerro Teotepec",
+   "m": 3550.0,
+   "at": [
+    -100.13652,
+    17.468
+   ]
+  },
+  {
+   "name": null,
+   "m": 3317.0,
+   "at": [
+    -100.11935,
+    17.45162
+   ]
+  },
+  {
+   "name": null,
+   "m": 3306.5,
+   "at": [
+    -100.10716,
+    17.45424
+   ]
+  },
+  {
+   "name": null,
+   "m": 3294.5,
+   "at": [
+    -100.0718,
+    17.40003
+   ]
+  },
+  {
+   "name": null,
+   "m": 3222.5,
+   "at": [
+    -100.08794,
+    17.4585
+   ]
+  },
+  {
+   "name": null,
+   "m": 3109.5,
+   "at": [
+    -100.28518,
+    17.51302
+   ]
+  },
+  {
+   "name": null,
+   "m": 3108.0,
+   "at": [
+    -100.31007,
+    17.52104
+   ]
+  },
+  {
+   "name": null,
+   "m": 3067.0,
+   "at": [
+    -100.27574,
+    17.60205
+   ]
+  },
+  {
+   "name": null,
+   "m": 3037.5,
+   "at": [
+    -100.39727,
+    17.54871
+   ]
+  },
+  {
+   "name": null,
+   "m": 3029.5,
+   "at": [
+    -100.19454,
+    17.51105
+   ]
+  }
+ ],
+ "extent_km": [
+  285.9,
+  443.2
+ ],
+ "bounds": [
+  -102.1843,
+  16.316,
+  -98.0073,
+  18.8873
+ ],
+ "neighbors": [
+  [
+   "mx-mexico",
+   "Mexico",
+   "mx"
+  ],
+  [
+   "mx-michoacanocampo",
+   "Michoacan de Ocampo",
+   "mx"
+  ],
+  [
+   "mx-morelos",
+   "Morelos",
+   "mx"
+  ],
+  [
+   "mx-oaxaca",
+   "Oaxaca",
+   "mx"
+  ],
+  [
+   "mx-puebla",
+   "Puebla",
+   "mx"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Teotepec",
+  "at": [
+   -100.13652,
+   17.468
+  ]
+ }
+}
