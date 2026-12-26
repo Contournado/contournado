@@ -270,7 +270,8 @@ STATUS = {**{c: "overseas department of " + FRANCE for c in ("gp", "mq", "gf", "
           "gl": "self-governing part of the Kingdom of Denmark", "fo": "self-governing part of the Kingdom of Denmark",
           "sj": "part of Norway", "bv": "dependency of Norway", "hm": "external territory of Australia",
           "tk": "territory of New Zealand", "ck": "self-governing, in free association with New Zealand",
-          **{c: "sovereignty disputed" for c in ("eh", "ps", "tw", "xa", "xc", "xk", "xo", "xs", "xt")},
+          **{c: "sovereignty disputed" for c in ("eh", "ps", "tw", "xa", "xc", "xk", "xo", "xs")},
+          "xt": "Occupied Moldova",
           "nu": "self-governing, in free association with New Zealand", "um": "territories of the United States"}
 # places people look for that are in another list, as their source has them
 WITHIN = {"Åland Islands": "fi", "American Samoa": "us", "Christmas Island": "au", "Cocos (Keeling) Islands": "au", "Guam": "us", "Hong Kong": "cn",
