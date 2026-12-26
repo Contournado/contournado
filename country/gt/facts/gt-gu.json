@@ -1,0 +1,192 @@
+{
+ "code": "gt-gu",
+ "name": "Guatemala",
+ "wikidata": "Q695660",
+ "capital": [
+  "Guatemala City"
+ ],
+ "area_km2": 2207.0,
+ "population": 3015081,
+ "population_year": "2018",
+ "density_km2": 1366.16,
+ "subdivisions": [
+  [
+   "Municipio",
+   [
+    "Amatitlán",
+    "Chinautla",
+    "Chuarrancho",
+    "Fraijanes",
+    "Guatemala",
+    "Mixco",
+    "Palencia",
+    "Petapa",
+    "San José del Golfo",
+    "San José Pinula",
+    "San Juan Sacatepéquez",
+    "San Pedro Ayampuc",
+    "San Pedro Sacatepéquez",
+    "San Raimundo",
+    "Santa Catarina Pinula",
+    "Villa Canales",
+    "Villa Nueva"
+   ]
+  ]
+ ],
+ "mean_m": 1427.5,
+ "high": {
+  "m": 2566.0,
+  "at": [
+   -90.31594,
+   14.5521
+  ]
+ },
+ "low": {
+  "m": 438.0
+ },
+ "km": {
+  "roads": 9423.8,
+  "trails": 330.9,
+  "tracks": 1064.7,
+  "streams": 635.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": null,
+   "m": 2566.0,
+   "at": [
+    -90.31594,
+    14.5521
+   ]
+  },
+  {
+   "name": "Cerro Grande",
+   "m": 2554.0,
+   "at": [
+    -90.58648,
+    14.39087
+   ]
+  },
+  {
+   "name": null,
+   "m": 2472.5,
+   "at": [
+    -90.33706,
+    14.60975
+   ]
+  },
+  {
+   "name": null,
+   "m": 2452.0,
+   "at": [
+    -90.32453,
+    14.57835
+   ]
+  },
+  {
+   "name": null,
+   "m": 2435.0,
+   "at": [
+    -90.30925,
+    14.57569
+   ]
+  },
+  {
+   "name": null,
+   "m": 2430.5,
+   "at": [
+    -90.33122,
+    14.55193
+   ]
+  },
+  {
+   "name": null,
+   "m": 2411.0,
+   "at": [
+    -90.3477,
+    14.57685
+   ]
+  },
+  {
+   "name": null,
+   "m": 2384.5,
+   "at": [
+    -90.33208,
+    14.62536
+   ]
+  },
+  {
+   "name": null,
+   "m": 2362.0,
+   "at": [
+    -90.272,
+    14.54063
+   ]
+  },
+  {
+   "name": null,
+   "m": 2323.0,
+   "at": [
+    -90.59678,
+    14.37973
+   ]
+  }
+ ],
+ "extent_km": [
+  73.2,
+  59.9
+ ],
+ "bounds": [
+  -90.7596,
+  14.2566,
+  -90.2035,
+  14.9151
+ ],
+ "neighbors": [
+  [
+   "gt-bv",
+   "Baja Verapaz",
+   "gt"
+  ],
+  [
+   "gt-cm",
+   "Chimaltenango",
+   "gt"
+  ],
+  [
+   "gt-pr",
+   "El Progreso",
+   "gt"
+  ],
+  [
+   "gt-es",
+   "Escuintla",
+   "gt"
+  ],
+  [
+   "gt-ja",
+   "Jalapa",
+   "gt"
+  ],
+  [
+   "gt-sa",
+   "Sacatepéquez",
+   "gt"
+  ],
+  [
+   "gt-sr",
+   "Santa Rosa",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -90.33706,
+   14.60975
+  ]
+ }
+}

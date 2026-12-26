@@ -1,0 +1,185 @@
+{
+ "code": "gt-so",
+ "name": "Sololá",
+ "wikidata": "Q178136",
+ "capital": [
+  "Sololá"
+ ],
+ "area_km2": 1051.4,
+ "population": 421583,
+ "population_year": "2018",
+ "density_km2": 400.96,
+ "subdivisions": [
+  [
+   "Municipio",
+   [
+    "Concepción",
+    "Nahualá",
+    "Panajachel",
+    "San Andrés Semetabaj",
+    "San Antonio Palopó",
+    "San José Chacayá",
+    "San Juan La Laguna",
+    "San Lucas Tolimán",
+    "San Marcos La Laguna",
+    "San Pablo La Laguna",
+    "San Pedro La Laguna",
+    "Santa Catarina Ixtahuacán",
+    "Santa Catarina Palopó",
+    "Santa Clara La Laguna",
+    "Santa Cruz La Laguna",
+    "Santa Lucía Utatlán",
+    "Santa María Visitación",
+    "Santiago Atitlán",
+    "Sololá"
+   ]
+  ]
+ ],
+ "mean_m": 2051.8,
+ "high": {
+  "m": 3537.0,
+  "at": [
+   -91.45011,
+   14.73977
+  ],
+  "name": "Volcán Zunil"
+ },
+ "low": {
+  "m": 660.5
+ },
+ "km": {
+  "roads": 1704.6,
+  "trails": 171.0,
+  "tracks": 207.1,
+  "streams": 192.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": "Volcán Zunil",
+   "m": 3537.0,
+   "at": [
+    -91.45011,
+    14.73977
+   ]
+  },
+  {
+   "name": "Volcán Atitlán",
+   "m": 3529.5,
+   "at": [
+    -91.18644,
+    14.5835
+   ]
+  },
+  {
+   "name": "Volcán Santo Tomás o Cerro Pecul",
+   "m": 3515.5,
+   "at": [
+    -91.47878,
+    14.71221
+   ]
+  },
+  {
+   "name": null,
+   "m": 3348.5,
+   "at": [
+    -91.44479,
+    14.76069
+   ]
+  },
+  {
+   "name": null,
+   "m": 3305.0,
+   "at": [
+    -91.41166,
+    14.77696
+   ]
+  },
+  {
+   "name": null,
+   "m": 3287.0,
+   "at": [
+    -91.47071,
+    14.72516
+   ]
+  },
+  {
+   "name": null,
+   "m": 3276.5,
+   "at": [
+    -91.4314,
+    14.77563
+   ]
+  },
+  {
+   "name": null,
+   "m": 3210.5,
+   "at": [
+    -91.40359,
+    14.82077
+   ]
+  },
+  {
+   "name": null,
+   "m": 3167.5,
+   "at": [
+    -91.22952,
+    14.85313
+   ]
+  },
+  {
+   "name": "Volcán Tolimán",
+   "m": 3152.0,
+   "at": [
+    -91.18936,
+    14.61323
+   ]
+  }
+ ],
+ "extent_km": [
+  42.0,
+  47.2
+ ],
+ "bounds": [
+  -91.5066,
+  14.5153,
+  -91.0685,
+  14.8934
+ ],
+ "neighbors": [
+  [
+   "gt-cm",
+   "Chimaltenango",
+   "gt"
+  ],
+  [
+   "gt-qz",
+   "Quetzaltenango",
+   "gt"
+  ],
+  [
+   "gt-qc",
+   "Quiché",
+   "gt"
+  ],
+  [
+   "gt-su",
+   "Suchitepéquez",
+   "gt"
+  ],
+  [
+   "gt-to",
+   "Totonicapán",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": "Volcán Zunil",
+  "at": [
+   -91.45011,
+   14.73977
+  ]
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "code": "gt-sr",
+ "name": "Santa Rosa",
+ "wikidata": "Q885656",
+ "capital": [
+  "Cuilapa"
+ ],
+ "area_km2": 3013.1,
+ "population": 396607,
+ "population_year": "2018",
+ "density_km2": 131.63,
+ "subdivisions": [
+  [
+   "Municipio",
+   [
+    "Barberena",
+    "Casillas",
+    "Chiquimulilla",
+    "Cuilapa",
+    "Guazacapán",
+    "Nueva Santa Rosa",
+    "Oratorio",
+    "Pueblo Nuevo Viñas",
+    "San Juan Tecuaco",
+    "San Rafael Las Flores",
+    "Santa Cruz Naranjo",
+    "Santa María Ixhuatán",
+    "Santa Rosa de Lima",
+    "Taxisco"
+   ]
+  ]
+ ],
+ "mean_m": 717.5,
+ "high": {
+  "m": 2349.0,
+  "at": [
+   -90.13638,
+   14.49859
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3097.2,
+  "trails": 181.8,
+  "tracks": 1489.5,
+  "streams": 589.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": null,
+   "m": 2349.0,
+   "at": [
+    -90.13638,
+    14.49859
+   ]
+  },
+  {
+   "name": null,
+   "m": 2169.5,
+   "at": [
+    -90.2102,
+    14.34331
+   ]
+  },
+  {
+   "name": null,
+   "m": 2168.5,
+   "at": [
+    -90.25346,
+    14.50673
+   ]
+  },
+  {
+   "name": null,
+   "m": 2166.0,
+   "at": [
+    -90.13278,
+    14.47681
+   ]
+  },
+  {
+   "name": null,
+   "m": 2116.5,
+   "at": [
+    -90.26788,
+    14.51089
+   ]
+  },
+  {
+   "name": null,
+   "m": 2113.5,
+   "at": [
+    -90.08746,
+    14.43792
+   ]
+  },
+  {
+   "name": null,
+   "m": 2103.5,
+   "at": [
+    -90.15046,
+    14.49875
+   ]
+  },
+  {
+   "name": null,
+   "m": 2087.0,
+   "at": [
+    -90.08849,
+    14.44906
+   ]
+  },
+  {
+   "name": null,
+   "m": 2003.0,
+   "at": [
+    -90.23166,
+    14.47898
+   ]
+  },
+  {
+   "name": null,
+   "m": 1980.0,
+   "at": [
+    -90.13501,
+    14.39719
+   ]
+  }
+ ],
+ "extent_km": [
+  80.2,
+  62.3
+ ],
+ "bounds": [
+  -90.6242,
+  13.8002,
+  -90.0469,
+  14.5212
+ ],
+ "neighbors": [
+  [
+   "gt-es",
+   "Escuintla",
+   "gt"
+  ],
+  [
+   "gt-gu",
+   "Guatemala",
+   "gt"
+  ],
+  [
+   "gt-ja",
+   "Jalapa",
+   "gt"
+  ],
+  [
+   "gt-ju",
+   "Jutiapa",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": "Cuilapa",
+  "at": [
+   -90.29917,
+   14.27833
+  ]
+ }
+}

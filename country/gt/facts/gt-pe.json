@@ -1,0 +1,194 @@
+{
+ "code": "gt-pe",
+ "name": "Petén",
+ "wikidata": "Q466061",
+ "capital": [
+  "Flores"
+ ],
+ "area_km2": 35830.9,
+ "population": 622409,
+ "population_year": "2021",
+ "density_km2": 17.37,
+ "subdivisions": [
+  [
+   "Municipio",
+   [
+    "Dolores",
+    "El Chal",
+    "Flores",
+    "La Libertad",
+    "Las Cruces",
+    "Melchor de Mencos",
+    "Poptún",
+    "San Andrés",
+    "San Benito",
+    "San Francisco",
+    "San José",
+    "San Luis",
+    "Santa Ana",
+    "Sayaxché"
+   ]
+  ]
+ ],
+ "mean_m": 204.8,
+ "high": {
+  "m": 992.5,
+  "at": [
+   -89.22555,
+   16.47222
+  ]
+ },
+ "low": {
+  "m": 3.5
+ },
+ "km": {
+  "roads": 10776.8,
+  "trails": 440.4,
+  "tracks": 4832.2,
+  "streams": 3559.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 992.5,
+   "at": [
+    -89.22555,
+    16.47222
+   ]
+  },
+  {
+   "name": null,
+   "m": 984.0,
+   "at": [
+    -89.19568,
+    16.48572
+   ]
+  },
+  {
+   "name": null,
+   "m": 936.5,
+   "at": [
+    -89.20306,
+    16.47502
+   ]
+  },
+  {
+   "name": null,
+   "m": 918.0,
+   "at": [
+    -89.24443,
+    16.46284
+   ]
+  },
+  {
+   "name": null,
+   "m": 917.0,
+   "at": [
+    -89.25353,
+    16.47535
+   ]
+  },
+  {
+   "name": null,
+   "m": 901.0,
+   "at": [
+    -89.25181,
+    16.43205
+   ]
+  },
+  {
+   "name": null,
+   "m": 896.0,
+   "at": [
+    -89.26726,
+    16.47156
+   ]
+  },
+  {
+   "name": null,
+   "m": 892.5,
+   "at": [
+    -89.27825,
+    16.47831
+   ]
+  },
+  {
+   "name": null,
+   "m": 884.5,
+   "at": [
+    -89.23207,
+    16.43633
+   ]
+  },
+  {
+   "name": null,
+   "m": 883.5,
+   "at": [
+    -89.19774,
+    16.40801
+   ]
+  }
+ ],
+ "extent_km": [
+  219.3,
+  243.8
+ ],
+ "bounds": [
+  -91.4398,
+  15.8443,
+  -89.1514,
+  17.8166
+ ],
+ "neighbors": [
+  [
+   "gt-av",
+   "Alta Verapaz",
+   "gt"
+  ],
+  [
+   "gt-iz",
+   "Izabal",
+   "gt"
+  ],
+  [
+   "mx-campeche",
+   "Campeche",
+   "mx"
+  ],
+  [
+   "bz-cy",
+   "Cayo",
+   "bz"
+  ],
+  [
+   "mx-chiapas",
+   "Chiapas",
+   "mx"
+  ],
+  [
+   "bz-ow",
+   "Orange Walk",
+   "bz"
+  ],
+  [
+   "mx-tabasco",
+   "Tabasco",
+   "mx"
+  ],
+  [
+   "bz-tol",
+   "Toledo",
+   "bz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -89.25353,
+   16.47535
+  ]
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "code": "gt-hu",
+ "name": "Huehuetenango",
+ "wikidata": "Q842266",
+ "capital": [
+  "Huehuetenango"
+ ],
+ "area_km2": 7409.7,
+ "population": 1170669,
+ "population_year": "2018",
+ "density_km2": 157.99,
+ "subdivisions": [
+  [
+   "Municipio",
+   [
+    "Aguacatán",
+    "Barillas",
+    "Chiantla",
+    "Colotenango",
+    "Concepción Huista",
+    "Cuilco",
+    "Huehuetenango",
+    "Ixtahuacán",
+    "Jacaltenango",
+    "La Democracia",
+    "La Libertad",
+    "Malacatancito",
+    "Nentón",
+    "Petatán",
+    "San Antonio Huista",
+    "San Gaspar Ixchil",
+    "San Juan Atitán",
+    "San Juan Ixcoy",
+    "San Mateo Ixtatán",
+    "San Miguel Acatán",
+    "San Pedro Necta",
+    "San Rafael La Independencia",
+    "San Rafael Petzal",
+    "San Sebastián Coatán",
+    "San Sebastián Huehuetenango",
+    "Santa Ana Huista",
+    "Santa Bárbara",
+    "Santa Eulalia",
+    "Santiago Chimaltenango",
+    "Soloma",
+    "Tectitán",
+    "Todos Santos Cuchumatán",
+    "Unión Cantinil"
+   ]
+  ]
+ ],
+ "mean_m": 1834.2,
+ "high": {
+  "m": 3833.5,
+  "at": [
+   -91.54469,
+   15.51844
+  ],
+  "name": "Cerro de Los Cuervos"
+ },
+ "low": {
+  "m": 178.0
+ },
+ "km": {
+  "roads": 10281.2,
+  "trails": 381.1,
+  "tracks": 1545.7,
+  "streams": 1262.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": "Cerro de Los Cuervos",
+   "m": 3833.5,
+   "at": [
+    -91.54469,
+    15.51844
+   ]
+  },
+  {
+   "name": null,
+   "m": 3825.0,
+   "at": [
+    -91.5392,
+    15.4885
+   ]
+  },
+  {
+   "name": null,
+   "m": 3805.5,
+   "at": [
+    -91.5289,
+    15.49876
+   ]
+  },
+  {
+   "name": null,
+   "m": 3794.0,
+   "at": [
+    -91.55774,
+    15.50951
+   ]
+  },
+  {
+   "name": null,
+   "m": 3784.5,
+   "at": [
+    -91.53766,
+    15.50934
+   ]
+  },
+  {
+   "name": null,
+   "m": 3776.5,
+   "at": [
+    -91.59465,
+    15.46567
+   ]
+  },
+  {
+   "name": null,
+   "m": 3773.5,
+   "at": [
+    -91.56581,
+    15.53995
+   ]
+  },
+  {
+   "name": null,
+   "m": 3769.0,
+   "at": [
+    -91.56598,
+    15.46567
+   ]
+  },
+  {
+   "name": null,
+   "m": 3691.5,
+   "at": [
+    -91.59722,
+    15.53895
+   ]
+  },
+  {
+   "name": null,
+   "m": 3666.5,
+   "at": [
+    -91.54899,
+    15.54689
+   ]
+  }
+ ],
+ "extent_km": [
+  104.5,
+  114.8
+ ],
+ "bounds": [
+  -92.1174,
+  15.134,
+  -91.0462,
+  16.0734
+ ],
+ "neighbors": [
+  [
+   "gt-qz",
+   "Quetzaltenango",
+   "gt"
+  ],
+  [
+   "gt-qc",
+   "Quiché",
+   "gt"
+  ],
+  [
+   "gt-sm",
+   "San Marcos",
+   "gt"
+  ],
+  [
+   "gt-to",
+   "Totonicapán",
+   "gt"
+  ],
+  [
+   "mx-chiapas",
+   "Chiapas",
+   "mx"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro de Los Cuervos",
+  "at": [
+   -91.54469,
+   15.51844
+  ]
+ }
+}

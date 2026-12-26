@@ -1,0 +1,53 @@
+{
+ "code": "gt-rest",
+ "name": "Other parts of Guatemala",
+ "area_km2": 0.1,
+ "mean_m": 0.0,
+ "high": {
+  "m": 0.0,
+  "at": [
+   -88.25601,
+   16.10742
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 0.0,
+  "trails": 0.0,
+  "tracks": 0.0,
+  "streams": 0.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 0.0,
+   "at": [
+    -88.25601,
+    16.10742
+   ]
+  }
+ ],
+ "extent_km": [
+  0.4,
+  0.3
+ ],
+ "bounds": [
+  -88.2583,
+  16.1038,
+  -88.2555,
+  16.1077
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": null,
+  "at": [
+   -88.25601,
+   16.10742
+  ]
+ }
+}

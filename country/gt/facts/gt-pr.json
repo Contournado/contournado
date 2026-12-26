@@ -1,0 +1,168 @@
+{
+ "code": "gt-pr",
+ "name": "El Progreso",
+ "wikidata": "Q795591",
+ "capital": [
+  "Guastatoya"
+ ],
+ "area_km2": 1671.3,
+ "population": 176632,
+ "population_year": "2018",
+ "density_km2": 105.68,
+ "subdivisions": [
+  [
+   "Municipio",
+   [
+    "El Jícaro",
+    "Guastatoya",
+    "Morazán",
+    "San Agustín Acasaguastlán",
+    "San Antonio La Paz",
+    "San Cristóbal Acasaguastlán",
+    "Sanarate",
+    "Sansare"
+   ]
+  ]
+ ],
+ "mean_m": 917.8,
+ "high": {
+  "m": 2968.5,
+  "at": [
+   -89.91563,
+   15.08032
+  ]
+ },
+ "low": {
+  "m": 222.0
+ },
+ "km": {
+  "roads": 1649.5,
+  "trails": 132.3,
+  "tracks": 482.0,
+  "streams": 263.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 2968.5,
+   "at": [
+    -89.91563,
+    15.08032
+   ]
+  },
+  {
+   "name": null,
+   "m": 2805.5,
+   "at": [
+    -89.84611,
+    15.07668
+   ]
+  },
+  {
+   "name": null,
+   "m": 2800.5,
+   "at": [
+    -89.88662,
+    15.08231
+   ]
+  },
+  {
+   "name": null,
+   "m": 2684.0,
+   "at": [
+    -89.90499,
+    15.13601
+   ]
+  },
+  {
+   "name": null,
+   "m": 2675.0,
+   "at": [
+    -89.91426,
+    15.13932
+   ]
+  },
+  {
+   "name": null,
+   "m": 2647.5,
+   "at": [
+    -90.0727,
+    15.0422
+   ]
+  },
+  {
+   "name": null,
+   "m": 2633.5,
+   "at": [
+    -90.08265,
+    15.04469
+   ]
+  },
+  {
+   "name": null,
+   "m": 2593.0,
+   "at": [
+    -90.04575,
+    15.04319
+   ]
+  },
+  {
+   "name": null,
+   "m": 2584.5,
+   "at": [
+    -89.91511,
+    15.12309
+   ]
+  },
+  {
+   "name": null,
+   "m": 2582.5,
+   "at": [
+    -90.00867,
+    15.07618
+   ]
+  }
+ ],
+ "extent_km": [
+  54.7,
+  67.2
+ ],
+ "bounds": [
+  -90.4051,
+  14.6485,
+  -89.7806,
+  15.1403
+ ],
+ "neighbors": [
+  [
+   "gt-bv",
+   "Baja Verapaz",
+   "gt"
+  ],
+  [
+   "gt-gu",
+   "Guatemala",
+   "gt"
+  ],
+  [
+   "gt-ja",
+   "Jalapa",
+   "gt"
+  ],
+  [
+   "gt-za",
+   "Zacapa",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": "Guastatoya",
+  "at": [
+   -90.06861,
+   14.85389
+  ]
+ }
+}

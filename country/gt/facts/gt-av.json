@@ -1,0 +1,182 @@
+{
+ "code": "gt-av",
+ "name": "Alta Verapaz",
+ "wikidata": "Q504637",
+ "capital": [
+  "Cobán"
+ ],
+ "area_km2": 10727.1,
+ "population": 1355134,
+ "population_year": "2021",
+ "density_km2": 126.33,
+ "subdivisions": [
+  [
+   "Municipio",
+   [
+    "Cahabón",
+    "Chahal",
+    "Chisec",
+    "Cobán",
+    "Fray Bartolomé de Las Casas",
+    "Lanquín",
+    "Panzós",
+    "Raxruhá",
+    "San Cristóbal Verapaz",
+    "San Juan Chamelco",
+    "San Pedro Carchá",
+    "Santa Catalina La Tinta",
+    "Santa Cruz Verapaz",
+    "Senahú",
+    "Tactic",
+    "Tamahú",
+    "Tucurú"
+   ]
+  ]
+ ],
+ "mean_m": 656.3,
+ "high": {
+  "m": 3013.0,
+  "at": [
+   -89.73092,
+   15.14976
+  ]
+ },
+ "low": {
+  "m": 3.0
+ },
+ "km": {
+  "roads": 7388.0,
+  "trails": 1098.8,
+  "tracks": 5916.6,
+  "streams": 2198.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": null,
+   "m": 3013.0,
+   "at": [
+    -89.73092,
+    15.14976
+   ]
+  },
+  {
+   "name": null,
+   "m": 2942.0,
+   "at": [
+    -89.85143,
+    15.16252
+   ]
+  },
+  {
+   "name": null,
+   "m": 2935.0,
+   "at": [
+    -89.74071,
+    15.14645
+   ]
+  },
+  {
+   "name": null,
+   "m": 2901.5,
+   "at": [
+    -89.80405,
+    15.16882
+   ]
+  },
+  {
+   "name": null,
+   "m": 2842.5,
+   "at": [
+    -89.87237,
+    15.17097
+   ]
+  },
+  {
+   "name": null,
+   "m": 2713.5,
+   "at": [
+    -89.75787,
+    15.14844
+   ]
+  },
+  {
+   "name": null,
+   "m": 2702.0,
+   "at": [
+    -89.81692,
+    15.17213
+   ]
+  },
+  {
+   "name": null,
+   "m": 2663.0,
+   "at": [
+    -89.91683,
+    15.14032
+   ]
+  },
+  {
+   "name": "Cerro Xukaneb'",
+   "m": 2637.5,
+   "at": [
+    -90.27526,
+    15.33874
+   ]
+  },
+  {
+   "name": null,
+   "m": 2628.5,
+   "at": [
+    -89.89675,
+    15.14313
+   ]
+  }
+ ],
+ "extent_km": [
+  106.1,
+  151.5
+ ],
+ "bounds": [
+  -90.8207,
+  15.1197,
+  -89.4076,
+  16.074
+ ],
+ "neighbors": [
+  [
+   "gt-bv",
+   "Baja Verapaz",
+   "gt"
+  ],
+  [
+   "gt-iz",
+   "Izabal",
+   "gt"
+  ],
+  [
+   "gt-pe",
+   "Petén",
+   "gt"
+  ],
+  [
+   "gt-qc",
+   "Quiché",
+   "gt"
+  ],
+  [
+   "gt-za",
+   "Zacapa",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": "Cobán",
+  "at": [
+   -90.36667,
+   15.48333
+  ]
+ }
+}

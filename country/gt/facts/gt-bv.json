@@ -1,0 +1,168 @@
+{
+ "code": "gt-bv",
+ "name": "Baja Verapaz",
+ "wikidata": "Q504647",
+ "capital": [
+  "Salamá"
+ ],
+ "area_km2": 2842.0,
+ "population": 299476,
+ "population_year": "2018",
+ "density_km2": 105.38,
+ "subdivisions": [
+  [
+   "Municipio",
+   [
+    "Cubulco",
+    "El Chol",
+    "Granados",
+    "Purulhá",
+    "Rabinal",
+    "Salamá",
+    "San Jerónimo",
+    "San Miguel Chicaj"
+   ]
+  ]
+ ],
+ "mean_m": 1357.3,
+ "high": {
+  "m": 2883.0,
+  "at": [
+   -89.91666,
+   15.08364
+  ]
+ },
+ "low": {
+  "m": 162.0
+ },
+ "km": {
+  "roads": 2081.7,
+  "trails": 232.8,
+  "tracks": 1084.7,
+  "streams": 504.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 2883.0,
+   "at": [
+    -89.91666,
+    15.08364
+   ]
+  },
+  {
+   "name": null,
+   "m": 2665.0,
+   "at": [
+    -89.9237,
+    15.10585
+   ]
+  },
+  {
+   "name": null,
+   "m": 2644.0,
+   "at": [
+    -90.0727,
+    15.04253
+   ]
+  },
+  {
+   "name": null,
+   "m": 2643.5,
+   "at": [
+    -89.95545,
+    15.14579
+   ]
+  },
+  {
+   "name": null,
+   "m": 2628.0,
+   "at": [
+    -90.05073,
+    15.04949
+   ]
+  },
+  {
+   "name": null,
+   "m": 2627.0,
+   "at": [
+    -89.91975,
+    15.13949
+   ]
+  },
+  {
+   "name": null,
+   "m": 2607.5,
+   "at": [
+    -89.93588,
+    15.14247
+   ]
+  },
+  {
+   "name": null,
+   "m": 2606.5,
+   "at": [
+    -90.00077,
+    15.07701
+   ]
+  },
+  {
+   "name": null,
+   "m": 2605.0,
+   "at": [
+    -90.01193,
+    15.07668
+   ]
+  },
+  {
+   "name": null,
+   "m": 2566.0,
+   "at": [
+    -89.93829,
+    15.1158
+   ]
+  }
+ ],
+ "extent_km": [
+  48.1,
+  97.5
+ ],
+ "bounds": [
+  -90.809,
+  14.8695,
+  -89.902,
+  15.3021
+ ],
+ "neighbors": [
+  [
+   "gt-av",
+   "Alta Verapaz",
+   "gt"
+  ],
+  [
+   "gt-pr",
+   "El Progreso",
+   "gt"
+  ],
+  [
+   "gt-gu",
+   "Guatemala",
+   "gt"
+  ],
+  [
+   "gt-qc",
+   "Quiché",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": "Salamá",
+  "at": [
+   -90.31602,
+   15.10524
+  ]
+ }
+}

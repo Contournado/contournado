@@ -1,0 +1,187 @@
+{
+ "code": "gt-cm",
+ "name": "Chimaltenango",
+ "wikidata": "Q765975",
+ "capital": [
+  "Chimaltenango"
+ ],
+ "area_km2": 1875.2,
+ "population": 615776,
+ "population_year": "2018",
+ "density_km2": 328.38,
+ "subdivisions": [
+  [
+   "Municipio",
+   [
+    "Acatenango",
+    "Chimaltenango",
+    "Comalapa",
+    "El Tejar",
+    "Parramos",
+    "Patzicía",
+    "Patzún",
+    "Pochuta",
+    "San Andrés Itzapa",
+    "San José Poaquil",
+    "San Martín Jilotepeque",
+    "Santa Apolonia",
+    "Santa Cruz Balanyá",
+    "Tecpán Guatemala",
+    "Yepocapa",
+    "Zaragoza"
+   ]
+  ]
+ ],
+ "mean_m": 1789.0,
+ "high": {
+  "m": 3966.0,
+  "at": [
+   -90.87573,
+   14.50158
+  ],
+  "name": "Cumbre el Plato (Acatenango)"
+ },
+ "low": {
+  "m": 426.5
+ },
+ "km": {
+  "roads": 3692.3,
+  "trails": 142.8,
+  "tracks": 837.9,
+  "streams": 575.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 18,
+ "summits": [
+  {
+   "name": "Cumbre el Plato (Acatenango)",
+   "m": 3966.0,
+   "at": [
+    -90.87573,
+    14.50158
+   ]
+  },
+  {
+   "name": "Fuego Volcano",
+   "m": 3800.0,
+   "at": [
+    -90.88071,
+    14.47499
+   ]
+  },
+  {
+   "name": "Cumbre o Cerro de Tecpán Guatemala",
+   "m": 3083.0,
+   "at": [
+    -91.02525,
+    14.78343
+   ]
+  },
+  {
+   "name": null,
+   "m": 2882.0,
+   "at": [
+    -91.051,
+    14.80417
+   ]
+  },
+  {
+   "name": null,
+   "m": 2799.5,
+   "at": [
+    -91.02885,
+    14.75903
+   ]
+  },
+  {
+   "name": null,
+   "m": 2759.5,
+   "at": [
+    -91.00242,
+    14.61938
+   ]
+  },
+  {
+   "name": null,
+   "m": 2708.0,
+   "at": [
+    -90.97272,
+    14.83006
+   ]
+  },
+  {
+   "name": null,
+   "m": 2688.0,
+   "at": [
+    -90.96808,
+    14.8201
+   ]
+  },
+  {
+   "name": "Montaña El Soco",
+   "m": 2657.0,
+   "at": [
+    -90.90268,
+    14.6036
+   ]
+  },
+  {
+   "name": null,
+   "m": 2648.0,
+   "at": [
+    -91.0546,
+    14.61672
+   ]
+  }
+ ],
+ "extent_km": [
+  62.8,
+  55.1
+ ],
+ "bounds": [
+  -91.1305,
+  14.3734,
+  -90.6192,
+  14.9385
+ ],
+ "neighbors": [
+  [
+   "gt-es",
+   "Escuintla",
+   "gt"
+  ],
+  [
+   "gt-gu",
+   "Guatemala",
+   "gt"
+  ],
+  [
+   "gt-qc",
+   "Quiché",
+   "gt"
+  ],
+  [
+   "gt-sa",
+   "Sacatepéquez",
+   "gt"
+  ],
+  [
+   "gt-so",
+   "Sololá",
+   "gt"
+  ],
+  [
+   "gt-su",
+   "Suchitepéquez",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -91.00242,
+   14.61938
+  ]
+ }
+}

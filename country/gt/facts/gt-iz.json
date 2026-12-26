@@ -1,0 +1,180 @@
+{
+ "code": "gt-iz",
+ "name": "Izabal",
+ "wikidata": "Q693658",
+ "capital": [
+  "Puerto Barrios"
+ ],
+ "area_km2": 7470.0,
+ "population": 408688,
+ "population_year": "2018",
+ "density_km2": 54.71,
+ "subdivisions": [
+  [
+   "Municipio",
+   [
+    "El Estor",
+    "Los Amates",
+    "Lívingston",
+    "Morales",
+    "Puerto Barrios"
+   ]
+  ]
+ ],
+ "mean_m": 245.7,
+ "high": {
+  "m": 2590.0,
+  "at": [
+   -89.61694,
+   15.1607
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5058.1,
+  "trails": 258.3,
+  "tracks": 1739.5,
+  "streams": 4042.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 2590.0,
+   "at": [
+    -89.61694,
+    15.1607
+   ]
+  },
+  {
+   "name": null,
+   "m": 2367.0,
+   "at": [
+    -89.56681,
+    15.18456
+   ]
+  },
+  {
+   "name": null,
+   "m": 2345.5,
+   "at": [
+    -89.58827,
+    15.1718
+   ]
+  },
+  {
+   "name": null,
+   "m": 2120.0,
+   "at": [
+    -89.53076,
+    15.17644
+   ]
+  },
+  {
+   "name": null,
+   "m": 2056.5,
+   "at": [
+    -89.54003,
+    15.17544
+   ]
+  },
+  {
+   "name": null,
+   "m": 2038.0,
+   "at": [
+    -89.51137,
+    15.1834
+   ]
+  },
+  {
+   "name": null,
+   "m": 1967.5,
+   "at": [
+    -89.42159,
+    15.21537
+   ]
+  },
+  {
+   "name": null,
+   "m": 1967.0,
+   "at": [
+    -89.46708,
+    15.19549
+   ]
+  },
+  {
+   "name": null,
+   "m": 1819.0,
+   "at": [
+    -89.41318,
+    15.23789
+   ]
+  },
+  {
+   "name": null,
+   "m": 1784.5,
+   "at": [
+    -89.45283,
+    15.25827
+   ]
+  }
+ ],
+ "extent_km": [
+  99.8,
+  150.1
+ ],
+ "bounds": [
+  -89.6269,
+  15.0683,
+  -88.227,
+  15.9654
+ ],
+ "neighbors": [
+  [
+   "gt-av",
+   "Alta Verapaz",
+   "gt"
+  ],
+  [
+   "gt-pe",
+   "Petén",
+   "gt"
+  ],
+  [
+   "gt-za",
+   "Zacapa",
+   "gt"
+  ],
+  [
+   "hn-cp",
+   "Copán",
+   "hn"
+  ],
+  [
+   "hn-cr",
+   "Cortés",
+   "hn"
+  ],
+  [
+   "hn-sb",
+   "Santa Bárbara",
+   "hn"
+  ],
+  [
+   "bz-tol",
+   "Toledo",
+   "bz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -89.61694,
+   15.1607
+  ]
+ }
+}

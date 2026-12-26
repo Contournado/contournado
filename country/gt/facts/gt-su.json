@@ -1,0 +1,184 @@
+{
+ "code": "gt-su",
+ "name": "Suchitepéquez",
+ "wikidata": "Q883734",
+ "capital": [
+  "Mazatenango"
+ ],
+ "area_km2": 2076.8,
+ "population": 554695,
+ "population_year": "2018",
+ "density_km2": 267.09,
+ "subdivisions": [
+  [
+   "Municipio",
+   [
+    "Chicacao",
+    "Cuyotenango",
+    "Mazatenango",
+    "Patulul",
+    "Samayac",
+    "San Antonio Suchitepéquez",
+    "San Bernardino",
+    "San Francisco Zapotitlán",
+    "San Gabriel",
+    "San José El Ídolo",
+    "San José La Máquina",
+    "San Juan Bautista",
+    "San Lorenzo",
+    "San Miguel Panán",
+    "San Pablo Jocopilas",
+    "Santa Bárbara",
+    "Santo Domingo Suchitepéquez",
+    "Santo Tomás La Unión",
+    "Zunilito"
+   ]
+  ]
+ ],
+ "mean_m": 315.4,
+ "high": {
+  "m": 2928.5,
+  "at": [
+   -91.48753,
+   14.71072
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2856.5,
+  "trails": 74.0,
+  "tracks": 1243.1,
+  "streams": 1011.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 2928.5,
+   "at": [
+    -91.48753,
+    14.71072
+   ]
+  },
+  {
+   "name": null,
+   "m": 2631.0,
+   "at": [
+    -91.30712,
+    14.62752
+   ]
+  },
+  {
+   "name": null,
+   "m": 2327.5,
+   "at": [
+    -91.18609,
+    14.56206
+   ]
+  },
+  {
+   "name": null,
+   "m": 2257.5,
+   "at": [
+    -91.33046,
+    14.64246
+   ]
+  },
+  {
+   "name": null,
+   "m": 1827.5,
+   "at": [
+    -91.28222,
+    14.59696
+   ]
+  },
+  {
+   "name": null,
+   "m": 1668.0,
+   "at": [
+    -91.29012,
+    14.60742
+   ]
+  },
+  {
+   "name": null,
+   "m": 1491.0,
+   "at": [
+    -91.17528,
+    14.53482
+   ]
+  },
+  {
+   "name": null,
+   "m": 1398.5,
+   "at": [
+    -91.16893,
+    14.52053
+   ]
+  },
+  {
+   "name": null,
+   "m": 1243.0,
+   "at": [
+    -91.28291,
+    14.57054
+   ]
+  },
+  {
+   "name": null,
+   "m": 1217.0,
+   "at": [
+    -91.15502,
+    14.50507
+   ]
+  }
+ ],
+ "extent_km": [
+  74.1,
+  62.0
+ ],
+ "bounds": [
+  -91.669,
+  14.0445,
+  -91.0943,
+  14.7109
+ ],
+ "neighbors": [
+  [
+   "gt-cm",
+   "Chimaltenango",
+   "gt"
+  ],
+  [
+   "gt-es",
+   "Escuintla",
+   "gt"
+  ],
+  [
+   "gt-qz",
+   "Quetzaltenango",
+   "gt"
+  ],
+  [
+   "gt-re",
+   "Retalhuleu",
+   "gt"
+  ],
+  [
+   "gt-so",
+   "Sololá",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": "Mazatenango",
+  "at": [
+   -91.5,
+   14.53333
+  ]
+ }
+}

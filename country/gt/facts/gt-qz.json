@@ -1,0 +1,195 @@
+{
+ "code": "gt-qz",
+ "name": "Quetzaltenango",
+ "wikidata": "Q844502",
+ "capital": [
+  "Quetzaltenango"
+ ],
+ "area_km2": 2135.4,
+ "population": 799101,
+ "population_year": "2018",
+ "density_km2": 374.22,
+ "subdivisions": [
+  [
+   "Municipio",
+   [
+    "Almolonga",
+    "Cabricán",
+    "Cajolá",
+    "Cantel",
+    "Coatepeque",
+    "Colomba",
+    "Concepción Chiquirichapa",
+    "El Palmar",
+    "Flores Costa Cuca",
+    "Génova",
+    "Huitán",
+    "La Esperanza",
+    "Olintepeque",
+    "Ostuncalco",
+    "Palestina de Los Altos",
+    "Quetzaltenango",
+    "Salcajá",
+    "San Carlos Sija",
+    "San Francisco La Unión",
+    "San Martín Sacatepéquez",
+    "San Mateo",
+    "San Miguel Sigüila",
+    "Sibilia",
+    "Zunil"
+   ]
+  ]
+ ],
+ "mean_m": 1517.9,
+ "high": {
+  "m": 3751.5,
+  "at": [
+   -91.5519,
+   14.7572
+  ],
+  "name": "Volcán Santa María"
+ },
+ "low": {
+  "m": 3.5
+ },
+ "km": {
+  "roads": 4744.9,
+  "trails": 203.7,
+  "tracks": 896.5,
+  "streams": 454.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": "Volcán Santa María",
+   "m": 3751.5,
+   "at": [
+    -91.5519,
+    14.7572
+   ]
+  },
+  {
+   "name": null,
+   "m": 3544.5,
+   "at": [
+    -91.44994,
+    14.7401
+   ]
+  },
+  {
+   "name": null,
+   "m": 3362.5,
+   "at": [
+    -91.61748,
+    14.81496
+   ]
+  },
+  {
+   "name": null,
+   "m": 3354.5,
+   "at": [
+    -91.4465,
+    14.75604
+   ]
+  },
+  {
+   "name": null,
+   "m": 3343.0,
+   "at": [
+    -91.44101,
+    14.76932
+   ]
+  },
+  {
+   "name": null,
+   "m": 3310.5,
+   "at": [
+    -91.66194,
+    14.85296
+   ]
+  },
+  {
+   "name": null,
+   "m": 3298.0,
+   "at": [
+    -91.55499,
+    15.04916
+   ]
+  },
+  {
+   "name": "Cerro Chuicham",
+   "m": 3287.5,
+   "at": [
+    -91.43466,
+    14.78509
+   ]
+  },
+  {
+   "name": null,
+   "m": 3285.5,
+   "at": [
+    -91.59104,
+    14.82591
+   ]
+  },
+  {
+   "name": null,
+   "m": 3274.5,
+   "at": [
+    -91.47431,
+    14.72416
+   ]
+  }
+ ],
+ "extent_km": [
+  81.3,
+  79.2
+ ],
+ "bounds": [
+  -92.14,
+  14.493,
+  -91.4036,
+  15.2244
+ ],
+ "neighbors": [
+  [
+   "gt-hu",
+   "Huehuetenango",
+   "gt"
+  ],
+  [
+   "gt-re",
+   "Retalhuleu",
+   "gt"
+  ],
+  [
+   "gt-sm",
+   "San Marcos",
+   "gt"
+  ],
+  [
+   "gt-so",
+   "Sololá",
+   "gt"
+  ],
+  [
+   "gt-su",
+   "Suchitepéquez",
+   "gt"
+  ],
+  [
+   "gt-to",
+   "Totonicapán",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": "Volcán Santa María",
+  "at": [
+   -91.5519,
+   14.7572
+  ]
+ }
+}

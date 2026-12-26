@@ -1,0 +1,171 @@
+{
+ "code": "gt-sa",
+ "name": "Sacatepéquez",
+ "wikidata": "Q508804",
+ "capital": [
+  "Antigua Guatemala"
+ ],
+ "area_km2": 534.5,
+ "population": 330469,
+ "population_year": "2018",
+ "density_km2": 618.29,
+ "subdivisions": [
+  [
+   "Municipio",
+   [
+    "Alotenango",
+    "Antigua Guatemala",
+    "Ciudad Vieja",
+    "Jocotenango",
+    "Magdalena Milpas Altas",
+    "Pastores",
+    "San Antonio Aguas Calientes",
+    "San Bartolomé Milpas Altas",
+    "San Lucas Sacatepéquez",
+    "San Miguel Dueñas",
+    "Santa Catarina Barahona",
+    "Santa Lucía Milpas Altas",
+    "Santa María de Jesús",
+    "Santiago Sacatepéquez",
+    "Santo Domingo Xenacoj",
+    "Sumpango"
+   ]
+  ]
+ ],
+ "mean_m": 1879.7,
+ "high": {
+  "m": 3916.0,
+  "at": [
+   -90.87367,
+   14.50058
+  ]
+ },
+ "low": {
+  "m": 734.5
+ },
+ "km": {
+  "roads": 1406.8,
+  "trails": 238.9,
+  "tracks": 450.3,
+  "streams": 93.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 21,
+ "summits": [
+  {
+   "name": null,
+   "m": 3916.0,
+   "at": [
+    -90.87367,
+    14.50058
+   ]
+  },
+  {
+   "name": "Volcán de Agua",
+   "m": 3760.5,
+   "at": [
+    -90.74286,
+    14.46535
+   ]
+  },
+  {
+   "name": null,
+   "m": 3688.0,
+   "at": [
+    -90.87916,
+    14.47465
+   ]
+  },
+  {
+   "name": "Cerro El Cucurucho",
+   "m": 2623.0,
+   "at": [
+    -90.69137,
+    14.5187
+   ]
+  },
+  {
+   "name": "Cerro El Olvido",
+   "m": 2520.0,
+   "at": [
+    -90.70836,
+    14.6149
+   ]
+  },
+  {
+   "name": "Cerro Las Minas",
+   "m": 2488.5,
+   "at": [
+    -90.6778,
+    14.52734
+   ]
+  },
+  {
+   "name": "Cerro Monterrico",
+   "m": 2437.5,
+   "at": [
+    -90.66596,
+    14.52584
+   ]
+  },
+  {
+   "name": null,
+   "m": 2410.0,
+   "at": [
+    -90.84157,
+    14.55293
+   ]
+  },
+  {
+   "name": null,
+   "m": 2390.0,
+   "at": [
+    -90.84947,
+    14.55891
+   ]
+  },
+  {
+   "name": null,
+   "m": 2378.0,
+   "at": [
+    -90.68175,
+    14.58915
+   ]
+  }
+ ],
+ "extent_km": [
+  37.7,
+  29.9
+ ],
+ "bounds": [
+  -90.88,
+  14.3831,
+  -90.6029,
+  14.7219
+ ],
+ "neighbors": [
+  [
+   "gt-cm",
+   "Chimaltenango",
+   "gt"
+  ],
+  [
+   "gt-es",
+   "Escuintla",
+   "gt"
+  ],
+  [
+   "gt-gu",
+   "Guatemala",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -90.87367,
+   14.50058
+  ]
+ }
+}

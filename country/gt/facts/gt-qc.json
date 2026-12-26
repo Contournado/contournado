@@ -1,0 +1,196 @@
+{
+ "code": "gt-qc",
+ "name": "Quiché",
+ "wikidata": "Q669802",
+ "capital": [
+  "Santa Cruz del Quiché"
+ ],
+ "area_km2": 7420.0,
+ "population": 1081964,
+ "population_year": "2021",
+ "density_km2": 145.82,
+ "subdivisions": [
+  [
+   "Municipio",
+   [
+    "Canillá",
+    "Chajul",
+    "Chicamán",
+    "Chichicastenango",
+    "Chiché",
+    "Chinique",
+    "Cunén",
+    "Ixcán",
+    "Joyabaj",
+    "Nebaj",
+    "Pachalum",
+    "Patzité",
+    "Sacapulas",
+    "San Andrés Sajcabajá",
+    "San Antonio Ilotenango",
+    "San Bartolomé Jocotenango",
+    "San Juan Cotzal",
+    "San Pedro Jocopilas",
+    "Santa Cruz del Quiché",
+    "Uspantán",
+    "Zacualpa"
+   ]
+  ]
+ ],
+ "mean_m": 1354.8,
+ "high": {
+  "m": 3359.0,
+  "at": [
+   -91.31089,
+   15.45343
+  ]
+ },
+ "low": {
+  "m": 128.5
+ },
+ "km": {
+  "roads": 7836.5,
+  "trails": 242.3,
+  "tracks": 1295.1,
+  "streams": 1523.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 3359.0,
+   "at": [
+    -91.31089,
+    15.45343
+   ]
+  },
+  {
+   "name": null,
+   "m": 3322.0,
+   "at": [
+    -91.27467,
+    15.42927
+   ]
+  },
+  {
+   "name": null,
+   "m": 3300.0,
+   "at": [
+    -91.22317,
+    15.5588
+   ]
+  },
+  {
+   "name": null,
+   "m": 3247.0,
+   "at": [
+    -91.2321,
+    15.54772
+   ]
+  },
+  {
+   "name": null,
+   "m": 3234.0,
+   "at": [
+    -91.26369,
+    15.40908
+   ]
+  },
+  {
+   "name": null,
+   "m": 3224.5,
+   "at": [
+    -91.25218,
+    15.41818
+   ]
+  },
+  {
+   "name": null,
+   "m": 3079.5,
+   "at": [
+    -91.27793,
+    15.53796
+   ]
+  },
+  {
+   "name": null,
+   "m": 3074.0,
+   "at": [
+    -91.25236,
+    15.54028
+   ]
+  },
+  {
+   "name": null,
+   "m": 3015.0,
+   "at": [
+    -91.30729,
+    15.53366
+   ]
+  },
+  {
+   "name": null,
+   "m": 3011.5,
+   "at": [
+    -91.08155,
+    15.38326
+   ]
+  }
+ ],
+ "extent_km": [
+  141.5,
+  97.5
+ ],
+ "bounds": [
+  -91.3262,
+  14.8019,
+  -90.4179,
+  16.074
+ ],
+ "neighbors": [
+  [
+   "gt-av",
+   "Alta Verapaz",
+   "gt"
+  ],
+  [
+   "gt-bv",
+   "Baja Verapaz",
+   "gt"
+  ],
+  [
+   "gt-cm",
+   "Chimaltenango",
+   "gt"
+  ],
+  [
+   "gt-hu",
+   "Huehuetenango",
+   "gt"
+  ],
+  [
+   "gt-so",
+   "Sololá",
+   "gt"
+  ],
+  [
+   "gt-to",
+   "Totonicapán",
+   "gt"
+  ],
+  [
+   "mx-chiapas",
+   "Chiapas",
+   "mx"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -91.08155,
+   15.38326
+  ]
+ }
+}

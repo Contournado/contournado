@@ -1,0 +1,181 @@
+{
+ "code": "gt-cq",
+ "name": "Chiquimula",
+ "wikidata": "Q753037",
+ "capital": [
+  "Chiquimula"
+ ],
+ "area_km2": 2353.2,
+ "population": 415063,
+ "population_year": "2018",
+ "density_km2": 176.38,
+ "subdivisions": [
+  [
+   "Municipio",
+   [
+    "Camotán",
+    "Chiquimula",
+    "Concepción Las Minas",
+    "Esquipulas",
+    "Ipala",
+    "Jocotán",
+    "Olopa",
+    "Quezaltepeque",
+    "San Jacinto",
+    "San José La Arada",
+    "San Juan Ermita"
+   ]
+  ]
+ ],
+ "mean_m": 938.9,
+ "high": {
+  "m": 2376.0,
+  "at": [
+   -89.35567,
+   14.42146
+  ]
+ },
+ "low": {
+  "m": 257.0
+ },
+ "km": {
+  "roads": 3444.8,
+  "trails": 257.8,
+  "tracks": 678.0,
+  "streams": 623.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 22,
+ "summits": [
+  {
+   "name": null,
+   "m": 2376.0,
+   "at": [
+    -89.35567,
+    14.42146
+   ]
+  },
+  {
+   "name": null,
+   "m": 2330.5,
+   "at": [
+    -89.36202,
+    14.43559
+   ]
+  },
+  {
+   "name": "Cerro Paspado",
+   "m": 2238.0,
+   "at": [
+    -89.3749,
+    14.46817
+   ]
+  },
+  {
+   "name": null,
+   "m": 2124.5,
+   "at": [
+    -89.38502,
+    14.42778
+   ]
+  },
+  {
+   "name": null,
+   "m": 2058.0,
+   "at": [
+    -89.38983,
+    14.49742
+   ]
+  },
+  {
+   "name": null,
+   "m": 2053.5,
+   "at": [
+    -89.39103,
+    14.50956
+   ]
+  },
+  {
+   "name": "Cerro Montenegro",
+   "m": 1950.5,
+   "at": [
+    -89.39206,
+    14.46801
+   ]
+  },
+  {
+   "name": "Volcán de Quezaltepeque o Cerro de Chiramay",
+   "m": 1906.5,
+   "at": [
+    -89.37301,
+    14.6423
+   ]
+  },
+  {
+   "name": null,
+   "m": 1854.5,
+   "at": [
+    -89.16049,
+    14.57336
+   ]
+  },
+  {
+   "name": null,
+   "m": 1838.5,
+   "at": [
+    -89.34537,
+    14.48396
+   ]
+  }
+ ],
+ "extent_km": [
+  60.5,
+  63.4
+ ],
+ "bounds": [
+  -89.7204,
+  14.4061,
+  -89.1319,
+  14.9498
+ ],
+ "neighbors": [
+  [
+   "gt-ja",
+   "Jalapa",
+   "gt"
+  ],
+  [
+   "gt-ju",
+   "Jutiapa",
+   "gt"
+  ],
+  [
+   "gt-za",
+   "Zacapa",
+   "gt"
+  ],
+  [
+   "hn-cp",
+   "Copán",
+   "hn"
+  ],
+  [
+   "sv-santaana",
+   "Departamento de Santa Ana",
+   "sv"
+  ],
+  [
+   "hn-oc",
+   "Ocotepeque",
+   "hn"
+  ]
+ ],
+ "sample": {
+  "name": "Volcán de Quezaltepeque o Cerro de Chiramay",
+  "at": [
+   -89.37301,
+   14.6423
+  ]
+ }
+}

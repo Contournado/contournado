@@ -1,0 +1,180 @@
+{
+ "code": "gt-es",
+ "name": "Escuintla",
+ "wikidata": "Q795587",
+ "capital": [
+  "Escuintla"
+ ],
+ "area_km2": 4783.8,
+ "population": 733181,
+ "population_year": "2018",
+ "density_km2": 153.26,
+ "subdivisions": [
+  [
+   "Municipio",
+   [
+    "Escuintla",
+    "Guanagazapa",
+    "Iztapa",
+    "La Democracia",
+    "La Gomera",
+    "Masagua",
+    "Nueva Concepción",
+    "Palín",
+    "Río Bravo",
+    "San José",
+    "San Vicente Pacaya",
+    "Santa Lucía Cotzumalguapa",
+    "Sipacate",
+    "Siquinalá",
+    "Tiquisate"
+   ]
+  ]
+ ],
+ "mean_m": 207.7,
+ "high": {
+  "m": 3642.5,
+  "at": [
+   -90.74149,
+   14.46352
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5822.0,
+  "trails": 316.2,
+  "tracks": 4525.9,
+  "streams": 3108.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": null,
+   "m": 3642.5,
+   "at": [
+    -90.74149,
+    14.46352
+   ]
+  },
+  {
+   "name": null,
+   "m": 3565.5,
+   "at": [
+    -90.88002,
+    14.4715
+   ]
+  },
+  {
+   "name": "Pacaya",
+   "m": 2566.0,
+   "at": [
+    -90.60073,
+    14.38222
+   ]
+  },
+  {
+   "name": "Cerro Chiquito",
+   "m": 2451.5,
+   "at": [
+    -90.59043,
+    14.39236
+   ]
+  },
+  {
+   "name": null,
+   "m": 2071.5,
+   "at": [
+    -90.58871,
+    14.41996
+   ]
+  },
+  {
+   "name": null,
+   "m": 1988.0,
+   "at": [
+    -90.60365,
+    14.41165
+   ]
+  },
+  {
+   "name": null,
+   "m": 1921.5,
+   "at": [
+    -90.52039,
+    14.20073
+   ]
+  },
+  {
+   "name": null,
+   "m": 1734.0,
+   "at": [
+    -90.66287,
+    14.45305
+   ]
+  },
+  {
+   "name": null,
+   "m": 1719.0,
+   "at": [
+    -90.67283,
+    14.45504
+   ]
+  },
+  {
+   "name": null,
+   "m": 1718.5,
+   "at": [
+    -90.63832,
+    14.42312
+   ]
+  }
+ ],
+ "extent_km": [
+  62.3,
+  110.8
+ ],
+ "bounds": [
+  -91.5357,
+  13.911,
+  -90.5091,
+  14.4716
+ ],
+ "neighbors": [
+  [
+   "gt-cm",
+   "Chimaltenango",
+   "gt"
+  ],
+  [
+   "gt-gu",
+   "Guatemala",
+   "gt"
+  ],
+  [
+   "gt-sa",
+   "Sacatepéquez",
+   "gt"
+  ],
+  [
+   "gt-sr",
+   "Santa Rosa",
+   "gt"
+  ],
+  [
+   "gt-su",
+   "Suchitepéquez",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": "Escuintla",
+  "at": [
+   -90.78694,
+   14.29778
+  ]
+ }
+}

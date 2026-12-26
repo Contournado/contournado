@@ -1,0 +1,177 @@
+{
+ "code": "gt-ja",
+ "name": "Jalapa",
+ "wikidata": "Q795441",
+ "capital": [
+  "Jalapa"
+ ],
+ "area_km2": 2010.0,
+ "population": 342923,
+ "population_year": "2018",
+ "density_km2": 170.6,
+ "subdivisions": [
+  [
+   "Municipio",
+   [
+    "Jalapa",
+    "Mataquescuintla",
+    "Monjas",
+    "San Carlos Alzatate",
+    "San Luis Jilotepeque",
+    "San Manuel Chaparrón",
+    "San Pedro Pinula"
+   ]
+  ]
+ ],
+ "mean_m": 1380.8,
+ "high": {
+  "m": 2702.0,
+  "at": [
+   -90.14823,
+   14.5197
+  ]
+ },
+ "low": {
+  "m": 364.5
+ },
+ "km": {
+  "roads": 2676.5,
+  "trails": 222.5,
+  "tracks": 1091.1,
+  "streams": 607.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 2702.0,
+   "at": [
+    -90.14823,
+    14.5197
+   ]
+  },
+  {
+   "name": null,
+   "m": 2667.5,
+   "at": [
+    -90.11664,
+    14.53731
+   ]
+  },
+  {
+   "name": null,
+   "m": 2540.5,
+   "at": [
+    -90.0636,
+    14.55475
+   ]
+  },
+  {
+   "name": null,
+   "m": 2539.0,
+   "at": [
+    -90.16162,
+    14.52701
+   ]
+  },
+  {
+   "name": null,
+   "m": 2472.5,
+   "at": [
+    -90.10171,
+    14.51238
+   ]
+  },
+  {
+   "name": null,
+   "m": 2447.5,
+   "at": [
+    -90.13415,
+    14.57153
+   ]
+  },
+  {
+   "name": null,
+   "m": 2427.0,
+   "at": [
+    -90.16093,
+    14.54263
+   ]
+  },
+  {
+   "name": null,
+   "m": 2342.5,
+   "at": [
+    -90.26805,
+    14.53315
+   ]
+  },
+  {
+   "name": null,
+   "m": 2285.5,
+   "at": [
+    -90.25878,
+    14.52252
+   ]
+  },
+  {
+   "name": null,
+   "m": 2276.0,
+   "at": [
+    -90.0957,
+    14.48247
+   ]
+  }
+ ],
+ "extent_km": [
+  49.1,
+  67.8
+ ],
+ "bounds": [
+  -90.2778,
+  14.4299,
+  -89.6483,
+  14.8719
+ ],
+ "neighbors": [
+  [
+   "gt-cq",
+   "Chiquimula",
+   "gt"
+  ],
+  [
+   "gt-pr",
+   "El Progreso",
+   "gt"
+  ],
+  [
+   "gt-gu",
+   "Guatemala",
+   "gt"
+  ],
+  [
+   "gt-ju",
+   "Jutiapa",
+   "gt"
+  ],
+  [
+   "gt-sr",
+   "Santa Rosa",
+   "gt"
+  ],
+  [
+   "gt-za",
+   "Zacapa",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -90.0636,
+   14.55475
+  ]
+ }
+}
