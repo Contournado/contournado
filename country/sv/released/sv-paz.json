@@ -1,0 +1,67 @@
+{
+ "code": "sv-paz",
+ "name": "Departamento de La Paz",
+ "bounds": [
+  -89.17275,
+  13.26287,
+  -88.78,
+  13.67087
+ ],
+ "made": "2026-12-26",
+ "files": [
+  {
+   "name": "sv-paz-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 2096236,
+   "sha256": "6bc66c67c3a71a5cac8c53ee71854f11300c160ee7e66ef33ae610b50a9a8086"
+  },
+  {
+   "name": "sv-paz-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 13731289,
+   "sha256": "1a3eddbbd978bd60ab1ad450c222f38bac3d1e78e8d0a5527df8348fc550cd51"
+  },
+  {
+   "name": "sv-paz-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 18703824,
+   "sha256": "b7cbc6fa5317eee5ab4ad559b3ab3c5d43c7d721606c18d366420b5423dad399"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Open Street Map, through geoBoundaries",
+   "license": "Creative Commons Attribution-ShareAlike 2.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SLV/ADM1/geoBoundaries-SLV-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
