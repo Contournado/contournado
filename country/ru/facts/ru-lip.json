@@ -1,0 +1,190 @@
+{
+ "code": "ru-lip",
+ "name": "Lipetsk Oblast",
+ "wikidata": "Q3510",
+ "capital": [
+  "Lipetsk"
+ ],
+ "area_km2": 24066.6,
+ "population": 1125921,
+ "population_year": "2023",
+ "density_km2": 46.78,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Chaplyginsky District",
+    "Dankovsky District",
+    "Dobrinsky District",
+    "Dobrovsky District",
+    "Dolgorukovsky District",
+    "Gryazinsky District",
+    "Izmalkovsky District",
+    "Khlevensky District",
+    "Lebedyansky District",
+    "Lev-Tolstovsky District",
+    "Lipetsk",
+    "Lipetsky District",
+    "Stanovlyansky District",
+    "Terbunsky District",
+    "Usmansky District",
+    "Volovsky District",
+    "Yelets",
+    "Yeletsky District",
+    "Zadonsky District",
+    "Краснинский район"
+   ]
+  ]
+ ],
+ "mean_m": 173.3,
+ "high": {
+  "m": 280.0,
+  "at": [
+   37.91099,
+   52.71315
+  ]
+ },
+ "low": {
+  "m": 91.0
+ },
+ "km": {
+  "roads": 19087.1,
+  "trails": 870.6,
+  "tracks": 15907.2,
+  "streams": 7556.3,
+  "rail": 1134.3
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 280.0,
+   "at": [
+    37.91099,
+    52.71315
+   ]
+  },
+  {
+   "name": null,
+   "m": 279.5,
+   "at": [
+    37.91528,
+    52.79554
+   ]
+  },
+  {
+   "name": null,
+   "m": 274.5,
+   "at": [
+    37.86996,
+    52.81557
+   ]
+  },
+  {
+   "name": null,
+   "m": 273.0,
+   "at": [
+    38.29019,
+    52.9133
+   ]
+  },
+  {
+   "name": null,
+   "m": 270.0,
+   "at": [
+    38.20968,
+    52.86938
+   ]
+  },
+  {
+   "name": null,
+   "m": 269.5,
+   "at": [
+    37.93845,
+    53.03672
+   ]
+  },
+  {
+   "name": null,
+   "m": 269.5,
+   "at": [
+    37.95957,
+    52.67393
+   ]
+  },
+  {
+   "name": null,
+   "m": 269.0,
+   "at": [
+    38.03973,
+    52.7808
+   ]
+  },
+  {
+   "name": null,
+   "m": 268.5,
+   "at": [
+    37.92472,
+    52.80416
+   ]
+  },
+  {
+   "name": null,
+   "m": 268.0,
+   "at": [
+    38.13621,
+    52.89704
+   ]
+  }
+ ],
+ "extent_km": [
+  189.0,
+  205.1
+ ],
+ "bounds": [
+  37.7217,
+  51.8871,
+  40.7648,
+  53.5867
+ ],
+ "neighbors": [
+  [
+   "ru-krs",
+   "Kursk Oblast",
+   "ru"
+  ],
+  [
+   "ru-orl",
+   "Oryol Oblast",
+   "ru"
+  ],
+  [
+   "ru-rya",
+   "Ryazan Oblast",
+   "ru"
+  ],
+  [
+   "ru-tam",
+   "Tambov Oblast",
+   "ru"
+  ],
+  [
+   "ru-tul",
+   "Tula Oblast",
+   "ru"
+  ],
+  [
+   "ru-vor",
+   "Voronezh Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   38.20968,
+   52.86938
+  ]
+ }
+}

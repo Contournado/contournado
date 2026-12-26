@@ -1,0 +1,191 @@
+{
+ "code": "ru-kgn",
+ "name": "Kurgan Oblast",
+ "wikidata": "Q5741",
+ "capital": [
+  "Kurgan"
+ ],
+ "area_km2": 71629.2,
+ "population": 744465,
+ "population_year": "2025",
+ "density_km2": 10.39,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Almenevsky District",
+    "Belozersky District",
+    "Chastoozersky District",
+    "Dalmatovsky District",
+    "Kargapolsky District",
+    "Kataysky District",
+    "Ketovsky District",
+    "Kurgan",
+    "Kurtamyshsky District",
+    "Lebyazhyevsky District",
+    "Makushinsky District",
+    "Mishkinsky District",
+    "Mokrousovsky District",
+    "Petukhovsky District",
+    "Polovinsky District",
+    "Pritobolny District",
+    "Safakulevsky District",
+    "Shadrinsk",
+    "Shadrinsky District",
+    "Shatrovsky District",
+    "Shchuchansky District",
+    "Shumikhinsky District",
+    "Tselinny District",
+    "Vargashinsky District",
+    "Yurgamyshsky District",
+    "Zverinogolovsky District"
+   ]
+  ]
+ ],
+ "mean_m": 140.6,
+ "high": {
+  "m": 228.5,
+  "at": [
+   62.11009,
+   54.75211
+  ]
+ },
+ "low": {
+  "m": 59.5
+ },
+ "km": {
+  "roads": 18089.1,
+  "trails": 511.6,
+  "tracks": 6512.2,
+  "streams": 4446.2,
+  "rail": 1455.3
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 228.5,
+   "at": [
+    62.11009,
+    54.75211
+   ]
+  },
+  {
+   "name": null,
+   "m": 228.0,
+   "at": [
+    62.11421,
+    54.77123
+   ]
+  },
+  {
+   "name": null,
+   "m": 227.5,
+   "at": [
+    62.07541,
+    54.76361
+   ]
+  },
+  {
+   "name": null,
+   "m": 227.5,
+   "at": [
+    62.09447,
+    54.75707
+   ]
+  },
+  {
+   "name": null,
+   "m": 227.5,
+   "at": [
+    62.06443,
+    54.74666
+   ]
+  },
+  {
+   "name": null,
+   "m": 227.5,
+   "at": [
+    62.12743,
+    54.73874
+   ]
+  },
+  {
+   "name": null,
+   "m": 227.0,
+   "at": [
+    62.0876,
+    54.77728
+   ]
+  },
+  {
+   "name": null,
+   "m": 227.0,
+   "at": [
+    62.0658,
+    54.73388
+   ]
+  },
+  {
+   "name": null,
+   "m": 226.5,
+   "at": [
+    62.05773,
+    54.77064
+   ]
+  },
+  {
+   "name": null,
+   "m": 226.5,
+   "at": [
+    62.13601,
+    54.76638
+   ]
+  }
+ ],
+ "extent_km": [
+  295.2,
+  425.9
+ ],
+ "bounds": [
+  61.9662,
+  54.1873,
+  68.7227,
+  56.8423
+ ],
+ "neighbors": [
+  [
+   "ru-che",
+   "Chelyabinsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-sve",
+   "Sverdlovsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-tyu",
+   "Tyumen Oblast",
+   "ru"
+  ],
+  [
+   "kz-kus",
+   "Kostanay Region",
+   "kz"
+  ],
+  [
+   "kz-sev",
+   "North Kazakhstan Region",
+   "kz"
+  ]
+ ],
+ "sample": {
+  "name": "Kurgan",
+  "at": [
+   65.34111,
+   55.44083
+  ]
+ }
+}

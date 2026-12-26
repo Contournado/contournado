@@ -1,0 +1,200 @@
+{
+ "code": "ru-len",
+ "name": "Leningrad oblast",
+ "wikidata": "Q2191",
+ "capital": [
+  "Gatchina"
+ ],
+ "area_km2": 91596.6,
+ "population": 2035762,
+ "population_year": "2024",
+ "density_km2": 22.23,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Boksitogorsky District",
+    "Gatchinsky District",
+    "Jaama District",
+    "Kaarosta District",
+    "Kirishsky District",
+    "Korotka District",
+    "Koskenala District",
+    "Käkisalmi District",
+    "Laukaa District",
+    "Lotinapelto District",
+    "Olhava District",
+    "Slantsevsky District",
+    "Sosnovy Bor",
+    "Tihvinä District",
+    "Tusina District",
+    "Volosovsky District",
+    "Vsevolozhsky District",
+    "Vyborgsky District"
+   ]
+  ]
+ ],
+ "mean_m": 67.0,
+ "high": {
+  "m": 291.0,
+  "at": [
+   35.17659,
+   60.47993
+  ],
+  "name": "Gapselga",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -46.5
+ },
+ "km": {
+  "roads": 35039.5,
+  "trails": 10515.1,
+  "tracks": 32098.2,
+  "streams": 22615.5,
+  "rail": 3815.6
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 101,
+ "summits": [
+  {
+   "name": "Gapselga",
+   "m": 291.0,
+   "at": [
+    35.17659,
+    60.47993
+   ]
+  },
+  {
+   "name": null,
+   "m": 299.5,
+   "at": [
+    34.84237,
+    60.28898
+   ]
+  },
+  {
+   "name": null,
+   "m": 293.0,
+   "at": [
+    35.24217,
+    60.34788
+   ]
+  },
+  {
+   "name": null,
+   "m": 292.5,
+   "at": [
+    34.95137,
+    60.22459
+   ]
+  },
+  {
+   "name": null,
+   "m": 292.5,
+   "at": [
+    34.9833,
+    60.08295
+   ]
+  },
+  {
+   "name": null,
+   "m": 290.5,
+   "at": [
+    35.27169,
+    60.45523
+   ]
+  },
+  {
+   "name": null,
+   "m": 287.5,
+   "at": [
+    34.89541,
+    60.26012
+   ]
+  },
+  {
+   "name": null,
+   "m": 287.0,
+   "at": [
+    34.82314,
+    60.25825
+   ]
+  },
+  {
+   "name": null,
+   "m": 286.5,
+   "at": [
+    35.18483,
+    60.31738
+   ]
+  },
+  {
+   "name": null,
+   "m": 286.5,
+   "at": [
+    34.96013,
+    60.2332
+   ]
+  }
+ ],
+ "extent_km": [
+  358.0,
+  489.4
+ ],
+ "bounds": [
+  26.8964,
+  58.4173,
+  35.6959,
+  61.6368
+ ],
+ "neighbors": [
+  [
+   "ru-ngr",
+   "Novgorod Oblast",
+   "ru"
+  ],
+  [
+   "ru-psk",
+   "Pskov Oblast",
+   "ru"
+  ],
+  [
+   "ru-kr",
+   "Republic of Karelia",
+   "ru"
+  ],
+  [
+   "ru-spe",
+   "Saint Petersburg",
+   "ru"
+  ],
+  [
+   "ru-vlg",
+   "Vologda Oblast",
+   "ru"
+  ],
+  [
+   "ee-44",
+   "Ida-Viru maakond",
+   "ee"
+  ],
+  [
+   "fi-09",
+   "Kymenlaakso",
+   "fi"
+  ],
+  [
+   "fi-02",
+   "South Karelia",
+   "fi"
+  ]
+ ],
+ "sample": {
+  "name": "Gapselga",
+  "at": [
+   35.17659,
+   60.47993
+  ]
+ }
+}

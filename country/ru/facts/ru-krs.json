@@ -1,0 +1,203 @@
+{
+ "code": "ru-krs",
+ "name": "Kursk Oblast",
+ "wikidata": "Q3178",
+ "capital": [
+  "Kursk"
+ ],
+ "area_km2": 29996.5,
+ "population": 1049783,
+ "population_year": "2025",
+ "density_km2": 35.0,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Belovsky District",
+    "Bolshesoldatsky District",
+    "Cheremisinovsky District",
+    "Dmitriyevsky District",
+    "Fatezhsky District",
+    "Glushkovsky District",
+    "Gorshechensky District",
+    "Kastorensky District",
+    "Khomutovsky District",
+    "Konyshyovsky District",
+    "Korenevsky District",
+    "Kurchatov",
+    "Kurchatovsky District",
+    "Kursk",
+    "Kursky District",
+    "Lgov",
+    "Lgovsky District",
+    "Manturovsky District",
+    "Medvensky District",
+    "Oboyansky District",
+    "Oktyabrsky District",
+    "Ponyrovsky District",
+    "Pristensky District",
+    "Rylsky District",
+    "Shchigrovsky District",
+    "Shchigry",
+    "Solntsevsky District",
+    "Sovetsky District",
+    "Sudzhansky District",
+    "Timsky District",
+    "Zheleznogorsky District",
+    "Zolotukhinsky District",
+    "городской округ Железногор"
+   ]
+  ]
+ ],
+ "mean_m": 203.0,
+ "high": {
+  "m": 290.0,
+  "at": [
+   36.5274,
+   52.08883
+  ]
+ },
+ "low": {
+  "m": -97.0
+ },
+ "km": {
+  "roads": 21993.0,
+  "trails": 1502.0,
+  "tracks": 11158.8,
+  "streams": 6873.7,
+  "rail": 1279.4
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 290.0,
+   "at": [
+    36.5274,
+    52.08883
+   ]
+  },
+  {
+   "name": null,
+   "m": 286.5,
+   "at": [
+    37.03414,
+    51.49704
+   ]
+  },
+  {
+   "name": null,
+   "m": 285.5,
+   "at": [
+    36.67125,
+    52.0479
+   ]
+  },
+  {
+   "name": null,
+   "m": 285.0,
+   "at": [
+    36.53581,
+    52.10012
+   ]
+  },
+  {
+   "name": null,
+   "m": 284.5,
+   "at": [
+    37.02968,
+    51.5214
+   ]
+  },
+  {
+   "name": null,
+   "m": 284.0,
+   "at": [
+    36.04056,
+    52.24099
+   ]
+  },
+  {
+   "name": null,
+   "m": 283.0,
+   "at": [
+    35.38688,
+    52.27734
+   ]
+  },
+  {
+   "name": null,
+   "m": 282.5,
+   "at": [
+    35.4449,
+    51.7257
+   ]
+  },
+  {
+   "name": null,
+   "m": 282.0,
+   "at": [
+    35.83663,
+    51.31864
+   ]
+  },
+  {
+   "name": null,
+   "m": 282.0,
+   "at": [
+    37.01972,
+    51.50206
+   ]
+  }
+ ],
+ "extent_km": [
+  171.6,
+  306.4
+ ],
+ "bounds": [
+  34.0808,
+  50.9016,
+  38.5193,
+  52.4451
+ ],
+ "neighbors": [
+  [
+   "ru-bel",
+   "Belgorod Oblast",
+   "ru"
+  ],
+  [
+   "ru-bry",
+   "Bryansk Oblast",
+   "ru"
+  ],
+  [
+   "ru-lip",
+   "Lipetsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-orl",
+   "Oryol Oblast",
+   "ru"
+  ],
+  [
+   "ru-vor",
+   "Voronezh Oblast",
+   "ru"
+  ],
+  [
+   "ua-59",
+   "Sumy Oblast",
+   "ua"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   36.5274,
+   52.08883
+  ]
+ }
+}
