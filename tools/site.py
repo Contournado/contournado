@@ -295,7 +295,9 @@ def world_map(every):
             n, total, _ = summary(done[cc])
             to, say, more = "/country/%s/" % cc, "%s: %s, %s" % (name, count(n, done[cc]), size(total)), ' class="c%d"' % x["c"]
         else:
-            to, say, more = "/countries/#%s" % cc, T("{name}: not available", name=name) if about.get("offline") else T("{name}: not released yet", name=name), ' class="h%d" tabindex="-1"' % x["c"]
+            to, say, more = "/countries/#%s" % cc, T("{name}: not released yet", name=name), ' class="h%d" tabindex="-1"' % x["c"]
+        if about.get("offline"):
+            to, say = "/country/%s/" % cc, "%s: %s" % (name, T(about["offline"]))
         shapes.append('<a data-cc="%s" href="%s"%s aria-label="%s"><title>%s</title>%s%s</a>' % (
             cc, to, more, E(say), E(say), '<path d="%s"/>' % x["d"] if x["d"] else "", '<circle cx="%d" cy="%d" r="6"/>' % tuple(x["dot"]) if "dot" in x else ""))
     page = """<!-- map -->
@@ -317,6 +319,40 @@ def world_map(every):
     return re.sub(r"@@(.*?)@@", lambda m: T(m[1]), page)
 
 
+def offline():
+    """{cc: country.json} of the countries that are taken down ("offline": the sentence that says so on their page)."""
+    found = (json.load(open(f)) for f in glob.glob(os.path.join(ROOT, "country", "*", "country.json")))
+    return {c["prefix"]: c for c in found if c.get("offline")}
+
+
+def offline_page(c, style):
+    """A country that is taken down: its name and the reason, nothing else."""
+    name, url = N(c["name"]), "%s/country/%s/" % (BASE, c["prefix"])
+    return """<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>%s | Contournado</title>
+<meta name="description" content="%s">
+<link rel="canonical" href="%s">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>%s
+  header.page { padding: 2.5em 1.2em 2em; } .back { margin: 0 0 1em; }
+</style>
+</head>
+<body>
+<header class="page">
+  <p class="back"><a href="/countries/">%s</a></p>
+  <h1>%s</h1>
+  <p class="tag">%s</p>
+</header>
+%s
+</body>
+</html>
+""" % (E(name), E(T(c["offline"])), url, style, T("Countries"), E(name), E(T(c["offline"])), foot())
+
+
 def countries_page(every, all_, style):
     done = {c["prefix"]: c for c in every}
     names, off = {}, set()
@@ -332,7 +368,7 @@ def countries_page(every, all_, style):
             n, total, _ = summary(done[cc])
             items.append((plain(name), '<a href="/country/%s/">%s</a>%s<span class="size">%s · %s</span>' % (cc, E(name), note, E(count(n, done[cc])), size(total)), cc))
         else:
-            items.append((plain(name), '%s%s<span class="size">%s</span>' % (E(name), note, T("Not available") if cc in off else T("Not released yet")), cc))
+            items.append((plain(name), '%s%s<span class="size">%s</span>' % ('<a href="/country/%s/">%s</a>' % (cc, E(name)) if cc in off else E(name), note, T("Offline") if cc in off else T("Not released yet")), cc))
     for name, cc in WITHIN.items():
         own = next((d for d in all_.get(cc, {}).values() if plain(d["facts"]["name"]) == plain(name)), None)
         to = "/country/%s/" % cc + (own["slug"] + "/" if own and own["slug"] else "")
@@ -414,7 +450,7 @@ def countries_page(every, all_, style):
        "tag": T("Every country and territory, A to Z. Contour lines for {n} can be downloaded now; the others are added as they are finished.", n=len(every)),
        "letters": "".join('<a href="#%s">%s</a>' % (x, x) for x in sorted(letters)),
        "sections": "\n  ".join('<section id="%s"><h2>%s</h2><ul class="az">\n    %s\n  </ul></section>' % (
-           x, x, "\n    ".join('<li%s data-q="%s">%s</li>' % (' id="%s"' % cc if cc else "", E(plain(re.sub(r"<[^>]+>", " ", h).split(T("Not released yet"))[0].split(T("Not available"))[0])), h) for h, cc in letters[x])) for x in sorted(letters))}
+           x, x, "\n    ".join('<li%s data-q="%s">%s</li>' % (' id="%s"' % cc if cc else "", E(plain(re.sub(r"<[^>]+>", " ", h).split(T("Not released yet"))[0].split(T("Offline"))[0])), h) for h, cc in letters[x])) for x in sorted(letters))}
 
 
 # ---------- the districts' pages ----------
@@ -997,6 +1033,8 @@ def make(code, codes, every, all_):
         pages[home] = lambda c=c, mine=mine: page(c, style, every, mine)
         for area, x in mine.items():
             pages[home + x["slug"] + "/"] = lambda c=c, area=area, x=x: district_page(c, area, x, all_, every, style)
+    for c in offline().values():
+        pages["/country/%s/" % c["prefix"]] = lambda c=c: offline_page(c, style)
     pages["/countries/"] = lambda: countries_page(every, all_, style)
     for g in PAGES:
         for f in glob.glob(os.path.join(SITE, g)):
