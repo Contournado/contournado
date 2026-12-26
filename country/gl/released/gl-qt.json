@@ -1,0 +1,73 @@
+{
+ "code": "gl-qt",
+ "name": "Qeqertalik",
+ "bounds": [
+  -53.76989,
+  67.49251,
+  -44.40043,
+  69.01025
+ ],
+ "made": "2026-12-26",
+ "files": [
+  {
+   "name": "gl-qt-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 64533780,
+   "sha256": "e9910b4cac4354b58e3eda124670c87a114c8d96d5433fc9143ecf822d59475f"
+  },
+  {
+   "name": "gl-qt-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 99667044,
+   "sha256": "dca7368f081ae7be8e02ae2e0b82a5c2f61d1d0865b93347bfa9d8d3e1fa8306"
+  },
+  {
+   "name": "gl-qt-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 270741420,
+   "sha256": "854ff9c3ef97a6f50e10db41cde9f84d2c2f32ece37910073030fbc6975e9bb5"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Klimadatastyrelsen Danmark, Elevation model Greenland",
+   "license": "CC BY 4.0",
+   "url": "https://dataforsyningen.dk/data/4780",
+   "note": "2 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "GeoBoundaries, Wikipedia, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GRL/ADM1/geoBoundaries-GRL-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}

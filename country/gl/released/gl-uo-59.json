@@ -1,0 +1,77 @@
+{
+ "code": "gl-uo-59",
+ "name": "Northeast Greenland National Park, part 59",
+ "bounds": [
+  -27.07031,
+  74.30735,
+  -23.55469,
+  76.3519
+ ],
+ "made": "2026-12-26",
+ "files": [
+  {
+   "name": "gl-uo-59-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 37669707,
+   "sha256": "56e3a8585fd3b0e7516e5ff041b05ee5b2f37fc5fd27d4a49446f470f06e9980"
+  },
+  {
+   "name": "gl-uo-59-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 58070619,
+   "sha256": "7f656563bce4ac578de71e85d0f851b60184a63f15948ceabb201b628d24f696"
+  },
+  {
+   "name": "gl-uo-59-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 245357273,
+   "sha256": "fe9033fb24a1da8dfc2c0a2c6a9c0288fcdf5b1cea96ae7cc04f35f3558da1d0"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Klimadatastyrelsen Danmark, Elevation model Greenland",
+   "license": "CC BY 4.0",
+   "url": "https://dataforsyningen.dk/data/4780",
+   "note": "2 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "GeoBoundaries, Wikipedia, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GRL/ADM1/geoBoundaries-GRL-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "part_of": {
+  "code": "gl-uo",
+  "name": "Northeast Greenland National Park"
+ }
+}
