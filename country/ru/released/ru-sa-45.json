@@ -1,0 +1,71 @@
+{
+ "code": "ru-sa-45",
+ "name": "Sakha Republic, part 45",
+ "bounds": [
+  152.22656,
+  68.13885,
+  156.79688,
+  70.14036
+ ],
+ "made": "2026-12-26",
+ "files": [
+  {
+   "name": "ru-sa-45-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 27728045,
+   "sha256": "dcc13d2889307ab17838cb52cf5690123e97ff685ee0e1ccf2ab97d4cb90ce43"
+  },
+  {
+   "name": "ru-sa-45-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 41979219,
+   "sha256": "4cd3072c6726778683fbed53ac724acd1707b8dae53e07b39e2cd009d928fc55"
+  },
+  {
+   "name": "ru-sa-45-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 199413012,
+   "sha256": "9bd3e946a7278bb1fd44762ce5d326022d44f9de875d2f3d5b7b4a438c071c3a"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries; small islands from Natural Earth",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/RUS/ADM1/geoBoundaries-RUS-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "part_of": {
+  "code": "ru-sa",
+  "name": "Sakha Republic"
+ }
+}
