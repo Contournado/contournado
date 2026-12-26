@@ -1,0 +1,67 @@
+{
+ "code": "cr-c",
+ "name": "Provincia Cartago",
+ "bounds": [
+  -84.08812,
+  9.50047,
+  -83.31074,
+  10.14674
+ ],
+ "made": "2026-12-26",
+ "files": [
+  {
+   "name": "cr-c-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 13950677,
+   "sha256": "99aa712542321042a19f65d6d747be92a988818b93c386597a22466fae8588fb"
+  },
+  {
+   "name": "cr-c-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 53198379,
+   "sha256": "e7e137a7b7dd7fef15cd9eae327911f64afaf74bfd972ca7b293aaa46fa058c0"
+  },
+  {
+   "name": "cr-c-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 38395911,
+   "sha256": "0b07d98b5a25a4e571be7ae2a233eceb97ed16f021aed7bcb5922ce4de776550"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CRI/ADM1/geoBoundaries-CRI-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
