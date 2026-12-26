@@ -1,0 +1,166 @@
+{
+ "code": "cu-16",
+ "name": "Mayabeque",
+ "wikidata": "Q115310",
+ "capital": [
+  "San José de las Lajas"
+ ],
+ "area_km2": 3689.8,
+ "population": 380274,
+ "population_year": "2011",
+ "density_km2": 103.06,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Batabanó",
+    "Bejucal",
+    "Güines",
+    "Jaruco",
+    "Madruga",
+    "Melena del Sur",
+    "Nueva Paz",
+    "Quivicán",
+    "San José de las Lajas",
+    "San Nicolás",
+    "Santa Cruz del Norte"
+   ]
+  ]
+ ],
+ "mean_m": 72.1,
+ "high": {
+  "m": 357.5,
+  "at": [
+   -81.76892,
+   23.04569
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2976.2,
+  "trails": 120.8,
+  "tracks": 2073.1,
+  "streams": 1007.0,
+  "rail": 305.2
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 27,
+ "summits": [
+  {
+   "name": null,
+   "m": 357.5,
+   "at": [
+    -81.76892,
+    23.04569
+   ]
+  },
+  {
+   "name": "Loma del Grillo",
+   "m": 325.5,
+   "at": [
+    -81.82403,
+    22.91816
+   ]
+  },
+  {
+   "name": "Loma del Palenque",
+   "m": 325.0,
+   "at": [
+    -81.71811,
+    23.01868
+   ]
+  },
+  {
+   "name": null,
+   "m": 321.0,
+   "at": [
+    -81.81252,
+    22.91769
+   ]
+  },
+  {
+   "name": null,
+   "m": 317.5,
+   "at": [
+    -82.10349,
+    23.04285
+   ]
+  },
+  {
+   "name": null,
+   "m": 305.0,
+   "at": [
+    -81.81682,
+    23.0321
+   ]
+  },
+  {
+   "name": null,
+   "m": 301.5,
+   "at": [
+    -82.05714,
+    23.04237
+   ]
+  },
+  {
+   "name": null,
+   "m": 298.0,
+   "at": [
+    -81.73854,
+    23.02389
+   ]
+  },
+  {
+   "name": null,
+   "m": 294.5,
+   "at": [
+    -82.06899,
+    23.04443
+   ]
+  },
+  {
+   "name": null,
+   "m": 294.0,
+   "at": [
+    -81.76927,
+    23.0171
+   ]
+  }
+ ],
+ "extent_km": [
+  80.3,
+  91.1
+ ],
+ "bounds": [
+  -82.4685,
+  22.4656,
+  -81.5808,
+  23.1877
+ ],
+ "neighbors": [
+  [
+   "cu-15",
+   "Artemisa",
+   "cu"
+  ],
+  [
+   "cu-03",
+   "Havana",
+   "cu"
+  ],
+  [
+   "cu-04",
+   "Matanzas",
+   "cu"
+  ]
+ ],
+ "sample": {
+  "name": "Loma del Grillo",
+  "at": [
+   -81.82403,
+   22.91816
+  ]
+ }
+}

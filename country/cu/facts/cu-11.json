@@ -1,0 +1,174 @@
+{
+ "code": "cu-11",
+ "name": "Holguín",
+ "wikidata": "Q115302",
+ "capital": [
+  "Holguin"
+ ],
+ "area_km2": 9301.4,
+ "population": 1037161,
+ "population_year": "2010",
+ "density_km2": 111.51,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Antilla",
+    "Banes",
+    "Báguanos",
+    "Cacocum",
+    "Calixto García",
+    "Cueto",
+    "Frank País",
+    "Gibara",
+    "Holguín",
+    "Mayarí",
+    "Moa",
+    "Rafael Freyre",
+    "Sagua de Tánamo",
+    "Urbano Noris"
+   ]
+  ]
+ ],
+ "mean_m": 129.6,
+ "high": {
+  "m": 1183.0,
+  "at": [
+   -75.47685,
+   20.54384
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 6999.4,
+  "trails": 746.9,
+  "tracks": 4715.9,
+  "streams": 2601.6,
+  "rail": 507.1
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 39,
+ "summits": [
+  {
+   "name": null,
+   "m": 1183.0,
+   "at": [
+    -75.47685,
+    20.54384
+   ]
+  },
+  {
+   "name": "Pico El Toldo",
+   "m": 1169.5,
+   "at": [
+    -74.91139,
+    20.50766
+   ]
+  },
+  {
+   "name": null,
+   "m": 1153.0,
+   "at": [
+    -75.4638,
+    20.53724
+   ]
+  },
+  {
+   "name": "Alto de la Calinga",
+   "m": 1145.5,
+   "at": [
+    -74.90195,
+    20.51618
+   ]
+  },
+  {
+   "name": null,
+   "m": 1102.5,
+   "at": [
+    -74.915,
+    20.49512
+   ]
+  },
+  {
+   "name": null,
+   "m": 1097.5,
+   "at": [
+    -74.89526,
+    20.50734
+   ]
+  },
+  {
+   "name": null,
+   "m": 1089.5,
+   "at": [
+    -74.93388,
+    20.49094
+   ]
+  },
+  {
+   "name": null,
+   "m": 1062.0,
+   "at": [
+    -74.85131,
+    20.50364
+   ]
+  },
+  {
+   "name": null,
+   "m": 1001.5,
+   "at": [
+    -74.89629,
+    20.48788
+   ]
+  },
+  {
+   "name": null,
+   "m": 988.0,
+   "at": [
+    -74.84839,
+    20.48788
+   ]
+  }
+ ],
+ "extent_km": [
+  96.1,
+  209.6
+ ],
+ "bounds": [
+  -76.728,
+  20.3844,
+  -74.7138,
+  21.2486
+ ],
+ "neighbors": [
+  [
+   "cu-12",
+   "Granma",
+   "cu"
+  ],
+  [
+   "cu-14",
+   "Guantánamo",
+   "cu"
+  ],
+  [
+   "cu-10",
+   "Las Tunas",
+   "cu"
+  ],
+  [
+   "cu-13",
+   "Santiago de Cuba",
+   "cu"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -74.85131,
+   20.50364
+  ]
+ }
+}

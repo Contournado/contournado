@@ -1,0 +1,164 @@
+{
+ "code": "cu-06",
+ "name": "Cienfuegos",
+ "wikidata": "Q115444",
+ "capital": [
+  "Cienfuegos"
+ ],
+ "area_km2": 4185.6,
+ "population": 405481,
+ "population_year": "2010",
+ "density_km2": 96.88,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Abreus",
+    "Aguada de Pasajeros",
+    "Cienfuegos",
+    "Cruces",
+    "Cumanayagua",
+    "Palmira",
+    "Rodas",
+    "Santa Isabel de las Lajas"
+   ]
+  ]
+ ],
+ "mean_m": 107.0,
+ "high": {
+  "m": 1126.5,
+  "at": [
+   -80.14741,
+   21.98976
+  ],
+  "name": "Pico San Juan"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2543.1,
+  "trails": 124.7,
+  "tracks": 1487.5,
+  "streams": 1092.7,
+  "rail": 210.8
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": "Pico San Juan",
+   "m": 1126.5,
+   "at": [
+    -80.14741,
+    21.98976
+   ]
+  },
+  {
+   "name": null,
+   "m": 1124.5,
+   "at": [
+    -80.13316,
+    21.98499
+   ]
+  },
+  {
+   "name": null,
+   "m": 1071.5,
+   "at": [
+    -80.17093,
+    21.98563
+   ]
+  },
+  {
+   "name": null,
+   "m": 1025.0,
+   "at": [
+    -80.11067,
+    22.00091
+   ]
+  },
+  {
+   "name": null,
+   "m": 1012.0,
+   "at": [
+    -80.11085,
+    21.92146
+   ]
+  },
+  {
+   "name": null,
+   "m": 999.5,
+   "at": [
+    -80.10003,
+    21.90697
+   ]
+  },
+  {
+   "name": null,
+   "m": 999.0,
+   "at": [
+    -80.17865,
+    21.99932
+   ]
+  },
+  {
+   "name": null,
+   "m": 992.0,
+   "at": [
+    -80.16269,
+    22.00871
+   ]
+  },
+  {
+   "name": null,
+   "m": 991.0,
+   "at": [
+    -80.09625,
+    21.98897
+   ]
+  },
+  {
+   "name": null,
+   "m": 975.0,
+   "at": [
+    -80.10278,
+    21.97671
+   ]
+  }
+ ],
+ "extent_km": [
+  84.9,
+  94.0
+ ],
+ "bounds": [
+  -80.9394,
+  21.8208,
+  -80.0269,
+  22.5844
+ ],
+ "neighbors": [
+  [
+   "cu-04",
+   "Matanzas",
+   "cu"
+  ],
+  [
+   "cu-07",
+   "Sancti Spiritus",
+   "cu"
+  ],
+  [
+   "cu-05",
+   "Villa Clara",
+   "cu"
+  ]
+ ],
+ "sample": {
+  "name": "Pico San Juan",
+  "at": [
+   -80.14741,
+   21.98976
+  ]
+ }
+}

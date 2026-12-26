@@ -1,0 +1,164 @@
+{
+ "code": "cu-09",
+ "name": "Camagüey",
+ "wikidata": "Q215147",
+ "capital": [
+  "Camagüey"
+ ],
+ "area_km2": 15825.0,
+ "population": 756064,
+ "population_year": "2022",
+ "density_km2": 47.78,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Camagüey",
+    "Céspedes",
+    "Esmeralda",
+    "Florida",
+    "Guáimaro",
+    "Jimaguayú",
+    "Minas",
+    "Najasa",
+    "Nuevitas",
+    "Santa Cruz del Sur",
+    "Sibanicú",
+    "Sierra de Cubitas",
+    "Vertientes"
+   ]
+  ]
+ ],
+ "mean_m": 48.0,
+ "high": {
+  "m": 332.0,
+  "at": [
+   -77.75033,
+   21.58409
+  ],
+  "name": "Cerro Tuabaquey"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 6166.7,
+  "trails": 491.1,
+  "tracks": 5067.7,
+  "streams": 2557.2,
+  "rail": 658.8
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 22,
+ "summits": [
+  {
+   "name": "Cerro Tuabaquey",
+   "m": 332.0,
+   "at": [
+    -77.75033,
+    21.58409
+   ]
+  },
+  {
+   "name": null,
+   "m": 322.0,
+   "at": [
+    -77.69111,
+    21.04966
+   ]
+  },
+  {
+   "name": "Sierra de Najasa",
+   "m": 313.0,
+   "at": [
+    -77.78707,
+    21.04726
+   ]
+  },
+  {
+   "name": null,
+   "m": 312.5,
+   "at": [
+    -77.77041,
+    21.0479
+   ]
+  },
+  {
+   "name": null,
+   "m": 307.0,
+   "at": [
+    -77.71153,
+    21.01184
+   ]
+  },
+  {
+   "name": "Loma El Mirador de Limones",
+   "m": 305.0,
+   "at": [
+    -77.7984,
+    21.59974
+   ]
+  },
+  {
+   "name": "Sierra del Chorrillo",
+   "m": 303.5,
+   "at": [
+    -77.70741,
+    21.04101
+   ]
+  },
+  {
+   "name": "Loma La Deseada",
+   "m": 288.5,
+   "at": [
+    -77.33422,
+    21.17008
+   ]
+  },
+  {
+   "name": null,
+   "m": 274.5,
+   "at": [
+    -77.86397,
+    21.63852
+   ]
+  },
+  {
+   "name": null,
+   "m": 273.0,
+   "at": [
+    -77.8892,
+    21.66404
+   ]
+  }
+ ],
+ "extent_km": [
+  202.7,
+  207.9
+ ],
+ "bounds": [
+  -78.9557,
+  20.5336,
+  -76.9496,
+  22.3566
+ ],
+ "neighbors": [
+  [
+   "cu-08",
+   "Ciego de Avila",
+   "cu"
+  ],
+  [
+   "cu-10",
+   "Las Tunas",
+   "cu"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Tuabaquey",
+  "at": [
+   -77.75033,
+   21.58409
+  ]
+ }
+}

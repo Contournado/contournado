@@ -1,0 +1,161 @@
+{
+ "code": "cu-08",
+ "name": "Ciego de Avila",
+ "wikidata": "Q220692",
+ "capital": [
+  "Ciego de Ávila"
+ ],
+ "area_km2": 7233.9,
+ "population": 422576,
+ "population_year": "2010",
+ "density_km2": 58.42,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Baraguá",
+    "Bolivia",
+    "Chambas",
+    "Ciego de Ávila",
+    "Ciro Redondo",
+    "Florencia",
+    "Majagua",
+    "Morón",
+    "Primero de Enero",
+    "Venezuela"
+   ]
+  ]
+ ],
+ "mean_m": 32.4,
+ "high": {
+  "m": 441.0,
+  "at": [
+   -78.98131,
+   22.16713
+  ],
+  "name": "Pico Bandera"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 3222.2,
+  "trails": 256.4,
+  "tracks": 2632.9,
+  "streams": 1205.9,
+  "rail": 412.7
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 17,
+ "summits": [
+  {
+   "name": "Pico Bandera",
+   "m": 441.0,
+   "at": [
+    -78.98131,
+    22.16713
+   ]
+  },
+  {
+   "name": null,
+   "m": 335.5,
+   "at": [
+    -79.02028,
+    22.16809
+   ]
+  },
+  {
+   "name": null,
+   "m": 330.5,
+   "at": [
+    -78.42359,
+    22.1064
+   ]
+  },
+  {
+   "name": null,
+   "m": 329.0,
+   "at": [
+    -78.46461,
+    22.09812
+   ]
+  },
+  {
+   "name": null,
+   "m": 312.5,
+   "at": [
+    -79.00329,
+    22.18383
+   ]
+  },
+  {
+   "name": "Loma del Cacahual",
+   "m": 297.5,
+   "at": [
+    -78.93085,
+    22.06917
+   ]
+  },
+  {
+   "name": null,
+   "m": 296.5,
+   "at": [
+    -78.43698,
+    22.11053
+   ]
+  },
+  {
+   "name": null,
+   "m": 294.0,
+   "at": [
+    -78.97496,
+    22.05851
+   ]
+  },
+  {
+   "name": "Loma El Cafetal",
+   "m": 289.0,
+   "at": [
+    -78.89445,
+    22.09558
+   ]
+  },
+  {
+   "name": null,
+   "m": 274.0,
+   "at": [
+    -78.94801,
+    22.06662
+   ]
+  }
+ ],
+ "extent_km": [
+  198.0,
+  145.2
+ ],
+ "bounds": [
+  -79.4521,
+  20.8351,
+  -78.0476,
+  22.6154
+ ],
+ "neighbors": [
+  [
+   "cu-09",
+   "Camagüey",
+   "cu"
+  ],
+  [
+   "cu-07",
+   "Sancti Spiritus",
+   "cu"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -78.42359,
+   22.1064
+  ]
+ }
+}

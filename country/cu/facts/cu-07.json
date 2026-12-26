@@ -1,0 +1,164 @@
+{
+ "code": "cu-07",
+ "name": "Sancti Spiritus",
+ "wikidata": "Q115441",
+ "capital": [
+  "Sancti Spíritus"
+ ],
+ "area_km2": 6778.5,
+ "population": 465468,
+ "population_year": "2010",
+ "density_km2": 68.67,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Cabaiguán",
+    "Fomento",
+    "Jatibonico",
+    "La Sierpe",
+    "Sancti Spiritus",
+    "Taguasco",
+    "Trinidad",
+    "Yaguajay"
+   ]
+  ]
+ ],
+ "mean_m": 110.5,
+ "high": {
+  "m": 953.5,
+  "at": [
+   -79.99978,
+   21.88579
+  ],
+  "name": "Pico del Potrerillo"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 3291.1,
+  "trails": 176.5,
+  "tracks": 2799.1,
+  "streams": 1988.0,
+  "rail": 301.7
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": "Pico del Potrerillo",
+   "m": 953.5,
+   "at": [
+    -79.99978,
+    21.88579
+   ]
+  },
+  {
+   "name": null,
+   "m": 924.0,
+   "at": [
+    -80.01008,
+    21.88961
+   ]
+  },
+  {
+   "name": null,
+   "m": 890.0,
+   "at": [
+    -80.05076,
+    21.90363
+   ]
+  },
+  {
+   "name": null,
+   "m": 846.0,
+   "at": [
+    -79.95875,
+    21.97178
+   ]
+  },
+  {
+   "name": null,
+   "m": 822.5,
+   "at": [
+    -79.99463,
+    21.90729
+   ]
+  },
+  {
+   "name": "Loma de Banao",
+   "m": 813.0,
+   "at": [
+    -79.59723,
+    21.86142
+   ]
+  },
+  {
+   "name": null,
+   "m": 801.0,
+   "at": [
+    -79.59603,
+    21.90299
+   ]
+  },
+  {
+   "name": null,
+   "m": 794.5,
+   "at": [
+    -80.01283,
+    21.90984
+   ]
+  },
+  {
+   "name": null,
+   "m": 792.5,
+   "at": [
+    -80.00751,
+    21.95857
+   ]
+  },
+  {
+   "name": null,
+   "m": 788.5,
+   "at": [
+    -79.60256,
+    21.87687
+   ]
+  }
+ ],
+ "extent_km": [
+  103.0,
+  122.8
+ ],
+ "bounds": [
+  -80.1136,
+  21.5435,
+  -78.9234,
+  22.4698
+ ],
+ "neighbors": [
+  [
+   "cu-08",
+   "Ciego de Avila",
+   "cu"
+  ],
+  [
+   "cu-06",
+   "Cienfuegos",
+   "cu"
+  ],
+  [
+   "cu-05",
+   "Villa Clara",
+   "cu"
+  ]
+ ],
+ "sample": {
+  "name": "Loma de Banao",
+  "at": [
+   -79.59723,
+   21.86142
+  ]
+ }
+}

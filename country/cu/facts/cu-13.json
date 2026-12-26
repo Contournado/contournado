@@ -1,0 +1,165 @@
+{
+ "code": "cu-13",
+ "name": "Santiago de Cuba",
+ "wikidata": "Q234200",
+ "capital": [
+  "Santiago de Cuba"
+ ],
+ "area_km2": 6232.0,
+ "population": 1047015,
+ "population_year": "2010",
+ "density_km2": 168.01,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Contramaestre",
+    "Guamá",
+    "Mella",
+    "Palma Soriano",
+    "San Luis",
+    "Santiago de Cuba",
+    "Segundo Frente",
+    "Songo - La Maya",
+    "Tercer Frente"
+   ]
+  ]
+ ],
+ "mean_m": 281.0,
+ "high": {
+  "m": 1971.5,
+  "at": [
+   -76.83606,
+   19.98956
+  ],
+  "name": "Pico Turquino"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4929.7,
+  "trails": 403.4,
+  "tracks": 2258.6,
+  "streams": 2007.5,
+  "rail": 336.8
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 43,
+ "summits": [
+  {
+   "name": "Pico Turquino",
+   "m": 1971.5,
+   "at": [
+    -76.83606,
+    19.98956
+   ]
+  },
+  {
+   "name": "Pico Martí",
+   "m": 1722.0,
+   "at": [
+    -76.60226,
+    20.02408
+   ]
+  },
+  {
+   "name": null,
+   "m": 1715.0,
+   "at": [
+    -76.58149,
+    20.01456
+   ]
+  },
+  {
+   "name": "Pico Joaquín",
+   "m": 1686.5,
+   "at": [
+    -76.83434,
+    20.0102
+   ]
+  },
+  {
+   "name": "Loma La Bruja",
+   "m": 1663.5,
+   "at": [
+    -76.80173,
+    19.98278
+   ]
+  },
+  {
+   "name": null,
+   "m": 1521.5,
+   "at": [
+    -76.80173,
+    20.04553
+   ]
+  },
+  {
+   "name": null,
+   "m": 1491.5,
+   "at": [
+    -76.49034,
+    20.04069
+   ]
+  },
+  {
+   "name": null,
+   "m": 1486.0,
+   "at": [
+    -76.81254,
+    20.04504
+   ]
+  },
+  {
+   "name": null,
+   "m": 1468.0,
+   "at": [
+    -76.53977,
+    20.04714
+   ]
+  },
+  {
+   "name": null,
+   "m": 1437.5,
+   "at": [
+    -76.82181,
+    20.03488
+   ]
+  }
+ ],
+ "extent_km": [
+  76.5,
+  178.3
+ ],
+ "bounds": [
+  -77.0622,
+  19.8782,
+  -75.3555,
+  20.566
+ ],
+ "neighbors": [
+  [
+   "cu-12",
+   "Granma",
+   "cu"
+  ],
+  [
+   "cu-14",
+   "Guantánamo",
+   "cu"
+  ],
+  [
+   "cu-11",
+   "Holguín",
+   "cu"
+  ]
+ ],
+ "sample": {
+  "name": "Pico Turquino",
+  "at": [
+   -76.83606,
+   19.98956
+  ]
+ }
+}

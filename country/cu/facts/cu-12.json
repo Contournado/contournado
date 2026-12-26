@@ -1,0 +1,169 @@
+{
+ "code": "cu-12",
+ "name": "Granma",
+ "wikidata": "Q115046",
+ "capital": [
+  "Bayamo"
+ ],
+ "area_km2": 8371.8,
+ "population": 835675,
+ "population_year": "2010",
+ "density_km2": 99.82,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Bartolomé Masó",
+    "Bayamo",
+    "Buey Arriba",
+    "Campechuela",
+    "Cauto Cristo",
+    "Guisa",
+    "Jiguaní",
+    "Manzanillo",
+    "Media Luna",
+    "Niquero",
+    "Pilón",
+    "Río Cauto",
+    "Yara"
+   ]
+  ]
+ ],
+ "mean_m": 148.8,
+ "high": {
+  "m": 1746.5,
+  "at": [
+   -76.58835,
+   20.04601
+  ],
+  "name": "Pico La Bayamesa"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 5246.6,
+  "trails": 193.0,
+  "tracks": 2833.8,
+  "streams": 2596.4,
+  "rail": 198.4
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 22,
+ "summits": [
+  {
+   "name": "Pico La Bayamesa",
+   "m": 1746.5,
+   "at": [
+    -76.58835,
+    20.04601
+   ]
+  },
+  {
+   "name": null,
+   "m": 1725.0,
+   "at": [
+    -76.60226,
+    20.02424
+   ]
+  },
+  {
+   "name": null,
+   "m": 1684.0,
+   "at": [
+    -76.58132,
+    20.01649
+   ]
+  },
+  {
+   "name": null,
+   "m": 1661.0,
+   "at": [
+    -76.61445,
+    20.01456
+   ]
+  },
+  {
+   "name": null,
+   "m": 1573.5,
+   "at": [
+    -76.54012,
+    20.05214
+   ]
+  },
+  {
+   "name": null,
+   "m": 1556.5,
+   "at": [
+    -76.80671,
+    20.04811
+   ]
+  },
+  {
+   "name": null,
+   "m": 1551.0,
+   "at": [
+    -76.60707,
+    20.04375
+   ]
+  },
+  {
+   "name": null,
+   "m": 1520.5,
+   "at": [
+    -76.55248,
+    20.06036
+   ]
+  },
+  {
+   "name": "Pico Botella",
+   "m": 1519.5,
+   "at": [
+    -76.69135,
+    20.03682
+   ]
+  },
+  {
+   "name": null,
+   "m": 1498.5,
+   "at": [
+    -76.49222,
+    20.04666
+   ]
+  }
+ ],
+ "extent_km": [
+  103.9,
+  161.4
+ ],
+ "bounds": [
+  -77.7417,
+  19.8264,
+  -76.1963,
+  20.7609
+ ],
+ "neighbors": [
+  [
+   "cu-11",
+   "Holguín",
+   "cu"
+  ],
+  [
+   "cu-10",
+   "Las Tunas",
+   "cu"
+  ],
+  [
+   "cu-13",
+   "Santiago de Cuba",
+   "cu"
+  ]
+ ],
+ "sample": {
+  "name": "Bayamo",
+  "at": [
+   -76.64278,
+   20.38167
+  ]
+ }
+}

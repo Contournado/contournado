@@ -1,0 +1,166 @@
+{
+ "code": "cu-15",
+ "name": "Artemisa",
+ "wikidata": "Q115325",
+ "capital": [
+  "Artemisa"
+ ],
+ "area_km2": 4043.2,
+ "population": 512819,
+ "population_year": "2022",
+ "density_km2": 126.83,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Alquízar",
+    "Artemisa",
+    "Bahía Honda",
+    "Bauta",
+    "Caimito",
+    "Candelaria",
+    "Guanajay",
+    "Güira de Melena",
+    "Mariel",
+    "San Antonio de los Baños",
+    "San Cristóbal"
+   ]
+  ]
+ ],
+ "mean_m": 78.2,
+ "high": {
+  "m": 676.0,
+  "at": [
+   -83.30976,
+   22.70264
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3276.9,
+  "trails": 260.9,
+  "tracks": 2195.7,
+  "streams": 1338.8,
+  "rail": 237.4
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 45,
+ "summits": [
+  {
+   "name": null,
+   "m": 676.0,
+   "at": [
+    -83.30976,
+    22.70264
+   ]
+  },
+  {
+   "name": null,
+   "m": 662.5,
+   "at": [
+    -83.16007,
+    22.73098
+   ]
+  },
+  {
+   "name": "Pan de Guajaibón",
+   "m": 656.5,
+   "at": [
+    -83.36503,
+    22.78892
+   ]
+  },
+  {
+   "name": null,
+   "m": 654.0,
+   "at": [
+    -83.34735,
+    22.74254
+   ]
+  },
+  {
+   "name": null,
+   "m": 649.5,
+   "at": [
+    -83.35198,
+    22.78987
+   ]
+  },
+  {
+   "name": null,
+   "m": 643.5,
+   "at": [
+    -83.29242,
+    22.71562
+   ]
+  },
+  {
+   "name": null,
+   "m": 626.5,
+   "at": [
+    -83.12608,
+    22.74191
+   ]
+  },
+  {
+   "name": null,
+   "m": 624.0,
+   "at": [
+    -83.31885,
+    22.69155
+   ]
+  },
+  {
+   "name": null,
+   "m": 622.5,
+   "at": [
+    -83.19131,
+    22.73636
+   ]
+  },
+  {
+   "name": null,
+   "m": 620.0,
+   "at": [
+    -83.24967,
+    22.7172
+   ]
+  }
+ ],
+ "extent_km": [
+  65.3,
+  103.2
+ ],
+ "bounds": [
+  -83.4005,
+  22.4878,
+  -82.3953,
+  23.075
+ ],
+ "neighbors": [
+  [
+   "cu-03",
+   "Havana",
+   "cu"
+  ],
+  [
+   "cu-16",
+   "Mayabeque",
+   "cu"
+  ],
+  [
+   "cu-01",
+   "Pinar del Rio",
+   "cu"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -83.16007,
+   22.73098
+  ]
+ }
+}

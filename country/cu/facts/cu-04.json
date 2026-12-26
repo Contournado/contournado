@@ -1,0 +1,169 @@
+{
+ "code": "cu-04",
+ "name": "Matanzas",
+ "wikidata": "Q115438",
+ "capital": [
+  "Matanzas"
+ ],
+ "area_km2": 11885.3,
+ "population": 690113,
+ "population_year": "2010",
+ "density_km2": 58.06,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Calimete",
+    "Ciénaga de Zapata",
+    "Colón",
+    "Cárdenas",
+    "Jagüey Grande",
+    "Jovellanos",
+    "Limonar",
+    "Los Arabos",
+    "Martí",
+    "Matanzas",
+    "Pedro Betancourt",
+    "Perico",
+    "Unión de Reyes"
+   ]
+  ]
+ ],
+ "mean_m": 27.1,
+ "high": {
+  "m": 380.0,
+  "at": [
+   -81.69202,
+   23.03005
+  ],
+  "name": "Pan de Matanzas"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 4716.9,
+  "trails": 293.3,
+  "tracks": 3325.2,
+  "streams": 1233.9,
+  "rail": 434.6
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": "Pan de Matanzas",
+   "m": 380.0,
+   "at": [
+    -81.69202,
+    23.03005
+   ]
+  },
+  {
+   "name": null,
+   "m": 312.5,
+   "at": [
+    -81.34595,
+    22.82753
+   ]
+  },
+  {
+   "name": "Loma del Jacán",
+   "m": 310.0,
+   "at": [
+    -81.34784,
+    22.85727
+   ]
+  },
+  {
+   "name": null,
+   "m": 271.5,
+   "at": [
+    -81.40552,
+    22.85015
+   ]
+  },
+  {
+   "name": null,
+   "m": 270.0,
+   "at": [
+    -81.3911,
+    22.84477
+   ]
+  },
+  {
+   "name": null,
+   "m": 255.5,
+   "at": [
+    -81.32947,
+    22.95562
+   ]
+  },
+  {
+   "name": null,
+   "m": 251.5,
+   "at": [
+    -81.67193,
+    22.90709
+   ]
+  },
+  {
+   "name": null,
+   "m": 250.0,
+   "at": [
+    -81.36466,
+    22.82911
+   ]
+  },
+  {
+   "name": null,
+   "m": 249.0,
+   "at": [
+    -81.31591,
+    23.00272
+   ]
+  },
+  {
+   "name": null,
+   "m": 248.0,
+   "at": [
+    -81.41667,
+    22.87071
+   ]
+  }
+ ],
+ "extent_km": [
+  139.8,
+  173.6
+ ],
+ "bounds": [
+  -82.1578,
+  22.0187,
+  -80.4679,
+  23.2762
+ ],
+ "neighbors": [
+  [
+   "cu-06",
+   "Cienfuegos",
+   "cu"
+  ],
+  [
+   "cu-16",
+   "Mayabeque",
+   "cu"
+  ],
+  [
+   "cu-05",
+   "Villa Clara",
+   "cu"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -81.34595,
+   22.82753
+  ]
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "code": "cu-99",
+ "name": "Isle of Youth",
+ "wikidata": "Q115027",
+ "capital": [
+  "Nueva Gerona"
+ ],
+ "also": "Isla de la Juventud",
+ "area_km2": 2389.5,
+ "population": 86420,
+ "population_year": "2010",
+ "density_km2": 36.17,
+ "mean_m": 14.9,
+ "high": {
+  "m": 298.5,
+  "at": [
+   -82.90189,
+   21.71094
+  ],
+  "name": "Loma la Cañada"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 797.7,
+  "trails": 60.1,
+  "tracks": 840.2,
+  "streams": 313.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": "Loma la Cañada",
+   "m": 298.5,
+   "at": [
+    -82.90189,
+    21.71094
+   ]
+  },
+  {
+   "name": "Sierra Caballos",
+   "m": 287.0,
+   "at": [
+    -82.77623,
+    21.874
+   ]
+  },
+  {
+   "name": null,
+   "m": 259.0,
+   "at": [
+    -82.91184,
+    21.71844
+   ]
+  },
+  {
+   "name": null,
+   "m": 255.0,
+   "at": [
+    -82.82121,
+    21.85839
+   ]
+  },
+  {
+   "name": null,
+   "m": 208.5,
+   "at": [
+    -82.81812,
+    21.87528
+   ]
+  },
+  {
+   "name": null,
+   "m": 204.0,
+   "at": [
+    -82.86378,
+    21.71333
+   ]
+  },
+  {
+   "name": "Loma Daguilla",
+   "m": 177.0,
+   "at": [
+    -82.71821,
+    21.68303
+   ]
+  },
+  {
+   "name": null,
+   "m": 170.5,
+   "at": [
+    -82.83477,
+    21.69866
+   ]
+  },
+  {
+   "name": null,
+   "m": 169.0,
+   "at": [
+    -82.814,
+    21.6867
+   ]
+  },
+  {
+   "name": null,
+   "m": 156.5,
+   "at": [
+    -82.82842,
+    21.73789
+   ]
+  }
+ ],
+ "extent_km": [
+  90.8,
+  190.4
+ ],
+ "bounds": [
+  -83.2023,
+  21.4383,
+  -81.3593,
+  22.2546
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Loma la Cañada",
+  "at": [
+   -82.90189,
+   21.71094
+  ]
+ }
+}

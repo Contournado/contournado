@@ -1,0 +1,169 @@
+{
+ "code": "cu-05",
+ "name": "Villa Clara",
+ "wikidata": "Q115434",
+ "capital": [
+  "Santa Clara"
+ ],
+ "area_km2": 8489.9,
+ "population": 803562,
+ "population_year": "2010",
+ "density_km2": 94.65,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Caibarién",
+    "Camajuaní",
+    "Cifuentes",
+    "Corralillo",
+    "Encrucijada",
+    "Manicaragua",
+    "Placetas",
+    "Quemado de Güines",
+    "Ranchuelo",
+    "Remedios",
+    "Sagua La Grande",
+    "Santa Clara",
+    "Santo Domingo"
+   ]
+  ]
+ ],
+ "mean_m": 91.4,
+ "high": {
+  "m": 915.5,
+  "at": [
+   -80.03051,
+   22.01014
+  ],
+  "name": "Pico Tuerto"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 5155.0,
+  "trails": 350.2,
+  "tracks": 3633.5,
+  "streams": 2212.5,
+  "rail": 573.5
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 26,
+ "summits": [
+  {
+   "name": "Pico Tuerto",
+   "m": 915.5,
+   "at": [
+    -80.03051,
+    22.01014
+   ]
+  },
+  {
+   "name": null,
+   "m": 911.0,
+   "at": [
+    -80.03463,
+    22.01842
+   ]
+  },
+  {
+   "name": null,
+   "m": 854.5,
+   "at": [
+    -80.00442,
+    21.98499
+   ]
+  },
+  {
+   "name": null,
+   "m": 784.0,
+   "at": [
+    -80.00905,
+    21.96016
+   ]
+  },
+  {
+   "name": null,
+   "m": 776.5,
+   "at": [
+    -79.96768,
+    22.04101
+   ]
+  },
+  {
+   "name": null,
+   "m": 773.5,
+   "at": [
+    -80.0451,
+    21.98228
+   ]
+  },
+  {
+   "name": null,
+   "m": 745.0,
+   "at": [
+    -80.06072,
+    22.03226
+   ]
+  },
+  {
+   "name": null,
+   "m": 744.5,
+   "at": [
+    -79.98982,
+    21.96668
+   ]
+  },
+  {
+   "name": null,
+   "m": 734.5,
+   "at": [
+    -79.96322,
+    22.00743
+   ]
+  },
+  {
+   "name": null,
+   "m": 729.0,
+   "at": [
+    -80.08527,
+    22.07108
+   ]
+  }
+ ],
+ "extent_km": [
+  133.8,
+  192.1
+ ],
+ "bounds": [
+  -80.7563,
+  21.9518,
+  -78.8877,
+  23.1552
+ ],
+ "neighbors": [
+  [
+   "cu-06",
+   "Cienfuegos",
+   "cu"
+  ],
+  [
+   "cu-04",
+   "Matanzas",
+   "cu"
+  ],
+  [
+   "cu-07",
+   "Sancti Spiritus",
+   "cu"
+  ]
+ ],
+ "sample": {
+  "name": "Santa Clara",
+  "at": [
+   -79.95306,
+   22.40667
+  ]
+ }
+}

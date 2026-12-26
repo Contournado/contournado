@@ -1,0 +1,160 @@
+{
+ "code": "cu-14",
+ "name": "Guantánamo",
+ "wikidata": "Q115319",
+ "capital": [
+  "Guantánamo"
+ ],
+ "area_km2": 6179.2,
+ "population": 510863,
+ "population_year": "2010",
+ "density_km2": 82.67,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Baracoa",
+    "Caimanera",
+    "El Salvador",
+    "Guantánamo",
+    "Imías",
+    "Maisí",
+    "Manuel Tames",
+    "Niceto Pérez",
+    "San Antonio del Sur",
+    "Yateras"
+   ]
+  ]
+ ],
+ "mean_m": 299.5,
+ "high": {
+  "m": 1181.5,
+  "at": [
+   -74.62043,
+   20.16095
+  ]
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 3305.8,
+  "trails": 133.3,
+  "tracks": 2313.1,
+  "streams": 1927.8,
+  "rail": 127.3
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 19,
+ "summits": [
+  {
+   "name": null,
+   "m": 1181.5,
+   "at": [
+    -74.62043,
+    20.16095
+   ]
+  },
+  {
+   "name": "Pico El Gato",
+   "m": 1172.0,
+   "at": [
+    -74.63811,
+    20.15821
+   ]
+  },
+  {
+   "name": null,
+   "m": 1168.5,
+   "at": [
+    -74.65493,
+    20.14822
+   ]
+  },
+  {
+   "name": null,
+   "m": 1090.0,
+   "at": [
+    -74.57665,
+    20.13726
+   ]
+  },
+  {
+   "name": null,
+   "m": 1086.5,
+   "at": [
+    -74.56876,
+    20.15998
+   ]
+  },
+  {
+   "name": null,
+   "m": 1086.0,
+   "at": [
+    -74.67261,
+    20.16626
+   ]
+  },
+  {
+   "name": null,
+   "m": 1056.0,
+   "at": [
+    -74.75123,
+    20.20945
+   ]
+  },
+  {
+   "name": "Loma La Colorada",
+   "m": 1050.0,
+   "at": [
+    -74.57631,
+    20.1126
+   ]
+  },
+  {
+   "name": null,
+   "m": 1027.0,
+   "at": [
+    -74.62678,
+    20.18254
+   ]
+  },
+  {
+   "name": "Loma Redonda",
+   "m": 1004.0,
+   "at": [
+    -74.85028,
+    20.38864
+   ]
+  }
+ ],
+ "extent_km": [
+  74.9,
+  142.0
+ ],
+ "bounds": [
+  -75.4914,
+  19.8803,
+  -74.1317,
+  20.554
+ ],
+ "neighbors": [
+  [
+   "cu-11",
+   "Holguín",
+   "cu"
+  ],
+  [
+   "cu-13",
+   "Santiago de Cuba",
+   "cu"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -74.62043,
+   20.16095
+  ]
+ }
+}

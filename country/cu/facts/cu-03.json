@@ -1,0 +1,166 @@
+{
+ "code": "cu-03",
+ "name": "Havana",
+ "wikidata": "Q12588",
+ "capital": [
+  "Havana"
+ ],
+ "area_km2": 732.3,
+ "population": 2137847,
+ "population_year": "2022",
+ "density_km2": 2919.5,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Arroyo Naranjo",
+    "Boyeros",
+    "Centro Habana",
+    "Cerro",
+    "Cotorro",
+    "Diez de Octubre",
+    "Guanabacoa",
+    "Habana del Este",
+    "La Habana Vieja",
+    "La Lisa",
+    "Marianao",
+    "Playa",
+    "Plaza de la Revolución",
+    "Regla",
+    "San Miguel del Padrón"
+   ]
+  ]
+ ],
+ "mean_m": 56.4,
+ "high": {
+  "m": 218.0,
+  "at": [
+   -82.31154,
+   22.967
+  ],
+  "name": "Tetas de Managua"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4044.6,
+  "trails": 564.7,
+  "tracks": 355.5,
+  "streams": 399.4,
+  "rail": 214.9
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 17,
+ "summits": [
+  {
+   "name": "Tetas de Managua",
+   "m": 218.0,
+   "at": [
+    -82.31154,
+    22.967
+   ]
+  },
+  {
+   "name": "Loma Marrero",
+   "m": 203.5,
+   "at": [
+    -82.28562,
+    22.96163
+   ]
+  },
+  {
+   "name": null,
+   "m": 196.5,
+   "at": [
+    -82.36304,
+    22.9463
+   ]
+  },
+  {
+   "name": null,
+   "m": 181.0,
+   "at": [
+    -82.25781,
+    22.95768
+   ]
+  },
+  {
+   "name": null,
+   "m": 171.5,
+   "at": [
+    -82.38622,
+    22.94298
+   ]
+  },
+  {
+   "name": null,
+   "m": 164.5,
+   "at": [
+    -82.32579,
+    22.967
+   ]
+  },
+  {
+   "name": null,
+   "m": 154.0,
+   "at": [
+    -82.18177,
+    23.06275
+   ]
+  },
+  {
+   "name": null,
+   "m": 140.0,
+   "at": [
+    -82.20082,
+    23.08202
+   ]
+  },
+  {
+   "name": null,
+   "m": 139.5,
+   "at": [
+    -82.10195,
+    23.05153
+   ]
+  },
+  {
+   "name": "Loma de Coca",
+   "m": 138.5,
+   "at": [
+    -82.12495,
+    23.09228
+   ]
+  }
+ ],
+ "extent_km": [
+  27.5,
+  47.7
+ ],
+ "bounds": [
+  -82.5473,
+  22.9337,
+  -82.0814,
+  23.1812
+ ],
+ "neighbors": [
+  [
+   "cu-15",
+   "Artemisa",
+   "cu"
+  ],
+  [
+   "cu-16",
+   "Mayabeque",
+   "cu"
+  ]
+ ],
+ "sample": {
+  "name": "Tetas de Managua",
+  "at": [
+   -82.31154,
+   22.967
+  ]
+ }
+}

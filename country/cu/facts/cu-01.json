@@ -1,0 +1,157 @@
+{
+ "code": "cu-01",
+ "name": "Pinar del Rio",
+ "wikidata": "Q115497",
+ "capital": [
+  "Pinar del Río"
+ ],
+ "area_km2": 8887.1,
+ "population": 575545,
+ "population_year": "2022",
+ "density_km2": 64.76,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Consolación del Sur",
+    "Guane",
+    "La Palma",
+    "Los Palacios",
+    "Mantua",
+    "Minas de Matahambre",
+    "Pinar del Río",
+    "San Juan y Martínez",
+    "San Luis",
+    "Sandino",
+    "Viñales"
+   ]
+  ]
+ ],
+ "mean_m": 60.2,
+ "high": {
+  "m": 667.5,
+  "at": [
+   -83.34941,
+   22.70295
+  ],
+  "name": "Loma de Seboruco"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 3966.6,
+  "trails": 249.0,
+  "tracks": 3820.5,
+  "streams": 2149.1,
+  "rail": 119.7
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 29,
+ "summits": [
+  {
+   "name": "Loma de Seboruco",
+   "m": 667.5,
+   "at": [
+    -83.34941,
+    22.70295
+   ]
+  },
+  {
+   "name": "Mogote El Americano",
+   "m": 613.0,
+   "at": [
+    -83.78251,
+    22.61599
+   ]
+  },
+  {
+   "name": null,
+   "m": 609.5,
+   "at": [
+    -83.79247,
+    22.60965
+   ]
+  },
+  {
+   "name": null,
+   "m": 584.0,
+   "at": [
+    -83.98421,
+    22.37126
+   ]
+  },
+  {
+   "name": null,
+   "m": 568.5,
+   "at": [
+    -83.98078,
+    22.44744
+   ]
+  },
+  {
+   "name": null,
+   "m": 553.0,
+   "at": [
+    -83.36177,
+    22.68981
+   ]
+  },
+  {
+   "name": null,
+   "m": 545.5,
+   "at": [
+    -83.92774,
+    22.50677
+   ]
+  },
+  {
+   "name": null,
+   "m": 518.5,
+   "at": [
+    -83.37035,
+    22.71166
+   ]
+  },
+  {
+   "name": null,
+   "m": 514.0,
+   "at": [
+    -83.56639,
+    22.71071
+   ]
+  },
+  {
+   "name": null,
+   "m": 511.5,
+   "at": [
+    -83.36074,
+    22.72211
+   ]
+  }
+ ],
+ "extent_km": [
+  128.9,
+  192.7
+ ],
+ "bounds": [
+  -84.9521,
+  21.7549,
+  -83.0805,
+  22.9142
+ ],
+ "neighbors": [
+  [
+   "cu-15",
+   "Artemisa",
+   "cu"
+  ]
+ ],
+ "sample": {
+  "name": "Mogote El Americano",
+  "at": [
+   -83.78251,
+   22.61599
+  ]
+ }
+}
