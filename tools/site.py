@@ -275,7 +275,7 @@ STATUS = {**{c: "overseas department of " + FRANCE for c in ("gp", "mq", "gf", "
 # places people look for that are in another list, as their source has them
 WITHIN = {"Åland Islands": "fi", "American Samoa": "us", "Christmas Island": "au", "Cocos (Keeling) Islands": "au", "Guam": "us", "Hong Kong": "cn",
           "Macau": "cn", "Norfolk Island": "au", "Northern Mariana Islands": "us", "Puerto Rico": "us", "Sint Maarten": "mf",
-          "United States Virgin Islands": "us"}
+          "United States Virgin Islands": "us", "Occupied Ukraine": "ua", "Crimea": "ua"}
 
 
 def plain(name):
@@ -327,7 +327,11 @@ def offline():
 
 def offline_page(c, style):
     """A country that is taken down: its name and the reason, nothing else."""
-    name, url = N(c["name"]), "%s/country/%s/" % (BASE, c["prefix"])
+    name, url, i = N(c["name"]), "%s/country/%s/" % (BASE, c["prefix"]), c.get("picture")
+    picture = ('<figure class="stamp"><img src="%s" width="%d" height="%d" alt="%s"><figcaption>%s</figcaption></figure>'
+               % (i["src"], i["width"], i["height"], E(T(i["alt"])), E(T(i["credit"])))) if i else ""
+    if c.get("occupied"):
+        picture += "\n  <h2 id=\"occupied\">%s</h2>\n  <ul>%s</ul>" % (E(T("Occupied Ukraine")), "".join("<li>%s</li>" % E(T(x)) for x in c["occupied"]))
     return """<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -339,6 +343,7 @@ def offline_page(c, style):
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <style>%s
   header.page { padding: 2.5em 1.2em 2em; } .back { margin: 0 0 1em; }
+  .stamp { max-width: 640px; margin: 1.5em auto; text-align: center; } .stamp img { width: 100%%; height: auto; } .stamp figcaption { color: var(--soft); font-size: 0.9em; margin-top: 0.5em; }
 </style>
 </head>
 <body>
@@ -347,10 +352,11 @@ def offline_page(c, style):
   <h1>%s</h1>
   <p class="tag">%s</p>
 </header>
+<main>%s</main>
 %s
 </body>
 </html>
-""" % (E(name), E(T(c["offline"])), url, style, T("Countries"), E(name), E(T(c["offline"])), foot())
+""" % (E(name), E(T(c["offline"])), url, style, T("Countries"), E(name), E(T(c["offline"])), picture, foot())
 
 
 def countries_page(every, all_, style):
@@ -372,7 +378,7 @@ def countries_page(every, all_, style):
     for name, cc in WITHIN.items():
         own = next((d for d in all_.get(cc, {}).values() if plain(d["facts"]["name"]) == plain(name)), None)
         to = "/country/%s/" % cc + (own["slug"] + "/" if own and own["slug"] else "")
-        see = '<a href="%s">%s</a>' % (to, E(names[cc])) if cc in done else E(names[cc])
+        see = '<a href="%s">%s</a>' % (to, E(names[cc])) if cc in done or cc in off else E(names[cc])
         items.append((plain(N(name)), '%s<span class="size">%s</span>' % ('<a href="%s">%s</a>' % (to, E(N(name))) if own else E(N(name)), T("See {country}", country=see)), ""))
     letters = {}
     for key, html_, cc in sorted(items):

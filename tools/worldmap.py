@@ -117,6 +117,13 @@ def main():
         cc = next((c for c, d in W.DISPUTED.items() if d[0] == p.get("BRK_NAME") and c in LAST), None)
         if cc:
             lands.setdefault(cc, []).append(W.polygons(g if g.IsValid() else g.MakeValid()))
+    # Natural Earth draws Crimea, which Russia occupies, as Russian; it is Ukraine's
+    crimea = W.union([W.polygons(g if g.IsValid() else g.MakeValid()) for p, g in W.layer("/vsizip/" + os.path.join(W.NE, "ne_10m_admin_0_disputed_areas.zip"))
+                      if "Crimea" in (p.get("BRK_NAME") or "", p.get("NAME_LONG") or "", p.get("NAME") or "")])
+    if crimea is None or crimea.IsEmpty():
+        sys.exit("Crimea is not in the disputed areas' file")
+    lands["ua"].append(crimea)
+    lands["ru"] = [W.polygons(g.Difference(crimea.Buffer(0.001))) for g in lands["ru"]]
     out, rough, globe = {}, {}, {}
     for cc in sorted(lands, key=lambda c: (c in LAST, c)):
         g = shifted(W.union(lands[cc]))
