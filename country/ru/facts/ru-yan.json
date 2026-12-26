@@ -1,0 +1,175 @@
+{
+ "code": "ru-yan",
+ "name": "Yamalo-Nenets Autonomous Okrug",
+ "wikidata": "Q6407",
+ "capital": [
+  "Salekhard"
+ ],
+ "area_km2": 683576.1,
+ "population": 515960,
+ "population_year": "2024",
+ "density_km2": 0.75,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Gubkinsky",
+    "Krasnoselkupsky Rayon",
+    "Nadymsky Rayon",
+    "Noyabrsk",
+    "Priuralsky Rayon",
+    "Purovsky Rayon",
+    "Salekhard Urban Okrug",
+    "Shuryshkarsky Rayon",
+    "Tazovsky Rayon",
+    "Yamalsky Rayon",
+    "городской округ Лабытнанги",
+    "городской округ Муравленко",
+    "городской округ Новый Урен"
+   ]
+  ]
+ ],
+ "mean_m": 59.8,
+ "high": {
+  "m": 1472.0,
+  "at": [
+   64.39319,
+   66.72101
+  ],
+  "name": "Gora Payer",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 14833.0,
+  "trails": 813.0,
+  "tracks": 7852.6,
+  "streams": 103812.8,
+  "rail": 1364.6
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 123,
+ "summits": [
+  {
+   "name": "Gora Payer",
+   "m": 1472.0,
+   "at": [
+    64.39319,
+    66.72101
+   ]
+  },
+  {
+   "name": "Blyukhera",
+   "m": 1396.0,
+   "at": [
+    64.54459,
+    66.72888
+   ]
+  },
+  {
+   "name": null,
+   "m": 1364.5,
+   "at": [
+    64.46254,
+    66.71429
+   ]
+  },
+  {
+   "name": "Netempe",
+   "m": 1363.5,
+   "at": [
+    65.68442,
+    68.06237
+   ]
+  },
+  {
+   "name": null,
+   "m": 1362.0,
+   "at": [
+    62.21738,
+    65.75626
+   ]
+  },
+  {
+   "name": "Lokh",
+   "m": 1336.5,
+   "at": [
+    64.58613,
+    66.73369
+   ]
+  },
+  {
+   "name": null,
+   "m": 1325.5,
+   "at": [
+    65.79738,
+    68.08698
+   ]
+  },
+  {
+   "name": "g.Khanmey",
+   "m": 1325.0,
+   "at": [
+    66.09178,
+    67.16626
+   ]
+  },
+  {
+   "name": null,
+   "m": 1311.0,
+   "at": [
+    64.36229,
+    66.71158
+   ]
+  },
+  {
+   "name": null,
+   "m": 1308.0,
+   "at": [
+    62.17446,
+    65.74829
+   ]
+  }
+ ],
+ "extent_km": [
+  1259.6,
+  1007.2
+ ],
+ "bounds": [
+  62.0004,
+  62.1957,
+  86.0073,
+  73.5229
+ ],
+ "neighbors": [
+  [
+   "ru-khm",
+   "Khanty-Mansiysk Autonomous Okrug – Ugra",
+   "ru"
+  ],
+  [
+   "ru-ko",
+   "Komi Republic",
+   "ru"
+  ],
+  [
+   "ru-kya",
+   "Krasnoyarsk Krai",
+   "ru"
+  ],
+  [
+   "ru-nen",
+   "Nenets Autonomous Okrug",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Netempe",
+  "at": [
+   65.68442,
+   68.06237
+  ]
+ }
+}

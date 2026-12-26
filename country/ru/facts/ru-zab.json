@@ -1,0 +1,210 @@
+{
+ "code": "ru-zab",
+ "name": "Zabaykalsky Krai",
+ "wikidata": "Q6838",
+ "capital": [
+  "Chita"
+ ],
+ "area_km2": 432070.7,
+ "population": 984395,
+ "population_year": "2024",
+ "density_km2": 2.28,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Aginsky District",
+    "Akshinsky District",
+    "Alexandrovo-Zavodsky District",
+    "Baleysky District",
+    "Borzinsky District",
+    "Chernyshevsky District",
+    "Chita",
+    "Chitinsky District",
+    "Duldurginsky District",
+    "Gazimuro-Zavodsky District",
+    "Gorny",
+    "Kalarsky District",
+    "Kalgansky District",
+    "Karymsky District",
+    "Khiloksky District",
+    "Krasnochikoysky Rayon",
+    "Krasnokamensky District",
+    "Kyrinsky District",
+    "Mogochinsky District",
+    "Mogoytuysky District",
+    "Nerchinsko-Zavodsky District",
+    "Nerchinsky District",
+    "Olovyanninsky District",
+    "Ononsky District",
+    "Petrovsk-Zabaykalsky Rayon",
+    "Priargunsky District",
+    "Shelopuginsky District",
+    "Shilkinsky District",
+    "Sretensky District",
+    "Tungiro-Olyokminsky District",
+    "Tungokochensky District",
+    "Ulyotovsky District",
+    "Zabaykalsky District",
+    "городской округ Агинское",
+    "городской округ Петровск-З"
+   ]
+  ]
+ ],
+ "mean_m": 962.2,
+ "high": {
+  "m": 2974.0,
+  "at": [
+   117.50453,
+   56.87744
+  ]
+ },
+ "low": {
+  "m": 289.5
+ },
+ "km": {
+  "roads": 26133.2,
+  "trails": 662.9,
+  "tracks": 10454.3,
+  "streams": 45664.8,
+  "rail": 4462.6
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 105,
+ "summits": [
+  {
+   "name": null,
+   "m": 2974.0,
+   "at": [
+    117.50453,
+    56.87744
+   ]
+  },
+  {
+   "name": null,
+   "m": 2955.5,
+   "at": [
+    117.52599,
+    56.86778
+   ]
+  },
+  {
+   "name": null,
+   "m": 2924.0,
+   "at": [
+    117.51449,
+    56.85559
+   ]
+  },
+  {
+   "name": "Muskunakh",
+   "m": 2908.0,
+   "at": [
+    117.98741,
+    57.12212
+   ]
+  },
+  {
+   "name": "Sakhalinets",
+   "m": 2901.5,
+   "at": [
+    117.67756,
+    56.87594
+   ]
+  },
+  {
+   "name": null,
+   "m": 2897.0,
+   "at": [
+    117.71173,
+    56.87416
+   ]
+  },
+  {
+   "name": null,
+   "m": 2892.0,
+   "at": [
+    117.83772,
+    56.95962
+   ]
+  },
+  {
+   "name": "Yubileynyy",
+   "m": 2890.0,
+   "at": [
+    117.71293,
+    57.00368
+   ]
+  },
+  {
+   "name": "Pik BAM",
+   "m": 2869.5,
+   "at": [
+    117.5768,
+    56.86384
+   ]
+  },
+  {
+   "name": null,
+   "m": 2865.0,
+   "at": [
+    117.36995,
+    56.86328
+   ]
+  }
+ ],
+ "extent_km": [
+  1032.3,
+  947.6
+ ],
+ "bounds": [
+  107.7342,
+  49.1542,
+  122.1458,
+  58.4374
+ ],
+ "neighbors": [
+  [
+   "ru-amu",
+   "Amur Oblast",
+   "ru"
+  ],
+  [
+   "ru-bu",
+   "Buryatia",
+   "ru"
+  ],
+  [
+   "ru-irk",
+   "Irkutsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-sa",
+   "Sakha Republic",
+   "ru"
+  ],
+  [
+   "mn-061",
+   "Dornod",
+   "mn"
+  ],
+  [
+   "mn-039",
+   "Khentii",
+   "mn"
+  ],
+  [
+   "mn-049",
+   "Selenge",
+   "mn"
+  ]
+ ],
+ "sample": {
+  "name": "Muskunakh",
+  "at": [
+   117.98741,
+   57.12212
+  ]
+ }
+}

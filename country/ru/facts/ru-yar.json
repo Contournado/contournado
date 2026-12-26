@@ -1,0 +1,192 @@
+{
+ "code": "ru-yar",
+ "name": "Yaroslavl Oblast",
+ "wikidata": "Q2448",
+ "capital": [
+  "Yaroslavl"
+ ],
+ "area_km2": 36180.9,
+ "population": 1187558,
+ "population_year": "2024",
+ "density_km2": 32.82,
+ "subdivisions": [
+  [
+   "Raion",
+   [
+    "Borisoglebsky",
+    "Danilovsky District",
+    "Gavrilov-Yamsky District",
+    "Lyubimsky District",
+    "Nekrasovsky District",
+    "Pereslavsky District",
+    "Pervomaysky District",
+    "Rostovsky District",
+    "Uglichsky District",
+    "Yaroslavl",
+    "Yaroslavsky District",
+    "Большесельский район",
+    "Брейтовский район",
+    "городской округ Переславль",
+    "городской округ Рыбинск",
+    "Мышкинский район",
+    "Некоузский район",
+    "Пошехонский район",
+    "Рыбинский район",
+    "Тутаевский район"
+   ]
+  ]
+ ],
+ "mean_m": 141.3,
+ "high": {
+  "m": 292.4,
+  "at": [
+   38.49,
+   57.22383
+  ],
+  "name": "Tarkhov Kholm",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 80.5
+ },
+ "km": {
+  "roads": 18064.4,
+  "trails": 2286.0,
+  "tracks": 11972.0,
+  "streams": 12839.9,
+  "rail": 941.8
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": "Tarkhov Kholm",
+   "m": 292.4,
+   "at": [
+    38.49,
+    57.22383
+   ]
+  },
+  {
+   "name": "Tarkhov kholm",
+   "m": 292.0,
+   "at": [
+    38.59403,
+    57.09462
+   ]
+  },
+  {
+   "name": "Nikolskiy kholm",
+   "m": 286.0,
+   "at": [
+    38.50287,
+    57.11373
+   ]
+  },
+  {
+   "name": null,
+   "m": 281.5,
+   "at": [
+    38.58115,
+    57.10664
+   ]
+  },
+  {
+   "name": null,
+   "m": 278.0,
+   "at": [
+    38.46305,
+    57.22588
+   ]
+  },
+  {
+   "name": null,
+   "m": 276.0,
+   "at": [
+    38.62493,
+    57.10469
+   ]
+  },
+  {
+   "name": null,
+   "m": 274.5,
+   "at": [
+    38.64106,
+    57.09229
+   ]
+  },
+  {
+   "name": null,
+   "m": 274.0,
+   "at": [
+    38.56244,
+    57.10972
+   ]
+  },
+  {
+   "name": null,
+   "m": 274.0,
+   "at": [
+    38.85255,
+    56.58997
+   ]
+  },
+  {
+   "name": null,
+   "m": 272.5,
+   "at": [
+    38.66801,
+    57.09714
+   ]
+  }
+ ],
+ "extent_km": [
+  269.3,
+  229.7
+ ],
+ "bounds": [
+  37.3279,
+  56.5343,
+  41.1935,
+  58.956
+ ],
+ "neighbors": [
+  [
+   "ru-iva",
+   "Ivanovo Oblast",
+   "ru"
+  ],
+  [
+   "ru-kos",
+   "Kostroma Oblast",
+   "ru"
+  ],
+  [
+   "ru-mos",
+   "Moscow Oblast",
+   "ru"
+  ],
+  [
+   "ru-tve",
+   "Tver Oblast",
+   "ru"
+  ],
+  [
+   "ru-vla",
+   "Vladimir Oblast",
+   "ru"
+  ],
+  [
+   "ru-vlg",
+   "Vologda Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Tarkhov Kholm",
+  "at": [
+   38.49,
+   57.22383
+  ]
+ }
+}
