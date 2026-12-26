@@ -77,6 +77,11 @@ def count(n, c):
     return T("the whole country") if a == "area" else T("{n} " + (a if n != 1 else re.sub(r"s$", "", a)), n=n)
 
 
+def tag_of(r, tag):
+    """The release an area's files are in: the country's (tag), unless its record names another (a release holds 1,000 files)."""
+    return r.get("release") or tag
+
+
 def link(tag, name):
     return "https://github.com/%s/releases/download/%s/%s" % (REPO, tag, name)
 
@@ -103,6 +108,7 @@ def place(c):
 
 def downloads(tag, r, label):
     code = r["code"]
+    tag = tag_of(r, tag)
     return [{"@type": "DataDownload", "name": "%s: contour lines, vector tiles" % label, "contentUrl": link(tag, code + "-contours.pmtiles"),
              "encodingFormat": "application/vnd.pmtiles", "description": "PMTiles holding Mapbox Vector Tiles, layer contours, zoom 9 to 14"},
             {"@type": "DataDownload", "name": "%s: contour lines, GeoPackage" % label, "contentUrl": link(tag, code + "-contours.gpkg.zip"),
@@ -173,7 +179,7 @@ def page(c, style, every, mine):
     rows = []
     for r in c["rows"]:
         by = {k: next((f for f in r.get("files", []) if f["name"].endswith(k)), None) for k, _ in KINDS}
-        cells = "".join('<td>%s</td>' % ('<a href="%s">%s</a>' % (E(link(tag, f["name"])), size(f.get("bytes", 0))) if f else "")
+        cells = "".join('<td>%s</td>' % ('<a href="%s">%s</a>' % (E(link(tag_of(r, tag), f["name"])), size(f.get("bytes", 0))) if f else "")
                         for f in by.values())
         rows.append('<tr data-q="%s"><td>%s <span class="code">%s</span></td>%s<td>%s</td></tr>'
                     % (E((r["name"] + " " + r["code"]).lower()),
@@ -729,7 +735,7 @@ def district_page(c, code, d, all_, every, style):
     table = []
     for r in rows:
         by = {k: next((x for x in r.get("files", []) if x["name"].endswith(k)), None) for k, _ in KINDS}
-        table.append("<tr><td>%s</td>%s</tr>" % (E(N(r["name"])), "".join('<td><a href="%s">%s</a></td>' % (E(link(tag, x["name"])), size(x.get("bytes", 0))) if x else "<td></td>" for x in by.values())))
+        table.append("<tr><td>%s</td>%s</tr>" % (E(N(r["name"])), "".join('<td><a href="%s">%s</a></td>' % (E(link(tag_of(r, tag), x["name"])), size(x.get("bytes", 0))) if x else "<td></td>" for x in by.values())))
     refs = '<h2 id="references">%s</h2>\n  <ol class="refs">\n    %s\n  </ol>' % (T("References"), "\n    ".join('<li id="ref-%d">%s</li>' % (i, h) for i, (_, h) in enumerate(references(f, c), 1)))
     ref = {k: '<sup><a href="#ref-%d">[%d]</a></sup>' % (i, i) for i, (k, _) in enumerate(references(f, c), 1)}
     peaks = ""
@@ -912,14 +918,15 @@ def readme(c):
         cells = []
         for k, _ in KINDS:
             f = next((f for f in r.get("files", []) if f["name"].endswith(k)), None)
-            cells.append("[%s](%s) (%s)" % (f["name"], link(tag, f["name"]), size(f.get("bytes", 0))) if f else "")
+            cells.append("[%s](%s) (%s)" % (f["name"], link(tag_of(r, tag), f["name"]), size(f.get("bytes", 0))) if f else "")
         rows.append("| %s (`%s`) | %s | %s |" % (md(r["name"]), md(r["code"]), " | ".join(cells), md(r.get("made", ""))))
+    more = "".join(", and [%s](https://github.com/%s/releases/tag/%s)" % (t, REPO, t) for t in sorted({tag_of(r, tag) for r in c["rows"]} - {tag}))
     return """# Contour lines: %(name)s
 
 The data files are downloads from this country's GitHub release, not files in this folder: GitHub does not keep files
 over 100 MB in a repository.
 
-- All the files: release [%(tag)s](https://github.com/%(repo)s/releases/tag/%(tag)s)
+- All the files: release [%(tag)s](https://github.com/%(repo)s/releases/tag/%(tag)s)%(more)s
 - The web page: https://contournado.com/country/%(cc)s/
 - For programs: [%(cc)s.json](%(list)s), every area and file with its size and SHA-256
 
@@ -934,7 +941,7 @@ listed in each area's description (`.json`) and in [DATA-LICENSE.md](../../DATA-
 
 In this folder: `country.json` (where the outlines come from, how large areas are cut, the order they are built in, and
 the release) and `released/` (the description of every area in the release). This file is made by `tools/site.py`.
-""" % {"name": c["name"], "tag": tag, "repo": REPO, "cc": cc, "list": link(tag, cc + ".json"), "count": count(n, c)[:1].upper() + count(n, c)[1:],
+""" % {"name": c["name"], "tag": tag, "more": more, "repo": REPO, "cc": cc, "list": link(tag, cc + ".json"), "count": count(n, c)[:1].upper() + count(n, c)[1:],
        "total": size(total), "made": made, "rows": "\n".join(rows), "credit": CREDIT}
 
 

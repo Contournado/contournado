@@ -31,6 +31,17 @@ GEOFABRIK = "https://download.geofabrik.de/index-v1-nogeom.json"
 SPARQL = "https://query.wikidata.org/sparql"
 SUBDIVISIONS = "https://www.geoboundaries.org/api/current/gbOpen/%s/ADM2/"
 RELEASE = "https://github.com/Contournado/contournado/releases/download/%s/%s"
+
+
+def release_of(part):
+    """The release a part's files are in: its record names it when it is not the country's first."""
+    try:
+        got = json.load(open(os.path.join(B.ROOT, "country", part.split("-")[0], "released", part + ".json"))).get("release")
+    except FileNotFoundError:
+        got = None
+    return got or B.country(part)["release"]
+
+
 WAYS = ("roads", "trails", "tracks", "streams", "rail")
 TOPS = 6000                # of the highest squares of a part, how many are kept to find the summits in
 AGREE = 15                 # meters a height may differ from the measured one, and 1.5% more
@@ -210,7 +221,7 @@ def terrain(part):
         path = got = kept
     if not os.path.exists(path):
         path = got = cache("tmp", name)
-        subprocess.run(["curl", "-sfL", "--retry", "5", "-A", "map-tools/1.0", "-o", path, RELEASE % (B.country(code)["release"], name)], check=True)
+        subprocess.run(["curl", "-sfL", "--retry", "5", "-A", "map-tools/1.0", "-o", path, RELEASE % (release_of(part), name)], check=True)
     geom = dict((p, g) for p, _, g in B.pieces(code, *B.outline(code)))[part]
     jobs = []
 
@@ -1059,7 +1070,7 @@ def sample(cc, c, code, geom, parts, f, capital):
     dx = 0.045 / math.cos(math.radians(lat))
     out = os.path.join(B.ROOT, "site", "data", code + ".pmtiles")
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    subprocess.run(["pmtiles", "extract", RELEASE % (c["release"], part + "-contours.pmtiles"), out, "--minzoom=13", "--maxzoom=13",
+    subprocess.run(["pmtiles", "extract", RELEASE % (release_of(part), part + "-contours.pmtiles"), out, "--minzoom=13", "--maxzoom=13",
                     "--bbox=%f,%f,%f,%f" % (lon - dx, lat - 0.045, lon + dx, lat + 0.045)], check=True, capture_output=True)
     f["sample"] = {"name": name, "at": [round(lon, 5), round(lat, 5)]}
 

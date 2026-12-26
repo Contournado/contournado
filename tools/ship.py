@@ -59,6 +59,21 @@ def tag_of(c):
     return os.environ.get("CONTOURNADO_TAG") or c["release"]
 
 
+FULL = 990               # GitHub takes 1,000 files in a release; a few places are left for the lists
+
+
+def room(c, names):
+    """The release that takes an area's files: the country's own, or when that is full the next one: ru-v1, ru-v1b, ru-v1c.
+    An area that is there already stays where it is."""
+    first = tag_of(c)
+    tags = [first] + [first + x for x in "bcdefghijklmnopqrstuvwxyz"]
+    for tag in tags:
+        have = assets(tag)
+        if have is None or len(set(have) | set(names)) <= FULL or set(names) <= set(have):
+            return tag
+    raise SystemExit("%s: every release is full" % c["name"])
+
+
 def url(tag, name):
     return "https://github.com/%s/releases/download/%s/%s" % (REPO, tag, name)
 
@@ -111,7 +126,7 @@ def areas(c):
     for p in glob.glob(os.path.join(c["folder"], "released", "*.json")):
         m = json.load(open(p))
         row = {k: m[k] for k in ("code", "name", "bounds", "made", "files", "part_of") if k in m}
-        row["files"] = [dict(f, url=url(tag_of(c), f["name"])) for f in row.get("files", [])]
+        row["files"] = [dict(f, url=url(m.get("release") or tag_of(c), f["name"])) for f in row.get("files", [])]
         rows.append(row)
     return sorted(rows, key=lambda r: (((r.get("part_of") or {}).get("name") or r["name"]).lower(), r["name"].lower(), r["code"]))
 
@@ -171,9 +186,10 @@ def main(code):
         raise SystemExit("no folder country/%s/" % cc)
     if c.get("offline"):
         raise SystemExit("%s is offline; nothing is released" % c["name"])
-    tag = tag_of(c)
-    release(tag, "Contour lines: " + c["name"], notes(c))
     files = [os.path.join(folder, f["name"]) for f in meta["files"]] + [meta_path]
+    tag = room(c, [os.path.basename(p) for p in files])
+    more = tag != tag_of(c)
+    release(tag, "Contour lines: " + c["name"] + (", more files (%s)" % tag if more else ""), notes(c))
     say("uploading", code, "to", tag, "(%.0f MB)" % (sum(os.path.getsize(p) for p in files) / 1e6))
     for p in files:
         upload(tag, p)
@@ -181,7 +197,11 @@ def main(code):
     say("checked: GitHub's copies match")
     released = os.path.join(c["folder"], "released")
     os.makedirs(released, exist_ok=True)
-    shutil.copyfile(meta_path, os.path.join(released, code + ".json"))
+    if more:                                     # the record says which release, when it is not the country's first
+        with open(os.path.join(released, code + ".json"), "w") as fh:
+            json.dump(dict(meta, release=tag), fh, indent=1)
+    else:
+        shutil.copyfile(meta_path, os.path.join(released, code + ".json"))
     publish_lists(cc)
     # the elevation is measured for the district's web page (tools/facts.py auto); it is left where that finds it, unless
     # many are waiting there already: then it is downloaded again
