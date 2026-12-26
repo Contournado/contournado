@@ -1,0 +1,77 @@
+{
+ "code": "gl-av-15",
+ "name": "Avannaata, part 15",
+ "bounds": [
+  -55.88466,
+  68.80413,
+  -48.86719,
+  72.39571
+ ],
+ "made": "2026-12-26",
+ "files": [
+  {
+   "name": "gl-av-15-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 225517835,
+   "sha256": "bce6cecda6ec9d775c572df11fd1729e8c0230ef9f43e4d7f1d04d1f3986b1fa"
+  },
+  {
+   "name": "gl-av-15-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 302627972,
+   "sha256": "d5f00b4e18d8f91553173aff4addb0a9b8ebff5862dc47587344fa2f601a6ed7"
+  },
+  {
+   "name": "gl-av-15-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 519757386,
+   "sha256": "b99e398987dacda041d8c3152a26a0adcf586e30b596131d71e66c3aa8ce0a65"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Klimadatastyrelsen Danmark, Elevation model Greenland",
+   "license": "CC BY 4.0",
+   "url": "https://dataforsyningen.dk/data/4780",
+   "note": "2 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "GeoBoundaries, Wikipedia, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GRL/ADM1/geoBoundaries-GRL-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "part_of": {
+  "code": "gl-av",
+  "name": "Avannaata"
+ }
+}
