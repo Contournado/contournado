@@ -1,0 +1,67 @@
+{
+ "code": "hn-sb",
+ "name": "Santa B\u00e1rbara",
+ "bounds": [
+  -88.75929,
+  14.64267,
+  -87.9771,
+  15.54729
+ ],
+ "made": "2026-12-26",
+ "files": [
+  {
+   "name": "hn-sb-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 19626518,
+   "sha256": "3928c618c90f7390c90364600f8bb7d9fc9adee36db456fff346ebc7b5d17f28"
+  },
+  {
+   "name": "hn-sb-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 61527123,
+   "sha256": "7de4ee323bea1dfbeaeebaa181ca80f54cdf24d5c34b62180d6f0288d85e4735"
+  },
+  {
+   "name": "hn-sb-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 43875972,
+   "sha256": "419726077c688fd49cb31b4361884c075c6f8b195ad3158f498e15bfc05240c7"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries; small islands from Natural Earth",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/HND/ADM1/geoBoundaries-HND-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
