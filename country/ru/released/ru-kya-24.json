@@ -1,0 +1,71 @@
+{
+ "code": "ru-kya-24",
+ "name": "Krasnoyarsk Krai, part 24",
+ "bounds": [
+  81.72449,
+  65.21989,
+  88.24219,
+  68.65655
+ ],
+ "made": "2026-12-25",
+ "files": [
+  {
+   "name": "ru-kya-24-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 91406960,
+   "sha256": "070092881ef64bd6d2a1b7ba95590acc0b817918d67fd8de8a5848e502a57527"
+  },
+  {
+   "name": "ru-kya-24-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 141446825,
+   "sha256": "59f5d581372b0863892e45b3df18a0416390416a07ef373b8fe1315061f0f16f"
+  },
+  {
+   "name": "ru-kya-24-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 493053883,
+   "sha256": "97b16097eefd27b4248400fe722f4b428cb546f29e008e69a5c09222c2affef2"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries; small islands from Natural Earth",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/RUS/ADM1/geoBoundaries-RUS-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "part_of": {
+  "code": "ru-kya",
+  "name": "Krasnoyarsk Krai"
+ }
+}
