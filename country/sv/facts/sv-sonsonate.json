@@ -1,0 +1,166 @@
+{
+ "code": "sv-sonsonate",
+ "name": "Departamento de Sonsonate",
+ "area_km2": 1256.2,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Acajutla",
+    "Armenia",
+    "Caluco",
+    "Cuisnahuat",
+    "Izalco",
+    "Juayua",
+    "Nahuizalco",
+    "Nahulingo",
+    "Null",
+    "Sacacoyo",
+    "Salcoatitan",
+    "San Antonio del Monte",
+    "San Julian",
+    "Santa Catarina Masahuat",
+    "Santa Isabel Ishuatan",
+    "Santo Domingo",
+    "Sonsonate",
+    "Teotepeque"
+   ]
+  ]
+ ],
+ "mean_m": 424.8,
+ "high": {
+  "m": 2354.5,
+  "at": [
+   -89.63925,
+   13.85116
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2474.8,
+  "trails": 94.0,
+  "tracks": 596.6,
+  "streams": 762.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 51,
+ "summits": [
+  {
+   "name": null,
+   "m": 2354.5,
+   "at": [
+    -89.63925,
+    13.85116
+   ]
+  },
+  {
+   "name": "Cerro El Aguila",
+   "m": 2042.0,
+   "at": [
+    -89.70088,
+    13.89282
+   ]
+  },
+  {
+   "name": "Cerro Los Naranjos",
+   "m": 1979.0,
+   "at": [
+    -89.68749,
+    13.87316
+   ]
+  },
+  {
+   "name": "Cerro Las Ranas",
+   "m": 1974.0,
+   "at": [
+    -89.71719,
+    13.90166
+   ]
+  },
+  {
+   "name": null,
+   "m": 1967.5,
+   "at": [
+    -89.69041,
+    13.90366
+   ]
+  },
+  {
+   "name": "Cerro de la Laguna",
+   "m": 1964.5,
+   "at": [
+    -89.72697,
+    13.90032
+   ]
+  },
+  {
+   "name": "Volcán de Izalco",
+   "m": 1939.5,
+   "at": [
+    -89.63325,
+    13.81366
+   ]
+  },
+  {
+   "name": null,
+   "m": 1861.0,
+   "at": [
+    -89.66449,
+    13.88399
+   ]
+  },
+  {
+   "name": null,
+   "m": 1851.5,
+   "at": [
+    -89.74877,
+    13.89982
+   ]
+  },
+  {
+   "name": null,
+   "m": 1831.5,
+   "at": [
+    -89.78156,
+    13.89032
+   ]
+  }
+ ],
+ "extent_km": [
+  43.1,
+  56.1
+ ],
+ "bounds": [
+  -89.9628,
+  13.5178,
+  -89.4437,
+  13.9052
+ ],
+ "neighbors": [
+  [
+   "sv-ahuachapan",
+   "Departamento de Ahuachapán",
+   "sv"
+  ],
+  [
+   "sv-santaana",
+   "Departamento de Santa Ana",
+   "sv"
+  ],
+  [
+   "sv-libertad",
+   "La Libertad",
+   "sv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -89.63925,
+   13.85116
+  ]
+ }
+}

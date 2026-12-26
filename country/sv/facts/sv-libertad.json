@@ -1,0 +1,185 @@
+{
+ "code": "sv-libertad",
+ "name": "La Libertad",
+ "wikidata": "Q930820",
+ "capital": [
+  "Santa Tecla"
+ ],
+ "area_km2": 1647.7,
+ "population": 765879,
+ "population_year": "2024",
+ "density_km2": 464.81,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Antiguo Cuscatlan",
+    "Chiltiupán",
+    "Ciudad Arce",
+    "Colón",
+    "Comasagua",
+    "Huizucar",
+    "Jayaque",
+    "Jicalapa",
+    "La Libertad",
+    "Nuevo Cuscatlán",
+    "Opico",
+    "Quezaltepeque",
+    "San Jose Villanueva",
+    "San Matias",
+    "San Pablo Tacachico",
+    "Santa Tecla",
+    "Talnique",
+    "Tamanique",
+    "Tepecoyo",
+    "Zaragoza"
+   ]
+  ]
+ ],
+ "mean_m": 528.9,
+ "high": {
+  "m": 1877.5,
+  "at": [
+   -89.29353,
+   13.73513
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3673.7,
+  "trails": 180.7,
+  "tracks": 732.0,
+  "streams": 800.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 67,
+ "summits": [
+  {
+   "name": null,
+   "m": 1877.5,
+   "at": [
+    -89.29353,
+    13.73513
+   ]
+  },
+  {
+   "name": null,
+   "m": 1863.5,
+   "at": [
+    -89.27962,
+    13.73747
+   ]
+  },
+  {
+   "name": null,
+   "m": 1494.0,
+   "at": [
+    -89.45609,
+    13.65524
+   ]
+  },
+  {
+   "name": null,
+   "m": 1446.5,
+   "at": [
+    -89.43618,
+    13.65191
+   ]
+  },
+  {
+   "name": null,
+   "m": 1413.0,
+   "at": [
+    -89.47085,
+    13.66308
+   ]
+  },
+  {
+   "name": "Cerro Amatepeque",
+   "m": 1399.5,
+   "at": [
+    -89.31653,
+    13.75231
+   ]
+  },
+  {
+   "name": "Cerro de Trigueros",
+   "m": 1392.5,
+   "at": [
+    -89.42571,
+    13.6499
+   ]
+  },
+  {
+   "name": null,
+   "m": 1389.5,
+   "at": [
+    -89.41197,
+    13.6469
+   ]
+  },
+  {
+   "name": "Cerro Calavera",
+   "m": 1314.0,
+   "at": [
+    -89.48888,
+    13.66158
+   ]
+  },
+  {
+   "name": null,
+   "m": 1310.5,
+   "at": [
+    -89.3749,
+    13.65975
+   ]
+  }
+ ],
+ "extent_km": [
+  71.1,
+  52.3
+ ],
+ "bounds": [
+  -89.6316,
+  13.4252,
+  -89.1475,
+  14.0647
+ ],
+ "neighbors": [
+  [
+   "sv-chalatenango",
+   "Departamento de Chalatenango",
+   "sv"
+  ],
+  [
+   "sv-paz",
+   "Departamento de La Paz",
+   "sv"
+  ],
+  [
+   "sv-sansalvador",
+   "Departamento de San Salvador",
+   "sv"
+  ],
+  [
+   "sv-santaana",
+   "Departamento de Santa Ana",
+   "sv"
+  ],
+  [
+   "sv-sonsonate",
+   "Departamento de Sonsonate",
+   "sv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -89.45609,
+   13.65524
+  ]
+ }
+}

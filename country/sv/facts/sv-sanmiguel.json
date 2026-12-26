@@ -1,0 +1,184 @@
+{
+ "code": "sv-sanmiguel",
+ "name": "Departamento de San Miguel",
+ "area_km2": 2142.1,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Carolina",
+    "Chapeltique",
+    "Chinameca",
+    "Chirilagua",
+    "Ciudad Barrios",
+    "Comacarán",
+    "El Transito",
+    "Lolotique",
+    "Moncagua",
+    "Nueva Guadalupe",
+    "Nuevo Eden de San Juan",
+    "Quelepa",
+    "San Antonio",
+    "San Gerardo",
+    "San Jorge",
+    "San Luis de la Reina",
+    "San Miguel",
+    "San Rafael",
+    "Sesori",
+    "Uluazapa"
+   ]
+  ]
+ ],
+ "mean_m": 291.7,
+ "high": {
+  "m": 2112.0,
+  "at": [
+   -88.26922,
+   13.43478
+  ],
+  "name": "Chaparrastique"
+ },
+ "low": {
+  "m": 3.0
+ },
+ "km": {
+  "roads": 3564.1,
+  "trails": 32.7,
+  "tracks": 132.4,
+  "streams": 510.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 19,
+ "summits": [
+  {
+   "name": "Chaparrastique",
+   "m": 2112.0,
+   "at": [
+    -88.26922,
+    13.43478
+   ]
+  },
+  {
+   "name": "Cerro El Mirador",
+   "m": 1528.5,
+   "at": [
+    -88.22391,
+    13.75581
+   ]
+  },
+  {
+   "name": "Cerro El Limbo",
+   "m": 1391.5,
+   "at": [
+    -88.34184,
+    13.47519
+   ]
+  },
+  {
+   "name": "Cerro El Pacayal",
+   "m": 1311.5,
+   "at": [
+    -88.3281,
+    13.48287
+   ]
+  },
+  {
+   "name": null,
+   "m": 1267.5,
+   "at": [
+    -88.31609,
+    13.48654
+   ]
+  },
+  {
+   "name": null,
+   "m": 1245.0,
+   "at": [
+    -88.3166,
+    13.46767
+   ]
+  },
+  {
+   "name": null,
+   "m": 1218.0,
+   "at": [
+    -88.24227,
+    13.73763
+   ]
+  },
+  {
+   "name": "Cerro Partido o El Cimarrón",
+   "m": 1157.0,
+   "at": [
+    -88.29566,
+    13.47969
+   ]
+  },
+  {
+   "name": null,
+   "m": 1003.5,
+   "at": [
+    -88.27884,
+    13.81582
+   ]
+  },
+  {
+   "name": "Cerro El Volcancito",
+   "m": 990.5,
+   "at": [
+    -88.36278,
+    13.48821
+   ]
+  }
+ ],
+ "extent_km": [
+  83.6,
+  55.2
+ ],
+ "bounds": [
+  -88.5288,
+  13.1671,
+  -88.0192,
+  13.9189
+ ],
+ "neighbors": [
+  [
+   "sv-cabanas",
+   "Departamento de Cabañas",
+   "sv"
+  ],
+  [
+   "sv-union",
+   "Departamento de La Unión",
+   "sv"
+  ],
+  [
+   "sv-morazan",
+   "Departamento de Morazán",
+   "sv"
+  ],
+  [
+   "sv-usulutan",
+   "Departamento de Usulután",
+   "sv"
+  ],
+  [
+   "sv-sanvicente",
+   "San Vicente",
+   "sv"
+  ],
+  [
+   "hn-in",
+   "Intibucá",
+   "hn"
+  ]
+ ],
+ "sample": {
+  "name": "Chaparrastique",
+  "at": [
+   -88.26922,
+   13.43478
+  ]
+ }
+}

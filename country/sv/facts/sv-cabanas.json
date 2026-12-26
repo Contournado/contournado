@@ -1,0 +1,173 @@
+{
+ "code": "sv-cabanas",
+ "name": "Departamento de Cabañas",
+ "area_km2": 1097.5,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Cinquera",
+    "Ciudad Ilobasco",
+    "Dolores",
+    "El Rosario",
+    "Guacoteci",
+    "Jutiapa",
+    "San Isidro",
+    "Sensuntepeque",
+    "Teujutepeque",
+    "Victoria"
+   ]
+  ]
+ ],
+ "mean_m": 420.4,
+ "high": {
+  "m": 1006.5,
+  "at": [
+   -88.63624,
+   13.9623
+  ]
+ },
+ "low": {
+  "m": 48.0
+ },
+ "km": {
+  "roads": 1215.2,
+  "trails": 18.1,
+  "tracks": 61.7,
+  "streams": 177.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 15,
+ "summits": [
+  {
+   "name": null,
+   "m": 1006.5,
+   "at": [
+    -88.63624,
+    13.9623
+   ]
+  },
+  {
+   "name": null,
+   "m": 944.0,
+   "at": [
+    -88.82266,
+    13.87349
+   ]
+  },
+  {
+   "name": null,
+   "m": 917.5,
+   "at": [
+    -88.82558,
+    13.89732
+   ]
+  },
+  {
+   "name": null,
+   "m": 911.5,
+   "at": [
+    -88.8697,
+    13.87333
+   ]
+  },
+  {
+   "name": null,
+   "m": 903.5,
+   "at": [
+    -88.6304,
+    13.92615
+   ]
+  },
+  {
+   "name": null,
+   "m": 897.0,
+   "at": [
+    -88.62456,
+    13.93931
+   ]
+  },
+  {
+   "name": null,
+   "m": 888.0,
+   "at": [
+    -88.84377,
+    13.86733
+   ]
+  },
+  {
+   "name": null,
+   "m": 873.0,
+   "at": [
+    -88.83279,
+    13.86233
+   ]
+  },
+  {
+   "name": null,
+   "m": 868.5,
+   "at": [
+    -88.88412,
+    13.87449
+   ]
+  },
+  {
+   "name": null,
+   "m": 864.5,
+   "at": [
+    -88.59006,
+    13.86166
+   ]
+  }
+ ],
+ "extent_km": [
+  31.4,
+  53.6
+ ],
+ "bounds": [
+  -88.988,
+  13.7422,
+  -88.4918,
+  14.0245
+ ],
+ "neighbors": [
+  [
+   "sv-chalatenango",
+   "Departamento de Chalatenango",
+   "sv"
+  ],
+  [
+   "sv-cuscatlan",
+   "Departamento de Cuscatlán",
+   "sv"
+  ],
+  [
+   "sv-sanmiguel",
+   "Departamento de San Miguel",
+   "sv"
+  ],
+  [
+   "sv-sanvicente",
+   "San Vicente",
+   "sv"
+  ],
+  [
+   "hn-in",
+   "Intibucá",
+   "hn"
+  ],
+  [
+   "hn-le",
+   "Lempira",
+   "hn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -88.82266,
+   13.87349
+  ]
+ }
+}

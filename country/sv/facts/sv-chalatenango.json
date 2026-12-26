@@ -1,0 +1,203 @@
+{
+ "code": "sv-chalatenango",
+ "name": "Departamento de Chalatenango",
+ "area_km2": 2057.4,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Agua Caliente",
+    "Arcatao",
+    "Azacualpa",
+    "Chalatenago",
+    "Citala",
+    "Comalapa",
+    "Concepcion Quezaltepeque",
+    "Dulce Nombre de Maria",
+    "El Carrizal",
+    "El Paraiso",
+    "La Laguna",
+    "La Palma",
+    "La Reina",
+    "Las Vueltas",
+    "Nombre de Jesus",
+    "Nueva Concepcion",
+    "Nueva Trinidad",
+    "Null",
+    "Ojos de Agua",
+    "Potonico",
+    "San Antonia Los Ranchos",
+    "San Antonio de la Cruz",
+    "San Fernando",
+    "San Francisco Lempa",
+    "San Francisco Morazan",
+    "San Ingnacio",
+    "San Isidro Labrador",
+    "San Jose Cancasque",
+    "San Jose Las Flores",
+    "San Luis del Carmen",
+    "San Miguel de Mercedes",
+    "San Rafael",
+    "Santa Rita",
+    "Tejutla"
+   ]
+  ]
+ ],
+ "mean_m": 651.0,
+ "high": {
+  "m": 2723.5,
+  "at": [
+   -89.12925,
+   14.38438
+  ],
+  "name": "Cerro El Pital"
+ },
+ "low": {
+  "m": 120.5
+ },
+ "km": {
+  "roads": 2220.9,
+  "trails": 52.2,
+  "tracks": 132.3,
+  "streams": 880.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 171,
+ "summits": [
+  {
+   "name": "Cerro El Pital",
+   "m": 2723.5,
+   "at": [
+    -89.12925,
+    14.38438
+   ]
+  },
+  {
+   "name": null,
+   "m": 2365.5,
+   "at": [
+    -89.12118,
+    14.34647
+   ]
+  },
+  {
+   "name": null,
+   "m": 2347.5,
+   "at": [
+    -89.35464,
+    14.42063
+   ]
+  },
+  {
+   "name": null,
+   "m": 2324.0,
+   "at": [
+    -89.11191,
+    14.31952
+   ]
+  },
+  {
+   "name": "Cerro El Chivo",
+   "m": 2319.5,
+   "at": [
+    -89.34245,
+    14.41996
+   ]
+  },
+  {
+   "name": "Malcotal",
+   "m": 2297.0,
+   "at": [
+    -89.10487,
+    14.31154
+   ]
+  },
+  {
+   "name": null,
+   "m": 2218.5,
+   "at": [
+    -89.10556,
+    14.3478
+   ]
+  },
+  {
+   "name": null,
+   "m": 2113.0,
+   "at": [
+    -89.06642,
+    14.31204
+   ]
+  },
+  {
+   "name": null,
+   "m": 2080.0,
+   "at": [
+    -89.09268,
+    14.28792
+   ]
+  },
+  {
+   "name": "Cerro Los Papales",
+   "m": 2031.0,
+   "at": [
+    -89.31087,
+    14.38887
+   ]
+  }
+ ],
+ "extent_km": [
+  56.2,
+  81.3
+ ],
+ "bounds": [
+  -89.4345,
+  13.9326,
+  -88.6815,
+  14.4384
+ ],
+ "neighbors": [
+  [
+   "sv-cabanas",
+   "Departamento de Cabañas",
+   "sv"
+  ],
+  [
+   "sv-cuscatlan",
+   "Departamento de Cuscatlán",
+   "sv"
+  ],
+  [
+   "sv-sansalvador",
+   "Departamento de San Salvador",
+   "sv"
+  ],
+  [
+   "sv-santaana",
+   "Departamento de Santa Ana",
+   "sv"
+  ],
+  [
+   "sv-libertad",
+   "La Libertad",
+   "sv"
+  ],
+  [
+   "hn-le",
+   "Lempira",
+   "hn"
+  ],
+  [
+   "hn-oc",
+   "Ocotepeque",
+   "hn"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro El Pital",
+  "at": [
+   -89.12925,
+   14.38438
+  ]
+ }
+}

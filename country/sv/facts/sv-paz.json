@@ -1,0 +1,176 @@
+{
+ "code": "sv-paz",
+ "name": "Departamento de La Paz",
+ "area_km2": 1229.4,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Cuyultitán",
+    "El Rosario",
+    "Jerusalen",
+    "Mercedes La Ceiba",
+    "Null",
+    "Olocuilta",
+    "Paraíso de Osorio",
+    "San Antonio Masahuat",
+    "San Emigdo",
+    "San Francsico Chinameca",
+    "San Juan Nonualco",
+    "San Juan Talpa",
+    "San Juan Tepezontes",
+    "San Luis La Herradura",
+    "San Luis Talpa",
+    "San Miguel Tepezontes",
+    "San Pedro Masahuat",
+    "San Pedro Nonualco",
+    "San Rafael Obrajuelo",
+    "Santa María Ostuma",
+    "Santiago Nonualco",
+    "Tapalhuaca",
+    "Zacatecoluca"
+   ]
+  ]
+ ],
+ "mean_m": 202.6,
+ "high": {
+  "m": 2164.5,
+  "at": [
+   -88.83811,
+   13.59652
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1943.1,
+  "trails": 12.0,
+  "tracks": 305.5,
+  "streams": 325.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 2164.5,
+   "at": [
+    -88.83811,
+    13.59652
+   ]
+  },
+  {
+   "name": null,
+   "m": 2106.5,
+   "at": [
+    -88.84824,
+    13.59168
+   ]
+  },
+  {
+   "name": "Cerro El Volcancito",
+   "m": 1324.5,
+   "at": [
+    -88.89184,
+    13.59935
+   ]
+  },
+  {
+   "name": "Cerro La Carbonera",
+   "m": 1092.0,
+   "at": [
+    -88.89699,
+    13.6117
+   ]
+  },
+  {
+   "name": null,
+   "m": 1006.0,
+   "at": [
+    -89.06213,
+    13.62288
+   ]
+  },
+  {
+   "name": null,
+   "m": 966.5,
+   "at": [
+    -89.0908,
+    13.62488
+   ]
+  },
+  {
+   "name": null,
+   "m": 961.5,
+   "at": [
+    -89.00359,
+    13.62371
+   ]
+  },
+  {
+   "name": null,
+   "m": 933.0,
+   "at": [
+    -88.98694,
+    13.64273
+   ]
+  },
+  {
+   "name": null,
+   "m": 919.5,
+   "at": [
+    -88.99604,
+    13.63656
+   ]
+  },
+  {
+   "name": "Cerro Tepeulo",
+   "m": 853.5,
+   "at": [
+    -89.03604,
+    13.62321
+   ]
+  }
+ ],
+ "extent_km": [
+  45.4,
+  42.5
+ ],
+ "bounds": [
+  -89.1728,
+  13.2629,
+  -88.78,
+  13.6709
+ ],
+ "neighbors": [
+  [
+   "sv-cuscatlan",
+   "Departamento de Cuscatlán",
+   "sv"
+  ],
+  [
+   "sv-sansalvador",
+   "Departamento de San Salvador",
+   "sv"
+  ],
+  [
+   "sv-libertad",
+   "La Libertad",
+   "sv"
+  ],
+  [
+   "sv-sanvicente",
+   "San Vicente",
+   "sv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -88.83811,
+   13.59652
+  ]
+ }
+}

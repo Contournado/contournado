@@ -1,0 +1,174 @@
+{
+ "code": "sv-cuscatlan",
+ "name": "Departamento de Cuscatlán",
+ "area_km2": 745.4,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Candelaria",
+    "Cojutepeque",
+    "El Carmen",
+    "Monte San Juan",
+    "Oratorio de Concepcion",
+    "San Bartolome Perulapia",
+    "San Cristobal",
+    "San Jose Guayabal",
+    "San Pedro Perulapan",
+    "San Rafael Cedros",
+    "San Ramon",
+    "Santa Cruz Analquito",
+    "Santa Cruz Michapa",
+    "Suchitoto",
+    "Tenancingo"
+   ]
+  ]
+ ],
+ "mean_m": 528.4,
+ "high": {
+  "m": 1412.5,
+  "at": [
+   -89.1138,
+   13.90116
+  ],
+  "name": "Cerro Guazapa 1420.24"
+ },
+ "low": {
+  "m": 238.0
+ },
+ "km": {
+  "roads": 1016.0,
+  "trails": 15.1,
+  "tracks": 77.9,
+  "streams": 210.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 31,
+ "summits": [
+  {
+   "name": "Cerro Guazapa 1420.24",
+   "m": 1412.5,
+   "at": [
+    -89.1138,
+    13.90116
+   ]
+  },
+  {
+   "name": "Cerro El Campanario",
+   "m": 1350.5,
+   "at": [
+    -89.10745,
+    13.89016
+   ]
+  },
+  {
+   "name": null,
+   "m": 1184.5,
+   "at": [
+    -89.1035,
+    13.91415
+   ]
+  },
+  {
+   "name": "Cerro Peña Colorada",
+   "m": 1130.0,
+   "at": [
+    -89.09148,
+    13.90399
+   ]
+  },
+  {
+   "name": "Cerro de las Pavas",
+   "m": 1022.5,
+   "at": [
+    -88.93699,
+    13.71328
+   ]
+  },
+  {
+   "name": "Cerro Tecomatepeque",
+   "m": 1006.5,
+   "at": [
+    -89.05269,
+    13.84333
+   ]
+  },
+  {
+   "name": "Cerro Tecoluca",
+   "m": 915.0,
+   "at": [
+    -89.01458,
+    13.78015
+   ]
+  },
+  {
+   "name": null,
+   "m": 889.5,
+   "at": [
+    -88.92016,
+    13.71829
+   ]
+  },
+  {
+   "name": "Cerro Los Coyoles",
+   "m": 877.5,
+   "at": [
+    -88.89184,
+    13.76698
+   ]
+  },
+  {
+   "name": "Cerro El Gramal",
+   "m": 873.5,
+   "at": [
+    -89.01526,
+    13.77031
+   ]
+  }
+ ],
+ "extent_km": [
+  48.7,
+  33.5
+ ],
+ "bounds": [
+  -89.1686,
+  13.6398,
+  -88.8585,
+  14.0778
+ ],
+ "neighbors": [
+  [
+   "sv-cabanas",
+   "Departamento de Cabañas",
+   "sv"
+  ],
+  [
+   "sv-chalatenango",
+   "Departamento de Chalatenango",
+   "sv"
+  ],
+  [
+   "sv-paz",
+   "Departamento de La Paz",
+   "sv"
+  ],
+  [
+   "sv-sansalvador",
+   "Departamento de San Salvador",
+   "sv"
+  ],
+  [
+   "sv-sanvicente",
+   "San Vicente",
+   "sv"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Guazapa 1420.24",
+  "at": [
+   -89.1138,
+   13.90116
+  ]
+ }
+}

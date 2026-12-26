@@ -1,0 +1,180 @@
+{
+ "code": "sv-morazan",
+ "name": "Departamento de Morazán",
+ "area_km2": 1321.6,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Arambala",
+    "Cacaopera",
+    "Chilanga",
+    "Corinto",
+    "Delicias de Concepcion",
+    "El Divisadero",
+    "El Rosario",
+    "Gualococti",
+    "Guatajiagua",
+    "Joateca",
+    "Jocoaitique",
+    "Jocoro",
+    "Lolotiquillo",
+    "Meanguera",
+    "Osicala",
+    "Perquin",
+    "San Carlos",
+    "San Fernando",
+    "San Francisco",
+    "San Isidro",
+    "San Simon",
+    "Sensembra",
+    "Sociedad",
+    "Torola",
+    "Yamabal",
+    "Yoloaiquin"
+   ]
+  ]
+ ],
+ "mean_m": 566.8,
+ "high": {
+  "m": 1658.5,
+  "at": [
+   -88.21103,
+   13.77065
+  ],
+  "name": "Cerro Cacahuatique"
+ },
+ "low": {
+  "m": 126.5
+ },
+ "km": {
+  "roads": 1864.9,
+  "trails": 131.7,
+  "tracks": 75.0,
+  "streams": 636.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 172,
+ "summits": [
+  {
+   "name": "Cerro Cacahuatique",
+   "m": 1658.5,
+   "at": [
+    -88.21103,
+    13.77065
+   ]
+  },
+  {
+   "name": "Cerro La Hacienda",
+   "m": 1603.5,
+   "at": [
+    -88.19713,
+    13.76848
+   ]
+  },
+  {
+   "name": null,
+   "m": 1581.5,
+   "at": [
+    -88.07284,
+    13.99229
+   ]
+  },
+  {
+   "name": null,
+   "m": 1527.5,
+   "at": [
+    -88.22373,
+    13.75581
+   ]
+  },
+  {
+   "name": null,
+   "m": 1512.5,
+   "at": [
+    -88.08606,
+    13.99562
+   ]
+  },
+  {
+   "name": "Cerro La Crucita",
+   "m": 1446.0,
+   "at": [
+    -88.1149,
+    13.98363
+   ]
+  },
+  {
+   "name": "Cerro Pericón",
+   "m": 1379.5,
+   "at": [
+    -88.13258,
+    13.94881
+   ]
+  },
+  {
+   "name": "Cerro Perquín",
+   "m": 1322.5,
+   "at": [
+    -88.16726,
+    13.96097
+   ]
+  },
+  {
+   "name": "Cerro El Gigante",
+   "m": 1295.0,
+   "at": [
+    -88.15644,
+    13.94564
+   ]
+  },
+  {
+   "name": "Loma Portillo Hondo",
+   "m": 1187.5,
+   "at": [
+    -88.11799,
+    13.96613
+   ]
+  }
+ ],
+ "extent_km": [
+  50.8,
+  37.4
+ ],
+ "bounds": [
+  -88.2764,
+  13.5441,
+  -87.9302,
+  14.0008
+ ],
+ "neighbors": [
+  [
+   "sv-union",
+   "Departamento de La Unión",
+   "sv"
+  ],
+  [
+   "sv-sanmiguel",
+   "Departamento de San Miguel",
+   "sv"
+  ],
+  [
+   "hn-in",
+   "Intibucá",
+   "hn"
+  ],
+  [
+   "hn-lp",
+   "La Paz",
+   "hn"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Cacahuatique",
+  "at": [
+   -88.21103,
+   13.77065
+  ]
+ }
+}

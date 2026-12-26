@@ -1,0 +1,171 @@
+{
+ "code": "sv-union",
+ "name": "Departamento de La Unión",
+ "area_km2": 2029.2,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Anamoros",
+    "Bolivar",
+    "Concepcion de Oriente",
+    "Conchagua",
+    "El Carmen",
+    "El Sauce",
+    "Intipuca",
+    "La Union",
+    "Lislique",
+    "Nueva Esparta",
+    "Null",
+    "Pasaquina",
+    "Poloros",
+    "San Alejo",
+    "San Jose",
+    "Santa Rosa de Lima",
+    "Yayantique",
+    "Yucuaiquin"
+   ]
+  ]
+ ],
+ "mean_m": 219.4,
+ "high": {
+  "m": 1234.5,
+  "at": [
+   -87.84453,
+   13.27328
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2657.2,
+  "trails": 36.6,
+  "tracks": 130.0,
+  "streams": 517.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 68,
+ "summits": [
+  {
+   "name": null,
+   "m": 1234.5,
+   "at": [
+    -87.84453,
+    13.27328
+   ]
+  },
+  {
+   "name": null,
+   "m": 1223.0,
+   "at": [
+    -87.81398,
+    13.92099
+   ]
+  },
+  {
+   "name": null,
+   "m": 1172.5,
+   "at": [
+    -87.98152,
+    13.73446
+   ]
+  },
+  {
+   "name": "Volcán de Conchagua",
+   "m": 1156.0,
+   "at": [
+    -87.82908,
+    13.28013
+   ]
+  },
+  {
+   "name": "Cerro El Cimarrion",
+   "m": 1105.0,
+   "at": [
+    -87.80042,
+    13.90932
+   ]
+  },
+  {
+   "name": "Cerro Upire",
+   "m": 1098.0,
+   "at": [
+    -87.88831,
+    13.88366
+   ]
+  },
+  {
+   "name": null,
+   "m": 1065.0,
+   "at": [
+    -87.8399,
+    13.85833
+   ]
+  },
+  {
+   "name": null,
+   "m": 1023.5,
+   "at": [
+    -87.83217,
+    13.90049
+   ]
+  },
+  {
+   "name": null,
+   "m": 1021.5,
+   "at": [
+    -87.85295,
+    13.84683
+   ]
+  },
+  {
+   "name": null,
+   "m": 1005.5,
+   "at": [
+    -87.79664,
+    13.87066
+   ]
+  }
+ ],
+ "extent_km": [
+  86.5,
+  44.2
+ ],
+ "bounds": [
+  -88.0919,
+  13.144,
+  -87.6839,
+  13.9223
+ ],
+ "neighbors": [
+  [
+   "sv-morazan",
+   "Departamento de Morazán",
+   "sv"
+  ],
+  [
+   "sv-sanmiguel",
+   "Departamento de San Miguel",
+   "sv"
+  ],
+  [
+   "hn-lp",
+   "La Paz",
+   "hn"
+  ],
+  [
+   "hn-va",
+   "Valle",
+   "hn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -87.84453,
+   13.27328
+  ]
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "code": "sv-ahuachapan",
+ "name": "Departamento de Ahuachapán",
+ "area_km2": 1206.6,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Ahuachpan",
+    "Apaneca",
+    "Atiquizaya",
+    "Concepcion de Ataco",
+    "El Refugio",
+    "Guaymango",
+    "Jujutla",
+    "San Francisco Menendez",
+    "San Lorenzo",
+    "San Pedro Puxtla",
+    "Tacuba",
+    "Turin"
+   ]
+  ]
+ ],
+ "mean_m": 519.7,
+ "high": {
+  "m": 1865.0,
+  "at": [
+   -89.7268,
+   13.90432
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2236.3,
+  "trails": 37.8,
+  "tracks": 378.0,
+  "streams": 560.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 15,
+ "summits": [
+  {
+   "name": null,
+   "m": 1865.0,
+   "at": [
+    -89.7268,
+    13.90432
+   ]
+  },
+  {
+   "name": null,
+   "m": 1847.5,
+   "at": [
+    -89.74809,
+    13.90099
+   ]
+  },
+  {
+   "name": "Cerro de Apaneca o Chichicastepec",
+   "m": 1844.5,
+   "at": [
+    -89.79941,
+    13.84133
+   ]
+  },
+  {
+   "name": null,
+   "m": 1800.0,
+   "at": [
+    -89.78362,
+    13.88799
+   ]
+  },
+  {
+   "name": null,
+   "m": 1767.0,
+   "at": [
+    -89.79632,
+    13.88083
+   ]
+  },
+  {
+   "name": "Cerro Himalaya",
+   "m": 1728.5,
+   "at": [
+    -89.81315,
+    13.87083
+   ]
+  },
+  {
+   "name": null,
+   "m": 1720.5,
+   "at": [
+    -89.76079,
+    13.89816
+   ]
+  },
+  {
+   "name": "El Cerrito",
+   "m": 1629.0,
+   "at": [
+    -89.7965,
+    13.85549
+   ]
+  },
+  {
+   "name": null,
+   "m": 1526.5,
+   "at": [
+    -89.77366,
+    13.84833
+   ]
+  },
+  {
+   "name": null,
+   "m": 1436.0,
+   "at": [
+    -89.87323,
+    13.8485
+   ]
+  }
+ ],
+ "extent_km": [
+  44.5,
+  47.8
+ ],
+ "bounds": [
+  -90.1377,
+  13.6634,
+  -89.6954,
+  14.0636
+ ],
+ "neighbors": [
+  [
+   "sv-santaana",
+   "Departamento de Santa Ana",
+   "sv"
+  ],
+  [
+   "sv-sonsonate",
+   "Departamento de Sonsonate",
+   "sv"
+  ],
+  [
+   "gt-ju",
+   "Jutiapa",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -89.87323,
+   13.8485
+  ]
+ }
+}

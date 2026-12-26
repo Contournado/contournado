@@ -1,0 +1,176 @@
+{
+ "code": "sv-sansalvador",
+ "name": "Departamento de San Salvador",
+ "capital": [
+  "San Salvador"
+ ],
+ "area_km2": 900.4,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Aguilares",
+    "Apopa",
+    "Ayutuxtepeque",
+    "Cuscatancingo",
+    "Delgado",
+    "El Paisnal",
+    "Guazapa",
+    "Ilopango",
+    "Mejicanos",
+    "Nejapa",
+    "Panchimalco",
+    "Rosario de Mora",
+    "San Marcos",
+    "San Martin",
+    "San Salvador",
+    "Santiago Texacuangos",
+    "Santo Tomas",
+    "Soyapango",
+    "Tonacatepeque"
+   ]
+  ]
+ ],
+ "mean_m": 539.8,
+ "high": {
+  "m": 1950.5,
+  "at": [
+   -89.25645,
+   13.74447
+  ],
+  "name": "Cerro El Picacho"
+ },
+ "low": {
+  "m": 19.5
+ },
+ "km": {
+  "roads": 3488.2,
+  "trails": 268.9,
+  "tracks": 121.2,
+  "streams": 429.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 21,
+ "summits": [
+  {
+   "name": "Cerro El Picacho",
+   "m": 1950.5,
+   "at": [
+    -89.25645,
+    13.74447
+   ]
+  },
+  {
+   "name": null,
+   "m": 1822.5,
+   "at": [
+    -89.27876,
+    13.73997
+   ]
+  },
+  {
+   "name": null,
+   "m": 1586.0,
+   "at": [
+    -89.27001,
+    13.72863
+   ]
+  },
+  {
+   "name": null,
+   "m": 1352.0,
+   "at": [
+    -89.12375,
+    13.89499
+   ]
+  },
+  {
+   "name": null,
+   "m": 1175.0,
+   "at": [
+    -89.15946,
+    13.67293
+   ]
+  },
+  {
+   "name": "Cerro de San Jacinto",
+   "m": 1173.0,
+   "at": [
+    -89.16856,
+    13.66675
+   ]
+  },
+  {
+   "name": "Cerro Loma Larga",
+   "m": 1149.5,
+   "at": [
+    -89.1713,
+    13.64457
+   ]
+  },
+  {
+   "name": null,
+   "m": 1142.5,
+   "at": [
+    -89.18796,
+    13.62755
+   ]
+  },
+  {
+   "name": null,
+   "m": 1090.5,
+   "at": [
+    -89.22469,
+    13.64457
+   ]
+  },
+  {
+   "name": null,
+   "m": 1085.5,
+   "at": [
+    -89.21336,
+    13.6454
+   ]
+  }
+ ],
+ "extent_km": [
+  65.5,
+  28.9
+ ],
+ "bounds": [
+  -89.2928,
+  13.4755,
+  -89.0254,
+  14.0648
+ ],
+ "neighbors": [
+  [
+   "sv-chalatenango",
+   "Departamento de Chalatenango",
+   "sv"
+  ],
+  [
+   "sv-cuscatlan",
+   "Departamento de Cuscatlán",
+   "sv"
+  ],
+  [
+   "sv-paz",
+   "Departamento de La Paz",
+   "sv"
+  ],
+  [
+   "sv-libertad",
+   "La Libertad",
+   "sv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -89.15946,
+   13.67293
+  ]
+ }
+}

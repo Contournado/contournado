@@ -1,0 +1,168 @@
+{
+ "code": "sv-usulutan",
+ "name": "Departamento de Usulután",
+ "area_km2": 2106.6,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Alegría",
+    "Berlin",
+    "California",
+    "Concepción Batres",
+    "El Triunfo",
+    "Ereguayquín",
+    "Estanzuelas",
+    "Jiquilisco",
+    "Jucuapa",
+    "Jucuarán",
+    "Mercedes Umaña",
+    "Nueva Granada",
+    "Null",
+    "Ozatlan",
+    "Puerto El Triunfo",
+    "San Agustin",
+    "San Buenaventura",
+    "San Dionisio",
+    "San Francisco Javier",
+    "Santa Elena",
+    "Santa María",
+    "Santiago de Maria",
+    "Tecapán",
+    "Usulutan"
+   ]
+  ]
+ ],
+ "mean_m": 208.1,
+ "high": {
+  "m": 1642.0,
+  "at": [
+   -88.42732,
+   13.46751
+  ],
+  "name": "El Tigre"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2314.3,
+  "trails": 38.2,
+  "tracks": 155.4,
+  "streams": 249.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 23,
+ "summits": [
+  {
+   "name": "El Tigre",
+   "m": 1642.0,
+   "at": [
+    -88.42732,
+    13.46751
+   ]
+  },
+  {
+   "name": null,
+   "m": 1601.0,
+   "at": [
+    -88.50234,
+    13.49489
+   ]
+  },
+  {
+   "name": null,
+   "m": 1541.5,
+   "at": [
+    -88.5226,
+    13.47802
+   ]
+  },
+  {
+   "name": null,
+   "m": 1461.0,
+   "at": [
+    -88.51504,
+    13.48737
+   ]
+  },
+  {
+   "name": "Volcán de Usulután",
+   "m": 1427.5,
+   "at": [
+    -88.47024,
+    13.41909
+   ]
+  },
+  {
+   "name": null,
+   "m": 1165.0,
+   "at": [
+    -88.53135,
+    13.43579
+   ]
+  },
+  {
+   "name": "Cerro Oromontique",
+   "m": 1159.0,
+   "at": [
+    -88.46578,
+    13.47235
+   ]
+  },
+  {
+   "name": null,
+   "m": 1033.5,
+   "at": [
+    -88.44123,
+    13.43345
+   ]
+  },
+  {
+   "name": null,
+   "m": 1020.5,
+   "at": [
+    -88.53616,
+    13.51642
+   ]
+  },
+  {
+   "name": "Cerro El Mono",
+   "m": 875.0,
+   "at": [
+    -88.2282,
+    13.21596
+   ]
+  }
+ ],
+ "extent_km": [
+  60.8,
+  75.0
+ ],
+ "bounds": [
+  -88.8139,
+  13.1592,
+  -88.1216,
+  13.7059
+ ],
+ "neighbors": [
+  [
+   "sv-sanmiguel",
+   "Departamento de San Miguel",
+   "sv"
+  ],
+  [
+   "sv-sanvicente",
+   "San Vicente",
+   "sv"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -88.50234,
+   13.49489
+  ]
+ }
+}

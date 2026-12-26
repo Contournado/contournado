@@ -1,0 +1,179 @@
+{
+ "code": "sv-sanvicente",
+ "name": "San Vicente",
+ "wikidata": "Q1130180",
+ "capital": [
+  "San Vicente"
+ ],
+ "area_km2": 1199.9,
+ "population": 161857,
+ "population_year": "2024",
+ "density_km2": 134.89,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Apastepeque",
+    "Guadalupe",
+    "San Cayetano Istepeque",
+    "San Esteban Catarina",
+    "San Ildefonso",
+    "San Lorenzo",
+    "San Sebastian",
+    "San Vicente",
+    "Santa Clara",
+    "Santo Domingo",
+    "Tecoluca",
+    "Tepetitan",
+    "Verapaz"
+   ]
+  ]
+ ],
+ "mean_m": 332.3,
+ "high": {
+  "m": 2172.0,
+  "at": [
+   -88.83777,
+   13.59652
+  ],
+  "name": "Volcán de San Vicente"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1101.8,
+  "trails": 19.5,
+  "tracks": 105.2,
+  "streams": 274.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 29,
+ "summits": [
+  {
+   "name": "Volcán de San Vicente",
+   "m": 2172.0,
+   "at": [
+    -88.83777,
+    13.59652
+   ]
+  },
+  {
+   "name": null,
+   "m": 2109.5,
+   "at": [
+    -88.84738,
+    13.59168
+   ]
+  },
+  {
+   "name": null,
+   "m": 1318.0,
+   "at": [
+    -88.89218,
+    13.60002
+   ]
+  },
+  {
+   "name": null,
+   "m": 1062.5,
+   "at": [
+    -88.89716,
+    13.61454
+   ]
+  },
+  {
+   "name": null,
+   "m": 961.5,
+   "at": [
+    -88.59126,
+    13.63005
+   ]
+  },
+  {
+   "name": "Cerro Grande",
+   "m": 928.5,
+   "at": [
+    -88.82215,
+    13.67159
+   ]
+  },
+  {
+   "name": null,
+   "m": 904.0,
+   "at": [
+    -88.63349,
+    13.62938
+   ]
+  },
+  {
+   "name": "Cerro El Cimarrón",
+   "m": 883.0,
+   "at": [
+    -88.88566,
+    13.62288
+   ]
+  },
+  {
+   "name": "Cerro Las Delicias",
+   "m": 877.5,
+   "at": [
+    -88.78215,
+    13.6851
+   ]
+  },
+  {
+   "name": null,
+   "m": 859.0,
+   "at": [
+    -88.80412,
+    13.67026
+   ]
+  }
+ ],
+ "extent_km": [
+  61.2,
+  44.8
+ ],
+ "bounds": [
+  -88.9,
+  13.2519,
+  -88.4859,
+  13.8023
+ ],
+ "neighbors": [
+  [
+   "sv-cabanas",
+   "Departamento de Cabañas",
+   "sv"
+  ],
+  [
+   "sv-cuscatlan",
+   "Departamento de Cuscatlán",
+   "sv"
+  ],
+  [
+   "sv-paz",
+   "Departamento de La Paz",
+   "sv"
+  ],
+  [
+   "sv-sanmiguel",
+   "Departamento de San Miguel",
+   "sv"
+  ],
+  [
+   "sv-usulutan",
+   "Departamento de Usulután",
+   "sv"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Las Delicias",
+  "at": [
+   -88.78215,
+   13.6851
+  ]
+ }
+}

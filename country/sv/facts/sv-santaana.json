@@ -1,0 +1,177 @@
+{
+ "code": "sv-santaana",
+ "name": "Departamento de Santa Ana",
+ "area_km2": 2026.7,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Candelaria de la Frontera",
+    "Chalchuapa",
+    "Coatepeque",
+    "El Congo",
+    "El Porvenir",
+    "Masahuat",
+    "Metapan",
+    "San Antonio Pajonal",
+    "San Sebastian Salitrillo",
+    "Santa Ana",
+    "Santa Rosa Guachipilin",
+    "Santiago de la Frontera",
+    "Texistepeque"
+   ]
+  ]
+ ],
+ "mean_m": 751.5,
+ "high": {
+  "m": 2406.5,
+  "at": [
+   -89.35601,
+   14.42063
+  ],
+  "name": "Cerro Montecristo"
+ },
+ "low": {
+  "m": 280.5
+ },
+ "km": {
+  "roads": 3633.5,
+  "trails": 59.4,
+  "tracks": 437.4,
+  "streams": 740.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-26",
+ "named_peaks": 268,
+ "summits": [
+  {
+   "name": "Cerro Montecristo",
+   "m": 2406.5,
+   "at": [
+    -89.35601,
+    14.42063
+   ]
+  },
+  {
+   "name": "Cerro Miramundo",
+   "m": 2401.0,
+   "at": [
+    -89.3682,
+    14.41647
+   ]
+  },
+  {
+   "name": null,
+   "m": 2373.5,
+   "at": [
+    -89.62844,
+    13.85516
+   ]
+  },
+  {
+   "name": null,
+   "m": 2283.5,
+   "at": [
+    -89.34314,
+    14.40899
+   ]
+  },
+  {
+   "name": "Cerro Verde",
+   "m": 2032.5,
+   "at": [
+    -89.62398,
+    13.82783
+   ]
+  },
+  {
+   "name": "Cerro Piedra Sellada",
+   "m": 1968.5,
+   "at": [
+    -89.71702,
+    13.90216
+   ]
+  },
+  {
+   "name": null,
+   "m": 1967.0,
+   "at": [
+    -89.69024,
+    13.90366
+   ]
+  },
+  {
+   "name": null,
+   "m": 1957.0,
+   "at": [
+    -89.32649,
+    14.39685
+   ]
+  },
+  {
+   "name": "Cerro Mala Cara, Bosquelía o Ayeco",
+   "m": 1913.0,
+   "at": [
+    -89.65899,
+    13.88666
+   ]
+  },
+  {
+   "name": null,
+   "m": 1864.0,
+   "at": [
+    -89.3143,
+    14.38172
+   ]
+  }
+ ],
+ "extent_km": [
+  74.8,
+  53.7
+ ],
+ "bounds": [
+  -89.746,
+  13.7782,
+  -89.2487,
+  14.451
+ ],
+ "neighbors": [
+  [
+   "sv-ahuachapan",
+   "Departamento de Ahuachapán",
+   "sv"
+  ],
+  [
+   "sv-chalatenango",
+   "Departamento de Chalatenango",
+   "sv"
+  ],
+  [
+   "sv-sonsonate",
+   "Departamento de Sonsonate",
+   "sv"
+  ],
+  [
+   "sv-libertad",
+   "La Libertad",
+   "sv"
+  ],
+  [
+   "gt-cq",
+   "Chiquimula",
+   "gt"
+  ],
+  [
+   "gt-ju",
+   "Jutiapa",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Montecristo",
+  "at": [
+   -89.35601,
+   14.42063
+  ]
+ }
+}
