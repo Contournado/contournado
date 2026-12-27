@@ -1,0 +1,271 @@
+{
+ "code": "br-ms",
+ "name": "Mato Grosso do Sul",
+ "wikidata": "Q43319",
+ "capital": [
+  "Campo Grande"
+ ],
+ "area_km2": 357448.4,
+ "population": 2757013,
+ "population_year": "2022",
+ "density_km2": 7.71,
+ "subdivisions": [
+  [
+   "municipality",
+   [
+    "Alcinópolis",
+    "Amambai",
+    "Anastácio",
+    "Anaurilândia",
+    "Angélica",
+    "Antônio João",
+    "Aparecida do Taboado",
+    "Aquidauana",
+    "Aral Moreira",
+    "Bandeirantes",
+    "Bataguassu",
+    "Batayporã",
+    "Bela Vista",
+    "Bodoquena",
+    "Bonito",
+    "Brasilândia",
+    "Caarapó",
+    "Camapuã",
+    "Campo Grande",
+    "Caracol",
+    "Cassilândia",
+    "Chapadão do Sul",
+    "Corguinho",
+    "Coronel Sapucaia",
+    "Corumbá",
+    "Costa Rica",
+    "Coxim",
+    "Deodápolis",
+    "Dois Irmãos do Buriti",
+    "Douradina",
+    "Dourados",
+    "Eldorado",
+    "Figueirão",
+    "Fátima do Sul",
+    "Glória de Dourados",
+    "Guia Lopes da Laguna",
+    "Iguatemi",
+    "Inocência",
+    "Itaporã",
+    "Itaquiraí",
+    "Ivinhema",
+    "Japorã",
+    "Jaraguari",
+    "Jardim",
+    "Jateí",
+    "Juti",
+    "Ladário",
+    "Laguna Carapã",
+    "Maracaju",
+    "Miranda",
+    "Mundo Novo",
+    "Naviraí",
+    "Nioaque",
+    "Nova Alvorada do Sul",
+    "Nova Andradina",
+    "Novo Horizonte do Sul",
+    "Paranaíba",
+    "Paranhos",
+    "Paraíso das Águas",
+    "Pedro Gomes",
+    "Ponta Porã",
+    "Porto Murtinho",
+    "Ribas do Rio Pardo",
+    "Rio Brilhante",
+    "Rio Negro",
+    "Rio Verde de Mato Grosso",
+    "Rochedo",
+    "Santa Rita do Pardo",
+    "Selvíria",
+    "Sete Quedas",
+    "Sidrolândia",
+    "Sonora",
+    "São Gabriel do Oeste",
+    "Tacuru",
+    "Taquarussu",
+    "Terenos",
+    "Três Lagoas",
+    "Vicentina",
+    "Água Clara"
+   ]
+  ]
+ ],
+ "mean_m": 321.7,
+ "high": {
+  "m": 1065.0,
+  "at": [
+   -57.59265,
+   -19.20151
+  ],
+  "name": "Massif of Urucum",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 70.0
+ },
+ "km": {
+  "roads": 102793.2,
+  "trails": 1101.1,
+  "tracks": 16701.0,
+  "streams": 40211.7,
+  "rail": 1274.8
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 20,
+ "summits": [
+  {
+   "name": "Massif of Urucum",
+   "m": 1065.0,
+   "at": [
+    -57.59265,
+    -19.20151
+   ]
+  },
+  {
+   "name": null,
+   "m": 1042.0,
+   "at": [
+    -57.59385,
+    -19.21837
+   ]
+  },
+  {
+   "name": null,
+   "m": 974.0,
+   "at": [
+    -57.60467,
+    -19.19032
+   ]
+  },
+  {
+   "name": null,
+   "m": 965.5,
+   "at": [
+    -57.56536,
+    -17.92312
+   ]
+  },
+  {
+   "name": null,
+   "m": 962.5,
+   "at": [
+    -57.55815,
+    -19.23296
+   ]
+  },
+  {
+   "name": null,
+   "m": 955.0,
+   "at": [
+    -57.60896,
+    -19.20199
+   ]
+  },
+  {
+   "name": null,
+   "m": 937.5,
+   "at": [
+    -57.57222,
+    -19.19291
+   ]
+  },
+  {
+   "name": null,
+   "m": 928.5,
+   "at": [
+    -57.5911,
+    -17.9063
+   ]
+  },
+  {
+   "name": "Serra do Amolar",
+   "m": 927.5,
+   "at": [
+    -57.60106,
+    -17.8983
+   ]
+  },
+  {
+   "name": null,
+   "m": 907.0,
+   "at": [
+    -57.54664,
+    -18.04476
+   ]
+  }
+ ],
+ "extent_km": [
+  767.5,
+  749.0
+ ],
+ "bounds": [
+  -58.1305,
+  -24.0839,
+  -50.9408,
+  -17.1817
+ ],
+ "neighbors": [
+  [
+   "br-go",
+   "Goias",
+   "br"
+  ],
+  [
+   "br-mt",
+   "Mato Grosso",
+   "br"
+  ],
+  [
+   "br-mg",
+   "Minas Gerais",
+   "br"
+  ],
+  [
+   "br-pr",
+   "Parana",
+   "br"
+  ],
+  [
+   "br-sp",
+   "Sao Paulo",
+   "br"
+  ],
+  [
+   "py-16",
+   "Alto Paraguay",
+   "py"
+  ],
+  [
+   "py-13",
+   "Amambay",
+   "py"
+  ],
+  [
+   "py-14",
+   "Canindeyu",
+   "py"
+  ],
+  [
+   "py-1",
+   "Concepcion",
+   "py"
+  ],
+  [
+   "bo-s",
+   "Santa Cruz",
+   "bo"
+  ]
+ ],
+ "sample": {
+  "name": "Massif of Urucum",
+  "at": [
+   -57.59265,
+   -19.20151
+  ]
+ }
+}

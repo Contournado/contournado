@@ -1,0 +1,235 @@
+{
+ "code": "br-es",
+ "name": "Espirito Santo",
+ "wikidata": "Q43233",
+ "capital": [
+  "Vitória"
+ ],
+ "area_km2": 47441.9,
+ "population": 3833712,
+ "population_year": "2022",
+ "density_km2": 80.81,
+ "subdivisions": [
+  [
+   "municipality",
+   [
+    "Afonso Cláudio",
+    "Alegre",
+    "Alfredo Chaves",
+    "Alto Rio Novo",
+    "Anchieta",
+    "Apiacá",
+    "Atílio Vivacqua",
+    "Baixo Guandu",
+    "Barra de São Francisco",
+    "Boa Esperança",
+    "Bom Jesus do Itabapoana",
+    "Bom Jesus do Norte",
+    "Brejetuba",
+    "Cachoeiro de Itapemirim",
+    "Cariacica",
+    "Castelo",
+    "Colatina",
+    "Conceição da Barra",
+    "Conceição do Castelo",
+    "Divino de São Lourenço",
+    "Domingos Martins",
+    "Dores do Rio Preto",
+    "Ecoporanga",
+    "Fundão",
+    "Governador Lindenberg",
+    "Guarapari",
+    "Guaçuí",
+    "Ibatiba",
+    "Ibiraçu",
+    "Ibitirama",
+    "Iconha",
+    "Irupi",
+    "Itaguaçu",
+    "Itapemirim",
+    "Itarana",
+    "Iúna",
+    "Jaguaré",
+    "Jerônimo Monteiro",
+    "João Neiva",
+    "Laranja da Terra",
+    "Linhares",
+    "Mantenópolis",
+    "Marataízes",
+    "Marechal Floriano",
+    "Marilândia",
+    "Mimoso do Sul",
+    "Montanha",
+    "Mucurici",
+    "Muniz Freire",
+    "Muqui",
+    "Nova Venécia",
+    "Pancas",
+    "Pedro Canário",
+    "Pinheiros",
+    "Piúma",
+    "Ponto Belo",
+    "Presidente Kennedy",
+    "Rio Bananal",
+    "Rio Novo do Sul",
+    "Santa Leopoldina",
+    "Santa Maria de Jetibá",
+    "Santa Teresa",
+    "Serra",
+    "Sooretama",
+    "São Domingos do Norte",
+    "São Gabriel da Palha",
+    "São José do Calçado",
+    "São Mateus",
+    "São Roque do Canaã",
+    "Vargem Alta",
+    "Venda Nova do Imigrante",
+    "Viana",
+    "Vila Pavão",
+    "Vila Valério",
+    "Vila Velha",
+    "Vitória",
+    "Água Doce do Norte",
+    "Águia Branca"
+   ]
+  ]
+ ],
+ "mean_m": 315.2,
+ "high": {
+  "m": 2891.32,
+  "at": [
+   -41.79637,
+   -20.43417
+  ],
+  "name": "Pico da Bandeira",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 66851.2,
+  "trails": 1059.8,
+  "tracks": 4485.1,
+  "streams": 124715.5,
+  "rail": 412.3
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 321,
+ "summits": [
+  {
+   "name": "Pico da Bandeira",
+   "m": 2891.32,
+   "at": [
+    -41.79637,
+    -20.43417
+   ]
+  },
+  {
+   "name": "Pico do Cristal",
+   "m": 2756.0,
+   "at": [
+    -41.81182,
+    -20.44398
+   ]
+  },
+  {
+   "name": "Morro da Cruz do Negro",
+   "m": 2643.5,
+   "at": [
+    -41.80272,
+    -20.4147
+   ]
+  },
+  {
+   "name": "Pico do Tesouro",
+   "m": 2621.5,
+   "at": [
+    -41.78847,
+    -20.38462
+   ]
+  },
+  {
+   "name": "Pico do Tesourinho",
+   "m": 2569.5,
+   "at": [
+    -41.79397,
+    -20.3991
+   ]
+  },
+  {
+   "name": null,
+   "m": 2490.0,
+   "at": [
+    -41.79122,
+    -20.374
+   ]
+  },
+  {
+   "name": null,
+   "m": 2267.0,
+   "at": [
+    -41.7792,
+    -20.47518
+   ]
+  },
+  {
+   "name": null,
+   "m": 2206.5,
+   "at": [
+    -41.78298,
+    -20.50428
+   ]
+  },
+  {
+   "name": "Pedra Menina",
+   "m": 2190.0,
+   "at": [
+    -41.78229,
+    -20.51618
+   ]
+  },
+  {
+   "name": null,
+   "m": 2163.0,
+   "at": [
+    -41.79088,
+    -20.49239
+   ]
+  }
+ ],
+ "extent_km": [
+  376.3,
+  237.2
+ ],
+ "bounds": [
+  -41.9009,
+  -21.2948,
+  -39.639,
+  -17.9111
+ ],
+ "neighbors": [
+  [
+   "br-ba",
+   "Bahia",
+   "br"
+  ],
+  [
+   "br-mg",
+   "Minas Gerais",
+   "br"
+  ],
+  [
+   "br-rj",
+   "Rio de Jeneiro",
+   "br"
+  ]
+ ],
+ "sample": {
+  "name": "Pico do Tesouro",
+  "at": [
+   -41.78847,
+   -20.38462
+  ]
+ }
+}
