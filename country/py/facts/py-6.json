@@ -1,0 +1,181 @@
+{
+ "code": "py-6",
+ "name": "Caazapa",
+ "wikidata": "Q881839",
+ "capital": [
+  "Caazapá"
+ ],
+ "area_km2": 9549.8,
+ "population": 140060,
+ "population_year": "2022",
+ "density_km2": 14.67,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "3 De Mayo",
+    "Abai",
+    "Buena Vista",
+    "Caazapa",
+    "Fulgencio Yegros",
+    "General Higinio Morinigo",
+    "Maciel",
+    "Moises Bertoni",
+    "San Juan Nepomuceno",
+    "Tavai",
+    "Yuty"
+   ]
+  ]
+ ],
+ "mean_m": 169.8,
+ "high": {
+  "m": 477.5,
+  "at": [
+   -55.50611,
+   -26.33657
+  ]
+ },
+ "low": {
+  "m": 67.0
+ },
+ "km": {
+  "roads": 4325.1,
+  "trails": 11.7,
+  "tracks": 2633.0,
+  "streams": 1018.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 477.5,
+   "at": [
+    -55.50611,
+    -26.33657
+   ]
+  },
+  {
+   "name": null,
+   "m": 463.0,
+   "at": [
+    -55.71176,
+    -26.00441
+   ]
+  },
+  {
+   "name": null,
+   "m": 462.5,
+   "at": [
+    -55.5152,
+    -26.31241
+   ]
+  },
+  {
+   "name": null,
+   "m": 461.5,
+   "at": [
+    -55.5873,
+    -26.12238
+   ]
+  },
+  {
+   "name": null,
+   "m": 461.0,
+   "at": [
+    -55.63725,
+    -26.0584
+   ]
+  },
+  {
+   "name": null,
+   "m": 459.0,
+   "at": [
+    -55.67416,
+    -26.05254
+   ]
+  },
+  {
+   "name": null,
+   "m": 458.5,
+   "at": [
+    -55.60876,
+    -26.06549
+   ]
+  },
+  {
+   "name": null,
+   "m": 458.5,
+   "at": [
+    -55.51881,
+    -26.2981
+   ]
+  },
+  {
+   "name": null,
+   "m": 457.5,
+   "at": [
+    -55.66987,
+    -26.03727
+   ]
+  },
+  {
+   "name": null,
+   "m": 457.0,
+   "at": [
+    -55.7212,
+    -26.01166
+   ]
+  }
+ ],
+ "extent_km": [
+  141.3,
+  160.0
+ ],
+ "bounds": [
+  -56.8491,
+  -26.7943,
+  -55.2482,
+  -25.5236
+ ],
+ "neighbors": [
+  [
+   "py-10",
+   "Alto Parana",
+   "py"
+  ],
+  [
+   "py-5",
+   "Caaguazu",
+   "py"
+  ],
+  [
+   "py-4",
+   "Guaira",
+   "py"
+  ],
+  [
+   "py-7",
+   "Itapua",
+   "py"
+  ],
+  [
+   "py-8",
+   "Misiones",
+   "py"
+  ],
+  [
+   "py-9",
+   "Paraguari",
+   "py"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -55.71176,
+   -26.00441
+  ]
+ }
+}

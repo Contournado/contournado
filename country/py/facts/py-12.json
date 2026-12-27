@@ -1,0 +1,187 @@
+{
+ "code": "py-12",
+ "name": "Ñeembucu",
+ "wikidata": "Q755115",
+ "capital": [
+  "Pilar"
+ ],
+ "area_km2": 11675.9,
+ "population": 85749,
+ "population_year": "2022",
+ "density_km2": 7.34,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Alberdi",
+    "Cerrito",
+    "Desmochados",
+    "General Diaz",
+    "Guazu Cua",
+    "Humaita",
+    "Isla Umbu",
+    "Los Laureles",
+    "Mayor Martinez",
+    "Paso De Patria",
+    "Pilar",
+    "San Juan Bautista De Ñeembucu",
+    "Tacuaras",
+    "Villa Franca",
+    "Villa Oliva",
+    "Villalbin"
+   ]
+  ]
+ ],
+ "mean_m": 59.2,
+ "high": {
+  "m": 123.5,
+  "at": [
+   -57.51712,
+   -26.00101
+  ],
+  "name": "Cerro Cabral \"Punto más alto del Departamento de Ñeembucú\""
+ },
+ "low": {
+  "m": 45.0
+ },
+ "km": {
+  "roads": 2425.0,
+  "trails": 12.7,
+  "tracks": 2152.3,
+  "streams": 1194.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": "Cerro Cabral \"Punto más alto del Departamento de Ñeembucú\"",
+   "m": 123.5,
+   "at": [
+    -57.51712,
+    -26.00101
+   ]
+  },
+  {
+   "name": "Cerro Bayito",
+   "m": 93.0,
+   "at": [
+    -57.50888,
+    -25.9896
+   ]
+  },
+  {
+   "name": "Cerro Takuára",
+   "m": 89.5,
+   "at": [
+    -57.5269,
+    -25.99191
+   ]
+  },
+  {
+   "name": null,
+   "m": 86.5,
+   "at": [
+    -57.35198,
+    -27.22265
+   ]
+  },
+  {
+   "name": null,
+   "m": 84.5,
+   "at": [
+    -57.30237,
+    -27.27606
+   ]
+  },
+  {
+   "name": null,
+   "m": 83.5,
+   "at": [
+    -57.53858,
+    -27.27087
+   ]
+  },
+  {
+   "name": null,
+   "m": 83.0,
+   "at": [
+    -57.60312,
+    -27.26462
+   ]
+  },
+  {
+   "name": null,
+   "m": 82.5,
+   "at": [
+    -57.51557,
+    -27.26981
+   ]
+  },
+  {
+   "name": null,
+   "m": 82.5,
+   "at": [
+    -57.35353,
+    -27.34119
+   ]
+  },
+  {
+   "name": null,
+   "m": 82.5,
+   "at": [
+    -57.29602,
+    -27.31207
+   ]
+  }
+ ],
+ "extent_km": [
+  186.5,
+  147.6
+ ],
+ "bounds": [
+  -58.6649,
+  -27.4442,
+  -57.1821,
+  -25.7672
+ ],
+ "neighbors": [
+  [
+   "py-11",
+   "Central",
+   "py"
+  ],
+  [
+   "py-8",
+   "Misiones",
+   "py"
+  ],
+  [
+   "py-9",
+   "Paraguari",
+   "py"
+  ],
+  [
+   "ar-h",
+   "Chaco",
+   "ar"
+  ],
+  [
+   "ar-w",
+   "Corrientes",
+   "ar"
+  ],
+  [
+   "ar-p",
+   "Formosa",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -57.35198,
+   -27.22265
+  ]
+ }
+}

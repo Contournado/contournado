@@ -1,0 +1,196 @@
+{
+ "code": "py-7",
+ "name": "Itapua",
+ "wikidata": "Q222564",
+ "capital": [
+  "Encarnación"
+ ],
+ "area_km2": 15866.3,
+ "population": 436966,
+ "population_year": "2022",
+ "density_km2": 27.54,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Alto Vera",
+    "Cambyreta",
+    "Capitan Meza",
+    "Capitan Miranda",
+    "Carlos Antonio Lopez",
+    "Carmen Del Parana",
+    "Coronel Bogado",
+    "Edelira",
+    "Encarnacion",
+    "Fram",
+    "General Artigas",
+    "General Delgado",
+    "Hohenau",
+    "Itapua Poty",
+    "Jesus",
+    "La Paz",
+    "Leandro Oviedo",
+    "Mayor Otaño",
+    "Natalio",
+    "Nueva Alborada",
+    "Obligado",
+    "Pirapo",
+    "San Cosme Y Damian",
+    "San Juan De Parana",
+    "San Juan Del Parana",
+    "San Juan Delparana",
+    "San Pedro Del Parana",
+    "San Rafael Del Parana",
+    "Tomas Romero Pereira",
+    "Trinidad",
+    "Yatytay"
+   ]
+  ]
+ ],
+ "mean_m": 178.4,
+ "high": {
+  "m": 468.0,
+  "at": [
+   -55.50473,
+   -26.33226
+  ]
+ },
+ "low": {
+  "m": 55.0
+ },
+ "km": {
+  "roads": 10858.2,
+  "trails": 103.6,
+  "tracks": 4066.8,
+  "streams": 2332.9,
+  "rail": 1.3
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": null,
+   "m": 468.0,
+   "at": [
+    -55.50473,
+    -26.33226
+   ]
+  },
+  {
+   "name": null,
+   "m": 460.5,
+   "at": [
+    -55.59726,
+    -26.45036
+   ]
+  },
+  {
+   "name": null,
+   "m": 453.0,
+   "at": [
+    -55.46096,
+    -26.39625
+   ]
+  },
+  {
+   "name": null,
+   "m": 450.0,
+   "at": [
+    -55.23162,
+    -26.24469
+   ]
+  },
+  {
+   "name": null,
+   "m": 448.0,
+   "at": [
+    -55.17926,
+    -26.30534
+   ]
+  },
+  {
+   "name": null,
+   "m": 446.0,
+   "at": [
+    -55.50714,
+    -26.30795
+   ]
+  },
+  {
+   "name": null,
+   "m": 443.0,
+   "at": [
+    -55.193,
+    -26.2781
+   ]
+  },
+  {
+   "name": null,
+   "m": 441.0,
+   "at": [
+    -55.19935,
+    -26.24777
+   ]
+  },
+  {
+   "name": null,
+   "m": 440.5,
+   "at": [
+    -55.47486,
+    -26.31518
+   ]
+  },
+  {
+   "name": null,
+   "m": 439.5,
+   "at": [
+    -55.48139,
+    -26.37902
+   ]
+  }
+ ],
+ "extent_km": [
+  166.8,
+  222.2
+ ],
+ "bounds": [
+  -56.8848,
+  -27.5918,
+  -54.6482,
+  -26.0922
+ ],
+ "neighbors": [
+  [
+   "py-10",
+   "Alto Parana",
+   "py"
+  ],
+  [
+   "py-6",
+   "Caazapa",
+   "py"
+  ],
+  [
+   "py-8",
+   "Misiones",
+   "py"
+  ],
+  [
+   "ar-w",
+   "Corrientes",
+   "ar"
+  ],
+  [
+   "ar-n",
+   "Misiones",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -55.17926,
+   -26.30534
+  ]
+ }
+}

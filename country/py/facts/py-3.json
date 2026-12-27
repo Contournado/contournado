@@ -1,0 +1,186 @@
+{
+ "code": "py-3",
+ "name": "Cordillera",
+ "wikidata": "Q755121",
+ "capital": [
+  "Caacupé"
+ ],
+ "area_km2": 4790.5,
+ "population": 271475,
+ "population_year": "2022",
+ "density_km2": 56.67,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Altos",
+    "Arroyos Y Esteros",
+    "Atyra",
+    "Caacupe",
+    "Caraguatay",
+    "Emboscada",
+    "Eusebio Ayala",
+    "Isla Pucu",
+    "Itacurubi De La Cordillera",
+    "Juan De Mena",
+    "Loma Grande",
+    "Mbocayaty Del Yhaguy",
+    "Nueva Colombia",
+    "Piribebuy",
+    "Primero De Marzo",
+    "San Bernardino",
+    "San Jose Obrero",
+    "Santa Elena",
+    "Tobati",
+    "Valenzuela"
+   ]
+  ]
+ ],
+ "mean_m": 117.7,
+ "high": {
+  "m": 474.5,
+  "at": [
+   -56.91613,
+   -25.65584
+  ],
+  "name": "Cerro Rokẽ \"Punto más alto del Departamento de Cordillera\""
+ },
+ "low": {
+  "m": 55.0
+ },
+ "km": {
+  "roads": 4048.9,
+  "trails": 53.1,
+  "tracks": 1552.8,
+  "streams": 947.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 23,
+ "summits": [
+  {
+   "name": "Cerro Rokẽ \"Punto más alto del Departamento de Cordillera\"",
+   "m": 474.5,
+   "at": [
+    -56.91613,
+    -25.65584
+   ]
+  },
+  {
+   "name": null,
+   "m": 427.0,
+   "at": [
+    -57.08093,
+    -25.57039
+   ]
+  },
+  {
+   "name": "Cerro Aquino",
+   "m": 418.5,
+   "at": [
+    -57.15766,
+    -25.43156
+   ]
+  },
+  {
+   "name": null,
+   "m": 418.0,
+   "at": [
+    -57.12985,
+    -25.50317
+   ]
+  },
+  {
+   "name": null,
+   "m": 412.0,
+   "at": [
+    -57.11595,
+    -25.45637
+   ]
+  },
+  {
+   "name": null,
+   "m": 409.0,
+   "at": [
+    -56.94343,
+    -25.65073
+   ]
+  },
+  {
+   "name": null,
+   "m": 404.5,
+   "at": [
+    -57.13929,
+    -25.4759
+   ]
+  },
+  {
+   "name": null,
+   "m": 404.5,
+   "at": [
+    -57.10238,
+    -25.45296
+   ]
+  },
+  {
+   "name": null,
+   "m": 403.5,
+   "at": [
+    -57.13071,
+    -25.47109
+   ]
+  },
+  {
+   "name": null,
+   "m": 403.0,
+   "at": [
+    -57.112,
+    -25.53833
+   ]
+  }
+ ],
+ "extent_km": [
+  91.8,
+  92.3
+ ],
+ "bounds": [
+  -57.4783,
+  -25.669,
+  -56.5614,
+  -24.8433
+ ],
+ "neighbors": [
+  [
+   "py-5",
+   "Caaguazu",
+   "py"
+  ],
+  [
+   "py-11",
+   "Central",
+   "py"
+  ],
+  [
+   "py-9",
+   "Paraguari",
+   "py"
+  ],
+  [
+   "py-15",
+   "Presidente Hayes",
+   "py"
+  ],
+  [
+   "py-2",
+   "San Pedro",
+   "py"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Rokẽ \"Punto más alto del Departamento de Cordillera\"",
+  "at": [
+   -56.91613,
+   -25.65584
+  ]
+ }
+}

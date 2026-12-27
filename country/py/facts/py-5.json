@@ -1,0 +1,198 @@
+{
+ "code": "py-5",
+ "name": "Caaguazu",
+ "wikidata": "Q880399",
+ "capital": [
+  "Coronel Oviedo"
+ ],
+ "area_km2": 12904.1,
+ "population": 430142,
+ "population_year": "2022",
+ "density_km2": 33.33,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "3 De Febrero",
+    "Caaguazu",
+    "Carayao",
+    "Cecilio Baez",
+    "Coronel Oviedo",
+    "Dr. Juan Manuel Frutos",
+    "J Eulogio Estigarribia",
+    "Jose Domingo Ocampos",
+    "La Pastora",
+    "Mcal. Francisco Solano Lopez",
+    "Nueva Londres",
+    "Nueva Toledo",
+    "R.I. 3 Corrales",
+    "Raul Arsenio Oviedo",
+    "Repatriacion",
+    "San Joaquin",
+    "San Jose De Los Arroyos",
+    "Santa Rosa Del Mbutuy",
+    "Simon Bolivar",
+    "Tembiapora",
+    "Vaqueria",
+    "Yhu"
+   ]
+  ]
+ ],
+ "mean_m": 232.3,
+ "high": {
+  "m": 431.5,
+  "at": [
+   -56.07018,
+   -25.00123
+  ],
+  "name": "Cumbre de la Serranía de San Joaquín \"Punto más alto del Departamento de Caaguazú\""
+ },
+ "low": {
+  "m": 72.5
+ },
+ "km": {
+  "roads": 8225.6,
+  "trails": 1948.6,
+  "tracks": 6021.6,
+  "streams": 1667.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": "Cumbre de la Serranía de San Joaquín \"Punto más alto del Departamento de Caaguazú\"",
+   "m": 431.5,
+   "at": [
+    -56.07018,
+    -25.00123
+   ]
+  },
+  {
+   "name": null,
+   "m": 426.5,
+   "at": [
+    -56.08306,
+    -25.00558
+   ]
+  },
+  {
+   "name": null,
+   "m": 420.0,
+   "at": [
+    -56.12889,
+    -25.04649
+   ]
+  },
+  {
+   "name": null,
+   "m": 419.5,
+   "at": [
+    -56.09027,
+    -24.99858
+   ]
+  },
+  {
+   "name": null,
+   "m": 417.0,
+   "at": [
+    -56.02933,
+    -24.91236
+   ]
+  },
+  {
+   "name": null,
+   "m": 413.0,
+   "at": [
+    -56.04358,
+    -24.99111
+   ]
+  },
+  {
+   "name": null,
+   "m": 410.0,
+   "at": [
+    -56.11447,
+    -25.04882
+   ]
+  },
+  {
+   "name": null,
+   "m": 408.0,
+   "at": [
+    -56.1258,
+    -24.91423
+   ]
+  },
+  {
+   "name": null,
+   "m": 405.5,
+   "at": [
+    -56.09542,
+    -25.04773
+   ]
+  },
+  {
+   "name": null,
+   "m": 402.0,
+   "at": [
+    -55.93921,
+    -24.84773
+   ]
+  }
+ ],
+ "extent_km": [
+  138.2,
+  194.9
+ ],
+ "bounds": [
+  -56.8564,
+  -25.7084,
+  -54.9232,
+  -24.4655
+ ],
+ "neighbors": [
+  [
+   "py-10",
+   "Alto Parana",
+   "py"
+  ],
+  [
+   "py-6",
+   "Caazapa",
+   "py"
+  ],
+  [
+   "py-14",
+   "Canindeyu",
+   "py"
+  ],
+  [
+   "py-3",
+   "Cordillera",
+   "py"
+  ],
+  [
+   "py-4",
+   "Guaira",
+   "py"
+  ],
+  [
+   "py-9",
+   "Paraguari",
+   "py"
+  ],
+  [
+   "py-2",
+   "San Pedro",
+   "py"
+  ]
+ ],
+ "sample": {
+  "name": "Cumbre de la Serranía de San Joaquín \"Punto más alto del Departamento de Caaguazú\"",
+  "at": [
+   -56.07018,
+   -25.00123
+  ]
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "code": "py-19",
+ "name": "Boqueron",
+ "wikidata": "Q741017",
+ "capital": [
+  "Filadelfia"
+ ],
+ "area_km2": 88290.8,
+ "population": 68595,
+ "population_year": "2022",
+ "density_km2": 0.78,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Filadelfia",
+    "Loma Plata",
+    "Mariscal Estigarribia"
+   ]
+  ]
+ ],
+ "mean_m": 198.2,
+ "high": {
+  "m": 393.0,
+  "at": [
+   -62.06288,
+   -20.29673
+  ]
+ },
+ "low": {
+  "m": 114.5
+ },
+ "km": {
+  "roads": 8685.5,
+  "trails": 1984.6,
+  "tracks": 13423.4,
+  "streams": 1449.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 393.0,
+   "at": [
+    -62.06288,
+    -20.29673
+   ]
+  },
+  {
+   "name": "Cerro Coca-Cola \"Punto más alto del Departamento de Boquerón\"",
+   "m": 392.5,
+   "at": [
+    -62.05756,
+    -20.27612
+   ]
+  },
+  {
+   "name": null,
+   "m": 388.0,
+   "at": [
+    -62.1276,
+    -20.40778
+   ]
+  },
+  {
+   "name": null,
+   "m": 387.5,
+   "at": [
+    -62.00349,
+    -20.21041
+   ]
+  },
+  {
+   "name": null,
+   "m": 387.5,
+   "at": [
+    -62.13481,
+    -20.41502
+   ]
+  },
+  {
+   "name": null,
+   "m": 386.5,
+   "at": [
+    -62.14751,
+    -20.40618
+   ]
+  },
+  {
+   "name": null,
+   "m": 386.0,
+   "at": [
+    -61.9901,
+    -20.24794
+   ]
+  },
+  {
+   "name": null,
+   "m": 385.5,
+   "at": [
+    -62.11455,
+    -20.39266
+   ]
+  },
+  {
+   "name": null,
+   "m": 384.0,
+   "at": [
+    -62.0301,
+    -20.24198
+   ]
+  },
+  {
+   "name": null,
+   "m": 384.0,
+   "at": [
+    -62.1082,
+    -20.40473
+   ]
+  }
+ ],
+ "extent_km": [
+  422.2,
+  341.5
+ ],
+ "bounds": [
+  -62.6446,
+  -23.8858,
+  -59.3366,
+  -20.0892
+ ],
+ "neighbors": [
+  [
+   "py-16",
+   "Alto Paraguay",
+   "py"
+  ],
+  [
+   "py-15",
+   "Presidente Hayes",
+   "py"
+  ],
+  [
+   "bo-h",
+   "Chuquisaca",
+   "bo"
+  ],
+  [
+   "ar-p",
+   "Formosa",
+   "ar"
+  ],
+  [
+   "ar-a",
+   "Salta",
+   "ar"
+  ],
+  [
+   "bo-s",
+   "Santa Cruz",
+   "bo"
+  ],
+  [
+   "bo-t",
+   "Tarija",
+   "bo"
+  ]
+ ],
+ "sample": {
+  "name": "Filadelfia",
+  "at": [
+   -60.01667,
+   -22.33333
+  ]
+ }
+}

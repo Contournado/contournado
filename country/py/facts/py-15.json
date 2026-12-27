@@ -1,0 +1,188 @@
+{
+ "code": "py-15",
+ "name": "Presidente Hayes",
+ "wikidata": "Q750551",
+ "capital": [
+  "Villa Hayes"
+ ],
+ "area_km2": 73654.6,
+ "population": 126880,
+ "population_year": "2022",
+ "density_km2": 1.72,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Benjamin Aceval",
+    "General Jose Maria Bruguez",
+    "Jose Falcon",
+    "Nanawa",
+    "Puerto Pinasco",
+    "Tte 1Ro Manuel Irala Fernandez",
+    "Tte. Esteban Martinez",
+    "Villa Hayes"
+   ]
+  ]
+ ],
+ "mean_m": 98.0,
+ "high": {
+  "m": 161.5,
+  "at": [
+   -60.75877,
+   -23.87226
+  ]
+ },
+ "low": {
+  "m": 54.0
+ },
+ "km": {
+  "roads": 7183.0,
+  "trails": 262.3,
+  "tracks": 11133.0,
+  "streams": 8131.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 161.5,
+   "at": [
+    -60.75877,
+    -23.87226
+   ]
+  },
+  {
+   "name": null,
+   "m": 160.5,
+   "at": [
+    -60.76169,
+    -23.85875
+   ]
+  },
+  {
+   "name": null,
+   "m": 160.5,
+   "at": [
+    -60.74246,
+    -23.8688
+   ]
+  },
+  {
+   "name": "Monte Escalante \"Punto más alto del Departamento de Presidente Hayes\"",
+   "m": 160.0,
+   "at": [
+    -60.76409,
+    -23.84886
+   ]
+  },
+  {
+   "name": null,
+   "m": 160.0,
+   "at": [
+    -60.71534,
+    -23.88278
+   ]
+  },
+  {
+   "name": null,
+   "m": 158.0,
+   "at": [
+    -60.69474,
+    -23.87728
+   ]
+  },
+  {
+   "name": null,
+   "m": 157.5,
+   "at": [
+    -60.68324,
+    -23.86645
+   ]
+  },
+  {
+   "name": null,
+   "m": 157.0,
+   "at": [
+    -60.65217,
+    -23.6122
+   ]
+  },
+  {
+   "name": null,
+   "m": 157.0,
+   "at": [
+    -60.77474,
+    -23.82248
+   ]
+  },
+  {
+   "name": null,
+   "m": 157.0,
+   "at": [
+    -60.74779,
+    -23.83709
+   ]
+  }
+ ],
+ "extent_km": [
+  364.5,
+  370.6
+ ],
+ "bounds": [
+  -60.7854,
+  -25.3543,
+  -57.1493,
+  -22.0762
+ ],
+ "neighbors": [
+  [
+   "py-16",
+   "Alto Paraguay",
+   "py"
+  ],
+  [
+   "py-asu",
+   "Asuncion",
+   "py"
+  ],
+  [
+   "py-19",
+   "Boqueron",
+   "py"
+  ],
+  [
+   "py-11",
+   "Central",
+   "py"
+  ],
+  [
+   "py-1",
+   "Concepcion",
+   "py"
+  ],
+  [
+   "py-3",
+   "Cordillera",
+   "py"
+  ],
+  [
+   "py-2",
+   "San Pedro",
+   "py"
+  ],
+  [
+   "ar-p",
+   "Formosa",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -60.75877,
+   -23.87226
+  ]
+ }
+}

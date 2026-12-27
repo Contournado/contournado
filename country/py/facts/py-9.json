@@ -1,0 +1,193 @@
+{
+ "code": "py-9",
+ "name": "Paraguari",
+ "wikidata": "Q240014",
+ "capital": [
+  "Paraguarí"
+ ],
+ "area_km2": 8602.7,
+ "population": 199430,
+ "population_year": "2022",
+ "density_km2": 23.18,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Acahay",
+    "Caapucu",
+    "Carapegua",
+    "Escobar",
+    "General Bernardino Caballero",
+    "La Colmena",
+    "Mbuyapey",
+    "Paraguari",
+    "Pirayu",
+    "Quiindy",
+    "Quyquyho",
+    "San Roque Gonzalez",
+    "Sapucai",
+    "Tebicuary-Mi",
+    "Yaguaron",
+    "Yvycui",
+    "Yvytimi"
+   ]
+  ]
+ ],
+ "mean_m": 120.4,
+ "high": {
+  "m": 572.0,
+  "at": [
+   -57.18787,
+   -25.88586
+  ],
+  "name": "Punto más alto del Departamento de Paraguarí"
+ },
+ "low": {
+  "m": 53.0
+ },
+ "km": {
+  "roads": 3874.5,
+  "trails": 50.6,
+  "tracks": 2710.3,
+  "streams": 1520.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 45,
+ "summits": [
+  {
+   "name": "Punto más alto del Departamento de Paraguarí",
+   "m": 572.0,
+   "at": [
+    -57.18787,
+    -25.88586
+   ]
+  },
+  {
+   "name": "Cerro San José",
+   "m": 560.5,
+   "at": [
+    -56.9484,
+    -25.97818
+   ]
+  },
+  {
+   "name": null,
+   "m": 552.0,
+   "at": [
+    -57.17723,
+    -25.89991
+   ]
+  },
+  {
+   "name": null,
+   "m": 527.0,
+   "at": [
+    -56.87545,
+    -25.93296
+   ]
+  },
+  {
+   "name": null,
+   "m": 524.0,
+   "at": [
+    -57.18392,
+    -25.8732
+   ]
+  },
+  {
+   "name": null,
+   "m": 517.0,
+   "at": [
+    -56.76095,
+    -25.92554
+   ]
+  },
+  {
+   "name": null,
+   "m": 514.0,
+   "at": [
+    -56.82738,
+    -25.97324
+   ]
+  },
+  {
+   "name": null,
+   "m": 508.0,
+   "at": [
+    -57.15337,
+    -25.88494
+   ]
+  },
+  {
+   "name": null,
+   "m": 506.0,
+   "at": [
+    -56.81279,
+    -25.79177
+   ]
+  },
+  {
+   "name": null,
+   "m": 499.5,
+   "at": [
+    -56.93158,
+    -25.93512
+   ]
+  }
+ ],
+ "extent_km": [
+  135.4,
+  114.2
+ ],
+ "bounds": [
+  -57.7494,
+  -26.6196,
+  -56.6076,
+  -25.4018
+ ],
+ "neighbors": [
+  [
+   "py-5",
+   "Caaguazu",
+   "py"
+  ],
+  [
+   "py-6",
+   "Caazapa",
+   "py"
+  ],
+  [
+   "py-11",
+   "Central",
+   "py"
+  ],
+  [
+   "py-3",
+   "Cordillera",
+   "py"
+  ],
+  [
+   "py-4",
+   "Guaira",
+   "py"
+  ],
+  [
+   "py-8",
+   "Misiones",
+   "py"
+  ],
+  [
+   "py-12",
+   "Ñeembucu",
+   "py"
+  ]
+ ],
+ "sample": {
+  "name": "Punto más alto del Departamento de Paraguarí",
+  "at": [
+   -57.18787,
+   -25.88586
+  ]
+ }
+}

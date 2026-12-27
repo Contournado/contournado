@@ -1,0 +1,165 @@
+{
+ "code": "py-13",
+ "name": "Amambay",
+ "wikidata": "Q686586",
+ "capital": [
+  "Pedro Juan Caballero"
+ ],
+ "area_km2": 12555.0,
+ "population": 173770,
+ "population_year": "2022",
+ "density_km2": 13.84,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Bella Vista",
+    "Capitan Bado",
+    "Pedro Juan Caballero",
+    "Zanja Pyta"
+   ]
+  ]
+ ],
+ "mean_m": 321.4,
+ "high": {
+  "m": 762.5,
+  "at": [
+   -56.19927,
+   -22.77657
+  ],
+  "name": "Cumbre del Cerro Sarambí \"Punto más alto del Departamento de Amambay\""
+ },
+ "low": {
+  "m": 126.0
+ },
+ "km": {
+  "roads": 3160.5,
+  "trails": 24.0,
+  "tracks": 6716.9,
+  "streams": 5908.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 22,
+ "summits": [
+  {
+   "name": "Cumbre del Cerro Sarambí \"Punto más alto del Departamento de Amambay\"",
+   "m": 762.5,
+   "at": [
+    -56.19927,
+    -22.77657
+   ]
+  },
+  {
+   "name": null,
+   "m": 751.5,
+   "at": [
+    -56.22365,
+    -22.78433
+   ]
+  },
+  {
+   "name": null,
+   "m": 751.5,
+   "at": [
+    -56.18897,
+    -22.7905
+   ]
+  },
+  {
+   "name": null,
+   "m": 743.5,
+   "at": [
+    -56.19893,
+    -22.80743
+   ]
+  },
+  {
+   "name": null,
+   "m": 740.0,
+   "at": [
+    -56.18314,
+    -22.781
+   ]
+  },
+  {
+   "name": null,
+   "m": 738.0,
+   "at": [
+    -55.79106,
+    -22.38857
+   ]
+  },
+  {
+   "name": null,
+   "m": 736.0,
+   "at": [
+    -56.20803,
+    -22.75347
+   ]
+  },
+  {
+   "name": null,
+   "m": 736.0,
+   "at": [
+    -56.24494,
+    -22.78401
+   ]
+  },
+  {
+   "name": null,
+   "m": 731.0,
+   "at": [
+    -56.03499,
+    -23.10302
+   ]
+  },
+  {
+   "name": null,
+   "m": 730.5,
+   "at": [
+    -55.80377,
+    -22.37238
+   ]
+  }
+ ],
+ "extent_km": [
+  195.3,
+  135.5
+ ],
+ "bounds": [
+  -56.8261,
+  -23.8309,
+  -55.5043,
+  -22.0746
+ ],
+ "neighbors": [
+  [
+   "py-14",
+   "Canindeyu",
+   "py"
+  ],
+  [
+   "py-1",
+   "Concepcion",
+   "py"
+  ],
+  [
+   "py-2",
+   "San Pedro",
+   "py"
+  ],
+  [
+   "br-ms",
+   "Mato Grosso do Sul",
+   "br"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -56.03499,
+   -23.10302
+  ]
+ }
+}

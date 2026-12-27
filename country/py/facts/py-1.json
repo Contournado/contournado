@@ -1,0 +1,175 @@
+{
+ "code": "py-1",
+ "name": "Concepcion",
+ "wikidata": "Q741009",
+ "capital": [
+  "Concepción"
+ ],
+ "area_km2": 18543.3,
+ "population": 204536,
+ "population_year": "2022",
+ "density_km2": 11.03,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Azotey",
+    "Belen",
+    "Concepcion",
+    "Horqueta",
+    "Loreto",
+    "San Carlos",
+    "San Lazaro",
+    "Sgto. Jose Felix Lopez",
+    "Yvy Ya´U"
+   ]
+  ]
+ ],
+ "mean_m": 163.4,
+ "high": {
+  "m": 729.0,
+  "at": [
+   -56.25146,
+   -22.78496
+  ],
+  "name": "Punto más alto del departamento de Concepción"
+ },
+ "low": {
+  "m": 66.0
+ },
+ "km": {
+  "roads": 4534.8,
+  "trails": 30.2,
+  "tracks": 3703.6,
+  "streams": 1582.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 27,
+ "summits": [
+  {
+   "name": "Punto más alto del departamento de Concepción",
+   "m": 729.0,
+   "at": [
+    -56.25146,
+    -22.78496
+   ]
+  },
+  {
+   "name": null,
+   "m": 655.5,
+   "at": [
+    -56.24305,
+    -22.80158
+   ]
+  },
+  {
+   "name": null,
+   "m": 643.5,
+   "at": [
+    -56.23103,
+    -22.82579
+   ]
+  },
+  {
+   "name": null,
+   "m": 626.5,
+   "at": [
+    -56.23841,
+    -22.83608
+   ]
+  },
+  {
+   "name": null,
+   "m": 614.0,
+   "at": [
+    -56.31137,
+    -22.85237
+   ]
+  },
+  {
+   "name": null,
+   "m": 608.0,
+   "at": [
+    -56.31394,
+    -22.86692
+   ]
+  },
+  {
+   "name": null,
+   "m": 598.0,
+   "at": [
+    -56.22554,
+    -22.9014
+   ]
+  },
+  {
+   "name": null,
+   "m": 591.0,
+   "at": [
+    -56.20769,
+    -22.8976
+   ]
+  },
+  {
+   "name": null,
+   "m": 590.5,
+   "at": [
+    -56.22039,
+    -22.91658
+   ]
+  },
+  {
+   "name": null,
+   "m": 590.5,
+   "at": [
+    -56.22228,
+    -22.93017
+   ]
+  }
+ ],
+ "extent_km": [
+  159.1,
+  191.7
+ ],
+ "bounds": [
+  -57.9938,
+  -23.5095,
+  -56.1258,
+  -22.0791
+ ],
+ "neighbors": [
+  [
+   "py-16",
+   "Alto Paraguay",
+   "py"
+  ],
+  [
+   "py-13",
+   "Amambay",
+   "py"
+  ],
+  [
+   "py-15",
+   "Presidente Hayes",
+   "py"
+  ],
+  [
+   "py-2",
+   "San Pedro",
+   "py"
+  ],
+  [
+   "br-ms",
+   "Mato Grosso do Sul",
+   "br"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -56.31137,
+   -22.85237
+  ]
+ }
+}

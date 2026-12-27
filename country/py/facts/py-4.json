@@ -1,0 +1,174 @@
+{
+ "code": "py-4",
+ "name": "Guaira",
+ "wikidata": "Q755116",
+ "capital": [
+  "Villarrica"
+ ],
+ "area_km2": 3870.1,
+ "population": 180121,
+ "population_year": "2022",
+ "density_km2": 46.54,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Borja",
+    "Colonia Independencia",
+    "Coronel Martinez",
+    "Dr. Bottrell",
+    "Felix Perez Cardozo",
+    "General Eugenio A. Garay",
+    "Itape",
+    "Iturbe",
+    "Jose Fassardi",
+    "Mauricio Jose Troche",
+    "Mbocayaty",
+    "Natalicio Talavera",
+    "Paso Yobai",
+    "San Salvador",
+    "Tebicuary",
+    "Villarrica",
+    "Yataity",
+    "Ñumi"
+   ]
+  ]
+ ],
+ "mean_m": 184.5,
+ "high": {
+  "m": 828.5,
+  "at": [
+   -56.15945,
+   -25.90254
+  ],
+  "name": "Cerro Tres Kandú"
+ },
+ "low": {
+  "m": 82.5
+ },
+ "km": {
+  "roads": 3126.5,
+  "trails": 71.4,
+  "tracks": 1493.2,
+  "streams": 586.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 28,
+ "summits": [
+  {
+   "name": "Cerro Tres Kandú",
+   "m": 828.5,
+   "at": [
+    -56.15945,
+    -25.90254
+   ]
+  },
+  {
+   "name": "Cerro Piro'y",
+   "m": 819.5,
+   "at": [
+    -56.14846,
+    -25.90115
+   ]
+  },
+  {
+   "name": null,
+   "m": 800.0,
+   "at": [
+    -56.18503,
+    -25.90516
+   ]
+  },
+  {
+   "name": "Cerro Capi'í",
+   "m": 798.0,
+   "at": [
+    -56.16494,
+    -25.88648
+   ]
+  },
+  {
+   "name": null,
+   "m": 776.0,
+   "at": [
+    -56.15121,
+    -25.87892
+   ]
+  },
+  {
+   "name": "Cerro Amor",
+   "m": 766.0,
+   "at": [
+    -56.14057,
+    -25.86393
+   ]
+  },
+  {
+   "name": "Cerro Akatí",
+   "m": 693.0,
+   "at": [
+    -56.2712,
+    -25.82036
+   ]
+  },
+  {
+   "name": null,
+   "m": 688.0,
+   "at": [
+    -56.14812,
+    -25.85451
+   ]
+  },
+  {
+   "name": null,
+   "m": 686.5,
+   "at": [
+    -56.2494,
+    -25.82592
+   ]
+  },
+  {
+   "name": null,
+   "m": 684.5,
+   "at": [
+    -56.2403,
+    -25.81557
+   ]
+  }
+ ],
+ "extent_km": [
+  70.3,
+  111.6
+ ],
+ "bounds": [
+  -56.7477,
+  -26.1973,
+  -55.6336,
+  -25.5648
+ ],
+ "neighbors": [
+  [
+   "py-5",
+   "Caaguazu",
+   "py"
+  ],
+  [
+   "py-6",
+   "Caazapa",
+   "py"
+  ],
+  [
+   "py-9",
+   "Paraguari",
+   "py"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Tres Kandú",
+  "at": [
+   -56.15945,
+   -25.90254
+  ]
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "code": "py-11",
+ "name": "Central",
+ "wikidata": "Q372461",
+ "capital": [
+  "Areguá"
+ ],
+ "area_km2": 2413.2,
+ "population": 1866562,
+ "population_year": "2022",
+ "density_km2": 773.47,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Aregua",
+    "Capiata",
+    "Fernando De La Mora",
+    "Guarambare",
+    "Ita",
+    "Itaugua",
+    "J Augusto Saldivar",
+    "Lambare",
+    "Limpio",
+    "Luque",
+    "Mariano Roque Alonso",
+    "Nueva Italia",
+    "San Antonio",
+    "San Lorenzo",
+    "Villa Elisa",
+    "Villeta",
+    "Ypacarai",
+    "Ypane",
+    "Ñemby"
+   ]
+  ]
+ ],
+ "mean_m": 89.1,
+ "high": {
+  "m": 298.5,
+  "at": [
+   -57.19783,
+   -25.37652
+  ],
+  "name": "Punto más alto del Departamento de Central"
+ },
+ "low": {
+  "m": 52.0
+ },
+ "km": {
+  "roads": 9425.6,
+  "trails": 219.1,
+  "tracks": 707.4,
+  "streams": 1676.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 16,
+ "summits": [
+  {
+   "name": "Punto más alto del Departamento de Central",
+   "m": 298.5,
+   "at": [
+    -57.19783,
+    -25.37652
+   ]
+  },
+  {
+   "name": null,
+   "m": 298.0,
+   "at": [
+    -57.19817,
+    -25.38613
+   ]
+  },
+  {
+   "name": null,
+   "m": 262.0,
+   "at": [
+    -57.33481,
+    -25.5707
+   ]
+  },
+  {
+   "name": "Cerro Yvytypanema",
+   "m": 250.5,
+   "at": [
+    -57.35662,
+    -25.35061
+   ]
+  },
+  {
+   "name": null,
+   "m": 229.0,
+   "at": [
+    -57.347,
+    -25.56141
+   ]
+  },
+  {
+   "name": "Cerro Arrua'i",
+   "m": 221.0,
+   "at": [
+    -57.35421,
+    -25.5933
+   ]
+  },
+  {
+   "name": null,
+   "m": 212.0,
+   "at": [
+    -57.39884,
+    -25.47342
+   ]
+  },
+  {
+   "name": null,
+   "m": 210.0,
+   "at": [
+    -57.31473,
+    -25.39141
+   ]
+  },
+  {
+   "name": "Cerro Kõi",
+   "m": 207.5,
+   "at": [
+    -57.39764,
+    -25.32455
+   ]
+  },
+  {
+   "name": "Cerro Chororĩ",
+   "m": 207.0,
+   "at": [
+    -57.40365,
+    -25.31369
+   ]
+  }
+ ],
+ "extent_km": [
+  103.3,
+  63.6
+ ],
+ "bounds": [
+  -57.8268,
+  -26.0251,
+  -57.193,
+  -25.0965
+ ],
+ "neighbors": [
+  [
+   "py-asu",
+   "Asuncion",
+   "py"
+  ],
+  [
+   "py-3",
+   "Cordillera",
+   "py"
+  ],
+  [
+   "py-9",
+   "Paraguari",
+   "py"
+  ],
+  [
+   "py-15",
+   "Presidente Hayes",
+   "py"
+  ],
+  [
+   "py-12",
+   "Ñeembucu",
+   "py"
+  ],
+  [
+   "ar-p",
+   "Formosa",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -57.39884,
+   -25.47342
+  ]
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "code": "py-8",
+ "name": "Misiones",
+ "wikidata": "Q591194",
+ "capital": [
+  "San Juan Bautista"
+ ],
+ "area_km2": 8159.5,
+ "population": 114542,
+ "population_year": "2022",
+ "density_km2": 14.04,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "Ayolas",
+    "San Ignacio",
+    "San Juan Bautista",
+    "San Miguel",
+    "San Patricio",
+    "Santa Maria",
+    "Santa Rosa",
+    "Santiago",
+    "Villa Florida",
+    "Yabebyry"
+   ]
+  ]
+ ],
+ "mean_m": 85.9,
+ "high": {
+  "m": 326.0,
+  "at": [
+   -56.78378,
+   -26.90286
+  ],
+  "name": "Cerro Santa Rosa \"Punto más alto del Departamento de Misiones\""
+ },
+ "low": {
+  "m": 53.0
+ },
+ "km": {
+  "roads": 2524.9,
+  "trails": 11.2,
+  "tracks": 1360.2,
+  "streams": 559.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": "Cerro Santa Rosa \"Punto más alto del Departamento de Misiones\"",
+   "m": 326.0,
+   "at": [
+    -56.78378,
+    -26.90286
+   ]
+  },
+  {
+   "name": "Cerro Santa María",
+   "m": 322.5,
+   "at": [
+    -56.87682,
+    -26.78599
+   ]
+  },
+  {
+   "name": null,
+   "m": 294.5,
+   "at": [
+    -56.79734,
+    -26.88464
+   ]
+  },
+  {
+   "name": "Cerro San Rafael",
+   "m": 291.5,
+   "at": [
+    -56.74705,
+    -26.92061
+   ]
+  },
+  {
+   "name": null,
+   "m": 264.0,
+   "at": [
+    -56.80232,
+    -26.86994
+   ]
+  },
+  {
+   "name": null,
+   "m": 244.0,
+   "at": [
+    -56.87425,
+    -26.80806
+   ]
+  },
+  {
+   "name": null,
+   "m": 204.0,
+   "at": [
+    -56.87974,
+    -26.87667
+   ]
+  },
+  {
+   "name": null,
+   "m": 202.0,
+   "at": [
+    -56.86515,
+    -26.86473
+   ]
+  },
+  {
+   "name": null,
+   "m": 200.5,
+   "at": [
+    -56.97072,
+    -26.83364
+   ]
+  },
+  {
+   "name": null,
+   "m": 200.5,
+   "at": [
+    -56.84781,
+    -26.88739
+   ]
+  }
+ ],
+ "extent_km": [
+  123.4,
+  110.9
+ ],
+ "bounds": [
+  -57.7431,
+  -27.4861,
+  -56.6259,
+  -26.3761
+ ],
+ "neighbors": [
+  [
+   "py-6",
+   "Caazapa",
+   "py"
+  ],
+  [
+   "py-7",
+   "Itapua",
+   "py"
+  ],
+  [
+   "py-9",
+   "Paraguari",
+   "py"
+  ],
+  [
+   "py-12",
+   "Ñeembucu",
+   "py"
+  ],
+  [
+   "ar-w",
+   "Corrientes",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Santa Rosa \"Punto más alto del Departamento de Misiones\"",
+  "at": [
+   -56.78378,
+   -26.90286
+  ]
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "code": "py-2",
+ "name": "San Pedro",
+ "wikidata": "Q526176",
+ "capital": [
+  "San Pedro de Ycuamandiyú"
+ ],
+ "area_km2": 20852.0,
+ "population": 341895,
+ "population_year": "2022",
+ "density_km2": 16.4,
+ "subdivisions": [
+  [
+   "gbOpen",
+   [
+    "25 De Diciembre",
+    "Antequera",
+    "Capiibary",
+    "Chore",
+    "General Elizardo Aquino",
+    "General Resquin",
+    "Guajayvi",
+    "Itacurubi Del Rosario",
+    "Liberacion",
+    "Lima",
+    "Nueva Germania",
+    "San Estanislao",
+    "San Pablo",
+    "San Pedro Del Ykuamandiyu",
+    "Santa Rosa Del Aguaray",
+    "Tacuati",
+    "Union",
+    "Villa Del Rosario",
+    "Yataity Del Norte",
+    "Yryvu Cua"
+   ]
+  ]
+ ],
+ "mean_m": 154.7,
+ "high": {
+  "m": 432.0,
+  "at": [
+   -56.19395,
+   -23.5041
+  ],
+  "name": "Monte Aguaraymi \"Punto más alto del Departamento de San Pedro\""
+ },
+ "low": {
+  "m": 57.0
+ },
+ "km": {
+  "roads": 8972.0,
+  "trails": 17.3,
+  "tracks": 4490.3,
+  "streams": 2726.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": "Monte Aguaraymi \"Punto más alto del Departamento de San Pedro\"",
+   "m": 432.0,
+   "at": [
+    -56.19395,
+    -23.5041
+   ]
+  },
+  {
+   "name": null,
+   "m": 410.5,
+   "at": [
+    -56.0283,
+    -24.90909
+   ]
+  },
+  {
+   "name": null,
+   "m": 409.5,
+   "at": [
+    -56.21902,
+    -23.49119
+   ]
+  },
+  {
+   "name": null,
+   "m": 408.5,
+   "at": [
+    -56.12597,
+    -24.90769
+   ]
+  },
+  {
+   "name": null,
+   "m": 404.0,
+   "at": [
+    -56.04598,
+    -24.90442
+   ]
+  },
+  {
+   "name": null,
+   "m": 402.0,
+   "at": [
+    -56.20065,
+    -23.4723
+   ]
+  },
+  {
+   "name": null,
+   "m": 398.0,
+   "at": [
+    -56.23755,
+    -23.47497
+   ]
+  },
+  {
+   "name": null,
+   "m": 396.5,
+   "at": [
+    -55.99294,
+    -24.83605
+   ]
+  },
+  {
+   "name": null,
+   "m": 396.0,
+   "at": [
+    -55.98367,
+    -24.83013
+   ]
+  },
+  {
+   "name": null,
+   "m": 396.0,
+   "at": [
+    -56.00959,
+    -24.87872
+   ]
+  }
+ ],
+ "extent_km": [
+  191.1,
+  179.9
+ ],
+ "bounds": [
+  -57.4735,
+  -25.0192,
+  -55.702,
+  -23.3007
+ ],
+ "neighbors": [
+  [
+   "py-13",
+   "Amambay",
+   "py"
+  ],
+  [
+   "py-5",
+   "Caaguazu",
+   "py"
+  ],
+  [
+   "py-14",
+   "Canindeyu",
+   "py"
+  ],
+  [
+   "py-1",
+   "Concepcion",
+   "py"
+  ],
+  [
+   "py-3",
+   "Cordillera",
+   "py"
+  ],
+  [
+   "py-15",
+   "Presidente Hayes",
+   "py"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -56.23755,
+   -23.47497
+  ]
+ }
+}
