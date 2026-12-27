@@ -1,0 +1,194 @@
+{
+ "code": "sr-si",
+ "name": "Sipaliwini",
+ "wikidata": "Q1130138",
+ "area_km2": 111937.4,
+ "population": 37065,
+ "population_year": "2012",
+ "density_km2": 0.33,
+ "subdivisions": [
+  [
+   "Ressorten",
+   [
+    "Boven Coppename",
+    "Boven Saramacca",
+    "Boven Suriname",
+    "Coeroeni",
+    "Kabalebo",
+    "Tapanahony"
+   ]
+  ]
+ ],
+ "mean_m": 193.5,
+ "high": {
+  "m": 1247.0,
+  "at": [
+   -56.53556,
+   3.6826
+  ],
+  "name": "Julianatop"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1346.3,
+  "trails": 137.9,
+  "tracks": 2908.8,
+  "streams": 14398.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 19,
+ "summits": [
+  {
+   "name": "Julianatop",
+   "m": 1247.0,
+   "at": [
+    -56.53556,
+    3.6826
+   ]
+  },
+  {
+   "name": null,
+   "m": 1136.5,
+   "at": [
+    -56.49453,
+    3.77784
+   ]
+  },
+  {
+   "name": null,
+   "m": 1119.0,
+   "at": [
+    -56.52131,
+    3.71018
+   ]
+  },
+  {
+   "name": null,
+   "m": 1111.5,
+   "at": [
+    -56.63203,
+    3.79429
+   ]
+  },
+  {
+   "name": null,
+   "m": 1103.0,
+   "at": [
+    -56.49505,
+    3.76294
+   ]
+  },
+  {
+   "name": null,
+   "m": 1086.5,
+   "at": [
+    -56.50929,
+    3.76054
+   ]
+  },
+  {
+   "name": null,
+   "m": 1084.0,
+   "at": [
+    -56.50449,
+    3.65365
+   ]
+  },
+  {
+   "name": null,
+   "m": 1064.0,
+   "at": [
+    -56.50414,
+    3.74256
+   ]
+  },
+  {
+   "name": null,
+   "m": 1063.0,
+   "at": [
+    -56.53316,
+    3.78538
+   ]
+  },
+  {
+   "name": "Tafelberg",
+   "m": 1055.0,
+   "at": [
+    -56.14245,
+    3.87684
+   ]
+  }
+ ],
+ "extent_km": [
+  412.9,
+  454.5
+ ],
+ "bounds": [
+  -58.0708,
+  1.8313,
+  -53.98,
+  5.5443
+ ],
+ "neighbors": [
+  [
+   "sr-br",
+   "Brokopondo",
+   "sr"
+  ],
+  [
+   "sr-cr",
+   "Coronie",
+   "sr"
+  ],
+  [
+   "sr-ma",
+   "Marowijne",
+   "sr"
+  ],
+  [
+   "sr-ni",
+   "Nickerie",
+   "sr"
+  ],
+  [
+   "sr-pr",
+   "Para",
+   "sr"
+  ],
+  [
+   "sr-sa",
+   "Saramacca",
+   "sr"
+  ],
+  [
+   "br-ap",
+   "Amapa",
+   "br"
+  ],
+  [
+   "gy-eb",
+   "East Berbice-Corentyne",
+   "gy"
+  ],
+  [
+   "gf-all",
+   "French Guiana",
+   "gf"
+  ],
+  [
+   "br-pa",
+   "Para",
+   "br"
+  ]
+ ],
+ "sample": {
+  "name": "Julianatop",
+  "at": [
+   -56.53556,
+   3.6826
+  ]
+ }
+}

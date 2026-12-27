@@ -1,0 +1,169 @@
+{
+ "code": "uy-sj",
+ "name": "San José",
+ "wikidata": "Q16579",
+ "capital": [
+  "San José de Mayo"
+ ],
+ "area_km2": 5006.9,
+ "population": 119718,
+ "population_year": "2023",
+ "density_km2": 23.91,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Ciudad del Plata",
+    "Ecilda Paullier",
+    "Libertad",
+    "Rodríguez"
+   ]
+  ]
+ ],
+ "mean_m": 59.5,
+ "high": {
+  "m": 208.5,
+  "at": [
+   -57.0102,
+   -34.08728
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2835.8,
+  "trails": 88.1,
+  "tracks": 1133.7,
+  "streams": 1826.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 208.5,
+   "at": [
+    -57.0102,
+    -34.08728
+   ]
+  },
+  {
+   "name": null,
+   "m": 204.0,
+   "at": [
+    -57.02617,
+    -34.06936
+   ]
+  },
+  {
+   "name": null,
+   "m": 204.0,
+   "at": [
+    -57.01879,
+    -34.07847
+   ]
+  },
+  {
+   "name": null,
+   "m": 197.5,
+   "at": [
+    -57.06359,
+    -34.04006
+   ]
+  },
+  {
+   "name": "Cerro Mangrullo",
+   "m": 189.5,
+   "at": [
+    -56.98737,
+    -34.12381
+   ]
+  },
+  {
+   "name": null,
+   "m": 187.5,
+   "at": [
+    -57.09552,
+    -33.98528
+   ]
+  },
+  {
+   "name": null,
+   "m": 187.5,
+   "at": [
+    -57.04814,
+    -34.04518
+   ]
+  },
+  {
+   "name": null,
+   "m": 185.5,
+   "at": [
+    -56.99698,
+    -34.10888
+   ]
+  },
+  {
+   "name": null,
+   "m": 183.0,
+   "at": [
+    -57.10101,
+    -34.00578
+   ]
+  },
+  {
+   "name": null,
+   "m": 183.0,
+   "at": [
+    -56.44046,
+    -33.96948
+   ]
+  }
+ ],
+ "extent_km": [
+  105.9,
+  74.6
+ ],
+ "bounds": [
+  -57.1526,
+  -34.7841,
+  -56.3415,
+  -33.8321
+ ],
+ "neighbors": [
+  [
+   "uy-ca",
+   "Canelones",
+   "uy"
+  ],
+  [
+   "uy-co",
+   "Colonia",
+   "uy"
+  ],
+  [
+   "uy-fs",
+   "Flores",
+   "uy"
+  ],
+  [
+   "uy-fd",
+   "Florida",
+   "uy"
+  ],
+  [
+   "uy-mo",
+   "Montevideo",
+   "uy"
+  ]
+ ],
+ "sample": {
+  "name": "San José de Mayo",
+  "at": [
+   -56.71431,
+   -34.33968
+  ]
+ }
+}

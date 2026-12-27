@@ -1,0 +1,159 @@
+{
+ "code": "uy-mo",
+ "name": "Montevideo",
+ "wikidata": "Q16594",
+ "capital": [
+  "Montevideo"
+ ],
+ "area_km2": 528.2,
+ "population": 1302954,
+ "population_year": "2023",
+ "density_km2": 2466.97,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Municipality A",
+    "Municipality B",
+    "Municipality C",
+    "Municipality CH",
+    "Municipality D",
+    "Municipality E",
+    "Municipality F",
+    "Municipality G"
+   ]
+  ]
+ ],
+ "mean_m": 30.7,
+ "high": {
+  "m": 133.0,
+  "at": [
+   -56.26004,
+   -34.88839
+  ],
+  "name": "Cerro de Montevideo"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3405.5,
+  "trails": 392.8,
+  "tracks": 49.3,
+  "streams": 297.6,
+  "rail": 47.8
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": "Cerro de Montevideo",
+   "m": 133.0,
+   "at": [
+    -56.26004,
+    -34.88839
+   ]
+  },
+  {
+   "name": null,
+   "m": 92.0,
+   "at": [
+    -56.17541,
+    -34.72433
+   ]
+  },
+  {
+   "name": null,
+   "m": 91.0,
+   "at": [
+    -56.18262,
+    -34.73971
+   ]
+  },
+  {
+   "name": null,
+   "m": 83.5,
+   "at": [
+    -56.19052,
+    -34.75649
+   ]
+  },
+  {
+   "name": null,
+   "m": 80.5,
+   "at": [
+    -56.14503,
+    -34.73858
+   ]
+  },
+  {
+   "name": null,
+   "m": 77.0,
+   "at": [
+    -56.17026,
+    -34.85684
+   ]
+  },
+  {
+   "name": null,
+   "m": 72.0,
+   "at": [
+    -56.13215,
+    -34.86994
+   ]
+  },
+  {
+   "name": null,
+   "m": 70.0,
+   "at": [
+    -56.15756,
+    -34.76354
+   ]
+  },
+  {
+   "name": null,
+   "m": 69.0,
+   "at": [
+    -56.14932,
+    -34.88051
+   ]
+  },
+  {
+   "name": null,
+   "m": 68.5,
+   "at": [
+    -56.14057,
+    -34.8536
+   ]
+  }
+ ],
+ "extent_km": [
+  26.3,
+  37.4
+ ],
+ "bounds": [
+  -56.4314,
+  -34.9381,
+  -56.0225,
+  -34.7019
+ ],
+ "neighbors": [
+  [
+   "uy-ca",
+   "Canelones",
+   "uy"
+  ],
+  [
+   "uy-sj",
+   "San José",
+   "uy"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro de Montevideo",
+  "at": [
+   -56.26004,
+   -34.88839
+  ]
+ }
+}

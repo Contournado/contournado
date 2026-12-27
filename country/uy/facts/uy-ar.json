@@ -1,0 +1,163 @@
+{
+ "code": "uy-ar",
+ "name": "Artigas",
+ "wikidata": "Q16603",
+ "capital": [
+  "Artigas"
+ ],
+ "area_km2": 12019.7,
+ "population": 77246,
+ "population_year": "2023",
+ "density_km2": 6.43,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Baltasar Brum",
+    "Bella Unión",
+    "Tomás Gomensoro"
+   ]
+  ]
+ ],
+ "mean_m": 128.9,
+ "high": {
+  "m": 347.0,
+  "at": [
+   -56.27704,
+   -30.91849
+  ]
+ },
+ "low": {
+  "m": 33.0
+ },
+ "km": {
+  "roads": 2335.4,
+  "trails": 24.6,
+  "tracks": 1670.2,
+  "streams": 4265.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": null,
+   "m": 347.0,
+   "at": [
+    -56.27704,
+    -30.91849
+   ]
+  },
+  {
+   "name": null,
+   "m": 339.5,
+   "at": [
+    -56.51307,
+    -30.67254
+   ]
+  },
+  {
+   "name": null,
+   "m": 338.0,
+   "at": [
+    -56.52251,
+    -30.68494
+   ]
+  },
+  {
+   "name": null,
+   "m": 338.0,
+   "at": [
+    -56.26382,
+    -30.91216
+   ]
+  },
+  {
+   "name": null,
+   "m": 338.0,
+   "at": [
+    -56.1852,
+    -30.93116
+   ]
+  },
+  {
+   "name": null,
+   "m": 336.5,
+   "at": [
+    -56.16735,
+    -30.92262
+   ]
+  },
+  {
+   "name": null,
+   "m": 336.5,
+   "at": [
+    -56.17232,
+    -30.93984
+   ]
+  },
+  {
+   "name": null,
+   "m": 335.5,
+   "at": [
+    -56.01113,
+    -31.08138
+   ]
+  },
+  {
+   "name": null,
+   "m": 332.5,
+   "at": [
+    -56.18846,
+    -30.91599
+   ]
+  },
+  {
+   "name": null,
+   "m": 330.0,
+   "at": [
+    -56.27549,
+    -30.9073
+   ]
+  }
+ ],
+ "extent_km": [
+  110.9,
+  182.4
+ ],
+ "bounds": [
+  -57.8928,
+  -31.0827,
+  -55.9896,
+  -30.0854
+ ],
+ "neighbors": [
+  [
+   "uy-sa",
+   "Salto",
+   "uy"
+  ],
+  [
+   "ar-w",
+   "Corrientes",
+   "ar"
+  ],
+  [
+   "ar-e",
+   "Entre Ríos",
+   "ar"
+  ],
+  [
+   "br-rs",
+   "Rio Grande do Sul",
+   "br"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -56.51307,
+   -30.67254
+  ]
+ }
+}

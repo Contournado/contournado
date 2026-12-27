@@ -1,0 +1,164 @@
+{
+ "code": "uy-ma",
+ "name": "Maldonado",
+ "wikidata": "Q331196",
+ "capital": [
+  "Maldonado"
+ ],
+ "area_km2": 4802.6,
+ "population": 212841,
+ "population_year": "2023",
+ "density_km2": 44.32,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Aiguá",
+    "Garzon",
+    "Maldonado",
+    "Pan de Azúcar",
+    "Piriápolis",
+    "Punta del Este",
+    "San Carlos",
+    "Solís Grande"
+   ]
+  ]
+ ],
+ "mean_m": 111.3,
+ "high": {
+  "m": 510.5,
+  "at": [
+   -54.67423,
+   -34.38276
+  ],
+  "name": "Cerro Catedral"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4062.3,
+  "trails": 243.3,
+  "tracks": 1329.6,
+  "streams": 3054.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 91,
+ "summits": [
+  {
+   "name": "Cerro Catedral",
+   "m": 510.5,
+   "at": [
+    -54.67423,
+    -34.38276
+   ]
+  },
+  {
+   "name": "Cerro de las Ánimas",
+   "m": 501.5,
+   "at": [
+    -55.32054,
+    -34.7476
+   ]
+  },
+  {
+   "name": null,
+   "m": 493.5,
+   "at": [
+    -54.68488,
+    -34.40428
+   ]
+  },
+  {
+   "name": null,
+   "m": 477.5,
+   "at": [
+    -54.69363,
+    -34.41193
+   ]
+  },
+  {
+   "name": null,
+   "m": 471.0,
+   "at": [
+    -54.64883,
+    -34.34364
+   ]
+  },
+  {
+   "name": "Cerro Tupambae",
+   "m": 468.0,
+   "at": [
+    -55.33685,
+    -34.67352
+   ]
+  },
+  {
+   "name": "Cerro de las Lagunitas",
+   "m": 466.0,
+   "at": [
+    -55.32603,
+    -34.65813
+   ]
+  },
+  {
+   "name": null,
+   "m": 459.5,
+   "at": [
+    -54.6502,
+    -34.32918
+   ]
+  },
+  {
+   "name": null,
+   "m": 458.0,
+   "at": [
+    -54.67011,
+    -34.35682
+   ]
+  },
+  {
+   "name": "Cerro Aguiar",
+   "m": 457.0,
+   "at": [
+    -55.32466,
+    -34.64386
+   ]
+  }
+ ],
+ "extent_km": [
+  116.2,
+  93.7
+ ],
+ "bounds": [
+  -55.4843,
+  -34.9739,
+  -54.4639,
+  -33.929
+ ],
+ "neighbors": [
+  [
+   "uy-ca",
+   "Canelones",
+   "uy"
+  ],
+  [
+   "uy-la",
+   "Lavalleja",
+   "uy"
+  ],
+  [
+   "uy-ro",
+   "Rocha",
+   "uy"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Catedral",
+  "at": [
+   -54.67423,
+   -34.38276
+  ]
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "code": "uy-cl",
+ "name": "Cerro Largo",
+ "wikidata": "Q16575",
+ "capital": [
+  "Melo"
+ ],
+ "area_km2": 13645.1,
+ "population": 91021,
+ "population_year": "2023",
+ "density_km2": 6.67,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Aceguá",
+    "Arbolito",
+    "Arévalo",
+    "Bañado de Medina",
+    "Centurión",
+    "Cerro de las Cuentas",
+    "Fraile Muerto",
+    "Isidoro Noblía",
+    "Las Cañas",
+    "Plácido Rosas",
+    "Quebracho",
+    "Ramón Trigo",
+    "Río Branco",
+    "Tres Islas",
+    "Tupambaé"
+   ]
+  ]
+ ],
+ "mean_m": 133.8,
+ "high": {
+  "m": 386.0,
+  "at": [
+   -54.3637,
+   -31.87982
+  ],
+  "name": "Cerro Grande de Aceguá"
+ },
+ "low": {
+  "m": 0.5
+ },
+ "km": {
+  "roads": 2948.2,
+  "trails": 129.0,
+  "tracks": 2694.5,
+  "streams": 3603.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 36,
+ "summits": [
+  {
+   "name": "Cerro Grande de Aceguá",
+   "m": 386.0,
+   "at": [
+    -54.3637,
+    -31.87982
+   ]
+  },
+  {
+   "name": null,
+   "m": 383.0,
+   "at": [
+    -54.37829,
+    -31.88827
+   ]
+  },
+  {
+   "name": null,
+   "m": 371.5,
+   "at": [
+    -54.52935,
+    -32.79513
+   ]
+  },
+  {
+   "name": null,
+   "m": 371.0,
+   "at": [
+    -54.4394,
+    -32.77941
+   ]
+  },
+  {
+   "name": null,
+   "m": 364.5,
+   "at": [
+    -54.4564,
+    -32.78215
+   ]
+  },
+  {
+   "name": null,
+   "m": 363.5,
+   "at": [
+    -53.90416,
+    -32.25382
+   ]
+  },
+  {
+   "name": null,
+   "m": 361.5,
+   "at": [
+    -54.24302,
+    -32.61545
+   ]
+  },
+  {
+   "name": null,
+   "m": 360.5,
+   "at": [
+    -54.51699,
+    -32.79585
+   ]
+  },
+  {
+   "name": null,
+   "m": 357.0,
+   "at": [
+    -54.43803,
+    -32.76974
+   ]
+  },
+  {
+   "name": null,
+   "m": 353.0,
+   "at": [
+    -54.52849,
+    -32.80711
+   ]
+  }
+ ],
+ "extent_km": [
+  153.3,
+  204.2
+ ],
+ "bounds": [
+  -55.3534,
+  -33.0294,
+  -53.1823,
+  -31.6511
+ ],
+ "neighbors": [
+  [
+   "uy-du",
+   "Durazno",
+   "uy"
+  ],
+  [
+   "uy-rv",
+   "Rivera",
+   "uy"
+  ],
+  [
+   "uy-ta",
+   "Tacuarembó",
+   "uy"
+  ],
+  [
+   "uy-tt",
+   "Treinta y Tres",
+   "uy"
+  ],
+  [
+   "br-rs",
+   "Rio Grande do Sul",
+   "br"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Grande de Aceguá",
+  "at": [
+   -54.3637,
+   -31.87982
+  ]
+ }
+}

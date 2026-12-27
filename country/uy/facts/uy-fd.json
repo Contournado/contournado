@@ -1,0 +1,173 @@
+{
+ "code": "uy-fd",
+ "name": "Florida",
+ "wikidata": "Q16593",
+ "capital": [
+  "Florida"
+ ],
+ "area_km2": 10410.7,
+ "population": 70324,
+ "population_year": "2023",
+ "density_km2": 6.75,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Casupá",
+    "Fray Marcos",
+    "Sarandí Grande"
+   ]
+  ]
+ ],
+ "mean_m": 132.6,
+ "high": {
+  "m": 355.5,
+  "at": [
+   -55.15746,
+   -33.42134
+  ]
+ },
+ "low": {
+  "m": 7.0
+ },
+ "km": {
+  "roads": 3264.4,
+  "trails": 99.8,
+  "tracks": 2036.0,
+  "streams": 4829.6,
+  "rail": 275.4
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": null,
+   "m": 355.5,
+   "at": [
+    -55.15746,
+    -33.42134
+   ]
+  },
+  {
+   "name": null,
+   "m": 332.5,
+   "at": [
+    -55.16707,
+    -33.4391
+   ]
+  },
+  {
+   "name": null,
+   "m": 325.0,
+   "at": [
+    -55.15746,
+    -33.31869
+   ]
+  },
+  {
+   "name": null,
+   "m": 320.0,
+   "at": [
+    -55.13394,
+    -33.44497
+   ]
+  },
+  {
+   "name": null,
+   "m": 317.5,
+   "at": [
+    -55.10991,
+    -33.28699
+   ]
+  },
+  {
+   "name": null,
+   "m": 316.5,
+   "at": [
+    -55.12759,
+    -33.3019
+   ]
+  },
+  {
+   "name": null,
+   "m": 316.5,
+   "at": [
+    -55.13412,
+    -33.45872
+   ]
+  },
+  {
+   "name": null,
+   "m": 316.0,
+   "at": [
+    -55.13892,
+    -33.31367
+   ]
+  },
+  {
+   "name": "Cerro San Francisco",
+   "m": 316.0,
+   "at": [
+    -55.3789,
+    -33.56635
+   ]
+  },
+  {
+   "name": "Cerro Mulero",
+   "m": 308.5,
+   "at": [
+    -55.09892,
+    -33.26603
+   ]
+  }
+ ],
+ "extent_km": [
+  147.3,
+  133.1
+ ],
+ "bounds": [
+  -56.5364,
+  -34.4264,
+  -55.0982,
+  -33.1017
+ ],
+ "neighbors": [
+  [
+   "uy-ca",
+   "Canelones",
+   "uy"
+  ],
+  [
+   "uy-du",
+   "Durazno",
+   "uy"
+  ],
+  [
+   "uy-fs",
+   "Flores",
+   "uy"
+  ],
+  [
+   "uy-la",
+   "Lavalleja",
+   "uy"
+  ],
+  [
+   "uy-sj",
+   "San José",
+   "uy"
+  ],
+  [
+   "uy-tt",
+   "Treinta y Tres",
+   "uy"
+  ]
+ ],
+ "sample": {
+  "name": "Florida",
+  "at": [
+   -56.21176,
+   -34.10066
+  ]
+ }
+}

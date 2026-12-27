@@ -1,0 +1,165 @@
+{
+ "code": "sr-sa",
+ "name": "Saramacca",
+ "wikidata": "Q1351157",
+ "capital": [
+  "Groningen"
+ ],
+ "area_km2": 3888.3,
+ "subdivisions": [
+  [
+   "Ressorten",
+   [
+    "Calcutta",
+    "Groningen",
+    "Jarikaba",
+    "Kampong Baroe",
+    "Kwatta",
+    "Saramacca Polder",
+    "Tijgerkreek",
+    "Wayamboweg"
+   ]
+  ]
+ ],
+ "mean_m": 13.5,
+ "high": {
+  "m": 45.0,
+  "at": [
+   -55.50284,
+   5.5995
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 427.7,
+  "trails": 15.1,
+  "tracks": 203.6,
+  "streams": 2044.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 45.0,
+   "at": [
+    -55.50284,
+    5.5995
+   ]
+  },
+  {
+   "name": null,
+   "m": 38.5,
+   "at": [
+    -55.88067,
+    5.6294
+   ]
+  },
+  {
+   "name": null,
+   "m": 38.0,
+   "at": [
+    -55.73974,
+    5.85468
+   ]
+  },
+  {
+   "name": null,
+   "m": 37.5,
+   "at": [
+    -55.72961,
+    5.84546
+   ]
+  },
+  {
+   "name": null,
+   "m": 36.0,
+   "at": [
+    -55.84788,
+    5.63059
+   ]
+  },
+  {
+   "name": null,
+   "m": 36.0,
+   "at": [
+    -55.68515,
+    5.43017
+   ]
+  },
+  {
+   "name": null,
+   "m": 35.0,
+   "at": [
+    -55.9435,
+    5.65758
+   ]
+  },
+  {
+   "name": null,
+   "m": 35.0,
+   "at": [
+    -55.83089,
+    5.75204
+   ]
+  },
+  {
+   "name": null,
+   "m": 35.0,
+   "at": [
+    -55.71485,
+    5.66698
+   ]
+  },
+  {
+   "name": null,
+   "m": 35.0,
+   "at": [
+    -55.54267,
+    5.44008
+   ]
+  }
+ ],
+ "extent_km": [
+  67.6,
+  80.2
+ ],
+ "bounds": [
+  -55.9705,
+  5.3923,
+  -55.2463,
+  6.0004
+ ],
+ "neighbors": [
+  [
+   "sr-cr",
+   "Coronie",
+   "sr"
+  ],
+  [
+   "sr-pr",
+   "Para",
+   "sr"
+  ],
+  [
+   "sr-si",
+   "Sipaliwini",
+   "sr"
+  ],
+  [
+   "sr-wa",
+   "Wanica",
+   "sr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -55.50284,
+   5.5995
+  ]
+ }
+}

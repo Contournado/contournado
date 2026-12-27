@@ -1,0 +1,157 @@
+{
+ "code": "sr-pm",
+ "name": "Paramaribo",
+ "wikidata": "Q1130134",
+ "capital": [
+  "Paramaribo"
+ ],
+ "area_km2": 177.3,
+ "population": 242946,
+ "population_year": "2004",
+ "density_km2": 1370.18,
+ "subdivisions": [
+  [
+   "Ressorten",
+   [
+    "Beekhuizen",
+    "Blauwgrond",
+    "Centrum",
+    "Livornio",
+    "Munder",
+    "Nieuw Amsterdam",
+    "Rainville"
+   ]
+  ]
+ ],
+ "mean_m": 3.1,
+ "high": {
+  "m": 31.0,
+  "at": [
+   -55.16004,
+   5.84426
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 1255.5,
+  "trails": 40.2,
+  "tracks": 46.1,
+  "streams": 309.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 31.0,
+   "at": [
+    -55.19986,
+    5.86766
+   ]
+  },
+  {
+   "name": null,
+   "m": 31.0,
+   "at": [
+    -55.16004,
+    5.84426
+   ]
+  },
+  {
+   "name": null,
+   "m": 30.0,
+   "at": [
+    -55.17806,
+    5.8692
+   ]
+  },
+  {
+   "name": null,
+   "m": 29.5,
+   "at": [
+    -55.22321,
+    5.84853
+   ]
+  },
+  {
+   "name": null,
+   "m": 27.0,
+   "at": [
+    -55.13446,
+    5.89156
+   ]
+  },
+  {
+   "name": null,
+   "m": 27.0,
+   "at": [
+    -55.16467,
+    5.86578
+   ]
+  },
+  {
+   "name": null,
+   "m": 26.0,
+   "at": [
+    -55.19746,
+    5.85314
+   ]
+  },
+  {
+   "name": null,
+   "m": 25.0,
+   "at": [
+    -55.15883,
+    5.90266
+   ]
+  },
+  {
+   "name": null,
+   "m": 25.0,
+   "at": [
+    -55.14596,
+    5.9001
+   ]
+  },
+  {
+   "name": null,
+   "m": 24.0,
+   "at": [
+    -55.15231,
+    5.85912
+   ]
+  }
+ ],
+ "extent_km": [
+  16.0,
+  17.3
+ ],
+ "bounds": [
+  -55.2452,
+  5.7666,
+  -55.089,
+  5.9102
+ ],
+ "neighbors": [
+  [
+   "sr-cm",
+   "Commewijne",
+   "sr"
+  ],
+  [
+   "sr-wa",
+   "Wanica",
+   "sr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -55.16004,
+   5.84426
+  ]
+ }
+}

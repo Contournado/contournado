@@ -1,0 +1,159 @@
+{
+ "code": "uy-fs",
+ "name": "Flores",
+ "wikidata": "Q16578",
+ "capital": [
+  "Trinidad"
+ ],
+ "area_km2": 5144.6,
+ "population": 26271,
+ "population_year": "2023",
+ "density_km2": 5.11,
+ "mean_m": 111.5,
+ "high": {
+  "m": 209.0,
+  "at": [
+   -57.08024,
+   -33.70841
+  ],
+  "name": "Cerros de Ojosmín"
+ },
+ "low": {
+  "m": 39.5
+ },
+ "km": {
+  "roads": 1422.4,
+  "trails": 33.1,
+  "tracks": 819.1,
+  "streams": 2944.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": "Cerros de Ojosmín",
+   "m": 209.0,
+   "at": [
+    -57.08024,
+    -33.70841
+   ]
+  },
+  {
+   "name": null,
+   "m": 206.0,
+   "at": [
+    -57.07509,
+    -33.69984
+   ]
+  },
+  {
+   "name": null,
+   "m": 206.0,
+   "at": [
+    -57.05277,
+    -33.94799
+   ]
+  },
+  {
+   "name": null,
+   "m": 201.5,
+   "at": [
+    -56.99063,
+    -33.93132
+   ]
+  },
+  {
+   "name": null,
+   "m": 199.0,
+   "at": [
+    -57.07629,
+    -33.95653
+   ]
+  },
+  {
+   "name": null,
+   "m": 197.0,
+   "at": [
+    -57.0375,
+    -33.92434
+   ]
+  },
+  {
+   "name": null,
+   "m": 197.0,
+   "at": [
+    -57.02703,
+    -33.93161
+   ]
+  },
+  {
+   "name": "Cerro del Diamante",
+   "m": 196.0,
+   "at": [
+    -57.01089,
+    -33.94898
+   ]
+  },
+  {
+   "name": null,
+   "m": 195.5,
+   "at": [
+    -57.01621,
+    -33.93417
+   ]
+  },
+  {
+   "name": null,
+   "m": 193.0,
+   "at": [
+    -57.09191,
+    -33.96251
+   ]
+  }
+ ],
+ "extent_km": [
+  96.3,
+  89.5
+ ],
+ "bounds": [
+  -57.3609,
+  -33.9848,
+  -56.3963,
+  -33.119
+ ],
+ "neighbors": [
+  [
+   "uy-co",
+   "Colonia",
+   "uy"
+  ],
+  [
+   "uy-du",
+   "Durazno",
+   "uy"
+  ],
+  [
+   "uy-fd",
+   "Florida",
+   "uy"
+  ],
+  [
+   "uy-sj",
+   "San José",
+   "uy"
+  ],
+  [
+   "uy-so",
+   "Soriano",
+   "uy"
+  ]
+ ],
+ "sample": {
+  "name": "Cerros de Ojosmín",
+  "at": [
+   -57.08024,
+   -33.70841
+  ]
+ }
+}

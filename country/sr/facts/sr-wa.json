@@ -1,0 +1,168 @@
+{
+ "code": "sr-wa",
+ "name": "Wanica",
+ "wikidata": "Q1147524",
+ "capital": [
+  "Lelydorp"
+ ],
+ "area_km2": 388.2,
+ "subdivisions": [
+  [
+   "Ressorten",
+   [
+    "De Nieuwe Grond",
+    "Domburg",
+    "Flora",
+    "Houttuin",
+    "Koewarasan",
+    "Latour",
+    "Lelydorp",
+    "Pontibuiten",
+    "Tammenga",
+    "Weg Naar See",
+    "Welgelegen"
+   ]
+  ]
+ ],
+ "mean_m": 6.4,
+ "high": {
+  "m": 31.0,
+  "at": [
+   -55.34303,
+   5.67928
+  ]
+ },
+ "low": {
+  "m": -7.0
+ },
+ "km": {
+  "roads": 980.9,
+  "trails": 113.0,
+  "tracks": 146.0,
+  "streams": 549.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 31.0,
+   "at": [
+    -55.34303,
+    5.67928
+   ]
+  },
+  {
+   "name": null,
+   "m": 30.0,
+   "at": [
+    -55.30852,
+    5.67056
+   ]
+  },
+  {
+   "name": null,
+   "m": 29.5,
+   "at": [
+    -55.325,
+    5.67449
+   ]
+  },
+  {
+   "name": null,
+   "m": 29.0,
+   "at": [
+    -55.30217,
+    5.68884
+   ]
+  },
+  {
+   "name": null,
+   "m": 29.0,
+   "at": [
+    -55.27196,
+    5.67296
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.5,
+   "at": [
+    -55.35127,
+    5.71071
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.5,
+   "at": [
+    -55.32002,
+    5.68799
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.5,
+   "at": [
+    -55.30131,
+    5.67911
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.0,
+   "at": [
+    -55.29016,
+    5.80601
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.0,
+   "at": [
+    -55.34715,
+    5.72027
+   ]
+  }
+ ],
+ "extent_km": [
+  27.6,
+  32.1
+ ],
+ "bounds": [
+  -55.3583,
+  5.6633,
+  -55.0682,
+  5.9119
+ ],
+ "neighbors": [
+  [
+   "sr-cm",
+   "Commewijne",
+   "sr"
+  ],
+  [
+   "sr-pr",
+   "Para",
+   "sr"
+  ],
+  [
+   "sr-pm",
+   "Paramaribo",
+   "sr"
+  ],
+  [
+   "sr-sa",
+   "Saramacca",
+   "sr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -55.34303,
+   5.67928
+  ]
+ }
+}

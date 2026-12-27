@@ -1,0 +1,172 @@
+{
+ "code": "sr-pr",
+ "name": "Para",
+ "wikidata": "Q1140891",
+ "capital": [
+  "Onverwacht"
+ ],
+ "area_km2": 5732.7,
+ "subdivisions": [
+  [
+   "Ressorten",
+   [
+    "Bigi Poika",
+    "Carolina",
+    "Noord",
+    "Oost",
+    "Zuid"
+   ]
+  ]
+ ],
+ "mean_m": 34.8,
+ "high": {
+  "m": 434.5,
+  "at": [
+   -54.86512,
+   4.9951
+  ]
+ },
+ "low": {
+  "m": -7.0
+ },
+ "km": {
+  "roads": 840.3,
+  "trails": 65.8,
+  "tracks": 1721.7,
+  "streams": 1435.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 434.5,
+   "at": [
+    -54.86512,
+    4.9951
+   ]
+  },
+  {
+   "name": null,
+   "m": 385.5,
+   "at": [
+    -55.62678,
+    5.14557
+   ]
+  },
+  {
+   "name": null,
+   "m": 347.5,
+   "at": [
+    -54.86289,
+    5.01921
+   ]
+  },
+  {
+   "name": null,
+   "m": 270.0,
+   "at": [
+    -55.66695,
+    5.14625
+   ]
+  },
+  {
+   "name": null,
+   "m": 235.5,
+   "at": [
+    -54.83525,
+    4.99955
+   ]
+  },
+  {
+   "name": null,
+   "m": 223.5,
+   "at": [
+    -55.64223,
+    5.15908
+   ]
+  },
+  {
+   "name": null,
+   "m": 196.5,
+   "at": [
+    -55.64189,
+    5.17173
+   ]
+  },
+  {
+   "name": null,
+   "m": 192.5,
+   "at": [
+    -54.86856,
+    5.16027
+   ]
+  },
+  {
+   "name": null,
+   "m": 190.0,
+   "at": [
+    -54.83989,
+    5.03922
+   ]
+  },
+  {
+   "name": null,
+   "m": 186.5,
+   "at": [
+    -55.61442,
+    5.11975
+   ]
+  }
+ ],
+ "extent_km": [
+  79.3,
+  156.7
+ ],
+ "bounds": [
+  -56.0046,
+  4.989,
+  -54.5906,
+  5.702
+ ],
+ "neighbors": [
+  [
+   "sr-br",
+   "Brokopondo",
+   "sr"
+  ],
+  [
+   "sr-cm",
+   "Commewijne",
+   "sr"
+  ],
+  [
+   "sr-ma",
+   "Marowijne",
+   "sr"
+  ],
+  [
+   "sr-sa",
+   "Saramacca",
+   "sr"
+  ],
+  [
+   "sr-si",
+   "Sipaliwini",
+   "sr"
+  ],
+  [
+   "sr-wa",
+   "Wanica",
+   "sr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -55.62678,
+   5.14557
+  ]
+ }
+}

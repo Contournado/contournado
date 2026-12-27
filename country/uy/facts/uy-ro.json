@@ -1,0 +1,164 @@
+{
+ "code": "uy-ro",
+ "name": "Rocha",
+ "wikidata": "Q16582",
+ "capital": [
+  "Rocha"
+ ],
+ "area_km2": 10547.4,
+ "population": 80710,
+ "population_year": "2023",
+ "density_km2": 7.65,
+ "subdivisions": [
+  [
+   "Municipalities",
+   [
+    "Castillos",
+    "Chuy",
+    "La Paloma",
+    "Lascano"
+   ]
+  ]
+ ],
+ "mean_m": 40.0,
+ "high": {
+  "m": 354.5,
+  "at": [
+   -54.57793,
+   -34.42298
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3208.9,
+  "trails": 241.8,
+  "tracks": 2880.6,
+  "streams": 2793.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 33,
+ "summits": [
+  {
+   "name": null,
+   "m": 354.5,
+   "at": [
+    -54.57793,
+    -34.42298
+   ]
+  },
+  {
+   "name": null,
+   "m": 327.5,
+   "at": [
+    -54.38653,
+    -34.36547
+   ]
+  },
+  {
+   "name": null,
+   "m": 317.5,
+   "at": [
+    -54.56214,
+    -34.41306
+   ]
+  },
+  {
+   "name": null,
+   "m": 301.5,
+   "at": [
+    -54.39734,
+    -34.37723
+   ]
+  },
+  {
+   "name": null,
+   "m": 293.0,
+   "at": [
+    -54.47974,
+    -34.38247
+   ]
+  },
+  {
+   "name": null,
+   "m": 289.5,
+   "at": [
+    -54.38138,
+    -34.28069
+   ]
+  },
+  {
+   "name": null,
+   "m": 286.0,
+   "at": [
+    -54.35254,
+    -34.31232
+   ]
+  },
+  {
+   "name": null,
+   "m": 280.0,
+   "at": [
+    -54.42241,
+    -34.26253
+   ]
+  },
+  {
+   "name": null,
+   "m": 280.0,
+   "at": [
+    -54.3649,
+    -34.26976
+   ]
+  },
+  {
+   "name": null,
+   "m": 280.0,
+   "at": [
+    -54.46738,
+    -34.37496
+   ]
+  }
+ ],
+ "extent_km": [
+  183.6,
+  111.7
+ ],
+ "bounds": [
+  -54.5791,
+  -34.8018,
+  -53.3694,
+  -33.1508
+ ],
+ "neighbors": [
+  [
+   "uy-la",
+   "Lavalleja",
+   "uy"
+  ],
+  [
+   "uy-ma",
+   "Maldonado",
+   "uy"
+  ],
+  [
+   "uy-tt",
+   "Treinta y Tres",
+   "uy"
+  ],
+  [
+   "br-rs",
+   "Rio Grande do Sul",
+   "br"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -54.38653,
+   -34.36547
+  ]
+ }
+}
