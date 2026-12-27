@@ -1,0 +1,187 @@
+{
+ "code": "co-caldas",
+ "name": "Caldas",
+ "wikidata": "Q230607",
+ "capital": [
+  "Manizales"
+ ],
+ "area_km2": 7421.8,
+ "population": 1018453,
+ "population_year": "2020",
+ "density_km2": 137.22,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Aguadas",
+    "Anserma",
+    "Aranzazu",
+    "Belalcázar",
+    "Chinchiná",
+    "Filadelfia",
+    "La Dorada",
+    "La Merced",
+    "Manizales",
+    "Manzanares",
+    "Marmato",
+    "Marquetalia",
+    "Marulanda",
+    "Neira",
+    "Norcasia",
+    "Palestina",
+    "Pensilvania",
+    "Pácora",
+    "Riosucio",
+    "Risaralda",
+    "Salamina",
+    "Samana",
+    "San José",
+    "Supia",
+    "Victoria",
+    "Villamaria",
+    "Viterbo"
+   ]
+  ]
+ ],
+ "mean_m": 1615.1,
+ "high": {
+  "m": 5284.0,
+  "at": [
+   -75.32355,
+   4.89403
+  ]
+ },
+ "low": {
+  "m": 153.5
+ },
+ "km": {
+  "roads": 7482.6,
+  "trails": 468.4,
+  "tracks": 1271.4,
+  "streams": 3376.2,
+  "rail": 36.6
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 279,
+ "summits": [
+  {
+   "name": null,
+   "m": 5284.0,
+   "at": [
+    -75.32355,
+    4.89403
+   ]
+  },
+  {
+   "name": null,
+   "m": 5217.0,
+   "at": [
+    -75.32424,
+    4.87436
+   ]
+  },
+  {
+   "name": null,
+   "m": 4934.5,
+   "at": [
+    -75.36578,
+    4.81825
+   ]
+  },
+  {
+   "name": null,
+   "m": 4918.5,
+   "at": [
+    -75.37574,
+    4.80269
+   ]
+  },
+  {
+   "name": "Cráter La Olleta",
+   "m": 4873.0,
+   "at": [
+    -75.35394,
+    4.893
+   ]
+  },
+  {
+   "name": "Morro Negro",
+   "m": 4706.5,
+   "at": [
+    -75.35239,
+    4.84237
+   ]
+  },
+  {
+   "name": null,
+   "m": 4161.5,
+   "at": [
+    -75.35153,
+    4.95217
+   ]
+  },
+  {
+   "name": null,
+   "m": 4143.5,
+   "at": [
+    -75.36578,
+    4.95611
+   ]
+  },
+  {
+   "name": null,
+   "m": 4089.5,
+   "at": [
+    -75.35033,
+    4.97184
+   ]
+  },
+  {
+   "name": null,
+   "m": 4016.5,
+   "at": [
+    -75.40063,
+    4.86101
+   ]
+  }
+ ],
+ "extent_km": [
+  108.9,
+  143.6
+ ],
+ "bounds": [
+  -75.9225,
+  4.7998,
+  -74.6275,
+  5.7792
+ ],
+ "neighbors": [
+  [
+   "co-antioquia",
+   "Antioquia",
+   "co"
+  ],
+  [
+   "co-cundinamarca",
+   "Cundinamarca",
+   "co"
+  ],
+  [
+   "co-risaralda",
+   "Risaralda",
+   "co"
+  ],
+  [
+   "co-tolima",
+   "Tolima",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": "Manizales",
+  "at": [
+   -75.51,
+   5.0675
+  ]
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "code": "co-cauca",
+ "name": "Cauca",
+ "wikidata": "Q230602",
+ "capital": [
+  "Popayán"
+ ],
+ "area_km2": 30826.8,
+ "population": 1491937,
+ "population_year": "2020",
+ "density_km2": 48.4,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Almaguer",
+    "Argelia",
+    "Balboa",
+    "Bolívar",
+    "Buenos Aires",
+    "Cajibío",
+    "Caldono",
+    "Caloto",
+    "Corinto",
+    "El Tambo",
+    "Florencia",
+    "Guachené",
+    "Guapi",
+    "Inza",
+    "Jambaló",
+    "La Sierra",
+    "La Vega",
+    "López",
+    "Mercaderes",
+    "Miranda",
+    "Morales",
+    "Padilla",
+    "Patía",
+    "Piamonte",
+    "Piendamó",
+    "Popayán",
+    "Puerto Tejada",
+    "Puracé (Coconuco)",
+    "Páez",
+    "Rosas",
+    "San Sebastian",
+    "Santa Rosa",
+    "Santander De Quilichao",
+    "Silvia",
+    "Sotará (Paispamba)",
+    "Sucre",
+    "Suárez",
+    "Timbiquí",
+    "Timbío",
+    "Toribío",
+    "Totoró",
+    "Villa Rica"
+   ]
+  ]
+ ],
+ "mean_m": 1529.7,
+ "high": {
+  "m": 5364.0,
+  "at": [
+   -76.02702,
+   2.92393
+  ],
+  "name": "Nevado del Huila",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 15266.1,
+  "trails": 1662.4,
+  "tracks": 6361.9,
+  "streams": 8181.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 141,
+ "summits": [
+  {
+   "name": "Nevado del Huila",
+   "m": 5364.0,
+   "at": [
+    -76.02702,
+    2.92393
+   ]
+  },
+  {
+   "name": null,
+   "m": 5314.5,
+   "at": [
+    -76.02925,
+    2.94124
+   ]
+  },
+  {
+   "name": "Volcán Puracé",
+   "m": 4646.0,
+   "at": [
+    -76.39506,
+    2.30951
+   ]
+  },
+  {
+   "name": null,
+   "m": 4535.5,
+   "at": [
+    -76.02822,
+    2.96833
+   ]
+  },
+  {
+   "name": null,
+   "m": 4514.0,
+   "at": [
+    -76.03852,
+    2.9697
+   ]
+  },
+  {
+   "name": null,
+   "m": 4505.0,
+   "at": [
+    -76.37464,
+    2.27898
+   ]
+  },
+  {
+   "name": null,
+   "m": 4482.5,
+   "at": [
+    -76.38116,
+    2.2927
+   ]
+  },
+  {
+   "name": "Sotará",
+   "m": 4410.5,
+   "at": [
+    -76.59076,
+    2.10881
+   ]
+  },
+  {
+   "name": null,
+   "m": 4306.0,
+   "at": [
+    -76.42287,
+    2.29784
+   ]
+  },
+  {
+   "name": null,
+   "m": 4290.0,
+   "at": [
+    -76.10324,
+    3.09655
+   ]
+  }
+ ],
+ "extent_km": [
+  263.6,
+  242.6
+ ],
+ "bounds": [
+  -77.9283,
+  0.958,
+  -75.7478,
+  3.3289
+ ],
+ "neighbors": [
+  [
+   "co-caqueta",
+   "Caquetá",
+   "co"
+  ],
+  [
+   "co-huila",
+   "Huila",
+   "co"
+  ],
+  [
+   "co-narino",
+   "Nariño",
+   "co"
+  ],
+  [
+   "co-putumayo",
+   "Putumayo",
+   "co"
+  ],
+  [
+   "co-tolima",
+   "Tolima",
+   "co"
+  ],
+  [
+   "co-vallecauca",
+   "Valle del Cauca",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": "Popayán",
+  "at": [
+   -76.60917,
+   2.45417
+  ]
+ }
+}

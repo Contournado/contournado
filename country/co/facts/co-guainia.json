@@ -1,0 +1,174 @@
+{
+ "code": "co-guainia",
+ "name": "Guainía",
+ "wikidata": "Q238645",
+ "capital": [
+  "Inírida"
+ ],
+ "area_km2": 70636.6,
+ "population": 50636,
+ "population_year": "2020",
+ "density_km2": 0.72,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Barranco Mina",
+    "Cacahual",
+    "Inírida",
+    "La Guadalupe",
+    "Mapiripana",
+    "Morichal (Morichal Nuevo)",
+    "Paná-paná (Campo Alegre)",
+    "Puerto Colombia",
+    "San Felipe"
+   ]
+  ]
+ ],
+ "mean_m": 150.7,
+ "high": {
+  "m": 983.0,
+  "at": [
+   -68.12888,
+   1.95853
+  ]
+ },
+ "low": {
+  "m": 77.0
+ },
+ "km": {
+  "roads": 158.9,
+  "trails": 116.4,
+  "tracks": 175.2,
+  "streams": 6504.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 34,
+ "summits": [
+  {
+   "name": null,
+   "m": 983.0,
+   "at": [
+    -68.12888,
+    1.95853
+   ]
+  },
+  {
+   "name": "Cerro Caño Minas",
+   "m": 928.5,
+   "at": [
+    -69.24914,
+    2.63759
+   ]
+  },
+  {
+   "name": "Monachí",
+   "m": 924.5,
+   "at": [
+    -68.2233,
+    2.20865
+   ]
+  },
+  {
+   "name": null,
+   "m": 794.0,
+   "at": [
+    -68.20184,
+    2.01154
+   ]
+  },
+  {
+   "name": null,
+   "m": 793.0,
+   "at": [
+    -68.20184,
+    2.00056
+   ]
+  },
+  {
+   "name": null,
+   "m": 773.5,
+   "at": [
+    -68.19257,
+    2.03865
+   ]
+  },
+  {
+   "name": "Cerro",
+   "m": 757.0,
+   "at": [
+    -69.22339,
+    3.31422
+   ]
+  },
+  {
+   "name": null,
+   "m": 754.5,
+   "at": [
+    -69.28725,
+    2.66623
+   ]
+  },
+  {
+   "name": null,
+   "m": 747.5,
+   "at": [
+    -68.17145,
+    1.97757
+   ]
+  },
+  {
+   "name": null,
+   "m": 746.0,
+   "at": [
+    -68.14862,
+    1.97963
+   ]
+  }
+ ],
+ "extent_km": [
+  319.9,
+  454.3
+ ],
+ "bounds": [
+  -70.9425,
+  1.1655,
+  -66.8569,
+  4.0419
+ ],
+ "neighbors": [
+  [
+   "co-guaviare",
+   "Guaviare",
+   "co"
+  ],
+  [
+   "co-vaupes",
+   "Vaupés",
+   "co"
+  ],
+  [
+   "co-vichada",
+   "Vichada",
+   "co"
+  ],
+  [
+   "ve-z",
+   "Amazonas",
+   "ve"
+  ],
+  [
+   "br-am",
+   "Amazonas",
+   "br"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Caño Minas",
+  "at": [
+   -69.24914,
+   2.63759
+  ]
+ }
+}

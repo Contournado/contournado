@@ -1,0 +1,219 @@
+{
+ "code": "co-bolivar",
+ "name": "Bolívar",
+ "wikidata": "Q230597",
+ "area_km2": 26685.8,
+ "population": 2180976,
+ "population_year": "2020",
+ "density_km2": 81.73,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Achí",
+    "Altos Del Rosario",
+    "Arenal",
+    "Arjona",
+    "Arroyohondo",
+    "Barranco De Loba",
+    "Calamar",
+    "Cantagallo",
+    "Cartagena De Indias",
+    "Cicuco",
+    "Clemencia",
+    "Córdoba",
+    "El Carmen De Bolívar",
+    "El Guamo",
+    "El Peñon",
+    "Hatillo De Loba",
+    "Magangué",
+    "Mahates",
+    "Margarita",
+    "Maria La Baja",
+    "Mompós",
+    "Montecristo",
+    "Morales",
+    "Norosi",
+    "Pinillos",
+    "Regidor",
+    "Rioviejo",
+    "San Cristóbal",
+    "San Estanislao",
+    "San Fernando",
+    "San Jacinto",
+    "San Jacinto Del Cauca",
+    "San Juan Nepomuceno",
+    "San Martín De Loba",
+    "San Pablo",
+    "Santa Catalina",
+    "Santa Rosa",
+    "Santa Rosa Del Sur",
+    "Simití",
+    "Soplaviento",
+    "Talaigua Nuevo",
+    "Tiquiso",
+    "Turbaco",
+    "Turbana",
+    "Villanueva",
+    "Zambrano"
+   ]
+  ]
+ ],
+ "mean_m": 265.5,
+ "high": {
+  "m": 2272.5,
+  "at": [
+   -74.27213,
+   8.11183
+  ],
+  "name": "Cerro San Lucas"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 10628.1,
+  "trails": 642.1,
+  "tracks": 2528.9,
+  "streams": 4425.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 177,
+ "summits": [
+  {
+   "name": "Cerro San Lucas",
+   "m": 2272.5,
+   "at": [
+    -74.27213,
+    8.11183
+   ]
+  },
+  {
+   "name": null,
+   "m": 2000.0,
+   "at": [
+    -74.36809,
+    7.65204
+   ]
+  },
+  {
+   "name": null,
+   "m": 1967.5,
+   "at": [
+    -74.27453,
+    8.13188
+   ]
+  },
+  {
+   "name": null,
+   "m": 1831.5,
+   "at": [
+    -74.2711,
+    8.06832
+   ]
+  },
+  {
+   "name": null,
+   "m": 1799.5,
+   "at": [
+    -74.21496,
+    8.24776
+   ]
+  },
+  {
+   "name": null,
+   "m": 1799.0,
+   "at": [
+    -74.20501,
+    8.2515
+   ]
+  },
+  {
+   "name": null,
+   "m": 1770.0,
+   "at": [
+    -74.18012,
+    8.15007
+   ]
+  },
+  {
+   "name": null,
+   "m": 1762.0,
+   "at": [
+    -74.23488,
+    8.10894
+   ]
+  },
+  {
+   "name": null,
+   "m": 1760.5,
+   "at": [
+    -74.22114,
+    8.0277
+   ]
+  },
+  {
+   "name": null,
+   "m": 1750.0,
+   "at": [
+    -74.20999,
+    8.10673
+   ]
+  }
+ ],
+ "extent_km": [
+  422.8,
+  215.3
+ ],
+ "bounds": [
+  -75.7033,
+  6.9992,
+  -73.7458,
+  10.8015
+ ],
+ "neighbors": [
+  [
+   "co-antioquia",
+   "Antioquia",
+   "co"
+  ],
+  [
+   "co-atlantico",
+   "Atlántico",
+   "co"
+  ],
+  [
+   "co-cesar",
+   "Cesar",
+   "co"
+  ],
+  [
+   "co-cordoba",
+   "Córdoba",
+   "co"
+  ],
+  [
+   "co-magdalena",
+   "Magdalena",
+   "co"
+  ],
+  [
+   "co-santander",
+   "Santander",
+   "co"
+  ],
+  [
+   "co-sucre",
+   "Sucre",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro San Lucas",
+  "at": [
+   -74.27213,
+   8.11183
+  ]
+ }
+}

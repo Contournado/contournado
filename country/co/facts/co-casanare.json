@@ -1,0 +1,179 @@
+{
+ "code": "co-casanare",
+ "name": "Casanare",
+ "wikidata": "Q13984",
+ "capital": [
+  "Yopal"
+ ],
+ "area_km2": 44304.0,
+ "population": 435195,
+ "population_year": "2020",
+ "density_km2": 9.82,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Aguazul",
+    "Chameza",
+    "Hato Corozal",
+    "La Salina",
+    "Maní",
+    "Monterrey",
+    "Nunchia",
+    "Orocué",
+    "Paz De Ariporo",
+    "Pore",
+    "Recetor",
+    "Sabanalarga",
+    "Sacama",
+    "San Luis De Palenque",
+    "Tamara",
+    "Tauramena",
+    "Trinidad",
+    "Villanueva",
+    "Yopal"
+   ]
+  ]
+ ],
+ "mean_m": 259.3,
+ "high": {
+  "m": 4425.0,
+  "at": [
+   -72.33871,
+   6.34558
+  ]
+ },
+ "low": {
+  "m": 85.0
+ },
+ "km": {
+  "roads": 6691.2,
+  "trails": 733.1,
+  "tracks": 7809.0,
+  "streams": 8507.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 56,
+ "summits": [
+  {
+   "name": null,
+   "m": 4425.0,
+   "at": [
+    -72.33871,
+    6.34558
+   ]
+  },
+  {
+   "name": null,
+   "m": 4274.0,
+   "at": [
+    -72.36068,
+    6.32801
+   ]
+  },
+  {
+   "name": null,
+   "m": 4121.0,
+   "at": [
+    -72.38763,
+    6.2618
+   ]
+  },
+  {
+   "name": "Cuchilla Cera Grande",
+   "m": 4088.5,
+   "at": [
+    -72.3787,
+    6.29303
+   ]
+  },
+  {
+   "name": "Montañas De Casablanca",
+   "m": 4085.5,
+   "at": [
+    -72.39244,
+    6.27819
+   ]
+  },
+  {
+   "name": null,
+   "m": 4074.0,
+   "at": [
+    -72.39278,
+    6.24747
+   ]
+  },
+  {
+   "name": null,
+   "m": 3903.0,
+   "at": [
+    -72.41767,
+    6.18843
+   ]
+  },
+  {
+   "name": null,
+   "m": 3618.5,
+   "at": [
+    -72.39278,
+    6.16146
+   ]
+  },
+  {
+   "name": null,
+   "m": 3612.0,
+   "at": [
+    -72.37716,
+    6.20908
+   ]
+  },
+  {
+   "name": null,
+   "m": 3570.0,
+   "at": [
+    -72.38523,
+    6.13159
+   ]
+  }
+ ],
+ "extent_km": [
+  228.9,
+  359.3
+ ],
+ "bounds": [
+  -73.0778,
+  4.2875,
+  -69.8359,
+  6.3461
+ ],
+ "neighbors": [
+  [
+   "co-arauca",
+   "Arauca",
+   "co"
+  ],
+  [
+   "co-boyaca",
+   "Boyacá",
+   "co"
+  ],
+  [
+   "co-meta",
+   "Meta",
+   "co"
+  ],
+  [
+   "co-vichada",
+   "Vichada",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": "Yopal",
+  "at": [
+   -72.39056,
+   5.33056
+  ]
+ }
+}

@@ -1,0 +1,301 @@
+{
+ "code": "co-antioquia",
+ "name": "Antioquia",
+ "wikidata": "Q123304",
+ "capital": [
+  "Medellín"
+ ],
+ "area_km2": 62751.0,
+ "population": 6677930,
+ "population_year": "2020",
+ "density_km2": 106.42,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Abejorral",
+    "Abriaquí",
+    "Alejandría",
+    "Amagá",
+    "Amalfi",
+    "Andes",
+    "Angelópolis",
+    "Angostura",
+    "Anorí",
+    "Anzá",
+    "Apartadó",
+    "Arboletes",
+    "Argelia",
+    "Armenia",
+    "Barbosa",
+    "Bello",
+    "Belmira",
+    "Betania",
+    "Betulia",
+    "Briceño",
+    "Buriticá",
+    "Caicedo",
+    "Caldas",
+    "Campamento",
+    "Caracolí",
+    "Caramanta",
+    "Carepa",
+    "Carolina",
+    "Caucasia",
+    "Cañasgordas",
+    "Chigorodó",
+    "Cisneros",
+    "Ciudad Bolívar",
+    "Cocorná",
+    "Concepción",
+    "Concordia",
+    "Copacabana",
+    "Cáceres",
+    "Dabeiba",
+    "Don Matías",
+    "Ebéjico",
+    "El Bagre",
+    "El Carmen De Viboral",
+    "Entrerrios",
+    "Envigado",
+    "Fredonia",
+    "Frontino",
+    "Giraldo",
+    "Girardota",
+    "Granada",
+    "Guadalupe",
+    "Guarne",
+    "Guatapé",
+    "Gómez Plata",
+    "Heliconia",
+    "Hispania",
+    "Itagüí",
+    "Ituango",
+    "Jardín",
+    "Jericó",
+    "La Ceja",
+    "La Estrella",
+    "La Pintada",
+    "La Unión",
+    "Liborina",
+    "Maceo",
+    "Marinilla",
+    "Medellín",
+    "Montebello",
+    "Murindó",
+    "Mutatá",
+    "Nariño",
+    "Nechí",
+    "Necoclí",
+    "Olaya",
+    "Peque",
+    "Peñol",
+    "Pueblorrico",
+    "Puerto Berrío",
+    "Puerto Nare",
+    "Puerto Triunfo",
+    "Remedios",
+    "Retiro",
+    "Rionegro",
+    "Sabanalarga",
+    "Sabaneta",
+    "Salgar",
+    "San Andrès",
+    "San Carlos",
+    "San Francisco",
+    "San Jerónimo",
+    "San José De La Montaña",
+    "San Juan De Urabá",
+    "San Luis",
+    "San Pedro",
+    "San Pedro De Uraba",
+    "San Rafael",
+    "San Roque",
+    "San Vicente",
+    "Santa Bárbara",
+    "Santa Fe De Antioquia",
+    "Santa Rosa De Osos",
+    "Santo Domingo",
+    "Santuario",
+    "Segovia",
+    "Sonsón",
+    "Sopetrán",
+    "Tarazá",
+    "Tarso",
+    "Titiribí",
+    "Toledo",
+    "Turbo",
+    "Támesis",
+    "Uramita",
+    "Urrao",
+    "Valdivia",
+    "Valparaíso",
+    "Vegachí",
+    "Venecia",
+    "Vigia Del Fuerte",
+    "Yali",
+    "Yarumal",
+    "Yolombó",
+    "Yondó (Casabe)",
+    "Zaragoza"
+   ]
+  ]
+ ],
+ "mean_m": 979.0,
+ "high": {
+  "m": 3941.5,
+  "at": [
+   -76.12229,
+   6.45681
+  ],
+  "name": "Alto Campana"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 31838.4,
+  "trails": 7978.6,
+  "tracks": 11183.9,
+  "streams": 59636.7,
+  "rail": 158.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 760,
+ "summits": [
+  {
+   "name": "Alto Campana",
+   "m": 3941.5,
+   "at": [
+    -76.12229,
+    6.45681
+   ]
+  },
+  {
+   "name": "La Mosca",
+   "m": 3857.5,
+   "at": [
+    -76.12126,
+    6.46858
+   ]
+  },
+  {
+   "name": null,
+   "m": 3812.0,
+   "at": [
+    -75.9932,
+    5.54004
+   ]
+  },
+  {
+   "name": null,
+   "m": 3811.0,
+   "at": [
+    -76.08264,
+    5.68389
+   ]
+  },
+  {
+   "name": null,
+   "m": 3793.5,
+   "at": [
+    -75.98153,
+    5.5491
+   ]
+  },
+  {
+   "name": null,
+   "m": 3785.0,
+   "at": [
+    -76.06307,
+    5.75921
+   ]
+  },
+  {
+   "name": null,
+   "m": 3774.5,
+   "at": [
+    -76.07989,
+    5.7061
+   ]
+  },
+  {
+   "name": "Cerro Paramillo",
+   "m": 3749.0,
+   "at": [
+    -75.96934,
+    7.10319
+   ]
+  },
+  {
+   "name": null,
+   "m": 3722.5,
+   "at": [
+    -75.96951,
+    7.12499
+   ]
+  },
+  {
+   "name": null,
+   "m": 3718.5,
+   "at": [
+    -76.09637,
+    6.0034
+   ]
+  }
+ ],
+ "extent_km": [
+  384.2,
+  358.6
+ ],
+ "bounds": [
+  -77.1278,
+  5.4186,
+  -73.8813,
+  8.874
+ ],
+ "neighbors": [
+  [
+   "co-bolivar",
+   "Bolívar",
+   "co"
+  ],
+  [
+   "co-boyaca",
+   "Boyacá",
+   "co"
+  ],
+  [
+   "co-caldas",
+   "Caldas",
+   "co"
+  ],
+  [
+   "co-choco",
+   "Chocó",
+   "co"
+  ],
+  [
+   "co-cordoba",
+   "Córdoba",
+   "co"
+  ],
+  [
+   "co-risaralda",
+   "Risaralda",
+   "co"
+  ],
+  [
+   "co-santander",
+   "Santander",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": "Alto Campana",
+  "at": [
+   -76.12229,
+   6.45681
+  ]
+ }
+}

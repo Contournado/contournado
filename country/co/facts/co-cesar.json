@@ -1,0 +1,196 @@
+{
+ "code": "co-cesar",
+ "name": "Cesar",
+ "wikidata": "Q234916",
+ "capital": [
+  "Valledupar"
+ ],
+ "area_km2": 22533.9,
+ "population": 1295387,
+ "population_year": "2020",
+ "density_km2": 57.49,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Aguachica",
+    "Agustín Codazzi",
+    "Astrea",
+    "Becerrill",
+    "Bosconia",
+    "Chimichagua",
+    "Chiriguaná",
+    "Curumaní",
+    "El Copey",
+    "El Paso",
+    "Gamarra",
+    "Gonzalez",
+    "La Gloria",
+    "La Jagua De Ibirico",
+    "La Paz",
+    "Manaure Balcón Del Cesar",
+    "Pailitas",
+    "Pelaya",
+    "Pueblo Bello",
+    "Río De Oro",
+    "San Alberto",
+    "San Diego",
+    "San Martín",
+    "Tamalameque",
+    "Valledupar"
+   ]
+  ]
+ ],
+ "mean_m": 487.8,
+ "high": {
+  "m": 5448.0,
+  "at": [
+   -73.61552,
+   10.81434
+  ],
+  "name": "Pico La Reina"
+ },
+ "low": {
+  "m": -202.5
+ },
+ "km": {
+  "roads": 9017.2,
+  "trails": 723.0,
+  "tracks": 5744.6,
+  "streams": 4240.0,
+  "rail": 314.9
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 181,
+ "summits": [
+  {
+   "name": "Pico La Reina",
+   "m": 5448.0,
+   "at": [
+    -73.61552,
+    10.81434
+   ]
+  },
+  {
+   "name": "Pico Tulio Ospina",
+   "m": 5256.0,
+   "at": [
+    -73.58806,
+    10.84064
+   ]
+  },
+  {
+   "name": null,
+   "m": 5104.0,
+   "at": [
+    -73.63629,
+    10.78786
+   ]
+  },
+  {
+   "name": null,
+   "m": 5009.0,
+   "at": [
+    -73.59166,
+    10.81838
+   ]
+  },
+  {
+   "name": null,
+   "m": 4993.0,
+   "at": [
+    -73.57003,
+    10.84317
+   ]
+  },
+  {
+   "name": "Nevado Ramírez",
+   "m": 4938.5,
+   "at": [
+    -73.57518,
+    10.8172
+   ]
+  },
+  {
+   "name": null,
+   "m": 4888.0,
+   "at": [
+    -73.60093,
+    10.78297
+   ]
+  },
+  {
+   "name": null,
+   "m": 4866.5,
+   "at": [
+    -73.61844,
+    10.78651
+   ]
+  },
+  {
+   "name": null,
+   "m": 4858.0,
+   "at": [
+    -73.56128,
+    10.81434
+   ]
+  },
+  {
+   "name": null,
+   "m": 4769.5,
+   "at": [
+    -73.5805,
+    10.77134
+   ]
+  }
+ ],
+ "extent_km": [
+  355.1,
+  137.7
+ ],
+ "bounds": [
+  -74.1392,
+  7.6744,
+  -72.8858,
+  10.8678
+ ],
+ "neighbors": [
+  [
+   "co-bolivar",
+   "Bolívar",
+   "co"
+  ],
+  [
+   "co-guajira",
+   "La Guajira",
+   "co"
+  ],
+  [
+   "co-magdalena",
+   "Magdalena",
+   "co"
+  ],
+  [
+   "co-nortesantander",
+   "Norte de Santander",
+   "co"
+  ],
+  [
+   "co-santander",
+   "Santander",
+   "co"
+  ],
+  [
+   "ve-v",
+   "Zulia",
+   "ve"
+  ]
+ ],
+ "sample": {
+  "name": "Valledupar",
+  "at": [
+   -73.25972,
+   10.46028
+  ]
+ }
+}

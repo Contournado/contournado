@@ -1,0 +1,176 @@
+{
+ "code": "co-amazonas",
+ "name": "Amazonas",
+ "wikidata": "Q44724",
+ "capital": [
+  "Leticia"
+ ],
+ "area_km2": 108030.9,
+ "population": 79020,
+ "population_year": "2020",
+ "density_km2": 0.73,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "El Encanto",
+    "La Chorrera",
+    "La Pedrera",
+    "La Victoria (Pacoa)",
+    "Leticia",
+    "Mirití-paraná (Campoamor)",
+    "Puerto Alegría",
+    "Puerto Arica",
+    "Puerto Nariño",
+    "Santander (Araracuara)",
+    "Tarapacá"
+   ]
+  ]
+ ],
+ "mean_m": 144.2,
+ "high": {
+  "m": 391.5,
+  "at": [
+   -69.61341,
+   -1.29945
+  ]
+ },
+ "low": {
+  "m": 56.0
+ },
+ "km": {
+  "roads": 152.9,
+  "trails": 179.8,
+  "tracks": 41.4,
+  "streams": 10072.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 391.5,
+   "at": [
+    -69.61341,
+    -1.29945
+   ]
+  },
+  {
+   "name": null,
+   "m": 357.0,
+   "at": [
+    -70.91357,
+    -0.68912
+   ]
+  },
+  {
+   "name": null,
+   "m": 353.0,
+   "at": [
+    -72.40737,
+    -0.70903
+   ]
+  },
+  {
+   "name": null,
+   "m": 350.5,
+   "at": [
+    -72.39329,
+    -0.70577
+   ]
+  },
+  {
+   "name": null,
+   "m": 338.5,
+   "at": [
+    -72.41132,
+    -0.6771
+   ]
+  },
+  {
+   "name": null,
+   "m": 338.0,
+   "at": [
+    -72.41921,
+    -0.69822
+   ]
+  },
+  {
+   "name": null,
+   "m": 337.5,
+   "at": [
+    -72.42024,
+    -0.63144
+   ]
+  },
+  {
+   "name": null,
+   "m": 334.0,
+   "at": [
+    -72.43449,
+    -0.62973
+   ]
+  },
+  {
+   "name": null,
+   "m": 333.0,
+   "at": [
+    -72.41921,
+    -0.72568
+   ]
+  },
+  {
+   "name": null,
+   "m": 330.0,
+   "at": [
+    -72.40943,
+    -0.63059
+   ]
+  }
+ ],
+ "extent_km": [
+  480.7,
+  555.2
+ ],
+ "bounds": [
+  -74.3876,
+  -4.2259,
+  -69.3967,
+  0.0973
+ ],
+ "neighbors": [
+  [
+   "co-caqueta",
+   "Caquetá",
+   "co"
+  ],
+  [
+   "co-putumayo",
+   "Putumayo",
+   "co"
+  ],
+  [
+   "co-vaupes",
+   "Vaupés",
+   "co"
+  ],
+  [
+   "br-am",
+   "Amazonas",
+   "br"
+  ],
+  [
+   "pe-loreto",
+   "Loreto",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -69.61341,
+   -1.29945
+  ]
+ }
+}

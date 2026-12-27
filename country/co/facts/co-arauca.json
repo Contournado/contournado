@@ -1,0 +1,168 @@
+{
+ "code": "co-arauca",
+ "name": "Arauca",
+ "wikidata": "Q230223",
+ "capital": [
+  "Arauca"
+ ],
+ "area_km2": 23717.8,
+ "population": 294206,
+ "population_year": "2020",
+ "density_km2": 12.4,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Arauca",
+    "Arauquita",
+    "Cravo Norte",
+    "Fortul",
+    "Puerto Rondón",
+    "Saravena",
+    "Tame"
+   ]
+  ]
+ ],
+ "mean_m": 368.1,
+ "high": {
+  "m": 5124.5,
+  "at": [
+   -72.28137,
+   6.40956
+  ],
+  "name": "Cóncavo"
+ },
+ "low": {
+  "m": 78.0
+ },
+ "km": {
+  "roads": 4003.3,
+  "trails": 211.0,
+  "tracks": 3660.8,
+  "streams": 4318.8,
+  "rail": 3.4
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 27,
+ "summits": [
+  {
+   "name": "Cóncavo",
+   "m": 5124.5,
+   "at": [
+    -72.28137,
+    6.40956
+   ]
+  },
+  {
+   "name": "Pan de Azucar",
+   "m": 5122.0,
+   "at": [
+    -72.29527,
+    6.36947
+   ]
+  },
+  {
+   "name": null,
+   "m": 4925.5,
+   "at": [
+    -72.26043,
+    6.44197
+   ]
+  },
+  {
+   "name": null,
+   "m": 4896.0,
+   "at": [
+    -72.28412,
+    6.37834
+   ]
+  },
+  {
+   "name": null,
+   "m": 4891.0,
+   "at": [
+    -72.27639,
+    6.42235
+   ]
+  },
+  {
+   "name": "Cerros de la Plaza",
+   "m": 4821.0,
+   "at": [
+    -72.25219,
+    6.38021
+   ]
+  },
+  {
+   "name": null,
+   "m": 4807.5,
+   "at": [
+    -72.30214,
+    6.35957
+   ]
+  },
+  {
+   "name": "Cuchilla Patiobolas",
+   "m": 4622.5,
+   "at": [
+    -72.28103,
+    6.33824
+   ]
+  },
+  {
+   "name": "Pico Escarcha",
+   "m": 4616.5,
+   "at": [
+    -72.12224,
+    6.50184
+   ]
+  },
+  {
+   "name": "Cerro sin Nombre",
+   "m": 4588.0,
+   "at": [
+    -72.29184,
+    6.31794
+   ]
+  }
+ ],
+ "extent_km": [
+  118.6,
+  324.9
+ ],
+ "bounds": [
+  -72.3666,
+  6.0362,
+  -69.4288,
+  7.1031
+ ],
+ "neighbors": [
+  [
+   "co-boyaca",
+   "Boyacá",
+   "co"
+  ],
+  [
+   "co-casanare",
+   "Casanare",
+   "co"
+  ],
+  [
+   "co-vichada",
+   "Vichada",
+   "co"
+  ],
+  [
+   "ve-c",
+   "Apure",
+   "ve"
+  ]
+ ],
+ "sample": {
+  "name": "Cóncavo",
+  "at": [
+   -72.28137,
+   6.40956
+  ]
+ }
+}

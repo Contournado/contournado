@@ -1,0 +1,144 @@
+{
+ "code": "co-distritocapitalbogota",
+ "name": "Distrito Capital de Bogotá",
+ "capital": [
+  "Bogotá"
+ ],
+ "area_km2": 1620.0,
+ "mean_m": 3222.7,
+ "high": {
+  "m": 4156.5,
+  "at": [
+   -74.26028,
+   4.02994
+  ]
+ },
+ "low": {
+  "m": 2389.0
+ },
+ "km": {
+  "roads": 6899.0,
+  "trails": 2607.3,
+  "tracks": 379.0,
+  "streams": 788.2,
+  "rail": 25.6
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 44,
+ "summits": [
+  {
+   "name": null,
+   "m": 4156.5,
+   "at": [
+    -74.26028,
+    4.02994
+   ]
+  },
+  {
+   "name": "Pico San Mateo",
+   "m": 4145.5,
+   "at": [
+    -74.2656,
+    4.0207
+   ]
+  },
+  {
+   "name": null,
+   "m": 4133.5,
+   "at": [
+    -74.39984,
+    3.74033
+   ]
+  },
+  {
+   "name": null,
+   "m": 4106.5,
+   "at": [
+    -74.2426,
+    4.01436
+   ]
+  },
+  {
+   "name": null,
+   "m": 4101.5,
+   "at": [
+    -74.33547,
+    3.81809
+   ]
+  },
+  {
+   "name": null,
+   "m": 4098.5,
+   "at": [
+    -74.22166,
+    4.00254
+   ]
+  },
+  {
+   "name": "Cuchilla Hermosura",
+   "m": 4092.5,
+   "at": [
+    -74.32723,
+    3.82734
+   ]
+  },
+  {
+   "name": "Aleta de Tiburón",
+   "m": 4090.5,
+   "at": [
+    -74.25496,
+    4.05374
+   ]
+  },
+  {
+   "name": null,
+   "m": 4087.0,
+   "at": [
+    -74.26612,
+    4.06231
+   ]
+  },
+  {
+   "name": "Cuchilla Los Charcos",
+   "m": 4087.0,
+   "at": [
+    -74.23265,
+    4.0409
+   ]
+  }
+ ],
+ "extent_km": [
+  123.0,
+  51.6
+ ],
+ "bounds": [
+  -74.4509,
+  3.7306,
+  -73.9861,
+  4.837
+ ],
+ "neighbors": [
+  [
+   "co-cundinamarca",
+   "Cundinamarca",
+   "co"
+  ],
+  [
+   "co-huila",
+   "Huila",
+   "co"
+  ],
+  [
+   "co-meta",
+   "Meta",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -74.26028,
+   4.02994
+  ]
+ }
+}

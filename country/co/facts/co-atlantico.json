@@ -1,0 +1,173 @@
+{
+ "code": "co-atlantico",
+ "name": "Atlántico",
+ "wikidata": "Q230882",
+ "capital": [
+  "Barranquilla"
+ ],
+ "area_km2": 3315.0,
+ "population": 2722128,
+ "population_year": "2020",
+ "density_km2": 821.15,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Baranoa",
+    "Campo De La Cruz",
+    "Candelaria",
+    "Distrito Especial, Industrial Y Portuario De Barr*",
+    "Galapa",
+    "Juan De Acosta",
+    "Luruaco",
+    "Malambo",
+    "Manatí",
+    "Palmar De Varela",
+    "Piojó",
+    "Polonuevo",
+    "Ponedera",
+    "Puerto Colombia",
+    "Repelón",
+    "Sabanagrande",
+    "Sabanalarga",
+    "Santa Lucía",
+    "Santo Tomás",
+    "Soledad",
+    "Suan",
+    "Tubará",
+    "Usiacurí"
+   ]
+  ]
+ ],
+ "mean_m": 60.5,
+ "high": {
+  "m": 529.0,
+  "at": [
+   -75.19069,
+   10.52773
+  ]
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 5916.9,
+  "trails": 452.3,
+  "tracks": 1065.3,
+  "streams": 945.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 42,
+ "summits": [
+  {
+   "name": null,
+   "m": 529.0,
+   "at": [
+    -75.19069,
+    10.52773
+   ]
+  },
+  {
+   "name": null,
+   "m": 521.0,
+   "at": [
+    -75.10589,
+    10.73407
+   ]
+  },
+  {
+   "name": null,
+   "m": 510.5,
+   "at": [
+    -75.18107,
+    10.53802
+   ]
+  },
+  {
+   "name": null,
+   "m": 446.0,
+   "at": [
+    -75.23961,
+    10.51726
+   ]
+  },
+  {
+   "name": null,
+   "m": 437.0,
+   "at": [
+    -75.12734,
+    10.64618
+   ]
+  },
+  {
+   "name": null,
+   "m": 414.5,
+   "at": [
+    -75.23635,
+    10.52756
+   ]
+  },
+  {
+   "name": null,
+   "m": 414.5,
+   "at": [
+    -75.18846,
+    10.54781
+   ]
+  },
+  {
+   "name": null,
+   "m": 411.0,
+   "at": [
+    -75.2391,
+    10.5019
+   ]
+  },
+  {
+   "name": null,
+   "m": 401.5,
+   "at": [
+    -75.1615,
+    10.55102
+   ]
+  },
+  {
+   "name": null,
+   "m": 398.5,
+   "at": [
+    -75.17919,
+    10.56857
+   ]
+  }
+ ],
+ "extent_km": [
+  94.8,
+  58.1
+ ],
+ "bounds": [
+  -75.2495,
+  10.2533,
+  -74.7184,
+  11.1054
+ ],
+ "neighbors": [
+  [
+   "co-bolivar",
+   "Bolívar",
+   "co"
+  ],
+  [
+   "co-magdalena",
+   "Magdalena",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -75.10589,
+   10.73407
+  ]
+ }
+}
