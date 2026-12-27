@@ -1,0 +1,151 @@
+{
+ "code": "cl-rios",
+ "name": "Región de Los Ríos",
+ "area_km2": 18217.3,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Provincia de Ranco",
+    "Provincia de Valdivia"
+   ]
+  ]
+ ],
+ "mean_m": 466.3,
+ "high": {
+  "m": 2853.5,
+  "at": [
+   -71.93925,
+   -39.42087
+  ],
+  "name": "Volcán Villarrica"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 8821.3,
+  "trails": 1583.5,
+  "tracks": 10771.7,
+  "streams": 5538.8,
+  "rail": 167.4
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 70,
+ "summits": [
+  {
+   "name": "Volcán Villarrica",
+   "m": 2853.5,
+   "at": [
+    -71.93925,
+    -39.42087
+   ]
+  },
+  {
+   "name": "Volcán Mocho",
+   "m": 2415.0,
+   "at": [
+    -72.02954,
+    -39.93191
+   ]
+  },
+  {
+   "name": "Volcán Choshuenco",
+   "m": 2374.0,
+   "at": [
+    -72.04156,
+    -39.91257
+   ]
+  },
+  {
+   "name": "Volcán Quetrupillán",
+   "m": 2367.0,
+   "at": [
+    -71.7233,
+    -39.49642
+   ]
+  },
+  {
+   "name": "Volcán Puyehue",
+   "m": 2232.5,
+   "at": [
+    -72.11864,
+    -40.59329
+   ]
+  },
+  {
+   "name": null,
+   "m": 2184.5,
+   "at": [
+    -72.09855,
+    -40.58456
+   ]
+  },
+  {
+   "name": null,
+   "m": 2172.5,
+   "at": [
+    -72.12413,
+    -40.57752
+   ]
+  },
+  {
+   "name": null,
+   "m": 2172.0,
+   "at": [
+    -72.10576,
+    -40.57426
+   ]
+  },
+  {
+   "name": "Cerro Crespo",
+   "m": 2170.0,
+   "at": [
+    -71.74338,
+    -40.4359
+   ]
+  },
+  {
+   "name": null,
+   "m": 2147.5,
+   "at": [
+    -71.81703,
+    -40.23295
+   ]
+  }
+ ],
+ "extent_km": [
+  154.9,
+  181.9
+ ],
+ "bounds": [
+  -73.7249,
+  -40.6812,
+  -71.5921,
+  -39.2877
+ ],
+ "neighbors": [
+  [
+   "cl-araucania",
+   "Región de La Araucanía",
+   "cl"
+  ],
+  [
+   "cl-lagos",
+   "Región de Los Lagos",
+   "cl"
+  ],
+  [
+   "ar-q",
+   "Neuquén",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": "Volcán Mocho",
+  "at": [
+   -72.02954,
+   -39.93191
+  ]
+ }
+}

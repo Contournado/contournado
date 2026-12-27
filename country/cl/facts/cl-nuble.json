@@ -1,0 +1,152 @@
+{
+ "code": "cl-nuble",
+ "name": "Región de Ñuble",
+ "area_km2": 13091.5,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Provincia de Diguillín",
+    "Provincia de Itata",
+    "Provincia de Punilla"
+   ]
+  ]
+ ],
+ "mean_m": 581.3,
+ "high": {
+  "m": 3188.5,
+  "at": [
+   -71.4107,
+   -36.82859
+  ],
+  "name": "Nevado de Chillán"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 11236.7,
+  "trails": 1205.9,
+  "tracks": 4025.7,
+  "streams": 7195.8,
+  "rail": 114.8
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 83,
+ "summits": [
+  {
+   "name": "Nevado de Chillán",
+   "m": 3188.5,
+   "at": [
+    -71.4107,
+    -36.82859
+   ]
+  },
+  {
+   "name": "Volcán Chillán Viejo",
+   "m": 3186.0,
+   "at": [
+    -71.37071,
+    -36.87488
+   ]
+  },
+  {
+   "name": "Cerro Las Águilas",
+   "m": 3073.5,
+   "at": [
+    -71.22239,
+    -36.97821
+   ]
+  },
+  {
+   "name": "Cerro Los Metales",
+   "m": 2966.0,
+   "at": [
+    -71.29123,
+    -36.91743
+   ]
+  },
+  {
+   "name": "Cerro Las Minas",
+   "m": 2954.5,
+   "at": [
+    -71.32539,
+    -36.9199
+   ]
+  },
+  {
+   "name": null,
+   "m": 2950.5,
+   "at": [
+    -71.1884,
+    -37.00124
+   ]
+  },
+  {
+   "name": "Cerro El Feo",
+   "m": 2843.0,
+   "at": [
+    -71.27681,
+    -36.90933
+   ]
+  },
+  {
+   "name": null,
+   "m": 2717.5,
+   "at": [
+    -71.19681,
+    -36.98877
+   ]
+  },
+  {
+   "name": null,
+   "m": 2683.0,
+   "at": [
+    -71.29758,
+    -36.90357
+   ]
+  },
+  {
+   "name": "Cerro Las Mariposas",
+   "m": 2681.0,
+   "at": [
+    -71.21827,
+    -36.6605
+   ]
+  }
+ ],
+ "extent_km": [
+  132.6,
+  167.7
+ ],
+ "bounds": [
+  -72.8844,
+  -37.1976,
+  -71.0074,
+  -36.0056
+ ],
+ "neighbors": [
+  [
+   "cl-biobio",
+   "Región del Bío-Bío",
+   "cl"
+  ],
+  [
+   "cl-maule",
+   "Región del Maule",
+   "cl"
+  ],
+  [
+   "ar-q",
+   "Neuquén",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": "Nevado de Chillán",
+  "at": [
+   -71.4107,
+   -36.82859
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "code": "cl-tarapaca",
+ "name": "Región de Tarapacá",
+ "area_km2": 42315.1,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Provincia de Iquique",
+    "Provincia del Tamarugal"
+   ]
+  ]
+ ],
+ "mean_m": 2278.9,
+ "high": {
+  "m": 5982.0,
+  "at": [
+   -68.69691,
+   -19.7524
+  ],
+  "name": "Volcán Sillajhuay"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5974.5,
+  "trails": 1245.0,
+  "tracks": 16127.1,
+  "streams": 5834.9,
+  "rail": 217.8
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 136,
+ "summits": [
+  {
+   "name": "Volcán Sillajhuay",
+   "m": 5982.0,
+   "at": [
+    -68.69691,
+    -19.7524
+   ]
+  },
+  {
+   "name": "Cerro Alto Toroni",
+   "m": 5871.5,
+   "at": [
+    -68.68215,
+    -19.71831
+   ]
+  },
+  {
+   "name": null,
+   "m": 5858.5,
+   "at": [
+    -68.69691,
+    -19.7377
+   ]
+  },
+  {
+   "name": "Volcán Quimsachata",
+   "m": 5775.5,
+   "at": [
+    -68.81158,
+    -19.74368
+   ]
+  },
+  {
+   "name": null,
+   "m": 5649.0,
+   "at": [
+    -68.81055,
+    -19.71831
+   ]
+  },
+  {
+   "name": null,
+   "m": 5630.5,
+   "at": [
+    -68.65193,
+    -19.77146
+   ]
+  },
+  {
+   "name": null,
+   "m": 5617.0,
+   "at": [
+    -68.66601,
+    -19.75224
+   ]
+  },
+  {
+   "name": "Cerro Picavilque",
+   "m": 5597.0,
+   "at": [
+    -68.75304,
+    -19.74449
+   ]
+  },
+  {
+   "name": null,
+   "m": 5595.0,
+   "at": [
+    -68.74549,
+    -19.73495
+   ]
+  },
+  {
+   "name": null,
+   "m": 5563.5,
+   "at": [
+    -68.65726,
+    -19.75935
+   ]
+  }
+ ],
+ "extent_km": [
+  299.5,
+  196.3
+ ],
+ "bounds": [
+  -70.2853,
+  -21.6302,
+  -68.4049,
+  -18.9367
+ ],
+ "neighbors": [
+  [
+   "cl-antofagasta",
+   "Región de Antofagasta",
+   "cl"
+  ],
+  [
+   "cl-aricaparinacota",
+   "Región de Arica y Parinacota",
+   "cl"
+  ],
+  [
+   "bo-o",
+   "Oruro",
+   "bo"
+  ],
+  [
+   "bo-p",
+   "Potosí",
+   "bo"
+  ]
+ ],
+ "sample": {
+  "name": "Volcán Quimsachata",
+  "at": [
+   -68.81158,
+   -19.74368
+  ]
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "code": "cl-magallanesantarticachilena",
+ "name": "Región de Magallanes y Antártica Chilena",
+ "area_km2": 132954.4,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Provincia de la Antártica Chilena",
+    "Provincia de Magallanes",
+    "Provincia de Tierra del Fuego",
+    "Provincia de Última Esperanza"
+   ]
+  ]
+ ],
+ "mean_m": 362.9,
+ "high": {
+  "m": 3583.0,
+  "at": [
+   -73.50497,
+   -49.01935
+  ],
+  "name": "Volcán Lautaro"
+ },
+ "low": {
+  "m": -95.0
+ },
+ "km": {
+  "roads": 5988.8,
+  "trails": 1636.7,
+  "tracks": 3571.1,
+  "streams": 8376.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 392,
+ "summits": [
+  {
+   "name": "Volcán Lautaro",
+   "m": 3583.0,
+   "at": [
+    -73.50497,
+    -49.01935
+   ]
+  },
+  {
+   "name": "Cerro Francisco Moreno / Cerro Hernán Merino Correa",
+   "m": 3483.5,
+   "at": [
+    -73.41674,
+    -49.32092
+   ]
+  },
+  {
+   "name": "Punta Brava",
+   "m": 3274.5,
+   "at": [
+    -73.43081,
+    -49.34363
+   ]
+  },
+  {
+   "name": null,
+   "m": 3256.5,
+   "at": [
+    -73.49656,
+    -49.96684
+   ]
+  },
+  {
+   "name": null,
+   "m": 3185.0,
+   "at": [
+    -73.45141,
+    -49.96066
+   ]
+  },
+  {
+   "name": null,
+   "m": 3174.5,
+   "at": [
+    -73.49467,
+    -49.05479
+   ]
+  },
+  {
+   "name": "Cerro Dos Cuernos",
+   "m": 3170.0,
+   "at": [
+    -73.43133,
+    -49.36275
+   ]
+  },
+  {
+   "name": "Cerro Dos Cumbres",
+   "m": 3144.0,
+   "at": [
+    -73.42635,
+    -49.39349
+   ]
+  },
+  {
+   "name": null,
+   "m": 3131.5,
+   "at": [
+    -73.46652,
+    -49.28241
+   ]
+  },
+  {
+   "name": null,
+   "m": 3098.0,
+   "at": [
+    -73.47287,
+    -49.29406
+   ]
+  }
+ ],
+ "extent_km": [
+  821.1,
+  633.5
+ ],
+ "bounds": [
+  -75.7219,
+  -55.98,
+  -66.4182,
+  -48.5956
+ ],
+ "neighbors": [
+  [
+   "cl-aysengralibanezcampo",
+   "Región de Aysén del Gral.Ibañez del Campo",
+   "cl"
+  ],
+  [
+   "ar-z",
+   "Santa Cruz",
+   "ar"
+  ],
+  [
+   "ar-v",
+   "Tierra del Fuego",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Francisco Moreno / Cerro Hernán Merino Correa",
+  "at": [
+   -73.41674,
+   -49.32092
+  ]
+ }
+}

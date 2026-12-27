@@ -1,0 +1,155 @@
+{
+ "code": "cl-metropolitanasantiago",
+ "name": "Región Metropolitana de Santiago",
+ "area_km2": 15394.9,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Provincia de Chacabuco",
+    "Provincia de Cordillera",
+    "Provincia de Maipo",
+    "Provincia de Melipilla",
+    "Provincia de Santiago",
+    "Provincia de Talagante"
+   ]
+  ]
+ ],
+ "mean_m": 1594.2,
+ "high": {
+  "m": 6568.0,
+  "at": [
+   -69.77065,
+   -33.35856
+  ],
+  "name": "Cumbre Norte"
+ },
+ "low": {
+  "m": 13.5
+ },
+ "km": {
+  "roads": 22781.8,
+  "trails": 4350.7,
+  "tracks": 7281.0,
+  "streams": 7560.7,
+  "rail": 617.9
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 524,
+ "summits": [
+  {
+   "name": "Cumbre Norte",
+   "m": 6568.0,
+   "at": [
+    -69.77065,
+    -33.35856
+   ]
+  },
+  {
+   "name": null,
+   "m": 6135.5,
+   "at": [
+    -69.81528,
+    -33.46946
+   ]
+  },
+  {
+   "name": "Marmolejo",
+   "m": 6104.5,
+   "at": [
+    -69.87811,
+    -33.73454
+   ]
+  },
+  {
+   "name": null,
+   "m": 6045.0,
+   "at": [
+    -70.06625,
+    -33.10354
+   ]
+  },
+  {
+   "name": "Nevado de los Piuquenes",
+   "m": 5985.5,
+   "at": [
+    -69.83588,
+    -33.5157
+   ]
+  },
+  {
+   "name": null,
+   "m": 5984.0,
+   "at": [
+    -69.86455,
+    -33.71713
+   ]
+  },
+  {
+   "name": null,
+   "m": 5978.5,
+   "at": [
+    -69.91931,
+    -33.24536
+   ]
+  },
+  {
+   "name": null,
+   "m": 5978.5,
+   "at": [
+    -69.82146,
+    -33.45557
+   ]
+  },
+  {
+   "name": null,
+   "m": 5920.5,
+   "at": [
+    -69.79795,
+    -33.4242
+   ]
+  },
+  {
+   "name": null,
+   "m": 5896.0,
+   "at": [
+    -70.0944,
+    -33.05205
+   ]
+  }
+ ],
+ "extent_km": [
+  152.1,
+  180.3
+ ],
+ "bounds": [
+  -71.7145,
+  -34.2907,
+  -69.7696,
+  -32.9225
+ ],
+ "neighbors": [
+  [
+   "cl-valparaiso",
+   "Región de Valparaíso",
+   "cl"
+  ],
+  [
+   "cl-libertadorbernardoohiggins",
+   "Región del Libertador Bernardo O'Higgins",
+   "cl"
+  ],
+  [
+   "ar-m",
+   "Mendoza",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": "Cumbre Norte",
+  "at": [
+   -69.77065,
+   -33.35856
+  ]
+ }
+}

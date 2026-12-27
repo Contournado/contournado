@@ -1,0 +1,167 @@
+{
+ "code": "cl-valparaiso",
+ "name": "Región de Valparaíso",
+ "area_km2": 16237.3,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Easter Island Province",
+    "Provincia de Los Andes",
+    "Provincia de Marga Marga",
+    "Provincia de Petorca",
+    "Provincia de Quillota",
+    "Provincia de San Antonio",
+    "Provincia de San Felipe de Aconcagua",
+    "Provincia de Valparaíso"
+   ]
+  ]
+ ],
+ "mean_m": 1215.6,
+ "high": {
+  "m": 5921.5,
+  "at": [
+   -70.08634,
+   -33.04543
+  ],
+  "name": "Nevado Juncal (Cumbre Sur)"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 15365.8,
+  "trails": 2748.9,
+  "tracks": 9751.7,
+  "streams": 13937.9,
+  "rail": 326.5
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 380,
+ "summits": [
+  {
+   "name": "Nevado Juncal (Cumbre Sur)",
+   "m": 5921.5,
+   "at": [
+    -70.08634,
+    -33.04543
+   ]
+  },
+  {
+   "name": "Nevado Juncal (Cumbre Chilena)",
+   "m": 5900.5,
+   "at": [
+    -70.10161,
+    -33.05191
+   ]
+  },
+  {
+   "name": null,
+   "m": 5541.5,
+   "at": [
+    -70.11346,
+    -33.07219
+   ]
+  },
+  {
+   "name": "Alto de los Leones",
+   "m": 5400.0,
+   "at": [
+    -70.13474,
+    -33.00887
+   ]
+  },
+  {
+   "name": null,
+   "m": 5195.0,
+   "at": [
+    -70.00943,
+    -32.95343
+   ]
+  },
+  {
+   "name": null,
+   "m": 5193.5,
+   "at": [
+    -70.00583,
+    -32.88153
+   ]
+  },
+  {
+   "name": "Cerro León Blanco",
+   "m": 5151.5,
+   "at": [
+    -70.02025,
+    -32.96236
+   ]
+  },
+  {
+   "name": null,
+   "m": 5145.5,
+   "at": [
+    -70.02728,
+    -32.97201
+   ]
+  },
+  {
+   "name": null,
+   "m": 5144.5,
+   "at": [
+    -70.24375,
+    -33.18647
+   ]
+  },
+  {
+   "name": null,
+   "m": 5056.5,
+   "at": [
+    -70.12719,
+    -32.57625
+   ]
+  }
+ ],
+ "extent_km": [
+  852.9,
+  3800.1
+ ],
+ "bounds": [
+  -109.4549,
+  -33.9561,
+  -69.9889,
+  -26.2862
+ ],
+ "neighbors": [
+  [
+   "cl-coquimbo",
+   "Región de Coquimbo",
+   "cl"
+  ],
+  [
+   "cl-libertadorbernardoohiggins",
+   "Región del Libertador Bernardo O'Higgins",
+   "cl"
+  ],
+  [
+   "cl-metropolitanasantiago",
+   "Región Metropolitana de Santiago",
+   "cl"
+  ],
+  [
+   "ar-m",
+   "Mendoza",
+   "ar"
+  ],
+  [
+   "ar-j",
+   "San Juan",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": "Nevado Juncal (Cumbre Sur)",
+  "at": [
+   -70.08634,
+   -33.04543
+  ]
+ }
+}
