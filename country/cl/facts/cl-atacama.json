@@ -1,0 +1,162 @@
+{
+ "code": "cl-atacama",
+ "name": "Región de Atacama",
+ "area_km2": 75697.9,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Provincia de Chañaral",
+    "Provincia de Copiapó",
+    "Provincia de Huasco"
+   ]
+  ]
+ ],
+ "mean_m": 2405.4,
+ "high": {
+  "m": 6882.5,
+  "at": [
+   -68.54138,
+   -27.10978
+  ],
+  "name": "Ojos del Salado"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 11415.6,
+  "trails": 505.3,
+  "tracks": 6602.7,
+  "streams": 9611.0,
+  "rail": 157.7
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 226,
+ "summits": [
+  {
+   "name": "Ojos del Salado",
+   "m": 6882.5,
+   "at": [
+    -68.54138,
+    -27.10978
+   ]
+  },
+  {
+   "name": null,
+   "m": 6737.5,
+   "at": [
+    -68.77725,
+    -27.09802
+   ]
+  },
+  {
+   "name": "Nevado Tres Cruces Central",
+   "m": 6621.5,
+   "at": [
+    -68.78669,
+    -27.06883
+   ]
+  },
+  {
+   "name": "Volcán Incahuasi",
+   "m": 6614.5,
+   "at": [
+    -68.29625,
+    -27.03366
+   ]
+  },
+  {
+   "name": null,
+   "m": 6571.0,
+   "at": [
+    -68.56061,
+    -27.12491
+   ]
+  },
+  {
+   "name": "Volcán El Muerto",
+   "m": 6494.0,
+   "at": [
+    -68.48422,
+    -27.05767
+   ]
+  },
+  {
+   "name": null,
+   "m": 6415.0,
+   "at": [
+    -68.57503,
+    -27.17547
+   ]
+  },
+  {
+   "name": null,
+   "m": 6236.5,
+   "at": [
+    -68.80883,
+    -27.30109
+   ]
+  },
+  {
+   "name": "Cerro Solo",
+   "m": 6204.5,
+   "at": [
+    -68.71339,
+    -27.10459
+   ]
+  },
+  {
+   "name": null,
+   "m": 6197.0,
+   "at": [
+    -68.56799,
+    -27.15898
+   ]
+  }
+ ],
+ "extent_km": [
+  472.5,
+  322.4
+ ],
+ "bounds": [
+  -71.5256,
+  -29.5352,
+  -68.2631,
+  -25.2858
+ ],
+ "neighbors": [
+  [
+   "cl-antofagasta",
+   "Región de Antofagasta",
+   "cl"
+  ],
+  [
+   "cl-coquimbo",
+   "Región de Coquimbo",
+   "cl"
+  ],
+  [
+   "ar-k",
+   "Catamarca",
+   "ar"
+  ],
+  [
+   "ar-f",
+   "La Rioja",
+   "ar"
+  ],
+  [
+   "ar-j",
+   "San Juan",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": "Ojos del Salado",
+  "at": [
+   -68.54138,
+   -27.10978
+  ]
+ }
+}

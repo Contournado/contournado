@@ -1,0 +1,158 @@
+{
+ "code": "cl-aysengralibanezcampo",
+ "name": "Región de Aysén del Gral.Ibañez del Campo",
+ "area_km2": 106503.2,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Provincia de Aysén",
+    "Provincia de Capitán Prat",
+    "Provincia de Coyhaique",
+    "Provincia de General Carrera"
+   ]
+  ]
+ ],
+ "mean_m": 668.4,
+ "high": {
+  "m": 4019.5,
+  "at": [
+   -73.34447,
+   -46.59584
+  ],
+  "name": "Monte San Valentin"
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 4746.5,
+  "trails": 1384.8,
+  "tracks": 2135.3,
+  "streams": 12001.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 322,
+ "summits": [
+  {
+   "name": "Monte San Valentin",
+   "m": 4019.5,
+   "at": [
+    -73.34447,
+    -46.59584
+   ]
+  },
+  {
+   "name": "Cerro Cuerno de Plata",
+   "m": 3761.0,
+   "at": [
+    -73.31477,
+    -46.61885
+   ]
+  },
+  {
+   "name": null,
+   "m": 3613.5,
+   "at": [
+    -72.31107,
+    -47.5914
+   ]
+  },
+  {
+   "name": null,
+   "m": 3534.5,
+   "at": [
+    -72.32549,
+    -47.5848
+   ]
+  },
+  {
+   "name": "Arenales",
+   "m": 3443.5,
+   "at": [
+    -73.46978,
+    -47.19548
+   ]
+  },
+  {
+   "name": null,
+   "m": 3359.0,
+   "at": [
+    -72.33441,
+    -47.61269
+   ]
+  },
+  {
+   "name": null,
+   "m": 3329.0,
+   "at": [
+    -72.35999,
+    -47.63896
+   ]
+  },
+  {
+   "name": "Cerro Escudo de Plata",
+   "m": 3285.0,
+   "at": [
+    -73.28919,
+    -46.62097
+   ]
+  },
+  {
+   "name": "Cerro Fiero",
+   "m": 3276.0,
+   "at": [
+    -73.32559,
+    -46.66975
+   ]
+  },
+  {
+   "name": "Cerro Mellizo Sur",
+   "m": 3261.0,
+   "at": [
+    -73.14174,
+    -48.55428
+   ]
+  }
+ ],
+ "extent_km": [
+  619.8,
+  350.2
+ ],
+ "bounds": [
+  -75.6548,
+  -49.2117,
+  -71.0913,
+  -43.6381
+ ],
+ "neighbors": [
+  [
+   "cl-lagos",
+   "Región de Los Lagos",
+   "cl"
+  ],
+  [
+   "cl-magallanesantarticachilena",
+   "Región de Magallanes y Antártica Chilena",
+   "cl"
+  ],
+  [
+   "ar-u",
+   "Chubut",
+   "ar"
+  ],
+  [
+   "ar-z",
+   "Santa Cruz",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": "Monte San Valentin",
+  "at": [
+   -73.34447,
+   -46.59584
+  ]
+ }
+}

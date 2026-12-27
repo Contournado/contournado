@@ -1,0 +1,152 @@
+{
+ "code": "cl-biobio",
+ "name": "Región del Bío-Bío",
+ "area_km2": 23985.4,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Provincia de Arauco",
+    "Provincia de Bío-Bío",
+    "Provincia de Concepción"
+   ]
+  ]
+ ],
+ "mean_m": 571.3,
+ "high": {
+  "m": 3502.5,
+  "at": [
+   -71.41517,
+   -37.46511
+  ],
+  "name": "Pico Central"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 18871.0,
+  "trails": 1799.9,
+  "tracks": 13409.8,
+  "streams": 12356.4,
+  "rail": 329.2
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 199,
+ "summits": [
+  {
+   "name": "Pico Central",
+   "m": 3502.5,
+   "at": [
+    -71.41517,
+    -37.46511
+   ]
+  },
+  {
+   "name": "Cumbre Oeste",
+   "m": 3241.5,
+   "at": [
+    -71.44332,
+    -37.46266
+   ]
+  },
+  {
+   "name": "Volcán Callaqui",
+   "m": 3090.0,
+   "at": [
+    -71.44744,
+    -37.92707
+   ]
+  },
+  {
+   "name": null,
+   "m": 2984.0,
+   "at": [
+    -71.18308,
+    -37.85852
+   ]
+  },
+  {
+   "name": "Volcán Antuco",
+   "m": 2967.5,
+   "at": [
+    -71.35114,
+    -37.41004
+   ]
+  },
+  {
+   "name": "Cerro Petronquines",
+   "m": 2865.5,
+   "at": [
+    -71.40246,
+    -37.48909
+   ]
+  },
+  {
+   "name": null,
+   "m": 2772.5,
+   "at": [
+    -71.64914,
+    -38.31438
+   ]
+  },
+  {
+   "name": null,
+   "m": 2730.5,
+   "at": [
+    -71.09279,
+    -37.12069
+   ]
+  },
+  {
+   "name": null,
+   "m": 2577.0,
+   "at": [
+    -71.20008,
+    -37.83805
+   ]
+  },
+  {
+   "name": "Cerro Risquería",
+   "m": 2573.5,
+   "at": [
+    -71.33208,
+    -37.5479
+   ]
+  }
+ ],
+ "extent_km": [
+  227.9,
+  263.1
+ ],
+ "bounds": [
+  -73.9614,
+  -38.4925,
+  -70.9833,
+  -36.4433
+ ],
+ "neighbors": [
+  [
+   "cl-araucania",
+   "Región de La Araucanía",
+   "cl"
+  ],
+  [
+   "cl-nuble",
+   "Región de Ñuble",
+   "cl"
+  ],
+  [
+   "ar-q",
+   "Neuquén",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": "Pico Central",
+  "at": [
+   -71.41517,
+   -37.46511
+  ]
+ }
+}

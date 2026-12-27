@@ -1,0 +1,156 @@
+{
+ "code": "cl-libertadorbernardoohiggins",
+ "name": "Región del Libertador Bernardo O'Higgins",
+ "area_km2": 16346.9,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Provincia de Cachapoal",
+    "Provincia de Cardenal Caro",
+    "Provincia de Colchagua"
+   ]
+  ]
+ ],
+ "mean_m": 1026.5,
+ "high": {
+  "m": 5149.5,
+  "at": [
+   -70.03226,
+   -34.28778
+  ]
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 12014.3,
+  "trails": 1710.9,
+  "tracks": 4333.1,
+  "streams": 8155.1,
+  "rail": 193.3
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 461,
+ "summits": [
+  {
+   "name": null,
+   "m": 5149.5,
+   "at": [
+    -70.03226,
+    -34.28778
+   ]
+  },
+  {
+   "name": "Cumbre Oeste",
+   "m": 5107.0,
+   "at": [
+    -70.06265,
+    -34.28523
+   ]
+  },
+  {
+   "name": null,
+   "m": 5106.0,
+   "at": [
+    -70.05252,
+    -34.28055
+   ]
+  },
+  {
+   "name": "Cumbre Norte",
+   "m": 4973.5,
+   "at": [
+    -70.05355,
+    -34.27076
+   ]
+  },
+  {
+   "name": "Alto de los Arrieros",
+   "m": 4956.5,
+   "at": [
+    -70.37232,
+    -34.65078
+   ]
+  },
+  {
+   "name": "Cerro Portillo",
+   "m": 4930.0,
+   "at": [
+    -70.37919,
+    -34.66067
+   ]
+  },
+  {
+   "name": "Nevado de Flores",
+   "m": 4868.0,
+   "at": [
+    -70.16547,
+    -34.14001
+   ]
+  },
+  {
+   "name": "Torre de Flores",
+   "m": 4866.5,
+   "at": [
+    -70.16496,
+    -34.15962
+   ]
+  },
+  {
+   "name": "Volcán Palomo",
+   "m": 4850.0,
+   "at": [
+    -70.29731,
+    -34.61095
+   ]
+  },
+  {
+   "name": "Alto de la Mamá",
+   "m": 4760.0,
+   "at": [
+    -70.11535,
+    -34.25756
+   ]
+  }
+ ],
+ "extent_km": [
+  128.4,
+  188.0
+ ],
+ "bounds": [
+  -72.0563,
+  -35.0054,
+  -70.0092,
+  -33.8506
+ ],
+ "neighbors": [
+  [
+   "cl-valparaiso",
+   "Región de Valparaíso",
+   "cl"
+  ],
+  [
+   "cl-maule",
+   "Región del Maule",
+   "cl"
+  ],
+  [
+   "cl-metropolitanasantiago",
+   "Región Metropolitana de Santiago",
+   "cl"
+  ],
+  [
+   "ar-m",
+   "Mendoza",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": "Alto de los Arrieros",
+  "at": [
+   -70.37232,
+   -34.65078
+  ]
+ }
+}

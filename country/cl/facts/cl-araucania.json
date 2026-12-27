@@ -1,0 +1,150 @@
+{
+ "code": "cl-araucania",
+ "name": "Región de La Araucanía",
+ "area_km2": 31796.9,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Provincia de Cautín",
+    "Provincia de Malleco"
+   ]
+  ]
+ ],
+ "mean_m": 597.9,
+ "high": {
+  "m": 3742.0,
+  "at": [
+   -71.50271,
+   -39.63709
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 25270.1,
+  "trails": 2177.9,
+  "tracks": 13377.2,
+  "streams": 9440.2,
+  "rail": 232.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 178,
+ "summits": [
+  {
+   "name": null,
+   "m": 3742.0,
+   "at": [
+    -71.50271,
+    -39.63709
+   ]
+  },
+  {
+   "name": "Volcán Llaima",
+   "m": 3125.5,
+   "at": [
+    -71.73051,
+    -38.69602
+   ]
+  },
+  {
+   "name": "Volcán Lonquimay",
+   "m": 2849.0,
+   "at": [
+    -71.5858,
+    -38.37967
+   ]
+  },
+  {
+   "name": null,
+   "m": 2848.0,
+   "at": [
+    -71.94045,
+    -39.42087
+   ]
+  },
+  {
+   "name": "Volcán Tolhuaca",
+   "m": 2788.5,
+   "at": [
+    -71.64863,
+    -38.31478
+   ]
+  },
+  {
+   "name": "Cerro Pino Solo",
+   "m": 2726.5,
+   "at": [
+    -70.86431,
+    -38.51788
+   ]
+  },
+  {
+   "name": "Cerro Rahue",
+   "m": 2675.0,
+   "at": [
+    -71.03236,
+    -38.24983
+   ]
+  },
+  {
+   "name": null,
+   "m": 2639.5,
+   "at": [
+    -70.87735,
+    -38.54085
+   ]
+  },
+  {
+   "name": "Cerro Dedos",
+   "m": 2557.0,
+   "at": [
+    -71.06034,
+    -38.11098
+   ]
+  },
+  {
+   "name": null,
+   "m": 2541.0,
+   "at": [
+    -71.58854,
+    -38.57896
+   ]
+  }
+ ],
+ "extent_km": [
+  228.6,
+  234.1
+ ],
+ "bounds": [
+  -73.519,
+  -39.6371,
+  -70.8275,
+  -37.5817
+ ],
+ "neighbors": [
+  [
+   "cl-rios",
+   "Región de Los Ríos",
+   "cl"
+  ],
+  [
+   "cl-biobio",
+   "Región del Bío-Bío",
+   "cl"
+  ],
+  [
+   "ar-q",
+   "Neuquén",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": "Volcán Llaima",
+  "at": [
+   -71.73051,
+   -38.69602
+  ]
+ }
+}

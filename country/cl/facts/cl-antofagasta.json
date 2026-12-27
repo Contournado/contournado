@@ -1,0 +1,167 @@
+{
+ "code": "cl-antofagasta",
+ "name": "Región de Antofagasta",
+ "area_km2": 126142.4,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Provincia de Antofagasta",
+    "Provincia de El Loa",
+    "Provincia de Tocopilla"
+   ]
+  ]
+ ],
+ "mean_m": 2525.6,
+ "high": {
+  "m": 6730.0,
+  "at": [
+   -68.53675,
+   -24.72009
+  ],
+  "name": "Volcán Llullaillaco"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 11828.7,
+  "trails": 1085.7,
+  "tracks": 21469.2,
+  "streams": 11116.4,
+  "rail": 1097.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 676,
+ "summits": [
+  {
+   "name": "Volcán Llullaillaco",
+   "m": 6730.0,
+   "at": [
+    -68.53675,
+    -24.72009
+   ]
+  },
+  {
+   "name": "Volcán Pular",
+   "m": 6219.5,
+   "at": [
+    -68.06674,
+    -24.20086
+   ]
+  },
+  {
+   "name": "Cerro Púlar",
+   "m": 6217.0,
+   "at": [
+    -68.05644,
+    -24.19225
+   ]
+  },
+  {
+   "name": "Volcán Aucanquilcha",
+   "m": 6174.5,
+   "at": [
+    -68.46843,
+    -21.22082
+   ]
+  },
+  {
+   "name": "Volcán San Pedro",
+   "m": 6145.5,
+   "at": [
+    -68.39135,
+    -21.88786
+   ]
+  },
+  {
+   "name": "Volcán San Pablo",
+   "m": 6107.0,
+   "at": [
+    -68.34329,
+    -21.88276
+   ]
+  },
+  {
+   "name": null,
+   "m": 6093.5,
+   "at": [
+    -68.45229,
+    -21.21906
+   ]
+  },
+  {
+   "name": "Volcán Palpana",
+   "m": 6037.0,
+   "at": [
+    -68.52302,
+    -21.54658
+   ]
+  },
+  {
+   "name": "Volcán Socompa",
+   "m": 6033.5,
+   "at": [
+    -68.24595,
+    -24.39611
+   ]
+  },
+  {
+   "name": "Volcán Acamarachi",
+   "m": 6024.0,
+   "at": [
+    -67.61802,
+    -23.29283
+   ]
+  }
+ ],
+ "extent_km": [
+  570.1,
+  382.8
+ ],
+ "bounds": [
+  -70.7399,
+  -26.0617,
+  -66.9902,
+  -20.9345
+ ],
+ "neighbors": [
+  [
+   "cl-atacama",
+   "Región de Atacama",
+   "cl"
+  ],
+  [
+   "cl-tarapaca",
+   "Región de Tarapacá",
+   "cl"
+  ],
+  [
+   "ar-k",
+   "Catamarca",
+   "ar"
+  ],
+  [
+   "ar-y",
+   "Jujuy",
+   "ar"
+  ],
+  [
+   "bo-p",
+   "Potosí",
+   "bo"
+  ],
+  [
+   "ar-a",
+   "Salta",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": "Volcán Pular",
+  "at": [
+   -68.06674,
+   -24.20086
+  ]
+ }
+}

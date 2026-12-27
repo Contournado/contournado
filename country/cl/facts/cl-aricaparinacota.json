@@ -1,0 +1,155 @@
+{
+ "code": "cl-aricaparinacota",
+ "name": "Región de Arica y Parinacota",
+ "area_km2": 16877.4,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Provincia de Arica",
+    "Provincia de Parinacota"
+   ]
+  ]
+ ],
+ "mean_m": 3076.8,
+ "high": {
+  "m": 6319.5,
+  "at": [
+   -69.14254,
+   -18.16045
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3621.1,
+  "trails": 1189.5,
+  "tracks": 4673.7,
+  "streams": 3322.6,
+  "rail": 225.8
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 156,
+ "summits": [
+  {
+   "name": null,
+   "m": 6319.5,
+   "at": [
+    -69.14254,
+    -18.16045
+   ]
+  },
+  {
+   "name": "Volcán Pomerape",
+   "m": 6251.5,
+   "at": [
+    -69.12915,
+    -18.12766
+   ]
+  },
+  {
+   "name": "Volcán Guallatiri",
+   "m": 6062.0,
+   "at": [
+    -69.09053,
+    -18.424
+   ]
+  },
+  {
+   "name": "Cerro Acotango",
+   "m": 6048.5,
+   "at": [
+    -69.04813,
+    -18.38279
+   ]
+  },
+  {
+   "name": "Volcán Capurata",
+   "m": 5983.0,
+   "at": [
+    -69.04572,
+    -18.41602
+   ]
+  },
+  {
+   "name": "Volcán Tacora",
+   "m": 5960.0,
+   "at": [
+    -69.77271,
+    -17.72081
+   ]
+  },
+  {
+   "name": "Volcán Taapacá",
+   "m": 5829.5,
+   "at": [
+    -69.50784,
+    -18.11281
+   ]
+  },
+  {
+   "name": "Volcán Puquintica",
+   "m": 5788.5,
+   "at": [
+    -68.97775,
+    -18.73836
+   ]
+  },
+  {
+   "name": "Nevado Chupiquiña",
+   "m": 5784.5,
+   "at": [
+    -69.80601,
+    -17.67534
+   ]
+  },
+  {
+   "name": null,
+   "m": 5767.0,
+   "at": [
+    -69.50784,
+    -18.09601
+   ]
+  }
+ ],
+ "extent_km": [
+  192.5,
+  155.0
+ ],
+ "bounds": [
+  -70.3791,
+  -19.2293,
+  -68.9117,
+  -17.4984
+ ],
+ "neighbors": [
+  [
+   "cl-tarapaca",
+   "Región de Tarapacá",
+   "cl"
+  ],
+  [
+   "bo-l",
+   "La Paz",
+   "bo"
+  ],
+  [
+   "bo-o",
+   "Oruro",
+   "bo"
+  ],
+  [
+   "pe-tacna",
+   "Tacna",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": "Volcán Taapacá",
+  "at": [
+   -69.50784,
+   -18.11281
+  ]
+ }
+}

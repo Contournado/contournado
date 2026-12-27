@@ -1,0 +1,163 @@
+{
+ "code": "cl-lagos",
+ "name": "Región de Los Lagos",
+ "area_km2": 48309.0,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Provincia de Chiloé",
+    "Provincia de Llanquihue",
+    "Provincia de Osorno",
+    "Provincia de Palena"
+   ]
+  ]
+ ],
+ "mean_m": 478.2,
+ "high": {
+  "m": 3429.5,
+  "at": [
+   -71.88827,
+   -41.16088
+  ],
+  "name": "Tronador"
+ },
+ "low": {
+  "m": -14.0
+ },
+ "km": {
+  "roads": 19437.1,
+  "trails": 2045.1,
+  "tracks": 6505.3,
+  "streams": 11396.8,
+  "rail": 147.7
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 129,
+ "summits": [
+  {
+   "name": "Tronador",
+   "m": 3429.5,
+   "at": [
+    -71.88827,
+    -41.16088
+   ]
+  },
+  {
+   "name": "Osorno Volcano",
+   "m": 2672.5,
+   "at": [
+    -72.49578,
+    -41.10451
+   ]
+  },
+  {
+   "name": "Volcán Michinmahuida",
+   "m": 2450.5,
+   "at": [
+    -72.44582,
+    -42.79873
+   ]
+  },
+  {
+   "name": null,
+   "m": 2431.5,
+   "at": [
+    -72.06508,
+    -42.12146
+   ]
+  },
+  {
+   "name": "Volcán Puntiagudo",
+   "m": 2413.0,
+   "at": [
+    -72.26626,
+    -40.97413
+   ]
+  },
+  {
+   "name": "Cerro Chato",
+   "m": 2350.5,
+   "at": [
+    -72.01272,
+    -42.48685
+   ]
+  },
+  {
+   "name": null,
+   "m": 2333.5,
+   "at": [
+    -72.028,
+    -42.41236
+   ]
+  },
+  {
+   "name": null,
+   "m": 2317.5,
+   "at": [
+    -72.20035,
+    -41.9335
+   ]
+  },
+  {
+   "name": null,
+   "m": 2314.5,
+   "at": [
+    -72.52582,
+    -43.2945
+   ]
+  },
+  {
+   "name": null,
+   "m": 2305.0,
+   "at": [
+    -72.17511,
+    -41.97193
+   ]
+  }
+ ],
+ "extent_km": [
+  426.0,
+  269.7
+ ],
+ "bounds": [
+  -74.849,
+  -44.067,
+  -71.581,
+  -40.2365
+ ],
+ "neighbors": [
+  [
+   "cl-aysengralibanezcampo",
+   "Región de Aysén del Gral.Ibañez del Campo",
+   "cl"
+  ],
+  [
+   "cl-rios",
+   "Región de Los Ríos",
+   "cl"
+  ],
+  [
+   "ar-u",
+   "Chubut",
+   "ar"
+  ],
+  [
+   "ar-q",
+   "Neuquén",
+   "ar"
+  ],
+  [
+   "ar-r",
+   "Río Negro",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": "Osorno Volcano",
+  "at": [
+   -72.49578,
+   -41.10451
+  ]
+ }
+}

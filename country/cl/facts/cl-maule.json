@@ -1,0 +1,158 @@
+{
+ "code": "cl-maule",
+ "name": "Región del Maule",
+ "area_km2": 30307.5,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Provincia de Cauquenes",
+    "Provincia de Curicó",
+    "Provincia de Linares",
+    "Provincia de Talca"
+   ]
+  ]
+ ],
+ "mean_m": 862.0,
+ "high": {
+  "m": 4089.0,
+  "at": [
+   -70.58209,
+   -35.27273
+  ],
+  "name": "Volcán Azufre"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 18754.8,
+  "trails": 3515.2,
+  "tracks": 7083.7,
+  "streams": 13009.0,
+  "rail": 284.1
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 333,
+ "summits": [
+  {
+   "name": "Volcán Azufre",
+   "m": 4089.0,
+   "at": [
+    -70.58209,
+    -35.27273
+   ]
+  },
+  {
+   "name": "Cumbre Oeste",
+   "m": 3953.5,
+   "at": [
+    -70.57179,
+    -35.22016
+   ]
+  },
+  {
+   "name": "Volcán Descabezado Grande",
+   "m": 3945.0,
+   "at": [
+    -70.74603,
+    -35.58927
+   ]
+  },
+  {
+   "name": "Volcán Campanario",
+   "m": 3865.5,
+   "at": [
+    -70.36563,
+    -35.92415
+   ]
+  },
+  {
+   "name": null,
+   "m": 3812.5,
+   "at": [
+    -70.57197,
+    -35.25466
+   ]
+  },
+  {
+   "name": "Volcán Azul",
+   "m": 3764.5,
+   "at": [
+    -70.7632,
+    -35.65666
+   ]
+  },
+  {
+   "name": "Cerro El Horno",
+   "m": 3709.5,
+   "at": [
+    -70.36477,
+    -35.01994
+   ]
+  },
+  {
+   "name": null,
+   "m": 3705.5,
+   "at": [
+    -70.60184,
+    -35.28338
+   ]
+  },
+  {
+   "name": null,
+   "m": 3668.0,
+   "at": [
+    -70.36477,
+    -35.0056
+   ]
+  },
+  {
+   "name": "Volcán San Pedro",
+   "m": 3618.5,
+   "at": [
+    -70.8516,
+    -35.99279
+   ]
+  }
+ ],
+ "extent_km": [
+  206.7,
+  223.9
+ ],
+ "bounds": [
+  -72.7859,
+  -36.5436,
+  -70.3117,
+  -34.6846
+ ],
+ "neighbors": [
+  [
+   "cl-nuble",
+   "Región de Ñuble",
+   "cl"
+  ],
+  [
+   "cl-libertadorbernardoohiggins",
+   "Región del Libertador Bernardo O'Higgins",
+   "cl"
+  ],
+  [
+   "ar-m",
+   "Mendoza",
+   "ar"
+  ],
+  [
+   "ar-q",
+   "Neuquén",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": "Volcán Descabezado Grande",
+  "at": [
+   -70.74603,
+   -35.58927
+  ]
+ }
+}

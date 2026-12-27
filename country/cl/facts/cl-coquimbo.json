@@ -1,0 +1,151 @@
+{
+ "code": "cl-coquimbo",
+ "name": "Región de Coquimbo",
+ "area_km2": 40574.9,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Provincia de Choapa",
+    "Provincia de Elqui",
+    "Provincia de Limarí"
+   ]
+  ]
+ ],
+ "mean_m": 1721.9,
+ "high": {
+  "m": 6211.0,
+  "at": [
+   -69.90077,
+   -30.29887
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 14300.4,
+  "trails": 981.2,
+  "tracks": 7641.6,
+  "streams": 9490.9,
+  "rail": 38.4
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 164,
+ "summits": [
+  {
+   "name": null,
+   "m": 6211.0,
+   "at": [
+    -69.90077,
+    -30.29887
+   ]
+  },
+  {
+   "name": "Cerro Las Tórtolas",
+   "m": 6146.0,
+   "at": [
+    -69.90695,
+    -29.93924
+   ]
+  },
+  {
+   "name": null,
+   "m": 6089.0,
+   "at": [
+    -69.89047,
+    -30.27381
+   ]
+  },
+  {
+   "name": null,
+   "m": 5936.5,
+   "at": [
+    -69.90695,
+    -30.32317
+   ]
+  },
+  {
+   "name": null,
+   "m": 5832.5,
+   "at": [
+    -69.86163,
+    -30.2148
+   ]
+  },
+  {
+   "name": null,
+   "m": 5728.5,
+   "at": [
+    -69.84103,
+    -30.21984
+   ]
+  },
+  {
+   "name": "Cerro Doña Ana",
+   "m": 5635.5,
+   "at": [
+    -70.11003,
+    -29.76147
+   ]
+  },
+  {
+   "name": null,
+   "m": 5623.0,
+   "at": [
+    -69.90523,
+    -30.10644
+   ]
+  },
+  {
+   "name": null,
+   "m": 5575.0,
+   "at": [
+    -69.91742,
+    -30.11119
+   ]
+  },
+  {
+   "name": "Cerro Volcán",
+   "m": 5554.5,
+   "at": [
+    -70.26675,
+    -30.48159
+   ]
+  }
+ ],
+ "extent_km": [
+  360.8,
+  182.7
+ ],
+ "bounds": [
+  -71.7175,
+  -32.2822,
+  -69.8091,
+  -29.0377
+ ],
+ "neighbors": [
+  [
+   "cl-atacama",
+   "Región de Atacama",
+   "cl"
+  ],
+  [
+   "cl-valparaiso",
+   "Región de Valparaíso",
+   "cl"
+  ],
+  [
+   "ar-j",
+   "San Juan",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Doña Ana",
+  "at": [
+   -70.11003,
+   -29.76147
+  ]
+ }
+}
