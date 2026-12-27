@@ -1,0 +1,67 @@
+{
+ "code": "ar-g",
+ "name": "Santiago del Estero",
+ "bounds": [
+  -65.18836,
+  -30.48051,
+  -61.71183,
+  -25.64903
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "ar-g-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 20584482,
+   "sha256": "ae24420ee64efd78990cde1b10ffc3d759e73c2d8e8fa02b65bb6b99c722c22e"
+  },
+  {
+   "name": "ar-g-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 43553093,
+   "sha256": "57b5dac99df85975cb85ada76350a2c09d677adb197b2a966012280b31acab94"
+  },
+  {
+   "name": "ar-g-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 161069106,
+   "sha256": "bf0e29f28ab7def434b8b3ec17bb8aa7b0bcbcd1320e6c5ec4004e42ad315b0e"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}

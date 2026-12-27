@@ -9,7 +9,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [ad](ad/) | Andorra | the whole country | 36 MB | [ad-v1](https://github.com/Contournado/contournado/releases/tag/ad-v1) | https://contournado.com/country/ad/ |
 | [ai](ai/) | Anguilla | the whole country | 1 MB | [ai-v1](https://github.com/Contournado/contournado/releases/tag/ai-v1) | https://contournado.com/country/ai/ |
 | [ag](ag/) | Antigua and Barbuda | the whole country | 2 MB | [ag-v1](https://github.com/Contournado/contournado/releases/tag/ag-v1) | https://contournado.com/country/ag/ |
-| [ar](ar/) | Argentina | 15 districts | 7.4 GB | [ar-v1](https://github.com/Contournado/contournado/releases/tag/ar-v1) | https://contournado.com/country/ar/ |
+| [ar](ar/) | Argentina | 24 districts | 12.7 GB | [ar-v1](https://github.com/Contournado/contournado/releases/tag/ar-v1) | https://contournado.com/country/ar/ |
 | [aw](aw/) | Aruba | the whole country | 2 MB | [aw-v1](https://github.com/Contournado/contournado/releases/tag/aw-v1) | https://contournado.com/country/aw/ |
 | [au](au/) | Australia | 10 districts | 18.9 GB | [au-v1](https://github.com/Contournado/contournado/releases/tag/au-v1) | https://contournado.com/country/au/ |
 | [at](at/) | Austria | 9 districts | 2.4 GB | [at-v1](https://github.com/Contournado/contournado/releases/tag/at-v1) | https://contournado.com/country/at/ |
