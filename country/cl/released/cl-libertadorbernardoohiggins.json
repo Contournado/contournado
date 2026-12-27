@@ -1,0 +1,67 @@
+{
+ "code": "cl-libertadorbernardoohiggins",
+ "name": "Regi\u00f3n del Libertador Bernardo O'Higgins",
+ "bounds": [
+  -72.05626,
+  -35.00544,
+  -70.00916,
+  -33.8506
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "cl-libertadorbernardoohiggins-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 57438903,
+   "sha256": "6ea14fd21fc3d31b9c50d97872e4ca71dfd0de27712e7871de324197e6bf046e"
+  },
+  {
+   "name": "cl-libertadorbernardoohiggins-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 78986253,
+   "sha256": "fb0725f311df1894652ca81a2fc6a60b849d2cb966dba946b39fd448e4c6f5b5"
+  },
+  {
+   "name": "cl-libertadorbernardoohiggins-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 86823361,
+   "sha256": "e0d9fdcddb84ad2e59cc1a65026f055136ff675a8bc7bc9418f2e47665139aa7"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "La Biblioteca del Congreso Nacional de Chile (BCN), OCHA ROLAC, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CHL/ADM1/geoBoundaries-CHL-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}

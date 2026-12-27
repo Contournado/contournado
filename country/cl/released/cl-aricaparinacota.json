@@ -1,0 +1,67 @@
+{
+ "code": "cl-aricaparinacota",
+ "name": "Regi\u00f3n de Arica y Parinacota",
+ "bounds": [
+  -70.37912,
+  -19.22934,
+  -68.91165,
+  -17.4984
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "cl-aricaparinacota-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 35766129,
+   "sha256": "4b6efa1038e2af443ce37771c0b1316a2729814045c12b5c8b124ba0c3b059a6"
+  },
+  {
+   "name": "cl-aricaparinacota-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 48164958,
+   "sha256": "31a4035dc71226df782c1f3b051e8f47df9897c7a18efca8c1bad2f6d5ce285a"
+  },
+  {
+   "name": "cl-aricaparinacota-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 69378144,
+   "sha256": "8ec48ae081a35da3a10a3c33d374e8ae52035db095d626c1abe2ea88181fe440"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "La Biblioteca del Congreso Nacional de Chile (BCN), OCHA ROLAC, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CHL/ADM1/geoBoundaries-CHL-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
