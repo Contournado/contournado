@@ -1,0 +1,172 @@
+{
+ "code": "gy-ud",
+ "name": "Upper Demerara-Berbice",
+ "wikidata": "Q1309042",
+ "capital": [
+  "Linden"
+ ],
+ "area_km2": 16128.9,
+ "population": 45499,
+ "population_year": "2022",
+ "density_km2": 2.82,
+ "subdivisions": [
+  [
+   "Neighbourhood Councils",
+   [
+    "X-1 Right Bank Essequibo",
+    "X-2 Torani/Bulletwood"
+   ]
+  ]
+ ],
+ "mean_m": 75.0,
+ "high": {
+  "m": 472.0,
+  "at": [
+   -58.42092,
+   4.64239
+  ]
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 1456.3,
+  "trails": 12.4,
+  "tracks": 223.6,
+  "streams": 864.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 472.0,
+   "at": [
+    -58.42092,
+    4.64239
+   ]
+  },
+  {
+   "name": null,
+   "m": 460.0,
+   "at": [
+    -58.43156,
+    4.66121
+   ]
+  },
+  {
+   "name": null,
+   "m": 455.5,
+   "at": [
+    -58.69695,
+    4.92874
+   ]
+  },
+  {
+   "name": null,
+   "m": 451.0,
+   "at": [
+    -58.7057,
+    4.94756
+   ]
+  },
+  {
+   "name": null,
+   "m": 449.5,
+   "at": [
+    -58.71995,
+    4.94328
+   ]
+  },
+  {
+   "name": null,
+   "m": 449.5,
+   "at": [
+    -58.41508,
+    4.68926
+   ]
+  },
+  {
+   "name": null,
+   "m": 449.0,
+   "at": [
+    -58.71617,
+    4.95816
+   ]
+  },
+  {
+   "name": null,
+   "m": 444.0,
+   "at": [
+    -58.69317,
+    4.95645
+   ]
+  },
+  {
+   "name": null,
+   "m": 443.5,
+   "at": [
+    -58.7057,
+    5.0122
+   ]
+  },
+  {
+   "name": null,
+   "m": 441.5,
+   "at": [
+    -58.7227,
+    5.011
+   ]
+  }
+ ],
+ "extent_km": [
+  209.6,
+  141.3
+ ],
+ "bounds": [
+  -58.9067,
+  4.6166,
+  -57.6311,
+  6.5018
+ ],
+ "neighbors": [
+  [
+   "gy-cu",
+   "Cuyuni-Mazaruni",
+   "gy"
+  ],
+  [
+   "gy-de",
+   "Demerara-Mahaica",
+   "gy"
+  ],
+  [
+   "gy-eb",
+   "East Berbice-Corentyne",
+   "gy"
+  ],
+  [
+   "gy-es",
+   "Essequibo Islands-West Demerara",
+   "gy"
+  ],
+  [
+   "gy-ma",
+   "Mahaica-Berbice",
+   "gy"
+  ],
+  [
+   "gy-pt",
+   "Potaro-Siparuni",
+   "gy"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -58.69695,
+   4.92874
+  ]
+ }
+}

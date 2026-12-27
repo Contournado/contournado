@@ -1,0 +1,172 @@
+{
+ "code": "gy-cu",
+ "name": "Cuyuni-Mazaruni",
+ "wikidata": "Q1146777",
+ "capital": [
+  "Bartica"
+ ],
+ "area_km2": 47648.2,
+ "population": 30324,
+ "population_year": "2022",
+ "density_km2": 0.64,
+ "subdivisions": [
+  [
+   "Neighbourhood Councils",
+   [
+    "VII-1  Cuyuni",
+    "VII-2 Mazaruni/L.B.E.Rive"
+   ]
+  ]
+ ],
+ "mean_m": 331.6,
+ "high": {
+  "m": 2336.0,
+  "at": [
+   -60.65063,
+   5.23002
+  ]
+ },
+ "low": {
+  "m": 0.5
+ },
+ "km": {
+  "roads": 1219.6,
+  "trails": 77.9,
+  "tracks": 610.9,
+  "streams": 3103.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 2336.0,
+   "at": [
+    -60.65063,
+    5.23002
+   ]
+  },
+  {
+   "name": null,
+   "m": 2313.5,
+   "at": [
+    -60.74641,
+    5.21806
+   ]
+  },
+  {
+   "name": null,
+   "m": 2295.5,
+   "at": [
+    -60.74555,
+    5.23344
+   ]
+  },
+  {
+   "name": null,
+   "m": 2280.0,
+   "at": [
+    -60.72787,
+    5.21327
+   ]
+  },
+  {
+   "name": "Maringma Tepui",
+   "m": 2129.5,
+   "at": [
+    -60.58471,
+    5.21669
+   ]
+  },
+  {
+   "name": "Mount Ayanganna",
+   "m": 2050.0,
+   "at": [
+    -59.98836,
+    5.38608
+   ]
+  },
+  {
+   "name": null,
+   "m": 1970.0,
+   "at": [
+    -60.67277,
+    5.23002
+   ]
+  },
+  {
+   "name": null,
+   "m": 1871.0,
+   "at": [
+    -60.70247,
+    5.22387
+   ]
+  },
+  {
+   "name": null,
+   "m": 1790.0,
+   "at": [
+    -61.29624,
+    5.88525
+   ]
+  },
+  {
+   "name": null,
+   "m": 1751.5,
+   "at": [
+    -60.84477,
+    5.33036
+   ]
+  }
+ ],
+ "extent_km": [
+  225.7,
+  314.8
+ ],
+ "bounds": [
+  -61.4149,
+  5.1726,
+  -58.5702,
+  7.2026
+ ],
+ "neighbors": [
+  [
+   "gy-ba",
+   "Barina-Waini",
+   "gy"
+  ],
+  [
+   "gy-es",
+   "Essequibo Islands-West Demerara",
+   "gy"
+  ],
+  [
+   "gy-pm",
+   "Pomeroon-Supenaam",
+   "gy"
+  ],
+  [
+   "gy-pt",
+   "Potaro-Siparuni",
+   "gy"
+  ],
+  [
+   "gy-ud",
+   "Upper Demerara-Berbice",
+   "gy"
+  ],
+  [
+   "ve-f",
+   "Bolívar",
+   "ve"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -60.65063,
+   5.23002
+  ]
+ }
+}
