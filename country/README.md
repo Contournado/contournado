@@ -56,6 +56,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [gp](gp/) | Guadeloupe | the whole country | 15 MB | [gp-v1](https://github.com/Contournado/contournado/releases/tag/gp-v1) | https://contournado.com/country/gp/ |
 | [gt](gt/) | Guatemala | 23 districts | 2.4 GB | [gt-v1](https://github.com/Contournado/contournado/releases/tag/gt-v1) | https://contournado.com/country/gt/ |
 | [gg](gg/) | Guernsey | the whole country | 1 MB | [gg-v1](https://github.com/Contournado/contournado/releases/tag/gg-v1) | https://contournado.com/country/gg/ |
+| [gy](gy/) | Guyana | 11 districts | 1.9 GB | [gy-v1](https://github.com/Contournado/contournado/releases/tag/gy-v1) | https://contournado.com/country/gy/ |
 | [ht](ht/) | Haiti | 10 districts | 584 MB | [ht-v1](https://github.com/Contournado/contournado/releases/tag/ht-v1) | https://contournado.com/country/ht/ |
 | [hm](hm/) | Heard Island and McDonald Islands | the whole country | 5 MB | [hm-v1](https://github.com/Contournado/contournado/releases/tag/hm-v1) | https://contournado.com/country/hm/ |
 | [hn](hn/) | Honduras | 19 districts | 2.4 GB | [hn-v1](https://github.com/Contournado/contournado/releases/tag/hn-v1) | https://contournado.com/country/hn/ |
