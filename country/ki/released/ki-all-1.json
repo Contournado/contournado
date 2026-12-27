@@ -1,0 +1,71 @@
+{
+ "code": "ki-all-1",
+ "name": "Kiribati, part 1",
+ "bounds": [
+  -174.54341,
+  -11.46111,
+  -150.20641,
+  4.69934
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "ki-all-1-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 36580,
+   "sha256": "18e64a8ae3097fb2ad9d88cfeed2b485fc163321cd007e855e15cc7827ace8c4"
+  },
+  {
+   "name": "ki-all-1-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 57326,
+   "sha256": "756707e7800502747b8f8418980b613ba86fa4aa834e8d77f9edc89998631b93"
+  },
+  {
+   "name": "ki-all-1-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 897416,
+   "sha256": "fdde37270d6fa11ebdcd906e02d804c5cd4f110aeab7d242d999a8efc6ffe34a"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/KIR/ADM0/geoBoundaries-KIR-ADM0.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "part_of": {
+  "code": "ki-all",
+  "name": "Kiribati"
+ }
+}
