@@ -1,0 +1,226 @@
+{
+ "code": "br-se",
+ "name": "Sergipe",
+ "wikidata": "Q43783",
+ "capital": [
+  "Aracaju"
+ ],
+ "area_km2": 22854.7,
+ "population": 2210004,
+ "population_year": "2022",
+ "density_km2": 96.7,
+ "subdivisions": [
+  [
+   "municipality",
+   [
+    "Amparo do São Francisco",
+    "Aquidabã",
+    "Aracaju",
+    "Arauá",
+    "Areia Branca",
+    "Barra dos Coqueiros",
+    "Boquim",
+    "Brejo Grande",
+    "Campo do Brito",
+    "Canhoba",
+    "Canindé de São Francisco",
+    "Capela",
+    "Carira",
+    "Carmópolis",
+    "Cedro de São João",
+    "Cristinápolis",
+    "Cumbe",
+    "Divina Pastora",
+    "Estância",
+    "Feira Nova",
+    "Frei Paulo",
+    "Gararu",
+    "General Maynard",
+    "Gracho Cardoso",
+    "Ilha das Flores",
+    "Indiaroba",
+    "Itabaiana",
+    "Itabaianinha",
+    "Itabi",
+    "Itaporanga d'Ajuda",
+    "Japaratuba",
+    "Japoatã",
+    "Lagarto",
+    "Laranjeiras",
+    "Macambira",
+    "Malhada dos Bois",
+    "Malhador",
+    "Maruim",
+    "Moita Bonita",
+    "Monte Alegre de Sergipe",
+    "Muribeca",
+    "Neópolis",
+    "Nossa Senhora Aparecida",
+    "Nossa Senhora da Glória",
+    "Nossa Senhora das Dores",
+    "Nossa Senhora de Lourdes",
+    "Nossa Senhora do Socorro",
+    "Pacatuba",
+    "Pedra Mole",
+    "Pedrinhas",
+    "Piaçabuçu",
+    "Pirambu",
+    "Porto da Folha",
+    "Poço Redondo",
+    "Poço Verde",
+    "Propriá",
+    "Riachuelo",
+    "Riachão do Dantas",
+    "Ribeirópolis",
+    "Rosário do Catete",
+    "Salgado",
+    "Santa Luzia do Itanhy",
+    "Santana do São Francisco",
+    "Santo Amaro das Brotas",
+    "Simão Dias",
+    "Siriri",
+    "São Brás",
+    "São Cristóvão",
+    "São Domingos",
+    "São Francisco",
+    "São Miguel do Aleixo",
+    "Telha",
+    "Tobias Barreto",
+    "Tomar do Geru",
+    "Umbaúba"
+   ]
+  ]
+ ],
+ "mean_m": 143.9,
+ "high": {
+  "m": 731.0,
+  "at": [
+   -37.86859,
+   -9.98195
+  ],
+  "name": "Serra Negra"
+ },
+ "low": {
+  "m": -15.5
+ },
+ "km": {
+  "roads": 30780.3,
+  "trails": 604.9,
+  "tracks": 1477.2,
+  "streams": 9156.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 20,
+ "summits": [
+  {
+   "name": "Serra Negra",
+   "m": 731.0,
+   "at": [
+    -37.86859,
+    -9.98195
+   ]
+  },
+  {
+   "name": null,
+   "m": 701.0,
+   "at": [
+    -37.8861,
+    -9.98229
+   ]
+  },
+  {
+   "name": "Serra de Itabaiana",
+   "m": 659.0,
+   "at": [
+    -37.36184,
+    -10.73828
+   ]
+  },
+  {
+   "name": null,
+   "m": 658.0,
+   "at": [
+    -37.85211,
+    -9.99007
+   ]
+  },
+  {
+   "name": null,
+   "m": 642.0,
+   "at": [
+    -37.89605,
+    -9.95456
+   ]
+  },
+  {
+   "name": null,
+   "m": 640.5,
+   "at": [
+    -37.8861,
+    -9.96488
+   ]
+  },
+  {
+   "name": null,
+   "m": 628.5,
+   "at": [
+    -37.95699,
+    -10.81602
+   ]
+  },
+  {
+   "name": null,
+   "m": 626.0,
+   "at": [
+    -37.88661,
+    -9.93985
+   ]
+  },
+  {
+   "name": "Cruzeiro",
+   "m": 612.5,
+   "at": [
+    -37.58981,
+    -10.73086
+   ]
+  },
+  {
+   "name": null,
+   "m": 601.5,
+   "at": [
+    -37.96592,
+    -10.83541
+   ]
+  }
+ ],
+ "extent_km": [
+  221.6,
+  205.7
+ ],
+ "bounds": [
+  -38.18,
+  -11.5545,
+  -36.3005,
+  -9.5613
+ ],
+ "neighbors": [
+  [
+   "br-al",
+   "Alagoas",
+   "br"
+  ],
+  [
+   "br-ba",
+   "Bahia",
+   "br"
+  ]
+ ],
+ "sample": {
+  "name": "Serra de Itabaiana",
+  "at": [
+   -37.36184,
+   -10.73828
+  ]
+ }
+}
