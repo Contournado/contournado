@@ -1,0 +1,171 @@
+{
+ "code": "br-ap",
+ "name": "Amapa",
+ "wikidata": "Q40130",
+ "capital": [
+  "Macapá"
+ ],
+ "area_km2": 143762.1,
+ "population": 733759,
+ "population_year": "2022",
+ "density_km2": 5.1,
+ "subdivisions": [
+  [
+   "municipality",
+   [
+    "Amapá",
+    "Calçoene",
+    "Cutias",
+    "Ferreira Gomes",
+    "Itaubal",
+    "Laranjal do Jari",
+    "Macapá",
+    "Mazagão",
+    "Oiapoque",
+    "Pedra Branca do Amapari",
+    "Porto Grande",
+    "Pracuúba",
+    "Santana",
+    "Serra do Navio",
+    "Tartarugalzinho",
+    "Vitória do Jari"
+   ]
+  ]
+ ],
+ "mean_m": 132.2,
+ "high": {
+  "m": 768.0,
+  "at": [
+   -54.87765,
+   2.36765
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 7497.4,
+  "trails": 271.7,
+  "tracks": 810.6,
+  "streams": 12325.6,
+  "rail": 18.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 35,
+ "summits": [
+  {
+   "name": null,
+   "m": 768.0,
+   "at": [
+    -54.87765,
+    2.36765
+   ]
+  },
+  {
+   "name": null,
+   "m": 696.5,
+   "at": [
+    -54.64437,
+    2.0112
+   ]
+  },
+  {
+   "name": null,
+   "m": 695.0,
+   "at": [
+    -54.89001,
+    2.37537
+   ]
+  },
+  {
+   "name": null,
+   "m": 694.0,
+   "at": [
+    -54.80418,
+    2.37108
+   ]
+  },
+  {
+   "name": null,
+   "m": 686.0,
+   "at": [
+    -54.76745,
+    2.32666
+   ]
+  },
+  {
+   "name": null,
+   "m": 686.0,
+   "at": [
+    -54.62119,
+    1.98907
+   ]
+  },
+  {
+   "name": null,
+   "m": 676.5,
+   "at": [
+    -54.78976,
+    2.34518
+   ]
+  },
+  {
+   "name": null,
+   "m": 675.5,
+   "at": [
+    -54.89156,
+    2.35324
+   ]
+  },
+  {
+   "name": null,
+   "m": 670.5,
+   "at": [
+    -54.30945,
+    2.1155
+   ]
+  },
+  {
+   "name": null,
+   "m": 664.0,
+   "at": [
+    -54.84521,
+    2.28944
+   ]
+  }
+ ],
+ "extent_km": [
+  643.6,
+  555.5
+ ],
+ "bounds": [
+  -54.913,
+  -1.2822,
+  -49.9205,
+  4.506
+ ],
+ "neighbors": [
+  [
+   "br-pa",
+   "Para",
+   "br"
+  ],
+  [
+   "gf-all",
+   "French Guiana",
+   "gf"
+  ],
+  [
+   "sr-si",
+   "Sipaliwini",
+   "sr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -54.64437,
+   2.0112
+  ]
+ }
+}

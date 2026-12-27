@@ -1,0 +1,253 @@
+{
+ "code": "br-am",
+ "name": "Amazonas",
+ "wikidata": "Q40040",
+ "capital": [
+  "Manaus"
+ ],
+ "area_km2": 1576601.2,
+ "population": 3941613,
+ "population_year": "2022",
+ "density_km2": 2.5,
+ "subdivisions": [
+  [
+   "municipality",
+   [
+    "Alvarães",
+    "Amaturá",
+    "Anamã",
+    "Anori",
+    "Apuí",
+    "Atalaia do Norte",
+    "Autazes",
+    "Barcelos",
+    "Barreirinha",
+    "Benjamin Constant",
+    "Beruri",
+    "Boa Vista do Ramos",
+    "Boca do Acre",
+    "Borba",
+    "Caapiranga",
+    "Canutama",
+    "Carauari",
+    "Careiro",
+    "Careiro da Várzea",
+    "Coari",
+    "Codajás",
+    "Eirunepé",
+    "Envira",
+    "Fonte Boa",
+    "Guajará",
+    "Humaitá",
+    "Ipixuna",
+    "Iranduba",
+    "Itacoatiara",
+    "Itamarati",
+    "Itapiranga",
+    "Japurá",
+    "Juruá",
+    "Jutaí",
+    "Lábrea",
+    "Manacapuru",
+    "Manaquiri",
+    "Manaus",
+    "Manicoré",
+    "Maraã",
+    "Maués",
+    "Nhamundá",
+    "Nova Olinda do Norte",
+    "Novo Airão",
+    "Novo Aripuanã",
+    "Parintins",
+    "Pauini",
+    "Presidente Figueiredo",
+    "Rio Preto da Eva",
+    "Santa Isabel do Rio Negro",
+    "Santo Antônio do Içá",
+    "Silves",
+    "São Gabriel da Cachoeira",
+    "São Paulo de Olivença",
+    "São Sebastião do Uatumã",
+    "Tabatinga",
+    "Tapauá",
+    "Tefé",
+    "Tonantins",
+    "Uarini",
+    "Urucará",
+    "Urucurituba"
+   ]
+  ]
+ ],
+ "mean_m": 105.0,
+ "high": {
+  "m": 2757.5,
+  "at": [
+   -66.00423,
+   0.80687
+  ],
+  "name": "Pico Phelps"
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 26595.7,
+  "trails": 1581.1,
+  "tracks": 6202.8,
+  "streams": 133157.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 27,
+ "summits": [
+  {
+   "name": "Pico Phelps",
+   "m": 2757.5,
+   "at": [
+    -66.00423,
+    0.80687
+   ]
+  },
+  {
+   "name": null,
+   "m": 2618.5,
+   "at": [
+    -65.93917,
+    0.83536
+   ]
+  },
+  {
+   "name": null,
+   "m": 2580.5,
+   "at": [
+    -65.94329,
+    0.81528
+   ]
+  },
+  {
+   "name": null,
+   "m": 2573.0,
+   "at": [
+    -66.03101,
+    0.8139
+   ]
+  },
+  {
+   "name": null,
+   "m": 2519.0,
+   "at": [
+    -66.03204,
+    0.80343
+   ]
+  },
+  {
+   "name": null,
+   "m": 2516.5,
+   "at": [
+    -65.9493,
+    0.80601
+   ]
+  },
+  {
+   "name": null,
+   "m": 2497.5,
+   "at": [
+    -65.99856,
+    0.82712
+   ]
+  },
+  {
+   "name": null,
+   "m": 2482.0,
+   "at": [
+    -65.96732,
+    0.83433
+   ]
+  },
+  {
+   "name": null,
+   "m": 2479.5,
+   "at": [
+    -65.95479,
+    0.8587
+   ]
+  },
+  {
+   "name": null,
+   "m": 2471.5,
+   "at": [
+    -65.33406,
+    0.49034
+   ]
+  }
+ ],
+ "extent_km": [
+  1337.4,
+  1968.5
+ ],
+ "bounds": [
+  -73.8491,
+  -9.7671,
+  -56.1282,
+  2.2597
+ ],
+ "neighbors": [
+  [
+   "br-ac",
+   "Acre",
+   "br"
+  ],
+  [
+   "br-mt",
+   "Mato Grosso",
+   "br"
+  ],
+  [
+   "br-pa",
+   "Para",
+   "br"
+  ],
+  [
+   "br-ro",
+   "Rondonia",
+   "br"
+  ],
+  [
+   "br-rr",
+   "Roraima",
+   "br"
+  ],
+  [
+   "co-amazonas",
+   "Amazonas",
+   "co"
+  ],
+  [
+   "ve-z",
+   "Amazonas",
+   "ve"
+  ],
+  [
+   "co-guainia",
+   "Guainía",
+   "co"
+  ],
+  [
+   "pe-loreto",
+   "Loreto",
+   "pe"
+  ],
+  [
+   "co-vaupes",
+   "Vaupés",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": "Pico Phelps",
+  "at": [
+   -66.00423,
+   0.80687
+  ]
+ }
+}

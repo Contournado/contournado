@@ -1,0 +1,192 @@
+{
+ "code": "br-ac",
+ "name": "Acre",
+ "wikidata": "Q40780",
+ "capital": [
+  "Rio Branco"
+ ],
+ "area_km2": 157509.7,
+ "population": 830018,
+ "population_year": "2022",
+ "density_km2": 5.27,
+ "subdivisions": [
+  [
+   "municipality",
+   [
+    "Acrelândia",
+    "Assis Brasil",
+    "Brasiléia",
+    "Bujari",
+    "Capixaba",
+    "Cruzeiro do Sul",
+    "Epitaciolândia",
+    "Feijó",
+    "Jordão",
+    "Manoel Urbano",
+    "Marechal Thaumaturgo",
+    "Mâncio Lima",
+    "Plácido de Castro",
+    "Porto Acre",
+    "Porto Walter",
+    "Rio Branco",
+    "Rodrigues Alves",
+    "Santa Rosa do Purus",
+    "Sena Madureira",
+    "Senador Guiomard",
+    "Tarauacá",
+    "Xapuri"
+   ]
+  ]
+ ],
+ "mean_m": 244.2,
+ "high": {
+  "m": 766.5,
+  "at": [
+   -73.72865,
+   -7.22616
+  ]
+ },
+ "low": {
+  "m": 110.5
+ },
+ "km": {
+  "roads": 15695.8,
+  "trails": 649.7,
+  "tracks": 3095.5,
+  "streams": 22328.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 766.5,
+   "at": [
+    -73.72865,
+    -7.22616
+   ]
+  },
+  {
+   "name": null,
+   "m": 765.5,
+   "at": [
+    -73.71903,
+    -7.22735
+   ]
+  },
+  {
+   "name": null,
+   "m": 756.0,
+   "at": [
+    -73.71732,
+    -7.27384
+   ]
+  },
+  {
+   "name": null,
+   "m": 752.5,
+   "at": [
+    -73.69929,
+    -7.29155
+   ]
+  },
+  {
+   "name": null,
+   "m": 715.0,
+   "at": [
+    -73.78152,
+    -7.13266
+   ]
+  },
+  {
+   "name": null,
+   "m": 695.5,
+   "at": [
+    -73.73586,
+    -7.21714
+   ]
+  },
+  {
+   "name": null,
+   "m": 661.0,
+   "at": [
+    -73.72109,
+    -7.24166
+   ]
+  },
+  {
+   "name": null,
+   "m": 658.5,
+   "at": [
+    -73.67784,
+    -7.33003
+   ]
+  },
+  {
+   "name": null,
+   "m": 657.5,
+   "at": [
+    -73.79165,
+    -7.14492
+   ]
+  },
+  {
+   "name": null,
+   "m": 643.5,
+   "at": [
+    -73.61209,
+    -7.86006
+   ]
+  }
+ ],
+ "extent_km": [
+  447.9,
+  817.3
+ ],
+ "bounds": [
+  -74.0405,
+  -11.1402,
+  -66.6047,
+  -7.112
+ ],
+ "neighbors": [
+  [
+   "br-am",
+   "Amazonas",
+   "br"
+  ],
+  [
+   "br-ro",
+   "Rondonia",
+   "br"
+  ],
+  [
+   "pe-loreto",
+   "Loreto",
+   "pe"
+  ],
+  [
+   "pe-madredios",
+   "Madre de Dios",
+   "pe"
+  ],
+  [
+   "bo-n",
+   "Pando",
+   "bo"
+  ],
+  [
+   "pe-ucayali",
+   "Ucayali",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -73.72865,
+   -7.22616
+  ]
+ }
+}

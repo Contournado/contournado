@@ -1,0 +1,252 @@
+{
+ "code": "br-al",
+ "name": "Alagoas",
+ "wikidata": "Q40885",
+ "capital": [
+  "Maceió"
+ ],
+ "area_km2": 27778.7,
+ "population": 3127683,
+ "population_year": "2022",
+ "density_km2": 112.59,
+ "subdivisions": [
+  [
+   "municipality",
+   [
+    "Anadia",
+    "Arapiraca",
+    "Atalaia",
+    "Barra de Santo Antônio",
+    "Barra de São Miguel",
+    "Batalha",
+    "Belo Monte",
+    "Belém",
+    "Boca da Mata",
+    "Branquinha",
+    "Cacimbinhas",
+    "Cajueiro",
+    "Campo Alegre",
+    "Campo Grande",
+    "Canapi",
+    "Capela",
+    "Carneiros",
+    "Chã Preta",
+    "Coité do Nóia",
+    "Colônia Leopoldina",
+    "Coqueiro Seco",
+    "Coruripe",
+    "Craíbas",
+    "Delmiro Gouveia",
+    "Dois Riachos",
+    "Estrela de Alagoas",
+    "Feira Grande",
+    "Feliz Deserto",
+    "Flexeiras",
+    "Girau do Ponciano",
+    "Ibateguara",
+    "Igaci",
+    "Igreja Nova",
+    "Inhapi",
+    "Jacaré dos Homens",
+    "Jacuípe",
+    "Japaratinga",
+    "Jaramataia",
+    "Jequiá da Praia",
+    "Joaquim Gomes",
+    "Jundiá",
+    "Junqueiro",
+    "Lagoa da Canoa",
+    "Limoeiro de Anadia",
+    "Maceió",
+    "Major Isidoro",
+    "Mar Vermelho",
+    "Maragogi",
+    "Maravilha",
+    "Marechal Deodoro",
+    "Maribondo",
+    "Mata Grande",
+    "Matriz de Camaragibe",
+    "Messias",
+    "Monteirópolis",
+    "Murici",
+    "Novo Lino",
+    "Olho d'Água das Flores",
+    "Olho d'Água do Casado",
+    "Olho d'Água Grande",
+    "Olivença",
+    "Ouro Branco",
+    "Palestina",
+    "Palmeira dos Índios",
+    "Pariconha",
+    "Paripueira",
+    "Passo de Camaragibe",
+    "Paulo Jacinto",
+    "Penedo",
+    "Pilar",
+    "Pindoba",
+    "Piranhas",
+    "Porto Calvo",
+    "Porto de Pedras",
+    "Porto Real do Colégio",
+    "Poço das Trincheiras",
+    "Pão de Açúcar",
+    "Rio Largo",
+    "Roteiro",
+    "Santa Luzia do Norte",
+    "Santana do Ipanema",
+    "Satuba",
+    "Senador Rui Palmeira",
+    "São José da Coroa Grande",
+    "São José da Tapera",
+    "São Luís do Quitunde",
+    "São Miguel dos Campos",
+    "São Miguel dos Milagres",
+    "São Sebastião",
+    "Tanque d'Arca",
+    "Taquarana",
+    "Teotônio Vilela",
+    "Traipu",
+    "União dos Palmares",
+    "Viçosa",
+    "Água Branca"
+   ]
+  ]
+ ],
+ "mean_m": 188.8,
+ "high": {
+  "m": 850.5,
+  "at": [
+   -37.76782,
+   -9.12964
+  ],
+  "name": "Serra Santa Cruz"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 39307.1,
+  "trails": 641.4,
+  "tracks": 5823.9,
+  "streams": 4171.5,
+  "rail": 32.4
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": "Serra Santa Cruz",
+   "m": 850.5,
+   "at": [
+    -37.76782,
+    -9.12964
+   ]
+  },
+  {
+   "name": null,
+   "m": 833.0,
+   "at": [
+    -37.33935,
+    -9.24385
+   ]
+  },
+  {
+   "name": null,
+   "m": 812.5,
+   "at": [
+    -37.71804,
+    -9.13099
+   ]
+  },
+  {
+   "name": null,
+   "m": 806.5,
+   "at": [
+    -37.72559,
+    -8.95248
+   ]
+  },
+  {
+   "name": null,
+   "m": 805.5,
+   "at": [
+    -37.32717,
+    -9.24402
+   ]
+  },
+  {
+   "name": null,
+   "m": 799.5,
+   "at": [
+    -37.73314,
+    -9.10405
+   ]
+  },
+  {
+   "name": null,
+   "m": 795.5,
+   "at": [
+    -37.75924,
+    -8.94248
+   ]
+  },
+  {
+   "name": null,
+   "m": 788.5,
+   "at": [
+    -37.95545,
+    -9.22742
+   ]
+  },
+  {
+   "name": null,
+   "m": 781.0,
+   "at": [
+    -36.34887,
+    -9.22572
+   ]
+  },
+  {
+   "name": null,
+   "m": 779.5,
+   "at": [
+    -37.7395,
+    -8.95587
+   ]
+  }
+ ],
+ "extent_km": [
+  181.8,
+  347.0
+ ],
+ "bounds": [
+  -38.1742,
+  -10.4446,
+  -35.0124,
+  -8.8094
+ ],
+ "neighbors": [
+  [
+   "br-ba",
+   "Bahia",
+   "br"
+  ],
+  [
+   "br-pe",
+   "Pernambuco",
+   "br"
+  ],
+  [
+   "br-se",
+   "Sergipe",
+   "br"
+  ]
+ ],
+ "sample": {
+  "name": "Serra Santa Cruz",
+  "at": [
+   -37.76782,
+   -9.12964
+  ]
+ }
+}
