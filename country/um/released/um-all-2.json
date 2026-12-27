@@ -1,0 +1,71 @@
+{
+ "code": "um-all-2",
+ "name": "United States Minor Outlying Islands, part 2",
+ "bounds": [
+  166.6194,
+  19.27558,
+  166.65235,
+  19.30573
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "um-all-2-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 1439,
+   "sha256": "d248786a8b54a5a51267331bee81ed4e45e26cf2f41aac377f411e91c9a5e90d"
+  },
+  {
+   "name": "um-all-2-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 4405,
+   "sha256": "4b515bcdc4bfe1f242940e5d54fcfdbeaea6a53a2ac6314a4c1031f4006a968e"
+  },
+  {
+   "name": "um-all-2-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 413923,
+   "sha256": "a6ae82ba34ae17b8bf5c3a4a2d89fe92898f7e1654aef55cac84331d1e1b8e03"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Natural Earth",
+   "license": "Public domain",
+   "url": "https://www.naturalearthdata.com/",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "part_of": {
+  "code": "um-all",
+  "name": "United States Minor Outlying Islands"
+ }
+}
