@@ -1,0 +1,125 @@
+{
+ "code": "pm-all",
+ "name": "Saint Pierre and Miquelon",
+ "wikidata": "Q34617",
+ "capital": [
+  "Saint-Pierre"
+ ],
+ "area_km2": 210.6,
+ "population": 5974,
+ "population_year": "2019",
+ "density_km2": 28.37,
+ "mean_m": 77.1,
+ "high": {
+  "m": 240.0,
+  "at": [
+   -56.30261,
+   47.04398
+  ],
+  "name": "Morne de la Grande Montagne",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.5
+ },
+ "summits": [
+  {
+   "name": "Morne de la Grande Montagne",
+   "m": 240.0,
+   "at": [
+    -56.30261,
+    47.04398
+   ]
+  },
+  {
+   "name": null,
+   "m": 220.0,
+   "at": [
+    -56.29146,
+    47.0503
+   ]
+  },
+  {
+   "name": null,
+   "m": 218.0,
+   "at": [
+    -56.33094,
+    47.02596
+   ]
+  },
+  {
+   "name": null,
+   "m": 218.0,
+   "at": [
+    -56.31892,
+    47.02023
+   ]
+  },
+  {
+   "name": null,
+   "m": 216.0,
+   "at": [
+    -56.32253,
+    47.03544
+   ]
+  },
+  {
+   "name": null,
+   "m": 206.5,
+   "at": [
+    -56.18194,
+    46.80082
+   ]
+  },
+  {
+   "name": null,
+   "m": 190.5,
+   "at": [
+    -56.35428,
+    46.8559
+   ]
+  },
+  {
+   "name": null,
+   "m": 185.0,
+   "at": [
+    -56.3263,
+    46.84346
+   ]
+  },
+  {
+   "name": null,
+   "m": 178.5,
+   "at": [
+    -56.33901,
+    46.8256
+   ]
+  },
+  {
+   "name": null,
+   "m": 176.5,
+   "at": [
+    -56.28425,
+    46.88453
+   ]
+  }
+ ],
+ "extent_km": [
+  43.7,
+  21.2
+ ],
+ "bounds": [
+  -56.4055,
+  46.7509,
+  -56.1263,
+  47.1438
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Morne de la Grande Montagne",
+  "at": [
+   -56.30261,
+   47.04398
+  ]
+ }
+}

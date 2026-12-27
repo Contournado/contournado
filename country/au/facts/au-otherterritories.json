@@ -1,0 +1,141 @@
+{
+ "code": "au-otherterritories",
+ "name": "Other Territories",
+ "area_km2": 255.7,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Christmas Island",
+    "Unincorp. Other Territories"
+   ]
+  ]
+ ],
+ "mean_m": 121.1,
+ "high": {
+  "m": 356.5,
+  "at": [
+   105.58059,
+   -10.48351
+  ],
+  "name": "Murray Hill"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 216.3,
+  "trails": 69.7,
+  "tracks": 202.1,
+  "streams": 95.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": "Murray Hill",
+   "m": 356.5,
+   "at": [
+    105.58059,
+    -10.48351
+   ]
+  },
+  {
+   "name": null,
+   "m": 342.5,
+   "at": [
+    105.58728,
+    -10.47692
+   ]
+  },
+  {
+   "name": "Mount Bates",
+   "m": 316.0,
+   "at": [
+    167.93984,
+    -29.01121
+   ]
+  },
+  {
+   "name": null,
+   "m": 315.5,
+   "at": [
+    105.66573,
+    -10.51726
+   ]
+  },
+  {
+   "name": null,
+   "m": 315.0,
+   "at": [
+    105.67912,
+    -10.43539
+   ]
+  },
+  {
+   "name": null,
+   "m": 315.0,
+   "at": [
+    105.6671,
+    -10.44907
+   ]
+  },
+  {
+   "name": null,
+   "m": 311.0,
+   "at": [
+    105.66092,
+    -10.5306
+   ]
+  },
+  {
+   "name": null,
+   "m": 310.0,
+   "at": [
+    105.69715,
+    -10.43708
+   ]
+  },
+  {
+   "name": null,
+   "m": 296.5,
+   "at": [
+    105.65217,
+    -10.51439
+   ]
+  },
+  {
+   "name": null,
+   "m": 296.0,
+   "at": [
+    105.65406,
+    -10.46612
+   ]
+  }
+ ],
+ "extent_km": [
+  2756.5,
+  7304.4
+ ],
+ "bounds": [
+  96.817,
+  -35.2008,
+  167.998,
+  -10.4124
+ ],
+ "neighbors": [
+  [
+   "au-newsouthwales",
+   "New South Wales",
+   "au"
+  ]
+ ],
+ "sample": {
+  "name": "Murray Hill",
+  "at": [
+   105.58059,
+   -10.48351
+  ]
+ }
+}

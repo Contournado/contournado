@@ -1,0 +1,175 @@
+{
+ "code": "au-northernterritory",
+ "name": "Northern Territory",
+ "wikidata": "Q3235",
+ "capital": [
+  "Darwin"
+ ],
+ "area_km2": 1348135.5,
+ "population": 262200,
+ "population_year": "2024",
+ "density_km2": 0.19,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Alice Springs",
+    "Barkly",
+    "Belyuen",
+    "Central Desert",
+    "Coomalie",
+    "Darwin",
+    "Darwin Waterfront Precinct",
+    "East Arnhem",
+    "Katherine",
+    "Litchfield",
+    "MacDonnell",
+    "Palmerston",
+    "Roper Gulf",
+    "Tiwi Islands",
+    "Unincorporated NT",
+    "Victoria Daly",
+    "Wagait",
+    "West Arnhem",
+    "West Daly"
+   ]
+  ]
+ ],
+ "mean_m": 295.4,
+ "high": {
+  "m": 1514.0,
+  "at": [
+   132.3953,
+   -23.40095
+  ],
+  "name": "Mount Zeil"
+ },
+ "low": {
+  "m": -97.5
+ },
+ "km": {
+  "roads": 37135.3,
+  "trails": 6214.9,
+  "tracks": 42122.8,
+  "streams": 46076.1,
+  "rail": 1695.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 920,
+ "summits": [
+  {
+   "name": "Mount Zeil",
+   "m": 1514.0,
+   "at": [
+    132.3953,
+    -23.40095
+   ]
+  },
+  {
+   "name": "Mount Edward",
+   "m": 1413.0,
+   "at": [
+    131.91241,
+    -23.35636
+   ]
+  },
+  {
+   "name": null,
+   "m": 1388.0,
+   "at": [
+    131.85851,
+    -23.34643
+   ]
+  },
+  {
+   "name": "Mount Giles",
+   "m": 1374.5,
+   "at": [
+    132.84144,
+    -23.64067
+   ]
+  },
+  {
+   "name": null,
+   "m": 1367.0,
+   "at": [
+    132.85758,
+    -23.63768
+   ]
+  },
+  {
+   "name": null,
+   "m": 1357.5,
+   "at": [
+    131.90143,
+    -23.34989
+   ]
+  },
+  {
+   "name": "Mount Sonder",
+   "m": 1355.0,
+   "at": [
+    132.58498,
+    -23.57649
+   ]
+  },
+  {
+   "name": null,
+   "m": 1333.0,
+   "at": [
+    131.84529,
+    -23.3458
+   ]
+  },
+  {
+   "name": null,
+   "m": 1325.0,
+   "at": [
+    132.37126,
+    -23.38976
+   ]
+  },
+  {
+   "name": null,
+   "m": 1307.5,
+   "at": [
+    132.88779,
+    -23.63454
+   ]
+  }
+ ],
+ "extent_km": [
+  1678.3,
+  950.2
+ ],
+ "bounds": [
+  129.0004,
+  -25.9986,
+  137.9991,
+  -10.9059
+ ],
+ "neighbors": [
+  [
+   "au-queensland",
+   "Queensland",
+   "au"
+  ],
+  [
+   "au-southaustralia",
+   "South Australia",
+   "au"
+  ],
+  [
+   "au-westernaustralia",
+   "Western Australia",
+   "au"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Zeil",
+  "at": [
+   132.3953,
+   -23.40095
+  ]
+ }
+}

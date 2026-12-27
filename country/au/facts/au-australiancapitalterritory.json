@@ -1,0 +1,140 @@
+{
+ "code": "au-australiancapitalterritory",
+ "name": "Australian Capital Territory",
+ "wikidata": "Q3258",
+ "capital": [
+  "Canberra"
+ ],
+ "area_km2": 2358.1,
+ "population": 481700,
+ "population_year": "2024",
+ "density_km2": 204.27,
+ "mean_m": 906.8,
+ "high": {
+  "m": 1912.0,
+  "at": [
+   148.7905,
+   -35.65931
+  ],
+  "name": "Bimberi Peak",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 431.5
+ },
+ "km": {
+  "roads": 3707.6,
+  "trails": 4774.3,
+  "tracks": 2542.3,
+  "streams": 1895.1,
+  "rail": 18.9
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 118,
+ "summits": [
+  {
+   "name": "Bimberi Peak",
+   "m": 1912.0,
+   "at": [
+    148.7905,
+    -35.65931
+   ]
+  },
+  {
+   "name": "Mount Gingera",
+   "m": 1854.5,
+   "at": [
+    148.78037,
+    -35.57726
+   ]
+  },
+  {
+   "name": null,
+   "m": 1845.5,
+   "at": [
+    148.77316,
+    -35.56818
+   ]
+  },
+  {
+   "name": "Mount Murray",
+   "m": 1844.0,
+   "at": [
+    148.79153,
+    -35.68971
+   ]
+  },
+  {
+   "name": "Mount Kelly",
+   "m": 1826.5,
+   "at": [
+    148.87771,
+    -35.71494
+   ]
+  },
+  {
+   "name": null,
+   "m": 1799.0,
+   "at": [
+    148.85968,
+    -35.76051
+   ]
+  },
+  {
+   "name": "Mount Namadgi",
+   "m": 1788.5,
+   "at": [
+    148.88972,
+    -35.69612
+   ]
+  },
+  {
+   "name": null,
+   "m": 1768.5,
+   "at": [
+    148.76853,
+    -35.60337
+   ]
+  },
+  {
+   "name": "Mount Ginini",
+   "m": 1764.5,
+   "at": [
+    148.77196,
+    -35.52936
+   ]
+  },
+  {
+   "name": "Mount Burbidge",
+   "m": 1742.0,
+   "at": [
+    148.89642,
+    -35.71229
+   ]
+  }
+ ],
+ "extent_km": [
+  88.5,
+  57.7
+ ],
+ "bounds": [
+  148.7628,
+  -35.9205,
+  149.3993,
+  -35.1244
+ ],
+ "neighbors": [
+  [
+   "au-newsouthwales",
+   "New South Wales",
+   "au"
+  ]
+ ],
+ "sample": {
+  "name": "Canberra",
+  "at": [
+   149.12694,
+   -35.29306
+  ]
+ }
+}

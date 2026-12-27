@@ -1,0 +1,235 @@
+{
+ "code": "au-queensland",
+ "name": "Queensland",
+ "wikidata": "Q36074",
+ "capital": [
+  "Brisbane"
+ ],
+ "area_km2": 1730163.7,
+ "population": 5618800,
+ "population_year": "2024",
+ "density_km2": 3.25,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Aurukun",
+    "Balonne",
+    "Banana",
+    "Barcaldine",
+    "Barcoo",
+    "Blackall Tambo",
+    "Boulia",
+    "Brisbane",
+    "Bulloo",
+    "Bundaberg",
+    "Burdekin",
+    "Burke",
+    "Cairns",
+    "Carpentaria",
+    "Cassowary Coast",
+    "Central Highlands (Qld)",
+    "Charters Towers",
+    "Cherbourg",
+    "Cloncurry",
+    "Cook",
+    "Croydon",
+    "Diamantina",
+    "Doomadgee",
+    "Douglas",
+    "Etheridge",
+    "Flinders (Qld)",
+    "Fraser Coast",
+    "Gladstone",
+    "Gold Coast",
+    "Goondiwindi",
+    "Gympie",
+    "Hinchinbrook",
+    "Hope Vale",
+    "Ipswich",
+    "Isaac",
+    "Kowanyama",
+    "Livingstone",
+    "Lockhart River",
+    "Lockyer Valley",
+    "Logan",
+    "Longreach",
+    "Mackay",
+    "Mapoon",
+    "Maranoa",
+    "Mareeba",
+    "McKinlay",
+    "Moreton Bay",
+    "Mornington",
+    "Mount Isa",
+    "Murweh",
+    "Napranum",
+    "Noosa",
+    "North Burnett",
+    "Northern Peninsula Area",
+    "Palm Island",
+    "Paroo",
+    "Pormpuraaw",
+    "Quilpie",
+    "Redland",
+    "Richmond",
+    "Rockhampton",
+    "Scenic Rim",
+    "Somerset",
+    "South Burnett",
+    "Southern Downs",
+    "Sunshine Coast",
+    "Tablelands",
+    "Toowoomba",
+    "Torres",
+    "Torres Strait Island",
+    "Townsville",
+    "Weipa",
+    "Western Downs",
+    "Whitsunday",
+    "Winton",
+    "Woorabinda",
+    "Wujal Wujal",
+    "Yarrabah"
+   ]
+  ]
+ ],
+ "mean_m": 230.1,
+ "high": {
+  "m": 1611.0,
+  "at": [
+   145.81819,
+   -17.39921
+  ],
+  "name": "Mount Bartle Frere",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -118.5
+ },
+ "km": {
+  "roads": 189787.0,
+  "trails": 17279.8,
+  "tracks": 68529.2,
+  "streams": 598004.3,
+  "rail": 11806.4
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 2401,
+ "summits": [
+  {
+   "name": "Mount Bartle Frere",
+   "m": 1611.0,
+   "at": [
+    145.81819,
+    -17.39921
+   ]
+  },
+  {
+   "name": "Centre Peak (Bellenden Ker Range)",
+   "m": 1586.0,
+   "at": [
+    145.85887,
+    -17.25926
+   ]
+  },
+  {
+   "name": null,
+   "m": 1502.5,
+   "at": [
+    145.8599,
+    -17.24238
+   ]
+  },
+  {
+   "name": "North Peak",
+   "m": 1462.0,
+   "at": [
+    145.86127,
+    -17.2332
+   ]
+  },
+  {
+   "name": null,
+   "m": 1431.5,
+   "at": [
+    145.83758,
+    -17.39299
+   ]
+  },
+  {
+   "name": null,
+   "m": 1384.5,
+   "at": [
+    145.27213,
+    -16.42101
+   ]
+  },
+  {
+   "name": "Mount Fisher",
+   "m": 1383.5,
+   "at": [
+    145.54627,
+    -17.55624
+   ]
+  },
+  {
+   "name": "Mount Superbus",
+   "m": 1370.0,
+   "at": [
+    152.46062,
+    -28.21812
+   ]
+  },
+  {
+   "name": null,
+   "m": 1357.5,
+   "at": [
+    145.22183,
+    -16.39862
+   ]
+  },
+  {
+   "name": "Mount Barney West Peak",
+   "m": 1355.5,
+   "at": [
+    152.68653,
+    -28.28147
+   ]
+  }
+ ],
+ "extent_km": [
+  2228.1,
+  1635.9
+ ],
+ "bounds": [
+  137.9947,
+  -29.1793,
+  153.5522,
+  -9.1422
+ ],
+ "neighbors": [
+  [
+   "au-newsouthwales",
+   "New South Wales",
+   "au"
+  ],
+  [
+   "au-northernterritory",
+   "Northern Territory",
+   "au"
+  ],
+  [
+   "au-southaustralia",
+   "South Australia",
+   "au"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Bartle Frere",
+  "at": [
+   145.81819,
+   -17.39921
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "code": "vc-all",
+ "name": "Saint Vincent and the Grenadines",
+ "wikidata": "Q757",
+ "capital": [
+  "Kingstown"
+ ],
+ "area_km2": 387.6,
+ "population": 109296,
+ "population_year": "2023",
+ "density_km2": 281.97,
+ "mean_m": 292.1,
+ "high": {
+  "m": 1220.0,
+  "at": [
+   -61.17814,
+   13.34811
+  ],
+  "name": "La Soufrière",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Caribbean Sea",
+  "from": "wikidata"
+ },
+ "summits": [
+  {
+   "name": "La Soufrière",
+   "m": 1220.0,
+   "at": [
+    -61.17814,
+    13.34811
+   ]
+  },
+  {
+   "name": null,
+   "m": 1051.0,
+   "at": [
+    -61.19805,
+    13.29115
+   ]
+  },
+  {
+   "name": null,
+   "m": 1002.0,
+   "at": [
+    -61.19033,
+    13.24838
+   ]
+  },
+  {
+   "name": null,
+   "m": 942.5,
+   "at": [
+    -61.19651,
+    13.21697
+   ]
+  },
+  {
+   "name": null,
+   "m": 911.0,
+   "at": [
+    -61.16681,
+    13.28915
+   ]
+  },
+  {
+   "name": null,
+   "m": 888.0,
+   "at": [
+    -61.17196,
+    13.27528
+   ]
+  },
+  {
+   "name": null,
+   "m": 784.5,
+   "at": [
+    -61.22964,
+    13.22231
+   ]
+  },
+  {
+   "name": null,
+   "m": 756.0,
+   "at": [
+    -61.21161,
+    13.25807
+   ]
+  },
+  {
+   "name": null,
+   "m": 750.0,
+   "at": [
+    -61.24097,
+    13.22432
+   ]
+  },
+  {
+   "name": null,
+   "m": 718.0,
+   "at": [
+    -61.2147,
+    13.18939
+   ]
+  }
+ ],
+ "extent_km": [
+  89.5,
+  37.5
+ ],
+ "bounds": [
+  -61.4609,
+  12.5788,
+  -61.1148,
+  13.3833
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "La Soufrière",
+  "at": [
+   -61.17814,
+   13.34811
+  ]
+ }
+}
