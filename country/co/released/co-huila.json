@@ -1,0 +1,67 @@
+{
+ "code": "co-huila",
+ "name": "Huila",
+ "bounds": [
+  -76.62466,
+  1.55213,
+  -74.41303,
+  3.84321
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "co-huila-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 71135972,
+   "sha256": "89315304031f5c38535b5d1e753aec96a77a87e794de23445eccb013f0b6105d"
+  },
+  {
+   "name": "co-huila-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 100011048,
+   "sha256": "a7c1946a154fb50f0be3beab222513d3e3e16a3ed27b731421bc4fa4e5448f27"
+  },
+  {
+   "name": "co-huila-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 124409753,
+   "sha256": "fe8a6e46379471c8648410c6e76c211c3ec141288b3f476590c3fdb59b3f90b0"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Instituto Geogr\u00e1fico Agust\u00edn Codazzi - IGAC, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COL/ADM1/geoBoundaries-COL-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
