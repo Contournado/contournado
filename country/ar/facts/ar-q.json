@@ -1,0 +1,175 @@
+{
+ "code": "ar-q",
+ "name": "Neuquén",
+ "wikidata": "Q44800",
+ "capital": [
+  "Neuquén"
+ ],
+ "area_km2": 94417.3,
+ "population": 710814,
+ "population_year": "2022",
+ "density_km2": 7.53,
+ "mean_m": 1099.6,
+ "high": {
+  "m": 4709.0,
+  "at": [
+   -70.43241,
+   -36.63749
+  ],
+  "name": "Domuyo",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 218.5
+ },
+ "km": {
+  "roads": 16540.7,
+  "trails": 3925.8,
+  "tracks": 8904.6,
+  "streams": 31963.3,
+  "rail": 18.5
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 700,
+ "summits": [
+  {
+   "name": "Domuyo",
+   "m": 4709.0,
+   "at": [
+    -70.43241,
+    -36.63749
+   ]
+  },
+  {
+   "name": null,
+   "m": 4433.5,
+   "at": [
+    -70.42005,
+    -36.61476
+   ]
+  },
+  {
+   "name": "Tromen",
+   "m": 3976.0,
+   "at": [
+    -70.04943,
+    -37.14027
+   ]
+  },
+  {
+   "name": null,
+   "m": 3941.5,
+   "at": [
+    -70.47137,
+    -36.61284
+   ]
+  },
+  {
+   "name": null,
+   "m": 3917.5,
+   "at": [
+    -70.43017,
+    -36.58596
+   ]
+  },
+  {
+   "name": null,
+   "m": 3897.5,
+   "at": [
+    -70.37902,
+    -36.60319
+   ]
+  },
+  {
+   "name": null,
+   "m": 3870.0,
+   "at": [
+    -70.03295,
+    -37.14314
+   ]
+  },
+  {
+   "name": null,
+   "m": 3743.5,
+   "at": [
+    -71.50254,
+    -39.63722
+   ]
+  },
+  {
+   "name": null,
+   "m": 3634.0,
+   "at": [
+    -70.34451,
+    -36.6116
+   ]
+  },
+  {
+   "name": null,
+   "m": 3624.5,
+   "at": [
+    -70.43704,
+    -36.6839
+   ]
+  }
+ ],
+ "extent_km": [
+  561.4,
+  345.6
+ ],
+ "bounds": [
+  -71.9674,
+  -41.1006,
+  -67.9963,
+  -36.0523
+ ],
+ "neighbors": [
+  [
+   "ar-m",
+   "Mendoza",
+   "ar"
+  ],
+  [
+   "ar-r",
+   "Río Negro",
+   "ar"
+  ],
+  [
+   "cl-araucania",
+   "Región de La Araucanía",
+   "cl"
+  ],
+  [
+   "cl-lagos",
+   "Región de Los Lagos",
+   "cl"
+  ],
+  [
+   "cl-rios",
+   "Región de Los Ríos",
+   "cl"
+  ],
+  [
+   "cl-nuble",
+   "Región de Ñuble",
+   "cl"
+  ],
+  [
+   "cl-biobio",
+   "Región del Bío-Bío",
+   "cl"
+  ],
+  [
+   "cl-maule",
+   "Región del Maule",
+   "cl"
+  ]
+ ],
+ "sample": {
+  "name": "Domuyo",
+  "at": [
+   -70.43241,
+   -36.63749
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "code": "ar-b",
+ "name": "Buenos Aires",
+ "wikidata": "Q44754",
+ "capital": [
+  "La Plata"
+ ],
+ "area_km2": 306365.6,
+ "population": 17523996,
+ "population_year": "2022",
+ "density_km2": 57.2,
+ "mean_m": 91.8,
+ "high": {
+  "m": 1239.0,
+  "at": [
+   -61.95182,
+   -38.15824
+  ],
+  "name": "Cerro Tres Picos",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -43.5
+ },
+ "km": {
+  "roads": 205243.9,
+  "trails": 4228.9,
+  "tracks": 6238.9,
+  "streams": 36592.0,
+  "rail": 7202.2
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 206,
+ "summits": [
+  {
+   "name": "Cerro Tres Picos",
+   "m": 1239.0,
+   "at": [
+    -61.95182,
+    -38.15824
+   ]
+  },
+  {
+   "name": "Cerro de La Ventana",
+   "m": 1119.5,
+   "at": [
+    -62.02065,
+    -38.04896
+   ]
+  },
+  {
+   "name": "Cerro Destierro Primero",
+   "m": 1113.5,
+   "at": [
+    -62.03816,
+    -38.02408
+   ]
+  },
+  {
+   "name": "Cerro Napostá",
+   "m": 1100.5,
+   "at": [
+    -61.95954,
+    -38.13273
+   ]
+  },
+  {
+   "name": "Cerro de La Carpa",
+   "m": 1059.0,
+   "at": [
+    -61.935,
+    -38.17984
+   ]
+  },
+  {
+   "name": "Cerro Cura Malal Grande",
+   "m": 1021.0,
+   "at": [
+    -62.2342,
+    -37.72205
+   ]
+  },
+  {
+   "name": null,
+   "m": 997.0,
+   "at": [
+    -62.12537,
+    -37.91515
+   ]
+  },
+  {
+   "name": "Cerro Saavedra",
+   "m": 992.0,
+   "at": [
+    -62.19438,
+    -37.75368
+   ]
+  },
+  {
+   "name": null,
+   "m": 991.5,
+   "at": [
+    -61.96744,
+    -38.11868
+   ]
+  },
+  {
+   "name": null,
+   "m": 973.0,
+   "at": [
+    -62.04091,
+    -38.0011
+   ]
+  }
+ ],
+ "extent_km": [
+  864.8,
+  596.9
+ ],
+ "bounds": [
+  -63.3927,
+  -41.0383,
+  -56.6651,
+  -33.2616
+ ],
+ "neighbors": [
+  [
+   "ar-c",
+   "Autonomous City of Buenos Aires",
+   "ar"
+  ],
+  [
+   "ar-x",
+   "Córdoba",
+   "ar"
+  ],
+  [
+   "ar-e",
+   "Entre Ríos",
+   "ar"
+  ],
+  [
+   "ar-l",
+   "La Pampa",
+   "ar"
+  ],
+  [
+   "ar-r",
+   "Río Negro",
+   "ar"
+  ],
+  [
+   "ar-s",
+   "Santa Fe",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Tres Picos",
+  "at": [
+   -61.95182,
+   -38.15824
+  ]
+ }
+}

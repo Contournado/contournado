@@ -1,0 +1,150 @@
+{
+ "code": "ar-y",
+ "name": "Jujuy",
+ "wikidata": "Q44764",
+ "capital": [
+  "San Salvador de Jujuy"
+ ],
+ "area_km2": 53237.1,
+ "population": 811611,
+ "population_year": "2022",
+ "density_km2": 15.25,
+ "mean_m": 3215.8,
+ "high": {
+  "m": 5949.0,
+  "at": [
+   -65.74588,
+   -24.06284
+  ],
+  "name": "Nevado de Chañi",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 307.5
+ },
+ "km": {
+  "roads": 12838.9,
+  "trails": 2865.2,
+  "tracks": 3536.5,
+  "streams": 20730.3,
+  "rail": 239.7
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 322,
+ "summits": [
+  {
+   "name": "Nevado de Chañi",
+   "m": 5949.0,
+   "at": [
+    -65.74588,
+    -24.06284
+   ]
+  },
+  {
+   "name": "Cerro Tinte",
+   "m": 5851.0,
+   "at": [
+    -67.01394,
+    -22.65465
+   ]
+  },
+  {
+   "name": null,
+   "m": 5848.0,
+   "at": [
+    -66.96536,
+    -22.93681
+   ]
+  },
+  {
+   "name": null,
+   "m": 5836.5,
+   "at": [
+    -66.97772,
+    -22.94724
+   ]
+  },
+  {
+   "name": "Cerro Salle",
+   "m": 5758.0,
+   "at": [
+    -66.77464,
+    -22.48741
+   ]
+  },
+  {
+   "name": null,
+   "m": 5758.0,
+   "at": [
+    -65.74897,
+    -24.076
+   ]
+  },
+  {
+   "name": null,
+   "m": 5730.5,
+   "at": [
+    -66.62684,
+    -22.83639
+   ]
+  },
+  {
+   "name": null,
+   "m": 5729.0,
+   "at": [
+    -66.76503,
+    -22.47361
+   ]
+  },
+  {
+   "name": null,
+   "m": 5721.0,
+   "at": [
+    -66.96982,
+    -22.9267
+   ]
+  },
+  {
+   "name": "Cerro Sipisami",
+   "m": 5720.5,
+   "at": [
+    -66.592,
+    -22.85838
+   ]
+  }
+ ],
+ "extent_km": [
+  315.0,
+  313.3
+ ],
+ "bounds": [
+  -67.2129,
+  -24.6134,
+  -64.1507,
+  -21.7809
+ ],
+ "neighbors": [
+  [
+   "ar-a",
+   "Salta",
+   "ar"
+  ],
+  [
+   "bo-p",
+   "Potosí",
+   "bo"
+  ],
+  [
+   "cl-antofagasta",
+   "Región de Antofagasta",
+   "cl"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -66.62684,
+   -22.83639
+  ]
+ }
+}

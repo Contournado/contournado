@@ -1,0 +1,170 @@
+{
+ "code": "ar-k",
+ "name": "Catamarca",
+ "wikidata": "Q44756",
+ "capital": [
+  "San Fernando del Valle de Catamarca"
+ ],
+ "area_km2": 101514.8,
+ "population": 429562,
+ "population_year": "2022",
+ "density_km2": 4.23,
+ "mean_m": 2747.1,
+ "high": {
+  "m": 6893.0,
+  "at": [
+   -68.54053,
+   -27.10994
+  ],
+  "name": "Ojos del Salado",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 173.5
+ },
+ "km": {
+  "roads": 12023.2,
+  "trails": 2750.1,
+  "tracks": 5592.0,
+  "streams": 18910.6,
+  "rail": 145.7
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 336,
+ "summits": [
+  {
+   "name": "Ojos del Salado",
+   "m": 6893.0,
+   "at": [
+    -68.54053,
+    -27.10994
+   ]
+  },
+  {
+   "name": "Monte Pissis",
+   "m": 6788.5,
+   "at": [
+    -68.79888,
+    -27.75457
+   ]
+  },
+  {
+   "name": null,
+   "m": 6776.5,
+   "at": [
+    -68.7721,
+    -27.77173
+   ]
+  },
+  {
+   "name": null,
+   "m": 6757.0,
+   "at": [
+    -68.78154,
+    -27.76839
+   ]
+  },
+  {
+   "name": null,
+   "m": 6740.5,
+   "at": [
+    -68.77828,
+    -27.09893
+   ]
+  },
+  {
+   "name": "Walther Penck",
+   "m": 6659.0,
+   "at": [
+    -68.56078,
+    -27.19609
+   ]
+  },
+  {
+   "name": null,
+   "m": 6611.5,
+   "at": [
+    -68.29591,
+    -27.03366
+   ]
+  },
+  {
+   "name": "Volcán Ata",
+   "m": 6500.5,
+   "at": [
+    -68.57211,
+    -27.17898
+   ]
+  },
+  {
+   "name": null,
+   "m": 6486.0,
+   "at": [
+    -68.48371,
+    -27.05798
+   ]
+  },
+  {
+   "name": "Cerro del Nacimiento I",
+   "m": 6460.0,
+   "at": [
+    -68.52456,
+    -27.2811
+   ]
+  }
+ ],
+ "extent_km": [
+  550.6,
+  425.5
+ ],
+ "bounds": [
+  -69.0952,
+  -30.1196,
+  -64.7807,
+  -25.1686
+ ],
+ "neighbors": [
+  [
+   "ar-x",
+   "Córdoba",
+   "ar"
+  ],
+  [
+   "ar-f",
+   "La Rioja",
+   "ar"
+  ],
+  [
+   "ar-a",
+   "Salta",
+   "ar"
+  ],
+  [
+   "ar-g",
+   "Santiago del Estero",
+   "ar"
+  ],
+  [
+   "ar-t",
+   "Tucumán",
+   "ar"
+  ],
+  [
+   "cl-antofagasta",
+   "Región de Antofagasta",
+   "cl"
+  ],
+  [
+   "cl-atacama",
+   "Región de Atacama",
+   "cl"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro del Nacimiento I",
+  "at": [
+   -68.52456,
+   -27.2811
+  ]
+ }
+}

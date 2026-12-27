@@ -1,0 +1,134 @@
+{
+ "code": "wf-all",
+ "name": "Wallis and Futuna Islands",
+ "wikidata": "Q35555",
+ "capital": [
+  "Mata-Utu"
+ ],
+ "area_km2": 139.8,
+ "population": 11558,
+ "population_year": "2018",
+ "density_km2": 82.67,
+ "mean_m": 94.0,
+ "high": {
+  "m": 522.0,
+  "at": [
+   -178.1391,
+   -14.27062
+  ],
+  "name": "Mont Puke",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 208.8,
+  "trails": 32.5,
+  "tracks": 81.5,
+  "streams": 29.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": "Mont Puke",
+   "m": 522.0,
+   "at": [
+    -178.1391,
+    -14.27062
+   ]
+  },
+  {
+   "name": null,
+   "m": 462.0,
+   "at": [
+    -178.12778,
+    -14.27628
+   ]
+  },
+  {
+   "name": "Mont Kolofau",
+   "m": 408.0,
+   "at": [
+    -178.03971,
+    -14.34447
+   ]
+  },
+  {
+   "name": null,
+   "m": 343.0,
+   "at": [
+    -178.1652,
+    -14.25631
+   ]
+  },
+  {
+   "name": "Mont Mamati",
+   "m": 301.0,
+   "at": [
+    -178.09653,
+    -14.29973
+   ]
+  },
+  {
+   "name": null,
+   "m": 268.0,
+   "at": [
+    -178.05842,
+    -14.34481
+   ]
+  },
+  {
+   "name": "Mont Lulu Fakahega",
+   "m": 148.0,
+   "at": [
+    -176.20637,
+    -13.27478
+   ]
+  },
+  {
+   "name": "Mont Afala",
+   "m": 146.0,
+   "at": [
+    -176.1789,
+    -13.26225
+   ]
+  },
+  {
+   "name": "Mont Holo",
+   "m": 123.5,
+   "at": [
+    -176.19933,
+    -13.28547
+   ]
+  },
+  {
+   "name": "Mont Lulu Luo",
+   "m": 105.0,
+   "at": [
+    -176.1904,
+    -13.2691
+   ]
+  }
+ ],
+ "extent_km": [
+  131.0,
+  222.4
+ ],
+ "bounds": [
+  -178.1816,
+  -14.3619,
+  -176.1246,
+  -13.1836
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Mont Puke",
+  "at": [
+   -178.1391,
+   -14.27062
+  ]
+ }
+}

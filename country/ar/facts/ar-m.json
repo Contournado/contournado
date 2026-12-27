@@ -1,0 +1,175 @@
+{
+ "code": "ar-m",
+ "name": "Mendoza",
+ "wikidata": "Q44797",
+ "capital": [
+  "Mendoza"
+ ],
+ "area_km2": 149055.8,
+ "population": 2043540,
+ "population_year": "2022",
+ "density_km2": 13.71,
+ "mean_m": 1357.6,
+ "high": {
+  "m": 6962.0,
+  "at": [
+   -70.01149,
+   -32.65332
+  ],
+  "name": "Aconcagua",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 320.5
+ },
+ "km": {
+  "roads": 28203.5,
+  "trails": 2044.9,
+  "tracks": 7886.7,
+  "streams": 19391.1,
+  "rail": 402.4
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 618,
+ "summits": [
+  {
+   "name": "Aconcagua",
+   "m": 6962.0,
+   "at": [
+    -70.01149,
+    -32.65332
+   ]
+  },
+  {
+   "name": "Cumbre Sur",
+   "m": 6570.0,
+   "at": [
+    -69.77031,
+    -33.35856
+   ]
+  },
+  {
+   "name": "Cerro San Juan",
+   "m": 6140.5,
+   "at": [
+    -69.81494,
+    -33.4696
+   ]
+  },
+  {
+   "name": null,
+   "m": 6099.5,
+   "at": [
+    -69.87777,
+    -33.73483
+   ]
+  },
+  {
+   "name": null,
+   "m": 6078.0,
+   "at": [
+    -69.7025,
+    -33.44984
+   ]
+  },
+  {
+   "name": "Cerro Negro",
+   "m": 6055.0,
+   "at": [
+    -69.68963,
+    -33.45385
+   ]
+  },
+  {
+   "name": "Nevado del Plomo",
+   "m": 6047.0,
+   "at": [
+    -70.06591,
+    -33.10369
+   ]
+  },
+  {
+   "name": "Nevado de los Piuquenes",
+   "m": 5986.0,
+   "at": [
+    -69.83571,
+    -33.51585
+   ]
+  },
+  {
+   "name": "Cerro Marmolejo Norte",
+   "m": 5984.5,
+   "at": [
+    -69.86438,
+    -33.71713
+   ]
+  },
+  {
+   "name": null,
+   "m": 5981.0,
+   "at": [
+    -69.82112,
+    -33.45571
+   ]
+  }
+ ],
+ "extent_km": [
+  620.0,
+  375.4
+ ],
+ "bounds": [
+  -70.5837,
+  -37.5751,
+  -66.4779,
+  -31.9994
+ ],
+ "neighbors": [
+  [
+   "ar-l",
+   "La Pampa",
+   "ar"
+  ],
+  [
+   "ar-q",
+   "Neuquén",
+   "ar"
+  ],
+  [
+   "ar-j",
+   "San Juan",
+   "ar"
+  ],
+  [
+   "ar-d",
+   "San Luis",
+   "ar"
+  ],
+  [
+   "cl-valparaiso",
+   "Región de Valparaíso",
+   "cl"
+  ],
+  [
+   "cl-libertadorbernardoohiggins",
+   "Región del Libertador Bernardo O'Higgins",
+   "cl"
+  ],
+  [
+   "cl-maule",
+   "Región del Maule",
+   "cl"
+  ],
+  [
+   "cl-metropolitanasantiago",
+   "Región Metropolitana de Santiago",
+   "cl"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -69.7025,
+   -33.44984
+  ]
+ }
+}

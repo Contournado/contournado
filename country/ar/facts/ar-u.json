@@ -1,0 +1,155 @@
+{
+ "code": "ar-u",
+ "name": "Chubut",
+ "wikidata": "Q45007",
+ "capital": [
+  "Rawson"
+ ],
+ "area_km2": 224826.0,
+ "population": 592621,
+ "population_year": "2022",
+ "density_km2": 2.64,
+ "mean_m": 597.0,
+ "high": {
+  "m": 2515.0,
+  "at": [
+   -71.71987,
+   -42.37699
+  ],
+  "name": "Cerro Dos Picos",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -41.0
+ },
+ "km": {
+  "roads": 23856.4,
+  "trails": 1766.0,
+  "tracks": 54117.5,
+  "streams": 18046.9,
+  "rail": 173.6
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 420,
+ "summits": [
+  {
+   "name": "Cerro Dos Picos",
+   "m": 2515.0,
+   "at": [
+    -71.71987,
+    -42.37699
+   ]
+  },
+  {
+   "name": null,
+   "m": 2448.5,
+   "at": [
+    -71.76707,
+    -42.37154
+   ]
+  },
+  {
+   "name": null,
+   "m": 2433.0,
+   "at": [
+    -72.06473,
+    -42.12133
+   ]
+  },
+  {
+   "name": "Cerro Tres Picos",
+   "m": 2403.5,
+   "at": [
+    -71.73892,
+    -42.35937
+   ]
+  },
+  {
+   "name": null,
+   "m": 2390.0,
+   "at": [
+    -71.93616,
+    -42.41858
+   ]
+  },
+  {
+   "name": null,
+   "m": 2352.0,
+   "at": [
+    -71.92758,
+    -42.43973
+   ]
+  },
+  {
+   "name": null,
+   "m": 2347.0,
+   "at": [
+    -71.85273,
+    -42.94869
+   ]
+  },
+  {
+   "name": null,
+   "m": 2345.0,
+   "at": [
+    -72.01255,
+    -42.48672
+   ]
+  },
+  {
+   "name": "Cerro Ocaso",
+   "m": 2342.0,
+   "at": [
+    -71.75317,
+    -42.35429
+   ]
+  },
+  {
+   "name": null,
+   "m": 2335.5,
+   "at": [
+    -72.02731,
+    -42.41262
+   ]
+  }
+ ],
+ "extent_km": [
+  445.7,
+  689.2
+ ],
+ "bounds": [
+  -72.1888,
+  -46.0,
+  -63.5833,
+  -41.992
+ ],
+ "neighbors": [
+  [
+   "ar-r",
+   "Río Negro",
+   "ar"
+  ],
+  [
+   "ar-z",
+   "Santa Cruz",
+   "ar"
+  ],
+  [
+   "cl-aysengralibanezcampo",
+   "Región de Aysén del Gral.Ibañez del Campo",
+   "cl"
+  ],
+  [
+   "cl-lagos",
+   "Región de Los Lagos",
+   "cl"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Dos Picos",
+  "at": [
+   -71.71987,
+   -42.37699
+  ]
+ }
+}

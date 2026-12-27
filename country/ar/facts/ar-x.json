@@ -1,0 +1,170 @@
+{
+ "code": "ar-x",
+ "name": "Córdoba",
+ "wikidata": "Q44759",
+ "capital": [
+  "Córdoba"
+ ],
+ "area_km2": 164832.5,
+ "population": 3840905,
+ "population_year": "2022",
+ "density_km2": 23.3,
+ "mean_m": 338.0,
+ "high": {
+  "m": 2790.0,
+  "at": [
+   -64.93649,
+   -31.98761
+  ],
+  "name": "Mount Champaquí",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 62.5
+ },
+ "km": {
+  "roads": 111845.7,
+  "trails": 2610.9,
+  "tracks": 5064.4,
+  "streams": 18376.9,
+  "rail": 2124.9
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 169,
+ "summits": [
+  {
+   "name": "Mount Champaquí",
+   "m": 2790.0,
+   "at": [
+    -64.93649,
+    -31.98761
+   ]
+  },
+  {
+   "name": null,
+   "m": 2697.0,
+   "at": [
+    -64.93409,
+    -32.04918
+   ]
+  },
+  {
+   "name": "Cerro Linderos",
+   "m": 2674.0,
+   "at": [
+    -64.93752,
+    -32.01295
+   ]
+  },
+  {
+   "name": "Cerro Negro",
+   "m": 2638.5,
+   "at": [
+    -64.92894,
+    -31.95005
+   ]
+  },
+  {
+   "name": null,
+   "m": 2613.0,
+   "at": [
+    -64.93752,
+    -31.9633
+   ]
+  },
+  {
+   "name": null,
+   "m": 2600.5,
+   "at": [
+    -64.93375,
+    -31.93388
+   ]
+  },
+  {
+   "name": "Cerro del Repecho",
+   "m": 2583.0,
+   "at": [
+    -64.95452,
+    -32.12583
+   ]
+  },
+  {
+   "name": null,
+   "m": 2578.0,
+   "at": [
+    -64.94491,
+    -32.11318
+   ]
+  },
+  {
+   "name": null,
+   "m": 2538.5,
+   "at": [
+    -64.93701,
+    -32.08439
+   ]
+  },
+  {
+   "name": null,
+   "m": 2478.5,
+   "at": [
+    -64.95452,
+    -32.14371
+   ]
+  }
+ ],
+ "extent_km": [
+  613.3,
+  376.5
+ ],
+ "bounds": [
+  -65.7713,
+  -35.0155,
+  -61.7716,
+  -29.5004
+ ],
+ "neighbors": [
+  [
+   "ar-b",
+   "Buenos Aires",
+   "ar"
+  ],
+  [
+   "ar-k",
+   "Catamarca",
+   "ar"
+  ],
+  [
+   "ar-l",
+   "La Pampa",
+   "ar"
+  ],
+  [
+   "ar-f",
+   "La Rioja",
+   "ar"
+  ],
+  [
+   "ar-d",
+   "San Luis",
+   "ar"
+  ],
+  [
+   "ar-s",
+   "Santa Fe",
+   "ar"
+  ],
+  [
+   "ar-g",
+   "Santiago del Estero",
+   "ar"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Champaquí",
+  "at": [
+   -64.93649,
+   -31.98761
+  ]
+ }
+}

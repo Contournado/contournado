@@ -1,0 +1,165 @@
+{
+ "code": "ar-n",
+ "name": "Misiones",
+ "wikidata": "Q44798",
+ "capital": [
+  "Posadas"
+ ],
+ "area_km2": 29917.8,
+ "population": 1278873,
+ "population_year": "2022",
+ "density_km2": 42.75,
+ "mean_m": 307.7,
+ "high": {
+  "m": 843.0,
+  "at": [
+   -53.64718,
+   -26.25193
+  ],
+  "name": "Cerro Rincón",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 61.0
+ },
+ "km": {
+  "roads": 25828.8,
+  "trails": 492.3,
+  "tracks": 26477.7,
+  "streams": 13111.3,
+  "rail": 83.5
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 45,
+ "summits": [
+  {
+   "name": "Cerro Rincón",
+   "m": 843.0,
+   "at": [
+    -53.64718,
+    -26.25193
+   ]
+  },
+  {
+   "name": null,
+   "m": 833.0,
+   "at": [
+    -53.65714,
+    -26.26732
+   ]
+  },
+  {
+   "name": null,
+   "m": 830.5,
+   "at": [
+    -53.68117,
+    -26.27625
+   ]
+  },
+  {
+   "name": null,
+   "m": 827.0,
+   "at": [
+    -53.69113,
+    -26.28056
+   ]
+  },
+  {
+   "name": null,
+   "m": 824.0,
+   "at": [
+    -53.65525,
+    -26.23699
+   ]
+  },
+  {
+   "name": null,
+   "m": 821.0,
+   "at": [
+    -53.66881,
+    -26.18016
+   ]
+  },
+  {
+   "name": null,
+   "m": 819.5,
+   "at": [
+    -53.64736,
+    -26.22128
+   ]
+  },
+  {
+   "name": null,
+   "m": 817.0,
+   "at": [
+    -53.67946,
+    -26.18648
+   ]
+  },
+  {
+   "name": null,
+   "m": 816.5,
+   "at": [
+    -53.70847,
+    -26.26548
+   ]
+  },
+  {
+   "name": null,
+   "m": 814.5,
+   "at": [
+    -53.66572,
+    -26.29749
+   ]
+  }
+ ],
+ "extent_km": [
+  296.9,
+  240.5
+ ],
+ "bounds": [
+  -56.0586,
+  -28.1642,
+  -53.6375,
+  -25.4943
+ ],
+ "neighbors": [
+  [
+   "ar-w",
+   "Corrientes",
+   "ar"
+  ],
+  [
+   "py-10",
+   "Alto Parana",
+   "py"
+  ],
+  [
+   "py-7",
+   "Itapua",
+   "py"
+  ],
+  [
+   "br-pr",
+   "Parana",
+   "br"
+  ],
+  [
+   "br-rs",
+   "Rio Grande do Sul",
+   "br"
+  ],
+  [
+   "br-sc",
+   "Santa Catarina",
+   "br"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Rincón",
+  "at": [
+   -53.64718,
+   -26.25193
+  ]
+ }
+}

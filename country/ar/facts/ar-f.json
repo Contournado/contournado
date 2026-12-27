@@ -1,0 +1,160 @@
+{
+ "code": "ar-f",
+ "name": "La Rioja",
+ "wikidata": "Q44796",
+ "capital": [
+  "La Rioja"
+ ],
+ "area_km2": 91063.5,
+ "population": 383865,
+ "population_year": "2022",
+ "density_km2": 4.22,
+ "mean_m": 1420.5,
+ "high": {
+  "m": 6795.0,
+  "at": [
+   -68.78137,
+   -27.7693
+  ],
+  "name": "Monte Pissis",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 185.0
+ },
+ "km": {
+  "roads": 10583.2,
+  "trails": 1131.9,
+  "tracks": 3740.9,
+  "streams": 11969.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 228,
+ "summits": [
+  {
+   "name": "Monte Pissis",
+   "m": 6795.0,
+   "at": [
+    -68.78137,
+    -27.7693
+   ]
+  },
+  {
+   "name": null,
+   "m": 6780.5,
+   "at": [
+    -68.79905,
+    -27.75578
+   ]
+  },
+  {
+   "name": "Cerro Bonete Chico",
+   "m": 6743.5,
+   "at": [
+    -68.75596,
+    -28.01842
+   ]
+  },
+  {
+   "name": null,
+   "m": 6713.0,
+   "at": [
+    -68.75648,
+    -28.00781
+   ]
+  },
+  {
+   "name": null,
+   "m": 6432.5,
+   "at": [
+    -68.75253,
+    -27.78054
+   ]
+  },
+  {
+   "name": "Del Veladero",
+   "m": 6408.5,
+   "at": [
+    -68.97723,
+    -28.07281
+   ]
+  },
+  {
+   "name": null,
+   "m": 6336.5,
+   "at": [
+    -68.73536,
+    -28.01311
+   ]
+  },
+  {
+   "name": "Volcán Reclus",
+   "m": 6285.5,
+   "at": [
+    -68.93312,
+    -27.91806
+   ]
+  },
+  {
+   "name": "Pioneros o Peñas Azules",
+   "m": 6225.0,
+   "at": [
+    -68.74721,
+    -27.93974
+   ]
+  },
+  {
+   "name": null,
+   "m": 6181.5,
+   "at": [
+    -68.75493,
+    -27.95157
+   ]
+  }
+ ],
+ "extent_km": [
+  476.9,
+  406.6
+ ],
+ "bounds": [
+  -69.635,
+  -31.9982,
+  -65.4231,
+  -27.7098
+ ],
+ "neighbors": [
+  [
+   "ar-k",
+   "Catamarca",
+   "ar"
+  ],
+  [
+   "ar-x",
+   "Córdoba",
+   "ar"
+  ],
+  [
+   "ar-j",
+   "San Juan",
+   "ar"
+  ],
+  [
+   "ar-d",
+   "San Luis",
+   "ar"
+  ],
+  [
+   "cl-atacama",
+   "Región de Atacama",
+   "cl"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Bonete Chico",
+  "at": [
+   -68.75596,
+   -28.01842
+  ]
+ }
+}
