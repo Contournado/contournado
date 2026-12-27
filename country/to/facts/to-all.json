@@ -1,0 +1,165 @@
+{
+ "code": "to-all",
+ "name": "Tonga",
+ "wikidata": "Q678",
+ "capital": [
+  "Nukuʻalofa"
+ ],
+ "area_km2": 682.5,
+ "population": 108020,
+ "population_year": "2017",
+ "density_km2": 158.28,
+ "subdivisions": [
+  [
+   "district",
+   [
+    "'Eua fo'ou",
+    "'Eua Prope",
+    "'Uiha",
+    "Foa",
+    "Ha`ano",
+    "Hahake",
+    "Hihifo",
+    "Kolofo'ou",
+    "Kolomotu'a",
+    "Kolovai",
+    "Lapaha",
+    "Leimatu'a",
+    "Lulunga",
+    "Motu",
+    "Neiafu",
+    "Niuafo'ou",
+    "Niuatoputapu",
+    "Nukunuku",
+    "Pangai",
+    "Pangaimotu",
+    "Tatakamotonga",
+    "Vaini"
+   ]
+  ]
+ ],
+ "mean_m": 64.9,
+ "high": {
+  "m": 1030.0,
+  "at": [
+   -175.01624,
+   -19.66821
+  ],
+  "name": "Kao",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Pacific Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 1171.6,
+  "trails": 39.2,
+  "tracks": 1093.7,
+  "streams": 24.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 27,
+ "summits": [
+  {
+   "name": "Kao",
+   "m": 1030.0,
+   "at": [
+    -175.01624,
+    -19.66821
+   ]
+  },
+  {
+   "name": "Piu 'o Tafahi",
+   "m": 562.5,
+   "at": [
+    -173.74766,
+    -15.85361
+   ]
+  },
+  {
+   "name": null,
+   "m": 513.0,
+   "at": [
+    -175.05212,
+    -19.77437
+   ]
+  },
+  {
+   "name": null,
+   "m": 510.5,
+   "at": [
+    -175.04199,
+    -19.76387
+   ]
+  },
+  {
+   "name": null,
+   "m": 502.5,
+   "at": [
+    -175.07461,
+    -19.72607
+   ]
+  },
+  {
+   "name": "Late",
+   "m": 499.0,
+   "at": [
+    -174.64889,
+    -18.80435
+   ]
+  },
+  {
+   "name": null,
+   "m": 489.5,
+   "at": [
+    -175.0916,
+    -19.75692
+   ]
+  },
+  {
+   "name": null,
+   "m": 472.0,
+   "at": [
+    -175.08662,
+    -19.73528
+   ]
+  },
+  {
+   "name": null,
+   "m": 447.5,
+   "at": [
+    -175.04233,
+    -19.75159
+   ]
+  },
+  {
+   "name": null,
+   "m": 435.0,
+   "at": [
+    -175.04319,
+    -19.73915
+   ]
+  }
+ ],
+ "extent_km": [
+  754.2,
+  263.3
+ ],
+ "bounds": [
+  -176.2143,
+  -22.3487,
+  -173.7135,
+  -15.5661
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Kao",
+  "at": [
+   -175.01624,
+   -19.66821
+  ]
+ }
+}

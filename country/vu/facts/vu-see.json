@@ -1,0 +1,154 @@
+{
+ "code": "vu-see",
+ "name": "Shefa Province",
+ "wikidata": "Q650617",
+ "capital": [
+  "Port Vila"
+ ],
+ "area_km2": 1494.7,
+ "subdivisions": [
+  [
+   "Area Council",
+   [
+    "Emau",
+    "Erakor",
+    "Eratap",
+    "Eton",
+    "Makimae",
+    "Malorua",
+    "Mele",
+    "Nguna",
+    "North Efate",
+    "North Tongoa",
+    "Pango",
+    "Port Vila",
+    "South Epi",
+    "Tongariki",
+    "Varisu",
+    "Vermali",
+    "Vermaul"
+   ]
+  ]
+ ],
+ "mean_m": 161.2,
+ "high": {
+  "m": 829.0,
+  "at": [
+   168.28523,
+   -16.72441
+  ],
+  "name": "Kutali"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 798.4,
+  "trails": 87.4,
+  "tracks": 674.6,
+  "streams": 310.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": "Kutali",
+   "m": 829.0,
+   "at": [
+    168.28523,
+    -16.72441
+   ]
+  },
+  {
+   "name": null,
+   "m": 684.0,
+   "at": [
+    168.20849,
+    -16.6667
+   ]
+  },
+  {
+   "name": "Mt MacDonald",
+   "m": 651.5,
+   "at": [
+    168.36625,
+    -17.60974
+   ]
+  },
+  {
+   "name": null,
+   "m": 648.0,
+   "at": [
+    168.35097,
+    -17.60091
+   ]
+  },
+  {
+   "name": "Makura",
+   "m": 641.5,
+   "at": [
+    168.40728,
+    -17.04981
+   ]
+  },
+  {
+   "name": null,
+   "m": 638.5,
+   "at": [
+    168.38136,
+    -17.57718
+   ]
+  },
+  {
+   "name": null,
+   "m": 628.0,
+   "at": [
+    168.30445,
+    -16.74118
+   ]
+  },
+  {
+   "name": null,
+   "m": 619.5,
+   "at": [
+    168.37741,
+    -17.56753
+   ]
+  },
+  {
+   "name": null,
+   "m": 597.5,
+   "at": [
+    168.34771,
+    -17.44769
+   ]
+  },
+  {
+   "name": null,
+   "m": 588.5,
+   "at": [
+    168.22257,
+    -16.681
+   ]
+  }
+ ],
+ "extent_km": [
+  140.3,
+  56.5
+ ],
+ "bounds": [
+  168.1178,
+  -17.8263,
+  168.649,
+  -16.5649
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Mt MacDonald",
+  "at": [
+   168.36625,
+   -17.60974
+  ]
+ }
+}

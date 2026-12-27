@@ -1,0 +1,150 @@
+{
+ "code": "vu-map",
+ "name": "Malampa",
+ "wikidata": "Q740656",
+ "capital": [
+  "Lakatoro"
+ ],
+ "area_km2": 2790.1,
+ "population": 36727,
+ "population_year": "2009",
+ "density_km2": 13.16,
+ "subdivisions": [
+  [
+   "Area Council",
+   [
+    "Central Malekula",
+    "North Ambrym",
+    "North East Malekula",
+    "North West Malekula",
+    "Paama",
+    "South East Ambrym",
+    "South East Malekula",
+    "South Malekula",
+    "South West Malekula",
+    "West Ambrym"
+   ]
+  ]
+ ],
+ "mean_m": 245.5,
+ "high": {
+  "m": 1336.0,
+  "at": [
+   168.34325,
+   -16.50942
+  ],
+  "name": "Lopevi"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 418.3,
+  "trails": 85.2,
+  "tracks": 130.0,
+  "streams": 704.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": "Lopevi",
+   "m": 1336.0,
+   "at": [
+    168.34325,
+    -16.50942
+   ]
+  },
+  {
+   "name": null,
+   "m": 1220.0,
+   "at": [
+    168.11854,
+    -16.24755
+   ]
+  },
+  {
+   "name": "Mount Vetnam",
+   "m": 1172.0,
+   "at": [
+    168.1618,
+    -16.16859
+   ]
+  },
+  {
+   "name": null,
+   "m": 1135.5,
+   "at": [
+    168.09674,
+    -16.26057
+   ]
+  },
+  {
+   "name": "Mount Dalahum",
+   "m": 1061.5,
+   "at": [
+    168.15391,
+    -16.19448
+   ]
+  },
+  {
+   "name": null,
+   "m": 1031.0,
+   "at": [
+    168.10773,
+    -16.25678
+   ]
+  },
+  {
+   "name": null,
+   "m": 991.0,
+   "at": [
+    168.11975,
+    -16.30737
+   ]
+  },
+  {
+   "name": null,
+   "m": 946.0,
+   "at": [
+    168.14807,
+    -16.23717
+   ]
+  },
+  {
+   "name": null,
+   "m": 875.0,
+   "at": [
+    167.52854,
+    -16.32104
+   ]
+  },
+  {
+   "name": null,
+   "m": 859.0,
+   "at": [
+    167.53764,
+    -16.36799
+   ]
+  }
+ ],
+ "extent_km": [
+  80.5,
+  130.0
+ ],
+ "bounds": [
+  167.1536,
+  -16.6025,
+  168.37,
+  -15.8788
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": null,
+  "at": [
+   168.11854,
+   -16.24755
+  ]
+ }
+}

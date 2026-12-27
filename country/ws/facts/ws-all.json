@@ -1,0 +1,186 @@
+{
+ "code": "ws-all",
+ "name": "Samoa",
+ "wikidata": "Q683",
+ "capital": [
+  "Apia"
+ ],
+ "area_km2": 2835.1,
+ "population": 200010,
+ "population_year": "2021",
+ "density_km2": 70.55,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Aana Alofi I",
+    "Aana Alofi II",
+    "Aana Alofi III",
+    "Aiga i le Tai",
+    "Alataua West",
+    "Aleipata itupa i Lalo",
+    "Aleipata itupa i Luga",
+    "Anoamaa East",
+    "Anoamaa West",
+    "Faasaleleaga I",
+    "Faasaleleaga II",
+    "Faasaleleaga III",
+    "Faasalelelaga IV",
+    "Falealili",
+    "Falealupo",
+    "Faleata East",
+    "Faleata West",
+    "Falelatai & Samatau",
+    "Gagaemauga I",
+    "Gagaemauga I (PART)",
+    "Gagaemauga II",
+    "Gagaemauga II (PART)",
+    "Gagaemauga III",
+    "Gagaifomauga I",
+    "Gagaifomauga II",
+    "Gagaifomauga III",
+    "Lefaga & Faleseela",
+    "Lepa",
+    "Lotofaga",
+    "Palauli East",
+    "Palauli le Falefa",
+    "Palauli West",
+    "Safata",
+    "Sagaga le Falefa",
+    "Sagaga le Usoga",
+    "Salega",
+    "Satuipaitea",
+    "Siumu",
+    "Vaa o Fonoti",
+    "Vaimauga East",
+    "Vaimauga West",
+    "Vaisigano East",
+    "Vaisigano West"
+   ]
+  ]
+ ],
+ "mean_m": 381.3,
+ "high": {
+  "m": 1858.0,
+  "at": [
+   -172.48715,
+   -13.61854
+  ],
+  "name": "Silisili",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Pacific Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 1532.9,
+  "trails": 463.7,
+  "tracks": 924.9,
+  "streams": 839.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 46,
+ "summits": [
+  {
+   "name": "Silisili",
+   "m": 1858.0,
+   "at": [
+    -172.48715,
+    -13.61854
+   ]
+  },
+  {
+   "name": "Mauga Si'ope",
+   "m": 1836.0,
+   "at": [
+    -172.4669,
+    -13.62972
+   ]
+  },
+  {
+   "name": null,
+   "m": 1785.0,
+   "at": [
+    -172.51153,
+    -13.61787
+   ]
+  },
+  {
+   "name": null,
+   "m": 1772.0,
+   "at": [
+    -172.45728,
+    -13.62088
+   ]
+  },
+  {
+   "name": null,
+   "m": 1668.0,
+   "at": [
+    -172.49471,
+    -13.64373
+   ]
+  },
+  {
+   "name": null,
+   "m": 1642.5,
+   "at": [
+    -172.53642,
+    -13.62471
+   ]
+  },
+  {
+   "name": null,
+   "m": 1641.5,
+   "at": [
+    -172.43445,
+    -13.62655
+   ]
+  },
+  {
+   "name": null,
+   "m": 1592.5,
+   "at": [
+    -172.43428,
+    -13.63773
+   ]
+  },
+  {
+   "name": null,
+   "m": 1565.5,
+   "at": [
+    -172.52887,
+    -13.64757
+   ]
+  },
+  {
+   "name": "Mauga Te'elagi",
+   "m": 1533.5,
+   "at": [
+    -172.42003,
+    -13.63556
+   ]
+  }
+ ],
+ "extent_km": [
+  70.1,
+  150.1
+ ],
+ "bounds": [
+  -172.8041,
+  -14.0692,
+  -171.4159,
+  -13.4388
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Silisili",
+  "at": [
+   -172.48715,
+   -13.61854
+  ]
+ }
+}
