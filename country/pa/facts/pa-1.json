@@ -1,0 +1,164 @@
+{
+ "code": "pa-1",
+ "name": "Provincia de Bocas del Toro",
+ "wikidata": "Q217138",
+ "capital": [
+  "Bocas del Toro"
+ ],
+ "also": "Bocas del Toro Province",
+ "area_km2": 4635.2,
+ "population": 159228,
+ "population_year": "2023",
+ "density_km2": 34.35,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Bocas del Toro",
+    "Changuinola",
+    "Chiriquí Grande"
+   ]
+  ]
+ ],
+ "mean_m": 817.6,
+ "high": {
+  "m": 3345.5,
+  "at": [
+   -82.87425,
+   9.12218
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 675.4,
+  "trails": 204.9,
+  "tracks": 56.6,
+  "streams": 2603.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 86,
+ "summits": [
+  {
+   "name": null,
+   "m": 3345.5,
+   "at": [
+    -82.87425,
+    9.12218
+   ]
+  },
+  {
+   "name": "Cerro Itamut",
+   "m": 3282.0,
+   "at": [
+    -82.87854,
+    9.09676
+   ]
+  },
+  {
+   "name": null,
+   "m": 3252.0,
+   "at": [
+    -82.89124,
+    9.0893
+   ]
+  },
+  {
+   "name": "Cerro Echandi",
+   "m": 3164.5,
+   "at": [
+    -82.81983,
+    9.03081
+   ]
+  },
+  {
+   "name": null,
+   "m": 3131.0,
+   "at": [
+    -82.90772,
+    9.08286
+   ]
+  },
+  {
+   "name": null,
+   "m": 3108.5,
+   "at": [
+    -82.87648,
+    9.14981
+   ]
+  },
+  {
+   "name": "Cerro Uru",
+   "m": 3086.0,
+   "at": [
+    -82.87957,
+    9.06997
+   ]
+  },
+  {
+   "name": null,
+   "m": 3043.0,
+   "at": [
+    -82.87339,
+    9.07777
+   ]
+  },
+  {
+   "name": null,
+   "m": 2971.5,
+   "at": [
+    -82.8552,
+    9.04624
+   ]
+  },
+  {
+   "name": null,
+   "m": 2923.5,
+   "at": [
+    -82.64062,
+    8.8994
+   ]
+  }
+ ],
+ "extent_km": [
+  89.6,
+  153.4
+ ],
+ "bounds": [
+  -82.9361,
+  8.816,
+  -81.5401,
+  9.6221
+ ],
+ "neighbors": [
+  [
+   "pa-nb",
+   "Comarca Ngäbe-Buglé",
+   "pa"
+  ],
+  [
+   "pa-4",
+   "Provincia de Chiriquí",
+   "pa"
+  ],
+  [
+   "cr-l",
+   "Provincia Limón",
+   "cr"
+  ],
+  [
+   "cr-p",
+   "Provincia Puntarenas",
+   "cr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -82.87425,
+   9.12218
+  ]
+ }
+}

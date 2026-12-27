@@ -1,0 +1,162 @@
+{
+ "code": "pa-10",
+ "name": "Provincia de Panamá Oeste",
+ "wikidata": "Q16250688",
+ "capital": [
+  "La Chorrera"
+ ],
+ "also": "Panamá Oeste Province",
+ "area_km2": 2961.6,
+ "population": 653665,
+ "population_year": "2023",
+ "density_km2": 220.72,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Arraiján",
+    "Capira",
+    "Chame",
+    "La Chorrera",
+    "San Carlos"
+   ]
+  ]
+ ],
+ "mean_m": 178.0,
+ "high": {
+  "m": 1175.5,
+  "at": [
+   -80.0736,
+   8.62914
+  ],
+  "name": "La Gaita"
+ },
+ "low": {
+  "m": -6.5
+ },
+ "km": {
+  "roads": 4193.8,
+  "trails": 248.4,
+  "tracks": 465.5,
+  "streams": 856.2,
+  "rail": 0.9
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 30,
+ "summits": [
+  {
+   "name": "La Gaita",
+   "m": 1175.5,
+   "at": [
+    -80.0736,
+    8.62914
+   ]
+  },
+  {
+   "name": null,
+   "m": 1137.0,
+   "at": [
+    -80.07668,
+    8.6495
+   ]
+  },
+  {
+   "name": null,
+   "m": 1135.5,
+   "at": [
+    -80.059,
+    8.66461
+   ]
+  },
+  {
+   "name": null,
+   "m": 1122.0,
+   "at": [
+    -80.08664,
+    8.64305
+   ]
+  },
+  {
+   "name": null,
+   "m": 1115.5,
+   "at": [
+    -80.07325,
+    8.61692
+   ]
+  },
+  {
+   "name": null,
+   "m": 1107.5,
+   "at": [
+    -80.099,
+    8.65782
+   ]
+  },
+  {
+   "name": null,
+   "m": 1038.5,
+   "at": [
+    -80.10398,
+    8.63593
+   ]
+  },
+  {
+   "name": null,
+   "m": 1025.0,
+   "at": [
+    -80.08441,
+    8.73129
+   ]
+  },
+  {
+   "name": null,
+   "m": 1011.0,
+   "at": [
+    -80.0966,
+    8.74572
+   ]
+  },
+  {
+   "name": null,
+   "m": 997.0,
+   "at": [
+    -79.9215,
+    8.68904
+   ]
+  }
+ ],
+ "extent_km": [
+  86.6,
+  69.0
+ ],
+ "bounds": [
+  -80.1793,
+  8.4068,
+  -79.5524,
+  9.186
+ ],
+ "neighbors": [
+  [
+   "pa-3",
+   "Colón Province",
+   "pa"
+  ],
+  [
+   "pa-2",
+   "Provincia de Coclé",
+   "pa"
+  ],
+  [
+   "pa-8",
+   "Provincia de Panamá",
+   "pa"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -79.9215,
+   8.68904
+  ]
+ }
+}

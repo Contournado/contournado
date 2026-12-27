@@ -1,0 +1,167 @@
+{
+ "code": "pa-2",
+ "name": "Provincia de Coclé",
+ "wikidata": "Q825799",
+ "capital": [
+  "Penonomé"
+ ],
+ "also": "Coclé Province",
+ "area_km2": 4885.9,
+ "population": 268264,
+ "population_year": "2023",
+ "density_km2": 54.91,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Aguadulce",
+    "Antón",
+    "La Pintada",
+    "Natá",
+    "Olá",
+    "Penonomé"
+   ]
+  ]
+ ],
+ "mean_m": 220.6,
+ "high": {
+  "m": 1748.0,
+  "at": [
+   -80.81397,
+   8.56498
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3769.1,
+  "trails": 416.2,
+  "tracks": 1180.0,
+  "streams": 1715.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 16,
+ "summits": [
+  {
+   "name": null,
+   "m": 1748.0,
+   "at": [
+    -80.81397,
+    8.56498
+   ]
+  },
+  {
+   "name": null,
+   "m": 1692.0,
+   "at": [
+    -80.74737,
+    8.60504
+   ]
+  },
+  {
+   "name": null,
+   "m": 1687.5,
+   "at": [
+    -80.77947,
+    8.55513
+   ]
+  },
+  {
+   "name": null,
+   "m": 1683.5,
+   "at": [
+    -80.81981,
+    8.57296
+   ]
+  },
+  {
+   "name": null,
+   "m": 1631.5,
+   "at": [
+    -80.73689,
+    8.54393
+   ]
+  },
+  {
+   "name": null,
+   "m": 1603.0,
+   "at": [
+    -80.8023,
+    8.56057
+   ]
+  },
+  {
+   "name": null,
+   "m": 1508.0,
+   "at": [
+    -80.75389,
+    8.62608
+   ]
+  },
+  {
+   "name": null,
+   "m": 1463.5,
+   "at": [
+    -80.67561,
+    8.65137
+   ]
+  },
+  {
+   "name": null,
+   "m": 1453.0,
+   "at": [
+    -80.82994,
+    8.60724
+   ]
+  },
+  {
+   "name": null,
+   "m": 1429.0,
+   "at": [
+    -80.6811,
+    8.63881
+   ]
+  }
+ ],
+ "extent_km": [
+  102.9,
+  89.1
+ ],
+ "bounds": [
+  -80.8529,
+  8.0994,
+  -80.0433,
+  9.025
+ ],
+ "neighbors": [
+  [
+   "pa-3",
+   "Colón Province",
+   "pa"
+  ],
+  [
+   "pa-6",
+   "Provincia de Herrera",
+   "pa"
+  ],
+  [
+   "pa-10",
+   "Provincia de Panamá Oeste",
+   "pa"
+  ],
+  [
+   "pa-9",
+   "Provincia de Veraguas",
+   "pa"
+  ]
+ ],
+ "sample": {
+  "name": "Penonomé",
+  "at": [
+   -80.35529,
+   8.51872
+  ]
+ }
+}

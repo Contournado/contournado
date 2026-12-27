@@ -1,0 +1,163 @@
+{
+ "code": "pa-6",
+ "name": "Provincia de Herrera",
+ "wikidata": "Q842886",
+ "capital": [
+  "Chitré"
+ ],
+ "also": "Herrera Province",
+ "area_km2": 2335.6,
+ "population": 122071,
+ "population_year": "2023",
+ "density_km2": 52.27,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Chitré",
+    "Las Minas",
+    "Los Pozos",
+    "Ocú",
+    "Parita",
+    "Pesé",
+    "Santa María"
+   ]
+  ]
+ ],
+ "mean_m": 196.2,
+ "high": {
+  "m": 1045.0,
+  "at": [
+   -80.71612,
+   7.53923
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2152.1,
+  "trails": 91.6,
+  "tracks": 268.1,
+  "streams": 670.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 1045.0,
+   "at": [
+    -80.71612,
+    7.53923
+   ]
+  },
+  {
+   "name": null,
+   "m": 962.5,
+   "at": [
+    -80.80728,
+    7.57973
+   ]
+  },
+  {
+   "name": "Loma El Montuoso",
+   "m": 949.0,
+   "at": [
+    -80.84847,
+    7.7269
+   ]
+  },
+  {
+   "name": null,
+   "m": 908.0,
+   "at": [
+    -80.79183,
+    7.61121
+   ]
+  },
+  {
+   "name": null,
+   "m": 898.0,
+   "at": [
+    -80.80333,
+    7.63401
+   ]
+  },
+  {
+   "name": null,
+   "m": 894.0,
+   "at": [
+    -80.86307,
+    7.72468
+   ]
+  },
+  {
+   "name": null,
+   "m": 870.5,
+   "at": [
+    -80.77775,
+    7.60934
+   ]
+  },
+  {
+   "name": null,
+   "m": 864.5,
+   "at": [
+    -80.77998,
+    7.57548
+   ]
+  },
+  {
+   "name": null,
+   "m": 846.0,
+   "at": [
+    -80.78256,
+    7.6318
+   ]
+  },
+  {
+   "name": null,
+   "m": 835.0,
+   "at": [
+    -80.79886,
+    7.75768
+   ]
+  }
+ ],
+ "extent_km": [
+  69.3,
+  63.2
+ ],
+ "bounds": [
+  -80.9551,
+  7.5312,
+  -80.3824,
+  8.1548
+ ],
+ "neighbors": [
+  [
+   "pa-2",
+   "Provincia de Coclé",
+   "pa"
+  ],
+  [
+   "pa-7",
+   "Provincia de Los Santos",
+   "pa"
+  ],
+  [
+   "pa-9",
+   "Provincia de Veraguas",
+   "pa"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -80.79886,
+   7.75768
+  ]
+ }
+}

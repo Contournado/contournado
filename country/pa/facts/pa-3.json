@@ -1,0 +1,170 @@
+{
+ "code": "pa-3",
+ "name": "Colón Province",
+ "wikidata": "Q820514",
+ "capital": [
+  "Colón City"
+ ],
+ "area_km2": 5124.7,
+ "population": 281956,
+ "population_year": "2023",
+ "density_km2": 55.02,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Chagres",
+    "Colón",
+    "Donoso",
+    "Portobelo",
+    "Santa Isabel"
+   ]
+  ]
+ ],
+ "mean_m": 126.4,
+ "high": {
+  "m": 1359.5,
+  "at": [
+   -80.69381,
+   8.65052
+  ]
+ },
+ "low": {
+  "m": -8.0
+ },
+ "km": {
+  "roads": 1666.0,
+  "trails": 129.9,
+  "tracks": 215.7,
+  "streams": 2632.0,
+  "rail": 43.5
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1359.5,
+   "at": [
+    -80.69381,
+    8.65052
+   ]
+  },
+  {
+   "name": null,
+   "m": 1193.0,
+   "at": [
+    -80.71321,
+    8.64798
+   ]
+  },
+  {
+   "name": null,
+   "m": 1099.5,
+   "at": [
+    -80.72368,
+    8.63016
+   ]
+  },
+  {
+   "name": null,
+   "m": 1076.0,
+   "at": [
+    -80.7338,
+    8.63576
+   ]
+  },
+  {
+   "name": null,
+   "m": 1051.5,
+   "at": [
+    -80.70788,
+    8.68395
+   ]
+  },
+  {
+   "name": null,
+   "m": 980.5,
+   "at": [
+    -79.56548,
+    9.4781
+   ]
+  },
+  {
+   "name": null,
+   "m": 930.5,
+   "at": [
+    -79.58196,
+    9.47691
+   ]
+  },
+  {
+   "name": null,
+   "m": 916.5,
+   "at": [
+    -79.57183,
+    9.46455
+   ]
+  },
+  {
+   "name": null,
+   "m": 891.0,
+   "at": [
+    -79.61062,
+    9.48165
+   ]
+  },
+  {
+   "name": null,
+   "m": 875.5,
+   "at": [
+    -79.59947,
+    9.45287
+   ]
+  }
+ ],
+ "extent_km": [
+  111.9,
+  198.2
+ ],
+ "bounds": [
+  -80.8837,
+  8.6266,
+  -79.0802,
+  9.6327
+ ],
+ "neighbors": [
+  [
+   "pa-ky",
+   "Comarca Guna Yala",
+   "pa"
+  ],
+  [
+   "pa-2",
+   "Provincia de Coclé",
+   "pa"
+  ],
+  [
+   "pa-8",
+   "Provincia de Panamá",
+   "pa"
+  ],
+  [
+   "pa-10",
+   "Provincia de Panamá Oeste",
+   "pa"
+  ],
+  [
+   "pa-9",
+   "Provincia de Veraguas",
+   "pa"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -79.61062,
+   9.48165
+  ]
+ }
+}

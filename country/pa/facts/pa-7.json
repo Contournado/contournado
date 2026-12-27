@@ -1,0 +1,158 @@
+{
+ "code": "pa-7",
+ "name": "Provincia de Los Santos",
+ "wikidata": "Q911278",
+ "capital": [
+  "Las Tablas"
+ ],
+ "also": "Los Santos Province",
+ "area_km2": 3711.7,
+ "population": 98466,
+ "population_year": "2023",
+ "density_km2": 26.53,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Guararé",
+    "Las Tablas",
+    "Los Santos",
+    "Macaracas",
+    "Pedasí",
+    "Pocrí",
+    "Tonosí"
+   ]
+  ]
+ ],
+ "mean_m": 178.2,
+ "high": {
+  "m": 1491.5,
+  "at": [
+   -80.67441,
+   7.31709
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2707.9,
+  "trails": 104.6,
+  "tracks": 414.3,
+  "streams": 1169.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": null,
+   "m": 1491.5,
+   "at": [
+    -80.67441,
+    7.31709
+   ]
+  },
+  {
+   "name": null,
+   "m": 1197.0,
+   "at": [
+    -80.6466,
+    7.35983
+   ]
+  },
+  {
+   "name": null,
+   "m": 1171.0,
+   "at": [
+    -80.63201,
+    7.35489
+   ]
+  },
+  {
+   "name": null,
+   "m": 1146.0,
+   "at": [
+    -80.70548,
+    7.49005
+   ]
+  },
+  {
+   "name": null,
+   "m": 1129.5,
+   "at": [
+    -80.6593,
+    7.33105
+   ]
+  },
+  {
+   "name": null,
+   "m": 1089.0,
+   "at": [
+    -80.61673,
+    7.35795
+   ]
+  },
+  {
+   "name": null,
+   "m": 1051.0,
+   "at": [
+    -80.63441,
+    7.31284
+   ]
+  },
+  {
+   "name": null,
+   "m": 996.5,
+   "at": [
+    -80.62703,
+    7.38826
+   ]
+  },
+  {
+   "name": null,
+   "m": 977.5,
+   "at": [
+    -80.70222,
+    7.42979
+   ]
+  },
+  {
+   "name": null,
+   "m": 951.0,
+   "at": [
+    -80.60798,
+    7.38332
+   ]
+  }
+ ],
+ "extent_km": [
+  86.3,
+  78.8
+ ],
+ "bounds": [
+  -80.7069,
+  7.2286,
+  -79.9926,
+  8.0044
+ ],
+ "neighbors": [
+  [
+   "pa-6",
+   "Provincia de Herrera",
+   "pa"
+  ],
+  [
+   "pa-9",
+   "Provincia de Veraguas",
+   "pa"
+  ]
+ ],
+ "sample": {
+  "name": "Las Tablas",
+  "at": [
+   -80.28333,
+   7.76667
+  ]
+ }
+}

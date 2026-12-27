@@ -1,0 +1,160 @@
+{
+ "code": "pa-em",
+ "name": "Comarca Emberá-Wounaan",
+ "wikidata": "Q1141041",
+ "capital": [
+  "Unión Chocó"
+ ],
+ "capital_outside": true,
+ "also": "Emberá-Wounaan Comarca",
+ "area_km2": 3946.1,
+ "population": 12358,
+ "population_year": "2023",
+ "density_km2": 3.13,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Cémaco",
+    "Sambú"
+   ]
+  ]
+ ],
+ "mean_m": 323.6,
+ "high": {
+  "m": 1872.0,
+  "at": [
+   -77.29594,
+   8.16604
+  ],
+  "name": "Cerro Tacarcuna"
+ },
+ "low": {
+  "m": 8.5
+ },
+ "km": {
+  "roads": 37.9,
+  "trails": 71.6,
+  "tracks": 164.8,
+  "streams": 2769.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": "Cerro Tacarcuna",
+   "m": 1872.0,
+   "at": [
+    -77.29594,
+    8.16604
+   ]
+  },
+  {
+   "name": null,
+   "m": 1826.5,
+   "at": [
+    -77.29783,
+    8.1482
+   ]
+  },
+  {
+   "name": "Cerro",
+   "m": 1804.0,
+   "at": [
+    -77.2774,
+    8.15703
+   ]
+  },
+  {
+   "name": null,
+   "m": 1749.5,
+   "at": [
+    -77.2683,
+    8.15499
+   ]
+  },
+  {
+   "name": null,
+   "m": 1695.5,
+   "at": [
+    -77.3095,
+    8.21293
+   ]
+  },
+  {
+   "name": null,
+   "m": 1689.5,
+   "at": [
+    -77.33285,
+    8.27885
+   ]
+  },
+  {
+   "name": null,
+   "m": 1679.0,
+   "at": [
+    -77.34916,
+    8.29584
+   ]
+  },
+  {
+   "name": null,
+   "m": 1628.0,
+   "at": [
+    -77.32358,
+    8.20308
+   ]
+  },
+  {
+   "name": null,
+   "m": 1557.5,
+   "at": [
+    -77.30985,
+    8.12203
+   ]
+  },
+  {
+   "name": null,
+   "m": 1521.0,
+   "at": [
+    -77.28118,
+    8.21344
+   ]
+  }
+ ],
+ "extent_km": [
+  120.7,
+  120.9
+ ],
+ "bounds": [
+  -78.3361,
+  7.67,
+  -77.2392,
+  8.7559
+ ],
+ "neighbors": [
+  [
+   "pa-ky",
+   "Comarca Guna Yala",
+   "pa"
+  ],
+  [
+   "pa-5",
+   "Provincia de Darién",
+   "pa"
+  ],
+  [
+   "co-choco",
+   "Chocó",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Tacarcuna",
+  "at": [
+   -77.29594,
+   8.16604
+  ]
+ }
+}

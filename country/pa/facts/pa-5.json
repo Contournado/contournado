@@ -1,0 +1,164 @@
+{
+ "code": "pa-5",
+ "name": "Provincia de Darién",
+ "wikidata": "Q688660",
+ "capital": [
+  "La Palma"
+ ],
+ "also": "Darién Province",
+ "area_km2": 12037.6,
+ "population": 54235,
+ "population_year": "2023",
+ "density_km2": 4.51,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Chepigana",
+    "Pinogana"
+   ]
+  ]
+ ],
+ "mean_m": 235.6,
+ "high": {
+  "m": 1720.0,
+  "at": [
+   -77.72716,
+   7.70155
+  ],
+  "name": "Alto de Nique"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1198.4,
+  "trails": 375.9,
+  "tracks": 460.0,
+  "streams": 9185.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": "Alto de Nique",
+   "m": 1720.0,
+   "at": [
+    -77.72716,
+    7.70155
+   ]
+  },
+  {
+   "name": null,
+   "m": 1678.5,
+   "at": [
+    -77.71617,
+    7.6944
+   ]
+  },
+  {
+   "name": null,
+   "m": 1678.0,
+   "at": [
+    -77.73763,
+    7.77248
+   ]
+  },
+  {
+   "name": null,
+   "m": 1659.5,
+   "at": [
+    -77.7414,
+    7.71278
+   ]
+  },
+  {
+   "name": null,
+   "m": 1628.0,
+   "at": [
+    -77.72269,
+    7.78983
+   ]
+  },
+  {
+   "name": null,
+   "m": 1565.5,
+   "at": [
+    -77.64699,
+    7.65255
+   ]
+  },
+  {
+   "name": "Cerro",
+   "m": 1551.0,
+   "at": [
+    -77.23277,
+    8.1188
+   ]
+  },
+  {
+   "name": null,
+   "m": 1549.0,
+   "at": [
+    -77.23174,
+    8.13375
+   ]
+  },
+  {
+   "name": null,
+   "m": 1541.0,
+   "at": [
+    -77.23294,
+    8.06883
+   ]
+  },
+  {
+   "name": null,
+   "m": 1538.0,
+   "at": [
+    -78.12215,
+    7.71278
+   ]
+  }
+ ],
+ "extent_km": [
+  206.7,
+  150.0
+ ],
+ "bounds": [
+  -78.5006,
+  7.223,
+  -77.1394,
+  9.0822
+ ],
+ "neighbors": [
+  [
+   "pa-em",
+   "Comarca Emberá-Wounaan",
+   "pa"
+  ],
+  [
+   "pa-ky",
+   "Comarca Guna Yala",
+   "pa"
+  ],
+  [
+   "pa-8",
+   "Provincia de Panamá",
+   "pa"
+  ],
+  [
+   "co-choco",
+   "Chocó",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -77.73763,
+   7.77248
+  ]
+ }
+}

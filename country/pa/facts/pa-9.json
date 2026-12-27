@@ -1,0 +1,184 @@
+{
+ "code": "pa-9",
+ "name": "Provincia de Veraguas",
+ "wikidata": "Q593137",
+ "capital": [
+  "Santiago de Veraguas"
+ ],
+ "also": "Veraguas Province",
+ "area_km2": 11197.4,
+ "population": 259791,
+ "population_year": "2023",
+ "density_km2": 23.2,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Atalaya",
+    "Calobre",
+    "Cañazas",
+    "La Mesa",
+    "Las Palmas",
+    "Mariato",
+    "Montijo",
+    "Río de Jesús",
+    "San Francisco",
+    "Santa Fé",
+    "Santiago",
+    "Soná",
+    "Ñürüm"
+   ]
+  ]
+ ],
+ "mean_m": 269.6,
+ "high": {
+  "m": 1919.5,
+  "at": [
+   -81.33977,
+   8.57635
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4934.0,
+  "trails": 1160.8,
+  "tracks": 669.8,
+  "streams": 5604.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 90,
+ "summits": [
+  {
+   "name": null,
+   "m": 1919.5,
+   "at": [
+    -81.33977,
+    8.57635
+   ]
+  },
+  {
+   "name": null,
+   "m": 1909.5,
+   "at": [
+    -80.88418,
+    8.61709
+   ]
+  },
+  {
+   "name": null,
+   "m": 1889.0,
+   "at": [
+    -80.87594,
+    8.57533
+   ]
+  },
+  {
+   "name": null,
+   "m": 1874.0,
+   "at": [
+    -81.3111,
+    8.5626
+   ]
+  },
+  {
+   "name": null,
+   "m": 1795.0,
+   "at": [
+    -80.87989,
+    8.59791
+   ]
+  },
+  {
+   "name": null,
+   "m": 1793.0,
+   "at": [
+    -81.32346,
+    8.57126
+   ]
+  },
+  {
+   "name": null,
+   "m": 1749.5,
+   "at": [
+    -81.27437,
+    8.51762
+   ]
+  },
+  {
+   "name": null,
+   "m": 1730.0,
+   "at": [
+    -81.42354,
+    8.55089
+   ]
+  },
+  {
+   "name": null,
+   "m": 1729.5,
+   "at": [
+    -80.87131,
+    8.54902
+   ]
+  },
+  {
+   "name": null,
+   "m": 1715.5,
+   "at": [
+    -80.85654,
+    8.53867
+   ]
+  }
+ ],
+ "extent_km": [
+  187.2,
+  138.6
+ ],
+ "bounds": [
+  -81.8916,
+  7.2036,
+  -80.6337,
+  8.8873
+ ],
+ "neighbors": [
+  [
+   "pa-3",
+   "Colón Province",
+   "pa"
+  ],
+  [
+   "pa-nb",
+   "Comarca Ngäbe-Buglé",
+   "pa"
+  ],
+  [
+   "pa-4",
+   "Provincia de Chiriquí",
+   "pa"
+  ],
+  [
+   "pa-2",
+   "Provincia de Coclé",
+   "pa"
+  ],
+  [
+   "pa-6",
+   "Provincia de Herrera",
+   "pa"
+  ],
+  [
+   "pa-7",
+   "Provincia de Los Santos",
+   "pa"
+  ]
+ ],
+ "sample": {
+  "name": "Santiago de Veraguas",
+  "at": [
+   -80.97113,
+   8.10571
+  ]
+ }
+}

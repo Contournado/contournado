@@ -1,0 +1,159 @@
+{
+ "code": "pa-ky",
+ "name": "Comarca Guna Yala",
+ "wikidata": "Q919017",
+ "capital": [
+  "El Porvenir"
+ ],
+ "also": "Guna Yala",
+ "area_km2": 2926.7,
+ "population": 33109,
+ "population_year": "2010",
+ "density_km2": 11.31,
+ "mean_m": 215.1,
+ "high": {
+  "m": 851.5,
+  "at": [
+   -77.48494,
+   8.57805
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 38.1,
+  "trails": 21.8,
+  "tracks": 6.9,
+  "streams": 1691.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 851.5,
+   "at": [
+    -77.48494,
+    8.57805
+   ]
+  },
+  {
+   "name": null,
+   "m": 840.0,
+   "at": [
+    -77.55017,
+    8.58314
+   ]
+  },
+  {
+   "name": null,
+   "m": 799.5,
+   "at": [
+    -78.1685,
+    9.15455
+   ]
+  },
+  {
+   "name": null,
+   "m": 796.0,
+   "at": [
+    -77.69643,
+    8.76642
+   ]
+  },
+  {
+   "name": null,
+   "m": 788.0,
+   "at": [
+    -79.274,
+    9.2962
+   ]
+  },
+  {
+   "name": null,
+   "m": 788.0,
+   "at": [
+    -77.56322,
+    8.60079
+   ]
+  },
+  {
+   "name": null,
+   "m": 777.0,
+   "at": [
+    -77.50039,
+    8.57635
+   ]
+  },
+  {
+   "name": null,
+   "m": 776.5,
+   "at": [
+    -77.68149,
+    8.7447
+   ]
+  },
+  {
+   "name": "Cerro de Haití",
+   "m": 769.5,
+   "at": [
+    -77.44529,
+    8.55513
+   ]
+  },
+  {
+   "name": null,
+   "m": 766.5,
+   "at": [
+    -78.07614,
+    9.10896
+   ]
+  }
+ ],
+ "extent_km": [
+  113.1,
+  210.0
+ ],
+ "bounds": [
+  -79.2748,
+  8.5495,
+  -77.3645,
+  9.5663
+ ],
+ "neighbors": [
+  [
+   "pa-3",
+   "Colón Province",
+   "pa"
+  ],
+  [
+   "pa-em",
+   "Comarca Emberá-Wounaan",
+   "pa"
+  ],
+  [
+   "pa-5",
+   "Provincia de Darién",
+   "pa"
+  ],
+  [
+   "pa-8",
+   "Provincia de Panamá",
+   "pa"
+  ],
+  [
+   "co-choco",
+   "Chocó",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -77.48494,
+   8.57805
+  ]
+ }
+}

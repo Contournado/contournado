@@ -1,0 +1,159 @@
+{
+ "code": "pa-8",
+ "name": "Provincia de Panamá",
+ "area_km2": 8259.9,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Balboa",
+    "Chepo",
+    "Chimán",
+    "Panamá",
+    "San Miguelito",
+    "Taboga"
+   ]
+  ]
+ ],
+ "mean_m": 184.9,
+ "high": {
+  "m": 1430.0,
+  "at": [
+   -78.45946,
+   8.80458
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5281.4,
+  "trails": 559.4,
+  "tracks": 680.1,
+  "streams": 3568.0,
+  "rail": 102.4
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 23,
+ "summits": [
+  {
+   "name": null,
+   "m": 1430.0,
+   "at": [
+    -78.45946,
+    8.80458
+   ]
+  },
+  {
+   "name": null,
+   "m": 1191.5,
+   "at": [
+    -78.47199,
+    8.86887
+   ]
+  },
+  {
+   "name": null,
+   "m": 1151.0,
+   "at": [
+    -78.46547,
+    8.8224
+   ]
+  },
+  {
+   "name": null,
+   "m": 1145.0,
+   "at": [
+    -78.48126,
+    8.86328
+   ]
+  },
+  {
+   "name": null,
+   "m": 1136.5,
+   "at": [
+    -78.46873,
+    8.77592
+   ]
+  },
+  {
+   "name": null,
+   "m": 1096.5,
+   "at": [
+    -78.63833,
+    8.94502
+   ]
+  },
+  {
+   "name": null,
+   "m": 1063.0,
+   "at": [
+    -78.46118,
+    8.83783
+   ]
+  },
+  {
+   "name": null,
+   "m": 1051.5,
+   "at": [
+    -78.45963,
+    8.85072
+   ]
+  },
+  {
+   "name": null,
+   "m": 1050.5,
+   "at": [
+    -78.47011,
+    8.89092
+   ]
+  },
+  {
+   "name": null,
+   "m": 1048.0,
+   "at": [
+    -78.56658,
+    8.86344
+   ]
+  }
+ ],
+ "extent_km": [
+  141.5,
+  180.5
+ ],
+ "bounds": [
+  -79.6981,
+  8.2079,
+  -78.0574,
+  9.4806
+ ],
+ "neighbors": [
+  [
+   "pa-3",
+   "Colón Province",
+   "pa"
+  ],
+  [
+   "pa-ky",
+   "Comarca Guna Yala",
+   "pa"
+  ],
+  [
+   "pa-5",
+   "Provincia de Darién",
+   "pa"
+  ],
+  [
+   "pa-10",
+   "Provincia de Panamá Oeste",
+   "pa"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -78.63833,
+   8.94502
+  ]
+ }
+}

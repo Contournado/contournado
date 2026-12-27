@@ -1,0 +1,175 @@
+{
+ "code": "pa-4",
+ "name": "Provincia de Chiriquí",
+ "wikidata": "Q739651",
+ "capital": [
+  "David"
+ ],
+ "also": "Chiriquí Province",
+ "area_km2": 6549.2,
+ "population": 471071,
+ "population_year": "2023",
+ "density_km2": 71.93,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Alanje",
+    "Barú",
+    "Boquerón",
+    "Boquete",
+    "Bugaba",
+    "David",
+    "Dolega",
+    "Gualaca",
+    "Remedios",
+    "Renacimiento",
+    "San Félix",
+    "San Lorenzo",
+    "Tolé"
+   ]
+  ]
+ ],
+ "mean_m": 462.5,
+ "high": {
+  "m": 3456.0,
+  "at": [
+   -82.54277,
+   8.80916
+  ],
+  "name": "Baru Volcano"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5967.8,
+  "trails": 596.4,
+  "tracks": 1047.3,
+  "streams": 4899.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 114,
+ "summits": [
+  {
+   "name": "Baru Volcano",
+   "m": 3456.0,
+   "at": [
+    -82.54277,
+    8.80916
+   ]
+  },
+  {
+   "name": null,
+   "m": 3323.5,
+   "at": [
+    -82.54157,
+    8.82087
+   ]
+  },
+  {
+   "name": "Cerro Picacho",
+   "m": 2967.5,
+   "at": [
+    -82.63804,
+    8.89533
+   ]
+  },
+  {
+   "name": null,
+   "m": 2941.0,
+   "at": [
+    -82.63392,
+    8.87413
+   ]
+  },
+  {
+   "name": null,
+   "m": 2893.5,
+   "at": [
+    -82.52887,
+    8.86514
+   ]
+  },
+  {
+   "name": null,
+   "m": 2741.0,
+   "at": [
+    -82.57813,
+    8.90924
+   ]
+  },
+  {
+   "name": null,
+   "m": 2703.0,
+   "at": [
+    -82.66843,
+    8.9072
+   ]
+  },
+  {
+   "name": null,
+   "m": 2685.0,
+   "at": [
+    -82.65075,
+    8.88838
+   ]
+  },
+  {
+   "name": "Cerro Pelon",
+   "m": 2682.5,
+   "at": [
+    -82.65882,
+    8.88312
+   ]
+  },
+  {
+   "name": "Cerro Catalina",
+   "m": 2644.5,
+   "at": [
+    -82.66259,
+    8.85666
+   ]
+  }
+ ],
+ "extent_km": [
+  162.0,
+  167.7
+ ],
+ "bounds": [
+  -83.0517,
+  7.4654,
+  -81.5295,
+  8.9223
+ ],
+ "neighbors": [
+  [
+   "pa-nb",
+   "Comarca Ngäbe-Buglé",
+   "pa"
+  ],
+  [
+   "pa-1",
+   "Provincia de Bocas del Toro",
+   "pa"
+  ],
+  [
+   "pa-9",
+   "Provincia de Veraguas",
+   "pa"
+  ],
+  [
+   "cr-p",
+   "Provincia Puntarenas",
+   "cr"
+  ]
+ ],
+ "sample": {
+  "name": "Baru Volcano",
+  "at": [
+   -82.54277,
+   8.80916
+  ]
+ }
+}
