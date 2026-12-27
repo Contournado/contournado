@@ -1,0 +1,180 @@
+{
+ "code": "pe-junin",
+ "name": "Junín",
+ "wikidata": "Q207973",
+ "capital": [
+  "Huancayo"
+ ],
+ "area_km2": 44745.9,
+ "population": 1422780,
+ "population_year": "2025",
+ "density_km2": 31.8,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Chanchamayo",
+    "Chupaca",
+    "Concepcion",
+    "Huancayo",
+    "Jauja",
+    "Junin",
+    "Satipo",
+    "Tarma",
+    "Yauli"
+   ]
+  ]
+ ],
+ "mean_m": 2642.4,
+ "high": {
+  "m": 5679.5,
+  "at": [
+   -75.98411,
+   -11.89397
+  ],
+  "name": "Tunshu"
+ },
+ "low": {
+  "m": 213.5
+ },
+ "km": {
+  "roads": 21161.3,
+  "trails": 881.9,
+  "tracks": 4296.8,
+  "streams": 8554.9,
+  "rail": 318.2
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 129,
+ "summits": [
+  {
+   "name": "Tunshu",
+   "m": 5679.5,
+   "at": [
+    -75.98411,
+    -11.89397
+   ]
+  },
+  {
+   "name": "Qullqip'ukru",
+   "m": 5676.5,
+   "at": [
+    -76.02256,
+    -11.97425
+   ]
+  },
+  {
+   "name": "Antachayri",
+   "m": 5670.5,
+   "at": [
+    -76.04419,
+    -11.90204
+   ]
+  },
+  {
+   "name": null,
+   "m": 5631.5,
+   "at": [
+    -75.99509,
+    -11.98853
+   ]
+  },
+  {
+   "name": "Huaytapallana",
+   "m": 5522.0,
+   "at": [
+    -75.05319,
+    -11.90875
+   ]
+  },
+  {
+   "name": "Paca",
+   "m": 5507.0,
+   "at": [
+    -76.06479,
+    -11.89599
+   ]
+  },
+  {
+   "name": "Yana Uqsha",
+   "m": 5491.0,
+   "at": [
+    -75.04615,
+    -11.91833
+   ]
+  },
+  {
+   "name": "Huallacancha",
+   "m": 5470.0,
+   "at": [
+    -76.04419,
+    -11.86962
+   ]
+  },
+  {
+   "name": null,
+   "m": 5462.0,
+   "at": [
+    -76.05363,
+    -11.9274
+   ]
+  },
+  {
+   "name": "Qarwachuku",
+   "m": 5459.5,
+   "at": [
+    -76.055,
+    -11.85215
+   ]
+  }
+ ],
+ "extent_km": [
+  223.0,
+  343.3
+ ],
+ "bounds": [
+  -76.5149,
+  -12.6703,
+  -73.366,
+  -10.665
+ ],
+ "neighbors": [
+  [
+   "pe-ayacucho",
+   "Ayacucho",
+   "pe"
+  ],
+  [
+   "pe-cusco",
+   "Cusco",
+   "pe"
+  ],
+  [
+   "pe-huancavelica",
+   "Huancavelica",
+   "pe"
+  ],
+  [
+   "pe-lima",
+   "Lima",
+   "pe"
+  ],
+  [
+   "pe-pasco",
+   "Pasco",
+   "pe"
+  ],
+  [
+   "pe-ucayali",
+   "Ucayali",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": "Tunshu",
+  "at": [
+   -75.98411,
+   -11.89397
+  ]
+ }
+}

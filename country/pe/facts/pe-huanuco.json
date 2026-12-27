@@ -1,0 +1,187 @@
+{
+ "code": "pe-huanuco",
+ "name": "Huánuco",
+ "wikidata": "Q215221",
+ "capital": [
+  "Huánuco"
+ ],
+ "area_km2": 37257.0,
+ "population": 807393,
+ "population_year": "2025",
+ "density_km2": 21.67,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Ambo",
+    "Dos de Mayo",
+    "Huacaybamba",
+    "Huamalies",
+    "Huanuco",
+    "Lauricocha",
+    "Leoncio Prado",
+    "MaraÃ±on",
+    "Pachitea",
+    "Puerto Inca",
+    "Yarowilca"
+   ]
+  ]
+ ],
+ "mean_m": 2181.1,
+ "high": {
+  "m": 6463.0,
+  "at": [
+   -76.90576,
+   -10.2672
+  ],
+  "name": "Yerupajá"
+ },
+ "low": {
+  "m": 147.0
+ },
+ "km": {
+  "roads": 13515.5,
+  "trails": 3061.2,
+  "tracks": 746.1,
+  "streams": 7627.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 71,
+ "summits": [
+  {
+   "name": "Yerupajá",
+   "m": 6463.0,
+   "at": [
+    -76.90576,
+    -10.2672
+   ]
+  },
+  {
+   "name": "Siula Grande",
+   "m": 6312.5,
+   "at": [
+    -76.89219,
+    -10.29372
+   ]
+  },
+  {
+   "name": "Yerupajá Chico",
+   "m": 6024.0,
+   "at": [
+    -76.90318,
+    -10.25183
+   ]
+  },
+  {
+   "name": "Carnicero",
+   "m": 5909.0,
+   "at": [
+    -76.88172,
+    -10.30825
+   ]
+  },
+  {
+   "name": "Jirishanca",
+   "m": 5813.5,
+   "at": [
+    -76.9073,
+    -10.23545
+   ]
+  },
+  {
+   "name": "Ninashanca",
+   "m": 5564.5,
+   "at": [
+    -76.91485,
+    -10.21196
+   ]
+  },
+  {
+   "name": "Nevado Cullcushjanca",
+   "m": 5522.5,
+   "at": [
+    -76.78336,
+    -10.44569
+   ]
+  },
+  {
+   "name": "Trapecio",
+   "m": 5490.5,
+   "at": [
+    -76.86936,
+    -10.33746
+   ]
+  },
+  {
+   "name": "León Huacanán",
+   "m": 5397.5,
+   "at": [
+    -76.80619,
+    -10.39251
+   ]
+  },
+  {
+   "name": "Flor de Luto",
+   "m": 5360.0,
+   "at": [
+    -76.7619,
+    -10.43691
+   ]
+  }
+ ],
+ "extent_km": [
+  241.2,
+  309.8
+ ],
+ "bounds": [
+  -77.3218,
+  -10.483,
+  -74.5007,
+  -8.3141
+ ],
+ "neighbors": [
+  [
+   "pe-ancash",
+   "Ancash",
+   "pe"
+  ],
+  [
+   "pe-libertad",
+   "La Libertad",
+   "pe"
+  ],
+  [
+   "pe-lima",
+   "Lima",
+   "pe"
+  ],
+  [
+   "pe-loreto",
+   "Loreto",
+   "pe"
+  ],
+  [
+   "pe-pasco",
+   "Pasco",
+   "pe"
+  ],
+  [
+   "pe-sanmartin",
+   "San Martín",
+   "pe"
+  ],
+  [
+   "pe-ucayali",
+   "Ucayali",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": "Huánuco",
+  "at": [
+   -76.23972,
+   -9.92944
+  ]
+ }
+}
