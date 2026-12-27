@@ -1,0 +1,165 @@
+{
+ "code": "ar-j",
+ "name": "San Juan",
+ "wikidata": "Q44805",
+ "capital": [
+  "San Juan"
+ ],
+ "area_km2": 88458.0,
+ "population": 822853,
+ "population_year": "2022",
+ "density_km2": 9.3,
+ "mean_m": 2240.1,
+ "high": {
+  "m": 6701.0,
+  "at": [
+   -70.11294,
+   -31.97902
+  ],
+  "name": "Mercedario",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 364.5
+ },
+ "km": {
+  "roads": 11282.2,
+  "trails": 752.2,
+  "tracks": 3907.2,
+  "streams": 15224.8,
+  "rail": 144.2
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 654,
+ "summits": [
+  {
+   "name": "Mercedario",
+   "m": 6701.0,
+   "at": [
+    -70.11294,
+    -31.97902
+   ]
+  },
+  {
+   "name": "Cerro La Ramada",
+   "m": 6374.0,
+   "at": [
+    -70.01784,
+    -32.08264
+   ]
+  },
+  {
+   "name": "Cerro de la Majadita",
+   "m": 6261.0,
+   "at": [
+    -69.78095,
+    -30.42003
+   ]
+  },
+  {
+   "name": "Nevado Olivares",
+   "m": 6210.0,
+   "at": [
+    -69.9006,
+    -30.29872
+   ]
+  },
+  {
+   "name": null,
+   "m": 6190.0,
+   "at": [
+    -69.78181,
+    -30.4338
+   ]
+  },
+  {
+   "name": "Cerro La Mesa",
+   "m": 6172.0,
+   "at": [
+    -70.11483,
+    -32.06402
+   ]
+  },
+  {
+   "name": "Cerro El Toro",
+   "m": 6151.0,
+   "at": [
+    -69.78679,
+    -29.13004
+   ]
+  },
+  {
+   "name": "Cerro Las Tórtolas",
+   "m": 6143.0,
+   "at": [
+    -69.90678,
+    -29.93924
+   ]
+  },
+  {
+   "name": null,
+   "m": 6101.5,
+   "at": [
+    -69.45823,
+    -29.59786
+   ]
+  },
+  {
+   "name": "Colanguil",
+   "m": 6099.5,
+   "at": [
+    -69.44913,
+    -29.58905
+   ]
+  }
+ ],
+ "extent_km": [
+  471.2,
+  374.8
+ ],
+ "bounds": [
+  -70.5696,
+  -32.6266,
+  -66.6613,
+  -28.3888
+ ],
+ "neighbors": [
+  [
+   "ar-f",
+   "La Rioja",
+   "ar"
+  ],
+  [
+   "ar-m",
+   "Mendoza",
+   "ar"
+  ],
+  [
+   "ar-d",
+   "San Luis",
+   "ar"
+  ],
+  [
+   "cl-atacama",
+   "Región de Atacama",
+   "cl"
+  ],
+  [
+   "cl-coquimbo",
+   "Región de Coquimbo",
+   "cl"
+  ],
+  [
+   "cl-valparaiso",
+   "Región de Valparaíso",
+   "cl"
+  ]
+ ],
+ "sample": {
+  "name": "Mercedario",
+  "at": [
+   -70.11294,
+   -31.97902
+  ]
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "code": "ar-a",
+ "name": "Salta",
+ "wikidata": "Q44803",
+ "capital": [
+  "Salta"
+ ],
+ "area_km2": 155354.8,
+ "population": 1441351,
+ "population_year": "2022",
+ "density_km2": 9.28,
+ "mean_m": 1627.9,
+ "high": {
+  "m": 6723.0,
+  "at": [
+   -68.53675,
+   -24.72009
+  ],
+  "name": "Llullaillaco",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 183.0
+ },
+ "km": {
+  "roads": 24324.2,
+  "trails": 4155.6,
+  "tracks": 6230.0,
+  "streams": 22759.9,
+  "rail": 1321.4
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 341,
+ "summits": [
+  {
+   "name": "Llullaillaco",
+   "m": 6723.0,
+   "at": [
+    -68.53675,
+    -24.72009
+   ]
+  },
+  {
+   "name": "Nevado de Cachi",
+   "m": 6343.5,
+   "at": [
+    -66.39047,
+    -24.93213
+   ]
+  },
+  {
+   "name": "Morro del Quemado",
+   "m": 6158.5,
+   "at": [
+    -66.40523,
+    -24.83246
+   ]
+  },
+  {
+   "name": "Nevado de Quehuar",
+   "m": 6137.0,
+   "at": [
+    -66.73242,
+    -24.30838
+   ]
+  },
+  {
+   "name": "Volcán Aracar",
+   "m": 6084.5,
+   "at": [
+    -67.78333,
+    -24.29008
+   ]
+  },
+  {
+   "name": "Quemado",
+   "m": 6055.0,
+   "at": [
+    -66.41192,
+    -24.76671
+   ]
+  },
+  {
+   "name": null,
+   "m": 6039.0,
+   "at": [
+    -68.24561,
+    -24.39627
+   ]
+  },
+  {
+   "name": null,
+   "m": 6027.0,
+   "at": [
+    -68.0676,
+    -24.3284
+   ]
+  },
+  {
+   "name": null,
+   "m": 6007.5,
+   "at": [
+    -66.40901,
+    -24.78167
+   ]
+  },
+  {
+   "name": "Meléndez",
+   "m": 5996.5,
+   "at": [
+    -66.35459,
+    -24.97321
+   ]
+  }
+ ],
+ "extent_km": [
+  491.3,
+  632.4
+ ],
+ "bounds": [
+  -68.5679,
+  -26.4167,
+  -62.3392,
+  -21.9988
+ ],
+ "neighbors": [
+  [
+   "ar-k",
+   "Catamarca",
+   "ar"
+  ],
+  [
+   "ar-h",
+   "Chaco",
+   "ar"
+  ],
+  [
+   "ar-p",
+   "Formosa",
+   "ar"
+  ],
+  [
+   "ar-y",
+   "Jujuy",
+   "ar"
+  ],
+  [
+   "ar-g",
+   "Santiago del Estero",
+   "ar"
+  ],
+  [
+   "ar-t",
+   "Tucumán",
+   "ar"
+  ],
+  [
+   "py-19",
+   "Boqueron",
+   "py"
+  ],
+  [
+   "cl-antofagasta",
+   "Región de Antofagasta",
+   "cl"
+  ],
+  [
+   "bo-t",
+   "Tarija",
+   "bo"
+  ]
+ ],
+ "sample": {
+  "name": "Nevado de Cachi",
+  "at": [
+   -66.39047,
+   -24.93213
+  ]
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "code": "ar-r",
+ "name": "Río Negro",
+ "wikidata": "Q44802",
+ "capital": [
+  "Viedma"
+ ],
+ "area_km2": 201716.2,
+ "population": 750768,
+ "population_year": "2022",
+ "density_km2": 3.72,
+ "mean_m": 566.0,
+ "high": {
+  "m": 3491.0,
+  "at": [
+   -71.88809,
+   -41.16101
+  ],
+  "name": "Tronador",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -72.5
+ },
+ "km": {
+  "roads": 22082.1,
+  "trails": 1935.2,
+  "tracks": 15644.1,
+  "streams": 16401.3,
+  "rail": 1432.2
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 411,
+ "summits": [
+  {
+   "name": "Tronador",
+   "m": 3491.0,
+   "at": [
+    -71.88809,
+    -41.16101
+   ]
+  },
+  {
+   "name": "Cerro Catedral Sur",
+   "m": 2384.5,
+   "at": [
+    -71.49568,
+    -41.21694
+   ]
+  },
+  {
+   "name": "Cerro de las Carreras",
+   "m": 2378.5,
+   "at": [
+    -71.23561,
+    -41.50388
+   ]
+  },
+  {
+   "name": "Cerro Geda",
+   "m": 2363.0,
+   "at": [
+    -71.35268,
+    -41.41163
+   ]
+  },
+  {
+   "name": null,
+   "m": 2358.0,
+   "at": [
+    -71.32367,
+    -41.41949
+   ]
+  },
+  {
+   "name": null,
+   "m": 2325.0,
+   "at": [
+    -71.24883,
+    -41.53832
+   ]
+  },
+  {
+   "name": null,
+   "m": 2316.5,
+   "at": [
+    -71.65944,
+    -41.21436
+   ]
+  },
+  {
+   "name": "Pico D'Agostini",
+   "m": 2312.5,
+   "at": [
+    -71.47645,
+    -41.21991
+   ]
+  },
+  {
+   "name": null,
+   "m": 2278.5,
+   "at": [
+    -71.24042,
+    -41.52329
+   ]
+  },
+  {
+   "name": "Cerro La Sierra",
+   "m": 2271.0,
+   "at": [
+    -71.30496,
+    -41.80772
+   ]
+  }
+ ],
+ "extent_km": [
+  491.2,
+  780.4
+ ],
+ "bounds": [
+  -71.9121,
+  -41.9921,
+  -62.7896,
+  -37.5748
+ ],
+ "neighbors": [
+  [
+   "ar-b",
+   "Buenos Aires",
+   "ar"
+  ],
+  [
+   "ar-u",
+   "Chubut",
+   "ar"
+  ],
+  [
+   "ar-l",
+   "La Pampa",
+   "ar"
+  ],
+  [
+   "ar-q",
+   "Neuquén",
+   "ar"
+  ],
+  [
+   "cl-lagos",
+   "Región de Los Lagos",
+   "cl"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Catedral Sur",
+  "at": [
+   -71.49568,
+   -41.21694
+  ]
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "code": "ar-z",
+ "name": "Santa Cruz",
+ "wikidata": "Q44821",
+ "capital": [
+  "Río Gallegos"
+ ],
+ "area_km2": 243893.4,
+ "population": 337226,
+ "population_year": "2022",
+ "density_km2": 1.38,
+ "mean_m": 463.1,
+ "high": {
+  "m": 3619.0,
+  "at": [
+   -72.31072,
+   -47.59128
+  ],
+  "name": "Monte San Lorenzo"
+ },
+ "low": {
+  "m": -109.0
+ },
+ "km": {
+  "roads": 22193.4,
+  "trails": 15112.4,
+  "tracks": 26513.6,
+  "streams": 22792.7,
+  "rail": 285.4
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 496,
+ "summits": [
+  {
+   "name": "Monte San Lorenzo",
+   "m": 3619.0,
+   "at": [
+    -72.31072,
+    -47.59128
+   ]
+  },
+  {
+   "name": null,
+   "m": 3521.5,
+   "at": [
+    -72.32463,
+    -47.58457
+   ]
+  },
+  {
+   "name": null,
+   "m": 3470.0,
+   "at": [
+    -73.40987,
+    -49.3198
+   ]
+  },
+  {
+   "name": null,
+   "m": 3362.5,
+   "at": [
+    -72.33459,
+    -47.61374
+   ]
+  },
+  {
+   "name": null,
+   "m": 3331.0,
+   "at": [
+    -72.35999,
+    -47.63919
+   ]
+  },
+  {
+   "name": null,
+   "m": 3258.0,
+   "at": [
+    -73.49639,
+    -49.96673
+   ]
+  },
+  {
+   "name": null,
+   "m": 3232.0,
+   "at": [
+    -73.42875,
+    -49.34396
+   ]
+  },
+  {
+   "name": "Cerro Agassiz",
+   "m": 3186.0,
+   "at": [
+    -73.45347,
+    -49.95989
+   ]
+  },
+  {
+   "name": "Cerro Dos Cumbres",
+   "m": 3144.0,
+   "at": [
+    -73.42635,
+    -49.39349
+   ]
+  },
+  {
+   "name": null,
+   "m": 3125.5,
+   "at": [
+    -73.46618,
+    -49.28219
+   ]
+  }
+ ],
+ "extent_km": [
+  711.4,
+  570.5
+ ],
+ "bounds": [
+  -73.5605,
+  -52.3976,
+  -65.7182,
+  -45.9997
+ ],
+ "neighbors": [
+  [
+   "ar-u",
+   "Chubut",
+   "ar"
+  ],
+  [
+   "cl-aysengralibanezcampo",
+   "Región de Aysén del Gral.Ibañez del Campo",
+   "cl"
+  ],
+  [
+   "cl-magallanesantarticachilena",
+   "Región de Magallanes y Antártica Chilena",
+   "cl"
+  ]
+ ],
+ "sample": {
+  "name": "Monte San Lorenzo",
+  "at": [
+   -72.31072,
+   -47.59128
+  ]
+ }
+}
