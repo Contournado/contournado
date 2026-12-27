@@ -1,0 +1,165 @@
+{
+ "code": "pg-western",
+ "name": "Western Province",
+ "wikidata": "Q849790",
+ "capital": [
+  "Daru"
+ ],
+ "area_km2": 98137.6,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Middle Fly District",
+    "North Fly District",
+    "South Fly District"
+   ]
+  ]
+ ],
+ "mean_m": 125.5,
+ "high": {
+  "m": 3698.5,
+  "at": [
+   141.07261,
+   -5.03426
+  ]
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 2676.4,
+  "trails": 234.8,
+  "tracks": 2774.1,
+  "streams": 9716.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 3698.5,
+   "at": [
+    141.07261,
+    -5.03426
+   ]
+  },
+  {
+   "name": null,
+   "m": 3491.5,
+   "at": [
+    141.1296,
+    -5.04349
+   ]
+  },
+  {
+   "name": null,
+   "m": 3399.0,
+   "at": [
+    141.10883,
+    -5.04298
+   ]
+  },
+  {
+   "name": null,
+   "m": 3303.0,
+   "at": [
+    141.29319,
+    -5.10659
+   ]
+  },
+  {
+   "name": null,
+   "m": 3291.5,
+   "at": [
+    141.7311,
+    -5.28267
+   ]
+  },
+  {
+   "name": null,
+   "m": 3253.0,
+   "at": [
+    141.10162,
+    -5.0334
+   ]
+  },
+  {
+   "name": null,
+   "m": 3238.5,
+   "at": [
+    141.70947,
+    -5.2731
+   ]
+  },
+  {
+   "name": null,
+   "m": 3231.5,
+   "at": [
+    141.08994,
+    -5.06726
+   ]
+  },
+  {
+   "name": null,
+   "m": 3204.5,
+   "at": [
+    141.02317,
+    -5.01066
+   ]
+  },
+  {
+   "name": null,
+   "m": 3190.0,
+   "at": [
+    141.06986,
+    -5.05256
+   ]
+  }
+ ],
+ "extent_km": [
+  481.7,
+  340.9
+ ],
+ "bounds": [
+  140.8405,
+  -9.3308,
+  143.9265,
+  -4.9986
+ ],
+ "neighbors": [
+  [
+   "pg-gulf",
+   "Gulf Province",
+   "pg"
+  ],
+  [
+   "pg-hela",
+   "Hela Province",
+   "pg"
+  ],
+  [
+   "pg-southernhighlands",
+   "Southern Highlands Province",
+   "pg"
+  ],
+  [
+   "pg-westsepiksandaun",
+   "West Sepik (Sandaun) Province",
+   "pg"
+  ],
+  [
+   "id-pa",
+   "Papua",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   141.07261,
+   -5.03426
+  ]
+ }
+}

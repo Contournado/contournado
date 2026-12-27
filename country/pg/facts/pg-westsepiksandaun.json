@@ -1,0 +1,158 @@
+{
+ "code": "pg-westsepiksandaun",
+ "name": "West Sepik (Sandaun) Province",
+ "area_km2": 35883.8,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Aitape/Lumi District",
+    "Nuku District",
+    "Telefomin District",
+    "Vanimo/Green River District"
+   ]
+  ]
+ ],
+ "mean_m": 560.7,
+ "high": {
+  "m": 3949.0,
+  "at": [
+   141.08256,
+   -4.99544
+  ],
+  "name": "Capella"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2716.6,
+  "trails": 950.5,
+  "tracks": 2537.8,
+  "streams": 11605.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 60,
+ "summits": [
+  {
+   "name": "Capella",
+   "m": 3949.0,
+   "at": [
+    141.08256,
+    -4.99544
+   ]
+  },
+  {
+   "name": null,
+   "m": 3923.0,
+   "at": [
+    141.0963,
+    -4.9898
+   ]
+  },
+  {
+   "name": null,
+   "m": 3763.5,
+   "at": [
+    141.0563,
+    -4.94499
+   ]
+  },
+  {
+   "name": null,
+   "m": 3728.5,
+   "at": [
+    141.08703,
+    -4.98073
+   ]
+  },
+  {
+   "name": null,
+   "m": 3636.5,
+   "at": [
+    141.0242,
+    -4.92584
+   ]
+  },
+  {
+   "name": null,
+   "m": 3583.5,
+   "at": [
+    141.01527,
+    -4.91848
+   ]
+  },
+  {
+   "name": null,
+   "m": 3574.0,
+   "at": [
+    141.86997,
+    -5.19088
+   ]
+  },
+  {
+   "name": null,
+   "m": 3569.0,
+   "at": [
+    141.91993,
+    -5.2678
+   ]
+  },
+  {
+   "name": null,
+   "m": 3517.0,
+   "at": [
+    141.90997,
+    -5.25549
+   ]
+  },
+  {
+   "name": null,
+   "m": 3466.5,
+   "at": [
+    141.05699,
+    -4.97971
+   ]
+  }
+ ],
+ "extent_km": [
+  308.1,
+  231.4
+ ],
+ "bounds": [
+  141.0011,
+  -5.3754,
+  143.0844,
+  -2.6047
+ ],
+ "neighbors": [
+  [
+   "pg-eastsepik",
+   "East Sepik Province",
+   "pg"
+  ],
+  [
+   "pg-hela",
+   "Hela Province",
+   "pg"
+  ],
+  [
+   "pg-western",
+   "Western Province",
+   "pg"
+  ],
+  [
+   "id-pa",
+   "Papua",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   141.86997,
+   -5.19088
+  ]
+ }
+}

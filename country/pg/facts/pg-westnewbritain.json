@@ -1,0 +1,145 @@
+{
+ "code": "pg-westnewbritain",
+ "name": "West New Britain Province",
+ "wikidata": "Q667468",
+ "capital": [
+  "Kimbe"
+ ],
+ "area_km2": 20368.1,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Kandrian/Gloucester District",
+    "Talasea District"
+   ]
+  ]
+ ],
+ "mean_m": 292.7,
+ "high": {
+  "m": 2346.0,
+  "at": [
+   151.33109,
+   -5.05085
+  ],
+  "name": "Ulawun"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 4737.7,
+  "trails": 62.2,
+  "tracks": 6490.1,
+  "streams": 3483.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 23,
+ "summits": [
+  {
+   "name": "Ulawun",
+   "m": 2346.0,
+   "at": [
+    151.33109,
+    -5.05085
+   ]
+  },
+  {
+   "name": null,
+   "m": 2207.5,
+   "at": [
+    151.24131,
+    -5.196
+   ]
+  },
+  {
+   "name": null,
+   "m": 2128.5,
+   "at": [
+    151.22998,
+    -5.45221
+   ]
+  },
+  {
+   "name": null,
+   "m": 2049.0,
+   "at": [
+    151.20801,
+    -5.4787
+   ]
+  },
+  {
+   "name": null,
+   "m": 1931.5,
+   "at": [
+    149.83832,
+    -5.81216
+   ]
+  },
+  {
+   "name": null,
+   "m": 1912.0,
+   "at": [
+    149.83558,
+    -5.82275
+   ]
+  },
+  {
+   "name": null,
+   "m": 1853.0,
+   "at": [
+    151.10724,
+    -5.56003
+   ]
+  },
+  {
+   "name": null,
+   "m": 1846.0,
+   "at": [
+    150.94056,
+    -5.70712
+   ]
+  },
+  {
+   "name": null,
+   "m": 1837.5,
+   "at": [
+    150.94434,
+    -5.6979
+   ]
+  },
+  {
+   "name": "Mount Talawe",
+   "m": 1816.0,
+   "at": [
+    148.39276,
+    -5.53731
+   ]
+  }
+ ],
+ "extent_km": [
+  198.5,
+  375.8
+ ],
+ "bounds": [
+  148.3094,
+  -6.3288,
+  151.7008,
+  -4.5433
+ ],
+ "neighbors": [
+  [
+   "pg-eastnewbritain",
+   "East New Britain Province",
+   "pg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   149.83832,
+   -5.81216
+  ]
+ }
+}
