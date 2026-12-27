@@ -1,0 +1,187 @@
+{
+ "code": "ec-sucumbios",
+ "name": "Sucumbios",
+ "wikidata": "Q499456",
+ "capital": [
+  "Nueva Loja"
+ ],
+ "area_km2": 18172.4,
+ "population": 199014,
+ "population_year": "2022",
+ "density_km2": 10.95,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Cascales",
+    "Cuyabeno",
+    "Gonzalo Pizarro",
+    "Lago Agrio",
+    "Putumayo",
+    "Shushufindi",
+    "Sucumbios"
+   ]
+  ]
+ ],
+ "mean_m": 619.0,
+ "high": {
+  "m": 4152.5,
+  "at": [
+   -77.62296,
+   0.54785
+  ]
+ },
+ "low": {
+  "m": 173.5
+ },
+ "km": {
+  "roads": 4203.4,
+  "trails": 64.1,
+  "tracks": 781.4,
+  "streams": 4605.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 4152.5,
+   "at": [
+    -77.62296,
+    0.54785
+   ]
+  },
+  {
+   "name": null,
+   "m": 4139.0,
+   "at": [
+    -77.62038,
+    0.52725
+   ]
+  },
+  {
+   "name": null,
+   "m": 4135.5,
+   "at": [
+    -77.64201,
+    0.57857
+   ]
+  },
+  {
+   "name": null,
+   "m": 4119.5,
+   "at": [
+    -77.61523,
+    0.5645
+   ]
+  },
+  {
+   "name": null,
+   "m": 4075.5,
+   "at": [
+    -77.65574,
+    0.60381
+   ]
+  },
+  {
+   "name": null,
+   "m": 4070.0,
+   "at": [
+    -77.63875,
+    0.5899
+   ]
+  },
+  {
+   "name": null,
+   "m": 4031.5,
+   "at": [
+    -77.66347,
+    0.59437
+   ]
+  },
+  {
+   "name": null,
+   "m": 3964.5,
+   "at": [
+    -77.62691,
+    0.59385
+   ]
+  },
+  {
+   "name": "Soche",
+   "m": 3935.0,
+   "at": [
+    -77.58176,
+    0.55163
+   ]
+  },
+  {
+   "name": null,
+   "m": 3914.5,
+   "at": [
+    -77.95667,
+    0.15733
+   ]
+  }
+ ],
+ "extent_km": [
+  145.6,
+  306.9
+ ],
+ "bounds": [
+  -77.972,
+  -0.6466,
+  -75.2149,
+  0.6632
+ ],
+ "neighbors": [
+  [
+   "ec-carchi",
+   "Carchi",
+   "ec"
+  ],
+  [
+   "ec-imbabura",
+   "Imbabura",
+   "ec"
+  ],
+  [
+   "ec-napo",
+   "Napo",
+   "ec"
+  ],
+  [
+   "ec-orellana",
+   "Orellana",
+   "ec"
+  ],
+  [
+   "ec-pichincha",
+   "Pichincha",
+   "ec"
+  ],
+  [
+   "pe-loreto",
+   "Loreto",
+   "pe"
+  ],
+  [
+   "co-narino",
+   "Nariño",
+   "co"
+  ],
+  [
+   "co-putumayo",
+   "Putumayo",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": "Nueva Loja",
+  "at": [
+   -76.89111,
+   0.08444
+  ]
+ }
+}

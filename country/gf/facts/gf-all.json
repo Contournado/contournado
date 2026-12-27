@@ -1,0 +1,150 @@
+{
+ "code": "gf-all",
+ "name": "French Guiana",
+ "wikidata": "Q3769",
+ "capital": [
+  "Cayenne"
+ ],
+ "area_km2": 82712.1,
+ "population": 300343,
+ "population_year": "2025",
+ "density_km2": 3.63,
+ "mean_m": 135.3,
+ "high": {
+  "m": 831.0,
+  "at": [
+   -53.57388,
+   3.54366
+  ],
+  "name": "Bellevue de l'Inini",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 2480.9,
+  "trails": 775.0,
+  "tracks": 2899.2,
+  "streams": 14353.6,
+  "rail": 1.8
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 183,
+ "summits": [
+  {
+   "name": "Bellevue de l'Inini",
+   "m": 831.0,
+   "at": [
+    -53.57388,
+    3.54366
+   ]
+  },
+  {
+   "name": "Mont Itoupé",
+   "m": 817.5,
+   "at": [
+    -53.08362,
+    3.02284
+   ]
+  },
+  {
+   "name": null,
+   "m": 810.0,
+   "at": [
+    -53.08499,
+    3.00724
+   ]
+  },
+  {
+   "name": null,
+   "m": 805.0,
+   "at": [
+    -53.08722,
+    3.0525
+   ]
+  },
+  {
+   "name": null,
+   "m": 790.0,
+   "at": [
+    -53.89043,
+    3.52944
+   ]
+  },
+  {
+   "name": "Montagne Américain",
+   "m": 788.5,
+   "at": [
+    -53.57852,
+    3.64132
+   ]
+  },
+  {
+   "name": null,
+   "m": 780.0,
+   "at": [
+    -53.08019,
+    3.07272
+   ]
+  },
+  {
+   "name": "Monts Belvédère",
+   "m": 761.5,
+   "at": [
+    -53.39673,
+    3.71464
+   ]
+  },
+  {
+   "name": "Pic Coudreau",
+   "m": 755.0,
+   "at": [
+    -54.32765,
+    2.24639
+   ]
+  },
+  {
+   "name": null,
+   "m": 754.0,
+   "at": [
+    -53.53028,
+    3.56319
+   ]
+  }
+ ],
+ "extent_km": [
+  400.0,
+  329.5
+ ],
+ "bounds": [
+  -54.6015,
+  2.1682,
+  -51.6345,
+  5.7652
+ ],
+ "neighbors": [
+  [
+   "br-ap",
+   "Amapa",
+   "br"
+  ],
+  [
+   "sr-ma",
+   "Marowijne",
+   "sr"
+  ],
+  [
+   "sr-si",
+   "Sipaliwini",
+   "sr"
+  ]
+ ],
+ "sample": {
+  "name": "Mont Itoupé",
+  "at": [
+   -53.08362,
+   3.02284
+  ]
+ }
+}

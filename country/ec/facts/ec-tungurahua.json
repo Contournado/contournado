@@ -1,0 +1,180 @@
+{
+ "code": "ec-tungurahua",
+ "name": "Tungurahua",
+ "wikidata": "Q504252",
+ "capital": [
+  "Ambato"
+ ],
+ "area_km2": 3391.1,
+ "population": 563532,
+ "population_year": "2022",
+ "density_km2": 166.18,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Ambato",
+    "Baños de Agua Santa",
+    "Cevallos",
+    "Mocha",
+    "Patate",
+    "Quero",
+    "Salcedo",
+    "San Pedro de Pelileo",
+    "Santiago de Pillaro",
+    "Tisaleo"
+   ]
+  ]
+ ],
+ "mean_m": 3183.2,
+ "high": {
+  "m": 5477.5,
+  "at": [
+   -78.82991,
+   -1.45819
+  ]
+ },
+ "low": {
+  "m": 1159.0
+ },
+ "km": {
+  "roads": 5450.1,
+  "trails": 488.8,
+  "tracks": 773.0,
+  "streams": 1256.5,
+  "rail": 63.5
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 54,
+ "summits": [
+  {
+   "name": null,
+   "m": 5477.5,
+   "at": [
+    -78.82991,
+    -1.45819
+   ]
+  },
+  {
+   "name": null,
+   "m": 4973.0,
+   "at": [
+    -78.44436,
+    -1.46935
+   ]
+  },
+  {
+   "name": "Carihuairazo",
+   "m": 4967.0,
+   "at": [
+    -78.75146,
+    -1.40774
+   ]
+  },
+  {
+   "name": null,
+   "m": 4720.0,
+   "at": [
+    -78.74803,
+    -1.3947
+   ]
+  },
+  {
+   "name": null,
+   "m": 4709.0,
+   "at": [
+    -78.76742,
+    -1.41031
+   ]
+  },
+  {
+   "name": null,
+   "m": 4512.0,
+   "at": [
+    -78.93462,
+    -1.35162
+   ]
+  },
+  {
+   "name": "Casahuala",
+   "m": 4506.0,
+   "at": [
+    -78.78167,
+    -1.15992
+   ]
+  },
+  {
+   "name": "Cerro Hermoso",
+   "m": 4503.5,
+   "at": [
+    -78.28763,
+    -1.22428
+   ]
+  },
+  {
+   "name": "Cerro El Alumbre Pungu",
+   "m": 4490.5,
+   "at": [
+    -78.86304,
+    -1.1939
+   ]
+  },
+  {
+   "name": "Cruz Lozan",
+   "m": 4470.0,
+   "at": [
+    -78.87368,
+    -1.20351
+   ]
+  }
+ ],
+ "extent_km": [
+  58.2,
+  91.7
+ ],
+ "bounds": [
+  -78.9402,
+  -1.5178,
+  -78.1163,
+  -0.994
+ ],
+ "neighbors": [
+  [
+   "ec-bolivar",
+   "Bolívar",
+   "ec"
+  ],
+  [
+   "ec-chimborazo",
+   "Chimborazo",
+   "ec"
+  ],
+  [
+   "ec-cotopaxi",
+   "Cotopaxi",
+   "ec"
+  ],
+  [
+   "ec-moronasantiago",
+   "Morona Santiago",
+   "ec"
+  ],
+  [
+   "ec-napo",
+   "Napo",
+   "ec"
+  ],
+  [
+   "ec-pastaza",
+   "Pastaza",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Hermoso",
+  "at": [
+   -78.28763,
+   -1.22428
+  ]
+ }
+}

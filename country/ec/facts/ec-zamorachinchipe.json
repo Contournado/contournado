@@ -1,0 +1,179 @@
+{
+ "code": "ec-zamorachinchipe",
+ "name": "Zamora Chinchipe",
+ "wikidata": "Q744670",
+ "capital": [
+  "Zamora"
+ ],
+ "area_km2": 10428.8,
+ "population": 110973,
+ "population_year": "2022",
+ "density_km2": 10.64,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Centinela del Condor",
+    "Chinchipe",
+    "El Pangui",
+    "Nangaritza",
+    "Palanda",
+    "Paquisha",
+    "Yacuambi",
+    "Yantzaza",
+    "Zamora"
+   ]
+  ]
+ ],
+ "mean_m": 1842.4,
+ "high": {
+  "m": 3789.5,
+  "at": [
+   -78.94303,
+   -3.34644
+  ]
+ },
+ "low": {
+  "m": 633.5
+ },
+ "km": {
+  "roads": 2973.0,
+  "trails": 213.1,
+  "tracks": 150.9,
+  "streams": 4894.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 64,
+ "summits": [
+  {
+   "name": null,
+   "m": 3789.5,
+   "at": [
+    -78.94303,
+    -3.34644
+   ]
+  },
+  {
+   "name": null,
+   "m": 3758.0,
+   "at": [
+    -79.42025,
+    -4.73614
+   ]
+  },
+  {
+   "name": null,
+   "m": 3758.0,
+   "at": [
+    -79.30919,
+    -4.71749
+   ]
+  },
+  {
+   "name": null,
+   "m": 3752.0,
+   "at": [
+    -78.93891,
+    -3.367
+   ]
+  },
+  {
+   "name": null,
+   "m": 3733.0,
+   "at": [
+    -79.43175,
+    -4.76899
+   ]
+  },
+  {
+   "name": null,
+   "m": 3732.0,
+   "at": [
+    -78.92467,
+    -3.36494
+   ]
+  },
+  {
+   "name": null,
+   "m": 3728.0,
+   "at": [
+    -79.40257,
+    -4.73323
+   ]
+  },
+  {
+   "name": "Solamaco",
+   "m": 3726.0,
+   "at": [
+    -79.10731,
+    -4.23865
+   ]
+  },
+  {
+   "name": "Cerro de la Ese",
+   "m": 3720.0,
+   "at": [
+    -79.39055,
+    -4.69371
+   ]
+  },
+  {
+   "name": null,
+   "m": 3718.5,
+   "at": [
+    -79.3727,
+    -4.74897
+   ]
+  }
+ ],
+ "extent_km": [
+  185.5,
+  118.2
+ ],
+ "bounds": [
+  -79.4351,
+  -5.0117,
+  -78.3703,
+  -3.3436
+ ],
+ "neighbors": [
+  [
+   "ec-azuay",
+   "Azuay",
+   "ec"
+  ],
+  [
+   "ec-loja",
+   "Loja",
+   "ec"
+  ],
+  [
+   "ec-moronasantiago",
+   "Morona Santiago",
+   "ec"
+  ],
+  [
+   "pe-amazonas",
+   "Amazonas",
+   "pe"
+  ],
+  [
+   "pe-cajamarca",
+   "Cajamarca",
+   "pe"
+  ],
+  [
+   "pe-piura",
+   "Piura",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -79.30919,
+   -4.71749
+  ]
+ }
+}
