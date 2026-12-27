@@ -1,0 +1,153 @@
+{
+ "code": "ec-santaelena",
+ "name": "Santa Elena",
+ "wikidata": "Q1124125",
+ "capital": [
+  "Santa Elena"
+ ],
+ "area_km2": 3811.9,
+ "population": 385735,
+ "population_year": "2022",
+ "density_km2": 101.19,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "La Libertad",
+    "Salinas",
+    "Santa Elena"
+   ]
+  ]
+ ],
+ "mean_m": 120.5,
+ "high": {
+  "m": 819.5,
+  "at": [
+   -80.56575,
+   -1.83432
+  ]
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 3172.6,
+  "trails": 126.7,
+  "tracks": 498.6,
+  "streams": 951.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": null,
+   "m": 819.5,
+   "at": [
+    -80.56575,
+    -1.83432
+   ]
+  },
+  {
+   "name": null,
+   "m": 797.0,
+   "at": [
+    -80.58995,
+    -1.80361
+   ]
+  },
+  {
+   "name": null,
+   "m": 792.5,
+   "at": [
+    -80.57107,
+    -1.82162
+   ]
+  },
+  {
+   "name": null,
+   "m": 745.5,
+   "at": [
+    -80.59459,
+    -1.69019
+   ]
+  },
+  {
+   "name": null,
+   "m": 715.0,
+   "at": [
+    -80.60729,
+    -1.68298
+   ]
+  },
+  {
+   "name": null,
+   "m": 704.5,
+   "at": [
+    -80.57519,
+    -1.78079
+   ]
+  },
+  {
+   "name": null,
+   "m": 687.0,
+   "at": [
+    -80.63029,
+    -1.77958
+   ]
+  },
+  {
+   "name": null,
+   "m": 685.0,
+   "at": [
+    -80.62188,
+    -1.79194
+   ]
+  },
+  {
+   "name": null,
+   "m": 684.0,
+   "at": [
+    -80.64008,
+    -1.77135
+   ]
+  },
+  {
+   "name": null,
+   "m": 683.5,
+   "at": [
+    -80.6533,
+    -1.77632
+   ]
+  }
+ ],
+ "extent_km": [
+  93.7,
+  86.9
+ ],
+ "bounds": [
+  -81.0083,
+  -2.5081,
+  -80.2269,
+  -1.6656
+ ],
+ "neighbors": [
+  [
+   "ec-guayas",
+   "Guayas",
+   "ec"
+  ],
+  [
+   "ec-manabi",
+   "Manabi",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -80.6533,
+   -1.77632
+  ]
+ }
+}

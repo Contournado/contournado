@@ -1,0 +1,164 @@
+{
+ "code": "ec-orellana",
+ "name": "Orellana",
+ "wikidata": "Q499475",
+ "capital": [
+  "Coca"
+ ],
+ "area_km2": 21488.1,
+ "population": 182166,
+ "population_year": "2022",
+ "density_km2": 8.48,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Aguarico",
+    "La Joya de los Sachas",
+    "Loreto",
+    "Orellana"
+   ]
+  ]
+ ],
+ "mean_m": 285.8,
+ "high": {
+  "m": 3205.5,
+  "at": [
+   -77.61729,
+   -0.5415
+  ]
+ },
+ "low": {
+  "m": 156.0
+ },
+ "km": {
+  "roads": 3423.6,
+  "trails": 64.8,
+  "tracks": 356.7,
+  "streams": 3999.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 3205.5,
+   "at": [
+    -77.61729,
+    -0.5415
+   ]
+  },
+  {
+   "name": null,
+   "m": 3176.0,
+   "at": [
+    -77.62004,
+    -0.5506
+   ]
+  },
+  {
+   "name": null,
+   "m": 2766.0,
+   "at": [
+    -77.60631,
+    -0.56038
+   ]
+  },
+  {
+   "name": null,
+   "m": 2009.0,
+   "at": [
+    -77.54846,
+    -0.4555
+   ]
+  },
+  {
+   "name": null,
+   "m": 1824.0,
+   "at": [
+    -77.53198,
+    -0.553
+   ]
+  },
+  {
+   "name": null,
+   "m": 1750.5,
+   "at": [
+    -77.5361,
+    -0.58046
+   ]
+  },
+  {
+   "name": null,
+   "m": 1735.0,
+   "at": [
+    -77.52666,
+    -0.507
+   ]
+  },
+  {
+   "name": null,
+   "m": 1699.5,
+   "at": [
+    -77.52872,
+    -0.83982
+   ]
+  },
+  {
+   "name": null,
+   "m": 1691.0,
+   "at": [
+    -77.54159,
+    -0.49429
+   ]
+  },
+  {
+   "name": null,
+   "m": 1637.0,
+   "at": [
+    -77.5294,
+    -0.59797
+   ]
+  }
+ ],
+ "extent_km": [
+  170.0,
+  270.7
+ ],
+ "bounds": [
+  -77.6201,
+  -1.5652,
+  -75.1886,
+  -0.0363
+ ],
+ "neighbors": [
+  [
+   "ec-napo",
+   "Napo",
+   "ec"
+  ],
+  [
+   "ec-pastaza",
+   "Pastaza",
+   "ec"
+  ],
+  [
+   "ec-sucumbios",
+   "Sucumbios",
+   "ec"
+  ],
+  [
+   "pe-loreto",
+   "Loreto",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": "Coca",
+  "at": [
+   -76.98417,
+   -0.4625
+  ]
+ }
+}

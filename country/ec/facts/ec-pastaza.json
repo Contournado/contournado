@@ -1,0 +1,169 @@
+{
+ "code": "ec-pastaza",
+ "name": "Pastaza",
+ "wikidata": "Q214814",
+ "capital": [
+  "Puyo"
+ ],
+ "area_km2": 29928.9,
+ "population": 111915,
+ "population_year": "2022",
+ "density_km2": 3.74,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Arajuno",
+    "Mera",
+    "Pastaza",
+    "Santa Clara"
+   ]
+  ]
+ ],
+ "mean_m": 371.3,
+ "high": {
+  "m": 3204.0,
+  "at": [
+   -78.1103,
+   -1.27954
+  ]
+ },
+ "low": {
+  "m": 157.5
+ },
+ "km": {
+  "roads": 1461.5,
+  "trails": 77.7,
+  "tracks": 77.6,
+  "streams": 5363.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 3204.0,
+   "at": [
+    -78.1103,
+    -1.27954
+   ]
+  },
+  {
+   "name": null,
+   "m": 3173.5,
+   "at": [
+    -78.11339,
+    -1.29276
+   ]
+  },
+  {
+   "name": null,
+   "m": 3131.5,
+   "at": [
+    -78.11837,
+    -1.30683
+   ]
+  },
+  {
+   "name": null,
+   "m": 2787.5,
+   "at": [
+    -78.12163,
+    -1.22051
+   ]
+  },
+  {
+   "name": null,
+   "m": 2725.5,
+   "at": [
+    -78.11648,
+    -1.25002
+   ]
+  },
+  {
+   "name": null,
+   "m": 2670.5,
+   "at": [
+    -78.12558,
+    -1.36604
+   ]
+  },
+  {
+   "name": null,
+   "m": 2596.0,
+   "at": [
+    -78.13519,
+    -1.39075
+   ]
+  },
+  {
+   "name": null,
+   "m": 2525.5,
+   "at": [
+    -78.14361,
+    -1.39658
+   ]
+  },
+  {
+   "name": null,
+   "m": 2138.0,
+   "at": [
+    -78.07305,
+    -1.32674
+   ]
+  },
+  {
+   "name": null,
+   "m": 1615.5,
+   "at": [
+    -78.05125,
+    -1.24196
+   ]
+  }
+ ],
+ "extent_km": [
+  179.5,
+  288.8
+ ],
+ "bounds": [
+  -78.1751,
+  -2.6109,
+  -75.5793,
+  -0.9971
+ ],
+ "neighbors": [
+  [
+   "ec-moronasantiago",
+   "Morona Santiago",
+   "ec"
+  ],
+  [
+   "ec-napo",
+   "Napo",
+   "ec"
+  ],
+  [
+   "ec-orellana",
+   "Orellana",
+   "ec"
+  ],
+  [
+   "ec-tungurahua",
+   "Tungurahua",
+   "ec"
+  ],
+  [
+   "pe-loreto",
+   "Loreto",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": "Puyo",
+  "at": [
+   -78.00222,
+   -1.49028
+  ]
+ }
+}

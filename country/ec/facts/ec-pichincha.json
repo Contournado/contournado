@@ -1,0 +1,180 @@
+{
+ "code": "ec-pichincha",
+ "name": "Pichincha",
+ "wikidata": "Q272586",
+ "capital": [
+  "Quito"
+ ],
+ "area_km2": 9632.4,
+ "population": 3089473,
+ "population_year": "2022",
+ "density_km2": 320.74,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Cayambe",
+    "Mejia",
+    "Pedro Moncayo",
+    "Pedro Vicente Maldonado",
+    "Puerto Quito",
+    "Quito",
+    "Rumiñahui",
+    "San Miguel de Los Bancos"
+   ]
+  ]
+ ],
+ "mean_m": 2341.2,
+ "high": {
+  "m": 5790.0,
+  "at": [
+   -78.43801,
+   -0.68054
+  ],
+  "name": "Cayambe",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 85.5
+ },
+ "km": {
+  "roads": 16726.7,
+  "trails": 1956.6,
+  "tracks": 1700.1,
+  "streams": 5812.6,
+  "rail": 91.7
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 115,
+ "summits": [
+  {
+   "name": "Cayambe",
+   "m": 5790.0,
+   "at": [
+    -78.43801,
+    -0.68054
+   ]
+  },
+  {
+   "name": null,
+   "m": 5787.0,
+   "at": [
+    -77.98894,
+    0.02515
+   ]
+  },
+  {
+   "name": null,
+   "m": 4989.0,
+   "at": [
+    -78.72005,
+    -0.64775
+   ]
+  },
+  {
+   "name": "Sincholahua",
+   "m": 4865.0,
+   "at": [
+    -78.37174,
+    -0.53806
+   ]
+  },
+  {
+   "name": "Corazón",
+   "m": 4774.0,
+   "at": [
+    -78.65945,
+    -0.53103
+   ]
+  },
+  {
+   "name": "Guagua Pichincha",
+   "m": 4758.0,
+   "at": [
+    -78.60074,
+    -0.17501
+   ]
+  },
+  {
+   "name": "Rucu Pichincha",
+   "m": 4675.0,
+   "at": [
+    -78.56658,
+    -0.16299
+   ]
+  },
+  {
+   "name": "Rumiňahui norte",
+   "m": 4649.5,
+   "at": [
+    -78.5065,
+    -0.58166
+   ]
+  },
+  {
+   "name": null,
+   "m": 4624.5,
+   "at": [
+    -78.51319,
+    -0.59265
+   ]
+  },
+  {
+   "name": null,
+   "m": 4582.0,
+   "at": [
+    -78.23768,
+    -0.44125
+   ]
+  }
+ ],
+ "extent_km": [
+  115.7,
+  170.5
+ ],
+ "bounds": [
+  -79.375,
+  -0.7114,
+  -77.8433,
+  0.3294
+ ],
+ "neighbors": [
+  [
+   "ec-cotopaxi",
+   "Cotopaxi",
+   "ec"
+  ],
+  [
+   "ec-esmeraldas",
+   "Esmeraldas",
+   "ec"
+  ],
+  [
+   "ec-imbabura",
+   "Imbabura",
+   "ec"
+  ],
+  [
+   "ec-napo",
+   "Napo",
+   "ec"
+  ],
+  [
+   "ec-santodomingotsachilas",
+   "Santo Domingo de los Tsáchilas",
+   "ec"
+  ],
+  [
+   "ec-sucumbios",
+   "Sucumbios",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -77.98894,
+   0.02515
+  ]
+ }
+}

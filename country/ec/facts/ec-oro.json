@@ -1,0 +1,174 @@
+{
+ "code": "ec-oro",
+ "name": "El Oro",
+ "wikidata": "Q466019",
+ "capital": [
+  "Machala"
+ ],
+ "area_km2": 5793.0,
+ "population": 714592,
+ "population_year": "2022",
+ "density_km2": 123.35,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Arenillas",
+    "Atahualpa",
+    "Balsas",
+    "Chilla",
+    "El Guabo",
+    "Huaquillas",
+    "Las Lajas",
+    "Machala",
+    "Marcabeli",
+    "Pasaje",
+    "Piñas",
+    "Portovelo",
+    "Santa Rosa",
+    "Zaruma"
+   ]
+  ]
+ ],
+ "mean_m": 751.8,
+ "high": {
+  "m": 3895.0,
+  "at": [
+   -79.54368,
+   -3.52379
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 6026.9,
+  "trails": 284.3,
+  "tracks": 530.2,
+  "streams": 1911.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 47,
+ "summits": [
+  {
+   "name": null,
+   "m": 3895.0,
+   "at": [
+    -79.54368,
+    -3.52379
+   ]
+  },
+  {
+   "name": "Cerro Negro",
+   "m": 3826.5,
+   "at": [
+    -79.41373,
+    -3.60791
+   ]
+  },
+  {
+   "name": null,
+   "m": 3825.0,
+   "at": [
+    -79.5617,
+    -3.51196
+   ]
+  },
+  {
+   "name": null,
+   "m": 3817.0,
+   "at": [
+    -79.42523,
+    -3.61459
+   ]
+  },
+  {
+   "name": null,
+   "m": 3804.0,
+   "at": [
+    -79.39622,
+    -3.62298
+   ]
+  },
+  {
+   "name": "Guagrahuma",
+   "m": 3786.5,
+   "at": [
+    -79.36549,
+    -3.67815
+   ]
+  },
+  {
+   "name": null,
+   "m": 3776.0,
+   "at": [
+    -79.37871,
+    -3.63087
+   ]
+  },
+  {
+   "name": null,
+   "m": 3751.0,
+   "at": [
+    -79.36961,
+    -3.66256
+   ]
+  },
+  {
+   "name": null,
+   "m": 3743.5,
+   "at": [
+    -79.36687,
+    -3.65074
+   ]
+  },
+  {
+   "name": null,
+   "m": 3646.0,
+   "at": [
+    -79.47467,
+    -3.56936
+   ]
+  }
+ ],
+ "extent_km": [
+  94.1,
+  104.8
+ ],
+ "bounds": [
+  -80.3032,
+  -3.8948,
+  -79.3603,
+  -3.0482
+ ],
+ "neighbors": [
+  [
+   "ec-azuay",
+   "Azuay",
+   "ec"
+  ],
+  [
+   "ec-guayas",
+   "Guayas",
+   "ec"
+  ],
+  [
+   "ec-loja",
+   "Loja",
+   "ec"
+  ],
+  [
+   "pe-tumbes",
+   "Tumbes",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -79.54368,
+   -3.52379
+  ]
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "code": "ec-manabi",
+ "name": "Manabi",
+ "wikidata": "Q504666",
+ "capital": [
+  "Portoviejo"
+ ],
+ "area_km2": 19368.7,
+ "population": 1592840,
+ "population_year": "2022",
+ "density_km2": 82.24,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "24 de Mayo",
+    "Bolivar",
+    "Chone",
+    "El Carmen",
+    "Flavio Alfaro",
+    "Jama",
+    "Jaramijo",
+    "Jipijapa",
+    "Junin",
+    "Manga del Cura",
+    "Manta",
+    "Montecristi",
+    "Olmedo",
+    "Pajan",
+    "Pedernales",
+    "Pichincha",
+    "Portoviejo",
+    "Puerto Lopez",
+    "Rocafuerte",
+    "San Vicente",
+    "Santa Ana",
+    "Sucre",
+    "Tosagua"
+   ]
+  ]
+ ],
+ "mean_m": 211.6,
+ "high": {
+  "m": 875.0,
+  "at": [
+   -80.67716,
+   -1.57162
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 19410.0,
+  "trails": 2794.5,
+  "tracks": 8077.4,
+  "streams": 5882.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 34,
+ "summits": [
+  {
+   "name": null,
+   "m": 875.0,
+   "at": [
+    -80.67716,
+    -1.57162
+   ]
+  },
+  {
+   "name": null,
+   "m": 866.5,
+   "at": [
+    -80.68196,
+    -1.58363
+   ]
+  },
+  {
+   "name": null,
+   "m": 855.0,
+   "at": [
+    -80.5594,
+    -1.82402
+   ]
+  },
+  {
+   "name": null,
+   "m": 836.0,
+   "at": [
+    -80.64677,
+    -1.27971
+   ]
+  },
+  {
+   "name": null,
+   "m": 834.5,
+   "at": [
+    -80.64815,
+    -1.32657
+   ]
+  },
+  {
+   "name": null,
+   "m": 830.0,
+   "at": [
+    -80.68334,
+    -1.54382
+   ]
+  },
+  {
+   "name": null,
+   "m": 830.0,
+   "at": [
+    -80.70188,
+    -1.60371
+   ]
+  },
+  {
+   "name": null,
+   "m": 821.0,
+   "at": [
+    -79.97867,
+    0.01485
+   ]
+  },
+  {
+   "name": null,
+   "m": 815.0,
+   "at": [
+    -80.55047,
+    -1.81527
+   ]
+  },
+  {
+   "name": null,
+   "m": 811.5,
+   "at": [
+    -80.67733,
+    -1.55206
+   ]
+  }
+ ],
+ "extent_km": [
+  262.4,
+  187.3
+ ],
+ "bounds": [
+  -81.0837,
+  -1.954,
+  -79.4006,
+  0.4054
+ ],
+ "neighbors": [
+  [
+   "ec-esmeraldas",
+   "Esmeraldas",
+   "ec"
+  ],
+  [
+   "ec-guayas",
+   "Guayas",
+   "ec"
+  ],
+  [
+   "ec-rios",
+   "Los Ríos",
+   "ec"
+  ],
+  [
+   "ec-santaelena",
+   "Santa Elena",
+   "ec"
+  ],
+  [
+   "ec-santodomingotsachilas",
+   "Santo Domingo de los Tsáchilas",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -80.67716,
+   -1.57162
+  ]
+ }
+}

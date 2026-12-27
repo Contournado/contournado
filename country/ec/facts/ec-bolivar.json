@@ -1,0 +1,172 @@
+{
+ "code": "ec-bolivar",
+ "name": "Bolívar",
+ "wikidata": "Q261165",
+ "capital": [
+  "Guaranda"
+ ],
+ "area_km2": 3914.7,
+ "population": 199078,
+ "population_year": "2022",
+ "density_km2": 50.85,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Caluma",
+    "Chillanes",
+    "Chimbo",
+    "Echeandia",
+    "Guaranda",
+    "Las Naves",
+    "San Miguel"
+   ]
+  ]
+ ],
+ "mean_m": 1997.5,
+ "high": {
+  "m": 4464.0,
+  "at": [
+   -78.88501,
+   -1.20832
+  ]
+ },
+ "low": {
+  "m": 37.0
+ },
+ "km": {
+  "roads": 4266.2,
+  "trails": 145.9,
+  "tracks": 353.4,
+  "streams": 1248.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 4464.0,
+   "at": [
+    -78.88501,
+    -1.20832
+   ]
+  },
+  {
+   "name": null,
+   "m": 4455.0,
+   "at": [
+    -78.96054,
+    -1.3487
+   ]
+  },
+  {
+   "name": null,
+   "m": 4450.0,
+   "at": [
+    -78.93994,
+    -1.35505
+   ]
+  },
+  {
+   "name": null,
+   "m": 4436.0,
+   "at": [
+    -78.95024,
+    -1.42318
+   ]
+  },
+  {
+   "name": null,
+   "m": 4435.5,
+   "at": [
+    -78.87694,
+    -1.48084
+   ]
+  },
+  {
+   "name": null,
+   "m": 4424.0,
+   "at": [
+    -78.87162,
+    -1.49474
+   ]
+  },
+  {
+   "name": null,
+   "m": 4413.5,
+   "at": [
+    -78.94492,
+    -1.4146
+   ]
+  },
+  {
+   "name": null,
+   "m": 4408.5,
+   "at": [
+    -78.93737,
+    -1.3832
+   ]
+  },
+  {
+   "name": "Chuquiragua",
+   "m": 4392.5,
+   "at": [
+    -78.95213,
+    -1.38989
+   ]
+  },
+  {
+   "name": null,
+   "m": 4384.0,
+   "at": [
+    -78.93462,
+    -1.33703
+   ]
+  }
+ ],
+ "extent_km": [
+  116.2,
+  60.9
+ ],
+ "bounds": [
+  -79.3935,
+  -2.1948,
+  -78.8458,
+  -1.1496
+ ],
+ "neighbors": [
+  [
+   "ec-chimborazo",
+   "Chimborazo",
+   "ec"
+  ],
+  [
+   "ec-cotopaxi",
+   "Cotopaxi",
+   "ec"
+  ],
+  [
+   "ec-guayas",
+   "Guayas",
+   "ec"
+  ],
+  [
+   "ec-rios",
+   "Los Ríos",
+   "ec"
+  ],
+  [
+   "ec-tungurahua",
+   "Tungurahua",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": "Guaranda",
+  "at": [
+   -79.00306,
+   -1.60556
+  ]
+ }
+}

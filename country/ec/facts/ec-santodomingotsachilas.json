@@ -1,0 +1,167 @@
+{
+ "code": "ec-santodomingotsachilas",
+ "name": "Santo Domingo de los Tsáchilas",
+ "wikidata": "Q1123208",
+ "capital": [
+  "Santo Domingo"
+ ],
+ "area_km2": 4118.7,
+ "population": 492969,
+ "population_year": "2022",
+ "density_km2": 119.69,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "La Concordia",
+    "Santo Domingo"
+   ]
+  ]
+ ],
+ "mean_m": 606.1,
+ "high": {
+  "m": 2701.5,
+  "at": [
+   -78.7494,
+   -0.26702
+  ]
+ },
+ "low": {
+  "m": 92.5
+ },
+ "km": {
+  "roads": 4465.0,
+  "trails": 60.7,
+  "tracks": 379.4,
+  "streams": 2017.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 2701.5,
+   "at": [
+    -78.7494,
+    -0.26702
+   ]
+  },
+  {
+   "name": null,
+   "m": 2577.5,
+   "at": [
+    -79.03384,
+    -0.57394
+   ]
+  },
+  {
+   "name": null,
+   "m": 2573.0,
+   "at": [
+    -78.75987,
+    -0.27371
+   ]
+  },
+  {
+   "name": null,
+   "m": 2566.5,
+   "at": [
+    -79.03127,
+    -0.47902
+   ]
+  },
+  {
+   "name": null,
+   "m": 2503.5,
+   "at": [
+    -79.04517,
+    -0.48743
+   ]
+  },
+  {
+   "name": null,
+   "m": 2437.5,
+   "at": [
+    -78.81394,
+    -0.27423
+   ]
+  },
+  {
+   "name": null,
+   "m": 2402.0,
+   "at": [
+    -79.00861,
+    -0.53154
+   ]
+  },
+  {
+   "name": "El Colorado",
+   "m": 2398.5,
+   "at": [
+    -79.0965,
+    -0.45653
+   ]
+  },
+  {
+   "name": null,
+   "m": 2374.5,
+   "at": [
+    -78.79918,
+    -0.2332
+   ]
+  },
+  {
+   "name": null,
+   "m": 2373.0,
+   "at": [
+    -79.06663,
+    -0.5197
+   ]
+  }
+ ],
+ "extent_km": [
+  91.4,
+  98.3
+ ],
+ "bounds": [
+  -79.6271,
+  -0.6953,
+  -78.7443,
+  0.1265
+ ],
+ "neighbors": [
+  [
+   "ec-cotopaxi",
+   "Cotopaxi",
+   "ec"
+  ],
+  [
+   "ec-esmeraldas",
+   "Esmeraldas",
+   "ec"
+  ],
+  [
+   "ec-rios",
+   "Los Ríos",
+   "ec"
+  ],
+  [
+   "ec-manabi",
+   "Manabi",
+   "ec"
+  ],
+  [
+   "ec-pichincha",
+   "Pichincha",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": "El Colorado",
+  "at": [
+   -79.0965,
+   -0.45653
+  ]
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "code": "ec-canar",
+ "name": "Cañar",
+ "wikidata": "Q335471",
+ "capital": [
+  "Azogues"
+ ],
+ "area_km2": 3236.2,
+ "population": 227578,
+ "population_year": "2022",
+ "density_km2": 70.32,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Azogues",
+    "Biblian",
+    "Cañar",
+    "Deleg",
+    "El Tambo",
+    "La Troncal",
+    "Suscal"
+   ]
+  ]
+ ],
+ "mean_m": 2535.5,
+ "high": {
+  "m": 4502.5,
+  "at": [
+   -78.84192,
+   -2.39441
+  ],
+  "name": "Ñaupán"
+ },
+ "low": {
+  "m": 23.5
+ },
+ "km": {
+  "roads": 4519.5,
+  "trails": 157.0,
+  "tracks": 208.5,
+  "streams": 1358.9,
+  "rail": 9.9
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 38,
+ "summits": [
+  {
+   "name": "Ñaupán",
+   "m": 4502.5,
+   "at": [
+    -78.84192,
+    -2.39441
+   ]
+  },
+  {
+   "name": "Mashua",
+   "m": 4463.0,
+   "at": [
+    -78.83265,
+    -2.42271
+   ]
+  },
+  {
+   "name": null,
+   "m": 4455.0,
+   "at": [
+    -78.81206,
+    -2.42339
+   ]
+  },
+  {
+   "name": "Mangan",
+   "m": 4449.0,
+   "at": [
+    -78.82356,
+    -2.433
+   ]
+  },
+  {
+   "name": null,
+   "m": 4440.5,
+   "at": [
+    -78.80725,
+    -2.38583
+   ]
+  },
+  {
+   "name": null,
+   "m": 4422.0,
+   "at": [
+    -79.13873,
+    -2.66674
+   ]
+  },
+  {
+   "name": null,
+   "m": 4415.0,
+   "at": [
+    -78.81892,
+    -2.39098
+   ]
+  },
+  {
+   "name": null,
+   "m": 4413.5,
+   "at": [
+    -79.15263,
+    -2.65354
+   ]
+  },
+  {
+   "name": null,
+   "m": 4402.5,
+   "at": [
+    -78.87145,
+    -2.39664
+   ]
+  },
+  {
+   "name": null,
+   "m": 4401.0,
+   "at": [
+    -79.20585,
+    -2.68732
+   ]
+  }
+ ],
+ "extent_km": [
+  67.3,
+  106.1
+ ],
+ "bounds": [
+  -79.5228,
+  -2.8412,
+  -78.5684,
+  -2.2362
+ ],
+ "neighbors": [
+  [
+   "ec-azuay",
+   "Azuay",
+   "ec"
+  ],
+  [
+   "ec-chimborazo",
+   "Chimborazo",
+   "ec"
+  ],
+  [
+   "ec-guayas",
+   "Guayas",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -79.13873,
+   -2.66674
+  ]
+ }
+}

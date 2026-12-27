@@ -1,0 +1,185 @@
+{
+ "code": "ec-azuay",
+ "name": "Azuay",
+ "wikidata": "Q220451",
+ "capital": [
+  "Cuenca"
+ ],
+ "area_km2": 8030.5,
+ "population": 801609,
+ "population_year": "2022",
+ "density_km2": 99.82,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Camilo Ponce Enriquez",
+    "Chordeleg",
+    "Cuenca",
+    "El Pan",
+    "Giron",
+    "Guachapala",
+    "Gualaceo",
+    "Nabon",
+    "Oña",
+    "Paute",
+    "Pucara",
+    "San Fernando",
+    "Santa Isabel",
+    "Sevilla de Oro",
+    "Sigsig"
+   ]
+  ]
+ ],
+ "mean_m": 2707.3,
+ "high": {
+  "m": 4533.5,
+  "at": [
+   -79.26318,
+   -2.74493
+  ]
+ },
+ "low": {
+  "m": 16.0
+ },
+ "km": {
+  "roads": 11099.4,
+  "trails": 1327.8,
+  "tracks": 702.6,
+  "streams": 3441.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 108,
+ "summits": [
+  {
+   "name": null,
+   "m": 4533.5,
+   "at": [
+    -79.26318,
+    -2.74493
+   ]
+  },
+  {
+   "name": "Cerro Chuzalongo",
+   "m": 4505.5,
+   "at": [
+    -79.28412,
+    -2.72538
+   ]
+  },
+  {
+   "name": null,
+   "m": 4496.0,
+   "at": [
+    -79.27503,
+    -2.75385
+   ]
+  },
+  {
+   "name": "Cerro Galletas",
+   "m": 4471.0,
+   "at": [
+    -79.29666,
+    -2.77785
+   ]
+  },
+  {
+   "name": null,
+   "m": 4447.0,
+   "at": [
+    -79.29614,
+    -2.72418
+   ]
+  },
+  {
+   "name": "Cerro Arquitectos",
+   "m": 4442.5,
+   "at": [
+    -79.33185,
+    -2.84952
+   ]
+  },
+  {
+   "name": null,
+   "m": 4439.5,
+   "at": [
+    -79.29357,
+    -2.75282
+   ]
+  },
+  {
+   "name": "Hito Arquitectos",
+   "m": 4430.0,
+   "at": [
+    -79.34318,
+    -2.84249
+   ]
+  },
+  {
+   "name": "Filo Cerco de Piedras",
+   "m": 4425.0,
+   "at": [
+    -79.30129,
+    -2.77013
+   ]
+  },
+  {
+   "name": null,
+   "m": 4422.5,
+   "at": [
+    -79.28618,
+    -2.77785
+   ]
+  }
+ ],
+ "extent_km": [
+  118.2,
+  148.6
+ ],
+ "bounds": [
+  -79.7604,
+  -3.6254,
+  -78.4235,
+  -2.5626
+ ],
+ "neighbors": [
+  [
+   "ec-canar",
+   "Cañar",
+   "ec"
+  ],
+  [
+   "ec-oro",
+   "El Oro",
+   "ec"
+  ],
+  [
+   "ec-guayas",
+   "Guayas",
+   "ec"
+  ],
+  [
+   "ec-loja",
+   "Loja",
+   "ec"
+  ],
+  [
+   "ec-moronasantiago",
+   "Morona Santiago",
+   "ec"
+  ],
+  [
+   "ec-zamorachinchipe",
+   "Zamora Chinchipe",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Galletas",
+  "at": [
+   -79.29666,
+   -2.77785
+  ]
+ }
+}

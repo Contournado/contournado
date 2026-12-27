@@ -1,0 +1,188 @@
+{
+ "code": "ec-moronasantiago",
+ "name": "Morona Santiago",
+ "wikidata": "Q549522",
+ "capital": [
+  "Macas"
+ ],
+ "area_km2": 24015.1,
+ "population": 192508,
+ "population_year": "2022",
+ "density_km2": 8.02,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Gualaquiza",
+    "Huamboya",
+    "Limon Indanza",
+    "Logroño",
+    "Morona",
+    "Pablo Sexto",
+    "Palora",
+    "San Juan Bosco",
+    "Santiago",
+    "Sucua",
+    "Taisha",
+    "Tiwintza"
+   ]
+  ]
+ ],
+ "mean_m": 1267.5,
+ "high": {
+  "m": 5305.0,
+  "at": [
+   -78.3417,
+   -2.00468
+  ],
+  "name": "Sangay"
+ },
+ "low": {
+  "m": 192.0
+ },
+ "km": {
+  "roads": 4329.4,
+  "trails": 406.1,
+  "tracks": 350.6,
+  "streams": 7727.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 49,
+ "summits": [
+  {
+   "name": "Sangay",
+   "m": 5305.0,
+   "at": [
+    -78.3417,
+    -2.00468
+   ]
+  },
+  {
+   "name": "Obispo",
+   "m": 5186.0,
+   "at": [
+    -78.42307,
+    -1.6847
+   ]
+  },
+  {
+   "name": "Tabernáculo",
+   "m": 5095.0,
+   "at": [
+    -78.40951,
+    -1.67458
+   ]
+  },
+  {
+   "name": null,
+   "m": 4637.5,
+   "at": [
+    -78.46118,
+    -1.75762
+   ]
+  },
+  {
+   "name": "Cerro Soroche",
+   "m": 4633.0,
+   "at": [
+    -78.54409,
+    -2.33575
+   ]
+  },
+  {
+   "name": "Cerro de Sasquín",
+   "m": 4566.5,
+   "at": [
+    -78.51525,
+    -2.2409
+   ]
+  },
+  {
+   "name": null,
+   "m": 4486.0,
+   "at": [
+    -78.50032,
+    -2.25805
+   ]
+  },
+  {
+   "name": null,
+   "m": 4462.0,
+   "at": [
+    -78.50101,
+    -2.23781
+   ]
+  },
+  {
+   "name": null,
+   "m": 4460.0,
+   "at": [
+    -78.5398,
+    -2.27091
+   ]
+  },
+  {
+   "name": null,
+   "m": 4447.5,
+   "at": [
+    -78.45946,
+    -1.73961
+   ]
+  }
+ ],
+ "extent_km": [
+  238.1,
+  250.1
+ ],
+ "bounds": [
+  -78.9453,
+  -3.5865,
+  -76.6962,
+  -1.4454
+ ],
+ "neighbors": [
+  [
+   "ec-azuay",
+   "Azuay",
+   "ec"
+  ],
+  [
+   "ec-chimborazo",
+   "Chimborazo",
+   "ec"
+  ],
+  [
+   "ec-pastaza",
+   "Pastaza",
+   "ec"
+  ],
+  [
+   "ec-tungurahua",
+   "Tungurahua",
+   "ec"
+  ],
+  [
+   "ec-zamorachinchipe",
+   "Zamora Chinchipe",
+   "ec"
+  ],
+  [
+   "pe-amazonas",
+   "Amazonas",
+   "pe"
+  ],
+  [
+   "pe-loreto",
+   "Loreto",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": "Sangay",
+  "at": [
+   -78.3417,
+   -2.00468
+  ]
+ }
+}

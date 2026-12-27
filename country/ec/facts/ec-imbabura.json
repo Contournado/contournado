@@ -1,0 +1,168 @@
+{
+ "code": "ec-imbabura",
+ "name": "Imbabura",
+ "wikidata": "Q321863",
+ "capital": [
+  "Ibarra"
+ ],
+ "area_km2": 4786.9,
+ "population": 469879,
+ "population_year": "2022",
+ "density_km2": 98.16,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Antonio Ante",
+    "Cotacachi",
+    "Ibarra",
+    "Las Golondrinas",
+    "Otavalo",
+    "Pimampiro",
+    "San Miguel de Urcuqui"
+   ]
+  ]
+ ],
+ "mean_m": 2338.9,
+ "high": {
+  "m": 4850.0,
+  "at": [
+   -78.34926,
+   0.36023
+  ],
+  "name": "Cotacachi"
+ },
+ "low": {
+  "m": 138.5
+ },
+ "km": {
+  "roads": 5058.7,
+  "trails": 755.5,
+  "tracks": 605.0,
+  "streams": 1731.7,
+  "rail": 57.3
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 23,
+ "summits": [
+  {
+   "name": "Cotacachi",
+   "m": 4850.0,
+   "at": [
+    -78.34926,
+    0.36023
+   ]
+  },
+  {
+   "name": "Imbabura",
+   "m": 4556.0,
+   "at": [
+    -78.18137,
+    0.25535
+   ]
+  },
+  {
+   "name": "Yanaurcu de Piñán",
+   "m": 4506.0,
+   "at": [
+    -78.3302,
+    0.48279
+   ]
+  },
+  {
+   "name": "Cerro Pilabo",
+   "m": 4239.0,
+   "at": [
+    -78.36711,
+    0.52227
+   ]
+  },
+  {
+   "name": null,
+   "m": 4207.5,
+   "at": [
+    -78.32883,
+    0.5094
+   ]
+  },
+  {
+   "name": null,
+   "m": 4199.5,
+   "at": [
+    -78.36316,
+    0.46013
+   ]
+  },
+  {
+   "name": null,
+   "m": 4156.0,
+   "at": [
+    -78.34119,
+    0.47198
+   ]
+  },
+  {
+   "name": null,
+   "m": 4101.0,
+   "at": [
+    -78.31166,
+    0.46631
+   ]
+  },
+  {
+   "name": null,
+   "m": 4069.5,
+   "at": [
+    -78.25467,
+    0.14565
+   ]
+  },
+  {
+   "name": null,
+   "m": 4065.0,
+   "at": [
+    -78.24832,
+    0.13141
+   ]
+  }
+ ],
+ "extent_km": [
+  84.5,
+  163.2
+ ],
+ "bounds": [
+  -79.2751,
+  0.1268,
+  -77.8092,
+  0.887
+ ],
+ "neighbors": [
+  [
+   "ec-carchi",
+   "Carchi",
+   "ec"
+  ],
+  [
+   "ec-esmeraldas",
+   "Esmeraldas",
+   "ec"
+  ],
+  [
+   "ec-pichincha",
+   "Pichincha",
+   "ec"
+  ],
+  [
+   "ec-sucumbios",
+   "Sucumbios",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": "Cotacachi",
+  "at": [
+   -78.34926,
+   0.36023
+  ]
+ }
+}

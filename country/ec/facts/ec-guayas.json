@@ -1,0 +1,206 @@
+{
+ "code": "ec-guayas",
+ "name": "Guayas",
+ "wikidata": "Q335464",
+ "capital": [
+  "Guayaquil"
+ ],
+ "area_km2": 15653.6,
+ "population": 4391923,
+ "population_year": "2022",
+ "density_km2": 280.57,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Alfredo Baquerizo Moreno",
+    "Balao",
+    "Balzar",
+    "Colimes",
+    "Crnel. Marcelino Maridueña",
+    "Daule",
+    "Duran",
+    "El Piedrero",
+    "El Triunfo",
+    "Empalme",
+    "Gnral. Antonio Elizalde",
+    "Guayaquil",
+    "Isidro Ayora",
+    "Lomas de Sargentillo",
+    "Milagro",
+    "Naranjal",
+    "Naranjito",
+    "Nobol",
+    "Palestina",
+    "Pedro Carbo",
+    "Playas",
+    "Salitre",
+    "Samborondon",
+    "San Jacinto de Yaguachi",
+    "Santa Lucia",
+    "Simon Bolivar"
+   ]
+  ]
+ ],
+ "mean_m": 61.1,
+ "high": {
+  "m": 2100.0,
+  "at": [
+   -79.52977,
+   -2.79242
+  ]
+ },
+ "low": {
+  "m": -5.0
+ },
+ "km": {
+  "roads": 18946.5,
+  "trails": 823.4,
+  "tracks": 4944.7,
+  "streams": 5418.9,
+  "rail": 87.5
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 23,
+ "summits": [
+  {
+   "name": null,
+   "m": 2100.0,
+   "at": [
+    -79.52977,
+    -2.79242
+   ]
+  },
+  {
+   "name": null,
+   "m": 1990.5,
+   "at": [
+    -79.51999,
+    -2.82226
+   ]
+  },
+  {
+   "name": null,
+   "m": 1886.0,
+   "at": [
+    -79.45355,
+    -2.688
+   ]
+  },
+  {
+   "name": null,
+   "m": 1875.0,
+   "at": [
+    -79.43484,
+    -2.68029
+   ]
+  },
+  {
+   "name": null,
+   "m": 1626.0,
+   "at": [
+    -79.13358,
+    -2.12202
+   ]
+  },
+  {
+   "name": null,
+   "m": 1624.0,
+   "at": [
+    -79.46145,
+    -2.67789
+   ]
+  },
+  {
+   "name": null,
+   "m": 1563.5,
+   "at": [
+    -79.3794,
+    -2.6273
+   ]
+  },
+  {
+   "name": null,
+   "m": 1344.5,
+   "at": [
+    -79.57646,
+    -2.79362
+   ]
+  },
+  {
+   "name": null,
+   "m": 1317.0,
+   "at": [
+    -79.1619,
+    -2.26748
+   ]
+  },
+  {
+   "name": null,
+   "m": 1257.0,
+   "at": [
+    -79.4024,
+    -2.6237
+   ]
+  }
+ ],
+ "extent_km": [
+  262.6,
+  160.5
+ ],
+ "bounds": [
+  -80.5613,
+  -3.1956,
+  -79.1182,
+  -0.8342
+ ],
+ "neighbors": [
+  [
+   "ec-azuay",
+   "Azuay",
+   "ec"
+  ],
+  [
+   "ec-bolivar",
+   "Bolívar",
+   "ec"
+  ],
+  [
+   "ec-canar",
+   "Cañar",
+   "ec"
+  ],
+  [
+   "ec-chimborazo",
+   "Chimborazo",
+   "ec"
+  ],
+  [
+   "ec-oro",
+   "El Oro",
+   "ec"
+  ],
+  [
+   "ec-rios",
+   "Los Ríos",
+   "ec"
+  ],
+  [
+   "ec-manabi",
+   "Manabi",
+   "ec"
+  ],
+  [
+   "ec-santaelena",
+   "Santa Elena",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -79.52977,
+   -2.79242
+  ]
+ }
+}

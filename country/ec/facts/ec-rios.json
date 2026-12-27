@@ -1,0 +1,178 @@
+{
+ "code": "ec-rios",
+ "name": "Los Ríos",
+ "wikidata": "Q504260",
+ "capital": [
+  "Babahoyo"
+ ],
+ "area_km2": 7207.2,
+ "population": 898652,
+ "population_year": "2022",
+ "density_km2": 124.69,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Baba",
+    "Babahoyo",
+    "Buena Fe",
+    "Mocache",
+    "Montalvo",
+    "Palenque",
+    "Puebloviejo",
+    "Quevedo",
+    "Quinsaloma",
+    "Urdaneta",
+    "Valencia",
+    "Ventanas",
+    "Vinces"
+   ]
+  ]
+ ],
+ "mean_m": 91.3,
+ "high": {
+  "m": 2183.0,
+  "at": [
+   -79.09444,
+   -0.58115
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 7698.2,
+  "trails": 32.6,
+  "tracks": 470.3,
+  "streams": 2600.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 2183.0,
+   "at": [
+    -79.09444,
+    -0.58115
+   ]
+  },
+  {
+   "name": null,
+   "m": 1576.0,
+   "at": [
+    -79.19812,
+    -1.74115
+   ]
+  },
+  {
+   "name": null,
+   "m": 1458.5,
+   "at": [
+    -79.26318,
+    -1.53919
+   ]
+  },
+  {
+   "name": null,
+   "m": 1438.0,
+   "at": [
+    -79.25237,
+    -1.56579
+   ]
+  },
+  {
+   "name": null,
+   "m": 1419.0,
+   "at": [
+    -79.25117,
+    -1.5536
+   ]
+  },
+  {
+   "name": null,
+   "m": 1358.0,
+   "at": [
+    -79.11315,
+    -0.61891
+   ]
+  },
+  {
+   "name": null,
+   "m": 1324.5,
+   "at": [
+    -79.12929,
+    -0.64947
+   ]
+  },
+  {
+   "name": null,
+   "m": 1313.5,
+   "at": [
+    -79.11899,
+    -0.62973
+   ]
+  },
+  {
+   "name": "Cerro Mata de Platano",
+   "m": 1154.0,
+   "at": [
+    -79.32429,
+    -1.39264
+   ]
+  },
+  {
+   "name": null,
+   "m": 1148.5,
+   "at": [
+    -79.33064,
+    -1.39967
+   ]
+  }
+ ],
+ "extent_km": [
+  177.0,
+  87.5
+ ],
+ "bounds": [
+  -79.8756,
+  -2.1318,
+  -79.0898,
+  -0.5398
+ ],
+ "neighbors": [
+  [
+   "ec-bolivar",
+   "Bolívar",
+   "ec"
+  ],
+  [
+   "ec-cotopaxi",
+   "Cotopaxi",
+   "ec"
+  ],
+  [
+   "ec-guayas",
+   "Guayas",
+   "ec"
+  ],
+  [
+   "ec-manabi",
+   "Manabi",
+   "ec"
+  ],
+  [
+   "ec-santodomingotsachilas",
+   "Santo Domingo de los Tsáchilas",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": "Babahoyo",
+  "at": [
+   -79.51667,
+   -1.81667
+  ]
+ }
+}

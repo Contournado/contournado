@@ -1,0 +1,176 @@
+{
+ "code": "ec-chimborazo",
+ "name": "Chimborazo",
+ "wikidata": "Q238492",
+ "capital": [
+  "Riobamba"
+ ],
+ "area_km2": 6471.3,
+ "population": 471933,
+ "population_year": "2022",
+ "density_km2": 72.93,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Alausi",
+    "Chambo",
+    "Chunchi",
+    "Colta",
+    "Cumanda",
+    "Guamote",
+    "Guano",
+    "Pallatanga",
+    "Penipe",
+    "Riobamba"
+   ]
+  ]
+ ],
+ "mean_m": 3296.8,
+ "high": {
+  "m": 6261.5,
+  "at": [
+   -78.81755,
+   -1.46883
+  ],
+  "name": "Chimborazo"
+ },
+ "low": {
+  "m": 142.0
+ },
+ "km": {
+  "roads": 8017.7,
+  "trails": 469.3,
+  "tracks": 854.0,
+  "streams": 2250.3,
+  "rail": 203.4
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 71,
+ "summits": [
+  {
+   "name": "Chimborazo",
+   "m": 6261.5,
+   "at": [
+    -78.81755,
+    -1.46883
+   ]
+  },
+  {
+   "name": "Canónigo",
+   "m": 5179.0,
+   "at": [
+    -78.42427,
+    -1.65879
+   ]
+  },
+  {
+   "name": null,
+   "m": 5146.5,
+   "at": [
+    -78.4241,
+    -1.68418
+   ]
+  },
+  {
+   "name": null,
+   "m": 5008.0,
+   "at": [
+    -78.44453,
+    -1.4702
+   ]
+  },
+  {
+   "name": null,
+   "m": 4700.0,
+   "at": [
+    -78.46255,
+    -1.75762
+   ]
+  },
+  {
+   "name": "Cerro Ayanchi",
+   "m": 4619.0,
+   "at": [
+    -78.47835,
+    -1.7813
+   ]
+  },
+  {
+   "name": null,
+   "m": 4605.0,
+   "at": [
+    -78.48023,
+    -1.7439
+   ]
+  },
+  {
+   "name": "Cerro Achipungu",
+   "m": 4587.5,
+   "at": [
+    -78.53929,
+    -2.23849
+   ]
+  },
+  {
+   "name": null,
+   "m": 4566.0,
+   "at": [
+    -78.5156,
+    -2.2397
+   ]
+  },
+  {
+   "name": "Cerro cascajal",
+   "m": 4536.5,
+   "at": [
+    -78.45534,
+    -1.69105
+   ]
+  }
+ ],
+ "extent_km": [
+  124.9,
+  99.2
+ ],
+ "bounds": [
+  -79.251,
+  -2.5539,
+  -78.3596,
+  -1.4307
+ ],
+ "neighbors": [
+  [
+   "ec-bolivar",
+   "Bolívar",
+   "ec"
+  ],
+  [
+   "ec-canar",
+   "Cañar",
+   "ec"
+  ],
+  [
+   "ec-guayas",
+   "Guayas",
+   "ec"
+  ],
+  [
+   "ec-moronasantiago",
+   "Morona Santiago",
+   "ec"
+  ],
+  [
+   "ec-tungurahua",
+   "Tungurahua",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": "Riobamba",
+  "at": [
+   -78.64833,
+   -1.67306
+  ]
+ }
+}

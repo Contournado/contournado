@@ -1,0 +1,143 @@
+{
+ "code": "ec-galapagos",
+ "name": "Galápagos",
+ "wikidata": "Q475038",
+ "capital": [
+  "Puerto Baquerizo Moreno"
+ ],
+ "area_km2": 7653.2,
+ "population": 28583,
+ "population_year": "2022",
+ "density_km2": 3.73,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Isabela",
+    "San Cristobal",
+    "Santa Cruz"
+   ]
+  ]
+ ],
+ "mean_m": 261.8,
+ "high": {
+  "m": 1700.5,
+  "at": [
+   -91.33492,
+   0.04249
+  ],
+  "name": "Volcán Wolf"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 366.1,
+  "trails": 228.2,
+  "tracks": 250.0,
+  "streams": 61.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 24,
+ "summits": [
+  {
+   "name": "Volcán Wolf",
+   "m": 1700.5,
+   "at": [
+    -91.33492,
+    0.04249
+   ]
+  },
+  {
+   "name": null,
+   "m": 1685.5,
+   "at": [
+    -91.35707,
+    -0.00112
+   ]
+  },
+  {
+   "name": null,
+   "m": 1673.0,
+   "at": [
+    -91.40977,
+    -0.92873
+   ]
+  },
+  {
+   "name": null,
+   "m": 1662.0,
+   "at": [
+    -91.36685,
+    0.01742
+   ]
+  },
+  {
+   "name": null,
+   "m": 1660.5,
+   "at": [
+    -91.36411,
+    0.03116
+   ]
+  },
+  {
+   "name": "Volcán Cerro Azul",
+   "m": 1636.0,
+   "at": [
+    -91.40359,
+    -0.94195
+   ]
+  },
+  {
+   "name": null,
+   "m": 1614.5,
+   "at": [
+    -91.39037,
+    -0.94761
+   ]
+  },
+  {
+   "name": null,
+   "m": 1603.0,
+   "at": [
+    -91.37715,
+    -0.92204
+   ]
+  },
+  {
+   "name": null,
+   "m": 1573.0,
+   "at": [
+    -91.40788,
+    -0.91088
+   ]
+  },
+  {
+   "name": "Volcán La Cumbre",
+   "m": 1473.5,
+   "at": [
+    -91.52564,
+    -0.35285
+   ]
+  }
+ ],
+ "extent_km": [
+  342.5,
+  307.8
+ ],
+ "bounds": [
+  -92.0093,
+  -1.3979,
+  -89.2442,
+  1.6817
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": null,
+  "at": [
+   -91.36411,
+   0.03116
+  ]
+ }
+}

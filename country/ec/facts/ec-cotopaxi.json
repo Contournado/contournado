@@ -1,0 +1,176 @@
+{
+ "code": "ec-cotopaxi",
+ "name": "Cotopaxi",
+ "wikidata": "Q241140",
+ "capital": [
+  "Latacunga"
+ ],
+ "area_km2": 6016.3,
+ "population": 470210,
+ "population_year": "2022",
+ "density_km2": 78.16,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "La Mana",
+    "Latacunga",
+    "Pangua",
+    "Pujili",
+    "Saquisili",
+    "Sigchos"
+   ]
+  ]
+ ],
+ "mean_m": 2648.2,
+ "high": {
+  "m": 5699.5,
+  "at": [
+   -78.44007,
+   -0.68723
+  ]
+ },
+ "low": {
+  "m": 70.5
+ },
+ "km": {
+  "roads": 7310.2,
+  "trails": 484.1,
+  "tracks": 1115.0,
+  "streams": 1937.9,
+  "rail": 73.7
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 71,
+ "summits": [
+  {
+   "name": null,
+   "m": 5699.5,
+   "at": [
+    -78.44007,
+    -0.68723
+   ]
+  },
+  {
+   "name": "Illiniza Sur",
+   "m": 5198.5,
+   "at": [
+    -78.7161,
+    -0.66268
+   ]
+  },
+  {
+   "name": "Illiniza Norte",
+   "m": 5101.5,
+   "at": [
+    -78.72039,
+    -0.6493
+   ]
+  },
+  {
+   "name": "Morurco",
+   "m": 4818.0,
+   "at": [
+    -78.44144,
+    -0.71349
+   ]
+  },
+  {
+   "name": null,
+   "m": 4671.0,
+   "at": [
+    -78.51336,
+    -0.59351
+   ]
+  },
+  {
+   "name": "Pugyucuchoy",
+   "m": 4564.5,
+   "at": [
+    -78.8524,
+    -1.10517
+   ]
+  },
+  {
+   "name": "Sala Urdu",
+   "m": 4550.0,
+   "at": [
+    -78.84021,
+    -1.10449
+   ]
+  },
+  {
+   "name": null,
+   "m": 4545.5,
+   "at": [
+    -78.85755,
+    -1.0796
+   ]
+  },
+  {
+   "name": "Quillushapa",
+   "m": 4544.5,
+   "at": [
+    -78.79712,
+    -1.12422
+   ]
+  },
+  {
+   "name": null,
+   "m": 4537.5,
+   "at": [
+    -78.84519,
+    -1.08647
+   ]
+  }
+ ],
+ "extent_km": [
+  97.8,
+  105.3
+ ],
+ "bounds": [
+  -79.3364,
+  -1.2149,
+  -78.3907,
+  -0.3356
+ ],
+ "neighbors": [
+  [
+   "ec-bolivar",
+   "Bolívar",
+   "ec"
+  ],
+  [
+   "ec-rios",
+   "Los Ríos",
+   "ec"
+  ],
+  [
+   "ec-napo",
+   "Napo",
+   "ec"
+  ],
+  [
+   "ec-pichincha",
+   "Pichincha",
+   "ec"
+  ],
+  [
+   "ec-santodomingotsachilas",
+   "Santo Domingo de los Tsáchilas",
+   "ec"
+  ],
+  [
+   "ec-tungurahua",
+   "Tungurahua",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -78.85755,
+   -1.0796
+  ]
+ }
+}

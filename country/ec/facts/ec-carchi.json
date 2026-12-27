@@ -1,0 +1,167 @@
+{
+ "code": "ec-carchi",
+ "name": "Carchi",
+ "wikidata": "Q321729",
+ "capital": [
+  "Tulcán"
+ ],
+ "area_km2": 3723.8,
+ "population": 172828,
+ "population_year": "2022",
+ "density_km2": 46.41,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Bolivar",
+    "Espejo",
+    "Mira",
+    "Montufar",
+    "San Pedro de Huaca",
+    "Tulcan"
+   ]
+  ]
+ ],
+ "mean_m": 2251.5,
+ "high": {
+  "m": 4709.0,
+  "at": [
+   -77.9371,
+   0.81682
+  ],
+  "name": "Volcán Chiles"
+ },
+ "low": {
+  "m": 108.5
+ },
+ "km": {
+  "roads": 3109.2,
+  "trails": 141.0,
+  "tracks": 320.7,
+  "streams": 1118.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": "Volcán Chiles",
+   "m": 4709.0,
+   "at": [
+    -77.9371,
+    0.81682
+   ]
+  },
+  {
+   "name": "Volcán Cerro Negro de Mayasquer",
+   "m": 4448.5,
+   "at": [
+    -77.96576,
+    0.8242
+   ]
+  },
+  {
+   "name": "Chiles",
+   "m": 4209.0,
+   "at": [
+    -77.97435,
+    0.75297
+   ]
+  },
+  {
+   "name": null,
+   "m": 4189.5,
+   "at": [
+    -77.95993,
+    0.76962
+   ]
+  },
+  {
+   "name": null,
+   "m": 4182.0,
+   "at": [
+    -77.97624,
+    0.77048
+   ]
+  },
+  {
+   "name": null,
+   "m": 4181.5,
+   "at": [
+    -77.94654,
+    0.79193
+   ]
+  },
+  {
+   "name": null,
+   "m": 4164.0,
+   "at": [
+    -77.9625,
+    0.75383
+   ]
+  },
+  {
+   "name": null,
+   "m": 4156.0,
+   "at": [
+    -77.98705,
+    0.76893
+   ]
+  },
+  {
+   "name": null,
+   "m": 4154.0,
+   "at": [
+    -78.00559,
+    0.75726
+   ]
+  },
+  {
+   "name": "Cerro El Crespo",
+   "m": 4153.0,
+   "at": [
+    -77.92525,
+    0.73151
+   ]
+  }
+ ],
+ "extent_km": [
+  93.3,
+  109.7
+ ],
+ "bounds": [
+  -78.5445,
+  0.3629,
+  -77.5589,
+  1.2024
+ ],
+ "neighbors": [
+  [
+   "ec-esmeraldas",
+   "Esmeraldas",
+   "ec"
+  ],
+  [
+   "ec-imbabura",
+   "Imbabura",
+   "ec"
+  ],
+  [
+   "ec-sucumbios",
+   "Sucumbios",
+   "ec"
+  ],
+  [
+   "co-narino",
+   "Nariño",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": "Chiles",
+  "at": [
+   -77.97435,
+   0.75297
+  ]
+ }
+}

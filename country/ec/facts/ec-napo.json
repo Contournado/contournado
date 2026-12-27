@@ -1,0 +1,177 @@
+{
+ "code": "ec-napo",
+ "name": "Napo",
+ "wikidata": "Q211900",
+ "capital": [
+  "Tena"
+ ],
+ "area_km2": 12657.9,
+ "population": 131675,
+ "population_year": "2022",
+ "density_km2": 10.4,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Archidona",
+    "Carlos Julio Arosemena Tola",
+    "El Chaco",
+    "Quijos",
+    "Tena"
+   ]
+  ]
+ ],
+ "mean_m": 2026.5,
+ "high": {
+  "m": 5758.0,
+  "at": [
+   -78.14223,
+   -0.48485
+  ],
+  "name": "Antisana volcano",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 260.5
+ },
+ "km": {
+  "roads": 2068.3,
+  "trails": 352.1,
+  "tracks": 306.3,
+  "streams": 4171.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 18,
+ "summits": [
+  {
+   "name": "Antisana volcano",
+   "m": 5758.0,
+   "at": [
+    -78.14223,
+    -0.48485
+   ]
+  },
+  {
+   "name": "Quilindaña",
+   "m": 4797.5,
+   "at": [
+    -78.33003,
+    -0.78043
+   ]
+  },
+  {
+   "name": "Chosalongo Grande",
+   "m": 4655.0,
+   "at": [
+    -78.2006,
+    -0.46099
+   ]
+  },
+  {
+   "name": "Saraurcu",
+   "m": 4642.5,
+   "at": [
+    -77.93263,
+    -0.09999
+   ]
+  },
+  {
+   "name": null,
+   "m": 4591.5,
+   "at": [
+    -78.23716,
+    -0.44125
+   ]
+  },
+  {
+   "name": null,
+   "m": 4522.0,
+   "at": [
+    -78.23665,
+    -0.45619
+   ]
+  },
+  {
+   "name": null,
+   "m": 4488.0,
+   "at": [
+    -78.18652,
+    -0.26238
+   ]
+  },
+  {
+   "name": null,
+   "m": 4481.5,
+   "at": [
+    -78.18824,
+    -0.46288
+   ]
+  },
+  {
+   "name": null,
+   "m": 4474.5,
+   "at": [
+    -78.23888,
+    -0.46545
+   ]
+  },
+  {
+   "name": null,
+   "m": 4455.5,
+   "at": [
+    -78.20626,
+    -0.78164
+   ]
+  }
+ ],
+ "extent_km": [
+  142.5,
+  154.8
+ ],
+ "bounds": [
+  -78.4253,
+  -1.2422,
+  -77.0347,
+  0.0392
+ ],
+ "neighbors": [
+  [
+   "ec-cotopaxi",
+   "Cotopaxi",
+   "ec"
+  ],
+  [
+   "ec-orellana",
+   "Orellana",
+   "ec"
+  ],
+  [
+   "ec-pastaza",
+   "Pastaza",
+   "ec"
+  ],
+  [
+   "ec-pichincha",
+   "Pichincha",
+   "ec"
+  ],
+  [
+   "ec-sucumbios",
+   "Sucumbios",
+   "ec"
+  ],
+  [
+   "ec-tungurahua",
+   "Tungurahua",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": "Antisana volcano",
+  "at": [
+   -78.14223,
+   -0.48485
+  ]
+ }
+}

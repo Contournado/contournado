@@ -1,0 +1,176 @@
+{
+ "code": "ec-loja",
+ "name": "Loja",
+ "wikidata": "Q504238",
+ "capital": [
+  "Loja"
+ ],
+ "area_km2": 10990.7,
+ "population": 485421,
+ "population_year": "2022",
+ "density_km2": 44.17,
+ "subdivisions": [
+  [
+   "Cantons",
+   [
+    "Calvas",
+    "Catamayo",
+    "Celica",
+    "Chaguarpamba",
+    "Espindola",
+    "Gonzanama",
+    "Loja",
+    "Macara",
+    "Olmedo",
+    "Paltas",
+    "Pindal",
+    "Puyango",
+    "Quilanga",
+    "Saraguro",
+    "Sozoranga",
+    "Zapotillo"
+   ]
+  ]
+ ],
+ "mean_m": 1600.9,
+ "high": {
+  "m": 3877.0,
+  "at": [
+   -79.41356,
+   -4.71835
+  ]
+ },
+ "low": {
+  "m": 115.0
+ },
+ "km": {
+  "roads": 9868.0,
+  "trails": 887.4,
+  "tracks": 1192.5,
+  "streams": 4338.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 243,
+ "summits": [
+  {
+   "name": null,
+   "m": 3877.0,
+   "at": [
+    -79.41356,
+    -4.71835
+   ]
+  },
+  {
+   "name": null,
+   "m": 3822.0,
+   "at": [
+    -79.41236,
+    -3.60774
+   ]
+  },
+  {
+   "name": null,
+   "m": 3801.5,
+   "at": [
+    -79.3897,
+    -3.60465
+   ]
+  },
+  {
+   "name": "Cerro Cubilan",
+   "m": 3793.0,
+   "at": [
+    -79.40206,
+    -3.56748
+   ]
+  },
+  {
+   "name": "Fierro Urcu",
+   "m": 3778.5,
+   "at": [
+    -79.35124,
+    -3.69151
+   ]
+  },
+  {
+   "name": null,
+   "m": 3772.5,
+   "at": [
+    -79.36172,
+    -3.67815
+   ]
+  },
+  {
+   "name": null,
+   "m": 3767.0,
+   "at": [
+    -79.39828,
+    -3.5769
+   ]
+  },
+  {
+   "name": "Rabadilla de Vaca",
+   "m": 3764.0,
+   "at": [
+    -79.10748,
+    -4.24892
+   ]
+  },
+  {
+   "name": null,
+   "m": 3756.5,
+   "at": [
+    -79.4642,
+    -3.56182
+   ]
+  },
+  {
+   "name": null,
+   "m": 3753.5,
+   "at": [
+    -79.37888,
+    -3.62932
+   ]
+  }
+ ],
+ "extent_km": [
+  156.5,
+  153.0
+ ],
+ "bounds": [
+  -80.4756,
+  -4.7433,
+  -79.0977,
+  -3.3358
+ ],
+ "neighbors": [
+  [
+   "ec-azuay",
+   "Azuay",
+   "ec"
+  ],
+  [
+   "ec-oro",
+   "El Oro",
+   "ec"
+  ],
+  [
+   "ec-zamorachinchipe",
+   "Zamora Chinchipe",
+   "ec"
+  ],
+  [
+   "pe-piura",
+   "Piura",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -79.41356,
+   -4.71835
+  ]
+ }
+}
