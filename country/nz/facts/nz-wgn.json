@@ -1,0 +1,154 @@
+{
+ "code": "nz-wgn",
+ "name": "Wellington Region",
+ "wikidata": "Q856010",
+ "capital": [
+  "Wellington"
+ ],
+ "area_km2": 8117.4,
+ "population": 543400,
+ "population_year": "2025",
+ "density_km2": 66.94,
+ "subdivisions": [
+  [
+   "Territorial Authorities",
+   [
+    "Carterton District",
+    "Kapiti Coast District",
+    "Lower Hutt City",
+    "Masterton District",
+    "Porirua City",
+    "South Wairarapa District",
+    "Upper Hutt City",
+    "Wellington City"
+   ]
+  ]
+ ],
+ "mean_m": 255.6,
+ "high": {
+  "m": 1562.0,
+  "at": [
+   175.45741,
+   -40.79815
+  ],
+  "name": "Pukeamoamo / Mitre"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 4732.7,
+  "trails": 2420.6,
+  "tracks": 5285.0,
+  "streams": 7470.3,
+  "rail": 252.9
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 408,
+ "summits": [
+  {
+   "name": "Pukeamoamo / Mitre",
+   "m": 1562.0,
+   "at": [
+    175.45741,
+    -40.79815
+   ]
+  },
+  {
+   "name": "Girdlestone",
+   "m": 1543.0,
+   "at": [
+    175.44333,
+    -40.79659
+   ]
+  },
+  {
+   "name": "McGregor",
+   "m": 1537.0,
+   "at": [
+    175.42256,
+    -40.83348
+   ]
+  },
+  {
+   "name": "North King",
+   "m": 1535.0,
+   "at": [
+    175.44282,
+    -40.81932
+   ]
+  },
+  {
+   "name": "Bannister",
+   "m": 1531.5,
+   "at": [
+    175.45655,
+    -40.74484
+   ]
+  },
+  {
+   "name": "Mount Hector",
+   "m": 1525.5,
+   "at": [
+    175.28146,
+    -40.95183
+   ]
+  },
+  {
+   "name": "Angle Knob",
+   "m": 1508.5,
+   "at": [
+    175.41587,
+    -40.84284
+   ]
+  },
+  {
+   "name": "Lancaster",
+   "m": 1497.5,
+   "at": [
+    175.42651,
+    -40.76214
+   ]
+  },
+  {
+   "name": "Arête",
+   "m": 1497.0,
+   "at": [
+    175.43372,
+    -40.74653
+   ]
+  },
+  {
+   "name": "Logan",
+   "m": 1495.5,
+   "at": [
+    175.4569,
+    -40.72052
+   ]
+  }
+ ],
+ "extent_km": [
+  106.1,
+  144.2
+ ],
+ "bounds": [
+  174.6133,
+  -41.6135,
+  176.3328,
+  -40.6592
+ ],
+ "neighbors": [
+  [
+   "nz-mwt",
+   "Manawatu-Wanganui Region",
+   "nz"
+  ]
+ ],
+ "sample": {
+  "name": "Pukeamoamo / Mitre",
+  "at": [
+   175.45741,
+   -40.79815
+  ]
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "code": "nz-wtc",
+ "name": "West Coast Region",
+ "wikidata": "Q541468",
+ "capital": [
+  "Greymouth"
+ ],
+ "area_km2": 23316.2,
+ "population": 34700,
+ "population_year": "2025",
+ "density_km2": 1.49,
+ "subdivisions": [
+  [
+   "Territorial Authorities",
+   [
+    "Buller District",
+    "Grey District",
+    "Westland District"
+   ]
+  ]
+ ],
+ "mean_m": 621.3,
+ "high": {
+  "m": 3483.0,
+  "at": [
+   170.15719,
+   -43.56577
+  ],
+  "name": "Mount Tasman"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 2950.6,
+  "trails": 1504.0,
+  "tracks": 1096.7,
+  "streams": 8769.0,
+  "rail": 309.9
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 847,
+ "summits": [
+  {
+   "name": "Mount Tasman",
+   "m": 3483.0,
+   "at": [
+    170.15719,
+    -43.56577
+   ]
+  },
+  {
+   "name": "Mount Dampier",
+   "m": 3384.0,
+   "at": [
+    170.13968,
+    -43.5894
+   ]
+  },
+  {
+   "name": "Mount Sefton",
+   "m": 3134.5,
+   "at": [
+    170.04218,
+    -43.68245
+   ]
+  },
+  {
+   "name": "Mount Élie De Beaumont",
+   "m": 3097.0,
+   "at": [
+    170.32817,
+    -43.48175
+   ]
+  },
+  {
+   "name": "La Perouse",
+   "m": 3067.0,
+   "at": [
+    170.09196,
+    -43.60146
+   ]
+  },
+  {
+   "name": "Douglas Peak",
+   "m": 3066.0,
+   "at": [
+    170.20251,
+    -43.54176
+   ]
+  },
+  {
+   "name": "Mount Haidinger",
+   "m": 3066.0,
+   "at": [
+    170.19942,
+    -43.55146
+   ]
+  },
+  {
+   "name": "Minarets",
+   "m": 3041.0,
+   "at": [
+    170.27427,
+    -43.50965
+   ]
+  },
+  {
+   "name": "Mount Aspiring",
+   "m": 3015.5,
+   "at": [
+    168.72794,
+    -44.38429
+   ]
+  },
+  {
+   "name": null,
+   "m": 2809.5,
+   "at": [
+    170.34911,
+    -43.5023
+   ]
+  }
+ ],
+ "extent_km": [
+  414.2,
+  380.0
+ ],
+ "bounds": [
+  168.0521,
+  -44.4991,
+  172.6921,
+  -40.7745
+ ],
+ "neighbors": [
+  [
+   "nz-can",
+   "Canterbury Region",
+   "nz"
+  ],
+  [
+   "nz-ota",
+   "Otago Region",
+   "nz"
+  ],
+  [
+   "nz-stl",
+   "Southland Region",
+   "nz"
+  ],
+  [
+   "nz-tas",
+   "Tasman Region",
+   "nz"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Tasman",
+  "at": [
+   170.15719,
+   -43.56577
+  ]
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "code": "nz-tas",
+ "name": "Tasman Region",
+ "wikidata": "Q666142",
+ "capital": [
+  "Richmond"
+ ],
+ "area_km2": 9657.1,
+ "population": 59900,
+ "population_year": "2025",
+ "density_km2": 6.2,
+ "mean_m": 631.2,
+ "high": {
+  "m": 2338.0,
+  "at": [
+   172.68765,
+   -42.05152
+  ],
+  "name": "Mount Franklin"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 2281.9,
+  "trails": 1464.5,
+  "tracks": 2387.5,
+  "streams": 4493.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 231,
+ "summits": [
+  {
+   "name": "Mount Franklin",
+   "m": 2338.0,
+   "at": [
+    172.68765,
+    -42.05152
+   ]
+  },
+  {
+   "name": "Mount Travers",
+   "m": 2334.0,
+   "at": [
+    172.7352,
+    -42.01339
+   ]
+  },
+  {
+   "name": null,
+   "m": 2286.0,
+   "at": [
+    172.72576,
+    -42.07509
+   ]
+  },
+  {
+   "name": "Mount Hopeless",
+   "m": 2271.0,
+   "at": [
+    172.73967,
+    -41.94742
+   ]
+  },
+  {
+   "name": "Mount Ella",
+   "m": 2263.0,
+   "at": [
+    172.57899,
+    -42.08095
+   ]
+  },
+  {
+   "name": "Mount Cupola",
+   "m": 2261.0,
+   "at": [
+    172.71993,
+    -41.98494
+   ]
+  },
+  {
+   "name": null,
+   "m": 2227.5,
+   "at": [
+    172.51479,
+    -42.26415
+   ]
+  },
+  {
+   "name": null,
+   "m": 2221.0,
+   "at": [
+    172.58483,
+    -42.21612
+   ]
+  },
+  {
+   "name": "Kehu Peak",
+   "m": 2213.0,
+   "at": [
+    172.75529,
+    -42.0352
+   ]
+  },
+  {
+   "name": null,
+   "m": 2208.5,
+   "at": [
+    172.64182,
+    -42.07713
+   ]
+  }
+ ],
+ "extent_km": [
+  201.0,
+  104.7
+ ],
+ "bounds": [
+  172.0506,
+  -42.3056,
+  173.3044,
+  -40.498
+ ],
+ "neighbors": [
+  [
+   "nz-can",
+   "Canterbury Region",
+   "nz"
+  ],
+  [
+   "nz-mbh",
+   "Marlborough Region",
+   "nz"
+  ],
+  [
+   "nz-nls",
+   "Nelson Region",
+   "nz"
+  ],
+  [
+   "nz-wtc",
+   "West Coast Region",
+   "nz"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Franklin",
+  "at": [
+   172.68765,
+   -42.05152
+  ]
+ }
+}

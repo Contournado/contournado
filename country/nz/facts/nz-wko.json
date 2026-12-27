@@ -1,0 +1,175 @@
+{
+ "code": "nz-wko",
+ "name": "Waikato Region",
+ "wikidata": "Q139918",
+ "capital": [
+  "Hamilton"
+ ],
+ "area_km2": 24567.8,
+ "population": 532100,
+ "population_year": "2025",
+ "density_km2": 21.66,
+ "subdivisions": [
+  [
+   "Territorial Authorities",
+   [
+    "Hamilton City",
+    "Hauraki District",
+    "Matamata-Piako District",
+    "South Waikato District",
+    "Taupo District",
+    "Thames-Coromandel District",
+    "Waikato District",
+    "Waipa District",
+    "Waitomo District",
+    "Ōtorohanga District"
+   ]
+  ]
+ ],
+ "mean_m": 270.0,
+ "high": {
+  "m": 2740.5,
+  "at": [
+   175.558,
+   -39.27591
+  ]
+ },
+ "low": {
+  "m": -32.0
+ },
+ "km": {
+  "roads": 13432.8,
+  "trails": 3192.8,
+  "tracks": 9394.8,
+  "streams": 15363.1,
+  "rail": 423.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 555,
+ "summits": [
+  {
+   "name": null,
+   "m": 2740.5,
+   "at": [
+    175.558,
+    -39.27591
+   ]
+  },
+  {
+   "name": "Te Heuheu",
+   "m": 2730.0,
+   "at": [
+    175.57895,
+    -39.26634
+   ]
+  },
+  {
+   "name": null,
+   "m": 2274.5,
+   "at": [
+    175.63474,
+    -39.15835
+   ]
+  },
+  {
+   "name": null,
+   "m": 1958.5,
+   "at": [
+    175.63731,
+    -39.12905
+   ]
+  },
+  {
+   "name": "Rotopaunga",
+   "m": 1852.5,
+   "at": [
+    175.66358,
+    -39.13078
+   ]
+  },
+  {
+   "name": null,
+   "m": 1764.5,
+   "at": [
+    175.67542,
+    -39.13438
+   ]
+  },
+  {
+   "name": null,
+   "m": 1717.5,
+   "at": [
+    175.85017,
+    -39.2488
+   ]
+  },
+  {
+   "name": null,
+   "m": 1693.0,
+   "at": [
+    175.88553,
+    -39.20638
+   ]
+  },
+  {
+   "name": null,
+   "m": 1692.0,
+   "at": [
+    175.68658,
+    -39.12146
+   ]
+  },
+  {
+   "name": null,
+   "m": 1665.0,
+   "at": [
+    175.96416,
+    -39.15928
+   ]
+  }
+ ],
+ "extent_km": [
+  320.1,
+  166.3
+ ],
+ "bounds": [
+  174.6134,
+  -39.3003,
+  176.5053,
+  -36.4213
+ ],
+ "neighbors": [
+  [
+   "nz-auk",
+   "Auckland Region",
+   "nz"
+  ],
+  [
+   "nz-bop",
+   "Bay of Plenty Region",
+   "nz"
+  ],
+  [
+   "nz-hkb",
+   "Hawke's Bay Region",
+   "nz"
+  ],
+  [
+   "nz-mwt",
+   "Manawatu-Wanganui Region",
+   "nz"
+  ],
+  [
+   "nz-tki",
+   "Taranaki Region",
+   "nz"
+  ]
+ ],
+ "sample": {
+  "name": "Hamilton",
+  "at": [
+   175.28333,
+   -37.78333
+  ]
+ }
+}
