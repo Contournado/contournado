@@ -1,0 +1,174 @@
+{
+ "code": "ni-mn",
+ "name": "Managua",
+ "wikidata": "Q260009",
+ "capital": [
+  "Managua"
+ ],
+ "area_km2": 4101.5,
+ "population": 1262978,
+ "population_year": "2005",
+ "density_km2": 307.93,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Ciudad Sandino (Municipio)",
+    "El Crucero (Municipio)",
+    "Managua (Municipio)",
+    "Mateare (Municipio)",
+    "San Francisco Libre (Municipio)",
+    "San Rafael del Sur (Municipio)",
+    "Ticuantepe (Municipio)",
+    "Tipitapa (Municipio)",
+    "Villa El Carmen (Municipio)"
+   ]
+  ]
+ ],
+ "mean_m": 162.3,
+ "high": {
+  "m": 1099.0,
+  "at": [
+   -86.21169,
+   12.62752
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5342.5,
+  "trails": 540.5,
+  "tracks": 1629.2,
+  "streams": 4221.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 109,
+ "summits": [
+  {
+   "name": null,
+   "m": 1099.0,
+   "at": [
+    -86.21169,
+    12.62752
+   ]
+  },
+  {
+   "name": null,
+   "m": 1092.5,
+   "at": [
+    -86.22079,
+    12.63104
+   ]
+  },
+  {
+   "name": "Cerro El Sahino",
+   "m": 1089.5,
+   "at": [
+    -86.19676,
+    12.62752
+   ]
+  },
+  {
+   "name": null,
+   "m": 938.5,
+   "at": [
+    -86.29237,
+    12.00364
+   ]
+  },
+  {
+   "name": null,
+   "m": 937.0,
+   "at": [
+    -86.30851,
+    11.99424
+   ]
+  },
+  {
+   "name": "Las Nubes",
+   "m": 922.0,
+   "at": [
+    -86.27589,
+    12.01187
+   ]
+  },
+  {
+   "name": "Cerro La Tranquera",
+   "m": 732.0,
+   "at": [
+    -86.00553,
+    12.54258
+   ]
+  },
+  {
+   "name": null,
+   "m": 678.5,
+   "at": [
+    -86.23401,
+    12.0342
+   ]
+  },
+  {
+   "name": "Cerro El Espinal",
+   "m": 663.5,
+   "at": [
+    -86.00226,
+    12.5089
+   ]
+  },
+  {
+   "name": "Cerro La Cañita",
+   "m": 651.5,
+   "at": [
+    -86.11075,
+    12.57274
+   ]
+  }
+ ],
+ "extent_km": [
+  102.5,
+  95.8
+ ],
+ "bounds": [
+  -86.6751,
+  11.7201,
+  -85.7943,
+  12.6415
+ ],
+ "neighbors": [
+  [
+   "ni-ca",
+   "Carazo",
+   "ni"
+  ],
+  [
+   "ni-gr",
+   "Granada",
+   "ni"
+  ],
+  [
+   "ni-le",
+   "Leon",
+   "ni"
+  ],
+  [
+   "ni-ms",
+   "Masaya",
+   "ni"
+  ],
+  [
+   "ni-an",
+   "North Carribean Coast Autonomous Region",
+   "ni"
+  ]
+ ],
+ "sample": {
+  "name": "Managua",
+  "at": [
+   -86.27372,
+   12.15468
+  ]
+ }
+}

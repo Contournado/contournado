@@ -1,0 +1,168 @@
+{
+ "code": "ni-ca",
+ "name": "Carazo",
+ "wikidata": "Q461133",
+ "capital": [
+  "Jinotepe (City)"
+ ],
+ "area_km2": 1094.3,
+ "population": 166073,
+ "population_year": "2005",
+ "density_km2": 151.76,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Diriamba (Municipio)",
+    "Dolores (Municipio)",
+    "El Rosario (Municipio)",
+    "Jinotepe (Municipio)",
+    "La Conquista (Municipio)",
+    "La Paz de Carazo (Municipio)",
+    "San Marcos (Municipio)",
+    "Santa Teresa (Municipio)"
+   ]
+  ]
+ ],
+ "mean_m": 256.5,
+ "high": {
+  "m": 852.0,
+  "at": [
+   -86.29289,
+   11.95091
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1281.0,
+  "trails": 172.9,
+  "tracks": 420.6,
+  "streams": 2354.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 41,
+ "summits": [
+  {
+   "name": null,
+   "m": 852.0,
+   "at": [
+    -86.29289,
+    11.95091
+   ]
+  },
+  {
+   "name": null,
+   "m": 678.5,
+   "at": [
+    -86.22834,
+    11.89095
+   ]
+  },
+  {
+   "name": null,
+   "m": 635.5,
+   "at": [
+    -86.32602,
+    11.91279
+   ]
+  },
+  {
+   "name": "Cerro La Pitilla",
+   "m": 623.0,
+   "at": [
+    -86.15865,
+    11.6545
+   ]
+  },
+  {
+   "name": null,
+   "m": 539.0,
+   "at": [
+    -86.17478,
+    11.87163
+   ]
+  },
+  {
+   "name": "Cerro El Cerro",
+   "m": 512.5,
+   "at": [
+    -86.15281,
+    11.66829
+   ]
+  },
+  {
+   "name": "Cerro Loma de Viento",
+   "m": 488.5,
+   "at": [
+    -86.17599,
+    11.61836
+   ]
+  },
+  {
+   "name": null,
+   "m": 444.0,
+   "at": [
+    -86.13238,
+    11.65871
+   ]
+  },
+  {
+   "name": null,
+   "m": 439.5,
+   "at": [
+    -86.12105,
+    11.66509
+   ]
+  },
+  {
+   "name": "Cerro El Tabmor",
+   "m": 428.0,
+   "at": [
+    -86.19143,
+    11.66257
+   ]
+  }
+ ],
+ "extent_km": [
+  48.5,
+  39.8
+ ],
+ "bounds": [
+  -86.4494,
+  11.5185,
+  -86.0842,
+  11.9544
+ ],
+ "neighbors": [
+  [
+   "ni-gr",
+   "Granada",
+   "ni"
+  ],
+  [
+   "ni-mn",
+   "Managua",
+   "ni"
+  ],
+  [
+   "ni-ms",
+   "Masaya",
+   "ni"
+  ],
+  [
+   "ni-as",
+   "South Atlantic Autonomous Region",
+   "ni"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -86.29289,
+   11.95091
+  ]
+ }
+}

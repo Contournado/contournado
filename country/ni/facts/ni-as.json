@@ -1,0 +1,186 @@
+{
+ "code": "ni-as",
+ "name": "South Atlantic Autonomous Region",
+ "area_km2": 14130.1,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Altagracia (Municipio)",
+    "Belén (Municipio)",
+    "Buenos Aires (Municipio)",
+    "Corn Island",
+    "Cárdenas",
+    "El Castillo (Municipio)",
+    "Morrito (Municipio)",
+    "Moyagalpa (Muncipio)",
+    "Municipio El Almendro",
+    "Municipio San Juan de Nicaragua",
+    "Potosí (Municipio)",
+    "Rivas (Municipio)",
+    "San Carlos (Municipio)",
+    "San Jorge (Municipio)",
+    "San Juan del Sur (Municipio)",
+    "San Miguelito (Municipio)",
+    "Tola (Municipio)"
+   ]
+  ]
+ ],
+ "mean_m": 83.5,
+ "high": {
+  "m": 1622.5,
+  "at": [
+   -85.62255,
+   11.53848
+  ],
+  "name": "Volcán Concepción"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3273.7,
+  "trails": 611.8,
+  "tracks": 1238.9,
+  "streams": 11197.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 283,
+ "summits": [
+  {
+   "name": "Volcán Concepción",
+   "m": 1622.5,
+   "at": [
+    -85.62255,
+    11.53848
+   ]
+  },
+  {
+   "name": "Volcán Maderas",
+   "m": 1365.5,
+   "at": [
+    -85.51509,
+    11.44663
+   ]
+  },
+  {
+   "name": null,
+   "m": 1115.5,
+   "at": [
+    -85.49432,
+    11.44865
+   ]
+  },
+  {
+   "name": "Cerro La Guinea",
+   "m": 630.5,
+   "at": [
+    -84.11519,
+    11.08096
+   ]
+  },
+  {
+   "name": "Cerro El Diablo",
+   "m": 600.5,
+   "at": [
+    -84.20514,
+    11.01778
+   ]
+  },
+  {
+   "name": null,
+   "m": 550.5,
+   "at": [
+    -84.13253,
+    11.06445
+   ]
+  },
+  {
+   "name": null,
+   "m": 550.0,
+   "at": [
+    -84.21784,
+    11.23085
+   ]
+  },
+  {
+   "name": "Cerro La Moca",
+   "m": 513.0,
+   "at": [
+    -85.67147,
+    11.16552
+   ]
+  },
+  {
+   "name": null,
+   "m": 510.0,
+   "at": [
+    -84.18077,
+    11.05451
+   ]
+  },
+  {
+   "name": null,
+   "m": 502.5,
+   "at": [
+    -84.21407,
+    11.03514
+   ]
+  }
+ ],
+ "extent_km": [
+  236.9,
+  348.9
+ ],
+ "bounds": [
+  -86.1727,
+  10.7077,
+  -82.9712,
+  12.8377
+ ],
+ "neighbors": [
+  [
+   "ni-ca",
+   "Carazo",
+   "ni"
+  ],
+  [
+   "ni-gr",
+   "Granada",
+   "ni"
+  ],
+  [
+   "ni-an",
+   "North Carribean Coast Autonomous Region",
+   "ni"
+  ],
+  [
+   "cr-a",
+   "Provincia Alajuela",
+   "cr"
+  ],
+  [
+   "cr-g",
+   "Provincia Guanacaste",
+   "cr"
+  ],
+  [
+   "cr-h",
+   "Provincia Heredia",
+   "cr"
+  ],
+  [
+   "cr-l",
+   "Provincia Limón",
+   "cr"
+  ]
+ ],
+ "sample": {
+  "name": "Volcán Concepción",
+  "at": [
+   -85.62255,
+   11.53848
+  ]
+ }
+}

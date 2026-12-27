@@ -1,0 +1,171 @@
+{
+ "code": "ni-le",
+ "name": "Leon",
+ "wikidata": "Q586818",
+ "capital": [
+  "León"
+ ],
+ "area_km2": 5493.7,
+ "population": 355779,
+ "population_year": "2005",
+ "density_km2": 64.76,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "El Jicaral (Municipio)",
+    "La Paz Centro (Municipio)",
+    "Municipio Achuapa",
+    "Municipio El Sauce",
+    "Municipio Larreynaga",
+    "Municipio León",
+    "Municipio Santa Rosa del Peñón",
+    "Municipio Telica",
+    "Nagarote (Municipio)",
+    "Quezalguaque (Municipio)"
+   ]
+  ]
+ ],
+ "mean_m": 178.9,
+ "high": {
+  "m": 1435.0,
+  "at": [
+   -86.49201,
+   13.11316
+  ],
+  "name": "Cerro El Pajarito"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3370.6,
+  "trails": 596.5,
+  "tracks": 2342.8,
+  "streams": 5532.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 323,
+ "summits": [
+  {
+   "name": "Cerro El Pajarito",
+   "m": 1435.0,
+   "at": [
+    -86.49201,
+    13.11316
+   ]
+  },
+  {
+   "name": "Cerro Mata Burro",
+   "m": 1304.5,
+   "at": [
+    -86.51364,
+    13.11216
+   ]
+  },
+  {
+   "name": "Volcán Momotombo",
+   "m": 1292.0,
+   "at": [
+    -86.53956,
+    12.42375
+   ]
+  },
+  {
+   "name": "Cerro Horno Grande",
+   "m": 1221.5,
+   "at": [
+    -86.52274,
+    13.1023
+   ]
+  },
+  {
+   "name": "Cerro El Roblito",
+   "m": 1183.0,
+   "at": [
+    -86.53699,
+    13.12487
+   ]
+  },
+  {
+   "name": "Cerro Jicote",
+   "m": 1121.0,
+   "at": [
+    -86.45185,
+    12.86075
+   ]
+  },
+  {
+   "name": "Cerro El Tambor",
+   "m": 1107.0,
+   "at": [
+    -86.31022,
+    12.86745
+   ]
+  },
+  {
+   "name": "Loma Ancha",
+   "m": 1103.0,
+   "at": [
+    -86.28842,
+    12.84787
+   ]
+  },
+  {
+   "name": "Chagüitillo",
+   "m": 1099.0,
+   "at": [
+    -86.46558,
+    12.88971
+   ]
+  },
+  {
+   "name": "Cerro La Vibora",
+   "m": 1098.5,
+   "at": [
+    -86.43811,
+    12.90577
+   ]
+  }
+ ],
+ "extent_km": [
+  126.5,
+  91.9
+ ],
+ "bounds": [
+  -87.1194,
+  11.9904,
+  -86.2732,
+  13.1281
+ ],
+ "neighbors": [
+  [
+   "ni-ci",
+   "Chinandega",
+   "ni"
+  ],
+  [
+   "ni-es",
+   "Estelí",
+   "ni"
+  ],
+  [
+   "ni-mn",
+   "Managua",
+   "ni"
+  ],
+  [
+   "ni-an",
+   "North Carribean Coast Autonomous Region",
+   "ni"
+  ]
+ ],
+ "sample": {
+  "name": "Volcán Momotombo",
+  "at": [
+   -86.53956,
+   12.42375
+  ]
+ }
+}

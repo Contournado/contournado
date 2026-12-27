@@ -1,0 +1,170 @@
+{
+ "code": "ni-gr",
+ "name": "Granada",
+ "wikidata": "Q258405",
+ "capital": [
+  "Granada (City)"
+ ],
+ "area_km2": 1929.8,
+ "population": 168186,
+ "population_year": "2005",
+ "density_km2": 87.15,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Diriomo (Municipio)",
+    "Diriá (Municipio)",
+    "Granada (Municipio)",
+    "Nandaime (Municipio)"
+   ]
+  ]
+ ],
+ "mean_m": 88.4,
+ "high": {
+  "m": 1342.5,
+  "at": [
+   -85.96004,
+   11.82728
+  ],
+  "name": "Volcán Mombacho"
+ },
+ "low": {
+  "m": 31.0
+ },
+ "km": {
+  "roads": 885.8,
+  "trails": 78.5,
+  "tracks": 496.4,
+  "streams": 1034.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 24,
+ "summits": [
+  {
+   "name": "Volcán Mombacho",
+   "m": 1342.5,
+   "at": [
+    -85.96004,
+    11.82728
+   ]
+  },
+  {
+   "name": null,
+   "m": 1221.5,
+   "at": [
+    -85.976,
+    11.83131
+   ]
+  },
+  {
+   "name": "Volcán Zapatera",
+   "m": 627.0,
+   "at": [
+    -85.81653,
+    11.73821
+   ]
+  },
+  {
+   "name": null,
+   "m": 490.0,
+   "at": [
+    -86.01703,
+    11.89498
+   ]
+  },
+  {
+   "name": "Sierra Santa Julia",
+   "m": 485.0,
+   "at": [
+    -85.83009,
+    11.73166
+   ]
+  },
+  {
+   "name": null,
+   "m": 466.0,
+   "at": [
+    -86.0529,
+    11.89582
+   ]
+  },
+  {
+   "name": null,
+   "m": 456.0,
+   "at": [
+    -86.02681,
+    11.90002
+   ]
+  },
+  {
+   "name": "Cerro El Cargadero",
+   "m": 441.0,
+   "at": [
+    -86.13221,
+    11.65854
+   ]
+  },
+  {
+   "name": "Cerro Ojo de Agua",
+   "m": 440.5,
+   "at": [
+    -86.12174,
+    11.6661
+   ]
+  },
+  {
+   "name": null,
+   "m": 429.0,
+   "at": [
+    -86.03316,
+    11.88272
+   ]
+  }
+ ],
+ "extent_km": [
+  68.1,
+  50.4
+ ],
+ "bounds": [
+  -86.1332,
+  11.6022,
+  -85.6704,
+  12.2146
+ ],
+ "neighbors": [
+  [
+   "ni-ca",
+   "Carazo",
+   "ni"
+  ],
+  [
+   "ni-mn",
+   "Managua",
+   "ni"
+  ],
+  [
+   "ni-ms",
+   "Masaya",
+   "ni"
+  ],
+  [
+   "ni-an",
+   "North Carribean Coast Autonomous Region",
+   "ni"
+  ],
+  [
+   "ni-as",
+   "South Atlantic Autonomous Region",
+   "ni"
+  ]
+ ],
+ "sample": {
+  "name": "Volcán Mombacho",
+  "at": [
+   -85.96004,
+   11.82728
+  ]
+ }
+}

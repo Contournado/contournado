@@ -1,0 +1,171 @@
+{
+ "code": "ni-es",
+ "name": "Estelí",
+ "wikidata": "Q728015",
+ "capital": [
+  "Estelí"
+ ],
+ "area_km2": 2275.7,
+ "population": 201548,
+ "population_year": "2005",
+ "density_km2": 88.57,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Municipio Condega",
+    "Municipio Estelí",
+    "Municipio La Trinidad",
+    "Municipio Pueblo Nuevo",
+    "Municipio San Juan de Limay",
+    "Municipio San Nicolas"
+   ]
+  ]
+ ],
+ "mean_m": 856.3,
+ "high": {
+  "m": 1733.5,
+  "at": [
+   -86.60926,
+   13.32607
+  ]
+ },
+ "low": {
+  "m": 114.0
+ },
+ "km": {
+  "roads": 1865.7,
+  "trails": 165.8,
+  "tracks": 393.8,
+  "streams": 2837.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 284,
+ "summits": [
+  {
+   "name": null,
+   "m": 1733.5,
+   "at": [
+    -86.60926,
+    13.32607
+   ]
+  },
+  {
+   "name": null,
+   "m": 1653.5,
+   "at": [
+    -86.62042,
+    13.30285
+   ]
+  },
+  {
+   "name": null,
+   "m": 1637.0,
+   "at": [
+    -86.61922,
+    13.28614
+   ]
+  },
+  {
+   "name": "Cerro Quiabú",
+   "m": 1599.5,
+   "at": [
+    -86.42627,
+    13.11099
+   ]
+  },
+  {
+   "name": "Cerro La Fila",
+   "m": 1593.0,
+   "at": [
+    -86.42798,
+    13.09594
+   ]
+  },
+  {
+   "name": "Cerro El Tisey",
+   "m": 1570.5,
+   "at": [
+    -86.37031,
+    12.9849
+   ]
+  },
+  {
+   "name": null,
+   "m": 1492.0,
+   "at": [
+    -86.24036,
+    13.41525
+   ]
+  },
+  {
+   "name": null,
+   "m": 1470.5,
+   "at": [
+    -86.26473,
+    13.2417
+   ]
+  },
+  {
+   "name": null,
+   "m": 1468.5,
+   "at": [
+    -86.24877,
+    13.24521
+   ]
+  },
+  {
+   "name": "Cerro Las Cumbres",
+   "m": 1465.5,
+   "at": [
+    -86.45562,
+    13.24922
+   ]
+  }
+ ],
+ "extent_km": [
+  63.9,
+  70.3
+ ],
+ "bounds": [
+  -86.7473,
+  12.8596,
+  -86.0987,
+  13.4344
+ ],
+ "neighbors": [
+  [
+   "ni-ci",
+   "Chinandega",
+   "ni"
+  ],
+  [
+   "ni-ji",
+   "Jinotega (Departamento)",
+   "ni"
+  ],
+  [
+   "ni-le",
+   "Leon",
+   "ni"
+  ],
+  [
+   "ni-md",
+   "Madriz",
+   "ni"
+  ],
+  [
+   "ni-an",
+   "North Carribean Coast Autonomous Region",
+   "ni"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Las Cumbres",
+  "at": [
+   -86.45562,
+   13.24922
+  ]
+ }
+}

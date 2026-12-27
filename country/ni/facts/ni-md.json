@@ -1,0 +1,175 @@
+{
+ "code": "ni-md",
+ "name": "Madriz",
+ "wikidata": "Q728056",
+ "capital": [
+  "Somoto"
+ ],
+ "area_km2": 1745.9,
+ "population": 132459,
+ "population_year": "2005",
+ "density_km2": 75.87,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Municipio Las Sabanas",
+    "Municipio San José de Cusmapa",
+    "Municipio San Juan de Río Coco",
+    "Municipio San Lucas",
+    "Municipio Telpaneca",
+    "Municipio Yalagüina",
+    "Palacagüina (Municipio)",
+    "Somoto (Municipio)",
+    "Totogalpa (Municipio)"
+   ]
+  ]
+ ],
+ "mean_m": 815.4,
+ "high": {
+  "m": 1739.0,
+  "at": [
+   -86.61012,
+   13.32657
+  ],
+  "name": "Cerro El Aguacatal"
+ },
+ "low": {
+  "m": 275.0
+ },
+ "km": {
+  "roads": 1479.0,
+  "trails": 133.4,
+  "tracks": 361.0,
+  "streams": 2654.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 301,
+ "summits": [
+  {
+   "name": "Cerro El Aguacatal",
+   "m": 1739.0,
+   "at": [
+    -86.61012,
+    13.32657
+   ]
+  },
+  {
+   "name": "Tepe Somoto",
+   "m": 1724.0,
+   "at": [
+    -86.57132,
+    13.41959
+   ]
+  },
+  {
+   "name": "Loma Santa Ana",
+   "m": 1674.0,
+   "at": [
+    -86.60325,
+    13.33693
+   ]
+  },
+  {
+   "name": "Cerro Buena Vista",
+   "m": 1661.0,
+   "at": [
+    -86.62127,
+    13.30335
+   ]
+  },
+  {
+   "name": "Cerro Arenal",
+   "m": 1642.5,
+   "at": [
+    -86.61956,
+    13.28447
+   ]
+  },
+  {
+   "name": null,
+   "m": 1631.5,
+   "at": [
+    -86.60119,
+    13.35229
+   ]
+  },
+  {
+   "name": "Cerro Apante",
+   "m": 1569.0,
+   "at": [
+    -86.57939,
+    13.4049
+   ]
+  },
+  {
+   "name": null,
+   "m": 1560.0,
+   "at": [
+    -86.60857,
+    13.31103
+   ]
+  },
+  {
+   "name": "Cerro El Esquirín",
+   "m": 1545.5,
+   "at": [
+    -86.63278,
+    13.28614
+   ]
+  },
+  {
+   "name": "Cerro Volcán Malacate",
+   "m": 1492.5,
+   "at": [
+    -86.21289,
+    13.54028
+   ]
+  }
+ ],
+ "extent_km": [
+  52.4,
+  76.0
+ ],
+ "bounds": [
+  -86.7699,
+  13.1915,
+  -86.0677,
+  13.663
+ ],
+ "neighbors": [
+  [
+   "ni-ci",
+   "Chinandega",
+   "ni"
+  ],
+  [
+   "ni-es",
+   "Estelí",
+   "ni"
+  ],
+  [
+   "ni-ji",
+   "Jinotega (Departamento)",
+   "ni"
+  ],
+  [
+   "ni-ns",
+   "Nueva Segovia",
+   "ni"
+  ],
+  [
+   "hn-ch",
+   "Choluteca",
+   "hn"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Volcán Malacate",
+  "at": [
+   -86.21289,
+   13.54028
+  ]
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "code": "ni-ms",
+ "name": "Masaya",
+ "wikidata": "Q570358",
+ "capital": [
+  "Masaya"
+ ],
+ "area_km2": 634.0,
+ "population": 289988,
+ "population_year": "2005",
+ "density_km2": 457.37,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Catarina (Municipio)",
+    "La Concepción (Municipio)",
+    "Masatepe (Municipio)",
+    "Masaya (Municipio)",
+    "Nandasmo (Muncipio)",
+    "Nindirí (Municipio)",
+    "Niquinohomo (Municipio)",
+    "San Juan de Oriente (Municipio)",
+    "Tisma (Municipio)"
+   ]
+  ]
+ ],
+ "mean_m": 253.7,
+ "high": {
+  "m": 875.0,
+  "at": [
+   -86.27606,
+   11.96317
+  ]
+ },
+ "low": {
+  "m": 31.0
+ },
+ "km": {
+  "roads": 1409.0,
+  "trails": 161.4,
+  "tracks": 301.8,
+  "streams": 426.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 875.0,
+   "at": [
+    -86.27606,
+    11.96317
+   ]
+  },
+  {
+   "name": null,
+   "m": 867.0,
+   "at": [
+    -86.29203,
+    11.95578
+   ]
+  },
+  {
+   "name": null,
+   "m": 865.5,
+   "at": [
+    -86.26988,
+    11.95243
+   ]
+  },
+  {
+   "name": null,
+   "m": 858.5,
+   "at": [
+    -86.27521,
+    11.97711
+   ]
+  },
+  {
+   "name": null,
+   "m": 791.0,
+   "at": [
+    -86.26679,
+    11.98735
+   ]
+  },
+  {
+   "name": "Volcán Masaya",
+   "m": 624.0,
+   "at": [
+    -86.16225,
+    11.98215
+   ]
+  },
+  {
+   "name": "Apoyo",
+   "m": 624.0,
+   "at": [
+    -86.07247,
+    11.92236
+   ]
+  },
+  {
+   "name": "El Ventarrón",
+   "m": 612.5,
+   "at": [
+    -86.1904,
+    11.98097
+   ]
+  },
+  {
+   "name": null,
+   "m": 607.5,
+   "at": [
+    -86.17187,
+    11.98265
+   ]
+  },
+  {
+   "name": null,
+   "m": 516.5,
+   "at": [
+    -86.16208,
+    11.85819
+   ]
+  }
+ ],
+ "extent_km": [
+  35.7,
+  36.2
+ ],
+ "bounds": [
+  -86.2931,
+  11.8331,
+  -85.9604,
+  12.1544
+ ],
+ "neighbors": [
+  [
+   "ni-ca",
+   "Carazo",
+   "ni"
+  ],
+  [
+   "ni-gr",
+   "Granada",
+   "ni"
+  ],
+  [
+   "ni-mn",
+   "Managua",
+   "ni"
+  ]
+ ],
+ "sample": {
+  "name": "Masaya",
+  "at": [
+   -86.09606,
+   11.97362
+  ]
+ }
+}

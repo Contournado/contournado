@@ -1,0 +1,174 @@
+{
+ "code": "ni-ci",
+ "name": "Chinandega",
+ "wikidata": "Q644024",
+ "capital": [
+  "Chinandega (city)"
+ ],
+ "area_km2": 4817.0,
+ "population": 378970,
+ "population_year": "2005",
+ "density_km2": 78.67,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Chichigalpa (Municipio)",
+    "Chinandega (Municipio)",
+    "Corinto (Municipio)",
+    "El Realejo (Municipio)",
+    "El Viejo (Municipio)",
+    "Posoltega (Municipio)",
+    "Puerto Morazán (Municipio)",
+    "San Francisco del Norte (Municipio)",
+    "San Juan de Cinco Pinos (Municipio)",
+    "San Pedro del Norte (Municipio)",
+    "Santo Tomás del Norte (Municipio)",
+    "Somotillo (Municipio)",
+    "Villanueva (Municipio)"
+   ]
+  ]
+ ],
+ "mean_m": 106.3,
+ "high": {
+  "m": 1777.0,
+  "at": [
+   -87.00614,
+   12.70339
+  ],
+  "name": "San Cristóbal Volcano"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 3076.0,
+  "trails": 193.0,
+  "tracks": 1157.1,
+  "streams": 4749.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 374,
+ "summits": [
+  {
+   "name": "San Cristóbal Volcano",
+   "m": 1777.0,
+   "at": [
+    -87.00614,
+    12.70339
+   ]
+  },
+  {
+   "name": "Cerro El Alto del Cedro",
+   "m": 1681.5,
+   "at": [
+    -86.82298,
+    13.31237
+   ]
+  },
+  {
+   "name": "Cerro Peña Grande del Gualiquemito",
+   "m": 1605.5,
+   "at": [
+    -86.80839,
+    13.30619
+   ]
+  },
+  {
+   "name": "Cerro El Variador",
+   "m": 1503.5,
+   "at": [
+    -86.79139,
+    13.29416
+   ]
+  },
+  {
+   "name": "Volcán Casita",
+   "m": 1391.0,
+   "at": [
+    -86.95739,
+    12.68932
+   ]
+  },
+  {
+   "name": null,
+   "m": 1368.5,
+   "at": [
+    -86.97473,
+    12.69334
+   ]
+  },
+  {
+   "name": "Chonco",
+   "m": 1094.5,
+   "at": [
+    -87.04408,
+    12.70339
+   ]
+  },
+  {
+   "name": "Loma El Carieño",
+   "m": 1049.5,
+   "at": [
+    -86.76581,
+    13.27578
+   ]
+  },
+  {
+   "name": "Peña El Jicote",
+   "m": 1038.0,
+   "at": [
+    -86.75448,
+    13.26743
+   ]
+  },
+  {
+   "name": "Cerro San Sebastián",
+   "m": 1030.0,
+   "at": [
+    -86.74006,
+    13.24905
+   ]
+  }
+ ],
+ "extent_km": [
+  101.4,
+  111.9
+ ],
+ "bounds": [
+  -87.6919,
+  12.4018,
+  -86.6608,
+  13.3133
+ ],
+ "neighbors": [
+  [
+   "ni-es",
+   "Estelí",
+   "ni"
+  ],
+  [
+   "ni-le",
+   "Leon",
+   "ni"
+  ],
+  [
+   "ni-md",
+   "Madriz",
+   "ni"
+  ],
+  [
+   "hn-ch",
+   "Choluteca",
+   "hn"
+  ]
+ ],
+ "sample": {
+  "name": "San Cristóbal Volcano",
+  "at": [
+   -87.00614,
+   12.70339
+  ]
+ }
+}

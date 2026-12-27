@@ -1,0 +1,178 @@
+{
+ "code": "ni-ji",
+ "name": "Jinotega (Departamento)",
+ "wikidata": "Q728120",
+ "capital": [
+  "Jinotega"
+ ],
+ "area_km2": 9306.7,
+ "population": 331335,
+ "population_year": "2005",
+ "density_km2": 35.6,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Muncipio San Sebastián de Yalí",
+    "Municipio de Jinotega",
+    "Municipio El Cuá",
+    "Municipio La Concordia",
+    "Municipio San José de Bocay",
+    "Municipio San Rafael del Norte",
+    "Municipio Santa María de Pantasma",
+    "Municipio Wiwilí de Jinotega"
+   ]
+  ]
+ ],
+ "mean_m": 575.6,
+ "high": {
+  "m": 1744.5,
+  "at": [
+   -85.67628,
+   13.24905
+  ]
+ },
+ "low": {
+  "m": 112.0
+ },
+ "km": {
+  "roads": 4049.3,
+  "trails": 591.3,
+  "tracks": 999.0,
+  "streams": 8273.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 345,
+ "summits": [
+  {
+   "name": null,
+   "m": 1744.5,
+   "at": [
+    -85.67628,
+    13.24905
+   ]
+  },
+  {
+   "name": null,
+   "m": 1728.0,
+   "at": [
+    -85.71113,
+    13.56815
+   ]
+  },
+  {
+   "name": "Cerro Kilambé",
+   "m": 1715.0,
+   "at": [
+    -85.69327,
+    13.58167
+   ]
+  },
+  {
+   "name": "Cerro Peñas Blancas",
+   "m": 1698.5,
+   "at": [
+    -85.68246,
+    13.27445
+   ]
+  },
+  {
+   "name": null,
+   "m": 1697.0,
+   "at": [
+    -85.72143,
+    13.56198
+   ]
+  },
+  {
+   "name": "Cerro Azul",
+   "m": 1689.5,
+   "at": [
+    -86.1341,
+    13.26676
+   ]
+  },
+  {
+   "name": "Cerro Chimborazo",
+   "m": 1679.0,
+   "at": [
+    -85.97136,
+    13.07872
+   ]
+  },
+  {
+   "name": null,
+   "m": 1679.0,
+   "at": [
+    -85.0674,
+    13.7378
+   ]
+  },
+  {
+   "name": "Cerro Santa Rosa",
+   "m": 1677.5,
+   "at": [
+    -85.97617,
+    13.0697
+   ]
+  },
+  {
+   "name": "Cerro La Nubes",
+   "m": 1668.0,
+   "at": [
+    -85.70769,
+    13.5548
+   ]
+  }
+ ],
+ "extent_km": [
+  180.6,
+  155.0
+ ],
+ "bounds": [
+  -86.2615,
+  12.9896,
+  -84.8277,
+  14.6135
+ ],
+ "neighbors": [
+  [
+   "ni-es",
+   "Estelí",
+   "ni"
+  ],
+  [
+   "ni-md",
+   "Madriz",
+   "ni"
+  ],
+  [
+   "ni-an",
+   "North Carribean Coast Autonomous Region",
+   "ni"
+  ],
+  [
+   "ni-ns",
+   "Nueva Segovia",
+   "ni"
+  ],
+  [
+   "hn-ep",
+   "El Paraíso",
+   "hn"
+  ],
+  [
+   "hn-ol",
+   "Olancho",
+   "hn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -85.71113,
+   13.56815
+  ]
+ }
+}
