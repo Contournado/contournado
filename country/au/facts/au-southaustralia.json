@@ -1,0 +1,238 @@
+{
+ "code": "au-southaustralia",
+ "name": "South Australia",
+ "wikidata": "Q35715",
+ "capital": [
+  "Adelaide"
+ ],
+ "area_km2": 984232.8,
+ "population": 1891700,
+ "population_year": "2024",
+ "density_km2": 1.92,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Adelaide",
+    "Adelaide Hills",
+    "Adelaide Plains",
+    "Alexandrina",
+    "Anangu Pitjantjatjara Yunkunytjatjara",
+    "Barossa",
+    "Barunga West",
+    "Berri Barmera",
+    "Burnside",
+    "Campbelltown (SA)",
+    "Ceduna",
+    "Charles Sturt",
+    "Clare and Gilbert Valleys",
+    "Cleve",
+    "Coober Pedy",
+    "Coorong",
+    "Copper Coast",
+    "Elliston",
+    "Flinders Ranges",
+    "Franklin Harbour",
+    "Gawler",
+    "Goyder",
+    "Grant",
+    "Holdfast Bay",
+    "Kangaroo Island",
+    "Karoonda East Murray",
+    "Kimba",
+    "Kingston (SA)",
+    "Light",
+    "Lower Eyre Peninsula",
+    "Loxton Waikerie",
+    "Maralinga Tjarutja",
+    "Marion",
+    "Mid Murray",
+    "Mitcham",
+    "Mount Barker",
+    "Mount Gambier",
+    "Mount Remarkable",
+    "Murray Bridge",
+    "Naracoorte Lucindale",
+    "Northern Areas",
+    "Norwood Payneham and St Peters",
+    "Onkaparinga",
+    "Orroroo Carrieton",
+    "Peterborough",
+    "Playford",
+    "Port Adelaide Enfield",
+    "Port Augusta",
+    "Port Lincoln",
+    "Port Pirie",
+    "Prospect",
+    "Renmark Paringa",
+    "Robe",
+    "Roxby Downs",
+    "Salisbury",
+    "Southern Mallee",
+    "Streaky Bay",
+    "Tatiara",
+    "Tea Tree Gully",
+    "Tumby Bay",
+    "Unincorporated SA",
+    "Unley",
+    "Victor Harbor",
+    "Wakefield",
+    "Walkerville",
+    "Wattle Range",
+    "West Torrens",
+    "Whyalla",
+    "Wudinna",
+    "Yankalilla",
+    "Yorke Peninsula"
+   ]
+  ]
+ ],
+ "mean_m": 174.1,
+ "high": {
+  "m": 1435.0,
+  "at": [
+   131.74384,
+   -26.31811
+  ],
+  "name": "Mount Woodroffe",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -15.5
+ },
+ "km": {
+  "roads": 102672.4,
+  "trails": 7543.9,
+  "tracks": 54582.5,
+  "streams": 48301.4,
+  "rail": 3173.2
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 1765,
+ "summits": [
+  {
+   "name": "Mount Woodroffe",
+   "m": 1435.0,
+   "at": [
+    131.74384,
+    -26.31811
+   ]
+  },
+  {
+   "name": null,
+   "m": 1318.0,
+   "at": [
+    131.78384,
+    -26.32211
+   ]
+  },
+  {
+   "name": "Mount Morris",
+   "m": 1274.5,
+   "at": [
+    131.062,
+    -26.14287
+   ]
+  },
+  {
+   "name": null,
+   "m": 1274.0,
+   "at": [
+    131.07059,
+    -26.11653
+   ]
+  },
+  {
+   "name": null,
+   "m": 1270.5,
+   "at": [
+    131.70093,
+    -26.34611
+   ]
+  },
+  {
+   "name": null,
+   "m": 1268.5,
+   "at": [
+    131.47296,
+    -26.21743
+   ]
+  },
+  {
+   "name": null,
+   "m": 1267.5,
+   "at": [
+    131.99618,
+    -26.28148
+   ]
+  },
+  {
+   "name": "Mount Charles",
+   "m": 1266.5,
+   "at": [
+    130.10087,
+    -26.00055
+   ]
+  },
+  {
+   "name": null,
+   "m": 1265.5,
+   "at": [
+    131.99704,
+    -26.29379
+   ]
+  },
+  {
+   "name": null,
+   "m": 1249.5,
+   "at": [
+    131.08449,
+    -26.1008
+   ]
+  }
+ ],
+ "extent_km": [
+  1341.7,
+  1132.6
+ ],
+ "bounds": [
+  129.0018,
+  -38.0621,
+  141.003,
+  -25.9964
+ ],
+ "neighbors": [
+  [
+   "au-newsouthwales",
+   "New South Wales",
+   "au"
+  ],
+  [
+   "au-northernterritory",
+   "Northern Territory",
+   "au"
+  ],
+  [
+   "au-queensland",
+   "Queensland",
+   "au"
+  ],
+  [
+   "au-victoria",
+   "Victoria",
+   "au"
+  ],
+  [
+   "au-westernaustralia",
+   "Western Australia",
+   "au"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Woodroffe",
+  "at": [
+   131.74384,
+   -26.31811
+  ]
+ }
+}

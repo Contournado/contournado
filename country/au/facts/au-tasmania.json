@@ -1,0 +1,170 @@
+{
+ "code": "au-tasmania",
+ "name": "Tasmania",
+ "wikidata": "Q34366",
+ "capital": [
+  "Hobart"
+ ],
+ "area_km2": 68018.6,
+ "population": 539590,
+ "population_year": "2020",
+ "density_km2": 7.93,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Break O'Day",
+    "Brighton",
+    "Burnie",
+    "Central Coast (Tas.)",
+    "Central Highlands (Tas.)",
+    "Circular Head",
+    "Clarence",
+    "Derwent Valley",
+    "Devonport",
+    "Dorset",
+    "Flinders (Tas.)",
+    "George Town",
+    "Glamorgan-Spring Bay",
+    "Glenorchy",
+    "Hobart",
+    "Huon Valley",
+    "Kentish",
+    "King Island",
+    "Kingborough",
+    "Latrobe (Tas.)",
+    "Launceston",
+    "Meander Valley",
+    "Northern Midlands",
+    "Sorell",
+    "Southern Midlands",
+    "Tasman",
+    "Waratah-Wynyard",
+    "West Coast",
+    "West Tamar"
+   ]
+  ]
+ ],
+ "mean_m": 360.6,
+ "high": {
+  "m": 1617.0,
+  "at": [
+   146.03328,
+   -41.87102
+  ],
+  "name": "Mount Ossa",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -9.5
+ },
+ "km": {
+  "roads": 24201.1,
+  "trails": 5160.9,
+  "tracks": 17094.8,
+  "streams": 24761.6,
+  "rail": 648.9
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 1624,
+ "summits": [
+  {
+   "name": "Mount Ossa",
+   "m": 1617.0,
+   "at": [
+    146.03328,
+    -41.87102
+   ]
+  },
+  {
+   "name": "Legges Tor",
+   "m": 1571.5,
+   "at": [
+    147.65891,
+    -41.53305
+   ]
+  },
+  {
+   "name": null,
+   "m": 1550.5,
+   "at": [
+    147.66646,
+    -41.54719
+   ]
+  },
+  {
+   "name": "Barn Bluff",
+   "m": 1545.5,
+   "at": [
+    145.92393,
+    -41.72385
+   ]
+  },
+  {
+   "name": "Cradle Mountain",
+   "m": 1538.0,
+   "at": [
+    145.95191,
+    -41.68438
+   ]
+  },
+  {
+   "name": "Mount Pelion West",
+   "m": 1536.0,
+   "at": [
+    145.97594,
+    -41.83113
+   ]
+  },
+  {
+   "name": "Markham Heights",
+   "m": 1536.0,
+   "at": [
+    147.65101,
+    -41.51301
+   ]
+  },
+  {
+   "name": "Hamilton Crags",
+   "m": 1536.0,
+   "at": [
+    147.67556,
+    -41.52804
+   ]
+  },
+  {
+   "name": "Stacks Bluff",
+   "m": 1525.5,
+   "at": [
+    147.68912,
+    -41.62564
+   ]
+  },
+  {
+   "name": null,
+   "m": 1522.0,
+   "at": [
+    146.05079,
+    -41.9192
+   ]
+  }
+ ],
+ "extent_km": [
+  504.5,
+  390.3
+ ],
+ "bounds": [
+  143.8189,
+  -43.7404,
+  148.4986,
+  -39.2036
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Mount Ossa",
+  "at": [
+   146.03328,
+   -41.87102
+  ]
+ }
+}

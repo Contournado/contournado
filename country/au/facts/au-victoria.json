@@ -1,0 +1,232 @@
+{
+ "code": "au-victoria",
+ "name": "Victoria",
+ "wikidata": "Q36687",
+ "capital": [
+  "Melbourne"
+ ],
+ "area_km2": 227499.2,
+ "population": 7074468,
+ "population_year": "2025",
+ "density_km2": 31.1,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Alpine",
+    "Ararat",
+    "Ballarat",
+    "Banyule",
+    "Bass Coast",
+    "Baw Baw",
+    "Bayside (Vic.)",
+    "Benalla",
+    "Boroondara",
+    "Brimbank",
+    "Buloke",
+    "Campaspe",
+    "Cardinia",
+    "Casey",
+    "Central Goldfields",
+    "Colac Otway",
+    "Corangamite",
+    "Darebin",
+    "East Gippsland",
+    "Frankston",
+    "Gannawarra",
+    "Glen Eira",
+    "Glenelg",
+    "Golden Plains",
+    "Greater Bendigo",
+    "Greater Dandenong",
+    "Greater Geelong",
+    "Greater Shepparton",
+    "Hepburn",
+    "Hindmarsh",
+    "Hobsons Bay",
+    "Horsham",
+    "Hume",
+    "Indigo",
+    "Kingston (Vic.)",
+    "Knox",
+    "Latrobe (Vic.)",
+    "Loddon",
+    "Macedon Ranges",
+    "Manningham",
+    "Mansfield",
+    "Maribyrnong",
+    "Maroondah",
+    "Melbourne",
+    "Melton",
+    "Mildura",
+    "Mitchell",
+    "Moira",
+    "Monash",
+    "Moonee Valley",
+    "Moorabool",
+    "Moreland",
+    "Mornington Peninsula",
+    "Mount Alexander",
+    "Moyne",
+    "Murrindindi",
+    "Nillumbik",
+    "Northern Grampians",
+    "Port Phillip",
+    "Pyrenees",
+    "Queenscliffe",
+    "South Gippsland",
+    "Southern Grampians",
+    "Stonnington",
+    "Strathbogie",
+    "Surf Coast",
+    "Swan Hill",
+    "Towong",
+    "Unincorporated Vic",
+    "Wangaratta",
+    "Warrnambool",
+    "Wellington",
+    "West Wimmera",
+    "Whitehorse",
+    "Whittlesea",
+    "Wodonga",
+    "Wyndham",
+    "Yarra",
+    "Yarra Ranges",
+    "Yarriambiack"
+   ]
+  ]
+ ],
+ "mean_m": 254.4,
+ "high": {
+  "m": 1986.0,
+  "at": [
+   147.30563,
+   -36.73235
+  ],
+  "name": "Mount Bogong",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -96.0
+ },
+ "km": {
+  "roads": 165310.4,
+  "trails": 30853.5,
+  "tracks": 74224.2,
+  "streams": 110113.7,
+  "rail": 5364.6
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 1969,
+ "summits": [
+  {
+   "name": "Mount Bogong",
+   "m": 1986.0,
+   "at": [
+    147.30563,
+    -36.73235
+   ]
+  },
+  {
+   "name": null,
+   "m": 1972.0,
+   "at": [
+    147.28812,
+    -36.73868
+   ]
+  },
+  {
+   "name": "Mount Feathertop",
+   "m": 1913.0,
+   "at": [
+    147.13809,
+    -36.89424
+   ]
+  },
+  {
+   "name": "Mount Nelse West",
+   "m": 1890.5,
+   "at": [
+    147.32451,
+    -36.82982
+   ]
+  },
+  {
+   "name": "Mount Nelse North",
+   "m": 1883.0,
+   "at": [
+    147.33756,
+    -36.83271
+   ]
+  },
+  {
+   "name": "Mount Nelse",
+   "m": 1882.0,
+   "at": [
+    147.34031,
+    -36.84452
+   ]
+  },
+  {
+   "name": "Mount Loch",
+   "m": 1876.5,
+   "at": [
+    147.15629,
+    -36.95654
+   ]
+  },
+  {
+   "name": null,
+   "m": 1873.0,
+   "at": [
+    147.34202,
+    -36.82323
+   ]
+  },
+  {
+   "name": "Mount Fainter South",
+   "m": 1871.0,
+   "at": [
+    147.1889,
+    -36.85427
+   ]
+  },
+  {
+   "name": "Mount Hotham",
+   "m": 1859.0,
+   "at": [
+    147.12813,
+    -36.97519
+   ]
+  }
+ ],
+ "extent_km": [
+  575.8,
+  805.9
+ ],
+ "bounds": [
+  140.9619,
+  -39.159,
+  149.9762,
+  -33.9806
+ ],
+ "neighbors": [
+  [
+   "au-newsouthwales",
+   "New South Wales",
+   "au"
+  ],
+  [
+   "au-southaustralia",
+   "South Australia",
+   "au"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Bogong",
+  "at": [
+   147.30563,
+   -36.73235
+  ]
+ }
+}

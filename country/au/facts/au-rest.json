@@ -1,0 +1,152 @@
+{
+ "code": "au-rest",
+ "name": "Other parts of Australia",
+ "area_km2": 179.6,
+ "mean_m": 71.2,
+ "high": {
+  "m": 379.0,
+  "at": [
+   158.84042,
+   -54.74102
+  ],
+  "name": "Mount Jeffreys"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 3.2,
+  "trails": 57.9,
+  "tracks": 5.2,
+  "streams": 43.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": "Mount Jeffreys",
+   "m": 379.0,
+   "at": [
+    158.84042,
+    -54.74102
+   ]
+  },
+  {
+   "name": "Mount Elder",
+   "m": 378.5,
+   "at": [
+    158.9199,
+    -54.53637
+   ]
+  },
+  {
+   "name": "Mount Aurora",
+   "m": 369.0,
+   "at": [
+    158.8399,
+    -54.72685
+   ]
+  },
+  {
+   "name": "Mount Martin",
+   "m": 354.5,
+   "at": [
+    158.83784,
+    -54.69689
+   ]
+  },
+  {
+   "name": "Mount Eitel",
+   "m": 350.0,
+   "at": [
+    158.87235,
+    -54.60393
+   ]
+  },
+  {
+   "name": "Mount Gwynn",
+   "m": 342.5,
+   "at": [
+    158.84849,
+    -54.68608
+   ]
+  },
+  {
+   "name": "Mount Ifould",
+   "m": 340.5,
+   "at": [
+    158.86256,
+    -54.62074
+   ]
+  },
+  {
+   "name": null,
+   "m": 324.5,
+   "at": [
+    158.84093,
+    -54.6711
+   ]
+  },
+  {
+   "name": null,
+   "m": 322.0,
+   "at": [
+    158.83321,
+    -54.70612
+   ]
+  },
+  {
+   "name": null,
+   "m": 321.5,
+   "at": [
+    158.84471,
+    -54.65829
+   ]
+  }
+ ],
+ "extent_km": [
+  5071.6,
+  6714.9
+ ],
+ "bounds": [
+  96.8782,
+  -54.7504,
+  167.9658,
+  -9.1422
+ ],
+ "neighbors": [
+  [
+   "au-northernterritory",
+   "Northern Territory",
+   "au"
+  ],
+  [
+   "au-queensland",
+   "Queensland",
+   "au"
+  ],
+  [
+   "au-southaustralia",
+   "South Australia",
+   "au"
+  ],
+  [
+   "au-tasmania",
+   "Tasmania",
+   "au"
+  ],
+  [
+   "au-westernaustralia",
+   "Western Australia",
+   "au"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Jeffreys",
+  "at": [
+   158.84042,
+   -54.74102
+  ]
+ }
+}
