@@ -1,0 +1,210 @@
+{
+ "code": "co-nortesantander",
+ "name": "Norte de Santander",
+ "wikidata": "Q233058",
+ "capital": [
+  "Cúcuta"
+ ],
+ "area_km2": 21889.3,
+ "population": 1620318,
+ "population_year": "2020",
+ "density_km2": 74.02,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Abrego",
+    "Arboledas",
+    "Bochalema",
+    "Bucarasica",
+    "Chinácota",
+    "Chitagà",
+    "Convención",
+    "Cucutilla",
+    "Cáchira",
+    "Cácota",
+    "Cúcuta",
+    "Durania",
+    "El Carmen",
+    "El Tarra",
+    "El Zulia",
+    "Gramalote",
+    "Hacarí",
+    "Herrán",
+    "La Esperanza",
+    "La Playa",
+    "Labateca",
+    "Los Patios",
+    "Lourdes",
+    "Mutiscua",
+    "Ocaña",
+    "Pamplona",
+    "Pamplonita",
+    "Puerto Santander",
+    "Ragonvalia",
+    "Salazar",
+    "San Calixto",
+    "San Cayetano",
+    "Santiago",
+    "Sardinata",
+    "Silos",
+    "Teorama",
+    "Tibú",
+    "Toledo",
+    "Villa Caro",
+    "Villa Del Rosario"
+   ]
+  ]
+ ],
+ "mean_m": 1227.0,
+ "high": {
+  "m": 4519.0,
+  "at": [
+   -72.72632,
+   6.99262
+  ]
+ },
+ "low": {
+  "m": 26.5
+ },
+ "km": {
+  "roads": 13145.5,
+  "trails": 1704.3,
+  "tracks": 4530.6,
+  "streams": 5239.4,
+  "rail": 4.4
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 281,
+ "summits": [
+  {
+   "name": null,
+   "m": 4519.0,
+   "at": [
+    -72.72632,
+    6.99262
+   ]
+  },
+  {
+   "name": null,
+   "m": 4356.0,
+   "at": [
+    -72.72443,
+    7.0112
+   ]
+  },
+  {
+   "name": "Cerro de Santurbán",
+   "m": 4303.5,
+   "at": [
+    -72.84476,
+    7.37753
+   ]
+  },
+  {
+   "name": null,
+   "m": 4240.0,
+   "at": [
+    -72.85592,
+    7.36289
+   ]
+  },
+  {
+   "name": null,
+   "m": 4168.5,
+   "at": [
+    -72.73593,
+    7.02755
+   ]
+  },
+  {
+   "name": null,
+   "m": 4135.5,
+   "at": [
+    -72.84545,
+    7.29513
+   ]
+  },
+  {
+   "name": null,
+   "m": 4120.5,
+   "at": [
+    -72.82554,
+    7.30279
+   ]
+  },
+  {
+   "name": null,
+   "m": 4103.5,
+   "at": [
+    -72.84305,
+    7.31539
+   ]
+  },
+  {
+   "name": null,
+   "m": 4077.0,
+   "at": [
+    -72.86313,
+    7.28321
+   ]
+  },
+  {
+   "name": null,
+   "m": 4071.5,
+   "at": [
+    -72.82794,
+    7.28576
+   ]
+  }
+ ],
+ "extent_km": [
+  269.0,
+  174.8
+ ],
+ "bounds": [
+  -73.6338,
+  6.8722,
+  -72.0476,
+  9.2913
+ ],
+ "neighbors": [
+  [
+   "co-boyaca",
+   "Boyacá",
+   "co"
+  ],
+  [
+   "co-cesar",
+   "Cesar",
+   "co"
+  ],
+  [
+   "co-santander",
+   "Santander",
+   "co"
+  ],
+  [
+   "ve-c",
+   "Apure",
+   "ve"
+  ],
+  [
+   "ve-s",
+   "Táchira",
+   "ve"
+  ],
+  [
+   "ve-v",
+   "Zulia",
+   "ve"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -72.72632,
+   6.99262
+  ]
+ }
+}

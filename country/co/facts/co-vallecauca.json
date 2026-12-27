@@ -1,0 +1,208 @@
+{
+ "code": "co-vallecauca",
+ "name": "Valle del Cauca",
+ "wikidata": "Q13990",
+ "capital": [
+  "Cali"
+ ],
+ "area_km2": 20625.8,
+ "population": 4532152,
+ "population_year": "2020",
+ "density_km2": 219.73,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Alcalá",
+    "Andalucía",
+    "Ansermanuevo",
+    "Argelia",
+    "Bolívar",
+    "Buenaventura",
+    "Buga",
+    "Bugalagrande",
+    "Caicedonia",
+    "Cali",
+    "Calima",
+    "Candelaria",
+    "Cartago",
+    "Dagua",
+    "El Cairo",
+    "El Cerrito",
+    "El Dovio",
+    "El Águila",
+    "Florida",
+    "Ginebra",
+    "Guacarí",
+    "Jamundí",
+    "La Cumbre",
+    "La Unión",
+    "La Victoria",
+    "Obando",
+    "Palmira",
+    "Pradera",
+    "Restrepo",
+    "Riofrío",
+    "Roldanillo",
+    "San Pedro",
+    "Sevilla",
+    "Toro",
+    "Trujillo",
+    "Tuluá",
+    "Ulloa",
+    "Versalles",
+    "Vijes",
+    "Yotoco",
+    "Yumbo",
+    "Zarzal"
+   ]
+  ]
+ ],
+ "mean_m": 1227.6,
+ "high": {
+  "m": 4240.0,
+  "at": [
+   -76.05723,
+   3.32759
+  ],
+  "name": "Cerro de las Lágrimas"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 15675.1,
+  "trails": 1649.5,
+  "tracks": 10220.8,
+  "streams": 7750.5,
+  "rail": 362.4
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 111,
+ "summits": [
+  {
+   "name": "Cerro de las Lágrimas",
+   "m": 4240.0,
+   "at": [
+    -76.05723,
+    3.32759
+   ]
+  },
+  {
+   "name": null,
+   "m": 4232.5,
+   "at": [
+    -75.98926,
+    3.57553
+   ]
+  },
+  {
+   "name": null,
+   "m": 4191.0,
+   "at": [
+    -75.98926,
+    3.5524
+   ]
+  },
+  {
+   "name": null,
+   "m": 4188.0,
+   "at": [
+    -76.03286,
+    3.49877
+   ]
+  },
+  {
+   "name": null,
+   "m": 4179.5,
+   "at": [
+    -76.06187,
+    3.35123
+   ]
+  },
+  {
+   "name": null,
+   "m": 4176.5,
+   "at": [
+    -76.01003,
+    3.56371
+   ]
+  },
+  {
+   "name": null,
+   "m": 4173.0,
+   "at": [
+    -76.05226,
+    3.33633
+   ]
+  },
+  {
+   "name": null,
+   "m": 4167.5,
+   "at": [
+    -76.04642,
+    3.50648
+   ]
+  },
+  {
+   "name": null,
+   "m": 4163.5,
+   "at": [
+    -76.0011,
+    3.55737
+   ]
+  },
+  {
+   "name": null,
+   "m": 4161.5,
+   "at": [
+    -76.07045,
+    3.27394
+   ]
+  }
+ ],
+ "extent_km": [
+  217.5,
+  204.6
+ ],
+ "bounds": [
+  -77.5498,
+  3.0912,
+  -75.7072,
+  5.0474
+ ],
+ "neighbors": [
+  [
+   "co-cauca",
+   "Cauca",
+   "co"
+  ],
+  [
+   "co-choco",
+   "Chocó",
+   "co"
+  ],
+  [
+   "co-quindio",
+   "Quindío",
+   "co"
+  ],
+  [
+   "co-risaralda",
+   "Risaralda",
+   "co"
+  ],
+  [
+   "co-tolima",
+   "Tolima",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": "Cali",
+  "at": [
+   -76.51972,
+   3.44
+  ]
+ }
+}

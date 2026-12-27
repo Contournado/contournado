@@ -1,0 +1,171 @@
+{
+ "code": "co-vaupes",
+ "name": "Vaupés",
+ "wikidata": "Q234505",
+ "capital": [
+  "Mitú"
+ ],
+ "area_km2": 53042.8,
+ "population": 44712,
+ "population_year": "2020",
+ "density_km2": 0.84,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Carurú",
+    "Mitú",
+    "Pacoa (Cor. Departamental)",
+    "Papunaua(cor. Departamental)",
+    "Taraira",
+    "Yavaraté  (Cor. Departamental)"
+   ]
+  ]
+ ],
+ "mean_m": 197.6,
+ "high": {
+  "m": 687.5,
+  "at": [
+   -70.86225,
+   0.08609
+  ]
+ },
+ "low": {
+  "m": 57.0
+ },
+ "km": {
+  "roads": 127.4,
+  "trails": 202.8,
+  "tracks": 27.9,
+  "streams": 5496.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 17,
+ "summits": [
+  {
+   "name": null,
+   "m": 687.5,
+   "at": [
+    -70.86225,
+    0.08609
+   ]
+  },
+  {
+   "name": null,
+   "m": 662.0,
+   "at": [
+    -70.8207,
+    0.0854
+   ]
+  },
+  {
+   "name": "Serrania De La Trampa",
+   "m": 650.5,
+   "at": [
+    -70.93451,
+    0.12317
+   ]
+  },
+  {
+   "name": null,
+   "m": 647.0,
+   "at": [
+    -70.88885,
+    0.11579
+   ]
+  },
+  {
+   "name": null,
+   "m": 647.0,
+   "at": [
+    -70.90722,
+    0.0957
+   ]
+  },
+  {
+   "name": "Mesón",
+   "m": 641.0,
+   "at": [
+    -70.89623,
+    0.12643
+   ]
+  },
+  {
+   "name": null,
+   "m": 632.0,
+   "at": [
+    -70.80199,
+    0.16179
+   ]
+  },
+  {
+   "name": null,
+   "m": 629.0,
+   "at": [
+    -70.7989,
+    0.63333
+   ]
+  },
+  {
+   "name": null,
+   "m": 627.0,
+   "at": [
+    -70.79427,
+    0.62492
+   ]
+  },
+  {
+   "name": null,
+   "m": 612.0,
+   "at": [
+    -70.8286,
+    0.19029
+   ]
+  }
+ ],
+ "extent_km": [
+  367.9,
+  324.4
+ ],
+ "bounds": [
+  -72.0332,
+  -1.2278,
+  -69.1186,
+  2.0804
+ ],
+ "neighbors": [
+  [
+   "co-amazonas",
+   "Amazonas",
+   "co"
+  ],
+  [
+   "co-caqueta",
+   "Caquetá",
+   "co"
+  ],
+  [
+   "co-guainia",
+   "Guainía",
+   "co"
+  ],
+  [
+   "co-guaviare",
+   "Guaviare",
+   "co"
+  ],
+  [
+   "br-am",
+   "Amazonas",
+   "br"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -70.86225,
+   0.08609
+  ]
+ }
+}

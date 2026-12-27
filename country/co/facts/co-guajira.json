@@ -1,0 +1,171 @@
+{
+ "code": "co-guajira",
+ "name": "La Guajira",
+ "wikidata": "Q272747",
+ "capital": [
+  "Riohacha"
+ ],
+ "area_km2": 20601.6,
+ "population": 965718,
+ "population_year": "2020",
+ "density_km2": 46.88,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Albania",
+    "Barrancas",
+    "Dibulla",
+    "Distracción",
+    "El Molino",
+    "Fonseca",
+    "Hatonuevo",
+    "La Jagua Del Pilar",
+    "Maicao",
+    "Manaure",
+    "Riohacha",
+    "San Juan Del Cesar",
+    "Uribia",
+    "Urumita",
+    "Villanueva"
+   ]
+  ]
+ ],
+ "mean_m": 315.2,
+ "high": {
+  "m": 5268.0,
+  "at": [
+   -73.58806,
+   10.84081
+  ],
+  "name": "Pico Tulio Ospina"
+ },
+ "low": {
+  "m": -103.0
+ },
+ "km": {
+  "roads": 6100.6,
+  "trails": 1620.1,
+  "tracks": 4693.8,
+  "streams": 3621.7,
+  "rail": 158.9
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 159,
+ "summits": [
+  {
+   "name": "Pico Tulio Ospina",
+   "m": 5268.0,
+   "at": [
+    -73.58806,
+    10.84081
+   ]
+  },
+  {
+   "name": null,
+   "m": 4993.5,
+   "at": [
+    -73.5702,
+    10.84317
+   ]
+  },
+  {
+   "name": null,
+   "m": 4844.5,
+   "at": [
+    -73.56368,
+    10.86171
+   ]
+  },
+  {
+   "name": null,
+   "m": 4796.5,
+   "at": [
+    -73.55836,
+    10.88784
+   ]
+  },
+  {
+   "name": "Cerro Griere",
+   "m": 4724.0,
+   "at": [
+    -73.58342,
+    10.89998
+   ]
+  },
+  {
+   "name": null,
+   "m": 4563.0,
+   "at": [
+    -73.53347,
+    10.84823
+   ]
+  },
+  {
+   "name": null,
+   "m": 4539.0,
+   "at": [
+    -73.51493,
+    10.85092
+   ]
+  },
+  {
+   "name": null,
+   "m": 4435.0,
+   "at": [
+    -73.49416,
+    10.85783
+   ]
+  },
+  {
+   "name": "Cerro Guinawindúa",
+   "m": 4373.5,
+   "at": [
+    -73.46755,
+    10.86778
+   ]
+  },
+  {
+   "name": null,
+   "m": 4217.0,
+   "at": [
+    -73.38378,
+    10.92729
+   ]
+  }
+ ],
+ "extent_km": [
+  229.4,
+  278.5
+ ],
+ "bounds": [
+  -73.6649,
+  10.3968,
+  -71.113,
+  12.4594
+ ],
+ "neighbors": [
+  [
+   "co-cesar",
+   "Cesar",
+   "co"
+  ],
+  [
+   "co-magdalena",
+   "Magdalena",
+   "co"
+  ],
+  [
+   "ve-v",
+   "Zulia",
+   "ve"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -73.38378,
+   10.92729
+  ]
+ }
+}

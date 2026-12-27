@@ -1,0 +1,184 @@
+{
+ "code": "co-risaralda",
+ "name": "Risaralda",
+ "wikidata": "Q13993",
+ "capital": [
+  "Pereira"
+ ],
+ "area_km2": 3553.4,
+ "population": 961055,
+ "population_year": "2020",
+ "density_km2": 270.46,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Apía",
+    "Balboa",
+    "Belén De Umbría",
+    "Dosquebradas",
+    "Guática",
+    "La Celia",
+    "La Virginia",
+    "Marsella",
+    "Mistrató",
+    "Pereira",
+    "Pueblo Rico",
+    "Quinchia",
+    "Santa Rosa De Cabal",
+    "Santuario"
+   ]
+  ]
+ ],
+ "mean_m": 1755.6,
+ "high": {
+  "m": 4923.5,
+  "at": [
+   -75.37574,
+   4.80234
+  ]
+ },
+ "low": {
+  "m": 292.5
+ },
+ "km": {
+  "roads": 3565.5,
+  "trails": 834.8,
+  "tracks": 1896.6,
+  "streams": 2317.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 82,
+ "summits": [
+  {
+   "name": null,
+   "m": 4923.5,
+   "at": [
+    -75.37574,
+    4.80234
+   ]
+  },
+  {
+   "name": null,
+   "m": 4852.5,
+   "at": [
+    -75.37642,
+    4.78832
+   ]
+  },
+  {
+   "name": null,
+   "m": 4712.0,
+   "at": [
+    -75.39823,
+    4.71339
+   ]
+  },
+  {
+   "name": "Quindío Norte",
+   "m": 4698.5,
+   "at": [
+    -75.38878,
+    4.71561
+   ]
+  },
+  {
+   "name": null,
+   "m": 4622.5,
+   "at": [
+    -75.38278,
+    4.7346
+   ]
+  },
+  {
+   "name": null,
+   "m": 4610.5,
+   "at": [
+    -75.38243,
+    4.75992
+   ]
+  },
+  {
+   "name": "Cumbre Centro Paramillo",
+   "m": 4603.5,
+   "at": [
+    -75.45728,
+    4.79961
+   ]
+  },
+  {
+   "name": null,
+   "m": 4589.5,
+   "at": [
+    -75.3881,
+    4.74623
+   ]
+  },
+  {
+   "name": null,
+   "m": 4485.5,
+   "at": [
+    -75.46758,
+    4.78147
+   ]
+  },
+  {
+   "name": "Cerro El Obito",
+   "m": 4384.0,
+   "at": [
+    -75.47994,
+    4.78797
+   ]
+  }
+ ],
+ "extent_km": [
+  100.6,
+  92.7
+ ],
+ "bounds": [
+  -76.2114,
+  4.6632,
+  -75.3755,
+  5.5678
+ ],
+ "neighbors": [
+  [
+   "co-antioquia",
+   "Antioquia",
+   "co"
+  ],
+  [
+   "co-caldas",
+   "Caldas",
+   "co"
+  ],
+  [
+   "co-choco",
+   "Chocó",
+   "co"
+  ],
+  [
+   "co-quindio",
+   "Quindío",
+   "co"
+  ],
+  [
+   "co-tolima",
+   "Tolima",
+   "co"
+  ],
+  [
+   "co-vallecauca",
+   "Valle del Cauca",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": "Pereira",
+  "at": [
+   -75.69472,
+   4.81444
+  ]
+ }
+}

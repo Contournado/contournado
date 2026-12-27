@@ -1,0 +1,253 @@
+{
+ "code": "co-santander",
+ "name": "Santander",
+ "wikidata": "Q235166",
+ "capital": [
+  "Bucaramanga"
+ ],
+ "area_km2": 30557.0,
+ "population": 2280908,
+ "population_year": "2020",
+ "density_km2": 74.64,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Aguada",
+    "Albania",
+    "Aratoca",
+    "Barbosa",
+    "Barichara",
+    "Barrancabermeja",
+    "Betulia",
+    "Bolivar",
+    "Bucaramanga",
+    "Cabrera",
+    "California",
+    "Capitanejo",
+    "Carcasí",
+    "Cepitá",
+    "Cerrito",
+    "Charala",
+    "Charta",
+    "Chima",
+    "Chipatá",
+    "Cimitarra",
+    "Concepción",
+    "Confines",
+    "Contratación",
+    "Coromoro",
+    "Curití",
+    "El Carmen De Chucuri",
+    "El Guacamayo",
+    "El Peñón",
+    "El Playón",
+    "Encino",
+    "Enciso",
+    "Floridablanca",
+    "Florián",
+    "Galán",
+    "Girón",
+    "Guaca",
+    "Guadalupe",
+    "Guapotá",
+    "Guavatá",
+    "Gámbita",
+    "Güepsa",
+    "Hato",
+    "Jesús María",
+    "Jordán Sube",
+    "La Belleza",
+    "La Paz",
+    "Landázuri",
+    "Lebríja",
+    "Los Santos",
+    "Macaravita",
+    "Matanza",
+    "Mogotes",
+    "Molagavita",
+    "Málaga",
+    "Ocamonte",
+    "Oiba",
+    "Onzaga",
+    "Palmar",
+    "Palmas Del Socorro",
+    "Piedecuesta",
+    "Pinchote",
+    "Puente Nacional",
+    "Puerto Parra",
+    "Puerto Wilches",
+    "Páramo",
+    "Rionegro",
+    "Sabana De Torres",
+    "San Andres",
+    "San Benito",
+    "San Gil",
+    "San Joaquín",
+    "San José De Miranda",
+    "San Miguel",
+    "San Vicente De Chucuri",
+    "Santa Barbara",
+    "Santa Helena Del Opón",
+    "Simacota",
+    "Socorro",
+    "Suaita",
+    "Sucre",
+    "Suratá",
+    "Tona",
+    "Valle De San Jose",
+    "Vetas",
+    "Villanueva",
+    "Vélez",
+    "Zapatoca"
+   ]
+  ]
+ ],
+ "mean_m": 1162.1,
+ "high": {
+  "m": 4522.0,
+  "at": [
+   -72.72614,
+   6.99245
+  ],
+  "name": "Cerro la Colorada"
+ },
+ "low": {
+  "m": 38.5
+ },
+ "km": {
+  "roads": 22080.5,
+  "trails": 1579.8,
+  "tracks": 5523.9,
+  "streams": 7693.3,
+  "rail": 324.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 358,
+ "summits": [
+  {
+   "name": "Cerro la Colorada",
+   "m": 4522.0,
+   "at": [
+    -72.72614,
+    6.99245
+   ]
+  },
+  {
+   "name": "Pico",
+   "m": 4438.5,
+   "at": [
+    -72.73971,
+    6.98172
+   ]
+  },
+  {
+   "name": null,
+   "m": 4343.5,
+   "at": [
+    -72.72237,
+    7.00472
+   ]
+  },
+  {
+   "name": "Cerro Alto",
+   "m": 4290.0,
+   "at": [
+    -72.92407,
+    6.09831
+   ]
+  },
+  {
+   "name": null,
+   "m": 4288.5,
+   "at": [
+    -72.73335,
+    6.93469
+   ]
+  },
+  {
+   "name": null,
+   "m": 4284.0,
+   "at": [
+    -72.74692,
+    6.95786
+   ]
+  },
+  {
+   "name": null,
+   "m": 4267.5,
+   "at": [
+    -72.70263,
+    6.95616
+   ]
+  },
+  {
+   "name": null,
+   "m": 4266.5,
+   "at": [
+    -72.75018,
+    6.93946
+   ]
+  },
+  {
+   "name": null,
+   "m": 4261.5,
+   "at": [
+    -72.93094,
+    6.10701
+   ]
+  },
+  {
+   "name": "Cerro",
+   "m": 4256.5,
+   "at": [
+    -72.52135,
+    6.73596
+   ]
+  }
+ ],
+ "extent_km": [
+  271.0,
+  226.7
+ ],
+ "bounds": [
+  -74.5289,
+  5.7075,
+  -72.4771,
+  8.145
+ ],
+ "neighbors": [
+  [
+   "co-antioquia",
+   "Antioquia",
+   "co"
+  ],
+  [
+   "co-bolivar",
+   "Bolívar",
+   "co"
+  ],
+  [
+   "co-boyaca",
+   "Boyacá",
+   "co"
+  ],
+  [
+   "co-cesar",
+   "Cesar",
+   "co"
+  ],
+  [
+   "co-nortesantander",
+   "Norte de Santander",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -72.73335,
+   6.93469
+  ]
+ }
+}

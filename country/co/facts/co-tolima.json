@@ -1,0 +1,223 @@
+{
+ "code": "co-tolima",
+ "name": "Tolima",
+ "wikidata": "Q234501",
+ "capital": [
+  "Ibagué"
+ ],
+ "area_km2": 24128.3,
+ "population": 1339998,
+ "population_year": "2020",
+ "density_km2": 55.54,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Alpujarra",
+    "Alvarado",
+    "Ambalema",
+    "Anzoátegui",
+    "Armero",
+    "Ataco",
+    "Cajamarca",
+    "Carmen De Apicala",
+    "Casabianca",
+    "Chaparral",
+    "Coello",
+    "Coyaima",
+    "Cunday",
+    "Dolores",
+    "Espinal",
+    "Falan",
+    "Flandes",
+    "Fresno",
+    "Guamo",
+    "Herveo",
+    "Honda",
+    "Ibagué",
+    "Icononzo",
+    "Libano",
+    "Lérida",
+    "Melgar",
+    "Murillo",
+    "Natagaima",
+    "Ortega",
+    "Palocabildo",
+    "Piedras",
+    "Planadas",
+    "Prado",
+    "Purificación",
+    "Rioblanco",
+    "Roncesvalles",
+    "Rovira",
+    "Saldaña",
+    "San Antonio",
+    "San Luis",
+    "San Sebastián De Mariquita",
+    "Santa Isabel",
+    "Suaréz",
+    "Valle De San Juan",
+    "Venadillo",
+    "Villahermosa",
+    "Villarrica"
+   ]
+  ]
+ ],
+ "mean_m": 1576.0,
+ "high": {
+  "m": 5318.0,
+  "at": [
+   -76.02908,
+   2.94124
+  ],
+  "name": "Pico Norte"
+ },
+ "low": {
+  "m": 186.0
+ },
+ "km": {
+  "roads": 15462.1,
+  "trails": 1544.9,
+  "tracks": 2083.2,
+  "streams": 10702.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 547,
+ "summits": [
+  {
+   "name": "Pico Norte",
+   "m": 5318.0,
+   "at": [
+    -76.02908,
+    2.94124
+   ]
+  },
+  {
+   "name": null,
+   "m": 5267.0,
+   "at": [
+    -75.32304,
+    4.89471
+   ]
+  },
+  {
+   "name": "Nevado del Tolima",
+   "m": 5218.5,
+   "at": [
+    -75.32973,
+    4.65915
+   ]
+  },
+  {
+   "name": "Cumbre Sur Nevado Santa Isabel",
+   "m": 4934.5,
+   "at": [
+    -75.36544,
+    4.81825
+   ]
+  },
+  {
+   "name": null,
+   "m": 4922.0,
+   "at": [
+    -75.37557,
+    4.802
+   ]
+  },
+  {
+   "name": null,
+   "m": 4850.0,
+   "at": [
+    -75.37625,
+    4.78815
+   ]
+  },
+  {
+   "name": null,
+   "m": 4762.5,
+   "at": [
+    -75.38552,
+    4.70124
+   ]
+  },
+  {
+   "name": null,
+   "m": 4698.0,
+   "at": [
+    -75.38861,
+    4.71561
+   ]
+  },
+  {
+   "name": null,
+   "m": 4697.5,
+   "at": [
+    -75.34501,
+    4.84254
+   ]
+  },
+  {
+   "name": null,
+   "m": 4622.0,
+   "at": [
+    -75.3826,
+    4.7346
+   ]
+  }
+ ],
+ "extent_km": [
+  272.2,
+  181.1
+ ],
+ "bounds": [
+  -76.1057,
+  2.8711,
+  -74.4748,
+  5.3193
+ ],
+ "neighbors": [
+  [
+   "co-caldas",
+   "Caldas",
+   "co"
+  ],
+  [
+   "co-cauca",
+   "Cauca",
+   "co"
+  ],
+  [
+   "co-cundinamarca",
+   "Cundinamarca",
+   "co"
+  ],
+  [
+   "co-huila",
+   "Huila",
+   "co"
+  ],
+  [
+   "co-quindio",
+   "Quindío",
+   "co"
+  ],
+  [
+   "co-risaralda",
+   "Risaralda",
+   "co"
+  ],
+  [
+   "co-vallecauca",
+   "Valle del Cauca",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": "Ibagué",
+  "at": [
+   -75.20056,
+   4.43778
+  ]
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "code": "co-sanandresprovidenciasantacat",
+ "name": "San Andrés, Providencia y Santa Catalina",
+ "area_km2": 48.9,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Providencia (Santa Isabel)",
+    "San Andrés"
+   ]
+  ]
+ ],
+ "mean_m": 48.9,
+ "high": {
+  "m": 349.0,
+  "at": [
+   -81.36827,
+   13.34928
+  ],
+  "name": "Pan de Azúcar"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 148.7,
+  "trails": 31.9,
+  "tracks": 16.5,
+  "streams": 5.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 31,
+ "summits": [
+  {
+   "name": "Pan de Azúcar",
+   "m": 349.0,
+   "at": [
+    -81.36827,
+    13.34928
+   ]
+  },
+  {
+   "name": "Buenavista Hill",
+   "m": 200.0,
+   "at": [
+    -81.38423,
+    13.36181
+   ]
+  },
+  {
+   "name": "Peña Rajada",
+   "m": 193.0,
+   "at": [
+    -81.36621,
+    13.36348
+   ]
+  },
+  {
+   "name": "South Hill",
+   "m": 136.0,
+   "at": [
+    -81.38869,
+    13.32457
+   ]
+  },
+  {
+   "name": "Pharaoh Hill",
+   "m": 126.5,
+   "at": [
+    -81.37788,
+    13.3877
+   ]
+  },
+  {
+   "name": "Loma Naranja",
+   "m": 92.5,
+   "at": [
+    -81.71777,
+    12.56034
+   ]
+  },
+  {
+   "name": null,
+   "m": 91.0,
+   "at": [
+    -81.73013,
+    12.53336
+   ]
+  },
+  {
+   "name": null,
+   "m": 90.5,
+   "at": [
+    -81.72515,
+    12.51426
+   ]
+  },
+  {
+   "name": "Iron Wood Hill",
+   "m": 89.5,
+   "at": [
+    -81.35213,
+    13.35847
+   ]
+  },
+  {
+   "name": "Lion Hill",
+   "m": 71.5,
+   "at": [
+    -81.71897,
+    12.53035
+   ]
+  }
+ ],
+ "extent_km": [
+  101.7,
+  41.9
+ ],
+ "bounds": [
+  -81.7356,
+  12.4804,
+  -81.3491,
+  13.3947
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Pan de Azúcar",
+  "at": [
+   -81.36827,
+   13.34928
+  ]
+ }
+}

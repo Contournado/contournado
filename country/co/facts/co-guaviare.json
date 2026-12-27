@@ -1,0 +1,169 @@
+{
+ "code": "co-guaviare",
+ "name": "Guaviare",
+ "wikidata": "Q272885",
+ "capital": [
+  "San José del Guaviare"
+ ],
+ "area_km2": 55468.3,
+ "population": 73081,
+ "population_year": "2018",
+ "density_km2": 1.32,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Calamar",
+    "El Retorno",
+    "Miraflores",
+    "San José Del Guaviare"
+   ]
+  ]
+ ],
+ "mean_m": 231.2,
+ "high": {
+  "m": 821.5,
+  "at": [
+   -72.89763,
+   1.45716
+  ]
+ },
+ "low": {
+  "m": 127.0
+ },
+ "km": {
+  "roads": 2726.3,
+  "trails": 301.4,
+  "tracks": 1020.6,
+  "streams": 4413.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 22,
+ "summits": [
+  {
+   "name": null,
+   "m": 821.5,
+   "at": [
+    -72.89763,
+    1.45716
+   ]
+  },
+  {
+   "name": null,
+   "m": 796.0,
+   "at": [
+    -72.91257,
+    1.46986
+   ]
+  },
+  {
+   "name": "Cerro Chiribiquete",
+   "m": 771.5,
+   "at": [
+    -72.96647,
+    1.55292
+   ]
+  },
+  {
+   "name": null,
+   "m": 745.0,
+   "at": [
+    -72.83927,
+    1.41718
+   ]
+  },
+  {
+   "name": "Cerro Norte",
+   "m": 713.5,
+   "at": [
+    -72.96561,
+    1.57059
+   ]
+  },
+  {
+   "name": "Cerro",
+   "m": 702.5,
+   "at": [
+    -72.87395,
+    1.37136
+   ]
+  },
+  {
+   "name": null,
+   "m": 701.5,
+   "at": [
+    -72.87498,
+    1.45013
+   ]
+  },
+  {
+   "name": null,
+   "m": 698.5,
+   "at": [
+    -72.86759,
+    1.36123
+   ]
+  },
+  {
+   "name": null,
+   "m": 686.5,
+   "at": [
+    -72.86244,
+    1.41426
+   ]
+  },
+  {
+   "name": null,
+   "m": 682.0,
+   "at": [
+    -72.85644,
+    1.34973
+   ]
+  }
+ ],
+ "extent_km": [
+  252.4,
+  408.2
+ ],
+ "bounds": [
+  -73.6639,
+  0.6554,
+  -69.9952,
+  2.925
+ ],
+ "neighbors": [
+  [
+   "co-caqueta",
+   "Caquetá",
+   "co"
+  ],
+  [
+   "co-guainia",
+   "Guainía",
+   "co"
+  ],
+  [
+   "co-meta",
+   "Meta",
+   "co"
+  ],
+  [
+   "co-vaupes",
+   "Vaupés",
+   "co"
+  ],
+  [
+   "co-vichada",
+   "Vichada",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -72.89763,
+   1.45716
+  ]
+ }
+}

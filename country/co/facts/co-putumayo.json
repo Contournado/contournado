@@ -1,0 +1,183 @@
+{
+ "code": "co-putumayo",
+ "name": "Putumayo",
+ "wikidata": "Q232953",
+ "capital": [
+  "Mocoa"
+ ],
+ "area_km2": 25671.0,
+ "population": 359127,
+ "population_year": "2020",
+ "density_km2": 13.99,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Colón",
+    "Mocoa",
+    "Orito",
+    "Puerto Asís",
+    "Puerto Caicedo",
+    "Puerto Guzmán",
+    "Puerto Leguízamo",
+    "San Francisco",
+    "San Miguel (La Dorada)",
+    "Santiago",
+    "Sibundoy",
+    "Valle Del Guamuez",
+    "Villagarzón"
+   ]
+  ]
+ ],
+ "mean_m": 463.2,
+ "high": {
+  "m": 3924.0,
+  "at": [
+   -77.07244,
+   0.94349
+  ]
+ },
+ "low": {
+  "m": 147.0
+ },
+ "km": {
+  "roads": 3106.6,
+  "trails": 435.5,
+  "tracks": 482.2,
+  "streams": 3953.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": null,
+   "m": 3924.0,
+   "at": [
+    -77.07244,
+    0.94349
+   ]
+  },
+  {
+   "name": null,
+   "m": 3805.0,
+   "at": [
+    -77.00721,
+    1.01541
+   ]
+  },
+  {
+   "name": null,
+   "m": 3728.5,
+   "at": [
+    -76.91262,
+    1.31438
+   ]
+  },
+  {
+   "name": null,
+   "m": 3719.5,
+   "at": [
+    -77.10557,
+    0.9059
+   ]
+  },
+  {
+   "name": null,
+   "m": 3691.0,
+   "at": [
+    -77.07707,
+    0.95517
+   ]
+  },
+  {
+   "name": null,
+   "m": 3683.5,
+   "at": [
+    -76.89992,
+    1.31919
+   ]
+  },
+  {
+   "name": null,
+   "m": 3640.5,
+   "at": [
+    -76.91073,
+    1.32777
+   ]
+  },
+  {
+   "name": null,
+   "m": 3639.0,
+   "at": [
+    -77.08634,
+    0.92684
+   ]
+  },
+  {
+   "name": null,
+   "m": 3638.5,
+   "at": [
+    -77.02952,
+    0.99327
+   ]
+  },
+  {
+   "name": null,
+   "m": 3626.0,
+   "at": [
+    -77.00618,
+    1.03103
+   ]
+  }
+ ],
+ "extent_km": [
+  224.6,
+  372.4
+ ],
+ "bounds": [
+  -77.1868,
+  -0.5527,
+  -73.8413,
+  1.4673
+ ],
+ "neighbors": [
+  [
+   "co-amazonas",
+   "Amazonas",
+   "co"
+  ],
+  [
+   "co-caqueta",
+   "Caquetá",
+   "co"
+  ],
+  [
+   "co-cauca",
+   "Cauca",
+   "co"
+  ],
+  [
+   "co-narino",
+   "Nariño",
+   "co"
+  ],
+  [
+   "pe-loreto",
+   "Loreto",
+   "pe"
+  ],
+  [
+   "ec-sucumbios",
+   "Sucumbios",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": "Mocoa",
+  "at": [
+   -76.64639,
+   1.14917
+  ]
+ }
+}

@@ -1,0 +1,230 @@
+{
+ "code": "co-narino",
+ "name": "Nariño",
+ "wikidata": "Q230217",
+ "capital": [
+  "Pasto"
+ ],
+ "area_km2": 31325.1,
+ "population": 1627589,
+ "population_year": "2020",
+ "density_km2": 51.96,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Albán (San José)",
+    "Aldana",
+    "Ancuya",
+    "Arboleda",
+    "Barbacoas",
+    "Belen",
+    "Buesaco",
+    "Chachagüí",
+    "Colon",
+    "Consacá",
+    "Contadero",
+    "Cuaspud",
+    "Cumbal",
+    "Cumbitara",
+    "Córdoba",
+    "El Charco",
+    "El Peñol",
+    "El Rosario",
+    "El Tablón De Gómez",
+    "El Tambo",
+    "Francisco Pizarro (Salahonda)",
+    "Funes",
+    "Guachucal",
+    "Guaitarilla",
+    "Gualmatán",
+    "Iles",
+    "Imues",
+    "Ipiales",
+    "La Cruz",
+    "La Florida",
+    "La Llanada",
+    "La Tola",
+    "La Unión",
+    "Leiva",
+    "Linares",
+    "Los Andes",
+    "Magüí (Payán)",
+    "Mallama (Piedrancha)",
+    "Mosquera",
+    "Nariño",
+    "Olaya Herrera (Bocas De Satinga)",
+    "Ospina",
+    "Pasto",
+    "Policarpa",
+    "Potosí",
+    "Providencia",
+    "Puerres",
+    "Pupiales",
+    "Ricaurte",
+    "Roberto Payán (San José)",
+    "Samaniego",
+    "San Bernardo",
+    "San Lorenzo",
+    "San Pablo",
+    "San Pedro De Cartago",
+    "Sandoná",
+    "Santa Bárbara (Iscuandé)",
+    "Santa Cruz (Guachavés)",
+    "Sapuyes",
+    "Taminango",
+    "Tangua",
+    "Tumaco",
+    "Tuquerres",
+    "Yacuanquer"
+   ]
+  ]
+ ],
+ "mean_m": 1136.0,
+ "high": {
+  "m": 4750.5,
+  "at": [
+   -77.8868,
+   0.95568
+  ],
+  "name": "Volcán Cumbal"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 10445.7,
+  "trails": 653.3,
+  "tracks": 3248.2,
+  "streams": 11377.8,
+  "rail": 1.4
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 242,
+ "summits": [
+  {
+   "name": "Volcán Cumbal",
+   "m": 4750.5,
+   "at": [
+    -77.8868,
+    0.95568
+   ]
+  },
+  {
+   "name": "Volcán Chiles",
+   "m": 4709.0,
+   "at": [
+    -77.9371,
+    0.81682
+   ]
+  },
+  {
+   "name": "Cráter",
+   "m": 4678.5,
+   "at": [
+    -77.89727,
+    0.94967
+   ]
+  },
+  {
+   "name": null,
+   "m": 4447.0,
+   "at": [
+    -77.96576,
+    0.82438
+   ]
+  },
+  {
+   "name": null,
+   "m": 4237.5,
+   "at": [
+    -77.92113,
+    0.90385
+   ]
+  },
+  {
+   "name": null,
+   "m": 4219.0,
+   "at": [
+    -77.35328,
+    1.21982
+   ]
+  },
+  {
+   "name": null,
+   "m": 4197.5,
+   "at": [
+    -77.46709,
+    0.52262
+   ]
+  },
+  {
+   "name": "Petacas",
+   "m": 4192.0,
+   "at": [
+    -76.85906,
+    1.56544
+   ]
+  },
+  {
+   "name": null,
+   "m": 4181.5,
+   "at": [
+    -77.91907,
+    0.89372
+   ]
+  },
+  {
+   "name": "Doña Juana",
+   "m": 4168.0,
+   "at": [
+    -76.9358,
+    1.50023
+   ]
+  }
+ ],
+ "extent_km": [
+  258.1,
+  242.2
+ ],
+ "bounds": [
+  -79.0102,
+  0.3624,
+  -76.8337,
+  2.6838
+ ],
+ "neighbors": [
+  [
+   "co-cauca",
+   "Cauca",
+   "co"
+  ],
+  [
+   "co-putumayo",
+   "Putumayo",
+   "co"
+  ],
+  [
+   "ec-carchi",
+   "Carchi",
+   "ec"
+  ],
+  [
+   "ec-esmeraldas",
+   "Esmeraldas",
+   "ec"
+  ],
+  [
+   "ec-sucumbios",
+   "Sucumbios",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": "Volcán Cumbal",
+  "at": [
+   -77.8868,
+   0.95568
+  ]
+ }
+}

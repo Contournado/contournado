@@ -1,0 +1,205 @@
+{
+ "code": "co-meta",
+ "name": "Meta",
+ "wikidata": "Q238629",
+ "capital": [
+  "Villavicencio"
+ ],
+ "area_km2": 82769.4,
+ "population": 1062454,
+ "population_year": "2020",
+ "density_km2": 12.84,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Acacías",
+    "Barranca De Upia",
+    "Cabuyaro",
+    "Castilla La Nueva",
+    "Cubarral",
+    "Cumaral",
+    "El Calvario",
+    "El Castillo",
+    "El Dorado",
+    "Fuente De Oro",
+    "Granada",
+    "Guamal",
+    "La Macarena",
+    "Lejanías",
+    "Mapiripán",
+    "Mesetas",
+    "Puerto Concordia",
+    "Puerto Gaitán",
+    "Puerto Lleras",
+    "Puerto López",
+    "Puerto Rico",
+    "Restrepo",
+    "San Carlos De Guaroa",
+    "San Juan De Arama",
+    "San Juanito",
+    "San Martín",
+    "Uribe",
+    "Villavicencio",
+    "Vistahermosa"
+   ]
+  ]
+ ],
+ "mean_m": 428.0,
+ "high": {
+  "m": 4238.0,
+  "at": [
+   -74.11059,
+   3.93576
+  ],
+  "name": "Nevado del Sumapaz"
+ },
+ "low": {
+  "m": 118.0
+ },
+ "km": {
+  "roads": 15598.9,
+  "trails": 1134.1,
+  "tracks": 10196.3,
+  "streams": 15467.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 92,
+ "summits": [
+  {
+   "name": "Nevado del Sumapaz",
+   "m": 4238.0,
+   "at": [
+    -74.11059,
+    3.93576
+   ]
+  },
+  {
+   "name": "P. Guardian del Llano",
+   "m": 4183.0,
+   "at": [
+    -74.11918,
+    3.91572
+   ]
+  },
+  {
+   "name": "Saliente del Guape",
+   "m": 4172.5,
+   "at": [
+    -74.0421,
+    3.71549
+   ]
+  },
+  {
+   "name": "P. Pedro de Limpias",
+   "m": 4161.0,
+   "at": [
+    -74.13377,
+    3.88952
+   ]
+  },
+  {
+   "name": null,
+   "m": 4141.0,
+   "at": [
+    -74.3995,
+    3.74016
+   ]
+  },
+  {
+   "name": "Cuchilla Los Frailes",
+   "m": 4100.5,
+   "at": [
+    -74.21994,
+    4.00169
+   ]
+  },
+  {
+   "name": null,
+   "m": 4098.0,
+   "at": [
+    -74.33513,
+    3.81707
+   ]
+  },
+  {
+   "name": "Alto De Torquita",
+   "m": 4095.0,
+   "at": [
+    -74.20243,
+    4.01367
+   ]
+  },
+  {
+   "name": null,
+   "m": 4081.5,
+   "at": [
+    -74.32706,
+    3.82666
+   ]
+  },
+  {
+   "name": null,
+   "m": 4079.0,
+   "at": [
+    -74.2953,
+    3.82203
+   ]
+  }
+ ],
+ "extent_km": [
+  364.9,
+  428.8
+ ],
+ "bounds": [
+  -74.9355,
+  1.6177,
+  -71.0775,
+  4.8991
+ ],
+ "neighbors": [
+  [
+   "co-caqueta",
+   "Caquetá",
+   "co"
+  ],
+  [
+   "co-casanare",
+   "Casanare",
+   "co"
+  ],
+  [
+   "co-cundinamarca",
+   "Cundinamarca",
+   "co"
+  ],
+  [
+   "co-distritocapitalbogota",
+   "Distrito Capital de Bogotá",
+   "co"
+  ],
+  [
+   "co-guaviare",
+   "Guaviare",
+   "co"
+  ],
+  [
+   "co-huila",
+   "Huila",
+   "co"
+  ],
+  [
+   "co-vichada",
+   "Vichada",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": "Nevado del Sumapaz",
+  "at": [
+   -74.11059,
+   3.93576
+  ]
+ }
+}

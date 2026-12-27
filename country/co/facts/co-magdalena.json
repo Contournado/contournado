@@ -1,0 +1,191 @@
+{
+ "code": "co-magdalena",
+ "name": "Magdalena",
+ "wikidata": "Q199910",
+ "capital": [
+  "Santa Marta"
+ ],
+ "area_km2": 23135.0,
+ "population": 1427026,
+ "population_year": "2020",
+ "density_km2": 61.68,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Algarrobo",
+    "Aracataca",
+    "Ariguaní",
+    "Cerro De San Antonio",
+    "Chivolo",
+    "Ciénaga",
+    "Concordia",
+    "El Banco",
+    "El Piñón",
+    "El Retén",
+    "Fundación",
+    "Guamal",
+    "Nueva Granada",
+    "Pedraza",
+    "Pijiño Del Carmen",
+    "Pivijay",
+    "Plato",
+    "Pueblo Viejo",
+    "Remolino",
+    "Sabanas De San Angel",
+    "Salamina",
+    "San Sebastian De Buenavista",
+    "San Zenón",
+    "Santa Ana",
+    "Santa Bárbara De Pinto",
+    "Santa Marta",
+    "Sitionuevo",
+    "Tenerife",
+    "Zapayán",
+    "Zona Bananera"
+   ]
+  ]
+ ],
+ "mean_m": 415.0,
+ "high": {
+  "m": 5688.0,
+  "at": [
+   -73.68625,
+   10.83895
+  ],
+  "name": "Pico Cristóbal Colón"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 8230.4,
+  "trails": 1002.6,
+  "tracks": 3827.8,
+  "streams": 3731.6,
+  "rail": 159.7
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 72,
+ "summits": [
+  {
+   "name": "Pico Cristóbal Colón",
+   "m": 5688.0,
+   "at": [
+    -73.68625,
+    10.83895
+   ]
+  },
+  {
+   "name": "Pico Simmonds",
+   "m": 5580.5,
+   "at": [
+    -73.70547,
+    10.84064
+   ]
+  },
+  {
+   "name": "Pico Ojeda",
+   "m": 5296.0,
+   "at": [
+    -73.6272,
+    10.8317
+   ]
+  },
+  {
+   "name": null,
+   "m": 5281.0,
+   "at": [
+    -73.66891,
+    10.83322
+   ]
+  },
+  {
+   "name": "Pico Wilches",
+   "m": 5180.0,
+   "at": [
+    -73.71114,
+    10.85649
+   ]
+  },
+  {
+   "name": "Pico Codazzi",
+   "m": 5174.5,
+   "at": [
+    -73.59956,
+    10.83659
+   ]
+  },
+  {
+   "name": null,
+   "m": 5155.0,
+   "at": [
+    -73.61003,
+    10.83221
+   ]
+  },
+  {
+   "name": "Pico Guardián",
+   "m": 5104.5,
+   "at": [
+    -73.63612,
+    10.78786
+   ]
+  },
+  {
+   "name": null,
+   "m": 5088.5,
+   "at": [
+    -73.62823,
+    10.81518
+   ]
+  },
+  {
+   "name": null,
+   "m": 5029.0,
+   "at": [
+    -73.65363,
+    10.81265
+   ]
+  }
+ ],
+ "extent_km": [
+  268.3,
+  153.9
+ ],
+ "bounds": [
+  -74.9466,
+  8.9365,
+  -73.5419,
+  11.3488
+ ],
+ "neighbors": [
+  [
+   "co-atlantico",
+   "Atlántico",
+   "co"
+  ],
+  [
+   "co-bolivar",
+   "Bolívar",
+   "co"
+  ],
+  [
+   "co-cesar",
+   "Cesar",
+   "co"
+  ],
+  [
+   "co-guajira",
+   "La Guajira",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": "Pico Simmonds",
+  "at": [
+   -73.70547,
+   10.84064
+  ]
+ }
+}
