@@ -1,0 +1,161 @@
+{
+ "code": "pg-westernhighlands",
+ "name": "Western Highlands Province",
+ "wikidata": "Q849807",
+ "capital": [
+  "Mount Hagen"
+ ],
+ "area_km2": 4246.0,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Dei District",
+    "Mt Hagen District",
+    "Mul/Baiyer District",
+    "Tambul/Nebilyer District"
+   ]
+  ]
+ ],
+ "mean_m": 1836.8,
+ "high": {
+  "m": 4319.0,
+  "at": [
+   143.88614,
+   -6.043
+  ]
+ },
+ "low": {
+  "m": 271.0
+ },
+ "km": {
+  "roads": 1684.7,
+  "trails": 273.1,
+  "tracks": 210.7,
+  "streams": 1233.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": null,
+   "m": 4319.0,
+   "at": [
+    143.88614,
+    -6.043
+   ]
+  },
+  {
+   "name": null,
+   "m": 4045.5,
+   "at": [
+    143.90347,
+    -6.03378
+   ]
+  },
+  {
+   "name": null,
+   "m": 3895.0,
+   "at": [
+    143.90777,
+    -6.0022
+   ]
+  },
+  {
+   "name": null,
+   "m": 3860.5,
+   "at": [
+    143.91395,
+    -5.9882
+   ]
+  },
+  {
+   "name": null,
+   "m": 3855.5,
+   "at": [
+    143.92888,
+    -6.0203
+   ]
+  },
+  {
+   "name": "Mount Kegeraga",
+   "m": 3840.0,
+   "at": [
+    144.38996,
+    -6.03003
+   ]
+  },
+  {
+   "name": null,
+   "m": 3833.0,
+   "at": [
+    144.39631,
+    -6.03771
+   ]
+  },
+  {
+   "name": null,
+   "m": 3802.5,
+   "at": [
+    144.0408,
+    -5.76041
+   ]
+  },
+  {
+   "name": null,
+   "m": 3799.0,
+   "at": [
+    144.0487,
+    -5.7464
+   ]
+  },
+  {
+   "name": null,
+   "m": 3708.5,
+   "at": [
+    144.40198,
+    -6.06366
+   ]
+  }
+ ],
+ "extent_km": [
+  114.8,
+  81.2
+ ],
+ "bounds": [
+  143.7858,
+  -6.2452,
+  144.5187,
+  -5.2127
+ ],
+ "neighbors": [
+  [
+   "pg-enga",
+   "Enga Province",
+   "pg"
+  ],
+  [
+   "pg-jiwaka",
+   "Jiwaka Province",
+   "pg"
+  ],
+  [
+   "pg-madang",
+   "Madang Province",
+   "pg"
+  ],
+  [
+   "pg-southernhighlands",
+   "Southern Highlands Province",
+   "pg"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Hagen",
+  "at": [
+   144.21667,
+   -5.86667
+  ]
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "code": "pg-northernoro",
+ "name": "Northern (Oro) Province",
+ "area_km2": 22611.7,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Ijivitari District",
+    "Sohe District"
+   ]
+  ]
+ ],
+ "mean_m": 684.6,
+ "high": {
+  "m": 4020.5,
+  "at": [
+   147.53308,
+   -8.89296
+  ],
+  "name": "Mount Victoria"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1317.2,
+  "trails": 200.1,
+  "tracks": 935.8,
+  "streams": 7160.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 29,
+ "summits": [
+  {
+   "name": "Mount Victoria",
+   "m": 4020.5,
+   "at": [
+    147.53308,
+    -8.89296
+   ]
+  },
+  {
+   "name": "Mount Douglas",
+   "m": 3967.0,
+   "at": [
+    147.52398,
+    -8.88074
+   ]
+  },
+  {
+   "name": null,
+   "m": 3853.0,
+   "at": [
+    147.56072,
+    -8.90415
+   ]
+  },
+  {
+   "name": null,
+   "m": 3831.0,
+   "at": [
+    147.38013,
+    -8.36887
+   ]
+  },
+  {
+   "name": null,
+   "m": 3824.0,
+   "at": [
+    147.54991,
+    -8.90449
+   ]
+  },
+  {
+   "name": null,
+   "m": 3822.5,
+   "at": [
+    147.47626,
+    -8.73706
+   ]
+  },
+  {
+   "name": null,
+   "m": 3805.0,
+   "at": [
+    147.36382,
+    -8.35291
+   ]
+  },
+  {
+   "name": null,
+   "m": 3789.0,
+   "at": [
+    147.56124,
+    -8.91365
+   ]
+  },
+  {
+   "name": null,
+   "m": 3783.0,
+   "at": [
+    147.48141,
+    -8.7486
+   ]
+  },
+  {
+   "name": null,
+   "m": 3757.0,
+   "at": [
+    147.3664,
+    -8.33049
+   ]
+  }
+ ],
+ "extent_km": [
+  220.0,
+  268.3
+ ],
+ "bounds": [
+  147.0011,
+  -9.977,
+  149.4408,
+  -7.9986
+ ],
+ "neighbors": [
+  [
+   "pg-central",
+   "Central Province",
+   "pg"
+  ],
+  [
+   "pg-milnebay",
+   "Milne Bay Province",
+   "pg"
+  ],
+  [
+   "pg-morobe",
+   "Morobe Province",
+   "pg"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Victoria",
+  "at": [
+   147.53308,
+   -8.89296
+  ]
+ }
+}

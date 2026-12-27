@@ -1,0 +1,168 @@
+{
+ "code": "pg-central",
+ "name": "Central Province",
+ "wikidata": "Q874942",
+ "capital": [
+  "Port Moresby"
+ ],
+ "capital_outside": true,
+ "area_km2": 29559.1,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Abau District",
+    "Goilala District",
+    "Kairuku - Hiri District",
+    "Rigo District"
+   ]
+  ]
+ ],
+ "mean_m": 731.2,
+ "high": {
+  "m": 3974.0,
+  "at": [
+   147.40331,
+   -8.41235
+  ],
+  "name": "Mount Albert Edward"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2770.6,
+  "trails": 144.0,
+  "tracks": 1315.2,
+  "streams": 5901.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 131,
+ "summits": [
+  {
+   "name": "Mount Albert Edward",
+   "m": 3974.0,
+   "at": [
+    147.40331,
+    -8.41235
+   ]
+  },
+  {
+   "name": null,
+   "m": 3964.0,
+   "at": [
+    147.53205,
+    -8.89329
+   ]
+  },
+  {
+   "name": null,
+   "m": 3959.0,
+   "at": [
+    147.52175,
+    -8.88057
+   ]
+  },
+  {
+   "name": null,
+   "m": 3920.0,
+   "at": [
+    147.41275,
+    -8.40505
+   ]
+  },
+  {
+   "name": null,
+   "m": 3847.5,
+   "at": [
+    147.38013,
+    -8.36972
+   ]
+  },
+  {
+   "name": null,
+   "m": 3842.0,
+   "at": [
+    147.38305,
+    -8.41116
+   ]
+  },
+  {
+   "name": null,
+   "m": 3839.0,
+   "at": [
+    147.42425,
+    -8.4098
+   ]
+  },
+  {
+   "name": "Huxley Peak",
+   "m": 3836.0,
+   "at": [
+    147.54836,
+    -8.90585
+   ]
+  },
+  {
+   "name": null,
+   "m": 3830.5,
+   "at": [
+    147.42459,
+    -8.39299
+   ]
+  },
+  {
+   "name": null,
+   "m": 3815.5,
+   "at": [
+    147.37241,
+    -8.3884
+   ]
+  }
+ ],
+ "extent_km": [
+  293.9,
+  360.8
+ ],
+ "bounds": [
+  146.3858,
+  -10.4085,
+  149.6677,
+  -7.7655
+ ],
+ "neighbors": [
+  [
+   "pg-gulf",
+   "Gulf Province",
+   "pg"
+  ],
+  [
+   "pg-milnebay",
+   "Milne Bay Province",
+   "pg"
+  ],
+  [
+   "pg-morobe",
+   "Morobe Province",
+   "pg"
+  ],
+  [
+   "pg-nationalcapital",
+   "National Capital District",
+   "pg"
+  ],
+  [
+   "pg-northernoro",
+   "Northern (Oro) Province",
+   "pg"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Albert Edward",
+  "at": [
+   147.40331,
+   -8.41235
+  ]
+ }
+}

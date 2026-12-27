@@ -1,0 +1,181 @@
+{
+ "code": "pg-southernhighlands",
+ "name": "Southern Highlands Province",
+ "wikidata": "Q849801",
+ "capital": [
+  "Mendi"
+ ],
+ "area_km2": 15817.6,
+ "population": 510245,
+ "population_year": "2011",
+ "density_km2": 32.26,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Ialibu/Pangia District",
+    "Imbonggu District",
+    "Kagua/Erave District",
+    "Mendi/Munihu District",
+    "Nipa/Kutubu District"
+   ]
+  ]
+ ],
+ "mean_m": 1223.1,
+ "high": {
+  "m": 4329.5,
+  "at": [
+   143.88648,
+   -6.04352
+  ],
+  "name": "Mount Giluwe"
+ },
+ "low": {
+  "m": 50.0
+ },
+ "km": {
+  "roads": 2082.8,
+  "trails": 638.7,
+  "tracks": 206.4,
+  "streams": 3174.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 20,
+ "summits": [
+  {
+   "name": "Mount Giluwe",
+   "m": 4329.5,
+   "at": [
+    143.88648,
+    -6.04352
+   ]
+  },
+  {
+   "name": null,
+   "m": 4228.0,
+   "at": [
+    143.90605,
+    -6.0413
+   ]
+  },
+  {
+   "name": null,
+   "m": 3923.5,
+   "at": [
+    143.85558,
+    -6.04574
+   ]
+  },
+  {
+   "name": null,
+   "m": 3762.5,
+   "at": [
+    143.88614,
+    -6.06793
+   ]
+  },
+  {
+   "name": null,
+   "m": 3749.0,
+   "at": [
+    143.90141,
+    -6.07202
+   ]
+  },
+  {
+   "name": null,
+   "m": 3596.5,
+   "at": [
+    143.88545,
+    -5.98974
+   ]
+  },
+  {
+   "name": null,
+   "m": 3451.0,
+   "at": [
+    144.0772,
+    -6.23416
+   ]
+  },
+  {
+   "name": null,
+   "m": 3291.0,
+   "at": [
+    144.06844,
+    -6.26044
+   ]
+  },
+  {
+   "name": null,
+   "m": 3278.5,
+   "at": [
+    143.71121,
+    -5.91444
+   ]
+  },
+  {
+   "name": null,
+   "m": 3219.5,
+   "at": [
+    143.71173,
+    -5.93152
+   ]
+  }
+ ],
+ "extent_km": [
+  102.1,
+  230.3
+ ],
+ "bounds": [
+  142.6314,
+  -6.818,
+  144.7131,
+  -5.9001
+ ],
+ "neighbors": [
+  [
+   "pg-chimbusimbu",
+   "Chimbu (Simbu) Province",
+   "pg"
+  ],
+  [
+   "pg-enga",
+   "Enga Province",
+   "pg"
+  ],
+  [
+   "pg-gulf",
+   "Gulf Province",
+   "pg"
+  ],
+  [
+   "pg-hela",
+   "Hela Province",
+   "pg"
+  ],
+  [
+   "pg-jiwaka",
+   "Jiwaka Province",
+   "pg"
+  ],
+  [
+   "pg-westernhighlands",
+   "Western Highlands Province",
+   "pg"
+  ],
+  [
+   "pg-western",
+   "Western Province",
+   "pg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   144.0772,
+   -6.23416
+  ]
+ }
+}

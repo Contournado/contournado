@@ -1,0 +1,172 @@
+{
+ "code": "pg-morobe",
+ "name": "Morobe Province",
+ "wikidata": "Q853664",
+ "capital": [
+  "Lae"
+ ],
+ "area_km2": 33786.1,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Bulolo District",
+    "Finschafen District",
+    "Huon District",
+    "Kabwum District",
+    "Lae District",
+    "Markham District",
+    "Menyamya District",
+    "Nawae District",
+    "Tawae/Siassi District"
+   ]
+  ]
+ ],
+ "mean_m": 1176.6,
+ "high": {
+  "m": 4102.5,
+  "at": [
+   147.0902,
+   -6.31061
+  ],
+  "name": "Mount Sarawaget"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4591.5,
+  "trails": 816.7,
+  "tracks": 1873.9,
+  "streams": 6855.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 86,
+ "summits": [
+  {
+   "name": "Mount Sarawaget",
+   "m": 4102.5,
+   "at": [
+    147.0902,
+    -6.31061
+   ]
+  },
+  {
+   "name": "Mount Kotewon",
+   "m": 4044.5,
+   "at": [
+    146.96059,
+    -6.23621
+   ]
+  },
+  {
+   "name": "Mount Bangeta",
+   "m": 4042.0,
+   "at": [
+    147.05363,
+    -6.27819
+   ]
+  },
+  {
+   "name": null,
+   "m": 4032.5,
+   "at": [
+    146.96591,
+    -6.24628
+   ]
+  },
+  {
+   "name": null,
+   "m": 4019.5,
+   "at": [
+    146.90721,
+    -6.23587
+   ]
+  },
+  {
+   "name": null,
+   "m": 3998.5,
+   "at": [
+    146.88163,
+    -6.22461
+   ]
+  },
+  {
+   "name": null,
+   "m": 3998.0,
+   "at": [
+    147.10256,
+    -6.34097
+   ]
+  },
+  {
+   "name": null,
+   "m": 3973.0,
+   "at": [
+    146.95441,
+    -6.22307
+   ]
+  },
+  {
+   "name": null,
+   "m": 3964.5,
+   "at": [
+    146.90841,
+    -6.22461
+   ]
+  },
+  {
+   "name": null,
+   "m": 3935.0,
+   "at": [
+    147.08573,
+    -6.27836
+   ]
+  }
+ ],
+ "extent_km": [
+  306.8,
+  265.9
+ ],
+ "bounds": [
+  145.7115,
+  -8.0402,
+  148.1167,
+  -5.2816
+ ],
+ "neighbors": [
+  [
+   "pg-central",
+   "Central Province",
+   "pg"
+  ],
+  [
+   "pg-easternhighlands",
+   "Eastern Highlands Province",
+   "pg"
+  ],
+  [
+   "pg-gulf",
+   "Gulf Province",
+   "pg"
+  ],
+  [
+   "pg-madang",
+   "Madang Province",
+   "pg"
+  ],
+  [
+   "pg-northernoro",
+   "Northern (Oro) Province",
+   "pg"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Sarawaget",
+  "at": [
+   147.0902,
+   -6.31061
+  ]
+ }
+}

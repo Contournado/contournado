@@ -1,0 +1,164 @@
+{
+ "code": "pg-chimbusimbu",
+ "name": "Chimbu (Simbu) Province",
+ "area_km2": 6130.2,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Chuave District",
+    "Gumine District",
+    "Karimui/Nomane District",
+    "Kerowagi District",
+    "Kundiawa/Gembogl District",
+    "Sina Sina Yonggomugl District"
+   ]
+  ]
+ ],
+ "mean_m": 1575.2,
+ "high": {
+  "m": 4468.5,
+  "at": [
+   145.03232,
+   -5.78569
+  ]
+ },
+ "low": {
+  "m": 170.0
+ },
+ "km": {
+  "roads": 1193.7,
+  "trails": 713.7,
+  "tracks": 31.0,
+  "streams": 1267.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": null,
+   "m": 4468.5,
+   "at": [
+    145.03232,
+    -5.78569
+   ]
+  },
+  {
+   "name": null,
+   "m": 4305.0,
+   "at": [
+    145.0179,
+    -5.78193
+   ]
+  },
+  {
+   "name": null,
+   "m": 4255.5,
+   "at": [
+    145.00314,
+    -5.77681
+   ]
+  },
+  {
+   "name": null,
+   "m": 4214.0,
+   "at": [
+    145.0246,
+    -5.80072
+   ]
+  },
+  {
+   "name": null,
+   "m": 4158.0,
+   "at": [
+    145.04554,
+    -5.778
+   ]
+  },
+  {
+   "name": "Mount Kubor",
+   "m": 3929.5,
+   "at": [
+    144.75972,
+    -6.10155
+   ]
+  },
+  {
+   "name": null,
+   "m": 3730.5,
+   "at": [
+    144.84899,
+    -5.79542
+   ]
+  },
+  {
+   "name": null,
+   "m": 3711.0,
+   "at": [
+    144.73208,
+    -6.11077
+   ]
+  },
+  {
+   "name": null,
+   "m": 3693.0,
+   "at": [
+    145.07232,
+    -5.78688
+   ]
+  },
+  {
+   "name": "Mount Kerigomna",
+   "m": 3654.0,
+   "at": [
+    145.11901,
+    -6.00084
+   ]
+  }
+ ],
+ "extent_km": [
+  122.3,
+  103.3
+ ],
+ "bounds": [
+  144.4177,
+  -6.8731,
+  145.3511,
+  -5.7734
+ ],
+ "neighbors": [
+  [
+   "pg-easternhighlands",
+   "Eastern Highlands Province",
+   "pg"
+  ],
+  [
+   "pg-gulf",
+   "Gulf Province",
+   "pg"
+  ],
+  [
+   "pg-jiwaka",
+   "Jiwaka Province",
+   "pg"
+  ],
+  [
+   "pg-madang",
+   "Madang Province",
+   "pg"
+  ],
+  [
+   "pg-southernhighlands",
+   "Southern Highlands Province",
+   "pg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   145.03232,
+   -5.78569
+  ]
+ }
+}

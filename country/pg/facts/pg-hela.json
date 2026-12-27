@@ -1,0 +1,163 @@
+{
+ "code": "pg-hela",
+ "name": "Hela Province",
+ "wikidata": "Q1382499",
+ "area_km2": 9763.6,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Komo/Magarima District",
+    "Koroba/Kopiago District",
+    "Tari/Pori District"
+   ]
+  ]
+ ],
+ "mean_m": 1847.3,
+ "high": {
+  "m": 3613.0,
+  "at": [
+   142.49465,
+   -5.72283
+  ],
+  "name": "Mount Karoma"
+ },
+ "low": {
+  "m": 279.0
+ },
+ "km": {
+  "roads": 1135.3,
+  "trails": 467.3,
+  "tracks": 129.2,
+  "streams": 1753.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": "Mount Karoma",
+   "m": 3613.0,
+   "at": [
+    142.49465,
+    -5.72283
+   ]
+  },
+  {
+   "name": "Doma Peaks",
+   "m": 3550.5,
+   "at": [
+    143.1552,
+    -5.90096
+   ]
+  },
+  {
+   "name": null,
+   "m": 3528.0,
+   "at": [
+    143.16258,
+    -5.99759
+   ]
+  },
+  {
+   "name": null,
+   "m": 3518.5,
+   "at": [
+    143.18164,
+    -6.01518
+   ]
+  },
+  {
+   "name": null,
+   "m": 3505.5,
+   "at": [
+    143.28858,
+    -5.8639
+   ]
+  },
+  {
+   "name": null,
+   "m": 3401.5,
+   "at": [
+    142.51662,
+    -5.76792
+   ]
+  },
+  {
+   "name": null,
+   "m": 3386.0,
+   "at": [
+    143.26747,
+    -5.87107
+   ]
+  },
+  {
+   "name": null,
+   "m": 3370.0,
+   "at": [
+    143.15434,
+    -5.87859
+   ]
+  },
+  {
+   "name": null,
+   "m": 3358.0,
+   "at": [
+    142.41586,
+    -5.56482
+   ]
+  },
+  {
+   "name": "Mount Huriaga",
+   "m": 3354.0,
+   "at": [
+    142.56246,
+    -5.81165
+   ]
+  }
+ ],
+ "extent_km": [
+  157.9,
+  151.6
+ ],
+ "bounds": [
+  142.065,
+  -6.3715,
+  143.4338,
+  -4.9519
+ ],
+ "neighbors": [
+  [
+   "pg-eastsepik",
+   "East Sepik Province",
+   "pg"
+  ],
+  [
+   "pg-enga",
+   "Enga Province",
+   "pg"
+  ],
+  [
+   "pg-southernhighlands",
+   "Southern Highlands Province",
+   "pg"
+  ],
+  [
+   "pg-westsepiksandaun",
+   "West Sepik (Sandaun) Province",
+   "pg"
+  ],
+  [
+   "pg-western",
+   "Western Province",
+   "pg"
+  ]
+ ],
+ "sample": {
+  "name": "Doma Peaks",
+  "at": [
+   143.1552,
+   -5.90096
+  ]
+ }
+}

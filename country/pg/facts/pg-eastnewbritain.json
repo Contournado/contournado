@@ -1,0 +1,147 @@
+{
+ "code": "pg-eastnewbritain",
+ "name": "East New Britain Province",
+ "wikidata": "Q753702",
+ "capital": [
+  "Kokopo"
+ ],
+ "area_km2": 15290.7,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Gazelle District",
+    "Kokopo District",
+    "Pomio District",
+    "Rabaul District"
+   ]
+  ]
+ ],
+ "mean_m": 564.2,
+ "high": {
+  "m": 2290.0,
+  "at": [
+   151.83389,
+   -5.18694
+  ],
+  "name": "Nakanai Mountains"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 3556.7,
+  "trails": 231.6,
+  "tracks": 3100.7,
+  "streams": 2647.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": "Nakanai Mountains",
+   "m": 2290.0,
+   "at": [
+    151.83389,
+    -5.18694
+   ]
+  },
+  {
+   "name": null,
+   "m": 2254.0,
+   "at": [
+    151.82273,
+    -5.19498
+   ]
+  },
+  {
+   "name": null,
+   "m": 2224.5,
+   "at": [
+    151.3347,
+    -5.0505
+   ]
+  },
+  {
+   "name": "Mount Bamus",
+   "m": 2212.0,
+   "at": [
+    151.24166,
+    -5.19635
+   ]
+  },
+  {
+   "name": null,
+   "m": 2136.0,
+   "at": [
+    151.23084,
+    -5.45153
+   ]
+  },
+  {
+   "name": null,
+   "m": 2114.5,
+   "at": [
+    151.82874,
+    -5.16198
+   ]
+  },
+  {
+   "name": null,
+   "m": 2080.0,
+   "at": [
+    151.23033,
+    -5.43222
+   ]
+  },
+  {
+   "name": null,
+   "m": 2060.0,
+   "at": [
+    151.25659,
+    -5.4582
+   ]
+  },
+  {
+   "name": null,
+   "m": 2056.5,
+   "at": [
+    151.24835,
+    -5.48109
+   ]
+  },
+  {
+   "name": null,
+   "m": 2050.5,
+   "at": [
+    151.20818,
+    -5.4787
+   ]
+  }
+ ],
+ "extent_km": [
+  221.0,
+  210.2
+ ],
+ "bounds": [
+  150.6009,
+  -6.074,
+  152.497,
+  -4.0868
+ ],
+ "neighbors": [
+  [
+   "pg-westnewbritain",
+   "West New Britain Province",
+   "pg"
+  ]
+ ],
+ "sample": {
+  "name": "Nakanai Mountains",
+  "at": [
+   151.83389,
+   -5.18694
+  ]
+ }
+}

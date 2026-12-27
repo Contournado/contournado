@@ -1,0 +1,135 @@
+{
+ "code": "pg-nationalcapital",
+ "name": "National Capital District",
+ "capital": [
+  "Port Moresby"
+ ],
+ "area_km2": 266.5,
+ "mean_m": 57.3,
+ "high": {
+  "m": 406.0,
+  "at": [
+   147.12504,
+   -9.38411
+  ],
+  "name": "Tovobada Hill"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1113.6,
+  "trails": 26.9,
+  "tracks": 99.5,
+  "streams": 39.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": "Tovobada Hill",
+   "m": 406.0,
+   "at": [
+    147.12504,
+    -9.38411
+   ]
+  },
+  {
+   "name": "Huhundamo Hill",
+   "m": 393.5,
+   "at": [
+    147.09723,
+    -9.39461
+   ]
+  },
+  {
+   "name": null,
+   "m": 263.0,
+   "at": [
+    147.16556,
+    -9.44305
+   ]
+  },
+  {
+   "name": null,
+   "m": 248.0,
+   "at": [
+    147.1544,
+    -9.42645
+   ]
+  },
+  {
+   "name": null,
+   "m": 247.5,
+   "at": [
+    147.25945,
+    -9.41409
+   ]
+  },
+  {
+   "name": "Burns Peak",
+   "m": 243.5,
+   "at": [
+    147.16624,
+    -9.45778
+   ]
+  },
+  {
+   "name": null,
+   "m": 239.0,
+   "at": [
+    147.21791,
+    -9.48013
+   ]
+  },
+  {
+   "name": null,
+   "m": 238.5,
+   "at": [
+    147.28589,
+    -9.45304
+   ]
+  },
+  {
+   "name": null,
+   "m": 229.5,
+   "at": [
+    147.22461,
+    -9.51535
+   ]
+  },
+  {
+   "name": null,
+   "m": 227.0,
+   "at": [
+    147.20933,
+    -9.49317
+   ]
+  }
+ ],
+ "extent_km": [
+  21.0,
+  28.1
+ ],
+ "bounds": [
+  147.0407,
+  -9.541,
+  147.2969,
+  -9.3519
+ ],
+ "neighbors": [
+  [
+   "pg-central",
+   "Central Province",
+   "pg"
+  ]
+ ],
+ "sample": {
+  "name": "Tovobada Hill",
+  "at": [
+   147.12504,
+   -9.38411
+  ]
+ }
+}

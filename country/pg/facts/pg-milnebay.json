@@ -1,0 +1,151 @@
+{
+ "code": "pg-milnebay",
+ "name": "Milne Bay Province",
+ "wikidata": "Q874962",
+ "capital": [
+  "Alotau"
+ ],
+ "area_km2": 14222.4,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Alotau District",
+    "Esa'ala District",
+    "Kiriwina-Goodenough District",
+    "Samarai-Murua District"
+   ]
+  ]
+ ],
+ "mean_m": 374.3,
+ "high": {
+  "m": 3633.0,
+  "at": [
+   148.98259,
+   -9.70626
+  ]
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 1409.5,
+  "trails": 126.0,
+  "tracks": 1171.5,
+  "streams": 3027.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 76,
+ "summits": [
+  {
+   "name": null,
+   "m": 3633.0,
+   "at": [
+    148.98259,
+    -9.70626
+   ]
+  },
+  {
+   "name": null,
+   "m": 3554.5,
+   "at": [
+    149.02499,
+    -9.68697
+   ]
+  },
+  {
+   "name": null,
+   "m": 3432.0,
+   "at": [
+    148.97796,
+    -9.73232
+   ]
+  },
+  {
+   "name": null,
+   "m": 3379.0,
+   "at": [
+    148.97727,
+    -9.7467
+   ]
+  },
+  {
+   "name": null,
+   "m": 3221.5,
+   "at": [
+    149.00868,
+    -9.69391
+   ]
+  },
+  {
+   "name": null,
+   "m": 3017.0,
+   "at": [
+    148.9922,
+    -9.75414
+   ]
+  },
+  {
+   "name": null,
+   "m": 2970.5,
+   "at": [
+    149.29038,
+    -9.835
+   ]
+  },
+  {
+   "name": "Mount Tantam",
+   "m": 2896.0,
+   "at": [
+    149.05349,
+    -9.71574
+   ]
+  },
+  {
+   "name": null,
+   "m": 2839.5,
+   "at": [
+    149.56864,
+    -10.03453
+   ]
+  },
+  {
+   "name": null,
+   "m": 2799.5,
+   "at": [
+    149.09022,
+    -9.71439
+   ]
+  }
+ ],
+ "extent_km": [
+  373.0,
+  595.0
+ ],
+ "bounds": [
+  148.9719,
+  -11.6562,
+  154.3988,
+  -8.3019
+ ],
+ "neighbors": [
+  [
+   "pg-central",
+   "Central Province",
+   "pg"
+  ],
+  [
+   "pg-northernoro",
+   "Northern (Oro) Province",
+   "pg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   148.98259,
+   -9.70626
+  ]
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "code": "pg-bougainville",
+ "name": "Autonomous Region of Bougainville",
+ "wikidata": "Q18826",
+ "capital": [
+  "Buka"
+ ],
+ "area_km2": 9399.9,
+ "population": 367093,
+ "population_year": "2024",
+ "density_km2": 39.05,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Central Bougainville District",
+    "North Bougainville District",
+    "South Bougainville District"
+   ]
+  ]
+ ],
+ "mean_m": 375.3,
+ "high": {
+  "m": 2711.0,
+  "at": [
+   154.9952,
+   -5.90505
+  ],
+  "name": "Balbi"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 2073.0,
+  "trails": 438.2,
+  "tracks": 307.3,
+  "streams": 4078.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 32,
+ "summits": [
+  {
+   "name": "Balbi",
+   "m": 2711.0,
+   "at": [
+    154.9952,
+    -5.90505
+   ]
+  },
+  {
+   "name": "Sarau",
+   "m": 2700.0,
+   "at": [
+    154.98302,
+    -5.91444
+   ]
+  },
+  {
+   "name": null,
+   "m": 2672.0,
+   "at": [
+    155.00035,
+    -5.92145
+   ]
+  },
+  {
+   "name": "Viasito",
+   "m": 2651.0,
+   "at": [
+    154.99606,
+    -5.93459
+   ]
+  },
+  {
+   "name": null,
+   "m": 2561.5,
+   "at": [
+    155.01374,
+    -5.94228
+   ]
+  },
+  {
+   "name": null,
+   "m": 2375.0,
+   "at": [
+    155.00224,
+    -5.88269
+   ]
+  },
+  {
+   "name": "Takuan",
+   "m": 2252.0,
+   "at": [
+    155.60941,
+    -6.44333
+   ]
+  },
+  {
+   "name": "Taruka",
+   "m": 2218.5,
+   "at": [
+    155.58726,
+    -6.48086
+   ]
+  },
+  {
+   "name": "Tore",
+   "m": 2185.5,
+   "at": [
+    154.93512,
+    -5.83504
+   ]
+  },
+  {
+   "name": null,
+   "m": 2138.5,
+   "at": [
+    155.63052,
+    -6.45237
+   ]
+  }
+ ],
+ "extent_km": [
+  415.6,
+  602.3
+ ],
+ "bounds": [
+  154.0506,
+  -6.8971,
+  159.4818,
+  -3.1599
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Balbi",
+  "at": [
+   154.9952,
+   -5.90505
+  ]
+ }
+}

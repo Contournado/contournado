@@ -1,0 +1,172 @@
+{
+ "code": "pg-gulf",
+ "name": "Gulf Province",
+ "wikidata": "Q874980",
+ "capital": [
+  "Kerema"
+ ],
+ "area_km2": 34498.5,
+ "population": 158197,
+ "population_year": "",
+ "density_km2": 4.59,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Kerema District",
+    "Kikori District"
+   ]
+  ]
+ ],
+ "mean_m": 262.2,
+ "high": {
+  "m": 2729.5,
+  "at": [
+   145.80892,
+   -7.21203
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 919.4,
+  "trails": 130.9,
+  "tracks": 2826.3,
+  "streams": 8655.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 18,
+ "summits": [
+  {
+   "name": null,
+   "m": 2729.5,
+   "at": [
+    145.80892,
+    -7.21203
+   ]
+  },
+  {
+   "name": null,
+   "m": 2715.5,
+   "at": [
+    145.869,
+    -7.24796
+   ]
+  },
+  {
+   "name": null,
+   "m": 2688.0,
+   "at": [
+    145.86453,
+    -7.26124
+   ]
+  },
+  {
+   "name": null,
+   "m": 2649.5,
+   "at": [
+    146.00616,
+    -7.35063
+   ]
+  },
+  {
+   "name": null,
+   "m": 2622.5,
+   "at": [
+    145.85149,
+    -7.24983
+   ]
+  },
+  {
+   "name": null,
+   "m": 2597.0,
+   "at": [
+    145.78832,
+    -7.21628
+   ]
+  },
+  {
+   "name": null,
+   "m": 2569.0,
+   "at": [
+    145.85132,
+    -7.23604
+   ]
+  },
+  {
+   "name": null,
+   "m": 2434.5,
+   "at": [
+    145.852,
+    -7.30058
+   ]
+  },
+  {
+   "name": null,
+   "m": 2331.5,
+   "at": [
+    145.85732,
+    -7.32424
+   ]
+  },
+  {
+   "name": null,
+   "m": 2328.5,
+   "at": [
+    145.98641,
+    -7.36136
+   ]
+  }
+ ],
+ "extent_km": [
+  209.4,
+  402.5
+ ],
+ "bounds": [
+  143.0011,
+  -8.589,
+  146.6489,
+  -6.7056
+ ],
+ "neighbors": [
+  [
+   "pg-central",
+   "Central Province",
+   "pg"
+  ],
+  [
+   "pg-chimbusimbu",
+   "Chimbu (Simbu) Province",
+   "pg"
+  ],
+  [
+   "pg-easternhighlands",
+   "Eastern Highlands Province",
+   "pg"
+  ],
+  [
+   "pg-morobe",
+   "Morobe Province",
+   "pg"
+  ],
+  [
+   "pg-southernhighlands",
+   "Southern Highlands Province",
+   "pg"
+  ],
+  [
+   "pg-western",
+   "Western Province",
+   "pg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   145.80892,
+   -7.21203
+  ]
+ }
+}

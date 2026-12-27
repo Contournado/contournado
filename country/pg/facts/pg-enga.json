@@ -1,0 +1,171 @@
+{
+ "code": "pg-enga",
+ "name": "Enga Province",
+ "wikidata": "Q862584",
+ "capital": [
+  "Wabag"
+ ],
+ "area_km2": 11721.4,
+ "population": 571060,
+ "population_year": "2021",
+ "density_km2": 48.72,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Kandep District",
+    "Kompiam District",
+    "Lagaip/Pogera District",
+    "Wabag District",
+    "Wapenamanda District"
+   ]
+  ]
+ ],
+ "mean_m": 2225.0,
+ "high": {
+  "m": 3828.0,
+  "at": [
+   143.04809,
+   -5.50775
+  ],
+  "name": "Mount Kumbepara"
+ },
+ "low": {
+  "m": 149.5
+ },
+ "km": {
+  "roads": 1578.5,
+  "trails": 706.5,
+  "tracks": 129.9,
+  "streams": 3352.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": "Mount Kumbepara",
+   "m": 3828.0,
+   "at": [
+    143.04809,
+    -5.50775
+   ]
+  },
+  {
+   "name": null,
+   "m": 3815.0,
+   "at": [
+    143.06165,
+    -5.4975
+   ]
+  },
+  {
+   "name": "Mount Hagen",
+   "m": 3803.0,
+   "at": [
+    144.04853,
+    -5.74657
+   ]
+  },
+  {
+   "name": null,
+   "m": 3798.5,
+   "at": [
+    144.04046,
+    -5.73394
+   ]
+  },
+  {
+   "name": null,
+   "m": 3775.5,
+   "at": [
+    143.05633,
+    -5.51236
+   ]
+  },
+  {
+   "name": "Mount Kaijende",
+   "m": 3765.0,
+   "at": [
+    143.19709,
+    -5.47357
+   ]
+  },
+  {
+   "name": null,
+   "m": 3739.0,
+   "at": [
+    144.02827,
+    -5.72386
+   ]
+  },
+  {
+   "name": null,
+   "m": 3720.0,
+   "at": [
+    143.03367,
+    -5.50126
+   ]
+  },
+  {
+   "name": null,
+   "m": 3706.5,
+   "at": [
+    143.13237,
+    -5.54978
+   ]
+  },
+  {
+   "name": null,
+   "m": 3702.5,
+   "at": [
+    143.14147,
+    -5.54483
+   ]
+  }
+ ],
+ "extent_km": [
+  107.9,
+  166.2
+ ],
+ "bounds": [
+  142.7511,
+  -5.9778,
+  144.2512,
+  -5.0072
+ ],
+ "neighbors": [
+  [
+   "pg-eastsepik",
+   "East Sepik Province",
+   "pg"
+  ],
+  [
+   "pg-hela",
+   "Hela Province",
+   "pg"
+  ],
+  [
+   "pg-madang",
+   "Madang Province",
+   "pg"
+  ],
+  [
+   "pg-southernhighlands",
+   "Southern Highlands Province",
+   "pg"
+  ],
+  [
+   "pg-westernhighlands",
+   "Western Highlands Province",
+   "pg"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Kumbepara",
+  "at": [
+   143.04809,
+   -5.50775
+  ]
+ }
+}

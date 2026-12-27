@@ -1,0 +1,179 @@
+{
+ "code": "pg-madang",
+ "name": "Madang Province",
+ "wikidata": "Q326254",
+ "capital": [
+  "Madang"
+ ],
+ "area_km2": 28939.7,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Bogia District",
+    "Madang District",
+    "Middle Ramu District",
+    "Rai Coast District",
+    "Sumkar District",
+    "Usino Bundi District"
+   ]
+  ]
+ ],
+ "mean_m": 589.8,
+ "high": {
+  "m": 4462.0,
+  "at": [
+   145.02923,
+   -5.77971
+  ],
+  "name": "Mount Wilhelm"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3236.8,
+  "trails": 389.8,
+  "tracks": 1212.0,
+  "streams": 6442.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 28,
+ "summits": [
+  {
+   "name": "Mount Wilhelm",
+   "m": 4462.0,
+   "at": [
+    145.02923,
+    -5.77971
+   ]
+  },
+  {
+   "name": null,
+   "m": 4315.5,
+   "at": [
+    145.01687,
+    -5.75904
+   ]
+  },
+  {
+   "name": "Mount Boising",
+   "m": 4107.0,
+   "at": [
+    146.37523,
+    -5.95372
+   ]
+  },
+  {
+   "name": null,
+   "m": 3963.0,
+   "at": [
+    145.00726,
+    -5.73957
+   ]
+  },
+  {
+   "name": null,
+   "m": 3957.5,
+   "at": [
+    146.41471,
+    -5.9964
+   ]
+  },
+  {
+   "name": null,
+   "m": 3931.5,
+   "at": [
+    146.39188,
+    -5.98103
+   ]
+  },
+  {
+   "name": null,
+   "m": 3918.5,
+   "at": [
+    146.42261,
+    -5.96874
+   ]
+  },
+  {
+   "name": null,
+   "m": 3899.0,
+   "at": [
+    144.99249,
+    -5.71071
+   ]
+  },
+  {
+   "name": null,
+   "m": 3894.0,
+   "at": [
+    146.40183,
+    -5.98786
+   ]
+  },
+  {
+   "name": null,
+   "m": 3886.0,
+   "at": [
+    146.49161,
+    -5.99862
+   ]
+  }
+ ],
+ "extent_km": [
+  223.2,
+  360.1
+ ],
+ "bounds": [
+  143.9725,
+  -5.9986,
+  147.2193,
+  -3.9915
+ ],
+ "neighbors": [
+  [
+   "pg-chimbusimbu",
+   "Chimbu (Simbu) Province",
+   "pg"
+  ],
+  [
+   "pg-eastsepik",
+   "East Sepik Province",
+   "pg"
+  ],
+  [
+   "pg-easternhighlands",
+   "Eastern Highlands Province",
+   "pg"
+  ],
+  [
+   "pg-enga",
+   "Enga Province",
+   "pg"
+  ],
+  [
+   "pg-jiwaka",
+   "Jiwaka Province",
+   "pg"
+  ],
+  [
+   "pg-morobe",
+   "Morobe Province",
+   "pg"
+  ],
+  [
+   "pg-westernhighlands",
+   "Western Highlands Province",
+   "pg"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Wilhelm",
+  "at": [
+   145.02923,
+   -5.77971
+  ]
+ }
+}

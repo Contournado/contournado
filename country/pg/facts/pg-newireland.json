@@ -1,0 +1,139 @@
+{
+ "code": "pg-newireland",
+ "name": "New Ireland Province",
+ "wikidata": "Q838690",
+ "capital": [
+  "Kavieng"
+ ],
+ "area_km2": 9577.2,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Kavieng District",
+    "Namatanai District"
+   ]
+  ]
+ ],
+ "mean_m": 390.1,
+ "high": {
+  "m": 2317.5,
+  "at": [
+   152.93853,
+   -4.40058
+  ],
+  "name": "HP New Ireland"
+ },
+ "low": {
+  "m": -153.0
+ },
+ "km": {
+  "roads": 1757.7,
+  "trails": 108.7,
+  "tracks": 2043.9,
+  "streams": 851.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": "HP New Ireland",
+   "m": 2317.5,
+   "at": [
+    152.93853,
+    -4.40058
+   ]
+  },
+  {
+   "name": null,
+   "m": 2284.5,
+   "at": [
+    152.9145,
+    -4.36772
+   ]
+  },
+  {
+   "name": null,
+   "m": 2160.5,
+   "at": [
+    152.92737,
+    -4.33503
+   ]
+  },
+  {
+   "name": null,
+   "m": 2073.5,
+   "at": [
+    152.89184,
+    -4.31671
+   ]
+  },
+  {
+   "name": null,
+   "m": 2058.0,
+   "at": [
+    152.84841,
+    -4.16966
+   ]
+  },
+  {
+   "name": null,
+   "m": 2010.0,
+   "at": [
+    152.8975,
+    -4.33674
+   ]
+  },
+  {
+   "name": null,
+   "m": 1994.5,
+   "at": [
+    152.95106,
+    -4.34615
+   ]
+  },
+  {
+   "name": null,
+   "m": 1917.0,
+   "at": [
+    152.85699,
+    -4.53185
+   ]
+  },
+  {
+   "name": null,
+   "m": 1914.0,
+   "at": [
+    152.80549,
+    -4.54109
+   ]
+  },
+  {
+   "name": null,
+   "m": 1909.0,
+   "at": [
+    152.85991,
+    -4.5185
+   ]
+  }
+ ],
+ "extent_km": [
+  393.0,
+  471.0
+ ],
+ "bounds": [
+  149.5048,
+  -4.8487,
+  153.7421,
+  -1.3145
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "HP New Ireland",
+  "at": [
+   152.93853,
+   -4.40058
+  ]
+ }
+}

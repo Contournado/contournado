@@ -1,0 +1,168 @@
+{
+ "code": "pg-easternhighlands",
+ "name": "Eastern Highlands Province",
+ "wikidata": "Q849812",
+ "capital": [
+  "Goroka"
+ ],
+ "area_km2": 11148.7,
+ "population": 579825,
+ "population_year": "2011",
+ "density_km2": 52.01,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Daulo District",
+    "Goroka District",
+    "Henganofi District",
+    "Kainanatu District",
+    "Lufa District",
+    "Obura/Wonenara District",
+    "Okapa District",
+    "Unggai/Benna District"
+   ]
+  ]
+ ],
+ "mean_m": 1790.1,
+ "high": {
+  "m": 3652.5,
+  "at": [
+   145.11918,
+   -6.00101
+  ]
+ },
+ "low": {
+  "m": 286.0
+ },
+ "km": {
+  "roads": 2577.2,
+  "trails": 2580.5,
+  "tracks": 260.9,
+  "streams": 2393.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 24,
+ "summits": [
+  {
+   "name": null,
+   "m": 3652.5,
+   "at": [
+    145.11918,
+    -6.00101
+   ]
+  },
+  {
+   "name": "Mount Michael",
+   "m": 3628.0,
+   "at": [
+    145.31573,
+    -6.40512
+   ]
+  },
+  {
+   "name": null,
+   "m": 3596.0,
+   "at": [
+    145.30732,
+    -6.4012
+   ]
+  },
+  {
+   "name": null,
+   "m": 3539.5,
+   "at": [
+    145.98779,
+    -6.72522
+   ]
+  },
+  {
+   "name": null,
+   "m": 3530.5,
+   "at": [
+    145.48207,
+    -5.97591
+   ]
+  },
+  {
+   "name": null,
+   "m": 3497.0,
+   "at": [
+    146.00049,
+    -6.72522
+   ]
+  },
+  {
+   "name": null,
+   "m": 3470.0,
+   "at": [
+    145.15197,
+    -5.95184
+   ]
+  },
+  {
+   "name": null,
+   "m": 3464.5,
+   "at": [
+    145.18201,
+    -5.903
+   ]
+  },
+  {
+   "name": null,
+   "m": 3449.5,
+   "at": [
+    145.13669,
+    -5.95423
+   ]
+  },
+  {
+   "name": null,
+   "m": 3445.0,
+   "at": [
+    145.99963,
+    -6.77227
+   ]
+  }
+ ],
+ "extent_km": [
+  144.2,
+  127.8
+ ],
+ "bounds": [
+  144.9844,
+  -7.144,
+  146.1397,
+  -5.8473
+ ],
+ "neighbors": [
+  [
+   "pg-chimbusimbu",
+   "Chimbu (Simbu) Province",
+   "pg"
+  ],
+  [
+   "pg-gulf",
+   "Gulf Province",
+   "pg"
+  ],
+  [
+   "pg-madang",
+   "Madang Province",
+   "pg"
+  ],
+  [
+   "pg-morobe",
+   "Morobe Province",
+   "pg"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Michael",
+  "at": [
+   145.31573,
+   -6.40512
+  ]
+ }
+}

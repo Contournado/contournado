@@ -1,0 +1,166 @@
+{
+ "code": "pg-eastsepik",
+ "name": "East Sepik Province",
+ "wikidata": "Q690880",
+ "capital": [
+  "Wewak"
+ ],
+ "area_km2": 43563.2,
+ "population": 450530,
+ "population_year": "",
+ "density_km2": 10.34,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Ambunti/Drekikier District",
+    "Angoram District",
+    "Maprik District",
+    "Wewak District",
+    "Wosera Gawi District",
+    "Yangoru Saussia District"
+   ]
+  ]
+ ],
+ "mean_m": 221.0,
+ "high": {
+  "m": 3678.5,
+  "at": [
+   143.30764,
+   -5.15121
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 3887.8,
+  "trails": 3248.3,
+  "tracks": 2420.7,
+  "streams": 9790.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 30,
+ "summits": [
+  {
+   "name": null,
+   "m": 3678.5,
+   "at": [
+    143.30764,
+    -5.15121
+   ]
+  },
+  {
+   "name": null,
+   "m": 3645.0,
+   "at": [
+    143.29425,
+    -5.14677
+   ]
+  },
+  {
+   "name": null,
+   "m": 3640.5,
+   "at": [
+    143.27914,
+    -5.13548
+   ]
+  },
+  {
+   "name": null,
+   "m": 3569.0,
+   "at": [
+    143.32343,
+    -5.14642
+   ]
+  },
+  {
+   "name": null,
+   "m": 3511.5,
+   "at": [
+    143.02354,
+    -5.1283
+   ]
+  },
+  {
+   "name": null,
+   "m": 3454.0,
+   "at": [
+    143.21872,
+    -5.10608
+   ]
+  },
+  {
+   "name": null,
+   "m": 3428.5,
+   "at": [
+    143.1964,
+    -5.11821
+   ]
+  },
+  {
+   "name": null,
+   "m": 3403.5,
+   "at": [
+    143.20687,
+    -5.1136
+   ]
+  },
+  {
+   "name": null,
+   "m": 3340.5,
+   "at": [
+    143.2364,
+    -5.07974
+   ]
+  },
+  {
+   "name": null,
+   "m": 3333.5,
+   "at": [
+    143.03607,
+    -5.10932
+   ]
+  }
+ ],
+ "extent_km": [
+  218.6,
+  387.6
+ ],
+ "bounds": [
+  141.3427,
+  -5.1558,
+  144.8339,
+  -3.1903
+ ],
+ "neighbors": [
+  [
+   "pg-enga",
+   "Enga Province",
+   "pg"
+  ],
+  [
+   "pg-hela",
+   "Hela Province",
+   "pg"
+  ],
+  [
+   "pg-madang",
+   "Madang Province",
+   "pg"
+  ],
+  [
+   "pg-westsepiksandaun",
+   "West Sepik (Sandaun) Province",
+   "pg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   143.30764,
+   -5.15121
+  ]
+ }
+}

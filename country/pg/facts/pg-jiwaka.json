@@ -1,0 +1,157 @@
+{
+ "code": "pg-jiwaka",
+ "name": "Jiwaka Province",
+ "wikidata": "Q1400625",
+ "area_km2": 4864.6,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Anglimp/South Waghi District",
+    "Jimi District",
+    "North Waghi District"
+   ]
+  ]
+ ],
+ "mean_m": 1658.4,
+ "high": {
+  "m": 4463.0,
+  "at": [
+   145.02906,
+   -5.77971
+  ]
+ },
+ "low": {
+  "m": 291.0
+ },
+ "km": {
+  "roads": 1400.9,
+  "trails": 844.1,
+  "tracks": 384.4,
+  "streams": 1578.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": null,
+   "m": 4463.0,
+   "at": [
+    145.02906,
+    -5.77971
+   ]
+  },
+  {
+   "name": null,
+   "m": 4285.0,
+   "at": [
+    145.01824,
+    -5.78159
+   ]
+  },
+  {
+   "name": null,
+   "m": 4266.0,
+   "at": [
+    145.01584,
+    -5.76058
+   ]
+  },
+  {
+   "name": null,
+   "m": 4133.0,
+   "at": [
+    144.99026,
+    -5.77715
+   ]
+  },
+  {
+   "name": null,
+   "m": 4118.5,
+   "at": [
+    145.00348,
+    -5.75255
+   ]
+  },
+  {
+   "name": "Mount Kabangama",
+   "m": 4085.5,
+   "at": [
+    144.6157,
+    -6.06059
+   ]
+  },
+  {
+   "name": null,
+   "m": 3949.0,
+   "at": [
+    145.00674,
+    -5.73974
+   ]
+  },
+  {
+   "name": null,
+   "m": 3915.5,
+   "at": [
+    144.99198,
+    -5.71054
+   ]
+  },
+  {
+   "name": null,
+   "m": 3865.0,
+   "at": [
+    144.75783,
+    -6.10241
+   ]
+  },
+  {
+   "name": null,
+   "m": 3862.5,
+   "at": [
+    144.60608,
+    -6.04266
+   ]
+  }
+ ],
+ "extent_km": [
+  130.2,
+  83.3
+ ],
+ "bounds": [
+  144.277,
+  -6.4031,
+  145.0291,
+  -5.232
+ ],
+ "neighbors": [
+  [
+   "pg-chimbusimbu",
+   "Chimbu (Simbu) Province",
+   "pg"
+  ],
+  [
+   "pg-madang",
+   "Madang Province",
+   "pg"
+  ],
+  [
+   "pg-southernhighlands",
+   "Southern Highlands Province",
+   "pg"
+  ],
+  [
+   "pg-westernhighlands",
+   "Western Highlands Province",
+   "pg"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Kabangama",
+  "at": [
+   144.6157,
+   -6.06059
+  ]
+ }
+}
