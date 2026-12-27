@@ -1,0 +1,141 @@
+{
+ "code": "sb-ch",
+ "name": "Choiseul",
+ "wikidata": "Q399063",
+ "capital": [
+  "Taro Island"
+ ],
+ "capital_outside": true,
+ "area_km2": 3003.4,
+ "subdivisions": [
+  [
+   "Constituency",
+   [
+    "East Choiseul",
+    "North West Choiseul",
+    "South Choiseul"
+   ]
+  ]
+ ],
+ "mean_m": 215.3,
+ "high": {
+  "m": 987.5,
+  "at": [
+   157.00622,
+   -7.08479
+  ],
+  "name": "Mount Maetambe"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 119.4,
+  "trails": 28.8,
+  "tracks": 1093.1,
+  "streams": 522.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 26,
+ "summits": [
+  {
+   "name": "Mount Maetambe",
+   "m": 987.5,
+   "at": [
+    157.00622,
+    -7.08479
+   ]
+  },
+  {
+   "name": null,
+   "m": 907.5,
+   "at": [
+    156.92382,
+    -7.09808
+   ]
+  },
+  {
+   "name": null,
+   "m": 889.0,
+   "at": [
+    156.9082,
+    -7.10592
+   ]
+  },
+  {
+   "name": null,
+   "m": 854.5,
+   "at": [
+    157.12947,
+    -7.18955
+   ]
+  },
+  {
+   "name": null,
+   "m": 817.5,
+   "at": [
+    156.93343,
+    -7.13726
+   ]
+  },
+  {
+   "name": null,
+   "m": 801.5,
+   "at": [
+    156.95798,
+    -7.06282
+   ]
+  },
+  {
+   "name": null,
+   "m": 779.5,
+   "at": [
+    157.08638,
+    -7.14833
+   ]
+  },
+  {
+   "name": null,
+   "m": 779.5,
+   "at": [
+    157.07814,
+    -7.15719
+   ]
+  },
+  {
+   "name": null,
+   "m": 776.5,
+   "at": [
+    157.07797,
+    -7.1393
+   ]
+  },
+  {
+   "name": null,
+   "m": 773.5,
+   "at": [
+    157.18509,
+    -7.2403
+   ]
+  }
+ ],
+ "extent_km": [
+  97.3,
+  149.2
+ ],
+ "bounds": [
+  156.4466,
+  -7.4748,
+  157.7974,
+  -6.5999
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Mount Maetambe",
+  "at": [
+   157.00622,
+   -7.08479
+  ]
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "code": "sb-ct",
+ "name": "Capital Territory (Honiara)",
+ "area_km2": 30.3,
+ "subdivisions": [
+  [
+   "Constituency",
+   [
+    "Central Honiara",
+    "East Honiara"
+   ]
+  ]
+ ],
+ "mean_m": 38.3,
+ "high": {
+  "m": 170.0,
+  "at": [
+   159.97888,
+   -9.45964
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 120.5,
+  "trails": 23.3,
+  "tracks": 18.7,
+  "streams": 15.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 170.0,
+   "at": [
+    159.97888,
+    -9.45964
+   ]
+  },
+  {
+   "name": null,
+   "m": 142.5,
+   "at": [
+    159.96514,
+    -9.45389
+   ]
+  },
+  {
+   "name": null,
+   "m": 84.5,
+   "at": [
+    159.94746,
+    -9.43865
+   ]
+  },
+  {
+   "name": null,
+   "m": 83.5,
+   "at": [
+    159.98059,
+    -9.44237
+   ]
+  },
+  {
+   "name": null,
+   "m": 72.5,
+   "at": [
+    160.01973,
+    -9.46489
+   ]
+  },
+  {
+   "name": null,
+   "m": 71.5,
+   "at": [
+    160.03329,
+    -9.46252
+   ]
+  },
+  {
+   "name": null,
+   "m": 55.5,
+   "at": [
+    160.02437,
+    -9.44627
+   ]
+  }
+ ],
+ "extent_km": [
+  5.0,
+  11.2
+ ],
+ "bounds": [
+  159.9397,
+  -9.4674,
+  160.042,
+  -9.4221
+ ],
+ "neighbors": [
+  [
+   "sb-gu",
+   "Guadalcanal",
+   "sb"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   159.97888,
+   -9.45964
+  ]
+ }
+}

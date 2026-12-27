@@ -1,0 +1,146 @@
+{
+ "code": "sb-we",
+ "name": "Western",
+ "wikidata": "Q150325",
+ "capital": [
+  "Gizo"
+ ],
+ "area_km2": 5191.8,
+ "subdivisions": [
+  [
+   "Constituency",
+   [
+    "Gizo-Kolombangara",
+    "Marovo",
+    "North New Georgia",
+    "North Vella la Vella",
+    "Ranongga-Simbo",
+    "Shortland Islands",
+    "South New Georgia-Rendova",
+    "South Vella la Vella",
+    "West New Georgia-Vonavona"
+   ]
+  ]
+ ],
+ "mean_m": 183.2,
+ "high": {
+  "m": 1766.5,
+  "at": [
+   157.0766,
+   -7.95171
+  ],
+  "name": "Kolombangara"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 705.7,
+  "trails": 57.9,
+  "tracks": 3809.6,
+  "streams": 727.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": "Kolombangara",
+   "m": 1766.5,
+   "at": [
+    157.0766,
+    -7.95171
+   ]
+  },
+  {
+   "name": null,
+   "m": 1683.0,
+   "at": [
+    157.06201,
+    -7.98979
+   ]
+  },
+  {
+   "name": null,
+   "m": 1654.5,
+   "at": [
+    157.08947,
+    -7.9682
+   ]
+  },
+  {
+   "name": null,
+   "m": 1548.0,
+   "at": [
+    157.05857,
+    -7.95324
+   ]
+  },
+  {
+   "name": null,
+   "m": 1535.0,
+   "at": [
+    157.10046,
+    -7.95137
+   ]
+  },
+  {
+   "name": null,
+   "m": 1508.0,
+   "at": [
+    157.05239,
+    -7.97806
+   ]
+  },
+  {
+   "name": null,
+   "m": 1071.0,
+   "at": [
+    157.98245,
+    -8.6865
+   ]
+  },
+  {
+   "name": null,
+   "m": 1067.0,
+   "at": [
+    157.99756,
+    -8.68769
+   ]
+  },
+  {
+   "name": null,
+   "m": 1043.5,
+   "at": [
+    157.35297,
+    -8.46923
+   ]
+  },
+  {
+   "name": null,
+   "m": 1015.5,
+   "at": [
+    157.97078,
+    -8.69481
+   ]
+  }
+ ],
+ "extent_km": [
+  224.8,
+  303.1
+ ],
+ "bounds": [
+  155.508,
+  -8.8368,
+  158.2567,
+  -6.8152
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Kolombangara",
+  "at": [
+   157.0766,
+   -7.95171
+  ]
+ }
+}

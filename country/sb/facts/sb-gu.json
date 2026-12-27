@@ -1,0 +1,155 @@
+{
+ "code": "sb-gu",
+ "name": "Guadalcanal",
+ "wikidata": "Q760888",
+ "capital": [
+  "Honiara"
+ ],
+ "area_km2": 5316.6,
+ "population": 93613,
+ "population_year": "2009",
+ "density_km2": 17.61,
+ "subdivisions": [
+  [
+   "Constituency",
+   [
+    "Central Guadalcanal",
+    "East Guadalcanal",
+    "East-Central",
+    "North Guadalcanal",
+    "North West Guadalcanl",
+    "North-East",
+    "South Guadalcanal",
+    "West Guadalcanal",
+    "West Honiara"
+   ]
+  ]
+ ],
+ "mean_m": 415.9,
+ "high": {
+  "m": 2322.5,
+  "at": [
+   160.06213,
+   -9.70356
+  ],
+  "name": "Mount Popomanaseu"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 651.4,
+  "trails": 108.8,
+  "tracks": 2085.8,
+  "streams": 2017.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": "Mount Popomanaseu",
+   "m": 2322.5,
+   "at": [
+    160.06213,
+    -9.70356
+   ]
+  },
+  {
+   "name": null,
+   "m": 2321.0,
+   "at": [
+    160.05544,
+    -9.69662
+   ]
+  },
+  {
+   "name": null,
+   "m": 2288.5,
+   "at": [
+    160.03175,
+    -9.7264
+   ]
+  },
+  {
+   "name": null,
+   "m": 2067.5,
+   "at": [
+    160.07621,
+    -9.71659
+   ]
+  },
+  {
+   "name": null,
+   "m": 2041.0,
+   "at": [
+    160.03381,
+    -9.68596
+   ]
+  },
+  {
+   "name": null,
+   "m": 1959.5,
+   "at": [
+    159.99381,
+    -9.73858
+   ]
+  },
+  {
+   "name": null,
+   "m": 1948.0,
+   "at": [
+    159.99862,
+    -9.6736
+   ]
+  },
+  {
+   "name": null,
+   "m": 1924.5,
+   "at": [
+    160.50725,
+    -9.78409
+   ]
+  },
+  {
+   "name": null,
+   "m": 1913.0,
+   "at": [
+    160.15792,
+    -9.71168
+   ]
+  },
+  {
+   "name": null,
+   "m": 1912.0,
+   "at": [
+    159.97544,
+    -9.6555
+   ]
+  }
+ ],
+ "extent_km": [
+  76.7,
+  135.5
+ ],
+ "bounds": [
+  159.5921,
+  -9.9371,
+  160.8263,
+  -9.2477
+ ],
+ "neighbors": [
+  [
+   "sb-ct",
+   "Capital Territory (Honiara)",
+   "sb"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Popomanaseu",
+  "at": [
+   160.06213,
+   -9.70356
+  ]
+ }
+}
