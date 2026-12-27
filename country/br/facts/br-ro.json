@@ -1,0 +1,223 @@
+{
+ "code": "br-ro",
+ "name": "Rondonia",
+ "wikidata": "Q43235",
+ "capital": [
+  "Porto Velho"
+ ],
+ "area_km2": 240407.5,
+ "population": 1581196,
+ "population_year": "2022",
+ "density_km2": 6.58,
+ "subdivisions": [
+  [
+   "municipality",
+   [
+    "Alta Floresta D'Oeste",
+    "Alto Alegre dos Parecis",
+    "Alto Paraíso",
+    "Alvorada D'Oeste",
+    "Ariquemes",
+    "Buritis",
+    "Cabixi",
+    "Cacaulândia",
+    "Cacoal",
+    "Campo Novo de Rondônia",
+    "Candeias do Jamari",
+    "Castanheiras",
+    "Cerejeiras",
+    "Chupinguaia",
+    "Colorado do Oeste",
+    "Corumbiara",
+    "Costa Marques",
+    "Cujubim",
+    "Espigão D'Oeste",
+    "Governador Jorge Teixeira",
+    "Guajará-Mirim",
+    "Itapuã do Oeste",
+    "Jaru",
+    "Ji-Paraná",
+    "Machadinho D'Oeste",
+    "Ministro Andreazza",
+    "Mirante da Serra",
+    "Monte Negro",
+    "Nova Brasilândia D'Oeste",
+    "Nova Mamoré",
+    "Nova União",
+    "Novo Horizonte do Oeste",
+    "Ouro Preto do Oeste",
+    "Parecis",
+    "Pimenta Bueno",
+    "Pimenteiras do Oeste",
+    "Porto Velho",
+    "Presidente Médici",
+    "Primavera de Rondônia",
+    "Rio Crespo",
+    "Rolim de Moura",
+    "Santa Luzia D'Oeste",
+    "Seringueiras",
+    "São Felipe D'Oeste",
+    "São Francisco do Guaporé",
+    "São Miguel do Guaporé",
+    "Teixeirópolis",
+    "Theobroma",
+    "Urupá",
+    "Vale do Anari",
+    "Vale do Paraíso",
+    "Vilhena"
+   ]
+  ]
+ ],
+ "mean_m": 204.5,
+ "high": {
+  "m": 1114.0,
+  "at": [
+   -63.57762,
+   -10.83187
+  ],
+  "name": "Pico do Tracuá"
+ },
+ "low": {
+  "m": 38.5
+ },
+ "km": {
+  "roads": 54575.6,
+  "trails": 675.5,
+  "tracks": 5527.9,
+  "streams": 17796.6,
+  "rail": 1.5
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 53,
+ "summits": [
+  {
+   "name": "Pico do Tracuá",
+   "m": 1114.0,
+   "at": [
+    -63.57762,
+    -10.83187
+   ]
+  },
+  {
+   "name": null,
+   "m": 1097.5,
+   "at": [
+    -63.59393,
+    -10.83457
+   ]
+  },
+  {
+   "name": null,
+   "m": 1085.0,
+   "at": [
+    -63.57196,
+    -10.84907
+   ]
+  },
+  {
+   "name": null,
+   "m": 1060.0,
+   "at": [
+    -63.57144,
+    -10.86963
+   ]
+  },
+  {
+   "name": null,
+   "m": 1027.5,
+   "at": [
+    -63.58071,
+    -10.89138
+   ]
+  },
+  {
+   "name": null,
+   "m": 1027.0,
+   "at": [
+    -63.59822,
+    -10.86711
+   ]
+  },
+  {
+   "name": null,
+   "m": 991.0,
+   "at": [
+    -63.57814,
+    -10.99554
+   ]
+  },
+  {
+   "name": null,
+   "m": 989.0,
+   "at": [
+    -63.60732,
+    -10.91043
+   ]
+  },
+  {
+   "name": null,
+   "m": 976.5,
+   "at": [
+    -63.63564,
+    -10.84131
+   ]
+  },
+  {
+   "name": null,
+   "m": 976.5,
+   "at": [
+    -63.58775,
+    -11.00127
+   ]
+  }
+ ],
+ "extent_km": [
+  644.5,
+  765.3
+ ],
+ "bounds": [
+  -66.7721,
+  -13.6896,
+  -59.7731,
+  -7.8942
+ ],
+ "neighbors": [
+  [
+   "br-ac",
+   "Acre",
+   "br"
+  ],
+  [
+   "br-am",
+   "Amazonas",
+   "br"
+  ],
+  [
+   "br-mt",
+   "Mato Grosso",
+   "br"
+  ],
+  [
+   "bo-b",
+   "Beni",
+   "bo"
+  ],
+  [
+   "bo-n",
+   "Pando",
+   "bo"
+  ],
+  [
+   "bo-s",
+   "Santa Cruz",
+   "bo"
+  ]
+ ],
+ "sample": {
+  "name": "Pico do Tracuá",
+  "at": [
+   -63.57762,
+   -10.83187
+  ]
+ }
+}

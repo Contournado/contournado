@@ -1,0 +1,186 @@
+{
+ "code": "br-rr",
+ "name": "Roraima",
+ "wikidata": "Q42508",
+ "capital": [
+  "Boa Vista"
+ ],
+ "area_km2": 222551.3,
+ "population": 761012,
+ "population_year": "2026",
+ "density_km2": 3.42,
+ "subdivisions": [
+  [
+   "municipality",
+   [
+    "Alto Alegre",
+    "Amajari",
+    "Boa Vista",
+    "Bonfim",
+    "Cantá",
+    "Caracaraí",
+    "Caroebe",
+    "Iracema",
+    "Mucajaí",
+    "Normandia",
+    "Pacaraima",
+    "Rorainópolis",
+    "São João da Baliza",
+    "São Luiz",
+    "Uiramutã"
+   ]
+  ]
+ ],
+ "mean_m": 236.5,
+ "high": {
+  "m": 2206.5,
+  "at": [
+   -60.61921,
+   5.00468
+  ],
+  "name": "Arabopo Tepuy"
+ },
+ "low": {
+  "m": 15.0
+ },
+ "km": {
+  "roads": 16853.4,
+  "trails": 1216.4,
+  "tracks": 4040.2,
+  "streams": 22839.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 83,
+ "summits": [
+  {
+   "name": "Arabopo Tepuy",
+   "m": 2206.5,
+   "at": [
+    -60.61921,
+    5.00468
+   ]
+  },
+  {
+   "name": "Mt. Uei",
+   "m": 2204.5,
+   "at": [
+    -60.61028,
+    5.0334
+   ]
+  },
+  {
+   "name": "Serra da Mocidade",
+   "m": 1991.5,
+   "at": [
+    -61.79286,
+    1.7463
+   ]
+  },
+  {
+   "name": null,
+   "m": 1846.0,
+   "at": [
+    -61.7817,
+    1.76328
+   ]
+  },
+  {
+   "name": "Serra do Pacu",
+   "m": 1837.0,
+   "at": [
+    -62.17412,
+    1.52889
+   ]
+  },
+  {
+   "name": null,
+   "m": 1831.0,
+   "at": [
+    -60.73045,
+    5.16284
+   ]
+  },
+  {
+   "name": null,
+   "m": 1753.0,
+   "at": [
+    -61.75063,
+    1.71833
+   ]
+  },
+  {
+   "name": null,
+   "m": 1741.5,
+   "at": [
+    -64.16762,
+    3.20453
+   ]
+  },
+  {
+   "name": null,
+   "m": 1724.0,
+   "at": [
+    -64.5506,
+    3.92531
+   ]
+  },
+  {
+   "name": null,
+   "m": 1694.5,
+   "at": [
+    -64.63368,
+    3.97309
+   ]
+  }
+ ],
+ "extent_km": [
+  734.9,
+  660.2
+ ],
+ "bounds": [
+  -64.8112,
+  -1.429,
+  -58.8772,
+  5.1799
+ ],
+ "neighbors": [
+  [
+   "br-am",
+   "Amazonas",
+   "br"
+  ],
+  [
+   "br-pa",
+   "Para",
+   "br"
+  ],
+  [
+   "ve-z",
+   "Amazonas",
+   "ve"
+  ],
+  [
+   "ve-f",
+   "Bolívar",
+   "ve"
+  ],
+  [
+   "gy-pt",
+   "Potaro-Siparuni",
+   "gy"
+  ],
+  [
+   "gy-ut",
+   "Upper Takutu-Upper Essequibo",
+   "gy"
+  ]
+ ],
+ "sample": {
+  "name": "Serra da Mocidade",
+  "at": [
+   -61.79286,
+   1.7463
+  ]
+ }
+}
