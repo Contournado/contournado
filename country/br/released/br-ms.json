@@ -1,0 +1,67 @@
+{
+ "code": "br-ms",
+ "name": "Mato Grosso do Sul",
+ "bounds": [
+  -58.13047,
+  -24.08386,
+  -50.94078,
+  -17.18173
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "br-ms-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 173770457,
+   "sha256": "edfd43175bbe5d917c562eb99900440b095a389531b3209c38a5e887bfb373f0"
+  },
+  {
+   "name": "br-ms-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 259079458,
+   "sha256": "948f1c77c84f4264e8eae210dd66f0f06c0c923e6ac76919f27f8edeca5ad1b4"
+  },
+  {
+   "name": "br-ms-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 540733594,
+   "sha256": "39b104f6c6889d9891a8cee4453dd089efcb9f2d88bbc2502224904ce96f3492"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "geoBoundaries, Wikimedia Commons, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution 2.5 Generic",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BRA/ADM1/geoBoundaries-BRA-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
