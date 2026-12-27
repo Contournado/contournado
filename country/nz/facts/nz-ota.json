@@ -1,0 +1,160 @@
+{
+ "code": "nz-ota",
+ "name": "Otago Region",
+ "wikidata": "Q692912",
+ "capital": [
+  "Dunedin"
+ ],
+ "area_km2": 31870.1,
+ "population": 253900,
+ "population_year": "2025",
+ "density_km2": 7.97,
+ "subdivisions": [
+  [
+   "Territorial Authorities",
+   [
+    "Central Otago District",
+    "Clutha District",
+    "Dunedin City",
+    "Queenstown-Lakes District"
+   ]
+  ]
+ ],
+ "mean_m": 651.1,
+ "high": {
+  "m": 2797.0,
+  "at": [
+   168.4102,
+   -44.62242
+  ],
+  "name": "East Peak"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 11119.4,
+  "trails": 3731.5,
+  "tracks": 5395.3,
+  "streams": 8743.5,
+  "rail": 347.9
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 660,
+ "summits": [
+  {
+   "name": "East Peak",
+   "m": 2797.0,
+   "at": [
+    168.4102,
+    -44.62242
+   ]
+  },
+  {
+   "name": "West Peak",
+   "m": 2780.0,
+   "at": [
+    168.39492,
+    -44.62645
+   ]
+  },
+  {
+   "name": "Rob Roy Peak",
+   "m": 2609.0,
+   "at": [
+    168.72674,
+    -44.45148
+   ]
+  },
+  {
+   "name": "Mount Avalanche",
+   "m": 2594.0,
+   "at": [
+    168.74099,
+    -44.42194
+   ]
+  },
+  {
+   "name": "Mount Edward",
+   "m": 2583.0,
+   "at": [
+    168.58426,
+    -44.46582
+   ]
+  },
+  {
+   "name": "Mount Head",
+   "m": 2572.0,
+   "at": [
+    168.43011,
+    -44.55653
+   ]
+  },
+  {
+   "name": "Mount Pollux",
+   "m": 2536.5,
+   "at": [
+    168.87368,
+    -44.23234
+   ]
+  },
+  {
+   "name": "Hinemakawe / Mount Castor",
+   "m": 2518.5,
+   "at": [
+    168.88398,
+    -44.22115
+   ]
+  },
+  {
+   "name": null,
+   "m": 2513.0,
+   "at": [
+    168.61035,
+    -44.43616
+   ]
+  },
+  {
+   "name": "Sir William Peak",
+   "m": 2497.5,
+   "at": [
+    168.40333,
+    -44.59236
+   ]
+  }
+ ],
+ "extent_km": [
+  298.3,
+  237.1
+ ],
+ "bounds": [
+  168.1164,
+  -46.6381,
+  171.1442,
+  -43.9554
+ ],
+ "neighbors": [
+  [
+   "nz-can",
+   "Canterbury Region",
+   "nz"
+  ],
+  [
+   "nz-stl",
+   "Southland Region",
+   "nz"
+  ],
+  [
+   "nz-wtc",
+   "West Coast Region",
+   "nz"
+  ]
+ ],
+ "sample": {
+  "name": "East Peak",
+  "at": [
+   168.4102,
+   -44.62242
+  ]
+ }
+}

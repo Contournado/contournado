@@ -1,0 +1,153 @@
+{
+ "code": "nz-tki",
+ "name": "Taranaki Region",
+ "wikidata": "Q140207",
+ "capital": [
+  "Stratford"
+ ],
+ "area_km2": 7257.4,
+ "population": 130300,
+ "population_year": "2025",
+ "density_km2": 17.95,
+ "subdivisions": [
+  [
+   "Territorial Authorities",
+   [
+    "New Plymouth District",
+    "South Taranaki District"
+   ]
+  ]
+ ],
+ "mean_m": 222.1,
+ "high": {
+  "m": 2513.0,
+  "at": [
+   174.06386,
+   -39.29611
+  ],
+  "name": "Taranaki Maunga"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 4086.1,
+  "trails": 613.2,
+  "tracks": 741.5,
+  "streams": 5291.8,
+  "rail": 200.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 168,
+ "summits": [
+  {
+   "name": "Taranaki Maunga",
+   "m": 2513.0,
+   "at": [
+    174.06386,
+    -39.29611
+   ]
+  },
+  {
+   "name": "Pouākai",
+   "m": 1397.0,
+   "at": [
+    174.01425,
+    -39.2379
+   ]
+  },
+  {
+   "name": "Hump",
+   "m": 1293.5,
+   "at": [
+    174.03674,
+    -39.23963
+   ]
+  },
+  {
+   "name": "Henry Peak",
+   "m": 1220.0,
+   "at": [
+    174.0606,
+    -39.24202
+   ]
+  },
+  {
+   "name": "Te Mapou",
+   "m": 743.5,
+   "at": [
+    174.86947,
+    -39.35719
+   ]
+  },
+  {
+   "name": "Whakaihuwaka Maunga",
+   "m": 729.5,
+   "at": [
+    174.81282,
+    -39.31364
+   ]
+  },
+  {
+   "name": null,
+   "m": 726.5,
+   "at": [
+    174.83634,
+    -39.36476
+   ]
+  },
+  {
+   "name": null,
+   "m": 724.5,
+   "at": [
+    174.89076,
+    -39.36025
+   ]
+  },
+  {
+   "name": null,
+   "m": 723.5,
+   "at": [
+    174.85333,
+    -39.34299
+   ]
+  },
+  {
+   "name": null,
+   "m": 716.0,
+   "at": [
+    174.84046,
+    -39.35281
+   ]
+  }
+ ],
+ "extent_km": [
+  129.2,
+  106.9
+ ],
+ "bounds": [
+  173.7515,
+  -39.8688,
+  174.9918,
+  -38.7065
+ ],
+ "neighbors": [
+  [
+   "nz-mwt",
+   "Manawatu-Wanganui Region",
+   "nz"
+  ],
+  [
+   "nz-wko",
+   "Waikato Region",
+   "nz"
+  ]
+ ],
+ "sample": {
+  "name": "Taranaki Maunga",
+  "at": [
+   174.06386,
+   -39.29611
+  ]
+ }
+}

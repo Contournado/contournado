@@ -1,0 +1,136 @@
+{
+ "code": "mh-all",
+ "name": "Marshall Islands",
+ "wikidata": "Q709",
+ "capital": [
+  "Majuro"
+ ],
+ "area_km2": 6526.5,
+ "population": 53127,
+ "population_year": "2017",
+ "density_km2": 8.14,
+ "mean_m": 0.1,
+ "high": {
+  "m": 10.0,
+  "at": [
+   172.16203,
+   5.889
+  ],
+  "name": "Likiep Atoll",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Pacific Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 173.6,
+  "trails": 94.7,
+  "tracks": 85.5,
+  "streams": 0.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": "Likiep Atoll",
+   "m": 10.0,
+   "at": [
+    172.16203,
+    5.889
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.5,
+   "at": [
+    168.2569,
+    7.75649
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.5,
+   "at": [
+    169.4266,
+    5.95115
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.5,
+   "at": [
+    171.73322,
+    6.09558
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.5,
+   "at": [
+    168.09125,
+    5.6364
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.5,
+   "at": [
+    172.06367,
+    6.01296
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.5,
+   "at": [
+    172.1428,
+    5.90932
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.0,
+   "at": [
+    168.54753,
+    7.43864
+   ]
+  },
+  {
+   "name": null,
+   "m": 20.5,
+   "at": [
+    168.63919,
+    7.33718
+   ]
+  },
+  {
+   "name": null,
+   "m": 20.5,
+   "at": [
+    170.07308,
+    9.01183
+   ]
+  }
+ ],
+ "extent_km": [
+  1118.6,
+  1232.2
+ ],
+ "bounds": [
+  160.9466,
+  4.573,
+  172.1727,
+  14.6324
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Likiep Atoll",
+  "at": [
+   172.16203,
+   5.889
+  ]
+ }
+}

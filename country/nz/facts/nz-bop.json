@@ -1,0 +1,163 @@
+{
+ "code": "nz-bop",
+ "name": "Bay of Plenty Region",
+ "wikidata": "Q2192924",
+ "capital": [
+  "Whakatāne"
+ ],
+ "area_km2": 12255.6,
+ "population": 351500,
+ "population_year": "2025",
+ "density_km2": 28.68,
+ "subdivisions": [
+  [
+   "Territorial Authorities",
+   [
+    "Area Outside Territorial Authority",
+    "Kawerau District",
+    "Rotorua District",
+    "Tauranga City",
+    "Western Bay of Plenty District",
+    "Whakatane District",
+    "Ōpōtiki District"
+   ]
+  ]
+ ],
+ "mean_m": 375.0,
+ "high": {
+  "m": 1473.5,
+  "at": [
+   177.93517,
+   -37.88372
+  ],
+  "name": "Puketauhinu"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 5264.9,
+  "trails": 2271.2,
+  "tracks": 7108.0,
+  "streams": 12586.9,
+  "rail": 195.2
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 392,
+ "summits": [
+  {
+   "name": "Puketauhinu",
+   "m": 1473.5,
+   "at": [
+    177.93517,
+    -37.88372
+   ]
+  },
+  {
+   "name": null,
+   "m": 1468.0,
+   "at": [
+    177.81346,
+    -38.07019
+   ]
+  },
+  {
+   "name": null,
+   "m": 1465.0,
+   "at": [
+    177.9168,
+    -37.98148
+   ]
+  },
+  {
+   "name": null,
+   "m": 1453.5,
+   "at": [
+    177.82119,
+    -38.06046
+   ]
+  },
+  {
+   "name": null,
+   "m": 1432.0,
+   "at": [
+    177.86187,
+    -38.10977
+   ]
+  },
+  {
+   "name": "Whanokao",
+   "m": 1426.0,
+   "at": [
+    177.97225,
+    -37.84496
+   ]
+  },
+  {
+   "name": null,
+   "m": 1407.5,
+   "at": [
+    177.79716,
+    -38.03747
+   ]
+  },
+  {
+   "name": null,
+   "m": 1402.0,
+   "at": [
+    177.80231,
+    -38.04639
+   ]
+  },
+  {
+   "name": null,
+   "m": 1395.0,
+   "at": [
+    177.84368,
+    -38.07316
+   ]
+  },
+  {
+   "name": null,
+   "m": 1381.5,
+   "at": [
+    177.89929,
+    -37.95712
+   ]
+  }
+ ],
+ "extent_km": [
+  193.2,
+  201.5
+ ],
+ "bounds": [
+  175.8059,
+  -39.0051,
+  178.1076,
+  -37.2674
+ ],
+ "neighbors": [
+  [
+   "nz-gis",
+   "Gisborne Region",
+   "nz"
+  ],
+  [
+   "nz-hkb",
+   "Hawke's Bay Region",
+   "nz"
+  ],
+  [
+   "nz-wko",
+   "Waikato Region",
+   "nz"
+  ]
+ ],
+ "sample": {
+  "name": "Puketauhinu",
+  "at": [
+   177.93517,
+   -37.88372
+  ]
+ }
+}

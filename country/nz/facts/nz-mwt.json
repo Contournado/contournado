@@ -1,0 +1,170 @@
+{
+ "code": "nz-mwt",
+ "name": "Manawatu-Wanganui Region",
+ "wikidata": "Q139907",
+ "capital": [
+  "Palmerston North"
+ ],
+ "also": "Manawatū-Whanganui Region",
+ "area_km2": 22211.5,
+ "population": 260700,
+ "population_year": "2025",
+ "density_km2": 11.74,
+ "subdivisions": [
+  [
+   "Territorial Authorities",
+   [
+    "Horowhenua District",
+    "Manawatu District",
+    "Palmerston North City",
+    "Rangitikei District",
+    "Ruapehu District",
+    "Stratford District",
+    "Tararua District",
+    "Whanganui District"
+   ]
+  ]
+ ],
+ "mean_m": 411.3,
+ "high": {
+  "m": 2789.0,
+  "at": [
+   175.56247,
+   -39.28947
+  ],
+  "name": "Tahurangi"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 9918.7,
+  "trails": 1755.9,
+  "tracks": 4158.9,
+  "streams": 11718.9,
+  "rail": 656.1
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 588,
+ "summits": [
+  {
+   "name": "Tahurangi",
+   "m": 2789.0,
+   "at": [
+    175.56247,
+    -39.28947
+   ]
+  },
+  {
+   "name": null,
+   "m": 2743.5,
+   "at": [
+    175.55783,
+    -39.27578
+   ]
+  },
+  {
+   "name": "Mount Ngāuruhoe",
+   "m": 2274.0,
+   "at": [
+    175.63285,
+    -39.15901
+   ]
+  },
+  {
+   "name": "Mount Tongariro",
+   "m": 1963.0,
+   "at": [
+    175.6356,
+    -39.12985
+   ]
+  },
+  {
+   "name": "Mangaweka",
+   "m": 1729.5,
+   "at": [
+    176.08552,
+    -39.81769
+   ]
+  },
+  {
+   "name": "Makorako",
+   "m": 1724.0,
+   "at": [
+    176.04415,
+    -39.15688
+   ]
+  },
+  {
+   "name": "Hikurangi",
+   "m": 1706.5,
+   "at": [
+    176.09101,
+    -39.79673
+   ]
+  },
+  {
+   "name": "Rangioteatua / Te Ranga-a-te-Atua",
+   "m": 1706.0,
+   "at": [
+    176.13719,
+    -39.82415
+   ]
+  },
+  {
+   "name": "Te Hekenga",
+   "m": 1699.5,
+   "at": [
+    176.1032,
+    -39.88266
+   ]
+  },
+  {
+   "name": "Taumataomekura / Te Taumata-a-Mekura",
+   "m": 1689.5,
+   "at": [
+    176.1099,
+    -39.89057
+   ]
+  }
+ ],
+ "extent_km": [
+  256.8,
+  167.9
+ ],
+ "bounds": [
+  174.6752,
+  -40.7796,
+  176.633,
+  -38.4703
+ ],
+ "neighbors": [
+  [
+   "nz-hkb",
+   "Hawke's Bay Region",
+   "nz"
+  ],
+  [
+   "nz-tki",
+   "Taranaki Region",
+   "nz"
+  ],
+  [
+   "nz-wko",
+   "Waikato Region",
+   "nz"
+  ],
+  [
+   "nz-wgn",
+   "Wellington Region",
+   "nz"
+  ]
+ ],
+ "sample": {
+  "name": "Palmerston North",
+  "at": [
+   175.60951,
+   -40.35491
+  ]
+ }
+}

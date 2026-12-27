@@ -1,0 +1,96 @@
+{
+ "code": "nr-all",
+ "name": "Nauru",
+ "wikidata": "Q697",
+ "capital": [
+  "Yaren District"
+ ],
+ "area_km2": 21.7,
+ "population": 13650,
+ "population_year": "2017",
+ "density_km2": 630.35,
+ "mean_m": 24.0,
+ "high": {
+  "m": 71.0,
+  "at": [
+   166.91691,
+   -0.53086
+  ],
+  "name": "Command Ridge",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Pacific Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 62.1,
+  "trails": 18.1,
+  "tracks": 10.1,
+  "streams": 0.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": "Command Ridge",
+   "m": 71.0,
+   "at": [
+    166.91691,
+    -0.53086
+   ]
+  },
+  {
+   "name": null,
+   "m": 61.0,
+   "at": [
+    166.9406,
+    -0.53223
+   ]
+  },
+  {
+   "name": null,
+   "m": 59.5,
+   "at": [
+    166.93236,
+    -0.54716
+   ]
+  },
+  {
+   "name": null,
+   "m": 54.5,
+   "at": [
+    166.93322,
+    -0.51472
+   ]
+  },
+  {
+   "name": null,
+   "m": 45.5,
+   "at": [
+    166.94661,
+    -0.51644
+   ]
+  }
+ ],
+ "extent_km": [
+  5.7,
+  5.6
+ ],
+ "bounds": [
+  166.9085,
+  -0.5541,
+  166.9589,
+  -0.5026
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Command Ridge",
+  "at": [
+   166.91691,
+   -0.53086
+  ]
+ }
+}

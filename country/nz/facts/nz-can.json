@@ -1,0 +1,171 @@
+{
+ "code": "nz-can",
+ "name": "Canterbury Region",
+ "wikidata": "Q657004",
+ "capital": [
+  "Christchurch"
+ ],
+ "area_km2": 45220.8,
+ "population": 698200,
+ "population_year": "2025",
+ "density_km2": 15.44,
+ "subdivisions": [
+  [
+   "Territorial Authorities",
+   [
+    "Ashburton District",
+    "Christchurch City",
+    "Hurunui District",
+    "Kaikoura District",
+    "Mackenzie District",
+    "Selwyn District",
+    "Timaru District",
+    "Waimakariri District",
+    "Waimate District",
+    "Waitaki District"
+   ]
+  ]
+ ],
+ "mean_m": 680.0,
+ "high": {
+  "m": 3713.5,
+  "at": [
+   170.14174,
+   -43.59487
+  ],
+  "name": "Aoraki / Mount Cook"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 17506.3,
+  "trails": 5185.3,
+  "tracks": 5987.8,
+  "streams": 17536.0,
+  "rail": 614.2
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 1082,
+ "summits": [
+  {
+   "name": "Aoraki / Mount Cook",
+   "m": 3713.5,
+   "at": [
+    170.14174,
+    -43.59487
+   ]
+  },
+  {
+   "name": "Mount Tasman",
+   "m": 3473.0,
+   "at": [
+    170.15737,
+    -43.56565
+   ]
+  },
+  {
+   "name": "Malte-Brun",
+   "m": 3181.5,
+   "at": [
+    170.30482,
+    -43.56241
+   ]
+  },
+  {
+   "name": null,
+   "m": 3136.0,
+   "at": [
+    170.04132,
+    -43.68332
+   ]
+  },
+  {
+   "name": null,
+   "m": 3088.5,
+   "at": [
+    170.32851,
+    -43.48175
+   ]
+  },
+  {
+   "name": null,
+   "m": 3064.5,
+   "at": [
+    170.19977,
+    -43.55134
+   ]
+  },
+  {
+   "name": null,
+   "m": 3063.5,
+   "at": [
+    170.09231,
+    -43.60146
+   ]
+  },
+  {
+   "name": "Mount Hamilton",
+   "m": 3019.0,
+   "at": [
+    170.3292,
+    -43.55457
+   ]
+  },
+  {
+   "name": "Minarets",
+   "m": 2965.5,
+   "at": [
+    170.27307,
+    -43.51065
+   ]
+  },
+  {
+   "name": "Mount Chudleigh",
+   "m": 2961.0,
+   "at": [
+    170.27873,
+    -43.58741
+   ]
+  }
+ ],
+ "extent_km": [
+  352.9,
+  365.1
+ ],
+ "bounds": [
+  169.5425,
+  -45.0809,
+  174.0634,
+  -41.9074
+ ],
+ "neighbors": [
+  [
+   "nz-mbh",
+   "Marlborough Region",
+   "nz"
+  ],
+  [
+   "nz-ota",
+   "Otago Region",
+   "nz"
+  ],
+  [
+   "nz-tas",
+   "Tasman Region",
+   "nz"
+  ],
+  [
+   "nz-wtc",
+   "West Coast Region",
+   "nz"
+  ]
+ ],
+ "sample": {
+  "name": "Malte-Brun",
+  "at": [
+   170.30482,
+   -43.56241
+  ]
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "code": "nz-auk",
+ "name": "Auckland Region",
+ "wikidata": "Q726917",
+ "area_km2": 4943.5,
+ "population": 1816000,
+ "population_year": "2025",
+ "density_km2": 367.35,
+ "subdivisions": [
+  [
+   "Territorial Authorities",
+   [
+    "Albert-Eden Local Board Area",
+    "Aotea/Great Barrier Local Board Area",
+    "Devonport-Takapuna Local Board Area",
+    "Franklin Local Board Area",
+    "Henderson-Massey Local Board Area",
+    "Hibiscus and Bays Local Board Area",
+    "Howick Local Board Area",
+    "Kaipātiki Local Board Area",
+    "Manurewa Local Board Area",
+    "Maungakiekie-Tāmaki Local Board Area",
+    "Māngere-Ōtāhuhu Local Board Area",
+    "Papakura Local Board Area",
+    "Puketāpapa Local Board Area",
+    "Rodney Local Board Area",
+    "Upper Harbour Local Board Area",
+    "Waiheke Local Board Area",
+    "Waitematā Local Board Area",
+    "Waitākere Ranges Local Board Area",
+    "Whau Local Board Area",
+    "Ōrākei Local Board Area",
+    "Ōtara-Papatoetoe Local Board Area"
+   ]
+  ]
+ ],
+ "mean_m": 77.0,
+ "high": {
+  "m": 716.5,
+  "at": [
+   175.07873,
+   -36.19697
+  ],
+  "name": "Mount Hauturu"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 8875.9,
+  "trails": 3240.0,
+  "tracks": 1851.3,
+  "streams": 5220.7,
+  "rail": 331.7
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 196,
+ "summits": [
+  {
+   "name": "Mount Hauturu",
+   "m": 716.5,
+   "at": [
+    175.07873,
+    -36.19697
+   ]
+  },
+  {
+   "name": null,
+   "m": 622.0,
+   "at": [
+    175.22069,
+    -37.02606
+   ]
+  },
+  {
+   "name": "Mount Hobson",
+   "m": 621.5,
+   "at": [
+    175.41295,
+    -36.18603
+   ]
+  },
+  {
+   "name": null,
+   "m": 574.0,
+   "at": [
+    175.23974,
+    -37.02674
+   ]
+  },
+  {
+   "name": null,
+   "m": 572.5,
+   "at": [
+    175.20661,
+    -37.03729
+   ]
+  },
+  {
+   "name": "Tataweka",
+   "m": 525.5,
+   "at": [
+    175.37845,
+    -36.07095
+   ]
+  },
+  {
+   "name": null,
+   "m": 499.0,
+   "at": [
+    175.43029,
+    -36.17509
+   ]
+  },
+  {
+   "name": null,
+   "m": 469.5,
+   "at": [
+    175.18275,
+    -37.03894
+   ]
+  },
+  {
+   "name": "Coopers Castle",
+   "m": 467.0,
+   "at": [
+    175.39733,
+    -36.17481
+   ]
+  },
+  {
+   "name": null,
+   "m": 462.5,
+   "at": [
+    175.15409,
+    -37.04483
+   ]
+  }
+ ],
+ "extent_km": [
+  155.1,
+  124.1
+ ],
+ "bounds": [
+  174.1618,
+  -37.2926,
+  175.5507,
+  -35.8975
+ ],
+ "neighbors": [
+  [
+   "nz-ntl",
+   "Northland Region",
+   "nz"
+  ],
+  [
+   "nz-wko",
+   "Waikato Region",
+   "nz"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Hauturu",
+  "at": [
+   175.07873,
+   -36.19697
+  ]
+ }
+}

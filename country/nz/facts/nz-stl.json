@@ -1,0 +1,154 @@
+{
+ "code": "nz-stl",
+ "name": "Southland Region",
+ "wikidata": "Q864971",
+ "capital": [
+  "Invercargill"
+ ],
+ "area_km2": 31742.1,
+ "population": 104800,
+ "population_year": "2025",
+ "density_km2": 3.3,
+ "subdivisions": [
+  [
+   "Territorial Authorities",
+   [
+    "Gore District",
+    "Invercargill City",
+    "Southland District"
+   ]
+  ]
+ ],
+ "mean_m": 470.4,
+ "high": {
+  "m": 2707.5,
+  "at": [
+   168.01229,
+   -44.59529
+  ],
+  "name": "Mount Tūtoko"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 7571.9,
+  "trails": 1543.9,
+  "tracks": 2923.5,
+  "streams": 10920.8,
+  "rail": 126.7
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 629,
+ "summits": [
+  {
+   "name": "Mount Tūtoko",
+   "m": 2707.5,
+   "at": [
+    168.01229,
+    -44.59529
+   ]
+  },
+  {
+   "name": "Mount Christina",
+   "m": 2468.0,
+   "at": [
+    168.04868,
+    -44.79322
+   ]
+  },
+  {
+   "name": "Mount Madeline",
+   "m": 2456.0,
+   "at": [
+    168.0449,
+    -44.61411
+   ]
+  },
+  {
+   "name": "Albert Peak",
+   "m": 2344.0,
+   "at": [
+    168.33467,
+    -44.49656
+   ]
+  },
+  {
+   "name": "Ark",
+   "m": 2310.0,
+   "at": [
+    168.35303,
+    -44.41888
+   ]
+  },
+  {
+   "name": "East Peak",
+   "m": 2259.0,
+   "at": [
+    168.04044,
+    -44.76581
+   ]
+  },
+  {
+   "name": null,
+   "m": 2238.5,
+   "at": [
+    168.35938,
+    -44.43224
+   ]
+  },
+  {
+   "name": "Mount Underwood",
+   "m": 2192.0,
+   "at": [
+    168.00387,
+    -44.67347
+   ]
+  },
+  {
+   "name": null,
+   "m": 2188.5,
+   "at": [
+    168.23476,
+    -44.57854
+   ]
+  },
+  {
+   "name": "Blockade Peak",
+   "m": 2185.5,
+   "at": [
+    168.35286,
+    -44.45982
+   ]
+  }
+ ],
+ "extent_km": [
+  337.5,
+  221.5
+ ],
+ "bounds": [
+  166.4261,
+  -47.29,
+  169.2792,
+  -44.2551
+ ],
+ "neighbors": [
+  [
+   "nz-ota",
+   "Otago Region",
+   "nz"
+  ],
+  [
+   "nz-wtc",
+   "West Coast Region",
+   "nz"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Tūtoko",
+  "at": [
+   168.01229,
+   -44.59529
+  ]
+ }
+}

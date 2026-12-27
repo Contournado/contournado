@@ -1,0 +1,149 @@
+{
+ "code": "nz-mbh",
+ "name": "Marlborough Region",
+ "wikidata": "Q140083",
+ "capital": [
+  "Blenheim"
+ ],
+ "area_km2": 10478.5,
+ "population": 50800,
+ "population_year": "2025",
+ "density_km2": 4.85,
+ "mean_m": 699.3,
+ "high": {
+  "m": 2880.0,
+  "at": [
+   173.66286,
+   -41.99579
+  ],
+  "name": "Tapuae-o-Uenuku"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 2140.1,
+  "trails": 887.3,
+  "tracks": 1508.8,
+  "streams": 3495.1,
+  "rail": 101.4
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 296,
+ "summits": [
+  {
+   "name": "Tapuae-o-Uenuku",
+   "m": 2880.0,
+   "at": [
+    173.66286,
+    -41.99579
+   ]
+  },
+  {
+   "name": "Mount Alarm",
+   "m": 2854.5,
+   "at": [
+    173.63746,
+    -42.00918
+   ]
+  },
+  {
+   "name": "Mitre Peak",
+   "m": 2612.0,
+   "at": [
+    173.60948,
+    -42.00446
+   ]
+  },
+  {
+   "name": null,
+   "m": 2403.5,
+   "at": [
+    173.61291,
+    -41.98928
+   ]
+  },
+  {
+   "name": "Mount Symons",
+   "m": 2401.0,
+   "at": [
+    173.56982,
+    -42.03317
+   ]
+  },
+  {
+   "name": "Mount Gladstone",
+   "m": 2371.5,
+   "at": [
+    173.60158,
+    -41.97831
+   ]
+  },
+  {
+   "name": null,
+   "m": 2335.0,
+   "at": [
+    173.54579,
+    -42.05916
+   ]
+  },
+  {
+   "name": null,
+   "m": 2299.5,
+   "at": [
+    172.72611,
+    -42.07484
+   ]
+  },
+  {
+   "name": null,
+   "m": 2279.0,
+   "at": [
+    173.51781,
+    -42.06847
+   ]
+  },
+  {
+   "name": null,
+   "m": 2253.5,
+   "at": [
+    173.4785,
+    -42.10083
+   ]
+  }
+ ],
+ "extent_km": [
+  202.9,
+  143.6
+ ],
+ "bounds": [
+  172.7185,
+  -42.4881,
+  174.4428,
+  -40.6634
+ ],
+ "neighbors": [
+  [
+   "nz-can",
+   "Canterbury Region",
+   "nz"
+  ],
+  [
+   "nz-nls",
+   "Nelson Region",
+   "nz"
+  ],
+  [
+   "nz-tas",
+   "Tasman Region",
+   "nz"
+  ]
+ ],
+ "sample": {
+  "name": "Blenheim",
+  "at": [
+   173.95,
+   -41.51667
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "code": "nz-hkb",
+ "name": "Hawke's Bay Region",
+ "wikidata": "Q251825",
+ "capital": [
+  "Napier"
+ ],
+ "area_km2": 14166.0,
+ "population": 179700,
+ "population_year": "2025",
+ "density_km2": 12.69,
+ "subdivisions": [
+  [
+   "Territorial Authorities",
+   [
+    "Central Hawke's Bay District",
+    "Hastings District",
+    "Napier City",
+    "Wairoa District"
+   ]
+  ]
+ ],
+ "mean_m": 423.4,
+ "high": {
+  "m": 1722.5,
+  "at": [
+   176.37923,
+   -39.28282
+  ],
+  "name": "Kaweka"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 5727.3,
+  "trails": 1502.1,
+  "tracks": 2640.4,
+  "streams": 8855.8,
+  "rail": 114.8
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 287,
+ "summits": [
+  {
+   "name": "Kaweka",
+   "m": 1722.5,
+   "at": [
+    176.37923,
+    -39.28282
+   ]
+  },
+  {
+   "name": null,
+   "m": 1712.0,
+   "at": [
+    176.13942,
+    -39.83325
+   ]
+  },
+  {
+   "name": "Ōhuinga",
+   "m": 1680.5,
+   "at": [
+    176.12758,
+    -39.86159
+   ]
+  },
+  {
+   "name": null,
+   "m": 1669.0,
+   "at": [
+    176.11728,
+    -39.88675
+   ]
+  },
+  {
+   "name": null,
+   "m": 1641.5,
+   "at": [
+    176.13633,
+    -39.85329
+   ]
+  },
+  {
+   "name": "Whetū",
+   "m": 1638.5,
+   "at": [
+    176.38112,
+    -39.24176
+   ]
+  },
+  {
+   "name": null,
+   "m": 1635.5,
+   "at": [
+    176.37992,
+    -39.25598
+   ]
+  },
+  {
+   "name": "Waingakia",
+   "m": 1621.0,
+   "at": [
+    176.08586,
+    -39.13904
+   ]
+  },
+  {
+   "name": null,
+   "m": 1571.5,
+   "at": [
+    176.09153,
+    -39.27498
+   ]
+  },
+  {
+   "name": "Mount Dowding",
+   "m": 1566.0,
+   "at": [
+    176.09427,
+    -39.12186
+   ]
+  }
+ ],
+ "extent_km": [
+  205.4,
+  168.2
+ ],
+ "bounds": [
+  176.0429,
+  -40.4313,
+  178.0017,
+  -38.5839
+ ],
+ "neighbors": [
+  [
+   "nz-bop",
+   "Bay of Plenty Region",
+   "nz"
+  ],
+  [
+   "nz-gis",
+   "Gisborne Region",
+   "nz"
+  ],
+  [
+   "nz-mwt",
+   "Manawatu-Wanganui Region",
+   "nz"
+  ],
+  [
+   "nz-wko",
+   "Waikato Region",
+   "nz"
+  ]
+ ],
+ "sample": {
+  "name": "Kaweka",
+  "at": [
+   176.37923,
+   -39.28282
+  ]
+ }
+}

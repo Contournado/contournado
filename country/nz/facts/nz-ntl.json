@@ -1,0 +1,149 @@
+{
+ "code": "nz-ntl",
+ "name": "Northland Region",
+ "wikidata": "Q59596",
+ "capital": [
+  "Whangārei"
+ ],
+ "area_km2": 12520.0,
+ "population": 201100,
+ "population_year": "2025",
+ "density_km2": 16.06,
+ "subdivisions": [
+  [
+   "Territorial Authorities",
+   [
+    "Far North District",
+    "Kaipara District",
+    "Whangarei District"
+   ]
+  ]
+ ],
+ "mean_m": 113.1,
+ "high": {
+  "m": 780.0,
+  "at": [
+   173.51094,
+   -35.52531
+  ],
+  "name": "Te Raupua"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 7454.3,
+  "trails": 1148.5,
+  "tracks": 2360.4,
+  "streams": 6694.4,
+  "rail": 146.1
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 431,
+ "summits": [
+  {
+   "name": "Te Raupua",
+   "m": 780.0,
+   "at": [
+    173.51094,
+    -35.52531
+   ]
+  },
+  {
+   "name": "Tutamoe / Tutamoi",
+   "m": 766.0,
+   "at": [
+    173.80225,
+    -35.76023
+   ]
+  },
+  {
+   "name": "Ngāpukehāua",
+   "m": 760.0,
+   "at": [
+    173.54974,
+    -35.50574
+   ]
+  },
+  {
+   "name": null,
+   "m": 751.0,
+   "at": [
+    173.56004,
+    -35.51385
+   ]
+  },
+  {
+   "name": null,
+   "m": 738.5,
+   "at": [
+    173.53669,
+    -35.53146
+   ]
+  },
+  {
+   "name": "Raetea",
+   "m": 737.5,
+   "at": [
+    173.41807,
+    -35.21638
+   ]
+  },
+  {
+   "name": "Panguru",
+   "m": 727.0,
+   "at": [
+    173.36108,
+    -35.3523
+   ]
+  },
+  {
+   "name": null,
+   "m": 727.0,
+   "at": [
+    173.5748,
+    -35.55268
+   ]
+  },
+  {
+   "name": "Kowekaweka",
+   "m": 723.5,
+   "at": [
+    173.55969,
+    -35.5478
+   ]
+  },
+  {
+   "name": "Ngārangipukahu",
+   "m": 719.5,
+   "at": [
+    173.54974,
+    -35.51986
+   ]
+  }
+ ],
+ "extent_km": [
+  222.8,
+  194.9
+ ],
+ "bounds": [
+  172.6352,
+  -36.3963,
+  174.7835,
+  -34.3926
+ ],
+ "neighbors": [
+  [
+   "nz-auk",
+   "Auckland Region",
+   "nz"
+  ]
+ ],
+ "sample": {
+  "name": "Te Raupua",
+  "at": [
+   173.51094,
+   -35.52531
+  ]
+ }
+}

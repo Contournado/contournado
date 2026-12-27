@@ -1,0 +1,160 @@
+{
+ "code": "ki-all",
+ "name": "Kiribati",
+ "wikidata": "Q710",
+ "capital": [
+  "South Tarawa"
+ ],
+ "area_km2": 981.0,
+ "population": 134518,
+ "population_year": "2024",
+ "density_km2": 137.12,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Abemama",
+    "Aranuka",
+    "Arorae",
+    "Banaba",
+    "Beru",
+    "Betio",
+    "Butaritari",
+    "Kiritimati",
+    "Kuria",
+    "Maiana",
+    "Makin",
+    "Marakei",
+    "Nikunau",
+    "Onotoa",
+    "Tabiteuea North",
+    "Tabiteuea South",
+    "Tabuaeran",
+    "Tamana",
+    "Tarawa Ieta",
+    "Tarawa Teinainano",
+    "Teraina"
+   ]
+  ]
+ ],
+ "mean_m": 3.5,
+ "high": {
+  "m": 81.0,
+  "at": [
+   169.53544,
+   -0.85888
+  ],
+  "name": "Banaba Island",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Pacific Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 837.0,
+  "trails": 100.3,
+  "tracks": 270.2,
+  "streams": 11.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": "Banaba Island",
+   "m": 81.0,
+   "at": [
+    169.53544,
+    -0.85888
+   ]
+  },
+  {
+   "name": null,
+   "m": 29.0,
+   "at": [
+    -160.35224,
+    4.67506
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.5,
+   "at": [
+    -160.39086,
+    4.69628
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.0,
+   "at": [
+    -160.37181,
+    4.67198
+   ]
+  },
+  {
+   "name": null,
+   "m": 27.5,
+   "at": [
+    -160.38074,
+    4.68944
+   ]
+  },
+  {
+   "name": null,
+   "m": 26.5,
+   "at": [
+    -159.3784,
+    3.92223
+   ]
+  },
+  {
+   "name": null,
+   "m": 25.0,
+   "at": [
+    -159.24708,
+    3.84327
+   ]
+  },
+  {
+   "name": null,
+   "m": 24.0,
+   "at": [
+    -159.24502,
+    3.85321
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.5,
+   "at": [
+    -159.26082,
+    3.87033
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.0,
+   "at": [
+    -174.53662,
+    -4.6766
+   ]
+  }
+ ],
+ "bounds": [
+  -174.5434,
+  -11.4611,
+  176.8476,
+  4.6993
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Banaba Island",
+  "at": [
+   169.53544,
+   -0.85888
+  ]
+ }
+}
