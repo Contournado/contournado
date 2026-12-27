@@ -1,0 +1,67 @@
+{
+ "code": "pg-milnebay",
+ "name": "Milne Bay Province",
+ "bounds": [
+  148.97191,
+  -11.65616,
+  154.39884,
+  -8.30191
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "pg-milnebay-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 43469057,
+   "sha256": "796e49994474536e69324a034f8acfb975636adff75891dd6e3b457837e6d9ee"
+  },
+  {
+   "name": "pg-milnebay-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 64847645,
+   "sha256": "46e2072b5e289c4eca26820de9c1724a04c5f1be49d28390e4dd25a902fb2e90"
+  },
+  {
+   "name": "pg-milnebay-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 45288226,
+   "sha256": "e526da38cd3bac9087db6c100ed7dbfa542d80935887354604d910e28edac2f0"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Papua New Guinea National Statistics Office, OCHA ROAP, through geoBoundaries",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PNG/ADM1/geoBoundaries-PNG-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}

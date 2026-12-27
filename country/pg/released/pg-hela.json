@@ -1,0 +1,67 @@
+{
+ "code": "pg-hela",
+ "name": "Hela Province",
+ "bounds": [
+  142.06503,
+  -6.37149,
+  143.43384,
+  -4.95188
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "pg-hela-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 37104757,
+   "sha256": "93007cf86a0a93d4fb08d924f6958021f20f03cd942962d82e5ee3aa0d02c3c8"
+  },
+  {
+   "name": "pg-hela-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 50012547,
+   "sha256": "93ca2cdfe7182aced6626849af261b25d3025dbb54e8ee46796da8d51481c1a5"
+  },
+  {
+   "name": "pg-hela-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 75923156,
+   "sha256": "5744619bf706ed613a385de9c52d8d19c52dd6b466b780f2808f760908d7eb3c"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Papua New Guinea National Statistics Office, OCHA ROAP, through geoBoundaries",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PNG/ADM1/geoBoundaries-PNG-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
