@@ -9,6 +9,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [ad](ad/) | Andorra | the whole country | 36 MB | [ad-v1](https://github.com/Contournado/contournado/releases/tag/ad-v1) | https://contournado.com/country/ad/ |
 | [ai](ai/) | Anguilla | the whole country | 1 MB | [ai-v1](https://github.com/Contournado/contournado/releases/tag/ai-v1) | https://contournado.com/country/ai/ |
 | [ag](ag/) | Antigua and Barbuda | the whole country | 2 MB | [ag-v1](https://github.com/Contournado/contournado/releases/tag/ag-v1) | https://contournado.com/country/ag/ |
+| [ar](ar/) | Argentina | 15 districts | 7.4 GB | [ar-v1](https://github.com/Contournado/contournado/releases/tag/ar-v1) | https://contournado.com/country/ar/ |
 | [aw](aw/) | Aruba | the whole country | 2 MB | [aw-v1](https://github.com/Contournado/contournado/releases/tag/aw-v1) | https://contournado.com/country/aw/ |
 | [au](au/) | Australia | 10 districts | 18.9 GB | [au-v1](https://github.com/Contournado/contournado/releases/tag/au-v1) | https://contournado.com/country/au/ |
 | [at](at/) | Austria | 9 districts | 2.4 GB | [at-v1](https://github.com/Contournado/contournado/releases/tag/at-v1) | https://contournado.com/country/at/ |
@@ -101,6 +102,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [sk](sk/) | Slovakia | 8 districts | 1.0 GB | [sk-v1](https://github.com/Contournado/contournado/releases/tag/sk-v1) | https://contournado.com/country/sk/ |
 | [si](si/) | Slovenia | 2 districts | 524 MB | [si-v1](https://github.com/Contournado/contournado/releases/tag/si-v1) | https://contournado.com/country/si/ |
 | [sb](sb/) | Solomon Islands | 11 districts | 297 MB | [sb-v1](https://github.com/Contournado/contournado/releases/tag/sb-v1) | https://contournado.com/country/sb/ |
+| [gs](gs/) | South Georgia and the South Sandwich Islands | the whole country | 54 MB | [gs-v1](https://github.com/Contournado/contournado/releases/tag/gs-v1) | https://contournado.com/country/gs/ |
 | [es](es/) | Spain | 20 districts | 5.4 GB | [es-v1](https://github.com/Contournado/contournado/releases/tag/es-v1) | https://contournado.com/country/es/ |
 | [sj](sj/) | Svalbard and Jan Mayen | the whole country | 1.7 GB | [sj-v1](https://github.com/Contournado/contournado/releases/tag/sj-v1) | https://contournado.com/country/sj/ |
 | [se](se/) | Sweden | 22 districts | 5.4 GB | [se-v1](https://github.com/Contournado/contournado/releases/tag/se-v1) | https://contournado.com/country/se/ |
@@ -117,6 +119,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [us](us/) | United States of America | 51 states and territories | 61.8 GB | [us-v1](https://github.com/Contournado/contournado/releases/tag/us-v1) | https://contournado.com/country/us/ |
 | [vu](vu/) | Vanuatu | 6 districts | 123 MB | [vu-v1](https://github.com/Contournado/contournado/releases/tag/vu-v1) | https://contournado.com/country/vu/ |
 | [va](va/) | Vatican City | the whole country | 9 MB | [va-v1](https://github.com/Contournado/contournado/releases/tag/va-v1) | https://contournado.com/country/va/ |
+| [wf](wf/) | Wallis and Futuna Islands | the whole country | 1 MB | [wf-v1](https://github.com/Contournado/contournado/releases/tag/wf-v1) | https://contournado.com/country/wf/ |
 
 For programs: the catalog [countries.json](https://github.com/Contournado/contournado/releases/download/catalog/countries.json) lists every
 country and where its own list is. This file is made by `tools/site.py`.
