@@ -1,0 +1,67 @@
+{
+ "code": "uy-la",
+ "name": "Lavalleja",
+ "bounds": [
+  -55.62418,
+  -34.63551,
+  -54.12895,
+  -33.31943
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "uy-la-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 8784707,
+   "sha256": "ee3bd5e173b33b0ab75a4e848301fff67328fd18e86984d0d880a514259b1704"
+  },
+  {
+   "name": "uy-la-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 24022588,
+   "sha256": "a4be829280d7cd287cdefd1703664075ec82b187c2e1e8093df5ee9482fff44e"
+  },
+  {
+   "name": "uy-la-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 49600743,
+   "sha256": "0e9fd4218b74be06d2bcf1a2839dd8b911be96112373e8699616b4d816d1bac2"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/URY/ADM1/geoBoundaries-URY-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
