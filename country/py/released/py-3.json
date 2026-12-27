@@ -1,0 +1,67 @@
+{
+ "code": "py-3",
+ "name": "Cordillera",
+ "bounds": [
+  -57.47832,
+  -25.66898,
+  -56.56136,
+  -24.84328
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "py-3-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 2520555,
+   "sha256": "3905acd4a8904cf80b1016ee9f59f41579bf1417027bf0e05481d0dd000e5880"
+  },
+  {
+   "name": "py-3-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 3273337,
+   "sha256": "69821d4874f9b69e159a8bfc777f4b4c6a0e122ad03057858fc5636656edf880"
+  },
+  {
+   "name": "py-3-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 30052554,
+   "sha256": "431fc1339c309b7c9bf5c67f5c169bb951385d6843a1f8fdadcb85a02e28dae5"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Direcion General de Estadica, Encuestas y Censos, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PRY/ADM1/geoBoundaries-PRY-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
