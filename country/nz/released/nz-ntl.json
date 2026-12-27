@@ -1,0 +1,73 @@
+{
+ "code": "nz-ntl",
+ "name": "Northland Region",
+ "bounds": [
+  172.63524,
+  -36.39632,
+  174.78354,
+  -34.39263
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "nz-ntl-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 32886580,
+   "sha256": "1a73451bdcccc7bea855c7f89c6f03b2393fc37d40148d13ef07e5d2b461bb09"
+  },
+  {
+   "name": "nz-ntl-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 55750367,
+   "sha256": "0775b8ee58ab86f99030f75e6ddba12f24a5a7c6b99f23c37c08f860eede809b"
+  },
+  {
+   "name": "nz-ntl-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 39831844,
+   "sha256": "8c5b482fdcccb84242db6346ac9ebd6964e8063515c9d7f4ffb324f3b8ade4eb"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Toit\u016b Te Whenua Land Information New Zealand, New Zealand LiDAR 1m DEM",
+   "license": "CC BY 4.0",
+   "url": "https://www.linz.govt.nz/products-services/data/types-linz-data/elevation-data/access-elevation-data",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "NZ Stats, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NZL/ADM1/geoBoundaries-NZL-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
