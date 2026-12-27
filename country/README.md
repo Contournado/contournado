@@ -49,6 +49,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [gt](gt/) | Guatemala | 23 districts | 2.4 GB | [gt-v1](https://github.com/Contournado/contournado/releases/tag/gt-v1) | https://contournado.com/country/gt/ |
 | [gg](gg/) | Guernsey | the whole country | 1 MB | [gg-v1](https://github.com/Contournado/contournado/releases/tag/gg-v1) | https://contournado.com/country/gg/ |
 | [ht](ht/) | Haiti | 10 districts | 584 MB | [ht-v1](https://github.com/Contournado/contournado/releases/tag/ht-v1) | https://contournado.com/country/ht/ |
+| [hm](hm/) | Heard Island and McDonald Islands | the whole country | 5 MB | [hm-v1](https://github.com/Contournado/contournado/releases/tag/hm-v1) | https://contournado.com/country/hm/ |
 | [hn](hn/) | Honduras | 19 districts | 2.4 GB | [hn-v1](https://github.com/Contournado/contournado/releases/tag/hn-v1) | https://contournado.com/country/hn/ |
 | [hu](hu/) | Hungary | 19 districts | 907 MB | [hu-v1](https://github.com/Contournado/contournado/releases/tag/hu-v1) | https://contournado.com/country/hu/ |
 | [is](is/) | Iceland | 9 districts | 1.3 GB | [is-v1](https://github.com/Contournado/contournado/releases/tag/is-v1) | https://contournado.com/country/is/ |
@@ -77,9 +78,12 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [nc](nc/) | New Caledonia | the whole country | 174 MB | [nc-v1](https://github.com/Contournado/contournado/releases/tag/nc-v1) | https://contournado.com/country/nc/ |
 | [nz](nz/) | New Zealand | 18 districts | 4.7 GB | [nz-v1](https://github.com/Contournado/contournado/releases/tag/nz-v1) | https://contournado.com/country/nz/ |
 | [ni](ni/) | Nicaragua | 13 districts | 1.5 GB | [ni-v1](https://github.com/Contournado/contournado/releases/tag/ni-v1) | https://contournado.com/country/ni/ |
+| [nu](nu/) | Niue | the whole country | 1 MB | [nu-v1](https://github.com/Contournado/contournado/releases/tag/nu-v1) | https://contournado.com/country/nu/ |
 | [mk](mk/) | North Macedonia | the whole country | 335 MB | [mk-v1](https://github.com/Contournado/contournado/releases/tag/mk-v1) | https://contournado.com/country/mk/ |
 | [no](no/) | Norway | 12 districts | 7.1 GB | [no-v1](https://github.com/Contournado/contournado/releases/tag/no-v1) | https://contournado.com/country/no/ |
+| [pw](pw/) | Palau | the whole country | 4 MB | [pw-v1](https://github.com/Contournado/contournado/releases/tag/pw-v1) | https://contournado.com/country/pw/ |
 | [pa](pa/) | Panama | 14 districts | 1.3 GB | [pa-v1](https://github.com/Contournado/contournado/releases/tag/pa-v1) | https://contournado.com/country/pa/ |
+| [pg](pg/) | Papua New Guinea | 19 districts | 3.7 GB | [pg-v1](https://github.com/Contournado/contournado/releases/tag/pg-v1) | https://contournado.com/country/pg/ |
 | [pl](pl/) | Poland | 17 districts | 2.2 GB | [pl-v1](https://github.com/Contournado/contournado/releases/tag/pl-v1) | https://contournado.com/country/pl/ |
 | [pt](pt/) | Portugal | 20 districts | 1.7 GB | [pt-v1](https://github.com/Contournado/contournado/releases/tag/pt-v1) | https://contournado.com/country/pt/ |
 | [ro](ro/) | Romania | 42 districts | 3.2 GB | [ro-v1](https://github.com/Contournado/contournado/releases/tag/ro-v1) | https://contournado.com/country/ro/ |
@@ -103,6 +107,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [tc](tc/) | Turks and Caicos Islands | the whole country | 2 MB | [tc-v1](https://github.com/Contournado/contournado/releases/tag/tc-v1) | https://contournado.com/country/tc/ |
 | [ua](ua/) | Ukraine | 27 districts | 4.1 GB | [ua-v1](https://github.com/Contournado/contournado/releases/tag/ua-v1) | https://contournado.com/country/ua/ |
 | [gb](gb/) | United Kingdom | 4 districts | 1.7 GB | [gb-v1](https://github.com/Contournado/contournado/releases/tag/gb-v1) | https://contournado.com/country/gb/ |
+| [um](um/) | United States Minor Outlying Islands | the whole country | 1 MB | [um-v1](https://github.com/Contournado/contournado/releases/tag/um-v1) | https://contournado.com/country/um/ |
 | [us](us/) | United States of America | 51 states and territories | 61.8 GB | [us-v1](https://github.com/Contournado/contournado/releases/tag/us-v1) | https://contournado.com/country/us/ |
 | [va](va/) | Vatican City | the whole country | 9 MB | [va-v1](https://github.com/Contournado/contournado/releases/tag/va-v1) | https://contournado.com/country/va/ |
 
