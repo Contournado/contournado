@@ -1,0 +1,177 @@
+{
+ "code": "mx-tabasco",
+ "name": "Tabasco",
+ "wikidata": "Q80914",
+ "capital": [
+  "Villahermosa"
+ ],
+ "area_km2": 24223.1,
+ "population": 2402598,
+ "population_year": "2020",
+ "density_km2": 99.19,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Balancán",
+    "Centla",
+    "Centro",
+    "Comalcalco",
+    "Cunduacán",
+    "Cárdenas",
+    "Emiliano Zapata",
+    "Huimanguillo",
+    "Jalapa",
+    "Jalpa de Méndez",
+    "Jonuta",
+    "Macuspana",
+    "Nacajuca",
+    "Paraíso",
+    "Tacotalpa",
+    "Teapa",
+    "Tenosique"
+   ]
+  ]
+ ],
+ "mean_m": 26.8,
+ "high": {
+  "m": 1137.5,
+  "at": [
+   -92.83954,
+   17.41068
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 19391.9,
+  "trails": 331.7,
+  "tracks": 1593.6,
+  "streams": 3049.4,
+  "rail": 259.6
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1137.5,
+   "at": [
+    -92.83954,
+    17.41068
+   ]
+  },
+  {
+   "name": null,
+   "m": 1028.5,
+   "at": [
+    -93.62626,
+    17.36432
+   ]
+  },
+  {
+   "name": null,
+   "m": 1011.5,
+   "at": [
+    -92.718,
+    17.48208
+   ]
+  },
+  {
+   "name": null,
+   "m": 970.0,
+   "at": [
+    -93.63656,
+    17.35596
+   ]
+  },
+  {
+   "name": null,
+   "m": 940.5,
+   "at": [
+    -92.83868,
+    17.49861
+   ]
+  },
+  {
+   "name": null,
+   "m": 907.0,
+   "at": [
+    -93.64858,
+    17.35153
+   ]
+  },
+  {
+   "name": null,
+   "m": 867.0,
+   "at": [
+    -93.61699,
+    17.33646
+   ]
+  },
+  {
+   "name": null,
+   "m": 824.5,
+   "at": [
+    -93.61442,
+    17.31909
+   ]
+  },
+  {
+   "name": null,
+   "m": 801.0,
+   "at": [
+    -92.84366,
+    17.47619
+   ]
+  },
+  {
+   "name": null,
+   "m": 776.5,
+   "at": [
+    -92.85052,
+    17.46964
+   ]
+  }
+ ],
+ "extent_km": [
+  155.6,
+  332.8
+ ],
+ "bounds": [
+  -94.1298,
+  17.2509,
+  -90.9875,
+  18.6499
+ ],
+ "neighbors": [
+  [
+   "mx-campeche",
+   "Campeche",
+   "mx"
+  ],
+  [
+   "mx-chiapas",
+   "Chiapas",
+   "mx"
+  ],
+  [
+   "mx-veracruzignaciollave",
+   "Veracruz de Ignacio de la Llave",
+   "mx"
+  ],
+  [
+   "gt-pe",
+   "Petén",
+   "gt"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -92.83954,
+   17.41068
+  ]
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "code": "mx-sonora",
+ "name": "Sonora",
+ "wikidata": "Q46422",
+ "capital": [
+  "Hermosillo"
+ ],
+ "area_km2": 180142.1,
+ "population": 2850330,
+ "population_year": "2015",
+ "density_km2": 15.82,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Aconchi",
+    "Agua Prieta",
+    "Alamos",
+    "Altar",
+    "Arivechi",
+    "Arizpe",
+    "Atil",
+    "Bacadéhuachi",
+    "Bacanora",
+    "Bacerac",
+    "Bacoachi",
+    "Banámichi",
+    "Bavispe",
+    "Baviácora",
+    "Benito Juárez",
+    "Benjamín Hill",
+    "Bácum",
+    "Caborca",
+    "Cajeme",
+    "Cananea",
+    "Carbó",
+    "Cucurpe",
+    "Cumpas",
+    "Divisaderos",
+    "Empalme",
+    "Etchojoa",
+    "Fronteras",
+    "General Plutarco Elías Calles",
+    "Granados",
+    "Guaymas",
+    "Hermosillo",
+    "Huachinera",
+    "Huatabampo",
+    "Huásabas",
+    "Huépac",
+    "Imuris",
+    "La Colorada",
+    "Magdalena",
+    "Mazatán",
+    "Moctezuma",
+    "Naco",
+    "Nacozari de García",
+    "Navojoa",
+    "Nogales",
+    "Nácori Chico",
+    "Onavas",
+    "Opodepe",
+    "Oquitoa",
+    "Pitiquito",
+    "Puerto Peñasco",
+    "Quiriego",
+    "Rayón",
+    "Rosario",
+    "Sahuaripa",
+    "San Felipe de Jesús",
+    "San Ignacio Río Muerto",
+    "San Javier",
+    "San Luis Río Colorado",
+    "San Miguel de Horcasitas",
+    "San Pedro de la Cueva",
+    "Santa Ana",
+    "Santa Cruz",
+    "Soyopa",
+    "Suaqui Grande",
+    "Sáric",
+    "Tepache",
+    "Trincheras",
+    "Tubutama",
+    "Ures",
+    "Villa Hidalgo",
+    "Villa Pesqueira",
+    "Yécora"
+   ]
+  ]
+ ],
+ "mean_m": 615.0,
+ "high": {
+  "m": 2632.5,
+  "at": [
+   -108.84027,
+   29.95798
+  ],
+  "name": "Pico Guacamaya"
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 63962.9,
+  "trails": 2180.2,
+  "tracks": 13441.8,
+  "streams": 32592.0,
+  "rail": 1537.7
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 569,
+ "summits": [
+  {
+   "name": "Pico Guacamaya",
+   "m": 2632.5,
+   "at": [
+    -108.84027,
+    29.95798
+   ]
+  },
+  {
+   "name": null,
+   "m": 2621.5,
+   "at": [
+    -109.95658,
+    30.9288
+   ]
+  },
+  {
+   "name": null,
+   "m": 2600.5,
+   "at": [
+    -108.61711,
+    30.22696
+   ]
+  },
+  {
+   "name": null,
+   "m": 2597.0,
+   "at": [
+    -108.83546,
+    29.92793
+   ]
+  },
+  {
+   "name": null,
+   "m": 2570.0,
+   "at": [
+    -108.67805,
+    29.74716
+   ]
+  },
+  {
+   "name": null,
+   "m": 2569.0,
+   "at": [
+    -109.96808,
+    30.94308
+   ]
+  },
+  {
+   "name": null,
+   "m": 2561.5,
+   "at": [
+    -108.80301,
+    29.81748
+   ]
+  },
+  {
+   "name": null,
+   "m": 2553.0,
+   "at": [
+    -109.94353,
+    30.92586
+   ]
+  },
+  {
+   "name": "Sierra San José",
+   "m": 2536.5,
+   "at": [
+    -109.98971,
+    31.25734
+   ]
+  },
+  {
+   "name": null,
+   "m": 2511.0,
+   "at": [
+    -108.6535,
+    30.22459
+   ]
+  }
+ ],
+ "extent_km": [
+  688.4,
+  642.9
+ ],
+ "bounds": [
+  -115.053,
+  26.303,
+  -108.4243,
+  32.4939
+ ],
+ "neighbors": [
+  [
+   "mx-bajacalifornia",
+   "Baja California",
+   "mx"
+  ],
+  [
+   "mx-chihuahua",
+   "Chihuahua",
+   "mx"
+  ],
+  [
+   "mx-sinaloa",
+   "Sinaloa",
+   "mx"
+  ],
+  [
+   "us-az",
+   "Arizona",
+   "us"
+  ],
+  [
+   "us-nm",
+   "New Mexico",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Pico Guacamaya",
+  "at": [
+   -108.84027,
+   29.95798
+  ]
+ }
+}

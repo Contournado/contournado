@@ -1,0 +1,256 @@
+{
+ "code": "mx-yucatan",
+ "name": "Yucatan",
+ "wikidata": "Q60176",
+ "capital": [
+  "Mérida"
+ ],
+ "area_km2": 39437.1,
+ "population": 2320898,
+ "population_year": "2020",
+ "density_km2": 58.85,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Abalá",
+    "Acanceh",
+    "Akil",
+    "Baca",
+    "Bokobá",
+    "Buctzotz",
+    "Cacalchén",
+    "Calotmul",
+    "Cansahcab",
+    "Cantamayec",
+    "Celestún",
+    "Cenotillo",
+    "Chacsinkín",
+    "Chankom",
+    "Chapab",
+    "Chemax",
+    "Chichimilá",
+    "Chicxulub Pueblo",
+    "Chikindzonot",
+    "Chocholá",
+    "Chumayel",
+    "Conkal",
+    "Cuncunul",
+    "Cuzamá",
+    "Dzemul",
+    "Dzidzantún",
+    "Dzilam de Bravo",
+    "Dzilam González",
+    "Dzitás",
+    "Dzoncauich",
+    "Dzán",
+    "Espita",
+    "Halachó",
+    "Hocabá",
+    "Hoctún",
+    "Homún",
+    "Huhí",
+    "Hunucmá",
+    "Ixil",
+    "Izamal",
+    "Kanasín",
+    "Kantunil",
+    "Kaua",
+    "Kinchil",
+    "Kopomá",
+    "Mama",
+    "Maní",
+    "Maxcanú",
+    "Mayapán",
+    "Mocochá",
+    "Motul",
+    "Muna",
+    "Muxupip",
+    "Mérida",
+    "Opichén",
+    "Oxkutzcab",
+    "Panabá",
+    "Peto",
+    "Progreso",
+    "Quintana Roo",
+    "Río Lagartos",
+    "Sacalum",
+    "Samahil",
+    "San Felipe",
+    "Sanahcat",
+    "Santa Elena",
+    "Seyé",
+    "Sinanché",
+    "Sotuta",
+    "Sucilá",
+    "Sudzal",
+    "Suma",
+    "Tahdziú",
+    "Tahmek",
+    "Teabo",
+    "Tecoh",
+    "Tekal de Venegas",
+    "Tekantó",
+    "Tekax",
+    "Tekit",
+    "Tekom",
+    "Telchac Pueblo",
+    "Telchac Puerto",
+    "Temax",
+    "Temozón",
+    "Tepakán",
+    "Tetiz",
+    "Teya",
+    "Ticul",
+    "Timucuy",
+    "Tinum",
+    "Tixcacalcupul",
+    "Tixkokob",
+    "Tixmehuac",
+    "Tixpéhual",
+    "Tizimín",
+    "Tunkás",
+    "Tzucacab",
+    "Uayma",
+    "Ucú",
+    "Umán",
+    "Valladolid",
+    "Xocchel",
+    "Yaxcabá",
+    "Yaxkukul",
+    "Yobaín"
+   ]
+  ]
+ ],
+ "mean_m": 28.5,
+ "high": {
+  "m": 207.0,
+  "at": [
+   -89.48407,
+   19.96342
+  ]
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 24412.3,
+  "trails": 1396.9,
+  "tracks": 9580.9,
+  "streams": 1.6,
+  "rail": 500.2
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 207.0,
+   "at": [
+    -89.48407,
+    19.96342
+   ]
+  },
+  {
+   "name": null,
+   "m": 206.5,
+   "at": [
+    -89.33301,
+    19.93728
+   ]
+  },
+  {
+   "name": null,
+   "m": 205.5,
+   "at": [
+    -89.52167,
+    19.9773
+   ]
+  },
+  {
+   "name": null,
+   "m": 204.0,
+   "at": [
+    -89.41335,
+    20.01827
+   ]
+  },
+  {
+   "name": null,
+   "m": 204.0,
+   "at": [
+    -89.38056,
+    20.00924
+   ]
+  },
+  {
+   "name": null,
+   "m": 204.0,
+   "at": [
+    -89.39361,
+    19.94503
+   ]
+  },
+  {
+   "name": null,
+   "m": 203.5,
+   "at": [
+    -89.38107,
+    19.94164
+   ]
+  },
+  {
+   "name": null,
+   "m": 203.5,
+   "at": [
+    -89.36254,
+    19.94035
+   ]
+  },
+  {
+   "name": null,
+   "m": 203.5,
+   "at": [
+    -89.31928,
+    19.93567
+   ]
+  },
+  {
+   "name": null,
+   "m": 203.0,
+   "at": [
+    -89.40425,
+    19.97085
+   ]
+  }
+ ],
+ "extent_km": [
+  230.5,
+  299.5
+ ],
+ "bounds": [
+  -90.407,
+  19.5512,
+  -87.5331,
+  21.6243
+ ],
+ "neighbors": [
+  [
+   "mx-campeche",
+   "Campeche",
+   "mx"
+  ],
+  [
+   "mx-quintanaroo",
+   "Quintana Roo",
+   "mx"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -89.48407,
+   19.96342
+  ]
+ }
+}

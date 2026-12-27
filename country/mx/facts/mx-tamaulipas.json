@@ -1,0 +1,203 @@
+{
+ "code": "mx-tamaulipas",
+ "name": "Tamaulipas",
+ "wikidata": "Q80007",
+ "capital": [
+  "Ciudad Victoria"
+ ],
+ "area_km2": 78085.6,
+ "population": 3441698,
+ "population_year": "2015",
+ "density_km2": 44.08,
+ "subdivisions": [
+  [
+   "municipios",
+   [
+    "Abasolo",
+    "Aldama",
+    "Altamira",
+    "Antiguo Morelos",
+    "Burgos",
+    "Bustamante",
+    "Camargo",
+    "Casas",
+    "Ciudad Madero",
+    "Cruillas",
+    "El Mante",
+    "González",
+    "Guerrero",
+    "Gustavo Díaz Ordaz",
+    "Gómez Farías",
+    "Güémez",
+    "Hidalgo",
+    "Jaumave",
+    "Jiménez",
+    "Llera",
+    "Mainero",
+    "Matamoros",
+    "Mier",
+    "Miguel Alemán",
+    "Miquihuana",
+    "Méndez",
+    "Nuevo Laredo",
+    "Nuevo Morelos",
+    "Ocampo",
+    "Padilla",
+    "Palmillas",
+    "Reynosa",
+    "Río Bravo",
+    "San Carlos",
+    "San Fernando",
+    "San Nicolás",
+    "Soto la Marina",
+    "Tampico",
+    "Tula",
+    "Valle Hermoso",
+    "Victoria",
+    "Villagrán",
+    "Xicoténcatl"
+   ]
+  ]
+ ],
+ "mean_m": 345.0,
+ "high": {
+  "m": 3518.0,
+  "at": [
+   -99.86083,
+   23.77034
+  ]
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 53362.3,
+  "trails": 524.1,
+  "tracks": 4758.2,
+  "streams": 5557.5,
+  "rail": 627.1
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": null,
+   "m": 3518.0,
+   "at": [
+    -99.86083,
+    23.77034
+   ]
+  },
+  {
+   "name": null,
+   "m": 3428.5,
+   "at": [
+    -99.8404,
+    23.73216
+   ]
+  },
+  {
+   "name": null,
+   "m": 3412.5,
+   "at": [
+    -99.84984,
+    23.74237
+   ]
+  },
+  {
+   "name": null,
+   "m": 3286.5,
+   "at": [
+    -99.72539,
+    23.70528
+   ]
+  },
+  {
+   "name": null,
+   "m": 3286.5,
+   "at": [
+    -99.80573,
+    23.63705
+   ]
+  },
+  {
+   "name": null,
+   "m": 3279.5,
+   "at": [
+    -99.80487,
+    23.69475
+   ]
+  },
+  {
+   "name": null,
+   "m": 3237.5,
+   "at": [
+    -99.72745,
+    23.66661
+   ]
+  },
+  {
+   "name": null,
+   "m": 3235.0,
+   "at": [
+    -99.76985,
+    23.76672
+   ]
+  },
+  {
+   "name": null,
+   "m": 3233.5,
+   "at": [
+    -99.77345,
+    23.75808
+   ]
+  },
+  {
+   "name": null,
+   "m": 3223.5,
+   "at": [
+    -99.74307,
+    23.72053
+   ]
+  }
+ ],
+ "extent_km": [
+  608.4,
+  302.9
+ ],
+ "bounds": [
+  -100.145,
+  22.208,
+  -97.1442,
+  27.6791
+ ],
+ "neighbors": [
+  [
+   "mx-nuevoleon",
+   "Nuevo Leon",
+   "mx"
+  ],
+  [
+   "mx-sanluispotosi",
+   "San Luis Potosi",
+   "mx"
+  ],
+  [
+   "mx-veracruzignaciollave",
+   "Veracruz de Ignacio de la Llave",
+   "mx"
+  ],
+  [
+   "us-tx",
+   "Texas",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -99.72539,
+   23.70528
+  ]
+ }
+}
