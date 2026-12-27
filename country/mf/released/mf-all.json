@@ -1,0 +1,67 @@
+{
+ "code": "mf-all",
+ "name": "Saint Martin",
+ "bounds": [
+  -63.14684,
+  18.01911,
+  -63.01073,
+  18.12214
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "mf-all-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 186909,
+   "sha256": "6a9d446f137a9315bd6b9fd027d9b936f81dcbc5e5489a17f1fc450d61d3069c"
+  },
+  {
+   "name": "mf-all-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 266357,
+   "sha256": "e7776e5fd1b2dafa986963026ac7036da1b0912b2d3e257ac64761b7ac220261"
+  },
+  {
+   "name": "mf-all-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 893371,
+   "sha256": "6c4a1fb2606a32b44475bae40cc35c1bf1e184ca2221919cb44449d6978e5c25"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Natural Earth",
+   "license": "Public domain",
+   "url": "https://www.naturalearthdata.com/",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
