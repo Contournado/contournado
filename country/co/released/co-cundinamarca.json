@@ -1,0 +1,67 @@
+{
+ "code": "co-cundinamarca",
+ "name": "Cundinamarca",
+ "bounds": [
+  -74.89063,
+  3.73013,
+  -73.05256,
+  5.83724
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "co-cundinamarca-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 71249582,
+   "sha256": "b856d5e80ef63effe9865d188b0844f34e7f48bbb430782f3ce25e34d6120880"
+  },
+  {
+   "name": "co-cundinamarca-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 100481538,
+   "sha256": "4ec118653e8473666c67beff24b9526c569fa2094385bef3e27ff88861266ee9"
+  },
+  {
+   "name": "co-cundinamarca-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 120040528,
+   "sha256": "c1195afab2b788feeab7133be604af132a979e45e440c85a9f674fe415d28fcb"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Instituto Geogr\u00e1fico Agust\u00edn Codazzi - IGAC, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COL/ADM1/geoBoundaries-COL-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
