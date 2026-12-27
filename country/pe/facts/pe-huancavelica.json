@@ -1,0 +1,167 @@
+{
+ "code": "pe-huancavelica",
+ "name": "Huancavelica",
+ "wikidata": "Q505220",
+ "capital": [
+  "Huancavelica"
+ ],
+ "area_km2": 22210.7,
+ "population": 319137,
+ "population_year": "2026",
+ "density_km2": 14.37,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Acobamba",
+    "Angaraes",
+    "Castrovirreyna",
+    "Churcampa",
+    "Huancavelica",
+    "Huaytara",
+    "Tayacaja"
+   ]
+  ]
+ ],
+ "mean_m": 3845.4,
+ "high": {
+  "m": 5291.0,
+  "at": [
+   -75.01199,
+   -13.1553
+  ]
+ },
+ "low": {
+  "m": 783.5
+ },
+ "km": {
+  "roads": 14436.0,
+  "trails": 700.9,
+  "tracks": 578.8,
+  "streams": 2966.6,
+  "rail": 86.3
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 47,
+ "summits": [
+  {
+   "name": null,
+   "m": 5291.0,
+   "at": [
+    -75.01199,
+    -13.1553
+   ]
+  },
+  {
+   "name": null,
+   "m": 5258.5,
+   "at": [
+    -75.33488,
+    -12.93689
+   ]
+  },
+  {
+   "name": "Sitaq",
+   "m": 5257.5,
+   "at": [
+    -75.23669,
+    -12.80234
+   ]
+  },
+  {
+   "name": "Wamanrasu",
+   "m": 5252.5,
+   "at": [
+    -75.04272,
+    -12.9143
+   ]
+  },
+  {
+   "name": null,
+   "m": 5247.5,
+   "at": [
+    -75.2312,
+    -12.81306
+   ]
+  },
+  {
+   "name": "Ccarhuarazo",
+   "m": 5207.0,
+   "at": [
+    -75.03722,
+    -12.96399
+   ]
+  },
+  {
+   "name": null,
+   "m": 5206.0,
+   "at": [
+    -75.15893,
+    -12.98741
+   ]
+  },
+  {
+   "name": null,
+   "m": 5205.0,
+   "at": [
+    -75.13284,
+    -12.94308
+   ]
+  },
+  {
+   "name": null,
+   "m": 5172.5,
+   "at": [
+    -75.21472,
+    -12.85841
+   ]
+  },
+  {
+   "name": null,
+   "m": 5172.5,
+   "at": [
+    -75.02538,
+    -13.10848
+   ]
+  }
+ ],
+ "extent_km": [
+  235.9,
+  164.8
+ ],
+ "bounds": [
+  -75.795,
+  -14.1117,
+  -74.2756,
+  -11.9899
+ ],
+ "neighbors": [
+  [
+   "pe-ayacucho",
+   "Ayacucho",
+   "pe"
+  ],
+  [
+   "pe-ica",
+   "Ica",
+   "pe"
+  ],
+  [
+   "pe-junin",
+   "Junín",
+   "pe"
+  ],
+  [
+   "pe-lima",
+   "Lima",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -75.01199,
+   -13.1553
+  ]
+ }
+}

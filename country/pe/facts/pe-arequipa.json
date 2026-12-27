@@ -1,0 +1,179 @@
+{
+ "code": "pe-arequipa",
+ "name": "Arequipa",
+ "wikidata": "Q205068",
+ "capital": [
+  "Arequipa"
+ ],
+ "area_km2": 63441.8,
+ "population": 1814554,
+ "population_year": "2025",
+ "density_km2": 28.6,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Arequipa",
+    "Camana",
+    "Caraveli",
+    "Castilla",
+    "Caylloma",
+    "Condesuyos",
+    "Islay",
+    "La Union"
+   ]
+  ]
+ ],
+ "mean_m": 2869.3,
+ "high": {
+  "m": 6417.0,
+  "at": [
+   -72.6604,
+   -15.54606
+  ],
+  "name": "Coropuna Oeste"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 24404.2,
+  "trails": 1310.8,
+  "tracks": 3779.7,
+  "streams": 6313.0,
+  "rail": 351.2
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 183,
+ "summits": [
+  {
+   "name": "Coropuna Oeste",
+   "m": 6417.0,
+   "at": [
+    -72.6604,
+    -15.54606
+   ]
+  },
+  {
+   "name": "Nevado Coropuna",
+   "m": 6402.0,
+   "at": [
+    -72.658,
+    -15.52026
+   ]
+  },
+  {
+   "name": "Coropuna Este",
+   "m": 6303.5,
+   "at": [
+    -72.59637,
+    -15.55119
+   ]
+  },
+  {
+   "name": "Ampato",
+   "m": 6282.5,
+   "at": [
+    -71.88003,
+    -15.82124
+   ]
+  },
+  {
+   "name": null,
+   "m": 6185.5,
+   "at": [
+    -72.66829,
+    -15.53498
+   ]
+  },
+  {
+   "name": null,
+   "m": 6174.5,
+   "at": [
+    -72.64358,
+    -15.54821
+   ]
+  },
+  {
+   "name": null,
+   "m": 6102.5,
+   "at": [
+    -72.62864,
+    -15.56012
+   ]
+  },
+  {
+   "name": "Chachani volcano",
+   "m": 6071.0,
+   "at": [
+    -71.53207,
+    -16.19497
+   ]
+  },
+  {
+   "name": "Solimana",
+   "m": 6034.5,
+   "at": [
+    -72.89386,
+    -15.40941
+   ]
+  },
+  {
+   "name": null,
+   "m": 5997.0,
+   "at": [
+    -71.8608,
+    -15.71964
+   ]
+  }
+ ],
+ "extent_km": [
+  293.8,
+  461.1
+ ],
+ "bounds": [
+  -75.1029,
+  -17.2974,
+  -70.7944,
+  -14.6555
+ ],
+ "neighbors": [
+  [
+   "pe-apurimac",
+   "Apurímac",
+   "pe"
+  ],
+  [
+   "pe-ayacucho",
+   "Ayacucho",
+   "pe"
+  ],
+  [
+   "pe-cusco",
+   "Cusco",
+   "pe"
+  ],
+  [
+   "pe-ica",
+   "Ica",
+   "pe"
+  ],
+  [
+   "pe-moquegua",
+   "Moquegua",
+   "pe"
+  ],
+  [
+   "pe-puno",
+   "Puno",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": "Coropuna Oeste",
+  "at": [
+   -72.6604,
+   -15.54606
+  ]
+ }
+}

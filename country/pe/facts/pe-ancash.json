@@ -1,0 +1,176 @@
+{
+ "code": "pe-ancash",
+ "name": "Ancash",
+ "wikidata": "Q205089",
+ "capital": [
+  "Huaraz"
+ ],
+ "area_km2": 36054.4,
+ "population": 1201826,
+ "population_year": "2026",
+ "density_km2": 33.33,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Aija",
+    "Antonio Raymondi",
+    "Asuncion",
+    "Bolognesi",
+    "Carhuaz",
+    "Carlos Fermin Fitzcarrald",
+    "Casma",
+    "Corongo",
+    "Huaraz",
+    "Huari",
+    "Huarmey",
+    "Huaylas",
+    "Mariscal Luzuriaga",
+    "Ocros",
+    "Pallasca",
+    "Pomabamba",
+    "Recuay",
+    "Santa",
+    "Sihuas",
+    "Yungay"
+   ]
+  ]
+ ],
+ "mean_m": 2824.3,
+ "high": {
+  "m": 6734.0,
+  "at": [
+   -77.6051,
+   -9.12082
+  ],
+  "name": "Huascarán Sur"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 16887.4,
+  "trails": 8180.0,
+  "tracks": 2735.9,
+  "streams": 5926.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 261,
+ "summits": [
+  {
+   "name": "Huascarán Sur",
+   "m": 6734.0,
+   "at": [
+    -77.6051,
+    -9.12082
+   ]
+  },
+  {
+   "name": "Huascarán Norte",
+   "m": 6583.5,
+   "at": [
+    -77.62141,
+    -9.09998
+   ]
+  },
+  {
+   "name": "Huantsan",
+   "m": 6277.5,
+   "at": [
+    -77.31174,
+    -9.5145
+   ]
+  },
+  {
+   "name": null,
+   "m": 6228.0,
+   "at": [
+    -76.90747,
+    -10.26551
+   ]
+  },
+  {
+   "name": "Huandoy",
+   "m": 6221.0,
+   "at": [
+    -77.66519,
+    -9.02844
+   ]
+  },
+  {
+   "name": "Palcaraju",
+   "m": 6155.0,
+   "at": [
+    -77.37113,
+    -9.36752
+   ]
+  },
+  {
+   "name": "Chopicalqui",
+   "m": 6148.5,
+   "at": [
+    -77.57472,
+    -9.08896
+   ]
+  },
+  {
+   "name": "Chinchey",
+   "m": 6147.0,
+   "at": [
+    -77.33062,
+    -9.38141
+   ]
+  },
+  {
+   "name": "Copa",
+   "m": 6116.0,
+   "at": [
+    -77.48151,
+    -9.26961
+   ]
+  },
+  {
+   "name": "Ranrapalca",
+   "m": 6095.5,
+   "at": [
+    -77.41696,
+    -9.41138
+   ]
+  }
+ ],
+ "extent_km": [
+  301.7,
+  211.5
+ ],
+ "bounds": [
+  -78.6603,
+  -10.7693,
+  -76.7342,
+  -8.0562
+ ],
+ "neighbors": [
+  [
+   "pe-huanuco",
+   "Huánuco",
+   "pe"
+  ],
+  [
+   "pe-libertad",
+   "La Libertad",
+   "pe"
+  ],
+  [
+   "pe-lima",
+   "Lima",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": "Huascarán Sur",
+  "at": [
+   -77.6051,
+   -9.12082
+  ]
+ }
+}

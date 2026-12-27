@@ -1,0 +1,190 @@
+{
+ "code": "pe-cusco",
+ "name": "Cusco",
+ "wikidata": "Q205057",
+ "capital": [
+  "Cusco"
+ ],
+ "area_km2": 72773.1,
+ "population": 1379167,
+ "population_year": "2025",
+ "density_km2": 18.95,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Acomayo",
+    "Anta",
+    "Calca",
+    "Canas",
+    "Canchis",
+    "Chumbivilcas",
+    "Cusco",
+    "Espinar",
+    "La Convencion",
+    "Paruro",
+    "Paucartambo",
+    "Quispicanchi",
+    "Urubamba"
+   ]
+  ]
+ ],
+ "mean_m": 2791.8,
+ "high": {
+  "m": 6372.0,
+  "at": [
+   -71.2296,
+   -13.78832
+  ],
+  "name": "Ausangate",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 280.5
+ },
+ "km": {
+  "roads": 33467.5,
+  "trails": 11423.3,
+  "tracks": 7052.5,
+  "streams": 29778.3,
+  "rail": 321.2
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 367,
+ "summits": [
+  {
+   "name": "Ausangate",
+   "m": 6372.0,
+   "at": [
+    -71.2296,
+    -13.78832
+   ]
+  },
+  {
+   "name": "Nevado Salkantay",
+   "m": 6223.5,
+   "at": [
+    -72.54384,
+    -13.33325
+   ]
+  },
+  {
+   "name": "Chumpi",
+   "m": 6090.5,
+   "at": [
+    -71.08197,
+    -13.72529
+   ]
+  },
+  {
+   "name": "Allqamarinayuq",
+   "m": 6076.5,
+   "at": [
+    -71.09502,
+    -13.69961
+   ]
+  },
+  {
+   "name": "Nevado Yayamari",
+   "m": 6034.0,
+   "at": [
+    -70.9831,
+    -13.76865
+   ]
+  },
+  {
+   "name": "Qullpa Ananta",
+   "m": 6017.0,
+   "at": [
+    -71.16111,
+    -13.73246
+   ]
+  },
+  {
+   "name": "Hatun Uma",
+   "m": 6013.5,
+   "at": [
+    -71.13742,
+    -13.74597
+   ]
+  },
+  {
+   "name": "Huiscachani",
+   "m": 5918.0,
+   "at": [
+    -71.08163,
+    -13.70995
+   ]
+  },
+  {
+   "name": "Pachanta",
+   "m": 5878.0,
+   "at": [
+    -71.16488,
+    -13.74464
+   ]
+  },
+  {
+   "name": "Nevado Huila Aje",
+   "m": 5854.0,
+   "at": [
+    -70.96971,
+    -13.78398
+   ]
+  }
+ ],
+ "extent_km": [
+  470.8,
+  392.9
+ ],
+ "bounds": [
+  -73.9792,
+  -15.4719,
+  -70.3518,
+  -11.2385
+ ],
+ "neighbors": [
+  [
+   "pe-apurimac",
+   "Apurímac",
+   "pe"
+  ],
+  [
+   "pe-arequipa",
+   "Arequipa",
+   "pe"
+  ],
+  [
+   "pe-ayacucho",
+   "Ayacucho",
+   "pe"
+  ],
+  [
+   "pe-junin",
+   "Junín",
+   "pe"
+  ],
+  [
+   "pe-madredios",
+   "Madre de Dios",
+   "pe"
+  ],
+  [
+   "pe-puno",
+   "Puno",
+   "pe"
+  ],
+  [
+   "pe-ucayali",
+   "Ucayali",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": "Ausangate",
+  "at": [
+   -71.2296,
+   -13.78832
+  ]
+ }
+}

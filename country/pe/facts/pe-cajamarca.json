@@ -1,0 +1,178 @@
+{
+ "code": "pe-cajamarca",
+ "name": "Cajamarca",
+ "wikidata": "Q205078",
+ "capital": [
+  "Cajamarca"
+ ],
+ "area_km2": 33038.9,
+ "population": 1490732,
+ "population_year": "2025",
+ "density_km2": 45.12,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Cajabamba",
+    "Cajamarca",
+    "Celendin",
+    "Chota",
+    "Contumaza",
+    "Cutervo",
+    "Hualgayoc",
+    "Jaen",
+    "San Ignacio",
+    "San Marcos",
+    "San Miguel",
+    "San Pablo",
+    "Santa Cruz"
+   ]
+  ]
+ ],
+ "mean_m": 2201.5,
+ "high": {
+  "m": 4492.5,
+  "at": [
+   -77.97023,
+   -7.56084
+  ]
+ },
+ "low": {
+  "m": 158.5
+ },
+ "km": {
+  "roads": 23792.7,
+  "trails": 3715.6,
+  "tracks": 1528.1,
+  "streams": 12945.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 36,
+ "summits": [
+  {
+   "name": null,
+   "m": 4492.5,
+   "at": [
+    -77.97023,
+    -7.56084
+   ]
+  },
+  {
+   "name": null,
+   "m": 4362.0,
+   "at": [
+    -77.96233,
+    -7.58501
+   ]
+  },
+  {
+   "name": null,
+   "m": 4332.5,
+   "at": [
+    -77.99083,
+    -7.56493
+   ]
+  },
+  {
+   "name": null,
+   "m": 4312.5,
+   "at": [
+    -78.67301,
+    -7.42639
+   ]
+  },
+  {
+   "name": null,
+   "m": 4300.5,
+   "at": [
+    -77.99117,
+    -7.593
+   ]
+  },
+  {
+   "name": null,
+   "m": 4299.0,
+   "at": [
+    -77.9371,
+    -7.49992
+   ]
+  },
+  {
+   "name": null,
+   "m": 4293.0,
+   "at": [
+    -78.30531,
+    -7.69611
+   ]
+  },
+  {
+   "name": null,
+   "m": 4276.5,
+   "at": [
+    -77.97521,
+    -7.58756
+   ]
+  },
+  {
+   "name": null,
+   "m": 4254.5,
+   "at": [
+    -78.49105,
+    -6.97899
+   ]
+  },
+  {
+   "name": null,
+   "m": 4254.0,
+   "at": [
+    -78.4126,
+    -6.94304
+   ]
+  }
+ ],
+ "extent_km": [
+  347.3,
+  188.4
+ ],
+ "bounds": [
+  -79.4619,
+  -7.7336,
+  -77.7596,
+  -4.61
+ ],
+ "neighbors": [
+  [
+   "pe-amazonas",
+   "Amazonas",
+   "pe"
+  ],
+  [
+   "pe-libertad",
+   "La Libertad",
+   "pe"
+  ],
+  [
+   "pe-lambayeque",
+   "Lambayeque",
+   "pe"
+  ],
+  [
+   "pe-piura",
+   "Piura",
+   "pe"
+  ],
+  [
+   "ec-zamorachinchipe",
+   "Zamora Chinchipe",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -77.99083,
+   -7.56493
+  ]
+ }
+}

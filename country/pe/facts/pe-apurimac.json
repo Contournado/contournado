@@ -1,0 +1,162 @@
+{
+ "code": "pe-apurimac",
+ "name": "Apurímac",
+ "wikidata": "Q208185",
+ "capital": [
+  "Abancay"
+ ],
+ "area_km2": 21255.0,
+ "population": 419957,
+ "population_year": "2026",
+ "density_km2": 19.76,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Abancay",
+    "Andahuaylas",
+    "Antabamba",
+    "Aymaraes",
+    "Chincheros",
+    "Cotabambas",
+    "Grau"
+   ]
+  ]
+ ],
+ "mean_m": 3874.6,
+ "high": {
+  "m": 5434.0,
+  "at": [
+   -72.46539,
+   -14.62652
+  ]
+ },
+ "low": {
+  "m": 1008.5
+ },
+ "km": {
+  "roads": 13107.0,
+  "trails": 349.7,
+  "tracks": 711.5,
+  "streams": 3175.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 64,
+ "summits": [
+  {
+   "name": null,
+   "m": 5434.0,
+   "at": [
+    -72.46539,
+    -14.62652
+   ]
+  },
+  {
+   "name": null,
+   "m": 5418.0,
+   "at": [
+    -72.47174,
+    -14.6614
+   ]
+  },
+  {
+   "name": null,
+   "m": 5387.5,
+   "at": [
+    -72.51054,
+    -14.67103
+   ]
+  },
+  {
+   "name": null,
+   "m": 5334.0,
+   "at": [
+    -72.46556,
+    -14.64496
+   ]
+  },
+  {
+   "name": null,
+   "m": 5324.0,
+   "at": [
+    -72.52049,
+    -14.62652
+   ]
+  },
+  {
+   "name": null,
+   "m": 5313.0,
+   "at": [
+    -72.50676,
+    -14.61656
+   ]
+  },
+  {
+   "name": null,
+   "m": 5308.0,
+   "at": [
+    -72.49354,
+    -14.61108
+   ]
+  },
+  {
+   "name": null,
+   "m": 5275.0,
+   "at": [
+    -72.4841,
+    -14.60427
+   ]
+  },
+  {
+   "name": null,
+   "m": 5274.0,
+   "at": [
+    -72.48359,
+    -14.66522
+   ]
+  },
+  {
+   "name": null,
+   "m": 5261.5,
+   "at": [
+    -72.47518,
+    -14.62453
+   ]
+  }
+ ],
+ "extent_km": [
+  187.0,
+  194.1
+ ],
+ "bounds": [
+  -73.8432,
+  -14.8593,
+  -72.0465,
+  -13.1776
+ ],
+ "neighbors": [
+  [
+   "pe-arequipa",
+   "Arequipa",
+   "pe"
+  ],
+  [
+   "pe-ayacucho",
+   "Ayacucho",
+   "pe"
+  ],
+  [
+   "pe-cusco",
+   "Cusco",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": "Abancay",
+  "at": [
+   -72.88333,
+   -13.63333
+  ]
+ }
+}

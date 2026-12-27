@@ -1,0 +1,178 @@
+{
+ "code": "pe-amazonas",
+ "name": "Amazonas",
+ "wikidata": "Q201162",
+ "capital": [
+  "Chachapoyas"
+ ],
+ "area_km2": 39623.9,
+ "population": 437579,
+ "population_year": "2026",
+ "density_km2": 11.04,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Bagua",
+    "Bongara",
+    "Chachapoyas",
+    "Condorcanqui",
+    "Luya",
+    "Rodriguez de Mendoza",
+    "Utcubamba"
+   ]
+  ]
+ ],
+ "mean_m": 1303.8,
+ "high": {
+  "m": 4364.0,
+  "at": [
+   -77.88182,
+   -6.85118
+  ],
+  "name": "Cerro Tingo Chico"
+ },
+ "low": {
+  "m": 165.0
+ },
+ "km": {
+  "roads": 6656.5,
+  "trails": 2295.9,
+  "tracks": 640.8,
+  "streams": 7041.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": "Cerro Tingo Chico",
+   "m": 4364.0,
+   "at": [
+    -77.88182,
+    -6.85118
+   ]
+  },
+  {
+   "name": null,
+   "m": 4226.5,
+   "at": [
+    -77.78071,
+    -6.94134
+   ]
+  },
+  {
+   "name": null,
+   "m": 4149.0,
+   "at": [
+    -77.74346,
+    -6.85391
+   ]
+  },
+  {
+   "name": null,
+   "m": 4125.0,
+   "at": [
+    -77.81247,
+    -6.9611
+   ]
+  },
+  {
+   "name": null,
+   "m": 4123.5,
+   "at": [
+    -77.74055,
+    -6.92259
+   ]
+  },
+  {
+   "name": null,
+   "m": 4114.5,
+   "at": [
+    -77.75411,
+    -6.91117
+   ]
+  },
+  {
+   "name": null,
+   "m": 4108.5,
+   "at": [
+    -77.72836,
+    -6.88476
+   ]
+  },
+  {
+   "name": null,
+   "m": 4103.5,
+   "at": [
+    -77.8147,
+    -6.91748
+   ]
+  },
+  {
+   "name": null,
+   "m": 4095.5,
+   "at": [
+    -77.84801,
+    -6.89669
+   ]
+  },
+  {
+   "name": null,
+   "m": 4094.5,
+   "at": [
+    -77.87221,
+    -6.87692
+   ]
+  }
+ ],
+ "extent_km": [
+  444.1,
+  175.4
+ ],
+ "bounds": [
+  -78.7149,
+  -6.9745,
+  -77.1332,
+  -2.9807
+ ],
+ "neighbors": [
+  [
+   "pe-cajamarca",
+   "Cajamarca",
+   "pe"
+  ],
+  [
+   "pe-libertad",
+   "La Libertad",
+   "pe"
+  ],
+  [
+   "pe-loreto",
+   "Loreto",
+   "pe"
+  ],
+  [
+   "pe-sanmartin",
+   "San Martín",
+   "pe"
+  ],
+  [
+   "ec-moronasantiago",
+   "Morona Santiago",
+   "ec"
+  ],
+  [
+   "ec-zamorachinchipe",
+   "Zamora Chinchipe",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Tingo Chico",
+  "at": [
+   -77.88182,
+   -6.85118
+  ]
+ }
+}

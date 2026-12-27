@@ -1,0 +1,182 @@
+{
+ "code": "pe-ayacucho",
+ "name": "Ayacucho",
+ "wikidata": "Q205112",
+ "capital": [
+  "Ayacucho"
+ ],
+ "area_km2": 43636.5,
+ "population": 709026,
+ "population_year": "2025",
+ "density_km2": 16.25,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Cangallo",
+    "Huamanga",
+    "Huanca Sancos",
+    "Huanta",
+    "La Mar",
+    "Lucanas",
+    "Parinacochas",
+    "Paucar del Sara Sara",
+    "Sucre",
+    "Victor Fajardo",
+    "Vilcas Huaman"
+   ]
+  ]
+ ],
+ "mean_m": 3497.9,
+ "high": {
+  "m": 5508.0,
+  "at": [
+   -73.44575,
+   -15.32963
+  ],
+  "name": "Sara Sara"
+ },
+ "low": {
+  "m": 476.5
+ },
+ "km": {
+  "roads": 20833.0,
+  "trails": 1068.1,
+  "tracks": 1350.8,
+  "streams": 4945.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 63,
+ "summits": [
+  {
+   "name": "Sara Sara",
+   "m": 5508.0,
+   "at": [
+    -73.44575,
+    -15.32963
+   ]
+  },
+  {
+   "name": null,
+   "m": 5219.0,
+   "at": [
+    -73.04458,
+    -15.13236
+   ]
+  },
+  {
+   "name": null,
+   "m": 5211.0,
+   "at": [
+    -72.84699,
+    -14.76019
+   ]
+  },
+  {
+   "name": null,
+   "m": 5150.5,
+   "at": [
+    -73.09041,
+    -15.10038
+   ]
+  },
+  {
+   "name": "Q'illu Urqu",
+   "m": 5147.0,
+   "at": [
+    -73.70753,
+    -14.73994
+   ]
+  },
+  {
+   "name": "Nevado Apacheta",
+   "m": 5141.0,
+   "at": [
+    -74.63931,
+    -13.37684
+   ]
+  },
+  {
+   "name": "Lujmani",
+   "m": 5120.0,
+   "at": [
+    -73.06586,
+    -15.15407
+   ]
+  },
+  {
+   "name": null,
+   "m": 5109.5,
+   "at": [
+    -72.83498,
+    -14.73844
+   ]
+  },
+  {
+   "name": null,
+   "m": 5107.0,
+   "at": [
+    -72.95995,
+    -14.79355
+   ]
+  },
+  {
+   "name": "Ccarhuarazo",
+   "m": 5104.0,
+   "at": [
+    -73.76332,
+    -14.33183
+   ]
+  }
+ ],
+ "extent_km": [
+  383.9,
+  247.2
+ ],
+ "bounds": [
+  -75.12,
+  -15.6354,
+  -72.8324,
+  -12.1835
+ ],
+ "neighbors": [
+  [
+   "pe-apurimac",
+   "Apurímac",
+   "pe"
+  ],
+  [
+   "pe-arequipa",
+   "Arequipa",
+   "pe"
+  ],
+  [
+   "pe-cusco",
+   "Cusco",
+   "pe"
+  ],
+  [
+   "pe-huancavelica",
+   "Huancavelica",
+   "pe"
+  ],
+  [
+   "pe-ica",
+   "Ica",
+   "pe"
+  ],
+  [
+   "pe-junin",
+   "Junín",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": "Sara Sara",
+  "at": [
+   -73.44575,
+   -15.32963
+  ]
+ }
+}
