@@ -1,0 +1,179 @@
+{
+ "code": "pe-ucayali",
+ "name": "Ucayali",
+ "wikidata": "Q207424",
+ "capital": [
+  "Pucallpa"
+ ],
+ "area_km2": 105108.6,
+ "population": 623868,
+ "population_year": "2025",
+ "density_km2": 5.94,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Atalaya",
+    "Coronel Portillo",
+    "Padre Abad",
+    "Purus"
+   ]
+  ]
+ ],
+ "mean_m": 340.1,
+ "high": {
+  "m": 2371.0,
+  "at": [
+   -75.88368,
+   -8.97266
+  ]
+ },
+ "low": {
+  "m": 134.0
+ },
+ "km": {
+  "roads": 7207.3,
+  "trails": 478.7,
+  "tracks": 1412.4,
+  "streams": 16866.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 2371.0,
+   "at": [
+    -75.88368,
+    -8.97266
+   ]
+  },
+  {
+   "name": null,
+   "m": 2336.0,
+   "at": [
+    -75.92214,
+    -8.78016
+   ]
+  },
+  {
+   "name": null,
+   "m": 2334.5,
+   "at": [
+    -75.64593,
+    -9.22403
+   ]
+  },
+  {
+   "name": null,
+   "m": 2272.5,
+   "at": [
+    -75.69846,
+    -9.30417
+   ]
+  },
+  {
+   "name": null,
+   "m": 2264.0,
+   "at": [
+    -75.64439,
+    -9.24521
+   ]
+  },
+  {
+   "name": null,
+   "m": 2264.0,
+   "at": [
+    -75.6516,
+    -9.26402
+   ]
+  },
+  {
+   "name": null,
+   "m": 2237.5,
+   "at": [
+    -75.64593,
+    -9.27113
+   ]
+  },
+  {
+   "name": null,
+   "m": 2226.5,
+   "at": [
+    -75.65606,
+    -9.22691
+   ]
+  },
+  {
+   "name": null,
+   "m": 2224.5,
+   "at": [
+    -74.08931,
+    -10.70961
+   ]
+  },
+  {
+   "name": null,
+   "m": 2221.0,
+   "at": [
+    -75.86549,
+    -9.03403
+   ]
+  }
+ ],
+ "extent_km": [
+  462.3,
+  600.1
+ ],
+ "bounds": [
+  -75.9535,
+  -11.4362,
+  -70.4903,
+  -7.2788
+ ],
+ "neighbors": [
+  [
+   "pe-cusco",
+   "Cusco",
+   "pe"
+  ],
+  [
+   "pe-huanuco",
+   "Huánuco",
+   "pe"
+  ],
+  [
+   "pe-junin",
+   "Junín",
+   "pe"
+  ],
+  [
+   "pe-loreto",
+   "Loreto",
+   "pe"
+  ],
+  [
+   "pe-madredios",
+   "Madre de Dios",
+   "pe"
+  ],
+  [
+   "pe-pasco",
+   "Pasco",
+   "pe"
+  ],
+  [
+   "br-ac",
+   "Acre",
+   "br"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -75.64593,
+   -9.22403
+  ]
+ }
+}

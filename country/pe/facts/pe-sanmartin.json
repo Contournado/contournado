@@ -1,0 +1,170 @@
+{
+ "code": "pe-sanmartin",
+ "name": "San Martín",
+ "wikidata": "Q211793",
+ "capital": [
+  "Moyobamba"
+ ],
+ "area_km2": 51184.0,
+ "population": 967923,
+ "population_year": "2025",
+ "density_km2": 18.91,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Bellavista",
+    "El Dorado",
+    "Huallaga",
+    "Lamas",
+    "Mariscal Caceres",
+    "Moyobamba",
+    "Picota",
+    "Rioja",
+    "San Martin",
+    "Tocache"
+   ]
+  ]
+ ],
+ "mean_m": 1197.6,
+ "high": {
+  "m": 4537.0,
+  "at": [
+   -77.68544,
+   -7.11835
+  ]
+ },
+ "low": {
+  "m": 138.0
+ },
+ "km": {
+  "roads": 10423.5,
+  "trails": 575.4,
+  "tracks": 2093.4,
+  "streams": 6524.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 4537.0,
+   "at": [
+    -77.68544,
+    -7.11835
+   ]
+  },
+  {
+   "name": null,
+   "m": 4394.5,
+   "at": [
+    -77.48649,
+    -7.60338
+   ]
+  },
+  {
+   "name": null,
+   "m": 4383.5,
+   "at": [
+    -77.08909,
+    -8.42457
+   ]
+  },
+  {
+   "name": null,
+   "m": 4372.5,
+   "at": [
+    -77.50606,
+    -7.58637
+   ]
+  },
+  {
+   "name": null,
+   "m": 4362.0,
+   "at": [
+    -77.40151,
+    -7.98928
+   ]
+  },
+  {
+   "name": null,
+   "m": 4356.0,
+   "at": [
+    -77.49833,
+    -7.71703
+   ]
+  },
+  {
+   "name": null,
+   "m": 4345.5,
+   "at": [
+    -77.10437,
+    -8.44393
+   ]
+  },
+  {
+   "name": null,
+   "m": 4335.0,
+   "at": [
+    -77.29371,
+    -7.69117
+   ]
+  },
+  {
+   "name": null,
+   "m": 4330.5,
+   "at": [
+    -77.46263,
+    -7.69083
+   ]
+  },
+  {
+   "name": null,
+   "m": 4328.0,
+   "at": [
+    -77.11638,
+    -8.44817
+   ]
+  }
+ ],
+ "extent_km": [
+  378.9,
+  253.3
+ ],
+ "bounds": [
+  -77.7895,
+  -8.785,
+  -75.4968,
+  -5.3775
+ ],
+ "neighbors": [
+  [
+   "pe-amazonas",
+   "Amazonas",
+   "pe"
+  ],
+  [
+   "pe-huanuco",
+   "Huánuco",
+   "pe"
+  ],
+  [
+   "pe-libertad",
+   "La Libertad",
+   "pe"
+  ],
+  [
+   "pe-loreto",
+   "Loreto",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -77.29371,
+   -7.69117
+  ]
+ }
+}

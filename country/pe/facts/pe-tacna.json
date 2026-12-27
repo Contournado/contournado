@@ -1,0 +1,165 @@
+{
+ "code": "pe-tacna",
+ "name": "Tacna",
+ "wikidata": "Q207413",
+ "capital": [
+  "Tacna"
+ ],
+ "area_km2": 15996.0,
+ "population": 389226,
+ "population_year": "2025",
+ "density_km2": 24.33,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Candarave",
+    "Jorge Basadre",
+    "Tacna",
+    "Tarata"
+   ]
+  ]
+ ],
+ "mean_m": 2357.5,
+ "high": {
+  "m": 5803.0,
+  "at": [
+   -70.37215,
+   -17.02551
+  ],
+  "name": "Volcán Tutupaca"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 8088.6,
+  "trails": 247.8,
+  "tracks": 1816.5,
+  "streams": 1951.9,
+  "rail": 57.2
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 60,
+ "summits": [
+  {
+   "name": "Volcán Tutupaca",
+   "m": 5803.0,
+   "at": [
+    -70.37215,
+    -17.02551
+   ]
+  },
+  {
+   "name": "Nevado Chupiquiña",
+   "m": 5784.5,
+   "at": [
+    -69.80601,
+    -17.67534
+   ]
+  },
+  {
+   "name": null,
+   "m": 5758.0,
+   "at": [
+    -70.35773,
+    -17.03274
+   ]
+  },
+  {
+   "name": null,
+   "m": 5722.5,
+   "at": [
+    -69.85906,
+    -17.53217
+   ]
+  },
+  {
+   "name": "Achacollo",
+   "m": 5720.0,
+   "at": [
+    -69.8709,
+    -17.55542
+   ]
+  },
+  {
+   "name": null,
+   "m": 5697.0,
+   "at": [
+    -69.86644,
+    -17.53823
+   ]
+  },
+  {
+   "name": null,
+   "m": 5685.5,
+   "at": [
+    -69.87245,
+    -17.56753
+   ]
+  },
+  {
+   "name": null,
+   "m": 5675.0,
+   "at": [
+    -69.79297,
+    -17.66945
+   ]
+  },
+  {
+   "name": "Auquitaipe",
+   "m": 5655.5,
+   "at": [
+    -69.84206,
+    -17.4829
+   ]
+  },
+  {
+   "name": "Coruna",
+   "m": 5653.5,
+   "at": [
+    -69.85391,
+    -17.48765
+   ]
+  }
+ ],
+ "extent_km": [
+  174.6,
+  178.3
+ ],
+ "bounds": [
+  -71.1441,
+  -18.3594,
+  -69.464,
+  -16.7896
+ ],
+ "neighbors": [
+  [
+   "pe-moquegua",
+   "Moquegua",
+   "pe"
+  ],
+  [
+   "pe-puno",
+   "Puno",
+   "pe"
+  ],
+  [
+   "bo-l",
+   "La Paz",
+   "bo"
+  ],
+  [
+   "cl-aricaparinacota",
+   "Región de Arica y Parinacota",
+   "cl"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -70.35773,
+   -17.03274
+  ]
+ }
+}
