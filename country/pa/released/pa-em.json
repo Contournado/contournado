@@ -1,0 +1,67 @@
+{
+ "code": "pa-em",
+ "name": "Comarca Ember\u00e1-Wounaan",
+ "bounds": [
+  -78.33607,
+  7.66998,
+  -77.23918,
+  8.75585
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "pa-em-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 13521075,
+   "sha256": "a30872c536d4e7d2fe56710a79fd4518ca2e35d741501734c3d2d6914f3aa1f8"
+  },
+  {
+   "name": "pa-em-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 57188727,
+   "sha256": "6051977a21ba2b02a811fd8f978f9f79d52a2652eba41f9a721c4a71628a9adf"
+  },
+  {
+   "name": "pa-em-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 37702515,
+   "sha256": "f9e4466e8eb123a6e7e25be6400802f66bc5d34e6f94704aa4762bf6e9abd373"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries; small islands from Natural Earth",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PAN/ADM1/geoBoundaries-PAN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
