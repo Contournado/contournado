@@ -38,13 +38,15 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [dk](dk/) | Denmark | 5 districts | 255 MB | [dk-v1](https://github.com/Contournado/contournado/releases/tag/dk-v1) | https://contournado.com/country/dk/ |
 | [dm](dm/) | Dominica | the whole country | 12 MB | [dm-v1](https://github.com/Contournado/contournado/releases/tag/dm-v1) | https://contournado.com/country/dm/ |
 | [do](do/) | Dominican Republic | 33 districts | 992 MB | [do-v1](https://github.com/Contournado/contournado/releases/tag/do-v1) | https://contournado.com/country/do/ |
-| [ec](ec/) | Ecuador | 21 districts | 2.9 GB | [ec-v1](https://github.com/Contournado/contournado/releases/tag/ec-v1) | https://contournado.com/country/ec/ |
+| [ec](ec/) | Ecuador | 24 districts | 3.3 GB | [ec-v1](https://github.com/Contournado/contournado/releases/tag/ec-v1) | https://contournado.com/country/ec/ |
 | [sv](sv/) | El Salvador | 14 districts | 707 MB | [sv-v1](https://github.com/Contournado/contournado/releases/tag/sv-v1) | https://contournado.com/country/sv/ |
 | [ee](ee/) | Estonia | 15 districts | 413 MB | [ee-v1](https://github.com/Contournado/contournado/releases/tag/ee-v1) | https://contournado.com/country/ee/ |
+| [fk](fk/) | Falkland Islands | the whole country | 58 MB | [fk-v1](https://github.com/Contournado/contournado/releases/tag/fk-v1) | https://contournado.com/country/fk/ |
 | [fo](fo/) | Faroe Islands | the whole country | 28 MB | [fo-v1](https://github.com/Contournado/contournado/releases/tag/fo-v1) | https://contournado.com/country/fo/ |
 | [fj](fj/) | Fiji | 5 districts | 223 MB | [fj-v1](https://github.com/Contournado/contournado/releases/tag/fj-v1) | https://contournado.com/country/fj/ |
 | [fi](fi/) | Finland | 20 districts | 3.7 GB | [fi-v1](https://github.com/Contournado/contournado/releases/tag/fi-v1) | https://contournado.com/country/fi/ |
 | [fr](fr/) | France | 13 districts | 4.4 GB | [fr-v1](https://github.com/Contournado/contournado/releases/tag/fr-v1) | https://contournado.com/country/fr/ |
+| [gf](gf/) | French Guiana | the whole country | 571 MB | [gf-v1](https://github.com/Contournado/contournado/releases/tag/gf-v1) | https://contournado.com/country/gf/ |
 | [pf](pf/) | French Polynesia | the whole country | 37 MB | [pf-v1](https://github.com/Contournado/contournado/releases/tag/pf-v1) | https://contournado.com/country/pf/ |
 | [de](de/) | Germany | 17 districts | 2.7 GB | [de-v1](https://github.com/Contournado/contournado/releases/tag/de-v1) | https://contournado.com/country/de/ |
 | [gi](gi/) | Gibraltar | the whole country | 7 MB | [gi-v1](https://github.com/Contournado/contournado/releases/tag/gi-v1) | https://contournado.com/country/gi/ |
