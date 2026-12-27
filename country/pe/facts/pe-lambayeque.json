@@ -1,0 +1,158 @@
+{
+ "code": "pe-lambayeque",
+ "name": "Lambayeque",
+ "wikidata": "Q210061",
+ "capital": [
+  "Chiclayo"
+ ],
+ "area_km2": 14221.1,
+ "population": 1404643,
+ "population_year": "2025",
+ "density_km2": 98.77,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Chiclayo",
+    "FerreÃ±afe",
+    "Lambayeque"
+   ]
+  ]
+ ],
+ "mean_m": 345.2,
+ "high": {
+  "m": 4020.0,
+  "at": [
+   -79.40497,
+   -6.17716
+  ]
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 10853.6,
+  "trails": 238.1,
+  "tracks": 1482.5,
+  "streams": 3999.9,
+  "rail": 0.5
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 18,
+ "summits": [
+  {
+   "name": null,
+   "m": 4020.0,
+   "at": [
+    -79.40497,
+    -6.17716
+   ]
+  },
+  {
+   "name": null,
+   "m": 3924.5,
+   "at": [
+    -79.37734,
+    -6.17358
+   ]
+  },
+  {
+   "name": null,
+   "m": 3910.0,
+   "at": [
+    -79.42832,
+    -6.14883
+   ]
+  },
+  {
+   "name": null,
+   "m": 3876.5,
+   "at": [
+    -79.43295,
+    -6.13842
+   ]
+  },
+  {
+   "name": null,
+   "m": 3856.0,
+   "at": [
+    -79.2788,
+    -6.22
+   ]
+  },
+  {
+   "name": null,
+   "m": 3821.0,
+   "at": [
+    -79.41373,
+    -6.15361
+   ]
+  },
+  {
+   "name": null,
+   "m": 3820.0,
+   "at": [
+    -79.30215,
+    -6.15549
+   ]
+  },
+  {
+   "name": null,
+   "m": 3798.5,
+   "at": [
+    -79.31691,
+    -6.14081
+   ]
+  },
+  {
+   "name": null,
+   "m": 3749.0,
+   "at": [
+    -79.30387,
+    -6.14422
+   ]
+  },
+  {
+   "name": null,
+   "m": 3738.0,
+   "at": [
+    -79.42592,
+    -6.16504
+   ]
+  }
+ ],
+ "extent_km": [
+  183.2,
+  166.2
+ ],
+ "bounds": [
+  -80.6391,
+  -7.1329,
+  -79.1368,
+  -5.4855
+ ],
+ "neighbors": [
+  [
+   "pe-cajamarca",
+   "Cajamarca",
+   "pe"
+  ],
+  [
+   "pe-libertad",
+   "La Libertad",
+   "pe"
+  ],
+  [
+   "pe-piura",
+   "Piura",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -79.40497,
+   -6.17716
+  ]
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "code": "pe-moquegua",
+ "name": "Moquegua",
+ "wikidata": "Q208182",
+ "capital": [
+  "Moquegua"
+ ],
+ "area_km2": 15793.3,
+ "population": 194828,
+ "population_year": "2025",
+ "density_km2": 12.34,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "General Sanchez Cerro",
+    "Ilo",
+    "Mariscal Nieto"
+   ]
+  ]
+ ],
+ "mean_m": 3047.9,
+ "high": {
+  "m": 5625.5,
+  "at": [
+   -70.90224,
+   -16.34839
+  ],
+  "name": "Volcán Ubinas"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5119.5,
+  "trails": 122.3,
+  "tracks": 580.5,
+  "streams": 1487.1,
+  "rail": 182.5
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 67,
+ "summits": [
+  {
+   "name": "Volcán Ubinas",
+   "m": 5625.5,
+   "at": [
+    -70.90224,
+    -16.34839
+   ]
+  },
+  {
+   "name": null,
+   "m": 5583.5,
+   "at": [
+    -70.54364,
+    -16.62328
+   ]
+  },
+  {
+   "name": null,
+   "m": 5506.5,
+   "at": [
+    -70.47137,
+    -17.06245
+   ]
+  },
+  {
+   "name": null,
+   "m": 5493.5,
+   "at": [
+    -70.44803,
+    -17.08066
+   ]
+  },
+  {
+   "name": null,
+   "m": 5438.0,
+   "at": [
+    -70.46004,
+    -17.00056
+   ]
+  },
+  {
+   "name": null,
+   "m": 5430.0,
+   "at": [
+    -70.46931,
+    -17.08968
+   ]
+  },
+  {
+   "name": "K'ank'awini",
+   "m": 5423.0,
+   "at": [
+    -70.50794,
+    -17.00894
+   ]
+  },
+  {
+   "name": "Qurini",
+   "m": 5414.5,
+   "at": [
+    -70.17715,
+    -16.59301
+   ]
+  },
+  {
+   "name": null,
+   "m": 5390.5,
+   "at": [
+    -70.59823,
+    -16.7586
+   ]
+  },
+  {
+   "name": null,
+   "m": 5388.0,
+   "at": [
+    -70.18659,
+    -16.59416
+   ]
+  }
+ ],
+ "extent_km": [
+  202.4,
+  158.1
+ ],
+ "bounds": [
+  -71.4762,
+  -17.8294,
+  -69.9914,
+  -16.0091
+ ],
+ "neighbors": [
+  [
+   "pe-arequipa",
+   "Arequipa",
+   "pe"
+  ],
+  [
+   "pe-puno",
+   "Puno",
+   "pe"
+  ],
+  [
+   "pe-tacna",
+   "Tacna",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -70.54364,
+   -16.62328
+  ]
+ }
+}

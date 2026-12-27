@@ -1,0 +1,173 @@
+{
+ "code": "pe-madredios",
+ "name": "Madre de Dios",
+ "wikidata": "Q210896",
+ "capital": [
+  "Puerto Maldonado"
+ ],
+ "area_km2": 84996.9,
+ "population": 208667,
+ "population_year": "2025",
+ "density_km2": 2.45,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Manu",
+    "Tahuamanu",
+    "Tambopata"
+   ]
+  ]
+ ],
+ "mean_m": 409.2,
+ "high": {
+  "m": 4044.0,
+  "at": [
+   -71.90886,
+   -12.69736
+  ]
+ },
+ "low": {
+  "m": 160.0
+ },
+ "km": {
+  "roads": 3388.8,
+  "trails": 340.5,
+  "tracks": 737.4,
+  "streams": 11689.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 4044.0,
+   "at": [
+    -71.90886,
+    -12.69736
+   ]
+  },
+  {
+   "name": null,
+   "m": 4016.0,
+   "at": [
+    -71.91848,
+    -12.69937
+   ]
+  },
+  {
+   "name": null,
+   "m": 3860.0,
+   "at": [
+    -71.93152,
+    -12.69167
+   ]
+  },
+  {
+   "name": null,
+   "m": 3685.5,
+   "at": [
+    -71.94783,
+    -12.63741
+   ]
+  },
+  {
+   "name": null,
+   "m": 3624.5,
+   "at": [
+    -71.94526,
+    -12.65148
+   ]
+  },
+  {
+   "name": null,
+   "m": 3622.0,
+   "at": [
+    -72.05907,
+    -12.48108
+   ]
+  },
+  {
+   "name": null,
+   "m": 3551.5,
+   "at": [
+    -72.02525,
+    -12.51543
+   ]
+  },
+  {
+   "name": null,
+   "m": 3502.5,
+   "at": [
+    -72.00105,
+    -12.53772
+   ]
+  },
+  {
+   "name": null,
+   "m": 3494.0,
+   "at": [
+    -72.01427,
+    -12.42291
+   ]
+  },
+  {
+   "name": null,
+   "m": 3474.0,
+   "at": [
+    -72.03349,
+    -12.50906
+   ]
+  }
+ ],
+ "extent_km": [
+  380.6,
+  409.6
+ ],
+ "bounds": [
+  -72.3995,
+  -13.373,
+  -68.6428,
+  -9.9504
+ ],
+ "neighbors": [
+  [
+   "pe-cusco",
+   "Cusco",
+   "pe"
+  ],
+  [
+   "pe-puno",
+   "Puno",
+   "pe"
+  ],
+  [
+   "pe-ucayali",
+   "Ucayali",
+   "pe"
+  ],
+  [
+   "br-ac",
+   "Acre",
+   "br"
+  ],
+  [
+   "bo-l",
+   "La Paz",
+   "bo"
+  ],
+  [
+   "bo-n",
+   "Pando",
+   "bo"
+  ]
+ ],
+ "sample": {
+  "name": "Puerto Maldonado",
+  "at": [
+   -69.18333,
+   -12.6
+  ]
+ }
+}

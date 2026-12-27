@@ -1,0 +1,178 @@
+{
+ "code": "pe-lima",
+ "name": "Lima",
+ "area_km2": 32470.6,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Barranca",
+    "Cajatambo",
+    "Canta",
+    "CaÃ±ete",
+    "Huaral",
+    "Huarochiri",
+    "Huaura",
+    "Oyon",
+    "Yauyos"
+   ]
+  ]
+ ],
+ "mean_m": 2688.2,
+ "high": {
+  "m": 5866.5,
+  "at": [
+   -75.95922,
+   -12.25907
+  ],
+  "name": "Nevado Ticlla"
+ },
+ "low": {
+  "m": -7.5
+ },
+ "km": {
+  "roads": 18187.7,
+  "trails": 1705.0,
+  "tracks": 2086.2,
+  "streams": 5024.2,
+  "rail": 113.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 216,
+ "summits": [
+  {
+   "name": "Nevado Ticlla",
+   "m": 5866.5,
+   "at": [
+    -75.95922,
+    -12.25907
+   ]
+  },
+  {
+   "name": null,
+   "m": 5733.5,
+   "at": [
+    -76.89546,
+    -10.30706
+   ]
+  },
+  {
+   "name": null,
+   "m": 5664.5,
+   "at": [
+    -75.94995,
+    -12.3327
+   ]
+  },
+  {
+   "name": "Paryaqaqa",
+   "m": 5656.5,
+   "at": [
+    -75.99235,
+    -11.99457
+   ]
+  },
+  {
+   "name": "Huacshash",
+   "m": 5594.0,
+   "at": [
+    -76.97476,
+    -10.41227
+   ]
+  },
+  {
+   "name": null,
+   "m": 5575.5,
+   "at": [
+    -76.77392,
+    -10.46224
+   ]
+  },
+  {
+   "name": null,
+   "m": 5572.5,
+   "at": [
+    -76.02702,
+    -11.97694
+   ]
+  },
+  {
+   "name": "Auxilio",
+   "m": 5560.0,
+   "at": [
+    -76.95863,
+    -10.31331
+   ]
+  },
+  {
+   "name": "Suyruqucha",
+   "m": 5559.5,
+   "at": [
+    -76.05226,
+    -11.93916
+   ]
+  },
+  {
+   "name": null,
+   "m": 5538.0,
+   "at": [
+    -76.93322,
+    -10.40602
+   ]
+  }
+ ],
+ "extent_km": [
+  338.9,
+  259.2
+ ],
+ "bounds": [
+  -77.9002,
+  -13.3335,
+  -75.5217,
+  -10.2861
+ ],
+ "neighbors": [
+  [
+   "pe-ancash",
+   "Ancash",
+   "pe"
+  ],
+  [
+   "pe-huancavelica",
+   "Huancavelica",
+   "pe"
+  ],
+  [
+   "pe-huanuco",
+   "Huánuco",
+   "pe"
+  ],
+  [
+   "pe-ica",
+   "Ica",
+   "pe"
+  ],
+  [
+   "pe-junin",
+   "Junín",
+   "pe"
+  ],
+  [
+   "pe-municipalidadmetropolitanali",
+   "Municipalidad Metropolitana de Lima",
+   "pe"
+  ],
+  [
+   "pe-pasco",
+   "Pasco",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": "Nevado Ticlla",
+  "at": [
+   -75.95922,
+   -12.25907
+  ]
+ }
+}

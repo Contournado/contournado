@@ -1,0 +1,164 @@
+{
+ "code": "pe-pasco",
+ "name": "Pasco",
+ "wikidata": "Q211208",
+ "capital": [
+  "Cerro de Pasco"
+ ],
+ "area_km2": 24335.1,
+ "population": 253549,
+ "population_year": "2025",
+ "density_km2": 10.42,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Daniel Alcides Carrion",
+    "Oxapampa",
+    "Pasco"
+   ]
+  ]
+ ],
+ "mean_m": 1946.8,
+ "high": {
+  "m": 5642.5,
+  "at": [
+   -76.72242,
+   -10.48604
+  ],
+  "name": "Nevado Santa Rosa"
+ },
+ "low": {
+  "m": 211.0
+ },
+ "km": {
+  "roads": 5805.8,
+  "trails": 955.4,
+  "tracks": 939.8,
+  "streams": 5089.3,
+  "rail": 46.2
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 36,
+ "summits": [
+  {
+   "name": "Nevado Santa Rosa",
+   "m": 5642.5,
+   "at": [
+    -76.72242,
+    -10.48604
+   ]
+  },
+  {
+   "name": "Waqurunchu",
+   "m": 5605.5,
+   "at": [
+    -75.93244,
+    -10.52992
+   ]
+  },
+  {
+   "name": null,
+   "m": 5309.0,
+   "at": [
+    -75.9448,
+    -10.52891
+   ]
+  },
+  {
+   "name": null,
+   "m": 5294.5,
+   "at": [
+    -76.71744,
+    -10.523
+   ]
+  },
+  {
+   "name": "Nevado Retrochero",
+   "m": 5250.0,
+   "at": [
+    -76.63917,
+    -10.74975
+   ]
+  },
+  {
+   "name": null,
+   "m": 5197.5,
+   "at": [
+    -76.65444,
+    -10.70927
+   ]
+  },
+  {
+   "name": null,
+   "m": 5186.0,
+   "at": [
+    -76.71298,
+    -10.46156
+   ]
+  },
+  {
+   "name": null,
+   "m": 5186.0,
+   "at": [
+    -76.64861,
+    -10.73002
+   ]
+  },
+  {
+   "name": null,
+   "m": 5169.0,
+   "at": [
+    -75.96848,
+    -10.53363
+   ]
+  },
+  {
+   "name": null,
+   "m": 5163.0,
+   "at": [
+    -76.58441,
+    -10.86154
+   ]
+  }
+ ],
+ "extent_km": [
+  191.6,
+  285.9
+ ],
+ "bounds": [
+  -76.7368,
+  -11.1542,
+  -74.1261,
+  -9.4308
+ ],
+ "neighbors": [
+  [
+   "pe-huanuco",
+   "Huánuco",
+   "pe"
+  ],
+  [
+   "pe-junin",
+   "Junín",
+   "pe"
+  ],
+  [
+   "pe-lima",
+   "Lima",
+   "pe"
+  ],
+  [
+   "pe-ucayali",
+   "Ucayali",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": "Waqurunchu",
+  "at": [
+   -75.93244,
+   -10.52992
+  ]
+ }
+}

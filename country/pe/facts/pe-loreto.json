@@ -1,0 +1,208 @@
+{
+ "code": "pe-loreto",
+ "name": "Loreto",
+ "wikidata": "Q200938",
+ "capital": [
+  "Iquitos"
+ ],
+ "area_km2": 375744.8,
+ "population": 1032771,
+ "population_year": "2025",
+ "density_km2": 2.75,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Alto Amazonas",
+    "Datem del MaraÃ±on",
+    "Loreto",
+    "Mariscal Ramon Castilla",
+    "Maynas",
+    "Putumayo",
+    "Requena",
+    "Ucayali"
+   ]
+  ]
+ ],
+ "mean_m": 183.5,
+ "high": {
+  "m": 2459.0,
+  "at": [
+   -76.00162,
+   -8.31571
+  ]
+ },
+ "low": {
+  "m": 63.5
+ },
+ "km": {
+  "roads": 4115.9,
+  "trails": 2204.2,
+  "tracks": 1421.9,
+  "streams": 48345.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 2459.0,
+   "at": [
+    -76.00162,
+    -8.31571
+   ]
+  },
+  {
+   "name": null,
+   "m": 2332.0,
+   "at": [
+    -75.94703,
+    -8.4081
+   ]
+  },
+  {
+   "name": null,
+   "m": 2309.0,
+   "at": [
+    -75.78172,
+    -8.26713
+   ]
+  },
+  {
+   "name": null,
+   "m": 2296.5,
+   "at": [
+    -75.94445,
+    -8.42457
+   ]
+  },
+  {
+   "name": null,
+   "m": 2296.0,
+   "at": [
+    -75.8751,
+    -8.37312
+   ]
+  },
+  {
+   "name": null,
+   "m": 2242.5,
+   "at": [
+    -76.74989,
+    -5.94501
+   ]
+  },
+  {
+   "name": null,
+   "m": 2241.5,
+   "at": [
+    -75.78172,
+    -8.25592
+   ]
+  },
+  {
+   "name": null,
+   "m": 2225.5,
+   "at": [
+    -75.98016,
+    -8.33473
+   ]
+  },
+  {
+   "name": null,
+   "m": 2219.0,
+   "at": [
+    -75.91321,
+    -8.25948
+   ]
+  },
+  {
+   "name": null,
+   "m": 2187.5,
+   "at": [
+    -76.76431,
+    -5.92708
+   ]
+  }
+ ],
+ "extent_km": [
+  966.0,
+  874.2
+ ],
+ "bounds": [
+  -77.8263,
+  -8.7012,
+  -69.95,
+  -0.0141
+ ],
+ "neighbors": [
+  [
+   "pe-amazonas",
+   "Amazonas",
+   "pe"
+  ],
+  [
+   "pe-huanuco",
+   "Huánuco",
+   "pe"
+  ],
+  [
+   "pe-sanmartin",
+   "San Martín",
+   "pe"
+  ],
+  [
+   "pe-ucayali",
+   "Ucayali",
+   "pe"
+  ],
+  [
+   "br-ac",
+   "Acre",
+   "br"
+  ],
+  [
+   "co-amazonas",
+   "Amazonas",
+   "co"
+  ],
+  [
+   "br-am",
+   "Amazonas",
+   "br"
+  ],
+  [
+   "ec-moronasantiago",
+   "Morona Santiago",
+   "ec"
+  ],
+  [
+   "ec-orellana",
+   "Orellana",
+   "ec"
+  ],
+  [
+   "ec-pastaza",
+   "Pastaza",
+   "ec"
+  ],
+  [
+   "co-putumayo",
+   "Putumayo",
+   "co"
+  ],
+  [
+   "ec-sucumbios",
+   "Sucumbios",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -75.78172,
+   -8.26713
+  ]
+ }
+}

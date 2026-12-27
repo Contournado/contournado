@@ -1,0 +1,173 @@
+{
+ "code": "pe-piura",
+ "name": "Piura",
+ "wikidata": "Q208183",
+ "capital": [
+  "Piura"
+ ],
+ "area_km2": 35914.9,
+ "population": 2115215,
+ "population_year": "2025",
+ "density_km2": 58.9,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Ayabaca",
+    "Huancabamba",
+    "Morropon",
+    "Paita",
+    "Piura",
+    "Sechura",
+    "Sullana",
+    "Talara"
+   ]
+  ]
+ ],
+ "mean_m": 616.7,
+ "high": {
+  "m": 3952.0,
+  "at": [
+   -79.44068,
+   -4.77942
+  ]
+ },
+ "low": {
+  "m": -38.0
+ },
+ "km": {
+  "roads": 21177.0,
+  "trails": 759.7,
+  "tracks": 4491.0,
+  "streams": 4587.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 26,
+ "summits": [
+  {
+   "name": null,
+   "m": 3952.0,
+   "at": [
+    -79.44068,
+    -4.77942
+   ]
+  },
+  {
+   "name": null,
+   "m": 3918.5,
+   "at": [
+    -79.46471,
+    -4.9874
+   ]
+  },
+  {
+   "name": null,
+   "m": 3918.0,
+   "at": [
+    -79.48256,
+    -5.05598
+   ]
+  },
+  {
+   "name": null,
+   "m": 3916.0,
+   "at": [
+    -79.46334,
+    -4.96688
+   ]
+  },
+  {
+   "name": null,
+   "m": 3889.5,
+   "at": [
+    -79.45167,
+    -4.74641
+   ]
+  },
+  {
+   "name": null,
+   "m": 3873.5,
+   "at": [
+    -79.43604,
+    -4.8227
+   ]
+  },
+  {
+   "name": null,
+   "m": 3872.5,
+   "at": [
+    -79.48171,
+    -5.02178
+   ]
+  },
+  {
+   "name": null,
+   "m": 3851.5,
+   "at": [
+    -79.45407,
+    -4.98809
+   ]
+  },
+  {
+   "name": null,
+   "m": 3822.0,
+   "at": [
+    -79.48068,
+    -5.0346
+   ]
+  },
+  {
+   "name": null,
+   "m": 3788.0,
+   "at": [
+    -79.46162,
+    -5.02879
+   ]
+  }
+ ],
+ "extent_km": [
+  253.9,
+  233.3
+ ],
+ "bounds": [
+  -81.3277,
+  -6.3562,
+  -79.223,
+  -4.0729
+ ],
+ "neighbors": [
+  [
+   "pe-cajamarca",
+   "Cajamarca",
+   "pe"
+  ],
+  [
+   "pe-lambayeque",
+   "Lambayeque",
+   "pe"
+  ],
+  [
+   "pe-tumbes",
+   "Tumbes",
+   "pe"
+  ],
+  [
+   "ec-loja",
+   "Loja",
+   "ec"
+  ],
+  [
+   "ec-zamorachinchipe",
+   "Zamora Chinchipe",
+   "ec"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -79.46471,
+   -4.9874
+  ]
+ }
+}

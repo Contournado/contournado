@@ -1,0 +1,183 @@
+{
+ "code": "pe-puno",
+ "name": "Puno",
+ "wikidata": "Q205104",
+ "capital": [
+  "Puno"
+ ],
+ "area_km2": 67824.7,
+ "population": 1232993,
+ "population_year": "2025",
+ "density_km2": 18.18,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Azangaro",
+    "Carabaya",
+    "Chucuito",
+    "El Collao",
+    "Huancane",
+    "Lampa",
+    "Melgar",
+    "Moho",
+    "Puno",
+    "San Antonio de Putina",
+    "San Roman",
+    "Sandia",
+    "Yunguyo"
+   ]
+  ]
+ ],
+ "mean_m": 3554.3,
+ "high": {
+  "m": 6002.5,
+  "at": [
+   -69.2306,
+   -14.65658
+  ]
+ },
+ "low": {
+  "m": 190.0
+ },
+ "km": {
+  "roads": 26828.4,
+  "trails": 563.8,
+  "tracks": 2377.0,
+  "streams": 9759.0,
+  "rail": 320.6
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 264,
+ "summits": [
+  {
+   "name": null,
+   "m": 6002.5,
+   "at": [
+    -69.2306,
+    -14.65658
+   ]
+  },
+  {
+   "name": "Nevado Chaupi Orco Norte",
+   "m": 5970.5,
+   "at": [
+    -69.22837,
+    -14.633
+   ]
+  },
+  {
+   "name": "Nevado Ananea Chico",
+   "m": 5834.0,
+   "at": [
+    -69.42029,
+    -14.61722
+   ]
+  },
+  {
+   "name": "Nevado Ananea Grande",
+   "m": 5809.5,
+   "at": [
+    -69.37926,
+    -14.61257
+   ]
+  },
+  {
+   "name": "Allin Qhapaq",
+   "m": 5802.5,
+   "at": [
+    -70.41644,
+    -13.90816
+   ]
+  },
+  {
+   "name": null,
+   "m": 5763.5,
+   "at": [
+    -69.24863,
+    -14.67086
+   ]
+  },
+  {
+   "name": "Nevado Palomani Grande",
+   "m": 5758.0,
+   "at": [
+    -69.24159,
+    -14.71686
+   ]
+  },
+  {
+   "name": "Allin Japac",
+   "m": 5661.5,
+   "at": [
+    -70.41799,
+    -13.89549
+   ]
+  },
+  {
+   "name": null,
+   "m": 5636.0,
+   "at": [
+    -70.80852,
+    -13.91715
+   ]
+  },
+  {
+   "name": null,
+   "m": 5634.5,
+   "at": [
+    -69.27112,
+    -14.66239
+   ]
+  }
+ ],
+ "extent_km": [
+  479.1,
+  243.9
+ ],
+ "bounds": [
+  -71.094,
+  -17.3145,
+  -68.8241,
+  -13.0059
+ ],
+ "neighbors": [
+  [
+   "pe-arequipa",
+   "Arequipa",
+   "pe"
+  ],
+  [
+   "pe-cusco",
+   "Cusco",
+   "pe"
+  ],
+  [
+   "pe-madredios",
+   "Madre de Dios",
+   "pe"
+  ],
+  [
+   "pe-moquegua",
+   "Moquegua",
+   "pe"
+  ],
+  [
+   "pe-tacna",
+   "Tacna",
+   "pe"
+  ],
+  [
+   "bo-l",
+   "La Paz",
+   "bo"
+  ]
+ ],
+ "sample": {
+  "name": "Nevado Ananea Chico",
+  "at": [
+   -69.42029,
+   -14.61722
+  ]
+ }
+}

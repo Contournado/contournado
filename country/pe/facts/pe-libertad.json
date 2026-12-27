@@ -1,0 +1,182 @@
+{
+ "code": "pe-libertad",
+ "name": "La Libertad",
+ "wikidata": "Q205126",
+ "capital": [
+  "Trujillo"
+ ],
+ "area_km2": 25376.6,
+ "population": 2056445,
+ "population_year": "2025",
+ "density_km2": 81.04,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Ascope",
+    "Bolivar",
+    "Chepen",
+    "Gran Chimu",
+    "Julcan",
+    "Otuzco",
+    "Pacasmayo",
+    "Pataz",
+    "Sanchez Carrion",
+    "Santiago de Chuco",
+    "Trujillo",
+    "Viru"
+   ]
+  ]
+ ],
+ "mean_m": 2033.5,
+ "high": {
+  "m": 4702.5,
+  "at": [
+   -78.03615,
+   -7.90716
+  ]
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 19562.8,
+  "trails": 3064.0,
+  "tracks": 2227.5,
+  "streams": 3272.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 29,
+ "summits": [
+  {
+   "name": null,
+   "m": 4702.5,
+   "at": [
+    -78.03615,
+    -7.90716
+   ]
+  },
+  {
+   "name": null,
+   "m": 4671.0,
+   "at": [
+    -77.6887,
+    -7.1204
+   ]
+  },
+  {
+   "name": null,
+   "m": 4639.0,
+   "at": [
+    -77.34521,
+    -8.07733
+   ]
+  },
+  {
+   "name": null,
+   "m": 4631.0,
+   "at": [
+    -77.46091,
+    -8.16706
+   ]
+  },
+  {
+   "name": null,
+   "m": 4618.0,
+   "at": [
+    -78.02155,
+    -7.93471
+   ]
+  },
+  {
+   "name": null,
+   "m": 4602.5,
+   "at": [
+    -77.40872,
+    -8.07155
+   ]
+  },
+  {
+   "name": null,
+   "m": 4590.0,
+   "at": [
+    -77.9692,
+    -8.06186
+   ]
+  },
+  {
+   "name": null,
+   "m": 4590.0,
+   "at": [
+    -77.95907,
+    -8.05999
+   ]
+  },
+  {
+   "name": null,
+   "m": 4586.5,
+   "at": [
+    -77.45833,
+    -8.12967
+   ]
+  },
+  {
+   "name": null,
+   "m": 4585.0,
+   "at": [
+    -77.45353,
+    -8.14361
+   ]
+  }
+ ],
+ "extent_km": [
+  224.8,
+  307.4
+ ],
+ "bounds": [
+  -79.6989,
+  -8.9561,
+  -76.9108,
+  -6.9348
+ ],
+ "neighbors": [
+  [
+   "pe-amazonas",
+   "Amazonas",
+   "pe"
+  ],
+  [
+   "pe-ancash",
+   "Ancash",
+   "pe"
+  ],
+  [
+   "pe-cajamarca",
+   "Cajamarca",
+   "pe"
+  ],
+  [
+   "pe-huanuco",
+   "Huánuco",
+   "pe"
+  ],
+  [
+   "pe-lambayeque",
+   "Lambayeque",
+   "pe"
+  ],
+  [
+   "pe-sanmartin",
+   "San Martín",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -78.03615,
+   -7.90716
+  ]
+ }
+}
