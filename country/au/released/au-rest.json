@@ -1,0 +1,79 @@
+{
+ "code": "au-rest",
+ "name": "Other parts of Australia",
+ "bounds": [
+  96.8782,
+  -54.75042,
+  167.9658,
+  -9.14216
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "au-rest-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 5093265,
+   "sha256": "dc2e55a39ba104c02156d5d2680ca32024dfe41faa803561e6c7c20b7ca42058"
+  },
+  {
+   "name": "au-rest-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 489154,
+   "sha256": "87a866794d383cba1cc6dc3abe08dd89d37d629ba29221ec2790cb9e8dab5cba"
+  },
+  {
+   "name": "au-rest-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 479979008,
+   "sha256": "96ea5b0c7e6fa278e9964351ae50b75dd1cb70ccaa3aae0cecf4326d441d8f64"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Geoscience Australia, Digital Elevation Model (DEM) of Australia derived from LiDAR 5 Metre Grid",
+   "license": "CC BY 4.0",
+   "url": "https://pid.geoscience.gov.au/dataset/ga/89644",
+   "note": "5 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "The LIST \u00a9State of Tasmania. Downloaded via Source Coop., Tasmanian 2 metre Digital Elevation Model",
+   "license": "CC BY 3.0",
+   "url": "https://source.coop/alexgleith/tasmania-dem-2m",
+   "note": "2 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Australian Bureau of Statistics, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/AUS/ADM1/geoBoundaries-AUS-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
