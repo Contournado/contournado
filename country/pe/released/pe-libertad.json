@@ -1,0 +1,67 @@
+{
+ "code": "pe-libertad",
+ "name": "La Libertad",
+ "bounds": [
+  -79.69893,
+  -8.95611,
+  -76.91081,
+  -6.93481
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "pe-libertad-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 100556337,
+   "sha256": "0d0177fadeb431cbc41e094e6152346bc14701d1e7b9e3a8aa0c94853e61cd52"
+  },
+  {
+   "name": "pe-libertad-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 137977813,
+   "sha256": "3067fb5321985273a7f9e0a3dee6c55caf2dbf047f24b60c52c6cfe3371cf379"
+  },
+  {
+   "name": "pe-libertad-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 134766092,
+   "sha256": "5297a5100697744b682aeffb80902448bd661dbf3ec122d576ec9d1747b66529"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Wikimedia Commons, through geoBoundaries; small islands from Natural Earth",
+   "license": "Public Domain",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PER/ADM1/geoBoundaries-PER-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}

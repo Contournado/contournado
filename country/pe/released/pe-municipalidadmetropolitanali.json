@@ -1,0 +1,67 @@
+{
+ "code": "pe-municipalidadmetropolitanali",
+ "name": "Municipalidad Metropolitana de Lima",
+ "bounds": [
+  -77.20663,
+  -12.41885,
+  -76.63222,
+  -11.58348
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "pe-municipalidadmetropolitanali-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 10122667,
+   "sha256": "4ef72672ecac836db0285a5f6b32866b329cf58418cb343bdac76dc05c2a60f3"
+  },
+  {
+   "name": "pe-municipalidadmetropolitanali-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 12607519,
+   "sha256": "4525c104471de6cb038ce87bf9f999263b6a07f0465cb9b8966e2da078c3cc15"
+  },
+  {
+   "name": "pe-municipalidadmetropolitanali-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 26775770,
+   "sha256": "2db8b0b5a06dc448868894a2cd53bdbdf9755a2ddfeac1d89080a050d4a78511"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Wikimedia Commons, through geoBoundaries; small islands from Natural Earth",
+   "license": "Public Domain",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PER/ADM1/geoBoundaries-PER-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
