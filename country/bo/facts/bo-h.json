@@ -1,0 +1,175 @@
+{
+ "code": "bo-h",
+ "name": "Chuquisaca",
+ "wikidata": "Q235110",
+ "capital": [
+  "Sucre"
+ ],
+ "area_km2": 50945.3,
+ "population": 606027,
+ "population_year": "2024",
+ "density_km2": 11.9,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Azurduy",
+    "Belisario Boeto",
+    "Hernando Siles",
+    "Luis Calvo",
+    "Nor Cinti",
+    "Oropeza",
+    "Sur Cinti",
+    "Tomina",
+    "Yamparáez",
+    "Zudáñez"
+   ]
+  ]
+ ],
+ "mean_m": 1946.5,
+ "high": {
+  "m": 4787.0,
+  "at": [
+   -65.23295,
+   -20.34197
+  ]
+ },
+ "low": {
+  "m": 335.5
+ },
+ "km": {
+  "roads": 14814.4,
+  "trails": 765.5,
+  "tracks": 6969.2,
+  "streams": 19038.0,
+  "rail": 106.1
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 52,
+ "summits": [
+  {
+   "name": null,
+   "m": 4787.0,
+   "at": [
+    -65.23295,
+    -20.34197
+   ]
+  },
+  {
+   "name": null,
+   "m": 4747.5,
+   "at": [
+    -65.21733,
+    -20.34905
+   ]
+  },
+  {
+   "name": null,
+   "m": 4735.5,
+   "at": [
+    -65.25252,
+    -20.38687
+   ]
+  },
+  {
+   "name": null,
+   "m": 4725.5,
+   "at": [
+    -65.23828,
+    -20.36627
+   ]
+  },
+  {
+   "name": null,
+   "m": 4652.5,
+   "at": [
+    -65.24583,
+    -20.40762
+   ]
+  },
+  {
+   "name": null,
+   "m": 4641.5,
+   "at": [
+    -65.25956,
+    -20.45074
+   ]
+  },
+  {
+   "name": null,
+   "m": 4630.0,
+   "at": [
+    -65.24617,
+    -20.41872
+   ]
+  },
+  {
+   "name": null,
+   "m": 4609.0,
+   "at": [
+    -65.27141,
+    -20.45765
+   ]
+  },
+  {
+   "name": "Kunturiri",
+   "m": 4567.0,
+   "at": [
+    -64.75076,
+    -20.06536
+   ]
+  },
+  {
+   "name": null,
+   "m": 4553.5,
+   "at": [
+    -64.80603,
+    -20.11356
+   ]
+  }
+ ],
+ "extent_km": [
+  352.5,
+  368.0
+ ],
+ "bounds": [
+  -65.6955,
+  -21.5173,
+  -62.1794,
+  -18.347
+ ],
+ "neighbors": [
+  [
+   "bo-c",
+   "Cochabamba",
+   "bo"
+  ],
+  [
+   "bo-p",
+   "Potosí",
+   "bo"
+  ],
+  [
+   "bo-s",
+   "Santa Cruz",
+   "bo"
+  ],
+  [
+   "bo-t",
+   "Tarija",
+   "bo"
+  ],
+  [
+   "py-19",
+   "Boqueron",
+   "py"
+  ]
+ ],
+ "sample": {
+  "name": "Kunturiri",
+  "at": [
+   -64.75076,
+   -20.06536
+  ]
+ }
+}

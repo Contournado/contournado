@@ -1,0 +1,186 @@
+{
+ "code": "bo-c",
+ "name": "Cochabamba",
+ "wikidata": "Q233917",
+ "capital": [
+  "Cochabamba"
+ ],
+ "area_km2": 54449.8,
+ "population": 2016357,
+ "population_year": "2024",
+ "density_km2": 37.03,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Arani",
+    "Arque",
+    "Ayopaya",
+    "Bolivar",
+    "Campero",
+    "Capinota",
+    "Carrasco",
+    "Chapare",
+    "Esteban Arze",
+    "Germán Jordán",
+    "Mizque",
+    "Punata",
+    "Quillacollo",
+    "Tapacarí",
+    "Tiraque"
+   ]
+  ]
+ ],
+ "mean_m": 1979.0,
+ "high": {
+  "m": 5066.5,
+  "at": [
+   -66.39974,
+   -17.21369
+  ],
+  "name": "Cerro Pirhuata"
+ },
+ "low": {
+  "m": 159.5
+ },
+ "km": {
+  "roads": 28659.8,
+  "trails": 3031.9,
+  "tracks": 19475.2,
+  "streams": 51293.1,
+  "rail": 221.9
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 203,
+ "summits": [
+  {
+   "name": "Cerro Pirhuata",
+   "m": 5066.5,
+   "at": [
+    -66.39974,
+    -17.21369
+   ]
+  },
+  {
+   "name": null,
+   "m": 5011.5,
+   "at": [
+    -66.38944,
+    -17.28566
+   ]
+  },
+  {
+   "name": "Jatun Q'asa",
+   "m": 4997.5,
+   "at": [
+    -66.44952,
+    -17.18597
+   ]
+  },
+  {
+   "name": null,
+   "m": 4937.0,
+   "at": [
+    -66.39922,
+    -17.27107
+   ]
+  },
+  {
+   "name": null,
+   "m": 4929.0,
+   "at": [
+    -66.39768,
+    -17.15022
+   ]
+  },
+  {
+   "name": null,
+   "m": 4925.0,
+   "at": [
+    -66.47784,
+    -17.15104
+   ]
+  },
+  {
+   "name": "Puma Apachita",
+   "m": 4913.0,
+   "at": [
+    -66.42737,
+    -17.21369
+   ]
+  },
+  {
+   "name": null,
+   "m": 4889.5,
+   "at": [
+    -66.38429,
+    -17.13644
+   ]
+  },
+  {
+   "name": null,
+   "m": 4879.0,
+   "at": [
+    -66.52677,
+    -16.94064
+   ]
+  },
+  {
+   "name": null,
+   "m": 4858.0,
+   "at": [
+    -66.47922,
+    -16.96691
+   ]
+  }
+ ],
+ "extent_km": [
+  322.7,
+  294.7
+ ],
+ "bounds": [
+  -67.0057,
+  -18.6818,
+  -64.2341,
+  -15.7799
+ ],
+ "neighbors": [
+  [
+   "bo-b",
+   "Beni",
+   "bo"
+  ],
+  [
+   "bo-h",
+   "Chuquisaca",
+   "bo"
+  ],
+  [
+   "bo-l",
+   "La Paz",
+   "bo"
+  ],
+  [
+   "bo-o",
+   "Oruro",
+   "bo"
+  ],
+  [
+   "bo-p",
+   "Potosí",
+   "bo"
+  ],
+  [
+   "bo-s",
+   "Santa Cruz",
+   "bo"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Pirhuata",
+  "at": [
+   -66.39974,
+   -17.21369
+  ]
+ }
+}

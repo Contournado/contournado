@@ -1,0 +1,192 @@
+{
+ "code": "bo-p",
+ "name": "Potosí",
+ "wikidata": "Q238079",
+ "capital": [
+  "Potosí"
+ ],
+ "area_km2": 109824.8,
+ "population": 861292,
+ "population_year": "2024",
+ "density_km2": 7.84,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Alonso de Ibáñez",
+    "Antonio Quijarro",
+    "Chayanta",
+    "Chárcas",
+    "Cornelio Saavedra",
+    "Daniel Campos",
+    "Enrique Baldivieso",
+    "General Bilbao",
+    "José María Linares",
+    "Modesto Omiste",
+    "Nor Chichas",
+    "Nor Lipez",
+    "Rafael Bustillo",
+    "Sur Chichas",
+    "Sur Lipez",
+    "Tomás Frías"
+   ]
+  ]
+ ],
+ "mean_m": 3897.6,
+ "high": {
+  "m": 6004.5,
+  "at": [
+   -67.18698,
+   -22.26439
+  ],
+  "name": "Uturuncu"
+ },
+ "low": {
+  "m": 1655.0
+ },
+ "km": {
+  "roads": 27914.2,
+  "trails": 2255.7,
+  "tracks": 30043.7,
+  "streams": 43024.6,
+  "rail": 972.9
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 491,
+ "summits": [
+  {
+   "name": "Uturuncu",
+   "m": 6004.5,
+   "at": [
+    -67.18698,
+    -22.26439
+   ]
+  },
+  {
+   "name": "Sairecábur",
+   "m": 5969.5,
+   "at": [
+    -67.89044,
+    -22.71895
+   ]
+  },
+  {
+   "name": "Cerro Caquella",
+   "m": 5951.0,
+   "at": [
+    -67.93199,
+    -21.49164
+   ]
+  },
+  {
+   "name": "Cerro Lípez Sur",
+   "m": 5925.0,
+   "at": [
+    -66.88056,
+    -21.93357
+   ]
+  },
+  {
+   "name": "Volcán Licancabur",
+   "m": 5919.5,
+   "at": [
+    -67.88255,
+    -22.83449
+   ]
+  },
+  {
+   "name": "Cerro Trinidad",
+   "m": 5914.0,
+   "at": [
+    -66.86219,
+    -21.9444
+   ]
+  },
+  {
+   "name": "Cerro Lípez Norte",
+   "m": 5913.0,
+   "at": [
+    -66.88485,
+    -21.91414
+   ]
+  },
+  {
+   "name": "Cerro Soniquera",
+   "m": 5894.5,
+   "at": [
+    -67.21822,
+    -22.00887
+   ]
+  },
+  {
+   "name": null,
+   "m": 5886.5,
+   "at": [
+    -68.07103,
+    -21.44819
+   ]
+  },
+  {
+   "name": "Volcán Putana",
+   "m": 5885.5,
+   "at": [
+    -67.85268,
+    -22.5575
+   ]
+  }
+ ],
+ "extent_km": [
+  567.1,
+  423.7
+ ],
+ "bounds": [
+  -68.7739,
+  -22.9066,
+  -64.7144,
+  -17.8071
+ ],
+ "neighbors": [
+  [
+   "bo-h",
+   "Chuquisaca",
+   "bo"
+  ],
+  [
+   "bo-c",
+   "Cochabamba",
+   "bo"
+  ],
+  [
+   "bo-o",
+   "Oruro",
+   "bo"
+  ],
+  [
+   "bo-t",
+   "Tarija",
+   "bo"
+  ],
+  [
+   "ar-y",
+   "Jujuy",
+   "ar"
+  ],
+  [
+   "cl-antofagasta",
+   "Región de Antofagasta",
+   "cl"
+  ],
+  [
+   "cl-tarapaca",
+   "Región de Tarapacá",
+   "cl"
+  ]
+ ],
+ "sample": {
+  "name": "Uturuncu",
+  "at": [
+   -67.18698,
+   -22.26439
+  ]
+ }
+}

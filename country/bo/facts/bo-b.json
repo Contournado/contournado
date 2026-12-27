@@ -1,0 +1,173 @@
+{
+ "code": "bo-b",
+ "name": "Beni",
+ "wikidata": "Q233169",
+ "capital": [
+  "Trinidad"
+ ],
+ "area_km2": 206874.5,
+ "population": 488260,
+ "population_year": "2024",
+ "density_km2": 2.36,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Cercado",
+    "General José Ballivián",
+    "Iténez",
+    "Mamoré",
+    "Marbán",
+    "Moxos",
+    "Vaca Diez",
+    "Yacuma"
+   ]
+  ]
+ ],
+ "mean_m": 174.4,
+ "high": {
+  "m": 1803.5,
+  "at": [
+   -66.76589,
+   -15.8465
+  ]
+ },
+ "low": {
+  "m": 104.0
+ },
+ "km": {
+  "roads": 11765.6,
+  "trails": 848.3,
+  "tracks": 14407.0,
+  "streams": 37132.0,
+  "rail": 3.7
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 1803.5,
+   "at": [
+    -66.76589,
+    -15.8465
+   ]
+  },
+  {
+   "name": null,
+   "m": 1710.0,
+   "at": [
+    -66.72984,
+    -15.87821
+   ]
+  },
+  {
+   "name": null,
+   "m": 1700.5,
+   "at": [
+    -66.79713,
+    -15.82008
+   ]
+  },
+  {
+   "name": null,
+   "m": 1691.5,
+   "at": [
+    -66.77413,
+    -15.83825
+   ]
+  },
+  {
+   "name": null,
+   "m": 1683.0,
+   "at": [
+    -66.74752,
+    -15.85972
+   ]
+  },
+  {
+   "name": null,
+   "m": 1586.5,
+   "at": [
+    -66.71971,
+    -15.88465
+   ]
+  },
+  {
+   "name": null,
+   "m": 1583.0,
+   "at": [
+    -66.70581,
+    -15.8934
+   ]
+  },
+  {
+   "name": null,
+   "m": 1574.0,
+   "at": [
+    -66.76332,
+    -15.76045
+   ]
+  },
+  {
+   "name": null,
+   "m": 1546.5,
+   "at": [
+    -66.82666,
+    -15.74707
+   ]
+  },
+  {
+   "name": null,
+   "m": 1514.0,
+   "at": [
+    -66.75902,
+    -15.7474
+   ]
+  }
+ ],
+ "extent_km": [
+  679.5,
+  653.3
+ ],
+ "bounds": [
+  -67.5621,
+  -16.4917,
+  -61.5279,
+  -10.3812
+ ],
+ "neighbors": [
+  [
+   "bo-c",
+   "Cochabamba",
+   "bo"
+  ],
+  [
+   "bo-l",
+   "La Paz",
+   "bo"
+  ],
+  [
+   "bo-n",
+   "Pando",
+   "bo"
+  ],
+  [
+   "bo-s",
+   "Santa Cruz",
+   "bo"
+  ],
+  [
+   "br-ro",
+   "Rondonia",
+   "br"
+  ]
+ ],
+ "sample": {
+  "name": "Trinidad",
+  "at": [
+   -64.9,
+   -14.83333
+  ]
+ }
+}

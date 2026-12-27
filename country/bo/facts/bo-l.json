@@ -1,0 +1,202 @@
+{
+ "code": "bo-l",
+ "name": "La Paz",
+ "wikidata": "Q272784",
+ "capital": [
+  "La Paz"
+ ],
+ "area_km2": 128255.6,
+ "population": 3030917,
+ "population_year": "2024",
+ "density_km2": 23.63,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Abel Iturralde",
+    "Aroma",
+    "Bautista Saavedra",
+    "Camacho",
+    "Caranavi",
+    "Franz Tamayo",
+    "General José Manuel Pando",
+    "Gualberto Villarroe",
+    "Gualberto Villarroel",
+    "Ingavi",
+    "Inquisivi",
+    "Larecaja",
+    "Loayza",
+    "Los Andes",
+    "Manco Kapac",
+    "Murillo",
+    "Muñecas",
+    "Nor Yungas",
+    "Omasuyos",
+    "Pacajes",
+    "Sud Yungas"
+   ]
+  ]
+ ],
+ "mean_m": 2033.2,
+ "high": {
+  "m": 6414.0,
+  "at": [
+   -68.54207,
+   -15.85427
+  ],
+  "name": "Ancohuma"
+ },
+ "low": {
+  "m": 141.0
+ },
+ "km": {
+  "roads": 40119.1,
+  "trails": 4244.6,
+  "tracks": 26080.5,
+  "streams": 34386.4,
+  "rail": 437.7
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 671,
+ "summits": [
+  {
+   "name": "Ancohuma",
+   "m": 6414.0,
+   "at": [
+    -68.54207,
+    -15.85427
+   ]
+  },
+  {
+   "name": "Illimani",
+   "m": 6402.0,
+   "at": [
+    -67.78436,
+    -16.65436
+   ]
+  },
+  {
+   "name": null,
+   "m": 6301.0,
+   "at": [
+    -67.78882,
+    -16.63726
+   ]
+  },
+  {
+   "name": "Illampu",
+   "m": 6197.5,
+   "at": [
+    -68.54379,
+    -15.81595
+   ]
+  },
+  {
+   "name": "Chearoko",
+   "m": 6080.0,
+   "at": [
+    -68.41041,
+    -15.96273
+   ]
+  },
+  {
+   "name": "Huayna Potosí",
+   "m": 6057.5,
+   "at": [
+    -68.15394,
+    -16.26255
+   ]
+  },
+  {
+   "name": "Chachacomani",
+   "m": 6046.5,
+   "at": [
+    -68.37968,
+    -15.98567
+   ]
+  },
+  {
+   "name": "Nevado Chaupi Orco Sur",
+   "m": 6033.5,
+   "at": [
+    -69.22975,
+    -14.65642
+   ]
+  },
+  {
+   "name": "Pico del Norte",
+   "m": 6028.5,
+   "at": [
+    -68.5292,
+    -15.80208
+   ]
+  },
+  {
+   "name": null,
+   "m": 5992.5,
+   "at": [
+    -68.4135,
+    -15.95118
+   ]
+  }
+ ],
+ "extent_km": [
+  689.1,
+  313.3
+ ],
+ "bounds": [
+  -69.6451,
+  -18.0469,
+  -66.7321,
+  -11.8497
+ ],
+ "neighbors": [
+  [
+   "bo-b",
+   "Beni",
+   "bo"
+  ],
+  [
+   "bo-c",
+   "Cochabamba",
+   "bo"
+  ],
+  [
+   "bo-o",
+   "Oruro",
+   "bo"
+  ],
+  [
+   "bo-n",
+   "Pando",
+   "bo"
+  ],
+  [
+   "pe-madredios",
+   "Madre de Dios",
+   "pe"
+  ],
+  [
+   "pe-puno",
+   "Puno",
+   "pe"
+  ],
+  [
+   "cl-aricaparinacota",
+   "Región de Arica y Parinacota",
+   "cl"
+  ],
+  [
+   "pe-tacna",
+   "Tacna",
+   "pe"
+  ]
+ ],
+ "sample": {
+  "name": "Ancohuma",
+  "at": [
+   -68.54207,
+   -15.85427
+  ]
+ }
+}

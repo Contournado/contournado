@@ -1,0 +1,195 @@
+{
+ "code": "bo-s",
+ "name": "Santa Cruz",
+ "wikidata": "Q235106",
+ "capital": [
+  "Santa Cruz de la Sierra"
+ ],
+ "area_km2": 368780.0,
+ "population": 3122605,
+ "population_year": "2024",
+ "density_km2": 8.47,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Andrés Ibáñez",
+    "Angel Sandoval",
+    "Chiquitos",
+    "Cordillera",
+    "Florida",
+    "Germán Busch",
+    "Guarayos",
+    "Ichilo",
+    "Manuel María Caballero",
+    "Obispo Santistéban",
+    "Sara",
+    "Vallegrande",
+    "Velasco",
+    "Warnes",
+    "Ñuflo De Chávez"
+   ]
+  ]
+ ],
+ "mean_m": 365.3,
+ "high": {
+  "m": 3343.5,
+  "at": [
+   -64.75316,
+   -17.81268
+  ]
+ },
+ "low": {
+  "m": 77.5
+ },
+ "km": {
+  "roads": 62058.7,
+  "trails": 8738.3,
+  "tracks": 108033.4,
+  "streams": 24236.8,
+  "rail": 1182.9
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 32,
+ "summits": [
+  {
+   "name": null,
+   "m": 3343.5,
+   "at": [
+    -64.75316,
+    -17.81268
+   ]
+  },
+  {
+   "name": null,
+   "m": 3181.5,
+   "at": [
+    -64.79178,
+    -17.84536
+   ]
+  },
+  {
+   "name": null,
+   "m": 3161.0,
+   "at": [
+    -64.73771,
+    -17.82461
+   ]
+  },
+  {
+   "name": null,
+   "m": 3116.0,
+   "at": [
+    -64.62665,
+    -17.79846
+   ]
+  },
+  {
+   "name": null,
+   "m": 3105.5,
+   "at": [
+    -64.77307,
+    -17.83
+   ]
+  },
+  {
+   "name": null,
+   "m": 3104.0,
+   "at": [
+    -64.61171,
+    -17.79437
+   ]
+  },
+  {
+   "name": null,
+   "m": 3099.5,
+   "at": [
+    -64.77668,
+    -17.83899
+   ]
+  },
+  {
+   "name": null,
+   "m": 3085.0,
+   "at": [
+    -64.72981,
+    -17.84128
+   ]
+  },
+  {
+   "name": null,
+   "m": 3051.0,
+   "at": [
+    -64.47747,
+    -17.81023
+   ]
+  },
+  {
+   "name": null,
+   "m": 3049.5,
+   "at": [
+    -64.5367,
+    -17.79274
+   ]
+  }
+ ],
+ "extent_km": [
+  778.1,
+  786.6
+ ],
+ "bounds": [
+  -64.8424,
+  -20.4732,
+  -57.4544,
+  -13.4758
+ ],
+ "neighbors": [
+  [
+   "bo-b",
+   "Beni",
+   "bo"
+  ],
+  [
+   "bo-h",
+   "Chuquisaca",
+   "bo"
+  ],
+  [
+   "bo-c",
+   "Cochabamba",
+   "bo"
+  ],
+  [
+   "py-16",
+   "Alto Paraguay",
+   "py"
+  ],
+  [
+   "py-19",
+   "Boqueron",
+   "py"
+  ],
+  [
+   "br-mt",
+   "Mato Grosso",
+   "br"
+  ],
+  [
+   "br-ms",
+   "Mato Grosso do Sul",
+   "br"
+  ],
+  [
+   "br-ro",
+   "Rondonia",
+   "br"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -64.62665,
+   -17.79846
+  ]
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "code": "bo-o",
+ "name": "Oruro",
+ "wikidata": "Q1061368",
+ "capital": [
+  "Oruro"
+ ],
+ "area_km2": 48658.4,
+ "population": 571471,
+ "population_year": "2024",
+ "density_km2": 11.74,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Abaroa",
+    "Carangas",
+    "Ladislao Cabrera",
+    "Litoral",
+    "Mejillones",
+    "Nor Carangas",
+    "Pantaleón Dalence",
+    "Poopó",
+    "Sabaya",
+    "Sajama",
+    "San Pedro de Totora",
+    "Saucarí",
+    "Sebastián Pagador",
+    "Sur Carangas",
+    "Tomás Barrón"
+   ]
+  ]
+ ],
+ "mean_m": 3914.4,
+ "high": {
+  "m": 6543.5,
+  "at": [
+   -68.88299,
+   -18.10808
+  ],
+  "name": "Nevado Sajama"
+ },
+ "low": {
+  "m": 3419.5
+ },
+ "km": {
+  "roads": 14622.3,
+  "trails": 1168.6,
+  "tracks": 20211.4,
+  "streams": 11876.3,
+  "rail": 230.5
+ },
+ "osm_date": "2026-12-27",
+ "named_peaks": 327,
+ "summits": [
+  {
+   "name": "Nevado Sajama",
+   "m": 6543.5,
+   "at": [
+    -68.88299,
+    -18.10808
+   ]
+  },
+  {
+   "name": null,
+   "m": 6333.0,
+   "at": [
+    -69.14065,
+    -18.16518
+   ]
+  },
+  {
+   "name": null,
+   "m": 6223.5,
+   "at": [
+    -69.12744,
+    -18.12864
+   ]
+  },
+  {
+   "name": "Cerro Acotango",
+   "m": 6048.5,
+   "at": [
+    -69.04813,
+    -18.38279
+   ]
+  },
+  {
+   "name": null,
+   "m": 5954.0,
+   "at": [
+    -69.04504,
+    -18.41536
+   ]
+  },
+  {
+   "name": "Cabaray",
+   "m": 5875.0,
+   "at": [
+    -68.69828,
+    -19.14606
+   ]
+  },
+  {
+   "name": null,
+   "m": 5774.5,
+   "at": [
+    -68.97758,
+    -18.7395
+   ]
+  },
+  {
+   "name": "Kunturiri",
+   "m": 5742.5,
+   "at": [
+    -69.07405,
+    -18.0415
+   ]
+  },
+  {
+   "name": null,
+   "m": 5741.5,
+   "at": [
+    -69.0495,
+    -18.35574
+   ]
+  },
+  {
+   "name": "Cerro Lliscaya",
+   "m": 5619.5,
+   "at": [
+    -68.91149,
+    -18.89061
+   ]
+  }
+ ],
+ "extent_km": [
+  285.0,
+  322.4
+ ],
+ "bounds": [
+  -69.1423,
+  -19.8867,
+  -66.0861,
+  -17.324
+ ],
+ "neighbors": [
+  [
+   "bo-c",
+   "Cochabamba",
+   "bo"
+  ],
+  [
+   "bo-l",
+   "La Paz",
+   "bo"
+  ],
+  [
+   "bo-p",
+   "Potosí",
+   "bo"
+  ],
+  [
+   "cl-aricaparinacota",
+   "Región de Arica y Parinacota",
+   "cl"
+  ],
+  [
+   "cl-tarapaca",
+   "Región de Tarapacá",
+   "cl"
+  ]
+ ],
+ "sample": {
+  "name": "Nevado Sajama",
+  "at": [
+   -68.88299,
+   -18.10808
+  ]
+ }
+}
