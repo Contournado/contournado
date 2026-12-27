@@ -1,0 +1,67 @@
+{
+ "code": "pe-callao",
+ "name": "El Callao",
+ "bounds": [
+  -77.26676,
+  -12.14691,
+  -77.08308,
+  -11.81676
+ ],
+ "made": "2026-12-27",
+ "files": [
+  {
+   "name": "pe-callao-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 542855,
+   "sha256": "1ab7d822627ae7e2d46418fed62604b13133a5779af6d9e00a254b28b9eed341"
+  },
+  {
+   "name": "pe-callao-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 282454,
+   "sha256": "127f744e0e7e93a8d0ef36d4b8d4d3a2c5f2dd184949b48842edd1c1d0755b81"
+  },
+  {
+   "name": "pe-callao-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 9244855,
+   "sha256": "bb1394735bb43182e480dfc699ef2894fb360763b6baa5795d63a371f20efcff"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Wikimedia Commons, through geoBoundaries; small islands from Natural Earth",
+   "license": "Public Domain",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PER/ADM1/geoBoundaries-PER-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
