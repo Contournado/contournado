@@ -1,0 +1,180 @@
+{
+ "code": "kh-3",
+ "name": "Kampong Cham",
+ "wikidata": "Q142258",
+ "capital": [
+  "Kampong Cham"
+ ],
+ "area_km2": 4547.4,
+ "population": 899791,
+ "population_year": "2019",
+ "density_km2": 197.87,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Batheay",
+    "Chamkar Leu",
+    "Cheung Prey",
+    "Kampong Cham",
+    "Kampong Siem",
+    "Kang Meas",
+    "Kaoh Soutin",
+    "Prey Chhor",
+    "Srei Santhor",
+    "Stueng Trang"
+   ]
+  ]
+ ],
+ "mean_m": 31.9,
+ "high": {
+  "m": 203.5,
+  "at": [
+   105.30576,
+   12.19046
+  ]
+ },
+ "low": {
+  "m": 1.5
+ },
+ "km": {
+  "roads": 4240.1,
+  "trails": 21.9,
+  "tracks": 663.6,
+  "streams": 691.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 203.5,
+   "at": [
+    105.30576,
+    12.19046
+   ]
+  },
+  {
+   "name": null,
+   "m": 170.5,
+   "at": [
+    105.34661,
+    12.20321
+   ]
+  },
+  {
+   "name": null,
+   "m": 156.5,
+   "at": [
+    105.43159,
+    12.35434
+   ]
+  },
+  {
+   "name": null,
+   "m": 147.0,
+   "at": [
+    105.2831,
+    12.21261
+   ]
+  },
+  {
+   "name": null,
+   "m": 136.0,
+   "at": [
+    105.33906,
+    12.2324
+   ]
+  },
+  {
+   "name": null,
+   "m": 134.0,
+   "at": [
+    105.3267,
+    12.23559
+   ]
+  },
+  {
+   "name": null,
+   "m": 133.0,
+   "at": [
+    105.44412,
+    12.35618
+   ]
+  },
+  {
+   "name": null,
+   "m": 131.5,
+   "at": [
+    105.46678,
+    12.35383
+   ]
+  },
+  {
+   "name": null,
+   "m": 131.5,
+   "at": [
+    105.31846,
+    12.20203
+   ]
+  },
+  {
+   "name": null,
+   "m": 129.5,
+   "at": [
+    105.58213,
+    12.33656
+   ]
+  }
+ ],
+ "extent_km": [
+  85.3,
+  104.1
+ ],
+ "bounds": [
+  104.8198,
+  11.7342,
+  105.7759,
+  12.5015
+ ],
+ "neighbors": [
+  [
+   "kh-4",
+   "Kampong Chhnang",
+   "kh"
+  ],
+  [
+   "kh-6",
+   "Kampong Thom",
+   "kh"
+  ],
+  [
+   "kh-8",
+   "Kandal",
+   "kh"
+  ],
+  [
+   "kh-10",
+   "Kratie",
+   "kh"
+  ],
+  [
+   "kh-14",
+   "Prey Veng",
+   "kh"
+  ],
+  [
+   "kh-25",
+   "Tbong Khmum",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   105.30576,
+   12.19046
+  ]
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "code": "kh-11",
+ "name": "Mondulkiri",
+ "wikidata": "Q652830",
+ "capital": [
+  "Senmonorom"
+ ],
+ "area_km2": 13658.1,
+ "population": 92213,
+ "population_year": "2019",
+ "density_km2": 6.75,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Kaev Seima",
+    "Kaoh Nheaek",
+    "Ou Reang",
+    "Pech Chreada",
+    "Saen Monourom"
+   ]
+  ]
+ ],
+ "mean_m": 251.8,
+ "high": {
+  "m": 1097.0,
+  "at": [
+   107.53049,
+   12.51862
+  ]
+ },
+ "low": {
+  "m": 50.0
+ },
+ "km": {
+  "roads": 1507.9,
+  "trails": 113.3,
+  "tracks": 946.8,
+  "streams": 1876.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1097.0,
+   "at": [
+    107.53049,
+    12.51862
+   ]
+  },
+  {
+   "name": null,
+   "m": 1091.0,
+   "at": [
+    107.53581,
+    12.51091
+   ]
+  },
+  {
+   "name": null,
+   "m": 972.0,
+   "at": [
+    107.40844,
+    12.26595
+   ]
+  },
+  {
+   "name": null,
+   "m": 967.5,
+   "at": [
+    107.41874,
+    12.24398
+   ]
+  },
+  {
+   "name": null,
+   "m": 956.5,
+   "at": [
+    107.4256,
+    12.26142
+   ]
+  },
+  {
+   "name": null,
+   "m": 953.0,
+   "at": [
+    107.52757,
+    12.49733
+   ]
+  },
+  {
+   "name": null,
+   "m": 950.5,
+   "at": [
+    107.44294,
+    12.36725
+   ]
+  },
+  {
+   "name": null,
+   "m": 949.5,
+   "at": [
+    107.40312,
+    12.28658
+   ]
+  },
+  {
+   "name": null,
+   "m": 948.0,
+   "at": [
+    107.43316,
+    12.28222
+   ]
+  },
+  {
+   "name": null,
+   "m": 947.5,
+   "at": [
+    107.45616,
+    12.36389
+   ]
+  }
+ ],
+ "extent_km": [
+  150.7,
+  137.3
+ ],
+ "bounds": [
+  106.3386,
+  12.062,
+  107.6033,
+  13.4175
+ ],
+ "neighbors": [
+  [
+   "kh-10",
+   "Kratie",
+   "kh"
+  ],
+  [
+   "kh-16",
+   "Ratanakiri Province",
+   "kh"
+  ],
+  [
+   "kh-19",
+   "Stung Treng",
+   "kh"
+  ],
+  [
+   "vn-binhphuoc",
+   "Bình Phước",
+   "vn"
+  ],
+  [
+   "vn-daklak",
+   "Đắk Lắk",
+   "vn"
+  ],
+  [
+   "vn-daknong",
+   "Đắk Nông",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": "Senmonorom",
+  "at": [
+   107.18811,
+   12.45583
+  ]
+ }
+}

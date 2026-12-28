@@ -1,0 +1,189 @@
+{
+ "code": "kh-2",
+ "name": "Battambang",
+ "wikidata": "Q810923",
+ "capital": [
+  "Battambang"
+ ],
+ "area_km2": 12134.8,
+ "population": 997169,
+ "population_year": "2019",
+ "density_km2": 82.17,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Aek Phnum",
+    "Banan",
+    "Battambang",
+    "Bavel",
+    "Kamrieng",
+    "Koas Krala",
+    "Moung Ruessei",
+    "Phnum Proek",
+    "Rotonak Mondol",
+    "Rukh Kiri",
+    "Samlout",
+    "Sampov Lun",
+    "Sangkae",
+    "Thma Koul"
+   ]
+  ]
+ ],
+ "mean_m": 71.9,
+ "high": {
+  "m": 1333.0,
+  "at": [
+   103.02112,
+   12.44739
+  ]
+ },
+ "low": {
+  "m": 1.5
+ },
+ "km": {
+  "roads": 7464.9,
+  "trails": 38.1,
+  "tracks": 1941.2,
+  "streams": 1673.7,
+  "rail": 114.7
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 1333.0,
+   "at": [
+    103.02112,
+    12.44739
+   ]
+  },
+  {
+   "name": null,
+   "m": 1331.5,
+   "at": [
+    103.02678,
+    12.45728
+   ]
+  },
+  {
+   "name": null,
+   "m": 1253.5,
+   "at": [
+    102.79058,
+    12.39324
+   ]
+  },
+  {
+   "name": null,
+   "m": 1162.5,
+   "at": [
+    102.96515,
+    12.51309
+   ]
+  },
+  {
+   "name": null,
+   "m": 1161.5,
+   "at": [
+    102.97048,
+    12.50387
+   ]
+  },
+  {
+   "name": null,
+   "m": 1161.5,
+   "at": [
+    102.98438,
+    12.49918
+   ]
+  },
+  {
+   "name": null,
+   "m": 1160.0,
+   "at": [
+    102.9449,
+    12.48476
+   ]
+  },
+  {
+   "name": null,
+   "m": 1143.5,
+   "at": [
+    102.93563,
+    12.46633
+   ]
+  },
+  {
+   "name": null,
+   "m": 1037.5,
+   "at": [
+    102.92327,
+    12.49046
+   ]
+  },
+  {
+   "name": null,
+   "m": 1037.5,
+   "at": [
+    103.07141,
+    12.44152
+   ]
+  }
+ ],
+ "extent_km": [
+  123.2,
+  166.0
+ ],
+ "bounds": [
+  102.3451,
+  12.3711,
+  103.8747,
+  13.4794
+ ],
+ "neighbors": [
+  [
+   "kh-1",
+   "Bantey Meanchey",
+   "kh"
+  ],
+  [
+   "kh-24",
+   "Pailin",
+   "kh"
+  ],
+  [
+   "kh-15",
+   "Pursat",
+   "kh"
+  ],
+  [
+   "kh-17",
+   "Siem Reap",
+   "kh"
+  ],
+  [
+   "th-22",
+   "Chanthaburi Province",
+   "th"
+  ],
+  [
+   "th-27",
+   "Sa Kaeo Province",
+   "th"
+  ],
+  [
+   "th-23",
+   "Trat Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Battambang",
+  "at": [
+   103.19833,
+   13.10278
+  ]
+ }
+}

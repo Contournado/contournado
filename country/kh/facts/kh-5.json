@@ -1,0 +1,184 @@
+{
+ "code": "kh-5",
+ "name": "Kampong Speu",
+ "wikidata": "Q652867",
+ "capital": [
+  "Chbar Mon"
+ ],
+ "area_km2": 6974.3,
+ "population": 877523,
+ "population_year": "2019",
+ "density_km2": 125.82,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Aoral",
+    "Basedth",
+    "Chbar Mon",
+    "Kong Pisei",
+    "Odongk",
+    "Phnum Sruoch",
+    "Samraong Tong",
+    "Thpong"
+   ]
+  ]
+ ],
+ "mean_m": 150.6,
+ "high": {
+  "m": 1807.0,
+  "at": [
+   104.1709,
+   12.03269
+  ],
+  "name": "Phnom Aural"
+ },
+ "low": {
+  "m": 11.0
+ },
+ "km": {
+  "roads": 6954.4,
+  "trails": 88.5,
+  "tracks": 941.6,
+  "streams": 966.3,
+  "rail": 17.6
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": "Phnom Aural",
+   "m": 1807.0,
+   "at": [
+    104.1709,
+    12.03269
+   ]
+  },
+  {
+   "name": null,
+   "m": 1793.0,
+   "at": [
+    104.18876,
+    12.0253
+   ]
+  },
+  {
+   "name": null,
+   "m": 1625.0,
+   "at": [
+    104.21021,
+    12.01472
+   ]
+  },
+  {
+   "name": null,
+   "m": 1618.5,
+   "at": [
+    104.22652,
+    12.0117
+   ]
+  },
+  {
+   "name": null,
+   "m": 1508.5,
+   "at": [
+    103.84784,
+    11.84122
+   ]
+  },
+  {
+   "name": null,
+   "m": 1418.0,
+   "at": [
+    103.82226,
+    11.83854
+   ]
+  },
+  {
+   "name": null,
+   "m": 1405.5,
+   "at": [
+    104.25056,
+    12.00582
+   ]
+  },
+  {
+   "name": null,
+   "m": 1403.5,
+   "at": [
+    104.2006,
+    11.98181
+   ]
+  },
+  {
+   "name": null,
+   "m": 1388.5,
+   "at": [
+    104.25811,
+    11.99608
+   ]
+  },
+  {
+   "name": null,
+   "m": 1384.0,
+   "at": [
+    103.88577,
+    11.87651
+   ]
+  }
+ ],
+ "extent_km": [
+  111.1,
+  111.2
+ ],
+ "bounds": [
+  103.773,
+  11.078,
+  104.7926,
+  12.0768
+ ],
+ "neighbors": [
+  [
+   "kh-4",
+   "Kampong Chhnang",
+   "kh"
+  ],
+  [
+   "kh-7",
+   "Kampot",
+   "kh"
+  ],
+  [
+   "kh-8",
+   "Kandal",
+   "kh"
+  ],
+  [
+   "kh-9",
+   "Koh Kong",
+   "kh"
+  ],
+  [
+   "kh-18",
+   "Preah Sihanouk",
+   "kh"
+  ],
+  [
+   "kh-15",
+   "Pursat",
+   "kh"
+  ],
+  [
+   "kh-21",
+   "Takeo",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": "Chbar Mon",
+  "at": [
+   104.52083,
+   11.45333
+  ]
+ }
+}

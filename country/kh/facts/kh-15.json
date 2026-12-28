@@ -1,0 +1,181 @@
+{
+ "code": "kh-15",
+ "name": "Pursat",
+ "wikidata": "Q834464",
+ "capital": [
+  "Pursat"
+ ],
+ "area_km2": 12546.1,
+ "population": 419952,
+ "population_year": "2019",
+ "density_km2": 33.47,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Bakan",
+    "Kandieng",
+    "Krakor",
+    "Phnum Kravanh",
+    "Pursat",
+    "Veal Veaeng"
+   ]
+  ]
+ ],
+ "mean_m": 253.7,
+ "high": {
+  "m": 1780.5,
+  "at": [
+   104.17005,
+   12.04494
+  ]
+ },
+ "low": {
+  "m": 1.0
+ },
+ "km": {
+  "roads": 5649.3,
+  "trails": 11.8,
+  "tracks": 674.2,
+  "streams": 1992.1,
+  "rail": 82.5
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 24,
+ "summits": [
+  {
+   "name": null,
+   "m": 1780.5,
+   "at": [
+    104.17005,
+    12.04494
+   ]
+  },
+  {
+   "name": "Phnom Samkos",
+   "m": 1749.5,
+   "at": [
+    103.04378,
+    12.15606
+   ]
+  },
+  {
+   "name": null,
+   "m": 1732.5,
+   "at": [
+    103.03365,
+    12.15035
+   ]
+  },
+  {
+   "name": null,
+   "m": 1695.5,
+   "at": [
+    103.01528,
+    12.16763
+   ]
+  },
+  {
+   "name": null,
+   "m": 1642.0,
+   "at": [
+    102.91108,
+    12.17703
+   ]
+  },
+  {
+   "name": "Phnom Krachau",
+   "m": 1630.5,
+   "at": [
+    102.91692,
+    12.18878
+   ]
+  },
+  {
+   "name": null,
+   "m": 1628.5,
+   "at": [
+    102.91949,
+    12.1668
+   ]
+  },
+  {
+   "name": null,
+   "m": 1572.5,
+   "at": [
+    103.0309,
+    12.38284
+   ]
+  },
+  {
+   "name": null,
+   "m": 1558.0,
+   "at": [
+    102.96876,
+    12.13256
+   ]
+  },
+  {
+   "name": null,
+   "m": 1552.5,
+   "at": [
+    102.9334,
+    12.14918
+   ]
+  }
+ ],
+ "extent_km": [
+  138.6,
+  183.6
+ ],
+ "bounds": [
+  102.7035,
+  11.8433,
+  104.3926,
+  13.0899
+ ],
+ "neighbors": [
+  [
+   "kh-2",
+   "Battambang",
+   "kh"
+  ],
+  [
+   "kh-4",
+   "Kampong Chhnang",
+   "kh"
+  ],
+  [
+   "kh-5",
+   "Kampong Speu",
+   "kh"
+  ],
+  [
+   "kh-6",
+   "Kampong Thom",
+   "kh"
+  ],
+  [
+   "kh-9",
+   "Koh Kong",
+   "kh"
+  ],
+  [
+   "kh-17",
+   "Siem Reap",
+   "kh"
+  ],
+  [
+   "th-23",
+   "Trat Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Phnom Samkos",
+  "at": [
+   103.04378,
+   12.15606
+  ]
+ }
+}

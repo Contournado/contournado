@@ -1,0 +1,183 @@
+{
+ "code": "kh-6",
+ "name": "Kampong Thom",
+ "wikidata": "Q502148",
+ "capital": [
+  "Kampong Thom"
+ ],
+ "area_km2": 12827.4,
+ "population": 681549,
+ "population_year": "2019",
+ "density_km2": 53.13,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Baray",
+    "Kampong Svay",
+    "Prasat Ballangk",
+    "Prasat Sambour",
+    "Sandan",
+    "Santuk",
+    "Stoung",
+    "Stueng Saen"
+   ]
+  ]
+ ],
+ "mean_m": 40.5,
+ "high": {
+  "m": 677.5,
+  "at": [
+   105.65886,
+   12.92685
+  ]
+ },
+ "low": {
+  "m": 1.5
+ },
+ "km": {
+  "roads": 4648.7,
+  "trails": 33.5,
+  "tracks": 1712.0,
+  "streams": 1612.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 677.5,
+   "at": [
+    105.65886,
+    12.92685
+   ]
+  },
+  {
+   "name": null,
+   "m": 547.0,
+   "at": [
+    105.66007,
+    12.90577
+   ]
+  },
+  {
+   "name": null,
+   "m": 368.5,
+   "at": [
+    105.65509,
+    12.88134
+   ]
+  },
+  {
+   "name": null,
+   "m": 276.5,
+   "at": [
+    105.5054,
+    12.66722
+   ]
+  },
+  {
+   "name": null,
+   "m": 268.0,
+   "at": [
+    105.51604,
+    12.67057
+   ]
+  },
+  {
+   "name": null,
+   "m": 216.0,
+   "at": [
+    105.58969,
+    12.62987
+   ]
+  },
+  {
+   "name": null,
+   "m": 209.5,
+   "at": [
+    105.00449,
+    12.64427
+   ]
+  },
+  {
+   "name": null,
+   "m": 208.5,
+   "at": [
+    105.6393,
+    12.90493
+   ]
+  },
+  {
+   "name": null,
+   "m": 187.5,
+   "at": [
+    105.37906,
+    13.04093
+   ]
+  },
+  {
+   "name": null,
+   "m": 175.5,
+   "at": [
+    105.5272,
+    13.41392
+   ]
+  }
+ ],
+ "extent_km": [
+  140.2,
+  169.5
+ ],
+ "bounds": [
+  104.1735,
+  12.1887,
+  105.7348,
+  13.4496
+ ],
+ "neighbors": [
+  [
+   "kh-3",
+   "Kampong Cham",
+   "kh"
+  ],
+  [
+   "kh-4",
+   "Kampong Chhnang",
+   "kh"
+  ],
+  [
+   "kh-10",
+   "Kratie",
+   "kh"
+  ],
+  [
+   "kh-13",
+   "Preah Vihear",
+   "kh"
+  ],
+  [
+   "kh-15",
+   "Pursat",
+   "kh"
+  ],
+  [
+   "kh-17",
+   "Siem Reap",
+   "kh"
+  ],
+  [
+   "kh-19",
+   "Stung Treng",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   105.5054,
+   12.66722
+  ]
+ }
+}

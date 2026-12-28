@@ -1,0 +1,187 @@
+{
+ "code": "kh-8",
+ "name": "Kandal",
+ "wikidata": "Q466031",
+ "capital": [
+  "Ta Khmau"
+ ],
+ "area_km2": 3256.6,
+ "population": 1201581,
+ "population_year": "2019",
+ "density_km2": 368.97,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Angk Snuol",
+    "Kandal Stueng",
+    "Kaoh Thum",
+    "Khsach Kandal",
+    "Kien Svay",
+    "Leuk Daek",
+    "Lvea Aem",
+    "Mukh Kampul",
+    "Ponhea Lueu",
+    "S'ang",
+    "Ta Khmau"
+   ]
+  ]
+ ],
+ "mean_m": 7.5,
+ "high": {
+  "m": 139.0,
+  "at": [
+   104.74872,
+   11.66493
+  ],
+  "name": "Phnom Baset (north)"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 5452.1,
+  "trails": 84.5,
+  "tracks": 1414.5,
+  "streams": 2744.1,
+  "rail": 18.4
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": "Phnom Baset (north)",
+   "m": 139.0,
+   "at": [
+    104.74872,
+    11.66493
+   ]
+  },
+  {
+   "name": "Phnom Baset (south)",
+   "m": 123.5,
+   "at": [
+    104.74322,
+    11.65568
+   ]
+  },
+  {
+   "name": "Phnom Oudong",
+   "m": 104.5,
+   "at": [
+    104.7688,
+    11.79485
+   ]
+  },
+  {
+   "name": null,
+   "m": 78.5,
+   "at": [
+    104.67971,
+    11.57497
+   ]
+  },
+  {
+   "name": null,
+   "m": 34.5,
+   "at": [
+    104.66752,
+    11.50467
+   ]
+  },
+  {
+   "name": null,
+   "m": 34.0,
+   "at": [
+    104.68572,
+    11.61045
+   ]
+  },
+  {
+   "name": null,
+   "m": 33.5,
+   "at": [
+    104.69464,
+    11.50231
+   ]
+  },
+  {
+   "name": null,
+   "m": 33.5,
+   "at": [
+    104.9614,
+    11.35728
+   ]
+  },
+  {
+   "name": null,
+   "m": 33.0,
+   "at": [
+    104.96295,
+    11.38016
+   ]
+  },
+  {
+   "name": null,
+   "m": 32.5,
+   "at": [
+    104.70872,
+    11.53915
+   ]
+  }
+ ],
+ "extent_km": [
+  111.0,
+  69.9
+ ],
+ "bounds": [
+  104.6567,
+  10.8962,
+  105.2972,
+  11.8943
+ ],
+ "neighbors": [
+  [
+   "kh-3",
+   "Kampong Cham",
+   "kh"
+  ],
+  [
+   "kh-4",
+   "Kampong Chhnang",
+   "kh"
+  ],
+  [
+   "kh-5",
+   "Kampong Speu",
+   "kh"
+  ],
+  [
+   "kh-12",
+   "Phnom Penh",
+   "kh"
+  ],
+  [
+   "kh-14",
+   "Prey Veng",
+   "kh"
+  ],
+  [
+   "kh-21",
+   "Takeo",
+   "kh"
+  ],
+  [
+   "vn-angiang",
+   "An Giang",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": "Phnom Baset (north)",
+  "at": [
+   104.74872,
+   11.66493
+  ]
+ }
+}

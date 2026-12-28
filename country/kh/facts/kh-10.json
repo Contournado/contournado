@@ -1,0 +1,176 @@
+{
+ "code": "kh-10",
+ "name": "Kratie",
+ "wikidata": "Q785896",
+ "capital": [
+  "Kratié"
+ ],
+ "area_km2": 11985.6,
+ "population": 374755,
+ "population_year": "2019",
+ "density_km2": 31.27,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Chetr Borei",
+    "Chhloung",
+    "Kracheh",
+    "Prek Prasab",
+    "Sambour",
+    "Snuol"
+   ]
+  ]
+ ],
+ "mean_m": 69.8,
+ "high": {
+  "m": 673.0,
+  "at": [
+   105.65921,
+   12.92685
+  ]
+ },
+ "low": {
+  "m": 9.5
+ },
+ "km": {
+  "roads": 3420.5,
+  "trails": 28.7,
+  "tracks": 2823.7,
+  "streams": 1424.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 673.0,
+   "at": [
+    105.65921,
+    12.92685
+   ]
+  },
+  {
+   "name": null,
+   "m": 558.5,
+   "at": [
+    105.66041,
+    12.90611
+   ]
+  },
+  {
+   "name": null,
+   "m": 261.0,
+   "at": [
+    106.16698,
+    13.32189
+   ]
+  },
+  {
+   "name": null,
+   "m": 257.5,
+   "at": [
+    106.13454,
+    13.29934
+   ]
+  },
+  {
+   "name": null,
+   "m": 257.0,
+   "at": [
+    106.18226,
+    13.32774
+   ]
+  },
+  {
+   "name": null,
+   "m": 246.0,
+   "at": [
+    106.37092,
+    12.81122
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.5,
+   "at": [
+    106.15033,
+    13.30368
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.5,
+   "at": [
+    106.34946,
+    12.84887
+   ]
+  },
+  {
+   "name": null,
+   "m": 222.5,
+   "at": [
+    106.19737,
+    13.31287
+   ]
+  },
+  {
+   "name": null,
+   "m": 220.5,
+   "at": [
+    106.32937,
+    13.32523
+   ]
+  }
+ ],
+ "extent_km": [
+  162.1,
+  131.9
+ ],
+ "bounds": [
+  105.5872,
+  11.9495,
+  106.802,
+  13.4073
+ ],
+ "neighbors": [
+  [
+   "kh-3",
+   "Kampong Cham",
+   "kh"
+  ],
+  [
+   "kh-6",
+   "Kampong Thom",
+   "kh"
+  ],
+  [
+   "kh-11",
+   "Mondulkiri",
+   "kh"
+  ],
+  [
+   "kh-19",
+   "Stung Treng",
+   "kh"
+  ],
+  [
+   "kh-25",
+   "Tbong Khmum",
+   "kh"
+  ],
+  [
+   "vn-binhphuoc",
+   "Bình Phước",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   106.37092,
+   12.81122
+  ]
+ }
+}

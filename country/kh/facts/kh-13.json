@@ -1,0 +1,183 @@
+{
+ "code": "kh-13",
+ "name": "Preah Vihear",
+ "wikidata": "Q502151",
+ "capital": [
+  "Phnom Tbeng Meanchey"
+ ],
+ "area_km2": 14042.8,
+ "population": 254827,
+ "population_year": "2019",
+ "density_km2": 18.15,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Chey Saen",
+    "Chhaeb",
+    "Choam Ksant",
+    "Kuleaen",
+    "Preah Vihear",
+    "Rovieng",
+    "Sangkum Thmei",
+    "Tbaeng Mean Chey"
+   ]
+  ]
+ ],
+ "mean_m": 99.1,
+ "high": {
+  "m": 760.5,
+  "at": [
+   104.98389,
+   14.31919
+  ]
+ },
+ "low": {
+  "m": 24.0
+ },
+ "km": {
+  "roads": 3071.3,
+  "trails": 182.3,
+  "tracks": 1755.6,
+  "streams": 750.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 760.5,
+   "at": [
+    104.98389,
+    14.31919
+   ]
+  },
+  {
+   "name": null,
+   "m": 754.5,
+   "at": [
+    105.13186,
+    14.22969
+   ]
+  },
+  {
+   "name": null,
+   "m": 753.0,
+   "at": [
+    105.17203,
+    14.30838
+   ]
+  },
+  {
+   "name": null,
+   "m": 749.5,
+   "at": [
+    104.99282,
+    14.32734
+   ]
+  },
+  {
+   "name": null,
+   "m": 744.5,
+   "at": [
+    105.14594,
+    14.25981
+   ]
+  },
+  {
+   "name": null,
+   "m": 727.0,
+   "at": [
+    105.00243,
+    14.30289
+   ]
+  },
+  {
+   "name": null,
+   "m": 717.0,
+   "at": [
+    105.00484,
+    14.29125
+   ]
+  },
+  {
+   "name": null,
+   "m": 702.5,
+   "at": [
+    105.16225,
+    14.30222
+   ]
+  },
+  {
+   "name": null,
+   "m": 702.0,
+   "at": [
+    105.1171,
+    14.22203
+   ]
+  },
+  {
+   "name": null,
+   "m": 697.0,
+   "at": [
+    104.99333,
+    14.34514
+   ]
+  }
+ ],
+ "extent_km": [
+  153.7,
+  166.7
+ ],
+ "bounds": [
+  104.358,
+  13.0553,
+  105.8992,
+  14.4374
+ ],
+ "neighbors": [
+  [
+   "kh-6",
+   "Kampong Thom",
+   "kh"
+  ],
+  [
+   "kh-22",
+   "Oddar Meanchey",
+   "kh"
+  ],
+  [
+   "kh-17",
+   "Siem Reap",
+   "kh"
+  ],
+  [
+   "kh-19",
+   "Stung Treng",
+   "kh"
+  ],
+  [
+   "la-ch",
+   "Champasak",
+   "la"
+  ],
+  [
+   "th-33",
+   "Si Sa Ket Province",
+   "th"
+  ],
+  [
+   "th-34",
+   "Ubon Ratchathani Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Phnom Tbeng Meanchey",
+  "at": [
+   104.96667,
+   13.81667
+  ]
+ }
+}

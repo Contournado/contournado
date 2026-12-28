@@ -1,0 +1,174 @@
+{
+ "code": "kh-7",
+ "name": "Kampot",
+ "wikidata": "Q748470",
+ "capital": [
+  "Kampot"
+ ],
+ "area_km2": 4721.7,
+ "population": 593829,
+ "population_year": "2019",
+ "density_km2": 125.77,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Angkor Chey",
+    "Banteay Meas",
+    "Chhuk",
+    "Chum Kiri",
+    "Dang Tong",
+    "Kampong Trach",
+    "Kampot",
+    "Tuek Chhou"
+   ]
+  ]
+ ],
+ "mean_m": 159.4,
+ "high": {
+  "m": 1075.0,
+  "at": [
+   104.02997,
+   10.61851
+  ],
+  "name": "Phnom Bokor"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4835.9,
+  "trails": 57.4,
+  "tracks": 279.6,
+  "streams": 1245.7,
+  "rail": 92.5
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 32,
+ "summits": [
+  {
+   "name": "Phnom Bokor",
+   "m": 1075.0,
+   "at": [
+    104.02997,
+    10.61851
+   ]
+  },
+  {
+   "name": null,
+   "m": 1063.0,
+   "at": [
+    104.01761,
+    10.62982
+   ]
+  },
+  {
+   "name": null,
+   "m": 1062.0,
+   "at": [
+    104.00542,
+    10.63842
+   ]
+  },
+  {
+   "name": null,
+   "m": 1047.5,
+   "at": [
+    104.03821,
+    10.63252
+   ]
+  },
+  {
+   "name": null,
+   "m": 1038.0,
+   "at": [
+    104.02911,
+    10.6396
+   ]
+  },
+  {
+   "name": null,
+   "m": 1033.5,
+   "at": [
+    104.0595,
+    11.06091
+   ]
+  },
+  {
+   "name": null,
+   "m": 1017.0,
+   "at": [
+    104.00851,
+    10.65428
+   ]
+  },
+  {
+   "name": null,
+   "m": 1016.5,
+   "at": [
+    104.01761,
+    10.67317
+   ]
+  },
+  {
+   "name": null,
+   "m": 1014.5,
+   "at": [
+    104.05194,
+    10.63235
+   ]
+  },
+  {
+   "name": null,
+   "m": 1013.0,
+   "at": [
+    103.98431,
+    10.66407
+   ]
+  }
+ ],
+ "extent_km": [
+  85.3,
+  88.7
+ ],
+ "bounds": [
+  103.9157,
+  10.4047,
+  104.7271,
+  11.1722
+ ],
+ "neighbors": [
+  [
+   "kh-5",
+   "Kampong Speu",
+   "kh"
+  ],
+  [
+   "kh-23",
+   "Kep",
+   "kh"
+  ],
+  [
+   "kh-18",
+   "Preah Sihanouk",
+   "kh"
+  ],
+  [
+   "kh-21",
+   "Takeo",
+   "kh"
+  ],
+  [
+   "vn-kiengiang",
+   "Kiên Giang",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   104.03821,
+   10.63252
+  ]
+ }
+}

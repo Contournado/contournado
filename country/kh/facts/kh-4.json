@@ -1,0 +1,173 @@
+{
+ "code": "kh-4",
+ "name": "Kampong Chhnang",
+ "wikidata": "Q877468",
+ "capital": [
+  "Kampong Chhnang"
+ ],
+ "area_km2": 5431.3,
+ "population": 899791,
+ "population_year": "2019",
+ "density_km2": 165.67,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Baribour",
+    "Chol Kiri",
+    "Kampong Chhnang",
+    "Kampong Leaeng",
+    "Kampong Tralach",
+    "Rolea B'ier",
+    "Sameakki Mean Chey",
+    "Tuek Phos"
+   ]
+  ]
+ ],
+ "mean_m": 62.4,
+ "high": {
+  "m": 1630.0,
+  "at": [
+   104.22635,
+   12.01237
+  ]
+ },
+ "low": {
+  "m": 1.0
+ },
+ "km": {
+  "roads": 3743.4,
+  "trails": 7.8,
+  "tracks": 503.3,
+  "streams": 1166.3,
+  "rail": 71.2
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 1630.0,
+   "at": [
+    104.22635,
+    12.01237
+   ]
+  },
+  {
+   "name": null,
+   "m": 1403.5,
+   "at": [
+    104.25056,
+    12.00599
+   ]
+  },
+  {
+   "name": null,
+   "m": 1392.0,
+   "at": [
+    104.25811,
+    11.99642
+   ]
+  },
+  {
+   "name": null,
+   "m": 1156.0,
+   "at": [
+    104.24592,
+    12.09799
+   ]
+  },
+  {
+   "name": null,
+   "m": 1127.0,
+   "at": [
+    104.22086,
+    12.05753
+   ]
+  },
+  {
+   "name": null,
+   "m": 1116.0,
+   "at": [
+    104.2612,
+    12.09278
+   ]
+  },
+  {
+   "name": null,
+   "m": 1041.5,
+   "at": [
+    104.27665,
+    12.08003
+   ]
+  },
+  {
+   "name": null,
+   "m": 1038.0,
+   "at": [
+    104.20815,
+    12.11847
+   ]
+  },
+  {
+   "name": null,
+   "m": 1010.5,
+   "at": [
+    104.21502,
+    12.0765
+   ]
+  },
+  {
+   "name": null,
+   "m": 980.0,
+   "at": [
+    104.22893,
+    12.06995
+   ]
+  }
+ ],
+ "extent_km": [
+  97.1,
+  79.5
+ ],
+ "bounds": [
+  104.1711,
+  11.7344,
+  104.902,
+  12.6074
+ ],
+ "neighbors": [
+  [
+   "kh-3",
+   "Kampong Cham",
+   "kh"
+  ],
+  [
+   "kh-5",
+   "Kampong Speu",
+   "kh"
+  ],
+  [
+   "kh-6",
+   "Kampong Thom",
+   "kh"
+  ],
+  [
+   "kh-8",
+   "Kandal",
+   "kh"
+  ],
+  [
+   "kh-15",
+   "Pursat",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   104.27665,
+   12.08003
+  ]
+ }
+}

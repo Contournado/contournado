@@ -1,0 +1,163 @@
+{
+ "code": "bn-tutong",
+ "name": "Tutong",
+ "wikidata": "Q40398",
+ "capital": [
+  "Tutong"
+ ],
+ "area_km2": 1279.2,
+ "population": 51300,
+ "population_year": "2018",
+ "density_km2": 40.1,
+ "subdivisions": [
+  [
+   "Mukim",
+   [
+    "Keriam",
+    "Kiudang",
+    "Lamunin",
+    "Pekan Tutong",
+    "Rambai",
+    "Tanjong Maya",
+    "Telisai",
+    "Ukong"
+   ]
+  ]
+ ],
+ "mean_m": 62.8,
+ "high": {
+  "m": 531.5,
+  "at": [
+   114.81889,
+   4.50053
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 739.7,
+  "trails": 14.8,
+  "tracks": 114.1,
+  "streams": 210.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 531.5,
+   "at": [
+    114.81889,
+    4.50053
+   ]
+  },
+  {
+   "name": null,
+   "m": 504.5,
+   "at": [
+    114.82661,
+    4.43481
+   ]
+  },
+  {
+   "name": null,
+   "m": 501.5,
+   "at": [
+    114.83348,
+    4.42728
+   ]
+  },
+  {
+   "name": null,
+   "m": 493.5,
+   "at": [
+    114.8194,
+    4.5339
+   ]
+  },
+  {
+   "name": null,
+   "m": 480.0,
+   "at": [
+    114.82026,
+    4.46733
+   ]
+  },
+  {
+   "name": null,
+   "m": 450.5,
+   "at": [
+    114.84618,
+    4.41513
+   ]
+  },
+  {
+   "name": null,
+   "m": 442.5,
+   "at": [
+    114.84464,
+    4.35557
+   ]
+  },
+  {
+   "name": null,
+   "m": 420.0,
+   "at": [
+    114.84738,
+    4.37371
+   ]
+  },
+  {
+   "name": null,
+   "m": 392.5,
+   "at": [
+    114.88017,
+    4.42317
+   ]
+  },
+  {
+   "name": null,
+   "m": 385.5,
+   "at": [
+    114.80739,
+    4.62647
+   ]
+  }
+ ],
+ "extent_km": [
+  67.9,
+  40.4
+ ],
+ "bounds": [
+  114.5173,
+  4.317,
+  114.8811,
+  4.9279
+ ],
+ "neighbors": [
+  [
+   "bn-belait",
+   "Belait",
+   "bn"
+  ],
+  [
+   "bn-bruneimuara",
+   "Brunei-Muara",
+   "bn"
+  ],
+  [
+   "my-13",
+   "Sarawak",
+   "my"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   114.81889,
+   4.50053
+  ]
+ }
+}

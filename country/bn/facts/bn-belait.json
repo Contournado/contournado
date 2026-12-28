@@ -1,0 +1,159 @@
+{
+ "code": "bn-belait",
+ "name": "Belait",
+ "wikidata": "Q40395",
+ "capital": [
+  "Kuala Belait"
+ ],
+ "area_km2": 2873.0,
+ "population": 73200,
+ "population_year": "2018",
+ "density_km2": 25.48,
+ "subdivisions": [
+  [
+   "Mukim",
+   [
+    "Bukit Sawat",
+    "Kuala Balai",
+    "Kuala Belait",
+    "Labi",
+    "Liang",
+    "Melilas",
+    "Seria",
+    "Sukang"
+   ]
+  ]
+ ],
+ "mean_m": 55.2,
+ "high": {
+  "m": 429.0,
+  "at": [
+   114.43557,
+   4.30661
+  ],
+  "name": "Bukit Teraja"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 987.0,
+  "trails": 30.1,
+  "tracks": 94.4,
+  "streams": 365.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": "Bukit Teraja",
+   "m": 429.0,
+   "at": [
+    114.43557,
+    4.30661
+   ]
+  },
+  {
+   "name": null,
+   "m": 391.5,
+   "at": [
+    114.83588,
+    4.28744
+   ]
+  },
+  {
+   "name": null,
+   "m": 385.0,
+   "at": [
+    114.82747,
+    4.27785
+   ]
+  },
+  {
+   "name": null,
+   "m": 319.0,
+   "at": [
+    114.45205,
+    4.32424
+   ]
+  },
+  {
+   "name": null,
+   "m": 315.0,
+   "at": [
+    114.83245,
+    4.31466
+   ]
+  },
+  {
+   "name": null,
+   "m": 309.0,
+   "at": [
+    114.84172,
+    4.2681
+   ]
+  },
+  {
+   "name": null,
+   "m": 299.0,
+   "at": [
+    114.81202,
+    4.25423
+   ]
+  },
+  {
+   "name": null,
+   "m": 292.0,
+   "at": [
+    114.77494,
+    4.18284
+   ]
+  },
+  {
+   "name": null,
+   "m": 286.5,
+   "at": [
+    114.47556,
+    4.37217
+   ]
+  },
+  {
+   "name": null,
+   "m": 279.5,
+   "at": [
+    114.45531,
+    4.33845
+   ]
+  }
+ ],
+ "extent_km": [
+  78.9,
+  86.2
+ ],
+ "bounds": [
+  114.0798,
+  4.0014,
+  114.856,
+  4.7112
+ ],
+ "neighbors": [
+  [
+   "bn-tutong",
+   "Tutong",
+   "bn"
+  ],
+  [
+   "my-13",
+   "Sarawak",
+   "my"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   114.45205,
+   4.32424
+  ]
+ }
+}

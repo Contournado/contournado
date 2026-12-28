@@ -1,0 +1,175 @@
+{
+ "code": "kh-21",
+ "name": "Takeo",
+ "wikidata": "Q613345",
+ "capital": [
+  "Takéo"
+ ],
+ "area_km2": 3494.2,
+ "population": 900914,
+ "population_year": "2019",
+ "density_km2": 257.83,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Angkor Borei",
+    "Bati",
+    "Borei Cholsar",
+    "Doun Kaev",
+    "Kaoh Andaet",
+    "Kiri Vong",
+    "Prey Kabbas",
+    "Samraong",
+    "Tram Kak",
+    "Treang"
+   ]
+  ]
+ ],
+ "mean_m": 13.7,
+ "high": {
+  "m": 438.5,
+  "at": [
+   104.52693,
+   11.01492
+  ]
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 4846.9,
+  "trails": 38.4,
+  "tracks": 651.4,
+  "streams": 2143.5,
+  "rail": 56.4
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": null,
+   "m": 438.5,
+   "at": [
+    104.52693,
+    11.01492
+   ]
+  },
+  {
+   "name": null,
+   "m": 434.5,
+   "at": [
+    104.82167,
+    10.58038
+   ]
+  },
+  {
+   "name": null,
+   "m": 429.0,
+   "at": [
+    104.53946,
+    10.97717
+   ]
+  },
+  {
+   "name": null,
+   "m": 415.5,
+   "at": [
+    104.53534,
+    10.9915
+   ]
+  },
+  {
+   "name": null,
+   "m": 414.5,
+   "at": [
+    104.54015,
+    10.9433
+   ]
+  },
+  {
+   "name": null,
+   "m": 398.0,
+   "at": [
+    104.8627,
+    10.59084
+   ]
+  },
+  {
+   "name": null,
+   "m": 379.5,
+   "at": [
+    104.82785,
+    10.56199
+   ]
+  },
+  {
+   "name": null,
+   "m": 349.0,
+   "at": [
+    104.52504,
+    10.89947
+   ]
+  },
+  {
+   "name": "Phnom Veal Lveang",
+   "m": 332.0,
+   "at": [
+    104.80519,
+    10.59894
+   ]
+  },
+  {
+   "name": null,
+   "m": 317.5,
+   "at": [
+    104.85892,
+    10.60889
+   ]
+  }
+ ],
+ "extent_km": [
+  92.9,
+  75.2
+ ],
+ "bounds": [
+  104.4103,
+  10.5176,
+  105.0983,
+  11.353
+ ],
+ "neighbors": [
+  [
+   "kh-5",
+   "Kampong Speu",
+   "kh"
+  ],
+  [
+   "kh-7",
+   "Kampot",
+   "kh"
+  ],
+  [
+   "kh-8",
+   "Kandal",
+   "kh"
+  ],
+  [
+   "vn-angiang",
+   "An Giang",
+   "vn"
+  ],
+  [
+   "vn-kiengiang",
+   "Kiên Giang",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   104.82167,
+   10.58038
+  ]
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "code": "kh-23",
+ "name": "Kep",
+ "wikidata": "Q852089",
+ "capital": [
+  "Krong Kep"
+ ],
+ "area_km2": 151.9,
+ "population": 42665,
+ "population_year": "2019",
+ "density_km2": 280.8,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Damnak Chang'aeur",
+    "Kaeb"
+   ]
+  ]
+ ],
+ "mean_m": 25.4,
+ "high": {
+  "m": 295.0,
+  "at": [
+   104.29931,
+   10.48688
+  ],
+  "name": "Phnom Kep"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 306.6,
+  "trails": 20.6,
+  "tracks": 58.1,
+  "streams": 58.7,
+  "rail": 15.5
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": "Phnom Kep",
+   "m": 295.0,
+   "at": [
+    104.29931,
+    10.48688
+   ]
+  },
+  {
+   "name": "Phnom Thum",
+   "m": 285.5,
+   "at": [
+    104.31321,
+    10.5203
+   ]
+  },
+  {
+   "name": "Phnom Voar",
+   "m": 276.0,
+   "at": [
+    104.35372,
+    10.57127
+   ]
+  },
+  {
+   "name": null,
+   "m": 264.0,
+   "at": [
+    104.29999,
+    10.49819
+   ]
+  },
+  {
+   "name": null,
+   "m": 262.5,
+   "at": [
+    104.30961,
+    10.50494
+   ]
+  },
+  {
+   "name": null,
+   "m": 157.5,
+   "at": [
+    104.32574,
+    10.43607
+   ]
+  },
+  {
+   "name": null,
+   "m": 121.5,
+   "at": [
+    104.35218,
+    10.50865
+   ]
+  },
+  {
+   "name": "Phnom Angkoul",
+   "m": 96.0,
+   "at": [
+    104.38926,
+    10.46038
+   ]
+  },
+  {
+   "name": null,
+   "m": 47.5,
+   "at": [
+    104.36694,
+    10.52216
+   ]
+  },
+  {
+   "name": "Phnom Sorcia",
+   "m": 45.5,
+   "at": [
+    104.28454,
+    10.56637
+   ]
+  }
+ ],
+ "extent_km": [
+  18.0,
+  17.6
+ ],
+ "bounds": [
+  104.2649,
+  10.4294,
+  104.4259,
+  10.5909
+ ],
+ "neighbors": [
+  [
+   "kh-7",
+   "Kampot",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": "Phnom Kep",
+  "at": [
+   104.29931,
+   10.48688
+  ]
+ }
+}

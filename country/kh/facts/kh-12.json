@@ -1,0 +1,157 @@
+{
+ "code": "kh-12",
+ "name": "Phnom Penh",
+ "wikidata": "Q1850",
+ "capital": [
+  "Phnom Penh"
+ ],
+ "area_km2": 680.1,
+ "population": 2129371,
+ "population_year": "2019",
+ "density_km2": 3131.18,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Chamkar Mon",
+    "Chbar Ampov",
+    "Chraoy Chongvar",
+    "Dangkao",
+    "Doun Penh",
+    "Mean Chey",
+    "Praek Pnov",
+    "Prampir Meakkakra",
+    "Pur SenChey",
+    "Russey Keo",
+    "Saensokh",
+    "Tuol Kouk"
+   ]
+  ]
+ ],
+ "mean_m": 10.8,
+ "high": {
+  "m": 124.5,
+  "at": [
+   104.74872,
+   11.66409
+  ]
+ },
+ "low": {
+  "m": -5.5
+ },
+ "km": {
+  "roads": 5037.4,
+  "trails": 141.9,
+  "tracks": 288.5,
+  "streams": 391.2,
+  "rail": 39.5
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 124.5,
+   "at": [
+    104.74872,
+    11.66409
+   ]
+  },
+  {
+   "name": null,
+   "m": 41.0,
+   "at": [
+    104.93085,
+    11.66778
+   ]
+  },
+  {
+   "name": null,
+   "m": 33.5,
+   "at": [
+    104.86442,
+    11.46328
+   ]
+  },
+  {
+   "name": null,
+   "m": 32.0,
+   "at": [
+    104.83575,
+    11.44209
+   ]
+  },
+  {
+   "name": null,
+   "m": 31.5,
+   "at": [
+    104.79318,
+    11.52553
+   ]
+  },
+  {
+   "name": null,
+   "m": 31.5,
+   "at": [
+    104.80262,
+    11.50198
+   ]
+  },
+  {
+   "name": null,
+   "m": 30.5,
+   "at": [
+    104.90115,
+    11.54588
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.5,
+   "at": [
+    104.92295,
+    11.57598
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.5,
+   "at": [
+    104.93669,
+    11.55563
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.0,
+   "at": [
+    104.95299,
+    11.68779
+   ]
+  }
+ ],
+ "extent_km": [
+  33.7,
+  35.8
+ ],
+ "bounds": [
+  104.7127,
+  11.4227,
+  105.0413,
+  11.7261
+ ],
+ "neighbors": [
+  [
+   "kh-8",
+   "Kandal",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   104.74872,
+   11.66409
+  ]
+ }
+}

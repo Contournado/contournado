@@ -1,0 +1,174 @@
+{
+ "code": "kh-16",
+ "name": "Ratanakiri Province",
+ "wikidata": "Q747846",
+ "capital": [
+  "Banlung"
+ ],
+ "area_km2": 11780.0,
+ "population": 217453,
+ "population_year": "2019",
+ "density_km2": 18.46,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Andoung Meas",
+    "Ban Lung",
+    "Bar Kaev",
+    "Koun Mom",
+    "Lumphat",
+    "Ou Chum",
+    "Ou Ya Dav",
+    "Ta Veaeng",
+    "Veun Sai"
+   ]
+  ]
+ ],
+ "mean_m": 240.1,
+ "high": {
+  "m": 1492.5,
+  "at": [
+   106.7805,
+   14.33799
+  ]
+ },
+ "low": {
+  "m": 74.0
+ },
+ "km": {
+  "roads": 2172.9,
+  "trails": 90.2,
+  "tracks": 1418.7,
+  "streams": 1218.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1492.5,
+   "at": [
+    106.7805,
+    14.33799
+   ]
+  },
+  {
+   "name": null,
+   "m": 1461.0,
+   "at": [
+    107.03713,
+    14.44507
+   ]
+  },
+  {
+   "name": null,
+   "m": 1442.5,
+   "at": [
+    107.38046,
+    14.35329
+   ]
+  },
+  {
+   "name": null,
+   "m": 1441.5,
+   "at": [
+    107.04125,
+    14.43177
+   ]
+  },
+  {
+   "name": null,
+   "m": 1414.0,
+   "at": [
+    107.2009,
+    14.43077
+   ]
+  },
+  {
+   "name": null,
+   "m": 1402.5,
+   "at": [
+    106.97688,
+    14.35878
+   ]
+  },
+  {
+   "name": null,
+   "m": 1388.0,
+   "at": [
+    107.40844,
+    14.3636
+   ]
+  },
+  {
+   "name": null,
+   "m": 1357.0,
+   "at": [
+    107.40861,
+    14.34847
+   ]
+  },
+  {
+   "name": null,
+   "m": 1337.0,
+   "at": [
+    107.32381,
+    14.29757
+   ]
+  },
+  {
+   "name": null,
+   "m": 1316.0,
+   "at": [
+    107.13498,
+    14.41548
+   ]
+  }
+ ],
+ "extent_km": [
+  168.8,
+  118.6
+ ],
+ "bounds": [
+  106.5302,
+  13.1722,
+  107.6277,
+  14.6902
+ ],
+ "neighbors": [
+  [
+   "kh-11",
+   "Mondulkiri",
+   "kh"
+  ],
+  [
+   "kh-19",
+   "Stung Treng",
+   "kh"
+  ],
+  [
+   "la-at",
+   "Attapeu",
+   "la"
+  ],
+  [
+   "vn-gialai",
+   "Gia Lai",
+   "vn"
+  ],
+  [
+   "vn-kontum",
+   "Kon Tum",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   107.32381,
+   14.29757
+  ]
+ }
+}

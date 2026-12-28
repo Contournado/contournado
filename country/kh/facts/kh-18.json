@@ -1,0 +1,160 @@
+{
+ "code": "kh-18",
+ "name": "Preah Sihanouk",
+ "wikidata": "Q220966",
+ "capital": [
+  "Sihanoukville"
+ ],
+ "also": "Sihanoukville Province",
+ "area_km2": 2633.2,
+ "population": 310072,
+ "population_year": "2019",
+ "density_km2": 117.76,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Kampong Seila",
+    "Preah Sihanouk",
+    "Prey Nob",
+    "Stueng Hav"
+   ]
+  ]
+ ],
+ "mean_m": 157.0,
+ "high": {
+  "m": 1055.5,
+  "at": [
+   104.00748,
+   11.05367
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1978.2,
+  "trails": 165.8,
+  "tracks": 695.3,
+  "streams": 710.5,
+  "rail": 65.8
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 1055.5,
+   "at": [
+    104.00748,
+    11.05367
+   ]
+  },
+  {
+   "name": null,
+   "m": 1038.0,
+   "at": [
+    104.05932,
+    11.06142
+   ]
+  },
+  {
+   "name": null,
+   "m": 994.5,
+   "at": [
+    103.99615,
+    11.07153
+   ]
+  },
+  {
+   "name": null,
+   "m": 984.0,
+   "at": [
+    103.96302,
+    10.68566
+   ]
+  },
+  {
+   "name": null,
+   "m": 966.0,
+   "at": [
+    104.04147,
+    11.05097
+   ]
+  },
+  {
+   "name": null,
+   "m": 964.5,
+   "at": [
+    103.95358,
+    10.70995
+   ]
+  },
+  {
+   "name": null,
+   "m": 957.5,
+   "at": [
+    104.04731,
+    11.06715
+   ]
+  },
+  {
+   "name": null,
+   "m": 947.0,
+   "at": [
+    104.02499,
+    11.37764
+   ]
+  },
+  {
+   "name": null,
+   "m": 929.5,
+   "at": [
+    104.05658,
+    11.03059
+   ]
+  },
+  {
+   "name": null,
+   "m": 896.5,
+   "at": [
+    103.97246,
+    11.35812
+   ]
+  }
+ ],
+ "extent_km": [
+  169.3,
+  130.9
+ ],
+ "bounds": [
+  102.8803,
+  9.9134,
+  104.0773,
+  11.436
+ ],
+ "neighbors": [
+  [
+   "kh-5",
+   "Kampong Speu",
+   "kh"
+  ],
+  [
+   "kh-7",
+   "Kampot",
+   "kh"
+  ],
+  [
+   "kh-9",
+   "Koh Kong",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   103.99615,
+   11.07153
+  ]
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "code": "kh-17",
+ "name": "Siem Reap",
+ "wikidata": "Q652818",
+ "capital": [
+  "Siem Reap"
+ ],
+ "area_km2": 11368.7,
+ "population": 1014234,
+ "population_year": "2019",
+ "density_km2": 89.21,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Angkor Chum",
+    "Angkor Thum",
+    "Banteay Srei",
+    "Chi Kraeng",
+    "Kralanh",
+    "Prasat Bakong",
+    "Puok",
+    "Siem Reap",
+    "Soutr Nikom",
+    "Srei Snam",
+    "Svay Leu",
+    "Varin"
+   ]
+  ]
+ ],
+ "mean_m": 48.3,
+ "high": {
+  "m": 500.5,
+  "at": [
+   104.21502,
+   13.58017
+  ]
+ },
+ "low": {
+  "m": 1.5
+ },
+ "km": {
+  "roads": 8052.1,
+  "trails": 586.4,
+  "tracks": 1882.4,
+  "streams": 1214.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 500.5,
+   "at": [
+    104.21502,
+    13.58017
+   ]
+  },
+  {
+   "name": null,
+   "m": 495.5,
+   "at": [
+    104.18172,
+    13.59618
+   ]
+  },
+  {
+   "name": null,
+   "m": 490.0,
+   "at": [
+    104.22652,
+    13.57716
+   ]
+  },
+  {
+   "name": null,
+   "m": 473.0,
+   "at": [
+    104.11288,
+    13.6469
+   ]
+  },
+  {
+   "name": null,
+   "m": 473.0,
+   "at": [
+    104.19391,
+    13.58484
+   ]
+  },
+  {
+   "name": null,
+   "m": 467.0,
+   "at": [
+    104.18635,
+    13.51925
+   ]
+  },
+  {
+   "name": "Phnom Chheh Veaek",
+   "m": 459.5,
+   "at": [
+    104.07168,
+    13.66826
+   ]
+  },
+  {
+   "name": null,
+   "m": 457.5,
+   "at": [
+    104.5144,
+    13.53027
+   ]
+  },
+  {
+   "name": null,
+   "m": 454.0,
+   "at": [
+    104.18017,
+    13.57333
+   ]
+  },
+  {
+   "name": null,
+   "m": 451.0,
+   "at": [
+    104.16112,
+    13.60553
+   ]
+  }
+ ],
+ "extent_km": [
+  133.4,
+  140.1
+ ],
+ "bounds": [
+  103.3892,
+  12.772,
+  104.6832,
+  13.9719
+ ],
+ "neighbors": [
+  [
+   "kh-1",
+   "Bantey Meanchey",
+   "kh"
+  ],
+  [
+   "kh-2",
+   "Battambang",
+   "kh"
+  ],
+  [
+   "kh-6",
+   "Kampong Thom",
+   "kh"
+  ],
+  [
+   "kh-22",
+   "Oddar Meanchey",
+   "kh"
+  ],
+  [
+   "kh-13",
+   "Preah Vihear",
+   "kh"
+  ],
+  [
+   "kh-15",
+   "Pursat",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   104.21502,
+   13.58017
+  ]
+ }
+}

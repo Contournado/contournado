@@ -1,0 +1,166 @@
+{
+ "code": "bn-bruneimuara",
+ "name": "Brunei-Muara",
+ "wikidata": "Q153009",
+ "capital": [
+  "Bandar Seri Begawan"
+ ],
+ "area_km2": 576.6,
+ "population": 307000,
+ "population_year": "2018",
+ "density_km2": 532.41,
+ "subdivisions": [
+  [
+   "Mukim",
+   [
+    "Berakas A",
+    "Berakas B",
+    "Burong Pingai Ayer",
+    "Gadong",
+    "Kianggeh",
+    "Kilanas",
+    "Kota Batu",
+    "Lumapas",
+    "Mentiri",
+    "Pangkalan Batu",
+    "Peramu",
+    "Saba",
+    "Sengkurong",
+    "Serasa",
+    "Sungai Kebun",
+    "Tamoi"
+   ]
+  ]
+ ],
+ "mean_m": 28.1,
+ "high": {
+  "m": 208.5,
+  "at": [
+   114.93373,
+   4.854
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1977.5,
+  "trails": 207.8,
+  "tracks": 114.1,
+  "streams": 149.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 15,
+ "summits": [
+  {
+   "name": null,
+   "m": 208.5,
+   "at": [
+    114.93373,
+    4.854
+   ]
+  },
+  {
+   "name": null,
+   "m": 208.5,
+   "at": [
+    114.93201,
+    4.8162
+   ]
+  },
+  {
+   "name": null,
+   "m": 204.5,
+   "at": [
+    114.94523,
+    4.84973
+   ]
+  },
+  {
+   "name": null,
+   "m": 188.0,
+   "at": [
+    114.97441,
+    4.86854
+   ]
+  },
+  {
+   "name": null,
+   "m": 183.0,
+   "at": [
+    114.96978,
+    4.91113
+   ]
+  },
+  {
+   "name": null,
+   "m": 174.0,
+   "at": [
+    114.98214,
+    4.92413
+   ]
+  },
+  {
+   "name": null,
+   "m": 153.5,
+   "at": [
+    114.95965,
+    4.89779
+   ]
+  },
+  {
+   "name": null,
+   "m": 151.5,
+   "at": [
+    115.00978,
+    4.93045
+   ]
+  },
+  {
+   "name": null,
+   "m": 148.5,
+   "at": [
+    115.01475,
+    4.90685
+   ]
+  },
+  {
+   "name": null,
+   "m": 144.0,
+   "at": [
+    114.99673,
+    4.88701
+   ]
+  }
+ ],
+ "extent_km": [
+  34.9,
+  40.9
+ ],
+ "bounds": [
+  114.7686,
+  4.7329,
+  115.1372,
+  5.0467
+ ],
+ "neighbors": [
+  [
+   "bn-tutong",
+   "Tutong",
+   "bn"
+  ],
+  [
+   "my-13",
+   "Sarawak",
+   "my"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   114.93373,
+   4.854
+  ]
+ }
+}
