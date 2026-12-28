@@ -1,0 +1,176 @@
+{
+ "code": "af-zabul",
+ "name": "Zabul",
+ "wikidata": "Q139126",
+ "capital": [
+  "Qalat"
+ ],
+ "area_km2": 17319.7,
+ "population": 391150,
+ "population_year": "2021",
+ "density_km2": 22.58,
+ "subdivisions": [
+  [
+   "wuleswali",
+   [
+    "Arghandab",
+    "Atghar",
+    "Daychopan",
+    "Kakar",
+    "Miya Nishin",
+    "Mizan",
+    "Qalat",
+    "Shahjoy",
+    "Shamulzayi",
+    "Shinkay",
+    "Tarnak Wa Jaldak"
+   ]
+  ]
+ ],
+ "mean_m": 2100.6,
+ "high": {
+  "m": 4212.0,
+  "at": [
+   66.94373,
+   32.82731
+  ]
+ },
+ "low": {
+  "m": 1191.5
+ },
+ "km": {
+  "roads": 5662.7,
+  "trails": 22.6,
+  "tracks": 136.3,
+  "streams": 1610.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 4212.0,
+   "at": [
+    66.94373,
+    32.82731
+   ]
+  },
+  {
+   "name": null,
+   "m": 4175.5,
+   "at": [
+    66.90803,
+    32.83885
+   ]
+  },
+  {
+   "name": null,
+   "m": 4163.5,
+   "at": [
+    66.93824,
+    32.81764
+   ]
+  },
+  {
+   "name": null,
+   "m": 4155.5,
+   "at": [
+    66.93601,
+    32.83611
+   ]
+  },
+  {
+   "name": null,
+   "m": 4139.5,
+   "at": [
+    66.92004,
+    32.84419
+   ]
+  },
+  {
+   "name": null,
+   "m": 4073.5,
+   "at": [
+    66.9597,
+    32.94076
+   ]
+  },
+  {
+   "name": null,
+   "m": 4068.5,
+   "at": [
+    66.92073,
+    32.78446
+   ]
+  },
+  {
+   "name": null,
+   "m": 4062.5,
+   "at": [
+    66.73585,
+    32.7758
+   ]
+  },
+  {
+   "name": null,
+   "m": 4062.0,
+   "at": [
+    66.95317,
+    32.84058
+   ]
+  },
+  {
+   "name": null,
+   "m": 4058.5,
+   "at": [
+    66.74392,
+    32.78676
+   ]
+  }
+ ],
+ "extent_km": [
+  183.6,
+  178.8
+ ],
+ "bounds": [
+  66.2102,
+  31.5041,
+  68.1113,
+  33.1554
+ ],
+ "neighbors": [
+  [
+   "af-ghanzi",
+   "Ghanzi",
+   "af"
+  ],
+  [
+   "af-kandahar",
+   "Kandahar",
+   "af"
+  ],
+  [
+   "af-paktika",
+   "Paktika",
+   "af"
+  ],
+  [
+   "af-uruzgan",
+   "Uruzgan",
+   "af"
+  ],
+  [
+   "pk-ba",
+   "Balochistan",
+   "pk"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   66.94373,
+   32.82731
+  ]
+ }
+}

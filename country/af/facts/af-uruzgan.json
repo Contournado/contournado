@@ -1,0 +1,170 @@
+{
+ "code": "af-uruzgan",
+ "name": "Uruzgan",
+ "wikidata": "Q183028",
+ "capital": [
+  "Tarinkot"
+ ],
+ "area_km2": 10977.2,
+ "population": 436079,
+ "population_year": "2021",
+ "density_km2": 39.73,
+ "subdivisions": [
+  [
+   "wuleswali",
+   [
+    "Chora",
+    "Dihrawud",
+    "Khas Uruzgan",
+    "Shahidi Hassas",
+    "Tirin Kot"
+   ]
+  ]
+ ],
+ "mean_m": 2018.0,
+ "high": {
+  "m": 4092.5,
+  "at": [
+   66.56556,
+   33.2142
+  ]
+ },
+ "low": {
+  "m": 1017.0
+ },
+ "km": {
+  "roads": 3253.1,
+  "trails": 44.3,
+  "tracks": 120.7,
+  "streams": 1201.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 4092.5,
+   "at": [
+    66.56556,
+    33.2142
+   ]
+  },
+  {
+   "name": null,
+   "m": 3970.0,
+   "at": [
+    66.52385,
+    33.19093
+   ]
+  },
+  {
+   "name": null,
+   "m": 3963.0,
+   "at": [
+    66.72555,
+    32.77479
+   ]
+  },
+  {
+   "name": null,
+   "m": 3949.0,
+   "at": [
+    66.7113,
+    32.76483
+   ]
+  },
+  {
+   "name": null,
+   "m": 3934.5,
+   "at": [
+    66.54119,
+    33.19251
+   ]
+  },
+  {
+   "name": null,
+   "m": 3915.0,
+   "at": [
+    66.50651,
+    33.1836
+   ]
+  },
+  {
+   "name": null,
+   "m": 3882.0,
+   "at": [
+    66.74134,
+    32.78994
+   ]
+  },
+  {
+   "name": null,
+   "m": 3843.0,
+   "at": [
+    66.75731,
+    32.80465
+   ]
+  },
+  {
+   "name": null,
+   "m": 3712.0,
+   "at": [
+    66.4787,
+    33.19797
+   ]
+  },
+  {
+   "name": null,
+   "m": 3704.5,
+   "at": [
+    66.4672,
+    33.19136
+   ]
+  }
+ ],
+ "extent_km": [
+  115.2,
+  177.8
+ ],
+ "bounds": [
+  65.1963,
+  32.2863,
+  67.097,
+  33.3224
+ ],
+ "neighbors": [
+  [
+   "af-daykundi",
+   "Daykundi",
+   "af"
+  ],
+  [
+   "af-ghanzi",
+   "Ghanzi",
+   "af"
+  ],
+  [
+   "af-helmand",
+   "Helmand",
+   "af"
+  ],
+  [
+   "af-kandahar",
+   "Kandahar",
+   "af"
+  ],
+  [
+   "af-zabul",
+   "Zabul",
+   "af"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   66.4672,
+   33.19136
+  ]
+ }
+}

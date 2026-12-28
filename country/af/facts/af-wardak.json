@@ -1,0 +1,166 @@
+{
+ "code": "af-wardak",
+ "name": "Wardak",
+ "area_km2": 9191.3,
+ "subdivisions": [
+  [
+   "wuleswali",
+   [
+    "Chaki Wardak",
+    "Day Mirdad",
+    "Hisa-I- Awali Bihsud",
+    "Jalrez",
+    "Markazi Bihsud",
+    "Maydan Shahr",
+    "Nirkh",
+    "Saydabad"
+   ]
+  ]
+ ],
+ "mean_m": 3041.3,
+ "high": {
+  "m": 4997.5,
+  "at": [
+   67.95825,
+   34.60375
+  ]
+ },
+ "low": {
+  "m": 1981.0
+ },
+ "km": {
+  "roads": 2935.6,
+  "trails": 64.0,
+  "tracks": 116.6,
+  "streams": 1566.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 22,
+ "summits": [
+  {
+   "name": null,
+   "m": 4997.5,
+   "at": [
+    67.95825,
+    34.60375
+   ]
+  },
+  {
+   "name": null,
+   "m": 4954.0,
+   "at": [
+    67.95035,
+    34.6111
+   ]
+  },
+  {
+   "name": null,
+   "m": 4910.5,
+   "at": [
+    67.95533,
+    34.61929
+   ]
+  },
+  {
+   "name": null,
+   "m": 4899.5,
+   "at": [
+    67.68857,
+    34.64429
+   ]
+  },
+  {
+   "name": null,
+   "m": 4871.0,
+   "at": [
+    67.8659,
+    34.63412
+   ]
+  },
+  {
+   "name": null,
+   "m": 4857.0,
+   "at": [
+    67.93508,
+    34.62734
+   ]
+  },
+  {
+   "name": null,
+   "m": 4840.5,
+   "at": [
+    67.65201,
+    34.64273
+   ]
+  },
+  {
+   "name": null,
+   "m": 4833.5,
+   "at": [
+    68.05163,
+    34.57492
+   ]
+  },
+  {
+   "name": null,
+   "m": 4802.5,
+   "at": [
+    68.03636,
+    34.56629
+   ]
+  },
+  {
+   "name": "Kohe Kafaran",
+   "m": 4779.0,
+   "at": [
+    67.97954,
+    34.58453
+   ]
+  }
+ ],
+ "extent_km": [
+  123.6,
+  153.7
+ ],
+ "bounds": [
+  67.2923,
+  33.6875,
+  68.963,
+  34.7994
+ ],
+ "neighbors": [
+  [
+   "af-bamyan",
+   "Bamyan",
+   "af"
+  ],
+  [
+   "af-ghanzi",
+   "Ghanzi",
+   "af"
+  ],
+  [
+   "af-kabul",
+   "Kabul",
+   "af"
+  ],
+  [
+   "af-logar",
+   "Logar",
+   "af"
+  ],
+  [
+   "af-parwan",
+   "Parwan",
+   "af"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   68.05163,
+   34.57492
+  ]
+ }
+}
