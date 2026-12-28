@@ -1,0 +1,200 @@
+{
+ "code": "cn-xj",
+ "name": "Xinjiang",
+ "wikidata": "Q34800",
+ "capital": [
+  "Ürümqi"
+ ],
+ "area_km2": 1631403.5,
+ "population": 25852345,
+ "population_year": "2020",
+ "density_km2": 15.85,
+ "mean_m": 1942.6,
+ "high": {
+  "m": 8611.0,
+  "at": [
+   76.51351,
+   35.88147
+  ],
+  "name": "K2",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -154.5
+ },
+ "km": {
+  "roads": 202041.3,
+  "trails": 19326.9,
+  "tracks": 23788.3,
+  "streams": 77002.1,
+  "rail": 12957.6
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 577,
+ "summits": [
+  {
+   "name": "K2",
+   "m": 8611.0,
+   "at": [
+    76.51351,
+    35.88147
+   ]
+  },
+  {
+   "name": "Broad Peak Central",
+   "m": 8037.5,
+   "at": [
+    76.56449,
+    35.82067
+   ]
+  },
+  {
+   "name": "Gasherbrum I",
+   "m": 7985.5,
+   "at": [
+    76.69839,
+    35.72498
+   ]
+  },
+  {
+   "name": "Gasherbrum II",
+   "m": 7955.0,
+   "at": [
+    76.65256,
+    35.75772
+   ]
+  },
+  {
+   "name": null,
+   "m": 7890.0,
+   "at": [
+    76.61616,
+    35.76246
+   ]
+  },
+  {
+   "name": "Kongur Tagh",
+   "m": 7594.0,
+   "at": [
+    75.31514,
+    38.59439
+   ]
+  },
+  {
+   "name": "Kongur Tiube",
+   "m": 7494.0,
+   "at": [
+    75.19446,
+    38.6168
+   ]
+  },
+  {
+   "name": "Skyang Kangri",
+   "m": 7490.0,
+   "at": [
+    76.56466,
+    35.92401
+   ]
+  },
+  {
+   "name": "Muztagh Ata",
+   "m": 7483.5,
+   "at": [
+    75.11361,
+    38.27707
+   ]
+  },
+  {
+   "name": "Teram Kangri I",
+   "m": 7417.0,
+   "at": [
+    77.07896,
+    35.57963
+   ]
+  }
+ ],
+ "extent_km": [
+  1651.0,
+  1900.7
+ ],
+ "bounds": [
+  73.4997,
+  34.3323,
+  96.3874,
+  49.1793
+ ],
+ "neighbors": [
+  [
+   "kz-alm",
+   "Almaty Region",
+   "kz"
+  ],
+  [
+   "ru-al",
+   "Altai Republic",
+   "ru"
+  ],
+  [
+   "af-badakhshan",
+   "Badakhshan",
+   "af"
+  ],
+  [
+   "mn-071",
+   "Bayan-Ölgii",
+   "mn"
+  ],
+  [
+   "kz-vos",
+   "East Kazakhstan Region",
+   "kz"
+  ],
+  [
+   "pk-gb",
+   "Gilgit-Baltistan",
+   "pk"
+  ],
+  [
+   "tj-gb",
+   "Gorno-Badakhshan Autonomous Region",
+   "tj"
+  ],
+  [
+   "mn-065",
+   "Govi-Altai",
+   "mn"
+  ],
+  [
+   "kg-y",
+   "Issyk-Kul Region",
+   "kg"
+  ],
+  [
+   "mn-043",
+   "Khovd",
+   "mn"
+  ],
+  [
+   "in-la",
+   "Ladakh",
+   "in"
+  ],
+  [
+   "kg-n",
+   "Naryn Region",
+   "kg"
+  ],
+  [
+   "kg-o",
+   "Osh Region",
+   "kg"
+  ]
+ ],
+ "sample": {
+  "name": "Kongur Tagh",
+  "at": [
+   75.31514,
+   38.59439
+  ]
+ }
+}
