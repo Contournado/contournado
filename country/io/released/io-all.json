@@ -1,0 +1,67 @@
+{
+ "code": "io-all",
+ "name": "British Indian Ocean Territory",
+ "bounds": [
+  71.261,
+  -7.43222,
+  72.49464,
+  -5.22698
+ ],
+ "made": "2026-12-28",
+ "files": [
+  {
+   "name": "io-all-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 18317,
+   "sha256": "a4cf36da58da8652df4a6770f1c4ca24587739c5d96251e503589aa37568777c"
+  },
+  {
+   "name": "io-all-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 15761,
+   "sha256": "cbecf2c800939655c501933183a178f3610cc89764ce03f38f5fc60b498ab104"
+  },
+  {
+   "name": "io-all-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 383961,
+   "sha256": "73d02bcb56b9f6f19d50bd630cc80da1bbe107299b2637c75fd57442c8491465"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Natural Earth",
+   "license": "Public domain",
+   "url": "https://www.naturalearthdata.com/",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
