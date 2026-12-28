@@ -7,7 +7,7 @@ over 100 MB in a repository.
 - The web page: https://contournado.com/country/cn/
 - For programs: [cn.json](https://github.com/Contournado/contournado/releases/download/cn-v1/cn.json), every area and file with its size and SHA-256
 
-27 districts, 55.6 GB in all, updated 2026-12-28, in alphabetical order (large ones come in pieces):
+28 districts, 55.8 GB in all, updated 2026-12-28, in alphabetical order (large ones come in pieces):
 
 | Area | Vector tiles | GeoPackage | Elevation | Made |
 |---|---|---|---|---|
@@ -45,6 +45,7 @@ over 100 MB in a repository.
 | Shandong (`cn-sd`) | [cn-sd-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sd-contours.pmtiles) (130 MB) | [cn-sd-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sd-contours.gpkg.zip) (224 MB) | [cn-sd-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sd-elevation.pmtiles) (274 MB) | 2026-12-28 |
 | Shanghai (`cn-sh`) | [cn-sh-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sh-contours.pmtiles) (1 MB) | [cn-sh-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sh-contours.gpkg.zip) (2 MB) | [cn-sh-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sh-elevation.pmtiles) (24 MB) | 2026-12-28 |
 | Shanxi (`cn-sx`) | [cn-sx-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sx-contours.pmtiles) (534 MB) | [cn-sx-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sx-contours.gpkg.zip) (1.1 GB) | [cn-sx-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sx-elevation.pmtiles) (599 MB) | 2026-12-28 |
+| Tianjin (`cn-tj`) | [cn-tj-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-tj-contours.pmtiles) (5 MB) | [cn-tj-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-tj-contours.gpkg.zip) (41 MB) | [cn-tj-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-tj-elevation.pmtiles) (67 MB) | 2026-12-28 |
 
 Contour lines: CC BY 4.0, with credit: *Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data*. The elevation files keep their sources' terms,
 listed in each area's description (`.json`) and in [DATA-LICENSE.md](../../DATA-LICENSE.md).
