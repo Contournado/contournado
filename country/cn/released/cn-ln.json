@@ -1,0 +1,67 @@
+{
+ "code": "cn-ln",
+ "name": "Liaoning",
+ "bounds": [
+  118.83988,
+  38.67328,
+  125.78521,
+  43.48889
+ ],
+ "made": "2026-12-28",
+ "files": [
+  {
+   "name": "cn-ln-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 321103791,
+   "sha256": "06558128578206affa3dbf4c9c43cbc8ad3e065dc46e6ccf3c9bcd22d617dcac"
+  },
+  {
+   "name": "cn-ln-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 594554095,
+   "sha256": "e5cd4c79e36a1751b4f6c0fc589db973b9bf25140118e148ec93e791dd921c22"
+  },
+  {
+   "name": "cn-ln-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 433176673,
+   "sha256": "270693464dfd30d7de52715446668ec1bd931aae77707af7df1276c67ed642ca"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
