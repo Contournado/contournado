@@ -1,0 +1,160 @@
+{
+ "code": "bt-ga",
+ "name": "Gasa",
+ "wikidata": "Q578294",
+ "capital": [
+  "Gasa Dzong"
+ ],
+ "area_km2": 4186.9,
+ "population": 3952,
+ "population_year": "2017",
+ "density_km2": 0.94,
+ "subdivisions": [
+  [
+   "Gewog",
+   [
+    "Goenkhame",
+    "Goenkhatoe",
+    "Laya",
+    "Lunana"
+   ]
+  ]
+ ],
+ "mean_m": 4870.9,
+ "high": {
+  "m": 7498.5,
+  "at": [
+   90.45465,
+   28.04736
+  ],
+  "name": "Gangkhar Puensum"
+ },
+ "low": {
+  "m": 1653.5
+ },
+ "km": {
+  "roads": 88.1,
+  "trails": 283.8,
+  "tracks": 8.9,
+  "streams": 844.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 36,
+ "summits": [
+  {
+   "name": "Gangkhar Puensum",
+   "m": 7498.5,
+   "at": [
+    90.45465,
+    28.04736
+   ]
+  },
+  {
+   "name": null,
+   "m": 7466.5,
+   "at": [
+    90.44503,
+    28.06933
+   ]
+  },
+  {
+   "name": null,
+   "m": 7264.0,
+   "at": [
+    90.4622,
+    28.06539
+   ]
+  },
+  {
+   "name": "Tongshanjiabu I",
+   "m": 7178.0,
+   "at": [
+    89.95631,
+    28.18604
+   ]
+  },
+  {
+   "name": "Kangphu Kang I",
+   "m": 7149.5,
+   "at": [
+    90.07751,
+    28.15518
+   ]
+  },
+  {
+   "name": "Teri Kang",
+   "m": 7082.5,
+   "at": [
+    89.94241,
+    28.17182
+   ]
+  },
+  {
+   "name": "Zongophu Kang I",
+   "m": 7041.0,
+   "at": [
+    90.18273,
+    28.16441
+   ]
+  },
+  {
+   "name": null,
+   "m": 7002.0,
+   "at": [
+    90.42649,
+    28.09931
+   ]
+  },
+  {
+   "name": null,
+   "m": 6992.0,
+   "at": [
+    90.60742,
+    28.22992
+   ]
+  },
+  {
+   "name": null,
+   "m": 6948.0,
+   "at": [
+    90.34169,
+    28.19421
+   ]
+  }
+ ],
+ "extent_km": [
+  73.4,
+  107.9
+ ],
+ "bounds": [
+  89.5105,
+  27.6822,
+  90.6082,
+  28.3419
+ ],
+ "neighbors": [
+  [
+   "bt-23",
+   "Punakha",
+   "bt"
+  ],
+  [
+   "bt-15",
+   "Thimpu",
+   "bt"
+  ],
+  [
+   "bt-24",
+   "Wangdue Phodrang",
+   "bt"
+  ]
+ ],
+ "sample": {
+  "name": "Tongshanjiabu I",
+  "at": [
+   89.95631,
+   28.18604
+  ]
+ }
+}

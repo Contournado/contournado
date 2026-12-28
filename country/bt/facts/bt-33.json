@@ -1,0 +1,170 @@
+{
+ "code": "bt-33",
+ "name": "Bumthang",
+ "wikidata": "Q463242",
+ "capital": [
+  "Jakar"
+ ],
+ "area_km2": 2806.3,
+ "population": 17820,
+ "population_year": "2017",
+ "density_km2": 6.35,
+ "subdivisions": [
+  [
+   "Gewog",
+   [
+    "Chhoekhor",
+    "Chhume",
+    "Tang",
+    "Ura"
+   ]
+  ]
+ ],
+ "mean_m": 3966.2,
+ "high": {
+  "m": 6308.0,
+  "at": [
+   90.7487,
+   28.05206
+  ],
+  "name": "Chura Kang"
+ },
+ "low": {
+  "m": 1847.5
+ },
+ "km": {
+  "roads": 466.4,
+  "trails": 340.9,
+  "tracks": 66.8,
+  "streams": 943.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": "Chura Kang",
+   "m": 6308.0,
+   "at": [
+    90.7487,
+    28.05206
+   ]
+  },
+  {
+   "name": "Saibu Kanglun",
+   "m": 6123.0,
+   "at": [
+    90.79419,
+    28.04645
+   ]
+  },
+  {
+   "name": "Chisang Kang / Cêlung Kangri",
+   "m": 6047.5,
+   "at": [
+    90.69686,
+    28.07978
+   ]
+  },
+  {
+   "name": null,
+   "m": 6046.0,
+   "at": [
+    90.77256,
+    28.05281
+   ]
+  },
+  {
+   "name": "Nadagyimi",
+   "m": 5997.5,
+   "at": [
+    90.68227,
+    28.07599
+   ]
+  },
+  {
+   "name": "岗嘎平松",
+   "m": 5951.0,
+   "at": [
+    90.5585,
+    28.04963
+   ]
+  },
+  {
+   "name": "Saibu Camba",
+   "m": 5879.0,
+   "at": [
+    90.81376,
+    28.04615
+   ]
+  },
+  {
+   "name": null,
+   "m": 5875.0,
+   "at": [
+    90.7384,
+    28.03887
+   ]
+  },
+  {
+   "name": null,
+   "m": 5867.5,
+   "at": [
+    90.5688,
+    28.04175
+   ]
+  },
+  {
+   "name": null,
+   "m": 5838.5,
+   "at": [
+    90.70579,
+    28.05615
+   ]
+  }
+ ],
+ "extent_km": [
+  84.1,
+  55.5
+ ],
+ "bounds": [
+  90.519,
+  27.3367,
+  91.0818,
+  28.0926
+ ],
+ "neighbors": [
+  [
+   "bt-44",
+   "Lhuntse",
+   "bt"
+  ],
+  [
+   "bt-42",
+   "Mongar",
+   "bt"
+  ],
+  [
+   "bt-32",
+   "Trongsa",
+   "bt"
+  ],
+  [
+   "bt-24",
+   "Wangdue Phodrang",
+   "bt"
+  ],
+  [
+   "bt-34",
+   "Zhemgang",
+   "bt"
+  ]
+ ],
+ "sample": {
+  "name": "Jakar",
+  "at": [
+   90.73333,
+   27.55917
+  ]
+ }
+}

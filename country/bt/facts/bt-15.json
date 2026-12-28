@@ -1,0 +1,182 @@
+{
+ "code": "bt-15",
+ "name": "Thimpu",
+ "wikidata": "Q254889",
+ "capital": [
+  "Thimphu"
+ ],
+ "also": "Thimphu District",
+ "area_km2": 1741.4,
+ "population": 138736,
+ "population_year": "2017",
+ "density_km2": 79.67,
+ "subdivisions": [
+  [
+   "Gewog",
+   [
+    "Chang",
+    "Chhubu",
+    "Genye",
+    "Goenshari",
+    "Guma",
+    "Kabjisa",
+    "Kawang",
+    "Lingzhi",
+    "Naro",
+    "Talo",
+    "Toepisa"
+   ]
+  ]
+ ],
+ "mean_m": 3416.0,
+ "high": {
+  "m": 5442.5,
+  "at": [
+   89.58741,
+   27.74484
+  ]
+ },
+ "low": {
+  "m": 1201.0
+ },
+ "km": {
+  "roads": 924.7,
+  "trails": 445.8,
+  "tracks": 61.2,
+  "streams": 636.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 5442.5,
+   "at": [
+    89.58741,
+    27.74484
+   ]
+  },
+  {
+   "name": null,
+   "m": 5437.0,
+   "at": [
+    89.49746,
+    27.79269
+   ]
+  },
+  {
+   "name": null,
+   "m": 5436.5,
+   "at": [
+    89.57746,
+    27.78221
+   ]
+  },
+  {
+   "name": null,
+   "m": 5427.0,
+   "at": [
+    89.59479,
+    27.73497
+   ]
+  },
+  {
+   "name": null,
+   "m": 5404.0,
+   "at": [
+    89.53145,
+    27.74545
+   ]
+  },
+  {
+   "name": null,
+   "m": 5400.5,
+   "at": [
+    89.53179,
+    27.75548
+   ]
+  },
+  {
+   "name": null,
+   "m": 5384.0,
+   "at": [
+    89.49317,
+    27.80332
+   ]
+  },
+  {
+   "name": null,
+   "m": 5353.5,
+   "at": [
+    89.51257,
+    27.84067
+   ]
+  },
+  {
+   "name": null,
+   "m": 5348.5,
+   "at": [
+    89.48236,
+    27.77006
+   ]
+  },
+  {
+   "name": null,
+   "m": 5332.0,
+   "at": [
+    89.52167,
+    27.8144
+   ]
+  }
+ ],
+ "extent_km": [
+  95.8,
+  48.1
+ ],
+ "bounds": [
+  89.4059,
+  27.1179,
+  89.8931,
+  27.9796
+ ],
+ "neighbors": [
+  [
+   "bt-12",
+   "Chukha",
+   "bt"
+  ],
+  [
+   "bt-22",
+   "Dagana",
+   "bt"
+  ],
+  [
+   "bt-ga",
+   "Gasa",
+   "bt"
+  ],
+  [
+   "bt-11",
+   "Paro",
+   "bt"
+  ],
+  [
+   "bt-23",
+   "Punakha",
+   "bt"
+  ],
+  [
+   "bt-24",
+   "Wangdue Phodrang",
+   "bt"
+  ]
+ ],
+ "sample": {
+  "name": "Thimphu",
+  "at": [
+   89.63367,
+   27.47135
+  ]
+ }
+}

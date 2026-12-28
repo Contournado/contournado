@@ -1,0 +1,176 @@
+{
+ "code": "bt-14",
+ "name": "Samtse",
+ "wikidata": "Q728917",
+ "capital": [
+  "Samtse"
+ ],
+ "area_km2": 1421.9,
+ "population": 62590,
+ "population_year": "2017",
+ "density_km2": 44.02,
+ "subdivisions": [
+  [
+   "Gewog",
+   [
+    "Bara",
+    "Biru",
+    "Chargharay",
+    "Chengmari",
+    "Denchhukha",
+    "Dorokha",
+    "Dungtoe",
+    "Namgyel Chhoeling",
+    "Pagli",
+    "Samtse",
+    "Sipsu",
+    "Tading",
+    "Tendu",
+    "Ugentse",
+    "Yoeseltse"
+   ]
+  ]
+ ],
+ "mean_m": 1515.1,
+ "high": {
+  "m": 4580.0,
+  "at": [
+   88.92085,
+   27.32731
+  ],
+  "name": "Batang La peak"
+ },
+ "low": {
+  "m": 171.0
+ },
+ "km": {
+  "roads": 1400.7,
+  "trails": 776.2,
+  "tracks": 76.7,
+  "streams": 994.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 14,
+ "summits": [
+  {
+   "name": "Batang La peak",
+   "m": 4580.0,
+   "at": [
+    88.92085,
+    27.32731
+   ]
+  },
+  {
+   "name": "Gipmochi",
+   "m": 4369.0,
+   "at": [
+    88.90008,
+    27.27408
+   ]
+  },
+  {
+   "name": "切日",
+   "m": 4338.0,
+   "at": [
+    88.93424,
+    27.26828
+   ]
+  },
+  {
+   "name": "Qie Ri East",
+   "m": 4208.0,
+   "at": [
+    88.94574,
+    27.26477
+   ]
+  },
+  {
+   "name": "Lower Asam peak",
+   "m": 4092.0,
+   "at": [
+    88.95604,
+    27.25577
+   ]
+  },
+  {
+   "name": null,
+   "m": 3610.0,
+   "at": [
+    88.87742,
+    27.25073
+   ]
+  },
+  {
+   "name": null,
+   "m": 3590.5,
+   "at": [
+    88.9478,
+    27.22738
+   ]
+  },
+  {
+   "name": "Dhupi Dara",
+   "m": 3467.5,
+   "at": [
+    89.06951,
+    27.07143
+   ]
+  },
+  {
+   "name": "Odaria",
+   "m": 3243.5,
+   "at": [
+    88.98265,
+    27.14355
+   ]
+  },
+  {
+   "name": "Bhalutar",
+   "m": 3227.0,
+   "at": [
+    88.9902,
+    27.20296
+   ]
+  }
+ ],
+ "extent_km": [
+  58.1,
+  60.5
+ ],
+ "bounds": [
+  88.7528,
+  26.8068,
+  89.3629,
+  27.3289
+ ],
+ "neighbors": [
+  [
+   "bt-12",
+   "Chukha",
+   "bt"
+  ],
+  [
+   "bt-13",
+   "Haa",
+   "bt"
+  ],
+  [
+   "in-sk",
+   "Sikkim",
+   "in"
+  ],
+  [
+   "in-wb",
+   "West Bengal",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": "Batang La peak",
+  "at": [
+   88.92085,
+   27.32731
+  ]
+ }
+}

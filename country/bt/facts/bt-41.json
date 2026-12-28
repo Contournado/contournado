@@ -1,0 +1,181 @@
+{
+ "code": "bt-41",
+ "name": "Trashigang",
+ "wikidata": "Q652773",
+ "capital": [
+  "Trashigang"
+ ],
+ "area_km2": 2420.0,
+ "population": 45518,
+ "population_year": "2017",
+ "density_km2": 18.81,
+ "subdivisions": [
+  [
+   "Gewog",
+   [
+    "Gomdar",
+    "Kanglung",
+    "Kangpara",
+    "Khaling",
+    "Lumang",
+    "Merak",
+    "Nanong",
+    "Phongme",
+    "Radi",
+    "Sakteng",
+    "Samkhar",
+    "Shongphu",
+    "Thrimshing",
+    "Udzorong",
+    "Wangphu",
+    "Yangnyer"
+   ]
+  ]
+ ],
+ "mean_m": 2626.0,
+ "high": {
+  "m": 4508.5,
+  "at": [
+   92.01333,
+   27.35004
+  ]
+ },
+ "low": {
+  "m": 668.5
+ },
+ "km": {
+  "roads": 1346.3,
+  "trails": 1227.0,
+  "tracks": 54.3,
+  "streams": 1079.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 4508.5,
+   "at": [
+    92.01333,
+    27.35004
+   ]
+  },
+  {
+   "name": null,
+   "m": 4493.0,
+   "at": [
+    91.82296,
+    27.23776
+   ]
+  },
+  {
+   "name": null,
+   "m": 4475.5,
+   "at": [
+    92.00372,
+    27.31085
+   ]
+  },
+  {
+   "name": null,
+   "m": 4467.5,
+   "at": [
+    91.81386,
+    27.25363
+   ]
+  },
+  {
+   "name": null,
+   "m": 4448.5,
+   "at": [
+    91.97351,
+    27.31572
+   ]
+  },
+  {
+   "name": null,
+   "m": 4432.5,
+   "at": [
+    92.01453,
+    27.47865
+   ]
+  },
+  {
+   "name": null,
+   "m": 4420.5,
+   "at": [
+    92.0202,
+    27.30581
+   ]
+  },
+  {
+   "name": null,
+   "m": 4419.5,
+   "at": [
+    91.93402,
+    27.25119
+   ]
+  },
+  {
+   "name": null,
+   "m": 4416.5,
+   "at": [
+    91.99359,
+    27.34592
+   ]
+  },
+  {
+   "name": null,
+   "m": 4400.0,
+   "at": [
+    91.98861,
+    27.30886
+   ]
+  }
+ ],
+ "extent_km": [
+  60.6,
+  71.6
+ ],
+ "bounds": [
+  91.3975,
+  26.935,
+  92.1209,
+  27.4804
+ ],
+ "neighbors": [
+  [
+   "bt-42",
+   "Mongar",
+   "bt"
+  ],
+  [
+   "bt-43",
+   "Pemagatshel",
+   "bt"
+  ],
+  [
+   "bt-45",
+   "Samdrup Jongkhar",
+   "bt"
+  ],
+  [
+   "bt-ty",
+   "Trashiyangtse",
+   "bt"
+  ],
+  [
+   "in-ar",
+   "Arunachal Pradesh",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   91.82296,
+   27.23776
+  ]
+ }
+}

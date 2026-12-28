@@ -1,0 +1,187 @@
+{
+ "code": "bt-31",
+ "name": "Sarpang",
+ "wikidata": "Q728947",
+ "capital": [
+  "Sarpang"
+ ],
+ "area_km2": 1592.3,
+ "population": 46004,
+ "population_year": "2017",
+ "density_km2": 28.89,
+ "subdivisions": [
+  [
+   "Gewog",
+   [
+    "Bhur",
+    "Chhuzagang",
+    "Dekiling",
+    "Doban",
+    "Gelephu",
+    "Hiley",
+    "Lhamoizingkha",
+    "Nichula",
+    "Senge",
+    "Sherzhong",
+    "Shompangkha",
+    "Taklai"
+   ]
+  ]
+ ],
+ "mean_m": 856.1,
+ "high": {
+  "m": 2856.0,
+  "at": [
+   90.35354,
+   27.1052
+  ]
+ },
+ "low": {
+  "m": 102.5
+ },
+ "km": {
+  "roads": 885.3,
+  "trails": 805.4,
+  "tracks": 64.4,
+  "streams": 849.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 2856.0,
+   "at": [
+    90.35354,
+    27.1052
+   ]
+  },
+  {
+   "name": null,
+   "m": 2720.0,
+   "at": [
+    90.34444,
+    27.12461
+   ]
+  },
+  {
+   "name": null,
+   "m": 2711.0,
+   "at": [
+    90.69257,
+    26.98947
+   ]
+  },
+  {
+   "name": null,
+   "m": 2677.0,
+   "at": [
+    90.68295,
+    26.98198
+   ]
+  },
+  {
+   "name": null,
+   "m": 2639.0,
+   "at": [
+    90.67128,
+    26.97524
+   ]
+  },
+  {
+   "name": null,
+   "m": 2469.5,
+   "at": [
+    90.68862,
+    26.96438
+   ]
+  },
+  {
+   "name": null,
+   "m": 2431.5,
+   "at": [
+    90.33998,
+    27.01592
+   ]
+  },
+  {
+   "name": null,
+   "m": 2424.5,
+   "at": [
+    90.32298,
+    27.01073
+   ]
+  },
+  {
+   "name": null,
+   "m": 2417.0,
+   "at": [
+    90.29809,
+    27.00201
+   ]
+  },
+  {
+   "name": null,
+   "m": 2411.5,
+   "at": [
+    90.69051,
+    26.95275
+   ]
+  }
+ ],
+ "extent_km": [
+  50.1,
+  132.1
+ ],
+ "bounds": [
+  89.6099,
+  26.6749,
+  90.9403,
+  27.1251
+ ],
+ "neighbors": [
+  [
+   "bt-12",
+   "Chukha",
+   "bt"
+  ],
+  [
+   "bt-22",
+   "Dagana",
+   "bt"
+  ],
+  [
+   "bt-32",
+   "Trongsa",
+   "bt"
+  ],
+  [
+   "bt-21",
+   "Tsirang",
+   "bt"
+  ],
+  [
+   "bt-34",
+   "Zhemgang",
+   "bt"
+  ],
+  [
+   "in-as",
+   "Assam",
+   "in"
+  ],
+  [
+   "in-wb",
+   "West Bengal",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   90.33998,
+   27.01592
+  ]
+ }
+}

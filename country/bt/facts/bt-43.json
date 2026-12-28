@@ -1,0 +1,161 @@
+{
+ "code": "bt-43",
+ "name": "Pemagatshel",
+ "wikidata": "Q167279",
+ "capital": [
+  "Pemagatsel"
+ ],
+ "area_km2": 538.3,
+ "population": 23632,
+ "population_year": "2017",
+ "density_km2": 43.9,
+ "subdivisions": [
+  [
+   "Gewog",
+   [
+    "Chhimung",
+    "Chongshing",
+    "Dungmin",
+    "Khar",
+    "Yurung",
+    "Zobel"
+   ]
+  ]
+ ],
+ "mean_m": 1300.0,
+ "high": {
+  "m": 2629.0,
+  "at": [
+   91.50968,
+   27.03596
+  ]
+ },
+ "low": {
+  "m": 249.0
+ },
+ "km": {
+  "roads": 455.1,
+  "trails": 381.3,
+  "tracks": 3.8,
+  "streams": 147.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 2629.0,
+   "at": [
+    91.50968,
+    27.03596
+   ]
+  },
+  {
+   "name": null,
+   "m": 2554.0,
+   "at": [
+    91.46401,
+    27.01531
+   ]
+  },
+  {
+   "name": null,
+   "m": 2374.5,
+   "at": [
+    91.48805,
+    27.02678
+   ]
+  },
+  {
+   "name": null,
+   "m": 2318.0,
+   "at": [
+    91.43878,
+    27.03902
+   ]
+  },
+  {
+   "name": null,
+   "m": 2312.0,
+   "at": [
+    91.43912,
+    26.95458
+   ]
+  },
+  {
+   "name": null,
+   "m": 2261.5,
+   "at": [
+    91.44015,
+    26.97035
+   ]
+  },
+  {
+   "name": null,
+   "m": 2252.5,
+   "at": [
+    91.44118,
+    26.97937
+   ]
+  },
+  {
+   "name": null,
+   "m": 2196.5,
+   "at": [
+    91.36548,
+    26.94494
+   ]
+  },
+  {
+   "name": null,
+   "m": 2185.5,
+   "at": [
+    91.3593,
+    27.00721
+   ]
+  },
+  {
+   "name": null,
+   "m": 2179.5,
+   "at": [
+    91.42505,
+    26.96606
+   ]
+  }
+ ],
+ "extent_km": [
+  35.2,
+  33.7
+ ],
+ "bounds": [
+  91.1772,
+  26.8406,
+  91.5171,
+  27.1567
+ ],
+ "neighbors": [
+  [
+   "bt-42",
+   "Mongar",
+   "bt"
+  ],
+  [
+   "bt-45",
+   "Samdrup Jongkhar",
+   "bt"
+  ],
+  [
+   "bt-41",
+   "Trashigang",
+   "bt"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   91.3593,
+   27.00721
+  ]
+ }
+}

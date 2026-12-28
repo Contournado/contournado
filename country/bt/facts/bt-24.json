@@ -1,0 +1,193 @@
+{
+ "code": "bt-24",
+ "name": "Wangdue Phodrang",
+ "wikidata": "Q728933",
+ "capital": [
+  "Wangdue Phodrang"
+ ],
+ "area_km2": 4614.6,
+ "population": 42186,
+ "population_year": "2017",
+ "density_km2": 9.14,
+ "subdivisions": [
+  [
+   "Gewog",
+   [
+    "Athang",
+    "Bapisa",
+    "Bjena",
+    "Daga",
+    "Dagala",
+    "Dangchhu",
+    "Gangte",
+    "Gasetsho Gom",
+    "Gasetsho Om",
+    "Kazhi",
+    "Nahi",
+    "Nubi",
+    "Nyisho",
+    "Phangyuel",
+    "Phobji",
+    "Ruepisa",
+    "Sephu",
+    "Thedtsho"
+   ]
+  ]
+ ],
+ "mean_m": 3273.3,
+ "high": {
+  "m": 6919.0,
+  "at": [
+   90.47439,
+   28.04933
+  ]
+ },
+ "low": {
+  "m": 459.5
+ },
+ "km": {
+  "roads": 1103.5,
+  "trails": 703.0,
+  "tracks": 113.3,
+  "streams": 1283.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 6919.0,
+   "at": [
+    90.47439,
+    28.04933
+   ]
+  },
+  {
+   "name": "Zhen Kangri / Melunhi Kang",
+   "m": 6829.5,
+   "at": [
+    90.5058,
+    28.06645
+   ]
+  },
+  {
+   "name": null,
+   "m": 6234.0,
+   "at": [
+    90.49275,
+    28.02387
+   ]
+  },
+  {
+   "name": null,
+   "m": 5951.5,
+   "at": [
+    90.28316,
+    27.97537
+   ]
+  },
+  {
+   "name": null,
+   "m": 5905.0,
+   "at": [
+    90.2926,
+    27.97901
+   ]
+  },
+  {
+   "name": null,
+   "m": 5816.0,
+   "at": [
+    90.30084,
+    27.96825
+   ]
+  },
+  {
+   "name": null,
+   "m": 5742.5,
+   "at": [
+    90.27354,
+    27.94247
+   ]
+  },
+  {
+   "name": null,
+   "m": 5711.5,
+   "at": [
+    90.29122,
+    27.9135
+   ]
+  },
+  {
+   "name": null,
+   "m": 5695.0,
+   "at": [
+    90.30616,
+    27.95293
+   ]
+  },
+  {
+   "name": null,
+   "m": 5671.0,
+   "at": [
+    90.30873,
+    27.90637
+   ]
+  }
+ ],
+ "extent_km": [
+  109.3,
+  91.6
+ ],
+ "bounds": [
+  89.6358,
+  27.0875,
+  90.5641,
+  28.0704
+ ],
+ "neighbors": [
+  [
+   "bt-33",
+   "Bumthang",
+   "bt"
+  ],
+  [
+   "bt-22",
+   "Dagana",
+   "bt"
+  ],
+  [
+   "bt-ga",
+   "Gasa",
+   "bt"
+  ],
+  [
+   "bt-23",
+   "Punakha",
+   "bt"
+  ],
+  [
+   "bt-15",
+   "Thimpu",
+   "bt"
+  ],
+  [
+   "bt-32",
+   "Trongsa",
+   "bt"
+  ],
+  [
+   "bt-21",
+   "Tsirang",
+   "bt"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   90.47439,
+   28.04933
+  ]
+ }
+}
