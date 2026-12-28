@@ -1,0 +1,67 @@
+{
+ "code": "cn-gd",
+ "name": "Guangdong",
+ "bounds": [
+  109.66453,
+  20.22136,
+  117.31362,
+  25.51998
+ ],
+ "made": "2026-12-28",
+ "files": [
+  {
+   "name": "cn-gd-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 516994106,
+   "sha256": "c62895e17bf4f135d2f8d31d9d2ca33cd797e514cef5a0e127ffb47663697066"
+  },
+  {
+   "name": "cn-gd-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 1066917453,
+   "sha256": "791bbf99458624ba0a54a9a19f73968c78e75e4744283177f9f04880d30c372f"
+  },
+  {
+   "name": "cn-gd-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 506437654,
+   "sha256": "c630c9e4e3e65a5c9189f2b9f4daaa2535d92a3bac0b716183d1606d7cc0d310"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
