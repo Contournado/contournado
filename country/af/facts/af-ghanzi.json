@@ -1,0 +1,195 @@
+{
+ "code": "af-ghanzi",
+ "name": "Ghanzi",
+ "area_km2": 22846.7,
+ "subdivisions": [
+  [
+   "wuleswali",
+   [
+    "Ab Band",
+    "Ajristan",
+    "Andar",
+    "Bahrami Shahid (Jaghatu)",
+    "Dih Yak",
+    "Gelan",
+    "Ghazni",
+    "Giro",
+    "Jaghatu",
+    "Jaghuri",
+    "Khwaja Umari",
+    "Malistan",
+    "Muqur",
+    "Naw Bahar",
+    "Nawa",
+    "Nawur",
+    "Qarabagh",
+    "Rashidan",
+    "Waghaz",
+    "Wali Muhammadi Shahid",
+    "Zana Khan"
+   ]
+  ]
+ ],
+ "mean_m": 2702.4,
+ "high": {
+  "m": 4799.5,
+  "at": [
+   67.04759,
+   33.62197
+  ],
+  "name": "Shah Tus Aqa Ghar"
+ },
+ "low": {
+  "m": 1908.5
+ },
+ "km": {
+  "roads": 9769.9,
+  "trails": 383.8,
+  "tracks": 262.8,
+  "streams": 1803.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 38,
+ "summits": [
+  {
+   "name": "Shah Tus Aqa Ghar",
+   "m": 4799.5,
+   "at": [
+    67.04759,
+    33.62197
+   ]
+  },
+  {
+   "name": "Julga Bahador Mountain",
+   "m": 4762.0,
+   "at": [
+    67.62626,
+    33.66156
+   ]
+  },
+  {
+   "name": null,
+   "m": 4618.0,
+   "at": [
+    67.60377,
+    33.65556
+   ]
+  },
+  {
+   "name": null,
+   "m": 4605.5,
+   "at": [
+    67.58334,
+    33.63498
+   ]
+  },
+  {
+   "name": null,
+   "m": 4584.5,
+   "at": [
+    67.66145,
+    33.79063
+   ]
+  },
+  {
+   "name": null,
+   "m": 4576.5,
+   "at": [
+    67.66522,
+    33.78121
+   ]
+  },
+  {
+   "name": null,
+   "m": 4573.0,
+   "at": [
+    67.8913,
+    33.43839
+   ]
+  },
+  {
+   "name": null,
+   "m": 4498.5,
+   "at": [
+    67.65098,
+    33.68242
+   ]
+  },
+  {
+   "name": null,
+   "m": 4453.0,
+   "at": [
+    67.67226,
+    33.76651
+   ]
+  },
+  {
+   "name": null,
+   "m": 4432.5,
+   "at": [
+    67.00776,
+    33.63598
+   ]
+  }
+ ],
+ "extent_km": [
+  245.0,
+  189.1
+ ],
+ "bounds": [
+  66.7557,
+  32.0456,
+  68.7844,
+  34.2488
+ ],
+ "neighbors": [
+  [
+   "af-bamyan",
+   "Bamyan",
+   "af"
+  ],
+  [
+   "af-daykundi",
+   "Daykundi",
+   "af"
+  ],
+  [
+   "af-logar",
+   "Logar",
+   "af"
+  ],
+  [
+   "af-paktia",
+   "Paktia",
+   "af"
+  ],
+  [
+   "af-paktika",
+   "Paktika",
+   "af"
+  ],
+  [
+   "af-uruzgan",
+   "Uruzgan",
+   "af"
+  ],
+  [
+   "af-wardak",
+   "Wardak",
+   "af"
+  ],
+  [
+   "af-zabul",
+   "Zabul",
+   "af"
+  ]
+ ],
+ "sample": {
+  "name": "Julga Bahador Mountain",
+  "at": [
+   67.62626,
+   33.66156
+  ]
+ }
+}

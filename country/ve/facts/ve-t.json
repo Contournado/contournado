@@ -1,0 +1,185 @@
+{
+ "code": "ve-t",
+ "name": "Trujillo",
+ "wikidata": "Q202068",
+ "capital": [
+  "Trujillo"
+ ],
+ "area_km2": 8347.7,
+ "population": 686367,
+ "population_year": "2011",
+ "density_km2": 82.22,
+ "subdivisions": [
+  [
+   "Municipios",
+   [
+    "Andrés Bello",
+    "Boconó",
+    "Bolívar",
+    "Candelaria",
+    "Carache",
+    "Escuque",
+    "José Felipe Márquez Cañizales",
+    "Juan Vicente Campo Elías",
+    "La Ceiba",
+    "Miranda",
+    "Monte Carmelo",
+    "Motatán",
+    "Pampanito",
+    "Pampán",
+    "Rafael Rangel",
+    "San Rafael de Carvajal",
+    "Sucre",
+    "Trujillo",
+    "Urdaneta",
+    "Valera"
+   ]
+  ]
+ ],
+ "mean_m": 1115.6,
+ "high": {
+  "m": 3978.5,
+  "at": [
+   -70.49317,
+   9.11811
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 6358.4,
+  "trails": 118.4,
+  "tracks": 272.1,
+  "streams": 1345.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 122,
+ "summits": [
+  {
+   "name": null,
+   "m": 3978.5,
+   "at": [
+    -70.49317,
+    9.11811
+   ]
+  },
+  {
+   "name": "Pico El Rematadero",
+   "m": 3890.5,
+   "at": [
+    -70.80337,
+    9.08167
+   ]
+  },
+  {
+   "name": null,
+   "m": 3859.5,
+   "at": [
+    -70.55034,
+    8.95333
+   ]
+  },
+  {
+   "name": "Alto del Arenal",
+   "m": 3839.0,
+   "at": [
+    -70.58003,
+    9.02505
+   ]
+  },
+  {
+   "name": "Cerro La Estrella",
+   "m": 3821.5,
+   "at": [
+    -70.67668,
+    8.983
+   ]
+  },
+  {
+   "name": null,
+   "m": 3814.0,
+   "at": [
+    -70.66243,
+    8.99046
+   ]
+  },
+  {
+   "name": null,
+   "m": 3803.5,
+   "at": [
+    -70.59119,
+    9.02641
+   ]
+  },
+  {
+   "name": null,
+   "m": 3792.5,
+   "at": [
+    -70.5845,
+    9.08709
+   ]
+  },
+  {
+   "name": "Cerro La Cueva",
+   "m": 3784.0,
+   "at": [
+    -70.51085,
+    9.1115
+   ]
+  },
+  {
+   "name": "Pico Las Flores",
+   "m": 3781.0,
+   "at": [
+    -70.61831,
+    9.0142
+   ]
+  }
+ ],
+ "extent_km": [
+  120.9,
+  120.3
+ ],
+ "bounds": [
+  -71.092,
+  8.9521,
+  -69.9959,
+  10.0392
+ ],
+ "neighbors": [
+  [
+   "ve-e",
+   "Barinas",
+   "ve"
+  ],
+  [
+   "ve-k",
+   "Lara",
+   "ve"
+  ],
+  [
+   "ve-l",
+   "Mérida",
+   "ve"
+  ],
+  [
+   "ve-p",
+   "Portuguesa",
+   "ve"
+  ],
+  [
+   "ve-v",
+   "Zulia",
+   "ve"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -70.49317,
+   9.11811
+  ]
+ }
+}

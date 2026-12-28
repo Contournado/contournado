@@ -1,0 +1,191 @@
+{
+ "code": "af-balkh",
+ "name": "Balkh",
+ "wikidata": "Q121104",
+ "capital": [
+  "Mazar-i-Sharif"
+ ],
+ "area_km2": 17333.7,
+ "population": 1509183,
+ "population_year": "2021",
+ "density_km2": 87.07,
+ "subdivisions": [
+  [
+   "wuleswali",
+   [
+    "Balkh",
+    "Chahar Bolak",
+    "Chahar Kint",
+    "Chimtal",
+    "Dawlatabad",
+    "Dihdadi",
+    "Feroz Nakhchir",
+    "Kaldar",
+    "Khulm",
+    "Kishindih",
+    "Marmul",
+    "Mazari Sharif",
+    "Nahri Shahi",
+    "Sholgara",
+    "Shortepa",
+    "Zari"
+   ]
+  ]
+ ],
+ "mean_m": 783.5,
+ "high": {
+  "m": 3947.5,
+  "at": [
+   66.52745,
+   35.60867
+  ]
+ },
+ "low": {
+  "m": 271.0
+ },
+ "km": {
+  "roads": 9029.2,
+  "trails": 57.6,
+  "tracks": 385.7,
+  "streams": 1166.1,
+  "rail": 75.7
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 3947.5,
+   "at": [
+    66.52745,
+    35.60867
+   ]
+  },
+  {
+   "name": null,
+   "m": 3907.0,
+   "at": [
+    66.51544,
+    35.60783
+   ]
+  },
+  {
+   "name": null,
+   "m": 3846.0,
+   "at": [
+    66.53913,
+    35.59318
+   ]
+  },
+  {
+   "name": null,
+   "m": 3784.5,
+   "at": [
+    66.55818,
+    35.59136
+   ]
+  },
+  {
+   "name": null,
+   "m": 3715.5,
+   "at": [
+    66.47853,
+    35.62764
+   ]
+  },
+  {
+   "name": null,
+   "m": 3570.0,
+   "at": [
+    66.44214,
+    35.6296
+   ]
+  },
+  {
+   "name": null,
+   "m": 3496.0,
+   "at": [
+    66.43905,
+    35.64411
+   ]
+  },
+  {
+   "name": null,
+   "m": 3477.5,
+   "at": [
+    66.55475,
+    35.6879
+   ]
+  },
+  {
+   "name": null,
+   "m": 3475.0,
+   "at": [
+    66.44094,
+    35.65583
+   ]
+  },
+  {
+   "name": null,
+   "m": 3452.5,
+   "at": [
+    66.54325,
+    35.69013
+   ]
+  }
+ ],
+ "extent_km": [
+  198.3,
+  155.2
+ ],
+ "bounds": [
+  66.4389,
+  35.5876,
+  68.1731,
+  37.3705
+ ],
+ "neighbors": [
+  [
+   "af-jowzjan",
+   "Jowzjan",
+   "af"
+  ],
+  [
+   "af-kunduz",
+   "Kunduz",
+   "af"
+  ],
+  [
+   "af-samangan",
+   "Samangan",
+   "af"
+  ],
+  [
+   "af-sarepol",
+   "Sar-e Pol",
+   "af"
+  ],
+  [
+   "tj-kt",
+   "Khatlon Region",
+   "tj"
+  ],
+  [
+   "tm-l",
+   "Lebap",
+   "tm"
+  ],
+  [
+   "uz-su",
+   "Surxondaryo Region",
+   "uz"
+  ]
+ ],
+ "sample": {
+  "name": "Mazar-i-Sharif",
+  "at": [
+   67.11667,
+   36.7
+  ]
+ }
+}

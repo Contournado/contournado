@@ -1,0 +1,201 @@
+{
+ "code": "ve-v",
+ "name": "Zulia",
+ "wikidata": "Q43269",
+ "capital": [
+  "Maracaibo"
+ ],
+ "area_km2": 44711.5,
+ "population": 3704404,
+ "population_year": "2011",
+ "density_km2": 82.85,
+ "subdivisions": [
+  [
+   "Municipios",
+   [
+    "Almirante Padilla",
+    "Baralt",
+    "Cabimas",
+    "Catatumbo",
+    "Colón",
+    "Francisco Javier Pulgar",
+    "Jesús Enrique Lossada",
+    "Jesús María Semprum",
+    "La Cañada de Urdaneta",
+    "Lagunillas",
+    "Machiques de Perijá",
+    "Mara",
+    "Maracaibo",
+    "Miranda",
+    "Páez",
+    "Rosario de Perijá",
+    "San Francisco",
+    "Santa Rita",
+    "Simón Bolívar",
+    "Sucre",
+    "Valmore Rodríguez"
+   ]
+  ]
+ ],
+ "mean_m": 217.1,
+ "high": {
+  "m": 3645.5,
+  "at": [
+   -72.90587,
+   10.33679
+  ]
+ },
+ "low": {
+  "m": -40.5
+ },
+ "km": {
+  "roads": 24364.3,
+  "trails": 235.5,
+  "tracks": 1668.6,
+  "streams": 5228.3,
+  "rail": 11.9
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": null,
+   "m": 3645.5,
+   "at": [
+    -72.90587,
+    10.33679
+   ]
+  },
+  {
+   "name": null,
+   "m": 3598.5,
+   "at": [
+    -72.89746,
+    10.11447
+   ]
+  },
+  {
+   "name": null,
+   "m": 3590.0,
+   "at": [
+    -72.92304,
+    10.09081
+   ]
+  },
+  {
+   "name": null,
+   "m": 3565.0,
+   "at": [
+    -72.91137,
+    10.11227
+   ]
+  },
+  {
+   "name": null,
+   "m": 3480.5,
+   "at": [
+    -72.90193,
+    10.23156
+   ]
+  },
+  {
+   "name": null,
+   "m": 3478.5,
+   "at": [
+    -72.89781,
+    10.31281
+   ]
+  },
+  {
+   "name": "Cerro Perijá",
+   "m": 3478.0,
+   "at": [
+    -72.95188,
+    10.03199
+   ]
+  },
+  {
+   "name": null,
+   "m": 3471.5,
+   "at": [
+    -72.88785,
+    10.30487
+   ]
+  },
+  {
+   "name": "Cerro Tres Tetas",
+   "m": 3470.5,
+   "at": [
+    -72.98226,
+    9.97654
+   ]
+  },
+  {
+   "name": null,
+   "m": 3462.0,
+   "at": [
+    -72.9342,
+    10.0827
+   ]
+  }
+ ],
+ "extent_km": [
+  387.0,
+  296.1
+ ],
+ "bounds": [
+  -73.3691,
+  8.363,
+  -70.6676,
+  11.8431
+ ],
+ "neighbors": [
+  [
+   "ve-i",
+   "Falcón",
+   "ve"
+  ],
+  [
+   "ve-k",
+   "Lara",
+   "ve"
+  ],
+  [
+   "ve-l",
+   "Mérida",
+   "ve"
+  ],
+  [
+   "ve-t",
+   "Trujillo",
+   "ve"
+  ],
+  [
+   "ve-s",
+   "Táchira",
+   "ve"
+  ],
+  [
+   "co-cesar",
+   "Cesar",
+   "co"
+  ],
+  [
+   "co-guajira",
+   "La Guajira",
+   "co"
+  ],
+  [
+   "co-nortesantander",
+   "Norte de Santander",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -72.90587,
+   10.33679
+  ]
+ }
+}

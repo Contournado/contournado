@@ -1,0 +1,188 @@
+{
+ "code": "af-bamyan",
+ "name": "Bamyan",
+ "wikidata": "Q171382",
+ "capital": [
+  "Bamyan"
+ ],
+ "area_km2": 17901.1,
+ "population": 495557,
+ "population_year": "2021",
+ "density_km2": 27.68,
+ "subdivisions": [
+  [
+   "wuleswali",
+   [
+    "Bamyan",
+    "Kahmard",
+    "Panjab",
+    "Sayghan",
+    "Shibar",
+    "Waras",
+    "Yakawlang"
+   ]
+  ]
+ ],
+ "mean_m": 3151.5,
+ "high": {
+  "m": 5052.5,
+  "at": [
+   67.62557,
+   34.64273
+  ],
+  "name": "Shah Fuladi"
+ },
+ "low": {
+  "m": 1427.0
+ },
+ "km": {
+  "roads": 6835.7,
+  "trails": 4389.7,
+  "tracks": 655.8,
+  "streams": 1934.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 17,
+ "summits": [
+  {
+   "name": "Shah Fuladi",
+   "m": 5052.5,
+   "at": [
+    67.62557,
+    34.64273
+   ]
+  },
+  {
+   "name": null,
+   "m": 4888.0,
+   "at": [
+    67.61922,
+    34.66999
+   ]
+  },
+  {
+   "name": "Kohe Urgas",
+   "m": 4878.5,
+   "at": [
+    67.93576,
+    34.63256
+   ]
+  },
+  {
+   "name": null,
+   "m": 4801.5,
+   "at": [
+    67.69114,
+    34.66138
+   ]
+  },
+  {
+   "name": null,
+   "m": 4789.5,
+   "at": [
+    67.86384,
+    34.63765
+   ]
+  },
+  {
+   "name": null,
+   "m": 4763.0,
+   "at": [
+    67.65149,
+    34.65403
+   ]
+  },
+  {
+   "name": null,
+   "m": 4760.0,
+   "at": [
+    67.96151,
+    34.63497
+   ]
+  },
+  {
+   "name": null,
+   "m": 4739.0,
+   "at": [
+    67.78968,
+    34.67479
+   ]
+  },
+  {
+   "name": null,
+   "m": 4641.5,
+   "at": [
+    67.85491,
+    34.66463
+   ]
+  },
+  {
+   "name": null,
+   "m": 4639.5,
+   "at": [
+    67.4558,
+    34.65643
+   ]
+  }
+ ],
+ "extent_km": [
+  171.2,
+  167.7
+ ],
+ "bounds": [
+  66.417,
+  33.9677,
+  68.2498,
+  35.5077
+ ],
+ "neighbors": [
+  [
+   "af-baghlan",
+   "Baghlan",
+   "af"
+  ],
+  [
+   "af-daykundi",
+   "Daykundi",
+   "af"
+  ],
+  [
+   "af-ghanzi",
+   "Ghanzi",
+   "af"
+  ],
+  [
+   "af-ghor",
+   "Ghor",
+   "af"
+  ],
+  [
+   "af-parwan",
+   "Parwan",
+   "af"
+  ],
+  [
+   "af-samangan",
+   "Samangan",
+   "af"
+  ],
+  [
+   "af-sarepol",
+   "Sar-e Pol",
+   "af"
+  ],
+  [
+   "af-wardak",
+   "Wardak",
+   "af"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   67.4558,
+   34.65643
+  ]
+ }
+}

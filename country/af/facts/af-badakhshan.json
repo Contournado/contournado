@@ -1,0 +1,209 @@
+{
+ "code": "af-badakhshan",
+ "name": "Badakhshan",
+ "wikidata": "Q165376",
+ "capital": [
+  "Fayzabad"
+ ],
+ "area_km2": 45438.1,
+ "population": 1054087,
+ "population_year": "2021",
+ "density_km2": 23.2,
+ "subdivisions": [
+  [
+   "wuleswali",
+   [
+    "Arghanj Khaw",
+    "Argo",
+    "Baharak",
+    "Darayim",
+    "Darwaz",
+    "Darwazbala",
+    "Fayzabad",
+    "Ishkashiem",
+    "Jurm",
+    "Khash",
+    "Khwahan",
+    "Kishim",
+    "Kohistan",
+    "Kuf Ab",
+    "Kuran Wa Munjan",
+    "Raghistan",
+    "Shahada",
+    "Shahri Buzurg",
+    "Shaki",
+    "Shighnan",
+    "Tagab (Kishmi Bala)",
+    "Tashkan",
+    "Wakhan",
+    "Warduj\n",
+    "Yaftal Sufla",
+    "Yamgan (Girwan)",
+    "Yawan",
+    "Zebak"
+   ]
+  ]
+ ],
+ "mean_m": 3589.3,
+ "high": {
+  "m": 7457.5,
+  "at": [
+   71.8299,
+   36.43295
+  ],
+  "name": "Noshaq"
+ },
+ "low": {
+  "m": 614.0
+ },
+ "km": {
+  "roads": 7055.6,
+  "trails": 2865.3,
+  "tracks": 2803.5,
+  "streams": 10732.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 101,
+ "summits": [
+  {
+   "name": "Noshaq",
+   "m": 7457.5,
+   "at": [
+    71.8299,
+    36.43295
+   ]
+  },
+  {
+   "name": "Kohe Shakawr",
+   "m": 7062.0,
+   "at": [
+    71.98955,
+    36.55549
+   ]
+  },
+  {
+   "name": null,
+   "m": 7052.5,
+   "at": [
+    71.84758,
+    36.44773
+   ]
+  },
+  {
+   "name": "Kohe Tez",
+   "m": 6997.0,
+   "at": [
+    72.23056,
+    36.67193
+   ]
+  },
+  {
+   "name": "Koh-e Urgunt",
+   "m": 6995.0,
+   "at": [
+    72.16155,
+    36.6594
+   ]
+  },
+  {
+   "name": null,
+   "m": 6944.0,
+   "at": [
+    72.2091,
+    36.66353
+   ]
+  },
+  {
+   "name": null,
+   "m": 6914.0,
+   "at": [
+    72.08053,
+    36.58817
+   ]
+  },
+  {
+   "name": "Lunkho e Dosare",
+   "m": 6886.5,
+   "at": [
+    72.39535,
+    36.77539
+   ]
+  },
+  {
+   "name": "Koh-e Shayoz",
+   "m": 6885.0,
+   "at": [
+    72.18884,
+    36.65719
+   ]
+  },
+  {
+   "name": "Koh-e Shaq",
+   "m": 6871.0,
+   "at": [
+    72.1758,
+    36.65526
+   ]
+  }
+ ],
+ "extent_km": [
+  334.6,
+  435.3
+ ],
+ "bounds": [
+  69.9954,
+  35.4885,
+  74.8918,
+  38.4975
+ ],
+ "neighbors": [
+  [
+   "af-nuristan",
+   "Nuristan",
+   "af"
+  ],
+  [
+   "af-panjshir",
+   "Panjshir",
+   "af"
+  ],
+  [
+   "af-takhar",
+   "Takhar",
+   "af"
+  ],
+  [
+   "pk-gb",
+   "Gilgit-Baltistan",
+   "pk"
+  ],
+  [
+   "tj-gb",
+   "Gorno-Badakhshan Autonomous Region",
+   "tj"
+  ],
+  [
+   "tj-kt",
+   "Khatlon Region",
+   "tj"
+  ],
+  [
+   "pk-kp",
+   "Khyber Pakhtunkhwa",
+   "pk"
+  ],
+  [
+   "in-la",
+   "Ladakh",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": "Lunkho e Dosare",
+  "at": [
+   72.39535,
+   36.77539
+  ]
+ }
+}

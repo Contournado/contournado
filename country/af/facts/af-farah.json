@@ -1,0 +1,181 @@
+{
+ "code": "af-farah",
+ "name": "Farah",
+ "wikidata": "Q180330",
+ "capital": [
+  "Farah"
+ ],
+ "area_km2": 47743.1,
+ "population": 563026,
+ "population_year": "2021",
+ "density_km2": 11.79,
+ "subdivisions": [
+  [
+   "wuleswali",
+   [
+    "Anar Dara",
+    "Bakwa",
+    "Bala Buluk",
+    "Farah",
+    "Gulistan",
+    "Khaki Safed",
+    "Lash Wa Juwayn",
+    "Pur Chaman",
+    "Pusht Rod",
+    "Qala Ka",
+    "Shib Koh"
+   ]
+  ]
+ ],
+ "mean_m": 1077.5,
+ "high": {
+  "m": 4147.5,
+  "at": [
+   64.20093,
+   33.10771
+  ]
+ },
+ "low": {
+  "m": 460.0
+ },
+ "km": {
+  "roads": 8019.4,
+  "trails": 21.9,
+  "tracks": 326.7,
+  "streams": 1387.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 20,
+ "summits": [
+  {
+   "name": null,
+   "m": 4147.5,
+   "at": [
+    64.20093,
+    33.10771
+   ]
+  },
+  {
+   "name": null,
+   "m": 3974.5,
+   "at": [
+    64.17295,
+    33.11303
+   ]
+  },
+  {
+   "name": null,
+   "m": 3972.0,
+   "at": [
+    63.97571,
+    33.03464
+   ]
+  },
+  {
+   "name": null,
+   "m": 3844.0,
+   "at": [
+    64.11922,
+    33.07147
+   ]
+  },
+  {
+   "name": null,
+   "m": 3839.5,
+   "at": [
+    64.00952,
+    33.0378
+   ]
+  },
+  {
+   "name": null,
+   "m": 3834.0,
+   "at": [
+    64.22994,
+    33.14984
+   ]
+  },
+  {
+   "name": null,
+   "m": 3814.0,
+   "at": [
+    64.13449,
+    33.07349
+   ]
+  },
+  {
+   "name": null,
+   "m": 3770.5,
+   "at": [
+    64.04162,
+    32.95675
+   ]
+  },
+  {
+   "name": null,
+   "m": 3758.5,
+   "at": [
+    63.91202,
+    32.9337
+   ]
+  },
+  {
+   "name": null,
+   "m": 3755.0,
+   "at": [
+    64.29997,
+    33.07104
+   ]
+  }
+ ],
+ "extent_km": [
+  241.4,
+  379.9
+ ],
+ "bounds": [
+  60.6208,
+  31.376,
+  64.6656,
+  33.5468
+ ],
+ "neighbors": [
+  [
+   "af-ghor",
+   "Ghor",
+   "af"
+  ],
+  [
+   "af-helmand",
+   "Helmand",
+   "af"
+  ],
+  [
+   "af-herat",
+   "Herat",
+   "af"
+  ],
+  [
+   "af-nimruz",
+   "Nimruz",
+   "af"
+  ],
+  [
+   "ir-sistanbaluchestan",
+   "Sistan and Baluchestan",
+   "ir"
+  ],
+  [
+   "ir-southkhorasan",
+   "South Khorasan",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   64.20093,
+   33.10771
+  ]
+ }
+}

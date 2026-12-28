@@ -1,0 +1,175 @@
+{
+ "code": "ve-u",
+ "name": "Yaracuy",
+ "wikidata": "Q201121",
+ "capital": [
+  "San Felipe"
+ ],
+ "area_km2": 6080.9,
+ "population": 600852,
+ "population_year": "2011",
+ "density_km2": 98.81,
+ "subdivisions": [
+  [
+   "Municipios",
+   [
+    "Arístides Bastidas",
+    "Bolívar",
+    "Bruzual",
+    "Cocorote",
+    "Independencia",
+    "José Antonio Páez",
+    "La Trinidad",
+    "Manuel Monge",
+    "Nirgua",
+    "Peña",
+    "San Felipe",
+    "Sucre",
+    "Urachiche",
+    "Veroes"
+   ]
+  ]
+ ],
+ "mean_m": 510.5,
+ "high": {
+  "m": 1946.0,
+  "at": [
+   -68.80042,
+   10.40501
+  ],
+  "name": "Pico El Tigre"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4547.6,
+  "trails": 127.1,
+  "tracks": 480.3,
+  "streams": 1003.9,
+  "rail": 108.1
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 311,
+ "summits": [
+  {
+   "name": "Pico El Tigre",
+   "m": 1946.0,
+   "at": [
+    -68.80042,
+    10.40501
+   ]
+  },
+  {
+   "name": "Cerro Negro",
+   "m": 1888.5,
+   "at": [
+    -68.77948,
+    10.41108
+   ]
+  },
+  {
+   "name": "Cerro Cocorotico",
+   "m": 1797.5,
+   "at": [
+    -68.76832,
+    10.42442
+   ]
+  },
+  {
+   "name": null,
+   "m": 1781.5,
+   "at": [
+    -68.83561,
+    10.366
+   ]
+  },
+  {
+   "name": "Cerro Azul (Tucuragua)",
+   "m": 1769.0,
+   "at": [
+    -68.60507,
+    9.97705
+   ]
+  },
+  {
+   "name": null,
+   "m": 1767.0,
+   "at": [
+    -68.36457,
+    10.24744
+   ]
+  },
+  {
+   "name": "Cerro Bucaral del Este",
+   "m": 1755.0,
+   "at": [
+    -68.81261,
+    10.37698
+   ]
+  },
+  {
+   "name": "Cerro El Aracal",
+   "m": 1710.0,
+   "at": [
+    -68.86617,
+    10.35114
+   ]
+  },
+  {
+   "name": "Cerro Atravesado",
+   "m": 1709.0,
+   "at": [
+    -68.99543,
+    10.24254
+   ]
+  },
+  {
+   "name": "Cerro La Cumbre",
+   "m": 1672.0,
+   "at": [
+    -68.8823,
+    10.3351
+   ]
+  }
+ ],
+ "extent_km": [
+  104.5,
+  105.1
+ ],
+ "bounds": [
+  -69.2083,
+  9.8344,
+  -68.2487,
+  10.7741
+ ],
+ "neighbors": [
+  [
+   "ve-g",
+   "Carabobo",
+   "ve"
+  ],
+  [
+   "ve-h",
+   "Cojedes",
+   "ve"
+  ],
+  [
+   "ve-i",
+   "Falcón",
+   "ve"
+  ],
+  [
+   "ve-k",
+   "Lara",
+   "ve"
+  ]
+ ],
+ "sample": {
+  "name": "Pico El Tigre",
+  "at": [
+   -68.80042,
+   10.40501
+  ]
+ }
+}
