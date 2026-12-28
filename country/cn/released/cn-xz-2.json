@@ -1,0 +1,71 @@
+{
+ "code": "cn-xz-2",
+ "name": "Tibet, part 2",
+ "bounds": [
+  78.39232,
+  27.80547,
+  87.89062,
+  32.54681
+ ],
+ "made": "2026-12-28",
+ "files": [
+  {
+   "name": "cn-xz-2-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 725446264,
+   "sha256": "bec1f966af9a78c3e2afc1f72119fd36a73c689d5b01396ad468641413eb4fde"
+  },
+  {
+   "name": "cn-xz-2-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 1425041678,
+   "sha256": "ecaa046ae15aca915a01d36e04dd2e42a867677925840a1ea49375be438b4188"
+  },
+  {
+   "name": "cn-xz-2-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 818147240,
+   "sha256": "8dc7ef2fc371170dfca7027479fa63623457e2af3470e95666e58f781f9cc099"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "part_of": {
+  "code": "cn-xz",
+  "name": "Tibet"
+ }
+}
