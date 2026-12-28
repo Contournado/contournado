@@ -1,0 +1,131 @@
+{
+ "code": "cn-hk",
+ "name": "Hong Kong",
+ "wikidata": "Q8646",
+ "area_km2": 1122.3,
+ "population": 7413070,
+ "population_year": "2021",
+ "density_km2": 6605.23,
+ "mean_m": 127.9,
+ "high": {
+  "m": 957.0,
+  "at": [
+   114.12469,
+   22.41031
+  ],
+  "name": "Tai Mo Shan",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3238.0,
+  "trails": 6763.2,
+  "tracks": 197.9,
+  "streams": 1977.1,
+  "rail": 553.4
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 882,
+ "summits": [
+  {
+   "name": "Tai Mo Shan",
+   "m": 957.0,
+   "at": [
+    114.12469,
+    22.41031
+   ]
+  },
+  {
+   "name": "Lantau Peak",
+   "m": 918.0,
+   "at": [
+    113.92007,
+    22.24914
+   ]
+  },
+  {
+   "name": "Sunset Peak",
+   "m": 859.0,
+   "at": [
+    113.95286,
+    22.25724
+   ]
+  },
+  {
+   "name": "Lin Fa Shan",
+   "m": 754.5,
+   "at": [
+    113.97071,
+    22.26614
+   ]
+  },
+  {
+   "name": "Nei Lak Shan",
+   "m": 746.5,
+   "at": [
+    113.91097,
+    22.26312
+   ]
+  },
+  {
+   "name": "The Hunch Backs",
+   "m": 647.5,
+   "at": [
+    114.24829,
+    22.41412
+   ]
+  },
+  {
+   "name": "Grassy Hill",
+   "m": 638.0,
+   "at": [
+    114.16606,
+    22.41158
+   ]
+  },
+  {
+   "name": "Wong Leng",
+   "m": 628.5,
+   "at": [
+    114.20794,
+    22.48932
+   ]
+  },
+  {
+   "name": "Buffalo Hill",
+   "m": 595.0,
+   "at": [
+    114.23438,
+    22.3746
+   ]
+  },
+  {
+   "name": "Kowloon Peak",
+   "m": 593.0,
+   "at": [
+    114.22339,
+    22.34079
+   ]
+  }
+ ],
+ "extent_km": [
+  45.4,
+  62.5
+ ],
+ "bounds": [
+  113.8351,
+  22.1538,
+  114.4417,
+  22.562
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Tai Mo Shan",
+  "at": [
+   114.12469,
+   22.41031
+  ]
+ }
+}
