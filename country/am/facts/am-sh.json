@@ -1,0 +1,171 @@
+{
+ "code": "am-sh",
+ "name": "Shirak",
+ "wikidata": "Q201063",
+ "capital": [
+  "Gyumri"
+ ],
+ "area_km2": 2802.8,
+ "population": 235484,
+ "population_year": "2022",
+ "density_km2": 84.02,
+ "subdivisions": [
+  [
+   "Municipal Communities",
+   [
+    "Akhuryan",
+    "Amasia",
+    "Ani",
+    "Artik",
+    "Ashotck"
+   ]
+  ]
+ ],
+ "mean_m": 2006.8,
+ "high": {
+  "m": 3988.5,
+  "at": [
+   44.17645,
+   40.51347
+  ],
+  "name": "Aragats Western Peak"
+ },
+ "low": {
+  "m": 1295.0
+ },
+ "km": {
+  "roads": 2167.4,
+  "trails": 103.4,
+  "tracks": 2804.0,
+  "streams": 2158.3,
+  "rail": 128.9
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 44,
+ "summits": [
+  {
+   "name": "Aragats Western Peak",
+   "m": 3988.5,
+   "at": [
+    44.17645,
+    40.51347
+   ]
+  },
+  {
+   "name": null,
+   "m": 3437.5,
+   "at": [
+    44.17439,
+    40.54387
+   ]
+  },
+  {
+   "name": "Tajaruyq",
+   "m": 3417.0,
+   "at": [
+    44.14401,
+    40.49611
+   ]
+  },
+  {
+   "name": null,
+   "m": 3325.0,
+   "at": [
+    44.14298,
+    40.5286
+   ]
+  },
+  {
+   "name": null,
+   "m": 3286.0,
+   "at": [
+    44.0944,
+    40.47038
+   ]
+  },
+  {
+   "name": "Achqasar",
+   "m": 3188.0,
+   "at": [
+    43.9593,
+    41.15648
+   ]
+  },
+  {
+   "name": "Kechut",
+   "m": 3153.5,
+   "at": [
+    43.94832,
+    41.16838
+   ]
+  },
+  {
+   "name": "Eastern Achqasar",
+   "m": 3147.5,
+   "at": [
+    43.97664,
+    41.15661
+   ]
+  },
+  {
+   "name": "Andranik",
+   "m": 3131.5,
+   "at": [
+    43.96153,
+    41.12805
+   ]
+  },
+  {
+   "name": null,
+   "m": 3099.0,
+   "at": [
+    44.075,
+    40.51465
+   ]
+  }
+ ],
+ "extent_km": [
+  84.1,
+  61.1
+ ],
+ "bounds": [
+  43.4636,
+  40.4162,
+  44.1881,
+  41.1723
+ ],
+ "neighbors": [
+  [
+   "am-ag",
+   "Aragatsotn",
+   "am"
+  ],
+  [
+   "am-lo",
+   "Lori",
+   "am"
+  ],
+  [
+   "tr-75",
+   "Ardahan",
+   "tr"
+  ],
+  [
+   "tr-36",
+   "Kars",
+   "tr"
+  ],
+  [
+   "ge-sj",
+   "Samtskhe–Javakheti",
+   "ge"
+  ]
+ ],
+ "sample": {
+  "name": "Gyumri",
+  "at": [
+   43.83333,
+   40.78333
+  ]
+ }
+}

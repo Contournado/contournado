@@ -1,0 +1,171 @@
+{
+ "code": "am-gr",
+ "name": "Gegharkunik",
+ "wikidata": "Q199905",
+ "capital": [
+  "Gavar"
+ ],
+ "area_km2": 5147.8,
+ "population": 209669,
+ "population_year": "2022",
+ "density_km2": 40.73,
+ "subdivisions": [
+  [
+   "Municipal Communities",
+   [
+    "Gavar",
+    "Karmir",
+    "Martuni",
+    "Sevan",
+    "Vardenis"
+   ]
+  ]
+ ],
+ "mean_m": 2182.5,
+ "high": {
+  "m": 3592.5,
+  "at": [
+   44.95013,
+   40.22469
+  ],
+  "name": "Azhdahak"
+ },
+ "low": {
+  "m": 1168.0
+ },
+ "km": {
+  "roads": 2526.5,
+  "trails": 219.6,
+  "tracks": 5700.4,
+  "streams": 2443.1,
+  "rail": 144.7
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 106,
+ "summits": [
+  {
+   "name": "Azhdahak",
+   "m": 3592.5,
+   "at": [
+    44.95013,
+    40.22469
+   ]
+  },
+  {
+   "name": "Great Spitakasar",
+   "m": 3552.5,
+   "at": [
+    45.02034,
+    40.1775
+   ]
+  },
+  {
+   "name": "Vardenis",
+   "m": 3518.5,
+   "at": [
+    45.53893,
+    40.0115
+   ]
+  },
+  {
+   "name": "Astghonk",
+   "m": 3468.0,
+   "at": [
+    45.40984,
+    39.99204
+   ]
+  },
+  {
+   "name": "Western Aghusar",
+   "m": 3458.5,
+   "at": [
+    44.92833,
+    40.24855
+   ]
+  },
+  {
+   "name": "Gegasar (Little Spitakasar)",
+   "m": 3439.0,
+   "at": [
+    45.00026,
+    40.1132
+   ]
+  },
+  {
+   "name": "Eastern Aghusar",
+   "m": 3438.0,
+   "at": [
+    44.9443,
+    40.25287
+   ]
+  },
+  {
+   "name": null,
+   "m": 3424.0,
+   "at": [
+    45.40538,
+    39.96613
+   ]
+  },
+  {
+   "name": null,
+   "m": 3397.0,
+   "at": [
+    45.40864,
+    40.0069
+   ]
+  },
+  {
+   "name": "Grate Sevqar",
+   "m": 3387.0,
+   "at": [
+    45.33946,
+    39.97679
+   ]
+  }
+ ],
+ "extent_km": [
+  95.8,
+  100.7
+ ],
+ "bounds": [
+  44.7653,
+  39.8719,
+  45.9518,
+  40.7333
+ ],
+ "neighbors": [
+  [
+   "am-ar",
+   "Ararat",
+   "am"
+  ],
+  [
+   "am-kt",
+   "Kotayk",
+   "am"
+  ],
+  [
+   "am-tv",
+   "Tavush",
+   "am"
+  ],
+  [
+   "am-vd",
+   "Vayots Dzor",
+   "am"
+  ],
+  [
+   "az-contiguousazerbaijan",
+   "Contiguous Azerbaijan",
+   "az"
+  ]
+ ],
+ "sample": {
+  "name": "Gavar",
+  "at": [
+   45.13333,
+   40.36667
+  ]
+ }
+}

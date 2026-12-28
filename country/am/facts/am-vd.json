@@ -1,0 +1,168 @@
+{
+ "code": "am-vd",
+ "name": "Vayots Dzor",
+ "wikidata": "Q200124",
+ "capital": [
+  "Yeghegnadzor"
+ ],
+ "area_km2": 2274.3,
+ "population": 47369,
+ "population_year": "2022",
+ "density_km2": 20.83,
+ "subdivisions": [
+  [
+   "Municipal Communities",
+   [
+    "Vayk",
+    "Yeghegnadzor"
+   ]
+  ]
+ ],
+ "mean_m": 2053.2,
+ "high": {
+  "m": 3379.0,
+  "at": [
+   45.60021,
+   39.9427
+  ],
+  "name": "Semasar"
+ },
+ "low": {
+  "m": 957.0
+ },
+ "km": {
+  "roads": 1143.0,
+  "trails": 343.3,
+  "tracks": 3394.9,
+  "streams": 1988.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 99,
+ "summits": [
+  {
+   "name": "Semasar",
+   "m": 3379.0,
+   "at": [
+    45.60021,
+    39.9427
+   ]
+  },
+  {
+   "name": null,
+   "m": 3338.0,
+   "at": [
+    45.61069,
+    39.97442
+   ]
+  },
+  {
+   "name": "Chagatsar",
+   "m": 3333.0,
+   "at": [
+    45.61206,
+    39.92665
+   ]
+  },
+  {
+   "name": null,
+   "m": 3309.0,
+   "at": [
+    45.41516,
+    39.956
+   ]
+  },
+  {
+   "name": "Sokhasar",
+   "m": 3308.5,
+   "at": [
+    45.47851,
+    39.96863
+   ]
+  },
+  {
+   "name": null,
+   "m": 3293.5,
+   "at": [
+    45.37499,
+    39.95231
+   ]
+  },
+  {
+   "name": null,
+   "m": 3274.0,
+   "at": [
+    45.40023,
+    39.95494
+   ]
+  },
+  {
+   "name": null,
+   "m": 3267.5,
+   "at": [
+    45.43113,
+    39.95665
+   ]
+  },
+  {
+   "name": null,
+   "m": 3263.5,
+   "at": [
+    45.6294,
+    39.97232
+   ]
+  },
+  {
+   "name": null,
+   "m": 3238.5,
+   "at": [
+    45.44023,
+    39.94639
+   ]
+  }
+ ],
+ "extent_km": [
+  56.7,
+  61.8
+ ],
+ "bounds": [
+  45.0671,
+  39.4998,
+  45.7891,
+  40.0097
+ ],
+ "neighbors": [
+  [
+   "am-ar",
+   "Ararat",
+   "am"
+  ],
+  [
+   "am-gr",
+   "Gegharkunik",
+   "am"
+  ],
+  [
+   "am-su",
+   "Syunik",
+   "am"
+  ],
+  [
+   "az-contiguousazerbaijan",
+   "Contiguous Azerbaijan",
+   "az"
+  ],
+  [
+   "az-nakhchivanrepublic",
+   "Nakhchivan Autonomous Republic",
+   "az"
+  ]
+ ],
+ "sample": {
+  "name": "Yeghegnadzor",
+  "at": [
+   45.35,
+   39.76667
+  ]
+ }
+}

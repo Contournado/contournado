@@ -1,0 +1,170 @@
+{
+ "code": "am-ag",
+ "name": "Aragatsotn",
+ "wikidata": "Q17915",
+ "capital": [
+  "Ashtarak"
+ ],
+ "area_km2": 2720.9,
+ "population": 128941,
+ "population_year": "2022",
+ "density_km2": 47.39,
+ "subdivisions": [
+  [
+   "Municipal Communities",
+   [
+    "Aparan",
+    "Aragats",
+    "Ashtarak",
+    "Talin"
+   ]
+  ]
+ ],
+ "mean_m": 1820.9,
+ "high": {
+  "m": 4062.5,
+  "at": [
+   44.19396,
+   40.52326
+  ],
+  "name": "Mount Aragats"
+ },
+ "low": {
+  "m": 874.0
+ },
+ "km": {
+  "roads": 1962.9,
+  "trails": 166.9,
+  "tracks": 3538.3,
+  "streams": 1835.2,
+  "rail": 30.5
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 36,
+ "summits": [
+  {
+   "name": "Mount Aragats",
+   "m": 4062.5,
+   "at": [
+    44.19396,
+    40.52326
+   ]
+  },
+  {
+   "name": "Aragats Eastern Peak",
+   "m": 3891.0,
+   "at": [
+    44.20375,
+    40.51373
+   ]
+  },
+  {
+   "name": "Aragats Southern Peak",
+   "m": 3883.0,
+   "at": [
+    44.18298,
+    40.50551
+   ]
+  },
+  {
+   "name": null,
+   "m": 3608.0,
+   "at": [
+    44.22229,
+    40.52756
+   ]
+  },
+  {
+   "name": null,
+   "m": 3587.0,
+   "at": [
+    44.24083,
+    40.53917
+   ]
+  },
+  {
+   "name": null,
+   "m": 3458.0,
+   "at": [
+    44.17525,
+    40.54334
+   ]
+  },
+  {
+   "name": "Qarut",
+   "m": 3423.0,
+   "at": [
+    44.26177,
+    40.553
+   ]
+  },
+  {
+   "name": null,
+   "m": 3300.0,
+   "at": [
+    44.13457,
+    40.48697
+   ]
+  },
+  {
+   "name": "Kaqavasar",
+   "m": 3298.5,
+   "at": [
+    44.09457,
+    40.46986
+   ]
+  },
+  {
+   "name": "Amberd",
+   "m": 3228.0,
+   "at": [
+    44.17508,
+    40.45093
+   ]
+  }
+ ],
+ "extent_km": [
+  62.6,
+  81.1
+ ],
+ "bounds": [
+  43.5906,
+  40.1846,
+  44.5478,
+  40.7471
+ ],
+ "neighbors": [
+  [
+   "am-av",
+   "Armavir",
+   "am"
+  ],
+  [
+   "am-kt",
+   "Kotayk",
+   "am"
+  ],
+  [
+   "am-lo",
+   "Lori",
+   "am"
+  ],
+  [
+   "am-sh",
+   "Shirak",
+   "am"
+  ],
+  [
+   "tr-36",
+   "Kars",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Qarut",
+  "at": [
+   44.26177,
+   40.553
+  ]
+ }
+}

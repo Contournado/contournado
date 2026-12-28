@@ -1,0 +1,169 @@
+{
+ "code": "am-kt",
+ "name": "Kotayk",
+ "wikidata": "Q4511",
+ "capital": [
+  "Hrazdan"
+ ],
+ "area_km2": 2050.0,
+ "population": 269883,
+ "population_year": "2022",
+ "density_km2": 131.65,
+ "subdivisions": [
+  [
+   "Municipal Communities",
+   [
+    "Hrazdan",
+    "Kotayk",
+    "Nairi"
+   ]
+  ]
+ ],
+ "mean_m": 1987.0,
+ "high": {
+  "m": 3525.0,
+  "at": [
+   44.94069,
+   40.21774
+  ],
+  "name": "Red Ridge"
+ },
+ "low": {
+  "m": 1023.5
+ },
+ "km": {
+  "roads": 2445.9,
+  "trails": 296.4,
+  "tracks": 4119.7,
+  "streams": 1292.0,
+  "rail": 88.4
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 62,
+ "summits": [
+  {
+   "name": "Red Ridge",
+   "m": 3525.0,
+   "at": [
+    44.94069,
+    40.21774
+   ]
+  },
+  {
+   "name": "Nazeli",
+   "m": 3355.5,
+   "at": [
+    44.97073,
+    40.20214
+   ]
+  },
+  {
+   "name": null,
+   "m": 3326.5,
+   "at": [
+    44.92558,
+    40.24488
+   ]
+  },
+  {
+   "name": "Dimatsler",
+   "m": 3326.0,
+   "at": [
+    44.92644,
+    40.22941
+   ]
+  },
+  {
+   "name": "Gekhmagan",
+   "m": 3318.0,
+   "at": [
+    44.8952,
+    40.26871
+   ]
+  },
+  {
+   "name": "Aknasar",
+   "m": 3263.0,
+   "at": [
+    44.93331,
+    40.29307
+   ]
+  },
+  {
+   "name": null,
+   "m": 3262.5,
+   "at": [
+    45.00558,
+    40.17146
+   ]
+  },
+  {
+   "name": "Shamprasar",
+   "m": 3256.0,
+   "at": [
+    44.91134,
+    40.30407
+   ]
+  },
+  {
+   "name": "Seghanasar",
+   "m": 3225.0,
+   "at": [
+    44.8813,
+    40.26596
+   ]
+  },
+  {
+   "name": "Black Ridge",
+   "m": 3222.5,
+   "at": [
+    44.91048,
+    40.34281
+   ]
+  }
+ ],
+ "extent_km": [
+  68.4,
+  51.3
+ ],
+ "bounds": [
+  44.4012,
+  40.0859,
+  45.0066,
+  40.7014
+ ],
+ "neighbors": [
+  [
+   "am-ag",
+   "Aragatsotn",
+   "am"
+  ],
+  [
+   "am-ar",
+   "Ararat",
+   "am"
+  ],
+  [
+   "am-gr",
+   "Gegharkunik",
+   "am"
+  ],
+  [
+   "am-lo",
+   "Lori",
+   "am"
+  ],
+  [
+   "am-er",
+   "Yerevan",
+   "am"
+  ]
+ ],
+ "sample": {
+  "name": "Red Ridge",
+  "at": [
+   44.94069,
+   40.21774
+  ]
+ }
+}

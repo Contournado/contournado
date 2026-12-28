@@ -1,0 +1,178 @@
+{
+ "code": "am-ar",
+ "name": "Ararat",
+ "wikidata": "Q199880",
+ "capital": [
+  "Artashat"
+ ],
+ "area_km2": 1927.2,
+ "population": 248982,
+ "population_year": "2022",
+ "density_km2": 129.19,
+ "subdivisions": [
+  [
+   "Municipal Communities",
+   [
+    "Ararat",
+    "Artashat",
+    "Masis"
+   ]
+  ]
+ ],
+ "mean_m": 1431.6,
+ "high": {
+  "m": 3293.5,
+  "at": [
+   44.99597,
+   40.11832
+  ]
+ },
+ "low": {
+  "m": 796.5
+ },
+ "km": {
+  "roads": 1999.2,
+  "trails": 283.7,
+  "tracks": 3838.9,
+  "streams": 1459.8,
+  "rail": 85.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 36,
+ "summits": [
+  {
+   "name": null,
+   "m": 3293.5,
+   "at": [
+    44.99597,
+    40.11832
+   ]
+  },
+  {
+   "name": null,
+   "m": 3229.5,
+   "at": [
+    44.9764,
+    40.16201
+   ]
+  },
+  {
+   "name": null,
+   "m": 3223.0,
+   "at": [
+    45.00283,
+    40.167
+   ]
+  },
+  {
+   "name": null,
+   "m": 3176.0,
+   "at": [
+    44.98687,
+    40.1481
+   ]
+  },
+  {
+   "name": null,
+   "m": 3111.0,
+   "at": [
+    45.00318,
+    40.13052
+   ]
+  },
+  {
+   "name": "Mankunq",
+   "m": 3081.0,
+   "at": [
+    45.00043,
+    40.05738
+   ]
+  },
+  {
+   "name": null,
+   "m": 2880.0,
+   "at": [
+    44.99734,
+    40.03675
+   ]
+  },
+  {
+   "name": "Migasar",
+   "m": 2866.5,
+   "at": [
+    45.0739,
+    39.89992
+   ]
+  },
+  {
+   "name": null,
+   "m": 2854.5,
+   "at": [
+    45.07733,
+    39.88622
+   ]
+  },
+  {
+   "name": null,
+   "m": 2846.5,
+   "at": [
+    44.98017,
+    40.03911
+   ]
+  }
+ ],
+ "extent_km": [
+  50.7,
+  63.9
+ ],
+ "bounds": [
+  44.3451,
+  39.7115,
+  45.0936,
+  40.1672
+ ],
+ "neighbors": [
+  [
+   "am-av",
+   "Armavir",
+   "am"
+  ],
+  [
+   "am-gr",
+   "Gegharkunik",
+   "am"
+  ],
+  [
+   "am-kt",
+   "Kotayk",
+   "am"
+  ],
+  [
+   "am-vd",
+   "Vayots Dzor",
+   "am"
+  ],
+  [
+   "am-er",
+   "Yerevan",
+   "am"
+  ],
+  [
+   "tr-76",
+   "Iğdır",
+   "tr"
+  ],
+  [
+   "az-nakhchivanrepublic",
+   "Nakhchivan Autonomous Republic",
+   "az"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   44.99597,
+   40.11832
+  ]
+ }
+}

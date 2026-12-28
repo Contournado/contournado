@@ -1,0 +1,171 @@
+{
+ "code": "am-lo",
+ "name": "Lori",
+ "wikidata": "Q200350",
+ "capital": [
+  "Vanadzor"
+ ],
+ "area_km2": 3734.5,
+ "population": 222805,
+ "population_year": "2022",
+ "density_km2": 59.66,
+ "subdivisions": [
+  [
+   "Municipal Communities",
+   [
+    "Gugark",
+    "Spitak",
+    "Stepanavan",
+    "Tashir",
+    "Tumanian"
+   ]
+  ]
+ ],
+ "mean_m": 1755.0,
+ "high": {
+  "m": 3117.0,
+  "at": [
+   43.97784,
+   41.10218
+  ],
+  "name": "Gaylakar"
+ },
+ "low": {
+  "m": 478.5
+ },
+ "km": {
+  "roads": 2596.6,
+  "trails": 454.7,
+  "tracks": 5304.2,
+  "streams": 3588.6,
+  "rail": 121.8
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 217,
+ "summits": [
+  {
+   "name": "Gaylakar",
+   "m": 3117.0,
+   "at": [
+    43.97784,
+    41.10218
+   ]
+  },
+  {
+   "name": "Thezhler",
+   "m": 3098.5,
+   "at": [
+    44.61797,
+    40.68681
+   ]
+  },
+  {
+   "name": "Kurtanasar",
+   "m": 3077.5,
+   "at": [
+    43.99072,
+    41.13089
+   ]
+  },
+  {
+   "name": "Maymekh",
+   "m": 3077.5,
+   "at": [
+    44.49523,
+    40.71519
+   ]
+  },
+  {
+   "name": "Surb Kiraki",
+   "m": 3066.0,
+   "at": [
+    44.53111,
+    40.69814
+   ]
+  },
+  {
+   "name": null,
+   "m": 3064.5,
+   "at": [
+    43.97922,
+    41.15636
+   ]
+  },
+  {
+   "name": null,
+   "m": 3051.0,
+   "at": [
+    44.60629,
+    40.6958
+   ]
+  },
+  {
+   "name": "Khentasar",
+   "m": 3045.5,
+   "at": [
+    44.01441,
+    41.08329
+   ]
+  },
+  {
+   "name": "Ampasar",
+   "m": 3045.0,
+   "at": [
+    44.64852,
+    40.67887
+   ]
+  },
+  {
+   "name": "Khorunk",
+   "m": 3037.0,
+   "at": [
+    44.55359,
+    40.71181
+   ]
+  }
+ ],
+ "extent_km": [
+  64.2,
+  80.8
+ ],
+ "bounds": [
+  43.9665,
+  40.6616,
+  44.9271,
+  41.2387
+ ],
+ "neighbors": [
+  [
+   "am-ag",
+   "Aragatsotn",
+   "am"
+  ],
+  [
+   "am-kt",
+   "Kotayk",
+   "am"
+  ],
+  [
+   "am-sh",
+   "Shirak",
+   "am"
+  ],
+  [
+   "am-tv",
+   "Tavush",
+   "am"
+  ],
+  [
+   "ge-kk",
+   "Kvemo Kartli",
+   "ge"
+  ]
+ ],
+ "sample": {
+  "name": "Vanadzor",
+  "at": [
+   44.48833,
+   40.81278
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "code": "am-tv",
+ "name": "Tavush",
+ "wikidata": "Q201140",
+ "capital": [
+  "Ijevan"
+ ],
+ "area_km2": 2683.9,
+ "population": 114940,
+ "population_year": "2022",
+ "density_km2": 42.83,
+ "subdivisions": [
+  [
+   "Municipal Communities",
+   [
+    "Dilidjan",
+    "Idjevan",
+    "Noyemberyan",
+    "Tavush"
+   ]
+  ]
+ ],
+ "mean_m": 1400.1,
+ "high": {
+  "m": 2984.5,
+  "at": [
+   45.25758,
+   40.71831
+  ],
+  "name": "Miapor"
+ },
+ "low": {
+  "m": 447.0
+ },
+ "km": {
+  "roads": 1602.9,
+  "trails": 450.8,
+  "tracks": 4944.7,
+  "streams": 1976.8,
+  "rail": 4.1
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 87,
+ "summits": [
+  {
+   "name": "Miapor",
+   "m": 2984.5,
+   "at": [
+    45.25758,
+    40.71831
+   ]
+  },
+  {
+   "name": null,
+   "m": 2921.5,
+   "at": [
+    45.21707,
+    40.73418
+   ]
+  },
+  {
+   "name": null,
+   "m": 2863.0,
+   "at": [
+    45.27972,
+    40.70152
+   ]
+  },
+  {
+   "name": null,
+   "m": 2753.5,
+   "at": [
+    45.18771,
+    40.72898
+   ]
+  },
+  {
+   "name": "Ugheo",
+   "m": 2733.5,
+   "at": [
+    44.7692,
+    40.65922
+   ]
+  },
+  {
+   "name": "Yeghegnasar",
+   "m": 2669.5,
+   "at": [
+    44.77984,
+    40.79607
+   ]
+  },
+  {
+   "name": "Khuyr",
+   "m": 2642.5,
+   "at": [
+    44.83306,
+    40.81958
+   ]
+  },
+  {
+   "name": "Mets Maymekh",
+   "m": 2639.0,
+   "at": [
+    44.90567,
+    40.69905
+   ]
+  },
+  {
+   "name": null,
+   "m": 2609.5,
+   "at": [
+    44.7656,
+    40.79503
+   ]
+  },
+  {
+   "name": "Yeghnasar",
+   "m": 2597.5,
+   "at": [
+    44.95099,
+    40.66026
+   ]
+  }
+ ],
+ "extent_km": [
+  73.6,
+  71.6
+ ],
+ "bounds": [
+  44.7346,
+  40.6366,
+  45.5867,
+  41.2982
+ ],
+ "neighbors": [
+  [
+   "am-gr",
+   "Gegharkunik",
+   "am"
+  ],
+  [
+   "am-lo",
+   "Lori",
+   "am"
+  ],
+  [
+   "az-contiguousazerbaijan",
+   "Contiguous Azerbaijan",
+   "az"
+  ],
+  [
+   "ge-kk",
+   "Kvemo Kartli",
+   "ge"
+  ]
+ ],
+ "sample": {
+  "name": "Ijevan",
+  "at": [
+   45.14917,
+   40.87556
+  ]
+ }
+}
