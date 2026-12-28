@@ -7,7 +7,7 @@ over 100 MB in a repository.
 - The web page: https://contournado.com/country/cn/
 - For programs: [cn.json](https://github.com/Contournado/contournado/releases/download/cn-v1/cn.json), every area and file with its size and SHA-256
 
-23 districts, 49.2 GB in all, updated 2026-12-28, in alphabetical order (large ones come in pieces):
+27 districts, 55.6 GB in all, updated 2026-12-28, in alphabetical order (large ones come in pieces):
 
 | Area | Vector tiles | GeoPackage | Elevation | Made |
 |---|---|---|---|---|
@@ -41,6 +41,10 @@ over 100 MB in a repository.
 | Ningxia (`cn-nx`) | [cn-nx-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-nx-contours.pmtiles) (106 MB) | [cn-nx-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-nx-contours.gpkg.zip) (259 MB) | [cn-nx-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-nx-elevation.pmtiles) (231 MB) | 2026-12-28 |
 | Qinghai, part 1 (`cn-qh-1`) | [cn-qh-1-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-qh-1-contours.pmtiles) (560 MB) | [cn-qh-1-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-qh-1-contours.gpkg.zip) (1.0 GB) | [cn-qh-1-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-qh-1-elevation.pmtiles) (747 MB) | 2026-12-28 |
 | Qinghai, part 2 (`cn-qh-2`) | [cn-qh-2-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-qh-2-contours.pmtiles) (890 MB) | [cn-qh-2-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-qh-2-contours.gpkg.zip) (1.7 GB) | [cn-qh-2-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-qh-2-elevation.pmtiles) (953 MB) | 2026-12-28 |
+| Shaanxi (`cn-sn`) | [cn-sn-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sn-contours.pmtiles) (904 MB) | [cn-sn-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sn-contours.gpkg.zip) (1.8 GB) | [cn-sn-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sn-elevation.pmtiles) (843 MB) | 2026-12-28 |
+| Shandong (`cn-sd`) | [cn-sd-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sd-contours.pmtiles) (130 MB) | [cn-sd-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sd-contours.gpkg.zip) (224 MB) | [cn-sd-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sd-elevation.pmtiles) (274 MB) | 2026-12-28 |
+| Shanghai (`cn-sh`) | [cn-sh-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sh-contours.pmtiles) (1 MB) | [cn-sh-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sh-contours.gpkg.zip) (2 MB) | [cn-sh-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sh-elevation.pmtiles) (24 MB) | 2026-12-28 |
+| Shanxi (`cn-sx`) | [cn-sx-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sx-contours.pmtiles) (534 MB) | [cn-sx-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sx-contours.gpkg.zip) (1.1 GB) | [cn-sx-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-sx-elevation.pmtiles) (599 MB) | 2026-12-28 |
 
 Contour lines: CC BY 4.0, with credit: *Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data*. The elevation files keep their sources' terms,
 listed in each area's description (`.json`) and in [DATA-LICENSE.md](../../DATA-LICENSE.md).
