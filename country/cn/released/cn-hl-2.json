@@ -1,0 +1,71 @@
+{
+ "code": "cn-hl-2",
+ "name": "Heilongjiang, part 2",
+ "bounds": [
+  122.39236,
+  43.42323,
+  134.77345,
+  47.7541
+ ],
+ "made": "2026-12-28",
+ "files": [
+  {
+   "name": "cn-hl-2-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 313868026,
+   "sha256": "0b99a6ef313840983f84df671ff6fa8431bb4291fca82a60f7533cae4ee9a9d1"
+  },
+  {
+   "name": "cn-hl-2-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 556768599,
+   "sha256": "13bd7ce8bee630c9bba131f12d9f4918ccaa67c97c06bd12ca0900328f39ff83"
+  },
+  {
+   "name": "cn-hl-2-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 693805388,
+   "sha256": "e75549a12f14da5481074ea015018073d3936c63a3b9b496f6b49276f684f333"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "part_of": {
+  "code": "cn-hl",
+  "name": "Heilongjiang"
+ }
+}
