@@ -1,0 +1,175 @@
+{
+ "code": "ge-sk",
+ "name": "Shida Kartli",
+ "wikidata": "Q200047",
+ "capital": [
+  "Gori"
+ ],
+ "area_km2": 5709.0,
+ "population": 251736,
+ "population_year": "2024",
+ "density_km2": 44.09,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Gori",
+    "Java",
+    "Kareli",
+    "Kaspi",
+    "Khashuri"
+   ]
+  ]
+ ],
+ "mean_m": 1311.1,
+ "high": {
+  "m": 3649.5,
+  "at": [
+   44.22641,
+   42.60471
+  ]
+ },
+ "low": {
+  "m": 479.5
+ },
+ "km": {
+  "roads": 5103.3,
+  "trails": 636.2,
+  "tracks": 4762.1,
+  "streams": 2371.5,
+  "rail": 231.5
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 85,
+ "summits": [
+  {
+   "name": null,
+   "m": 3649.5,
+   "at": [
+    44.22641,
+    42.60471
+   ]
+  },
+  {
+   "name": "Tsil",
+   "m": 3634.5,
+   "at": [
+    44.25113,
+    42.59207
+   ]
+  },
+  {
+   "name": "Mount Bursamdzeli",
+   "m": 3628.5,
+   "at": [
+    44.00857,
+    42.53037
+   ]
+  },
+  {
+   "name": null,
+   "m": 3622.5,
+   "at": [
+    44.30572,
+    42.55668
+   ]
+  },
+  {
+   "name": "pik Maslennikova",
+   "m": 3613.0,
+   "at": [
+    44.26314,
+    42.60104
+   ]
+  },
+  {
+   "name": null,
+   "m": 3572.0,
+   "at": [
+    44.29044,
+    42.5673
+   ]
+  },
+  {
+   "name": "Kilkhokh",
+   "m": 3549.5,
+   "at": [
+    43.96531,
+    42.5477
+   ]
+  },
+  {
+   "name": "Soukhokh",
+   "m": 3547.0,
+   "at": [
+    43.97407,
+    42.55858
+   ]
+  },
+  {
+   "name": null,
+   "m": 3533.5,
+   "at": [
+    43.9387,
+    42.5534
+   ]
+  },
+  {
+   "name": null,
+   "m": 3486.5,
+   "at": [
+    43.91175,
+    42.5434
+   ]
+  }
+ ],
+ "extent_km": [
+  99.7,
+  94.8
+ ],
+ "bounds": [
+  43.3987,
+  41.7386,
+  44.5486,
+  42.6349
+ ],
+ "neighbors": [
+  [
+   "ge-im",
+   "Imereti",
+   "ge"
+  ],
+  [
+   "ge-kk",
+   "Kvemo Kartli",
+   "ge"
+  ],
+  [
+   "ge-mm",
+   "Mtskheta-Mtianeti",
+   "ge"
+  ],
+  [
+   "ge-rl",
+   "Racha-Lechkhumi and Kvemo Svaneti",
+   "ge"
+  ],
+  [
+   "ge-sj",
+   "Samtskhe–Javakheti",
+   "ge"
+  ],
+  [
+   "ru-se",
+   "North Ossetia–Alania",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Gori",
+  "at": [
+   44.11242,
+   41.98169
+  ]
+ }
+}

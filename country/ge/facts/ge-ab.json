@@ -1,0 +1,163 @@
+{
+ "code": "ge-ab",
+ "name": "Abkhazia",
+ "wikidata": "Q2914461",
+ "capital": [
+  "Sukhumi"
+ ],
+ "also": "Autonomous Republic of Abkhazia",
+ "area_km2": 8658.6,
+ "population": 2008,
+ "population_year": "1996",
+ "density_km2": 0.23,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Gagra",
+    "Gali",
+    "Gudauta",
+    "Gulripshi",
+    "Ochamchire",
+    "Sokhumi"
+   ]
+  ]
+ ],
+ "mean_m": 1046.8,
+ "high": {
+  "m": 3964.5,
+  "at": [
+   42.07961,
+   43.20498
+  ],
+  "name": "Gvandra"
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 4256.4,
+  "trails": 1409.9,
+  "tracks": 2815.8,
+  "streams": 6386.6,
+  "rail": 159.8
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 171,
+ "summits": [
+  {
+   "name": "Gvandra",
+   "m": 3964.5,
+   "at": [
+    42.07961,
+    43.20498
+   ]
+  },
+  {
+   "name": null,
+   "m": 3787.5,
+   "at": [
+    41.50472,
+    43.28138
+   ]
+  },
+  {
+   "name": "Sofrudzhu",
+   "m": 3763.0,
+   "at": [
+    41.58883,
+    43.23488
+   ]
+  },
+  {
+   "name": null,
+   "m": 3725.5,
+   "at": [
+    41.65217,
+    43.23563
+   ]
+  },
+  {
+   "name": "Aksaut",
+   "m": 3696.0,
+   "at": [
+    41.45751,
+    43.308
+   ]
+  },
+  {
+   "name": "Chkhaltadzikhbashi",
+   "m": 3681.5,
+   "at": [
+    41.56291,
+    43.24901
+   ]
+  },
+  {
+   "name": null,
+   "m": 3649.5,
+   "at": [
+    41.71929,
+    43.23926
+   ]
+  },
+  {
+   "name": "Marukhbashi",
+   "m": 3642.0,
+   "at": [
+    41.4091,
+    43.34596
+   ]
+  },
+  {
+   "name": "Tumanlytau",
+   "m": 3636.0,
+   "at": [
+    41.48927,
+    43.28563
+   ]
+  },
+  {
+   "name": "Yuzhnyy Amanauz",
+   "m": 3582.5,
+   "at": [
+    41.61183,
+    43.21199
+   ]
+  }
+ ],
+ "extent_km": [
+  129.7,
+  173.8
+ ],
+ "bounds": [
+  40.0075,
+  42.4211,
+  42.1424,
+  43.5872
+ ],
+ "neighbors": [
+  [
+   "ge-sz",
+   "Samegrelo-Zemo Svaneti",
+   "ge"
+  ],
+  [
+   "ru-kc",
+   "Karachay-Cherkessia",
+   "ru"
+  ],
+  [
+   "ru-kda",
+   "Krasnodar Krai",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Gvandra",
+  "at": [
+   42.07961,
+   43.20498
+  ]
+ }
+}

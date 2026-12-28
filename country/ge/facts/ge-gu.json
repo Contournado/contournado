@@ -1,0 +1,164 @@
+{
+ "code": "ge-gu",
+ "name": "Guria",
+ "wikidata": "Q19038",
+ "capital": [
+  "Ozurgeti"
+ ],
+ "area_km2": 2004.9,
+ "population": 102408,
+ "population_year": "2024",
+ "density_km2": 51.08,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Chokhatauri",
+    "Lanchkhuti",
+    "Ozurgeti"
+   ]
+  ]
+ ],
+ "mean_m": 572.2,
+ "high": {
+  "m": 2747.0,
+  "at": [
+   42.27925,
+   41.82026
+  ],
+  "name": "Sakornia"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2732.5,
+  "trails": 423.4,
+  "tracks": 1488.0,
+  "streams": 1791.7,
+  "rail": 73.6
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": "Sakornia",
+   "m": 2747.0,
+   "at": [
+    42.27925,
+    41.82026
+   ]
+  },
+  {
+   "name": null,
+   "m": 2723.0,
+   "at": [
+    42.63888,
+    41.83638
+   ]
+  },
+  {
+   "name": null,
+   "m": 2721.0,
+   "at": [
+    42.65279,
+    41.83574
+   ]
+  },
+  {
+   "name": "Khalkhama",
+   "m": 2627.0,
+   "at": [
+    42.60163,
+    41.80311
+   ]
+  },
+  {
+   "name": null,
+   "m": 2595.0,
+   "at": [
+    42.65862,
+    41.86744
+   ]
+  },
+  {
+   "name": null,
+   "m": 2589.5,
+   "at": [
+    42.65674,
+    41.88738
+   ]
+  },
+  {
+   "name": null,
+   "m": 2535.0,
+   "at": [
+    42.65794,
+    41.89851
+   ]
+  },
+  {
+   "name": "Gadrekili",
+   "m": 2501.5,
+   "at": [
+    42.368,
+    41.85031
+   ]
+  },
+  {
+   "name": null,
+   "m": 2497.0,
+   "at": [
+    42.21642,
+    41.79799
+   ]
+  },
+  {
+   "name": null,
+   "m": 2496.0,
+   "at": [
+    42.60747,
+    41.81962
+   ]
+  }
+ ],
+ "extent_km": [
+  42.2,
+  79.9
+ ],
+ "bounds": [
+  41.6973,
+  41.7973,
+  42.6624,
+  42.1768
+ ],
+ "neighbors": [
+  [
+   "ge-aj",
+   "Adjara",
+   "ge"
+  ],
+  [
+   "ge-im",
+   "Imereti",
+   "ge"
+  ],
+  [
+   "ge-sz",
+   "Samegrelo-Zemo Svaneti",
+   "ge"
+  ],
+  [
+   "ge-sj",
+   "Samtskhe–Javakheti",
+   "ge"
+  ]
+ ],
+ "sample": {
+  "name": "Sakornia",
+  "at": [
+   42.27925,
+   41.82026
+  ]
+ }
+}

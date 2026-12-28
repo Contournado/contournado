@@ -1,0 +1,187 @@
+{
+ "code": "ge-kk",
+ "name": "Kvemo Kartli",
+ "wikidata": "Q200048",
+ "capital": [
+  "Rustavi"
+ ],
+ "area_km2": 6531.7,
+ "population": 423986,
+ "population_year": "2014",
+ "density_km2": 64.91,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Bolnisi",
+    "Dmanisi",
+    "Gardabani",
+    "Marneuli",
+    "Tetri Sqaro",
+    "Tsalka"
+   ]
+  ]
+ ],
+ "mean_m": 1129.8,
+ "high": {
+  "m": 3278.0,
+  "at": [
+   43.67091,
+   41.53305
+  ],
+  "name": "Samsari"
+ },
+ "low": {
+  "m": 260.5
+ },
+ "km": {
+  "roads": 6304.9,
+  "trails": 882.7,
+  "tracks": 6061.0,
+  "streams": 4042.2,
+  "rail": 256.4
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 39,
+ "summits": [
+  {
+   "name": "Samsari",
+   "m": 3278.0,
+   "at": [
+    43.67091,
+    41.53305
+   ]
+  },
+  {
+   "name": null,
+   "m": 3180.0,
+   "at": [
+    43.69288,
+    41.56389
+   ]
+  },
+  {
+   "name": null,
+   "m": 3150.0,
+   "at": [
+    43.95432,
+    41.16566
+   ]
+  },
+  {
+   "name": null,
+   "m": 3131.5,
+   "at": [
+    43.97664,
+    41.15752
+   ]
+  },
+  {
+   "name": "Kyzyldag",
+   "m": 3093.0,
+   "at": [
+    43.72207,
+    41.54269
+   ]
+  },
+  {
+   "name": "Emlikli",
+   "m": 3051.5,
+   "at": [
+    43.92411,
+    41.26212
+   ]
+  },
+  {
+   "name": "Shavimta",
+   "m": 3042.5,
+   "at": [
+    43.73958,
+    41.5644
+   ]
+  },
+  {
+   "name": null,
+   "m": 2989.5,
+   "at": [
+    43.71469,
+    41.52624
+   ]
+  },
+  {
+   "name": null,
+   "m": 2973.0,
+   "at": [
+    43.94917,
+    41.34259
+   ]
+  },
+  {
+   "name": null,
+   "m": 2961.5,
+   "at": [
+    43.96548,
+    41.18518
+   ]
+  }
+ ],
+ "extent_km": [
+  78.1,
+  138.2
+ ],
+ "bounds": [
+  43.6601,
+  41.1574,
+  45.318,
+  41.8593
+ ],
+ "neighbors": [
+  [
+   "ge-ka",
+   "Kakheti",
+   "ge"
+  ],
+  [
+   "ge-mm",
+   "Mtskheta-Mtianeti",
+   "ge"
+  ],
+  [
+   "ge-sj",
+   "Samtskhe–Javakheti",
+   "ge"
+  ],
+  [
+   "ge-sk",
+   "Shida Kartli",
+   "ge"
+  ],
+  [
+   "ge-tb",
+   "Tbilisi",
+   "ge"
+  ],
+  [
+   "az-contiguousazerbaijan",
+   "Contiguous Azerbaijan",
+   "az"
+  ],
+  [
+   "am-lo",
+   "Lori",
+   "am"
+  ],
+  [
+   "am-tv",
+   "Tavush",
+   "am"
+  ]
+ ],
+ "sample": {
+  "name": "Rustavi",
+  "at": [
+   45.01167,
+   41.54361
+  ]
+ }
+}

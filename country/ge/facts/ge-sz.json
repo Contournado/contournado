@@ -1,0 +1,179 @@
+{
+ "code": "ge-sz",
+ "name": "Samegrelo-Zemo Svaneti",
+ "wikidata": "Q200309",
+ "capital": [
+  "Zugdidi"
+ ],
+ "area_km2": 7453.5,
+ "population": 305597,
+ "population_year": "2024",
+ "density_km2": 41.0,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Abasha",
+    "Chkhorotsku",
+    "Khobi",
+    "Martvili",
+    "Mestia",
+    "Senaki",
+    "Tsalenjikha",
+    "Zugdidi"
+   ]
+  ]
+ ],
+ "mean_m": 1223.0,
+ "high": {
+  "m": 4948.0,
+  "at": [
+   43.09001,
+   42.99918
+  ],
+  "name": "West Shkhara"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 6686.6,
+  "trails": 1676.3,
+  "tracks": 3253.1,
+  "streams": 5598.2,
+  "rail": 130.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 189,
+ "summits": [
+  {
+   "name": "West Shkhara",
+   "m": 4948.0,
+   "at": [
+    43.09001,
+    42.99918
+   ]
+  },
+  {
+   "name": null,
+   "m": 4925.0,
+   "at": [
+    43.05087,
+    43.01851
+   ]
+  },
+  {
+   "name": "Katintayu",
+   "m": 4915.0,
+   "at": [
+    43.03662,
+    43.0298
+   ]
+  },
+  {
+   "name": "Peak Shota Rustaveli",
+   "m": 4859.5,
+   "at": [
+    43.07233,
+    43.00785
+   ]
+  },
+  {
+   "name": "Gistola",
+   "m": 4840.0,
+   "at": [
+    43.02444,
+    43.04737
+   ]
+  },
+  {
+   "name": "Tetnuldi",
+   "m": 4779.0,
+   "at": [
+    42.99336,
+    43.03081
+   ]
+  },
+  {
+   "name": "North Ushba",
+   "m": 4641.0,
+   "at": [
+    42.66498,
+    43.12748
+   ]
+  },
+  {
+   "name": null,
+   "m": 4434.0,
+   "at": [
+    42.5146,
+    43.1946
+   ]
+  },
+  {
+   "name": "Chatyn-Tau",
+   "m": 4354.0,
+   "at": [
+    42.68043,
+    43.13876
+   ]
+  },
+  {
+   "name": null,
+   "m": 4337.5,
+   "at": [
+    42.98444,
+    43.11658
+   ]
+  }
+ ],
+ "extent_km": [
+  130.4,
+  132.8
+ ],
+ "bounds": [
+  41.5424,
+  42.0806,
+  43.1645,
+  43.2533
+ ],
+ "neighbors": [
+  [
+   "ge-ab",
+   "Abkhazia",
+   "ge"
+  ],
+  [
+   "ge-gu",
+   "Guria",
+   "ge"
+  ],
+  [
+   "ge-im",
+   "Imereti",
+   "ge"
+  ],
+  [
+   "ge-rl",
+   "Racha-Lechkhumi and Kvemo Svaneti",
+   "ge"
+  ],
+  [
+   "ru-kb",
+   "Kabardino-Balkaria",
+   "ru"
+  ],
+  [
+   "ru-kc",
+   "Karachay-Cherkessia",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Zugdidi",
+  "at": [
+   41.8725,
+   42.50806
+  ]
+ }
+}

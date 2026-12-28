@@ -1,0 +1,174 @@
+{
+ "code": "ge-rl",
+ "name": "Racha-Lechkhumi and Kvemo Svaneti",
+ "wikidata": "Q38893",
+ "capital": [
+  "Ambrolauri"
+ ],
+ "area_km2": 4996.4,
+ "population": 29901,
+ "population_year": "2024",
+ "density_km2": 5.98,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Ambrolauri",
+    "Lentekhi",
+    "Oni",
+    "Tsageri"
+   ]
+  ]
+ ],
+ "mean_m": 1778.5,
+ "high": {
+  "m": 4473.5,
+  "at": [
+   43.1791,
+   42.95673
+  ]
+ },
+ "low": {
+  "m": 311.5
+ },
+ "km": {
+  "roads": 1692.4,
+  "trails": 1162.4,
+  "tracks": 1437.7,
+  "streams": 5343.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 105,
+ "summits": [
+  {
+   "name": null,
+   "m": 4473.5,
+   "at": [
+    43.1791,
+    42.95673
+   ]
+  },
+  {
+   "name": "Pik Tbiliza",
+   "m": 4382.5,
+   "at": [
+    43.77975,
+    42.75489
+   ]
+  },
+  {
+   "name": null,
+   "m": 4323.0,
+   "at": [
+    43.69855,
+    42.78235
+   ]
+  },
+  {
+   "name": "Chanchakhi",
+   "m": 4281.0,
+   "at": [
+    43.79365,
+    42.74493
+   ]
+  },
+  {
+   "name": "Tsurungali",
+   "m": 4203.0,
+   "at": [
+    43.18563,
+    42.93726
+   ]
+  },
+  {
+   "name": "Tsiteli",
+   "m": 4194.5,
+   "at": [
+    43.48638,
+    42.87867
+   ]
+  },
+  {
+   "name": null,
+   "m": 4033.0,
+   "at": [
+    43.74284,
+    42.76597
+   ]
+  },
+  {
+   "name": "Laila",
+   "m": 3983.5,
+   "at": [
+    42.55597,
+    42.92028
+   ]
+  },
+  {
+   "name": null,
+   "m": 3955.5,
+   "at": [
+    43.63898,
+    42.80806
+   ]
+  },
+  {
+   "name": "Geze",
+   "m": 3945.0,
+   "at": [
+    43.39986,
+    42.89363
+   ]
+  }
+ ],
+ "extent_km": [
+  65.3,
+  128.5
+ ],
+ "bounds": [
+  42.3593,
+  42.3753,
+  43.9295,
+  42.9627
+ ],
+ "neighbors": [
+  [
+   "ge-im",
+   "Imereti",
+   "ge"
+  ],
+  [
+   "ge-sz",
+   "Samegrelo-Zemo Svaneti",
+   "ge"
+  ],
+  [
+   "ge-sk",
+   "Shida Kartli",
+   "ge"
+  ],
+  [
+   "ru-kb",
+   "Kabardino-Balkaria",
+   "ru"
+  ],
+  [
+   "ru-se",
+   "North Ossetia–Alania",
+   "ru"
+  ],
+  [
+   "xo-all",
+   "South Ossetia",
+   "xo"
+  ]
+ ],
+ "sample": {
+  "name": "Ambrolauri",
+  "at": [
+   43.15,
+   42.51944
+  ]
+ }
+}

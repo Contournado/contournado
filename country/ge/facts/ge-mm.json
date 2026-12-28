@@ -1,0 +1,186 @@
+{
+ "code": "ge-mm",
+ "name": "Mtskheta-Mtianeti",
+ "wikidata": "Q203339",
+ "capital": [
+  "Mtskheta"
+ ],
+ "area_km2": 6869.6,
+ "population": 94039,
+ "population_year": "2024",
+ "density_km2": 13.69,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Akhalgori",
+    "Dusheti",
+    "Kazbegi",
+    "Mtskheta",
+    "Tianeti"
+   ]
+  ]
+ ],
+ "mean_m": 1809.6,
+ "high": {
+  "m": 5021.5,
+  "at": [
+   44.51823,
+   42.697
+  ],
+  "name": "Kazbegi"
+ },
+ "low": {
+  "m": 424.5
+ },
+ "km": {
+  "roads": 4541.3,
+  "trails": 1443.5,
+  "tracks": 3482.3,
+  "streams": 5111.8,
+  "rail": 46.8
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 217,
+ "summits": [
+  {
+   "name": "Kazbegi",
+   "m": 5021.5,
+   "at": [
+    44.51823,
+    42.697
+   ]
+  },
+  {
+   "name": null,
+   "m": 4702.5,
+   "at": [
+    44.41627,
+    42.71794
+   ]
+  },
+  {
+   "name": "Maili-khokh",
+   "m": 4580.0,
+   "at": [
+    44.47721,
+    42.70886
+   ]
+  },
+  {
+   "name": "Spartacus",
+   "m": 4527.0,
+   "at": [
+    44.49351,
+    42.7023
+   ]
+  },
+  {
+   "name": "Suatisi",
+   "m": 4425.5,
+   "at": [
+    44.39223,
+    42.70381
+   ]
+  },
+  {
+   "name": null,
+   "m": 4235.0,
+   "at": [
+    44.83701,
+    42.66697
+   ]
+  },
+  {
+   "name": "Ortsveri",
+   "m": 4232.0,
+   "at": [
+    44.51188,
+    42.67252
+   ]
+  },
+  {
+   "name": null,
+   "m": 4073.0,
+   "at": [
+    44.51669,
+    42.75375
+   ]
+  },
+  {
+   "name": null,
+   "m": 4068.0,
+   "at": [
+    44.4978,
+    42.72904
+   ]
+  },
+  {
+   "name": null,
+   "m": 4047.0,
+   "at": [
+    44.75238,
+    42.66987
+   ]
+  }
+ ],
+ "extent_km": [
+  118.9,
+  90.0
+ ],
+ "bounds": [
+  44.2094,
+  41.6934,
+  45.3007,
+  42.7625
+ ],
+ "neighbors": [
+  [
+   "ge-ka",
+   "Kakheti",
+   "ge"
+  ],
+  [
+   "ge-kk",
+   "Kvemo Kartli",
+   "ge"
+  ],
+  [
+   "ge-sk",
+   "Shida Kartli",
+   "ge"
+  ],
+  [
+   "ge-tb",
+   "Tbilisi",
+   "ge"
+  ],
+  [
+   "ru-ce",
+   "Chechnya",
+   "ru"
+  ],
+  [
+   "ru-in",
+   "Ingushetia",
+   "ru"
+  ],
+  [
+   "ru-se",
+   "North Ossetia–Alania",
+   "ru"
+  ],
+  [
+   "xo-all",
+   "South Ossetia",
+   "xo"
+  ]
+ ],
+ "sample": {
+  "name": "Kazbegi",
+  "at": [
+   44.51823,
+   42.697
+  ]
+ }
+}

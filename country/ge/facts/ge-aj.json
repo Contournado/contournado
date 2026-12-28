@@ -1,0 +1,165 @@
+{
+ "code": "ge-aj",
+ "name": "Adjara",
+ "wikidata": "Q45693",
+ "capital": [
+  "Batumi"
+ ],
+ "area_km2": 3014.6,
+ "population": 402929,
+ "population_year": "2024",
+ "density_km2": 133.66,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Keda",
+    "Khelvachauri",
+    "Khulo",
+    "Kobuleti",
+    "Shuakhevi"
+   ]
+  ]
+ ],
+ "mean_m": 1168.8,
+ "high": {
+  "m": 2869.5,
+  "at": [
+   42.5213,
+   41.44356
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4395.8,
+  "trails": 676.6,
+  "tracks": 1975.8,
+  "streams": 1788.0,
+  "rail": 35.6
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 81,
+ "summits": [
+  {
+   "name": null,
+   "m": 2869.5,
+   "at": [
+    42.5213,
+    41.44356
+   ]
+  },
+  {
+   "name": "Kheva",
+   "m": 2808.0,
+   "at": [
+    42.20836,
+    41.49192
+   ]
+  },
+  {
+   "name": null,
+   "m": 2735.5,
+   "at": [
+    42.28063,
+    41.81847
+   ]
+  },
+  {
+   "name": null,
+   "m": 2703.5,
+   "at": [
+    42.27736,
+    41.49295
+   ]
+  },
+  {
+   "name": null,
+   "m": 2686.5,
+   "at": [
+    42.30912,
+    41.48163
+   ]
+  },
+  {
+   "name": null,
+   "m": 2677.5,
+   "at": [
+    42.50293,
+    41.46337
+   ]
+  },
+  {
+   "name": null,
+   "m": 2676.5,
+   "at": [
+    42.31341,
+    41.8113
+   ]
+  },
+  {
+   "name": null,
+   "m": 2674.0,
+   "at": [
+    42.26535,
+    41.49179
+   ]
+  },
+  {
+   "name": null,
+   "m": 2668.5,
+   "at": [
+    42.23891,
+    41.49501
+   ]
+  },
+  {
+   "name": "Zotis Mta",
+   "m": 2666.5,
+   "at": [
+    42.41332,
+    41.80401
+   ]
+  }
+ ],
+ "extent_km": [
+  53.6,
+  87.7
+ ],
+ "bounds": [
+  41.5461,
+  41.4332,
+  42.6014,
+  41.9154
+ ],
+ "neighbors": [
+  [
+   "ge-gu",
+   "Guria",
+   "ge"
+  ],
+  [
+   "ge-sj",
+   "Samtskhe–Javakheti",
+   "ge"
+  ],
+  [
+   "tr-75",
+   "Ardahan",
+   "tr"
+  ],
+  [
+   "tr-08",
+   "Artvin",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   42.5213,
+   41.44356
+  ]
+ }
+}

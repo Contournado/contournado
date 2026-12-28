@@ -1,0 +1,182 @@
+{
+ "code": "ge-im",
+ "name": "Imereti",
+ "wikidata": "Q200045",
+ "capital": [
+  "Kutaisi"
+ ],
+ "area_km2": 6466.1,
+ "population": 510741,
+ "population_year": "2024",
+ "density_km2": 78.99,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Baghdati",
+    "Chiatura",
+    "Kharagauli",
+    "Khoni",
+    "Sachkhere",
+    "Samtredia",
+    "Terjola",
+    "Tkibuli",
+    "Tsqaltubo",
+    "Vani",
+    "Zestaponi"
+   ]
+  ]
+ ],
+ "mean_m": 689.9,
+ "high": {
+  "m": 2842.5,
+  "at": [
+   42.66343,
+   41.8406
+  ],
+  "name": "Mepistskaro"
+ },
+ "low": {
+  "m": 14.5
+ },
+ "km": {
+  "roads": 7904.8,
+  "trails": 2133.5,
+  "tracks": 4571.2,
+  "streams": 6965.1,
+  "rail": 315.8
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 43,
+ "summits": [
+  {
+   "name": "Mepistskaro",
+   "m": 2842.5,
+   "at": [
+    42.66343,
+    41.8406
+   ]
+  },
+  {
+   "name": "Didi Loboroti",
+   "m": 2723.5,
+   "at": [
+    42.6624,
+    41.89058
+   ]
+  },
+  {
+   "name": null,
+   "m": 2701.5,
+   "at": [
+    42.66257,
+    41.86527
+   ]
+  },
+  {
+   "name": null,
+   "m": 2672.0,
+   "at": [
+    42.68643,
+    41.82435
+   ]
+  },
+  {
+   "name": "Sametskhvario",
+   "m": 2638.0,
+   "at": [
+    43.12915,
+    41.86808
+   ]
+  },
+  {
+   "name": null,
+   "m": 2610.5,
+   "at": [
+    42.91337,
+    41.83459
+   ]
+  },
+  {
+   "name": "Didimaghala",
+   "m": 2571.5,
+   "at": [
+    42.80299,
+    41.84303
+   ]
+  },
+  {
+   "name": null,
+   "m": 2569.0,
+   "at": [
+    43.11095,
+    41.86668
+   ]
+  },
+  {
+   "name": null,
+   "m": 2559.0,
+   "at": [
+    42.97431,
+    41.83881
+   ]
+  },
+  {
+   "name": null,
+   "m": 2524.0,
+   "at": [
+    43.05842,
+    41.84073
+   ]
+  }
+ ],
+ "extent_km": [
+  84.6,
+  127.5
+ ],
+ "bounds": [
+  42.2142,
+  41.8116,
+  43.7607,
+  42.5727
+ ],
+ "neighbors": [
+  [
+   "ge-gu",
+   "Guria",
+   "ge"
+  ],
+  [
+   "ge-rl",
+   "Racha-Lechkhumi and Kvemo Svaneti",
+   "ge"
+  ],
+  [
+   "ge-sz",
+   "Samegrelo-Zemo Svaneti",
+   "ge"
+  ],
+  [
+   "ge-sj",
+   "Samtskhe–Javakheti",
+   "ge"
+  ],
+  [
+   "ge-sk",
+   "Shida Kartli",
+   "ge"
+  ],
+  [
+   "xo-all",
+   "South Ossetia",
+   "xo"
+  ]
+ ],
+ "sample": {
+  "name": "Kutaisi",
+  "at": [
+   42.70556,
+   42.27167
+  ]
+ }
+}

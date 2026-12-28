@@ -1,0 +1,250 @@
+{
+ "code": "cy-04",
+ "name": "Famagusta",
+ "wikidata": "Q59148",
+ "capital": [
+  "Famagusta Municipality"
+ ],
+ "area_km2": 1937.7,
+ "population": 46629,
+ "population_year": "2011",
+ "density_km2": 24.06,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Acheritou",
+    "Afanteia-Orniti",
+    "Agia Napa",
+    "Agia Trias",
+    "Agios Andronikos Karpasias",
+    "Agios Andronikos Trikomou",
+    "Agios Chariton",
+    "Agios Efstathios",
+    "Agios Georgios Ammochostou",
+    "Agios Iakovos",
+    "Agios Ilias",
+    "Agios Nikolaos Ammochostou",
+    "Agios Sergios",
+    "Agios Symeon",
+    "Agios Theodoros Ammochostou",
+    "Agkomi Ammochostou",
+    "Aigialousa",
+    "Akanthou",
+    "Aloda",
+    "Ammochostos",
+    "Angastina",
+    "Ardana",
+    "Arnadi",
+    "Artemi",
+    "Askeia",
+    "Avgolida",
+    "Avgorou",
+    "Davios",
+    "Deryneia",
+    "Eptakomi",
+    "Flamoudi",
+    "Frenaros",
+    "Gaidouras",
+    "Galateia",
+    "Galinoporni",
+    "Gastria",
+    "Genagra",
+    "Gerani",
+    "Goufes",
+    "Gypsou",
+    "Kalopsida",
+    "Kiados",
+    "Knodara",
+    "Koilanemos",
+    "Koma tou Gialou",
+    "Komi Kepir",
+    "Kontea",
+    "Kornokipos",
+    "Koroveia",
+    "Kouklia Ammochostou",
+    "Krideia",
+    "Lapathos",
+    "Lefkonoiko",
+    "Leonarisso",
+    "Limnia",
+    "Liopetri",
+    "Livadia Ammochostou",
+    "Lysi",
+    "Lythragkomi",
+    "Makrasyka",
+    "Mandres",
+    "Maratha",
+    "Marathovounos",
+    "Melanarga",
+    "Melounta",
+    "Milia Ammochostou",
+    "Mousoulita",
+    "Neta",
+    "Ovgoros",
+    "Paralimni",
+    "Patanissos",
+    "Patriki",
+    "Peristerona Ammochostou",
+    "Perivolia Trikomou",
+    "Pigi",
+    "Platani",
+    "Prastio Ammochostou",
+    "Psyllatos",
+    "Pyrga Ammochostou",
+    "Rizokarpaso",
+    "Santalaris",
+    "Sinta",
+    "Sotira Ammochostou",
+    "Spathariko",
+    "Strongylos",
+    "Stylloi",
+    "Sygkrasi",
+    "Tavrou",
+    "Trikomo",
+    "Trypimeni",
+    "Vasili",
+    "Vatili",
+    "Vitsada",
+    "Vokolida",
+    "Vothylakas"
+   ]
+  ]
+ ],
+ "mean_m": 85.4,
+ "high": {
+  "m": 795.0,
+  "at": [
+   33.54907,
+   35.28927
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 3417.6,
+  "trails": 629.1,
+  "tracks": 2606.4,
+  "streams": 277.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 91,
+ "summits": [
+  {
+   "name": null,
+   "m": 795.0,
+   "at": [
+    33.54907,
+    35.28927
+   ]
+  },
+  {
+   "name": "Sinan Tepesi",
+   "m": 718.5,
+   "at": [
+    33.87986,
+    35.38212
+   ]
+  },
+  {
+   "name": "Ziya Tepesi",
+   "m": 715.5,
+   "at": [
+    33.74614,
+    35.35132
+   ]
+  },
+  {
+   "name": null,
+   "m": 686.0,
+   "at": [
+    33.78442,
+    35.35566
+   ]
+  },
+  {
+   "name": "Baş Tepesi",
+   "m": 676.0,
+   "at": [
+    33.79746,
+    35.3677
+   ]
+  },
+  {
+   "name": "Sivrikaya Tepesi",
+   "m": 675.5,
+   "at": [
+    33.86802,
+    35.37988
+   ]
+  },
+  {
+   "name": null,
+   "m": 656.0,
+   "at": [
+    33.5731,
+    35.29614
+   ]
+  },
+  {
+   "name": "Kale Tepesi",
+   "m": 634.5,
+   "at": [
+    33.76845,
+    35.36602
+   ]
+  },
+  {
+   "name": "Atun Tepesi",
+   "m": 630.5,
+   "at": [
+    33.91419,
+    35.40227
+   ]
+  },
+  {
+   "name": null,
+   "m": 607.0,
+   "at": [
+    33.81309,
+    35.36154
+   ]
+  }
+ ],
+ "extent_km": [
+  82.3,
+  95.1
+ ],
+ "bounds": [
+  33.5414,
+  34.9561,
+  34.5885,
+  35.696
+ ],
+ "neighbors": [
+  [
+   "cy-06",
+   "Kyrenia",
+   "cy"
+  ],
+  [
+   "cy-03",
+   "Larnaca",
+   "cy"
+  ],
+  [
+   "cy-01",
+   "Nicosia",
+   "cy"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   33.81309,
+   35.36154
+  ]
+ }
+}

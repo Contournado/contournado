@@ -1,0 +1,197 @@
+{
+ "code": "cy-06",
+ "name": "Kyrenia",
+ "wikidata": "Q59146",
+ "capital": [
+  "Kyrenia Municipality"
+ ],
+ "area_km2": 682.1,
+ "population": 32586,
+ "population_year": "1973",
+ "density_km2": 47.77,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Agia Eirini Keryneias",
+    "Agios Amvrosios Keryneias",
+    "Agios Epiktitos",
+    "Agios Ermolaos",
+    "Agios Georgios Keryneias",
+    "Agirda",
+    "Agridaki",
+    "Asomatos Keryneias",
+    "Belapais",
+    "Charkeia",
+    "Diorios",
+    "Ella Keryneias",
+    "Fota",
+    "Ftericha",
+    "Kalograia",
+    "Kampyli",
+    "Karavas",
+    "Karmi",
+    "Karpaseia",
+    "Kato Dikomo",
+    "Kazafani",
+    "Keryneia",
+    "Kiomourtzou",
+    "Klepini",
+    "Kontemenos",
+    "Kormakitis",
+    "Koutsoventis",
+    "Krini",
+    "Lapithos",
+    "Larnakas Lapithou",
+    "Livera",
+    "Motides",
+    "Myrtou",
+    "Orga",
+    "Palaiosofos",
+    "Panagra",
+    "Pano Dikomo",
+    "Pileri",
+    "Sichari",
+    "Sysklipos",
+    "Templos",
+    "Thermeia",
+    "Trapeza",
+    "Trimithi",
+    "Vasileia",
+    "Vouno"
+   ]
+  ]
+ ],
+ "mean_m": 231.1,
+ "high": {
+  "m": 1017.0,
+  "at": [
+   33.16146,
+   35.31954
+  ],
+  "name": "Selvili Tepe"
+ },
+ "low": {
+  "m": 0.5
+ },
+ "km": {
+  "roads": 1322.6,
+  "trails": 127.1,
+  "tracks": 1642.7,
+  "streams": 363.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 185,
+ "summits": [
+  {
+   "name": "Selvili Tepe",
+   "m": 1017.0,
+   "at": [
+    33.16146,
+    35.31954
+   ]
+  },
+  {
+   "name": "Yayla Tepesi",
+   "m": 932.0,
+   "at": [
+    33.54478,
+    35.29263
+   ]
+  },
+  {
+   "name": "Komando Tepe",
+   "m": 922.5,
+   "at": [
+    33.33741,
+    35.29544
+   ]
+  },
+  {
+   "name": "Fazıl Tepesi",
+   "m": 919.5,
+   "at": [
+    33.42822,
+    35.28423
+   ]
+  },
+  {
+   "name": null,
+   "m": 914.5,
+   "at": [
+    33.17433,
+    35.31323
+   ]
+  },
+  {
+   "name": "Sivri Tepe",
+   "m": 888.5,
+   "at": [
+    33.38016,
+    35.28843
+   ]
+  },
+  {
+   "name": "Merdivenbaşı Tepesi",
+   "m": 885.0,
+   "at": [
+    33.24008,
+    35.30426
+   ]
+  },
+  {
+   "name": null,
+   "m": 878.0,
+   "at": [
+    33.13605,
+    35.32864
+   ]
+  },
+  {
+   "name": null,
+   "m": 867.5,
+   "at": [
+    33.40985,
+    35.28773
+   ]
+  },
+  {
+   "name": null,
+   "m": 825.5,
+   "at": [
+    33.51834,
+    35.28282
+   ]
+  }
+ ],
+ "extent_km": [
+  19.5,
+  68.4
+ ],
+ "bounds": [
+  32.9194,
+  35.2284,
+  33.6721,
+  35.4041
+ ],
+ "neighbors": [
+  [
+   "cy-04",
+   "Famagusta",
+   "cy"
+  ],
+  [
+   "cy-01",
+   "Nicosia",
+   "cy"
+  ]
+ ],
+ "sample": {
+  "name": "Selvili Tepe",
+  "at": [
+   33.16146,
+   35.31954
+  ]
+ }
+}

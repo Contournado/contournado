@@ -1,0 +1,173 @@
+{
+ "code": "ge-ka",
+ "name": "Kakheti",
+ "wikidata": "Q169674",
+ "capital": [
+  "Telavi"
+ ],
+ "area_km2": 11477.9,
+ "population": 303833,
+ "population_year": "2024",
+ "density_km2": 26.47,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Akhmeta",
+    "Dedoplis Tskaro",
+    "Gurjaani",
+    "Lagodekhi",
+    "Qvareli",
+    "Sagarejo",
+    "Sighnaghi",
+    "Telavi"
+   ]
+  ]
+ ],
+ "mean_m": 929.1,
+ "high": {
+  "m": 4368.5,
+  "at": [
+   45.31268,
+   42.57198
+  ]
+ },
+ "low": {
+  "m": 90.5
+ },
+ "km": {
+  "roads": 6482.2,
+  "trails": 1939.6,
+  "tracks": 11597.0,
+  "streams": 7890.1,
+  "rail": 97.1
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 184,
+ "summits": [
+  {
+   "name": null,
+   "m": 4368.5,
+   "at": [
+    45.31268,
+    42.57198
+   ]
+  },
+  {
+   "name": "Diklosmta",
+   "m": 4235.0,
+   "at": [
+    45.77617,
+    42.48874
+   ]
+  },
+  {
+   "name": null,
+   "m": 4110.0,
+   "at": [
+    45.68759,
+    42.50431
+   ]
+  },
+  {
+   "name": null,
+   "m": 4109.0,
+   "at": [
+    45.59575,
+    42.52974
+   ]
+  },
+  {
+   "name": null,
+   "m": 4062.0,
+   "at": [
+    45.61601,
+    42.50583
+   ]
+  },
+  {
+   "name": null,
+   "m": 4039.0,
+   "at": [
+    45.65017,
+    42.49887
+   ]
+  },
+  {
+   "name": "Japaridze North",
+   "m": 4029.5,
+   "at": [
+    45.74286,
+    42.47912
+   ]
+  },
+  {
+   "name": null,
+   "m": 4019.0,
+   "at": [
+    45.29946,
+    42.54897
+   ]
+  },
+  {
+   "name": null,
+   "m": 3954.0,
+   "at": [
+    45.28316,
+    42.53834
+   ]
+  },
+  {
+   "name": null,
+   "m": 3933.0,
+   "at": [
+    45.72106,
+    42.47557
+   ]
+  }
+ ],
+ "extent_km": [
+  169.0,
+  143.3
+ ],
+ "bounds": [
+  45.0104,
+  41.055,
+  46.7371,
+  42.5746
+ ],
+ "neighbors": [
+  [
+   "ge-kk",
+   "Kvemo Kartli",
+   "ge"
+  ],
+  [
+   "ge-mm",
+   "Mtskheta-Mtianeti",
+   "ge"
+  ],
+  [
+   "ru-ce",
+   "Chechnya",
+   "ru"
+  ],
+  [
+   "az-contiguousazerbaijan",
+   "Contiguous Azerbaijan",
+   "az"
+  ],
+  [
+   "ru-da",
+   "Dagestan",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Telavi",
+  "at": [
+   45.47639,
+   41.91694
+  ]
+ }
+}

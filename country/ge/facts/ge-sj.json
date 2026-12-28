@@ -1,0 +1,182 @@
+{
+ "code": "ge-sj",
+ "name": "Samtskhe–Javakheti",
+ "wikidata": "Q19039",
+ "capital": [
+  "Akhaltsikhe"
+ ],
+ "area_km2": 6398.5,
+ "population": 155282,
+ "population_year": "2024",
+ "density_km2": 24.27,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Adigeni",
+    "Akhalkalaki",
+    "Akhaltsikhe",
+    "Aspindza",
+    "Borjomi",
+    "Ninotsminda"
+   ]
+  ]
+ ],
+ "mean_m": 1859.9,
+ "high": {
+  "m": 3296.5,
+  "at": [
+   43.64585,
+   41.437
+  ],
+  "name": "Didi Abuli"
+ },
+ "low": {
+  "m": 733.0
+ },
+ "km": {
+  "roads": 3350.3,
+  "trails": 910.7,
+  "tracks": 4607.8,
+  "streams": 2450.4,
+  "rail": 226.1
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 56,
+ "summits": [
+  {
+   "name": "Didi Abuli",
+   "m": 3296.5,
+   "at": [
+    43.64585,
+    41.437
+   ]
+  },
+  {
+   "name": "Godorebi",
+   "m": 3186.5,
+   "at": [
+    43.6843,
+    41.46311
+   ]
+  },
+  {
+   "name": "Kechut",
+   "m": 3153.5,
+   "at": [
+    43.94832,
+    41.16838
+   ]
+  },
+  {
+   "name": null,
+   "m": 3153.0,
+   "at": [
+    43.6692,
+    41.53138
+   ]
+  },
+  {
+   "name": null,
+   "m": 3131.0,
+   "at": [
+    43.68464,
+    41.51982
+   ]
+  },
+  {
+   "name": null,
+   "m": 3062.5,
+   "at": [
+    43.71503,
+    41.51866
+   ]
+  },
+  {
+   "name": null,
+   "m": 3010.0,
+   "at": [
+    43.66714,
+    41.54834
+   ]
+  },
+  {
+   "name": null,
+   "m": 2972.0,
+   "at": [
+    43.949,
+    41.34233
+   ]
+  },
+  {
+   "name": "გუმბათი",
+   "m": 2963.0,
+   "at": [
+    43.06598,
+    41.38795
+   ]
+  },
+  {
+   "name": null,
+   "m": 2950.5,
+   "at": [
+    42.98873,
+    41.41151
+   ]
+  }
+ ],
+ "extent_km": [
+  93.0,
+  122.3
+ ],
+ "bounds": [
+  42.4968,
+  41.1119,
+  43.9645,
+  41.9482
+ ],
+ "neighbors": [
+  [
+   "ge-aj",
+   "Adjara",
+   "ge"
+  ],
+  [
+   "ge-gu",
+   "Guria",
+   "ge"
+  ],
+  [
+   "ge-im",
+   "Imereti",
+   "ge"
+  ],
+  [
+   "ge-kk",
+   "Kvemo Kartli",
+   "ge"
+  ],
+  [
+   "ge-sk",
+   "Shida Kartli",
+   "ge"
+  ],
+  [
+   "tr-75",
+   "Ardahan",
+   "tr"
+  ],
+  [
+   "am-sh",
+   "Shirak",
+   "am"
+  ]
+ ],
+ "sample": {
+  "name": "Didi Abuli",
+  "at": [
+   43.64585,
+   41.437
+  ]
+ }
+}
