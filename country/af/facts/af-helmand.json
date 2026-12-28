@@ -1,0 +1,188 @@
+{
+ "code": "af-helmand",
+ "name": "Helmand",
+ "wikidata": "Q173821",
+ "capital": [
+  "Lashkar Gah"
+ ],
+ "area_km2": 59942.8,
+ "population": 1446230,
+ "population_year": "2021",
+ "density_km2": 24.13,
+ "subdivisions": [
+  [
+   "wuleswali",
+   [
+    "Baghran",
+    "Dishu",
+    "Garmser",
+    "Kajaki",
+    "Lashkar Gah",
+    "Musa Qala",
+    "Nad Ali",
+    "Nahri Sarraj",
+    "Naw Zad",
+    "Nawa-I- Barak Zayi",
+    "Reg(Khanshin)",
+    "Sangin",
+    "Washer"
+   ]
+  ]
+ ],
+ "mean_m": 1031.2,
+ "high": {
+  "m": 3264.0,
+  "at": [
+   65.19914,
+   33.16708
+  ]
+ },
+ "low": {
+  "m": 490.5
+ },
+ "km": {
+  "roads": 19159.0,
+  "trails": 50.1,
+  "tracks": 566.0,
+  "streams": 2673.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 3264.0,
+   "at": [
+    65.19914,
+    33.16708
+   ]
+  },
+  {
+   "name": null,
+   "m": 3242.5,
+   "at": [
+    64.68158,
+    33.261
+   ]
+  },
+  {
+   "name": null,
+   "m": 3207.0,
+   "at": [
+    64.80174,
+    33.25325
+   ]
+  },
+  {
+   "name": null,
+   "m": 3178.0,
+   "at": [
+    65.19261,
+    33.15142
+   ]
+  },
+  {
+   "name": null,
+   "m": 3173.5,
+   "at": [
+    65.34179,
+    33.25081
+   ]
+  },
+  {
+   "name": null,
+   "m": 3170.5,
+   "at": [
+    65.18815,
+    33.36344
+   ]
+  },
+  {
+   "name": null,
+   "m": 3162.5,
+   "at": [
+    65.18798,
+    33.35168
+   ]
+  },
+  {
+   "name": null,
+   "m": 3146.5,
+   "at": [
+    65.17236,
+    33.12252
+   ]
+  },
+  {
+   "name": null,
+   "m": 3132.0,
+   "at": [
+    64.92723,
+    33.24277
+   ]
+  },
+  {
+   "name": null,
+   "m": 3107.5,
+   "at": [
+    64.95538,
+    33.25526
+   ]
+  }
+ ],
+ "extent_km": [
+  442.4,
+  266.6
+ ],
+ "bounds": [
+  62.5506,
+  29.3854,
+  65.3561,
+  33.3635
+ ],
+ "neighbors": [
+  [
+   "af-daykundi",
+   "Daykundi",
+   "af"
+  ],
+  [
+   "af-farah",
+   "Farah",
+   "af"
+  ],
+  [
+   "af-ghor",
+   "Ghor",
+   "af"
+  ],
+  [
+   "af-kandahar",
+   "Kandahar",
+   "af"
+  ],
+  [
+   "af-nimruz",
+   "Nimruz",
+   "af"
+  ],
+  [
+   "af-uruzgan",
+   "Uruzgan",
+   "af"
+  ],
+  [
+   "pk-ba",
+   "Balochistan",
+   "pk"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   65.19914,
+   33.16708
+  ]
+ }
+}

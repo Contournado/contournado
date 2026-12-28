@@ -1,0 +1,186 @@
+{
+ "code": "af-kabul",
+ "name": "Kabul",
+ "wikidata": "Q188933",
+ "capital": [
+  "Kabul"
+ ],
+ "area_km2": 4445.3,
+ "population": 5766181,
+ "population_year": "2023",
+ "density_km2": 1297.15,
+ "subdivisions": [
+  [
+   "wuleswali",
+   [
+    "Bagrami",
+    "Chahar Asyab",
+    "Dih Sabz",
+    "Farza",
+    "Guldara",
+    "Istalif",
+    "Kabul",
+    "Kalakan",
+    "Khaki Jabbar",
+    "Mir Bacha Kot",
+    "Musayi",
+    "Paghman",
+    "Qarabagh",
+    "Shakardara",
+    "Surobi"
+   ]
+  ]
+ ],
+ "mean_m": 2106.2,
+ "high": {
+  "m": 4738.0,
+  "at": [
+   68.87853,
+   34.80584
+  ],
+  "name": "Kuh-e Nafe Dunya"
+ },
+ "low": {
+  "m": 933.5
+ },
+ "km": {
+  "roads": 9285.1,
+  "trails": 144.9,
+  "tracks": 249.8,
+  "streams": 1478.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 30,
+ "summits": [
+  {
+   "name": "Kuh-e Nafe Dunya",
+   "m": 4738.0,
+   "at": [
+    68.87853,
+    34.80584
+   ]
+  },
+  {
+   "name": null,
+   "m": 4695.5,
+   "at": [
+    68.85535,
+    34.68199
+   ]
+  },
+  {
+   "name": null,
+   "m": 4672.5,
+   "at": [
+    68.86771,
+    34.68707
+   ]
+  },
+  {
+   "name": null,
+   "m": 4658.0,
+   "at": [
+    68.89329,
+    34.80598
+   ]
+  },
+  {
+   "name": null,
+   "m": 4630.0,
+   "at": [
+    68.85364,
+    34.72164
+   ]
+  },
+  {
+   "name": null,
+   "m": 4539.5,
+   "at": [
+    68.86479,
+    34.70499
+   ]
+  },
+  {
+   "name": null,
+   "m": 4535.0,
+   "at": [
+    68.84797,
+    34.73505
+   ]
+  },
+  {
+   "name": null,
+   "m": 4517.0,
+   "at": [
+    68.90599,
+    34.81317
+   ]
+  },
+  {
+   "name": null,
+   "m": 4455.0,
+   "at": [
+    68.91561,
+    34.79174
+   ]
+  },
+  {
+   "name": null,
+   "m": 4430.5,
+   "at": [
+    68.91784,
+    34.80245
+   ]
+  }
+ ],
+ "extent_km": [
+  73.8,
+  102.0
+ ],
+ "bounds": [
+  68.826,
+  34.2432,
+  69.9393,
+  34.9065
+ ],
+ "neighbors": [
+  [
+   "af-kapisa",
+   "Kapisa",
+   "af"
+  ],
+  [
+   "af-laghman",
+   "Laghman",
+   "af"
+  ],
+  [
+   "af-logar",
+   "Logar",
+   "af"
+  ],
+  [
+   "af-nangarhar",
+   "Nangarhar",
+   "af"
+  ],
+  [
+   "af-parwan",
+   "Parwan",
+   "af"
+  ],
+  [
+   "af-wardak",
+   "Wardak",
+   "af"
+  ]
+ ],
+ "sample": {
+  "name": "Kabul",
+  "at": [
+   69.16583,
+   34.53278
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "code": "af-nimruz",
+ "name": "Nimruz",
+ "wikidata": "Q183021",
+ "capital": [
+  "Zaranj"
+ ],
+ "area_km2": 40945.7,
+ "population": 149000,
+ "population_year": "",
+ "density_km2": 3.64,
+ "subdivisions": [
+  [
+   "wuleswali",
+   [
+    "Chahar Burjak",
+    "Chakhansur",
+    "Kang",
+    "Khash Rod",
+    "Zaranj"
+   ]
+  ]
+ ],
+ "mean_m": 581.6,
+ "high": {
+  "m": 1394.0,
+  "at": [
+   60.8834,
+   29.86185
+  ]
+ },
+ "low": {
+  "m": 451.0
+ },
+ "km": {
+  "roads": 5789.5,
+  "trails": 8.3,
+  "tracks": 1991.3,
+  "streams": 1008.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1394.0,
+   "at": [
+    60.8834,
+    29.86185
+   ]
+  },
+  {
+   "name": null,
+   "m": 1317.5,
+   "at": [
+    63.3318,
+    31.7602
+   ]
+  },
+  {
+   "name": null,
+   "m": 1312.0,
+   "at": [
+    63.31344,
+    31.76633
+   ]
+  },
+  {
+   "name": null,
+   "m": 1193.0,
+   "at": [
+    63.28631,
+    31.74648
+   ]
+  },
+  {
+   "name": null,
+   "m": 1184.0,
+   "at": [
+    63.33575,
+    31.78618
+   ]
+  },
+  {
+   "name": null,
+   "m": 1182.0,
+   "at": [
+    62.40724,
+    31.98892
+   ]
+  },
+  {
+   "name": null,
+   "m": 1064.5,
+   "at": [
+    60.93095,
+    29.83595
+   ]
+  },
+  {
+   "name": null,
+   "m": 1046.0,
+   "at": [
+    62.44311,
+    32.00028
+   ]
+  },
+  {
+   "name": null,
+   "m": 1031.5,
+   "at": [
+    63.28992,
+    31.76181
+   ]
+  },
+  {
+   "name": null,
+   "m": 995.5,
+   "at": [
+    62.45049,
+    32.01004
+   ]
+  }
+ ],
+ "extent_km": [
+  321.9,
+  251.3
+ ],
+ "bounds": [
+  60.8826,
+  29.3513,
+  63.5102,
+  32.2463
+ ],
+ "neighbors": [
+  [
+   "af-farah",
+   "Farah",
+   "af"
+  ],
+  [
+   "af-helmand",
+   "Helmand",
+   "af"
+  ],
+  [
+   "pk-ba",
+   "Balochistan",
+   "pk"
+  ],
+  [
+   "ir-sistanbaluchestan",
+   "Sistan and Baluchestan",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   62.40724,
+   31.98892
+  ]
+ }
+}

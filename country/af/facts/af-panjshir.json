@@ -1,0 +1,179 @@
+{
+ "code": "af-panjshir",
+ "name": "Panjshir",
+ "wikidata": "Q181235",
+ "capital": [
+  "Bazarak"
+ ],
+ "area_km2": 3263.2,
+ "population": 176000,
+ "population_year": "2022",
+ "density_km2": 53.93,
+ "subdivisions": [
+  [
+   "wuleswali",
+   [
+    "Bazarak",
+    "Khenj (Hese- Awal)",
+    "Paryan"
+   ]
+  ]
+ ],
+ "mean_m": 3757.6,
+ "high": {
+  "m": 5650.5,
+  "at": [
+   70.16376,
+   35.58647
+  ],
+  "name": "Kuh-e Mir Samir"
+ },
+ "low": {
+  "m": 1894.5
+ },
+ "km": {
+  "roads": 375.6,
+  "trails": 48.0,
+  "tracks": 20.7,
+  "streams": 665.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": "Kuh-e Mir Samir",
+   "m": 5650.5,
+   "at": [
+    70.16376,
+    35.58647
+   ]
+  },
+  {
+   "name": null,
+   "m": 5413.0,
+   "at": [
+    70.16393,
+    35.62248
+   ]
+  },
+  {
+   "name": null,
+   "m": 5224.0,
+   "at": [
+    70.23173,
+    35.66531
+   ]
+  },
+  {
+   "name": null,
+   "m": 5192.5,
+   "at": [
+    70.18556,
+    35.88648
+   ]
+  },
+  {
+   "name": null,
+   "m": 5176.5,
+   "at": [
+    70.13234,
+    35.83194
+   ]
+  },
+  {
+   "name": null,
+   "m": 5152.5,
+   "at": [
+    70.18367,
+    35.84265
+   ]
+  },
+  {
+   "name": null,
+   "m": 5142.5,
+   "at": [
+    70.17388,
+    35.89829
+   ]
+  },
+  {
+   "name": null,
+   "m": 5128.5,
+   "at": [
+    70.19877,
+    35.88425
+   ]
+  },
+  {
+   "name": null,
+   "m": 5111.0,
+   "at": [
+    70.11672,
+    35.87715
+   ]
+  },
+  {
+   "name": null,
+   "m": 5104.0,
+   "at": [
+    70.12204,
+    35.86769
+   ]
+  }
+ ],
+ "extent_km": [
+  86.3,
+  94.1
+ ],
+ "bounds": [
+  69.1936,
+  35.1296,
+  70.2318,
+  35.9056
+ ],
+ "neighbors": [
+  [
+   "af-badakhshan",
+   "Badakhshan",
+   "af"
+  ],
+  [
+   "af-baghlan",
+   "Baghlan",
+   "af"
+  ],
+  [
+   "af-kapisa",
+   "Kapisa",
+   "af"
+  ],
+  [
+   "af-laghman",
+   "Laghman",
+   "af"
+  ],
+  [
+   "af-nuristan",
+   "Nuristan",
+   "af"
+  ],
+  [
+   "af-parwan",
+   "Parwan",
+   "af"
+  ],
+  [
+   "af-takhar",
+   "Takhar",
+   "af"
+  ]
+ ],
+ "sample": {
+  "name": "Kuh-e Mir Samir",
+  "at": [
+   70.16376,
+   35.58647
+  ]
+ }
+}

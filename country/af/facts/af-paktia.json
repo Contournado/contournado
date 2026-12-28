@@ -1,0 +1,177 @@
+{
+ "code": "af-paktia",
+ "name": "Paktia",
+ "wikidata": "Q182493",
+ "capital": [
+  "Gardez"
+ ],
+ "area_km2": 5468.4,
+ "population": 667956,
+ "population_year": "2025",
+ "density_km2": 122.15,
+ "subdivisions": [
+  [
+   "wuleswali",
+   [
+    "Ahmad Abad",
+    "Ali Khail (Jaji)",
+    "Chamkani",
+    "Dand Patan",
+    "Gardiz",
+    "Jani Khail",
+    "Laja Ahmad Khail",
+    "Mosa Khail",
+    "Sayed Karam",
+    "Shawak",
+    "Zadran",
+    "Zurmat"
+   ]
+  ]
+ ],
+ "mean_m": 2554.8,
+ "high": {
+  "m": 4044.0,
+  "at": [
+   69.49393,
+   33.90895
+  ]
+ },
+ "low": {
+  "m": 1532.0
+ },
+ "km": {
+  "roads": 2594.8,
+  "trails": 36.5,
+  "tracks": 117.5,
+  "streams": 697.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": null,
+   "m": 4044.0,
+   "at": [
+    69.49393,
+    33.90895
+   ]
+  },
+  {
+   "name": null,
+   "m": 3969.5,
+   "at": [
+    69.3221,
+    33.83512
+   ]
+  },
+  {
+   "name": null,
+   "m": 3950.5,
+   "at": [
+    69.33944,
+    33.87091
+   ]
+  },
+  {
+   "name": null,
+   "m": 3916.5,
+   "at": [
+    69.36364,
+    33.88644
+   ]
+  },
+  {
+   "name": null,
+   "m": 3897.0,
+   "at": [
+    69.39128,
+    33.90098
+   ]
+  },
+  {
+   "name": null,
+   "m": 3844.5,
+   "at": [
+    69.27987,
+    33.4338
+   ]
+  },
+  {
+   "name": "Spin Ghar",
+   "m": 3771.0,
+   "at": [
+    69.71297,
+    34.00564
+   ]
+  },
+  {
+   "name": null,
+   "m": 3727.0,
+   "at": [
+    69.50011,
+    33.88117
+   ]
+  },
+  {
+   "name": null,
+   "m": 3725.0,
+   "at": [
+    69.52346,
+    33.9165
+   ]
+  },
+  {
+   "name": null,
+   "m": 3710.0,
+   "at": [
+    69.44707,
+    33.89499
+   ]
+  }
+ ],
+ "extent_km": [
+  93.2,
+  117.6
+ ],
+ "bounds": [
+  68.7607,
+  33.1719,
+  70.0288,
+  34.0098
+ ],
+ "neighbors": [
+  [
+   "af-ghanzi",
+   "Ghanzi",
+   "af"
+  ],
+  [
+   "af-khost",
+   "Khost",
+   "af"
+  ],
+  [
+   "af-logar",
+   "Logar",
+   "af"
+  ],
+  [
+   "af-paktika",
+   "Paktika",
+   "af"
+  ],
+  [
+   "pk-kp",
+   "Khyber Pakhtunkhwa",
+   "pk"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   69.49393,
+   33.90895
+  ]
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "code": "af-nangarhar",
+ "name": "Nangarhar",
+ "wikidata": "Q178471",
+ "capital": [
+  "Jalalabad"
+ ],
+ "area_km2": 7525.8,
+ "population": 1735531,
+ "population_year": "2021",
+ "density_km2": 230.61,
+ "subdivisions": [
+  [
+   "wuleswali",
+   [
+    "Acheen",
+    "Bati Kot",
+    "Bihsud",
+    "Chaparhar",
+    "Dara-I-Nur",
+    "Deh Bala",
+    "Dur Baba",
+    "Goshta",
+    "Jalalabad",
+    "Kama",
+    "Khogayani",
+    "Kot",
+    "Kuz Kunar",
+    "Lal Por",
+    "Muhmand Dara",
+    "Nazyan",
+    "Pachier Agam",
+    "Rodat",
+    "Shinwar",
+    "Shirzad",
+    "Surkh Rod"
+   ]
+  ]
+ ],
+ "mean_m": 1365.5,
+ "high": {
+  "m": 4663.5,
+  "at": [
+   69.9097,
+   34.05045
+  ]
+ },
+ "low": {
+  "m": 399.0
+ },
+ "km": {
+  "roads": 8243.6,
+  "trails": 390.9,
+  "tracks": 888.7,
+  "streams": 4234.9,
+  "rail": 0.1
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 4663.5,
+   "at": [
+    69.9097,
+    34.05045
+   ]
+  },
+  {
+   "name": null,
+   "m": 4547.0,
+   "at": [
+    70.37576,
+    33.9692
+   ]
+  },
+  {
+   "name": null,
+   "m": 4485.5,
+   "at": [
+    70.01149,
+    34.04248
+   ]
+  },
+  {
+   "name": null,
+   "m": 4425.0,
+   "at": [
+    69.96497,
+    34.05457
+   ]
+  },
+  {
+   "name": null,
+   "m": 4423.5,
+   "at": [
+    70.344,
+    33.96848
+   ]
+  },
+  {
+   "name": null,
+   "m": 4409.5,
+   "at": [
+    70.42279,
+    33.96763
+   ]
+  },
+  {
+   "name": null,
+   "m": 4378.0,
+   "at": [
+    69.9303,
+    34.04988
+   ]
+  },
+  {
+   "name": null,
+   "m": 4364.0,
+   "at": [
+    70.01046,
+    34.06723
+   ]
+  },
+  {
+   "name": null,
+   "m": 4357.5,
+   "at": [
+    70.30143,
+    33.9756
+   ]
+  },
+  {
+   "name": null,
+   "m": 4347.5,
+   "at": [
+    70.03381,
+    34.04063
+   ]
+  }
+ ],
+ "extent_km": [
+  92.2,
+  148.5
+ ],
+ "bounds": [
+  69.5094,
+  33.9675,
+  71.1255,
+  34.797
+ ],
+ "neighbors": [
+  [
+   "af-kabul",
+   "Kabul",
+   "af"
+  ],
+  [
+   "af-kunar",
+   "Kunar",
+   "af"
+  ],
+  [
+   "af-laghman",
+   "Laghman",
+   "af"
+  ],
+  [
+   "af-logar",
+   "Logar",
+   "af"
+  ],
+  [
+   "pk-kp",
+   "Khyber Pakhtunkhwa",
+   "pk"
+  ]
+ ],
+ "sample": {
+  "name": "Jalalabad",
+  "at": [
+   70.45278,
+   34.43028
+  ]
+ }
+}

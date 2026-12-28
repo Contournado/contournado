@@ -1,0 +1,183 @@
+{
+ "code": "af-parwan",
+ "name": "Parwan",
+ "wikidata": "Q188157",
+ "capital": [
+  "Charikar"
+ ],
+ "area_km2": 5946.6,
+ "population": 664502,
+ "population_year": "2013",
+ "density_km2": 111.75,
+ "subdivisions": [
+  [
+   "wuleswali",
+   [
+    "Bagram",
+    "Chaharikar",
+    "Hisa-i-Duwumi Kohistan",
+    "Jabalussaraj",
+    "Kohi Safi",
+    "Mahmudi Raqi",
+    "Salang",
+    "Sayd Khel",
+    "Shekh  Ali",
+    "Shinwari",
+    "Shutul",
+    "Sia Gird ( Ghorbund)",
+    "Surkhi Parsa"
+   ]
+  ]
+ ],
+ "mean_m": 2755.7,
+ "high": {
+  "m": 4905.5,
+  "at": [
+   69.24794,
+   35.43444
+  ]
+ },
+ "low": {
+  "m": 1071.5
+ },
+ "km": {
+  "roads": 2459.4,
+  "trails": 12.2,
+  "tracks": 62.3,
+  "streams": 943.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": null,
+   "m": 4905.5,
+   "at": [
+    69.24794,
+    35.43444
+   ]
+  },
+  {
+   "name": null,
+   "m": 4858.5,
+   "at": [
+    68.36663,
+    35.06365
+   ]
+  },
+  {
+   "name": null,
+   "m": 4835.0,
+   "at": [
+    68.78085,
+    35.22633
+   ]
+  },
+  {
+   "name": null,
+   "m": 4803.0,
+   "at": [
+    68.32681,
+    35.07334
+   ]
+  },
+  {
+   "name": null,
+   "m": 4792.0,
+   "at": [
+    68.31016,
+    35.07517
+   ]
+  },
+  {
+   "name": null,
+   "m": 4762.0,
+   "at": [
+    68.19154,
+    35.02571
+   ]
+  },
+  {
+   "name": null,
+   "m": 4725.0,
+   "at": [
+    68.3826,
+    35.07657
+   ]
+  },
+  {
+   "name": null,
+   "m": 4725.0,
+   "at": [
+    68.63734,
+    35.13963
+   ]
+  },
+  {
+   "name": null,
+   "m": 4685.5,
+   "at": [
+    68.70034,
+    35.1945
+   ]
+  },
+  {
+   "name": null,
+   "m": 4683.5,
+   "at": [
+    68.81484,
+    35.28731
+   ]
+  }
+ ],
+ "extent_km": [
+  89.5,
+  139.5
+ ],
+ "bounds": [
+  68.1607,
+  34.6391,
+  69.6911,
+  35.4441
+ ],
+ "neighbors": [
+  [
+   "af-baghlan",
+   "Baghlan",
+   "af"
+  ],
+  [
+   "af-bamyan",
+   "Bamyan",
+   "af"
+  ],
+  [
+   "af-kabul",
+   "Kabul",
+   "af"
+  ],
+  [
+   "af-kapisa",
+   "Kapisa",
+   "af"
+  ],
+  [
+   "af-panjshir",
+   "Panjshir",
+   "af"
+  ],
+  [
+   "af-wardak",
+   "Wardak",
+   "af"
+  ]
+ ],
+ "sample": {
+  "name": "Charikar",
+  "at": [
+   69.16667,
+   35.01667
+  ]
+ }
+}

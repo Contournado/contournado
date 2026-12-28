@@ -1,0 +1,173 @@
+{
+ "code": "af-nuristan",
+ "name": "Nuristan",
+ "wikidata": "Q167485",
+ "capital": [
+  "Parun"
+ ],
+ "area_km2": 8679.2,
+ "population": 160000,
+ "population_year": "2019",
+ "density_km2": 18.43,
+ "subdivisions": [
+  [
+   "wuleswali",
+   [
+    "Bargi Matal",
+    "Du Ab",
+    "Kamdesh",
+    "Mandol",
+    "Nurgaram",
+    "Parun",
+    "Wama",
+    "Waygal"
+   ]
+  ]
+ ],
+ "mean_m": 3624.3,
+ "high": {
+  "m": 6252.5,
+  "at": [
+   71.0806,
+   35.93068
+  ]
+ },
+ "low": {
+  "m": 995.5
+ },
+ "km": {
+  "roads": 656.8,
+  "trails": 82.9,
+  "tracks": 35.0,
+  "streams": 1135.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 6252.5,
+   "at": [
+    71.0806,
+    35.93068
+   ]
+  },
+  {
+   "name": null,
+   "m": 6241.5,
+   "at": [
+    71.02618,
+    35.85768
+   ]
+  },
+  {
+   "name": null,
+   "m": 6193.5,
+   "at": [
+    71.0727,
+    35.90372
+   ]
+  },
+  {
+   "name": null,
+   "m": 6077.0,
+   "at": [
+    71.06807,
+    35.86992
+   ]
+  },
+  {
+   "name": null,
+   "m": 5997.5,
+   "at": [
+    71.0085,
+    35.71118
+   ]
+  },
+  {
+   "name": null,
+   "m": 5937.5,
+   "at": [
+    71.01726,
+    35.69013
+   ]
+  },
+  {
+   "name": null,
+   "m": 5857.5,
+   "at": [
+    71.09502,
+    35.9482
+   ]
+  },
+  {
+   "name": null,
+   "m": 5848.5,
+   "at": [
+    71.01468,
+    35.67703
+   ]
+  },
+  {
+   "name": null,
+   "m": 5793.5,
+   "at": [
+    70.99305,
+    35.8791
+   ]
+  },
+  {
+   "name": null,
+   "m": 5781.5,
+   "at": [
+    71.06858,
+    35.883
+   ]
+  }
+ ],
+ "extent_km": [
+  125.6,
+  150.9
+ ],
+ "bounds": [
+  69.9237,
+  34.917,
+  71.5887,
+  36.0467
+ ],
+ "neighbors": [
+  [
+   "af-badakhshan",
+   "Badakhshan",
+   "af"
+  ],
+  [
+   "af-kunar",
+   "Kunar",
+   "af"
+  ],
+  [
+   "af-laghman",
+   "Laghman",
+   "af"
+  ],
+  [
+   "af-panjshir",
+   "Panjshir",
+   "af"
+  ],
+  [
+   "pk-kp",
+   "Khyber Pakhtunkhwa",
+   "pk"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   71.0085,
+   35.71118
+  ]
+ }
+}

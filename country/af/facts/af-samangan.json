@@ -1,0 +1,171 @@
+{
+ "code": "af-samangan",
+ "name": "Samangan",
+ "wikidata": "Q183015",
+ "capital": [
+  "Aybak"
+ ],
+ "area_km2": 10973.2,
+ "population": 438235,
+ "population_year": "2021",
+ "density_km2": 39.94,
+ "subdivisions": [
+  [
+   "wuleswali",
+   [
+    "Aybak",
+    "Dara-I-Sufi Bala",
+    "Dara-I-Sufi Payin",
+    "Hazrati Sultan",
+    "Khuram Wa Sarbagh",
+    "Ruyi Du Ab"
+   ]
+  ]
+ ],
+ "mean_m": 2055.4,
+ "high": {
+  "m": 4051.5,
+  "at": [
+   67.27555,
+   35.47052
+  ]
+ },
+ "low": {
+  "m": 553.5
+ },
+ "km": {
+  "roads": 2649.0,
+  "trails": 127.6,
+  "tracks": 157.0,
+  "streams": 780.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 4051.5,
+   "at": [
+    67.27555,
+    35.47052
+   ]
+  },
+  {
+   "name": null,
+   "m": 4031.0,
+   "at": [
+    66.92451,
+    35.42577
+   ]
+  },
+  {
+   "name": null,
+   "m": 4024.5,
+   "at": [
+    67.00175,
+    35.50337
+   ]
+  },
+  {
+   "name": null,
+   "m": 4020.5,
+   "at": [
+    68.11189,
+    35.62569
+   ]
+  },
+  {
+   "name": null,
+   "m": 4014.5,
+   "at": [
+    68.13455,
+    35.63169
+   ]
+  },
+  {
+   "name": null,
+   "m": 4006.5,
+   "at": [
+    67.2395,
+    35.45808
+   ]
+  },
+  {
+   "name": null,
+   "m": 3996.5,
+   "at": [
+    68.16321,
+    35.63295
+   ]
+  },
+  {
+   "name": null,
+   "m": 3992.5,
+   "at": [
+    67.05119,
+    35.52461
+   ]
+  },
+  {
+   "name": null,
+   "m": 3988.5,
+   "at": [
+    67.02853,
+    35.52
+   ]
+  },
+  {
+   "name": null,
+   "m": 3977.0,
+   "at": [
+    67.25204,
+    35.46242
+   ]
+  }
+ ],
+ "extent_km": [
+  129.2,
+  138.0
+ ],
+ "bounds": [
+  66.9224,
+  35.4105,
+  68.4548,
+  36.5722
+ ],
+ "neighbors": [
+  [
+   "af-baghlan",
+   "Baghlan",
+   "af"
+  ],
+  [
+   "af-balkh",
+   "Balkh",
+   "af"
+  ],
+  [
+   "af-bamyan",
+   "Bamyan",
+   "af"
+  ],
+  [
+   "af-kunduz",
+   "Kunduz",
+   "af"
+  ],
+  [
+   "af-sarepol",
+   "Sar-e Pol",
+   "af"
+  ]
+ ],
+ "sample": {
+  "name": "Aybak",
+  "at": [
+   68.03936,
+   36.25341
+  ]
+ }
+}

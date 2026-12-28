@@ -1,0 +1,175 @@
+{
+ "code": "af-kandahar",
+ "name": "Kandahar",
+ "wikidata": "Q173808",
+ "capital": [
+  "Kandahar"
+ ],
+ "area_km2": 54004.0,
+ "population": 1431876,
+ "population_year": "2021",
+ "density_km2": 26.51,
+ "subdivisions": [
+  [
+   "wuleswali",
+   [
+    "Arghandab",
+    "Arghistan",
+    "Daman",
+    "Ghorak",
+    "Kandahar",
+    "Khakrez",
+    "Maruf",
+    "Maywand",
+    "Nesh",
+    "Panjwayi",
+    "Registan",
+    "Shah Wali Kot",
+    "Shorabak",
+    "Spin Boldak",
+    "Zhari"
+   ]
+  ]
+ ],
+ "mean_m": 1262.0,
+ "high": {
+  "m": 3009.5,
+  "at": [
+   66.13658,
+   32.41989
+  ]
+ },
+ "low": {
+  "m": 822.5
+ },
+ "km": {
+  "roads": 13045.2,
+  "trails": 368.4,
+  "tracks": 1032.6,
+  "streams": 2569.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 24,
+ "summits": [
+  {
+   "name": null,
+   "m": 3009.5,
+   "at": [
+    66.13658,
+    32.41989
+   ]
+  },
+  {
+   "name": null,
+   "m": 2955.0,
+   "at": [
+    66.16748,
+    32.45393
+   ]
+  },
+  {
+   "name": null,
+   "m": 2912.5,
+   "at": [
+    67.05171,
+    31.72225
+   ]
+  },
+  {
+   "name": null,
+   "m": 2901.0,
+   "at": [
+    66.14997,
+    32.42264
+   ]
+  },
+  {
+   "name": null,
+   "m": 2872.5,
+   "at": [
+    67.06801,
+    31.72415
+   ]
+  },
+  {
+   "name": null,
+   "m": 2821.5,
+   "at": [
+    67.01497,
+    31.7259
+   ]
+  },
+  {
+   "name": null,
+   "m": 2818.0,
+   "at": [
+    66.2552,
+    32.4422
+   ]
+  },
+  {
+   "name": null,
+   "m": 2814.0,
+   "at": [
+    66.17108,
+    32.43104
+   ]
+  },
+  {
+   "name": null,
+   "m": 2788.5,
+   "at": [
+    67.62059,
+    31.34315
+   ]
+  },
+  {
+   "name": null,
+   "m": 2785.0,
+   "at": [
+    67.64634,
+    31.35298
+   ]
+  }
+ ],
+ "extent_km": [
+  331.3,
+  316.0
+ ],
+ "bounds": [
+  64.494,
+  29.5391,
+  67.8066,
+  32.5188
+ ],
+ "neighbors": [
+  [
+   "af-helmand",
+   "Helmand",
+   "af"
+  ],
+  [
+   "af-uruzgan",
+   "Uruzgan",
+   "af"
+  ],
+  [
+   "af-zabul",
+   "Zabul",
+   "af"
+  ],
+  [
+   "pk-ba",
+   "Balochistan",
+   "pk"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   67.62059,
+   31.34315
+  ]
+ }
+}
