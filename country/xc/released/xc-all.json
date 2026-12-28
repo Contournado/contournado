@@ -1,0 +1,73 @@
+{
+ "code": "xc-all",
+ "name": "Northern Cyprus",
+ "bounds": [
+  32.6019,
+  35.00272,
+  34.59254,
+  35.69196
+ ],
+ "made": "2026-12-28",
+ "files": [
+  {
+   "name": "xc-all-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 4663335,
+   "sha256": "38f02fc6b95aecad9195bf31f260e7839f509162459ba8eab7f6c3f734768292"
+  },
+  {
+   "name": "xc-all-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 5799726,
+   "sha256": "2f2623c6d294c0d4cbf811fd7baea14b5131c292d631b389817dcedaf4322180"
+  },
+  {
+   "name": "xc-all-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 21155394,
+   "sha256": "a41e1ffc24af3d1090bbf8c20a85e10006ffded0845b2ef51719f623eae7cf83"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "\u03a4\u03bc\u03ae\u03bc\u03b1 \u039a\u03c4\u03b7\u03bc\u03b1\u03c4\u03bf\u03bb\u03bf\u03b3\u03af\u03bf\u03c5 \u03ba\u03b1\u03b9 \u03a7\u03c9\u03c1\u03bf\u03bc\u03b5\u03c4\u03c1\u03af\u03b1\u03c2, Cyprus DTM 2019",
+   "license": "CC BY 4.0",
+   "url": "https://www.data.gov.cy/el/dataset/ypsometria-inspire",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Natural Earth",
+   "license": "Public domain",
+   "url": "https://www.naturalearthdata.com/",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
