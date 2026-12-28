@@ -1,0 +1,73 @@
+{
+ "code": "cy-04",
+ "name": "Famagusta",
+ "bounds": [
+  33.54143,
+  34.95606,
+  34.58851,
+  35.69595
+ ],
+ "made": "2026-12-28",
+ "files": [
+  {
+   "name": "cy-04-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 2158975,
+   "sha256": "30ccfee80ccffd7aaa0e64cf2cd06d716e7779331b46d1e69405b9ccffe334b3"
+  },
+  {
+   "name": "cy-04-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 5233535,
+   "sha256": "04d52faf782fa2f943c3306fa9938218222ae809014f8d72c66b533ae98ee699"
+  },
+  {
+   "name": "cy-04-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 9781795,
+   "sha256": "66d6a689f76cf73aa4891267defe1753acac6a557e8238d7ff9ff59f311b1fa2"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "\u03a4\u03bc\u03ae\u03bc\u03b1 \u039a\u03c4\u03b7\u03bc\u03b1\u03c4\u03bf\u03bb\u03bf\u03b3\u03af\u03bf\u03c5 \u03ba\u03b1\u03b9 \u03a7\u03c9\u03c1\u03bf\u03bc\u03b5\u03c4\u03c1\u03af\u03b1\u03c2, Cyprus DTM 2019",
+   "license": "CC BY 4.0",
+   "url": "https://www.data.gov.cy/el/dataset/ypsometria-inspire",
+   "note": "1 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CYP/ADM1/geoBoundaries-CYP-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
