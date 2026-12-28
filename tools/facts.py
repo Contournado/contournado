@@ -1058,9 +1058,9 @@ def area(cc, only):
 
 
 def sample(cc, c, code, geom, parts, f, capital):
-    """site/data/<code>.pmtiles: the released contour tiles of a small place, for the live map: around the highest point,
+    """<code>.pmtiles, for the repository Contournado/samples: the released contour tiles of a small place, for the live map: around the highest point,
     or, when that is on the border, the highest named peak or the capital that is not. One zoom level of a small place:
-    the site has room for 1 GB, and the world has about 2,900 districts."""
+    a GitHub Pages site may be 1 GB, and the world has about 2,900 districts."""
     spots = [(f["high"].get("name"), f["high"]["at"])] + [(p["name"], p["at"]) for p in f["summits"]] + ([capital] if capital else [])
     clear = [x for x in spots if geom.Contains(B.box_geom(x[1][0] - 0.06, x[1][1] - 0.045, x[1][0] + 0.06, x[1][1] + 0.045))]
     name, (lon, lat) = (clear or spots)[0]
@@ -1068,7 +1068,7 @@ def sample(cc, c, code, geom, parts, f, capital):
     pt.AddPoint_2D(lon, lat)
     part = min(parts, key=lambda p: p[2].Distance(pt))[0]
     dx = 0.045 / math.cos(math.radians(lat))
-    out = os.path.join(B.ROOT, "site", "data", code + ".pmtiles")
+    out = os.path.join(os.environ.get("CONTOURNADO_SAMPLES", os.path.join(B.ROOT, "samples")), code + ".pmtiles")
     os.makedirs(os.path.dirname(out), exist_ok=True)
     subprocess.run(["pmtiles", "extract", RELEASE % (release_of(part), part + "-contours.pmtiles"), out, "--minzoom=13", "--maxzoom=13",
                     "--bbox=%f,%f,%f,%f" % (lon - dx, lat - 0.045, lon + dx, lat + 0.045)], check=True, capture_output=True)

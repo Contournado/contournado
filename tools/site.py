@@ -25,6 +25,7 @@ REPO = "Contournado/contournado"
 KINDS = (("-contours.pmtiles", "Vector tiles"), ("-contours.gpkg.zip", "GeoPackage"), ("-elevation.pmtiles", "Elevation"))
 E = html.escape
 BASE = "https://contournado.com"
+SAMPLES = "https://contournado.github.io/samples/"      # the live maps' tiles, a repository of its own: a GitHub Pages site may be 1 GB
 ORG_ID = "https://incognati.com/#organization"
 LICENSE = "https://creativecommons.org/licenses/by/4.0/"
 MAPTERHORN = {"@type": "CreativeWork", "name": "Mapterhorn terrain tiles", "url": "https://mapterhorn.com/attribution",
@@ -762,15 +763,15 @@ def district_page(c, code, d, all_, every, style):
                                                                                   two(num(x["m"] / FT) + " ft", num(x["m"]) + " m"), place_link(x["at"])) for i, x in enumerate(f["summits"], 1)), how)
     subs = "".join("<h2>%s</h2>\n  <p>%s.%s</p>\n  " % (T(kind[:1].upper() + kind[1:] + " of {name}", name=E(name)), E(words(names)), ref.get("outline" if cc == "us" else "subs", "")) for kind, names in f.get("subdivisions", []) if len(names) <= 260)
     live = ""
-    if f.get("sample") and os.path.exists(os.path.join(SITE, "data", code + ".pmtiles")):
+    if f.get("sample"):
         at = f["sample"]
         first = prose(own["live"], f) if own.get("live") else T("These are the contour lines around {place}.", place=E(at["name"])) if at.get("name") else T("These are some of the contour lines.")
         live = """<h2>%s</h2>
   <p>%s %s</p>
-  <div id="live" data-at="%s,%s" data-tiles="/data/%s.pmtiles" data-failed="%s">%s</div>""" % (
+  <div id="live" data-at="%s,%s" data-tiles="%s%s.pmtiles" data-failed="%s">%s</div>""" % (
             T("See the contour lines"), first, T(pick(code + "live", "Zoom in for every line. The download covers all of {name}.", "It's a small sample. The files below cover the whole of {name}.",
                                                       "You can zoom and look around a little here, and the download has the rest of {name}."), name=E(name)),
-            at["at"][0], at["at"][1], code, E(T("The map could not be loaded.")), T("Loading the map…"))
+            at["at"][0], at["at"][1], SAMPLES, code, E(T("The map could not be loaded.")), T("Loading the map…"))
     counted = '  <p class="note">%s</p>\n' % T(pick(code + "km",
         "The road and trail figures come from OpenStreetMap, which is mapped by volunteers, so the real totals are probably somewhat higher. Roads run from highways down to residential streets, and a divided highway counts once. Driveways and service roads are left out. Trails are footpaths, bridleways, and cycleways. Sidewalks don't count.",
         "“Documented” means that somebody has put it in OpenStreetMap. We count roads from highways to residential streets, divided highways once, and leave out driveways and service roads. Trails are footpaths, bridleways, and cycleways, but not sidewalks.",
