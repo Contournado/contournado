@@ -1,0 +1,71 @@
+{
+ "code": "cn-nm-2",
+ "name": "Inner Mongolia, part 2",
+ "bounds": [
+  107.92969,
+  42.29356,
+  116.01562,
+  48.75245
+ ],
+ "made": "2026-12-28",
+ "files": [
+  {
+   "name": "cn-nm-2-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 63690927,
+   "sha256": "67b58001ea681c88424fa93715403b563aeb39db0eac2e357df3d8d731dac74c"
+  },
+  {
+   "name": "cn-nm-2-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 132221921,
+   "sha256": "b89feb70da71612d220f0fcd7dd479d139d6fbc94bbfa56071f1df6c9a49e441"
+  },
+  {
+   "name": "cn-nm-2-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 351901015,
+   "sha256": "eb0d7ba8696eae6fc035f1254de07c53e414fb20c041cfa56a7219f18b837feb"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "part_of": {
+  "code": "cn-nm",
+  "name": "Inner Mongolia"
+ }
+}
