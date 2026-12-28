@@ -1,0 +1,131 @@
+{
+ "code": "cn-mo",
+ "name": "Macau",
+ "wikidata": "Q14773",
+ "area_km2": 35.0,
+ "population": 682100,
+ "population_year": "2021",
+ "density_km2": 19507.43,
+ "mean_m": 19.3,
+ "high": {
+  "m": 170.6,
+  "at": [
+   113.56181,
+   22.12055
+  ],
+  "name": "Alto de Coloane",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 345.1,
+  "trails": 242.3,
+  "tracks": 11.6,
+  "streams": 2.0,
+  "rail": 22.4
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 20,
+ "summits": [
+  {
+   "name": "Alto de Coloane",
+   "m": 170.6,
+   "at": [
+    113.56181,
+    22.12055
+   ]
+  },
+  {
+   "name": "大潭山 Taipa Grande",
+   "m": 155.5,
+   "at": [
+    113.56576,
+    22.15887
+   ]
+  },
+  {
+   "name": "九澳山 Monte de Ká Hó",
+   "m": 122.0,
+   "at": [
+    113.5843,
+    22.12993
+   ]
+  },
+  {
+   "name": "Taipa Pequena",
+   "m": 104.0,
+   "at": [
+    113.54671,
+    22.16077
+   ]
+  },
+  {
+   "name": "Guia Hill",
+   "m": 90.5,
+   "at": [
+    113.5498,
+    22.1967
+   ]
+  },
+  {
+   "name": "媽閣山 Colina da Barra",
+   "m": 66.5,
+   "at": [
+    113.53194,
+    22.18319
+   ]
+  },
+  {
+   "name": "青洲山 Colina da Ilha Verde",
+   "m": 54.5,
+   "at": [
+    113.53726,
+    22.21148
+   ]
+  },
+  {
+   "name": "望廈山 Colina de Mong Há",
+   "m": 54.0,
+   "at": [
+    113.54774,
+    22.20798
+   ]
+  },
+  {
+   "name": null,
+   "m": 13.0,
+   "at": [
+    113.5455,
+    22.12818
+   ]
+  },
+  {
+   "name": null,
+   "m": 7.0,
+   "at": [
+    113.57726,
+    22.20401
+   ]
+  }
+ ],
+ "extent_km": [
+  11.9,
+  7.2
+ ],
+ "bounds": [
+  113.5287,
+  22.1098,
+  113.5983,
+  22.217
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Alto de Coloane",
+  "at": [
+   113.56181,
+   22.12055
+  ]
+ }
+}

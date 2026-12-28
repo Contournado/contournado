@@ -1,0 +1,154 @@
+{
+ "code": "cn-jl",
+ "name": "Jilin",
+ "wikidata": "Q45208",
+ "capital": [
+  "Changchun"
+ ],
+ "area_km2": 189997.5,
+ "population": 24073453,
+ "population_year": "2020",
+ "density_km2": 126.7,
+ "mean_m": 408.0,
+ "high": {
+  "m": 2683.0,
+  "at": [
+   128.03252,
+   42.01607
+  ],
+  "name": "Baiyun Peak"
+ },
+ "low": {
+  "m": 2.5
+ },
+ "km": {
+  "roads": 112535.5,
+  "trails": 1610.1,
+  "tracks": 6260.9,
+  "streams": 21680.5,
+  "rail": 8234.5
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 446,
+ "summits": [
+  {
+   "name": "Baiyun Peak",
+   "m": 2683.0,
+   "at": [
+    128.03252,
+    42.01607
+   ]
+  },
+  {
+   "name": "Tianwen Peak",
+   "m": 2654.0,
+   "at": [
+    128.06582,
+    42.02615
+   ]
+  },
+  {
+   "name": "Yuzhu Peak",
+   "m": 2642.0,
+   "at": [
+    128.0296,
+    42.00459
+   ]
+  },
+  {
+   "name": null,
+   "m": 2581.0,
+   "at": [
+    128.03956,
+    41.98966
+   ]
+  },
+  {
+   "name": "Chebi Peak",
+   "m": 2544.5,
+   "at": [
+    128.05776,
+    41.97869
+   ]
+  },
+  {
+   "name": null,
+   "m": 2140.5,
+   "at": [
+    127.98446,
+    42.01275
+   ]
+  },
+  {
+   "name": null,
+   "m": 2109.0,
+   "at": [
+    128.1235,
+    42.01875
+   ]
+  },
+  {
+   "name": null,
+   "m": 2060.0,
+   "at": [
+    128.08213,
+    41.91256
+   ]
+  },
+  {
+   "name": "望天鹅",
+   "m": 2041.0,
+   "at": [
+    127.89931,
+    41.72846
+   ]
+  },
+  {
+   "name": null,
+   "m": 2028.5,
+   "at": [
+    127.83477,
+    41.70182
+   ]
+  }
+ ],
+ "extent_km": [
+  605.1,
+  780.5
+ ],
+ "bounds": [
+  121.6357,
+  40.8618,
+  131.3149,
+  46.303
+ ],
+ "neighbors": [
+  [
+   "kp-jagang",
+   "Jagang",
+   "kp"
+  ],
+  [
+   "kp-northhamgyong",
+   "North Hamgyong",
+   "kp"
+  ],
+  [
+   "ru-pri",
+   "Primorsky Krai",
+   "ru"
+  ],
+  [
+   "kp-ryanggang",
+   "Ryanggang",
+   "kp"
+  ]
+ ],
+ "sample": {
+  "name": "望天鹅",
+  "at": [
+   127.89931,
+   41.72846
+  ]
+ }
+}
