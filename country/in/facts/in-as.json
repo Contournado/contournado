@@ -1,0 +1,234 @@
+{
+ "code": "in-as",
+ "name": "Assam",
+ "wikidata": "Q1164",
+ "capital": [
+  "Dispur"
+ ],
+ "area_km2": 78489.2,
+ "population": 31205576,
+ "population_year": "2011",
+ "density_km2": 397.58,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Baksa",
+    "Barpeta",
+    "Biswanath",
+    "Bongaigaon",
+    "Cachar",
+    "Charaideo",
+    "Chirang",
+    "Darrang",
+    "Dhemaji",
+    "Dhubri",
+    "Dibrugarh",
+    "Dima Hasao",
+    "Goalpara",
+    "Golaghat",
+    "Hailakandi",
+    "Hojai",
+    "Jorhat",
+    "Kamrup",
+    "Kamrup Metropolitan",
+    "Karbi Anglong East",
+    "Karbi Anglong West",
+    "Karimganj",
+    "Kokrajhar",
+    "Lakhimpur",
+    "Majuli",
+    "Morigaon",
+    "Nagaon",
+    "Nalbari",
+    "Sivasagar",
+    "Sonitpur",
+    "South Salmara-Mankachar",
+    "Tinsukia",
+    "Udalguri"
+   ]
+  ]
+ ],
+ "mean_m": 160.1,
+ "high": {
+  "m": 1970.0,
+  "at": [
+   93.45254,
+   25.32145
+  ],
+  "name": "P. 1960"
+ },
+ "low": {
+  "m": 8.0
+ },
+ "km": {
+  "roads": 79483.5,
+  "trails": 1067.2,
+  "tracks": 6063.1,
+  "streams": 18765.4,
+  "rail": 3201.8
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 24,
+ "summits": [
+  {
+   "name": "P. 1960",
+   "m": 1970.0,
+   "at": [
+    93.45254,
+    25.32145
+   ]
+  },
+  {
+   "name": null,
+   "m": 1871.5,
+   "at": [
+    93.4546,
+    25.3579
+   ]
+  },
+  {
+   "name": "Thumjang Klang",
+   "m": 1868.0,
+   "at": [
+    93.24157,
+    25.17224
+   ]
+  },
+  {
+   "name": null,
+   "m": 1799.0,
+   "at": [
+    93.32414,
+    25.25067
+   ]
+  },
+  {
+   "name": null,
+   "m": 1797.5,
+   "at": [
+    93.2371,
+    25.18109
+   ]
+  },
+  {
+   "name": null,
+   "m": 1797.5,
+   "at": [
+    93.35984,
+    25.27908
+   ]
+  },
+  {
+   "name": null,
+   "m": 1781.0,
+   "at": [
+    93.33409,
+    25.25673
+   ]
+  },
+  {
+   "name": "Kahkaha",
+   "m": 1742.5,
+   "at": [
+    93.06407,
+    25.11334
+   ]
+  },
+  {
+   "name": null,
+   "m": 1742.0,
+   "at": [
+    93.0469,
+    25.0992
+   ]
+  },
+  {
+   "name": "Mahadeo",
+   "m": 1729.5,
+   "at": [
+    93.14836,
+    25.1494
+   ]
+  }
+ ],
+ "extent_km": [
+  426.5,
+  632.0
+ ],
+ "bounds": [
+  89.6986,
+  24.1363,
+  96.0178,
+  27.9716
+ ],
+ "neighbors": [
+  [
+   "in-ar",
+   "Arunachal Pradesh",
+   "in"
+  ],
+  [
+   "in-mn",
+   "Manipur",
+   "in"
+  ],
+  [
+   "in-ml",
+   "Meghalaya",
+   "in"
+  ],
+  [
+   "in-ma",
+   "Mizoram",
+   "in"
+  ],
+  [
+   "in-nl",
+   "Nagaland",
+   "in"
+  ],
+  [
+   "in-tr",
+   "Tripura",
+   "in"
+  ],
+  [
+   "in-wb",
+   "West Bengal",
+   "in"
+  ],
+  [
+   "bd-f",
+   "Rangpur",
+   "bd"
+  ],
+  [
+   "bt-45",
+   "Samdrup Jongkhar",
+   "bt"
+  ],
+  [
+   "bt-31",
+   "Sarpang",
+   "bt"
+  ],
+  [
+   "bd-g",
+   "Sylhet",
+   "bd"
+  ],
+  [
+   "bt-34",
+   "Zhemgang",
+   "bt"
+  ]
+ ],
+ "sample": {
+  "name": "Thumjang Klang",
+  "at": [
+   93.24157,
+   25.17224
+  ]
+ }
+}

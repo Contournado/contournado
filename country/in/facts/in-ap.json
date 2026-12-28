@@ -1,0 +1,185 @@
+{
+ "code": "in-ap",
+ "name": "Andhra Pradesh",
+ "wikidata": "Q1159",
+ "capital": [
+  "Amaravati"
+ ],
+ "area_km2": 163153.5,
+ "population": 53586000,
+ "population_year": "2025",
+ "density_km2": 328.44,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Anantapur",
+    "Chittoor",
+    "East Godavari",
+    "Guntur",
+    "Kadapa(YSR)",
+    "Krishna",
+    "Kurnool",
+    "Prakasam",
+    "Sri Potti Sriramulu Nellore",
+    "Srikakulam",
+    "Visakhapatnam",
+    "Vizianagaram",
+    "West Godavari",
+    "Yanam"
+   ]
+  ]
+ ],
+ "mean_m": 261.3,
+ "high": {
+  "m": 1676.0,
+  "at": [
+   82.72285,
+   18.22813
+  ],
+  "name": "Arma Konda"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 221836.1,
+  "trails": 1762.0,
+  "tracks": 21006.7,
+  "streams": 35036.6,
+  "rail": 6736.5
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 242,
+ "summits": [
+  {
+   "name": "Arma Konda",
+   "m": 1676.0,
+   "at": [
+    82.72285,
+    18.22813
+   ]
+  },
+  {
+   "name": "Galikonda Peak",
+   "m": 1638.5,
+   "at": [
+    82.95648,
+    18.24948
+   ]
+  },
+  {
+   "name": null,
+   "m": 1636.5,
+   "at": [
+    82.93244,
+    18.23253
+   ]
+  },
+  {
+   "name": null,
+   "m": 1623.5,
+   "at": [
+    82.63667,
+    18.02485
+   ]
+  },
+  {
+   "name": null,
+   "m": 1621.5,
+   "at": [
+    82.94137,
+    18.23775
+   ]
+  },
+  {
+   "name": null,
+   "m": 1618.5,
+   "at": [
+    82.92798,
+    18.21427
+   ]
+  },
+  {
+   "name": null,
+   "m": 1611.5,
+   "at": [
+    82.89399,
+    18.39501
+   ]
+  },
+  {
+   "name": null,
+   "m": 1590.0,
+   "at": [
+    82.99922,
+    18.61851
+   ]
+  },
+  {
+   "name": null,
+   "m": 1582.0,
+   "at": [
+    82.61744,
+    17.94827
+   ]
+  },
+  {
+   "name": null,
+   "m": 1580.5,
+   "at": [
+    82.56921,
+    18.19894
+   ]
+  }
+ ],
+ "extent_km": [
+  727.7,
+  856.9
+ ],
+ "bounds": [
+  76.7606,
+  12.6241,
+  84.7647,
+  19.1678
+ ],
+ "neighbors": [
+  [
+   "in-cg",
+   "Chhattisgarh",
+   "in"
+  ],
+  [
+   "in-ka",
+   "Karnataka",
+   "in"
+  ],
+  [
+   "in-od",
+   "Odisha",
+   "in"
+  ],
+  [
+   "in-py",
+   "Puducherry",
+   "in"
+  ],
+  [
+   "in-tn",
+   "Tamil Nadu",
+   "in"
+  ],
+  [
+   "in-tg",
+   "Telangana",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": "Arma Konda",
+  "at": [
+   82.72285,
+   18.22813
+  ]
+ }
+}

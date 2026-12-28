@@ -1,0 +1,200 @@
+{
+ "code": "in-ar",
+ "name": "Arunachal Pradesh",
+ "wikidata": "Q1162",
+ "capital": [
+  "Itanagar"
+ ],
+ "area_km2": 82095.7,
+ "population": 1382611,
+ "population_year": "2011",
+ "density_km2": 16.84,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Anjaw",
+    "Changlang",
+    "Dibang Valley",
+    "East Kameng",
+    "East Siang",
+    "Kamle",
+    "Kra Daadi",
+    "Kurung Kumey",
+    "Leparada",
+    "Lohit",
+    "Longding",
+    "Lower Dibang Valley",
+    "Lower Siang",
+    "Lower Subansiri",
+    "Namsai",
+    "Pakke Kessang",
+    "Papum Pare",
+    "Shi Yomi",
+    "Siang",
+    "Tawang",
+    "Tirap",
+    "Upper Siang",
+    "Upper Subansiri",
+    "West Kameng",
+    "West Siang"
+   ]
+  ]
+ ],
+ "mean_m": 1989.8,
+ "high": {
+  "m": 6811.0,
+  "at": [
+   92.66461,
+   28.06266
+  ]
+ },
+ "low": {
+  "m": 96.5
+ },
+ "km": {
+  "roads": 13497.5,
+  "trails": 991.1,
+  "tracks": 686.0,
+  "streams": 14528.7,
+  "rail": 31.4
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 122,
+ "summits": [
+  {
+   "name": null,
+   "m": 6811.0,
+   "at": [
+    92.66461,
+    28.06266
+   ]
+  },
+  {
+   "name": null,
+   "m": 6499.5,
+   "at": [
+    92.73208,
+    28.05463
+   ]
+  },
+  {
+   "name": null,
+   "m": 6492.0,
+   "at": [
+    92.78787,
+    28.18665
+   ]
+  },
+  {
+   "name": null,
+   "m": 6461.5,
+   "at": [
+    92.81602,
+    28.17848
+   ]
+  },
+  {
+   "name": null,
+   "m": 6457.0,
+   "at": [
+    92.71594,
+    28.05524
+   ]
+  },
+  {
+   "name": null,
+   "m": 6445.0,
+   "at": [
+    92.7259,
+    28.01705
+   ]
+  },
+  {
+   "name": "Gori Chen",
+   "m": 6440.0,
+   "at": [
+    92.38738,
+    27.79496
+   ]
+  },
+  {
+   "name": null,
+   "m": 6377.0,
+   "at": [
+    92.83336,
+    28.17348
+   ]
+  },
+  {
+   "name": null,
+   "m": 6359.5,
+   "at": [
+    92.80692,
+    28.19149
+   ]
+  },
+  {
+   "name": null,
+   "m": 6344.5,
+   "at": [
+    92.84417,
+    28.18014
+   ]
+  }
+ ],
+ "extent_km": [
+  312.6,
+  576.2
+ ],
+ "bounds": [
+  91.5465,
+  26.6508,
+  97.4115,
+  29.4617
+ ],
+ "neighbors": [
+  [
+   "in-as",
+   "Assam",
+   "in"
+  ],
+  [
+   "in-nl",
+   "Nagaland",
+   "in"
+  ],
+  [
+   "mm-11",
+   "Kachin",
+   "mm"
+  ],
+  [
+   "mm-01",
+   "Saigang",
+   "mm"
+  ],
+  [
+   "bt-45",
+   "Samdrup Jongkhar",
+   "bt"
+  ],
+  [
+   "bt-41",
+   "Trashigang",
+   "bt"
+  ],
+  [
+   "bt-ty",
+   "Trashiyangtse",
+   "bt"
+  ]
+ ],
+ "sample": {
+  "name": "Itanagar",
+  "at": [
+   93.62,
+   27.1
+  ]
+ }
+}

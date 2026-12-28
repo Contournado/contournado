@@ -1,0 +1,213 @@
+{
+ "code": "in-br",
+ "name": "Bihar",
+ "wikidata": "Q1165",
+ "capital": [
+  "Patna"
+ ],
+ "area_km2": 94190.6,
+ "population": 103804637,
+ "population_year": "2011",
+ "density_km2": 1102.07,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Araria",
+    "Arwal",
+    "Aurangabad",
+    "Banka",
+    "Begusarai",
+    "Bhagalpur",
+    "Bhojpur",
+    "Buxar",
+    "Darbhanga",
+    "Gaya",
+    "Gopalganj",
+    "Jamui",
+    "Jehanabad",
+    "Kaimur (Bhabua)",
+    "Katihar",
+    "Khagaria",
+    "Kishanganj",
+    "Lakhisarai",
+    "Madhepura",
+    "Madhubani",
+    "Munger",
+    "Muzaffarpur",
+    "Nalanda",
+    "Nawada",
+    "Pashchim Champaran",
+    "Patna",
+    "Purba Champaran",
+    "Purnia",
+    "Rohtas",
+    "Saharsa",
+    "Samastipur",
+    "Saran",
+    "Sheikhpura",
+    "Sheohar",
+    "Sitamarhi",
+    "Siwan",
+    "Supaul",
+    "Vaishali"
+   ]
+  ]
+ ],
+ "mean_m": 80.9,
+ "high": {
+  "m": 877.5,
+  "at": [
+   84.30522,
+   27.38769
+  ]
+ },
+ "low": {
+  "m": 20.5
+ },
+ "km": {
+  "roads": 191511.5,
+  "trails": 815.8,
+  "tracks": 12545.0,
+  "streams": 26766.5,
+  "rail": 6469.1
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": null,
+   "m": 877.5,
+   "at": [
+    84.30522,
+    27.38769
+   ]
+  },
+  {
+   "name": null,
+   "m": 862.5,
+   "at": [
+    84.33354,
+    27.37733
+   ]
+  },
+  {
+   "name": null,
+   "m": 774.0,
+   "at": [
+    84.34676,
+    27.37321
+   ]
+  },
+  {
+   "name": null,
+   "m": 668.5,
+   "at": [
+    85.57981,
+    24.60028
+   ]
+  },
+  {
+   "name": null,
+   "m": 665.0,
+   "at": [
+    84.42006,
+    27.37032
+   ]
+  },
+  {
+   "name": null,
+   "m": 653.5,
+   "at": [
+    85.621,
+    24.68297
+   ]
+  },
+  {
+   "name": null,
+   "m": 646.0,
+   "at": [
+    84.38504,
+    27.37291
+   ]
+  },
+  {
+   "name": null,
+   "m": 641.5,
+   "at": [
+    83.69634,
+    24.55438
+   ]
+  },
+  {
+   "name": null,
+   "m": 638.0,
+   "at": [
+    83.70715,
+    24.57936
+   ]
+  },
+  {
+   "name": null,
+   "m": 636.0,
+   "at": [
+    83.56639,
+    24.55344
+   ]
+  }
+ ],
+ "extent_km": [
+  359.8,
+  498.7
+ ],
+ "bounds": [
+  83.3202,
+  24.2863,
+  88.3005,
+  27.5216
+ ],
+ "neighbors": [
+  [
+   "in-jh",
+   "Jharkhand",
+   "in"
+  ],
+  [
+   "in-up",
+   "Uttar Pradesh",
+   "in"
+  ],
+  [
+   "in-wb",
+   "West Bengal",
+   "in"
+  ],
+  [
+   "np-bagmati",
+   "Bagmati",
+   "np"
+  ],
+  [
+   "np-biratnagar",
+   "Biratnagar",
+   "np"
+  ],
+  [
+   "np-janakpur",
+   "Janakpur",
+   "np"
+  ],
+  [
+   "np-lumbini",
+   "Lumbini",
+   "np"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   83.70715,
+   24.57936
+  ]
+ }
+}

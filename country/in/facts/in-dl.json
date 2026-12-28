@@ -1,0 +1,159 @@
+{
+ "code": "in-dl",
+ "name": "Delhi",
+ "wikidata": "Q9357528",
+ "capital": [
+  "New Delhi"
+ ],
+ "also": "National Capital Territory of Delhi",
+ "area_km2": 1485.1,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Central",
+    "East",
+    "New Delhi",
+    "North ",
+    "North East",
+    "North West",
+    "Shahdara",
+    "South",
+    "South East",
+    "South West",
+    "West"
+   ]
+  ]
+ ],
+ "mean_m": 222.0,
+ "high": {
+  "m": 315.5,
+  "at": [
+   77.20531,
+   28.41125
+  ]
+ },
+ "low": {
+  "m": 194.0
+ },
+ "km": {
+  "roads": 19133.2,
+  "trails": 1006.2,
+  "tracks": 444.6,
+  "streams": 338.6,
+  "rail": 1079.1
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 315.5,
+   "at": [
+    77.20531,
+    28.41125
+   ]
+  },
+  {
+   "name": null,
+   "m": 314.5,
+   "at": [
+    77.21663,
+    28.41004
+   ]
+  },
+  {
+   "name": null,
+   "m": 308.0,
+   "at": [
+    77.17526,
+    28.40566
+   ]
+  },
+  {
+   "name": null,
+   "m": 305.5,
+   "at": [
+    77.21921,
+    28.42333
+   ]
+  },
+  {
+   "name": null,
+   "m": 302.0,
+   "at": [
+    77.22487,
+    28.44144
+   ]
+  },
+  {
+   "name": null,
+   "m": 299.0,
+   "at": [
+    77.22899,
+    28.46258
+   ]
+  },
+  {
+   "name": null,
+   "m": 295.0,
+   "at": [
+    77.12617,
+    28.4579
+   ]
+  },
+  {
+   "name": null,
+   "m": 293.5,
+   "at": [
+    77.24118,
+    28.43752
+   ]
+  },
+  {
+   "name": null,
+   "m": 291.5,
+   "at": [
+    77.12308,
+    28.48581
+   ]
+  },
+  {
+   "name": null,
+   "m": 290.0,
+   "at": [
+    77.12153,
+    28.46967
+   ]
+  }
+ ],
+ "extent_km": [
+  53.3,
+  49.7
+ ],
+ "bounds": [
+  76.8389,
+  28.4047,
+  77.3474,
+  28.8838
+ ],
+ "neighbors": [
+  [
+   "in-hr",
+   "Haryana",
+   "in"
+  ],
+  [
+   "in-up",
+   "Uttar Pradesh",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": "New Delhi",
+  "at": [
+   77.20889,
+   28.61389
+  ]
+ }
+}
