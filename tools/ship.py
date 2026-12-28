@@ -102,6 +102,23 @@ def upload(tag, path):
     raise SystemExit("%s: upload failed four times; the files are kept" % os.path.basename(path))
 
 
+def save(tag, paths):
+    """A copy of our own before anything is uploaded: to <target>/<release>/, where the file work/keep names the target, a
+    folder or an rsync address. Without that file, no copy is made. Without the copy, nothing is uploaded."""
+    try:
+        target = open(os.path.join(WORK, "keep")).read().strip()
+    except FileNotFoundError:
+        return
+    for attempt in range(4):
+        r = subprocess.run(["rsync", "-a", "--mkpath", "--timeout=120", *paths, "%s/%s/" % (target, tag)], capture_output=True, text=True)
+        if r.returncode == 0:
+            say("saved our own copy")
+            return
+        say("  our own copy failed (%s), trying again" % (r.stderr or "").strip()[:80])
+        time.sleep(30 * (attempt + 1))
+    raise SystemExit("our own copy failed four times; not uploaded, the files are kept")
+
+
 def sha(path):
     h = hashlib.sha256()
     with open(path, "rb") as fh:
@@ -190,6 +207,7 @@ def main(code):
     tag = room(c, [os.path.basename(p) for p in files])
     more = tag != tag_of(c)
     release(tag, "Contour lines: " + c["name"] + (", more files (%s)" % tag if more else ""), notes(c))
+    save(tag, files)
     say("uploading", code, "to", tag, "(%.0f MB)" % (sum(os.path.getsize(p) for p in files) / 1e6))
     for p in files:
         upload(tag, p)
