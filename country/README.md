@@ -5,7 +5,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 
 | Folder | Country | Areas | Size | Release | Web page |
 |---|---|---|---|---|---|
-| [af](af/) | Afghanistan | 29 districts | 7.2 GB | [af-v1](https://github.com/Contournado/contournado/releases/tag/af-v1) | https://contournado.com/country/af/ |
+| [af](af/) | Afghanistan | 34 districts | 8.3 GB | [af-v1](https://github.com/Contournado/contournado/releases/tag/af-v1) | https://contournado.com/country/af/ |
 | [al](al/) | Albania | 12 districts | 713 MB | [al-v1](https://github.com/Contournado/contournado/releases/tag/al-v1) | https://contournado.com/country/al/ |
 | [ad](ad/) | Andorra | the whole country | 36 MB | [ad-v1](https://github.com/Contournado/contournado/releases/tag/ad-v1) | https://contournado.com/country/ad/ |
 | [ai](ai/) | Anguilla | the whole country | 1 MB | [ai-v1](https://github.com/Contournado/contournado/releases/tag/ai-v1) | https://contournado.com/country/ai/ |
