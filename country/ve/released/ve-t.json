@@ -1,0 +1,67 @@
+{
+ "code": "ve-t",
+ "name": "Trujillo",
+ "bounds": [
+  -71.09196,
+  8.9521,
+  -69.99592,
+  10.03917
+ ],
+ "made": "2026-12-28",
+ "files": [
+  {
+   "name": "ve-t-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 28862274,
+   "sha256": "76c823f99c0ecb4a3861d806423f89b74c504ece83b4ac7cd2b0c4e72d8f9467"
+  },
+  {
+   "name": "ve-t-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 39026206,
+   "sha256": "ffcefa3c38a5b637681d979cb09cdebf7d67c1b8148c576a630ae07870139fc1"
+  },
+  {
+   "name": "ve-t-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 50877255,
+   "sha256": "44b0a1f6dd59dbdb875cc33c9662bd8c2101b66cbb7930c2141bf851d258d564"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OCHA Venezuela, Instituto Nacional de Estad\u00edstica, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/VEN/ADM1/geoBoundaries-VEN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
