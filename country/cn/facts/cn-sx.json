@@ -1,0 +1,134 @@
+{
+ "code": "cn-sx",
+ "name": "Shanxi",
+ "wikidata": "Q46913",
+ "capital": [
+  "Taiyuan"
+ ],
+ "area_km2": 156712.1,
+ "population": 34915616,
+ "population_year": "2020",
+ "density_km2": 222.8,
+ "mean_m": 1157.7,
+ "high": {
+  "m": 3061.0,
+  "at": [
+   113.56679,
+   39.08057
+  ],
+  "name": "Mount Wutai",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 257.0
+ },
+ "km": {
+  "roads": 115924.4,
+  "trails": 2353.0,
+  "tracks": 3825.3,
+  "streams": 15272.7,
+  "rail": 11306.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 164,
+ "summits": [
+  {
+   "name": "Mount Wutai",
+   "m": 3061.0,
+   "at": [
+    113.56679,
+    39.08057
+   ]
+  },
+  {
+   "name": null,
+   "m": 2905.0,
+   "at": [
+    113.55752,
+    39.09456
+   ]
+  },
+  {
+   "name": "Mount Wutai Shan Central Terrace",
+   "m": 2898.5,
+   "at": [
+    113.53074,
+    39.04658
+   ]
+  },
+  {
+   "name": "Mount Guandi",
+   "m": 2817.5,
+   "at": [
+    111.49158,
+    37.89835
+   ]
+  },
+  {
+   "name": "Wanghai Peak Wutai Shan East Terrace",
+   "m": 2794.5,
+   "at": [
+    113.6612,
+    39.04125
+   ]
+  },
+  {
+   "name": null,
+   "m": 2790.5,
+   "at": [
+    113.54173,
+    39.05898
+   ]
+  },
+  {
+   "name": "Heye Ping",
+   "m": 2783.0,
+   "at": [
+    111.83833,
+    38.7275
+   ]
+  },
+  {
+   "name": "Mount Wutai Shan West Terrace",
+   "m": 2775.5,
+   "at": [
+    113.49023,
+    39.03765
+   ]
+  },
+  {
+   "name": null,
+   "m": 2760.5,
+   "at": [
+    111.84211,
+    38.71397
+   ]
+  },
+  {
+   "name": null,
+   "m": 2754.0,
+   "at": [
+    113.51495,
+    39.08123
+   ]
+  }
+ ],
+ "extent_km": [
+  685.1,
+  381.8
+ ],
+ "bounds": [
+  110.2303,
+  34.5841,
+  114.5629,
+  40.745
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Mount Wutai",
+  "at": [
+   113.56679,
+   39.08057
+  ]
+ }
+}
