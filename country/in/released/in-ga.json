@@ -1,0 +1,67 @@
+{
+ "code": "in-ga",
+ "name": "Goa",
+ "bounds": [
+  73.67538,
+  14.90064,
+  74.3365,
+  15.80076
+ ],
+ "made": "2026-12-28",
+ "files": [
+  {
+   "name": "in-ga-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 7094674,
+   "sha256": "aaf533623bff608eb5480118de481e10556887beabe3bd4ef54eecfd374019dc"
+  },
+  {
+   "name": "in-ga-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 9765508,
+   "sha256": "f1bdd21bc4028f39bbf33fe51e8c09340c717182326203fa17d754a9a06c991e"
+  },
+  {
+   "name": "in-ga-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 27278128,
+   "sha256": "082b570c5556dd16340995e541d0a98829ad80b6debc0f79b2226b4aaf1709e8"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "DataMeet India community, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution 2.5 India (CC BY 2.5 IN)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM1/geoBoundaries-IND-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}

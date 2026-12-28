@@ -1,0 +1,67 @@
+{
+ "code": "in-ar",
+ "name": "Arunachal Pradesh",
+ "bounds": [
+  91.54646,
+  26.65084,
+  97.4115,
+  29.46173
+ ],
+ "made": "2026-12-28",
+ "files": [
+  {
+   "name": "in-ar-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 467086358,
+   "sha256": "b44383a9d390751520b6e8203b6bab49bb68a32dc757e340e78116106198d3bb"
+  },
+  {
+   "name": "in-ar-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 666344371,
+   "sha256": "c3a707d32208a9de0ae4d86493514a78249918f7067f788aab359792e35527b7"
+  },
+  {
+   "name": "in-ar-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 405090394,
+   "sha256": "c137858a9b48c9e9755a91501568e831daf755580d643ad061d6cba39e53b9f4"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "DataMeet India community, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution 2.5 India (CC BY 2.5 IN)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM1/geoBoundaries-IND-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
