@@ -1,0 +1,175 @@
+{
+ "code": "ve-g",
+ "name": "Carabobo",
+ "wikidata": "Q191186",
+ "capital": [
+  "Valencia"
+ ],
+ "area_km2": 5051.1,
+ "population": 2843161,
+ "population_year": "2016",
+ "density_km2": 562.88,
+ "subdivisions": [
+  [
+   "Municipios",
+   [
+    "Bejuma",
+    "Carlos Arvelo",
+    "Diego Ibarra",
+    "Guacara",
+    "Juan José Mora",
+    "Libertador",
+    "Los Guayos",
+    "Miranda",
+    "Montalbán",
+    "Naguanagua",
+    "Puerto Cabello",
+    "San Diego",
+    "San Joaquín",
+    "Valencia"
+   ]
+  ]
+ ],
+ "mean_m": 591.8,
+ "high": {
+  "m": 1987.0,
+  "at": [
+   -67.93765,
+   10.36195
+  ],
+  "name": "Cerro Cobalonga"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 8063.5,
+  "trails": 322.3,
+  "tracks": 341.9,
+  "streams": 703.8,
+  "rail": 57.6
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 306,
+ "summits": [
+  {
+   "name": "Cerro Cobalonga",
+   "m": 1987.0,
+   "at": [
+    -67.93765,
+    10.36195
+   ]
+  },
+  {
+   "name": null,
+   "m": 1860.5,
+   "at": [
+    -67.51742,
+    9.87746
+   ]
+  },
+  {
+   "name": null,
+   "m": 1846.0,
+   "at": [
+    -67.94452,
+    10.34776
+   ]
+  },
+  {
+   "name": "Pico Vigirima",
+   "m": 1845.0,
+   "at": [
+    -67.83671,
+    10.34084
+   ]
+  },
+  {
+   "name": null,
+   "m": 1824.0,
+   "at": [
+    -67.73904,
+    10.34287
+   ]
+  },
+  {
+   "name": "Cumbre de Capotillo",
+   "m": 1788.0,
+   "at": [
+    -68.36354,
+    10.2466
+   ]
+  },
+  {
+   "name": "Cumbre de Chirgua",
+   "m": 1764.0,
+   "at": [
+    -68.17403,
+    10.32429
+   ]
+  },
+  {
+   "name": "Cumbre de Paragüito",
+   "m": 1745.0,
+   "at": [
+    -68.3323,
+    10.26467
+   ]
+  },
+  {
+   "name": null,
+   "m": 1712.0,
+   "at": [
+    -68.20664,
+    10.29642
+   ]
+  },
+  {
+   "name": "Cerro El Novillo",
+   "m": 1711.0,
+   "at": [
+    -67.96752,
+    10.33442
+   ]
+  }
+ ],
+ "extent_km": [
+  85.9,
+  99.8
+ ],
+ "bounds": [
+  -68.4278,
+  9.8113,
+  -67.5171,
+  10.5835
+ ],
+ "neighbors": [
+  [
+   "ve-d",
+   "Aragua",
+   "ve"
+  ],
+  [
+   "ve-h",
+   "Cojedes",
+   "ve"
+  ],
+  [
+   "ve-j",
+   "Guárico",
+   "ve"
+  ],
+  [
+   "ve-u",
+   "Yaracuy",
+   "ve"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -67.94452,
+   10.34776
+  ]
+ }
+}

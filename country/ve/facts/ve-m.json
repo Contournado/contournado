@@ -1,0 +1,187 @@
+{
+ "code": "ve-m",
+ "name": "Miranda",
+ "wikidata": "Q191174",
+ "capital": [
+  "Los Teques"
+ ],
+ "area_km2": 8896.0,
+ "population": 2675165,
+ "population_year": "2011",
+ "density_km2": 300.72,
+ "subdivisions": [
+  [
+   "Municipios",
+   [
+    "Acevedo",
+    "Andrés Bello",
+    "Baruta",
+    "Brión",
+    "Buroz",
+    "Carrizal",
+    "Chacao",
+    "Cristóbal Rojas",
+    "EL Hatillo",
+    "Guaicaipuro",
+    "Independencia",
+    "Lander",
+    "Los Salias",
+    "Paz Castillo",
+    "Pedro Gual",
+    "Plaza",
+    "Páez",
+    "Simón Bolívar",
+    "Sucre",
+    "Urdaneta",
+    "Zamora"
+   ]
+  ]
+ ],
+ "mean_m": 442.4,
+ "high": {
+  "m": 2748.5,
+  "at": [
+   -66.78271,
+   10.54292
+  ],
+  "name": "Naiguata Peak"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 9515.4,
+  "trails": 480.7,
+  "tracks": 360.8,
+  "streams": 1666.1,
+  "rail": 70.4
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 583,
+ "summits": [
+  {
+   "name": "Naiguata Peak",
+   "m": 2748.5,
+   "at": [
+    -66.78271,
+    10.54292
+   ]
+  },
+  {
+   "name": "Pico Oriental",
+   "m": 2630.5,
+   "at": [
+    -66.83919,
+    10.53785
+   ]
+  },
+  {
+   "name": "Pico Occidental",
+   "m": 2473.0,
+   "at": [
+    -66.85601,
+    10.54241
+   ]
+  },
+  {
+   "name": "Topo Pan de Azúcar",
+   "m": 2371.0,
+   "at": [
+    -67.2177,
+    10.41227
+   ]
+  },
+  {
+   "name": "Pico Izcaragua",
+   "m": 2340.0,
+   "at": [
+    -66.69225,
+    10.54308
+   ]
+  },
+  {
+   "name": null,
+   "m": 2338.5,
+   "at": [
+    -66.81499,
+    10.54798
+   ]
+  },
+  {
+   "name": null,
+   "m": 2322.5,
+   "at": [
+    -67.20534,
+    10.42172
+   ]
+  },
+  {
+   "name": null,
+   "m": 2288.5,
+   "at": [
+    -66.71199,
+    10.53971
+   ]
+  },
+  {
+   "name": "Topo El Guamal",
+   "m": 2223.0,
+   "at": [
+    -67.20191,
+    10.39217
+   ]
+  },
+  {
+   "name": "Cerro El Palmar",
+   "m": 2167.0,
+   "at": [
+    -67.19916,
+    10.37968
+   ]
+  }
+ ],
+ "extent_km": [
+  79.5,
+  196.3
+ ],
+ "bounds": [
+  -67.2205,
+  9.9351,
+  -65.428,
+  10.6499
+ ],
+ "neighbors": [
+  [
+   "ve-b",
+   "Anzoátegui",
+   "ve"
+  ],
+  [
+   "ve-d",
+   "Aragua",
+   "ve"
+  ],
+  [
+   "ve-a",
+   "Distrito Capital",
+   "ve"
+  ],
+  [
+   "ve-j",
+   "Guárico",
+   "ve"
+  ],
+  [
+   "ve-x",
+   "La Guaira",
+   "ve"
+  ]
+ ],
+ "sample": {
+  "name": "Naiguata Peak",
+  "at": [
+   -66.78271,
+   10.54292
+  ]
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "code": "ve-z",
+ "name": "Amazonas",
+ "wikidata": "Q170453",
+ "capital": [
+  "Puerto Ayacucho"
+ ],
+ "area_km2": 180065.7,
+ "population": 176614,
+ "population_year": "2023",
+ "density_km2": 0.98,
+ "subdivisions": [
+  [
+   "Municipios",
+   [
+    "Autónomo Alto Orinoco",
+    "Autónomo Atabapo",
+    "Autónomo Atures",
+    "Autónomo Autana",
+    "Autónomo Manapiare",
+    "Autónomo Maroa",
+    "Autónomo Río Negro"
+   ]
+  ]
+ ],
+ "mean_m": 392.2,
+ "high": {
+  "m": 2820.5,
+  "at": [
+   -65.40839,
+   3.66341
+  ]
+ },
+ "low": {
+  "m": 40.0
+ },
+ "km": {
+  "roads": 954.5,
+  "trails": 119.3,
+  "tracks": 472.0,
+  "streams": 17823.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 124,
+ "summits": [
+  {
+   "name": null,
+   "m": 2820.5,
+   "at": [
+    -65.40839,
+    3.66341
+   ]
+  },
+  {
+   "name": null,
+   "m": 2808.0,
+   "at": [
+    -65.37423,
+    3.6211
+   ]
+  },
+  {
+   "name": null,
+   "m": 2767.5,
+   "at": [
+    -65.47259,
+    3.8318
+   ]
+  },
+  {
+   "name": "Pico Phelps",
+   "m": 2757.5,
+   "at": [
+    -66.00423,
+    0.80687
+   ]
+  },
+  {
+   "name": null,
+   "m": 2742.0,
+   "at": [
+    -65.38985,
+    3.63155
+   ]
+  },
+  {
+   "name": null,
+   "m": 2646.5,
+   "at": [
+    -65.46813,
+    3.66873
+   ]
+  },
+  {
+   "name": null,
+   "m": 2618.5,
+   "at": [
+    -65.93917,
+    0.83536
+   ]
+  },
+  {
+   "name": null,
+   "m": 2602.0,
+   "at": [
+    -65.46556,
+    3.73382
+   ]
+  },
+  {
+   "name": null,
+   "m": 2573.0,
+   "at": [
+    -66.03101,
+    0.8139
+   ]
+  },
+  {
+   "name": null,
+   "m": 2519.0,
+   "at": [
+    -66.03204,
+    0.80343
+   ]
+  }
+ ],
+ "extent_km": [
+  618.6,
+  501.7
+ ],
+ "bounds": [
+  -67.8641,
+  0.6346,
+  -63.3495,
+  6.1974
+ ],
+ "neighbors": [
+  [
+   "ve-f",
+   "Bolívar",
+   "ve"
+  ],
+  [
+   "br-am",
+   "Amazonas",
+   "br"
+  ],
+  [
+   "co-guainia",
+   "Guainía",
+   "co"
+  ],
+  [
+   "br-rr",
+   "Roraima",
+   "br"
+  ],
+  [
+   "co-vichada",
+   "Vichada",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -65.40839,
+   3.66341
+  ]
+ }
+}

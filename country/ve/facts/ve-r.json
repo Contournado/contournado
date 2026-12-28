@@ -1,0 +1,165 @@
+{
+ "code": "ve-r",
+ "name": "Sucre",
+ "wikidata": "Q205824",
+ "capital": [
+  "Cumaná"
+ ],
+ "area_km2": 11087.2,
+ "population": 896291,
+ "population_year": "2011",
+ "density_km2": 80.84,
+ "subdivisions": [
+  [
+   "Municipios",
+   [
+    "Andrés Eloy Blanco",
+    "Andrés Mata",
+    "Arismendi",
+    "Benítez",
+    "Bermúdez",
+    "Bolívar",
+    "Cajigal",
+    "Cruz Salmerón Acosta",
+    "Libertador",
+    "Mariño",
+    "Mejía",
+    "Montes",
+    "Ribero",
+    "Sucre",
+    "Valdez"
+   ]
+  ]
+ ],
+ "mean_m": 298.3,
+ "high": {
+  "m": 2587.5,
+  "at": [
+   -63.95682,
+   10.08472
+  ]
+ },
+ "low": {
+  "m": -3.5
+ },
+ "km": {
+  "roads": 4765.8,
+  "trails": 559.6,
+  "tracks": 766.9,
+  "streams": 1728.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 466,
+ "summits": [
+  {
+   "name": null,
+   "m": 2587.5,
+   "at": [
+    -63.95682,
+    10.08472
+   ]
+  },
+  {
+   "name": "Cerro Turimiquire",
+   "m": 2570.5,
+   "at": [
+    -63.87443,
+    10.11667
+   ]
+  },
+  {
+   "name": null,
+   "m": 2483.0,
+   "at": [
+    -63.88627,
+    10.09993
+   ]
+  },
+  {
+   "name": "Cerro Peonia",
+   "m": 2432.5,
+   "at": [
+    -63.98721,
+    10.11396
+   ]
+  },
+  {
+   "name": null,
+   "m": 2430.0,
+   "at": [
+    -64.16883,
+    10.07222
+   ]
+  },
+  {
+   "name": null,
+   "m": 2396.5,
+   "at": [
+    -64.0533,
+    10.09858
+   ]
+  },
+  {
+   "name": null,
+   "m": 2394.0,
+   "at": [
+    -63.93279,
+    10.08472
+   ]
+  },
+  {
+   "name": null,
+   "m": 2358.0,
+   "at": [
+    -63.90275,
+    10.1121
+   ]
+  },
+  {
+   "name": null,
+   "m": 2357.5,
+   "at": [
+    -63.99905,
+    10.10957
+   ]
+  },
+  {
+   "name": "Cerro La Culata",
+   "m": 2291.5,
+   "at": [
+    -63.97862,
+    10.12782
+   ]
+  }
+ ],
+ "extent_km": [
+  81.5,
+  293.8
+ ],
+ "bounds": [
+  -64.5307,
+  10.0327,
+  -61.8474,
+  10.7653
+ ],
+ "neighbors": [
+  [
+   "ve-b",
+   "Anzoátegui",
+   "ve"
+  ],
+  [
+   "ve-n",
+   "Monagas",
+   "ve"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -63.95682,
+   10.08472
+  ]
+ }
+}

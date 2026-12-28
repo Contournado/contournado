@@ -1,0 +1,196 @@
+{
+ "code": "ve-j",
+ "name": "Guárico",
+ "wikidata": "Q202075",
+ "capital": [
+  "San Juan de Los Morros"
+ ],
+ "area_km2": 64861.4,
+ "population": 964264,
+ "population_year": "2018",
+ "density_km2": 14.87,
+ "subdivisions": [
+  [
+   "Municipios",
+   [
+    "Camaguán",
+    "Chaguaramas",
+    "El Socorro",
+    "Francisco de Miranda",
+    "José Félix Ribas",
+    "José Tadeo Monagas",
+    "Juan Germán Roscio",
+    "Julián Mellado",
+    "Las Mercedes",
+    "Leonardo Infante",
+    "Ortíz",
+    "San Gerónimo de Guayabal",
+    "San José de Guaribe",
+    "Santa María de Ipire",
+    "Zaraza"
+   ]
+  ]
+ ],
+ "mean_m": 130.9,
+ "high": {
+  "m": 1921.0,
+  "at": [
+   -67.51519,
+   9.87035
+  ],
+  "name": "Cerro Platillón Natural Monument"
+ },
+ "low": {
+  "m": 21.0
+ },
+ "km": {
+  "roads": 11828.9,
+  "trails": 66.2,
+  "tracks": 4312.4,
+  "streams": 7316.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 431,
+ "summits": [
+  {
+   "name": "Cerro Platillón Natural Monument",
+   "m": 1921.0,
+   "at": [
+    -67.51519,
+    9.87035
+   ]
+  },
+  {
+   "name": null,
+   "m": 1562.0,
+   "at": [
+    -67.52,
+    9.892
+   ]
+  },
+  {
+   "name": null,
+   "m": 1513.0,
+   "at": [
+    -66.38051,
+    10.03943
+   ]
+  },
+  {
+   "name": "Topo Palo Negro",
+   "m": 1510.5,
+   "at": [
+    -67.55038,
+    9.89521
+   ]
+  },
+  {
+   "name": null,
+   "m": 1492.5,
+   "at": [
+    -66.35339,
+    10.02641
+   ]
+  },
+  {
+   "name": null,
+   "m": 1488.0,
+   "at": [
+    -66.36661,
+    10.02912
+   ]
+  },
+  {
+   "name": "Topo Los Bueyes",
+   "m": 1450.0,
+   "at": [
+    -67.56515,
+    9.90468
+   ]
+  },
+  {
+   "name": "Cerro San Antonio",
+   "m": 1443.0,
+   "at": [
+    -66.35751,
+    9.9904
+   ]
+  },
+  {
+   "name": "Cerro Guatopo",
+   "m": 1441.5,
+   "at": [
+    -66.41175,
+    10.03757
+   ]
+  },
+  {
+   "name": null,
+   "m": 1435.0,
+   "at": [
+    -67.54163,
+    9.88337
+   ]
+  }
+ ],
+ "extent_km": [
+  268.8,
+  358.2
+ ],
+ "bounds": [
+  -68.0305,
+  7.6231,
+  -64.7744,
+  10.0405
+ ],
+ "neighbors": [
+  [
+   "ve-b",
+   "Anzoátegui",
+   "ve"
+  ],
+  [
+   "ve-c",
+   "Apure",
+   "ve"
+  ],
+  [
+   "ve-d",
+   "Aragua",
+   "ve"
+  ],
+  [
+   "ve-e",
+   "Barinas",
+   "ve"
+  ],
+  [
+   "ve-f",
+   "Bolívar",
+   "ve"
+  ],
+  [
+   "ve-g",
+   "Carabobo",
+   "ve"
+  ],
+  [
+   "ve-h",
+   "Cojedes",
+   "ve"
+  ],
+  [
+   "ve-m",
+   "Miranda",
+   "ve"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Platillón Natural Monument",
+  "at": [
+   -67.51519,
+   9.87035
+  ]
+ }
+}

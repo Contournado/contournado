@@ -1,0 +1,151 @@
+{
+ "code": "ve-o",
+ "name": "Nueva Esparta",
+ "wikidata": "Q204876",
+ "capital": [
+  "La Asunción"
+ ],
+ "area_km2": 1025.7,
+ "population": 491610,
+ "population_year": "2011",
+ "density_km2": 479.27,
+ "subdivisions": [
+  [
+   "Municipios",
+   [
+    "Antolín del Campo",
+    "Arismendi",
+    "Díaz",
+    "García",
+    "Gómez",
+    "Maneiro",
+    "Marcano",
+    "Mariño",
+    "Península de Macanao",
+    "Tubores",
+    "Villalba"
+   ]
+  ]
+ ],
+ "mean_m": 76.3,
+ "high": {
+  "m": 908.5,
+  "at": [
+   -63.91288,
+   10.99706
+  ],
+  "name": "Cerro El Copey"
+ },
+ "low": {
+  "m": -4.0
+ },
+ "km": {
+  "roads": 2353.1,
+  "trails": 235.6,
+  "tracks": 702.1,
+  "streams": 123.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 75,
+ "summits": [
+  {
+   "name": "Cerro El Copey",
+   "m": 908.5,
+   "at": [
+    -63.91288,
+    10.99706
+   ]
+  },
+  {
+   "name": "Cerro Palma Real",
+   "m": 881.0,
+   "at": [
+    -63.90069,
+    11.01104
+   ]
+  },
+  {
+   "name": null,
+   "m": 804.0,
+   "at": [
+    -63.92816,
+    10.99436
+   ]
+  },
+  {
+   "name": "Cerro Macanao",
+   "m": 739.5,
+   "at": [
+    -64.31542,
+    11.00178
+   ]
+  },
+  {
+   "name": "Cerro Guaraguao",
+   "m": 715.5,
+   "at": [
+    -64.27646,
+    11.00397
+   ]
+  },
+  {
+   "name": "Cerro Las Guacharacas",
+   "m": 688.0,
+   "at": [
+    -63.88558,
+    11.10775
+   ]
+  },
+  {
+   "name": "Cerro Riso Blanco",
+   "m": 677.5,
+   "at": [
+    -64.30203,
+    11.00346
+   ]
+  },
+  {
+   "name": "Cerro Matasiete",
+   "m": 663.5,
+   "at": [
+    -63.84301,
+    11.06327
+   ]
+  },
+  {
+   "name": "Cerro Concorvado",
+   "m": 649.5,
+   "at": [
+    -64.28796,
+    10.9984
+   ]
+  },
+  {
+   "name": "Topo Guacuco",
+   "m": 575.5,
+   "at": [
+    -63.84112,
+    11.04727
+   ]
+  }
+ ],
+ "extent_km": [
+  50.0,
+  69.2
+ ],
+ "bounds": [
+  -64.4096,
+  10.7301,
+  -63.7764,
+  11.18
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Cerro El Copey",
+  "at": [
+   -63.91288,
+   10.99706
+  ]
+ }
+}

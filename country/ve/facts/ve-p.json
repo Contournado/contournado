@@ -1,0 +1,174 @@
+{
+ "code": "ve-p",
+ "name": "Portuguesa",
+ "wikidata": "Q205784",
+ "capital": [
+  "Guanare"
+ ],
+ "area_km2": 17425.3,
+ "population": 876496,
+ "population_year": "2011",
+ "density_km2": 50.3,
+ "subdivisions": [
+  [
+   "Municipios",
+   [
+    "Agua Blanca",
+    "Araure",
+    "Esteller",
+    "Guanare",
+    "Guanarito",
+    "Monseñor José Vicente de Unda",
+    "Ospino",
+    "Papelón",
+    "Páez",
+    "San Genaro de Boconoito",
+    "San Rafael de Onoto",
+    "Santa Rosalía",
+    "Sucre",
+    "Turén"
+   ]
+  ]
+ ],
+ "mean_m": 216.9,
+ "high": {
+  "m": 2577.0,
+  "at": [
+   -70.11329,
+   9.30196
+  ]
+ },
+ "low": {
+  "m": 62.5
+ },
+ "km": {
+  "roads": 11420.4,
+  "trails": 76.4,
+  "tracks": 5148.0,
+  "streams": 4816.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 259,
+ "summits": [
+  {
+   "name": null,
+   "m": 2577.0,
+   "at": [
+    -70.11329,
+    9.30196
+   ]
+  },
+  {
+   "name": null,
+   "m": 2214.0,
+   "at": [
+    -69.9509,
+    9.55462
+   ]
+  },
+  {
+   "name": null,
+   "m": 2176.0,
+   "at": [
+    -69.98866,
+    9.51416
+   ]
+  },
+  {
+   "name": null,
+   "m": 2175.0,
+   "at": [
+    -69.9751,
+    9.53837
+   ]
+  },
+  {
+   "name": null,
+   "m": 2125.0,
+   "at": [
+    -70.0139,
+    9.48369
+   ]
+  },
+  {
+   "name": null,
+   "m": 2104.5,
+   "at": [
+    -70.01252,
+    9.49689
+   ]
+  },
+  {
+   "name": null,
+   "m": 2047.5,
+   "at": [
+    -70.08325,
+    9.33669
+   ]
+  },
+  {
+   "name": null,
+   "m": 2006.5,
+   "at": [
+    -69.74507,
+    9.43932
+   ]
+  },
+  {
+   "name": "Cerro El Chorro",
+   "m": 1961.0,
+   "at": [
+    -69.73065,
+    9.43577
+   ]
+  },
+  {
+   "name": null,
+   "m": 1906.0,
+   "at": [
+    -69.73872,
+    9.41392
+   ]
+  }
+ ],
+ "extent_km": [
+  195.1,
+  185.9
+ ],
+ "bounds": [
+  -70.2021,
+  8.0912,
+  -68.5115,
+  9.8459
+ ],
+ "neighbors": [
+  [
+   "ve-e",
+   "Barinas",
+   "ve"
+  ],
+  [
+   "ve-h",
+   "Cojedes",
+   "ve"
+  ],
+  [
+   "ve-k",
+   "Lara",
+   "ve"
+  ],
+  [
+   "ve-t",
+   "Trujillo",
+   "ve"
+  ]
+ ],
+ "sample": {
+  "name": "Guanare",
+  "at": [
+   -69.74889,
+   9.04361
+  ]
+ }
+}

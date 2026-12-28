@@ -1,0 +1,197 @@
+{
+ "code": "ve-f",
+ "name": "Bolívar",
+ "wikidata": "Q191164",
+ "capital": [
+  "Ciudad Bolívar"
+ ],
+ "area_km2": 250723.8,
+ "population": 2069064,
+ "population_year": "2015",
+ "density_km2": 8.25,
+ "subdivisions": [
+  [
+   "Municipios",
+   [
+    "Caroní",
+    "Cedeño",
+    "El Callao",
+    "Gran Sabana",
+    "Heres",
+    "Padre Pedro Chien",
+    "Piar",
+    "Raúl Leoni",
+    "Roscio",
+    "Sifontes",
+    "Sucre"
+   ]
+  ]
+ ],
+ "mean_m": 447.3,
+ "high": {
+  "m": 2693.0,
+  "at": [
+   -61.02279,
+   5.44367
+  ],
+  "name": "Kurawí Tepuy"
+ },
+ "low": {
+  "m": 3.0
+ },
+ "km": {
+  "roads": 13041.8,
+  "trails": 4827.2,
+  "tracks": 11511.2,
+  "streams": 39688.9,
+  "rail": 286.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 3722,
+ "summits": [
+  {
+   "name": "Kurawí Tepuy",
+   "m": 2693.0,
+   "at": [
+    -61.02279,
+    5.44367
+   ]
+  },
+  {
+   "name": null,
+   "m": 2671.5,
+   "at": [
+    -62.07902,
+    5.37001
+   ]
+  },
+  {
+   "name": null,
+   "m": 2648.0,
+   "at": [
+    -62.10048,
+    5.34267
+   ]
+  },
+  {
+   "name": "Murey Tepuy",
+   "m": 2640.5,
+   "at": [
+    -62.07044,
+    5.42351
+   ]
+  },
+  {
+   "name": null,
+   "m": 2635.5,
+   "at": [
+    -62.04692,
+    5.34557
+   ]
+  },
+  {
+   "name": null,
+   "m": 2611.5,
+   "at": [
+    -62.06992,
+    5.40112
+   ]
+  },
+  {
+   "name": "Sarvén Tepuy",
+   "m": 2611.0,
+   "at": [
+    -62.0682,
+    5.30575
+   ]
+  },
+  {
+   "name": null,
+   "m": 2604.5,
+   "at": [
+    -62.07868,
+    5.30643
+   ]
+  },
+  {
+   "name": "Ilú Tepuy",
+   "m": 2584.5,
+   "at": [
+    -61.01901,
+    5.41769
+   ]
+  },
+  {
+   "name": null,
+   "m": 2584.0,
+   "at": [
+    -62.18614,
+    5.40522
+   ]
+  }
+ ],
+ "extent_km": [
+  544.1,
+  793.6
+ ],
+ "bounds": [
+  -67.44,
+  3.5505,
+  -60.272,
+  8.4434
+ ],
+ "neighbors": [
+  [
+   "ve-z",
+   "Amazonas",
+   "ve"
+  ],
+  [
+   "ve-b",
+   "Anzoátegui",
+   "ve"
+  ],
+  [
+   "ve-c",
+   "Apure",
+   "ve"
+  ],
+  [
+   "ve-y",
+   "Delta Amacuro",
+   "ve"
+  ],
+  [
+   "ve-j",
+   "Guárico",
+   "ve"
+  ],
+  [
+   "ve-n",
+   "Monagas",
+   "ve"
+  ],
+  [
+   "gy-ba",
+   "Barina-Waini",
+   "gy"
+  ],
+  [
+   "gy-cu",
+   "Cuyuni-Mazaruni",
+   "gy"
+  ],
+  [
+   "br-rr",
+   "Roraima",
+   "br"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -62.07902,
+   5.37001
+  ]
+ }
+}

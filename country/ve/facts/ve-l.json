@@ -1,0 +1,184 @@
+{
+ "code": "ve-l",
+ "name": "Mérida",
+ "wikidata": "Q165582",
+ "capital": [
+  "Mérida"
+ ],
+ "area_km2": 11856.7,
+ "population": 828592,
+ "population_year": "2011",
+ "density_km2": 69.88,
+ "subdivisions": [
+  [
+   "Municipios",
+   [
+    "Alberto Adriani",
+    "Andrés Bello",
+    "Antonio Pinto Salinas",
+    "Aricagua",
+    "Arzobispo Chacón",
+    "Campo Elías",
+    "Caracciolo Parra Olmedo",
+    "Cardenal Quintero",
+    "Guaraque",
+    "Julio César Salas",
+    "Justo Briceño",
+    "Libertador",
+    "Miranda",
+    "Obispo Ramos de Lora",
+    "Padre Noguera",
+    "Pueblo Llano",
+    "Rangel",
+    "Rivas Dávila",
+    "Santos Marquina",
+    "Sucre",
+    "Tovar",
+    "Tulio Febres Cordero",
+    "Zea"
+   ]
+  ]
+ ],
+ "mean_m": 1981.5,
+ "high": {
+  "m": 4872.5,
+  "at": [
+   -70.99648,
+   8.54953
+  ],
+  "name": "Pico Humboldt"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5497.8,
+  "trails": 711.8,
+  "tracks": 840.0,
+  "streams": 1733.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 504,
+ "summits": [
+  {
+   "name": "Pico Humboldt",
+   "m": 4872.5,
+   "at": [
+    -70.99648,
+    8.54953
+   ]
+  },
+  {
+   "name": "Pico Carmen",
+   "m": 4843.5,
+   "at": [
+    -71.0497,
+    8.54002
+   ]
+  },
+  {
+   "name": "Pico La Concha",
+   "m": 4843.0,
+   "at": [
+    -71.0267,
+    8.5553
+   ]
+  },
+  {
+   "name": "Pico Bonpland",
+   "m": 4839.0,
+   "at": [
+    -71.00352,
+    8.54274
+   ]
+  },
+  {
+   "name": "Pico Piedras Blancas",
+   "m": 4711.5,
+   "at": [
+    -70.95168,
+    8.8587
+   ]
+  },
+  {
+   "name": "Pico Los Nevados",
+   "m": 4689.5,
+   "at": [
+    -70.9213,
+    8.86463
+   ]
+  },
+  {
+   "name": "Pico Pan de Azúcar",
+   "m": 4676.0,
+   "at": [
+    -71.00112,
+    8.81035
+   ]
+  },
+  {
+   "name": "Pico El León",
+   "m": 4667.5,
+   "at": [
+    -71.10137,
+    8.51117
+   ]
+  },
+  {
+   "name": "Pico El Toro",
+   "m": 4662.5,
+   "at": [
+    -71.09021,
+    8.53018
+   ]
+  },
+  {
+   "name": "Pico Agua Blanca Oriental",
+   "m": 4634.0,
+   "at": [
+    -71.02344,
+    8.80849
+   ]
+  }
+ ],
+ "extent_km": [
+  170.8,
+  151.0
+ ],
+ "bounds": [
+  -71.9151,
+  7.662,
+  -70.5436,
+  9.1979
+ ],
+ "neighbors": [
+  [
+   "ve-e",
+   "Barinas",
+   "ve"
+  ],
+  [
+   "ve-t",
+   "Trujillo",
+   "ve"
+  ],
+  [
+   "ve-s",
+   "Táchira",
+   "ve"
+  ],
+  [
+   "ve-v",
+   "Zulia",
+   "ve"
+  ]
+ ],
+ "sample": {
+  "name": "Pico Humboldt",
+  "at": [
+   -70.99648,
+   8.54953
+  ]
+ }
+}

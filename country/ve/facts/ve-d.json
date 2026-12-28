@@ -1,0 +1,178 @@
+{
+ "code": "ve-d",
+ "name": "Aragua",
+ "wikidata": "Q190687",
+ "capital": [
+  "Maracay"
+ ],
+ "area_km2": 7118.6,
+ "population": 1839075,
+ "population_year": "2017",
+ "density_km2": 258.35,
+ "subdivisions": [
+  [
+   "Municipios",
+   [
+    "Bolívar",
+    "Camatagua",
+    "Francisco Linares Alcántara",
+    "Girardot",
+    "José Félix Ribas",
+    "José Rafael Revenga",
+    "José Ángel Lamas",
+    "Libertador",
+    "Mario Briceño Iragorry",
+    "San Casimiro",
+    "San Sebastián",
+    "Santiago Mariño",
+    "Santos Michelena",
+    "Sucre",
+    "Tovar",
+    "Urdaneta",
+    "Zamora"
+   ]
+  ]
+ ],
+ "mean_m": 576.7,
+ "high": {
+  "m": 2434.5,
+  "at": [
+   -67.42919,
+   10.37664
+  ],
+  "name": "Topo El Cenizo"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 6354.0,
+  "trails": 241.8,
+  "tracks": 511.8,
+  "streams": 1098.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 509,
+ "summits": [
+  {
+   "name": "Topo El Cenizo",
+   "m": 2434.5,
+   "at": [
+    -67.42919,
+    10.37664
+   ]
+  },
+  {
+   "name": "Pico Codazzi",
+   "m": 2419.0,
+   "at": [
+    -67.30954,
+    10.41244
+   ]
+  },
+  {
+   "name": "Topo Monte Oscuro",
+   "m": 2414.5,
+   "at": [
+    -67.39726,
+    10.39336
+   ]
+  },
+  {
+   "name": "La Mesa de Brasén",
+   "m": 2412.5,
+   "at": [
+    -67.41923,
+    10.38002
+   ]
+  },
+  {
+   "name": "Pico Cogollal",
+   "m": 2401.0,
+   "at": [
+    -67.38799,
+    10.39403
+   ]
+  },
+  {
+   "name": "Topo Buena Vista",
+   "m": 2388.0,
+   "at": [
+    -67.33323,
+    10.40399
+   ]
+  },
+  {
+   "name": "Topo San Luis",
+   "m": 2361.5,
+   "at": [
+    -67.35486,
+    10.3893
+   ]
+  },
+  {
+   "name": "Pico La Mesa",
+   "m": 2321.5,
+   "at": [
+    -67.6357,
+    10.37647
+   ]
+  },
+  {
+   "name": null,
+   "m": 2304.0,
+   "at": [
+    -67.22028,
+    10.41007
+   ]
+  },
+  {
+   "name": "Pico La Negra",
+   "m": 2274.0,
+   "at": [
+    -67.46627,
+    10.37782
+   ]
+  }
+ ],
+ "extent_km": [
+  142.9,
+  146.5
+ ],
+ "bounds": [
+  -67.8818,
+  9.2518,
+  -66.5461,
+  10.5365
+ ],
+ "neighbors": [
+  [
+   "ve-g",
+   "Carabobo",
+   "ve"
+  ],
+  [
+   "ve-j",
+   "Guárico",
+   "ve"
+  ],
+  [
+   "ve-x",
+   "La Guaira",
+   "ve"
+  ],
+  [
+   "ve-m",
+   "Miranda",
+   "ve"
+  ]
+ ],
+ "sample": {
+  "name": "Topo El Cenizo",
+  "at": [
+   -67.42919,
+   10.37664
+  ]
+ }
+}

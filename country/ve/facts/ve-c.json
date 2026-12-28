@@ -1,0 +1,187 @@
+{
+ "code": "ve-c",
+ "name": "Apure",
+ "wikidata": "Q41146",
+ "capital": [
+  "San Fernando de Apure"
+ ],
+ "area_km2": 73409.7,
+ "population": 587056,
+ "population_year": "2015",
+ "density_km2": 8.0,
+ "subdivisions": [
+  [
+   "Municipios",
+   [
+    "Achaguas",
+    "Biruaca",
+    "Muñoz",
+    "Pedro Camejo",
+    "Páez",
+    "Rómulo Gallegos",
+    "San Fernando"
+   ]
+  ]
+ ],
+ "mean_m": 86.8,
+ "high": {
+  "m": 3574.0,
+  "at": [
+   -72.39141,
+   7.41022
+  ]
+ },
+ "low": {
+  "m": 23.5
+ },
+ "km": {
+  "roads": 6035.9,
+  "trails": 42.6,
+  "tracks": 3615.7,
+  "streams": 6699.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 15,
+ "summits": [
+  {
+   "name": null,
+   "m": 3574.0,
+   "at": [
+    -72.39141,
+    7.41022
+   ]
+  },
+  {
+   "name": null,
+   "m": 3522.5,
+   "at": [
+    -72.343,
+    7.41907
+   ]
+  },
+  {
+   "name": null,
+   "m": 3455.5,
+   "at": [
+    -72.36119,
+    7.42077
+   ]
+  },
+  {
+   "name": null,
+   "m": 3403.5,
+   "at": [
+    -72.37699,
+    7.41668
+   ]
+  },
+  {
+   "name": null,
+   "m": 3387.5,
+   "at": [
+    -72.41355,
+    7.40307
+   ]
+  },
+  {
+   "name": null,
+   "m": 3382.5,
+   "at": [
+    -72.29287,
+    7.42656
+   ]
+  },
+  {
+   "name": null,
+   "m": 3332.0,
+   "at": [
+    -72.32686,
+    7.42605
+   ]
+  },
+  {
+   "name": null,
+   "m": 3311.0,
+   "at": [
+    -72.26163,
+    7.42383
+   ]
+  },
+  {
+   "name": null,
+   "m": 3062.5,
+   "at": [
+    -72.26455,
+    7.40766
+   ]
+  },
+  {
+   "name": null,
+   "m": 2800.5,
+   "at": [
+    -72.21923,
+    7.43201
+   ]
+  }
+ ],
+ "extent_km": [
+  221.2,
+  672.3
+ ],
+ "bounds": [
+  -72.4138,
+  6.0792,
+  -66.3279,
+  8.0684
+ ],
+ "neighbors": [
+  [
+   "ve-e",
+   "Barinas",
+   "ve"
+  ],
+  [
+   "ve-f",
+   "Bolívar",
+   "ve"
+  ],
+  [
+   "ve-j",
+   "Guárico",
+   "ve"
+  ],
+  [
+   "ve-s",
+   "Táchira",
+   "ve"
+  ],
+  [
+   "co-arauca",
+   "Arauca",
+   "co"
+  ],
+  [
+   "co-boyaca",
+   "Boyacá",
+   "co"
+  ],
+  [
+   "co-nortesantander",
+   "Norte de Santander",
+   "co"
+  ],
+  [
+   "co-vichada",
+   "Vichada",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -72.39141,
+   7.41022
+  ]
+ }
+}

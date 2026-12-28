@@ -1,0 +1,195 @@
+{
+ "code": "ve-s",
+ "name": "Táchira",
+ "wikidata": "Q41144",
+ "capital": [
+  "San Cristóbal"
+ ],
+ "area_km2": 9959.7,
+ "population": 1168908,
+ "population_year": "2011",
+ "density_km2": 117.36,
+ "subdivisions": [
+  [
+   "Municipios",
+   [
+    "Andrés Bello",
+    "Antonio Rómulo Costa",
+    "Ayacucho",
+    "Bolívar",
+    "Cárdenas",
+    "Córdoba",
+    "Fernández Feo",
+    "Francisco de Miranda",
+    "García de Hevia",
+    "Guasimos",
+    "Independencia",
+    "José María Vargas",
+    "Junín",
+    "Jáuregui",
+    "Libertad",
+    "Libertador",
+    "Lobatera",
+    "Michelena",
+    "Panamericanp",
+    "Pedro María Ureña",
+    "Rafael Urdaneta",
+    "Samuel Darío Maldonado",
+    "San Cristóbal",
+    "San Judas Tadeo",
+    "Seboruco",
+    "Simón Rodríguez",
+    "Sucre",
+    "Torbes",
+    "Uribante"
+   ]
+  ]
+ ],
+ "mean_m": 1021.8,
+ "high": {
+  "m": 3880.0,
+  "at": [
+   -71.92054,
+   8.07308
+  ],
+  "name": "Pico El Pulpito"
+ },
+ "low": {
+  "m": 11.5
+ },
+ "km": {
+  "roads": 9039.0,
+  "trails": 316.0,
+  "tracks": 883.4,
+  "streams": 4030.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 227,
+ "summits": [
+  {
+   "name": "Pico El Pulpito",
+   "m": 3880.0,
+   "at": [
+    -71.92054,
+    8.07308
+   ]
+  },
+  {
+   "name": "Pico Sumusica",
+   "m": 3862.5,
+   "at": [
+    -71.94697,
+    8.03229
+   ]
+  },
+  {
+   "name": null,
+   "m": 3851.0,
+   "at": [
+    -71.92672,
+    8.05812
+   ]
+  },
+  {
+   "name": null,
+   "m": 3848.0,
+   "at": [
+    -71.9317,
+    8.04674
+   ]
+  },
+  {
+   "name": null,
+   "m": 3810.5,
+   "at": [
+    -71.92964,
+    7.9937
+   ]
+  },
+  {
+   "name": null,
+   "m": 3802.5,
+   "at": [
+    -71.93358,
+    8.01325
+   ]
+  },
+  {
+   "name": "Paramo La Cimarronera",
+   "m": 3799.0,
+   "at": [
+    -71.92157,
+    7.98894
+   ]
+  },
+  {
+   "name": null,
+   "m": 3776.0,
+   "at": [
+    -71.92603,
+    8.08328
+   ]
+  },
+  {
+   "name": "Pico Batallón",
+   "m": 3769.5,
+   "at": [
+    -71.91522,
+    8.09279
+   ]
+  },
+  {
+   "name": null,
+   "m": 3729.0,
+   "at": [
+    -71.91539,
+    7.97891
+   ]
+  }
+ ],
+ "extent_km": [
+  143.2,
+  129.3
+ ],
+ "bounds": [
+  -72.4898,
+  7.3611,
+  -71.3168,
+  8.6485
+ ],
+ "neighbors": [
+  [
+   "ve-c",
+   "Apure",
+   "ve"
+  ],
+  [
+   "ve-e",
+   "Barinas",
+   "ve"
+  ],
+  [
+   "ve-l",
+   "Mérida",
+   "ve"
+  ],
+  [
+   "ve-v",
+   "Zulia",
+   "ve"
+  ],
+  [
+   "co-nortesantander",
+   "Norte de Santander",
+   "co"
+  ]
+ ],
+ "sample": {
+  "name": "Pico El Pulpito",
+  "at": [
+   -71.92054,
+   8.07308
+  ]
+ }
+}

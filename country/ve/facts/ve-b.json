@@ -1,0 +1,187 @@
+{
+ "code": "ve-b",
+ "name": "Anzoátegui",
+ "wikidata": "Q190922",
+ "capital": [
+  "Barcelona"
+ ],
+ "area_km2": 46706.5,
+ "population": 1440875,
+ "population_year": "2011",
+ "density_km2": 30.85,
+ "subdivisions": [
+  [
+   "Municipios",
+   [
+    "Anaco",
+    "Aragua",
+    "Diego Bautista Urbanejo",
+    "Fernando de Peñalver",
+    "Francisco de Miranda",
+    "Francisco del Carmen Carvajal",
+    "Guanta",
+    "Independencia",
+    "José Gregorio Monagas",
+    "Juan Antonio Sotillo",
+    "Juan Manuel Cajigal",
+    "Libertad",
+    "Manuel Ezequiel Bruzual",
+    "Pedro María Freites",
+    "Píritu",
+    "San José de Guanipa",
+    "San Juan de Capistrano",
+    "Santa Ana",
+    "Simón Bolívar",
+    "Simón Rodríguez",
+    "Sir Arthur Mac Gregor"
+   ]
+  ]
+ ],
+ "mean_m": 165.4,
+ "high": {
+  "m": 2609.5,
+  "at": [
+   -63.95854,
+   10.08405
+  ],
+  "name": "Cerro Tristeza"
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 14217.6,
+  "trails": 188.3,
+  "tracks": 2657.8,
+  "streams": 4454.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 360,
+ "summits": [
+  {
+   "name": "Cerro Tristeza",
+   "m": 2609.5,
+   "at": [
+    -63.95854,
+    10.08405
+   ]
+  },
+  {
+   "name": null,
+   "m": 2467.0,
+   "at": [
+    -63.98755,
+    10.08337
+   ]
+  },
+  {
+   "name": null,
+   "m": 2444.5,
+   "at": [
+    -63.97708,
+    10.08253
+   ]
+  },
+  {
+   "name": null,
+   "m": 2423.5,
+   "at": [
+    -64.16711,
+    10.07239
+   ]
+  },
+  {
+   "name": "Cerro La Pizarra",
+   "m": 2420.0,
+   "at": [
+    -64.18548,
+    10.06613
+   ]
+  },
+  {
+   "name": null,
+   "m": 2401.0,
+   "at": [
+    -64.05278,
+    10.09875
+   ]
+  },
+  {
+   "name": "Cerro Las Cabeceras",
+   "m": 2375.5,
+   "at": [
+    -64.01227,
+    10.11007
+   ]
+  },
+  {
+   "name": null,
+   "m": 2355.0,
+   "at": [
+    -63.99905,
+    10.1094
+   ]
+  },
+  {
+   "name": "Topo Los Guamales",
+   "m": 2340.0,
+   "at": [
+    -64.15492,
+    10.07678
+   ]
+  },
+  {
+   "name": "Cerro El Bocado",
+   "m": 2277.0,
+   "at": [
+    -64.01553,
+    10.08101
+   ]
+  }
+ ],
+ "extent_km": [
+  295.1,
+  334.7
+ ],
+ "bounds": [
+  -65.7235,
+  7.6585,
+  -62.6798,
+  10.3124
+ ],
+ "neighbors": [
+  [
+   "ve-f",
+   "Bolívar",
+   "ve"
+  ],
+  [
+   "ve-j",
+   "Guárico",
+   "ve"
+  ],
+  [
+   "ve-m",
+   "Miranda",
+   "ve"
+  ],
+  [
+   "ve-n",
+   "Monagas",
+   "ve"
+  ],
+  [
+   "ve-r",
+   "Sucre",
+   "ve"
+  ]
+ ],
+ "sample": {
+  "name": "Cerro Tristeza",
+  "at": [
+   -63.95854,
+   10.08405
+  ]
+ }
+}

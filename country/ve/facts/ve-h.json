@@ -1,0 +1,180 @@
+{
+ "code": "ve-h",
+ "name": "Cojedes",
+ "wikidata": "Q205460",
+ "capital": [
+  "San Carlos"
+ ],
+ "area_km2": 13822.2,
+ "population": 500420,
+ "population_year": "2017",
+ "density_km2": 36.2,
+ "subdivisions": [
+  [
+   "Municipios",
+   [
+    "Anzoátegui",
+    "Falcón",
+    "Girardot",
+    "Lima Blanco",
+    "Pao de San Juan Bautista",
+    "Ricaurte",
+    "Rómulo Gallegos",
+    "San Carlos",
+    "Tinaco"
+   ]
+  ]
+ ],
+ "mean_m": 169.4,
+ "high": {
+  "m": 1719.0,
+  "at": [
+   -68.61623,
+   9.96031
+  ],
+  "name": "Cerro Refilete"
+ },
+ "low": {
+  "m": 51.5
+ },
+ "km": {
+  "roads": 4483.6,
+  "trails": 133.4,
+  "tracks": 451.4,
+  "streams": 2316.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 289,
+ "summits": [
+  {
+   "name": "Cerro Refilete",
+   "m": 1719.0,
+   "at": [
+    -68.61623,
+    9.96031
+   ]
+  },
+  {
+   "name": null,
+   "m": 1552.0,
+   "at": [
+    -68.66172,
+    9.9762
+   ]
+  },
+  {
+   "name": null,
+   "m": 1474.0,
+   "at": [
+    -68.677,
+    9.96014
+   ]
+  },
+  {
+   "name": null,
+   "m": 1351.0,
+   "at": [
+    -68.70532,
+    9.94746
+   ]
+  },
+  {
+   "name": null,
+   "m": 1298.5,
+   "at": [
+    -67.79809,
+    9.83196
+   ]
+  },
+  {
+   "name": "Cerro El Zamuro",
+   "m": 1276.0,
+   "at": [
+    -68.59408,
+    9.93326
+   ]
+  },
+  {
+   "name": "Alto San Luis",
+   "m": 1145.5,
+   "at": [
+    -68.71888,
+    9.92565
+   ]
+  },
+  {
+   "name": "Teta de Tianquillo",
+   "m": 1045.0,
+   "at": [
+    -68.40337,
+    9.90468
+   ]
+  },
+  {
+   "name": "Topo Las Palmas",
+   "m": 965.0,
+   "at": [
+    -67.89165,
+    9.82333
+   ]
+  },
+  {
+   "name": null,
+   "m": 957.5,
+   "at": [
+    -68.58499,
+    9.89758
+   ]
+  }
+ ],
+ "extent_km": [
+  172.6,
+  135.7
+ ],
+ "bounds": [
+  -68.9877,
+  8.5329,
+  -67.7527,
+  10.0854
+ ],
+ "neighbors": [
+  [
+   "ve-e",
+   "Barinas",
+   "ve"
+  ],
+  [
+   "ve-g",
+   "Carabobo",
+   "ve"
+  ],
+  [
+   "ve-j",
+   "Guárico",
+   "ve"
+  ],
+  [
+   "ve-k",
+   "Lara",
+   "ve"
+  ],
+  [
+   "ve-p",
+   "Portuguesa",
+   "ve"
+  ],
+  [
+   "ve-u",
+   "Yaracuy",
+   "ve"
+  ]
+ ],
+ "sample": {
+  "name": "San Carlos",
+  "at": [
+   -68.58333,
+   9.65
+  ]
+ }
+}

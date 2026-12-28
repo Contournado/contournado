@@ -1,0 +1,179 @@
+{
+ "code": "ve-k",
+ "name": "Lara",
+ "wikidata": "Q205796",
+ "capital": [
+  "Barquisimeto"
+ ],
+ "area_km2": 19463.8,
+ "population": 2142583,
+ "population_year": "2023",
+ "density_km2": 110.08,
+ "subdivisions": [
+  [
+   "Municipios",
+   [
+    "Andrés Eloy Blanco",
+    "Crespo",
+    "Iribarren",
+    "Jimenez",
+    "Morán",
+    "Palavecino",
+    "Simón Planas",
+    "Torres",
+    "Urdaneta"
+   ]
+  ]
+ ],
+ "mean_m": 756.6,
+ "high": {
+  "m": 3553.0,
+  "at": [
+   -70.11312,
+   9.52788
+  ]
+ },
+ "low": {
+  "m": 65.0
+ },
+ "km": {
+  "roads": 12182.0,
+  "trails": 254.5,
+  "tracks": 1063.2,
+  "streams": 2344.1,
+  "rail": 20.1
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 567,
+ "summits": [
+  {
+   "name": null,
+   "m": 3553.0,
+   "at": [
+    -70.11312,
+    9.52788
+   ]
+  },
+  {
+   "name": null,
+   "m": 3473.0,
+   "at": [
+    -70.11689,
+    9.55682
+   ]
+  },
+  {
+   "name": null,
+   "m": 3251.5,
+   "at": [
+    -70.12324,
+    9.59508
+   ]
+  },
+  {
+   "name": null,
+   "m": 3093.0,
+   "at": [
+    -70.12685,
+    9.61183
+   ]
+  },
+  {
+   "name": null,
+   "m": 3047.5,
+   "at": [
+    -70.07827,
+    9.67547
+   ]
+  },
+  {
+   "name": null,
+   "m": 3024.0,
+   "at": [
+    -70.10985,
+    9.62978
+   ]
+  },
+  {
+   "name": null,
+   "m": 2992.5,
+   "at": [
+    -70.07037,
+    9.73892
+   ]
+  },
+  {
+   "name": null,
+   "m": 2881.0,
+   "at": [
+    -70.092,
+    9.66887
+   ]
+  },
+  {
+   "name": null,
+   "m": 2771.5,
+   "at": [
+    -70.0987,
+    9.65482
+   ]
+  },
+  {
+   "name": null,
+   "m": 2726.0,
+   "at": [
+    -70.08084,
+    9.5768
+   ]
+  }
+ ],
+ "extent_km": [
+  149.7,
+  220.1
+ ],
+ "bounds": [
+  -70.8826,
+  9.3992,
+  -68.8749,
+  10.7453
+ ],
+ "neighbors": [
+  [
+   "ve-h",
+   "Cojedes",
+   "ve"
+  ],
+  [
+   "ve-i",
+   "Falcón",
+   "ve"
+  ],
+  [
+   "ve-p",
+   "Portuguesa",
+   "ve"
+  ],
+  [
+   "ve-t",
+   "Trujillo",
+   "ve"
+  ],
+  [
+   "ve-u",
+   "Yaracuy",
+   "ve"
+  ],
+  [
+   "ve-v",
+   "Zulia",
+   "ve"
+  ]
+ ],
+ "sample": {
+  "name": "Barquisimeto",
+  "at": [
+   -69.34669,
+   10.06778
+  ]
+ }
+}
