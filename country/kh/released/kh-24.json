@@ -1,0 +1,67 @@
+{
+ "code": "kh-24",
+ "name": "Pailin",
+ "bounds": [
+  102.48544,
+  12.66385,
+  102.75331,
+  13.11667
+ ],
+ "made": "2026-12-28",
+ "files": [
+  {
+   "name": "kh-24-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 2099287,
+   "sha256": "558be48bd639caad0cbe06a7c2a8ba50344df7f9fcdbcf95a40f8614db5c7c49"
+  },
+  {
+   "name": "kh-24-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 10011957,
+   "sha256": "3b538eb29338869b868c88641d8efd6105e9fa42a6b4b70fb74dc17dc5e817c5"
+  },
+  {
+   "name": "kh-24-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 17508511,
+   "sha256": "2f9e824c1f435cefac5f6c5e86b210b9e2e8650c039ccc3503e9e9010d1a76cd"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/KHM/ADM1/geoBoundaries-KHM-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
