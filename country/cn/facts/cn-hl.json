@@ -1,0 +1,160 @@
+{
+ "code": "cn-hl",
+ "name": "Heilongjiang",
+ "wikidata": "Q19206",
+ "capital": [
+  "Harbin"
+ ],
+ "area_km2": 471940.9,
+ "population": 31850088,
+ "population_year": "2020",
+ "density_km2": 67.49,
+ "mean_m": 325.1,
+ "high": {
+  "m": 1690.0,
+  "at": [
+   128.03836,
+   44.10231
+  ],
+  "name": "Datudingzi Mountain",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -54.5
+ },
+ "km": {
+  "roads": 137464.9,
+  "trails": 1708.1,
+  "tracks": 9651.9,
+  "streams": 41254.5,
+  "rail": 12349.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 303,
+ "summits": [
+  {
+   "name": "Datudingzi Mountain",
+   "m": 1690.0,
+   "at": [
+    128.03836,
+    44.10231
+   ]
+  },
+  {
+   "name": "大禿頂子山",
+   "m": 1695.0,
+   "at": [
+    128.25088,
+    44.51407
+   ]
+  },
+  {
+   "name": null,
+   "m": 1687.0,
+   "at": [
+    128.05552,
+    44.10995
+   ]
+  },
+  {
+   "name": null,
+   "m": 1680.0,
+   "at": [
+    127.97038,
+    44.12388
+   ]
+  },
+  {
+   "name": "老秃顶",
+   "m": 1678.0,
+   "at": [
+    128.2483,
+    44.38945
+   ]
+  },
+  {
+   "name": null,
+   "m": 1672.5,
+   "at": [
+    128.30169,
+    44.44266
+   ]
+  },
+  {
+   "name": null,
+   "m": 1669.0,
+   "at": [
+    128.21122,
+    44.46092
+   ]
+  },
+  {
+   "name": null,
+   "m": 1661.5,
+   "at": [
+    128.26203,
+    44.52448
+   ]
+  },
+  {
+   "name": null,
+   "m": 1660.0,
+   "at": [
+    127.9654,
+    44.1346
+   ]
+  },
+  {
+   "name": null,
+   "m": 1643.5,
+   "at": [
+    128.27044,
+    44.39804
+   ]
+  }
+ ],
+ "extent_km": [
+  1127.3,
+  1002.5
+ ],
+ "bounds": [
+  121.1841,
+  43.4232,
+  134.7734,
+  53.5608
+ ],
+ "neighbors": [
+  [
+   "ru-amu",
+   "Amur Oblast",
+   "ru"
+  ],
+  [
+   "ru-yev",
+   "Jewish Autonomous Oblast",
+   "ru"
+  ],
+  [
+   "ru-kha",
+   "Khabarovsk Krai",
+   "ru"
+  ],
+  [
+   "ru-pri",
+   "Primorsky Krai",
+   "ru"
+  ],
+  [
+   "ru-zab",
+   "Zabaykalsky Krai",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "大禿頂子山",
+  "at": [
+   128.25088,
+   44.51407
+  ]
+ }
+}
