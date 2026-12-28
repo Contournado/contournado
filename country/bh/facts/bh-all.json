@@ -1,0 +1,136 @@
+{
+ "code": "bh-all",
+ "name": "Bahrain",
+ "wikidata": "Q398",
+ "capital": [
+  "Manama"
+ ],
+ "area_km2": 761.6,
+ "population": 1569666,
+ "population_year": "2023",
+ "density_km2": 2061.1,
+ "mean_m": 13.3,
+ "high": {
+  "m": 134.0,
+  "at": [
+   50.54217,
+   26.03804
+  ],
+  "name": "Mountain of Smoke",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0,
+  "name": "Persian Gulf",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 5729.6,
+  "trails": 400.1,
+  "tracks": 390.2,
+  "streams": 17.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": "Mountain of Smoke",
+   "m": 134.0,
+   "at": [
+    50.54217,
+    26.03804
+   ]
+  },
+  {
+   "name": null,
+   "m": 80.0,
+   "at": [
+    50.54801,
+    26.05824
+   ]
+  },
+  {
+   "name": null,
+   "m": 71.5,
+   "at": [
+    50.56226,
+    26.06102
+   ]
+  },
+  {
+   "name": null,
+   "m": 69.5,
+   "at": [
+    50.53668,
+    25.97972
+   ]
+  },
+  {
+   "name": null,
+   "m": 67.5,
+   "at": [
+    50.55041,
+    26.0806
+   ]
+  },
+  {
+   "name": null,
+   "m": 66.5,
+   "at": [
+    50.54629,
+    25.9592
+   ]
+  },
+  {
+   "name": null,
+   "m": 66.0,
+   "at": [
+    50.55505,
+    26.06919
+   ]
+  },
+  {
+   "name": null,
+   "m": 64.0,
+   "at": [
+    50.53668,
+    25.968
+   ]
+  },
+  {
+   "name": null,
+   "m": 63.5,
+   "at": [
+    50.55968,
+    26.00904
+   ]
+  },
+  {
+   "name": null,
+   "m": 58.0,
+   "at": [
+    50.52072,
+    26.11283
+   ]
+  }
+ ],
+ "extent_km": [
+  84.5,
+  45.1
+ ],
+ "bounds": [
+  50.3727,
+  25.5718,
+  50.8228,
+  26.3314
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": null,
+  "at": [
+   50.54801,
+   26.05824
+  ]
+ }
+}

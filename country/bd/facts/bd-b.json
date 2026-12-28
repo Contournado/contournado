@@ -1,0 +1,182 @@
+{
+ "code": "bd-b",
+ "name": "Chittagong",
+ "wikidata": "Q158087",
+ "capital": [
+  "Chittagong"
+ ],
+ "also": "Chattogram Division",
+ "area_km2": 30503.3,
+ "population": 29145000,
+ "population_year": "2011",
+ "density_km2": 955.47,
+ "subdivisions": [
+  [
+   "district",
+   [
+    "Bandarban",
+    "Brahamanbaria",
+    "Chandpur",
+    "Chittagong",
+    "Comilla",
+    "Cox's Bazar",
+    "Feni",
+    "Khagrachhari",
+    "Lakshmipur",
+    "Rangamati"
+   ]
+  ]
+ ],
+ "mean_m": 74.1,
+ "high": {
+  "m": 1051.5,
+  "at": [
+   92.60968,
+   21.7862
+  ],
+  "name": "Saka Haphong"
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 43383.5,
+  "trails": 3760.3,
+  "tracks": 2089.3,
+  "streams": 11192.4,
+  "rail": 848.5
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 14,
+ "summits": [
+  {
+   "name": "Saka Haphong",
+   "m": 1051.5,
+   "at": [
+    92.60968,
+    21.7862
+   ]
+  },
+  {
+   "name": null,
+   "m": 1004.5,
+   "at": [
+    92.59337,
+    22.03401
+   ]
+  },
+  {
+   "name": null,
+   "m": 1000.0,
+   "at": [
+    92.60453,
+    21.67314
+   ]
+  },
+  {
+   "name": "Keokradong",
+   "m": 977.0,
+   "at": [
+    92.51441,
+    21.94997
+   ]
+  },
+  {
+   "name": null,
+   "m": 963.0,
+   "at": [
+    92.60161,
+    21.70393
+   ]
+  },
+  {
+   "name": null,
+   "m": 962.5,
+   "at": [
+    92.59784,
+    22.01173
+   ]
+  },
+  {
+   "name": null,
+   "m": 951.0,
+   "at": [
+    92.60419,
+    21.9826
+   ]
+  },
+  {
+   "name": null,
+   "m": 947.0,
+   "at": [
+    92.58943,
+    21.91032
+   ]
+  },
+  {
+   "name": "Capital",
+   "m": 934.5,
+   "at": [
+    92.52437,
+    21.9006
+   ]
+  },
+  {
+   "name": null,
+   "m": 934.0,
+   "at": [
+    92.5805,
+    21.92608
+   ]
+  }
+ ],
+ "extent_km": [
+  402.9,
+  217.5
+ ],
+ "bounds": [
+  90.5771,
+  20.6215,
+  92.6909,
+  24.2444
+ ],
+ "neighbors": [
+  [
+   "bd-c",
+   "Dhaka",
+   "bd"
+  ],
+  [
+   "bd-g",
+   "Sylhet",
+   "bd"
+  ],
+  [
+   "in-ma",
+   "Mizoram",
+   "in"
+  ],
+  [
+   "mm-16",
+   "Rakhine",
+   "mm"
+  ],
+  [
+   "mm-01",
+   "Saigang",
+   "mm"
+  ],
+  [
+   "in-tr",
+   "Tripura",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": "Keokradong",
+  "at": [
+   92.51441,
+   21.94997
+  ]
+ }
+}

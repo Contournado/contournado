@@ -1,0 +1,254 @@
+{
+ "code": "az-contiguousazerbaijan",
+ "name": "Contiguous Azerbaijan",
+ "area_km2": 93754.8,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Absheron District",
+    "Agdam District",
+    "Agdash District",
+    "Aghjabadi District",
+    "Agstafa District",
+    "Agsu District",
+    "Astara District",
+    "Baku City",
+    "Balakan District",
+    "Barda District",
+    "Beylagan District",
+    "Bilasuvar District",
+    "Dashkasan District",
+    "Fuzuli District",
+    "Gadabay District",
+    "Ganja City",
+    "Gobustan District",
+    "Goranboy District",
+    "Goychay District",
+    "Goygol District",
+    "Hajigabul District",
+    "Imishli District",
+    "Ismailli District",
+    "Jabrayil District",
+    "Jalilabad District",
+    "Kalbajar District",
+    "Khachmaz District",
+    "Khankendi City",
+    "Khizi District",
+    "Khojaly District",
+    "Khojavend District",
+    "Kurdamir District",
+    "Lachin District",
+    "Lankaran City",
+    "Lankaran District",
+    "Lerik District",
+    "Masally District",
+    "Mingachevir City",
+    "Naftalan City",
+    "Neftchala District",
+    "Oghuz District",
+    "Qabala District",
+    "Qakh District",
+    "Qazakh District",
+    "Quba District",
+    "Qubadli District",
+    "Qusar District",
+    "Saatly District",
+    "Sabirabad District",
+    "Salyan District",
+    "Samukh District",
+    "Shabran District",
+    "Shaki City",
+    "Shaki District",
+    "Shamakhi District",
+    "Shamkir District",
+    "Shirvan City",
+    "Shusha City",
+    "Shusha District",
+    "Siazan District",
+    "Sumqayit City",
+    "Tartar District",
+    "Tovuz District",
+    "Ujar District",
+    "Yardymli District",
+    "Yevlakh City",
+    "Yevlakh District",
+    "Zangilan District",
+    "Zaqatala District",
+    "Zardab District"
+   ]
+  ]
+ ],
+ "mean_m": 512.7,
+ "high": {
+  "m": 4460.0,
+  "at": [
+   47.85808,
+   41.22069
+  ],
+  "name": "Bazardüzü"
+ },
+ "low": {
+  "m": -30.5
+ },
+ "km": {
+  "roads": 77369.4,
+  "trails": 2821.7,
+  "tracks": 30719.2,
+  "streams": 18700.6,
+  "rail": 2729.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 623,
+ "summits": [
+  {
+   "name": "Bazardüzü",
+   "m": 4460.0,
+   "at": [
+    47.85808,
+    41.22069
+   ]
+  },
+  {
+   "name": "Şahdağ",
+   "m": 4249.5,
+   "at": [
+    48.00588,
+    41.26935
+   ]
+  },
+  {
+   "name": "Tufandağ 4187.4 metr",
+   "m": 4182.0,
+   "at": [
+    47.99214,
+    41.16256
+   ]
+  },
+  {
+   "name": "Bazaryurd",
+   "m": 4148.0,
+   "at": [
+    47.9082,
+    41.18556
+   ]
+  },
+  {
+   "name": "Yarudağ",
+   "m": 4114.5,
+   "at": [
+    47.9712,
+    41.27954
+   ]
+  },
+  {
+   "name": null,
+   "m": 4111.5,
+   "at": [
+    47.93309,
+    41.2878
+   ]
+  },
+  {
+   "name": null,
+   "m": 4086.5,
+   "at": [
+    47.95661,
+    41.27967
+   ]
+  },
+  {
+   "name": null,
+   "m": 4075.5,
+   "at": [
+    47.98562,
+    41.17458
+   ]
+  },
+  {
+   "name": "Çarundaq 4080metr",
+   "m": 4068.0,
+   "at": [
+    47.72607,
+    41.20674
+   ]
+  },
+  {
+   "name": null,
+   "m": 4042.0,
+   "at": [
+    47.98116,
+    41.18944
+   ]
+  }
+ ],
+ "extent_km": [
+  395.6,
+  515.0
+ ],
+ "bounds": [
+  44.955,
+  38.393,
+  51.009,
+  41.9503
+ ],
+ "neighbors": [
+  [
+   "ir-ardabil",
+   "Ardabil",
+   "ir"
+  ],
+  [
+   "ru-da",
+   "Dagestan",
+   "ru"
+  ],
+  [
+   "ir-eastazerbaijan",
+   "East Azerbaijan",
+   "ir"
+  ],
+  [
+   "am-gr",
+   "Gegharkunik",
+   "am"
+  ],
+  [
+   "ir-gilan",
+   "Gilan",
+   "ir"
+  ],
+  [
+   "ge-ka",
+   "Kakheti",
+   "ge"
+  ],
+  [
+   "ge-kk",
+   "Kvemo Kartli",
+   "ge"
+  ],
+  [
+   "am-su",
+   "Syunik",
+   "am"
+  ],
+  [
+   "am-tv",
+   "Tavush",
+   "am"
+  ],
+  [
+   "am-vd",
+   "Vayots Dzor",
+   "am"
+  ]
+ ],
+ "sample": {
+  "name": "Tufandağ 4187.4 metr",
+  "at": [
+   47.99214,
+   41.16256
+  ]
+ }
+}

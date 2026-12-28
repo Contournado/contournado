@@ -1,0 +1,156 @@
+{
+ "code": "bd-a",
+ "name": "Barisal",
+ "wikidata": "Q459723",
+ "capital": [
+  "Barishal"
+ ],
+ "area_km2": 9557.8,
+ "population": 8325666,
+ "population_year": "2011",
+ "density_km2": 871.09,
+ "subdivisions": [
+  [
+   "district",
+   [
+    "Barguna",
+    "Barisal",
+    "Bhola",
+    "Jhalokati",
+    "Patuakhali",
+    "Pirojpur"
+   ]
+  ]
+ ],
+ "mean_m": 3.6,
+ "high": {
+  "m": 32.5,
+  "at": [
+   90.35148,
+   21.86253
+  ]
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 12854.6,
+  "trails": 323.9,
+  "tracks": 94.5,
+  "streams": 5598.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 32.5,
+   "at": [
+    90.35148,
+    21.86253
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.0,
+   "at": [
+    90.34204,
+    21.85265
+   ]
+  },
+  {
+   "name": null,
+   "m": 27.0,
+   "at": [
+    90.61996,
+    22.01794
+   ]
+  },
+  {
+   "name": null,
+   "m": 25.5,
+   "at": [
+    90.65909,
+    21.92162
+   ]
+  },
+  {
+   "name": null,
+   "m": 24.0,
+   "at": [
+    90.39765,
+    22.05931
+   ]
+  },
+  {
+   "name": null,
+   "m": 24.0,
+   "at": [
+    90.51679,
+    21.9756
+   ]
+  },
+  {
+   "name": null,
+   "m": 23.5,
+   "at": [
+    90.25105,
+    22.72306
+   ]
+  },
+  {
+   "name": null,
+   "m": 23.5,
+   "at": [
+    90.10858,
+    21.91525
+   ]
+  },
+  {
+   "name": null,
+   "m": 23.5,
+   "at": [
+    90.56897,
+    21.90506
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.0,
+   "at": [
+    90.38409,
+    21.93102
+   ]
+  }
+ ],
+ "extent_km": [
+  139.9,
+  114.8
+ ],
+ "bounds": [
+  89.875,
+  21.7868,
+  90.9903,
+  23.0453
+ ],
+ "neighbors": [
+  [
+   "bd-c",
+   "Dhaka",
+   "bd"
+  ],
+  [
+   "bd-d",
+   "Khulna",
+   "bd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   90.25105,
+   22.72306
+  ]
+ }
+}

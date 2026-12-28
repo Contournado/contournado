@@ -1,0 +1,174 @@
+{
+ "code": "bd-g",
+ "name": "Sylhet",
+ "wikidata": "Q459732",
+ "capital": [
+  "Sylhet"
+ ],
+ "area_km2": 12223.6,
+ "population": 9807000,
+ "population_year": "2011",
+ "density_km2": 802.3,
+ "subdivisions": [
+  [
+   "district",
+   [
+    "Habiganj",
+    "Maulvibazar",
+    "Sunamganj",
+    "Sylhet"
+   ]
+  ]
+ ],
+ "mean_m": 13.9,
+ "high": {
+  "m": 752.0,
+  "at": [
+   92.3376,
+   25.10168
+  ]
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 23244.2,
+  "trails": 844.0,
+  "tracks": 4675.6,
+  "streams": 4826.5,
+  "rail": 174.6
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 752.0,
+   "at": [
+    92.3376,
+    25.10168
+   ]
+  },
+  {
+   "name": null,
+   "m": 618.0,
+   "at": [
+    92.08543,
+    25.21216
+   ]
+  },
+  {
+   "name": null,
+   "m": 606.5,
+   "at": [
+    92.07341,
+    25.2089
+   ]
+  },
+  {
+   "name": null,
+   "m": 602.5,
+   "at": [
+    92.0638,
+    25.20641
+   ]
+  },
+  {
+   "name": null,
+   "m": 530.5,
+   "at": [
+    92.11083,
+    25.20051
+   ]
+  },
+  {
+   "name": null,
+   "m": 525.5,
+   "at": [
+    92.32181,
+    25.10262
+   ]
+  },
+  {
+   "name": null,
+   "m": 476.0,
+   "at": [
+    92.12955,
+    25.18839
+   ]
+  },
+  {
+   "name": null,
+   "m": 420.0,
+   "at": [
+    92.3067,
+    25.1006
+   ]
+  },
+  {
+   "name": "Kala Pahar",
+   "m": 331.5,
+   "at": [
+    92.07976,
+    24.40971
+   ]
+  },
+  {
+   "name": null,
+   "m": 325.5,
+   "at": [
+    92.25383,
+    25.10961
+   ]
+  }
+ ],
+ "extent_km": [
+  136.1,
+  154.1
+ ],
+ "bounds": [
+  90.967,
+  23.992,
+  92.4897,
+  25.2162
+ ],
+ "neighbors": [
+  [
+   "bd-b",
+   "Chittagong",
+   "bd"
+  ],
+  [
+   "bd-c",
+   "Dhaka",
+   "bd"
+  ],
+  [
+   "bd-h",
+   "Mymensingh",
+   "bd"
+  ],
+  [
+   "in-as",
+   "Assam",
+   "in"
+  ],
+  [
+   "in-ml",
+   "Meghalaya",
+   "in"
+  ],
+  [
+   "in-tr",
+   "Tripura",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": "Sylhet",
+  "at": [
+   91.86667,
+   24.9
+  ]
+ }
+}

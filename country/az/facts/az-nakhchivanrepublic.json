@@ -1,0 +1,179 @@
+{
+ "code": "az-nakhchivanrepublic",
+ "name": "Nakhchivan Autonomous Republic",
+ "wikidata": "Q131083",
+ "capital": [
+  "Nakhchivan"
+ ],
+ "area_km2": 5317.2,
+ "population": 458900,
+ "population_year": "2019",
+ "density_km2": 86.31,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Babek District",
+    "Julfa District",
+    "Kangarli District",
+    "Nakhchivan City",
+    "Ordubad District",
+    "Sadarak District",
+    "Shahbuz District",
+    "Sharur District"
+   ]
+  ]
+ ],
+ "mean_m": 1390.5,
+ "high": {
+  "m": 3880.0,
+  "at": [
+   46.00293,
+   39.15901
+  ],
+  "name": "Kaputjugh"
+ },
+ "low": {
+  "m": 592.0
+ },
+ "km": {
+  "roads": 2902.9,
+  "trails": 57.0,
+  "tracks": 449.6,
+  "streams": 734.5,
+  "rail": 183.8
+ },
+ "osm_date": "2026-12-28",
+ "named_peaks": 29,
+ "summits": [
+  {
+   "name": "Kaputjugh",
+   "m": 3880.0,
+   "at": [
+    46.00293,
+    39.15901
+   ]
+  },
+  {
+   "name": null,
+   "m": 3811.0,
+   "at": [
+    45.98336,
+    39.19627
+   ]
+  },
+  {
+   "name": "Siskatar",
+   "m": 3811.0,
+   "at": [
+    46.01666,
+    39.1156
+   ]
+  },
+  {
+   "name": null,
+   "m": 3807.5,
+   "at": [
+    46.03915,
+    39.0891
+   ]
+  },
+  {
+   "name": null,
+   "m": 3774.0,
+   "at": [
+    45.99675,
+    39.18789
+   ]
+  },
+  {
+   "name": null,
+   "m": 3771.5,
+   "at": [
+    46.07005,
+    39.07724
+   ]
+  },
+  {
+   "name": "Sarıdərə",
+   "m": 3733.5,
+   "at": [
+    46.07572,
+    39.05564
+   ]
+  },
+  {
+   "name": null,
+   "m": 3575.0,
+   "at": [
+    46.07554,
+    39.03578
+   ]
+  },
+  {
+   "name": null,
+   "m": 3544.0,
+   "at": [
+    46.09254,
+    39.02418
+   ]
+  },
+  {
+   "name": null,
+   "m": 3529.0,
+   "at": [
+    45.98765,
+    39.23617
+   ]
+  }
+ ],
+ "extent_km": [
+  105.9,
+  119.4
+ ],
+ "bounds": [
+  44.7634,
+  38.8422,
+  46.1497,
+  39.7944
+ ],
+ "neighbors": [
+  [
+   "am-ar",
+   "Ararat",
+   "am"
+  ],
+  [
+   "ir-eastazerbaijan",
+   "East Azerbaijan",
+   "ir"
+  ],
+  [
+   "tr-76",
+   "Iğdır",
+   "tr"
+  ],
+  [
+   "am-su",
+   "Syunik",
+   "am"
+  ],
+  [
+   "am-vd",
+   "Vayots Dzor",
+   "am"
+  ],
+  [
+   "ir-westazerbaijan",
+   "West Azerbaijan",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Kaputjugh",
+  "at": [
+   46.00293,
+   39.15901
+  ]
+ }
+}
