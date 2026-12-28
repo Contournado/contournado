@@ -7,7 +7,7 @@ over 100 MB in a repository.
 - The web page: https://contournado.com/country/cn/
 - For programs: [cn.json](https://github.com/Contournado/contournado/releases/download/cn-v1/cn.json), every area and file with its size and SHA-256
 
-30 districts, 66.8 GB in all, updated 2026-12-28, in alphabetical order (large ones come in pieces):
+30 districts, 74.4 GB in all, updated 2026-12-28, in alphabetical order (large ones come in pieces):
 
 | Area | Vector tiles | GeoPackage | Elevation | Made |
 |---|---|---|---|---|
@@ -51,6 +51,10 @@ over 100 MB in a repository.
 | Tibet, part 3 (`cn-xz-3`) | [cn-xz-3-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xz-3-contours.pmtiles) (530 MB) | [cn-xz-3-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xz-3-contours.gpkg.zip) (1.0 GB) | [cn-xz-3-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xz-3-elevation.pmtiles) (700 MB) | 2026-12-28 |
 | Xinjiang, part 1 (`cn-xj-1`) | [cn-xj-1-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xj-1-contours.pmtiles) (533 MB) | [cn-xj-1-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xj-1-contours.gpkg.zip) (1.1 GB) | [cn-xj-1-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xj-1-elevation.pmtiles) (662 MB) | 2026-12-28 |
 | Xinjiang, part 2 (`cn-xj-2`) | [cn-xj-2-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xj-2-contours.pmtiles) (408 MB) | [cn-xj-2-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xj-2-contours.gpkg.zip) (777 MB) | [cn-xj-2-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xj-2-elevation.pmtiles) (564 MB) | 2026-12-28 |
+| Xinjiang, part 3 (`cn-xj-3`) | [cn-xj-3-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xj-3-contours.pmtiles) (760 MB) | [cn-xj-3-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xj-3-contours.gpkg.zip) (1.4 GB) | [cn-xj-3-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xj-3-elevation.pmtiles) (719 MB) | 2026-12-28 |
+| Xinjiang, part 4 (`cn-xj-4`) | [cn-xj-4-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xj-4-contours.pmtiles) (364 MB) | [cn-xj-4-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xj-4-contours.gpkg.zip) (689 MB) | [cn-xj-4-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xj-4-elevation.pmtiles) (622 MB) | 2026-12-28 |
+| Xinjiang, part 5 (`cn-xj-5`) | [cn-xj-5-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xj-5-contours.pmtiles) (320 MB) | [cn-xj-5-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xj-5-contours.gpkg.zip) (648 MB) | [cn-xj-5-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xj-5-elevation.pmtiles) (529 MB) | 2026-12-28 |
+| Xinjiang, part 6 (`cn-xj-6`) | [cn-xj-6-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xj-6-contours.pmtiles) (335 MB) | [cn-xj-6-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xj-6-contours.gpkg.zip) (618 MB) | [cn-xj-6-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-xj-6-elevation.pmtiles) (577 MB) | 2026-12-28 |
 
 Contour lines: CC BY 4.0, with credit: *Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data*. The elevation files keep their sources' terms,
 listed in each area's description (`.json`) and in [DATA-LICENSE.md](../../DATA-LICENSE.md).

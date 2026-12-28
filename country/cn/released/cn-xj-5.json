@@ -1,0 +1,71 @@
+{
+ "code": "cn-xj-5",
+ "name": "Xinjiang, part 5",
+ "bounds": [
+  85.42969,
+  42.81152,
+  88.59375,
+  49.17935
+ ],
+ "made": "2026-12-28",
+ "files": [
+  {
+   "name": "cn-xj-5-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 319927889,
+   "sha256": "b8e479469b26272a38a929f56ca8777745b278647975f35369a8541cb70a5d41"
+  },
+  {
+   "name": "cn-xj-5-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 648004151,
+   "sha256": "a3b9759084bcf2ba8b2243e6bce483e1cba42aaa30c197a885511ae7a71cf140"
+  },
+  {
+   "name": "cn-xj-5-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 528608521,
+   "sha256": "645c0acd535f0569205f927b935d3191fa905de70ebe369c578e0ac6f24e73be"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "part_of": {
+  "code": "cn-xj",
+  "name": "Xinjiang"
+ }
+}
