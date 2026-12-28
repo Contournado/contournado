@@ -1,0 +1,31 @@
+# Contour lines: Georgia
+
+The data files are downloads from this country's GitHub release, not files in this folder: GitHub does not keep files
+over 100 MB in a repository.
+
+- All the files: release [ge-v1](https://github.com/Contournado/contournado/releases/tag/ge-v1)
+- The web page: https://contournado.com/country/ge/
+- For programs: [ge.json](https://github.com/Contournado/contournado/releases/download/ge-v1/ge.json), every area and file with its size and SHA-256
+
+12 districts, 1.4 GB in all, updated 2026-12-28, in alphabetical order (large ones come in pieces):
+
+| Area | Vector tiles | GeoPackage | Elevation | Made |
+|---|---|---|---|---|
+| Abkhazia (`ge-ab`) | [ge-ab-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-ab-contours.pmtiles) (45 MB) | [ge-ab-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-ab-contours.gpkg.zip) (59 MB) | [ge-ab-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-ab-elevation.pmtiles) (65 MB) | 2026-12-28 |
+| Adjara (`ge-aj`) | [ge-aj-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-aj-contours.pmtiles) (19 MB) | [ge-aj-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-aj-contours.gpkg.zip) (24 MB) | [ge-aj-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-aj-elevation.pmtiles) (41 MB) | 2026-12-28 |
+| Guria (`ge-gu`) | [ge-gu-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-gu-contours.pmtiles) (8 MB) | [ge-gu-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-gu-contours.gpkg.zip) (10 MB) | [ge-gu-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-gu-elevation.pmtiles) (25 MB) | 2026-12-28 |
+| Imereti (`ge-im`) | [ge-im-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-im-contours.pmtiles) (27 MB) | [ge-im-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-im-contours.gpkg.zip) (34 MB) | [ge-im-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-im-elevation.pmtiles) (64 MB) | 2026-12-28 |
+| Kakheti (`ge-ka`) | [ge-ka-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-ka-contours.pmtiles) (38 MB) | [ge-ka-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-ka-contours.gpkg.zip) (48 MB) | [ge-ka-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-ka-elevation.pmtiles) (89 MB) | 2026-12-28 |
+| Kvemo Kartli (`ge-kk`) | [ge-kk-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-kk-contours.pmtiles) (16 MB) | [ge-kk-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-kk-contours.gpkg.zip) (19 MB) | [ge-kk-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-kk-elevation.pmtiles) (60 MB) | 2026-12-28 |
+| Mtskheta-Mtianeti (`ge-mm`) | [ge-mm-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-mm-contours.pmtiles) (40 MB) | [ge-mm-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-mm-contours.gpkg.zip) (50 MB) | [ge-mm-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-mm-elevation.pmtiles) (68 MB) | 2026-12-28 |
+| Racha-Lechkhumi and Kvemo Svaneti (`ge-rl`) | [ge-rl-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-rl-contours.pmtiles) (34 MB) | [ge-rl-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-rl-contours.gpkg.zip) (41 MB) | [ge-rl-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-rl-elevation.pmtiles) (61 MB) | 2026-12-28 |
+| Samegrelo-Zemo Svaneti (`ge-sz`) | [ge-sz-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-sz-contours.pmtiles) (36 MB) | [ge-sz-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-sz-contours.gpkg.zip) (45 MB) | [ge-sz-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-sz-elevation.pmtiles) (65 MB) | 2026-12-28 |
+| Samtskhe–Javakheti (`ge-sj`) | [ge-sj-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-sj-contours.pmtiles) (22 MB) | [ge-sj-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-sj-contours.gpkg.zip) (27 MB) | [ge-sj-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-sj-elevation.pmtiles) (68 MB) | 2026-12-28 |
+| Shida Kartli (`ge-sk`) | [ge-sk-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-sk-contours.pmtiles) (25 MB) | [ge-sk-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-sk-contours.gpkg.zip) (30 MB) | [ge-sk-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-sk-elevation.pmtiles) (68 MB) | 2026-12-28 |
+| Tbilisi (`ge-tb`) | [ge-tb-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-tb-contours.pmtiles) (1 MB) | [ge-tb-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-tb-contours.gpkg.zip) (1 MB) | [ge-tb-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ge-v1/ge-tb-elevation.pmtiles) (20 MB) | 2026-12-28 |
+
+Contour lines: CC BY 4.0, with credit: *Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data*. The elevation files keep their sources' terms,
+listed in each area's description (`.json`) and in [DATA-LICENSE.md](../../DATA-LICENSE.md).
+
+In this folder: `country.json` (where the outlines come from, how large areas are cut, the order they are built in, and
+the release) and `released/` (the description of every area in the release). This file is made by `tools/site.py`.

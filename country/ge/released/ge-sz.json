@@ -1,0 +1,67 @@
+{
+ "code": "ge-sz",
+ "name": "Samegrelo-Zemo Svaneti",
+ "bounds": [
+  41.54238,
+  42.08059,
+  43.16454,
+  43.25333
+ ],
+ "made": "2026-12-28",
+ "files": [
+  {
+   "name": "ge-sz-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 36131688,
+   "sha256": "48ef2d7247119d95d425000cdf6da654e3a170c967f6ddda355eaac5e43c95c8"
+  },
+  {
+   "name": "ge-sz-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 44778682,
+   "sha256": "684ccf5bfba71964b047095d799ece72e0be5d39b7a4632977af86ba6d43de35"
+  },
+  {
+   "name": "ge-sz-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 65148000,
+   "sha256": "9c4b85937063d34a12d37fe0bed1fe5fb73f2cdbbacff099f4a93a93a55a6f89"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "geoBoundaries, Wikimedia, through geoBoundaries",
+   "license": "Creative Commons Attribution 3.0 License",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GEO/ADM1/geoBoundaries-GEO-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
