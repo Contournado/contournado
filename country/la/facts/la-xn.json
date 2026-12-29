@@ -1,0 +1,163 @@
+{
+ "code": "la-xn",
+ "name": "Xaisomboun",
+ "wikidata": "Q20202028",
+ "area_km2": 7672.2,
+ "population": 85168,
+ "population_year": "2015",
+ "density_km2": 11.1,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Anouvong",
+    "Home",
+    "Longcheng",
+    "Longsane",
+    "Thathom"
+   ]
+  ]
+ ],
+ "mean_m": 869.1,
+ "high": {
+  "m": 2824.0,
+  "at": [
+   103.15158,
+   18.98073
+  ],
+  "name": "Phou Bia"
+ },
+ "low": {
+  "m": 154.0
+ },
+ "km": {
+  "roads": 1356.6,
+  "trails": 22.6,
+  "tracks": 492.6,
+  "streams": 1373.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": "Phou Bia",
+   "m": 2824.0,
+   "at": [
+    103.15158,
+    18.98073
+   ]
+  },
+  {
+   "name": null,
+   "m": 2705.5,
+   "at": [
+    103.13132,
+    18.97813
+   ]
+  },
+  {
+   "name": null,
+   "m": 2557.5,
+   "at": [
+    103.46658,
+    19.15433
+   ]
+  },
+  {
+   "name": null,
+   "m": 2494.0,
+   "at": [
+    103.08824,
+    19.02763
+   ]
+  },
+  {
+   "name": null,
+   "m": 2492.0,
+   "at": [
+    103.08686,
+    19.01789
+   ]
+  },
+  {
+   "name": null,
+   "m": 2478.0,
+   "at": [
+    103.15621,
+    18.99972
+   ]
+  },
+  {
+   "name": "Phou Mieng",
+   "m": 2456.5,
+   "at": [
+    102.63831,
+    19.17524
+   ]
+  },
+  {
+   "name": null,
+   "m": 2431.0,
+   "at": [
+    103.10472,
+    19.01075
+   ]
+  },
+  {
+   "name": null,
+   "m": 2301.0,
+   "at": [
+    103.08326,
+    18.98771
+   ]
+  },
+  {
+   "name": null,
+   "m": 2251.5,
+   "at": [
+    102.63213,
+    19.14574
+   ]
+  }
+ ],
+ "extent_km": [
+  95.5,
+  142.9
+ ],
+ "bounds": [
+  102.5425,
+  18.4542,
+  103.8994,
+  19.3126
+ ],
+ "neighbors": [
+  [
+   "la-bl",
+   "Bolikhamsai",
+   "la"
+  ],
+  [
+   "la-lp",
+   "Luang Prabang",
+   "la"
+  ],
+  [
+   "la-vi",
+   "Vientiane",
+   "la"
+  ],
+  [
+   "la-xi",
+   "Xiangkhouang",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": "Phou Bia",
+  "at": [
+   103.15158,
+   18.98073
+  ]
+ }
+}

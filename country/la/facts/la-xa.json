@@ -1,0 +1,203 @@
+{
+ "code": "la-xa",
+ "name": "Xaignabouli",
+ "wikidata": "Q465929",
+ "capital": [
+  "Sainyabūlī"
+ ],
+ "also": "Sainyabūlī",
+ "area_km2": 15459.0,
+ "population": 423496,
+ "population_year": "2020",
+ "density_km2": 27.39,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Botene",
+    "Hongsa",
+    "Kenethao",
+    "Khop",
+    "Ngeun",
+    "Parklai",
+    "Phiang",
+    "Thongmyxay",
+    "Xayabury",
+    "Xaysathan",
+    "Xienghone"
+   ]
+  ]
+ ],
+ "mean_m": 657.6,
+ "high": {
+  "m": 2110.0,
+  "at": [
+   101.00736,
+   17.73078
+  ],
+  "name": "Phu Soi Dao"
+ },
+ "low": {
+  "m": 205.0
+ },
+ "km": {
+  "roads": 3934.7,
+  "trails": 2004.8,
+  "tracks": 2618.4,
+  "streams": 3169.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": "Phu Soi Dao",
+   "m": 2110.0,
+   "at": [
+    101.00736,
+    17.73078
+   ]
+  },
+  {
+   "name": "Phu Khe",
+   "m": 2078.5,
+   "at": [
+    101.24185,
+    19.32418
+   ]
+  },
+  {
+   "name": null,
+   "m": 2067.5,
+   "at": [
+    101.25918,
+    19.2281
+   ]
+  },
+  {
+   "name": null,
+   "m": 2032.5,
+   "at": [
+    101.25249,
+    19.19227
+   ]
+  },
+  {
+   "name": null,
+   "m": 1999.5,
+   "at": [
+    101.25627,
+    19.32612
+   ]
+  },
+  {
+   "name": null,
+   "m": 1997.0,
+   "at": [
+    101.23326,
+    19.33487
+   ]
+  },
+  {
+   "name": null,
+   "m": 1993.0,
+   "at": [
+    101.35652,
+    19.46181
+   ]
+  },
+  {
+   "name": null,
+   "m": 1970.5,
+   "at": [
+    101.24785,
+    19.25613
+   ]
+  },
+  {
+   "name": null,
+   "m": 1968.5,
+   "at": [
+    101.26468,
+    19.3211
+   ]
+  },
+  {
+   "name": null,
+   "m": 1943.5,
+   "at": [
+    101.24597,
+    19.17946
+   ]
+  }
+ ],
+ "extent_km": [
+  274.6,
+  157.4
+ ],
+ "bounds": [
+  100.4038,
+  17.466,
+  101.8967,
+  19.9355
+ ],
+ "neighbors": [
+  [
+   "la-bk",
+   "Bokeo",
+   "la"
+  ],
+  [
+   "la-lp",
+   "Luang Prabang",
+   "la"
+  ],
+  [
+   "la-ou",
+   "Oudomxay",
+   "la"
+  ],
+  [
+   "la-vi",
+   "Vientiane",
+   "la"
+  ],
+  [
+   "th-57",
+   "Chiang Rai Province",
+   "th"
+  ],
+  [
+   "th-42",
+   "Loei Province",
+   "th"
+  ],
+  [
+   "th-55",
+   "Nan Province",
+   "th"
+  ],
+  [
+   "th-56",
+   "Phayao Province",
+   "th"
+  ],
+  [
+   "th-65",
+   "Phitsanulok Province",
+   "th"
+  ],
+  [
+   "th-53",
+   "Uttaradit Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   101.35652,
+   19.46181
+  ]
+ }
+}

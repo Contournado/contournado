@@ -1,0 +1,166 @@
+{
+ "code": "la-vt",
+ "name": "Vientiane Capital",
+ "wikidata": "Q390377",
+ "capital": [
+  "Vientiane"
+ ],
+ "area_km2": 3562.6,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Chanthabuly",
+    "Hadxaifong",
+    "Mayparkngum",
+    "Naxaithong",
+    "Sangthong",
+    "Sikhottabong",
+    "Sisattanak",
+    "Xaysetha",
+    "Xaythany"
+   ]
+  ]
+ ],
+ "mean_m": 224.5,
+ "high": {
+  "m": 1034.0,
+  "at": [
+   102.89306,
+   18.29675
+  ]
+ },
+ "low": {
+  "m": 151.0
+ },
+ "km": {
+  "roads": 6593.2,
+  "trails": 486.5,
+  "tracks": 3193.8,
+  "streams": 1086.7,
+  "rail": 68.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1034.0,
+   "at": [
+    102.89306,
+    18.29675
+   ]
+  },
+  {
+   "name": null,
+   "m": 1015.0,
+   "at": [
+    102.96138,
+    18.26839
+   ]
+  },
+  {
+   "name": null,
+   "m": 1003.5,
+   "at": [
+    102.87847,
+    18.30083
+   ]
+  },
+  {
+   "name": null,
+   "m": 959.5,
+   "at": [
+    102.91829,
+    18.28045
+   ]
+  },
+  {
+   "name": null,
+   "m": 910.0,
+   "at": [
+    102.89529,
+    18.27785
+   ]
+  },
+  {
+   "name": null,
+   "m": 906.0,
+   "at": [
+    102.83967,
+    18.30849
+   ]
+  },
+  {
+   "name": null,
+   "m": 691.0,
+   "at": [
+    102.2634,
+    18.22438
+   ]
+  },
+  {
+   "name": null,
+   "m": 673.0,
+   "at": [
+    102.26203,
+    18.20155
+   ]
+  },
+  {
+   "name": null,
+   "m": 640.5,
+   "at": [
+    102.05981,
+    18.24541
+   ]
+  },
+  {
+   "name": null,
+   "m": 630.5,
+   "at": [
+    102.04316,
+    18.28567
+   ]
+  }
+ ],
+ "extent_km": [
+  70.5,
+  115.5
+ ],
+ "bounds": [
+  102.0115,
+  17.8033,
+  103.1028,
+  18.4374
+ ],
+ "neighbors": [
+  [
+   "la-bl",
+   "Bolikhamsai",
+   "la"
+  ],
+  [
+   "la-vi",
+   "Vientiane",
+   "la"
+  ],
+  [
+   "th-42",
+   "Loei Province",
+   "th"
+  ],
+  [
+   "th-43",
+   "Nong Khai Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   102.2634,
+   18.22438
+  ]
+ }
+}

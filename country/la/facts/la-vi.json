@@ -1,0 +1,181 @@
+{
+ "code": "la-vi",
+ "name": "Vientiane",
+ "wikidata": "Q720066",
+ "capital": [
+  "Phōnhōng"
+ ],
+ "area_km2": 12715.6,
+ "population": 388833,
+ "population_year": "2005",
+ "density_km2": 30.58,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Feuang",
+    "Hinherb",
+    "Kasy",
+    "Keo Oudom",
+    "Mad",
+    "Meun",
+    "Phonhong",
+    "Thoulakhom",
+    "Vangvieng",
+    "Viengkham",
+    "Xanakharm"
+   ]
+  ]
+ ],
+ "mean_m": 483.2,
+ "high": {
+  "m": 2287.0,
+  "at": [
+   102.62509,
+   19.17476
+  ]
+ },
+ "low": {
+  "m": 159.0
+ },
+ "km": {
+  "roads": 3493.8,
+  "trails": 195.5,
+  "tracks": 1785.0,
+  "streams": 2763.0,
+  "rail": 146.9
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 29,
+ "summits": [
+  {
+   "name": null,
+   "m": 2287.0,
+   "at": [
+    102.62509,
+    19.17476
+   ]
+  },
+  {
+   "name": null,
+   "m": 2082.5,
+   "at": [
+    102.17071,
+    19.41179
+   ]
+  },
+  {
+   "name": null,
+   "m": 2074.5,
+   "at": [
+    102.11028,
+    19.41034
+   ]
+  },
+  {
+   "name": "Khao Tong Kasi",
+   "m": 2068.0,
+   "at": [
+    101.98136,
+    19.22193
+   ]
+  },
+  {
+   "name": null,
+   "m": 2033.0,
+   "at": [
+    102.11612,
+    19.38184
+   ]
+  },
+  {
+   "name": null,
+   "m": 2030.0,
+   "at": [
+    102.12522,
+    19.37407
+   ]
+  },
+  {
+   "name": null,
+   "m": 2021.5,
+   "at": [
+    102.15749,
+    19.40305
+   ]
+  },
+  {
+   "name": null,
+   "m": 2020.0,
+   "at": [
+    101.98857,
+    19.19632
+   ]
+  },
+  {
+   "name": null,
+   "m": 2012.5,
+   "at": [
+    102.13157,
+    19.39075
+   ]
+  },
+  {
+   "name": null,
+   "m": 1994.0,
+   "at": [
+    102.47987,
+    19.24057
+   ]
+  }
+ ],
+ "extent_km": [
+  177.9,
+  159.5
+ ],
+ "bounds": [
+  101.3862,
+  17.8136,
+  102.8986,
+  19.4136
+ ],
+ "neighbors": [
+  [
+   "la-bl",
+   "Bolikhamsai",
+   "la"
+  ],
+  [
+   "la-lp",
+   "Luang Prabang",
+   "la"
+  ],
+  [
+   "la-vt",
+   "Vientiane Capital",
+   "la"
+  ],
+  [
+   "la-xa",
+   "Xaignabouli",
+   "la"
+  ],
+  [
+   "la-xn",
+   "Xaisomboun",
+   "la"
+  ],
+  [
+   "th-42",
+   "Loei Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Phōnhōng",
+  "at": [
+   102.385,
+   18.4125
+  ]
+ }
+}
