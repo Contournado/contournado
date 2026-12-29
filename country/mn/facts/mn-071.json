@@ -1,0 +1,173 @@
+{
+ "code": "mn-071",
+ "name": "Bayan-Ölgii",
+ "wikidata": "Q191792",
+ "capital": [
+  "Ölgii"
+ ],
+ "area_km2": 46101.9,
+ "population": 100189,
+ "population_year": "2015",
+ "density_km2": 2.17,
+ "subdivisions": [
+  [
+   "soum, düüregs",
+   [
+    "Altai",
+    "Altanco'gc",
+    "Bayannuur",
+    "Bugat",
+    "Bulgan",
+    "Buyant",
+    "Cengel",
+    "Delu'un",
+    "Nogoonnuur",
+    "O'lgii",
+    "Sagsai",
+    "Tolbo",
+    "Ulaanxus"
+   ]
+  ]
+ ],
+ "mean_m": 2481.8,
+ "high": {
+  "m": 4340.5,
+  "at": [
+   87.82565,
+   49.14966
+  ]
+ },
+ "low": {
+  "m": 1290.5
+ },
+ "km": {
+  "roads": 3295.9,
+  "trails": 109.3,
+  "tracks": 4050.7,
+  "streams": 3462.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 152,
+ "summits": [
+  {
+   "name": null,
+   "m": 4340.5,
+   "at": [
+    87.82565,
+    49.14966
+   ]
+  },
+  {
+   "name": "Tsambagarav uul",
+   "m": 4203.0,
+   "at": [
+    90.72518,
+    48.68183
+   ]
+  },
+  {
+   "name": "Munkh Khairkhan",
+   "m": 4190.5,
+   "at": [
+    91.47363,
+    46.89028
+   ]
+  },
+  {
+   "name": null,
+   "m": 4140.5,
+   "at": [
+    90.84638,
+    48.65576
+   ]
+  },
+  {
+   "name": null,
+   "m": 4110.5,
+   "at": [
+    87.82342,
+    49.17771
+   ]
+  },
+  {
+   "name": null,
+   "m": 4094.5,
+   "at": [
+    91.4532,
+    46.91539
+   ]
+  },
+  {
+   "name": null,
+   "m": 4086.0,
+   "at": [
+    90.77479,
+    48.67197
+   ]
+  },
+  {
+   "name": null,
+   "m": 4070.5,
+   "at": [
+    90.86011,
+    48.66879
+   ]
+  },
+  {
+   "name": null,
+   "m": 4057.0,
+   "at": [
+    91.52358,
+    46.88876
+   ]
+  },
+  {
+   "name": null,
+   "m": 4048.0,
+   "at": [
+    87.89586,
+    49.11528
+   ]
+  }
+ ],
+ "extent_km": [
+  384.7,
+  310.4
+ ],
+ "bounds": [
+  87.7376,
+  46.5417,
+  91.9271,
+  50.0012
+ ],
+ "neighbors": [
+  [
+   "mn-043",
+   "Khovd",
+   "mn"
+  ],
+  [
+   "mn-046",
+   "Uvs",
+   "mn"
+  ],
+  [
+   "ru-al",
+   "Altai Republic",
+   "ru"
+  ],
+  [
+   "ru-ty",
+   "Tuva",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Ölgii",
+  "at": [
+   89.96321,
+   48.96564
+  ]
+ }
+}

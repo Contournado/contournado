@@ -1,0 +1,174 @@
+{
+ "code": "mn-065",
+ "name": "Govi-Altai",
+ "wikidata": "Q192945",
+ "capital": [
+  "Altai"
+ ],
+ "area_km2": 140465.4,
+ "population": 56209,
+ "population_year": "2015",
+ "density_km2": 0.4,
+ "subdivisions": [
+  [
+   "soum, düüregs",
+   [
+    "Altai",
+    "Bayan-Uul",
+    "Biger",
+    "Bugat",
+    "Ceel",
+    "Chandmani",
+    "Cogt",
+    "Darvi",
+    "Delger",
+    "Erdene",
+    "Jargalan",
+    "Sharga",
+    "Taishir",
+    "To'grog",
+    "Tonkhil",
+    "Xaliun",
+    "Xo'xmorit",
+    "Yeso'nbulag"
+   ]
+  ]
+ ],
+ "mean_m": 1717.0,
+ "high": {
+  "m": 4206.5,
+  "at": [
+   93.59433,
+   46.61767
+  ],
+  "name": "Sutai Mountain"
+ },
+ "low": {
+  "m": 529.5
+ },
+ "km": {
+  "roads": 7474.1,
+  "trails": 223.1,
+  "tracks": 2835.2,
+  "streams": 1725.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 258,
+ "summits": [
+  {
+   "name": "Sutai Mountain",
+   "m": 4206.5,
+   "at": [
+    93.59433,
+    46.61767
+   ]
+  },
+  {
+   "name": null,
+   "m": 3963.5,
+   "at": [
+    93.55536,
+    46.63216
+   ]
+  },
+  {
+   "name": "Aj Bogd",
+   "m": 3800.5,
+   "at": [
+    95.24039,
+    44.7987
+   ]
+  },
+  {
+   "name": "tseg /Indertiyn ekh/",
+   "m": 3769.0,
+   "at": [
+    97.41208,
+    45.35208
+   ]
+  },
+  {
+   "name": null,
+   "m": 3756.5,
+   "at": [
+    95.09929,
+    44.80832
+   ]
+  },
+  {
+   "name": null,
+   "m": 3755.0,
+   "at": [
+    95.20761,
+    44.78068
+   ]
+  },
+  {
+   "name": null,
+   "m": 3753.0,
+   "at": [
+    96.73539,
+    45.68885
+   ]
+  },
+  {
+   "name": "Burkhan Buudai",
+   "m": 3740.5,
+   "at": [
+    96.75427,
+    45.67433
+   ]
+  },
+  {
+   "name": null,
+   "m": 3740.0,
+   "at": [
+    95.12229,
+    44.80382
+   ]
+  },
+  {
+   "name": null,
+   "m": 3739.5,
+   "at": [
+    94.11824,
+    45.58107
+   ]
+  }
+ ],
+ "extent_km": [
+  564.2,
+  422.3
+ ],
+ "bounds": [
+  93.0795,
+  42.7094,
+  98.4674,
+  47.7835
+ ],
+ "neighbors": [
+  [
+   "mn-069",
+   "Bayankhongor",
+   "mn"
+  ],
+  [
+   "mn-043",
+   "Khovd",
+   "mn"
+  ],
+  [
+   "mn-057",
+   "Zavkhan",
+   "mn"
+  ]
+ ],
+ "sample": {
+  "name": "Aj Bogd",
+  "at": [
+   95.24039,
+   44.7987
+  ]
+ }
+}

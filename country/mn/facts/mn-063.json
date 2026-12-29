@@ -1,0 +1,180 @@
+{
+ "code": "mn-063",
+ "name": "Dornogovi",
+ "wikidata": "Q213272",
+ "capital": [
+  "Sainshand"
+ ],
+ "area_km2": 110049.6,
+ "population": 65267,
+ "population_year": "2015",
+ "density_km2": 0.59,
+ "subdivisions": [
+  [
+   "soum, düüregs",
+   [
+    "Airag",
+    "Altanshiree",
+    "Dalanjargalan",
+    "Delgerex",
+    "Erdene",
+    "Ix xet",
+    "Mandax",
+    "O'rgon",
+    "Sainshand",
+    "Saixandulaan",
+    "Ulaanbadrax",
+    "Xatanbulag",
+    "Xo'vsgol",
+    "Zamyn U'ud"
+   ]
+  ]
+ ],
+ "mean_m": 1028.9,
+ "high": {
+  "m": 1658.0,
+  "at": [
+   108.78242,
+   46.24356
+  ],
+  "name": "Choyryn Bogd uul"
+ },
+ "low": {
+  "m": 696.0
+ },
+ "km": {
+  "roads": 4655.9,
+  "trails": 12.7,
+  "tracks": 2029.4,
+  "streams": 229.9,
+  "rail": 1052.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": "Choyryn Bogd uul",
+   "m": 1658.0,
+   "at": [
+    108.78242,
+    46.24356
+   ]
+  },
+  {
+   "name": null,
+   "m": 1604.0,
+   "at": [
+    108.7795,
+    46.25484
+   ]
+  },
+  {
+   "name": null,
+   "m": 1562.0,
+   "at": [
+    108.94961,
+    46.42395
+   ]
+  },
+  {
+   "name": null,
+   "m": 1560.5,
+   "at": [
+    108.84456,
+    46.31427
+   ]
+  },
+  {
+   "name": null,
+   "m": 1556.0,
+   "at": [
+    108.9103,
+    46.38548
+   ]
+  },
+  {
+   "name": null,
+   "m": 1556.0,
+   "at": [
+    108.87168,
+    46.33631
+   ]
+  },
+  {
+   "name": null,
+   "m": 1556.0,
+   "at": [
+    108.92043,
+    46.33679
+   ]
+  },
+  {
+   "name": null,
+   "m": 1555.5,
+   "at": [
+    108.93039,
+    46.34366
+   ]
+  },
+  {
+   "name": null,
+   "m": 1552.0,
+   "at": [
+    109.09947,
+    46.34864
+   ]
+  },
+  {
+   "name": null,
+   "m": 1551.0,
+   "at": [
+    108.92009,
+    46.35954
+   ]
+  }
+ ],
+ "extent_km": [
+  470.2,
+  343.0
+ ],
+ "bounds": [
+  107.6472,
+  42.3956,
+  111.9678,
+  46.624
+ ],
+ "neighbors": [
+  [
+   "mn-059",
+   "Dundgovi",
+   "mn"
+  ],
+  [
+   "mn-064",
+   "Govisumber",
+   "mn"
+  ],
+  [
+   "mn-039",
+   "Khentii",
+   "mn"
+  ],
+  [
+   "mn-051",
+   "Sükhbaatar",
+   "mn"
+  ],
+  [
+   "mn-053",
+   "Ömnögovi",
+   "mn"
+  ]
+ ],
+ "sample": {
+  "name": "Sainshand",
+  "at": [
+   110.13667,
+   44.89167
+  ]
+ }
+}
