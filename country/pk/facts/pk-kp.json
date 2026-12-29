@@ -1,0 +1,246 @@
+{
+ "code": "pk-kp",
+ "name": "Khyber Pakhtunkhwa",
+ "wikidata": "Q183314",
+ "capital": [
+  "Peshawar"
+ ],
+ "area_km2": 101529.7,
+ "population": 26896829,
+ "population_year": "2011",
+ "density_km2": 264.92,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Abbottabad",
+    "Bajaur",
+    "Bannu",
+    "Battagram",
+    "Buner",
+    "Charsadda",
+    "Chitral",
+    "Dera Ismail Khan",
+    "Hangu",
+    "Haripur",
+    "Karak",
+    "Khyber",
+    "Kohat",
+    "Kohistan",
+    "Kurram",
+    "Lakki Marwat",
+    "Lower Dir",
+    "Malakand",
+    "Mansehra",
+    "Mardan",
+    "Mohmand",
+    "North Waziristan",
+    "Nowshera",
+    "Orakzai",
+    "Peshawar",
+    "Shangla",
+    "South Waziristan",
+    "Swabi",
+    "Swat",
+    "Tank",
+    "Upper Dir"
+   ]
+  ]
+ ],
+ "mean_m": 1747.3,
+ "high": {
+  "m": 7692.5,
+  "at": [
+   71.84175,
+   36.25458
+  ]
+ },
+ "low": {
+  "m": 150.5
+ },
+ "km": {
+  "roads": 78572.0,
+  "trails": 7614.9,
+  "tracks": 16168.6,
+  "streams": 23686.7,
+  "rail": 186.6
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 157,
+ "summits": [
+  {
+   "name": null,
+   "m": 7692.5,
+   "at": [
+    71.84175,
+    36.25458
+   ]
+  },
+  {
+   "name": "Noshaq",
+   "m": 7457.5,
+   "at": [
+    71.8299,
+    36.43295
+   ]
+  },
+  {
+   "name": "Tirich Mir West III",
+   "m": 7440.0,
+   "at": [
+    71.83076,
+    36.26178
+   ]
+  },
+  {
+   "name": "Istor-o-Nal",
+   "m": 7380.0,
+   "at": [
+    71.89754,
+    36.37617
+   ]
+  },
+  {
+   "name": null,
+   "m": 7345.0,
+   "at": [
+    71.90217,
+    36.39137
+   ]
+  },
+  {
+   "name": "Saraghrar I",
+   "m": 7339.0,
+   "at": [
+    72.11452,
+    36.54791
+   ]
+  },
+  {
+   "name": null,
+   "m": 7293.5,
+   "at": [
+    72.11846,
+    36.53881
+   ]
+  },
+  {
+   "name": "Shingeik Zom",
+   "m": 7253.5,
+   "at": [
+    71.86852,
+    36.43281
+   ]
+  },
+  {
+   "name": null,
+   "m": 7208.0,
+   "at": [
+    71.91968,
+    36.39206
+   ]
+  },
+  {
+   "name": "Darban Zom",
+   "m": 7068.0,
+   "at": [
+    71.84913,
+    36.44773
+   ]
+  }
+ ],
+ "extent_km": [
+  643.5,
+  449.5
+ ],
+ "bounds": [
+  69.2468,
+  31.0704,
+  74.1151,
+  36.8575
+ ],
+ "neighbors": [
+  [
+   "pk-jk",
+   "Azad Kashmir",
+   "pk"
+  ],
+  [
+   "pk-ba",
+   "Balochistan",
+   "pk"
+  ],
+  [
+   "pk-gb",
+   "Gilgit-Baltistan",
+   "pk"
+  ],
+  [
+   "pk-is",
+   "Islamabad Capital Territory",
+   "pk"
+  ],
+  [
+   "pk-pb",
+   "Punjab",
+   "pk"
+  ],
+  [
+   "af-badakhshan",
+   "Badakhshan",
+   "af"
+  ],
+  [
+   "in-jk",
+   "Jammu & Kashmir",
+   "in"
+  ],
+  [
+   "af-khost",
+   "Khost",
+   "af"
+  ],
+  [
+   "af-kunar",
+   "Kunar",
+   "af"
+  ],
+  [
+   "in-la",
+   "Ladakh",
+   "in"
+  ],
+  [
+   "af-logar",
+   "Logar",
+   "af"
+  ],
+  [
+   "af-nangarhar",
+   "Nangarhar",
+   "af"
+  ],
+  [
+   "af-nuristan",
+   "Nuristan",
+   "af"
+  ],
+  [
+   "af-paktia",
+   "Paktia",
+   "af"
+  ],
+  [
+   "af-paktika",
+   "Paktika",
+   "af"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   71.84175,
+   36.25458
+  ]
+ }
+}

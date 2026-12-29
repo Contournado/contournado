@@ -1,0 +1,215 @@
+{
+ "code": "pk-pb",
+ "name": "Punjab",
+ "wikidata": "Q4478",
+ "capital": [
+  "Lahore"
+ ],
+ "area_km2": 201926.2,
+ "population": 127688922,
+ "population_year": "2023",
+ "density_km2": 632.35,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Attock",
+    "Bahawalnagar",
+    "Bahawalpur",
+    "Bhakkar",
+    "Chakwal",
+    "Dera Ghazi Khan",
+    "Faisalabad",
+    "Gujranwala",
+    "Gujrat",
+    "Hafizabad",
+    "Jhang",
+    "Jhelum",
+    "Kasur",
+    "Khanewal",
+    "Khushab",
+    "Lahore",
+    "Layyah",
+    "Lodhran",
+    "Mandi Bahauddin",
+    "Mianwali",
+    "Multan",
+    "Muzaffargarh",
+    "Narowal",
+    "Okara",
+    "Pakpattan",
+    "Rahim Yar Khan",
+    "Rajanpur",
+    "Rawalpindi",
+    "Sahiwal",
+    "Sargodha",
+    "Sheikhpura",
+    "Sialkot",
+    "Toba Tek Singh",
+    "Vihari"
+   ]
+  ]
+ ],
+ "mean_m": 224.2,
+ "high": {
+  "m": 2669.5,
+  "at": [
+   73.39442,
+   34.0294
+  ],
+  "name": "Ayubia"
+ },
+ "low": {
+  "m": 68.5
+ },
+ "km": {
+  "roads": 245470.6,
+  "trails": 1700.9,
+  "tracks": 10282.6,
+  "streams": 36299.1,
+  "rail": 4559.1
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": "Ayubia",
+   "m": 2669.5,
+   "at": [
+    73.39442,
+    34.0294
+   ]
+  },
+  {
+   "name": null,
+   "m": 2652.0,
+   "at": [
+    73.39528,
+    33.99425
+   ]
+  },
+  {
+   "name": null,
+   "m": 2629.0,
+   "at": [
+    73.38464,
+    34.00236
+   ]
+  },
+  {
+   "name": null,
+   "m": 2388.0,
+   "at": [
+    73.36129,
+    33.98742
+   ]
+  },
+  {
+   "name": null,
+   "m": 2321.5,
+   "at": [
+    70.12839,
+    30.3605
+   ]
+  },
+  {
+   "name": null,
+   "m": 2305.5,
+   "at": [
+    73.44901,
+    34.05158
+   ]
+  },
+  {
+   "name": null,
+   "m": 2300.5,
+   "at": [
+    73.43202,
+    34.04462
+   ]
+  },
+  {
+   "name": null,
+   "m": 2275.0,
+   "at": [
+    73.40987,
+    33.91722
+   ]
+  },
+  {
+   "name": null,
+   "m": 2269.5,
+   "at": [
+    73.39992,
+    33.90781
+   ]
+  },
+  {
+   "name": null,
+   "m": 2266.5,
+   "at": [
+    70.10694,
+    30.17132
+   ]
+  }
+ ],
+ "extent_km": [
+  706.5,
+  578.5
+ ],
+ "bounds": [
+  69.3405,
+  27.709,
+  75.3961,
+  34.0622
+ ],
+ "neighbors": [
+  [
+   "pk-jk",
+   "Azad Kashmir",
+   "pk"
+  ],
+  [
+   "pk-ba",
+   "Balochistan",
+   "pk"
+  ],
+  [
+   "pk-is",
+   "Islamabad Capital Territory",
+   "pk"
+  ],
+  [
+   "pk-kp",
+   "Khyber Pakhtunkhwa",
+   "pk"
+  ],
+  [
+   "pk-sd",
+   "Sindh",
+   "pk"
+  ],
+  [
+   "in-jk",
+   "Jammu & Kashmir",
+   "in"
+  ],
+  [
+   "in-pb",
+   "Punjab",
+   "in"
+  ],
+  [
+   "in-rj",
+   "Rajasthan",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   70.12839,
+   30.3605
+  ]
+ }
+}

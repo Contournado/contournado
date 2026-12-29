@@ -1,0 +1,171 @@
+{
+ "code": "pk-gb",
+ "name": "Gilgit-Baltistan",
+ "wikidata": "Q200697",
+ "capital": [
+  "Gilgit"
+ ],
+ "area_km2": 69077.4,
+ "population": 1155755,
+ "population_year": "2011",
+ "density_km2": 16.73,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Astore",
+    "Diamer",
+    "Ghanche",
+    "Ghizer",
+    "Gilgit",
+    "Hunza",
+    "Kharmang",
+    "Nagar",
+    "Shigar",
+    "Skardu"
+   ]
+  ]
+ ],
+ "mean_m": 4207.4,
+ "high": {
+  "m": 8098.5,
+  "at": [
+   74.58936,
+   35.23854
+  ],
+  "name": "Nanga Parbat"
+ },
+ "low": {
+  "m": 913.0
+ },
+ "km": {
+  "roads": 6680.6,
+  "trails": 1624.8,
+  "tracks": 1070.8,
+  "streams": 10781.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 265,
+ "summits": [
+  {
+   "name": "Nanga Parbat",
+   "m": 8098.5,
+   "at": [
+    74.58936,
+    35.23854
+   ]
+  },
+  {
+   "name": "Broad Peak Central",
+   "m": 8037.5,
+   "at": [
+    76.56449,
+    35.82067
+   ]
+  },
+  {
+   "name": "Gasherbrum I",
+   "m": 7985.5,
+   "at": [
+    76.69839,
+    35.72498
+   ]
+  },
+  {
+   "name": "Gasherbrum II",
+   "m": 7958.0,
+   "at": [
+    76.65256,
+    35.75758
+   ]
+  },
+  {
+   "name": "Gasherbrum IV",
+   "m": 7892.0,
+   "at": [
+    76.61633,
+    35.76246
+   ]
+  },
+  {
+   "name": "Distaghil Sar",
+   "m": 7860.5,
+   "at": [
+    75.18794,
+    36.32515
+   ]
+  },
+  {
+   "name": null,
+   "m": 7838.0,
+   "at": [
+    76.5245,
+    35.87827
+   ]
+  },
+  {
+   "name": "Kunyang Chhish",
+   "m": 7827.5,
+   "at": [
+    75.20734,
+    36.20598
+   ]
+  },
+  {
+   "name": "Masherbrum",
+   "m": 7777.0,
+   "at": [
+    76.30769,
+    35.64313
+   ]
+  },
+  {
+   "name": null,
+   "m": 7765.0,
+   "at": [
+    74.51863,
+    36.51218
+   ]
+  }
+ ],
+ "extent_km": [
+  270.4,
+  476.3
+ ],
+ "bounds": [
+  72.5401,
+  34.5721,
+  77.8149,
+  37.0038
+ ],
+ "neighbors": [
+  [
+   "pk-jk",
+   "Azad Kashmir",
+   "pk"
+  ],
+  [
+   "pk-kp",
+   "Khyber Pakhtunkhwa",
+   "pk"
+  ],
+  [
+   "af-badakhshan",
+   "Badakhshan",
+   "af"
+  ],
+  [
+   "in-jk",
+   "Jammu & Kashmir",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": "Nanga Parbat",
+  "at": [
+   74.58936,
+   35.23854
+  ]
+ }
+}

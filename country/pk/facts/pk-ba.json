@@ -1,0 +1,212 @@
+{
+ "code": "pk-ba",
+ "name": "Balochistan",
+ "wikidata": "Q163239",
+ "capital": [
+  "Quetta"
+ ],
+ "area_km2": 352520.8,
+ "population": 13162222,
+ "population_year": "2014",
+ "density_km2": 37.34,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Awaran",
+    "Barkhan",
+    "Chagai",
+    "Dera Bugti",
+    "Gwadar",
+    "Jafarabad",
+    "Jhal Magsi",
+    "Kachhi",
+    "Kalat",
+    "Kech",
+    "Kharan",
+    "Khuzdar",
+    "Kohlu",
+    "Lasbela",
+    "Loralai",
+    "Mastung",
+    "Musakhel",
+    "Nasirabad",
+    "Nushki",
+    "Panjgur",
+    "Pishin",
+    "Qilla Abdullah",
+    "Qilla Saifullah",
+    "Quetta",
+    "Sibi",
+    "Zhob",
+    "Ziarat"
+   ]
+  ]
+ ],
+ "mean_m": 960.3,
+ "high": {
+  "m": 3565.0,
+  "at": [
+   67.3013,
+   30.26254
+  ]
+ },
+ "low": {
+  "m": -3.5
+ },
+ "km": {
+  "roads": 54965.7,
+  "trails": 667.3,
+  "tracks": 11170.1,
+  "streams": 35944.9,
+  "rail": 1267.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 22,
+ "summits": [
+  {
+   "name": null,
+   "m": 3565.0,
+   "at": [
+    67.3013,
+    30.26254
+   ]
+  },
+  {
+   "name": null,
+   "m": 3480.0,
+   "at": [
+    67.25135,
+    30.31561
+   ]
+  },
+  {
+   "name": null,
+   "m": 3472.5,
+   "at": [
+    67.68497,
+    30.31176
+   ]
+  },
+  {
+   "name": null,
+   "m": 3443.5,
+   "at": [
+    67.29255,
+    30.30672
+   ]
+  },
+  {
+   "name": null,
+   "m": 3434.5,
+   "at": [
+    67.29684,
+    30.2363
+   ]
+  },
+  {
+   "name": null,
+   "m": 3426.5,
+   "at": [
+    67.26216,
+    30.2274
+   ]
+  },
+  {
+   "name": null,
+   "m": 3418.5,
+   "at": [
+    67.27675,
+    30.22889
+   ]
+  },
+  {
+   "name": null,
+   "m": 3411.5,
+   "at": [
+    67.12638,
+    30.40271
+   ]
+  },
+  {
+   "name": null,
+   "m": 3406.0,
+   "at": [
+    67.10887,
+    30.39412
+   ]
+  },
+  {
+   "name": "Takht-e-Sulaiman",
+   "m": 3399.0,
+   "at": [
+    69.93665,
+    31.6834
+   ]
+  }
+ ],
+ "extent_km": [
+  789.4,
+  917.7
+ ],
+ "bounds": [
+  60.8769,
+  24.9106,
+  70.2537,
+  32.0094
+ ],
+ "neighbors": [
+  [
+   "pk-kp",
+   "Khyber Pakhtunkhwa",
+   "pk"
+  ],
+  [
+   "pk-pb",
+   "Punjab",
+   "pk"
+  ],
+  [
+   "pk-sd",
+   "Sindh",
+   "pk"
+  ],
+  [
+   "af-helmand",
+   "Helmand",
+   "af"
+  ],
+  [
+   "af-kandahar",
+   "Kandahar",
+   "af"
+  ],
+  [
+   "af-nimruz",
+   "Nimruz",
+   "af"
+  ],
+  [
+   "af-paktika",
+   "Paktika",
+   "af"
+  ],
+  [
+   "ir-sistanbaluchestan",
+   "Sistan and Baluchestan",
+   "ir"
+  ],
+  [
+   "af-zabul",
+   "Zabul",
+   "af"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   67.3013,
+   30.26254
+  ]
+ }
+}
