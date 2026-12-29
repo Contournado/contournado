@@ -1,0 +1,197 @@
+{
+ "code": "jp-06",
+ "name": "Yamagata",
+ "wikidata": "Q125863",
+ "capital": [
+  "Yamagata"
+ ],
+ "area_km2": 9327.0,
+ "population": 1063231,
+ "population_year": "2021",
+ "density_km2": 113.99,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Asahi",
+    "Funagata",
+    "Higashine",
+    "Iide",
+    "Kahoku",
+    "Kaminoyama",
+    "Kaneyama",
+    "Kawanishi",
+    "Mamurogawa",
+    "Mikawa",
+    "Mogami",
+    "Murayama",
+    "Nagai",
+    "Nakayama",
+    "Nanyo",
+    "Nishikawa",
+    "Obanazawa",
+    "Oe",
+    "Oguni",
+    "Ohkura",
+    "Oishida",
+    "Sagae",
+    "Sakata",
+    "Sakegawa",
+    "Shinjo",
+    "Shirataka",
+    "Shonai",
+    "Takahata",
+    "Tendo",
+    "Tozawa",
+    "Tsuruoka",
+    "Yamagata",
+    "Yamanobe",
+    "Yonezawa",
+    "Yuza"
+   ]
+  ]
+ ],
+ "mean_m": 437.0,
+ "high": {
+  "m": 2236.0,
+  "at": [
+   140.04848,
+   39.09962
+  ],
+  "name": "Mount Chōkai",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 20047.6,
+  "trails": 4297.3,
+  "tracks": 6271.5,
+  "streams": 8426.9,
+  "rail": 605.2
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 442,
+ "summits": [
+  {
+   "name": "Mount Chōkai",
+   "m": 2236.0,
+   "at": [
+    140.04848,
+    39.09962
+   ]
+  },
+  {
+   "name": null,
+   "m": 2065.0,
+   "at": [
+    139.71459,
+    37.85446
+   ]
+  },
+  {
+   "name": null,
+   "m": 2031.0,
+   "at": [
+    140.14049,
+    37.7382
+   ]
+  },
+  {
+   "name": null,
+   "m": 2019.5,
+   "at": [
+    139.63872,
+    37.87993
+   ]
+  },
+  {
+   "name": null,
+   "m": 2012.0,
+   "at": [
+    139.68627,
+    37.84713
+   ]
+  },
+  {
+   "name": null,
+   "m": 2011.5,
+   "at": [
+    139.65486,
+    37.87248
+   ]
+  },
+  {
+   "name": "Mt. Gassan",
+   "m": 1974.0,
+   "at": [
+    140.02616,
+    38.54635
+   ]
+  },
+  {
+   "name": null,
+   "m": 1972.0,
+   "at": [
+    140.12727,
+    37.73467
+   ]
+  },
+  {
+   "name": "Mt. Higashi-Daiten",
+   "m": 1927.5,
+   "at": [
+    140.18855,
+    37.75408
+   ]
+  },
+  {
+   "name": "Mount Tainai",
+   "m": 1892.0,
+   "at": [
+    139.63202,
+    37.89903
+   ]
+  }
+ ],
+ "extent_km": [
+  164.0,
+  96.5
+ ],
+ "bounds": [
+  139.539,
+  37.7339,
+  140.6464,
+  39.2085
+ ],
+ "neighbors": [
+  [
+   "jp-05",
+   "Akita",
+   "jp"
+  ],
+  [
+   "jp-07",
+   "Fukushima",
+   "jp"
+  ],
+  [
+   "jp-04",
+   "Miyagi",
+   "jp"
+  ],
+  [
+   "jp-15",
+   "Niigata",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mt. Gassan",
+  "at": [
+   140.02616,
+   38.54635
+  ]
+ }
+}

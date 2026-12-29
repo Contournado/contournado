@@ -1,0 +1,181 @@
+{
+ "code": "jp-31",
+ "name": "Tottori Prefecture",
+ "wikidata": "Q133935",
+ "capital": [
+  "Tottori"
+ ],
+ "area_km2": 3507.2,
+ "population": 549925,
+ "population_year": "2021",
+ "density_km2": 156.8,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Chidu",
+    "Daisen",
+    "Hiedu",
+    "Hino",
+    "Hokuei",
+    "Houki",
+    "Iwami",
+    "Kotoura",
+    "Koufu",
+    "Kurayoshi",
+    "Miasa",
+    "Nanbu",
+    "Nichinan",
+    "Sakaiminato",
+    "Tottori",
+    "Wakasa",
+    "Yazu",
+    "Yonago",
+    "Yurihama"
+   ]
+  ]
+ ],
+ "mean_m": 368.9,
+ "high": {
+  "m": 1729.0,
+  "at": [
+   133.54629,
+   35.3712
+  ],
+  "name": "Daisen",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 11560.4,
+  "trails": 1928.6,
+  "tracks": 2729.4,
+  "streams": 5806.9,
+  "rail": 285.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 115,
+ "summits": [
+  {
+   "name": "Daisen",
+   "m": 1729.0,
+   "at": [
+    133.54629,
+    35.3712
+   ]
+  },
+  {
+   "name": "Mount Hyonosen",
+   "m": 1505.5,
+   "at": [
+    134.5136,
+    35.35384
+   ]
+  },
+  {
+   "name": null,
+   "m": 1463.5,
+   "at": [
+    134.50707,
+    35.33942
+   ]
+  },
+  {
+   "name": "Mt. Karasugasen",
+   "m": 1447.0,
+   "at": [
+    133.57049,
+    35.3558
+   ]
+  },
+  {
+   "name": "Mt. Tosen",
+   "m": 1386.5,
+   "at": [
+    134.38313,
+    35.29221
+   ]
+  },
+  {
+   "name": "Mt. Yahazugasen",
+   "m": 1356.0,
+   "at": [
+    133.58096,
+    35.38674
+   ]
+  },
+  {
+   "name": "Mt. Mimuro",
+   "m": 1349.5,
+   "at": [
+    134.46296,
+    35.23685
+   ]
+  },
+  {
+   "name": "Mt. Okinoyama",
+   "m": 1316.5,
+   "at": [
+    134.3567,
+    35.24807
+   ]
+  },
+  {
+   "name": "Mt. Oginosen",
+   "m": 1308.5,
+   "at": [
+    134.44081,
+    35.44004
+   ]
+  },
+  {
+   "name": "鳴滝山",
+   "m": 1286.0,
+   "at": [
+    134.36048,
+    35.3002
+   ]
+  }
+ ],
+ "extent_km": [
+  61.9,
+  125.3
+ ],
+ "bounds": [
+  133.1359,
+  35.0577,
+  134.5154,
+  35.6146
+ ],
+ "neighbors": [
+  [
+   "jp-34",
+   "Hiroshima",
+   "jp"
+  ],
+  [
+   "jp-28",
+   "Hyogo Prefecture",
+   "jp"
+  ],
+  [
+   "jp-33",
+   "Okayama Prefecture",
+   "jp"
+  ],
+  [
+   "jp-32",
+   "Shimane",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "鳴滝山",
+  "at": [
+   134.36048,
+   35.3002
+  ]
+ }
+}

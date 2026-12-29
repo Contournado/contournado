@@ -1,0 +1,206 @@
+{
+ "code": "jp-rest",
+ "name": "Other parts of Japan",
+ "area_km2": 5134.2,
+ "mean_m": 222.2,
+ "high": {
+  "m": 1769.5,
+  "at": [
+   146.25318,
+   44.35362
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 176.0,
+  "trails": 155.2,
+  "tracks": 22.2,
+  "streams": 3.9,
+  "rail": 2.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 22,
+ "summits": [
+  {
+   "name": null,
+   "m": 1769.5,
+   "at": [
+    146.25318,
+    44.35362
+   ]
+  },
+  {
+   "name": null,
+   "m": 1625.0,
+   "at": [
+    147.34426,
+    44.83962
+   ]
+  },
+  {
+   "name": null,
+   "m": 1580.0,
+   "at": [
+    147.92001,
+    45.33749
+   ]
+  },
+  {
+   "name": null,
+   "m": 1560.0,
+   "at": [
+    147.91383,
+    45.37728
+   ]
+  },
+  {
+   "name": null,
+   "m": 1478.5,
+   "at": [
+    146.14005,
+    44.45418
+   ]
+  },
+  {
+   "name": null,
+   "m": 1432.5,
+   "at": [
+    147.36983,
+    44.84449
+   ]
+  },
+  {
+   "name": null,
+   "m": 1421.0,
+   "at": [
+    147.45978,
+    44.87697
+   ]
+  },
+  {
+   "name": null,
+   "m": 1415.5,
+   "at": [
+    147.4421,
+    44.88135
+   ]
+  },
+  {
+   "name": null,
+   "m": 1322.5,
+   "at": [
+    148.8063,
+    45.51591
+   ]
+  },
+  {
+   "name": null,
+   "m": 1322.0,
+   "at": [
+    147.91383,
+    45.3563
+   ]
+  }
+ ],
+ "extent_km": [
+  2375.8,
+  2322.9
+ ],
+ "bounds": [
+  123.4578,
+  24.1924,
+  148.893,
+  45.5572
+ ],
+ "neighbors": [
+  [
+   "jp-38",
+   "Ehime Prefecture",
+   "jp"
+  ],
+  [
+   "jp-34",
+   "Hiroshima",
+   "jp"
+  ],
+  [
+   "jp-01",
+   "Hokkaido",
+   "jp"
+  ],
+  [
+   "jp-37",
+   "Kagawa Prefecture",
+   "jp"
+  ],
+  [
+   "jp-46",
+   "Kagoshima Prefecture",
+   "jp"
+  ],
+  [
+   "jp-43",
+   "Kumamoto",
+   "jp"
+  ],
+  [
+   "jp-24",
+   "Mie Prefecture",
+   "jp"
+  ],
+  [
+   "jp-04",
+   "Miyagi",
+   "jp"
+  ],
+  [
+   "jp-42",
+   "Nagasaki Prefecture",
+   "jp"
+  ],
+  [
+   "jp-44",
+   "Oita",
+   "jp"
+  ],
+  [
+   "jp-33",
+   "Okayama Prefecture",
+   "jp"
+  ],
+  [
+   "jp-47",
+   "Okinawa Prefecture",
+   "jp"
+  ],
+  [
+   "jp-36",
+   "Tokushima Prefecture",
+   "jp"
+  ],
+  [
+   "jp-13",
+   "Tokyo",
+   "jp"
+  ],
+  [
+   "jp-30",
+   "Wakayama Prefecture",
+   "jp"
+  ],
+  [
+   "jp-35",
+   "Yamaguchi",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   146.25318,
+   44.35362
+  ]
+ }
+}

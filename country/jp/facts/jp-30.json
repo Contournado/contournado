@@ -1,0 +1,187 @@
+{
+ "code": "jp-30",
+ "name": "Wakayama Prefecture",
+ "wikidata": "Q131314",
+ "capital": [
+  "Wakayama"
+ ],
+ "area_km2": 4720.4,
+ "population": 910687,
+ "population_year": "2021",
+ "density_km2": 192.93,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Arida",
+    "Aridagawa",
+    "Gobo",
+    "Hashimoto",
+    "Hidaka",
+    "Hidakagawa",
+    "Hirogawa",
+    "Inami",
+    "Iwade",
+    "Kainan",
+    "Kamitonda",
+    "Katsuragi",
+    "Kimino",
+    "Kinokawa",
+    "Kitayama",
+    "Koya",
+    "Kozagawa",
+    "Kudoyama",
+    "Kushimoto",
+    "Mihama",
+    "Minabe",
+    "Nachikatsuura",
+    "Shingu",
+    "Shirahama",
+    "Susami",
+    "Taiji",
+    "Tanabe",
+    "Wakayama",
+    "Yuasa",
+    "Yura"
+   ]
+  ]
+ ],
+ "mean_m": 317.7,
+ "high": {
+  "m": 1382.0,
+  "at": [
+   135.57429,
+   34.05884
+  ],
+  "name": "Mount Ryūjin",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 13540.1,
+  "trails": 4465.3,
+  "tracks": 2243.6,
+  "streams": 5790.3,
+  "rail": 460.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 164,
+ "summits": [
+  {
+   "name": "Mount Ryūjin",
+   "m": 1382.0,
+   "at": [
+    135.57429,
+    34.05884
+   ]
+  },
+  {
+   "name": null,
+   "m": 1284.5,
+   "at": [
+    135.6251,
+    34.0072
+   ]
+  },
+  {
+   "name": null,
+   "m": 1282.0,
+   "at": [
+    135.55181,
+    34.06638
+   ]
+  },
+  {
+   "name": null,
+   "m": 1282.0,
+   "at": [
+    135.58768,
+    34.04646
+   ]
+  },
+  {
+   "name": "Mt. Jōgamori",
+   "m": 1267.0,
+   "at": [
+    135.5082,
+    34.03622
+   ]
+  },
+  {
+   "name": null,
+   "m": 1237.0,
+   "at": [
+    135.59558,
+    34.01162
+   ]
+  },
+  {
+   "name": null,
+   "m": 1233.5,
+   "at": [
+    135.62974,
+    33.99169
+   ]
+  },
+  {
+   "name": null,
+   "m": 1227.0,
+   "at": [
+    135.61103,
+    34.01204
+   ]
+  },
+  {
+   "name": null,
+   "m": 1226.5,
+   "at": [
+    135.55696,
+    34.03324
+   ]
+  },
+  {
+   "name": null,
+   "m": 1224.5,
+   "at": [
+    135.59575,
+    34.02897
+   ]
+  }
+ ],
+ "extent_km": [
+  105.8,
+  93.7
+ ],
+ "bounds": [
+  134.9989,
+  33.4331,
+  136.0135,
+  34.3845
+ ],
+ "neighbors": [
+  [
+   "jp-24",
+   "Mie Prefecture",
+   "jp"
+  ],
+  [
+   "jp-29",
+   "Nara Prefecture",
+   "jp"
+  ],
+  [
+   "jp-27",
+   "Osaka Prefecture",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Ryūjin",
+  "at": [
+   135.57429,
+   34.05884
+  ]
+ }
+}

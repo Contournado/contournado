@@ -1,0 +1,179 @@
+{
+ "code": "jp-16",
+ "name": "Toyama",
+ "wikidata": "Q132929",
+ "capital": [
+  "Toyama"
+ ],
+ "area_km2": 4253.2,
+ "population": 1031262,
+ "population_year": "2021",
+ "density_km2": 242.47,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Asahi",
+    "Funahashi",
+    "Himi",
+    "Imizu",
+    "Kamiichi",
+    "Kurobe",
+    "Namerikawa",
+    "Nanto",
+    "Nyuzen",
+    "Oyabe",
+    "Takaoka",
+    "Tateyama",
+    "Tonami",
+    "Toyama",
+    "Uodu"
+   ]
+  ]
+ ],
+ "mean_m": 662.6,
+ "high": {
+  "m": 3015.0,
+  "at": [
+   137.61981,
+   36.5759
+  ],
+  "name": "Mount Tate",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0,
+  "name": "Toyama Bay",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 19009.3,
+  "trails": 2094.3,
+  "tracks": 2393.4,
+  "streams": 5241.7,
+  "rail": 630.5
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 163,
+ "summits": [
+  {
+   "name": "Mount Tate",
+   "m": 3015.0,
+   "at": [
+    137.61981,
+    36.5759
+   ]
+  },
+  {
+   "name": "Mt. Suisho",
+   "m": 2981.5,
+   "at": [
+    137.60282,
+    36.42645
+   ]
+  },
+  {
+   "name": "Mt. Tsurugi",
+   "m": 2975.5,
+   "at": [
+    137.61706,
+    36.6233
+   ]
+  },
+  {
+   "name": "Mt. Yakushi",
+   "m": 2925.0,
+   "at": [
+    137.54479,
+    36.46885
+   ]
+  },
+  {
+   "name": "Mt. Washiba",
+   "m": 2922.0,
+   "at": [
+    137.60522,
+    36.40297
+   ]
+  },
+  {
+   "name": "Mt. Noguchigoro",
+   "m": 2921.5,
+   "at": [
+    137.6368,
+    36.43433
+   ]
+  },
+  {
+   "name": null,
+   "m": 2909.0,
+   "at": [
+    137.75817,
+    36.75917
+   ]
+  },
+  {
+   "name": "Mt. Yarigatake",
+   "m": 2886.0,
+   "at": [
+    137.75439,
+    36.73152
+   ]
+  },
+  {
+   "name": "Mt. Bessan",
+   "m": 2881.0,
+   "at": [
+    137.62033,
+    36.59768
+   ]
+  },
+  {
+   "name": "Mt. Kashima-Yarigatake",
+   "m": 2869.5,
+   "at": [
+    137.7465,
+    36.62454
+   ]
+  }
+ ],
+ "extent_km": [
+  78.4,
+  88.9
+ ],
+ "bounds": [
+  136.7684,
+  36.2744,
+  137.7634,
+  36.9797
+ ],
+ "neighbors": [
+  [
+   "jp-21",
+   "Gifu Prefecture",
+   "jp"
+  ],
+  [
+   "jp-17",
+   "Ishikawa Prefecture",
+   "jp"
+  ],
+  [
+   "jp-20",
+   "Nagano",
+   "jp"
+  ],
+  [
+   "jp-15",
+   "Niigata",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Tate",
+  "at": [
+   137.61981,
+   36.5759
+  ]
+ }
+}

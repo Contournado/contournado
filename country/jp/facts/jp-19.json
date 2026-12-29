@@ -1,0 +1,194 @@
+{
+ "code": "jp-19",
+ "name": "Yamanashi",
+ "wikidata": "Q132720",
+ "capital": [
+  "Kofu"
+ ],
+ "area_km2": 4470.1,
+ "population": 803963,
+ "population_year": "2021",
+ "density_km2": 179.85,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "?????",
+    "Chuo",
+    "Doushi",
+    "Fuefuki",
+    "Fujikawa",
+    "Fujikawaguchiko",
+    "Hayakawa",
+    "Hokuto",
+    "Ichikawamisato",
+    "Kai",
+    "Kosuge",
+    "Koufu",
+    "Koushu",
+    "Minamiarupusu",
+    "Minobu",
+    "Nanbu",
+    "Narusawa",
+    "Nirasaki",
+    "Nishikatsura",
+    "Ootsuki",
+    "Oshino",
+    "Showa",
+    "Tabayama",
+    "Tsuru",
+    "Uenohara",
+    "Yamanakako",
+    "Yamanashi"
+   ]
+  ]
+ ],
+ "mean_m": 991.5,
+ "high": {
+  "m": 3776.0,
+  "at": [
+   138.72943,
+   35.36658
+  ],
+  "name": "Kengamine Peak",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 73.5
+ },
+ "km": {
+  "roads": 11612.8,
+  "trails": 3731.8,
+  "tracks": 2864.3,
+  "streams": 4359.9,
+  "rail": 383.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 337,
+ "summits": [
+  {
+   "name": "Kengamine Peak",
+   "m": 3776.0,
+   "at": [
+    138.72943,
+    35.36658
+   ]
+  },
+  {
+   "name": "Mount Kita",
+   "m": 3190.5,
+   "at": [
+    138.23882,
+    35.67438
+   ]
+  },
+  {
+   "name": null,
+   "m": 3186.5,
+   "at": [
+    138.22835,
+    35.64592
+   ]
+  },
+  {
+   "name": "Mount Nishi-Notori",
+   "m": 3043.5,
+   "at": [
+    138.22972,
+    35.62499
+   ]
+  },
+  {
+   "name": "Mount Senjo",
+   "m": 3024.5,
+   "at": [
+    138.18372,
+    35.71982
+   ]
+  },
+  {
+   "name": "Mount Kaikoma",
+   "m": 2964.0,
+   "at": [
+    138.23676,
+    35.75786
+   ]
+  },
+  {
+   "name": null,
+   "m": 2894.0,
+   "at": [
+    138.37049,
+    35.97126
+   ]
+  },
+  {
+   "name": "Mount Kannon",
+   "m": 2838.0,
+   "at": [
+    138.30457,
+    35.7017
+   ]
+  },
+  {
+   "name": null,
+   "m": 2807.0,
+   "at": [
+    138.23882,
+    35.58382
+   ]
+  },
+  {
+   "name": "Mount Asayo",
+   "m": 2797.0,
+   "at": [
+    138.2414,
+    35.73181
+   ]
+  }
+ ],
+ "extent_km": [
+  89.3,
+  86.4
+ ],
+ "bounds": [
+  138.1801,
+  35.1684,
+  139.1344,
+  35.9717
+ ],
+ "neighbors": [
+  [
+   "jp-14",
+   "Kanagawa",
+   "jp"
+  ],
+  [
+   "jp-20",
+   "Nagano",
+   "jp"
+  ],
+  [
+   "jp-11",
+   "Saitama",
+   "jp"
+  ],
+  [
+   "jp-22",
+   "Shizuoka",
+   "jp"
+  ],
+  [
+   "jp-13",
+   "Tokyo",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Kannon",
+  "at": [
+   138.30457,
+   35.7017
+  ]
+ }
+}
