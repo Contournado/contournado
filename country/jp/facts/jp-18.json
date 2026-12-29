@@ -1,0 +1,178 @@
+{
+ "code": "jp-18",
+ "name": "Fukui Prefecture",
+ "wikidata": "Q133879",
+ "capital": [
+  "Fukui"
+ ],
+ "area_km2": 4188.8,
+ "population": 764533,
+ "population_year": "2021",
+ "density_km2": 182.52,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Awara",
+    "Echizen",
+    "Eiheiji",
+    "Fukui",
+    "Ikeda",
+    "Katsuyama",
+    "Mihama",
+    "Minamiechizen",
+    "Obama",
+    "Ooi",
+    "Oono",
+    "Sabae",
+    "Sakai",
+    "Takahama",
+    "Tsuruga",
+    "Wakasa"
+   ]
+  ]
+ ],
+ "mean_m": 369.3,
+ "high": {
+  "m": 2128.0,
+  "at": [
+   136.75447,
+   36.08566
+  ],
+  "name": "Mount Sannomine",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 11703.3,
+  "trails": 1794.1,
+  "tracks": 5277.1,
+  "streams": 4007.7,
+  "rail": 545.5
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 94,
+ "summits": [
+  {
+   "name": "Mount Sannomine",
+   "m": 2128.0,
+   "at": [
+    136.75447,
+    36.08566
+   ]
+  },
+  {
+   "name": "Mt. Gankyoji",
+   "m": 1687.5,
+   "at": [
+    136.7397,
+    36.05707
+   ]
+  },
+  {
+   "name": "大長山",
+   "m": 1669.5,
+   "at": [
+    136.6513,
+    36.09065
+   ]
+  },
+  {
+   "name": "Mount Nobuse",
+   "m": 1666.0,
+   "at": [
+    136.73198,
+    36.01279
+   ]
+  },
+  {
+   "name": null,
+   "m": 1656.5,
+   "at": [
+    136.73524,
+    36.04125
+   ]
+  },
+  {
+   "name": "Mount Naginata",
+   "m": 1640.0,
+   "at": [
+    136.73438,
+    36.02987
+   ]
+  },
+  {
+   "name": "Mt. Akausagi",
+   "m": 1628.0,
+   "at": [
+    136.66194,
+    36.06748
+   ]
+  },
+  {
+   "name": "Mt. Kyogadake",
+   "m": 1624.5,
+   "at": [
+    136.62194,
+    36.04625
+   ]
+  },
+  {
+   "name": null,
+   "m": 1616.0,
+   "at": [
+    136.51345,
+    35.7626
+   ]
+  },
+  {
+   "name": null,
+   "m": 1604.0,
+   "at": [
+    136.72219,
+    35.99279
+   ]
+  }
+ ],
+ "extent_km": [
+  105.8,
+  124.8
+ ],
+ "bounds": [
+  135.4493,
+  35.3437,
+  136.8324,
+  36.2954
+ ],
+ "neighbors": [
+  [
+   "jp-21",
+   "Gifu Prefecture",
+   "jp"
+  ],
+  [
+   "jp-17",
+   "Ishikawa Prefecture",
+   "jp"
+  ],
+  [
+   "jp-26",
+   "Kyoto Prefecture",
+   "jp"
+  ],
+  [
+   "jp-25",
+   "Shiga",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Fukui",
+  "at": [
+   136.21958,
+   36.06406
+  ]
+ }
+}

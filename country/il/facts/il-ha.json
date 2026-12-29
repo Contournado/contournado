@@ -1,0 +1,158 @@
+{
+ "code": "il-ha",
+ "name": "Haifa",
+ "wikidata": "Q185845",
+ "capital": [
+  "Haifa"
+ ],
+ "area_km2": 866.5,
+ "population": 966700,
+ "population_year": "2014",
+ "density_km2": 1115.63,
+ "subdivisions": [
+  [
+   "Subdistrict",
+   [
+    "Hadera",
+    "Haifa"
+   ]
+  ]
+ ],
+ "mean_m": 118.0,
+ "high": {
+  "m": 543.0,
+  "at": [
+   35.04991,
+   32.73032
+  ],
+  "name": "Rom Carmel"
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 3497.9,
+  "trails": 1311.3,
+  "tracks": 2433.3,
+  "streams": 1241.8,
+  "rail": 147.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 22,
+ "summits": [
+  {
+   "name": "Rom Carmel",
+   "m": 543.0,
+   "at": [
+    35.04991,
+    32.73032
+   ]
+  },
+  {
+   "name": "Giv'at HaHagana",
+   "m": 525.0,
+   "at": [
+    35.03343,
+    32.74591
+   ]
+  },
+  {
+   "name": "Har Alexander",
+   "m": 519.5,
+   "at": [
+    35.16423,
+    32.51345
+   ]
+  },
+  {
+   "name": null,
+   "m": 514.0,
+   "at": [
+    35.15599,
+    32.50505
+   ]
+  },
+  {
+   "name": null,
+   "m": 511.0,
+   "at": [
+    35.07308,
+    32.69696
+   ]
+  },
+  {
+   "name": "Har Shokef",
+   "m": 494.0,
+   "at": [
+    35.02604,
+    32.70837
+   ]
+  },
+  {
+   "name": "Mount Tlalim",
+   "m": 481.0,
+   "at": [
+    35.01849,
+    32.76209
+   ]
+  },
+  {
+   "name": "Keren HaCarmel",
+   "m": 476.0,
+   "at": [
+    35.08647,
+    32.67846
+   ]
+  },
+  {
+   "name": "Har Arkan",
+   "m": 472.0,
+   "at": [
+    35.02381,
+    32.71905
+   ]
+  },
+  {
+   "name": null,
+   "m": 472.0,
+   "at": [
+    35.14398,
+    32.49448
+   ]
+  }
+ ],
+ "extent_km": [
+  57.6,
+  32.0
+ ],
+ "bounds": [
+  34.8712,
+  32.3701,
+  35.2122,
+  32.888
+ ],
+ "neighbors": [
+  [
+   "il-m",
+   "Central District",
+   "il"
+  ],
+  [
+   "il-z",
+   "Northern District",
+   "il"
+  ],
+  [
+   "ps-wbk",
+   "West Bank",
+   "ps"
+  ]
+ ],
+ "sample": {
+  "name": "Rom Carmel",
+  "at": [
+   35.04991,
+   32.73032
+  ]
+ }
+}

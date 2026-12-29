@@ -1,0 +1,222 @@
+{
+ "code": "jp-40",
+ "name": "Fukuoka Prefecture",
+ "wikidata": "Q123258",
+ "capital": [
+  "Fukuoka"
+ ],
+ "area_km2": 4980.5,
+ "population": 5108038,
+ "population_year": "2020",
+ "density_km2": 1025.61,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Akamura",
+    "Asakura",
+    "Ashiya",
+    "Buzen",
+    "Chikugo",
+    "Chikujo",
+    "Chikushino",
+    "Chikuzen",
+    "Dazaifu",
+    "Fukuchi",
+    "Fukuoka",
+    "Fukutsu",
+    "Hirokawa",
+    "Hisayama",
+    "IIduka",
+    "Itoda",
+    "Itoshima",
+    "Kama",
+    "Kanda",
+    "Kasuga",
+    "Kasuya",
+    "Kawara",
+    "Kawasaki",
+    "Keisen",
+    "Kita Kyushu",
+    "Koga",
+    "Kotake",
+    "Kouge",
+    "Kume",
+    "Kurate",
+    "Miyako",
+    "Miyama",
+    "Mizumaki",
+    "Munakata",
+    "Nakagawa",
+    "Nakama",
+    "Noogata",
+    "Ogoori",
+    "Okagaki",
+    "Onga",
+    "Ookawa",
+    "Ooki",
+    "Oomura",
+    "Oonojo",
+    "Oto",
+    "Sasaguri",
+    "Shime",
+    "Shingu",
+    "Soeda",
+    "Sue",
+    "Tachiarai",
+    "Tagawa",
+    "Toho",
+    "Ukiha",
+    "Umi",
+    "Wakamiya",
+    "Yame",
+    "Yanagawa",
+    "Yoshitomi",
+    "Yukuhashi"
+   ]
+  ]
+ ],
+ "mean_m": 163.0,
+ "high": {
+  "m": 1231.0,
+  "at": [
+   130.88708,
+   33.18676
+  ],
+  "name": "Mount Shaka",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -5.5
+ },
+ "km": {
+  "roads": 36662.1,
+  "trails": 4644.3,
+  "tracks": 4148.0,
+  "streams": 6136.4,
+  "rail": 1351.6
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 175,
+ "summits": [
+  {
+   "name": "Mount Shaka",
+   "m": 1231.0,
+   "at": [
+    130.88708,
+    33.18676
+   ]
+  },
+  {
+   "name": "Gozen-dake",
+   "m": 1207.5,
+   "at": [
+    130.87129,
+    33.19165
+   ]
+  },
+  {
+   "name": "Mt. Hiko",
+   "m": 1197.5,
+   "at": [
+    130.92587,
+    33.47619
+   ]
+  },
+  {
+   "name": null,
+   "m": 1144.5,
+   "at": [
+    130.88519,
+    33.17627
+   ]
+  },
+  {
+   "name": "Mt. Inugatake",
+   "m": 1128.0,
+   "at": [
+    131.00175,
+    33.51227
+   ]
+  },
+  {
+   "name": "Mt. Sefuri",
+   "m": 1052.5,
+   "at": [
+    130.36866,
+    33.43638
+   ]
+  },
+  {
+   "name": null,
+   "m": 1050.0,
+   "at": [
+    130.91472,
+    33.45328
+   ]
+  },
+  {
+   "name": null,
+   "m": 1016.5,
+   "at": [
+    130.3769,
+    33.42793
+   ]
+  },
+  {
+   "name": null,
+   "m": 1013.0,
+   "at": [
+    130.82631,
+    33.10656
+   ]
+  },
+  {
+   "name": null,
+   "m": 1010.5,
+   "at": [
+    130.94956,
+    33.48779
+   ]
+  }
+ ],
+ "extent_km": [
+  113.3,
+  106.8
+ ],
+ "bounds": [
+  130.0396,
+  33.0,
+  131.1906,
+  34.0192
+ ],
+ "neighbors": [
+  [
+   "jp-43",
+   "Kumamoto",
+   "jp"
+  ],
+  [
+   "jp-44",
+   "Oita",
+   "jp"
+  ],
+  [
+   "jp-41",
+   "Saga Prefecture",
+   "jp"
+  ],
+  [
+   "jp-35",
+   "Yamaguchi",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Shaka",
+  "at": [
+   130.88708,
+   33.18676
+  ]
+ }
+}

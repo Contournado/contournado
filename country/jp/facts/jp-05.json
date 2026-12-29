@@ -1,0 +1,187 @@
+{
+ "code": "jp-05",
+ "name": "Akita",
+ "wikidata": "Q81863",
+ "capital": [
+  "Akita"
+ ],
+ "area_km2": 11639.9,
+ "population": 862005,
+ "population_year": "2026",
+ "density_km2": 74.06,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Akita",
+    "Daisen",
+    "Fujisato",
+    "Gojome",
+    "Hachirogata",
+    "Happou",
+    "Higashi Naruse",
+    "Ikawa",
+    "Kamikoani",
+    "Katagami",
+    "Kazuno",
+    "Kitaakita",
+    "Kosaka",
+    "Misato",
+    "Mitane",
+    "Nikaho",
+    "Noshiro",
+    "Odate",
+    "Oga",
+    "Ogata",
+    "Semboku",
+    "Ugo",
+    "Yokote",
+    "Yurihonjo",
+    "Yuzawa"
+   ]
+  ]
+ ],
+ "mean_m": 301.5,
+ "high": {
+  "m": 1759.0,
+  "at": [
+   140.06513,
+   39.09576
+  ]
+ },
+ "low": {
+  "m": -15.0,
+  "name": "Hachirōgata",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 22216.3,
+  "trails": 8742.8,
+  "tracks": 13892.8,
+  "streams": 10665.5,
+  "rail": 786.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 484,
+ "summits": [
+  {
+   "name": null,
+   "m": 1759.0,
+   "at": [
+    140.06513,
+    39.09576
+   ]
+  },
+  {
+   "name": null,
+   "m": 1734.5,
+   "at": [
+    140.06307,
+    39.10668
+   ]
+  },
+  {
+   "name": "Mt. Onamedake",
+   "m": 1635.5,
+   "at": [
+    140.79932,
+    39.76111
+   ]
+  },
+  {
+   "name": null,
+   "m": 1612.0,
+   "at": [
+    140.85391,
+    39.95705
+   ]
+  },
+  {
+   "name": "Mt. Mokko",
+   "m": 1577.0,
+   "at": [
+    140.85065,
+    39.93586
+   ]
+  },
+  {
+   "name": null,
+   "m": 1560.5,
+   "at": [
+    140.77357,
+    38.95827
+   ]
+  },
+  {
+   "name": null,
+   "m": 1542.0,
+   "at": [
+    140.87966,
+    39.88121
+   ]
+  },
+  {
+   "name": null,
+   "m": 1536.5,
+   "at": [
+    140.84413,
+    39.79145
+   ]
+  },
+  {
+   "name": null,
+   "m": 1520.0,
+   "at": [
+    140.85734,
+    39.92086
+   ]
+  },
+  {
+   "name": null,
+   "m": 1488.0,
+   "at": [
+    140.01449,
+    39.12439
+   ]
+  }
+ ],
+ "extent_km": [
+  182.2,
+  111.6
+ ],
+ "bounds": [
+  139.6929,
+  38.873,
+  140.9954,
+  40.5111
+ ],
+ "neighbors": [
+  [
+   "jp-02",
+   "Aomori",
+   "jp"
+  ],
+  [
+   "jp-03",
+   "Iwate",
+   "jp"
+  ],
+  [
+   "jp-04",
+   "Miyagi",
+   "jp"
+  ],
+  [
+   "jp-06",
+   "Yamagata",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   140.06513,
+   39.09576
+  ]
+ }
+}

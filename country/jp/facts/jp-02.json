@@ -1,0 +1,192 @@
+{
+ "code": "jp-02",
+ "name": "Aomori",
+ "wikidata": "Q71699",
+ "capital": [
+  "Aomori"
+ ],
+ "area_km2": 9637.8,
+ "population": 1232303,
+ "population_year": "2021",
+ "density_km2": 127.86,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Ajigasawa",
+    "Aomori",
+    "Fujisaki",
+    "Fukaura",
+    "Gonohe",
+    "Goshogawara",
+    "Hachinohe",
+    "Hashikami",
+    "Higashidoori",
+    "Hirakawa",
+    "Hiranai",
+    "Hirosaki",
+    "Imabetsu",
+    "Inakadate",
+    "Itayanagi",
+    "Kazamaura",
+    "Kuroishi",
+    "Misawa",
+    "Mutsu",
+    "Nakadomari",
+    "Nanbu",
+    "Nishimeya",
+    "Noheji",
+    "Oirase",
+    "Ooma",
+    "Owani",
+    "Rokkasho",
+    "Rokunohe",
+    "Sai",
+    "Sannohe",
+    "Shichinohe",
+    "Shingo",
+    "Sotogahama",
+    "Takko",
+    "Tohoku",
+    "Towada",
+    "Tsugaru",
+    "Tsuruta",
+    "Yokohama",
+    "Yomogita"
+   ]
+  ]
+ ],
+ "mean_m": 225.6,
+ "high": {
+  "m": 1624.7,
+  "at": [
+   140.30305,
+   40.65596
+  ],
+  "name": "Mount Iwaki",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -89.5
+ },
+ "km": {
+  "roads": 19545.0,
+  "trails": 7720.5,
+  "tracks": 9678.7,
+  "streams": 7897.4,
+  "rail": 950.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 348,
+ "summits": [
+  {
+   "name": "Mount Iwaki",
+   "m": 1624.7,
+   "at": [
+    140.30305,
+    40.65596
+   ]
+  },
+  {
+   "name": "Mt. Ōda",
+   "m": 1583.5,
+   "at": [
+    140.87726,
+    40.65895
+   ]
+  },
+  {
+   "name": "Mt. Takada-Odake",
+   "m": 1557.5,
+   "at": [
+    140.90713,
+    40.6531
+   ]
+  },
+  {
+   "name": "Mt. Akakura",
+   "m": 1550.0,
+   "at": [
+    140.88069,
+    40.66898
+   ]
+  },
+  {
+   "name": "Mt. Kushigamine",
+   "m": 1515.5,
+   "at": [
+    140.84258,
+    40.60319
+   ]
+  },
+  {
+   "name": "乗鞍岳",
+   "m": 1451.0,
+   "at": [
+    140.88859,
+    40.59759
+   ]
+  },
+  {
+   "name": "駒ヶ峯",
+   "m": 1414.5,
+   "at": [
+    140.8661,
+    40.60984
+   ]
+  },
+  {
+   "name": null,
+   "m": 1380.5,
+   "at": [
+    140.8776,
+    40.61362
+   ]
+  },
+  {
+   "name": "硫黄岳",
+   "m": 1360.0,
+   "at": [
+    140.87674,
+    40.64528
+   ]
+  },
+  {
+   "name": "横岳",
+   "m": 1357.0,
+   "at": [
+    140.82799,
+    40.62339
+   ]
+  }
+ ],
+ "extent_km": [
+  147.8,
+  153.5
+ ],
+ "bounds": [
+  139.8597,
+  40.2177,
+  141.6833,
+  41.5465
+ ],
+ "neighbors": [
+  [
+   "jp-05",
+   "Akita",
+   "jp"
+  ],
+  [
+   "jp-03",
+   "Iwate",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Iwaki",
+  "at": [
+   140.30305,
+   40.65596
+  ]
+ }
+}

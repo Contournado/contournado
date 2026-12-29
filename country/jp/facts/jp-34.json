@@ -1,0 +1,189 @@
+{
+ "code": "jp-34",
+ "name": "Hiroshima",
+ "wikidata": "Q617375",
+ "capital": [
+  "Hiroshima"
+ ],
+ "area_km2": 8460.8,
+ "population": 2790804,
+ "population_year": "2021",
+ "density_km2": 329.85,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Akioota",
+    "Akitakata",
+    "Etajima",
+    "Fuchu",
+    "Fukuyama",
+    "Hatsukaichi",
+    "Higashi Hiroshima",
+    "Hiroshima",
+    "Jinsekikougen",
+    "Kaita",
+    "KIta Hiroshima",
+    "Kumano",
+    "Kure",
+    "Mihara",
+    "Miyoshi",
+    "Onomichi",
+    "Ootake",
+    "Osakikamijima",
+    "Saka",
+    "Sera",
+    "Shobara",
+    "Takehara"
+   ]
+  ]
+ ],
+ "mean_m": 384.8,
+ "high": {
+  "m": 1346.0,
+  "at": [
+   132.12974,
+   34.59542
+  ],
+  "name": "Mount Osorakan",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 30995.5,
+  "trails": 8009.9,
+  "tracks": 3020.8,
+  "streams": 6854.2,
+  "rail": 1020.5
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 336,
+ "summits": [
+  {
+   "name": "Mount Osorakan",
+   "m": 1346.0,
+   "at": [
+    132.12974,
+    34.59542
+   ]
+  },
+  {
+   "name": "Mt. Kanmuri",
+   "m": 1336.5,
+   "at": [
+    132.07601,
+    34.46856
+   ]
+  },
+  {
+   "name": "Mt. Jippo",
+   "m": 1327.0,
+   "at": [
+    132.1421,
+    34.56502
+   ]
+  },
+  {
+   "name": "Mt. Tate-Eboshiyama",
+   "m": 1298.5,
+   "at": [
+    133.06529,
+    35.05199
+   ]
+  },
+  {
+   "name": null,
+   "m": 1273.0,
+   "at": [
+    132.06519,
+    34.47733
+   ]
+  },
+  {
+   "name": "Mt. Dogo",
+   "m": 1268.0,
+   "at": [
+    133.23575,
+    35.06997
+   ]
+  },
+  {
+   "name": "Mt. Sarumasa",
+   "m": 1265.0,
+   "at": [
+    132.96762,
+    35.08121
+   ]
+  },
+  {
+   "name": "Mt. Hiba",
+   "m": 1258.0,
+   "at": [
+    133.05533,
+    35.06646
+   ]
+  },
+  {
+   "name": "竜王山",
+   "m": 1255.5,
+   "at": [
+    133.0749,
+    35.04257
+   ]
+  },
+  {
+   "name": "毛無山",
+   "m": 1252.0,
+   "at": [
+    133.04778,
+    35.01333
+   ]
+  }
+ ],
+ "extent_km": [
+  117.8,
+  130.1
+ ],
+ "bounds": [
+  132.0365,
+  34.0463,
+  133.4564,
+  35.1057
+ ],
+ "neighbors": [
+  [
+   "jp-38",
+   "Ehime Prefecture",
+   "jp"
+  ],
+  [
+   "jp-33",
+   "Okayama Prefecture",
+   "jp"
+  ],
+  [
+   "jp-32",
+   "Shimane",
+   "jp"
+  ],
+  [
+   "jp-31",
+   "Tottori Prefecture",
+   "jp"
+  ],
+  [
+   "jp-35",
+   "Yamaguchi",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "毛無山",
+  "at": [
+   133.04778,
+   35.01333
+  ]
+ }
+}

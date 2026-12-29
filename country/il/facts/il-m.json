@@ -1,0 +1,169 @@
+{
+ "code": "il-m",
+ "name": "Central District",
+ "wikidata": "Q188785",
+ "capital": [
+  "Ramla"
+ ],
+ "area_km2": 1275.7,
+ "population": 2115800,
+ "population_year": "2017",
+ "density_km2": 1658.6,
+ "subdivisions": [
+  [
+   "Subdistrict",
+   [
+    "HaSharon",
+    "Petah Tiqwa",
+    "Ramla",
+    "Rehovot"
+   ]
+  ]
+ ],
+ "mean_m": 66.3,
+ "high": {
+  "m": 317.5,
+  "at": [
+   35.03926,
+   31.91042
+  ]
+ },
+ "low": {
+  "m": 1.0
+ },
+ "km": {
+  "roads": 6505.0,
+  "trails": 2654.3,
+  "tracks": 3953.1,
+  "streams": 932.3,
+  "rail": 425.6
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 23,
+ "summits": [
+  {
+   "name": null,
+   "m": 317.5,
+   "at": [
+    35.03926,
+    31.91042
+   ]
+  },
+  {
+   "name": null,
+   "m": 312.0,
+   "at": [
+    35.02553,
+    31.87676
+   ]
+  },
+  {
+   "name": null,
+   "m": 308.0,
+   "at": [
+    35.01901,
+    31.90983
+   ]
+  },
+  {
+   "name": "Givat HaTitura",
+   "m": 298.0,
+   "at": [
+    35.01918,
+    31.89351
+   ]
+  },
+  {
+   "name": null,
+   "m": 295.0,
+   "at": [
+    35.00939,
+    31.88477
+   ]
+  },
+  {
+   "name": null,
+   "m": 291.0,
+   "at": [
+    35.00768,
+    31.89512
+   ]
+  },
+  {
+   "name": null,
+   "m": 273.0,
+   "at": [
+    34.99034,
+    31.99402
+   ]
+  },
+  {
+   "name": "Bkoa observatory",
+   "m": 261.0,
+   "at": [
+    34.93163,
+    31.84161
+   ]
+  },
+  {
+   "name": null,
+   "m": 260.0,
+   "at": [
+    34.91996,
+    31.8473
+   ]
+  },
+  {
+   "name": null,
+   "m": 253.5,
+   "at": [
+    34.98673,
+    31.87923
+   ]
+  }
+ ],
+ "extent_km": [
+  72.9,
+  36.0
+ ],
+ "bounds": [
+  34.6744,
+  31.7551,
+  35.0565,
+  32.4108
+ ],
+ "neighbors": [
+  [
+   "il-ha",
+   "Haifa",
+   "il"
+  ],
+  [
+   "il-jm",
+   "Jerusalem District",
+   "il"
+  ],
+  [
+   "il-d",
+   "Southern District",
+   "il"
+  ],
+  [
+   "il-ta",
+   "Tel Aviv",
+   "il"
+  ],
+  [
+   "ps-wbk",
+   "West Bank",
+   "ps"
+  ]
+ ],
+ "sample": {
+  "name": "Ramla",
+  "at": [
+   34.8625,
+   31.9275
+  ]
+ }
+}

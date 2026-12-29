@@ -1,0 +1,212 @@
+{
+ "code": "jp-12",
+ "name": "Chiba",
+ "wikidata": "Q80011",
+ "capital": [
+  "Chiba"
+ ],
+ "area_km2": 5159.7,
+ "population": 6279002,
+ "population_year": "2021",
+ "density_km2": 1216.93,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "?????",
+    "Abiko",
+    "Asahi",
+    "Chiba",
+    "Chonan",
+    "Chosei",
+    "Choshi",
+    "Funabashi",
+    "Futtsu",
+    "Ichihara",
+    "Ichikawa",
+    "Ichinomiya",
+    "Inzai",
+    "Isumi",
+    "Kamagaya",
+    "Kamogawa",
+    "Kashiwa",
+    "Katori",
+    "Katsuura",
+    "Kimitsu",
+    "Kisarazu",
+    "Kozaki",
+    "Kujukuri",
+    "Kyonan",
+    "Matsudo",
+    "Minamibouso",
+    "Mobara",
+    "Mutsuzawa",
+    "Nagara",
+    "Nagareyama",
+    "Narashino",
+    "Narita",
+    "Noda",
+    "Oamishirasato",
+    "Onjuku",
+    "Otaki",
+    "Sakae",
+    "Sakura",
+    "Sanmu",
+    "Shibayama",
+    "Shirako",
+    "Shiroi",
+    "Shisui",
+    "Sodegaura",
+    "Sousa",
+    "Tako",
+    "Tateyama",
+    "Tomisato",
+    "Toogane",
+    "Toonosho",
+    "Urayasu",
+    "Yachimata",
+    "Yachiyo",
+    "Yokoshibahikari",
+    "Yotsukaido"
+   ]
+  ]
+ ],
+ "mean_m": 45.5,
+ "high": {
+  "m": 408.2,
+  "at": [
+   139.98685,
+   35.11492
+  ],
+  "name": "Mount Atago",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 36280.9,
+  "trails": 4748.9,
+  "tracks": 10098.3,
+  "streams": 4566.3,
+  "rail": 1485.6
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 50,
+ "summits": [
+  {
+   "name": "Mount Atago",
+   "m": 408.2,
+   "at": [
+    139.98685,
+    35.11492
+   ]
+  },
+  {
+   "name": "Kiyosumi Yama",
+   "m": 382.5,
+   "at": [
+    140.15233,
+    35.16223
+   ]
+  },
+  {
+   "name": "Kano Zan",
+   "m": 378.0,
+   "at": [
+    139.97191,
+    35.2555
+   ]
+  },
+  {
+   "name": null,
+   "m": 368.5,
+   "at": [
+    140.16246,
+    35.17009
+   ]
+  },
+  {
+   "name": "御殿山",
+   "m": 362.5,
+   "at": [
+    139.94771,
+    35.0888
+   ]
+  },
+  {
+   "name": "安房高山",
+   "m": 358.5,
+   "at": [
+    140.02015,
+    35.15745
+   ]
+  },
+  {
+   "name": null,
+   "m": 350.5,
+   "at": [
+    140.03097,
+    35.16433
+   ]
+  },
+  {
+   "name": "Tomi San",
+   "m": 350.0,
+   "at": [
+    139.88214,
+    35.09568
+   ]
+  },
+  {
+   "name": null,
+   "m": 346.0,
+   "at": [
+    140.14564,
+    35.21469
+   ]
+  },
+  {
+   "name": null,
+   "m": 343.5,
+   "at": [
+    140.16881,
+    35.19884
+   ]
+  }
+ ],
+ "extent_km": [
+  134.0,
+  102.4
+ ],
+ "bounds": [
+  139.7524,
+  34.8994,
+  140.8819,
+  36.1041
+ ],
+ "neighbors": [
+  [
+   "jp-08",
+   "Ibaraki",
+   "jp"
+  ],
+  [
+   "jp-11",
+   "Saitama",
+   "jp"
+  ],
+  [
+   "jp-13",
+   "Tokyo",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Atago",
+  "at": [
+   139.98685,
+   35.11492
+  ]
+ }
+}

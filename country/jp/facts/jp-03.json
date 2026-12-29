@@ -1,0 +1,186 @@
+{
+ "code": "jp-03",
+ "name": "Iwate",
+ "wikidata": "Q48326",
+ "capital": [
+  "Morioka"
+ ],
+ "area_km2": 15274.9,
+ "population": 1205698,
+ "population_year": "2021",
+ "density_km2": 78.93,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Hachimantai",
+    "Hanamaki",
+    "Hiraizumi",
+    "Hirono",
+    "Ichinoseki",
+    "Iwaizumi",
+    "Iwate",
+    "Kamaishi",
+    "Kanegasaki",
+    "Karumai",
+    "Kitakami",
+    "Kuji",
+    "Miyako",
+    "Morioka",
+    "Ninohe",
+    "Nishiwaga",
+    "Noda",
+    "Ofunato",
+    "Oshu",
+    "Otsuchi",
+    "Rikuzen Takata",
+    "Shiwa",
+    "Shizukuishi",
+    "Sumita",
+    "Takizawa",
+    "Tanohara",
+    "Tono",
+    "Yahaba",
+    "Yamada"
+   ]
+  ]
+ ],
+ "mean_m": 426.5,
+ "high": {
+  "m": 2038.2,
+  "at": [
+   141.00102,
+   39.85263
+  ],
+  "name": "Mount Iwate",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 31841.4,
+  "trails": 9753.8,
+  "tracks": 5652.7,
+  "streams": 11806.0,
+  "rail": 1324.9
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 491,
+ "summits": [
+  {
+   "name": "Mount Iwate",
+   "m": 2038.2,
+   "at": [
+    141.00102,
+    39.85263
+   ]
+  },
+  {
+   "name": "Mt. Hayachine",
+   "m": 1913.5,
+   "at": [
+    141.48889,
+    39.55825
+   ]
+  },
+  {
+   "name": "Mt. Yakushi",
+   "m": 1629.5,
+   "at": [
+    141.49558,
+    39.52992
+   ]
+  },
+  {
+   "name": "Mt. Kurikoma",
+   "m": 1625.0,
+   "at": [
+    140.78816,
+    38.96108
+   ]
+  },
+  {
+   "name": "Hachimantai",
+   "m": 1613.0,
+   "at": [
+    140.85408,
+    39.95784
+   ]
+  },
+  {
+   "name": "源太森",
+   "m": 1601.0,
+   "at": [
+    140.86936,
+    39.95942
+   ]
+  },
+  {
+   "name": "Mt. Chausu",
+   "m": 1576.0,
+   "at": [
+    140.89889,
+    39.95086
+   ]
+  },
+  {
+   "name": null,
+   "m": 1576.0,
+   "at": [
+    140.8055,
+    39.75649
+   ]
+  },
+  {
+   "name": "Mt. Kurokura",
+   "m": 1569.5,
+   "at": [
+    140.96686,
+    39.85184
+   ]
+  },
+  {
+   "name": "Mt. Yakeishi",
+   "m": 1546.5,
+   "at": [
+    140.82868,
+    39.16381
+   ]
+  }
+ ],
+ "extent_km": [
+  189.3,
+  121.7
+ ],
+ "bounds": [
+  140.6531,
+  38.7477,
+  142.0725,
+  40.4503
+ ],
+ "neighbors": [
+  [
+   "jp-05",
+   "Akita",
+   "jp"
+  ],
+  [
+   "jp-02",
+   "Aomori",
+   "jp"
+  ],
+  [
+   "jp-04",
+   "Miyagi",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Iwate",
+  "at": [
+   141.00102,
+   39.85263
+  ]
+ }
+}

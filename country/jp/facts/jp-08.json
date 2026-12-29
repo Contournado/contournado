@@ -1,0 +1,206 @@
+{
+ "code": "jp-08",
+ "name": "Ibaraki",
+ "wikidata": "Q83273",
+ "capital": [
+  "Mito"
+ ],
+ "area_km2": 6097.6,
+ "population": 2862372,
+ "population_year": "2021",
+ "density_km2": 469.43,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Ami",
+    "Bando",
+    "Chikusei",
+    "Daigo",
+    "Goka",
+    "Hitachi",
+    "Hitachinaka",
+    "Hitachiomiya",
+    "Hitachiota",
+    "Hokota",
+    "Ibaraki",
+    "Inashiki",
+    "Ishioka",
+    "Itako",
+    "Joso",
+    "Kamisu",
+    "Kasama",
+    "Kashima",
+    "Kasumigaura",
+    "Kawachi",
+    "Kitaibaraki",
+    "Koga",
+    "Miho",
+    "Mito",
+    "Moriya",
+    "Naka",
+    "Namekata",
+    "Oarai",
+    "Omitama",
+    "Ryugasaki",
+    "Sakai",
+    "Sakuragawa",
+    "Shimotsuma",
+    "Shirosato",
+    "Takahagi",
+    "Tokai",
+    "Tone",
+    "Toride",
+    "Tsuchiura",
+    "Tsukuba",
+    "Tsukubamirai",
+    "Ushiku",
+    "Yachiyo",
+    "Yuki"
+   ]
+  ]
+ ],
+ "mean_m": 94.7,
+ "high": {
+  "m": 1021.8,
+  "at": [
+   140.27301,
+   36.93006
+  ],
+  "name": "Mount Yamizo",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 34822.8,
+  "trails": 4348.1,
+  "tracks": 12535.7,
+  "streams": 4761.9,
+  "rail": 689.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 46,
+ "summits": [
+  {
+   "name": "Mount Yamizo",
+   "m": 1021.8,
+   "at": [
+    140.27301,
+    36.93006
+   ]
+  },
+  {
+   "name": null,
+   "m": 918.5,
+   "at": [
+    140.31592,
+    36.91345
+   ]
+  },
+  {
+   "name": null,
+   "m": 880.0,
+   "at": [
+    140.60414,
+    36.87488
+   ]
+  },
+  {
+   "name": null,
+   "m": 879.5,
+   "at": [
+    140.54578,
+    36.836
+   ]
+  },
+  {
+   "name": null,
+   "m": 879.0,
+   "at": [
+    140.29841,
+    36.92924
+   ]
+  },
+  {
+   "name": null,
+   "m": 874.5,
+   "at": [
+    140.52878,
+    36.84013
+   ]
+  },
+  {
+   "name": null,
+   "m": 871.5,
+   "at": [
+    140.58869,
+    36.87488
+   ]
+  },
+  {
+   "name": "Mount Tsukuba",
+   "m": 870.5,
+   "at": [
+    140.10667,
+    36.22537
+   ]
+  },
+  {
+   "name": null,
+   "m": 865.0,
+   "at": [
+    140.59539,
+    36.88326
+   ]
+  },
+  {
+   "name": null,
+   "m": 815.5,
+   "at": [
+    140.60758,
+    36.8941
+   ]
+  }
+ ],
+ "extent_km": [
+  134.1,
+  104.4
+ ],
+ "bounds": [
+  139.6877,
+  35.7392,
+  140.852,
+  36.9453
+ ],
+ "neighbors": [
+  [
+   "jp-12",
+   "Chiba",
+   "jp"
+  ],
+  [
+   "jp-07",
+   "Fukushima",
+   "jp"
+  ],
+  [
+   "jp-11",
+   "Saitama",
+   "jp"
+  ],
+  [
+   "jp-09",
+   "Tochigi",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Tsukuba",
+  "at": [
+   140.10667,
+   36.22537
+  ]
+ }
+}

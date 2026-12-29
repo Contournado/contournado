@@ -1,0 +1,231 @@
+{
+ "code": "jp-07",
+ "name": "Fukushima",
+ "wikidata": "Q71707",
+ "capital": [
+  "Fukushima"
+ ],
+ "area_km2": 13776.9,
+ "population": 1825325,
+ "population_year": "2021",
+ "density_km2": 132.49,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Aizubange",
+    "Aizumisato",
+    "Aizuwakamatsu",
+    "Asakawa",
+    "Bandai",
+    "Date",
+    "Fukushima",
+    "Furudono",
+    "Futaba",
+    "Hanawa",
+    "Hinoemata",
+    "Hirata",
+    "Hirono",
+    "Iitate",
+    "Inawashiro",
+    "Ishikawa",
+    "Iwaki",
+    "Izumizaki",
+    "Kagamiishi",
+    "Kaneyama",
+    "Katsurao",
+    "Kawamata",
+    "Kawauchi",
+    "Kitakata",
+    "Kitashiobara",
+    "Koori",
+    "Koriyama",
+    "Kunimi",
+    "Miharu",
+    "Minamiaizu",
+    "Minamisoma",
+    "Mishima",
+    "Motomiya",
+    "Nakajima",
+    "Namie",
+    "Naraha",
+    "Nihonmatsu",
+    "Nishiaizu",
+    "Nishigo",
+    "Okuma",
+    "Ono",
+    "Otama",
+    "Samegawa",
+    "Shimogo",
+    "Shinchi",
+    "Shirakawa",
+    "Showa",
+    "Soma",
+    "Sukagawa",
+    "Tadami",
+    "Tamakawa",
+    "Tamura",
+    "Tanagura",
+    "Ten-ei",
+    "Tomioka",
+    "Yabuki",
+    "Yamatsuri",
+    "Yanaizu",
+    "Yugawa"
+   ]
+  ]
+ ],
+ "mean_m": 539.4,
+ "high": {
+  "m": 2356.0,
+  "at": [
+   139.28544,
+   36.95503
+  ],
+  "name": "Mount Hiuchigatake",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 40679.3,
+  "trails": 6033.5,
+  "tracks": 9040.5,
+  "streams": 12120.3,
+  "rail": 1149.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 488,
+ "summits": [
+  {
+   "name": "Mount Hiuchigatake",
+   "m": 2356.0,
+   "at": [
+    139.28544,
+    36.95503
+   ]
+  },
+  {
+   "name": null,
+   "m": 2148.0,
+   "at": [
+    139.39376,
+    36.91126
+   ]
+  },
+  {
+   "name": "Mt. Aizu-Komagatake",
+   "m": 2132.0,
+   "at": [
+    139.35376,
+    37.04757
+   ]
+  },
+  {
+   "name": "Mt. Iide",
+   "m": 2102.0,
+   "at": [
+    139.70704,
+    37.85486
+   ]
+  },
+  {
+   "name": null,
+   "m": 2086.0,
+   "at": [
+    139.37093,
+    37.05537
+   ]
+  },
+  {
+   "name": "Mt. Mitsuiwa",
+   "m": 2070.5,
+   "at": [
+    139.37711,
+    37.08086
+   ]
+  },
+  {
+   "name": "Mt. Daikuratakayama",
+   "m": 2063.5,
+   "at": [
+    139.44097,
+    36.94502
+   ]
+  },
+  {
+   "name": "Mount Magobe",
+   "m": 2062.0,
+   "at": [
+    139.40526,
+    36.92965
+   ]
+  },
+  {
+   "name": "Mt. Taishaku",
+   "m": 2057.0,
+   "at": [
+    139.46002,
+    36.96984
+   ]
+  },
+  {
+   "name": null,
+   "m": 2048.5,
+   "at": [
+    139.45418,
+    36.9527
+   ]
+  }
+ ],
+ "extent_km": [
+  131.8,
+  166.1
+ ],
+ "bounds": [
+  139.1648,
+  36.7913,
+  141.0431,
+  37.9766
+ ],
+ "neighbors": [
+  [
+   "jp-10",
+   "Gunma",
+   "jp"
+  ],
+  [
+   "jp-08",
+   "Ibaraki",
+   "jp"
+  ],
+  [
+   "jp-04",
+   "Miyagi",
+   "jp"
+  ],
+  [
+   "jp-15",
+   "Niigata",
+   "jp"
+  ],
+  [
+   "jp-09",
+   "Tochigi",
+   "jp"
+  ],
+  [
+   "jp-06",
+   "Yamagata",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mt. Aizu-Komagatake",
+  "at": [
+   139.35376,
+   37.04757
+  ]
+ }
+}

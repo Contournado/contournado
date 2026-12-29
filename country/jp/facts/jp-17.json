@@ -1,0 +1,176 @@
+{
+ "code": "jp-17",
+ "name": "Ishikawa Prefecture",
+ "wikidata": "Q131281",
+ "capital": [
+  "Kanazawa"
+ ],
+ "area_km2": 4183.7,
+ "population": 1132497,
+ "population_year": "2020",
+ "density_km2": 270.69,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Anamizu",
+    "Hakui",
+    "Hakusan",
+    "Houdatsushimizu",
+    "Kaga",
+    "Kahoku",
+    "Kanazawa",
+    "Kawakita",
+    "Komatsu",
+    "Nakanoto",
+    "Nanao",
+    "Nomi",
+    "Nonoichi",
+    "Noto",
+    "Shika",
+    "Suzu",
+    "Tsubata",
+    "Uchinada",
+    "Wajima"
+   ]
+  ]
+ ],
+ "mean_m": 292.0,
+ "high": {
+  "m": 2702.0,
+  "at": [
+   136.77163,
+   36.15499
+  ],
+  "name": "Mount Haku",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -3.5
+ },
+ "km": {
+  "roads": 16195.4,
+  "trails": 2819.8,
+  "tracks": 4324.5,
+  "streams": 3801.0,
+  "rail": 402.9
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 161,
+ "summits": [
+  {
+   "name": "Mount Haku",
+   "m": 2702.0,
+   "at": [
+    136.77163,
+    36.15499
+   ]
+  },
+  {
+   "name": null,
+   "m": 2386.5,
+   "at": [
+    136.76648,
+    36.10979
+   ]
+  },
+  {
+   "name": null,
+   "m": 2115.5,
+   "at": [
+    136.80562,
+    36.18922
+   ]
+  },
+  {
+   "name": null,
+   "m": 2073.5,
+   "at": [
+    136.80408,
+    36.19905
+   ]
+  },
+  {
+   "name": "Mount Hakusan-Shaka",
+   "m": 2052.0,
+   "at": [
+    136.73575,
+    36.15222
+   ]
+  },
+  {
+   "name": "Mt. Oizurugadake",
+   "m": 1825.0,
+   "at": [
+    136.79206,
+    36.29845
+   ]
+  },
+  {
+   "name": "Mt. Ogasa",
+   "m": 1821.0,
+   "at": [
+    136.78966,
+    36.32059
+   ]
+  },
+  {
+   "name": null,
+   "m": 1784.5,
+   "at": [
+    136.84751,
+    36.246
+   ]
+  },
+  {
+   "name": null,
+   "m": 1772.5,
+   "at": [
+    136.79893,
+    36.22384
+   ]
+  },
+  {
+   "name": null,
+   "m": 1772.0,
+   "at": [
+    136.84218,
+    36.2352
+   ]
+  }
+ ],
+ "extent_km": [
+  163.0,
+  99.5
+ ],
+ "bounds": [
+  136.2441,
+  36.0672,
+  137.3607,
+  37.5334
+ ],
+ "neighbors": [
+  [
+   "jp-18",
+   "Fukui Prefecture",
+   "jp"
+  ],
+  [
+   "jp-21",
+   "Gifu Prefecture",
+   "jp"
+  ],
+  [
+   "jp-16",
+   "Toyama",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Kanazawa",
+  "at": [
+   136.6565,
+   36.56106
+  ]
+ }
+}

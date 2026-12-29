@@ -1,0 +1,182 @@
+{
+ "code": "jp-38",
+ "name": "Ehime Prefecture",
+ "wikidata": "Q123376",
+ "capital": [
+  "Matsuyama"
+ ],
+ "area_km2": 5656.2,
+ "population": 1321580,
+ "population_year": "2021",
+ "density_km2": 233.65,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Ainan",
+    "Ikata",
+    "Imabari",
+    "Iyo",
+    "Kamijima",
+    "Kihoku",
+    "Kumakougen",
+    "Masaki",
+    "Matsuno",
+    "Matsuyama",
+    "Niihama",
+    "Ozu",
+    "Saijo",
+    "Seiyo",
+    "Shikokuchuo",
+    "Tobe",
+    "Touon",
+    "Uchiko",
+    "Uwajima",
+    "Yawatahama"
+   ]
+  ]
+ ],
+ "mean_m": 403.2,
+ "high": {
+  "m": 1982.0,
+  "at": [
+   133.11576,
+   33.76708
+  ],
+  "name": "Mount Ishizuchi",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 24571.1,
+  "trails": 6144.5,
+  "tracks": 2602.9,
+  "streams": 5610.5,
+  "rail": 348.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 261,
+ "summits": [
+  {
+   "name": "Mount Ishizuchi",
+   "m": 1982.0,
+   "at": [
+    133.11576,
+    33.76708
+   ]
+  },
+  {
+   "name": "Mt. Ninomori",
+   "m": 1927.0,
+   "at": [
+    133.09379,
+    33.75852
+   ]
+  },
+  {
+   "name": "Mt. Kamegamori",
+   "m": 1894.0,
+   "at": [
+    133.19318,
+    33.79463
+   ]
+  },
+  {
+   "name": "Mt. Chichi",
+   "m": 1858.5,
+   "at": [
+    133.27455,
+    33.82814
+   ]
+  },
+  {
+   "name": null,
+   "m": 1857.0,
+   "at": [
+    133.20588,
+    33.79448
+   ]
+  },
+  {
+   "name": null,
+   "m": 1853.5,
+   "at": [
+    133.16091,
+    33.73212
+   ]
+  },
+  {
+   "name": "Mt. Iyo-Fuji",
+   "m": 1758.0,
+   "at": [
+    133.2615,
+    33.81174
+   ]
+  },
+  {
+   "name": null,
+   "m": 1744.5,
+   "at": [
+    133.24777,
+    33.7882
+   ]
+  },
+  {
+   "name": "Iwakurosan",
+   "m": 1743.0,
+   "at": [
+    133.15696,
+    33.75081
+   ]
+  },
+  {
+   "name": null,
+   "m": 1731.5,
+   "at": [
+    133.23695,
+    33.78278
+   ]
+  }
+ ],
+ "extent_km": [
+  155.9,
+  155.8
+ ],
+ "bounds": [
+  132.0127,
+  32.8977,
+  133.6928,
+  34.2998
+ ],
+ "neighbors": [
+  [
+   "jp-34",
+   "Hiroshima",
+   "jp"
+  ],
+  [
+   "jp-37",
+   "Kagawa Prefecture",
+   "jp"
+  ],
+  [
+   "jp-39",
+   "Kochi Prefecture",
+   "jp"
+  ],
+  [
+   "jp-36",
+   "Tokushima Prefecture",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Ishizuchi",
+  "at": [
+   133.11576,
+   33.76708
+  ]
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "code": "jp-21",
+ "name": "Gifu Prefecture",
+ "wikidata": "Q131277",
+ "capital": [
+  "Gifu"
+ ],
+ "area_km2": 10621.6,
+ "population": 1975397,
+ "population_year": "2020",
+ "density_km2": 185.98,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Anpachi",
+    "Ena",
+    "Gero",
+    "Gifu",
+    "Ginan",
+    "Goudo",
+    "Gujo",
+    "Hashima",
+    "Hichisou",
+    "Hida",
+    "Higashishirakawa",
+    "Ibigawa",
+    "Ikeda",
+    "Kaidu",
+    "Kakamigahara",
+    "Kani",
+    "Kasamatsu",
+    "Kawabe",
+    "Kitagata",
+    "Mino",
+    "Minokamo",
+    "Mitake",
+    "Mizuho",
+    "Mizunami",
+    "Motosu",
+    "Nakatsugawa",
+    "Ogaki",
+    "Oono",
+    "Sakahogi",
+    "Seki",
+    "Sekigahara",
+    "Shirakawa",
+    "Tajimi",
+    "Takayama",
+    "Tarui",
+    "Toki",
+    "Tomika",
+    "Wanouchi",
+    "Yamagata",
+    "Yaotsu",
+    "Yoro"
+   ]
+  ]
+ ],
+ "mean_m": 716.5,
+ "high": {
+  "m": 3190.0,
+  "at": [
+   137.64779,
+   36.28918
+  ],
+  "name": "Hotaka Mountains",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 31187.8,
+  "trails": 5425.8,
+  "tracks": 9925.2,
+  "streams": 10771.9,
+  "rail": 756.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 382,
+ "summits": [
+  {
+   "name": "Hotaka Mountains",
+   "m": 3190.0,
+   "at": [
+    137.64779,
+    36.28918
+   ]
+  },
+  {
+   "name": null,
+   "m": 3098.5,
+   "at": [
+    137.6459,
+    36.33593
+   ]
+  },
+  {
+   "name": null,
+   "m": 3055.0,
+   "at": [
+    137.4763,
+    35.89482
+   ]
+  },
+  {
+   "name": null,
+   "m": 3031.0,
+   "at": [
+    137.65071,
+    36.31907
+   ]
+  },
+  {
+   "name": "Mt. Kengamine",
+   "m": 3022.5,
+   "at": [
+    137.55372,
+    36.10647
+   ]
+  },
+  {
+   "name": "Mount Kasa",
+   "m": 2895.5,
+   "at": [
+    137.55029,
+    36.31589
+   ]
+  },
+  {
+   "name": null,
+   "m": 2874.5,
+   "at": [
+    137.55097,
+    36.11991
+   ]
+  },
+  {
+   "name": "Mt. Sugoroku",
+   "m": 2858.0,
+   "at": [
+    137.58702,
+    36.37174
+   ]
+  },
+  {
+   "name": "Mt. Mamako",
+   "m": 2857.5,
+   "at": [
+    137.48609,
+    35.91706
+   ]
+  },
+  {
+   "name": null,
+   "m": 2850.0,
+   "at": [
+    137.58651,
+    36.38391
+   ]
+  }
+ ],
+ "extent_km": [
+  148.0,
+  124.3
+ ],
+ "bounds": [
+  136.2762,
+  35.1337,
+  137.6531,
+  36.4651
+ ],
+ "neighbors": [
+  [
+   "jp-23",
+   "Aichi Prefecture",
+   "jp"
+  ],
+  [
+   "jp-18",
+   "Fukui Prefecture",
+   "jp"
+  ],
+  [
+   "jp-17",
+   "Ishikawa Prefecture",
+   "jp"
+  ],
+  [
+   "jp-24",
+   "Mie Prefecture",
+   "jp"
+  ],
+  [
+   "jp-20",
+   "Nagano",
+   "jp"
+  ],
+  [
+   "jp-25",
+   "Shiga",
+   "jp"
+  ],
+  [
+   "jp-16",
+   "Toyama",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Kasa",
+  "at": [
+   137.55029,
+   36.31589
+  ]
+ }
+}

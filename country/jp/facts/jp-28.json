@@ -1,0 +1,203 @@
+{
+ "code": "jp-28",
+ "name": "Hyogo Prefecture",
+ "wikidata": "Q130290",
+ "capital": [
+  "Kobe"
+ ],
+ "area_km2": 8390.6,
+ "population": 5453392,
+ "population_year": "2021",
+ "density_km2": 649.94,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Aioi",
+    "Akashi",
+    "Ako",
+    "Amagasaki",
+    "Asago",
+    "Ashiya",
+    "Awaji",
+    "Fukusaki",
+    "Harima",
+    "Himeji",
+    "Ichikawa",
+    "Inagawa",
+    "Inami",
+    "Itami",
+    "Kakogawa",
+    "Kami",
+    "Kamigori",
+    "Kamikawa",
+    "Kasai",
+    "Kato",
+    "Kawanishi",
+    "Kobe",
+    "Miki",
+    "Minamiawaji",
+    "Nishinomiya",
+    "Nishiwaki",
+    "Ono",
+    "Sanda",
+    "Sasayama",
+    "Sayo",
+    "Shin-onsen",
+    "Shiso",
+    "Sumoto",
+    "Taishi",
+    "Taka",
+    "Takarazuka",
+    "Takasago",
+    "Tamba",
+    "Tatsuno",
+    "Toyooka",
+    "Yabu"
+   ]
+  ]
+ ],
+ "mean_m": 262.1,
+ "high": {
+  "m": 1510.0,
+  "at": [
+   134.51377,
+   35.35384
+  ],
+  "name": "Mount Hyōno",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 38127.2,
+  "trails": 7461.6,
+  "tracks": 4277.0,
+  "streams": 8720.6,
+  "rail": 1617.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 356,
+ "summits": [
+  {
+   "name": "Mount Hyōno",
+   "m": 1510.0,
+   "at": [
+    134.51377,
+    35.35384
+   ]
+  },
+  {
+   "name": "三ノ丸",
+   "m": 1464.0,
+   "at": [
+    134.50725,
+    35.33942
+   ]
+  },
+  {
+   "name": "Mt. Mimuro",
+   "m": 1355.5,
+   "at": [
+    134.46279,
+    35.23671
+   ]
+  },
+  {
+   "name": "Mt. Ushiro",
+   "m": 1341.0,
+   "at": [
+    134.41129,
+    35.18678
+   ]
+  },
+  {
+   "name": "Mount Akakura",
+   "m": 1331.0,
+   "at": [
+    134.50295,
+    35.36602
+   ]
+  },
+  {
+   "name": null,
+   "m": 1272.5,
+   "at": [
+    134.43995,
+    35.44731
+   ]
+  },
+  {
+   "name": "鍋ヶ谷山",
+   "m": 1255.0,
+   "at": [
+    134.38485,
+    35.19365
+   ]
+  },
+  {
+   "name": null,
+   "m": 1239.5,
+   "at": [
+    134.47618,
+    35.42339
+   ]
+  },
+  {
+   "name": null,
+   "m": 1237.0,
+   "at": [
+    134.42004,
+    35.23713
+   ]
+  },
+  {
+   "name": "Mt. Hotokenoo",
+   "m": 1227.0,
+   "at": [
+    134.48613,
+    35.43374
+   ]
+  }
+ ],
+ "extent_km": [
+  168.9,
+  111.0
+ ],
+ "bounds": [
+  134.2527,
+  34.1561,
+  135.4686,
+  35.6747
+ ],
+ "neighbors": [
+  [
+   "jp-26",
+   "Kyoto Prefecture",
+   "jp"
+  ],
+  [
+   "jp-33",
+   "Okayama Prefecture",
+   "jp"
+  ],
+  [
+   "jp-27",
+   "Osaka Prefecture",
+   "jp"
+  ],
+  [
+   "jp-31",
+   "Tottori Prefecture",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Hyōno",
+  "at": [
+   134.51377,
+   35.35384
+  ]
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "code": "jp-10",
+ "name": "Gunma",
+ "wikidata": "Q129499",
+ "capital": [
+  "Maebashi"
+ ],
+ "area_km2": 6362.1,
+ "population": 1934920,
+ "population_year": "2021",
+ "density_km2": 304.13,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Annaka City",
+    "Chiyoda",
+    "Fujioka",
+    "Higashiagatsuma",
+    "Isesaki",
+    "Itakura",
+    "Kanna",
+    "Kanra",
+    "Katashina",
+    "Kawaba",
+    "Kiryu City",
+    "Kusatsu",
+    "Maebashi",
+    "Meiwa",
+    "Midori",
+    "Minakami",
+    "Naganohara",
+    "Nakanojo",
+    "Nanmoku",
+    "Numata",
+    "Oizumi",
+    "Ora",
+    "Ota",
+    "Shibukawa",
+    "Shimonita Town",
+    "Shinto",
+    "Takasaki",
+    "Takayama",
+    "Tamamura",
+    "Tatebayashi City",
+    "Tomioka",
+    "Tsumagoi",
+    "Ueno",
+    "Yoshioka"
+   ]
+  ]
+ ],
+ "mean_m": 762.3,
+ "high": {
+  "m": 2578.0,
+  "at": [
+   139.37591,
+   36.79849
+  ],
+  "name": "Mount Nikkō-Shirane",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 7.5
+ },
+ "km": {
+  "roads": 24370.9,
+  "trails": 4039.2,
+  "tracks": 5989.5,
+  "streams": 6868.1,
+  "rail": 758.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 281,
+ "summits": [
+  {
+   "name": "Mount Nikkō-Shirane",
+   "m": 2578.0,
+   "at": [
+    139.37591,
+    36.79849
+   ]
+  },
+  {
+   "name": "Mt. Asama",
+   "m": 2566.0,
+   "at": [
+    138.52275,
+    36.40629
+   ]
+  },
+  {
+   "name": null,
+   "m": 2394.5,
+   "at": [
+    139.37642,
+    36.78653
+   ]
+  },
+  {
+   "name": "Mt. Kurofu",
+   "m": 2392.0,
+   "at": [
+    138.48842,
+    36.40518
+   ]
+  },
+  {
+   "name": null,
+   "m": 2386.5,
+   "at": [
+    139.3529,
+    36.77374
+   ]
+  },
+  {
+   "name": null,
+   "m": 2370.5,
+   "at": [
+    139.38827,
+    36.80537
+   ]
+  },
+  {
+   "name": "Mt. Azumaya",
+   "m": 2344.0,
+   "at": [
+    138.41306,
+    36.5417
+   ]
+  },
+  {
+   "name": null,
+   "m": 2331.5,
+   "at": [
+    139.40372,
+    36.82446
+   ]
+  },
+  {
+   "name": null,
+   "m": 2325.0,
+   "at": [
+    139.39771,
+    36.83449
+   ]
+  },
+  {
+   "name": "Mt. Yokote",
+   "m": 2305.0,
+   "at": [
+    138.52584,
+    36.66918
+   ]
+  }
+ ],
+ "extent_km": [
+  119.4,
+  113.9
+ ],
+ "bounds": [
+  138.397,
+  35.9853,
+  139.6699,
+  37.0586
+ ],
+ "neighbors": [
+  [
+   "jp-07",
+   "Fukushima",
+   "jp"
+  ],
+  [
+   "jp-20",
+   "Nagano",
+   "jp"
+  ],
+  [
+   "jp-15",
+   "Niigata",
+   "jp"
+  ],
+  [
+   "jp-11",
+   "Saitama",
+   "jp"
+  ],
+  [
+   "jp-09",
+   "Tochigi",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Maebashi",
+  "at": [
+   139.06344,
+   36.3895
+  ]
+ }
+}

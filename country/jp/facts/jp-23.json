@@ -1,0 +1,216 @@
+{
+ "code": "jp-23",
+ "name": "Aichi Prefecture",
+ "wikidata": "Q80434",
+ "capital": [
+  "Nagoya"
+ ],
+ "area_km2": 5170.0,
+ "population": 7521192,
+ "population_year": "2021",
+ "density_km2": 1454.76,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Agui",
+    "Ama",
+    "Anjo",
+    "Ansai",
+    "Chiryu",
+    "Chita",
+    "Fuso",
+    "Gamagori",
+    "Handa",
+    "Hekinan",
+    "Higashiura",
+    "Ichinomiya",
+    "Inazawa",
+    "Inuyama",
+    "Iwakura",
+    "Kanie",
+    "Kariya",
+    "Kasugai",
+    "Kita Nagoya",
+    "Kiyosu",
+    "Komaki",
+    "Kounan",
+    "Kouta",
+    "Mihama",
+    "Minami Chita",
+    "Miyoshi",
+    "Nagakute",
+    "Nagoya",
+    "Nishio",
+    "Nisshin",
+    "Oguchi",
+    "Oharu",
+    "Okazaki",
+    "Oobu",
+    "Owariasahi",
+    "Seto",
+    "Shinshiro",
+    "Shitara",
+    "Tahara",
+    "Takahama",
+    "Taketoyo",
+    "Tobishima",
+    "Tokai",
+    "Tokoname",
+    "Touei",
+    "Tougou",
+    "Toyoake",
+    "Toyohashi",
+    "Toyokawa",
+    "Toyone",
+    "Toyota",
+    "Toyoyama",
+    "Tsushima",
+    "Yatomi"
+   ]
+  ]
+ ],
+ "mean_m": 203.7,
+ "high": {
+  "m": 1415.0,
+  "at": [
+   137.65552,
+   35.22746
+  ],
+  "name": "Chausuyama",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 50826.3,
+  "trails": 5853.7,
+  "tracks": 6870.3,
+  "streams": 6639.0,
+  "rail": 1699.1
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 166,
+ "summits": [
+  {
+   "name": "Chausuyama",
+   "m": 1415.0,
+   "at": [
+    137.65552,
+    35.22746
+   ]
+  },
+  {
+   "name": "萩太郎山",
+   "m": 1359.0,
+   "at": [
+    137.65758,
+    35.21427
+   ]
+  },
+  {
+   "name": "天狗棚",
+   "m": 1238.5,
+   "at": [
+    137.58101,
+    35.19015
+   ]
+  },
+  {
+   "name": null,
+   "m": 1197.5,
+   "at": [
+    137.69465,
+    35.23321
+   ]
+  },
+  {
+   "name": "井山",
+   "m": 1196.0,
+   "at": [
+    137.56917,
+    35.18552
+   ]
+  },
+  {
+   "name": "碁盤石山",
+   "m": 1188.5,
+   "at": [
+    137.57844,
+    35.17304
+   ]
+  },
+  {
+   "name": "袖山",
+   "m": 1187.0,
+   "at": [
+    137.77963,
+    35.20277
+   ]
+  },
+  {
+   "name": null,
+   "m": 1174.5,
+   "at": [
+    137.63921,
+    35.20235
+   ]
+  },
+  {
+   "name": null,
+   "m": 1162.5,
+   "at": [
+    137.56213,
+    35.28927
+   ]
+  },
+  {
+   "name": "丸山",
+   "m": 1161.0,
+   "at": [
+    137.61518,
+    35.2088
+   ]
+  }
+ ],
+ "extent_km": [
+  94.2,
+  106.4
+ ],
+ "bounds": [
+  136.6711,
+  34.5778,
+  137.8381,
+  35.4248
+ ],
+ "neighbors": [
+  [
+   "jp-21",
+   "Gifu Prefecture",
+   "jp"
+  ],
+  [
+   "jp-24",
+   "Mie Prefecture",
+   "jp"
+  ],
+  [
+   "jp-20",
+   "Nagano",
+   "jp"
+  ],
+  [
+   "jp-22",
+   "Shizuoka",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Nagoya",
+  "at": [
+   136.90639,
+   35.18139
+  ]
+ }
+}

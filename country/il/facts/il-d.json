@@ -1,0 +1,188 @@
+{
+ "code": "il-d",
+ "name": "Southern District",
+ "wikidata": "Q188781",
+ "capital": [
+  "Beersheba"
+ ],
+ "area_km2": 14533.1,
+ "population": 1272100,
+ "population_year": "2017",
+ "density_km2": 87.53,
+ "subdivisions": [
+  [
+   "Subdistrict",
+   [
+    "Ashqelon",
+    "Be'er Sheva"
+   ]
+  ]
+ ],
+ "mean_m": 311.9,
+ "high": {
+  "m": 1030.0,
+  "at": [
+   34.63569,
+   30.50245
+  ],
+  "name": "Har Ramon"
+ },
+ "low": {
+  "m": -432.0
+ },
+ "km": {
+  "roads": 8832.6,
+  "trails": 6415.3,
+  "tracks": 17394.2,
+  "streams": 13092.8,
+  "rail": 469.5
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 296,
+ "summits": [
+  {
+   "name": "Har Ramon",
+   "m": 1030.0,
+   "at": [
+    34.63569,
+    30.50245
+   ]
+  },
+  {
+   "name": null,
+   "m": 1018.0,
+   "at": [
+    34.6429,
+    30.51029
+   ]
+  },
+  {
+   "name": "Mount Lotz",
+   "m": 1015.0,
+   "at": [
+    34.63174,
+    30.44786
+   ]
+  },
+  {
+   "name": "Har Romem",
+   "m": 1012.5,
+   "at": [
+    34.59844,
+    30.51043
+   ]
+  },
+  {
+   "name": null,
+   "m": 1004.5,
+   "at": [
+    34.60874,
+    30.37028
+   ]
+  },
+  {
+   "name": null,
+   "m": 1002.0,
+   "at": [
+    34.58608,
+    30.50881
+   ]
+  },
+  {
+   "name": null,
+   "m": 1001.0,
+   "at": [
+    34.65114,
+    30.46472
+   ]
+  },
+  {
+   "name": "Har Harif",
+   "m": 999.5,
+   "at": [
+    34.55844,
+    30.49712
+   ]
+  },
+  {
+   "name": "Rosh Hursha",
+   "m": 994.5,
+   "at": [
+    34.57646,
+    30.52626
+   ]
+  },
+  {
+   "name": null,
+   "m": 994.0,
+   "at": [
+    34.59397,
+    30.52523
+   ]
+  }
+ ],
+ "extent_km": [
+  265.7,
+  115.8
+ ],
+ "bounds": [
+  34.2664,
+  29.4932,
+  35.4762,
+  31.8827
+ ],
+ "neighbors": [
+  [
+   "il-m",
+   "Central District",
+   "il"
+  ],
+  [
+   "il-jm",
+   "Jerusalem District",
+   "il"
+  ],
+  [
+   "jo-aq",
+   "Aqaba",
+   "jo"
+  ],
+  [
+   "ps-gzz",
+   "Gaza",
+   "ps"
+  ],
+  [
+   "jo-ka",
+   "Karak",
+   "jo"
+  ],
+  [
+   "eg-sin",
+   "North Sinai Governorate",
+   "eg"
+  ],
+  [
+   "eg-js",
+   "South Sinai Governorate",
+   "eg"
+  ],
+  [
+   "jo-at",
+   "Tafilah",
+   "jo"
+  ],
+  [
+   "ps-wbk",
+   "West Bank",
+   "ps"
+  ]
+ ],
+ "sample": {
+  "name": "Har Ramon",
+  "at": [
+   34.63569,
+   30.50245
+  ]
+ }
+}

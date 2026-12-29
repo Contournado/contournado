@@ -1,0 +1,175 @@
+{
+ "code": "il-z",
+ "name": "Northern District",
+ "wikidata": "Q189942",
+ "capital": [
+  "Nof HaGalil"
+ ],
+ "area_km2": 3477.7,
+ "population": 1448100,
+ "population_year": "2018",
+ "density_km2": 416.4,
+ "subdivisions": [
+  [
+   "Subdistrict",
+   [
+    "Akko",
+    "Kinneret",
+    "Yizre'el",
+    "Zefat"
+   ]
+  ]
+ ],
+ "mean_m": 173.1,
+ "high": {
+  "m": 1202.5,
+  "at": [
+   35.41348,
+   32.99808
+  ],
+  "name": "Mount Meron"
+ },
+ "low": {
+  "m": -295.0
+ },
+ "km": {
+  "roads": 7273.4,
+  "trails": 2839.5,
+  "tracks": 8419.3,
+  "streams": 4269.2,
+  "rail": 113.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 268,
+ "summits": [
+  {
+   "name": "Mount Meron",
+   "m": 1202.5,
+   "at": [
+    35.41348,
+    32.99808
+   ]
+  },
+  {
+   "name": "1071 Hillel",
+   "m": 1067.0,
+   "at": [
+    35.4152,
+    32.95963
+   ]
+  },
+  {
+   "name": "Har HaAri",
+   "m": 1044.5,
+   "at": [
+    35.36662,
+    32.95545
+   ]
+  },
+  {
+   "name": null,
+   "m": 1036.0,
+   "at": [
+    35.38259,
+    32.95199
+   ]
+  },
+  {
+   "name": "Har Adir",
+   "m": 1005.5,
+   "at": [
+    35.37211,
+    33.03262
+   ]
+  },
+  {
+   "name": null,
+   "m": 989.0,
+   "at": [
+    35.3807,
+    33.02269
+   ]
+  },
+  {
+   "name": "Har Birya",
+   "m": 952.5,
+   "at": [
+    35.50378,
+    32.98411
+   ]
+  },
+  {
+   "name": "Mt. Shefannim",
+   "m": 947.0,
+   "at": [
+    35.39117,
+    32.96539
+   ]
+  },
+  {
+   "name": null,
+   "m": 888.5,
+   "at": [
+    35.5376,
+    33.2086
+   ]
+  },
+  {
+   "name": null,
+   "m": 884.5,
+   "at": [
+    35.39443,
+    33.02873
+   ]
+  }
+ ],
+ "extent_km": [
+  100.4,
+  61.2
+ ],
+ "bounds": [
+  35.0297,
+  32.3867,
+  35.6842,
+  33.2896
+ ],
+ "neighbors": [
+  [
+   "il-ha",
+   "Haifa",
+   "il"
+  ],
+  [
+   "jo-ir",
+   "Irbid",
+   "jo"
+  ],
+  [
+   "lb-libansud",
+   "Liban-Sud",
+   "lb"
+  ],
+  [
+   "lb-nabatiye",
+   "Nabatîyé",
+   "lb"
+  ],
+  [
+   "sy-quneitra",
+   "Quneitra",
+   "sy"
+  ],
+  [
+   "ps-wbk",
+   "West Bank",
+   "ps"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Meron",
+  "at": [
+   35.41348,
+   32.99808
+  ]
+ }
+}

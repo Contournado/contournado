@@ -1,0 +1,169 @@
+{
+ "code": "jp-37",
+ "name": "Kagawa Prefecture",
+ "wikidata": "Q161454",
+ "capital": [
+  "Takamatsu"
+ ],
+ "area_km2": 1859.5,
+ "population": 949358,
+ "population_year": "2020",
+ "density_km2": 510.53,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Ayagawa",
+    "Higashi Kagawa",
+    "Kanonji",
+    "Kotohira",
+    "Manno",
+    "Marugame",
+    "Miki",
+    "Mitoyoshi",
+    "Naoshima",
+    "Sakaide",
+    "Sanuki",
+    "Syoudoshima",
+    "Tadotsu",
+    "Takamatsu",
+    "Tonosho",
+    "Utadu",
+    "Zentsuji"
+   ]
+  ]
+ ],
+ "mean_m": 164.9,
+ "high": {
+  "m": 1059.77,
+  "at": [
+   134.04822,
+   34.11542
+  ],
+  "name": "Mount Ryūō",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 12132.5,
+  "trails": 1980.8,
+  "tracks": 907.3,
+  "streams": 2147.0,
+  "rail": 278.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 190,
+ "summits": [
+  {
+   "name": "Mount Ryūō",
+   "m": 1059.77,
+   "at": [
+    134.04822,
+    34.11542
+   ]
+  },
+  {
+   "name": "Mt. Daisen",
+   "m": 1041.0,
+   "at": [
+    133.93973,
+    34.11514
+   ]
+  },
+  {
+   "name": null,
+   "m": 984.0,
+   "at": [
+    134.03089,
+    34.12579
+   ]
+  },
+  {
+   "name": null,
+   "m": 974.0,
+   "at": [
+    133.92137,
+    34.11386
+   ]
+  },
+  {
+   "name": null,
+   "m": 955.5,
+   "at": [
+    134.0132,
+    34.11784
+   ]
+  },
+  {
+   "name": "Mt. Otaki",
+   "m": 949.0,
+   "at": [
+    134.12684,
+    34.12295
+   ]
+  },
+  {
+   "name": null,
+   "m": 930.0,
+   "at": [
+    134.03106,
+    34.09737
+   ]
+  },
+  {
+   "name": null,
+   "m": 928.0,
+   "at": [
+    134.10161,
+    34.13759
+   ]
+  },
+  {
+   "name": null,
+   "m": 926.5,
+   "at": [
+    134.03295,
+    34.13702
+   ]
+  },
+  {
+   "name": null,
+   "m": 922.0,
+   "at": [
+    133.72275,
+    34.03551
+   ]
+  }
+ ],
+ "extent_km": [
+  61.4,
+  84.2
+ ],
+ "bounds": [
+  133.5254,
+  34.0123,
+  134.4407,
+  34.5645
+ ],
+ "neighbors": [
+  [
+   "jp-38",
+   "Ehime Prefecture",
+   "jp"
+  ],
+  [
+   "jp-36",
+   "Tokushima Prefecture",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Ryūō",
+  "at": [
+   134.04822,
+   34.11542
+  ]
+ }
+}
