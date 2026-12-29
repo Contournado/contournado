@@ -1,0 +1,172 @@
+{
+ "code": "in-kl",
+ "name": "Kerala",
+ "wikidata": "Q1186",
+ "capital": [
+  "Thiruvananthapuram"
+ ],
+ "area_km2": 38809.7,
+ "population": 34523726,
+ "population_year": "2017",
+ "density_km2": 889.56,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Alappuzha",
+    "Ernakulam",
+    "Idukki",
+    "Kannur",
+    "Kasaragod",
+    "Kollam",
+    "Kottayam",
+    "Kozhikode",
+    "Malappuram",
+    "Palakkad",
+    "Pathanamthitta",
+    "Thiruvananthapuram",
+    "Thrissur",
+    "Wayanad"
+   ]
+  ]
+ ],
+ "mean_m": 313.8,
+ "high": {
+  "m": 2679.0,
+  "at": [
+   77.06145,
+   10.16972
+  ],
+  "name": "Anamudi"
+ },
+ "low": {
+  "m": -2.2,
+  "name": "Kuttanad",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 139563.8,
+  "trails": 3208.1,
+  "tracks": 5145.8,
+  "streams": 41409.6,
+  "rail": 1853.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 139,
+ "summits": [
+  {
+   "name": "Anamudi",
+   "m": 2679.0,
+   "at": [
+    77.06145,
+    10.16972
+   ]
+  },
+  {
+   "name": "Manna Malai",
+   "m": 2644.0,
+   "at": [
+    77.20273,
+    10.09858
+   ]
+  },
+  {
+   "name": "Meesapulimala",
+   "m": 2625.5,
+   "at": [
+    77.20428,
+    10.0876
+   ]
+  },
+  {
+   "name": null,
+   "m": 2603.5,
+   "at": [
+    77.19174,
+    10.09368
+   ]
+  },
+  {
+   "name": null,
+   "m": 2578.0,
+   "at": [
+    76.54492,
+    11.30089
+   ]
+  },
+  {
+   "name": null,
+   "m": 2562.0,
+   "at": [
+    77.19209,
+    10.10957
+   ]
+  },
+  {
+   "name": "Katradi Mala",
+   "m": 2542.0,
+   "at": [
+    77.09802,
+    10.25436
+   ]
+  },
+  {
+   "name": null,
+   "m": 2536.5,
+   "at": [
+    76.54733,
+    11.34617
+   ]
+  },
+  {
+   "name": "Kundale Talai Mala",
+   "m": 2533.5,
+   "at": [
+    77.16411,
+    10.17462
+   ]
+  },
+  {
+   "name": "Pichal Bettu",
+   "m": 2531.5,
+   "at": [
+    76.54733,
+    11.35879
+   ]
+  }
+ ],
+ "extent_km": [
+  500.7,
+  278.5
+ ],
+ "bounds": [
+  74.8677,
+  8.2925,
+  77.4123,
+  12.7956
+ ],
+ "neighbors": [
+  [
+   "in-ka",
+   "Karnataka",
+   "in"
+  ],
+  [
+   "in-py",
+   "Puducherry",
+   "in"
+  ],
+  [
+   "in-tn",
+   "Tamil Nadu",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": "Anamudi",
+  "at": [
+   77.06145,
+   10.16972
+  ]
+ }
+}

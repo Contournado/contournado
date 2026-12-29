@@ -1,0 +1,183 @@
+{
+ "code": "in-hp",
+ "name": "Himachal Pradesh",
+ "wikidata": "Q1177",
+ "capital": [
+  "Shimla"
+ ],
+ "area_km2": 55690.6,
+ "population": 6864602,
+ "population_year": "2011",
+ "density_km2": 123.26,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Bilaspur",
+    "Chamba",
+    "Hamirpur",
+    "Kangra",
+    "Kinnaur",
+    "Kullu",
+    "Lahul & Spiti",
+    "Mandi",
+    "Shimla",
+    "Sirmaur",
+    "Solan",
+    "Una"
+   ]
+  ]
+ ],
+ "mean_m": 2999.3,
+ "high": {
+  "m": 6731.5,
+  "at": [
+   78.74219,
+   31.90196
+  ],
+  "name": "Leo Pargial"
+ },
+ "low": {
+  "m": 253.0
+ },
+ "km": {
+  "roads": 35344.3,
+  "trails": 4493.3,
+  "tracks": 3175.4,
+  "streams": 23105.8,
+  "rail": 338.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 483,
+ "summits": [
+  {
+   "name": "Leo Pargial",
+   "m": 6731.5,
+   "at": [
+    78.74219,
+    31.90196
+   ]
+  },
+  {
+   "name": "Undung Kangri",
+   "m": 6583.0,
+   "at": [
+    78.30943,
+    32.57263
+   ]
+  },
+  {
+   "name": null,
+   "m": 6582.5,
+   "at": [
+    78.41002,
+    32.5217
+   ]
+  },
+  {
+   "name": null,
+   "m": 6582.0,
+   "at": [
+    78.39784,
+    32.52517
+   ]
+  },
+  {
+   "name": "Parvati Parbat",
+   "m": 6531.0,
+   "at": [
+    77.73454,
+    32.0905
+   ]
+  },
+  {
+   "name": null,
+   "m": 6513.5,
+   "at": [
+    78.78064,
+    31.99344
+   ]
+  },
+  {
+   "name": "Manirang",
+   "m": 6503.0,
+   "at": [
+    78.36453,
+    31.95427
+   ]
+  },
+  {
+   "name": null,
+   "m": 6501.0,
+   "at": [
+    78.73137,
+    31.8839
+   ]
+  },
+  {
+   "name": null,
+   "m": 6498.0,
+   "at": [
+    78.37552,
+    32.50476
+   ]
+  },
+  {
+   "name": "Ninjeri",
+   "m": 6498.0,
+   "at": [
+    78.76348,
+    31.94743
+   ]
+  }
+ ],
+ "extent_km": [
+  320.2,
+  323.0
+ ],
+ "bounds": [
+  75.5942,
+  30.3777,
+  79.0089,
+  33.2569
+ ],
+ "neighbors": [
+  [
+   "in-hr",
+   "Haryana",
+   "in"
+  ],
+  [
+   "in-jk",
+   "Jammu & Kashmir",
+   "in"
+  ],
+  [
+   "in-la",
+   "Ladakh",
+   "in"
+  ],
+  [
+   "in-pb",
+   "Punjab",
+   "in"
+  ],
+  [
+   "in-up",
+   "Uttar Pradesh",
+   "in"
+  ],
+  [
+   "in-uk",
+   "Uttarakhand",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": "Parvati Parbat",
+  "at": [
+   77.73454,
+   32.0905
+  ]
+ }
+}

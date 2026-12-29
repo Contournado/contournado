@@ -1,0 +1,202 @@
+{
+ "code": "in-ka",
+ "name": "Karnataka",
+ "wikidata": "Q1185",
+ "capital": [
+  "Belgaum",
+  "Bengaluru"
+ ],
+ "area_km2": 191774.3,
+ "population": 61130704,
+ "population_year": "2011",
+ "density_km2": 318.76,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Bagalkot",
+    "Bangalore",
+    "Bangalore Rural",
+    "Belgaum",
+    "Bellary",
+    "Bidar",
+    "Bijapur",
+    "Chamarajanagar",
+    "Chikkaballapura",
+    "Chikmagalur",
+    "Chitradurga",
+    "Dakshina Kannada",
+    "Davanagere",
+    "Dharwad",
+    "Gadag",
+    "Gulbarga",
+    "Hassan",
+    "Haveri",
+    "Kodagu",
+    "Kolar",
+    "Koppal",
+    "Mandya",
+    "Mysore",
+    "Raichur",
+    "Ramanagara",
+    "Shimoga",
+    "Tumkur",
+    "Udupi",
+    "Uttara Kannada",
+    "Yadgir"
+   ]
+  ]
+ ],
+ "mean_m": 613.6,
+ "high": {
+  "m": 1914.0,
+  "at": [
+   75.72129,
+   13.39087
+  ],
+  "name": "Mullayyanagiri"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 244960.0,
+  "trails": 2176.3,
+  "tracks": 18233.4,
+  "streams": 37204.5,
+  "rail": 5912.6
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 186,
+ "summits": [
+  {
+   "name": "Mullayyanagiri",
+   "m": 1914.0,
+   "at": [
+    75.72129,
+    13.39087
+   ]
+  },
+  {
+   "name": "Bababudan giri",
+   "m": 1891.0,
+   "at": [
+    75.76335,
+    13.41976
+   ]
+  },
+  {
+   "name": "Kudremukha",
+   "m": 1889.5,
+   "at": [
+    75.26484,
+    13.12921
+   ]
+  },
+  {
+   "name": "Kemmangundi",
+   "m": 1874.5,
+   "at": [
+    75.77313,
+    13.51675
+   ]
+  },
+  {
+   "name": null,
+   "m": 1869.0,
+   "at": [
+    75.25472,
+    13.13089
+   ]
+  },
+  {
+   "name": null,
+   "m": 1859.0,
+   "at": [
+    75.75683,
+    13.41108
+   ]
+  },
+  {
+   "name": null,
+   "m": 1843.0,
+   "at": [
+    75.75957,
+    13.49472
+   ]
+  },
+  {
+   "name": null,
+   "m": 1815.0,
+   "at": [
+    77.18488,
+    11.86895
+   ]
+  },
+  {
+   "name": null,
+   "m": 1778.0,
+   "at": [
+    75.75923,
+    13.48003
+   ]
+  },
+  {
+   "name": null,
+   "m": 1775.5,
+   "at": [
+    75.76043,
+    13.4418
+   ]
+  }
+ ],
+ "extent_km": [
+  763.3,
+  484.0
+ ],
+ "bounds": [
+  74.0857,
+  11.5946,
+  78.5876,
+  18.4588
+ ],
+ "neighbors": [
+  [
+   "in-ap",
+   "Andhra Pradesh",
+   "in"
+  ],
+  [
+   "in-ga",
+   "Goa",
+   "in"
+  ],
+  [
+   "in-kl",
+   "Kerala",
+   "in"
+  ],
+  [
+   "in-mh",
+   "Maharashtra",
+   "in"
+  ],
+  [
+   "in-tn",
+   "Tamil Nadu",
+   "in"
+  ],
+  [
+   "in-tg",
+   "Telangana",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": "Mullayyanagiri",
+  "at": [
+   75.72129,
+   13.39087
+  ]
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "code": "in-jk",
+ "name": "Jammu & Kashmir",
+ "wikidata": "Q66278313",
+ "capital": [
+  "Jammu",
+  "Srinagar"
+ ],
+ "also": "Jammu and Kashmir",
+ "area_km2": 54678.1,
+ "population": 12258433,
+ "population_year": "2011",
+ "density_km2": 224.19,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Anantnag",
+    "Badgam",
+    "Bandipore",
+    "Baramula",
+    "Doda",
+    "Ganderbal",
+    "Jammu",
+    "Kathua",
+    "Kishtwar",
+    "Kulgam",
+    "Kupwara",
+    "Pulwama",
+    "Punch",
+    "Rajouri",
+    "Ramban",
+    "Reasi",
+    "Samba",
+    "Shupiyan",
+    "Srinagar",
+    "Udhampur"
+   ]
+  ]
+ ],
+ "mean_m": 2261.2,
+ "high": {
+  "m": 6946.5,
+  "at": [
+   76.02427,
+   33.98044
+  ]
+ },
+ "low": {
+  "m": 228.0
+ },
+ "km": {
+  "roads": 32707.2,
+  "trails": 2817.9,
+  "tracks": 5704.6,
+  "streams": 14115.9,
+  "rail": 505.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 339,
+ "summits": [
+  {
+   "name": null,
+   "m": 6946.5,
+   "at": [
+    76.02427,
+    33.98044
+   ]
+  },
+  {
+   "name": "Sickle Moon",
+   "m": 6541.5,
+   "at": [
+    76.13122,
+    33.60653
+   ]
+  },
+  {
+   "name": null,
+   "m": 6477.0,
+   "at": [
+    76.46407,
+    33.54532
+   ]
+  },
+  {
+   "name": null,
+   "m": 6405.0,
+   "at": [
+    76.1374,
+    33.59653
+   ]
+  },
+  {
+   "name": "Brammah I",
+   "m": 6385.0,
+   "at": [
+    76.04968,
+    33.50383
+   ]
+  },
+  {
+   "name": null,
+   "m": 6375.0,
+   "at": [
+    76.37996,
+    33.57737
+   ]
+  },
+  {
+   "name": null,
+   "m": 6342.5,
+   "at": [
+    76.6256,
+    33.31725
+   ]
+  },
+  {
+   "name": null,
+   "m": 6326.0,
+   "at": [
+    76.11749,
+    33.73483
+   ]
+  },
+  {
+   "name": "Brammah II",
+   "m": 6308.0,
+   "at": [
+    76.15542,
+    33.45485
+   ]
+  },
+  {
+   "name": null,
+   "m": 6280.5,
+   "at": [
+    76.16109,
+    33.81088
+   ]
+  }
+ ],
+ "extent_km": [
+  316.0,
+  313.9
+ ],
+ "bounds": [
+  73.3901,
+  32.2762,
+  76.7797,
+  35.1181
+ ],
+ "neighbors": [
+  [
+   "in-hp",
+   "Himachal Pradesh",
+   "in"
+  ],
+  [
+   "in-la",
+   "Ladakh",
+   "in"
+  ],
+  [
+   "in-pb",
+   "Punjab",
+   "in"
+  ],
+  [
+   "pk-gb",
+   "Gilgit-Baltistan",
+   "pk"
+  ],
+  [
+   "pk-kp",
+   "Khyber Pakhtunkhwa",
+   "pk"
+  ],
+  [
+   "pk-pb",
+   "Punjab",
+   "pk"
+  ]
+ ],
+ "sample": {
+  "name": "Sickle Moon",
+  "at": [
+   76.13122,
+   33.60653
+  ]
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "code": "in-hr",
+ "name": "Haryana",
+ "wikidata": "Q1174",
+ "capital": [
+  "Chandigarh"
+ ],
+ "capital_outside": true,
+ "area_km2": 44196.3,
+ "population": 27761063,
+ "population_year": "2016",
+ "density_km2": 628.13,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Ambala",
+    "Bhiwani",
+    "Faridabad",
+    "Fatehabad",
+    "Gurgaon",
+    "Hisar",
+    "Jhajjar",
+    "Jind",
+    "Kaithal",
+    "Karnal",
+    "Kurukshetra",
+    "Mahendragarh",
+    "Mewat",
+    "Palwal",
+    "Panchkula",
+    "Panipat",
+    "Rewari",
+    "Rohtak",
+    "Sirsa",
+    "Sonipat",
+    "Yamunanagar"
+   ]
+  ]
+ ],
+ "mean_m": 236.9,
+ "high": {
+  "m": 1545.0,
+  "at": [
+   76.99931,
+   30.81108
+  ]
+ },
+ "low": {
+  "m": 177.0
+ },
+ "km": {
+  "roads": 111454.9,
+  "trails": 468.3,
+  "tracks": 24447.9,
+  "streams": 8552.6,
+  "rail": 3238.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 1545.0,
+   "at": [
+    76.99931,
+    30.81108
+   ]
+  },
+  {
+   "name": null,
+   "m": 1531.5,
+   "at": [
+    77.01116,
+    30.81063
+   ]
+  },
+  {
+   "name": null,
+   "m": 1390.5,
+   "at": [
+    77.07913,
+    30.74058
+   ]
+  },
+  {
+   "name": null,
+   "m": 1383.0,
+   "at": [
+    77.06574,
+    30.73866
+   ]
+  },
+  {
+   "name": null,
+   "m": 1297.5,
+   "at": [
+    77.12892,
+    30.67756
+   ]
+  },
+  {
+   "name": null,
+   "m": 1266.5,
+   "at": [
+    77.16119,
+    30.69084
+   ]
+  },
+  {
+   "name": null,
+   "m": 1252.0,
+   "at": [
+    77.0963,
+    30.73851
+   ]
+  },
+  {
+   "name": null,
+   "m": 1203.0,
+   "at": [
+    77.06283,
+    30.7028
+   ]
+  },
+  {
+   "name": null,
+   "m": 1200.0,
+   "at": [
+    77.12394,
+    30.65275
+   ]
+  },
+  {
+   "name": null,
+   "m": 1181.5,
+   "at": [
+    77.15089,
+    30.67195
+   ]
+  }
+ ],
+ "extent_km": [
+  364.3,
+  303.9
+ ],
+ "bounds": [
+  74.4737,
+  27.6526,
+  77.6043,
+  30.9286
+ ],
+ "neighbors": [
+  [
+   "in-ch",
+   "Chandigarh",
+   "in"
+  ],
+  [
+   "in-dl",
+   "Delhi",
+   "in"
+  ],
+  [
+   "in-hp",
+   "Himachal Pradesh",
+   "in"
+  ],
+  [
+   "in-pb",
+   "Punjab",
+   "in"
+  ],
+  [
+   "in-rj",
+   "Rajasthan",
+   "in"
+  ],
+  [
+   "in-up",
+   "Uttar Pradesh",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   76.99931,
+   30.81108
+  ]
+ }
+}

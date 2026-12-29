@@ -1,0 +1,190 @@
+{
+ "code": "in-jh",
+ "name": "Jharkhand",
+ "wikidata": "Q1184",
+ "capital": [
+  "Ranchi"
+ ],
+ "area_km2": 79866.7,
+ "population": 32988134,
+ "population_year": "2011",
+ "density_km2": 413.04,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Bokaro",
+    "Chatra",
+    "Deoghar",
+    "Dhanbad",
+    "Dumka",
+    "Garhwa",
+    "Giridih",
+    "Godda",
+    "Gumla",
+    "Hazaribagh",
+    "Jamtara",
+    "Khunti",
+    "Kodarma",
+    "Latehar",
+    "Lohardaga",
+    "Pakur",
+    "Palamu",
+    "Pashchimi Singhbhum",
+    "Purbi Singhbhum",
+    "Ramgarh",
+    "Ranchi",
+    "Sahibganj",
+    "Saraikela-Kharsawan",
+    "Simdega"
+   ]
+  ]
+ ],
+ "mean_m": 358.2,
+ "high": {
+  "m": 1377.5,
+  "at": [
+   86.12878,
+   23.96374
+  ],
+  "name": "Parasnath"
+ },
+ "low": {
+  "m": 3.0
+ },
+ "km": {
+  "roads": 67991.3,
+  "trails": 203.4,
+  "tracks": 3826.2,
+  "streams": 18134.8,
+  "rail": 4659.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 210,
+ "summits": [
+  {
+   "name": "Parasnath",
+   "m": 1377.5,
+   "at": [
+    86.12878,
+    23.96374
+   ]
+  },
+  {
+   "name": null,
+   "m": 1166.5,
+   "at": [
+    83.89426,
+    23.58467
+   ]
+  },
+  {
+   "name": null,
+   "m": 1164.0,
+   "at": [
+    83.97477,
+    23.47041
+   ]
+  },
+  {
+   "name": null,
+   "m": 1160.0,
+   "at": [
+    83.9243,
+    23.57445
+   ]
+  },
+  {
+   "name": null,
+   "m": 1158.5,
+   "at": [
+    83.97374,
+    23.45592
+   ]
+  },
+  {
+   "name": null,
+   "m": 1157.5,
+   "at": [
+    83.9885,
+    23.48001
+   ]
+  },
+  {
+   "name": null,
+   "m": 1148.5,
+   "at": [
+    84.04841,
+    23.53023
+   ]
+  },
+  {
+   "name": null,
+   "m": 1140.0,
+   "at": [
+    84.23553,
+    23.517
+   ]
+  },
+  {
+   "name": null,
+   "m": 1138.5,
+   "at": [
+    83.93889,
+    23.56973
+   ]
+  },
+  {
+   "name": null,
+   "m": 1136.0,
+   "at": [
+    84.26677,
+    23.5126
+   ]
+  }
+ ],
+ "extent_km": [
+  375.8,
+  472.4
+ ],
+ "bounds": [
+  83.3296,
+  21.9703,
+  87.9623,
+  25.3495
+ ],
+ "neighbors": [
+  [
+   "in-br",
+   "Bihar",
+   "in"
+  ],
+  [
+   "in-cg",
+   "Chhattisgarh",
+   "in"
+  ],
+  [
+   "in-od",
+   "Odisha",
+   "in"
+  ],
+  [
+   "in-up",
+   "Uttar Pradesh",
+   "in"
+  ],
+  [
+   "in-wb",
+   "West Bengal",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": "Parasnath",
+  "at": [
+   86.12878,
+   23.96374
+  ]
+ }
+}

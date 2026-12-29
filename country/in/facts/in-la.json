@@ -1,0 +1,169 @@
+{
+ "code": "in-la",
+ "name": "Ladakh",
+ "wikidata": "Q200667",
+ "capital": [
+  "Kargil",
+  "Leh"
+ ],
+ "area_km2": 167469.7,
+ "population": 274289,
+ "population_year": "2011",
+ "density_km2": 1.64,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "DATA NOT AVAILABLE",
+    "Kargil",
+    "Leh(Ladakh)"
+   ]
+  ]
+ ],
+ "mean_m": 4687.3,
+ "high": {
+  "m": 8568.5,
+  "at": [
+   76.51248,
+   35.88077
+  ]
+ },
+ "low": {
+  "m": 960.0
+ },
+ "km": {
+  "roads": 8029.5,
+  "trails": 3364.5,
+  "tracks": 1583.1,
+  "streams": 18826.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 502,
+ "summits": [
+  {
+   "name": null,
+   "m": 8568.5,
+   "at": [
+    76.51248,
+    35.88077
+   ]
+  },
+  {
+   "name": null,
+   "m": 8098.5,
+   "at": [
+    74.58936,
+    35.23854
+   ]
+  },
+  {
+   "name": null,
+   "m": 8037.5,
+   "at": [
+    76.56449,
+    35.82067
+   ]
+  },
+  {
+   "name": null,
+   "m": 7985.5,
+   "at": [
+    76.69839,
+    35.72498
+   ]
+  },
+  {
+   "name": null,
+   "m": 7958.0,
+   "at": [
+    76.65256,
+    35.75758
+   ]
+  },
+  {
+   "name": null,
+   "m": 7892.0,
+   "at": [
+    76.61633,
+    35.76246
+   ]
+  },
+  {
+   "name": null,
+   "m": 7860.5,
+   "at": [
+    75.18794,
+    36.32515
+   ]
+  },
+  {
+   "name": null,
+   "m": 7827.5,
+   "at": [
+    75.20734,
+    36.20598
+   ]
+  },
+  {
+   "name": null,
+   "m": 7777.0,
+   "at": [
+    76.30769,
+    35.64313
+   ]
+  },
+  {
+   "name": null,
+   "m": 7765.0,
+   "at": [
+    74.51863,
+    36.51218
+   ]
+  }
+ ],
+ "extent_km": [
+  527.1,
+  713.6
+ ],
+ "bounds": [
+  72.5288,
+  32.3376,
+  80.327,
+  37.0776
+ ],
+ "neighbors": [
+  [
+   "in-hp",
+   "Himachal Pradesh",
+   "in"
+  ],
+  [
+   "in-jk",
+   "Jammu & Kashmir",
+   "in"
+  ],
+  [
+   "pk-jk",
+   "Azad Kashmir",
+   "pk"
+  ],
+  [
+   "af-badakhshan",
+   "Badakhshan",
+   "af"
+  ],
+  [
+   "pk-kp",
+   "Khyber Pakhtunkhwa",
+   "pk"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   76.51248,
+   35.88077
+  ]
+ }
+}
