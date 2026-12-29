@@ -374,7 +374,8 @@ def run(cmd):
 # {"tx": [[suffix, name, [[west, south, east, north], ...]], ...]}: the part inside any of the boxes. The pieces are
 # cut on the tile grid, like states: tiles on a cut are in both.
 W, E, S, N = -180, 180, -90, 90
-LIMIT = 1.95e9          # a release file may be at most 2 GB
+LIMIT = float(os.environ.get("LIMIT", "1.95e9"))          # a release file may be at most 2 GB
+GPKG_SHARE = 0.9        # a GeoPackage's size, of the size of its blocks
 MAX_BLOCKS = int(os.environ.get("MAX_BLOCKS", "450"))   # a piece of more blocks than this is cut again (about 1 GB a file)
 
 
@@ -389,6 +390,20 @@ def halves(geom):
     ys = sorted(y for _, y in t)
     cut = tile_box(BLOCK, 0, ys[len(ys) // 2])[3]
     return geom.Intersection(box_geom(W, cut, E, N)), geom.Intersection(box_geom(W, S, E, cut))
+
+
+def cut_again(row):
+    """A piece whose files came out too large for a release (country/<cc>/cut/<piece> exists, written by
+    tools/build_all.py) in its two halves: xx-yy-3 in xx-yy-3a and -3b, any other in -1 and -2; and so on."""
+    pcode, title, geom = row
+    if not os.path.exists(os.path.join(COUNTRIES, pcode.split("-")[0], "cut", pcode)):
+        return [row]
+    ends = ("a", "b") if pcode[-1].isdigit() else ("-1", "-2")
+    out = []
+    for k, (end, h) in enumerate(zip(ends, halves(geom)), 1):
+        if h and not h.IsEmpty():
+            out += cut_again((pcode + end, title + end if pcode[-1].isdigit() and ", part " in title else "%s, part %d" % (title, k), h))
+    return out
 
 
 def pieces(code, geom, name):
@@ -419,7 +434,7 @@ def pieces(code, geom, name):
             out.append((base, title, parts[0]))
         else:
             out += [("%s-%d" % (base, k), "%s, part %d" % (title, k), p) for k, p in enumerate(parts, 1)]
-    return out
+    return [q for row in out for q in cut_again(row)]
 
 
 def plan(code):
@@ -498,12 +513,13 @@ def gpkg_zip(path_zip, lines, clip, spacing, cut=True):
 
 
 def build(code, only=None, elevation=True):
-    """Every part of a district, or the one named; the codes of the parts made. A part without a single line (an atoll
-    lower than the first line) is not made; it is said."""
+    """Every part of a district, or the one named; the codes of the parts made, or "large" when one would not fit in a
+    release. A part without a single line (an atoll lower than the first line) is not made; it is said."""
     name, cut = plan(code)
     if only and only not in [c for c, _, _ in cut]:
         raise SystemExit("%s has no part %s" % (code, only))
-    return [pc for pc, pn, pg in cut if (not only or pc == only) and build_part(code, name, pc, pn, pg, elevation)]
+    made = [(pc, build_part(code, name, pc, pn, pg, elevation)) for pc, pn, pg in cut if not only or pc == only]
+    return "large" if "large" in [m for _, m in made] else [pc for pc, m in made if m]
 
 
 def block_json(args):
@@ -557,6 +573,15 @@ def build_part(code, name, pcode, pname, pgeom, elevation):
         for _ in pool.map(make_block, [(elev, bx, by, spacing) for bx, by in todo]):
             pass
     say("  %d blocks made, %.0f s" % (len(todo), time.time() - t1))
+    # the lines of the blocks touching the area tell how large its GeoPackage, the largest file, will be: a part that
+    # would not fit is given up here, before the long work
+    touching = tiles_touching(pgeom, BLOCK)
+    heavy = sum(os.path.getsize(block_file(bx, by, spacing)) for bx, by in blocks if (bx, by) in touching)
+    if heavy * GPKG_SHARE > LIMIT * 1.1:
+        say("  %.1f GB of lines: too large for one file" % (heavy / 1e9))
+        shutil.rmtree(tmp, ignore_errors=True)
+        os.remove(elev)
+        return "large"
 
     # the vector tiles of every block, the lines streamed to tippecanoe
     t1 = time.time()
@@ -568,7 +593,6 @@ def build_part(code, name, pcode, pname, pgeom, elevation):
     # the GeoPackage is written meanwhile, by a process of its own; the blocks go to tippecanoe in their order
     out = os.path.join(OUT, pcode)
     os.makedirs(out, exist_ok=True)
-    touching = tiles_touching(pgeom, BLOCK)
     # "cut": false in country.json: the GeoPackage keeps whole blocks, so that no line of the outline goes into it
     cut = country(code).get("cut", True)
     gpkg = os.path.join(out, pcode + "-contours.gpkg.zip")
@@ -599,7 +623,7 @@ def build_part(code, name, pcode, pname, pgeom, elevation):
     t1 = time.time()
     count = lines.result()
     side.shutdown()
-    say("  GeoPackage, %d lines, %.0f s more" % (count, time.time() - t1))
+    say("  GeoPackage, %d lines, %.2f of its blocks' size, %.0f s more" % (count, os.path.getsize(gpkg) / max(heavy, 1), time.time() - t1))
 
     files = [(contours, "contour lines, vector tiles"), (gpkg, "contour lines, GeoPackage (zipped)")]
     if elevation:
@@ -627,7 +651,11 @@ def build_part(code, name, pcode, pname, pgeom, elevation):
     if pcode != code:
         manifest["part_of"] = {"code": code, "name": name}
     if big:
-        raise SystemExit("%s: over 2 GB, needs cutting into smaller parts: %s" % (pcode, ", ".join(big)))
+        say("  over 2 GB:", ", ".join(big))
+        for d in (tmp, out):
+            shutil.rmtree(d, ignore_errors=True)
+        os.remove(elev)
+        return "large"
     with open(os.path.join(out, pcode + ".json"), "w") as fh:
         json.dump(manifest, fh, indent=1)
     shutil.rmtree(tmp, ignore_errors=True)
@@ -672,6 +700,9 @@ if __name__ == "__main__":
             raise SystemExit("unknown option " + a)
     for c in args:
         made = build(c.lower(), only)
+        if made == "large":
+            print("TOO LARGE " + str(only or c), flush=True)     # its blocks are kept: its halves are built next
+            sys.exit(0 if only else 1)
         if only and not made:
             print("EMPTY " + only, flush=True)
     if nxt is not None:

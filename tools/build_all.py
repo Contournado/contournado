@@ -49,19 +49,20 @@ def order(only=None):
 
 def released(cc):
     """The codes of a country's released parts, and of the districts they are parts of when it was built before parts
-    were built one by one (the United States and Canada: a district released is whole)."""
+    were built one by one (the United States and Canada: a district released is whole, unless it is in "by_part")."""
     out = set()
+    later = set(json.load(open(os.path.join(ROOT, "country", cc, "country.json"))).get("by_part", []))
     for f in glob.glob(os.path.join(ROOT, "country", cc, "released", "*.json")):
         m = json.load(open(f))
         out.add(m["code"])
-        if cc in ("us", "ca") and m.get("part_of"):
+        if cc in ("us", "ca") and m.get("part_of") and m["part_of"]["code"].split("-", 1)[1] not in later:
             out.add(m["part_of"]["code"])
     return out
 
 
 def image(*args, quiet=False):
     """tools/build.py in the image; its output, and whether it went well."""
-    cmd = DOCKER + ["run", "--rm", "--name", "contour-build" + ("-plan" if quiet else ""), "-u", "%d:%d" % (os.getuid(), os.getgid()), "--cpu-shares", "64"]
+    cmd = DOCKER + ["run", "--rm", "--name", os.environ.get("CONTAINER", "contour-build") + ("-plan" if quiet else ""), "-u", "%d:%d" % (os.getuid(), os.getgid()), "--cpu-shares", "64"]
     if CPUS:
         cmd += ["--cpus", CPUS]
     if MEMORY:
@@ -69,8 +70,9 @@ def image(*args, quiet=False):
     cmd += ["-e", "WORKERS=" + WORKERS, "-e", "CONTOURNADO_WORK=/w", "-e", "CONTOURNADO_OUT=/o", "-v", WORK + ":/w", "-v", OUT + ":/o", "-v", ROOT + ":/work:ro"]
     if PLANET:
         cmd += ["-e", "CONTOURNADO_PLANET=/planet/" + os.path.basename(PLANET), "-v", os.path.dirname(os.path.abspath(PLANET)) + ":/planet:ro"]
-    if os.environ.get("MAX_BLOCKS"):
-        cmd += ["-e", "MAX_BLOCKS=" + os.environ["MAX_BLOCKS"]]
+    for k in ("MAX_BLOCKS", "LIMIT"):
+        if os.environ.get(k):
+            cmd += ["-e", k + "=" + os.environ[k]]
     err = os.path.join(WORK, "stderr.plan" if quiet else "stderr.build")
     with open(err, "w") as fh:
         r = subprocess.Popen(cmd + ["contournado-tools", "nice", "-n", "19", "python3", "-I", "-u", "tools/build.py", *args], stdout=subprocess.PIPE,
@@ -90,6 +92,18 @@ def image(*args, quiet=False):
 def parts(code):
     out, ok = image("--plan", code, quiet=True)
     return [l.split("\t")[1] for l in out.splitlines() if l.count("\t") == 2] if ok else None
+
+
+def cut(cc, code, p):
+    """A part too large for a release is cut in two from now on (tools/build.py, cut_again): the codes of its halves."""
+    d = os.path.join(ROOT, "country", cc, "cut")
+    os.makedirs(d, exist_ok=True)
+    with open(os.path.join(d, p), "w") as fh:
+        fh.write("over 2 GB as one part\n")
+    plan = os.path.join(WORK, "plan", code + ".json")
+    if os.path.exists(plan):
+        os.remove(plan)
+    return [x for x in parts(code) or [] if x in (p + "a", p + "b", p + "-1", p + "-2")]
 
 
 def ship(*args):
@@ -150,6 +164,15 @@ def main():
             if ok and "EMPTY " + p in out:
                 note("empty.txt", p)
                 continue
+            if ok and "TOO LARGE " + p in out:
+                new = cut(cc, code, p)
+                say("%s is too large, cut into %s" % (p, " and ".join(new) or "nothing"))
+                ahead[:0] = [(cc, code, x) for x in new]
+                if "--ship" in a:                   # the pages' tools must know of the cut; a build alone publishes nothing
+                    waiting.add(cc)
+                ok = bool(new)
+                if ok:
+                    continue
         if ok and "--ship" in a:
             ok = ship(p)
             if ok:

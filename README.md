@@ -48,9 +48,8 @@ Each country has its own folder, named by its two-letter code: `country/us/`, `c
 
 - `country.json`: where the country's outlines come from, the credit its elevation sources need, how its large areas
   are cut into pieces, the order its areas are built in (`rank` orders the countries) and its release (`release`).
+- `cut/`: the parts that came out over GitHub's 2 GB for a file, and are built in halves since.
 - `released/`: the description (`.json`) of every district or piece in the release.
-
-Canada's provinces are built after the United States: Yukon, the Northwest Territories and Nunavut come later.
 
 ## The website's text and languages
 
