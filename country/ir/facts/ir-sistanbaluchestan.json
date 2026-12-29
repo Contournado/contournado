@@ -1,0 +1,190 @@
+{
+ "code": "ir-sistanbaluchestan",
+ "name": "Sistan and Baluchestan",
+ "wikidata": "Q939575",
+ "capital": [
+  "Zahedan"
+ ],
+ "area_km2": 178059.2,
+ "population": 2775014,
+ "population_year": "2016",
+ "density_km2": 15.58,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Chabahar",
+    "Dalagan",
+    "Fanuj",
+    "Hamun",
+    "Hirmand",
+    "Iranshahr",
+    "Khash",
+    "Konarak",
+    "Mehrestan",
+    "Mirjaveh",
+    "Nikshahr",
+    "Nimruz",
+    "Qasr-e-Ghand",
+    "Saravan",
+    "Sarbaz",
+    "Sib and Suran",
+    "Zabol",
+    "Zahak",
+    "Zahedan"
+   ]
+  ]
+ ],
+ "mean_m": 929.9,
+ "high": {
+  "m": 3924.0,
+  "at": [
+   61.12458,
+   28.60766
+  ],
+  "name": "Narkuh"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 31265.9,
+  "trails": 2423.8,
+  "tracks": 7538.8,
+  "streams": 19357.8,
+  "rail": 529.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 35,
+ "summits": [
+  {
+   "name": "Narkuh",
+   "m": 3924.0,
+   "at": [
+    61.12458,
+    28.60766
+   ]
+  },
+  {
+   "name": "Taftan",
+   "m": 3924.0,
+   "at": [
+    61.13454,
+    28.60057
+   ]
+  },
+  {
+   "name": "صبح",
+   "m": 3621.5,
+   "at": [
+    61.11634,
+    28.59047
+   ]
+  },
+  {
+   "name": "Bazman",
+   "m": 3478.0,
+   "at": [
+    60.01101,
+    28.07614
+   ]
+  },
+  {
+   "name": null,
+   "m": 3368.0,
+   "at": [
+    61.13282,
+    28.57389
+   ]
+  },
+  {
+   "name": null,
+   "m": 3238.0,
+   "at": [
+    61.10021,
+    28.58519
+   ]
+  },
+  {
+   "name": null,
+   "m": 3159.5,
+   "at": [
+    61.08235,
+    28.57042
+   ]
+  },
+  {
+   "name": null,
+   "m": 3142.0,
+   "at": [
+    61.10158,
+    28.5674
+   ]
+  },
+  {
+   "name": null,
+   "m": 3135.0,
+   "at": [
+    61.00905,
+    28.65029
+   ]
+  },
+  {
+   "name": null,
+   "m": 3114.0,
+   "at": [
+    61.06742,
+    28.6295
+   ]
+  }
+ ],
+ "extent_km": [
+  714.7,
+  441.4
+ ],
+ "bounds": [
+  58.831,
+  25.0592,
+  63.3333,
+  31.4865
+ ],
+ "neighbors": [
+  [
+   "ir-hormozgan",
+   "Hormozgan",
+   "ir"
+  ],
+  [
+   "ir-kerman",
+   "Kerman",
+   "ir"
+  ],
+  [
+   "ir-southkhorasan",
+   "South Khorasan",
+   "ir"
+  ],
+  [
+   "pk-ba",
+   "Balochistan",
+   "pk"
+  ],
+  [
+   "af-farah",
+   "Farah",
+   "af"
+  ],
+  [
+   "af-nimruz",
+   "Nimruz",
+   "af"
+  ]
+ ],
+ "sample": {
+  "name": "Narkuh",
+  "at": [
+   61.12458,
+   28.60766
+  ]
+ }
+}

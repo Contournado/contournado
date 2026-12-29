@@ -1,0 +1,171 @@
+{
+ "code": "ir-yazd",
+ "name": "Yazd",
+ "wikidata": "Q170568",
+ "capital": [
+  "Yazd"
+ ],
+ "area_km2": 73783.9,
+ "population": 1138533,
+ "population_year": "2016",
+ "density_km2": 15.43,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Abarkuh",
+    "Ardekan",
+    "Ashkezar",
+    "Bafq",
+    "Bahabad",
+    "Khatam",
+    "Mehriz",
+    "Meybod",
+    "Taft",
+    "Yazd"
+   ]
+  ]
+ ],
+ "mean_m": 1507.6,
+ "high": {
+  "m": 4044.0,
+  "at": [
+   54.0681,
+   31.60594
+  ],
+  "name": "Shir Kuh"
+ },
+ "low": {
+  "m": 716.0
+ },
+ "km": {
+  "roads": 13982.6,
+  "trails": 661.5,
+  "tracks": 3137.1,
+  "streams": 1749.3,
+  "rail": 1292.2
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 102,
+ "summits": [
+  {
+   "name": "Shir Kuh",
+   "m": 4044.0,
+   "at": [
+    54.0681,
+    31.60594
+   ]
+  },
+  {
+   "name": "Barf Khaneh",
+   "m": 3938.0,
+   "at": [
+    54.14706,
+    31.54847
+   ]
+  },
+  {
+   "name": "خیبر",
+   "m": 3855.5,
+   "at": [
+    54.28851,
+    31.47866
+   ]
+  },
+  {
+   "name": "بام هفت چاه",
+   "m": 3838.5,
+   "at": [
+    54.26774,
+    31.48804
+   ]
+  },
+  {
+   "name": "آسمان نما",
+   "m": 3798.5,
+   "at": [
+    54.09831,
+    31.56017
+   ]
+  },
+  {
+   "name": "دو کوهک",
+   "m": 3720.5,
+   "at": [
+    54.07222,
+    31.55842
+   ]
+  },
+  {
+   "name": null,
+   "m": 3678.0,
+   "at": [
+    54.06312,
+    31.57612
+   ]
+  },
+  {
+   "name": null,
+   "m": 3577.0,
+   "at": [
+    54.31924,
+    31.47222
+   ]
+  },
+  {
+   "name": null,
+   "m": 3531.5,
+   "at": [
+    54.25761,
+    31.51936
+   ]
+  },
+  {
+   "name": "سنگلستان",
+   "m": 3503.0,
+   "at": [
+    53.88785,
+    31.59103
+   ]
+  }
+ ],
+ "extent_km": [
+  419.1,
+  365.9
+ ],
+ "bounds": [
+  52.8005,
+  29.5962,
+  56.6546,
+  33.3649
+ ],
+ "neighbors": [
+  [
+   "ir-fars",
+   "Fars",
+   "ir"
+  ],
+  [
+   "ir-isfahan",
+   "Isfahan",
+   "ir"
+  ],
+  [
+   "ir-kerman",
+   "Kerman",
+   "ir"
+  ],
+  [
+   "ir-southkhorasan",
+   "South Khorasan",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Shir Kuh",
+  "at": [
+   54.0681,
+   31.60594
+  ]
+ }
+}

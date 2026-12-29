@@ -1,0 +1,184 @@
+{
+ "code": "ir-zanjan",
+ "name": "Zanjan",
+ "wikidata": "Q146726",
+ "capital": [
+  "Zanjan"
+ ],
+ "area_km2": 21752.5,
+ "population": 1057461,
+ "population_year": "2016",
+ "density_km2": 48.61,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Abhar",
+    "Ijrud",
+    "Khodabandeh",
+    "Khoramdareh",
+    "Mahneshan",
+    "Soltanieh",
+    "Tarom",
+    "Zanjan"
+   ]
+  ]
+ ],
+ "mean_m": 1777.2,
+ "high": {
+  "m": 3322.0,
+  "at": [
+   47.29829,
+   36.66904
+  ],
+  "name": "بلقیس شمالی"
+ },
+ "low": {
+  "m": 271.0
+ },
+ "km": {
+  "roads": 9797.1,
+  "trails": 254.9,
+  "tracks": 1461.5,
+  "streams": 3788.7,
+  "rail": 199.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 38,
+ "summits": [
+  {
+   "name": "بلقیس شمالی",
+   "m": 3322.0,
+   "at": [
+    47.29829,
+    36.66904
+   ]
+  },
+  {
+   "name": "صندوق سندران",
+   "m": 3289.5,
+   "at": [
+    47.28559,
+    36.71308
+   ]
+  },
+  {
+   "name": "آغ میل",
+   "m": 3268.0,
+   "at": [
+    47.27717,
+    36.70276
+   ]
+  },
+  {
+   "name": "ابدال",
+   "m": 3138.0,
+   "at": [
+    47.38017,
+    36.74982
+   ]
+  },
+  {
+   "name": null,
+   "m": 3136.5,
+   "at": [
+    47.24078,
+    36.71597
+   ]
+  },
+  {
+   "name": null,
+   "m": 3133.0,
+   "at": [
+    47.32266,
+    36.6594
+   ]
+  },
+  {
+   "name": null,
+   "m": 3130.0,
+   "at": [
+    47.29434,
+    36.68776
+   ]
+  },
+  {
+   "name": null,
+   "m": 3110.0,
+   "at": [
+    47.33279,
+    36.67881
+   ]
+  },
+  {
+   "name": null,
+   "m": 3090.5,
+   "at": [
+    47.34258,
+    36.69106
+   ]
+  },
+  {
+   "name": null,
+   "m": 3085.0,
+   "at": [
+    47.3733,
+    36.44068
+   ]
+  }
+ ],
+ "extent_km": [
+  189.1,
+  202.5
+ ],
+ "bounds": [
+  47.1741,
+  35.5511,
+  49.4337,
+  37.2517
+ ],
+ "neighbors": [
+  [
+   "ir-ardabil",
+   "Ardabil",
+   "ir"
+  ],
+  [
+   "ir-eastazerbaijan",
+   "East Azerbaijan",
+   "ir"
+  ],
+  [
+   "ir-gilan",
+   "Gilan",
+   "ir"
+  ],
+  [
+   "ir-hamadan",
+   "Hamadan",
+   "ir"
+  ],
+  [
+   "ir-kurdistan",
+   "Kurdistan",
+   "ir"
+  ],
+  [
+   "ir-qazvin",
+   "Qazvin",
+   "ir"
+  ],
+  [
+   "ir-westazerbaijan",
+   "West Azerbaijan",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "ابدال",
+  "at": [
+   47.38017,
+   36.74982
+  ]
+ }
+}

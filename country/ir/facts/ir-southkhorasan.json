@@ -1,0 +1,192 @@
+{
+ "code": "ir-southkhorasan",
+ "name": "South Khorasan",
+ "wikidata": "Q171551",
+ "capital": [
+  "Birjand"
+ ],
+ "area_km2": 149383.2,
+ "population": 768898,
+ "population_year": "2016",
+ "density_km2": 5.15,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Birjand",
+    "Boshruyeh",
+    "Darmian",
+    "Ferdows",
+    "Ghaenat",
+    "Khusf",
+    "Nehbandan",
+    "Sarayan",
+    "Sarbisheh",
+    "Tabas",
+    "Zirkuh"
+   ]
+  ]
+ ],
+ "mean_m": 1164.6,
+ "high": {
+  "m": 2973.0,
+  "at": [
+   57.3688,
+   32.44046
+  ],
+  "name": "Nayband Peak"
+ },
+ "low": {
+  "m": 523.0
+ },
+ "km": {
+  "roads": 20354.3,
+  "trails": 266.1,
+  "tracks": 3103.2,
+  "streams": 5526.1,
+  "rail": 362.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 30,
+ "summits": [
+  {
+   "name": "Nayband Peak",
+   "m": 2973.0,
+   "at": [
+    57.3688,
+    32.44046
+   ]
+  },
+  {
+   "name": "Shotori",
+   "m": 2935.5,
+   "at": [
+    57.22804,
+    33.53302
+   ]
+  },
+  {
+   "name": null,
+   "m": 2913.0,
+   "at": [
+    57.22083,
+    33.55748
+   ]
+  },
+  {
+   "name": "Mirza Arab",
+   "m": 2859.0,
+   "at": [
+    60.24739,
+    33.22009
+   ]
+  },
+  {
+   "name": null,
+   "m": 2846.5,
+   "at": [
+    59.85875,
+    33.75552
+   ]
+  },
+  {
+   "name": null,
+   "m": 2834.5,
+   "at": [
+    58.60339,
+    34.03608
+   ]
+  },
+  {
+   "name": null,
+   "m": 2829.0,
+   "at": [
+    57.49686,
+    33.10498
+   ]
+  },
+  {
+   "name": null,
+   "m": 2820.5,
+   "at": [
+    58.58674,
+    34.03736
+   ]
+  },
+  {
+   "name": "چرمه",
+   "m": 2812.0,
+   "at": [
+    58.63532,
+    33.94457
+   ]
+  },
+  {
+   "name": null,
+   "m": 2797.5,
+   "at": [
+    58.61592,
+    34.02982
+   ]
+  }
+ ],
+ "extent_km": [
+  509.2,
+  520.2
+ ],
+ "bounds": [
+  55.3865,
+  30.5168,
+  60.9459,
+  35.0961
+ ],
+ "neighbors": [
+  [
+   "ir-isfahan",
+   "Isfahan",
+   "ir"
+  ],
+  [
+   "ir-kerman",
+   "Kerman",
+   "ir"
+  ],
+  [
+   "ir-razavikhorasan",
+   "Razavi Khorasan",
+   "ir"
+  ],
+  [
+   "ir-semnan",
+   "Semnan",
+   "ir"
+  ],
+  [
+   "ir-sistanbaluchestan",
+   "Sistan and Baluchestan",
+   "ir"
+  ],
+  [
+   "ir-yazd",
+   "Yazd",
+   "ir"
+  ],
+  [
+   "af-farah",
+   "Farah",
+   "af"
+  ],
+  [
+   "af-herat",
+   "Herat",
+   "af"
+  ]
+ ],
+ "sample": {
+  "name": "Nayband Peak",
+  "at": [
+   57.3688,
+   32.44046
+  ]
+ }
+}

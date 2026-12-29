@@ -1,0 +1,183 @@
+{
+ "code": "ir-tehran",
+ "name": "Tehran",
+ "wikidata": "Q590866",
+ "capital": [
+  "Tehran"
+ ],
+ "area_km2": 13614.5,
+ "population": 13267637,
+ "population_year": "2016",
+ "density_km2": 974.52,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Baharestan",
+    "City of Tehran",
+    "Damavand",
+    "Firuzkuh",
+    "Gharchak",
+    "Islamshahr",
+    "Malard",
+    "Pakdasht",
+    "Paveh",
+    "Pishva",
+    "Qods",
+    "Rey",
+    "Robatkarim",
+    "Shahriar",
+    "Shemiranat",
+    "Tehran",
+    "Varamin"
+   ]
+  ]
+ ],
+ "mean_m": 1628.8,
+ "high": {
+  "m": 4357.0,
+  "at": [
+   51.55189,
+   36.06456
+  ],
+  "name": "Kholeno"
+ },
+ "low": {
+  "m": 767.0
+ },
+ "km": {
+  "roads": 27325.3,
+  "trails": 2221.8,
+  "tracks": 2740.9,
+  "streams": 3273.0,
+  "rail": 1079.1
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 221,
+ "summits": [
+  {
+   "name": "Kholeno",
+   "m": 4357.0,
+   "at": [
+    51.55189,
+    36.06456
+   ]
+  },
+  {
+   "name": "Paloon Gardan",
+   "m": 4228.0,
+   "at": [
+    51.58725,
+    36.08566
+   ]
+  },
+  {
+   "name": "Kaman Kuh",
+   "m": 4214.0,
+   "at": [
+    51.47017,
+    36.12976
+   ]
+  },
+  {
+   "name": "Sarakchal",
+   "m": 4177.0,
+   "at": [
+    51.53953,
+    36.02848
+   ]
+  },
+  {
+   "name": "Kolum Bastak",
+   "m": 4133.5,
+   "at": [
+    51.46554,
+    36.05333
+   ]
+  },
+  {
+   "name": "Bandalkoli",
+   "m": 4101.5,
+   "at": [
+    51.51601,
+    36.06262
+   ]
+  },
+  {
+   "name": "Dalkoli",
+   "m": 4090.5,
+   "at": [
+    51.50193,
+    36.06803
+   ]
+  },
+  {
+   "name": "East Doberar",
+   "m": 4060.5,
+   "at": [
+    52.23905,
+    35.76371
+   ]
+  },
+  {
+   "name": "Souzchal",
+   "m": 4042.5,
+   "at": [
+    52.26977,
+    35.76301
+   ]
+  },
+  {
+   "name": null,
+   "m": 4012.5,
+   "at": [
+    51.58227,
+    36.04736
+   ]
+  }
+ ],
+ "extent_km": [
+  141.8,
+  254.2
+ ],
+ "bounds": [
+  50.3523,
+  34.8652,
+  53.1569,
+  36.1401
+ ],
+ "neighbors": [
+  [
+   "ir-alborz",
+   "Alborz",
+   "ir"
+  ],
+  [
+   "ir-markazi",
+   "Markazi",
+   "ir"
+  ],
+  [
+   "ir-mazandaranx1",
+   "Mazandaran",
+   "ir"
+  ],
+  [
+   "ir-qom",
+   "Qom",
+   "ir"
+  ],
+  [
+   "ir-semnan",
+   "Semnan",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Sarakchal",
+  "at": [
+   51.53953,
+   36.02848
+  ]
+ }
+}

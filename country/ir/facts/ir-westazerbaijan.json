@@ -1,0 +1,208 @@
+{
+ "code": "ir-westazerbaijan",
+ "name": "West Azerbaijan",
+ "wikidata": "Q134411",
+ "capital": [
+  "Urmia"
+ ],
+ "area_km2": 39770.4,
+ "population": 3265219,
+ "population_year": "2016",
+ "density_km2": 82.1,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Ashnavieh",
+    "Bukan",
+    "Chaldoran County",
+    "Chaypareh",
+    "Khoy",
+    "Mahabad",
+    "Maku",
+    "Miandoab",
+    "Naghadeh",
+    "Piranshahr",
+    "Poldasht",
+    "Salmas",
+    "Sardasht",
+    "Shahindezh",
+    "Showt",
+    "Takab",
+    "Urumia"
+   ]
+  ]
+ ],
+ "mean_m": 1695.1,
+ "high": {
+  "m": 3617.5,
+  "at": [
+   44.57368,
+   38.554
+  ],
+  "name": "Evrin"
+ },
+ "low": {
+  "m": 625.5
+ },
+ "km": {
+  "roads": 21305.2,
+  "trails": 481.5,
+  "tracks": 3910.9,
+  "streams": 4129.8,
+  "rail": 241.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 176,
+ "summits": [
+  {
+   "name": "Evrin",
+   "m": 3617.5,
+   "at": [
+    44.57368,
+    38.554
+   ]
+  },
+  {
+   "name": null,
+   "m": 3606.5,
+   "at": [
+    44.91889,
+    36.77553
+   ]
+  },
+  {
+   "name": "چال داغی",
+   "m": 3600.0,
+   "at": [
+    44.67668,
+    37.51565
+   ]
+  },
+  {
+   "name": "بزمرگه سیر",
+   "m": 3583.5,
+   "at": [
+    45.00695,
+    36.54708
+   ]
+  },
+  {
+   "name": "چهل مر شهیدان",
+   "m": 3578.0,
+   "at": [
+    44.6626,
+    37.4005
+   ]
+  },
+  {
+   "name": "مزگه وته",
+   "m": 3571.0,
+   "at": [
+    45.00249,
+    36.5355
+   ]
+  },
+  {
+   "name": "تیاخزر",
+   "m": 3523.0,
+   "at": [
+    44.68577,
+    37.49072
+   ]
+  },
+  {
+   "name": "قایدوک",
+   "m": 3501.0,
+   "at": [
+    44.67496,
+    37.52749
+   ]
+  },
+  {
+   "name": "Siah Kuh",
+   "m": 3493.0,
+   "at": [
+    44.9043,
+    36.88463
+   ]
+  },
+  {
+   "name": "بره یزده",
+   "m": 3477.5,
+   "at": [
+    44.67856,
+    37.46988
+   ]
+  }
+ ],
+ "extent_km": [
+  424.2,
+  295.3
+ ],
+ "bounds": [
+  44.0319,
+  35.967,
+  47.3922,
+  39.7817
+ ],
+ "neighbors": [
+  [
+   "ir-eastazerbaijan",
+   "East Azerbaijan",
+   "ir"
+  ],
+  [
+   "ir-kurdistan",
+   "Kurdistan",
+   "ir"
+  ],
+  [
+   "ir-zanjan",
+   "Zanjan",
+   "ir"
+  ],
+  [
+   "iq-su",
+   "Al-Sulaimaniyah",
+   "iq"
+  ],
+  [
+   "tr-04",
+   "Ağrı",
+   "tr"
+  ],
+  [
+   "iq-ar",
+   "Erbil",
+   "iq"
+  ],
+  [
+   "tr-30",
+   "Hakkâri",
+   "tr"
+  ],
+  [
+   "tr-76",
+   "Iğdır",
+   "tr"
+  ],
+  [
+   "az-nakhchivanrepublic",
+   "Nakhchivan Autonomous Republic",
+   "az"
+  ],
+  [
+   "tr-65",
+   "Van",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Evrin",
+  "at": [
+   44.57368,
+   38.554
+  ]
+ }
+}
