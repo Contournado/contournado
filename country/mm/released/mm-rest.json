@@ -1,0 +1,67 @@
+{
+ "code": "mm-rest",
+ "name": "Other parts of Myanmar",
+ "bounds": [
+  92.30476,
+  12.83665,
+  98.32518,
+  20.64599
+ ],
+ "made": "2026-12-29",
+ "files": [
+  {
+   "name": "mm-rest-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 79403,
+   "sha256": "f4cec6f7f9f9f3ed38e0c6dac3570ac1e1671e179572de38f1b1dbcbb0a71641"
+  },
+  {
+   "name": "mm-rest-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 5616,
+   "sha256": "69812c9b792251121db7edf13c01382a909f9db2b2d844f5676ac91fd4b1fe3b"
+  },
+  {
+   "name": "mm-rest-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 16592560,
+   "sha256": "9600302106ea1b2cef7ab6d7b899aa164776bb9da88884c8ef28e27ec6881cca"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Myanmar Analytics Project, geoBoundaries, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MMR/ADM1/geoBoundaries-MMR-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
