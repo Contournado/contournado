@@ -1,0 +1,162 @@
+{
+ "code": "om-muscat",
+ "name": "Muscat",
+ "wikidata": "Q544762",
+ "capital": [
+  "Muscat"
+ ],
+ "area_km2": 4051.6,
+ "population": 1302440,
+ "population_year": "2020",
+ "density_km2": 321.46,
+ "subdivisions": [
+  [
+   "Wilayaf",
+   [
+    "Al Amrat",
+    "As Seeb",
+    "Bawshar",
+    "Muscat",
+    "Mutrah",
+    "Qurayyat"
+   ]
+  ]
+ ],
+ "mean_m": 391.1,
+ "high": {
+  "m": 1962.0,
+  "at": [
+   58.67669,
+   23.17374
+  ],
+  "name": "Jabal Serin"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 6809.8,
+  "trails": 731.9,
+  "tracks": 1051.4,
+  "streams": 1980.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 18,
+ "summits": [
+  {
+   "name": "Jabal Serin",
+   "m": 1962.0,
+   "at": [
+    58.67669,
+    23.17374
+   ]
+  },
+  {
+   "name": null,
+   "m": 1947.0,
+   "at": [
+    58.66279,
+    23.16222
+   ]
+  },
+  {
+   "name": null,
+   "m": 1946.0,
+   "at": [
+    58.65523,
+    23.1761
+   ]
+  },
+  {
+   "name": null,
+   "m": 1927.0,
+   "at": [
+    58.72235,
+    23.1537
+   ]
+  },
+  {
+   "name": null,
+   "m": 1918.5,
+   "at": [
+    58.63618,
+    23.14312
+   ]
+  },
+  {
+   "name": "Jebel Aswad",
+   "m": 1914.0,
+   "at": [
+    58.67429,
+    23.13775
+   ]
+  },
+  {
+   "name": null,
+   "m": 1860.5,
+   "at": [
+    58.733,
+    23.1267
+   ]
+  },
+  {
+   "name": null,
+   "m": 1804.5,
+   "at": [
+    58.78278,
+    23.1046
+   ]
+  },
+  {
+   "name": null,
+   "m": 1768.5,
+   "at": [
+    58.79548,
+    23.11675
+   ]
+  },
+  {
+   "name": null,
+   "m": 1733.0,
+   "at": [
+    58.59052,
+    23.17752
+   ]
+  }
+ ],
+ "extent_km": [
+  91.8,
+  123.7
+ ],
+ "bounds": [
+  58.016,
+  22.8897,
+  59.2257,
+  23.7156
+ ],
+ "neighbors": [
+  [
+   "om-addakhiliyah",
+   "Ad Dakhiliyah",
+   "om"
+  ],
+  [
+   "om-albatinah",
+   "Al Batinah",
+   "om"
+  ],
+  [
+   "om-ashsharqiyah",
+   "Ash Sharqiyah",
+   "om"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   58.72235,
+   23.1537
+  ]
+ }
+}

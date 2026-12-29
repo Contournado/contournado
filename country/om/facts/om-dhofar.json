@@ -1,0 +1,165 @@
+{
+ "code": "om-dhofar",
+ "name": "Dhofar",
+ "wikidata": "Q1207752",
+ "capital": [
+  "Salalah"
+ ],
+ "area_km2": 99168.2,
+ "population": 416458,
+ "population_year": "2020",
+ "density_km2": 4.2,
+ "subdivisions": [
+  [
+   "Wilayaf",
+   [
+    "Al Mazyunah",
+    "Dalkut",
+    "Mirbat",
+    "Muqshin",
+    "Rakhyut",
+    "Sadah",
+    "Salalah",
+    "Shalim Wa Juzor Al Hallaniyat",
+    "Taqah",
+    "Thumrayt"
+   ]
+  ]
+ ],
+ "mean_m": 347.3,
+ "high": {
+  "m": 1848.5,
+  "at": [
+   54.85414,
+   17.16236
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 9140.9,
+  "trails": 1036.8,
+  "tracks": 9268.4,
+  "streams": 6598.3,
+  "rail": 1.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 45,
+ "summits": [
+  {
+   "name": null,
+   "m": 1848.5,
+   "at": [
+    54.85414,
+    17.16236
+   ]
+  },
+  {
+   "name": null,
+   "m": 1842.5,
+   "at": [
+    54.85585,
+    17.1822
+   ]
+  },
+  {
+   "name": null,
+   "m": 1745.0,
+   "at": [
+    54.88555,
+    17.17974
+   ]
+  },
+  {
+   "name": null,
+   "m": 1733.5,
+   "at": [
+    54.88984,
+    17.18991
+   ]
+  },
+  {
+   "name": null,
+   "m": 1729.0,
+   "at": [
+    54.91782,
+    17.19335
+   ]
+  },
+  {
+   "name": null,
+   "m": 1719.0,
+   "at": [
+    54.83886,
+    17.15826
+   ]
+  },
+  {
+   "name": null,
+   "m": 1708.0,
+   "at": [
+    54.9101,
+    17.18564
+   ]
+  },
+  {
+   "name": null,
+   "m": 1700.0,
+   "at": [
+    54.91078,
+    17.21992
+   ]
+  },
+  {
+   "name": null,
+   "m": 1686.0,
+   "at": [
+    54.83251,
+    17.18499
+   ]
+  },
+  {
+   "name": null,
+   "m": 1672.0,
+   "at": [
+    54.89482,
+    17.22943
+   ]
+  }
+ ],
+ "extent_km": [
+  372.5,
+  460.4
+ ],
+ "bounds": [
+  52.0,
+  16.6502,
+  56.3563,
+  20.0
+ ],
+ "neighbors": [
+  [
+   "om-alwusta",
+   "Al Wusta",
+   "om"
+  ],
+  [
+   "ye-mr",
+   "Al Mahrah Governorate",
+   "ye"
+  ],
+  [
+   "sa-04",
+   "Eastern Region",
+   "sa"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   54.85414,
+   17.16236
+  ]
+ }
+}

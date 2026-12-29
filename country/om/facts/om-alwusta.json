@@ -1,0 +1,169 @@
+{
+ "code": "om-alwusta",
+ "name": "Al Wusta",
+ "wikidata": "Q958518",
+ "capital": [
+  "Haima"
+ ],
+ "area_km2": 77119.5,
+ "population": 52344,
+ "population_year": "2020",
+ "density_km2": 0.68,
+ "subdivisions": [
+  [
+   "Wilayaf",
+   [
+    "Ad Duqm",
+    "Al Jazir",
+    "Hayma",
+    "Mahawt"
+   ]
+  ]
+ ],
+ "mean_m": 124.0,
+ "high": {
+  "m": 238.5,
+  "at": [
+   56.05765,
+   18.40706
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4373.8,
+  "trails": 12.5,
+  "tracks": 4890.8,
+  "streams": 281.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": null,
+   "m": 238.5,
+   "at": [
+    56.05765,
+    18.40706
+   ]
+  },
+  {
+   "name": null,
+   "m": 238.0,
+   "at": [
+    56.06744,
+    18.41455
+   ]
+  },
+  {
+   "name": null,
+   "m": 237.0,
+   "at": [
+    56.0786,
+    18.37448
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.5,
+   "at": [
+    56.12288,
+    18.3533
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.5,
+   "at": [
+    56.10555,
+    18.33277
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.5,
+   "at": [
+    56.1155,
+    18.32527
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.0,
+   "at": [
+    56.1155,
+    18.34417
+   ]
+  },
+  {
+   "name": null,
+   "m": 235.5,
+   "at": [
+    56.11276,
+    18.36144
+   ]
+  },
+  {
+   "name": null,
+   "m": 235.5,
+   "at": [
+    56.15619,
+    18.33179
+   ]
+  },
+  {
+   "name": null,
+   "m": 235.5,
+   "at": [
+    56.13301,
+    18.30719
+   ]
+  }
+ ],
+ "extent_km": [
+  384.7,
+  347.6
+ ],
+ "bounds": [
+  55.0,
+  17.9419,
+  58.3163,
+  21.4013
+ ],
+ "neighbors": [
+  [
+   "om-addakhiliyah",
+   "Ad Dakhiliyah",
+   "om"
+  ],
+  [
+   "om-ashsharqiyah",
+   "Ash Sharqiyah",
+   "om"
+  ],
+  [
+   "om-azzahirah",
+   "Az Zahirah",
+   "om"
+  ],
+  [
+   "om-dhofar",
+   "Dhofar",
+   "om"
+  ],
+  [
+   "sa-04",
+   "Eastern Region",
+   "sa"
+  ]
+ ],
+ "sample": {
+  "name": "Haima",
+  "at": [
+   56.28227,
+   19.95547
+  ]
+ }
+}

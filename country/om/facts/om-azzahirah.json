@@ -1,0 +1,200 @@
+{
+ "code": "om-azzahirah",
+ "name": "Az Zahirah",
+ "area_km2": 46573.3,
+ "subdivisions": [
+  [
+   "Wilayaf",
+   [
+    "Al Buraymi",
+    "As Sunaynah",
+    "Bukha",
+    "Daba",
+    "Dank",
+    "Ibri",
+    "Khasab",
+    "Madha",
+    "Mahadah",
+    "Masirah",
+    "Yanqul"
+   ]
+  ]
+ ],
+ "mean_m": 286.2,
+ "high": {
+  "m": 2734.5,
+  "at": [
+   57.01398,
+   23.13854
+  ],
+  "name": "Jebel Kawr"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 9868.1,
+  "trails": 116.8,
+  "tracks": 3255.2,
+  "streams": 3373.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 268,
+ "summits": [
+  {
+   "name": "Jebel Kawr",
+   "m": 2734.5,
+   "at": [
+    57.01398,
+    23.13854
+   ]
+  },
+  {
+   "name": null,
+   "m": 2716.0,
+   "at": [
+    57.01346,
+    23.15464
+   ]
+  },
+  {
+   "name": null,
+   "m": 2692.5,
+   "at": [
+    57.02359,
+    23.14107
+   ]
+  },
+  {
+   "name": null,
+   "m": 2643.5,
+   "at": [
+    57.00042,
+    23.15464
+   ]
+  },
+  {
+   "name": null,
+   "m": 2597.0,
+   "at": [
+    57.09981,
+    23.3209
+   ]
+  },
+  {
+   "name": null,
+   "m": 2554.0,
+   "at": [
+    57.02342,
+    23.10665
+   ]
+  },
+  {
+   "name": null,
+   "m": 2506.0,
+   "at": [
+    57.00402,
+    23.11581
+   ]
+  },
+  {
+   "name": null,
+   "m": 2394.5,
+   "at": [
+    57.07234,
+    23.31837
+   ]
+  },
+  {
+   "name": null,
+   "m": 2389.5,
+   "at": [
+    57.07063,
+    23.34201
+   ]
+  },
+  {
+   "name": null,
+   "m": 2388.0,
+   "at": [
+    57.09329,
+    23.30087
+   ]
+  }
+ ],
+ "extent_km": [
+  992.5,
+  387.4
+ ],
+ "bounds": [
+  55.2114,
+  17.4628,
+  58.9629,
+  26.3886
+ ],
+ "neighbors": [
+  [
+   "om-addakhiliyah",
+   "Ad Dakhiliyah",
+   "om"
+  ],
+  [
+   "om-albatinah",
+   "Al Batinah",
+   "om"
+  ],
+  [
+   "om-alwusta",
+   "Al Wusta",
+   "om"
+  ],
+  [
+   "om-ashsharqiyah",
+   "Ash Sharqiyah",
+   "om"
+  ],
+  [
+   "ae-az",
+   "Abu Dhabi",
+   "ae"
+  ],
+  [
+   "ae-aj",
+   "Ajman",
+   "ae"
+  ],
+  [
+   "ae-du",
+   "Dubai",
+   "ae"
+  ],
+  [
+   "sa-04",
+   "Eastern Region",
+   "sa"
+  ],
+  [
+   "ae-fu",
+   "Fujairah",
+   "ae"
+  ],
+  [
+   "ae-rk",
+   "Ras al-Khaimah",
+   "ae"
+  ],
+  [
+   "ae-sh",
+   "Sharjah",
+   "ae"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   57.00042,
+   23.15464
+  ]
+ }
+}

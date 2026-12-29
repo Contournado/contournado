@@ -1,0 +1,183 @@
+{
+ "code": "om-albatinah",
+ "name": "Al Batinah",
+ "wikidata": "Q264245",
+ "capital": [
+  "Sohar"
+ ],
+ "area_km2": 13098.5,
+ "population": 772590,
+ "population_year": "2010",
+ "density_km2": 58.98,
+ "subdivisions": [
+  [
+   "Wilayaf",
+   [
+    "Al Awabi",
+    "Al Khaburah",
+    "Al Musanaah",
+    "Ar Rustaq",
+    "As Suwayq",
+    "Barka",
+    "Liwa",
+    "Nakhal",
+    "Saham",
+    "Shinas",
+    "Sohar",
+    "Wadi Al Maawil"
+   ]
+  ]
+ ],
+ "mean_m": 399.4,
+ "high": {
+  "m": 2987.0,
+  "at": [
+   57.26392,
+   23.23748
+  ],
+  "name": "Jabal Shams"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 14172.2,
+  "trails": 131.9,
+  "tracks": 1651.5,
+  "streams": 3318.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 40,
+ "summits": [
+  {
+   "name": "Jabal Shams",
+   "m": 2987.0,
+   "at": [
+    57.26392,
+    23.23748
+   ]
+  },
+  {
+   "name": "Jabal Shams (summit south)",
+   "m": 2978.0,
+   "at": [
+    57.27679,
+    23.21318
+   ]
+  },
+  {
+   "name": null,
+   "m": 2779.0,
+   "at": [
+    57.25928,
+    23.26145
+   ]
+  },
+  {
+   "name": null,
+   "m": 2539.5,
+   "at": [
+    57.18581,
+    23.30655
+   ]
+  },
+  {
+   "name": "Qarn Wukan",
+   "m": 2489.5,
+   "at": [
+    57.71985,
+    23.13207
+   ]
+  },
+  {
+   "name": "Ras al Haraq",
+   "m": 2404.5,
+   "at": [
+    57.34477,
+    23.19456
+   ]
+  },
+  {
+   "name": null,
+   "m": 2404.0,
+   "at": [
+    57.6929,
+    23.11865
+   ]
+  },
+  {
+   "name": null,
+   "m": 2394.0,
+   "at": [
+    57.67247,
+    23.11328
+   ]
+  },
+  {
+   "name": null,
+   "m": 2390.5,
+   "at": [
+    57.32915,
+    23.19598
+   ]
+  },
+  {
+   "name": "Jebel Qiyut",
+   "m": 2389.5,
+   "at": [
+    57.46614,
+    23.15259
+   ]
+  }
+ ],
+ "extent_km": [
+  208.3,
+  190.0
+ ],
+ "bounds": [
+  56.2036,
+  23.108,
+  58.0727,
+  24.9813
+ ],
+ "neighbors": [
+  [
+   "om-addakhiliyah",
+   "Ad Dakhiliyah",
+   "om"
+  ],
+  [
+   "om-azzahirah",
+   "Az Zahirah",
+   "om"
+  ],
+  [
+   "om-muscat",
+   "Muscat",
+   "om"
+  ],
+  [
+   "ae-fu",
+   "Fujairah",
+   "ae"
+  ],
+  [
+   "ae-rk",
+   "Ras al-Khaimah",
+   "ae"
+  ],
+  [
+   "ae-sh",
+   "Sharjah",
+   "ae"
+  ]
+ ],
+ "sample": {
+  "name": "Jabal Shams",
+  "at": [
+   57.26392,
+   23.23748
+  ]
+ }
+}

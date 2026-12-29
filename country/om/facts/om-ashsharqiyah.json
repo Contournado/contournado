@@ -1,0 +1,164 @@
+{
+ "code": "om-ashsharqiyah",
+ "name": "Ash Sharqiyah",
+ "area_km2": 37415.9,
+ "subdivisions": [
+  [
+   "Wilayaf",
+   [
+    "Al Kamil Wa Al Wafi",
+    "Al Mudaybi",
+    "Al Qabil",
+    "Bidiyah",
+    "Dama Wa At Taiyin",
+    "Ibra",
+    "Jaalan Bani Bu Ali",
+    "Jaalan Bani Bu Hasan",
+    "Sur",
+    "Wadi Bani Khalid"
+   ]
+  ]
+ ],
+ "mean_m": 279.0,
+ "high": {
+  "m": 2196.0,
+  "at": [
+   59.19185,
+   22.60949
+  ],
+  "name": "Jebel Khadar"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 9131.7,
+  "trails": 355.3,
+  "tracks": 3805.5,
+  "streams": 3323.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 44,
+ "summits": [
+  {
+   "name": "Jebel Khadar",
+   "m": 2196.0,
+   "at": [
+    59.19185,
+    22.60949
+   ]
+  },
+  {
+   "name": "Jabal Khadar",
+   "m": 2194.0,
+   "at": [
+    59.20798,
+    22.53007
+   ]
+  },
+  {
+   "name": null,
+   "m": 2187.0,
+   "at": [
+    59.20163,
+    22.6022
+   ]
+  },
+  {
+   "name": null,
+   "m": 2164.0,
+   "at": [
+    59.21348,
+    22.54767
+   ]
+  },
+  {
+   "name": null,
+   "m": 2119.0,
+   "at": [
+    59.1479,
+    22.66146
+   ]
+  },
+  {
+   "name": null,
+   "m": 2116.0,
+   "at": [
+    59.20506,
+    22.55639
+   ]
+  },
+  {
+   "name": null,
+   "m": 2085.0,
+   "at": [
+    59.1503,
+    22.69171
+   ]
+  },
+  {
+   "name": null,
+   "m": 2070.5,
+   "at": [
+    59.14052,
+    22.70881
+   ]
+  },
+  {
+   "name": null,
+   "m": 2048.0,
+   "at": [
+    59.16764,
+    22.62676
+   ]
+  },
+  {
+   "name": null,
+   "m": 1901.5,
+   "at": [
+    59.197,
+    22.68253
+   ]
+  }
+ ],
+ "extent_km": [
+  328.4,
+  199.1
+ ],
+ "bounds": [
+  57.913,
+  20.3503,
+  59.8394,
+  23.3037
+ ],
+ "neighbors": [
+  [
+   "om-addakhiliyah",
+   "Ad Dakhiliyah",
+   "om"
+  ],
+  [
+   "om-alwusta",
+   "Al Wusta",
+   "om"
+  ],
+  [
+   "om-azzahirah",
+   "Az Zahirah",
+   "om"
+  ],
+  [
+   "om-muscat",
+   "Muscat",
+   "om"
+  ]
+ ],
+ "sample": {
+  "name": "Jebel Khadar",
+  "at": [
+   59.19185,
+   22.60949
+  ]
+ }
+}
