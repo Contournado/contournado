@@ -1,0 +1,190 @@
+{
+ "code": "ir-semnan",
+ "name": "Semnan",
+ "wikidata": "Q168949",
+ "capital": [
+  "Semnan"
+ ],
+ "area_km2": 97219.7,
+ "population": 702360,
+ "population_year": "2016",
+ "density_km2": 7.22,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Aradan",
+    "Damghan",
+    "Garmsar",
+    "Mehdishahr",
+    "Miami",
+    "Semnan",
+    "Shahmirzad",
+    "Shahrud",
+    "Sorkheh"
+   ]
+  ]
+ ],
+ "mean_m": 1066.1,
+ "high": {
+  "m": 3889.0,
+  "at": [
+   54.76487,
+   36.58031
+  ],
+  "name": "شاهوار"
+ },
+ "low": {
+  "m": 668.0
+ },
+ "km": {
+  "roads": 8024.9,
+  "trails": 199.2,
+  "tracks": 2899.4,
+  "streams": 4933.5,
+  "rail": 1087.2
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 105,
+ "summits": [
+  {
+   "name": "شاهوار",
+   "m": 3889.0,
+   "at": [
+    54.76487,
+    36.58031
+   ]
+  },
+  {
+   "name": null,
+   "m": 3769.0,
+   "at": [
+    54.40215,
+    36.50901
+   ]
+  },
+  {
+   "name": null,
+   "m": 3754.0,
+   "at": [
+    54.44661,
+    36.51011
+   ]
+  },
+  {
+   "name": "چالویی",
+   "m": 3745.5,
+   "at": [
+    54.50395,
+    36.45477
+   ]
+  },
+  {
+   "name": "Neyzeva",
+   "m": 3726.0,
+   "at": [
+    53.32515,
+    35.94361
+   ]
+  },
+  {
+   "name": null,
+   "m": 3689.0,
+   "at": [
+    54.48438,
+    36.45546
+   ]
+  },
+  {
+   "name": "کرکسی",
+   "m": 3685.0,
+   "at": [
+    54.46,
+    36.45394
+   ]
+  },
+  {
+   "name": "yazdaki",
+   "m": 3683.0,
+   "at": [
+    54.74067,
+    36.60636
+   ]
+  },
+  {
+   "name": null,
+   "m": 3642.5,
+   "at": [
+    53.2915,
+    35.93916
+   ]
+  },
+  {
+   "name": null,
+   "m": 3632.0,
+   "at": [
+    54.72899,
+    36.61339
+   ]
+  }
+ ],
+ "extent_km": [
+  343.9,
+  471.3
+ ],
+ "bounds": [
+  51.8335,
+  34.2394,
+  57.0524,
+  37.3323
+ ],
+ "neighbors": [
+  [
+   "ir-golestan",
+   "Golestan",
+   "ir"
+  ],
+  [
+   "ir-isfahan",
+   "Isfahan",
+   "ir"
+  ],
+  [
+   "ir-mazandaranx1",
+   "Mazandaran",
+   "ir"
+  ],
+  [
+   "ir-northkhorasan",
+   "North Khorasan",
+   "ir"
+  ],
+  [
+   "ir-qom",
+   "Qom",
+   "ir"
+  ],
+  [
+   "ir-razavikhorasan",
+   "Razavi Khorasan",
+   "ir"
+  ],
+  [
+   "ir-southkhorasan",
+   "South Khorasan",
+   "ir"
+  ],
+  [
+   "ir-tehran",
+   "Tehran",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "چالویی",
+  "at": [
+   54.50395,
+   36.45477
+  ]
+ }
+}

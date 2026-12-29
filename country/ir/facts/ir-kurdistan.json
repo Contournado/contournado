@@ -1,0 +1,176 @@
+{
+ "code": "ir-kurdistan",
+ "name": "Kurdistan",
+ "wikidata": "Q134386",
+ "capital": [
+  "Sanandaj"
+ ],
+ "area_km2": 29052.0,
+ "population": 1603011,
+ "population_year": "2016",
+ "density_km2": 55.18,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Baneh",
+    "Bijar",
+    "Dehgolan",
+    "Divandareh",
+    "Ghorveh",
+    "Kamyaran",
+    "Marivan",
+    "Sanandaj",
+    "Saqqez",
+    "Sarvabad"
+   ]
+  ]
+ ],
+ "mean_m": 1863.1,
+ "high": {
+  "m": 3244.0,
+  "at": [
+   47.77928,
+   35.03203
+  ],
+  "name": "وزیر"
+ },
+ "low": {
+  "m": 735.0
+ },
+ "km": {
+  "roads": 12988.2,
+  "trails": 249.0,
+  "tracks": 1430.4,
+  "streams": 3584.4,
+  "rail": 109.2
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 76,
+ "summits": [
+  {
+   "name": "وزیر",
+   "m": 3244.0,
+   "at": [
+    47.77928,
+    35.03203
+   ]
+  },
+  {
+   "name": "Quli Zoleikha",
+   "m": 3170.0,
+   "at": [
+    46.53646,
+    35.819
+   ]
+  },
+  {
+   "name": "چهل چشمه",
+   "m": 3149.0,
+   "at": [
+    46.51586,
+    35.83764
+   ]
+  },
+  {
+   "name": "سلطان آغزتو",
+   "m": 3145.5,
+   "at": [
+    46.55534,
+    35.72609
+   ]
+  },
+  {
+   "name": "Kuh-e gholoz",
+   "m": 3131.5,
+   "at": [
+    47.81121,
+    35.0628
+   ]
+  },
+  {
+   "name": null,
+   "m": 3062.5,
+   "at": [
+    46.61147,
+    35.73683
+   ]
+  },
+  {
+   "name": null,
+   "m": 3060.5,
+   "at": [
+    46.6034,
+    35.7286
+   ]
+  },
+  {
+   "name": "Kuh-e Parishan",
+   "m": 3059.5,
+   "at": [
+    47.80606,
+    35.016
+   ]
+  },
+  {
+   "name": null,
+   "m": 3051.0,
+   "at": [
+    46.43706,
+    35.06491
+   ]
+  },
+  {
+   "name": null,
+   "m": 3046.0,
+   "at": [
+    46.44891,
+    35.05213
+   ]
+  }
+ ],
+ "extent_km": [
+  191.7,
+  244.4
+ ],
+ "bounds": [
+  45.5515,
+  34.7394,
+  48.2517,
+  36.4633
+ ],
+ "neighbors": [
+  [
+   "ir-hamadan",
+   "Hamadan",
+   "ir"
+  ],
+  [
+   "ir-kermanshah",
+   "Kermanshah",
+   "ir"
+  ],
+  [
+   "ir-westazerbaijan",
+   "West Azerbaijan",
+   "ir"
+  ],
+  [
+   "ir-zanjan",
+   "Zanjan",
+   "ir"
+  ],
+  [
+   "iq-su",
+   "Al-Sulaimaniyah",
+   "iq"
+  ]
+ ],
+ "sample": {
+  "name": "Quli Zoleikha",
+  "at": [
+   46.53646,
+   35.819
+  ]
+ }
+}

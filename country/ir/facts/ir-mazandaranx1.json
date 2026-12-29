@@ -1,0 +1,198 @@
+{
+ "code": "ir-mazandaranx1",
+ "name": "Mazandaran",
+ "wikidata": "Q308864",
+ "capital": [
+  "Sari"
+ ],
+ "area_km2": 23752.1,
+ "population": 3283582,
+ "population_year": "2016",
+ "density_km2": 138.24,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Abbasabad",
+    "Amol",
+    "Babol",
+    "Babolsar",
+    "Behshahr",
+    "Chalus",
+    "Fereydunkenar",
+    "Galugah",
+    "Ghaemshahr",
+    "Juybar",
+    "Kelardasht",
+    "Mahmudabad",
+    "Miandorud",
+    "Neka",
+    "Noshahr",
+    "Nur",
+    "Ramsar",
+    "Sari",
+    "Savadkuh-e-Shomali",
+    "Savdkuh",
+    "Simorgh",
+    "Tonekabon"
+   ]
+  ]
+ ],
+ "mean_m": 1351.9,
+ "high": {
+  "m": 5596.0,
+  "at": [
+   52.11047,
+   35.95445
+  ],
+  "name": "Damavand"
+ },
+ "low": {
+  "m": -28.5
+ },
+ "km": {
+  "roads": 25257.6,
+  "trails": 1427.6,
+  "tracks": 7167.7,
+  "streams": 5024.4,
+  "rail": 253.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 389,
+ "summits": [
+  {
+   "name": "Damavand",
+   "m": 5596.0,
+   "at": [
+    52.11047,
+    35.95445
+   ]
+  },
+  {
+   "name": "Alam-Kouh",
+   "m": 4771.0,
+   "at": [
+    50.96086,
+    36.37534
+   ]
+  },
+  {
+   "name": "Takht-e Soleiman",
+   "m": 4654.0,
+   "at": [
+    50.95931,
+    36.39054
+   ]
+  },
+  {
+   "name": "Haftkhan II",
+   "m": 4498.5,
+   "at": [
+    50.93528,
+    36.37285
+   ]
+  },
+  {
+   "name": "Chaloon",
+   "m": 4494.0,
+   "at": [
+    50.99004,
+    36.38253
+   ]
+  },
+  {
+   "name": "Siah Kaman",
+   "m": 4467.0,
+   "at": [
+    50.99072,
+    36.39206
+   ]
+  },
+  {
+   "name": "کالاهو",
+   "m": 4406.5,
+   "at": [
+    50.94935,
+    36.44607
+   ]
+  },
+  {
+   "name": "Gardoon Kooh",
+   "m": 4383.0,
+   "at": [
+    50.95845,
+    36.34312
+   ]
+  },
+  {
+   "name": "Azad Kooh",
+   "m": 4353.5,
+   "at": [
+    51.50296,
+    36.16927
+   ]
+  },
+  {
+   "name": "Mian Sechal",
+   "m": 4338.0,
+   "at": [
+    50.97459,
+    36.3864
+   ]
+  }
+ ],
+ "extent_km": [
+  133.9,
+  338.0
+ ],
+ "bounds": [
+  50.3598,
+  35.7614,
+  54.1306,
+  36.9658
+ ],
+ "neighbors": [
+  [
+   "ir-alborz",
+   "Alborz",
+   "ir"
+  ],
+  [
+   "ir-gilan",
+   "Gilan",
+   "ir"
+  ],
+  [
+   "ir-golestan",
+   "Golestan",
+   "ir"
+  ],
+  [
+   "ir-mazandaran",
+   "Mazandaran",
+   "ir"
+  ],
+  [
+   "ir-qazvin",
+   "Qazvin",
+   "ir"
+  ],
+  [
+   "ir-semnan",
+   "Semnan",
+   "ir"
+  ],
+  [
+   "ir-tehran",
+   "Tehran",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Damavand",
+  "at": [
+   52.11047,
+   35.95445
+  ]
+ }
+}

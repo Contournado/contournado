@@ -1,0 +1,203 @@
+{
+ "code": "ir-khuzestan",
+ "name": "Khuzestan",
+ "wikidata": "Q241119",
+ "capital": [
+  "Ahvaz"
+ ],
+ "area_km2": 63639.1,
+ "population": 4710509,
+ "population_year": "2016",
+ "density_km2": 74.02,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Abadan",
+    "Aghajari",
+    "Ahvaz",
+    "Andika",
+    "Andimeshk",
+    "Baghmalek",
+    "Bandar-e-Mahshahr",
+    "Bavi",
+    "Behbahan",
+    "Dasht-e-Azadegan",
+    "Dezful",
+    "Gotvand",
+    "Haftgol",
+    "Hamidieh",
+    "Hendijan",
+    "Hoveyzeh",
+    "Izeh",
+    "Karun",
+    "Khoramshahr",
+    "Lali",
+    "Masjedsoleyman",
+    "Omidieh",
+    "Ramhormoz",
+    "Ramshir",
+    "Shadegan",
+    "Shush",
+    "Shushtar"
+   ]
+  ]
+ ],
+ "mean_m": 354.3,
+ "high": {
+  "m": 3738.5,
+  "at": [
+   49.56319,
+   32.56945
+  ],
+  "name": "Keyno"
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 27656.9,
+  "trails": 946.6,
+  "tracks": 15086.7,
+  "streams": 10910.6,
+  "rail": 676.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": "Keyno",
+   "m": 3738.5,
+   "at": [
+    49.56319,
+    32.56945
+   ]
+  },
+  {
+   "name": null,
+   "m": 3704.5,
+   "at": [
+    49.53177,
+    32.58435
+   ]
+  },
+  {
+   "name": null,
+   "m": 3696.5,
+   "at": [
+    49.54963,
+    32.57914
+   ]
+  },
+  {
+   "name": null,
+   "m": 3696.0,
+   "at": [
+    49.52474,
+    32.59664
+   ]
+  },
+  {
+   "name": null,
+   "m": 3688.0,
+   "at": [
+    49.51341,
+    32.60532
+   ]
+  },
+  {
+   "name": null,
+   "m": 3663.0,
+   "at": [
+    49.50053,
+    32.61906
+   ]
+  },
+  {
+   "name": null,
+   "m": 3600.0,
+   "at": [
+    49.5898,
+    32.54558
+   ]
+  },
+  {
+   "name": "قارون",
+   "m": 3593.5,
+   "at": [
+    50.26752,
+    31.4671
+   ]
+  },
+  {
+   "name": null,
+   "m": 3554.5,
+   "at": [
+    49.59323,
+    32.5709
+   ]
+  },
+  {
+   "name": null,
+   "m": 3526.0,
+   "at": [
+    49.43547,
+    32.64204
+   ]
+  }
+ ],
+ "extent_km": [
+  346.3,
+  274.1
+ ],
+ "bounds": [
+  47.6641,
+  29.883,
+  50.5496,
+  32.9971
+ ],
+ "neighbors": [
+  [
+   "ir-bushehr",
+   "Bushehr",
+   "ir"
+  ],
+  [
+   "ir-chaharmahalbakhtiari",
+   "Chaharmahal and Bakhtiari",
+   "ir"
+  ],
+  [
+   "ir-ilam",
+   "Ilam",
+   "ir"
+  ],
+  [
+   "ir-kohgiluyehboyerahmad",
+   "Kohgiluyeh and Boyer-Ahmad",
+   "ir"
+  ],
+  [
+   "ir-lorestan",
+   "Lorestan",
+   "ir"
+  ],
+  [
+   "iq-ba",
+   "Al-Basrah",
+   "iq"
+  ],
+  [
+   "iq-ma",
+   "Maysan",
+   "iq"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   49.43547,
+   32.64204
+  ]
+ }
+}

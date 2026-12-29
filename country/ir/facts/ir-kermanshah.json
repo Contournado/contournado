@@ -1,0 +1,185 @@
+{
+ "code": "ir-kermanshah",
+ "name": "Kermanshah",
+ "wikidata": "Q174010",
+ "capital": [
+  "Kermanshah"
+ ],
+ "area_km2": 24949.6,
+ "population": 1952434,
+ "population_year": "2016",
+ "density_km2": 78.25,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Dalahu",
+    "Eslamabad-e Gharb",
+    "Gilan-e-Gharb",
+    "Harsin",
+    "Javanrud",
+    "kangavar",
+    "Kermanshah",
+    "Paveh",
+    "Qasr-e-Shirin",
+    "Ravansar",
+    "Sahneh",
+    "Salas-e Babajani",
+    "Sarpol-e-Zahab",
+    "Sonqor"
+   ]
+  ]
+ ],
+ "mean_m": 1436.6,
+ "high": {
+  "m": 3375.0,
+  "at": [
+   47.24353,
+   34.4183
+  ],
+  "name": "Paraw"
+ },
+ "low": {
+  "m": 125.5
+ },
+ "km": {
+  "roads": 12481.3,
+  "trails": 199.5,
+  "tracks": 1690.4,
+  "streams": 2985.8,
+  "rail": 94.9
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 64,
+ "summits": [
+  {
+   "name": "Paraw",
+   "m": 3375.0,
+   "at": [
+    47.24353,
+    34.4183
+   ]
+  },
+  {
+   "name": "Shahu",
+   "m": 3363.0,
+   "at": [
+    46.47243,
+    34.99758
+   ]
+  },
+  {
+   "name": "نمازگاه",
+   "m": 3345.5,
+   "at": [
+    47.25932,
+    34.42425
+   ]
+  },
+  {
+   "name": "دالاخانی",
+   "m": 3315.5,
+   "at": [
+    47.62496,
+    34.68735
+   ]
+  },
+  {
+   "name": "نخودچال",
+   "m": 3260.5,
+   "at": [
+    47.73551,
+    34.63059
+   ]
+  },
+  {
+   "name": "بدر",
+   "m": 3250.0,
+   "at": [
+    47.77911,
+    35.03189
+   ]
+  },
+  {
+   "name": null,
+   "m": 3238.0,
+   "at": [
+    47.62547,
+    34.67479
+   ]
+  },
+  {
+   "name": null,
+   "m": 3232.0,
+   "at": [
+    47.74924,
+    34.6361
+   ]
+  },
+  {
+   "name": "زاولی",
+   "m": 3220.0,
+   "at": [
+    46.43947,
+    35.04889
+   ]
+  },
+  {
+   "name": null,
+   "m": 3208.0,
+   "at": [
+    46.46539,
+    35.01235
+   ]
+  }
+ ],
+ "extent_km": [
+  177.1,
+  247.5
+ ],
+ "bounds": [
+  45.4077,
+  33.6909,
+  48.105,
+  35.2833
+ ],
+ "neighbors": [
+  [
+   "ir-hamadan",
+   "Hamadan",
+   "ir"
+  ],
+  [
+   "ir-ilam",
+   "Ilam",
+   "ir"
+  ],
+  [
+   "ir-kurdistan",
+   "Kurdistan",
+   "ir"
+  ],
+  [
+   "ir-lorestan",
+   "Lorestan",
+   "ir"
+  ],
+  [
+   "iq-su",
+   "Al-Sulaimaniyah",
+   "iq"
+  ],
+  [
+   "iq-di",
+   "Diyala",
+   "iq"
+  ]
+ ],
+ "sample": {
+  "name": "Paraw",
+  "at": [
+   47.24353,
+   34.4183
+  ]
+ }
+}

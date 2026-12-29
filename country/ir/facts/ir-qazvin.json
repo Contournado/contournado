@@ -1,0 +1,177 @@
+{
+ "code": "ir-qazvin",
+ "name": "Qazvin",
+ "wikidata": "Q1105893",
+ "capital": [
+  "Qazvin"
+ ],
+ "area_km2": 15555.9,
+ "population": 1273761,
+ "population_year": "2016",
+ "density_km2": 81.88,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Abyek",
+    "Alborz",
+    "Avaj",
+    "Buin Zahra",
+    "Qazvin",
+    "Takestan"
+   ]
+  ]
+ ],
+ "mean_m": 1617.4,
+ "high": {
+  "m": 4073.0,
+  "at": [
+   50.74164,
+   36.3192
+  ],
+  "name": "سال برف"
+ },
+ "low": {
+  "m": 268.5
+ },
+ "km": {
+  "roads": 9009.9,
+  "trails": 228.5,
+  "tracks": 1525.5,
+  "streams": 2146.8,
+  "rail": 261.6
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 24,
+ "summits": [
+  {
+   "name": "سال برف",
+   "m": 4073.0,
+   "at": [
+    50.74164,
+    36.3192
+   ]
+  },
+  {
+   "name": null,
+   "m": 4047.0,
+   "at": [
+    50.75486,
+    36.31713
+   ]
+  },
+  {
+   "name": null,
+   "m": 4042.0,
+   "at": [
+    50.6989,
+    36.32238
+   ]
+  },
+  {
+   "name": "Sat",
+   "m": 3990.0,
+   "at": [
+    50.82026,
+    36.29554
+   ]
+  },
+  {
+   "name": "Khashechal",
+   "m": 3907.0,
+   "at": [
+    50.51024,
+    36.54984
+   ]
+  },
+  {
+   "name": null,
+   "m": 3813.0,
+   "at": [
+    50.83949,
+    36.29568
+   ]
+  },
+  {
+   "name": "gaz chal",
+   "m": 3758.0,
+   "at": [
+    50.54561,
+    36.54198
+   ]
+  },
+  {
+   "name": "گچ کین",
+   "m": 3719.5,
+   "at": [
+    50.57101,
+    36.53757
+   ]
+  },
+  {
+   "name": null,
+   "m": 3708.5,
+   "at": [
+    50.65375,
+    36.51094
+   ]
+  },
+  {
+   "name": "Narges",
+   "m": 3656.5,
+   "at": [
+    50.83932,
+    36.39109
+   ]
+  }
+ ],
+ "extent_km": [
+  157.1,
+  191.7
+ ],
+ "bounds": [
+  48.7245,
+  35.4027,
+  50.8565,
+  36.8156
+ ],
+ "neighbors": [
+  [
+   "ir-alborz",
+   "Alborz",
+   "ir"
+  ],
+  [
+   "ir-gilan",
+   "Gilan",
+   "ir"
+  ],
+  [
+   "ir-hamadan",
+   "Hamadan",
+   "ir"
+  ],
+  [
+   "ir-markazi",
+   "Markazi",
+   "ir"
+  ],
+  [
+   "ir-mazandaranx1",
+   "Mazandaran",
+   "ir"
+  ],
+  [
+   "ir-zanjan",
+   "Zanjan",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Qazvin",
+  "at": [
+   50.0041,
+   36.28544
+  ]
+ }
+}

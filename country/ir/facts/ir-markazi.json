@@ -1,0 +1,188 @@
+{
+ "code": "ir-markazi",
+ "name": "Markazi",
+ "wikidata": "Q134417",
+ "capital": [
+  "Arak"
+ ],
+ "area_km2": 29066.8,
+ "population": 1429475,
+ "population_year": "2016",
+ "density_km2": 49.18,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Arak",
+    "Ashtian",
+    "Delijan",
+    "Farahan",
+    "Khomein",
+    "Khondab",
+    "Komijan",
+    "Mahallat",
+    "Saveh",
+    "Shazand",
+    "Tafresh",
+    "Zarandieh"
+   ]
+  ]
+ ],
+ "mean_m": 1836.0,
+ "high": {
+  "m": 3471.5,
+  "at": [
+   51.04291,
+   33.92676
+  ],
+  "name": "Domir"
+ },
+ "low": {
+  "m": 894.0
+ },
+ "km": {
+  "roads": 13161.2,
+  "trails": 600.6,
+  "tracks": 6137.1,
+  "streams": 3278.6,
+  "rail": 461.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 80,
+ "summits": [
+  {
+   "name": "Domir",
+   "m": 3471.5,
+   "at": [
+    51.04291,
+    33.92676
+   ]
+  },
+  {
+   "name": "چاهه (نک)",
+   "m": 3387.5,
+   "at": [
+    51.04342,
+    33.91536
+   ]
+  },
+  {
+   "name": "Shahbaz",
+   "m": 3360.0,
+   "at": [
+    49.43633,
+    33.85252
+   ]
+  },
+  {
+   "name": "ولیجا",
+   "m": 3331.5,
+   "at": [
+    50.90455,
+    34.11428
+   ]
+  },
+  {
+   "name": "سرو",
+   "m": 3299.0,
+   "at": [
+    49.47204,
+    33.83427
+   ]
+  },
+  {
+   "name": null,
+   "m": 3246.0,
+   "at": [
+    49.91527,
+    33.40514
+   ]
+  },
+  {
+   "name": null,
+   "m": 3208.5,
+   "at": [
+    49.94805,
+    33.38852
+   ]
+  },
+  {
+   "name": "مالاگا",
+   "m": 3204.5,
+   "at": [
+    49.29145,
+    33.96905
+   ]
+  },
+  {
+   "name": null,
+   "m": 3199.5,
+   "at": [
+    49.90033,
+    33.41016
+   ]
+  },
+  {
+   "name": "سیاه کوه",
+   "m": 3190.0,
+   "at": [
+    50.88017,
+    34.18943
+   ]
+  }
+ ],
+ "extent_km": [
+  243.2,
+  192.8
+ ],
+ "bounds": [
+  48.9498,
+  33.3841,
+  51.051,
+  35.5708
+ ],
+ "neighbors": [
+  [
+   "ir-alborz",
+   "Alborz",
+   "ir"
+  ],
+  [
+   "ir-hamadan",
+   "Hamadan",
+   "ir"
+  ],
+  [
+   "ir-isfahan",
+   "Isfahan",
+   "ir"
+  ],
+  [
+   "ir-lorestan",
+   "Lorestan",
+   "ir"
+  ],
+  [
+   "ir-qazvin",
+   "Qazvin",
+   "ir"
+  ],
+  [
+   "ir-qom",
+   "Qom",
+   "ir"
+  ],
+  [
+   "ir-tehran",
+   "Tehran",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Shahbaz",
+  "at": [
+   49.43633,
+   33.85252
+  ]
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "code": "ir-northkhorasan",
+ "name": "North Khorasan",
+ "wikidata": "Q180075",
+ "capital": [
+  "Bojnord"
+ ],
+ "area_km2": 28181.0,
+ "population": 863092,
+ "population_year": "2016",
+ "density_km2": 30.63,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Bojnurd",
+    "Esfarayen County",
+    "Faruj",
+    "Garmeh",
+    "Jajrom",
+    "Maneh and Samalqan",
+    "Raz and Jargalan",
+    "Shirwan"
+   ]
+  ]
+ ],
+ "mean_m": 1325.0,
+ "high": {
+  "m": 3067.0,
+  "at": [
+   57.90009,
+   37.0325
+  ],
+  "name": "Shah Jahan"
+ },
+ "low": {
+  "m": 322.0
+ },
+ "km": {
+  "roads": 8630.4,
+  "trails": 154.9,
+  "tracks": 1894.4,
+  "streams": 1664.7,
+  "rail": 60.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 20,
+ "summits": [
+  {
+   "name": "Shah Jahan",
+   "m": 3067.0,
+   "at": [
+    57.90009,
+    37.0325
+   ]
+  },
+  {
+   "name": "کلنگاه(هزاز)",
+   "m": 3014.5,
+   "at": [
+    57.73118,
+    37.02167
+   ]
+  },
+  {
+   "name": null,
+   "m": 2989.0,
+   "at": [
+    57.80705,
+    37.03921
+   ]
+  },
+  {
+   "name": "کرکزو",
+   "m": 2973.5,
+   "at": [
+    57.77307,
+    37.04784
+   ]
+  },
+  {
+   "name": "قله آقچانقر",
+   "m": 2971.0,
+   "at": [
+    57.13826,
+    37.25676
+   ]
+  },
+  {
+   "name": null,
+   "m": 2964.5,
+   "at": [
+    57.84156,
+    37.04263
+   ]
+  },
+  {
+   "name": null,
+   "m": 2950.5,
+   "at": [
+    58.08806,
+    37.78923
+   ]
+  },
+  {
+   "name": "بیل باقلی",
+   "m": 2933.0,
+   "at": [
+    57.74732,
+    37.01509
+   ]
+  },
+  {
+   "name": null,
+   "m": 2918.0,
+   "at": [
+    58.19741,
+    37.65685
+   ]
+  },
+  {
+   "name": "Shahshah",
+   "m": 2911.0,
+   "at": [
+    58.10454,
+    37.7891
+   ]
+  }
+ ],
+ "extent_km": [
+  189.7,
+  222.3
+ ],
+ "bounds": [
+  55.9081,
+  36.5794,
+  58.423,
+  38.285
+ ],
+ "neighbors": [
+  [
+   "ir-golestan",
+   "Golestan",
+   "ir"
+  ],
+  [
+   "ir-razavikhorasan",
+   "Razavi Khorasan",
+   "ir"
+  ],
+  [
+   "ir-semnan",
+   "Semnan",
+   "ir"
+  ],
+  [
+   "tm-a",
+   "Ahal",
+   "tm"
+  ],
+  [
+   "tm-b",
+   "Balkan",
+   "tm"
+  ]
+ ],
+ "sample": {
+  "name": "Shah Jahan",
+  "at": [
+   57.90009,
+   37.0325
+  ]
+ }
+}

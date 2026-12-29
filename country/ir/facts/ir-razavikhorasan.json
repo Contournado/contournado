@@ -1,0 +1,194 @@
+{
+ "code": "ir-razavikhorasan",
+ "name": "Razavi Khorasan",
+ "wikidata": "Q587090",
+ "capital": [
+  "Mashhad"
+ ],
+ "area_km2": 117858.0,
+ "population": 6434501,
+ "population_year": "2016",
+ "density_km2": 54.6,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Bajestan",
+    "Bakharz",
+    "Bardaskan",
+    "Binalud",
+    "Chenaran",
+    "Dargaz",
+    "Davarzan",
+    "Fariman",
+    "Firuzeh",
+    "Gonabad",
+    "Joghatai",
+    "Jowayin",
+    "Kalat",
+    "Kashmar",
+    "Khaf",
+    "Khalilabad",
+    "Khoshab",
+    "Mahvelat",
+    "Mashhad",
+    "Neyshabur",
+    "Quchan",
+    "Roshtkhar",
+    "Sabzevar",
+    "Sarakhs",
+    "Taybad",
+    "Torbat-e-Heydarieh",
+    "Torbat-e-jam",
+    "Zaveh"
+   ]
+  ]
+ ],
+ "mean_m": 1222.9,
+ "high": {
+  "m": 3312.0,
+  "at": [
+   59.04937,
+   36.28088
+  ],
+  "name": "Shirbad"
+ },
+ "low": {
+  "m": 235.0
+ },
+ "km": {
+  "roads": 39769.5,
+  "trails": 1173.0,
+  "tracks": 4501.1,
+  "streams": 5948.2,
+  "rail": 1498.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 71,
+ "summits": [
+  {
+   "name": "Shirbad",
+   "m": 3312.0,
+   "at": [
+    59.04937,
+    36.28088
+   ]
+  },
+  {
+   "name": "سیاه سنگ",
+   "m": 3274.5,
+   "at": [
+    59.04387,
+    36.30136
+   ]
+  },
+  {
+   "name": "گلودر",
+   "m": 3254.0,
+   "at": [
+    59.01641,
+    36.30468
+   ]
+  },
+  {
+   "name": "Binalud",
+   "m": 3209.0,
+   "at": [
+    58.84509,
+    36.42756
+   ]
+  },
+  {
+   "name": null,
+   "m": 3189.5,
+   "at": [
+    59.08319,
+    36.26039
+   ]
+  },
+  {
+   "name": "شاه رضا",
+   "m": 3147.0,
+   "at": [
+    58.97727,
+    36.36911
+   ]
+  },
+  {
+   "name": "سیاه سنگ یک",
+   "m": 3137.5,
+   "at": [
+    59.06636,
+    36.31962
+   ]
+  },
+  {
+   "name": "مرغدراز",
+   "m": 3121.5,
+   "at": [
+    58.99615,
+    36.35487
+   ]
+  },
+  {
+   "name": "Hezar Masjed",
+   "m": 3118.0,
+   "at": [
+    59.35613,
+    36.97341
+   ]
+  },
+  {
+   "name": null,
+   "m": 3105.5,
+   "at": [
+    58.865,
+    36.43336
+   ]
+  }
+ ],
+ "extent_km": [
+  428.1,
+  456.5
+ ],
+ "bounds": [
+  56.228,
+  33.8563,
+  61.2833,
+  37.7058
+ ],
+ "neighbors": [
+  [
+   "ir-northkhorasan",
+   "North Khorasan",
+   "ir"
+  ],
+  [
+   "ir-semnan",
+   "Semnan",
+   "ir"
+  ],
+  [
+   "ir-southkhorasan",
+   "South Khorasan",
+   "ir"
+  ],
+  [
+   "tm-a",
+   "Ahal",
+   "tm"
+  ],
+  [
+   "af-herat",
+   "Herat",
+   "af"
+  ]
+ ],
+ "sample": {
+  "name": "Shirbad",
+  "at": [
+   59.04937,
+   36.28088
+  ]
+ }
+}

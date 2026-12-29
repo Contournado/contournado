@@ -1,0 +1,187 @@
+{
+ "code": "ir-lorestan",
+ "name": "Lorestan",
+ "wikidata": "Q1131727",
+ "capital": [
+  "Khorramabad"
+ ],
+ "area_km2": 28248.5,
+ "population": 1760649,
+ "population_year": "2016",
+ "density_km2": 62.33,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Aligudarz",
+    "Azna",
+    "Borujerd",
+    "Delfan",
+    "Doreh",
+    "Dorud",
+    "Khoramabad",
+    "Kuhdasht",
+    "Pol-e-Dokhtar",
+    "Rumeshkhan",
+    "Selseleh"
+   ]
+  ]
+ ],
+ "mean_m": 1718.5,
+ "high": {
+  "m": 4068.5,
+  "at": [
+   49.30432,
+   33.34035
+  ],
+  "name": "Oshtoran Kuh"
+ },
+ "low": {
+  "m": 203.5
+ },
+ "km": {
+  "roads": 12559.7,
+  "trails": 440.1,
+  "tracks": 3989.9,
+  "streams": 3801.6,
+  "rail": 190.6
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 64,
+ "summits": [
+  {
+   "name": "Oshtoran Kuh",
+   "m": 4068.5,
+   "at": [
+    49.30432,
+    33.34035
+   ]
+  },
+  {
+   "name": "Qalikuh",
+   "m": 4061.0,
+   "at": [
+    49.4868,
+    33.05881
+   ]
+  },
+  {
+   "name": "گل گل",
+   "m": 4025.0,
+   "at": [
+    49.2887,
+    33.34408
+   ]
+  },
+  {
+   "name": null,
+   "m": 3926.0,
+   "at": [
+    49.50791,
+    33.04658
+   ]
+  },
+  {
+   "name": "پیارو کمندان",
+   "m": 3864.0,
+   "at": [
+    49.37539,
+    33.29143
+   ]
+  },
+  {
+   "name": "کازینستان",
+   "m": 3818.0,
+   "at": [
+    49.40766,
+    33.07723
+   ]
+  },
+  {
+   "name": "کول جنو",
+   "m": 3790.0,
+   "at": [
+    49.42912,
+    33.25153
+   ]
+  },
+  {
+   "name": null,
+   "m": 3787.0,
+   "at": [
+    49.46483,
+    33.05335
+   ]
+  },
+  {
+   "name": "ازنادر",
+   "m": 3783.0,
+   "at": [
+    49.39307,
+    33.26919
+   ]
+  },
+  {
+   "name": "Hamayeloun",
+   "m": 3739.5,
+   "at": [
+    49.41848,
+    33.25957
+   ]
+  }
+ ],
+ "extent_km": [
+  191.8,
+  295.2
+ ],
+ "bounds": [
+  46.8394,
+  32.6534,
+  50.0198,
+  34.3783
+ ],
+ "neighbors": [
+  [
+   "ir-chaharmahalbakhtiari",
+   "Chaharmahal and Bakhtiari",
+   "ir"
+  ],
+  [
+   "ir-hamadan",
+   "Hamadan",
+   "ir"
+  ],
+  [
+   "ir-ilam",
+   "Ilam",
+   "ir"
+  ],
+  [
+   "ir-isfahan",
+   "Isfahan",
+   "ir"
+  ],
+  [
+   "ir-kermanshah",
+   "Kermanshah",
+   "ir"
+  ],
+  [
+   "ir-khuzestan",
+   "Khuzestan",
+   "ir"
+  ],
+  [
+   "ir-markazi",
+   "Markazi",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Oshtoran Kuh",
+  "at": [
+   49.30432,
+   33.34035
+  ]
+ }
+}
