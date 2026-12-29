@@ -1,0 +1,158 @@
+{
+ "code": "kp-pyongyang",
+ "name": "Pyongyang",
+ "wikidata": "Q18808",
+ "capital": [
+  "Pyongyang"
+ ],
+ "area_km2": 1758.7,
+ "population": 3180000,
+ "population_year": "2024",
+ "density_km2": 1808.13,
+ "subdivisions": [
+  [
+   "county, city, special city",
+   [
+    "Kangdong",
+    "Pyongyang",
+    "Unjong Dist."
+   ]
+  ]
+ ],
+ "mean_m": 95.7,
+ "high": {
+  "m": 762.5,
+  "at": [
+   126.27368,
+   38.99617
+  ]
+ },
+ "low": {
+  "m": 1.5
+ },
+ "km": {
+  "roads": 4366.8,
+  "trails": 1013.9,
+  "tracks": 614.7,
+  "streams": 929.8,
+  "rail": 303.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 21,
+ "summits": [
+  {
+   "name": null,
+   "m": 762.5,
+   "at": [
+    126.27368,
+    38.99617
+   ]
+  },
+  {
+   "name": null,
+   "m": 746.0,
+   "at": [
+    126.32466,
+    38.98269
+   ]
+  },
+  {
+   "name": null,
+   "m": 741.5,
+   "at": [
+    126.37599,
+    38.98469
+   ]
+  },
+  {
+   "name": null,
+   "m": 716.0,
+   "at": [
+    126.35745,
+    38.96708
+   ]
+  },
+  {
+   "name": null,
+   "m": 693.0,
+   "at": [
+    126.35316,
+    39.00657
+   ]
+  },
+  {
+   "name": null,
+   "m": 650.0,
+   "at": [
+    126.38749,
+    38.96348
+   ]
+  },
+  {
+   "name": null,
+   "m": 622.5,
+   "at": [
+    126.30612,
+    38.99056
+   ]
+  },
+  {
+   "name": null,
+   "m": 619.5,
+   "at": [
+    126.33771,
+    39.05124
+   ]
+  },
+  {
+   "name": "Sabangsan Mountain",
+   "m": 613.0,
+   "at": [
+    126.23231,
+    39.13291
+   ]
+  },
+  {
+   "name": null,
+   "m": 578.5,
+   "at": [
+    126.32192,
+    39.02125
+   ]
+  }
+ ],
+ "extent_km": [
+  43.4,
+  70.4
+ ],
+ "bounds": [
+  125.575,
+  38.8937,
+  126.3894,
+  39.2836
+ ],
+ "neighbors": [
+  [
+   "kp-nampo",
+   "Nampo",
+   "kp"
+  ],
+  [
+   "kp-northhwanghae",
+   "North Hwanghae",
+   "kp"
+  ],
+  [
+   "kp-southpyongan",
+   "South Pyongan",
+   "kp"
+  ]
+ ],
+ "sample": {
+  "name": "Pyongyang",
+  "at": [
+   125.7475,
+   39.01667
+  ]
+ }
+}

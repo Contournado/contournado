@@ -1,0 +1,164 @@
+{
+ "code": "kp-nampo",
+ "name": "Nampo",
+ "wikidata": "Q109386",
+ "area_km2": 1135.3,
+ "population": 366815,
+ "population_year": "2008",
+ "density_km2": 323.11,
+ "subdivisions": [
+  [
+   "county, city, special city",
+   [
+    "Chollima",
+    "Kangso",
+    "Nampo City",
+    "Onchon",
+    "Ryonggang",
+    "Taean"
+   ]
+  ]
+ ],
+ "mean_m": 38.1,
+ "high": {
+  "m": 547.5,
+  "at": [
+   125.33143,
+   38.88843
+  ],
+  "name": "Osok Mountain"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2477.2,
+  "trails": 1026.6,
+  "tracks": 585.6,
+  "streams": 736.0,
+  "rail": 157.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 21,
+ "summits": [
+  {
+   "name": "Osok Mountain",
+   "m": 547.5,
+   "at": [
+    125.33143,
+    38.88843
+   ]
+  },
+  {
+   "name": null,
+   "m": 499.5,
+   "at": [
+    125.32989,
+    38.78693
+   ]
+  },
+  {
+   "name": null,
+   "m": 404.5,
+   "at": [
+    125.28663,
+    38.85848
+   ]
+  },
+  {
+   "name": null,
+   "m": 392.5,
+   "at": [
+    125.2959,
+    38.84471
+   ]
+  },
+  {
+   "name": null,
+   "m": 390.5,
+   "at": [
+    125.35237,
+    38.90485
+   ]
+  },
+  {
+   "name": null,
+   "m": 384.0,
+   "at": [
+    125.32628,
+    38.95907
+   ]
+  },
+  {
+   "name": null,
+   "m": 382.5,
+   "at": [
+    125.32542,
+    38.87132
+   ]
+  },
+  {
+   "name": "Mount Taebo",
+   "m": 361.0,
+   "at": [
+    125.58343,
+    38.98829
+   ]
+  },
+  {
+   "name": "Mount Muhak",
+   "m": 335.5,
+   "at": [
+    125.46773,
+    38.97348
+   ]
+  },
+  {
+   "name": null,
+   "m": 324.5,
+   "at": [
+    125.23049,
+    38.63758
+   ]
+  }
+ ],
+ "extent_km": [
+  48.5,
+  43.8
+ ],
+ "bounds": [
+  125.125,
+  38.6065,
+  125.6305,
+  39.0425
+ ],
+ "neighbors": [
+  [
+   "kp-northhwanghae",
+   "North Hwanghae",
+   "kp"
+  ],
+  [
+   "kp-pyongyang",
+   "Pyongyang",
+   "kp"
+  ],
+  [
+   "kp-southhwanghae",
+   "South Hwanghae",
+   "kp"
+  ],
+  [
+   "kp-southpyongan",
+   "South Pyongan",
+   "kp"
+  ]
+ ],
+ "sample": {
+  "name": "Osok Mountain",
+  "at": [
+   125.33143,
+   38.88843
+  ]
+ }
+}

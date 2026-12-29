@@ -1,0 +1,172 @@
+{
+ "code": "kp-jagang",
+ "name": "Jagang",
+ "area_km2": 16725.1,
+ "subdivisions": [
+  [
+   "county, city, special city",
+   [
+    "Chosan",
+    "Huichon City",
+    "Hwaphyong",
+    "Janggang",
+    "Jasong",
+    "Jonchon",
+    "Junggang",
+    "Kanggye City",
+    "Kophung",
+    "Manpho City",
+    "Rangrim",
+    "Ryongrim",
+    "Sijung",
+    "Songgan",
+    "Songwon",
+    "Tongsin",
+    "Usi",
+    "Wiwon"
+   ]
+  ]
+ ],
+ "mean_m": 809.6,
+ "high": {
+  "m": 2348.0,
+  "at": [
+   127.37712,
+   40.77918
+  ],
+  "name": "련화산"
+ },
+ "low": {
+  "m": 87.0
+ },
+ "km": {
+  "roads": 6720.4,
+  "trails": 45.3,
+  "tracks": 420.7,
+  "streams": 5302.1,
+  "rail": 445.2
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": "련화산",
+   "m": 2348.0,
+   "at": [
+    127.37712,
+    40.77918
+   ]
+  },
+  {
+   "name": null,
+   "m": 2314.5,
+   "at": [
+    127.30382,
+    40.78931
+   ]
+  },
+  {
+   "name": null,
+   "m": 2301.5,
+   "at": [
+    127.32562,
+    40.7771
+   ]
+  },
+  {
+   "name": null,
+   "m": 2270.0,
+   "at": [
+    126.96256,
+    40.75551
+   ]
+  },
+  {
+   "name": null,
+   "m": 2210.0,
+   "at": [
+    126.9629,
+    40.79918
+   ]
+  },
+  {
+   "name": null,
+   "m": 2193.5,
+   "at": [
+    127.34794,
+    40.77293
+   ]
+  },
+  {
+   "name": "랑림산",
+   "m": 2177.5,
+   "at": [
+    126.91483,
+    40.35236
+   ]
+  },
+  {
+   "name": null,
+   "m": 2142.5,
+   "at": [
+    126.99088,
+    40.71584
+   ]
+  },
+  {
+   "name": null,
+   "m": 2130.5,
+   "at": [
+    127.01766,
+    40.7079
+   ]
+  },
+  {
+   "name": null,
+   "m": 2083.0,
+   "at": [
+    126.91998,
+    40.76747
+   ]
+  }
+ ],
+ "extent_km": [
+  202.2,
+  176.6
+ ],
+ "bounds": [
+  125.4077,
+  39.9905,
+  127.5069,
+  41.8087
+ ],
+ "neighbors": [
+  [
+   "kp-northpyongan",
+   "North Pyongan",
+   "kp"
+  ],
+  [
+   "kp-ryanggang",
+   "Ryanggang",
+   "kp"
+  ],
+  [
+   "kp-southhamgyong",
+   "South Hamgyong",
+   "kp"
+  ],
+  [
+   "kp-southpyongan",
+   "South Pyongan",
+   "kp"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   126.96256,
+   40.75551
+  ]
+ }
+}

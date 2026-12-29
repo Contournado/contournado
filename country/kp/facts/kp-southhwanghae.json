@@ -1,0 +1,171 @@
+{
+ "code": "kp-southhwanghae",
+ "name": "South Hwanghae",
+ "wikidata": "Q626052",
+ "capital": [
+  "Haeju"
+ ],
+ "area_km2": 8257.2,
+ "population": 2310485,
+ "population_year": "2008",
+ "density_km2": 279.81,
+ "subdivisions": [
+  [
+   "county, city, special city",
+   [
+    "Anak",
+    "Chongdan",
+    "Haeju City",
+    "Jaerong",
+    "Jangyon",
+    "Kangryong",
+    "Kwail",
+    "Ongjin",
+    "Paechon",
+    "Pongchon",
+    "Pyoksong",
+    "Ryongyon",
+    "Samchon",
+    "Sinchon",
+    "Sinwon",
+    "Songhwa",
+    "Thaethan",
+    "Unchon",
+    "Unryul",
+    "Yonan"
+   ]
+  ]
+ ],
+ "mean_m": 82.5,
+ "high": {
+  "m": 932.5,
+  "at": [
+   125.2638,
+   38.50015
+  ],
+  "name": "Guwolsan Mountain"
+ },
+ "low": {
+  "m": -70.5
+ },
+ "km": {
+  "roads": 11595.9,
+  "trails": 308.7,
+  "tracks": 2128.0,
+  "streams": 4769.1,
+  "rail": 332.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 53,
+ "summits": [
+  {
+   "name": "Guwolsan Mountain",
+   "m": 932.5,
+   "at": [
+    125.2638,
+    38.50015
+   ]
+  },
+  {
+   "name": "Suyang Mountain",
+   "m": 923.0,
+   "at": [
+    125.70565,
+    38.10463
+   ]
+  },
+  {
+   "name": "Chugŏbong",
+   "m": 878.5,
+   "at": [
+    125.69724,
+    38.08707
+   ]
+  },
+  {
+   "name": null,
+   "m": 844.5,
+   "at": [
+    125.29487,
+    38.51653
+   ]
+  },
+  {
+   "name": null,
+   "m": 830.0,
+   "at": [
+    125.3098,
+    38.52755
+   ]
+  },
+  {
+   "name": null,
+   "m": 783.5,
+   "at": [
+    125.33452,
+    38.51882
+   ]
+  },
+  {
+   "name": null,
+   "m": 774.0,
+   "at": [
+    125.71458,
+    38.12112
+   ]
+  },
+  {
+   "name": null,
+   "m": 767.5,
+   "at": [
+    125.27032,
+    38.48188
+   ]
+  },
+  {
+   "name": null,
+   "m": 767.0,
+   "at": [
+    125.27873,
+    38.47019
+   ]
+  },
+  {
+   "name": null,
+   "m": 727.5,
+   "at": [
+    125.76007,
+    38.271
+   ]
+  }
+ ],
+ "extent_km": [
+  115.2,
+  156.5
+ ],
+ "bounds": [
+  124.6529,
+  37.6733,
+  126.4419,
+  38.7093
+ ],
+ "neighbors": [
+  [
+   "kp-nampo",
+   "Nampo",
+   "kp"
+  ],
+  [
+   "kp-northhwanghae",
+   "North Hwanghae",
+   "kp"
+  ]
+ ],
+ "sample": {
+  "name": "Guwolsan Mountain",
+  "at": [
+   125.2638,
+   38.50015
+  ]
+ }
+}

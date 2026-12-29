@@ -1,0 +1,183 @@
+{
+ "code": "kp-kangwon",
+ "name": "Kangwon",
+ "wikidata": "Q41416",
+ "capital": [
+  "Wonsan"
+ ],
+ "area_km2": 11163.9,
+ "population": 1477582,
+ "population_year": "2008",
+ "density_km2": 132.35,
+ "subdivisions": [
+  [
+   "county, city, special city",
+   [
+    "Anbyon",
+    "Changdo",
+    "Cholwon",
+    "Chonnae",
+    "Hoeyang",
+    "Ichon",
+    "Kimhwa",
+    "Kosan",
+    "Kosong",
+    "Kumgang",
+    "Munchon City",
+    "Phangyo",
+    "Phyonggang",
+    "Popdong",
+    "Sepho",
+    "Thongchon",
+    "Wonsan City"
+   ]
+  ]
+ ],
+ "mean_m": 472.3,
+ "high": {
+  "m": 1625.5,
+  "at": [
+   128.10513,
+   38.65635
+  ],
+  "name": "Mount Kumgang"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 7022.0,
+  "trails": 553.1,
+  "tracks": 1456.4,
+  "streams": 6619.5,
+  "rail": 370.6
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 125,
+ "summits": [
+  {
+   "name": "Mount Kumgang",
+   "m": 1625.5,
+   "at": [
+    128.10513,
+    38.65635
+   ]
+  },
+  {
+   "name": null,
+   "m": 1592.0,
+   "at": [
+    128.09278,
+    38.6585
+   ]
+  },
+  {
+   "name": null,
+   "m": 1591.5,
+   "at": [
+    128.1508,
+    38.64107
+   ]
+  },
+  {
+   "name": null,
+   "m": 1580.0,
+   "at": [
+    128.13415,
+    38.63906
+   ]
+  },
+  {
+   "name": "매봉산",
+   "m": 1569.0,
+   "at": [
+    127.14726,
+    38.98683
+   ]
+  },
+  {
+   "name": null,
+   "m": 1563.5,
+   "at": [
+    127.14847,
+    38.97202
+   ]
+  },
+  {
+   "name": "Chail Peak",
+   "m": 1521.0,
+   "at": [
+    128.1199,
+    38.60741
+   ]
+  },
+  {
+   "name": "Mount Chuae",
+   "m": 1520.0,
+   "at": [
+    127.27893,
+    38.83509
+   ]
+  },
+  {
+   "name": null,
+   "m": 1507.5,
+   "at": [
+    128.11715,
+    38.59439
+   ]
+  },
+  {
+   "name": null,
+   "m": 1481.0,
+   "at": [
+    128.1659,
+    38.63517
+   ]
+  }
+ ],
+ "extent_km": [
+  139.2,
+  146.3
+ ],
+ "bounds": [
+  126.678,
+  38.162,
+  128.3638,
+  39.4142
+ ],
+ "neighbors": [
+  [
+   "kp-northhwanghae",
+   "North Hwanghae",
+   "kp"
+  ],
+  [
+   "kp-southhamgyong",
+   "South Hamgyong",
+   "kp"
+  ],
+  [
+   "kp-southpyongan",
+   "South Pyongan",
+   "kp"
+  ],
+  [
+   "kr-42",
+   "Gangwon",
+   "kr"
+  ],
+  [
+   "kr-41",
+   "Gyeonggi",
+   "kr"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Kumgang",
+  "at": [
+   128.10513,
+   38.65635
+  ]
+ }
+}

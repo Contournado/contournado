@@ -1,0 +1,172 @@
+{
+ "code": "kp-northhamgyong",
+ "name": "North Hamgyong",
+ "wikidata": "Q109361",
+ "capital": [
+  "Chongjin"
+ ],
+ "area_km2": 16827.2,
+ "population": 2327362,
+ "population_year": "2008",
+ "density_km2": 138.31,
+ "subdivisions": [
+  [
+   "county, city, special city",
+   [
+    "Chongjin City",
+    "Hoeryong City",
+    "Hwadae",
+    "Kilju",
+    "Kim Chaek City",
+    "Kyonghung",
+    "Kyongsong",
+    "Kyongwon",
+    "Musan",
+    "Myongchon",
+    "Myonggan",
+    "Onsong",
+    "Orang",
+    "Puryong",
+    "Rason City",
+    "Yonsa"
+   ]
+  ]
+ ],
+ "mean_m": 599.3,
+ "high": {
+  "m": 2531.5,
+  "at": [
+   129.23947,
+   41.70579
+  ],
+  "name": "Kwanmo Peak"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 8378.7,
+  "trails": 297.1,
+  "tracks": 1878.0,
+  "streams": 5376.2,
+  "rail": 1047.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 14,
+ "summits": [
+  {
+   "name": "Kwanmo Peak",
+   "m": 2531.5,
+   "at": [
+    129.23947,
+    41.70579
+   ]
+  },
+  {
+   "name": null,
+   "m": 2468.0,
+   "at": [
+    129.19021,
+    41.7268
+   ]
+  },
+  {
+   "name": null,
+   "m": 2434.5,
+   "at": [
+    129.1969,
+    41.74665
+   ]
+  },
+  {
+   "name": null,
+   "m": 2433.5,
+   "at": [
+    129.26007,
+    41.72001
+   ]
+  },
+  {
+   "name": null,
+   "m": 2422.0,
+   "at": [
+    129.21304,
+    41.70374
+   ]
+  },
+  {
+   "name": null,
+   "m": 2388.5,
+   "at": [
+    129.19398,
+    41.68887
+   ]
+  },
+  {
+   "name": null,
+   "m": 2361.0,
+   "at": [
+    129.27569,
+    41.72065
+   ]
+  },
+  {
+   "name": null,
+   "m": 2360.5,
+   "at": [
+    129.18712,
+    41.69938
+   ]
+  },
+  {
+   "name": null,
+   "m": 2330.0,
+   "at": [
+    129.22299,
+    41.65656
+   ]
+  },
+  {
+   "name": null,
+   "m": 2329.0,
+   "at": [
+    129.15124,
+    41.61088
+   ]
+  }
+ ],
+ "extent_km": [
+  271.8,
+  155.1
+ ],
+ "bounds": [
+  128.8066,
+  40.5677,
+  130.6749,
+  43.0116
+ ],
+ "neighbors": [
+  [
+   "kp-ryanggang",
+   "Ryanggang",
+   "kp"
+  ],
+  [
+   "kp-southhamgyong",
+   "South Hamgyong",
+   "kp"
+  ],
+  [
+   "ru-pri",
+   "Primorsky Krai",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Kwanmo Peak",
+  "at": [
+   129.23947,
+   41.70579
+  ]
+ }
+}

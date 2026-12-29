@@ -1,0 +1,192 @@
+{
+ "code": "kp-northhwanghae",
+ "name": "North Hwanghae",
+ "wikidata": "Q109342",
+ "capital": [
+  "Sariwon"
+ ],
+ "area_km2": 10379.5,
+ "population": 2113672,
+ "population_year": "2008",
+ "density_km2": 203.64,
+ "subdivisions": [
+  [
+   "county, city, special city",
+   [
+    "Hwangju",
+    "Jangphung",
+    "Junghwa",
+    "Kaesong City",
+    "Kangnam",
+    "Koksan",
+    "Kumchon",
+    "Phyongsan",
+    "Pongsan",
+    "Rinsan",
+    "Sangwon",
+    "Sariwon City",
+    "Sinkye",
+    "Sinphyong",
+    "Sohung",
+    "Songrim City",
+    "Suan",
+    "Thosan",
+    "Unpha",
+    "Yonsan",
+    "Yonthan"
+   ]
+  ]
+ ],
+ "mean_m": 198.3,
+ "high": {
+  "m": 1481.5,
+  "at": [
+   126.74781,
+   39.12799
+  ],
+  "name": "하람산"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 11074.2,
+  "trails": 397.0,
+  "tracks": 1871.8,
+  "streams": 5394.2,
+  "rail": 350.9
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 63,
+ "summits": [
+  {
+   "name": "하람산",
+   "m": 1481.5,
+   "at": [
+    126.74781,
+    39.12799
+   ]
+  },
+  {
+   "name": null,
+   "m": 1343.5,
+   "at": [
+    127.00118,
+    38.93704
+   ]
+  },
+  {
+   "name": "대각산",
+   "m": 1269.5,
+   "at": [
+    126.58078,
+    38.83202
+   ]
+  },
+  {
+   "name": null,
+   "m": 1253.0,
+   "at": [
+    126.71966,
+    39.13798
+   ]
+  },
+  {
+   "name": null,
+   "m": 1237.0,
+   "at": [
+    126.65803,
+    38.96468
+   ]
+  },
+  {
+   "name": null,
+   "m": 1221.0,
+   "at": [
+    127.012,
+    38.94933
+   ]
+  },
+  {
+   "name": null,
+   "m": 1208.0,
+   "at": [
+    126.98693,
+    39.02512
+   ]
+  },
+  {
+   "name": null,
+   "m": 1182.5,
+   "at": [
+    126.8884,
+    38.97895
+   ]
+  },
+  {
+   "name": null,
+   "m": 1177.0,
+   "at": [
+    126.71159,
+    39.04911
+   ]
+  },
+  {
+   "name": null,
+   "m": 1172.0,
+   "at": [
+    126.94058,
+    38.90699
+   ]
+  }
+ ],
+ "extent_km": [
+  156.0,
+  130.7
+ ],
+ "bounds": [
+  125.5203,
+  37.7683,
+  127.0197,
+  39.1714
+ ],
+ "neighbors": [
+  [
+   "kp-kangwon",
+   "Kangwon",
+   "kp"
+  ],
+  [
+   "kp-nampo",
+   "Nampo",
+   "kp"
+  ],
+  [
+   "kp-pyongyang",
+   "Pyongyang",
+   "kp"
+  ],
+  [
+   "kp-southhwanghae",
+   "South Hwanghae",
+   "kp"
+  ],
+  [
+   "kp-southpyongan",
+   "South Pyongan",
+   "kp"
+  ],
+  [
+   "kr-41",
+   "Gyeonggi",
+   "kr"
+  ]
+ ],
+ "sample": {
+  "name": "대각산",
+  "at": [
+   126.58078,
+   38.83202
+  ]
+ }
+}

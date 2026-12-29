@@ -1,0 +1,185 @@
+{
+ "code": "kp-southhamgyong",
+ "name": "South Hamgyong",
+ "wikidata": "Q109368",
+ "capital": [
+  "Hamhung"
+ ],
+ "area_km2": 18683.0,
+ "population": 3066013,
+ "population_year": "2008",
+ "density_km2": 164.11,
+ "subdivisions": [
+  [
+   "county, city, special city",
+   [
+    "Hamhung City",
+    "Hamju",
+    "Hochon",
+    "Hongwon",
+    "Jangjin",
+    "Jongphyong",
+    "Kowon",
+    "Kumho",
+    "Kumya",
+    "Pujon",
+    "Pukchong",
+    "Rakwon",
+    "Riwon",
+    "Sinhung",
+    "Sinpho City",
+    "Sudong",
+    "Tanchon City",
+    "Toksong",
+    "Yodok",
+    "Yonggwang"
+   ]
+  ]
+ ],
+ "mean_m": 736.1,
+ "high": {
+  "m": 2406.0,
+  "at": [
+   127.69881,
+   41.00211
+  ]
+ },
+ "low": {
+  "m": -23.5
+ },
+ "km": {
+  "roads": 11038.9,
+  "trails": 775.3,
+  "tracks": 1800.2,
+  "streams": 7232.0,
+  "rail": 899.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 2406.0,
+   "at": [
+    127.69881,
+    41.00211
+   ]
+  },
+  {
+   "name": null,
+   "m": 2317.0,
+   "at": [
+    127.37832,
+    40.77814
+   ]
+  },
+  {
+   "name": null,
+   "m": 2311.5,
+   "at": [
+    127.78842,
+    40.5929
+   ]
+  },
+  {
+   "name": null,
+   "m": 2308.5,
+   "at": [
+    127.68285,
+    40.6958
+   ]
+  },
+  {
+   "name": "두류산",
+   "m": 2301.5,
+   "at": [
+    128.77959,
+    41.16527
+   ]
+  },
+  {
+   "name": null,
+   "m": 2291.0,
+   "at": [
+    127.73915,
+    41.00328
+   ]
+  },
+  {
+   "name": null,
+   "m": 2289.5,
+   "at": [
+    127.67135,
+    40.70543
+   ]
+  },
+  {
+   "name": null,
+   "m": 2280.0,
+   "at": [
+    127.35223,
+    40.77163
+   ]
+  },
+  {
+   "name": null,
+   "m": 2260.0,
+   "at": [
+    127.64543,
+    40.74497
+   ]
+  },
+  {
+   "name": null,
+   "m": 2257.0,
+   "at": [
+    127.69795,
+    40.69267
+   ]
+  }
+ ],
+ "extent_km": [
+  219.5,
+  212.4
+ ],
+ "bounds": [
+  126.6697,
+  39.2043,
+  129.168,
+  41.1783
+ ],
+ "neighbors": [
+  [
+   "kp-jagang",
+   "Jagang",
+   "kp"
+  ],
+  [
+   "kp-kangwon",
+   "Kangwon",
+   "kp"
+  ],
+  [
+   "kp-northhamgyong",
+   "North Hamgyong",
+   "kp"
+  ],
+  [
+   "kp-ryanggang",
+   "Ryanggang",
+   "kp"
+  ],
+  [
+   "kp-southpyongan",
+   "South Pyongan",
+   "kp"
+  ]
+ ],
+ "sample": {
+  "name": "Hamhung",
+  "at": [
+   127.48861,
+   39.96556
+  ]
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "code": "kp-northpyongan",
+ "name": "North Pyongan",
+ "wikidata": "Q109348",
+ "capital": [
+  "Sinuiju"
+ ],
+ "area_km2": 12441.0,
+ "population": 2728662,
+ "population_year": "2008",
+ "density_km2": 219.33,
+ "subdivisions": [
+  [
+   "county, city, special city",
+   [
+    "Changsong",
+    "Cholsan",
+    "Chonma",
+    "Hyangsan",
+    "Jongju City",
+    "Kujang",
+    "Kusong City",
+    "Kwaksan",
+    "Nyongbyon",
+    "Pakchon",
+    "Phihyon",
+    "Pyokdong",
+    "Ryongchon",
+    "Sakju",
+    "Sindo",
+    "Sinuiju City",
+    "Sonchon",
+    "Taegwan",
+    "Thaechon",
+    "Tongchang",
+    "Tongrim",
+    "Uiju",
+    "Unjon",
+    "Unsan",
+    "Yomju"
+   ]
+  ]
+ ],
+ "mean_m": 232.7,
+ "high": {
+  "m": 1897.0,
+  "at": [
+   126.33359,
+   40.01886
+  ],
+  "name": "Piro Peak"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 10091.9,
+  "trails": 414.1,
+  "tracks": 867.6,
+  "streams": 7035.0,
+  "rail": 677.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 37,
+ "summits": [
+  {
+   "name": "Piro Peak",
+   "m": 1897.0,
+   "at": [
+    126.33359,
+    40.01886
+   ]
+  },
+  {
+   "name": null,
+   "m": 1668.5,
+   "at": [
+    126.35264,
+    40.01058
+   ]
+  },
+  {
+   "name": null,
+   "m": 1581.5,
+   "at": [
+    126.28879,
+    39.96389
+   ]
+  },
+  {
+   "name": null,
+   "m": 1516.0,
+   "at": [
+    126.2711,
+    39.96613
+   ]
+  },
+  {
+   "name": null,
+   "m": 1463.5,
+   "at": [
+    125.34516,
+    40.46294
+   ]
+  },
+  {
+   "name": null,
+   "m": 1388.5,
+   "at": [
+    126.25394,
+    39.96942
+   ]
+  },
+  {
+   "name": "Popwang Peak",
+   "m": 1370.5,
+   "at": [
+    126.25772,
+    40.03688
+   ]
+  },
+  {
+   "name": null,
+   "m": 1359.0,
+   "at": [
+    126.23248,
+    39.9635
+   ]
+  },
+  {
+   "name": "Kama Peak",
+   "m": 1281.5,
+   "at": [
+    126.33737,
+    39.95415
+   ]
+  },
+  {
+   "name": null,
+   "m": 1244.0,
+   "at": [
+    125.69947,
+    40.27408
+   ]
+  }
+ ],
+ "extent_km": [
+  139.4,
+  186.0
+ ],
+ "bounds": [
+  124.1886,
+  39.4026,
+  126.3711,
+  40.6565
+ ],
+ "neighbors": [
+  [
+   "kp-jagang",
+   "Jagang",
+   "kp"
+  ],
+  [
+   "kp-southpyongan",
+   "South Pyongan",
+   "kp"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   126.2711,
+   39.96613
+  ]
+ }
+}

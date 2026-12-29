@@ -1,0 +1,196 @@
+{
+ "code": "kp-southpyongan",
+ "name": "South Pyongan",
+ "wikidata": "Q109380",
+ "capital": [
+  "Pyongsong"
+ ],
+ "area_km2": 11305.3,
+ "population": 4051696,
+ "population_year": "2008",
+ "density_km2": 358.39,
+ "subdivisions": [
+  [
+   "county, city, special city",
+   [
+    "Anju City",
+    "Chongnam",
+    "Hoechang",
+    "Jungsan",
+    "Kaechon City",
+    "Maengsan",
+    "Mundok",
+    "Nyongwon",
+    "Pukchang",
+    "Pyongsong City",
+    "Pyongwon",
+    "Sinyang",
+    "Songchon",
+    "Sukchon",
+    "Sunchon City",
+    "Taedong",
+    "Taehung",
+    "Tokchon City",
+    "Tukjang",
+    "Unsan",
+    "Yangdok"
+   ]
+  ]
+ ],
+ "mean_m": 428.0,
+ "high": {
+  "m": 2123.5,
+  "at": [
+   127.05337,
+   40.31049
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 11161.5,
+  "trails": 2962.4,
+  "tracks": 2616.0,
+  "streams": 7068.5,
+  "rail": 663.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 23,
+ "summits": [
+  {
+   "name": null,
+   "m": 2123.5,
+   "at": [
+    127.05337,
+    40.31049
+   ]
+  },
+  {
+   "name": null,
+   "m": 2095.5,
+   "at": [
+    127.07551,
+    40.29962
+   ]
+  },
+  {
+   "name": null,
+   "m": 2019.5,
+   "at": [
+    127.10401,
+    40.18431
+   ]
+  },
+  {
+   "name": null,
+   "m": 2008.5,
+   "at": [
+    126.80377,
+    40.18916
+   ]
+  },
+  {
+   "name": null,
+   "m": 1990.0,
+   "at": [
+    127.11156,
+    40.17356
+   ]
+  },
+  {
+   "name": null,
+   "m": 1982.0,
+   "at": [
+    127.03294,
+    40.32802
+   ]
+  },
+  {
+   "name": null,
+   "m": 1969.0,
+   "at": [
+    127.09697,
+    40.16385
+   ]
+  },
+  {
+   "name": null,
+   "m": 1943.0,
+   "at": [
+    126.87947,
+    40.27919
+   ]
+  },
+  {
+   "name": null,
+   "m": 1930.5,
+   "at": [
+    127.14211,
+    40.17828
+   ]
+  },
+  {
+   "name": null,
+   "m": 1928.5,
+   "at": [
+    126.84102,
+    40.25575
+   ]
+  }
+ ],
+ "extent_km": [
+  159.0,
+  168.7
+ ],
+ "bounds": [
+  125.2107,
+  38.9078,
+  127.1786,
+  40.3375
+ ],
+ "neighbors": [
+  [
+   "kp-jagang",
+   "Jagang",
+   "kp"
+  ],
+  [
+   "kp-kangwon",
+   "Kangwon",
+   "kp"
+  ],
+  [
+   "kp-nampo",
+   "Nampo",
+   "kp"
+  ],
+  [
+   "kp-northhwanghae",
+   "North Hwanghae",
+   "kp"
+  ],
+  [
+   "kp-northpyongan",
+   "North Pyongan",
+   "kp"
+  ],
+  [
+   "kp-pyongyang",
+   "Pyongyang",
+   "kp"
+  ],
+  [
+   "kp-southhamgyong",
+   "South Hamgyong",
+   "kp"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   127.05337,
+   40.31049
+  ]
+ }
+}

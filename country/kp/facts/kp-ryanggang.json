@@ -1,0 +1,169 @@
+{
+ "code": "kp-ryanggang",
+ "name": "Ryanggang",
+ "wikidata": "Q110171",
+ "capital": [
+  "Hyesan"
+ ],
+ "area_km2": 13892.1,
+ "population": 719269,
+ "population_year": "2008",
+ "density_km2": 51.78,
+ "subdivisions": [
+  [
+   "county, city, special city",
+   [
+    "Hyesan City",
+    "Kabsan",
+    "Kim Hyong Gwon",
+    "Kim Hyong Jik",
+    "Kim Jong Suk",
+    "Paekam",
+    "Phungso",
+    "Pochon",
+    "Samjiyon",
+    "Samsu",
+    "Taehongdan",
+    "Unhung"
+   ]
+  ]
+ ],
+ "mean_m": 1342.0,
+ "high": {
+  "m": 2744.0,
+  "at": [
+   128.07956,
+   41.99285
+  ],
+  "name": "Mount Paektu",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 371.0
+ },
+ "km": {
+  "roads": 5775.3,
+  "trails": 112.2,
+  "tracks": 903.8,
+  "streams": 2893.1,
+  "rail": 591.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 30,
+ "summits": [
+  {
+   "name": "Mount Paektu",
+   "m": 2744.0,
+   "at": [
+    128.07956,
+    41.99285
+   ]
+  },
+  {
+   "name": null,
+   "m": 2520.0,
+   "at": [
+    127.74859,
+    40.71064
+   ]
+  },
+  {
+   "name": null,
+   "m": 2515.0,
+   "at": [
+    127.76267,
+    40.70673
+   ]
+  },
+  {
+   "name": null,
+   "m": 2510.0,
+   "at": [
+    127.73898,
+    40.70139
+   ]
+  },
+  {
+   "name": null,
+   "m": 2505.0,
+   "at": [
+    127.70431,
+    40.70074
+   ]
+  },
+  {
+   "name": "두운봉",
+   "m": 2483.5,
+   "at": [
+    127.70225,
+    41.00146
+   ]
+  },
+  {
+   "name": null,
+   "m": 2473.5,
+   "at": [
+    127.76164,
+    40.81633
+   ]
+  },
+  {
+   "name": null,
+   "m": 2470.0,
+   "at": [
+    127.72611,
+    40.69645
+   ]
+  },
+  {
+   "name": null,
+   "m": 2456.5,
+   "at": [
+    127.77057,
+    40.99007
+   ]
+  },
+  {
+   "name": "Mount Nampotae",
+   "m": 2423.0,
+   "at": [
+    128.4088,
+    41.73615
+   ]
+  }
+ ],
+ "extent_km": [
+  187.4,
+  179.7
+ ],
+ "bounds": [
+  126.9111,
+  40.4139,
+  129.058,
+  42.0995
+ ],
+ "neighbors": [
+  [
+   "kp-jagang",
+   "Jagang",
+   "kp"
+  ],
+  [
+   "kp-northhamgyong",
+   "North Hamgyong",
+   "kp"
+  ],
+  [
+   "kp-southhamgyong",
+   "South Hamgyong",
+   "kp"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   127.76164,
+   40.81633
+  ]
+ }
+}
