@@ -118,6 +118,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [nz](nz/) | New Zealand | 18 districts | 4.7 GB | [nz-v1](https://github.com/Contournado/contournado/releases/tag/nz-v1) | https://contournado.com/country/nz/ |
 | [ni](ni/) | Nicaragua | 13 districts | 1.5 GB | [ni-v1](https://github.com/Contournado/contournado/releases/tag/ni-v1) | https://contournado.com/country/ni/ |
 | [nu](nu/) | Niue | the whole country | 1 MB | [nu-v1](https://github.com/Contournado/contournado/releases/tag/nu-v1) | https://contournado.com/country/nu/ |
+| [kp](kp/) | North Korea | 12 districts | 2.2 GB | [kp-v1](https://github.com/Contournado/contournado/releases/tag/kp-v1) | https://contournado.com/country/kp/ |
 | [mk](mk/) | North Macedonia | the whole country | 335 MB | [mk-v1](https://github.com/Contournado/contournado/releases/tag/mk-v1) | https://contournado.com/country/mk/ |
 | [xc](xc/) | Northern Cyprus | the whole country | 32 MB | [xc-v1](https://github.com/Contournado/contournado/releases/tag/xc-v1) | https://contournado.com/country/xc/ |
 | [no](no/) | Norway | 12 districts | 7.1 GB | [no-v1](https://github.com/Contournado/contournado/releases/tag/no-v1) | https://contournado.com/country/no/ |
