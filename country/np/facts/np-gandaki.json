@@ -1,0 +1,160 @@
+{
+ "code": "np-gandaki",
+ "name": "Gandaki",
+ "area_km2": 21977.2,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Baglung",
+    "Gorkha",
+    "Kaski",
+    "Lamjung",
+    "Manang",
+    "Mustang",
+    "Myagdi",
+    "Nawalparasi",
+    "Parbat",
+    "Synagja",
+    "Tanahu"
+   ]
+  ]
+ ],
+ "mean_m": 2911.4,
+ "high": {
+  "m": 8133.0,
+  "at": [
+   83.48948,
+   28.69789
+  ],
+  "name": "Dhaulagiri"
+ },
+ "low": {
+  "m": 107.0
+ },
+ "km": {
+  "roads": 14793.3,
+  "trails": 13362.8,
+  "tracks": 6054.1,
+  "streams": 10157.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 168,
+ "summits": [
+  {
+   "name": "Dhaulagiri",
+   "m": 8133.0,
+   "at": [
+    83.48948,
+    28.69789
+   ]
+  },
+  {
+   "name": "Manaslu",
+   "m": 8041.0,
+   "at": [
+    84.55928,
+    28.55067
+   ]
+  },
+  {
+   "name": "Annapurna Middle Peak",
+   "m": 7956.0,
+   "at": [
+    83.82697,
+    28.5962
+   ]
+  },
+  {
+   "name": "Annapurna II",
+   "m": 7883.0,
+   "at": [
+    84.12154,
+    28.53499
+   ]
+  },
+  {
+   "name": "Himalchuli",
+   "m": 7855.0,
+   "at": [
+    84.6391,
+    28.43676
+   ]
+  },
+  {
+   "name": "Ngadi Chuli",
+   "m": 7782.5,
+   "at": [
+    84.56649,
+    28.50407
+   ]
+  },
+  {
+   "name": null,
+   "m": 7711.0,
+   "at": [
+    83.38855,
+    28.76307
+   ]
+  },
+  {
+   "name": null,
+   "m": 7675.0,
+   "at": [
+    83.37773,
+    28.75404
+   ]
+  },
+  {
+   "name": "Dhaulagiri IV",
+   "m": 7615.0,
+   "at": [
+    83.31473,
+    28.73597
+   ]
+  },
+  {
+   "name": null,
+   "m": 7546.5,
+   "at": [
+    83.36091,
+    28.73402
+   ]
+  }
+ ],
+ "extent_km": [
+  210.6,
+  227.3
+ ],
+ "bounds": [
+  82.8774,
+  27.4378,
+  85.198,
+  29.3314
+ ],
+ "neighbors": [
+  [
+   "np-bagmati",
+   "Bagmati",
+   "np"
+  ],
+  [
+   "np-karnali",
+   "Karnali",
+   "np"
+  ],
+  [
+   "np-lumbini",
+   "Lumbini",
+   "np"
+  ]
+ ],
+ "sample": {
+  "name": "Dhaulagiri",
+  "at": [
+   83.48948,
+   28.69789
+  ]
+ }
+}

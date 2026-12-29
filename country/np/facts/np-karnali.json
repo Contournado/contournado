@@ -1,0 +1,165 @@
+{
+ "code": "np-karnali",
+ "name": "Karnali",
+ "wikidata": "Q25104017",
+ "capital": [
+  "Birendranagar"
+ ],
+ "area_km2": 30719.7,
+ "population": 1688412,
+ "population_year": "2021",
+ "density_km2": 54.96,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Dolpa",
+    "Humla",
+    "Jajarkot",
+    "Jumla",
+    "Kalikot",
+    "Mugu",
+    "Rukum_W",
+    "Salyan",
+    "Surkhet"
+   ]
+  ]
+ ],
+ "mean_m": 3379.5,
+ "high": {
+  "m": 7736.5,
+  "at": [
+   83.38769,
+   28.76337
+  ],
+  "name": "Dhaulagiri II"
+ },
+ "low": {
+  "m": 205.0
+ },
+ "km": {
+  "roads": 7188.3,
+  "trails": 21760.9,
+  "tracks": 2690.1,
+  "streams": 15187.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 79,
+ "summits": [
+  {
+   "name": "Dhaulagiri II",
+   "m": 7736.5,
+   "at": [
+    83.38769,
+    28.76337
+   ]
+  },
+  {
+   "name": "Dhaulagiri III",
+   "m": 7695.0,
+   "at": [
+    83.37722,
+    28.75434
+   ]
+  },
+  {
+   "name": null,
+   "m": 7617.0,
+   "at": [
+    83.31456,
+    28.73612
+   ]
+  },
+  {
+   "name": "Dhaulagiri V",
+   "m": 7559.0,
+   "at": [
+    83.36091,
+    28.73447
+   ]
+  },
+  {
+   "name": null,
+   "m": 7386.0,
+   "at": [
+    83.21809,
+    28.73522
+   ]
+  },
+  {
+   "name": null,
+   "m": 7365.0,
+   "at": [
+    83.22856,
+    28.74305
+   ]
+  },
+  {
+   "name": "Putha Hiunchuli",
+   "m": 7218.5,
+   "at": [
+    83.14616,
+    28.74847
+   ]
+  },
+  {
+   "name": null,
+   "m": 7087.0,
+   "at": [
+    83.27662,
+    28.72227
+   ]
+  },
+  {
+   "name": "Saipal",
+   "m": 7013.0,
+   "at": [
+    81.49461,
+    29.88939
+   ]
+  },
+  {
+   "name": "Kaya Chuli",
+   "m": 6928.0,
+   "at": [
+    83.23886,
+    28.7739
+   ]
+  }
+ ],
+ "extent_km": [
+  255.3,
+  262.1
+ ],
+ "bounds": [
+  80.9811,
+  28.1511,
+  83.6804,
+  30.4473
+ ],
+ "neighbors": [
+  [
+   "np-gandaki",
+   "Gandaki",
+   "np"
+  ],
+  [
+   "np-lumbini",
+   "Lumbini",
+   "np"
+  ],
+  [
+   "np-sudurpaschim",
+   "Sudurpaschim",
+   "np"
+  ]
+ ],
+ "sample": {
+  "name": "Birendranagar",
+  "at": [
+   81.63333,
+   28.6
+  ]
+ }
+}

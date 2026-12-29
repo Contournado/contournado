@@ -1,0 +1,173 @@
+{
+ "code": "np-biratnagar",
+ "name": "Biratnagar",
+ "area_km2": 26061.3,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Bhojpur",
+    "Dhankuta",
+    "Ilam",
+    "Jhapa",
+    "Khotang",
+    "Morang",
+    "Okhaldhunga",
+    "Panchthar",
+    "Sankhuwasabha",
+    "Solukhumbu",
+    "Sunsari",
+    "Taplejung",
+    "Terhathum",
+    "Udayapur"
+   ]
+  ]
+ ],
+ "mean_m": 1946.5,
+ "high": {
+  "m": 8711.5,
+  "at": [
+   86.92494,
+   27.98796
+  ],
+  "name": "Everest South Peak"
+ },
+ "low": {
+  "m": 58.5
+ },
+ "km": {
+  "roads": 26520.2,
+  "trails": 19205.0,
+  "tracks": 10815.1,
+  "streams": 17245.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 177,
+ "summits": [
+  {
+   "name": "Everest South Peak",
+   "m": 8711.5,
+   "at": [
+    86.92494,
+    27.98796
+   ]
+  },
+  {
+   "name": "Kangchenjunga",
+   "m": 8557.5,
+   "at": [
+    88.14752,
+    27.70275
+   ]
+  },
+  {
+   "name": null,
+   "m": 8460.5,
+   "at": [
+    88.15421,
+    27.69135
+   ]
+  },
+  {
+   "name": "Lhotse",
+   "m": 8413.0,
+   "at": [
+    86.9325,
+    27.96188
+   ]
+  },
+  {
+   "name": "Lhotse Shar",
+   "m": 8176.5,
+   "at": [
+    86.94366,
+    27.95869
+   ]
+  },
+  {
+   "name": null,
+   "m": 8087.5,
+   "at": [
+    86.66333,
+    28.09764
+   ]
+  },
+  {
+   "name": null,
+   "m": 8081.0,
+   "at": [
+    87.08751,
+    27.89014
+   ]
+  },
+  {
+   "name": null,
+   "m": 7925.0,
+   "at": [
+    86.74453,
+    28.0981
+   ]
+  },
+  {
+   "name": "Ngozumpa Kang Ⅰ",
+   "m": 7836.0,
+   "at": [
+    86.68307,
+    28.10537
+   ]
+  },
+  {
+   "name": "Kangbachen",
+   "m": 7826.0,
+   "at": [
+    88.10889,
+    27.71567
+   ]
+  }
+ ],
+ "extent_km": [
+  196.3,
+  202.5
+ ],
+ "bounds": [
+  86.1559,
+  26.3478,
+  88.2017,
+  28.1131
+ ],
+ "neighbors": [
+  [
+   "np-bagmati",
+   "Bagmati",
+   "np"
+  ],
+  [
+   "np-janakpur",
+   "Janakpur",
+   "np"
+  ],
+  [
+   "in-br",
+   "Bihar",
+   "in"
+  ],
+  [
+   "in-sk",
+   "Sikkim",
+   "in"
+  ],
+  [
+   "in-wb",
+   "West Bengal",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": "Everest South Peak",
+  "at": [
+   86.92494,
+   27.98796
+  ]
+ }
+}

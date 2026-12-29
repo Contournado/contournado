@@ -1,0 +1,180 @@
+{
+ "code": "mm-05",
+ "name": "Tanitharyi",
+ "wikidata": "Q843954",
+ "capital": [
+  "Dawei"
+ ],
+ "also": "Tanintharyi Region",
+ "area_km2": 41091.3,
+ "population": 1380567,
+ "population_year": "2024",
+ "density_km2": 33.6,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Dawei",
+    "Kawthoung",
+    "Myeik"
+   ]
+  ]
+ ],
+ "mean_m": 237.9,
+ "high": {
+  "m": 2044.0,
+  "at": [
+   98.80494,
+   13.46667
+  ],
+  "name": "Myin mo let kat Taung"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 8231.5,
+  "trails": 587.9,
+  "tracks": 8203.4,
+  "streams": 5893.1,
+  "rail": 141.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 450,
+ "summits": [
+  {
+   "name": "Myin mo let kat Taung",
+   "m": 2044.0,
+   "at": [
+    98.80494,
+    13.46667
+   ]
+  },
+  {
+   "name": null,
+   "m": 1900.0,
+   "at": [
+    98.81644,
+    13.44914
+   ]
+  },
+  {
+   "name": null,
+   "m": 1868.5,
+   "at": [
+    98.78074,
+    13.47168
+   ]
+  },
+  {
+   "name": "Tro tri Taung",
+   "m": 1698.5,
+   "at": [
+    98.81936,
+    13.50507
+   ]
+  },
+  {
+   "name": "Chi mun taung",
+   "m": 1594.0,
+   "at": [
+    98.81524,
+    13.40974
+   ]
+  },
+  {
+   "name": null,
+   "m": 1575.0,
+   "at": [
+    98.47913,
+    13.93248
+   ]
+  },
+  {
+   "name": "Nwa la bo Taung",
+   "m": 1560.0,
+   "at": [
+    98.49715,
+    13.89199
+   ]
+  },
+  {
+   "name": null,
+   "m": 1549.0,
+   "at": [
+    98.70847,
+    13.95997
+   ]
+  },
+  {
+   "name": null,
+   "m": 1529.5,
+   "at": [
+    98.42368,
+    14.01128
+   ]
+  },
+  {
+   "name": null,
+   "m": 1509.5,
+   "at": [
+    99.18895,
+    12.8805
+   ]
+  }
+ ],
+ "extent_km": [
+  604.2,
+  242.6
+ ],
+ "bounds": [
+  97.4344,
+  9.6713,
+  99.6653,
+  15.1049
+ ],
+ "neighbors": [
+  [
+   "mm-15",
+   "Mon",
+   "mm"
+  ],
+  [
+   "th-86",
+   "Chumphon Province",
+   "th"
+  ],
+  [
+   "th-71",
+   "Kanchanaburi Province",
+   "th"
+  ],
+  [
+   "th-76",
+   "Phetchaburi Province",
+   "th"
+  ],
+  [
+   "th-77",
+   "Prachuap Khiri Khan Province",
+   "th"
+  ],
+  [
+   "th-85",
+   "Ranong Province",
+   "th"
+  ],
+  [
+   "th-70",
+   "Ratchaburi Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Myin mo let kat Taung",
+  "at": [
+   98.80494,
+   13.46667
+  ]
+ }
+}

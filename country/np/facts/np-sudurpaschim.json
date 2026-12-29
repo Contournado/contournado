@@ -1,0 +1,163 @@
+{
+ "code": "np-sudurpaschim",
+ "name": "Sudurpaschim",
+ "area_km2": 19744.2,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Achham",
+    "Baijura",
+    "Baitadi",
+    "Bajhang",
+    "Dadeidhura",
+    "Darchula",
+    "Doti",
+    "Kailali",
+    "Kanchanpur"
+   ]
+  ]
+ ],
+ "mean_m": 1899.0,
+ "high": {
+  "m": 7075.5,
+  "at": [
+   80.92984,
+   30.00586
+  ],
+  "name": "Api"
+ },
+ "low": {
+  "m": 138.0
+ },
+ "km": {
+  "roads": 12154.5,
+  "trails": 16020.7,
+  "tracks": 3423.6,
+  "streams": 12362.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 26,
+ "summits": [
+  {
+   "name": "Api",
+   "m": 7075.5,
+   "at": [
+    80.92984,
+    30.00586
+   ]
+  },
+  {
+   "name": null,
+   "m": 7013.0,
+   "at": [
+    81.49461,
+    29.88924
+   ]
+  },
+  {
+   "name": null,
+   "m": 6913.5,
+   "at": [
+    81.50577,
+    29.8946
+   ]
+  },
+  {
+   "name": "Bobaye",
+   "m": 6799.0,
+   "at": [
+    81.01893,
+    29.95738
+   ]
+  },
+  {
+   "name": null,
+   "m": 6753.5,
+   "at": [
+    81.44551,
+    29.89862
+   ]
+  },
+  {
+   "name": "Nampa",
+   "m": 6735.0,
+   "at": [
+    80.99473,
+    30.00467
+   ]
+  },
+  {
+   "name": "Jethi Bahurani",
+   "m": 6681.0,
+   "at": [
+    81.04056,
+    29.8815
+   ]
+  },
+  {
+   "name": null,
+   "m": 6675.5,
+   "at": [
+    81.10494,
+    30.04494
+   ]
+  },
+  {
+   "name": null,
+   "m": 6622.0,
+   "at": [
+    81.01533,
+    29.98118
+   ]
+  },
+  {
+   "name": null,
+   "m": 6619.0,
+   "at": [
+    81.08811,
+    30.05416
+   ]
+  }
+ ],
+ "extent_km": [
+  206.0,
+  169.8
+ ],
+ "bounds": [
+  80.0586,
+  28.3945,
+  81.8082,
+  30.2467
+ ],
+ "neighbors": [
+  [
+   "np-karnali",
+   "Karnali",
+   "np"
+  ],
+  [
+   "np-lumbini",
+   "Lumbini",
+   "np"
+  ],
+  [
+   "in-up",
+   "Uttar Pradesh",
+   "in"
+  ],
+  [
+   "in-uk",
+   "Uttarakhand",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": "Api",
+  "at": [
+   80.92984,
+   30.00586
+  ]
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "code": "np-bagmati",
+ "name": "Bagmati",
+ "wikidata": "Q25104015",
+ "capital": [
+  "Hetauda"
+ ],
+ "area_km2": 20296.7,
+ "population": 6116866,
+ "population_year": "2021",
+ "density_km2": 301.37,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Bhaktapur",
+    "Chitawan",
+    "Dhading",
+    "Dolakha",
+    "Kabherepalanchok",
+    "Kathmandu",
+    "Lalitpur",
+    "Makawanpur",
+    "Nuwakot",
+    "Ramechhap",
+    "Rasuwa",
+    "Sindhuli",
+    "Sindhupalchok"
+   ]
+  ]
+ ],
+ "mean_m": 1715.6,
+ "high": {
+  "m": 7214.0,
+  "at": [
+   85.51698,
+   28.25668
+  ],
+  "name": "Langtang Lirung"
+ },
+ "low": {
+  "m": 111.0
+ },
+ "km": {
+  "roads": 27458.4,
+  "trails": 21417.6,
+  "tracks": 7884.3,
+  "streams": 15407.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 122,
+ "summits": [
+  {
+   "name": "Langtang Lirung",
+   "m": 7214.0,
+   "at": [
+    85.51698,
+    28.25668
+   ]
+  },
+  {
+   "name": "Langtang Ri",
+   "m": 7126.5,
+   "at": [
+    85.68418,
+    28.38226
+   ]
+  },
+  {
+   "name": null,
+   "m": 7052.5,
+   "at": [
+    85.07873,
+    28.3448
+   ]
+  },
+  {
+   "name": null,
+   "m": 7025.0,
+   "at": [
+    85.71164,
+    28.38604
+   ]
+  },
+  {
+   "name": "Fuqu Peak",
+   "m": 7021.0,
+   "at": [
+    85.72366,
+    28.3729
+   ]
+  },
+  {
+   "name": null,
+   "m": 6953.0,
+   "at": [
+    85.12198,
+    28.33573
+   ]
+  },
+  {
+   "name": "Luri Himal",
+   "m": 6918.0,
+   "at": [
+    85.49809,
+    28.26001
+   ]
+  },
+  {
+   "name": "Gauri Sankar South",
+   "m": 6907.5,
+   "at": [
+    86.33666,
+    27.95611
+   ]
+  },
+  {
+   "name": "Loenpo Gang",
+   "m": 6902.5,
+   "at": [
+    85.80073,
+    28.19648
+   ]
+  },
+  {
+   "name": null,
+   "m": 6844.0,
+   "at": [
+    86.57269,
+    27.75472
+   ]
+  }
+ ],
+ "extent_km": [
+  163.1,
+  261.7
+ ],
+ "bounds": [
+  83.9188,
+  26.9191,
+  86.5728,
+  28.3863
+ ],
+ "neighbors": [
+  [
+   "np-biratnagar",
+   "Biratnagar",
+   "np"
+  ],
+  [
+   "np-gandaki",
+   "Gandaki",
+   "np"
+  ],
+  [
+   "np-janakpur",
+   "Janakpur",
+   "np"
+  ],
+  [
+   "in-br",
+   "Bihar",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": "Langtang Lirung",
+  "at": [
+   85.51698,
+   28.25668
+  ]
+ }
+}
