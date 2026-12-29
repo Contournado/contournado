@@ -1,0 +1,161 @@
+{
+ "code": "in-sk",
+ "name": "Sikkim",
+ "wikidata": "Q1505",
+ "capital": [
+  "Gangtok"
+ ],
+ "area_km2": 7106.0,
+ "population": 657876,
+ "population_year": "2011",
+ "density_km2": 92.58,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "East District",
+    "North District",
+    "South District",
+    "West District"
+   ]
+  ]
+ ],
+ "mean_m": 3456.8,
+ "high": {
+  "m": 8586.0,
+  "at": [
+   88.14752,
+   27.70275
+  ],
+  "name": "Kanchenjunga",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 219.0
+ },
+ "km": {
+  "roads": 5773.5,
+  "trails": 863.3,
+  "tracks": 389.5,
+  "streams": 2442.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 80,
+ "summits": [
+  {
+   "name": "Kanchenjunga",
+   "m": 8586.0,
+   "at": [
+    88.14752,
+    27.70275
+   ]
+  },
+  {
+   "name": "Kangchenjunga South",
+   "m": 8460.5,
+   "at": [
+    88.15421,
+    27.69135
+   ]
+  },
+  {
+   "name": "Jongsong Peak",
+   "m": 7452.5,
+   "at": [
+    88.13498,
+    27.88164
+   ]
+  },
+  {
+   "name": null,
+   "m": 7311.0,
+   "at": [
+    88.13104,
+    27.65471
+   ]
+  },
+  {
+   "name": null,
+   "m": 7308.0,
+   "at": [
+    88.11902,
+    27.6284
+   ]
+  },
+  {
+   "name": null,
+   "m": 7244.0,
+   "at": [
+    88.15902,
+    27.74044
+   ]
+  },
+  {
+   "name": null,
+   "m": 7121.0,
+   "at": [
+    88.19695,
+    27.79238
+   ]
+  },
+  {
+   "name": "Nepal Peak",
+   "m": 7105.0,
+   "at": [
+    88.18374,
+    27.77674
+   ]
+  },
+  {
+   "name": "Pauhunri",
+   "m": 7064.0,
+   "at": [
+    88.8424,
+    27.95293
+   ]
+  },
+  {
+   "name": null,
+   "m": 7014.5,
+   "at": [
+    88.17344,
+    27.82032
+   ]
+  }
+ ],
+ "extent_km": [
+  116.7,
+  89.4
+ ],
+ "bounds": [
+  88.0136,
+  27.0794,
+  88.9201,
+  28.1289
+ ],
+ "neighbors": [
+  [
+   "in-wb",
+   "West Bengal",
+   "in"
+  ],
+  [
+   "np-biratnagar",
+   "Biratnagar",
+   "np"
+  ],
+  [
+   "bt-14",
+   "Samtse",
+   "bt"
+  ]
+ ],
+ "sample": {
+  "name": "Gangtok",
+  "at": [
+   88.62,
+   27.33
+  ]
+ }
+}

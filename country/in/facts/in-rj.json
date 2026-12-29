@@ -1,0 +1,209 @@
+{
+ "code": "in-rj",
+ "name": "Rajasthan",
+ "wikidata": "Q1437",
+ "capital": [
+  "Jaipur"
+ ],
+ "area_km2": 342168.0,
+ "population": 68548437,
+ "population_year": "2011",
+ "density_km2": 200.34,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Ajmer",
+    "Alwar",
+    "Banswara",
+    "Baran",
+    "Barmer",
+    "Bharatpur",
+    "Bhilwara",
+    "Bikaner",
+    "Bundi",
+    "Chittaurgarh",
+    "Churu",
+    "Dausa",
+    "Dhaulpur",
+    "Dungarpur",
+    "Ganganagar",
+    "Hanumangarh",
+    "Jaipur",
+    "Jaisalmer",
+    "Jalor",
+    "Jhalawar",
+    "Jhunjhunun",
+    "Jodhpur",
+    "Karauli",
+    "Kota",
+    "Nagaur",
+    "Pali",
+    "Pratapgarh",
+    "Rajsamand",
+    "Sawai Madhopur",
+    "Sikar",
+    "Sirohi",
+    "Tonk",
+    "Udaipur"
+   ]
+  ]
+ ],
+ "mean_m": 279.4,
+ "high": {
+  "m": 1709.5,
+  "at": [
+   72.77696,
+   24.65005
+  ],
+  "name": "Guru Shikhar, Abu"
+ },
+ "low": {
+  "m": 7.0
+ },
+ "km": {
+  "roads": 289552.5,
+  "trails": 1079.0,
+  "tracks": 35823.3,
+  "streams": 30599.0,
+  "rail": 8914.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": "Guru Shikhar, Abu",
+   "m": 1709.5,
+   "at": [
+    72.77696,
+    24.65005
+   ]
+  },
+  {
+   "name": null,
+   "m": 1633.0,
+   "at": [
+    72.80803,
+    24.68438
+   ]
+  },
+  {
+   "name": null,
+   "m": 1630.0,
+   "at": [
+    72.79653,
+    24.67751
+   ]
+  },
+  {
+   "name": null,
+   "m": 1582.5,
+   "at": [
+    72.8221,
+    24.68516
+   ]
+  },
+  {
+   "name": null,
+   "m": 1419.0,
+   "at": [
+    72.72323,
+    24.62431
+   ]
+  },
+  {
+   "name": null,
+   "m": 1418.5,
+   "at": [
+    72.74503,
+    24.62275
+   ]
+  },
+  {
+   "name": null,
+   "m": 1418.0,
+   "at": [
+    72.76563,
+    24.6162
+   ]
+  },
+  {
+   "name": null,
+   "m": 1415.0,
+   "at": [
+    72.70778,
+    24.60621
+   ]
+  },
+  {
+   "name": null,
+   "m": 1386.5,
+   "at": [
+    72.69782,
+    24.57639
+   ]
+  },
+  {
+   "name": null,
+   "m": 1376.0,
+   "at": [
+    72.74795,
+    24.59247
+   ]
+  }
+ ],
+ "extent_km": [
+  793.6,
+  874.5
+ ],
+ "bounds": [
+  69.4842,
+  23.0612,
+  78.2723,
+  30.1981
+ ],
+ "neighbors": [
+  [
+   "in-gj",
+   "Gujarat",
+   "in"
+  ],
+  [
+   "in-hr",
+   "Haryana",
+   "in"
+  ],
+  [
+   "in-mp",
+   "Madhya Pradesh",
+   "in"
+  ],
+  [
+   "in-pb",
+   "Punjab",
+   "in"
+  ],
+  [
+   "in-up",
+   "Uttar Pradesh",
+   "in"
+  ],
+  [
+   "pk-pb",
+   "Punjab",
+   "pk"
+  ],
+  [
+   "pk-sd",
+   "Sindh",
+   "pk"
+  ]
+ ],
+ "sample": {
+  "name": "Guru Shikhar, Abu",
+  "at": [
+   72.77696,
+   24.65005
+  ]
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "code": "in-tr",
+ "name": "Tripura",
+ "wikidata": "Q1363",
+ "capital": [
+  "Agartala"
+ ],
+ "area_km2": 10402.2,
+ "population": 3673917,
+ "population_year": "2011",
+ "density_km2": 353.19,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Dhalai",
+    "Gomati",
+    "Khowai",
+    "North Tripura",
+    "Sipahijula",
+    "South Tripura",
+    "Unokoti",
+    "West Tripura"
+   ]
+  ]
+ ],
+ "mean_m": 88.0,
+ "high": {
+  "m": 899.0,
+  "at": [
+   92.26172,
+   23.82531
+  ]
+ },
+ "low": {
+  "m": 4.5
+ },
+ "km": {
+  "roads": 9308.4,
+  "trails": 36.4,
+  "tracks": 215.3,
+  "streams": 1088.0,
+  "rail": 271.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 899.0,
+   "at": [
+    92.26172,
+    23.82531
+   ]
+  },
+  {
+   "name": null,
+   "m": 842.0,
+   "at": [
+    92.26756,
+    23.87995
+   ]
+  },
+  {
+   "name": null,
+   "m": 834.5,
+   "at": [
+    92.27031,
+    23.89
+   ]
+  },
+  {
+   "name": null,
+   "m": 825.5,
+   "at": [
+    92.26241,
+    23.84871
+   ]
+  },
+  {
+   "name": null,
+   "m": 802.5,
+   "at": [
+    92.26378,
+    23.86676
+   ]
+  },
+  {
+   "name": null,
+   "m": 787.0,
+   "at": [
+    92.15684,
+    23.81369
+   ]
+  },
+  {
+   "name": null,
+   "m": 778.0,
+   "at": [
+    92.27117,
+    23.91353
+   ]
+  },
+  {
+   "name": null,
+   "m": 772.5,
+   "at": [
+    92.26619,
+    23.75745
+   ]
+  },
+  {
+   "name": null,
+   "m": 735.5,
+   "at": [
+    92.26687,
+    23.76924
+   ]
+  },
+  {
+   "name": null,
+   "m": 716.5,
+   "at": [
+    92.15753,
+    23.83599
+   ]
+  }
+ ],
+ "extent_km": [
+  176.6,
+  120.5
+ ],
+ "bounds": [
+  91.1497,
+  22.9392,
+  92.332,
+  24.5276
+ ],
+ "neighbors": [
+  [
+   "in-as",
+   "Assam",
+   "in"
+  ],
+  [
+   "in-ma",
+   "Mizoram",
+   "in"
+  ],
+  [
+   "bd-b",
+   "Chittagong",
+   "bd"
+  ],
+  [
+   "bd-g",
+   "Sylhet",
+   "bd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   92.15684,
+   23.81369
+  ]
+ }
+}

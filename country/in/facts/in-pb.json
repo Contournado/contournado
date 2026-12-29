@@ -1,0 +1,193 @@
+{
+ "code": "in-pb",
+ "name": "Punjab",
+ "wikidata": "Q22424",
+ "capital": [
+  "Chandigarh"
+ ],
+ "capital_outside": true,
+ "area_km2": 50353.7,
+ "population": 27743338,
+ "population_year": "2011",
+ "density_km2": 550.97,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Amritsar",
+    "Barnala",
+    "Bathinda",
+    "Faridkot",
+    "Fatehgarh Sahib",
+    "Fazilka",
+    "Firozpur",
+    "Gurdaspur",
+    "Hoshiarpur",
+    "Jalandhar",
+    "Kapurthala",
+    "Ludhiana",
+    "Mansa",
+    "Moga",
+    "Muktsar",
+    "Pathankot",
+    "Patiala",
+    "Rupnagar",
+    "Sahibzada Ajit Singh Nagar",
+    "Sangrur",
+    "Shahid Bhagat Singh Nagar",
+    "Tarn Taran"
+   ]
+  ]
+ ],
+ "mean_m": 240.1,
+ "high": {
+  "m": 1011.5,
+  "at": [
+   76.60295,
+   31.25705
+  ]
+ },
+ "low": {
+  "m": 169.5
+ },
+ "km": {
+  "roads": 130709.3,
+  "trails": 349.0,
+  "tracks": 19416.1,
+  "streams": 9213.2,
+  "rail": 2942.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1011.5,
+   "at": [
+    76.60295,
+    31.25705
+   ]
+  },
+  {
+   "name": null,
+   "m": 983.0,
+   "at": [
+    76.58355,
+    31.27598
+   ]
+  },
+  {
+   "name": null,
+   "m": 972.0,
+   "at": [
+    75.90446,
+    32.44162
+   ]
+  },
+  {
+   "name": null,
+   "m": 960.5,
+   "at": [
+    76.5923,
+    31.26835
+   ]
+  },
+  {
+   "name": null,
+   "m": 952.5,
+   "at": [
+    75.92145,
+    32.40974
+   ]
+  },
+  {
+   "name": null,
+   "m": 952.0,
+   "at": [
+    75.88746,
+    32.46118
+   ]
+  },
+  {
+   "name": null,
+   "m": 930.5,
+   "at": [
+    75.91939,
+    32.42452
+   ]
+  },
+  {
+   "name": null,
+   "m": 924.0,
+   "at": [
+    75.87321,
+    32.47233
+   ]
+  },
+  {
+   "name": null,
+   "m": 898.5,
+   "at": [
+    75.86034,
+    32.48218
+   ]
+  },
+  {
+   "name": null,
+   "m": 851.5,
+   "at": [
+    75.84729,
+    32.4968
+   ]
+  }
+ ],
+ "extent_km": [
+  330.3,
+  291.9
+ ],
+ "bounds": [
+  73.8798,
+  29.5421,
+  76.9394,
+  32.5128
+ ],
+ "neighbors": [
+  [
+   "in-ch",
+   "Chandigarh",
+   "in"
+  ],
+  [
+   "in-hr",
+   "Haryana",
+   "in"
+  ],
+  [
+   "in-hp",
+   "Himachal Pradesh",
+   "in"
+  ],
+  [
+   "in-jk",
+   "Jammu & Kashmir",
+   "in"
+  ],
+  [
+   "in-rj",
+   "Rajasthan",
+   "in"
+  ],
+  [
+   "pk-pb",
+   "Punjab",
+   "pk"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   76.60295,
+   31.25705
+  ]
+ }
+}

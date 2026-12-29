@@ -1,0 +1,172 @@
+{
+ "code": "in-ml",
+ "name": "Meghalaya",
+ "wikidata": "Q1195",
+ "capital": [
+  "Shillong"
+ ],
+ "area_km2": 22414.4,
+ "population": 3211000,
+ "population_year": "2014",
+ "density_km2": 143.26,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "East Garo Hills",
+    "East Jaintia Hills",
+    "East Khasi Hills",
+    "North Garo Hills",
+    "Ribhoi",
+    "South Garo Hills",
+    "South West Garo Hills",
+    "South West Khasi Hills",
+    "West Garo Hills",
+    "West Jaintia Hills",
+    "West Khasi Hills"
+   ]
+  ]
+ ],
+ "mean_m": 671.8,
+ "high": {
+  "m": 1960.0,
+  "at": [
+   91.84957,
+   25.53074
+  ],
+  "name": "Shillong"
+ },
+ "low": {
+  "m": 5.0
+ },
+ "km": {
+  "roads": 12370.1,
+  "trails": 248.6,
+  "tracks": 939.0,
+  "streams": 4650.1,
+  "rail": 6.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": "Shillong",
+   "m": 1960.0,
+   "at": [
+    91.84957,
+    25.53074
+   ]
+  },
+  {
+   "name": null,
+   "m": 1959.0,
+   "at": [
+    91.88184,
+    25.54453
+   ]
+  },
+  {
+   "name": null,
+   "m": 1952.5,
+   "at": [
+    91.86193,
+    25.54066
+   ]
+  },
+  {
+   "name": null,
+   "m": 1944.5,
+   "at": [
+    91.79463,
+    25.41839
+   ]
+  },
+  {
+   "name": null,
+   "m": 1920.5,
+   "at": [
+    91.45423,
+    25.5405
+   ]
+  },
+  {
+   "name": null,
+   "m": 1914.5,
+   "at": [
+    91.77558,
+    25.4156
+   ]
+  },
+  {
+   "name": "Rableng Hill",
+   "m": 1909.5,
+   "at": [
+    91.92304,
+    25.47326
+   ]
+  },
+  {
+   "name": null,
+   "m": 1898.5,
+   "at": [
+    91.84218,
+    25.50766
+   ]
+  },
+  {
+   "name": null,
+   "m": 1893.0,
+   "at": [
+    91.82605,
+    25.42924
+   ]
+  },
+  {
+   "name": null,
+   "m": 1888.5,
+   "at": [
+    91.79103,
+    25.44366
+   ]
+  }
+ ],
+ "extent_km": [
+  121.2,
+  300.1
+ ],
+ "bounds": [
+  89.814,
+  25.0292,
+  92.8028,
+  26.1195
+ ],
+ "neighbors": [
+  [
+   "in-as",
+   "Assam",
+   "in"
+  ],
+  [
+   "bd-h",
+   "Mymensingh",
+   "bd"
+  ],
+  [
+   "bd-f",
+   "Rangpur",
+   "bd"
+  ],
+  [
+   "bd-g",
+   "Sylhet",
+   "bd"
+  ]
+ ],
+ "sample": {
+  "name": "Shillong",
+  "at": [
+   91.84957,
+   25.53074
+  ]
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "code": "in-ma",
+ "name": "Mizoram",
+ "wikidata": "Q1502",
+ "capital": [
+  "Aizawl"
+ ],
+ "area_km2": 21094.4,
+ "population": 1097206,
+ "population_year": "2011",
+ "density_km2": 52.01,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Aizawl",
+    "Champhai",
+    "Hnahthial",
+    "Khawzawl",
+    "Kolasib",
+    "Lawngtlai",
+    "Lunglei",
+    "Mamit",
+    "Saiha",
+    "Saitual",
+    "Serchhip"
+   ]
+  ]
+ ],
+ "mean_m": 611.5,
+ "high": {
+  "m": 2155.0,
+  "at": [
+   93.03849,
+   22.6312
+  ],
+  "name": "Phawngpui Peak"
+ },
+ "low": {
+  "m": 21.0
+ },
+ "km": {
+  "roads": 12273.3,
+  "trails": 1756.1,
+  "tracks": 1720.8,
+  "streams": 6652.1,
+  "rail": 52.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": "Phawngpui Peak",
+   "m": 2155.0,
+   "at": [
+    93.03849,
+    22.6312
+   ]
+  },
+  {
+   "name": null,
+   "m": 2136.0,
+   "at": [
+    93.25444,
+    23.83928
+   ]
+  },
+  {
+   "name": null,
+   "m": 2034.5,
+   "at": [
+    93.04553,
+    22.67413
+   ]
+  },
+  {
+   "name": null,
+   "m": 2018.5,
+   "at": [
+    93.12741,
+    22.33586
+   ]
+  },
+  {
+   "name": null,
+   "m": 1998.0,
+   "at": [
+    93.25238,
+    23.78385
+   ]
+  },
+  {
+   "name": null,
+   "m": 1995.5,
+   "at": [
+    93.28088,
+    23.95778
+   ]
+  },
+  {
+   "name": null,
+   "m": 1978.0,
+   "at": [
+    93.3207,
+    23.24884
+   ]
+  },
+  {
+   "name": null,
+   "m": 1971.5,
+   "at": [
+    93.26062,
+    23.8597
+   ]
+  },
+  {
+   "name": null,
+   "m": 1935.5,
+   "at": [
+    93.28637,
+    23.04079
+   ]
+  },
+  {
+   "name": null,
+   "m": 1932.5,
+   "at": [
+    93.10596,
+    22.29378
+   ]
+  }
+ ],
+ "extent_km": [
+  286.9,
+  120.6
+ ],
+ "bounds": [
+  92.257,
+  21.9412,
+  93.4362,
+  24.5212
+ ],
+ "neighbors": [
+  [
+   "in-as",
+   "Assam",
+   "in"
+  ],
+  [
+   "in-mn",
+   "Manipur",
+   "in"
+  ],
+  [
+   "in-tr",
+   "Tripura",
+   "in"
+  ],
+  [
+   "bd-b",
+   "Chittagong",
+   "bd"
+  ],
+  [
+   "mm-01",
+   "Saigang",
+   "mm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   93.25444,
+   23.83928
+  ]
+ }
+}

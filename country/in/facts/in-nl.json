@@ -1,0 +1,171 @@
+{
+ "code": "in-nl",
+ "name": "Nagaland",
+ "wikidata": "Q1599",
+ "capital": [
+  "Kohima"
+ ],
+ "area_km2": 16575.5,
+ "population": 1978502,
+ "population_year": "2011",
+ "density_km2": 119.36,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Dimapur",
+    "Kiphire",
+    "Kohima",
+    "Longleng",
+    "Mokokchung",
+    "Mon",
+    "Peren",
+    "Phek",
+    "Tuensang",
+    "Wokha",
+    "Zunheboto"
+   ]
+  ]
+ ],
+ "mean_m": 997.0,
+ "high": {
+  "m": 3831.0,
+  "at": [
+   95.03715,
+   25.73998
+  ]
+ },
+ "low": {
+  "m": 99.5
+ },
+ "km": {
+  "roads": 10091.1,
+  "trails": 346.3,
+  "tracks": 735.4,
+  "streams": 3939.8,
+  "rail": 22.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 22,
+ "summits": [
+  {
+   "name": null,
+   "m": 3831.0,
+   "at": [
+    95.03715,
+    25.73998
+   ]
+  },
+  {
+   "name": null,
+   "m": 3466.0,
+   "at": [
+    95.14461,
+    26.0129
+   ]
+  },
+  {
+   "name": null,
+   "m": 3427.0,
+   "at": [
+    95.07697,
+    25.94562
+   ]
+  },
+  {
+   "name": null,
+   "m": 3415.5,
+   "at": [
+    95.04436,
+    25.77245
+   ]
+  },
+  {
+   "name": null,
+   "m": 3391.0,
+   "at": [
+    95.18495,
+    26.07412
+   ]
+  },
+  {
+   "name": null,
+   "m": 3375.0,
+   "at": [
+    95.13173,
+    25.995
+   ]
+  },
+  {
+   "name": null,
+   "m": 3119.5,
+   "at": [
+    94.992,
+    25.72019
+   ]
+  },
+  {
+   "name": null,
+   "m": 3062.5,
+   "at": [
+    95.01191,
+    25.89822
+   ]
+  },
+  {
+   "name": "Mol Len",
+   "m": 3059.5,
+   "at": [
+    94.75133,
+    25.49418
+   ]
+  },
+  {
+   "name": null,
+   "m": 3048.0,
+   "at": [
+    95.15954,
+    26.03048
+   ]
+  }
+ ],
+ "extent_km": [
+  204.3,
+  191.5
+ ],
+ "bounds": [
+  93.3266,
+  25.1986,
+  95.2425,
+  27.036
+ ],
+ "neighbors": [
+  [
+   "in-ar",
+   "Arunachal Pradesh",
+   "in"
+  ],
+  [
+   "in-as",
+   "Assam",
+   "in"
+  ],
+  [
+   "in-mn",
+   "Manipur",
+   "in"
+  ],
+  [
+   "mm-01",
+   "Saigang",
+   "mm"
+  ]
+ ],
+ "sample": {
+  "name": "Kohima",
+  "at": [
+   94.11944,
+   25.66667
+  ]
+ }
+}

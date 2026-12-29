@@ -1,0 +1,191 @@
+{
+ "code": "in-od",
+ "name": "Odisha",
+ "wikidata": "Q22048",
+ "capital": [
+  "Bhubaneswar"
+ ],
+ "area_km2": 155608.5,
+ "population": 41974218,
+ "population_year": "2011",
+ "density_km2": 269.74,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Anugul",
+    "Balangir",
+    "Baleshwar",
+    "Bargarh",
+    "Baudh",
+    "Bhadrak",
+    "Cuttack",
+    "Debagarh",
+    "Dhenkanal",
+    "Gajapati",
+    "Ganjam",
+    "Jagatsinghapur",
+    "Jajapur",
+    "Jharsuguda",
+    "Kalahandi",
+    "Kandhamal",
+    "Kendrapara",
+    "Kendujhar",
+    "Khordha",
+    "Koraput",
+    "Malkangiri",
+    "Mayurbhanj",
+    "Nabarangapur",
+    "Nayagarh",
+    "Nuapada",
+    "Puri",
+    "Rayagada",
+    "Sambalpur",
+    "Subarnapur",
+    "Sundargarh"
+   ]
+  ]
+ ],
+ "mean_m": 303.3,
+ "high": {
+  "m": 1664.0,
+  "at": [
+   82.98205,
+   18.67511
+  ],
+  "name": "Devmali"
+ },
+ "low": {
+  "m": -8.0
+ },
+ "km": {
+  "roads": 96879.9,
+  "trails": 911.3,
+  "tracks": 4787.1,
+  "streams": 29306.4,
+  "rail": 5159.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 101,
+ "summits": [
+  {
+   "name": "Devmali",
+   "m": 1664.0,
+   "at": [
+    82.98205,
+    18.67511
+   ]
+  },
+  {
+   "name": null,
+   "m": 1617.5,
+   "at": [
+    82.89159,
+    18.39093
+   ]
+  },
+  {
+   "name": null,
+   "m": 1586.5,
+   "at": [
+    82.99905,
+    18.61834
+   ]
+  },
+  {
+   "name": null,
+   "m": 1580.0,
+   "at": [
+    82.95527,
+    18.67771
+   ]
+  },
+  {
+   "name": null,
+   "m": 1543.5,
+   "at": [
+    83.04111,
+    18.76176
+   ]
+  },
+  {
+   "name": null,
+   "m": 1519.5,
+   "at": [
+    83.06462,
+    18.78614
+   ]
+  },
+  {
+   "name": null,
+   "m": 1510.5,
+   "at": [
+    83.42065,
+    19.57491
+   ]
+  },
+  {
+   "name": null,
+   "m": 1508.0,
+   "at": [
+    83.03407,
+    18.71674
+   ]
+  },
+  {
+   "name": null,
+   "m": 1500.0,
+   "at": [
+    84.34711,
+    19.01384
+   ]
+  },
+  {
+   "name": null,
+   "m": 1498.0,
+   "at": [
+    82.98274,
+    18.73771
+   ]
+  }
+ ],
+ "extent_km": [
+  528.8,
+  637.1
+ ],
+ "bounds": [
+  81.3884,
+  17.8125,
+  87.4862,
+  22.5675
+ ],
+ "neighbors": [
+  [
+   "in-ap",
+   "Andhra Pradesh",
+   "in"
+  ],
+  [
+   "in-cg",
+   "Chhattisgarh",
+   "in"
+  ],
+  [
+   "in-jh",
+   "Jharkhand",
+   "in"
+  ],
+  [
+   "in-wb",
+   "West Bengal",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   83.42065,
+   19.57491
+  ]
+ }
+}

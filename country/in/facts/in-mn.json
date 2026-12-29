@@ -1,0 +1,177 @@
+{
+ "code": "in-mn",
+ "name": "Manipur",
+ "wikidata": "Q1193",
+ "capital": [
+  "Imphal"
+ ],
+ "area_km2": 22321.4,
+ "population": 2855794,
+ "population_year": "2011",
+ "density_km2": 127.94,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Bishnupur",
+    "Chandel",
+    "Churachandpur",
+    "Imphal East",
+    "Imphal West",
+    "Jiribam",
+    "Kakching",
+    "Kamjong",
+    "Kangpokpi",
+    "Noney",
+    "Pherzawl",
+    "Senapati",
+    "Tamenglong",
+    "Tengnoupal",
+    "Thoubal",
+    "Ukhrul"
+   ]
+  ]
+ ],
+ "mean_m": 984.4,
+ "high": {
+  "m": 2986.0,
+  "at": [
+   94.08494,
+   25.5309
+  ],
+  "name": "Tenipu"
+ },
+ "low": {
+  "m": 16.0
+ },
+ "km": {
+  "roads": 13345.0,
+  "trails": 173.2,
+  "tracks": 1047.3,
+  "streams": 5528.1,
+  "rail": 55.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 71,
+ "summits": [
+  {
+   "name": "Tenipu",
+   "m": 2986.0,
+   "at": [
+    94.08494,
+    25.5309
+   ]
+  },
+  {
+   "name": null,
+   "m": 2844.5,
+   "at": [
+    94.0367,
+    25.51525
+   ]
+  },
+  {
+   "name": null,
+   "m": 2844.5,
+   "at": [
+    94.05644,
+    25.52222
+   ]
+  },
+  {
+   "name": "Laikot",
+   "m": 2836.5,
+   "at": [
+    93.89972,
+    25.35682
+   ]
+  },
+  {
+   "name": null,
+   "m": 2825.0,
+   "at": [
+    94.62018,
+    25.18668
+   ]
+  },
+  {
+   "name": null,
+   "m": 2824.5,
+   "at": [
+    94.63529,
+    25.17131
+   ]
+  },
+  {
+   "name": null,
+   "m": 2819.0,
+   "at": [
+    93.88684,
+    25.33278
+   ]
+  },
+  {
+   "name": null,
+   "m": 2783.5,
+   "at": [
+    94.04769,
+    25.53353
+   ]
+  },
+  {
+   "name": null,
+   "m": 2776.0,
+   "at": [
+    93.89628,
+    25.37078
+   ]
+  },
+  {
+   "name": null,
+   "m": 2768.5,
+   "at": [
+    94.59683,
+    25.12795
+   ]
+  }
+ ],
+ "extent_km": [
+  206.7,
+  179.3
+ ],
+ "bounds": [
+  92.9705,
+  23.8329,
+  94.7447,
+  25.6918
+ ],
+ "neighbors": [
+  [
+   "in-as",
+   "Assam",
+   "in"
+  ],
+  [
+   "in-ma",
+   "Mizoram",
+   "in"
+  ],
+  [
+   "in-nl",
+   "Nagaland",
+   "in"
+  ],
+  [
+   "mm-01",
+   "Saigang",
+   "mm"
+  ]
+ ],
+ "sample": {
+  "name": "Laikot",
+  "at": [
+   93.89972,
+   25.35682
+  ]
+ }
+}
