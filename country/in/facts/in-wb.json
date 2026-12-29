@@ -1,0 +1,225 @@
+{
+ "code": "in-wb",
+ "name": "West Bengal",
+ "wikidata": "Q1356",
+ "capital": [
+  "Kolkata"
+ ],
+ "area_km2": 85197.1,
+ "population": 91276115,
+ "population_year": "2011",
+ "density_km2": 1071.35,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Alipurduar",
+    "Bankura",
+    "Barddhaman",
+    "Birbhum",
+    "Dakshin Dinajpur",
+    "Darjiling",
+    "Haora",
+    "Hugli",
+    "Jalpaiguri",
+    "Jhargram",
+    "Kalimpong",
+    "Koch Bihar",
+    "Kolkata",
+    "Maldah",
+    "Murshidabad",
+    "Nadia",
+    "North Twenty Four Parganas",
+    "Paschim Barddhaman",
+    "Paschim Medinipur",
+    "Purba Medinipur",
+    "Puruliya",
+    "South Twenty Four Parganas",
+    "Uttar Dinajpur"
+   ]
+  ]
+ ],
+ "mean_m": 87.0,
+ "high": {
+  "m": 3636.0,
+  "at": [
+   87.998,
+   27.10367
+  ],
+  "name": "Sandakpu",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -4.0
+ },
+ "km": {
+  "roads": 182938.7,
+  "trails": 2595.5,
+  "tracks": 6033.8,
+  "streams": 21934.4,
+  "rail": 7771.6
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": "Sandakpu",
+   "m": 3636.0,
+   "at": [
+    87.998,
+    27.10367
+   ]
+  },
+  {
+   "name": null,
+   "m": 3578.5,
+   "at": [
+    88.01482,
+    27.21151
+   ]
+  },
+  {
+   "name": null,
+   "m": 3537.0,
+   "at": [
+    88.01946,
+    27.17104
+   ]
+  },
+  {
+   "name": null,
+   "m": 3532.5,
+   "at": [
+    87.99096,
+    27.12094
+   ]
+  },
+  {
+   "name": null,
+   "m": 3447.5,
+   "at": [
+    88.01568,
+    27.19517
+   ]
+  },
+  {
+   "name": null,
+   "m": 3411.0,
+   "at": [
+    88.00916,
+    27.14325
+   ]
+  },
+  {
+   "name": null,
+   "m": 3319.0,
+   "at": [
+    88.02581,
+    27.08992
+   ]
+  },
+  {
+   "name": null,
+   "m": 3166.5,
+   "at": [
+    88.73923,
+    27.13515
+   ]
+  },
+  {
+   "name": "Tonglu",
+   "m": 3074.5,
+   "at": [
+    88.07748,
+    27.0355
+   ]
+  },
+  {
+   "name": null,
+   "m": 3053.5,
+   "at": [
+    88.04555,
+    27.03688
+   ]
+  }
+ ],
+ "extent_km": [
+  638.0,
+  411.2
+ ],
+ "bounds": [
+  85.8197,
+  21.4837,
+  89.8742,
+  27.2211
+ ],
+ "neighbors": [
+  [
+   "in-as",
+   "Assam",
+   "in"
+  ],
+  [
+   "in-br",
+   "Bihar",
+   "in"
+  ],
+  [
+   "in-jh",
+   "Jharkhand",
+   "in"
+  ],
+  [
+   "in-od",
+   "Odisha",
+   "in"
+  ],
+  [
+   "in-sk",
+   "Sikkim",
+   "in"
+  ],
+  [
+   "np-biratnagar",
+   "Biratnagar",
+   "np"
+  ],
+  [
+   "bt-12",
+   "Chukha",
+   "bt"
+  ],
+  [
+   "bd-d",
+   "Khulna",
+   "bd"
+  ],
+  [
+   "bd-e",
+   "Rajshani",
+   "bd"
+  ],
+  [
+   "bd-f",
+   "Rangpur",
+   "bd"
+  ],
+  [
+   "bt-14",
+   "Samtse",
+   "bt"
+  ],
+  [
+   "bt-31",
+   "Sarpang",
+   "bt"
+  ]
+ ],
+ "sample": {
+  "name": "Kolkata",
+  "at": [
+   88.37,
+   22.5675
+  ]
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "code": "in-uk",
+ "name": "Uttarakhand",
+ "wikidata": "Q1499",
+ "capital": [
+  "Gairsain",
+  "Dehradun"
+ ],
+ "area_km2": 53414.6,
+ "population": 10086292,
+ "population_year": "2011",
+ "density_km2": 188.83,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Almora",
+    "Bageshwar",
+    "Chamoli",
+    "Champawat",
+    "Dehradun",
+    "Garhwal",
+    "Hardwar",
+    "Nainital",
+    "Pithoragarh",
+    "Rudraprayag",
+    "Tehri Garhwal",
+    "Udham Singh Nagar",
+    "Uttarkashi"
+   ]
+  ]
+ ],
+ "mean_m": 2242.2,
+ "high": {
+  "m": 7816.0,
+  "at": [
+   79.97025,
+   30.37591
+  ],
+  "name": "Nanda Devi",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 187.0
+ },
+ "km": {
+  "roads": 50475.3,
+  "trails": 5155.7,
+  "tracks": 3806.7,
+  "streams": 21889.7,
+  "rail": 499.9
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 400,
+ "summits": [
+  {
+   "name": "Nanda Devi",
+   "m": 7816.0,
+   "at": [
+    79.97025,
+    30.37591
+   ]
+  },
+  {
+   "name": "Kamet",
+   "m": 7730.5,
+   "at": [
+    79.5914,
+    30.91997
+   ]
+  },
+  {
+   "name": "Nanda Devi East",
+   "m": 7421.0,
+   "at": [
+    79.99652,
+    30.3648
+   ]
+  },
+  {
+   "name": "Abi Gamin",
+   "m": 7321.0,
+   "at": [
+    79.60118,
+    30.93278
+   ]
+  },
+  {
+   "name": null,
+   "m": 7135.0,
+   "at": [
+    79.5684,
+    30.94971
+   ]
+  },
+  {
+   "name": "Trisul I",
+   "m": 7109.0,
+   "at": [
+    79.77731,
+    30.31324
+   ]
+  },
+  {
+   "name": "Mana Peak",
+   "m": 7106.0,
+   "at": [
+    79.6132,
+    30.88108
+   ]
+  },
+  {
+   "name": "Tirsuli",
+   "m": 7089.5,
+   "at": [
+    80.01987,
+    30.58243
+   ]
+  },
+  {
+   "name": "Chaukhamba I",
+   "m": 7072.5,
+   "at": [
+    79.2879,
+    30.75061
+   ]
+  },
+  {
+   "name": "Hardeol",
+   "m": 7056.5,
+   "at": [
+    80.01077,
+    30.56144
+   ]
+  }
+ ],
+ "extent_km": [
+  303.9,
+  334.5
+ ],
+ "bounds": [
+  77.5723,
+  28.7229,
+  81.0453,
+  31.4561
+ ],
+ "neighbors": [
+  [
+   "in-hp",
+   "Himachal Pradesh",
+   "in"
+  ],
+  [
+   "in-up",
+   "Uttar Pradesh",
+   "in"
+  ],
+  [
+   "np-sudurpaschim",
+   "Sudurpaschim",
+   "np"
+  ]
+ ],
+ "sample": {
+  "name": "Nanda Devi",
+  "at": [
+   79.97025,
+   30.37591
+  ]
+ }
+}
