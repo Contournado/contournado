@@ -122,6 +122,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [mk](mk/) | North Macedonia | the whole country | 335 MB | [mk-v1](https://github.com/Contournado/contournado/releases/tag/mk-v1) | https://contournado.com/country/mk/ |
 | [xc](xc/) | Northern Cyprus | the whole country | 32 MB | [xc-v1](https://github.com/Contournado/contournado/releases/tag/xc-v1) | https://contournado.com/country/xc/ |
 | [no](no/) | Norway | 12 districts | 7.1 GB | [no-v1](https://github.com/Contournado/contournado/releases/tag/no-v1) | https://contournado.com/country/no/ |
+| [om](om/) | Oman | 7 districts | 1.5 GB | [om-v1](https://github.com/Contournado/contournado/releases/tag/om-v1) | https://contournado.com/country/om/ |
 | [pw](pw/) | Palau | the whole country | 4 MB | [pw-v1](https://github.com/Contournado/contournado/releases/tag/pw-v1) | https://contournado.com/country/pw/ |
 | [pa](pa/) | Panama | 14 districts | 1.3 GB | [pa-v1](https://github.com/Contournado/contournado/releases/tag/pa-v1) | https://contournado.com/country/pa/ |
 | [pg](pg/) | Papua New Guinea | 23 districts | 4.7 GB | [pg-v1](https://github.com/Contournado/contournado/releases/tag/pg-v1) | https://contournado.com/country/pg/ |
