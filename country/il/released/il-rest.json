@@ -1,0 +1,73 @@
+{
+ "code": "il-rest",
+ "name": "Other parts of Israel",
+ "bounds": [
+  35.61635,
+  32.71563,
+  35.89491,
+  33.31114
+ ],
+ "made": "2026-12-29",
+ "files": [
+  {
+   "name": "il-rest-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 1986539,
+   "sha256": "b60addf96826a42ae84008156f050fe2ebde2c26e5ad0e064ef046690689407a"
+  },
+  {
+   "name": "il-rest-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 1963852,
+   "sha256": "ee68d0f34a3a435a2885dc598907a6bf5b851e48ace7e467b9f1b70190ecd871"
+  },
+  {
+   "name": "il-rest-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 19367052,
+   "sha256": "4964ccbd9cb904a7a939bc54852b115a5a84d7485061cf3e82d6f3d7e475664c"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "ASTER GDEM courtesy of METI and NASA processed by 4cast LTD using VTbuilder, 10 meter Digital Elevation Model (DEM) of Israel",
+   "license": "ASTER GDEM Public Domain",
+   "url": "https://www.jspacesystems.or.jp/ersdac/GDEM/E/",
+   "note": "10 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "geoBoundaries, Wikimedia, through geoBoundaries",
+   "license": "Public Domain",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ISR/ADM1/geoBoundaries-ISR-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
