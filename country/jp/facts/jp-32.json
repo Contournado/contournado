@@ -1,0 +1,176 @@
+{
+ "code": "jp-32",
+ "name": "Shimane",
+ "wikidata": "Q132751",
+ "capital": [
+  "Matsue"
+ ],
+ "area_km2": 6701.6,
+ "population": 664539,
+ "population_year": "2021",
+ "density_km2": 99.16,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Ama",
+    "Chibu",
+    "Goutsu",
+    "Hamada",
+    "Iinan",
+    "Izumo",
+    "Kawamoto",
+    "Masuda",
+    "Matsue",
+    "Misato",
+    "Nishinoshima",
+    "Okinoshima",
+    "Okuizumo",
+    "Ooda",
+    "Oonan",
+    "Tsuwano",
+    "Unnan",
+    "Yasugi",
+    "Yoshika"
+   ]
+  ]
+ ],
+ "mean_m": 293.4,
+ "high": {
+  "m": 1346.0,
+  "at": [
+   132.12956,
+   34.59542
+  ],
+  "name": "Mount Osorakan",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -4.0
+ },
+ "km": {
+  "roads": 18108.7,
+  "trails": 2998.5,
+  "tracks": 2012.2,
+  "streams": 7276.6,
+  "rail": 392.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 241,
+ "summits": [
+  {
+   "name": "Mount Osorakan",
+   "m": 1346.0,
+   "at": [
+    132.12956,
+    34.59542
+   ]
+  },
+  {
+   "name": "Mt. Jakuchi",
+   "m": 1334.5,
+   "at": [
+    132.05438,
+    34.46729
+   ]
+  },
+  {
+   "name": "Mt. Sarumasa",
+   "m": 1266.0,
+   "at": [
+    132.96916,
+    35.08149
+   ]
+  },
+  {
+   "name": "Mt. Azoji",
+   "m": 1251.5,
+   "at": [
+    131.967,
+    34.47691
+   ]
+  },
+  {
+   "name": null,
+   "m": 1233.5,
+   "at": [
+    133.03319,
+    35.06828
+   ]
+  },
+  {
+   "name": null,
+   "m": 1228.5,
+   "at": [
+    132.11841,
+    34.5752
+   ]
+  },
+  {
+   "name": "Mt. Eboushi",
+   "m": 1224.5,
+   "at": [
+    133.05242,
+    35.07095
+   ]
+  },
+  {
+   "name": "Mt. Oyorogi",
+   "m": 1218.0,
+   "at": [
+    132.85466,
+    35.08753
+   ]
+  },
+  {
+   "name": null,
+   "m": 1215.0,
+   "at": [
+    132.38156,
+    34.78596
+   ]
+  },
+  {
+   "name": null,
+   "m": 1204.0,
+   "at": [
+    132.95045,
+    35.07545
+   ]
+  }
+ ],
+ "extent_km": [
+  227.6,
+  156.0
+ ],
+ "bounds": [
+  131.668,
+  34.3024,
+  133.386,
+  36.3489
+ ],
+ "neighbors": [
+  [
+   "jp-34",
+   "Hiroshima",
+   "jp"
+  ],
+  [
+   "jp-31",
+   "Tottori Prefecture",
+   "jp"
+  ],
+  [
+   "jp-35",
+   "Yamaguchi",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Matsue",
+  "at": [
+   133.04853,
+   35.46811
+  ]
+ }
+}

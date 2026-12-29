@@ -1,0 +1,184 @@
+{
+ "code": "jp-33",
+ "name": "Okayama Prefecture",
+ "wikidata": "Q132936",
+ "capital": [
+  "Okayama"
+ ],
+ "area_km2": 7103.5,
+ "population": 1878884,
+ "population_year": "2021",
+ "density_km2": 264.5,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Akaiwa",
+    "Asakuchi",
+    "Bizen",
+    "Hayashima",
+    "Ibara",
+    "Kagamino",
+    "Kasaoka",
+    "Kibichuo",
+    "Kumenan",
+    "Kurashiki",
+    "Maniwa",
+    "Mimasaka",
+    "Misaki",
+    "Nagi",
+    "Niimi",
+    "Nishiawakura",
+    "Okayama",
+    "Satosho",
+    "Setouchi",
+    "Shinjo",
+    "Shoo",
+    "Souja",
+    "Takahashi",
+    "Tamano",
+    "Tsuyama",
+    "Wake",
+    "Yakage"
+   ]
+  ]
+ ],
+ "mean_m": 310.2,
+ "high": {
+  "m": 1345.0,
+  "at": [
+   134.41112,
+   35.18692
+  ],
+  "name": "Mount Ushiro",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -6.5
+ },
+ "km": {
+  "roads": 30311.6,
+  "trails": 5692.6,
+  "tracks": 2274.7,
+  "streams": 7684.3,
+  "rail": 945.2
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 396,
+ "summits": [
+  {
+   "name": "Mount Ushiro",
+   "m": 1345.0,
+   "at": [
+    134.41112,
+    35.18692
+   ]
+  },
+  {
+   "name": "Komanoo-yama",
+   "m": 1280.0,
+   "at": [
+    134.38142,
+    35.19408
+   ]
+  },
+  {
+   "name": null,
+   "m": 1247.0,
+   "at": [
+    134.01475,
+    35.34474
+   ]
+  },
+  {
+   "name": "Mt. Hanachigasen",
+   "m": 1246.0,
+   "at": [
+    133.97492,
+    35.25956
+   ]
+  },
+  {
+   "name": "Mt. Nagisan",
+   "m": 1240.5,
+   "at": [
+    134.18195,
+    35.17191
+   ]
+  },
+  {
+   "name": null,
+   "m": 1217.0,
+   "at": [
+    133.5147,
+    35.23573
+   ]
+  },
+  {
+   "name": null,
+   "m": 1213.0,
+   "at": [
+    133.5056,
+    35.22788
+   ]
+  },
+  {
+   "name": "泉山",
+   "m": 1207.5,
+   "at": [
+    133.95947,
+    35.20221
+   ]
+  },
+  {
+   "name": "富栄山",
+   "m": 1203.5,
+   "at": [
+    133.82026,
+    35.20544
+   ]
+  },
+  {
+   "name": null,
+   "m": 1197.0,
+   "at": [
+    133.66233,
+    35.32668
+   ]
+  }
+ ],
+ "extent_km": [
+  111.8,
+  104.7
+ ],
+ "bounds": [
+  133.2668,
+  34.3477,
+  134.4131,
+  35.3529
+ ],
+ "neighbors": [
+  [
+   "jp-34",
+   "Hiroshima",
+   "jp"
+  ],
+  [
+   "jp-28",
+   "Hyogo Prefecture",
+   "jp"
+  ],
+  [
+   "jp-31",
+   "Tottori Prefecture",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "泉山",
+  "at": [
+   133.95947,
+   35.20221
+  ]
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "code": "jp-15",
+ "name": "Niigata",
+ "wikidata": "Q132705",
+ "capital": [
+  "Niigata"
+ ],
+ "area_km2": 12579.2,
+ "population": 2192319,
+ "population_year": "2021",
+ "density_km2": 174.28,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Aga",
+    "Agano",
+    "Awashimaura",
+    "Gosen",
+    "Itoigawa",
+    "Izumozaki",
+    "Joetsu",
+    "Kamo",
+    "Kariwa",
+    "Kashiwazaki",
+    "Minamiuonuma",
+    "Mitsuke",
+    "Murakami",
+    "Myoko",
+    "Nagaoka",
+    "Niigata",
+    "Ojiya",
+    "Sado",
+    "Sanjo",
+    "Seiro",
+    "Sekikawa",
+    "Shibata",
+    "Tagami",
+    "Tainai",
+    "Tokamachi",
+    "Tsubame",
+    "Tsunan",
+    "Uonuma",
+    "Yahiko",
+    "Yuzawa"
+   ]
+  ]
+ ],
+ "mean_m": 389.0,
+ "high": {
+  "m": 2766.0,
+  "at": [
+   137.77602,
+   36.77374
+  ],
+  "name": "Mount Korenge",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -5.0
+ },
+ "km": {
+  "roads": 34192.0,
+  "trails": 8922.1,
+  "tracks": 17097.5,
+  "streams": 13159.4,
+  "rail": 1584.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 484,
+ "summits": [
+  {
+   "name": "Mount Korenge",
+   "m": 2766.0,
+   "at": [
+    137.77602,
+    36.77374
+   ]
+  },
+  {
+   "name": null,
+   "m": 2748.0,
+   "at": [
+    137.76263,
+    36.76645
+   ]
+  },
+  {
+   "name": "Mt. Yukikura",
+   "m": 2609.0,
+   "at": [
+    137.75405,
+    36.79464
+   ]
+  },
+  {
+   "name": null,
+   "m": 2565.0,
+   "at": [
+    137.74959,
+    36.78007
+   ]
+  },
+  {
+   "name": null,
+   "m": 2460.5,
+   "at": [
+    137.79902,
+    36.78832
+   ]
+  },
+  {
+   "name": "Mount Hiuchi",
+   "m": 2460.0,
+   "at": [
+    138.06802,
+    36.92265
+   ]
+  },
+  {
+   "name": "Mt. Myoko",
+   "m": 2448.5,
+   "at": [
+    138.11351,
+    36.89136
+   ]
+  },
+  {
+   "name": null,
+   "m": 2417.5,
+   "at": [
+    137.73019,
+    36.82666
+   ]
+  },
+  {
+   "name": "Mt. Yakeyama",
+   "m": 2397.0,
+   "at": [
+    138.03575,
+    36.92086
+   ]
+  },
+  {
+   "name": null,
+   "m": 2326.0,
+   "at": [
+    138.05223,
+    36.8
+   ]
+  }
+ ],
+ "extent_km": [
+  202.1,
+  199.6
+ ],
+ "bounds": [
+  137.635,
+  36.7366,
+  139.8999,
+  38.5536
+ ],
+ "neighbors": [
+  [
+   "jp-07",
+   "Fukushima",
+   "jp"
+  ],
+  [
+   "jp-10",
+   "Gunma",
+   "jp"
+  ],
+  [
+   "jp-20",
+   "Nagano",
+   "jp"
+  ],
+  [
+   "jp-16",
+   "Toyama",
+   "jp"
+  ],
+  [
+   "jp-06",
+   "Yamagata",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Korenge",
+  "at": [
+   137.77602,
+   36.77374
+  ]
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "code": "jp-44",
+ "name": "Oita",
+ "wikidata": "Q133924",
+ "capital": [
+  "Ōita-shi"
+ ],
+ "area_km2": 6334.1,
+ "population": 1121589,
+ "population_year": "2021",
+ "density_km2": 177.07,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Beppu",
+    "Bungo Oono",
+    "Bungo Takada",
+    "Hiji",
+    "Himeshima",
+    "Hita",
+    "Kitsuki",
+    "Kokonoe",
+    "Kunisaki",
+    "Kusu",
+    "Nakatsu",
+    "Ooita",
+    "Saiki",
+    "Taketa",
+    "Tsukumi",
+    "Usa",
+    "Usuki",
+    "Yufu"
+   ]
+  ]
+ ],
+ "mean_m": 347.5,
+ "high": {
+  "m": 1791.0,
+  "at": [
+   131.24911,
+   33.086
+  ],
+  "name": "Mount Naka",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 23467.4,
+  "trails": 4867.8,
+  "tracks": 1528.9,
+  "streams": 5968.9,
+  "rail": 445.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 195,
+ "summits": [
+  {
+   "name": "Mount Naka",
+   "m": 1791.0,
+   "at": [
+    131.24911,
+    33.086
+   ]
+  },
+  {
+   "name": "Mt. Taisen",
+   "m": 1782.5,
+   "at": [
+    131.2807,
+    33.09506
+   ]
+  },
+  {
+   "name": "Mount Hōsshō",
+   "m": 1760.5,
+   "at": [
+    131.23263,
+    33.09074
+   ]
+  },
+  {
+   "name": "Mount Mimata",
+   "m": 1741.5,
+   "at": [
+    131.24911,
+    33.10268
+   ]
+  },
+  {
+   "name": "Mt. Sobosan",
+   "m": 1731.5,
+   "at": [
+    131.34679,
+    32.82832
+   ]
+  },
+  {
+   "name": "Ougigabana",
+   "m": 1696.0,
+   "at": [
+    131.22371,
+    33.08226
+   ]
+  },
+  {
+   "name": null,
+   "m": 1666.5,
+   "at": [
+    131.34868,
+    32.81071
+   ]
+  },
+  {
+   "name": "Mt. Hiiji",
+   "m": 1641.0,
+   "at": [
+    131.2728,
+    33.11217
+   ]
+  },
+  {
+   "name": null,
+   "m": 1629.5,
+   "at": [
+    131.42129,
+    32.81201
+   ]
+  },
+  {
+   "name": "Mt. Katamuki",
+   "m": 1600.0,
+   "at": [
+    131.47588,
+    32.83899
+   ]
+  }
+ ],
+ "extent_km": [
+  111.7,
+  117.4
+ ],
+ "bounds": [
+  130.8248,
+  32.7359,
+  132.0853,
+  33.7402
+ ],
+ "neighbors": [
+  [
+   "jp-40",
+   "Fukuoka Prefecture",
+   "jp"
+  ],
+  [
+   "jp-43",
+   "Kumamoto",
+   "jp"
+  ],
+  [
+   "jp-45",
+   "Miyazaki Prefecture",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mt. Taisen",
+  "at": [
+   131.2807,
+   33.09506
+  ]
+ }
+}

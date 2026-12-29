@@ -1,0 +1,207 @@
+{
+ "code": "jp-43",
+ "name": "Kumamoto",
+ "wikidata": "Q130308",
+ "capital": [
+  "Kumamoto"
+ ],
+ "area_km2": 7397.0,
+ "population": 1732644,
+ "population_year": "2021",
+ "density_km2": 234.24,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Amakusa",
+    "Arao",
+    "Asagiri",
+    "Ashikita",
+    "Aso",
+    "Gyokuto",
+    "Hikawa",
+    "Hitoyoshi",
+    "Itsuki",
+    "Kamiamakusa",
+    "Kashima",
+    "Kikuchi",
+    "Kikuyou",
+    "Kousa",
+    "Koushi",
+    "Kuma",
+    "Kumamoto",
+    "Mashiki",
+    "Mifune",
+    "Minamata",
+    "Minami Aso",
+    "Minami Kan",
+    "Minami Oguni",
+    "Misato",
+    "Mizukami",
+    "Nagasu",
+    "Nagomi",
+    "Nishihara",
+    "Nishiki",
+    "Oguni",
+    "Oodu",
+    "Reihoku",
+    "Sagara",
+    "Takamori",
+    "Tamana",
+    "Taragi",
+    "Tsunagi",
+    "Ubuyama",
+    "Uki",
+    "Uto",
+    "Yamae",
+    "Yamaga",
+    "Yamato",
+    "Yatsushiro",
+    "Yunomae"
+   ]
+  ]
+ ],
+ "mean_m": 391.8,
+ "high": {
+  "m": 1739.0,
+  "at": [
+   131.01823,
+   32.54717
+  ],
+  "name": "Mount Kunimi",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 30953.2,
+  "trails": 7261.5,
+  "tracks": 5204.0,
+  "streams": 7836.7,
+  "rail": 640.5
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 239,
+ "summits": [
+  {
+   "name": "Mount Kunimi",
+   "m": 1739.0,
+   "at": [
+    131.01823,
+    32.54717
+   ]
+  },
+  {
+   "name": null,
+   "m": 1705.0,
+   "at": [
+    131.10114,
+    32.31172
+   ]
+  },
+  {
+   "name": "Mt. Eboshi",
+   "m": 1690.5,
+   "at": [
+    131.00844,
+    32.51562
+   ]
+  },
+  {
+   "name": "Mt. Mukozaka",
+   "m": 1672.5,
+   "at": [
+    131.10492,
+    32.57972
+   ]
+  },
+  {
+   "name": "Mt. Goyuzan",
+   "m": 1655.0,
+   "at": [
+    131.02561,
+    32.52112
+   ]
+  },
+  {
+   "name": null,
+   "m": 1649.0,
+   "at": [
+    131.11178,
+    32.32971
+   ]
+  },
+  {
+   "name": "Kamifukuneyama",
+   "m": 1641.5,
+   "at": [
+    130.94665,
+    32.47349
+   ]
+  },
+  {
+   "name": "Mt. Shiratori",
+   "m": 1639.0,
+   "at": [
+    131.01377,
+    32.46263
+   ]
+  },
+  {
+   "name": "kita-yamaingiri",
+   "m": 1626.5,
+   "at": [
+    130.96519,
+    32.46654
+   ]
+  },
+  {
+   "name": "Mt. Eshiro",
+   "m": 1596.0,
+   "at": [
+    131.07556,
+    32.37017
+   ]
+  }
+ ],
+ "extent_km": [
+  122.3,
+  127.7
+ ],
+ "bounds": [
+  129.9673,
+  32.0949,
+  131.3295,
+  33.1952
+ ],
+ "neighbors": [
+  [
+   "jp-40",
+   "Fukuoka Prefecture",
+   "jp"
+  ],
+  [
+   "jp-46",
+   "Kagoshima Prefecture",
+   "jp"
+  ],
+  [
+   "jp-45",
+   "Miyazaki Prefecture",
+   "jp"
+  ],
+  [
+   "jp-44",
+   "Oita",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Kamifukuneyama",
+  "at": [
+   130.94665,
+   32.47349
+  ]
+ }
+}

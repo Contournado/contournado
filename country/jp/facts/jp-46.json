@@ -1,0 +1,195 @@
+{
+ "code": "jp-46",
+ "name": "Kagoshima Prefecture",
+ "wikidata": "Q15701",
+ "capital": [
+  "Kagoshima"
+ ],
+ "area_km2": 9171.0,
+ "population": 1586435,
+ "population_year": "2021",
+ "density_km2": 172.98,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Aira",
+    "Akune",
+    "Amagi",
+    "Amami",
+    "China",
+    "Higashi Kushira",
+    "Hioki",
+    "Ibusuki",
+    "Ichikikushikino",
+    "Isa",
+    "Isen",
+    "Izumi",
+    "Kagoshima",
+    "Kanoya",
+    "Kikai",
+    "Kimotsuki",
+    "Kinkou",
+    "Kirishima",
+    "Makurazaki",
+    "Minami Kyushu",
+    "Minami Oosumi",
+    "Minami Satsuma",
+    "Minami Tane",
+    "Mishima",
+    "Nagashima",
+    "Naka Tane",
+    "Nishinoomote",
+    "Oosaki",
+    "Satsuma",
+    "Satsumasendai",
+    "Setouchi",
+    "Shibushi",
+    "Soo",
+    "Tarumizu",
+    "Tatsugo",
+    "Tokunoshima",
+    "Toshima",
+    "Uken",
+    "Wadomari",
+    "Yakushima",
+    "Yamato",
+    "Yoron",
+    "Yuusui"
+   ]
+  ]
+ ],
+ "mean_m": 218.5,
+ "high": {
+  "m": 1936.0,
+  "at": [
+   130.5041,
+   30.33606
+  ],
+  "name": "Mount Miyanoura",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 38758.4,
+  "trails": 5794.7,
+  "tracks": 4959.5,
+  "streams": 7268.8,
+  "rail": 524.5
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 277,
+ "summits": [
+  {
+   "name": "Mount Miyanoura",
+   "m": 1936.0,
+   "at": [
+    130.5041,
+    30.33606
+   ]
+  },
+  {
+   "name": "Mt. Nagata",
+   "m": 1887.0,
+   "at": [
+    130.49243,
+    30.34287
+   ]
+  },
+  {
+   "name": "Mt. Jinnemukoban",
+   "m": 1736.0,
+   "at": [
+    130.51063,
+    30.28997
+   ]
+  },
+  {
+   "name": null,
+   "m": 1691.0,
+   "at": [
+    130.86133,
+    31.93402
+   ]
+  },
+  {
+   "name": null,
+   "m": 1669.0,
+   "at": [
+    130.52093,
+    30.2839
+   ]
+  },
+  {
+   "name": "Mt. Ishizuka",
+   "m": 1586.5,
+   "at": [
+    130.55388,
+    30.32346
+   ]
+  },
+  {
+   "name": null,
+   "m": 1519.0,
+   "at": [
+    130.46548,
+    30.34124
+   ]
+  },
+  {
+   "name": null,
+   "m": 1428.0,
+   "at": [
+    130.88141,
+    31.92134
+   ]
+  },
+  {
+   "name": "Mt. Shinmoe",
+   "m": 1421.5,
+   "at": [
+    130.88639,
+    31.90954
+   ]
+  },
+  {
+   "name": "Ohachi",
+   "m": 1421.0,
+   "at": [
+    130.91403,
+    31.8855
+   ]
+  }
+ ],
+ "extent_km": [
+  588.2,
+  271.8
+ ],
+ "bounds": [
+  128.3954,
+  27.0187,
+  131.2054,
+  32.3081
+ ],
+ "neighbors": [
+  [
+   "jp-43",
+   "Kumamoto",
+   "jp"
+  ],
+  [
+   "jp-45",
+   "Miyazaki Prefecture",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Miyanoura",
+  "at": [
+   130.5041,
+   30.33606
+  ]
+ }
+}

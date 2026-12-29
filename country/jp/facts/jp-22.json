@@ -1,0 +1,199 @@
+{
+ "code": "jp-22",
+ "name": "Shizuoka",
+ "wikidata": "Q131320",
+ "capital": [
+  "Shizuoka"
+ ],
+ "area_km2": 7772.4,
+ "population": 3609465,
+ "population_year": "2021",
+ "density_km2": 464.39,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Atami",
+    "Fuji",
+    "Fujieda",
+    "Fujinomiya",
+    "Fukuroi",
+    "Gotenba",
+    "Hamamatsu",
+    "Higashiizu",
+    "Ito",
+    "Iwata",
+    "Izu",
+    "Izunokuni",
+    "Kakegawa",
+    "Kannami",
+    "Kawadu",
+    "Kawanehon",
+    "Kikugawa",
+    "Kosai",
+    "Makinohara",
+    "Matsuzaki",
+    "Minamiizu",
+    "Mishima",
+    "Mori",
+    "Nagaizumi",
+    "Nishiizu-Cho",
+    "Numadu",
+    "Omaezaki",
+    "Oyama",
+    "Shimada",
+    "Shimizu",
+    "Shimoda",
+    "Shizuoka",
+    "Susono",
+    "Yaidu",
+    "Yoshida"
+   ]
+  ]
+ ],
+ "mean_m": 490.9,
+ "high": {
+  "m": 3776.0,
+  "at": [
+   138.72737,
+   35.36056
+  ],
+  "name": "Kengamine Peak",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0,
+  "name": "Suruga Bay",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 38420.8,
+  "trails": 6947.4,
+  "tracks": 5382.6,
+  "streams": 8734.3,
+  "rail": 1096.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 473,
+ "summits": [
+  {
+   "name": "Kengamine Peak",
+   "m": 3776.0,
+   "at": [
+    138.72737,
+    35.36056
+   ]
+  },
+  {
+   "name": "Mt. Ai",
+   "m": 3183.5,
+   "at": [
+    138.22835,
+    35.64578
+   ]
+  },
+  {
+   "name": "Mount Warusawa",
+   "m": 3142.0,
+   "at": [
+    138.18234,
+    35.50071
+   ]
+  },
+  {
+   "name": null,
+   "m": 3119.0,
+   "at": [
+    138.15728,
+    35.4613
+   ]
+  },
+  {
+   "name": "Mount Naka",
+   "m": 3081.5,
+   "at": [
+    138.16707,
+    35.49652
+   ]
+  },
+  {
+   "name": null,
+   "m": 3050.0,
+   "at": [
+    138.22955,
+    35.62499
+   ]
+  },
+  {
+   "name": "Mount Shiomi West Peak",
+   "m": 3044.5,
+   "at": [
+    138.18303,
+    35.57377
+   ]
+  },
+  {
+   "name": null,
+   "m": 3011.5,
+   "at": [
+    138.1408,
+    35.42283
+   ]
+  },
+  {
+   "name": "Mount Komori",
+   "m": 2863.5,
+   "at": [
+    138.20706,
+    35.55715
+   ]
+  },
+  {
+   "name": "Mount Usagi",
+   "m": 2819.5,
+   "at": [
+    138.1202,
+    35.44899
+   ]
+  }
+ ],
+ "extent_km": [
+  116.9,
+  152.5
+ ],
+ "bounds": [
+  137.4741,
+  34.5947,
+  139.1488,
+  35.6459
+ ],
+ "neighbors": [
+  [
+   "jp-23",
+   "Aichi Prefecture",
+   "jp"
+  ],
+  [
+   "jp-14",
+   "Kanagawa",
+   "jp"
+  ],
+  [
+   "jp-20",
+   "Nagano",
+   "jp"
+  ],
+  [
+   "jp-19",
+   "Yamanashi",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Kengamine Peak",
+  "at": [
+   138.72737,
+   35.36056
+  ]
+ }
+}

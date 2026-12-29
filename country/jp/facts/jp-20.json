@@ -1,0 +1,257 @@
+{
+ "code": "jp-20",
+ "name": "Nagano",
+ "wikidata": "Q127877",
+ "capital": [
+  "Nagano"
+ ],
+ "area_km2": 13554.8,
+ "population": 2024073,
+ "population_year": "2021",
+ "density_km2": 149.33,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Achi",
+    "Adumino",
+    "Agematsu",
+    "Anan",
+    "Aoki",
+    "Asahi",
+    "Chikuhoku",
+    "Chikuma",
+    "Chino",
+    "Fujimi",
+    "Hakuba",
+    "Hara",
+    "Hiraya",
+    "Iida",
+    "Iiduna",
+    "Iijima",
+    "Iiyama",
+    "Ikeda",
+    "Ikusaka",
+    "Ina",
+    "Karuizawa",
+    "Kawakami",
+    "Kijimadaira",
+    "Kiso",
+    "Kitaaiki",
+    "Komagane",
+    "Komoro",
+    "Koumi",
+    "Matsukawa",
+    "Matsumoto",
+    "Minamiaiki",
+    "Minamimaki-Mura",
+    "Minamiminowa",
+    "Minowa",
+    "Miyada",
+    "Miyota",
+    "Nagano",
+    "Nagawa",
+    "Nagiso",
+    "Nakagawa",
+    "Nakano",
+    "Neba",
+    "Nozawaonsen",
+    "Obuse",
+    "Ogawa",
+    "Okaya",
+    "Omi",
+    "Ookuwa",
+    "Oomachi",
+    "Ooshika",
+    "Otari",
+    "Outaki",
+    "Sakae",
+    "Sakaki",
+    "Saku",
+    "Sakuho",
+    "Shimojo",
+    "Shimosuwa-Machi",
+    "Shinano",
+    "Shiojiri",
+    "Suwa",
+    "Suzaka",
+    "Takagi",
+    "Takamori",
+    "Takayama",
+    "Tateshina",
+    "Tatsuno",
+    "Tenryu",
+    "Tomi",
+    "Toyooka",
+    "Ueda",
+    "Urugi",
+    "Yamagata",
+    "Yamanouchi",
+    "Yasuoka"
+   ]
+  ]
+ ],
+ "mean_m": 1131.0,
+ "high": {
+  "m": 3190.0,
+  "at": [
+   137.64779,
+   36.28932
+  ],
+  "name": "Hotaka Mountains",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 206.5
+ },
+ "km": {
+  "roads": 35254.3,
+  "trails": 8498.1,
+  "tracks": 15440.3,
+  "streams": 14277.5,
+  "rail": 1165.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 718,
+ "summits": [
+  {
+   "name": "Hotaka Mountains",
+   "m": 3190.0,
+   "at": [
+    137.64779,
+    36.28932
+   ]
+  },
+  {
+   "name": "Mount Yari",
+   "m": 3133.5,
+   "at": [
+    137.64762,
+    36.34202
+   ]
+  },
+  {
+   "name": "Mount Akaishi",
+   "m": 3112.5,
+   "at": [
+    138.15711,
+    35.46144
+   ]
+  },
+  {
+   "name": "Mount Kita-Hotaka",
+   "m": 3102.5,
+   "at": [
+    137.6526,
+    36.30357
+   ]
+  },
+  {
+   "name": "Mount Mae-Hotaka",
+   "m": 3088.0,
+   "at": [
+    137.66049,
+    36.28198
+   ]
+  },
+  {
+   "name": "Mount Ontake",
+   "m": 3063.5,
+   "at": [
+    137.48059,
+    35.89301
+   ]
+  },
+  {
+   "name": null,
+   "m": 3054.0,
+   "at": [
+    138.16449,
+    35.49358
+   ]
+  },
+  {
+   "name": "Mount Senjo",
+   "m": 3029.0,
+   "at": [
+    138.18355,
+    35.7201
+   ]
+  },
+  {
+   "name": "Mount Minami",
+   "m": 3026.0,
+   "at": [
+    137.65088,
+    36.3199
+   ]
+  },
+  {
+   "name": "Mount Shiomi East Peak",
+   "m": 3022.0,
+   "at": [
+    138.1832,
+    35.57405
+   ]
+  }
+ ],
+ "extent_km": [
+  203.7,
+  127.2
+ ],
+ "bounds": [
+  137.3246,
+  35.1984,
+  138.7393,
+  37.0304
+ ],
+ "neighbors": [
+  [
+   "jp-23",
+   "Aichi Prefecture",
+   "jp"
+  ],
+  [
+   "jp-21",
+   "Gifu Prefecture",
+   "jp"
+  ],
+  [
+   "jp-10",
+   "Gunma",
+   "jp"
+  ],
+  [
+   "jp-15",
+   "Niigata",
+   "jp"
+  ],
+  [
+   "jp-11",
+   "Saitama",
+   "jp"
+  ],
+  [
+   "jp-22",
+   "Shizuoka",
+   "jp"
+  ],
+  [
+   "jp-16",
+   "Toyama",
+   "jp"
+  ],
+  [
+   "jp-19",
+   "Yamanashi",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Nagano",
+  "at": [
+   138.19469,
+   36.64867
+  ]
+ }
+}

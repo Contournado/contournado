@@ -1,0 +1,184 @@
+{
+ "code": "jp-39",
+ "name": "Kochi Prefecture",
+ "wikidata": "Q134093",
+ "capital": [
+  "Kōchi-shi"
+ ],
+ "area_km2": 7098.7,
+ "population": 688870,
+ "population_year": "2021",
+ "density_km2": 97.04,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Aki",
+    "Geisei",
+    "Hidaka",
+    "Ino",
+    "Kami",
+    "Kitagawa",
+    "Kochi",
+    "Kounan",
+    "Kuroshio",
+    "Mihara",
+    "Motoyama",
+    "Muroto",
+    "Nahari",
+    "Nakatosa",
+    "Nankoku",
+    "Niyodogawa",
+    "Ochi",
+    "Okawa",
+    "Otoyo",
+    "Otsuki",
+    "Sakawa",
+    "Shimanto",
+    "Sukumo",
+    "Susaki",
+    "Tano",
+    "Tosa",
+    "Tosashimizu",
+    "Touyou",
+    "Tsuno",
+    "Umaji",
+    "Yasuda",
+    "Yusuhara"
+   ]
+  ]
+ ],
+ "mean_m": 429.8,
+ "high": {
+  "m": 1894.0,
+  "at": [
+   133.98746,
+   33.8394
+  ],
+  "name": "Mount Miune",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 16550.2,
+  "trails": 6030.1,
+  "tracks": 2469.2,
+  "streams": 7067.3,
+  "rail": 288.5
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 161,
+ "summits": [
+  {
+   "name": "Mount Miune",
+   "m": 1894.0,
+   "at": [
+    133.98746,
+    33.8394
+   ]
+  },
+  {
+   "name": null,
+   "m": 1880.0,
+   "at": [
+    133.19301,
+    33.79377
+   ]
+  },
+  {
+   "name": "Mt. Chichi",
+   "m": 1857.5,
+   "at": [
+    133.27472,
+    33.82814
+   ]
+  },
+  {
+   "name": "Mt. Tsutsujo",
+   "m": 1857.0,
+   "at": [
+    133.16091,
+    33.73269
+   ]
+  },
+  {
+   "name": null,
+   "m": 1851.5,
+   "at": [
+    133.20588,
+    33.79434
+   ]
+  },
+  {
+   "name": null,
+   "m": 1814.5,
+   "at": [
+    133.96411,
+    33.83512
+   ]
+  },
+  {
+   "name": "手箱山",
+   "m": 1803.0,
+   "at": [
+    133.17807,
+    33.72884
+   ]
+  },
+  {
+   "name": null,
+   "m": 1799.5,
+   "at": [
+    133.95123,
+    33.82871
+   ]
+  },
+  {
+   "name": "Mount Shiraga",
+   "m": 1768.5,
+   "at": [
+    133.99295,
+    33.81017
+   ]
+  },
+  {
+   "name": "Mt. Kanpū",
+   "m": 1761.5,
+   "at": [
+    133.26167,
+    33.8116
+   ]
+  }
+ ],
+ "extent_km": [
+  131.3,
+  170.0
+ ],
+ "bounds": [
+  132.4798,
+  32.7025,
+  134.3067,
+  33.8834
+ ],
+ "neighbors": [
+  [
+   "jp-38",
+   "Ehime Prefecture",
+   "jp"
+  ],
+  [
+   "jp-36",
+   "Tokushima Prefecture",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Miune",
+  "at": [
+   133.98746,
+   33.8394
+  ]
+ }
+}

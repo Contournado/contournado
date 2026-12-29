@@ -1,0 +1,198 @@
+{
+ "code": "jp-26",
+ "name": "Kyoto Prefecture",
+ "wikidata": "Q120730",
+ "capital": [
+  "Kyoto"
+ ],
+ "area_km2": 4598.6,
+ "population": 2563192,
+ "population_year": "2021",
+ "density_km2": 557.39,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Ayabe",
+    "Fukuchiyama",
+    "Ide",
+    "Ine",
+    "Joyo",
+    "Kameoka",
+    "Kasagi",
+    "Kizugawa",
+    "Kumiyama",
+    "Kyotanabe",
+    "Kyotanba",
+    "Kyotango",
+    "Kyoto",
+    "Maizuru",
+    "Minamiyamashiro",
+    "Miyazu",
+    "Muko",
+    "Nagaokakyo",
+    "Nantan",
+    "Oyamazaki",
+    "Seika",
+    "Uji",
+    "Ujitawara",
+    "Wazuka",
+    "Yawata",
+    "Yosano"
+   ]
+  ]
+ ],
+ "mean_m": 258.4,
+ "high": {
+  "m": 971.51,
+  "at": [
+   135.83522,
+   35.20221
+  ],
+  "name": "Mount Minako",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 15956.8,
+  "trails": 5106.5,
+  "tracks": 2749.2,
+  "streams": 5273.0,
+  "rail": 846.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 276,
+ "summits": [
+  {
+   "name": "Mount Minako",
+   "m": 971.51,
+   "at": [
+    135.83522,
+    35.20221
+   ]
+  },
+  {
+   "name": "Minetoko-yama",
+   "m": 969.0,
+   "at": [
+    135.82372,
+    35.23741
+   ]
+  },
+  {
+   "name": "Sangoku-dake",
+   "m": 957.0,
+   "at": [
+    135.79385,
+    35.32066
+   ]
+  },
+  {
+   "name": "光砥山",
+   "m": 949.0,
+   "at": [
+    135.77411,
+    35.28338
+   ]
+  },
+  {
+   "name": "Jizo-san",
+   "m": 946.5,
+   "at": [
+    135.62339,
+    35.07545
+   ]
+  },
+  {
+   "name": "Kamakura-yama",
+   "m": 943.5,
+   "at": [
+    135.8438,
+    35.25157
+   ]
+  },
+  {
+   "name": "ブナノ木峠",
+   "m": 938.0,
+   "at": [
+    135.74304,
+    35.32486
+   ]
+  },
+  {
+   "name": "傘峠",
+   "m": 936.0,
+   "at": [
+    135.75917,
+    35.32864
+   ]
+  },
+  {
+   "name": "天狗岳",
+   "m": 932.0,
+   "at": [
+    135.78853,
+    35.30959
+   ]
+  },
+  {
+   "name": null,
+   "m": 932.0,
+   "at": [
+    135.83591,
+    35.23924
+   ]
+  }
+ ],
+ "extent_km": [
+  119.4,
+  109.3
+ ],
+ "bounds": [
+  134.8537,
+  34.7058,
+  136.0555,
+  35.7793
+ ],
+ "neighbors": [
+  [
+   "jp-18",
+   "Fukui Prefecture",
+   "jp"
+  ],
+  [
+   "jp-28",
+   "Hyogo Prefecture",
+   "jp"
+  ],
+  [
+   "jp-24",
+   "Mie Prefecture",
+   "jp"
+  ],
+  [
+   "jp-29",
+   "Nara Prefecture",
+   "jp"
+  ],
+  [
+   "jp-27",
+   "Osaka Prefecture",
+   "jp"
+  ],
+  [
+   "jp-25",
+   "Shiga",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Jizo-san",
+  "at": [
+   135.62339,
+   35.07545
+  ]
+ }
+}

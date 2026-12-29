@@ -1,0 +1,171 @@
+{
+ "code": "jp-41",
+ "name": "Saga Prefecture",
+ "wikidata": "Q160420",
+ "capital": [
+  "Saga"
+ ],
+ "area_km2": 2439.7,
+ "population": 809824,
+ "population_year": "2021",
+ "density_km2": 331.94,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Arita",
+    "Genkai",
+    "Imari",
+    "Kamimine",
+    "Kanzaki",
+    "Karatsu",
+    "Kashima",
+    "Kiyama",
+    "Kouhoku",
+    "Miyaki",
+    "Ogi",
+    "Oomachi",
+    "Saga",
+    "Shiroishi",
+    "Takeo",
+    "Taku",
+    "Tara",
+    "Tosu",
+    "Ureshino",
+    "Yoshinogari"
+   ]
+  ]
+ ],
+ "mean_m": 175.8,
+ "high": {
+  "m": 1071.5,
+  "at": [
+   130.07632,
+   32.98757
+  ],
+  "name": "Mount Kyo"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 15877.0,
+  "trails": 2146.4,
+  "tracks": 4572.2,
+  "streams": 2721.4,
+  "rail": 365.9
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 114,
+ "summits": [
+  {
+   "name": "Mount Kyo",
+   "m": 1071.5,
+   "at": [
+    130.07632,
+    32.98757
+   ]
+  },
+  {
+   "name": null,
+   "m": 1047.5,
+   "at": [
+    130.36883,
+    33.43624
+   ]
+  },
+  {
+   "name": "Mt. Tenzan",
+   "m": 1046.0,
+   "at": [
+    130.14293,
+    33.33891
+   ]
+  },
+  {
+   "name": "Mt. Taradake",
+   "m": 990.5,
+   "at": [
+    130.09246,
+    32.97547
+   ]
+  },
+  {
+   "name": "Mt. Ihara",
+   "m": 981.0,
+   "at": [
+    130.2497,
+    33.47046
+   ]
+  },
+  {
+   "name": null,
+   "m": 959.5,
+   "at": [
+    130.23751,
+    33.47447
+   ]
+  },
+  {
+   "name": null,
+   "m": 957.0,
+   "at": [
+    130.30635,
+    33.46316
+   ]
+  },
+  {
+   "name": null,
+   "m": 942.0,
+   "at": [
+    130.22344,
+    33.4782
+   ]
+  },
+  {
+   "name": "Mt. Hagane",
+   "m": 899.5,
+   "at": [
+    130.17606,
+    33.46516
+   ]
+  },
+  {
+   "name": null,
+   "m": 898.5,
+   "at": [
+    130.12284,
+    33.3759
+   ]
+  }
+ ],
+ "extent_km": [
+  74.3,
+  74.7
+ ],
+ "bounds": [
+  129.7391,
+  32.9505,
+  130.5421,
+  33.619
+ ],
+ "neighbors": [
+  [
+   "jp-40",
+   "Fukuoka Prefecture",
+   "jp"
+  ],
+  [
+   "jp-42",
+   "Nagasaki Prefecture",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mt. Tenzan",
+  "at": [
+   130.14293,
+   33.33891
+  ]
+ }
+}

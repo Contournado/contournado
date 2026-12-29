@@ -1,0 +1,197 @@
+{
+ "code": "jp-04",
+ "name": "Miyagi",
+ "wikidata": "Q47896",
+ "capital": [
+  "Sendai"
+ ],
+ "area_km2": 7277.0,
+ "population": 2288456,
+ "population_year": "2021",
+ "density_km2": 314.48,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Higashimatsushima",
+    "Ishinomaki",
+    "Iwanuma",
+    "Kakuda",
+    "Kammi",
+    "Kawasaki",
+    "Kesennuma",
+    "Kurihara",
+    "Marumori",
+    "Matsushima",
+    "Minamisanriku",
+    "Misato",
+    "Murata",
+    "Natori",
+    "Ogawara",
+    "Ohira",
+    "Onagawa",
+    "Osaki",
+    "Osato",
+    "Rifu",
+    "Sendai",
+    "Shibara",
+    "Shichigahama",
+    "Shichikashuku",
+    "Shikama",
+    "Shiogama",
+    "Shiroishi",
+    "Tagajo",
+    "Taiwa",
+    "Tome",
+    "Tomiya",
+    "Wakuya",
+    "Watari",
+    "Yamamoto",
+    "Zao"
+   ]
+  ]
+ ],
+ "mean_m": 218.7,
+ "high": {
+  "m": 1825.0,
+  "at": [
+   140.44587,
+   38.14353
+  ],
+  "name": "Byōbu Dake",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 28201.8,
+  "trails": 4750.3,
+  "tracks": 5958.2,
+  "streams": 6590.6,
+  "rail": 893.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 288,
+ "summits": [
+  {
+   "name": "Byōbu Dake",
+   "m": 1825.0,
+   "at": [
+    140.44587,
+    38.14353
+   ]
+  },
+  {
+   "name": "Mt. Byobu",
+   "m": 1823.0,
+   "at": [
+    140.47608,
+    38.09599
+   ]
+  },
+  {
+   "name": "Mt. Minami-Byobu",
+   "m": 1805.5,
+   "at": [
+    140.47128,
+    38.08208
+   ]
+  },
+  {
+   "name": "Mt. Katta",
+   "m": 1756.0,
+   "at": [
+    140.4481,
+    38.12773
+   ]
+  },
+  {
+   "name": "杉ヶ峰",
+   "m": 1745.0,
+   "at": [
+    140.4584,
+    38.10572
+   ]
+  },
+  {
+   "name": "後烏帽子岳",
+   "m": 1675.5,
+   "at": [
+    140.48965,
+    38.11004
+   ]
+  },
+  {
+   "name": "Mt. Kurikoma",
+   "m": 1626.0,
+   "at": [
+    140.78799,
+    38.96094
+   ]
+  },
+  {
+   "name": null,
+   "m": 1499.0,
+   "at": [
+    140.61994,
+    38.45553
+   ]
+  },
+  {
+   "name": "南雁戸山",
+   "m": 1480.5,
+   "at": [
+    140.47883,
+    38.19468
+   ]
+  },
+  {
+   "name": "後白髭山",
+   "m": 1422.0,
+   "at": [
+    140.63796,
+    38.42568
+   ]
+  }
+ ],
+ "extent_km": [
+  136.7,
+  122.2
+ ],
+ "bounds": [
+  140.2749,
+  37.7733,
+  141.6755,
+  39.0027
+ ],
+ "neighbors": [
+  [
+   "jp-05",
+   "Akita",
+   "jp"
+  ],
+  [
+   "jp-07",
+   "Fukushima",
+   "jp"
+  ],
+  [
+   "jp-03",
+   "Iwate",
+   "jp"
+  ],
+  [
+   "jp-06",
+   "Yamagata",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Sendai",
+  "at": [
+   140.86942,
+   38.26822
+  ]
+ }
+}

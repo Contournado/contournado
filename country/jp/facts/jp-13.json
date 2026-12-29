@@ -1,0 +1,223 @@
+{
+ "code": "jp-13",
+ "name": "Tokyo",
+ "wikidata": "Q1490",
+ "capital": [
+  "Shinjuku"
+ ],
+ "area_km2": 2188.1,
+ "population": 14264798,
+ "population_year": "2022",
+ "density_km2": 6519.21,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Adachi",
+    "Akiruno",
+    "Akishima",
+    "Aogashima",
+    "Arakawa",
+    "Bunkyo",
+    "Chiyoda",
+    "Chofu",
+    "Chuo",
+    "Edogawa",
+    "Fuchu",
+    "Fussa",
+    "Hachijo",
+    "Hachioji",
+    "Hamura",
+    "Higashikurume",
+    "Higashimurayama",
+    "Higashiyamato",
+    "Hino",
+    "Hinode",
+    "Hinohara",
+    "Inagi",
+    "Itabashi",
+    "Katsushika",
+    "Kita",
+    "Kiyose",
+    "Kodaira",
+    "Koganei",
+    "Kokubunji",
+    "Komae",
+    "Koto",
+    "Kozushima",
+    "Kunitachi",
+    "Machida",
+    "Meguro",
+    "Mikurajima",
+    "Minato",
+    "Mitaka",
+    "Miyake",
+    "Mizuho",
+    "Musashimurayama",
+    "Musashino",
+    "Nakano",
+    "Nerima",
+    "Niijima",
+    "Nishitokyo",
+    "Ogasawara",
+    "Okutama",
+    "Ome",
+    "Oshima",
+    "Ota",
+    "Setagaya",
+    "Shibuya",
+    "Shinagawa",
+    "Shinjuku",
+    "Suginami",
+    "Sumida",
+    "Tachikawa",
+    "Taito",
+    "Tama",
+    "Toshima"
+   ]
+  ]
+ ],
+ "mean_m": 236.4,
+ "high": {
+  "m": 2017.1,
+  "at": [
+   138.94383,
+   35.85545
+  ],
+  "name": "Mount Kumotori",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 23186.1,
+  "trails": 6303.3,
+  "tracks": 996.5,
+  "streams": 1822.4,
+  "rail": 2311.1
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 227,
+ "summits": [
+  {
+   "name": "Mount Kumotori",
+   "m": 2017.1,
+   "at": [
+    138.94383,
+    35.85545
+   ]
+  },
+  {
+   "name": null,
+   "m": 1945.0,
+   "at": [
+    138.95431,
+    35.87409
+   ]
+  },
+  {
+   "name": "Mt. Nanatsuishi",
+   "m": 1750.0,
+   "at": [
+    138.96203,
+    35.82985
+   ]
+  },
+  {
+   "name": "Takanosu Yama",
+   "m": 1735.0,
+   "at": [
+    139.01233,
+    35.82999
+   ]
+  },
+  {
+   "name": null,
+   "m": 1733.5,
+   "at": [
+    138.97799,
+    35.88439
+   ]
+  },
+  {
+   "name": "Mt. Takamaru",
+   "m": 1732.5,
+   "at": [
+    138.98383,
+    35.83291
+   ]
+  },
+  {
+   "name": "天祖山",
+   "m": 1723.5,
+   "at": [
+    138.98984,
+    35.86449
+   ]
+  },
+  {
+   "name": "Mt. Toridani",
+   "m": 1716.5,
+   "at": [
+    139.01027,
+    35.89704
+   ]
+  },
+  {
+   "name": "Tawaone no Atama",
+   "m": 1712.0,
+   "at": [
+    139.00031,
+    35.88397
+   ]
+  },
+  {
+   "name": "Mt. Nanahane",
+   "m": 1652.0,
+   "at": [
+    139.03516,
+    35.89023
+   ]
+  }
+ ],
+ "extent_km": [
+  1298.1,
+  1449.4
+ ],
+ "bounds": [
+  138.9429,
+  24.2247,
+  153.9866,
+  35.8984
+ ],
+ "neighbors": [
+  [
+   "jp-12",
+   "Chiba",
+   "jp"
+  ],
+  [
+   "jp-14",
+   "Kanagawa",
+   "jp"
+  ],
+  [
+   "jp-11",
+   "Saitama",
+   "jp"
+  ],
+  [
+   "jp-19",
+   "Yamanashi",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Kumotori",
+  "at": [
+   138.94383,
+   35.85545
+  ]
+ }
+}

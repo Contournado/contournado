@@ -1,0 +1,182 @@
+{
+ "code": "jp-09",
+ "name": "Tochigi",
+ "wikidata": "Q44843",
+ "capital": [
+  "Utsunomiya"
+ ],
+ "area_km2": 6408.1,
+ "population": 1927754,
+ "population_year": "2021",
+ "density_km2": 300.83,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Ashikaga",
+    "Haga",
+    "Ichikai",
+    "Kaminokawa",
+    "Kanuma",
+    "Mashiko",
+    "Mibu",
+    "Mooka",
+    "Motegi",
+    "Nakagawa",
+    "Nasu",
+    "Nasukarasuyama",
+    "Nasushiobara",
+    "Nikko",
+    "Nogi",
+    "Ootawara",
+    "Oyama",
+    "Sakura",
+    "Sano",
+    "Shimotsuke",
+    "Shioya",
+    "Takanezawa",
+    "Tochigi",
+    "Utsunomiya",
+    "Yaita"
+   ]
+  ]
+ ],
+ "mean_m": 459.9,
+ "high": {
+  "m": 2578.0,
+  "at": [
+   139.37608,
+   36.79835
+  ],
+  "name": "Mount Nikkō-Shirane",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 7.5
+ },
+ "km": {
+  "roads": 25971.5,
+  "trails": 3770.5,
+  "tracks": 6276.2,
+  "streams": 6380.6,
+  "rail": 851.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 132,
+ "summits": [
+  {
+   "name": "Mount Nikkō-Shirane",
+   "m": 2578.0,
+   "at": [
+    139.37608,
+    36.79835
+   ]
+  },
+  {
+   "name": "Mount Nantai",
+   "m": 2482.5,
+   "at": [
+    139.49075,
+    36.76508
+   ]
+  },
+  {
+   "name": "Mt. Nyohō",
+   "m": 2477.0,
+   "at": [
+    139.53658,
+    36.81141
+   ]
+  },
+  {
+   "name": null,
+   "m": 2387.0,
+   "at": [
+    139.35308,
+    36.7736
+   ]
+  },
+  {
+   "name": "Mt. Omanago",
+   "m": 2378.0,
+   "at": [
+    139.50757,
+    36.79464
+   ]
+  },
+  {
+   "name": "Mt. Goshiki",
+   "m": 2377.0,
+   "at": [
+    139.38844,
+    36.80495
+   ]
+  },
+  {
+   "name": "Mt. Taro",
+   "m": 2354.5,
+   "at": [
+    139.48268,
+    36.81787
+   ]
+  },
+  {
+   "name": "Mt. Nenakusa",
+   "m": 2329.0,
+   "at": [
+    139.40389,
+    36.82446
+   ]
+  },
+  {
+   "name": null,
+   "m": 2328.0,
+   "at": [
+    139.39136,
+    36.84205
+   ]
+  },
+  {
+   "name": null,
+   "m": 2325.0,
+   "at": [
+    139.39771,
+    36.83463
+   ]
+  }
+ ],
+ "extent_km": [
+  106.2,
+  86.2
+ ],
+ "bounds": [
+  139.3266,
+  36.1997,
+  140.2922,
+  37.155
+ ],
+ "neighbors": [
+  [
+   "jp-07",
+   "Fukushima",
+   "jp"
+  ],
+  [
+   "jp-10",
+   "Gunma",
+   "jp"
+  ],
+  [
+   "jp-08",
+   "Ibaraki",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Nantai",
+  "at": [
+   139.49075,
+   36.76508
+  ]
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "code": "jp-29",
+ "name": "Nara Prefecture",
+ "wikidata": "Q131287",
+ "capital": [
+  "Nara"
+ ],
+ "area_km2": 3690.9,
+ "population": 1319305,
+ "population_year": "2021",
+ "density_km2": 357.44,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Ando",
+    "Asuka",
+    "Gojo",
+    "Gose",
+    "Heguri",
+    "Higashiyoshino",
+    "Ikaruga",
+    "Ikoma",
+    "Kamikitayama",
+    "Kanmaki",
+    "Kashiba",
+    "Kashihara",
+    "Katsuragi",
+    "Kawai",
+    "Kawakami",
+    "Kawanishi",
+    "Koryo",
+    "Kurotaki",
+    "Mitsue",
+    "Miyake",
+    "Nara",
+    "Nosegawa",
+    "Oji",
+    "Oyodo",
+    "Sakurai",
+    "Sango",
+    "Shimoichi",
+    "Shimokitayama",
+    "Soni",
+    "Takatori",
+    "Tawaramoto",
+    "Tenkawa",
+    "Tenri",
+    "Totsukawa",
+    "Uda",
+    "Yamatokoriyama",
+    "Yamatotakada",
+    "Yamazoe",
+    "Yoshino"
+   ]
+  ]
+ ],
+ "mean_m": 565.9,
+ "high": {
+  "m": 1915.0,
+  "at": [
+   135.90749,
+   34.17353
+  ],
+  "name": "Mount Hakkyō",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 33.0
+ },
+ "km": {
+  "roads": 12071.1,
+  "trails": 3738.4,
+  "tracks": 1080.9,
+  "streams": 3827.4,
+  "rail": 418.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 181,
+ "summits": [
+  {
+   "name": "Mount Hakkyō",
+   "m": 1915.0,
+   "at": [
+    135.90749,
+    34.17353
+   ]
+  },
+  {
+   "name": "Mount Busho",
+   "m": 1804.0,
+   "at": [
+    135.91315,
+    34.13446
+   ]
+  },
+  {
+   "name": "Mount Shaka",
+   "m": 1796.5,
+   "at": [
+    135.9032,
+    34.11428
+   ]
+  },
+  {
+   "name": "Mount Kujaku",
+   "m": 1777.5,
+   "at": [
+    135.91504,
+    34.12381
+   ]
+  },
+  {
+   "name": "Mt. Daifugen",
+   "m": 1777.0,
+   "at": [
+    135.96293,
+    34.22791
+   ]
+  },
+  {
+   "name": "Mt. Ryuga",
+   "m": 1728.0,
+   "at": [
+    135.95538,
+    34.24423
+   ]
+  },
+  {
+   "name": "Mt. Inamuragatake",
+   "m": 1720.5,
+   "at": [
+    135.92362,
+    34.2377
+   ]
+  },
+  {
+   "name": "Mt. Sanjogatake",
+   "m": 1716.5,
+   "at": [
+    135.94096,
+    34.25246
+   ]
+  },
+  {
+   "name": "頂仙岳",
+   "m": 1715.0,
+   "at": [
+    135.88946,
+    34.18943
+   ]
+  },
+  {
+   "name": null,
+   "m": 1683.5,
+   "at": [
+    136.10885,
+    34.18489
+   ]
+  }
+ ],
+ "extent_km": [
+  102.6,
+  63.4
+ ],
+ "bounds": [
+  135.5398,
+  33.859,
+  136.2299,
+  34.7813
+ ],
+ "neighbors": [
+  [
+   "jp-26",
+   "Kyoto Prefecture",
+   "jp"
+  ],
+  [
+   "jp-24",
+   "Mie Prefecture",
+   "jp"
+  ],
+  [
+   "jp-27",
+   "Osaka Prefecture",
+   "jp"
+  ],
+  [
+   "jp-30",
+   "Wakayama Prefecture",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Hakkyō",
+  "at": [
+   135.90749,
+   34.17353
+  ]
+ }
+}

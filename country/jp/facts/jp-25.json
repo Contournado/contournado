@@ -1,0 +1,181 @@
+{
+ "code": "jp-25",
+ "name": "Shiga",
+ "wikidata": "Q131358",
+ "capital": [
+  "Ōtsu-shi"
+ ],
+ "area_km2": 4016.8,
+ "population": 1411168,
+ "population_year": "2021",
+ "density_km2": 351.32,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Aisho",
+    "Higashiomi",
+    "Hikone",
+    "Hino",
+    "Koka",
+    "Konan",
+    "Kora",
+    "Kusatsu",
+    "Maibara",
+    "Moriyama",
+    "Nagahama",
+    "Omihachiman",
+    "Otsu",
+    "Ritto",
+    "Ryuo",
+    "Taga",
+    "Takashima",
+    "Toyosato",
+    "Yasu"
+   ]
+  ]
+ ],
+ "mean_m": 284.9,
+ "high": {
+  "m": 1377.0,
+  "at": [
+   136.40651,
+   35.4178
+  ],
+  "name": "Mount Ibuki",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 69.0
+ },
+ "km": {
+  "roads": 15279.7,
+  "trails": 3221.4,
+  "tracks": 3253.8,
+  "streams": 5483.7,
+  "rail": 717.2
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 181,
+ "summits": [
+  {
+   "name": "Mount Ibuki",
+   "m": 1377.0,
+   "at": [
+    136.40651,
+    35.4178
+   ]
+  },
+  {
+   "name": null,
+   "m": 1315.0,
+   "at": [
+    136.33698,
+    35.55017
+   ]
+  },
+  {
+   "name": null,
+   "m": 1257.5,
+   "at": [
+    136.39672,
+    35.50728
+   ]
+  },
+  {
+   "name": "Mt. Oike",
+   "m": 1244.0,
+   "at": [
+    136.41475,
+    35.17893
+   ]
+  },
+  {
+   "name": "Mt. Amagoi",
+   "m": 1236.5,
+   "at": [
+    136.38402,
+    35.02135
+   ]
+  },
+  {
+   "name": "Buna-gatake",
+   "m": 1212.5,
+   "at": [
+    135.89702,
+    35.26461
+   ]
+  },
+  {
+   "name": "Mt. Gozaisho",
+   "m": 1207.5,
+   "at": [
+    136.4187,
+    35.0205
+   ]
+  },
+  {
+   "name": null,
+   "m": 1197.5,
+   "at": [
+    136.28068,
+    35.65862
+   ]
+  },
+  {
+   "name": "Mt. Uenotani",
+   "m": 1195.5,
+   "at": [
+    136.24515,
+    35.67382
+   ]
+  },
+  {
+   "name": null,
+   "m": 1180.0,
+   "at": [
+    136.40084,
+    35.47472
+   ]
+  }
+ ],
+ "extent_km": [
+  101.5,
+  62.8
+ ],
+ "bounds": [
+  135.7637,
+  34.7906,
+  136.455,
+  35.7037
+ ],
+ "neighbors": [
+  [
+   "jp-18",
+   "Fukui Prefecture",
+   "jp"
+  ],
+  [
+   "jp-21",
+   "Gifu Prefecture",
+   "jp"
+  ],
+  [
+   "jp-26",
+   "Kyoto Prefecture",
+   "jp"
+  ],
+  [
+   "jp-24",
+   "Mie Prefecture",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Ibuki",
+  "at": [
+   136.40651,
+   35.4178
+  ]
+ }
+}

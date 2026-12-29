@@ -1,0 +1,183 @@
+{
+ "code": "jp-45",
+ "name": "Miyazaki Prefecture",
+ "wikidata": "Q130300",
+ "capital": [
+  "Miyazaki"
+ ],
+ "area_km2": 7733.4,
+ "population": 1061032,
+ "population_year": "2021",
+ "density_km2": 137.2,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Aya",
+    "Ebino",
+    "Gokase",
+    "Hinokage",
+    "Hyuuga",
+    "Kadogawa",
+    "Kawaminami",
+    "Kijo",
+    "Kobayashi",
+    "Kunitomi",
+    "Kushima",
+    "Mimata",
+    "Misato",
+    "Miyakonojo",
+    "Miyazaki",
+    "Morotsuka",
+    "Nichinan",
+    "Nishi Mera",
+    "Nobeoka",
+    "Saito",
+    "Shiiba",
+    "Shintomi",
+    "Takachiho",
+    "Takaharu",
+    "Takanabe",
+    "Tsuno"
+   ]
+  ]
+ ],
+ "mean_m": 399.8,
+ "high": {
+  "m": 1756.0,
+  "at": [
+   131.34662,
+   32.82803
+  ],
+  "name": "Mount Sobo",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 24439.3,
+  "trails": 5674.1,
+  "tracks": 3350.6,
+  "streams": 7058.4,
+  "rail": 333.1
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 139,
+ "summits": [
+  {
+   "name": "Mount Sobo",
+   "m": 1756.0,
+   "at": [
+    131.34662,
+    32.82803
+   ]
+  },
+  {
+   "name": "Mt. Kunimi",
+   "m": 1735.5,
+   "at": [
+    131.0184,
+    32.54717
+   ]
+  },
+  {
+   "name": "Mt. Ichifusa",
+   "m": 1711.0,
+   "at": [
+    131.10148,
+    32.31158
+   ]
+  },
+  {
+   "name": "Mount Shoji",
+   "m": 1700.0,
+   "at": [
+    131.34799,
+    32.81057
+   ]
+  },
+  {
+   "name": "Mt. Karakuni",
+   "m": 1697.5,
+   "at": [
+    130.8615,
+    31.93417
+   ]
+  },
+  {
+   "name": null,
+   "m": 1682.0,
+   "at": [
+    131.01068,
+    32.51547
+   ]
+  },
+  {
+   "name": null,
+   "m": 1675.0,
+   "at": [
+    131.10629,
+    32.57741
+   ]
+  },
+  {
+   "name": null,
+   "m": 1659.5,
+   "at": [
+    131.02595,
+    32.52083
+   ]
+  },
+  {
+   "name": null,
+   "m": 1659.0,
+   "at": [
+    131.1123,
+    32.33
+   ]
+  },
+  {
+   "name": "Mt. Ogi",
+   "m": 1658.0,
+   "at": [
+    131.12741,
+    32.51692
+   ]
+  }
+ ],
+ "extent_km": [
+  164.4,
+  111.5
+ ],
+ "bounds": [
+  130.7034,
+  31.3607,
+  131.8857,
+  32.839
+ ],
+ "neighbors": [
+  [
+   "jp-46",
+   "Kagoshima Prefecture",
+   "jp"
+  ],
+  [
+   "jp-43",
+   "Kumamoto",
+   "jp"
+  ],
+  [
+   "jp-44",
+   "Oita",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mt. Ogi",
+  "at": [
+   131.12741,
+   32.51692
+  ]
+ }
+}

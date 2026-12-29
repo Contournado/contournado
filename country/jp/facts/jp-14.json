@@ -1,0 +1,192 @@
+{
+ "code": "jp-14",
+ "name": "Kanagawa",
+ "wikidata": "Q127513",
+ "capital": [
+  "Yokohama"
+ ],
+ "area_km2": 2418.7,
+ "population": 9216009,
+ "population_year": "2020",
+ "density_km2": 3810.33,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Aikawa",
+    "Atsugi",
+    "Ayase",
+    "Chigasaki",
+    "Ebina",
+    "Fujisawa",
+    "Hadano",
+    "Hakone",
+    "Hayama",
+    "Hiratsuka",
+    "Isehara",
+    "Kaisei",
+    "Kamakura",
+    "Kawasaki",
+    "Kiyokawa",
+    "Manazuru",
+    "Matsuda",
+    "Minamiashigara",
+    "Miura",
+    "Nakai",
+    "Ninomiya",
+    "Odawara",
+    "Oi",
+    "Oiso",
+    "Sagamihara",
+    "Samukawa",
+    "Yamakita",
+    "Yamato",
+    "Yokohama",
+    "Yokosuka",
+    "Yugawara",
+    "Zama",
+    "Zushi"
+   ]
+  ]
+ ],
+ "mean_m": 240.3,
+ "high": {
+  "m": 1673.0,
+  "at": [
+   139.13884,
+   35.48618
+  ],
+  "name": "Mount Hiru",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0,
+  "name": "Sagami Bay",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 23600.7,
+  "trails": 5441.9,
+  "tracks": 2393.4,
+  "streams": 2764.9,
+  "rail": 1610.6
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 202,
+ "summits": [
+  {
+   "name": "Mount Hiru",
+   "m": 1673.0,
+   "at": [
+    139.13884,
+    35.48618
+   ]
+  },
+  {
+   "name": "Onigaiwanoatama",
+   "m": 1611.0,
+   "at": [
+    139.15172,
+    35.47709
+   ]
+  },
+  {
+   "name": "Mt. Hinokiboramaru",
+   "m": 1600.5,
+   "at": [
+    139.10262,
+    35.47905
+   ]
+  },
+  {
+   "name": "Mt. Omuro",
+   "m": 1584.0,
+   "at": [
+    139.06777,
+    35.51021
+   ]
+  },
+  {
+   "name": null,
+   "m": 1486.5,
+   "at": [
+    139.10468,
+    35.46591
+   ]
+  },
+  {
+   "name": "Mt. Tounodake",
+   "m": 1479.0,
+   "at": [
+    139.16339,
+    35.45431
+   ]
+  },
+  {
+   "name": "Mt. Usugatake",
+   "m": 1457.0,
+   "at": [
+    139.12648,
+    35.47653
+   ]
+  },
+  {
+   "name": "Kami Yama",
+   "m": 1436.5,
+   "at": [
+    139.02091,
+    35.23349
+   ]
+  },
+  {
+   "name": "Mt. Himetsugi",
+   "m": 1431.5,
+   "at": [
+    139.13335,
+    35.51021
+   ]
+  },
+  {
+   "name": null,
+   "m": 1379.0,
+   "at": [
+    138.97851,
+    35.46381
+   ]
+  }
+ ],
+ "extent_km": [
+  59.7,
+  80.1
+ ],
+ "bounds": [
+  138.9158,
+  35.1361,
+  139.7988,
+  35.6729
+ ],
+ "neighbors": [
+  [
+   "jp-22",
+   "Shizuoka",
+   "jp"
+  ],
+  [
+   "jp-13",
+   "Tokyo",
+   "jp"
+  ],
+  [
+   "jp-19",
+   "Yamanashi",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mt. Tounodake",
+  "at": [
+   139.16339,
+   35.45431
+  ]
+ }
+}

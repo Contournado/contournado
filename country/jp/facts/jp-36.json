@@ -1,0 +1,181 @@
+{
+ "code": "jp-36",
+ "name": "Tokushima Prefecture",
+ "wikidata": "Q160734",
+ "capital": [
+  "Tokushima"
+ ],
+ "area_km2": 4141.4,
+ "population": 721721,
+ "population_year": "2020",
+ "density_km2": 174.27,
+ "subdivisions": [
+  [
+   "Subprefectures",
+   [
+    "Aizumi",
+    "Anan",
+    "Awa",
+    "Higashi Miyoshi",
+    "Ishii",
+    "Itano",
+    "Kaiyo",
+    "Kamiita",
+    "Kamikatsu",
+    "Kamiyama",
+    "Katsuura",
+    "Kitajima",
+    "Komatsushima",
+    "Matsushige",
+    "Mima",
+    "Minami",
+    "Miyoshi",
+    "Mugi",
+    "Naka",
+    "Naruto",
+    "Sanagouchi",
+    "Tokushima",
+    "Tsurugi",
+    "Yoshinogawa"
+   ]
+  ]
+ ],
+ "mean_m": 454.2,
+ "high": {
+  "m": 1955.0,
+  "at": [
+   134.09457,
+   33.85452
+  ],
+  "name": "Mount Tsurugi",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -4.0
+ },
+ "km": {
+  "roads": 14251.2,
+  "trails": 3530.4,
+  "tracks": 1389.2,
+  "streams": 4439.9,
+  "rail": 241.2
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 155,
+ "summits": [
+  {
+   "name": "Mount Tsurugi",
+   "m": 1955.0,
+   "at": [
+    134.09457,
+    33.85452
+   ]
+  },
+  {
+   "name": "Mount Jirogyu",
+   "m": 1928.5,
+   "at": [
+    134.08599,
+    33.84311
+   ]
+  },
+  {
+   "name": "Mt. Miune (Sanrei)",
+   "m": 1892.0,
+   "at": [
+    133.98763,
+    33.8394
+   ]
+  },
+  {
+   "name": "Mount Yahazu",
+   "m": 1844.5,
+   "at": [
+    133.97458,
+    33.92491
+   ]
+  },
+  {
+   "name": "Mount Nishikuma",
+   "m": 1815.0,
+   "at": [
+    133.96394,
+    33.83527
+   ]
+  },
+  {
+   "name": "Mount Tenguzuka",
+   "m": 1808.0,
+   "at": [
+    133.94334,
+    33.827
+   ]
+  },
+  {
+   "name": null,
+   "m": 1758.5,
+   "at": [
+    133.93115,
+    33.83127
+   ]
+  },
+  {
+   "name": "Mount Konose",
+   "m": 1738.5,
+   "at": [
+    134.02419,
+    33.826
+   ]
+  },
+  {
+   "name": null,
+   "m": 1735.5,
+   "at": [
+    133.99758,
+    33.82129
+   ]
+  },
+  {
+   "name": "Mount Tonomaru",
+   "m": 1712.5,
+   "at": [
+    134.0393,
+    33.86692
+   ]
+  }
+ ],
+ "extent_km": [
+  79.2,
+  107.3
+ ],
+ "bounds": [
+  133.6607,
+  33.5396,
+  134.8215,
+  34.2519
+ ],
+ "neighbors": [
+  [
+   "jp-38",
+   "Ehime Prefecture",
+   "jp"
+  ],
+  [
+   "jp-37",
+   "Kagawa Prefecture",
+   "jp"
+  ],
+  [
+   "jp-39",
+   "Kochi Prefecture",
+   "jp"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Yahazu",
+  "at": [
+   133.97458,
+   33.92491
+  ]
+ }
+}
