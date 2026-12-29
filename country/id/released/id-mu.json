@@ -1,0 +1,67 @@
+{
+ "code": "id-mu",
+ "name": "North Maluku",
+ "bounds": [
+  124.14421,
+  -2.47705,
+  129.6571,
+  2.64536
+ ],
+ "made": "2026-12-29",
+ "files": [
+  {
+   "name": "id-mu-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 84062295,
+   "sha256": "80b1a135625f0ab81d3827883ebe4c1679bdc579f00b3b8afcbb3de5a0e4da67"
+  },
+  {
+   "name": "id-mu-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 146508221,
+   "sha256": "f0e298347ae10af1f78129e71b6029c60a8779bfea387b558664866c6283c2c9"
+  },
+  {
+   "name": "id-mu-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 59264066,
+   "sha256": "b4af068ebba1754ed7843ce08fec7f79ee7ab9941764c2623c5360165a1cbb60"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries; small islands from Natural Earth",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IDN/ADM1/geoBoundaries-IDN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
