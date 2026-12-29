@@ -92,6 +92,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [xk](xk/) | Kosovo | 7 districts | 442 MB | [xk-v1](https://github.com/Contournado/contournado/releases/tag/xk-v1) | https://contournado.com/country/xk/ |
 | [kw](kw/) | Kuwait | 6 districts | 74 MB | [kw-v1](https://github.com/Contournado/contournado/releases/tag/kw-v1) | https://contournado.com/country/kw/ |
 | [kg](kg/) | Kyrgyzstan | 7 districts | 4.2 GB | [kg-v1](https://github.com/Contournado/contournado/releases/tag/kg-v1) | https://contournado.com/country/kg/ |
+| [la](la/) | Laos | 12 districts | 3.5 GB | [la-v1](https://github.com/Contournado/contournado/releases/tag/la-v1) | https://contournado.com/country/la/ |
 | [lv](lv/) | Latvia | 43 districts | 925 MB | [lv-v1](https://github.com/Contournado/contournado/releases/tag/lv-v1) | https://contournado.com/country/lv/ |
 | [li](li/) | Liechtenstein | the whole country | 37 MB | [li-v1](https://github.com/Contournado/contournado/releases/tag/li-v1) | https://contournado.com/country/li/ |
 | [lt](lt/) | Lithuania | 10 districts | 840 MB | [lt-v1](https://github.com/Contournado/contournado/releases/tag/lt-v1) | https://contournado.com/country/lt/ |
