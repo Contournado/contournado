@@ -1,0 +1,190 @@
+{
+ "code": "mn-055",
+ "name": "Övörkhangai",
+ "wikidata": "Q234713",
+ "capital": [
+  "Arvaikheer"
+ ],
+ "area_km2": 63000.2,
+ "population": 100731,
+ "population_year": "2015",
+ "density_km2": 1.6,
+ "subdivisions": [
+  [
+   "soum, düüregs",
+   [
+    "Arvaixeer",
+    "Baruunbayan-Ulaan",
+    "Bat-O'lzii",
+    "Bayan-O'ndor",
+    "Bayangol",
+    "Bogd",
+    "Bu'rd",
+    "Guchin-Us",
+    "Nariinteel",
+    "O'lziit",
+    "Sant",
+    "Taragt",
+    "To'grog",
+    "Uyanga",
+    "Xairxandulaan",
+    "Xarxorin",
+    "Xujirt",
+    "Yeso'nzu'il",
+    "Zu'unbayan-Ulaan"
+   ]
+  ]
+ ],
+ "mean_m": 1693.1,
+ "high": {
+  "m": 3609.0,
+  "at": [
+   101.57727,
+   44.89546
+  ],
+  "name": "Myangan yamaat"
+ },
+ "low": {
+  "m": 988.0
+ },
+ "km": {
+  "roads": 5123.3,
+  "trails": 65.8,
+  "tracks": 2585.3,
+  "streams": 2188.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": "Myangan yamaat",
+   "m": 3609.0,
+   "at": [
+    101.57727,
+    44.89546
+   ]
+  },
+  {
+   "name": null,
+   "m": 3379.0,
+   "at": [
+    101.62414,
+    44.83134
+   ]
+  },
+  {
+   "name": null,
+   "m": 3374.0,
+   "at": [
+    101.59547,
+    44.81733
+   ]
+  },
+  {
+   "name": null,
+   "m": 3365.0,
+   "at": [
+    101.6365,
+    44.82586
+   ]
+  },
+  {
+   "name": null,
+   "m": 3357.0,
+   "at": [
+    101.58071,
+    44.84254
+   ]
+  },
+  {
+   "name": null,
+   "m": 3350.0,
+   "at": [
+    101.56234,
+    44.87989
+   ]
+  },
+  {
+   "name": null,
+   "m": 3349.0,
+   "at": [
+    101.6056,
+    44.88184
+   ]
+  },
+  {
+   "name": null,
+   "m": 3342.5,
+   "at": [
+    101.56217,
+    44.86979
+   ]
+  },
+  {
+   "name": null,
+   "m": 3298.5,
+   "at": [
+    101.65486,
+    44.83231
+   ]
+  },
+  {
+   "name": null,
+   "m": 3292.5,
+   "at": [
+    101.52904,
+    44.92111
+   ]
+  }
+ ],
+ "extent_km": [
+  374.1,
+  273.3
+ ],
+ "bounds": [
+  101.1363,
+  44.0489,
+  104.6533,
+  47.4133
+ ],
+ "neighbors": [
+  [
+   "mn-073",
+   "Arkhangai",
+   "mn"
+  ],
+  [
+   "mn-069",
+   "Bayankhongor",
+   "mn"
+  ],
+  [
+   "mn-067",
+   "Bulgan",
+   "mn"
+  ],
+  [
+   "mn-059",
+   "Dundgovi",
+   "mn"
+  ],
+  [
+   "mn-047",
+   "Töv",
+   "mn"
+  ],
+  [
+   "mn-053",
+   "Ömnögovi",
+   "mn"
+  ]
+ ],
+ "sample": {
+  "name": "Arvaikheer",
+  "at": [
+   102.7575,
+   46.26889
+  ]
+ }
+}

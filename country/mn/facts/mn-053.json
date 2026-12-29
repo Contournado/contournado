@@ -1,0 +1,177 @@
+{
+ "code": "mn-053",
+ "name": "Ömnögovi",
+ "wikidata": "Q235579",
+ "capital": [
+  "Dalanzadgad"
+ ],
+ "also": "Province of Umnugobi",
+ "area_km2": 164139.3,
+ "population": 61655,
+ "population_year": "2015",
+ "density_km2": 0.38,
+ "subdivisions": [
+  [
+   "soum, düüregs",
+   [
+    "Bayan-Ovoo",
+    "Bayandalai",
+    "Bulgan",
+    "Cogt-Cecii",
+    "Cogt-Ovoo",
+    "Dalanzadgad",
+    "Gurvantes",
+    "Mandal-Ovoo",
+    "Manlai",
+    "Nomgon",
+    "Noyon",
+    "Sevrei",
+    "Xanbogd",
+    "Xanxongor",
+    "Xu'rmen"
+   ]
+  ]
+ ],
+ "mean_m": 1338.0,
+ "high": {
+  "m": 2820.5,
+  "at": [
+   103.77934,
+   43.63427
+  ],
+  "name": "Middle Beauty"
+ },
+ "low": {
+  "m": 698.0
+ },
+ "km": {
+  "roads": 8160.9,
+  "trails": 32.8,
+  "tracks": 8706.4,
+  "streams": 311.9,
+  "rail": 466.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 16,
+ "summits": [
+  {
+   "name": "Middle Beauty",
+   "m": 2820.5,
+   "at": [
+    103.77934,
+    43.63427
+   ]
+  },
+  {
+   "name": "Eastern Beauty",
+   "m": 2803.5,
+   "at": [
+    104.03031,
+    43.43602
+   ]
+  },
+  {
+   "name": null,
+   "m": 2759.0,
+   "at": [
+    103.80612,
+    43.6329
+   ]
+  },
+  {
+   "name": null,
+   "m": 2752.5,
+   "at": [
+    100.94522,
+    43.63961
+   ]
+  },
+  {
+   "name": null,
+   "m": 2731.5,
+   "at": [
+    100.95998,
+    43.64831
+   ]
+  },
+  {
+   "name": null,
+   "m": 2729.0,
+   "at": [
+    104.08404,
+    43.43253
+   ]
+  },
+  {
+   "name": null,
+   "m": 2726.5,
+   "at": [
+    100.90796,
+    43.66731
+   ]
+  },
+  {
+   "name": null,
+   "m": 2724.5,
+   "at": [
+    100.92032,
+    43.66395
+   ]
+  },
+  {
+   "name": null,
+   "m": 2722.0,
+   "at": [
+    103.842,
+    43.62582
+   ]
+  },
+  {
+   "name": null,
+   "m": 2697.0,
+   "at": [
+    100.92616,
+    43.64471
+   ]
+  }
+ ],
+ "extent_km": [
+  402.7,
+  697.0
+ ],
+ "bounds": [
+  99.417,
+  41.5804,
+  108.0337,
+  45.2022
+ ],
+ "neighbors": [
+  [
+   "mn-069",
+   "Bayankhongor",
+   "mn"
+  ],
+  [
+   "mn-063",
+   "Dornogovi",
+   "mn"
+  ],
+  [
+   "mn-059",
+   "Dundgovi",
+   "mn"
+  ],
+  [
+   "mn-055",
+   "Övörkhangai",
+   "mn"
+  ]
+ ],
+ "sample": {
+  "name": "Middle Beauty",
+  "at": [
+   103.77934,
+   43.63427
+  ]
+ }
+}

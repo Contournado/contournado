@@ -1,0 +1,164 @@
+{
+ "code": "mn-064",
+ "name": "Govisumber",
+ "wikidata": "Q236333",
+ "capital": [
+  "Choir"
+ ],
+ "area_km2": 5319.9,
+ "population": 16522,
+ "population_year": "2015",
+ "density_km2": 3.11,
+ "subdivisions": [
+  [
+   "soum, düüregs",
+   [
+    "Bayantal",
+    "Shiveegovi",
+    "Su'mber"
+   ]
+  ]
+ ],
+ "mean_m": 1312.3,
+ "high": {
+  "m": 1687.0,
+  "at": [
+   108.774,
+   46.25567
+  ],
+  "name": "Otsol uul"
+ },
+ "low": {
+  "m": 1090.5
+ },
+ "km": {
+  "roads": 519.3,
+  "trails": 6.3,
+  "tracks": 358.6,
+  "streams": 29.1,
+  "rail": 81.6
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": "Otsol uul",
+   "m": 1687.0,
+   "at": [
+    108.774,
+    46.25567
+   ]
+  },
+  {
+   "name": "Ikh Sansar uul",
+   "m": 1677.5,
+   "at": [
+    108.64285,
+    46.39578
+   ]
+  },
+  {
+   "name": "Baga Sansar uul",
+   "m": 1665.5,
+   "at": [
+    108.71633,
+    46.423
+   ]
+  },
+  {
+   "name": null,
+   "m": 1656.5,
+   "at": [
+    108.81778,
+    46.50247
+   ]
+  },
+  {
+   "name": null,
+   "m": 1641.0,
+   "at": [
+    108.70706,
+    46.43306
+   ]
+  },
+  {
+   "name": null,
+   "m": 1631.5,
+   "at": [
+    108.81658,
+    46.53931
+   ]
+  },
+  {
+   "name": null,
+   "m": 1621.0,
+   "at": [
+    108.79357,
+    46.50943
+   ]
+  },
+  {
+   "name": null,
+   "m": 1619.0,
+   "at": [
+    108.81263,
+    46.4793
+   ]
+  },
+  {
+   "name": null,
+   "m": 1617.5,
+   "at": [
+    108.80713,
+    46.51983
+   ]
+  },
+  {
+   "name": null,
+   "m": 1614.0,
+   "at": [
+    108.77847,
+    46.53117
+   ]
+  }
+ ],
+ "extent_km": [
+  116.3,
+  80.3
+ ],
+ "bounds": [
+  107.9568,
+  45.9345,
+  109.0039,
+  46.9804
+ ],
+ "neighbors": [
+  [
+   "mn-063",
+   "Dornogovi",
+   "mn"
+  ],
+  [
+   "mn-059",
+   "Dundgovi",
+   "mn"
+  ],
+  [
+   "mn-039",
+   "Khentii",
+   "mn"
+  ],
+  [
+   "mn-047",
+   "Töv",
+   "mn"
+  ]
+ ],
+ "sample": {
+  "name": "Ikh Sansar uul",
+  "at": [
+   108.64285,
+   46.39578
+  ]
+ }
+}
