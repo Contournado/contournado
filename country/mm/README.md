@@ -7,7 +7,7 @@ over 100 MB in a repository.
 - The web page: https://contournado.com/country/mm/
 - For programs: [mm.json](https://github.com/Contournado/contournado/releases/download/mm-v1/mm.json), every area and file with its size and SHA-256
 
-7 districts, 2.9 GB in all, updated 2026-12-29, in alphabetical order (large ones come in pieces):
+10 districts, 6.6 GB in all, updated 2026-12-29, in alphabetical order (large ones come in pieces):
 
 | Area | Vector tiles | GeoPackage | Elevation | Made |
 |---|---|---|---|---|
@@ -18,6 +18,9 @@ over 100 MB in a repository.
 | Magway (`mm-03`) | [mm-03-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/mm-v1/mm-03-contours.pmtiles) (68 MB) | [mm-03-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/mm-v1/mm-03-contours.gpkg.zip) (98 MB) | [mm-03-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/mm-v1/mm-03-elevation.pmtiles) (178 MB) | 2026-12-29 |
 | Mandalay (`mm-04`) | [mm-04-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/mm-v1/mm-04-contours.pmtiles) (64 MB) | [mm-04-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/mm-v1/mm-04-contours.gpkg.zip) (90 MB) | [mm-04-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/mm-v1/mm-04-elevation.pmtiles) (167 MB) | 2026-12-29 |
 | Mon (`mm-15`) | [mm-15-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/mm-v1/mm-15-contours.pmtiles) (11 MB) | [mm-15-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/mm-v1/mm-15-contours.gpkg.zip) (15 MB) | [mm-15-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/mm-v1/mm-15-elevation.pmtiles) (41 MB) | 2026-12-29 |
+| Rakhine (`mm-16`) | [mm-16-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/mm-v1/mm-16-contours.pmtiles) (102 MB) | [mm-16-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/mm-v1/mm-16-contours.gpkg.zip) (161 MB) | [mm-16-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/mm-v1/mm-16-elevation.pmtiles) (124 MB) | 2026-12-29 |
+| Saigang (`mm-01`) | [mm-01-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/mm-v1/mm-01-contours.pmtiles) (378 MB) | [mm-01-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/mm-v1/mm-01-contours.gpkg.zip) (575 MB) | [mm-01-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/mm-v1/mm-01-elevation.pmtiles) (478 MB) | 2026-12-29 |
+| Shan (`mm-17`) | [mm-17-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/mm-v1/mm-17-contours.pmtiles) (527 MB) | [mm-17-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/mm-v1/mm-17-contours.gpkg.zip) (832 MB) | [mm-17-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/mm-v1/mm-17-elevation.pmtiles) (517 MB) | 2026-12-29 |
 
 Contour lines: CC BY 4.0, with credit: *Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data*. The elevation files keep their sources' terms,
 listed in each area's description (`.json`) and in [DATA-LICENSE.md](../../DATA-LICENSE.md).
