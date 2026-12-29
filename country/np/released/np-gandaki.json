@@ -1,0 +1,67 @@
+{
+ "code": "np-gandaki",
+ "name": "Gandaki",
+ "bounds": [
+  82.87735,
+  27.43782,
+  85.19802,
+  29.33136
+ ],
+ "made": "2026-12-29",
+ "files": [
+  {
+   "name": "np-gandaki-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 131586237,
+   "sha256": "cca1f09201374677d680472cb8f30449142a28ba5b19b9536b9585b94a8e6035"
+  },
+  {
+   "name": "np-gandaki-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 174424347,
+   "sha256": "81d3723178f8eb2b05f87eafa1f95dbe44b5c92daa77794358a2e9d8bbb47db3"
+  },
+  {
+   "name": "np-gandaki-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 142982392,
+   "sha256": "c5b2671b55662e507d4d08df5d0ded59f70fff64904d3601bc2970842020d231"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Survey Department of Nepal, through geoBoundaries",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NPL/ADM1/geoBoundaries-NPL-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
