@@ -1,0 +1,190 @@
+{
+ "code": "jo-ma",
+ "name": "Mafraq",
+ "wikidata": "Q854871",
+ "capital": [
+  "Mafraq"
+ ],
+ "area_km2": 26631.1,
+ "population": 549948,
+ "population_year": "2015",
+ "density_km2": 20.65,
+ "subdivisions": [
+  [
+   "Nahias",
+   [
+    "Al-Mafraq",
+    "Ar-Ruwayshid",
+    "Bal'ama",
+    "Sabha",
+    "Sama as-Sarhan"
+   ]
+  ]
+ ],
+ "mean_m": 764.5,
+ "high": {
+  "m": 1230.5,
+  "at": [
+   36.75124,
+   32.31869
+  ]
+ },
+ "low": {
+  "m": 403.5
+ },
+ "km": {
+  "roads": 6194.2,
+  "trails": 42.5,
+  "tracks": 1330.5,
+  "streams": 1127.5,
+  "rail": 50.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 90,
+ "summits": [
+  {
+   "name": null,
+   "m": 1230.5,
+   "at": [
+    36.75124,
+    32.31869
+   ]
+  },
+  {
+   "name": null,
+   "m": 1215.0,
+   "at": [
+    36.86797,
+    32.31201
+   ]
+  },
+  {
+   "name": null,
+   "m": 1205.5,
+   "at": [
+    36.99672,
+    32.39206
+   ]
+  },
+  {
+   "name": null,
+   "m": 1189.5,
+   "at": [
+    36.87552,
+    32.32478
+   ]
+  },
+  {
+   "name": null,
+   "m": 1184.5,
+   "at": [
+    36.9205,
+    32.32391
+   ]
+  },
+  {
+   "name": null,
+   "m": 1183.0,
+   "at": [
+    36.75313,
+    32.30171
+   ]
+  },
+  {
+   "name": "Jabal al Washshash",
+   "m": 1158.5,
+   "at": [
+    36.68996,
+    32.33
+   ]
+  },
+  {
+   "name": null,
+   "m": 1158.0,
+   "at": [
+    36.89115,
+    32.34305
+   ]
+  },
+  {
+   "name": null,
+   "m": 1155.0,
+   "at": [
+    36.91381,
+    32.35393
+   ]
+  },
+  {
+   "name": null,
+   "m": 1144.0,
+   "at": [
+    36.95415,
+    32.37307
+   ]
+  }
+ ],
+ "extent_km": [
+  186.7,
+  316.5
+ ],
+ "bounds": [
+  35.9289,
+  31.7005,
+  39.3014,
+  33.3798
+ ],
+ "neighbors": [
+  [
+   "jo-ir",
+   "Irbid",
+   "jo"
+  ],
+  [
+   "jo-ja",
+   "Jerash",
+   "jo"
+  ],
+  [
+   "jo-az",
+   "Zarqa",
+   "jo"
+  ],
+  [
+   "sa-12",
+   "Al Jawf Region",
+   "sa"
+  ],
+  [
+   "iq-an",
+   "Al-Anbar",
+   "iq"
+  ],
+  [
+   "sy-assweida",
+   "As-Sweida",
+   "sy"
+  ],
+  [
+   "sy-dara",
+   "Dar'a",
+   "sy"
+  ],
+  [
+   "sa-08",
+   "Northern Borders Region",
+   "sa"
+  ],
+  [
+   "sy-ruraldamascus",
+   "Rural Damascus",
+   "sy"
+  ]
+ ],
+ "sample": {
+  "name": "Mafraq",
+  "at": [
+   36.205,
+   32.34278
+  ]
+ }
+}

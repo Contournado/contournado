@@ -1,0 +1,179 @@
+{
+ "code": "kz-alm",
+ "name": "Almaty Region",
+ "area_km2": 223038.2,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Aksuskiy",
+    "Alakolskiy",
+    "Balkhashskiy",
+    "Enbekshikazakhskiy",
+    "Iliyskiy",
+    "Karasayskiy",
+    "Karatal`skiy",
+    "Kerbulakskiy",
+    "Koksuskiy",
+    "Panfilovskiy",
+    "Raiymbekskiy",
+    "Sarkandskiy",
+    "Taldyqorghan",
+    "Talgarskiy",
+    "Uygurskiy",
+    "Zhambylskiy"
+   ]
+  ]
+ ],
+ "mean_m": 893.6,
+ "high": {
+  "m": 6979.0,
+  "at": [
+   80.17453,
+   42.21167
+  ]
+ },
+ "low": {
+  "m": 322.0
+ },
+ "km": {
+  "roads": 32323.4,
+  "trails": 2151.1,
+  "tracks": 27431.9,
+  "streams": 20980.2,
+  "rail": 1821.1
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 538,
+ "summits": [
+  {
+   "name": null,
+   "m": 6979.0,
+   "at": [
+    80.17453,
+    42.21167
+   ]
+  },
+  {
+   "name": null,
+   "m": 6545.0,
+   "at": [
+    80.24972,
+    42.2193
+   ]
+  },
+  {
+   "name": null,
+   "m": 6419.0,
+   "at": [
+    80.23032,
+    42.21764
+   ]
+  },
+  {
+   "name": "Mikhail Grudzinsky",
+   "m": 6239.0,
+   "at": [
+    80.28697,
+    42.25628
+   ]
+  },
+  {
+   "name": null,
+   "m": 6164.0,
+   "at": [
+    80.28354,
+    42.23544
+   ]
+  },
+  {
+   "name": "Marble Wall",
+   "m": 6115.5,
+   "at": [
+    80.26912,
+    42.28169
+   ]
+  },
+  {
+   "name": "8 female climbers",
+   "m": 6033.0,
+   "at": [
+    80.2844,
+    42.27051
+   ]
+  },
+  {
+   "name": null,
+   "m": 5789.0,
+   "at": [
+    80.11823,
+    42.27622
+   ]
+  },
+  {
+   "name": "Bayynqol",
+   "m": 5753.5,
+   "at": [
+    80.17316,
+    42.28461
+   ]
+  },
+  {
+   "name": "Qazaqstan",
+   "m": 5714.0,
+   "at": [
+    80.20801,
+    42.28245
+   ]
+  }
+ ],
+ "extent_km": [
+  569.3,
+  700.7
+ ],
+ "bounds": [
+  73.722,
+  42.2108,
+  82.5877,
+  47.3309
+ ],
+ "neighbors": [
+  [
+   "kz-ala",
+   "Almaty",
+   "kz"
+  ],
+  [
+   "kz-vos",
+   "East Kazakhstan Region",
+   "kz"
+  ],
+  [
+   "kz-zha",
+   "Jambyl Region",
+   "kz"
+  ],
+  [
+   "kz-kar",
+   "Karaganda Region",
+   "kz"
+  ],
+  [
+   "kg-c",
+   "Chuy Region",
+   "kg"
+  ],
+  [
+   "kg-y",
+   "Issyk-Kul Region",
+   "kg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   80.17453,
+   42.21167
+  ]
+ }
+}

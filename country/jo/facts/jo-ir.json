@@ -1,0 +1,186 @@
+{
+ "code": "jo-ir",
+ "name": "Irbid",
+ "wikidata": "Q721441",
+ "capital": [
+  "Irbid"
+ ],
+ "area_km2": 1822.6,
+ "subdivisions": [
+  [
+   "Nahias",
+   [
+    "Al-Aghwar Shamaliyyeh",
+    "Ar Ramtha",
+    "Bani Knana",
+    "Hariema",
+    "Irbid",
+    "Kora",
+    "Mazar Shamaliyyeh",
+    "Tayybeh",
+    "Wastiyyeh"
+   ]
+  ]
+ ],
+ "mean_m": 382.8,
+ "high": {
+  "m": 1141.5,
+  "at": [
+   35.8126,
+   32.38423
+  ]
+ },
+ "low": {
+  "m": -341.0
+ },
+ "km": {
+  "roads": 7775.2,
+  "trails": 73.6,
+  "tracks": 787.1,
+  "streams": 1215.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 51,
+ "summits": [
+  {
+   "name": null,
+   "m": 1141.5,
+   "at": [
+    35.8126,
+    32.38423
+   ]
+  },
+  {
+   "name": null,
+   "m": 1111.0,
+   "at": [
+    35.82273,
+    32.39815
+   ]
+  },
+  {
+   "name": null,
+   "m": 1072.0,
+   "at": [
+    35.81346,
+    32.41496
+   ]
+  },
+  {
+   "name": null,
+   "m": 1068.0,
+   "at": [
+    35.8677,
+    32.38423
+   ]
+  },
+  {
+   "name": null,
+   "m": 1067.5,
+   "at": [
+    35.8471,
+    32.38351
+   ]
+  },
+  {
+   "name": null,
+   "m": 1065.0,
+   "at": [
+    35.85671,
+    32.38945
+   ]
+  },
+  {
+   "name": null,
+   "m": 1063.0,
+   "at": [
+    35.88899,
+    32.3387
+   ]
+  },
+  {
+   "name": null,
+   "m": 1039.5,
+   "at": [
+    35.85019,
+    32.41076
+   ]
+  },
+  {
+   "name": null,
+   "m": 1034.0,
+   "at": [
+    35.82702,
+    32.42916
+   ]
+  },
+  {
+   "name": null,
+   "m": 1031.0,
+   "at": [
+    35.8768,
+    32.36683
+   ]
+  }
+ ],
+ "extent_km": [
+  60.7,
+  50.9
+ ],
+ "bounds": [
+  35.5424,
+  32.2018,
+  36.0847,
+  32.7475
+ ],
+ "neighbors": [
+  [
+   "jo-aj",
+   "Ajloun",
+   "jo"
+  ],
+  [
+   "jo-ba",
+   "Balqa",
+   "jo"
+  ],
+  [
+   "jo-ja",
+   "Jerash",
+   "jo"
+  ],
+  [
+   "jo-ma",
+   "Mafraq",
+   "jo"
+  ],
+  [
+   "sy-dara",
+   "Dar'a",
+   "sy"
+  ],
+  [
+   "il-z",
+   "Northern District",
+   "il"
+  ],
+  [
+   "sy-quneitra",
+   "Quneitra",
+   "sy"
+  ],
+  [
+   "ps-wbk",
+   "West Bank",
+   "ps"
+  ]
+ ],
+ "sample": {
+  "name": "Irbid",
+  "at": [
+   35.85,
+   32.55556
+  ]
+ }
+}

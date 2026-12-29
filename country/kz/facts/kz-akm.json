@@ -1,0 +1,183 @@
+{
+ "code": "kz-akm",
+ "name": "Akmola Region",
+ "wikidata": "Q485056",
+ "capital": [
+  "Kokshetau"
+ ],
+ "area_km2": 146070.1,
+ "population": 782995,
+ "population_year": "2021",
+ "density_km2": 5.36,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Akkol`skiy",
+    "Arshalynskiy",
+    "Astrakhansiy",
+    "Atbasarskiy",
+    "Bulandynskiy",
+    "Egindykol`skiy",
+    "Enbekshil`derskiy",
+    "Ereymengauskiy",
+    "Esil`skiy",
+    "Korgalzhynskiy",
+    "Sandyktauskiy",
+    "Shortandinskiy",
+    "Shuchinskiy",
+    "Tselinogradskiy",
+    "Zerendinskiy",
+    "Zhaksynskiy",
+    "Zharkainskiy"
+   ]
+  ]
+ ],
+ "mean_m": 323.9,
+ "high": {
+  "m": 928.5,
+  "at": [
+   70.18847,
+   53.08005
+  ],
+  "name": "Kokshetau"
+ },
+ "low": {
+  "m": 67.5
+ },
+ "km": {
+  "roads": 20476.6,
+  "trails": 647.6,
+  "tracks": 12401.9,
+  "streams": 7858.7,
+  "rail": 2624.1
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 40,
+ "summits": [
+  {
+   "name": "Kokshetau",
+   "m": 928.5,
+   "at": [
+    70.18847,
+    53.08005
+   ]
+  },
+  {
+   "name": null,
+   "m": 888.0,
+   "at": [
+    70.21148,
+    53.08871
+   ]
+  },
+  {
+   "name": null,
+   "m": 852.0,
+   "at": [
+    73.27083,
+    51.33248
+   ]
+  },
+  {
+   "name": "Zheke Batyr",
+   "m": 811.5,
+   "at": [
+    70.1447,
+    53.02051
+   ]
+  },
+  {
+   "name": null,
+   "m": 791.0,
+   "at": [
+    70.15466,
+    53.0556
+   ]
+  },
+  {
+   "name": null,
+   "m": 791.0,
+   "at": [
+    73.04011,
+    51.08794
+   ]
+  },
+  {
+   "name": null,
+   "m": 788.0,
+   "at": [
+    73.28078,
+    51.17466
+   ]
+  },
+  {
+   "name": null,
+   "m": 787.5,
+   "at": [
+    73.08732,
+    51.06033
+   ]
+  },
+  {
+   "name": null,
+   "m": 786.5,
+   "at": [
+    73.08955,
+    51.21736
+   ]
+  },
+  {
+   "name": null,
+   "m": 785.5,
+   "at": [
+    72.97351,
+    51.08912
+   ]
+  }
+ ],
+ "extent_km": [
+  405.3,
+  612.4
+ ],
+ "bounds": [
+  65.3524,
+  50.0392,
+  74.26,
+  53.6844
+ ],
+ "neighbors": [
+  [
+   "kz-ast",
+   "Astana",
+   "kz"
+  ],
+  [
+   "kz-kar",
+   "Karaganda Region",
+   "kz"
+  ],
+  [
+   "kz-kus",
+   "Kostanay Region",
+   "kz"
+  ],
+  [
+   "kz-sev",
+   "North Kazakhstan Region",
+   "kz"
+  ],
+  [
+   "kz-pav",
+   "Pavlodar Region",
+   "kz"
+  ]
+ ],
+ "sample": {
+  "name": "Kokshetau",
+  "at": [
+   70.18847,
+   53.08005
+  ]
+ }
+}

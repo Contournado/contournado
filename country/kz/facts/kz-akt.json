@@ -1,0 +1,194 @@
+{
+ "code": "kz-akt",
+ "name": "Aktobe Region",
+ "wikidata": "Q485437",
+ "capital": [
+  "Aktobe"
+ ],
+ "area_km2": 300090.5,
+ "population": 906220,
+ "population_year": "2021",
+ "density_km2": 3.02,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Alginskiy",
+    "Aqtobe",
+    "Aytekebiyskiy",
+    "Bayganinskiy",
+    "Irgizskiy",
+    "Kargalinskiy",
+    "Khobdinskiy",
+    "Khromtauskiy",
+    "Martukskiy",
+    "Mugalzharskiy",
+    "Shalkarskiy",
+    "Temirskiy",
+    "Uilskiy"
+   ]
+  ]
+ ],
+ "mean_m": 193.6,
+ "high": {
+  "m": 653.5,
+  "at": [
+   58.48821,
+   48.4699
+  ],
+  "name": "Ülken Boqtıbay"
+ },
+ "low": {
+  "m": 14.0
+ },
+ "km": {
+  "roads": 15832.5,
+  "trails": 347.0,
+  "tracks": 17296.5,
+  "streams": 15304.1,
+  "rail": 2461.9
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 134,
+ "summits": [
+  {
+   "name": "Ülken Boqtıbay",
+   "m": 653.5,
+   "at": [
+    58.48821,
+    48.4699
+   ]
+  },
+  {
+   "name": "Berşoğır",
+   "m": 640.0,
+   "at": [
+    58.4901,
+    48.51029
+   ]
+  },
+  {
+   "name": null,
+   "m": 635.0,
+   "at": [
+    58.49593,
+    48.52178
+   ]
+  },
+  {
+   "name": "Dva Brata",
+   "m": 632.0,
+   "at": [
+    58.5579,
+    48.72545
+   ]
+  },
+  {
+   "name": "Dautau",
+   "m": 620.0,
+   "at": [
+    58.64854,
+    49.0431
+   ]
+  },
+  {
+   "name": null,
+   "m": 614.0,
+   "at": [
+    58.49216,
+    48.48845
+   ]
+  },
+  {
+   "name": null,
+   "m": 608.0,
+   "at": [
+    58.6803,
+    49.0341
+   ]
+  },
+  {
+   "name": "Shymyldyқtau",
+   "m": 597.0,
+   "at": [
+    58.42916,
+    48.40556
+   ]
+  },
+  {
+   "name": "Maybұlaқtau",
+   "m": 588.0,
+   "at": [
+    58.65798,
+    49.07549
+   ]
+  },
+  {
+   "name": "Bolaboqtıbay",
+   "m": 584.0,
+   "at": [
+    58.47636,
+    48.4493
+   ]
+  }
+ ],
+ "extent_km": [
+  682.7,
+  789.2
+ ],
+ "bounds": [
+  53.6305,
+  45.1772,
+  64.2772,
+  51.3171
+ ],
+ "neighbors": [
+  [
+   "kz-aty",
+   "Atyrau Region",
+   "kz"
+  ],
+  [
+   "kz-kar",
+   "Karaganda Region",
+   "kz"
+  ],
+  [
+   "kz-kus",
+   "Kostanay Region",
+   "kz"
+  ],
+  [
+   "kz-kzy",
+   "Kyzylorda Region",
+   "kz"
+  ],
+  [
+   "kz-man",
+   "Mangystau Region",
+   "kz"
+  ],
+  [
+   "kz-zap",
+   "West Kazakhstan Region",
+   "kz"
+  ],
+  [
+   "ru-ore",
+   "Orenburg Oblast",
+   "ru"
+  ],
+  [
+   "uz-qr",
+   "Republic of Karakalpakstan",
+   "uz"
+  ]
+ ],
+ "sample": {
+  "name": "Ülken Boqtıbay",
+  "at": [
+   58.48821,
+   48.4699
+  ]
+ }
+}

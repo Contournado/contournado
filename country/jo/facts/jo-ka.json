@@ -1,0 +1,172 @@
+{
+ "code": "jo-ka",
+ "name": "Karak",
+ "wikidata": "Q735245",
+ "capital": [
+  "Al-Karak"
+ ],
+ "area_km2": 3489.0,
+ "population": 316629,
+ "population_year": "2015",
+ "density_km2": 90.75,
+ "subdivisions": [
+  [
+   "Nahias",
+   [
+    "Al-Karak",
+    "Al-Mazar al-Janubiyya",
+    "Al-Mazra'a",
+    "Al-Qasr",
+    "Al-Safi",
+    "Ayy",
+    "Faqqu"
+   ]
+  ]
+ ],
+ "mean_m": 593.0,
+ "high": {
+  "m": 1296.0,
+  "at": [
+   35.67338,
+   31.02903
+  ]
+ },
+ "low": {
+  "m": -432.0
+ },
+ "km": {
+  "roads": 3205.4,
+  "trails": 52.9,
+  "tracks": 388.7,
+  "streams": 816.8,
+  "rail": 62.5
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 29,
+ "summits": [
+  {
+   "name": null,
+   "m": 1296.0,
+   "at": [
+    35.67338,
+    31.02903
+   ]
+  },
+  {
+   "name": null,
+   "m": 1295.5,
+   "at": [
+    35.64076,
+    31.03653
+   ]
+  },
+  {
+   "name": null,
+   "m": 1283.5,
+   "at": [
+    35.68814,
+    31.0583
+   ]
+  },
+  {
+   "name": null,
+   "m": 1279.5,
+   "at": [
+    35.69398,
+    31.03844
+   ]
+  },
+  {
+   "name": null,
+   "m": 1274.5,
+   "at": [
+    35.66995,
+    31.05242
+   ]
+  },
+  {
+   "name": null,
+   "m": 1259.0,
+   "at": [
+    35.65261,
+    31.11798
+   ]
+  },
+  {
+   "name": null,
+   "m": 1256.0,
+   "at": [
+    35.69638,
+    31.07403
+   ]
+  },
+  {
+   "name": null,
+   "m": 1249.0,
+   "at": [
+    35.66257,
+    31.13239
+   ]
+  },
+  {
+   "name": null,
+   "m": 1248.5,
+   "at": [
+    35.66995,
+    31.12342
+   ]
+  },
+  {
+   "name": null,
+   "m": 1247.0,
+   "at": [
+    35.71578,
+    31.05683
+   ]
+  }
+ ],
+ "extent_km": [
+  75.4,
+  81.8
+ ],
+ "bounds": [
+  35.3653,
+  30.7796,
+  36.224,
+  31.4575
+ ],
+ "neighbors": [
+  [
+   "jo-am",
+   "Amman",
+   "jo"
+  ],
+  [
+   "jo-mn",
+   "Ma'an",
+   "jo"
+  ],
+  [
+   "jo-md",
+   "Madaba",
+   "jo"
+  ],
+  [
+   "jo-at",
+   "Tafilah",
+   "jo"
+  ],
+  [
+   "il-d",
+   "Southern District",
+   "il"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   35.64076,
+   31.03653
+  ]
+ }
+}

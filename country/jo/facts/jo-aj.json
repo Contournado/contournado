@@ -1,0 +1,158 @@
+{
+ "code": "jo-aj",
+ "name": "Ajloun",
+ "wikidata": "Q506658",
+ "capital": [
+  "Ajloun"
+ ],
+ "area_km2": 382.8,
+ "population": 181000,
+ "population_year": "2016",
+ "density_km2": 472.87,
+ "subdivisions": [
+  [
+   "Nahias",
+   [
+    "Aljun",
+    "Kofranjah"
+   ]
+  ]
+ ],
+ "mean_m": 675.3,
+ "high": {
+  "m": 1243.0,
+  "at": [
+   35.79852,
+   32.31419
+  ],
+  "name": "Jabal Um al Daraj"
+ },
+ "low": {
+  "m": -227.0
+ },
+ "km": {
+  "roads": 1148.5,
+  "trails": 11.9,
+  "tracks": 217.9,
+  "streams": 107.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": "Jabal Um al Daraj",
+   "m": 1243.0,
+   "at": [
+    35.79852,
+    32.31419
+   ]
+  },
+  {
+   "name": null,
+   "m": 1199.5,
+   "at": [
+    35.82753,
+    32.33334
+   ]
+  },
+  {
+   "name": null,
+   "m": 1192.0,
+   "at": [
+    35.81157,
+    32.38075
+   ]
+  },
+  {
+   "name": null,
+   "m": 1180.0,
+   "at": [
+    35.80419,
+    32.34595
+   ]
+  },
+  {
+   "name": null,
+   "m": 1174.0,
+   "at": [
+    35.8126,
+    32.33493
+   ]
+  },
+  {
+   "name": null,
+   "m": 1167.0,
+   "at": [
+    35.82444,
+    32.37742
+   ]
+  },
+  {
+   "name": null,
+   "m": 1163.0,
+   "at": [
+    35.7635,
+    32.28357
+   ]
+  },
+  {
+   "name": null,
+   "m": 1160.0,
+   "at": [
+    35.79097,
+    32.35335
+   ]
+  },
+  {
+   "name": null,
+   "m": 1156.0,
+   "at": [
+    35.85174,
+    32.33493
+   ]
+  },
+  {
+   "name": null,
+   "m": 1154.0,
+   "at": [
+    35.81346,
+    32.36756
+   ]
+  }
+ ],
+ "extent_km": [
+  25.5,
+  27.3
+ ],
+ "bounds": [
+  35.5993,
+  32.1792,
+  35.889,
+  32.4087
+ ],
+ "neighbors": [
+  [
+   "jo-ba",
+   "Balqa",
+   "jo"
+  ],
+  [
+   "jo-ir",
+   "Irbid",
+   "jo"
+  ],
+  [
+   "jo-ja",
+   "Jerash",
+   "jo"
+  ]
+ ],
+ "sample": {
+  "name": "Jabal Um al Daraj",
+  "at": [
+   35.79852,
+   32.31419
+  ]
+ }
+}

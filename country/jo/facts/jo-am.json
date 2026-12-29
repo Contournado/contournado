@@ -1,0 +1,177 @@
+{
+ "code": "jo-am",
+ "name": "Amman",
+ "wikidata": "Q472788",
+ "capital": [
+  "Amman"
+ ],
+ "area_km2": 8088.8,
+ "population": 4007526,
+ "population_year": "2015",
+ "density_km2": 495.44,
+ "subdivisions": [
+  [
+   "Nahias",
+   [
+    "Al-Jizah",
+    "Al-Muwaqqar",
+    "Amman",
+    "Na'ur",
+    "Sahab",
+    "Um al-Basatin",
+    "Wadi al-Sayr"
+   ]
+  ]
+ ],
+ "mean_m": 726.0,
+ "high": {
+  "m": 1098.5,
+  "at": [
+   35.82925,
+   32.02343
+  ]
+ },
+ "low": {
+  "m": -94.0
+ },
+ "km": {
+  "roads": 11188.3,
+  "trails": 179.2,
+  "tracks": 974.9,
+  "streams": 1427.7,
+  "rail": 102.6
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 38,
+ "summits": [
+  {
+   "name": null,
+   "m": 1098.5,
+   "at": [
+    35.82925,
+    32.02343
+   ]
+  },
+  {
+   "name": null,
+   "m": 1092.5,
+   "at": [
+    35.855,
+    32.00843
+   ]
+  },
+  {
+   "name": null,
+   "m": 1089.0,
+   "at": [
+    35.84298,
+    32.00581
+   ]
+  },
+  {
+   "name": null,
+   "m": 1076.0,
+   "at": [
+    35.8059,
+    32.00581
+   ]
+  },
+  {
+   "name": null,
+   "m": 1074.0,
+   "at": [
+    35.8641,
+    32.02649
+   ]
+  },
+  {
+   "name": null,
+   "m": 1065.5,
+   "at": [
+    35.87903,
+    32.02518
+   ]
+  },
+  {
+   "name": "Um Hulaylifah",
+   "m": 1064.0,
+   "at": [
+    35.88641,
+    32.01673
+   ]
+  },
+  {
+   "name": null,
+   "m": 1034.0,
+   "at": [
+    35.88006,
+    32.05311
+   ]
+  },
+  {
+   "name": null,
+   "m": 1026.0,
+   "at": [
+    35.78513,
+    31.98092
+   ]
+  },
+  {
+   "name": null,
+   "m": 1016.5,
+   "at": [
+    35.82255,
+    31.98587
+   ]
+  }
+ ],
+ "extent_km": [
+  90.3,
+  151.4
+ ],
+ "bounds": [
+  35.6477,
+  31.265,
+  37.2458,
+  32.0772
+ ],
+ "neighbors": [
+  [
+   "jo-ba",
+   "Balqa",
+   "jo"
+  ],
+  [
+   "jo-ka",
+   "Karak",
+   "jo"
+  ],
+  [
+   "jo-mn",
+   "Ma'an",
+   "jo"
+  ],
+  [
+   "jo-md",
+   "Madaba",
+   "jo"
+  ],
+  [
+   "jo-az",
+   "Zarqa",
+   "jo"
+  ],
+  [
+   "sa-12",
+   "Al Jawf Region",
+   "sa"
+  ]
+ ],
+ "sample": {
+  "name": "Amman",
+  "at": [
+   35.92608,
+   31.93098
+  ]
+ }
+}

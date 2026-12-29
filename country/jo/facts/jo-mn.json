@@ -1,0 +1,176 @@
+{
+ "code": "jo-mn",
+ "name": "Ma'an",
+ "wikidata": "Q606340",
+ "capital": [
+  "Ma'an"
+ ],
+ "area_km2": 33587.5,
+ "population": 175200,
+ "population_year": "2019",
+ "density_km2": 5.22,
+ "subdivisions": [
+  [
+   "Nahias",
+   [
+    "Al-Husanyniyya",
+    "Ash-Shibek",
+    "Ayi",
+    "Ma'an",
+    "Wadi Musa"
+   ]
+  ]
+ ],
+ "mean_m": 881.0,
+ "high": {
+  "m": 1732.0,
+  "at": [
+   35.50052,
+   30.38168
+  ],
+  "name": "Jibal al Marajim"
+ },
+ "low": {
+  "m": 201.0
+ },
+ "km": {
+  "roads": 2902.4,
+  "trails": 178.4,
+  "tracks": 1339.8,
+  "streams": 2775.0,
+  "rail": 141.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 117,
+ "summits": [
+  {
+   "name": "Jibal al Marajim",
+   "m": 1732.0,
+   "at": [
+    35.50052,
+    30.38168
+   ]
+  },
+  {
+   "name": null,
+   "m": 1731.5,
+   "at": [
+    35.49417,
+    30.41337
+   ]
+  },
+  {
+   "name": null,
+   "m": 1728.0,
+   "at": [
+    35.49279,
+    30.39427
+   ]
+  },
+  {
+   "name": "Jabal Mabrak",
+   "m": 1725.0,
+   "at": [
+    35.48181,
+    30.21391
+   ]
+  },
+  {
+   "name": null,
+   "m": 1721.0,
+   "at": [
+    35.44593,
+    30.17532
+   ]
+  },
+  {
+   "name": null,
+   "m": 1716.0,
+   "at": [
+    35.48232,
+    30.23497
+   ]
+  },
+  {
+   "name": null,
+   "m": 1703.5,
+   "at": [
+    35.47082,
+    30.1955
+   ]
+  },
+  {
+   "name": null,
+   "m": 1698.0,
+   "at": [
+    35.48816,
+    30.25587
+   ]
+  },
+  {
+   "name": null,
+   "m": 1693.0,
+   "at": [
+    35.43992,
+    30.1406
+   ]
+  },
+  {
+   "name": null,
+   "m": 1686.0,
+   "at": [
+    35.50429,
+    30.43143
+   ]
+  }
+ ],
+ "extent_km": [
+  232.4,
+  259.9
+ ],
+ "bounds": [
+  35.3013,
+  29.1838,
+  38.003,
+  31.2741
+ ],
+ "neighbors": [
+  [
+   "jo-am",
+   "Amman",
+   "jo"
+  ],
+  [
+   "jo-aq",
+   "Aqaba",
+   "jo"
+  ],
+  [
+   "jo-ka",
+   "Karak",
+   "jo"
+  ],
+  [
+   "jo-at",
+   "Tafilah",
+   "jo"
+  ],
+  [
+   "sa-12",
+   "Al Jawf Region",
+   "sa"
+  ],
+  [
+   "sa-07",
+   "Tabuk Region",
+   "sa"
+  ]
+ ],
+ "sample": {
+  "name": "Jibal al Marajim",
+  "at": [
+   35.50052,
+   30.38168
+  ]
+ }
+}

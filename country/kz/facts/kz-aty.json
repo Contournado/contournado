@@ -1,0 +1,168 @@
+{
+ "code": "kz-aty",
+ "name": "Atyrau Region",
+ "wikidata": "Q427658",
+ "capital": [
+  "Atyrau"
+ ],
+ "area_km2": 111894.6,
+ "population": 673601,
+ "population_year": "2021",
+ "density_km2": 6.02,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Atyrau",
+    "Inderskiy",
+    "Isatayskiy",
+    "Kurmangazinskiy",
+    "Kzylkoginskiy",
+    "Makatskiy",
+    "Makhambetskiy",
+    "Zhylyoyskiy"
+   ]
+  ]
+ ],
+ "mean_m": 1.3,
+ "high": {
+  "m": 222.5,
+  "at": [
+   54.92074,
+   48.64022
+  ]
+ },
+ "low": {
+  "m": -40.5
+ },
+ "km": {
+  "roads": 7941.4,
+  "trails": 319.0,
+  "tracks": 12441.5,
+  "streams": 6547.6,
+  "rail": 1021.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 222.5,
+   "at": [
+    54.92074,
+    48.64022
+   ]
+  },
+  {
+   "name": null,
+   "m": 221.5,
+   "at": [
+    55.69064,
+    46.50282
+   ]
+  },
+  {
+   "name": null,
+   "m": 220.5,
+   "at": [
+    55.49392,
+    46.51782
+   ]
+  },
+  {
+   "name": null,
+   "m": 220.5,
+   "at": [
+    55.50765,
+    46.51251
+   ]
+  },
+  {
+   "name": null,
+   "m": 220.5,
+   "at": [
+    55.59125,
+    46.48911
+   ]
+  },
+  {
+   "name": null,
+   "m": 219.5,
+   "at": [
+    55.00846,
+    47.85089
+   ]
+  },
+  {
+   "name": null,
+   "m": 219.5,
+   "at": [
+    55.6194,
+    46.52065
+   ]
+  },
+  {
+   "name": null,
+   "m": 219.5,
+   "at": [
+    55.57803,
+    46.51428
+   ]
+  },
+  {
+   "name": null,
+   "m": 219.5,
+   "at": [
+    55.64893,
+    46.52502
+   ]
+  },
+  {
+   "name": null,
+   "m": 219.5,
+   "at": [
+    55.73356,
+    46.50211
+   ]
+  }
+ ],
+ "extent_km": [
+  359.0,
+  706.9
+ ],
+ "bounds": [
+  47.0499,
+  46.0121,
+  56.4718,
+  49.2403
+ ],
+ "neighbors": [
+  [
+   "kz-akt",
+   "Aktobe Region",
+   "kz"
+  ],
+  [
+   "kz-man",
+   "Mangystau Region",
+   "kz"
+  ],
+  [
+   "kz-zap",
+   "West Kazakhstan Region",
+   "kz"
+  ],
+  [
+   "ru-ast",
+   "Astrakhan Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   55.69064,
+   46.50282
+  ]
+ }
+}

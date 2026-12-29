@@ -1,0 +1,180 @@
+{
+ "code": "jo-ba",
+ "name": "Balqa",
+ "wikidata": "Q721431",
+ "capital": [
+  "Salt"
+ ],
+ "area_km2": 1095.8,
+ "population": 491709,
+ "population_year": "2015",
+ "density_km2": 448.72,
+ "subdivisions": [
+  [
+   "Nahias",
+   [
+    "Al-Balqa",
+    "Ardhah",
+    "As-Salt",
+    "Dair Alla",
+    "Shuna al-Jabiniyya"
+   ]
+  ]
+ ],
+ "mean_m": 103.4,
+ "high": {
+  "m": 1110.0,
+  "at": [
+   35.71853,
+   32.079
+  ]
+ },
+ "low": {
+  "m": -432.0
+ },
+ "km": {
+  "roads": 3465.4,
+  "trails": 36.1,
+  "tracks": 553.3,
+  "streams": 486.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 21,
+ "summits": [
+  {
+   "name": null,
+   "m": 1110.0,
+   "at": [
+    35.71853,
+    32.079
+   ]
+  },
+  {
+   "name": null,
+   "m": 1093.0,
+   "at": [
+    35.69844,
+    32.05602
+   ]
+  },
+  {
+   "name": null,
+   "m": 1077.0,
+   "at": [
+    35.85174,
+    32.02998
+   ]
+  },
+  {
+   "name": null,
+   "m": 1055.5,
+   "at": [
+    35.8332,
+    32.02649
+   ]
+  },
+  {
+   "name": null,
+   "m": 1035.5,
+   "at": [
+    35.78324,
+    31.98587
+   ]
+  },
+  {
+   "name": null,
+   "m": 1030.0,
+   "at": [
+    35.79286,
+    32.00072
+   ]
+  },
+  {
+   "name": null,
+   "m": 1002.0,
+   "at": [
+    35.75835,
+    32.06417
+   ]
+  },
+  {
+   "name": null,
+   "m": 985.5,
+   "at": [
+    35.815,
+    32.03085
+   ]
+  },
+  {
+   "name": null,
+   "m": 978.0,
+   "at": [
+    35.78496,
+    32.01833
+   ]
+  },
+  {
+   "name": null,
+   "m": 969.0,
+   "at": [
+    35.7932,
+    32.02998
+   ]
+  }
+ ],
+ "extent_km": [
+  56.3,
+  38.0
+ ],
+ "bounds": [
+  35.5031,
+  31.7011,
+  35.9055,
+  32.2069
+ ],
+ "neighbors": [
+  [
+   "jo-aj",
+   "Ajloun",
+   "jo"
+  ],
+  [
+   "jo-am",
+   "Amman",
+   "jo"
+  ],
+  [
+   "jo-ir",
+   "Irbid",
+   "jo"
+  ],
+  [
+   "jo-ja",
+   "Jerash",
+   "jo"
+  ],
+  [
+   "jo-md",
+   "Madaba",
+   "jo"
+  ],
+  [
+   "jo-az",
+   "Zarqa",
+   "jo"
+  ],
+  [
+   "ps-wbk",
+   "West Bank",
+   "ps"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   35.71853,
+   32.079
+  ]
+ }
+}
