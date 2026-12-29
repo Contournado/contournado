@@ -1,0 +1,67 @@
+{
+ "code": "ph-05",
+ "name": "Bicol Region",
+ "bounds": [
+  122.29865,
+  11.72048,
+  124.42492,
+  14.50111
+ ],
+ "made": "2026-12-29",
+ "files": [
+  {
+   "name": "ph-05-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 32128263,
+   "sha256": "1e300fe4a3f79f55c2afcd94eb2f10fc8ef765b1c5ba6b882191c6a3ecab2023"
+  },
+  {
+   "name": "ph-05-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 53616670,
+   "sha256": "52dbe701da524fd5c6ef082c7a7365cc58e542328cd010e3d64177fbdacb4c04"
+  },
+  {
+   "name": "ph-05-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 44574514,
+   "sha256": "87dda816b60373ea6ee46673f1e1c93406aa04dd10a2e04bb2e2de0d68b2d38c"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "National Mapping and Resource Information Authority (NAMRIA), Philippines Statistics Authority (PSA), OCHA Philippines, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PHL/ADM1/geoBoundaries-PHL-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}

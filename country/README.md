@@ -123,12 +123,14 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [xc](xc/) | Northern Cyprus | the whole country | 32 MB | [xc-v1](https://github.com/Contournado/contournado/releases/tag/xc-v1) | https://contournado.com/country/xc/ |
 | [no](no/) | Norway | 12 districts | 7.1 GB | [no-v1](https://github.com/Contournado/contournado/releases/tag/no-v1) | https://contournado.com/country/no/ |
 | [om](om/) | Oman | 7 districts | 1.5 GB | [om-v1](https://github.com/Contournado/contournado/releases/tag/om-v1) | https://contournado.com/country/om/ |
-| [pk](pk/) | Pakistan | 6 districts | 6.3 GB | [pk-v1](https://github.com/Contournado/contournado/releases/tag/pk-v1) | https://contournado.com/country/pk/ |
+| [pk](pk/) | Pakistan | 8 districts | 6.7 GB | [pk-v1](https://github.com/Contournado/contournado/releases/tag/pk-v1) | https://contournado.com/country/pk/ |
 | [pw](pw/) | Palau | the whole country | 4 MB | [pw-v1](https://github.com/Contournado/contournado/releases/tag/pw-v1) | https://contournado.com/country/pw/ |
+| [ps](ps/) | Palestine | 2 districts | 84 MB | [ps-v1](https://github.com/Contournado/contournado/releases/tag/ps-v1) | https://contournado.com/country/ps/ |
 | [pa](pa/) | Panama | 14 districts | 1.3 GB | [pa-v1](https://github.com/Contournado/contournado/releases/tag/pa-v1) | https://contournado.com/country/pa/ |
 | [pg](pg/) | Papua New Guinea | 23 districts | 4.7 GB | [pg-v1](https://github.com/Contournado/contournado/releases/tag/pg-v1) | https://contournado.com/country/pg/ |
 | [py](py/) | Paraguay | 18 districts | 1.3 GB | [py-v1](https://github.com/Contournado/contournado/releases/tag/py-v1) | https://contournado.com/country/py/ |
 | [pe](pe/) | Peru | 27 districts | 12.3 GB | [pe-v1](https://github.com/Contournado/contournado/releases/tag/pe-v1) | https://contournado.com/country/pe/ |
+| [ph](ph/) | Philippines | 18 districts | 2.9 GB | [ph-v1](https://github.com/Contournado/contournado/releases/tag/ph-v1) | https://contournado.com/country/ph/ |
 | [pn](pn/) | Pitcairn Islands | the whole country | 1 MB | [pn-v1](https://github.com/Contournado/contournado/releases/tag/pn-v1) | https://contournado.com/country/pn/ |
 | [pl](pl/) | Poland | 17 districts | 2.2 GB | [pl-v1](https://github.com/Contournado/contournado/releases/tag/pl-v1) | https://contournado.com/country/pl/ |
 | [pt](pt/) | Portugal | 20 districts | 1.7 GB | [pt-v1](https://github.com/Contournado/contournado/releases/tag/pt-v1) | https://contournado.com/country/pt/ |
