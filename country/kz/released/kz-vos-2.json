@@ -1,0 +1,71 @@
+{
+ "code": "kz-vos-2",
+ "name": "East Kazakhstan Region, part 2",
+ "bounds": [
+  81.21094,
+  45.53514,
+  87.31563,
+  51.01504
+ ],
+ "made": "2026-12-29",
+ "files": [
+  {
+   "name": "kz-vos-2-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 312719381,
+   "sha256": "6beb777572309a13a9c4ae9778c0a1ba285e1522ed2d7c0dc2a47c83fb0090b1"
+  },
+  {
+   "name": "kz-vos-2-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 570425441,
+   "sha256": "5d38ee80404599834a66bf1fa94a9d7af3633f8895a7baad1e68afaf846d65f1"
+  },
+  {
+   "name": "kz-vos-2-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 525923147,
+   "sha256": "6d898e3f993c47abcb2d0ea68c621366895fe4bbd659839b2df568aca1711255"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries; small islands from Natural Earth",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/KAZ/ADM1/geoBoundaries-KAZ-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "part_of": {
+  "code": "kz-vos",
+  "name": "East Kazakhstan Region"
+ }
+}
