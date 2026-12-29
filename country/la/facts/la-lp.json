@@ -1,0 +1,197 @@
+{
+ "code": "la-lp",
+ "name": "Luang Prabang",
+ "wikidata": "Q747881",
+ "capital": [
+  "Luang Prabang"
+ ],
+ "area_km2": 19997.4,
+ "population": 467157,
+ "population_year": "2020",
+ "density_km2": 23.36,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Chomphet",
+    "Luangprabang",
+    "Nambak",
+    "Nan",
+    "Ngoi",
+    "Pak Xeng",
+    "Park Ou",
+    "Phonthong",
+    "Phonxay",
+    "Phoukhoune",
+    "Viengkham",
+    "Xieng Ngeun"
+   ]
+  ]
+ ],
+ "mean_m": 807.3,
+ "high": {
+  "m": 2276.5,
+  "at": [
+   103.19621,
+   20.27177
+  ]
+ },
+ "low": {
+  "m": 238.0
+ },
+ "km": {
+  "roads": 4162.3,
+  "trails": 407.3,
+  "tracks": 1815.2,
+  "streams": 4483.5,
+  "rail": 79.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 30,
+ "summits": [
+  {
+   "name": null,
+   "m": 2276.5,
+   "at": [
+    103.19621,
+    20.27177
+   ]
+  },
+  {
+   "name": "Phou Pha Banh",
+   "m": 2104.0,
+   "at": [
+    102.33859,
+    19.71362
+   ]
+  },
+  {
+   "name": null,
+   "m": 2084.5,
+   "at": [
+    102.1738,
+    19.41422
+   ]
+  },
+  {
+   "name": null,
+   "m": 2072.5,
+   "at": [
+    102.11011,
+    19.41034
+   ]
+  },
+  {
+   "name": null,
+   "m": 2067.0,
+   "at": [
+    101.98136,
+    19.2221
+   ]
+  },
+  {
+   "name": null,
+   "m": 2023.0,
+   "at": [
+    102.15543,
+    19.4037
+   ]
+  },
+  {
+   "name": null,
+   "m": 2017.5,
+   "at": [
+    102.36812,
+    19.75014
+   ]
+  },
+  {
+   "name": null,
+   "m": 2003.5,
+   "at": [
+    101.98789,
+    19.19616
+   ]
+  },
+  {
+   "name": null,
+   "m": 1996.5,
+   "at": [
+    102.6723,
+    19.30166
+   ]
+  },
+  {
+   "name": null,
+   "m": 1986.0,
+   "at": [
+    102.10359,
+    19.45453
+   ]
+  }
+ ],
+ "extent_km": [
+  232.8,
+  175.4
+ ],
+ "bounds": [
+  101.7224,
+  19.0423,
+  103.4005,
+  21.1357
+ ],
+ "neighbors": [
+  [
+   "la-ho",
+   "Houaphan",
+   "la"
+  ],
+  [
+   "la-ou",
+   "Oudomxay",
+   "la"
+  ],
+  [
+   "la-ph",
+   "Phongsaly",
+   "la"
+  ],
+  [
+   "la-vi",
+   "Vientiane",
+   "la"
+  ],
+  [
+   "la-xa",
+   "Xaignabouli",
+   "la"
+  ],
+  [
+   "la-xn",
+   "Xaisomboun",
+   "la"
+  ],
+  [
+   "la-xi",
+   "Xiangkhouang",
+   "la"
+  ],
+  [
+   "vn-son",
+   "Sơn La",
+   "vn"
+  ],
+  [
+   "vn-dienbien",
+   "Điện Biên",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": "Phou Pha Banh",
+  "at": [
+   102.33859,
+   19.71362
+  ]
+ }
+}

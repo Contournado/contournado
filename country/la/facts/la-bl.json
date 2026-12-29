@@ -1,0 +1,197 @@
+{
+ "code": "la-bl",
+ "name": "Bolikhamsai",
+ "wikidata": "Q2403514",
+ "capital": [
+  "Pakxan"
+ ],
+ "area_km2": 15577.5,
+ "population": 315956,
+ "population_year": "2020",
+ "density_km2": 20.28,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bolikhanh",
+    "Khamkeuth",
+    "Pakkading",
+    "Pakxane",
+    "Thaphabath",
+    "Viengthong",
+    "Xaychamphone"
+   ]
+  ]
+ ],
+ "mean_m": 588.9,
+ "high": {
+  "m": 1957.5,
+  "at": [
+   104.3551,
+   19.06252
+  ]
+ },
+ "low": {
+  "m": 137.5
+ },
+ "km": {
+  "roads": 2980.6,
+  "trails": 39.0,
+  "tracks": 1089.8,
+  "streams": 3963.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 81,
+ "summits": [
+  {
+   "name": null,
+   "m": 1957.5,
+   "at": [
+    104.3551,
+    19.06252
+   ]
+  },
+  {
+   "name": null,
+   "m": 1943.0,
+   "at": [
+    105.25546,
+    18.25519
+   ]
+  },
+  {
+   "name": null,
+   "m": 1921.5,
+   "at": [
+    105.25666,
+    18.271
+   ]
+  },
+  {
+   "name": null,
+   "m": 1883.0,
+   "at": [
+    104.38273,
+    19.02942
+   ]
+  },
+  {
+   "name": "Phu Mate",
+   "m": 1838.5,
+   "at": [
+    104.512,
+    18.98203
+   ]
+  },
+  {
+   "name": null,
+   "m": 1824.5,
+   "at": [
+    103.45662,
+    18.58255
+   ]
+  },
+  {
+   "name": null,
+   "m": 1819.5,
+   "at": [
+    104.79421,
+    18.78322
+   ]
+  },
+  {
+   "name": null,
+   "m": 1817.0,
+   "at": [
+    105.0208,
+    18.41113
+   ]
+  },
+  {
+   "name": null,
+   "m": 1802.0,
+   "at": [
+    104.37518,
+    19.04143
+   ]
+  },
+  {
+   "name": null,
+   "m": 1800.5,
+   "at": [
+    103.44237,
+    18.59996
+   ]
+  }
+ ],
+ "extent_km": [
+  139.2,
+  258.5
+ ],
+ "bounds": [
+  102.8102,
+  17.8698,
+  105.2588,
+  19.1212
+ ],
+ "neighbors": [
+  [
+   "la-kh",
+   "Khammouane",
+   "la"
+  ],
+  [
+   "la-vi",
+   "Vientiane",
+   "la"
+  ],
+  [
+   "la-vt",
+   "Vientiane Capital",
+   "la"
+  ],
+  [
+   "la-xn",
+   "Xaisomboun",
+   "la"
+  ],
+  [
+   "la-xi",
+   "Xiangkhouang",
+   "la"
+  ],
+  [
+   "th-38",
+   "Bueng Kan Province",
+   "th"
+  ],
+  [
+   "vn-hatinh",
+   "Hà Tĩnh",
+   "vn"
+  ],
+  [
+   "th-48",
+   "Nakhon Phanom Province",
+   "th"
+  ],
+  [
+   "vn-nghean",
+   "Nghệ An",
+   "vn"
+  ],
+  [
+   "th-43",
+   "Nong Khai Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   105.0208,
+   18.41113
+  ]
+ }
+}

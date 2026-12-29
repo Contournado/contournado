@@ -1,0 +1,178 @@
+{
+ "code": "la-sl",
+ "name": "Salavan",
+ "wikidata": "Q302656",
+ "capital": [
+  "Sālavan"
+ ],
+ "area_km2": 10144.0,
+ "population": 396942,
+ "population_year": "2015",
+ "density_km2": 39.13,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Khongxedone",
+    "Lakhonepheng",
+    "Lao Ngarm",
+    "Samuoi",
+    "Saravane",
+    "Ta Oi",
+    "Toomlarn",
+    "Vapy"
+   ]
+  ]
+ ],
+ "mean_m": 432.8,
+ "high": {
+  "m": 2005.0,
+  "at": [
+   106.85208,
+   16.0581
+  ]
+ },
+ "low": {
+  "m": 103.0
+ },
+ "km": {
+  "roads": 3582.6,
+  "trails": 3671.8,
+  "tracks": 2924.3,
+  "streams": 2058.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 2005.0,
+   "at": [
+    106.85208,
+    16.0581
+   ]
+  },
+  {
+   "name": null,
+   "m": 1994.5,
+   "at": [
+    106.86221,
+    16.06783
+   ]
+  },
+  {
+   "name": null,
+   "m": 1936.5,
+   "at": [
+    106.86839,
+    16.08416
+   ]
+  },
+  {
+   "name": null,
+   "m": 1910.0,
+   "at": [
+    106.90736,
+    16.03567
+   ]
+  },
+  {
+   "name": null,
+   "m": 1901.0,
+   "at": [
+    106.89174,
+    16.11468
+   ]
+  },
+  {
+   "name": null,
+   "m": 1886.5,
+   "at": [
+    106.87526,
+    16.10263
+   ]
+  },
+  {
+   "name": null,
+   "m": 1800.0,
+   "at": [
+    106.91079,
+    16.11171
+   ]
+  },
+  {
+   "name": null,
+   "m": 1774.5,
+   "at": [
+    106.90667,
+    16.14057
+   ]
+  },
+  {
+   "name": null,
+   "m": 1749.0,
+   "at": [
+    107.01224,
+    16.09389
+   ]
+  },
+  {
+   "name": null,
+   "m": 1747.0,
+   "at": [
+    106.95096,
+    16.15013
+   ]
+  }
+ ],
+ "extent_km": [
+  141.4,
+  194.3
+ ],
+ "bounds": [
+  105.3422,
+  15.2783,
+  107.157,
+  16.5496
+ ],
+ "neighbors": [
+  [
+   "la-ch",
+   "Champasak",
+   "la"
+  ],
+  [
+   "la-sv",
+   "Savannakhet",
+   "la"
+  ],
+  [
+   "la-xe",
+   "Xekong",
+   "la"
+  ],
+  [
+   "vn-quangtri",
+   "Quảng Trị",
+   "vn"
+  ],
+  [
+   "vn-thuathienhue",
+   "Thừa Thiên Huế",
+   "vn"
+  ],
+  [
+   "th-34",
+   "Ubon Ratchathani Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   106.89174,
+   16.11468
+  ]
+ }
+}

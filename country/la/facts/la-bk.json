@@ -1,0 +1,170 @@
+{
+ "code": "la-bk",
+ "name": "Bokeo",
+ "wikidata": "Q334884",
+ "capital": [
+  "Ban Houayxay"
+ ],
+ "area_km2": 6938.9,
+ "population": 179243,
+ "population_year": "2015",
+ "density_km2": 25.83,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Huoixai",
+    "Meung",
+    "Paktha",
+    "Pha Oudom",
+    "Tonpheung"
+   ]
+  ]
+ ],
+ "mean_m": 678.7,
+ "high": {
+  "m": 1728.5,
+  "at": [
+   100.50113,
+   19.88354
+  ]
+ },
+ "low": {
+  "m": 320.5
+ },
+ "km": {
+  "roads": 1714.6,
+  "trails": 175.3,
+  "tracks": 924.2,
+  "streams": 1014.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 1728.5,
+   "at": [
+    100.50113,
+    19.88354
+   ]
+  },
+  {
+   "name": null,
+   "m": 1702.0,
+   "at": [
+    100.52052,
+    19.90339
+   ]
+  },
+  {
+   "name": null,
+   "m": 1698.0,
+   "at": [
+    100.50113,
+    19.87014
+   ]
+  },
+  {
+   "name": null,
+   "m": 1691.0,
+   "at": [
+    100.96908,
+    20.29206
+   ]
+  },
+  {
+   "name": null,
+   "m": 1672.0,
+   "at": [
+    100.64223,
+    19.96375
+   ]
+  },
+  {
+   "name": null,
+   "m": 1664.0,
+   "at": [
+    100.31402,
+    20.63688
+   ]
+  },
+  {
+   "name": "Doi Pha Tang",
+   "m": 1644.5,
+   "at": [
+    100.51692,
+    19.93583
+   ]
+  },
+  {
+   "name": "Phu Chi Fa",
+   "m": 1616.0,
+   "at": [
+    100.45392,
+    19.85028
+   ]
+  },
+  {
+   "name": null,
+   "m": 1553.5,
+   "at": [
+    100.36174,
+    20.47422
+   ]
+  },
+  {
+   "name": null,
+   "m": 1550.0,
+   "at": [
+    100.52413,
+    19.95648
+   ]
+  }
+ ],
+ "extent_km": [
+  119.5,
+  122.2
+ ],
+ "bounds": [
+  100.0843,
+  19.7696,
+  101.2553,
+  20.8445
+ ],
+ "neighbors": [
+  [
+   "la-lm",
+   "Luang Namtha",
+   "la"
+  ],
+  [
+   "la-ou",
+   "Oudomxay",
+   "la"
+  ],
+  [
+   "la-xa",
+   "Xaignabouli",
+   "la"
+  ],
+  [
+   "th-57",
+   "Chiang Rai Province",
+   "th"
+  ],
+  [
+   "mm-17",
+   "Shan",
+   "mm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   100.96908,
+   20.29206
+  ]
+ }
+}

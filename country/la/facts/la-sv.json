@@ -1,0 +1,195 @@
+{
+ "code": "la-sv",
+ "name": "Savannakhet",
+ "wikidata": "Q465940",
+ "capital": [
+  "Kaysone Phomvihane"
+ ],
+ "area_km2": 21367.4,
+ "population": 969697,
+ "population_year": "2015",
+ "density_km2": 45.38,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Atsaphangthong",
+    "Atsaphone",
+    "Champhone",
+    "Kaysone Phomvihane",
+    "Nong",
+    "Outhoomphone",
+    "Phalanxay",
+    "Phine",
+    "Sepone",
+    "Songkhone",
+    "Thapangthong",
+    "Vilabuly",
+    "Xaybuly",
+    "Xayphoothong",
+    "Xonbuly"
+   ]
+  ]
+ ],
+ "mean_m": 258.9,
+ "high": {
+  "m": 1354.0,
+  "at": [
+   106.49297,
+   16.19959
+  ]
+ },
+ "low": {
+  "m": 117.0
+ },
+ "km": {
+  "roads": 6702.1,
+  "trails": 241.8,
+  "tracks": 1903.1,
+  "streams": 4418.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 104,
+ "summits": [
+  {
+   "name": null,
+   "m": 1354.0,
+   "at": [
+    106.49297,
+    16.19959
+   ]
+  },
+  {
+   "name": null,
+   "m": 1327.0,
+   "at": [
+    106.4782,
+    16.18904
+   ]
+  },
+  {
+   "name": null,
+   "m": 1324.5,
+   "at": [
+    106.49159,
+    16.18623
+   ]
+  },
+  {
+   "name": "Phou Pasang",
+   "m": 1309.5,
+   "at": [
+    106.26792,
+    16.90697
+   ]
+  },
+  {
+   "name": null,
+   "m": 1301.0,
+   "at": [
+    106.48044,
+    16.21047
+   ]
+  },
+  {
+   "name": null,
+   "m": 1295.0,
+   "at": [
+    106.24904,
+    16.90697
+   ]
+  },
+  {
+   "name": "Phou Sahang",
+   "m": 1273.5,
+   "at": [
+    106.225,
+    16.90533
+   ]
+  },
+  {
+   "name": "Phou Saria",
+   "m": 1263.5,
+   "at": [
+    106.49451,
+    16.97791
+   ]
+  },
+  {
+   "name": null,
+   "m": 1255.5,
+   "at": [
+    106.03051,
+    15.95415
+   ]
+  },
+  {
+   "name": "Phou Kong",
+   "m": 1254.0,
+   "at": [
+    106.20835,
+    16.88447
+   ]
+  }
+ ],
+ "extent_km": [
+  138.6,
+  220.5
+ ],
+ "bounds": [
+  104.7333,
+  15.8768,
+  106.7988,
+  17.1234
+ ],
+ "neighbors": [
+  [
+   "la-kh",
+   "Khammouane",
+   "la"
+  ],
+  [
+   "la-sl",
+   "Salavan",
+   "la"
+  ],
+  [
+   "th-37",
+   "Amnat Charoen Province",
+   "th"
+  ],
+  [
+   "th-49",
+   "Mukdahan Province",
+   "th"
+  ],
+  [
+   "th-48",
+   "Nakhon Phanom Province",
+   "th"
+  ],
+  [
+   "vn-quangbinh",
+   "Quảng Bình",
+   "vn"
+  ],
+  [
+   "vn-quangtri",
+   "Quảng Trị",
+   "vn"
+  ],
+  [
+   "th-34",
+   "Ubon Ratchathani Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Phou Pasang",
+  "at": [
+   106.26792,
+   16.90697
+  ]
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "code": "la-kh",
+ "name": "Khammouane",
+ "wikidata": "Q506641",
+ "capital": [
+  "Thakhèk"
+ ],
+ "area_km2": 16728.4,
+ "population": 433570,
+ "population_year": "2020",
+ "density_km2": 25.92,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bualapha",
+    "Hinboon",
+    "Khounkham",
+    "Mahaxay",
+    "Nakay",
+    "Nhommalath",
+    "Nongbok",
+    "Thakhek",
+    "Xaybuathong",
+    "Xebangfay"
+   ]
+  ]
+ ],
+ "mean_m": 434.2,
+ "high": {
+  "m": 2285.0,
+  "at": [
+   105.40687,
+   18.14985
+  ],
+  "name": "Rao Co Mountain"
+ },
+ "low": {
+  "m": 131.0
+ },
+ "km": {
+  "roads": 3140.0,
+  "trails": 198.8,
+  "tracks": 2821.6,
+  "streams": 4570.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 320,
+ "summits": [
+  {
+   "name": "Rao Co Mountain",
+   "m": 2285.0,
+   "at": [
+    105.40687,
+    18.14985
+   ]
+  },
+  {
+   "name": null,
+   "m": 2281.5,
+   "at": [
+    105.41287,
+    18.15865
+   ]
+  },
+  {
+   "name": null,
+   "m": 2263.5,
+   "at": [
+    105.40069,
+    18.16012
+   ]
+  },
+  {
+   "name": null,
+   "m": 2170.0,
+   "at": [
+    105.39502,
+    18.14691
+   ]
+  },
+  {
+   "name": "phou Kopi",
+   "m": 2008.0,
+   "at": [
+    105.67981,
+    17.81317
+   ]
+  },
+  {
+   "name": null,
+   "m": 1953.0,
+   "at": [
+    105.65183,
+    17.81268
+   ]
+  },
+  {
+   "name": null,
+   "m": 1945.0,
+   "at": [
+    105.25546,
+    18.25486
+   ]
+  },
+  {
+   "name": null,
+   "m": 1939.0,
+   "at": [
+    105.37683,
+    18.16567
+   ]
+  },
+  {
+   "name": null,
+   "m": 1915.0,
+   "at": [
+    105.35399,
+    18.18051
+   ]
+  },
+  {
+   "name": null,
+   "m": 1891.0,
+   "at": [
+    105.55123,
+    17.79813
+   ]
+  }
+ ],
+ "extent_km": [
+  151.9,
+  228.7
+ ],
+ "bounds": [
+  104.2704,
+  16.9006,
+  106.426,
+  18.2666
+ ],
+ "neighbors": [
+  [
+   "la-bl",
+   "Bolikhamsai",
+   "la"
+  ],
+  [
+   "la-sv",
+   "Savannakhet",
+   "la"
+  ],
+  [
+   "vn-hatinh",
+   "Hà Tĩnh",
+   "vn"
+  ],
+  [
+   "th-48",
+   "Nakhon Phanom Province",
+   "th"
+  ],
+  [
+   "vn-quangbinh",
+   "Quảng Bình",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   105.55123,
+   17.79813
+  ]
+ }
+}
