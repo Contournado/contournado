@@ -75,7 +75,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [hn](hn/) | Honduras | 19 districts | 2.4 GB | [hn-v1](https://github.com/Contournado/contournado/releases/tag/hn-v1) | https://contournado.com/country/hn/ |
 | [hu](hu/) | Hungary | 19 districts | 907 MB | [hu-v1](https://github.com/Contournado/contournado/releases/tag/hu-v1) | https://contournado.com/country/hu/ |
 | [is](is/) | Iceland | 9 districts | 1.3 GB | [is-v1](https://github.com/Contournado/contournado/releases/tag/is-v1) | https://contournado.com/country/is/ |
-| [in](in/) | India | 33 districts | 17.3 GB | [in-v1](https://github.com/Contournado/contournado/releases/tag/in-v1) | https://contournado.com/country/in/ |
+| [in](in/) | India | 37 districts | 19.2 GB | [in-v1](https://github.com/Contournado/contournado/releases/tag/in-v1) | https://contournado.com/country/in/ |
 | [ie](ie/) | Ireland | 27 districts | 957 MB | [ie-v1](https://github.com/Contournado/contournado/releases/tag/ie-v1) | https://contournado.com/country/ie/ |
 | [im](im/) | Isle of Man | the whole country | 5 MB | [im-v1](https://github.com/Contournado/contournado/releases/tag/im-v1) | https://contournado.com/country/im/ |
 | [it](it/) | Italy | 6 districts | 3.6 GB | [it-v1](https://github.com/Contournado/contournado/releases/tag/it-v1) | https://contournado.com/country/it/ |
