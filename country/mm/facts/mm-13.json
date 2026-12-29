@@ -1,0 +1,67 @@
+{
+ "code": "mm-13",
+ "name": "Kayin",
+ "wikidata": "Q495342",
+ "capital": [
+  "Hpa-An"
+ ],
+ "capital_outside": true,
+ "area_km2": 1.4,
+ "population": 1490968,
+ "population_year": "2024",
+ "density_km2": 1056313.48,
+ "mean_m": 6.7,
+ "high": {
+  "m": 16.5,
+  "at": [
+   97.70373,
+   16.57162
+  ]
+ },
+ "low": {
+  "m": 1.5
+ },
+ "km": {
+  "roads": 0.0,
+  "trails": 0.0,
+  "tracks": 0.0,
+  "streams": 0.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 16.5,
+   "at": [
+    97.70373,
+    16.57162
+   ]
+  }
+ ],
+ "extent_km": [
+  236.2,
+  52.0
+ ],
+ "bounds": [
+  97.2268,
+  16.5648,
+  97.7171,
+  18.6888
+ ],
+ "neighbors": [
+  [
+   "mm-02",
+   "Bago",
+   "mm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   97.70373,
+   16.57162
+  ]
+ }
+}

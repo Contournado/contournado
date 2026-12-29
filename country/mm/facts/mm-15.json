@@ -1,0 +1,163 @@
+{
+ "code": "mm-15",
+ "name": "Mon",
+ "wikidata": "Q818742",
+ "capital": [
+  "Mawlamyine"
+ ],
+ "area_km2": 6097.4,
+ "population": 1717166,
+ "population_year": "2024",
+ "density_km2": 281.62,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Kawkareik",
+    "Mawlamyine",
+    "Thaton"
+   ]
+  ]
+ ],
+ "mean_m": 92.7,
+ "high": {
+  "m": 1271.5,
+  "at": [
+   98.0898,
+   15.42149
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4672.4,
+  "trails": 179.3,
+  "tracks": 1179.1,
+  "streams": 1611.5,
+  "rail": 176.9
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 14,
+ "summits": [
+  {
+   "name": null,
+   "m": 1271.5,
+   "at": [
+    98.0898,
+    15.42149
+   ]
+  },
+  {
+   "name": null,
+   "m": 1246.0,
+   "at": [
+    98.14542,
+    14.98665
+   ]
+  },
+  {
+   "name": null,
+   "m": 1234.0,
+   "at": [
+    98.15812,
+    14.984
+   ]
+  },
+  {
+   "name": null,
+   "m": 1161.5,
+   "at": [
+    98.19486,
+    15.1544
+   ]
+  },
+  {
+   "name": null,
+   "m": 1051.0,
+   "at": [
+    98.13855,
+    15.32946
+   ]
+  },
+  {
+   "name": null,
+   "m": 1030.5,
+   "at": [
+    98.14353,
+    15.0102
+   ]
+  },
+  {
+   "name": null,
+   "m": 1026.0,
+   "at": [
+    98.13392,
+    15.34718
+   ]
+  },
+  {
+   "name": null,
+   "m": 1008.5,
+   "at": [
+    98.12825,
+    15.35662
+   ]
+  },
+  {
+   "name": null,
+   "m": 1008.5,
+   "at": [
+    98.20807,
+    14.98218
+   ]
+  },
+  {
+   "name": "Ye ta gun Taung",
+   "m": 991.0,
+   "at": [
+    97.95762,
+    15.15772
+   ]
+  }
+ ],
+ "extent_km": [
+  192.3,
+  85.6
+ ],
+ "bounds": [
+  97.436,
+  14.8775,
+  98.235,
+  16.6067
+ ],
+ "neighbors": [
+  [
+   "mm-02",
+   "Bago",
+   "mm"
+  ],
+  [
+   "mm-13",
+   "Kayin",
+   "mm"
+  ],
+  [
+   "mm-05",
+   "Tanitharyi",
+   "mm"
+  ],
+  [
+   "th-71",
+   "Kanchanaburi Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Ye ta gun Taung",
+  "at": [
+   97.95762,
+   15.15772
+  ]
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "code": "mm-02",
+ "name": "Bago",
+ "wikidata": "Q800124",
+ "capital": [
+  "Bago"
+ ],
+ "area_km2": 86044.6,
+ "population": 4453691,
+ "population_year": "2024",
+ "density_km2": 51.76,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Bago",
+    "Hpapun",
+    "Pyay",
+    "Taungoo",
+    "Thayarwady"
+   ]
+  ]
+ ],
+ "mean_m": 298.8,
+ "high": {
+  "m": 2618.5,
+  "at": [
+   97.03752,
+   18.80987
+  ],
+  "name": "Mount Nattaung"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 56111.4,
+  "trails": 7161.4,
+  "tracks": 36254.2,
+  "streams": 22944.1,
+  "rail": 1198.9
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 15,
+ "summits": [
+  {
+   "name": "Mount Nattaung",
+   "m": 2618.5,
+   "at": [
+    97.03752,
+    18.80987
+   ]
+  },
+  {
+   "name": null,
+   "m": 2320.0,
+   "at": [
+    97.06275,
+    18.78013
+   ]
+  },
+  {
+   "name": null,
+   "m": 2159.5,
+   "at": [
+    97.03116,
+    18.76599
+   ]
+  },
+  {
+   "name": null,
+   "m": 2139.5,
+   "at": [
+    97.02996,
+    18.84838
+   ]
+  },
+  {
+   "name": "Mela Taung",
+   "m": 2074.5,
+   "at": [
+    98.0795,
+    17.20204
+   ]
+  },
+  {
+   "name": null,
+   "m": 2047.5,
+   "at": [
+    97.07717,
+    18.74584
+   ]
+  },
+  {
+   "name": "Mulayit Taung",
+   "m": 2031.5,
+   "at": [
+    98.52719,
+    16.18277
+   ]
+  },
+  {
+   "name": null,
+   "m": 2031.0,
+   "at": [
+    96.95563,
+    19.41098
+   ]
+  },
+  {
+   "name": null,
+   "m": 2018.0,
+   "at": [
+    97.01297,
+    18.72389
+   ]
+  },
+  {
+   "name": null,
+   "m": 2010.5,
+   "at": [
+    97.00765,
+    18.76859
+   ]
+  }
+ ],
+ "extent_km": [
+  531.1,
+  449.5
+ ],
+ "bounds": [
+  94.6856,
+  15.2206,
+  98.9217,
+  19.9967
+ ],
+ "neighbors": [
+  [
+   "mm-07",
+   "Ayeyarwady",
+   "mm"
+  ],
+  [
+   "mm-03",
+   "Magway",
+   "mm"
+  ],
+  [
+   "mm-04",
+   "Mandalay",
+   "mm"
+  ],
+  [
+   "mm-15",
+   "Mon",
+   "mm"
+  ],
+  [
+   "mm-16",
+   "Rakhine",
+   "mm"
+  ],
+  [
+   "mm-17",
+   "Shan",
+   "mm"
+  ],
+  [
+   "mm-06",
+   "Yangon",
+   "mm"
+  ],
+  [
+   "th-71",
+   "Kanchanaburi Province",
+   "th"
+  ],
+  [
+   "th-58",
+   "Mae Hong Son Province",
+   "th"
+  ],
+  [
+   "th-63",
+   "Tak Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Nattaung",
+  "at": [
+   97.03752,
+   18.80987
+  ]
+ }
+}
