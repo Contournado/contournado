@@ -1,0 +1,67 @@
+{
+ "code": "lb-aakkar",
+ "name": "Aakk\u00e2r",
+ "bounds": [
+  35.95584,
+  34.4111,
+  36.46275,
+  34.69347
+ ],
+ "made": "2026-12-29",
+ "files": [
+  {
+   "name": "lb-aakkar-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 2482175,
+   "sha256": "380fcc6c5ee96a00c7d609f19d6d0adde409db06ac2e41e50e618478cd2a7bcd"
+  },
+  {
+   "name": "lb-aakkar-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 2541727,
+   "sha256": "1866b5da176e985e009e50939019c7f9a58afbf0e5ffb8456b6df799bbdcdabd"
+  },
+  {
+   "name": "lb-aakkar-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 17160957,
+   "sha256": "e6d290cc96287b86762fef02ceddcd9ae34d48f5886efb241374c00098d599a6"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "geoBoundaries, Wikimedia Commons, through geoBoundaries",
+   "license": "Public Domain",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/LBN/ADM1/geoBoundaries-LBN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
