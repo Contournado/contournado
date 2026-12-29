@@ -1,0 +1,157 @@
+{
+ "code": "lb-montliban",
+ "name": "Mont-Liban",
+ "area_km2": 1202.8,
+ "subdivisions": [
+  [
+   "Districts (Aqdya)",
+   [
+    "Aley",
+    "Baabda",
+    "Chouf",
+    "El Metn"
+   ]
+  ]
+ ],
+ "mean_m": 826.1,
+ "high": {
+  "m": 2574.5,
+  "at": [
+   35.8744,
+   33.94913
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 7159.8,
+  "trails": 216.1,
+  "tracks": 1445.5,
+  "streams": 235.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 2574.5,
+   "at": [
+    35.8744,
+    33.94913
+   ]
+  },
+  {
+   "name": null,
+   "m": 2443.5,
+   "at": [
+    35.84315,
+    33.96421
+   ]
+  },
+  {
+   "name": null,
+   "m": 2040.5,
+   "at": [
+    35.79612,
+    33.84011
+   ]
+  },
+  {
+   "name": null,
+   "m": 1989.5,
+   "at": [
+    35.81861,
+    33.9118
+   ]
+  },
+  {
+   "name": null,
+   "m": 1970.0,
+   "at": [
+    35.77861,
+    33.83327
+   ]
+  },
+  {
+   "name": null,
+   "m": 1943.5,
+   "at": [
+    35.68351,
+    33.64399
+   ]
+  },
+  {
+   "name": null,
+   "m": 1942.5,
+   "at": [
+    35.74925,
+    33.74239
+   ]
+  },
+  {
+   "name": null,
+   "m": 1933.0,
+   "at": [
+    35.6993,
+    33.67599
+   ]
+  },
+  {
+   "name": null,
+   "m": 1918.5,
+   "at": [
+    35.68969,
+    33.65242
+   ]
+  },
+  {
+   "name": "Jabal El Barouk",
+   "m": 1915.5,
+   "at": [
+    35.73518,
+    33.71913
+   ]
+  }
+ ],
+ "extent_km": [
+  54.5,
+  47.5
+ ],
+ "bounds": [
+  35.3868,
+  33.4895,
+  35.9,
+  33.9793
+ ],
+ "neighbors": [
+  [
+   "lb-beyrouth",
+   "Beyrouth",
+   "lb"
+  ],
+  [
+   "lb-beqaa",
+   "Béqaa",
+   "lb"
+  ],
+  [
+   "lb-keserwanjbeil",
+   "Keserwan-Jbeil",
+   "lb"
+  ],
+  [
+   "lb-libansud",
+   "Liban-Sud",
+   "lb"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   35.8744,
+   33.94913
+  ]
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "code": "lb-libannord",
+ "name": "Liban-Nord",
+ "area_km2": 1232.7,
+ "subdivisions": [
+  [
+   "Districts (Aqdya)",
+   [
+    "Batroun",
+    "Bcharre",
+    "Koura",
+    "Minieh-Dinnieh",
+    "Tripoli",
+    "Zgharta"
+   ]
+  ]
+ ],
+ "mean_m": 1051.0,
+ "high": {
+  "m": 3085.0,
+  "at": [
+   36.11541,
+   34.30097
+  ],
+  "name": "Qurnet Al Sawda"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4191.7,
+  "trails": 120.6,
+  "tracks": 545.2,
+  "streams": 134.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 14,
+ "summits": [
+  {
+   "name": "Qurnet Al Sawda",
+   "m": 3085.0,
+   "at": [
+    36.11541,
+    34.30097
+   ]
+  },
+  {
+   "name": null,
+   "m": 3057.5,
+   "at": [
+    36.10785,
+    34.2692
+   ]
+  },
+  {
+   "name": null,
+   "m": 3028.5,
+   "at": [
+    36.1324,
+    34.29445
+   ]
+  },
+  {
+   "name": null,
+   "m": 3005.5,
+   "at": [
+    36.11661,
+    34.27515
+   ]
+  },
+  {
+   "name": null,
+   "m": 3002.0,
+   "at": [
+    36.09927,
+    34.25912
+   ]
+  },
+  {
+   "name": "Quornet Fam El Mizrab",
+   "m": 2975.5,
+   "at": [
+    36.07455,
+    34.26934
+   ]
+  },
+  {
+   "name": null,
+   "m": 2950.0,
+   "at": [
+    36.13257,
+    34.31614
+   ]
+  },
+  {
+   "name": null,
+   "m": 2943.5,
+   "at": [
+    36.09138,
+    34.28962
+   ]
+  },
+  {
+   "name": null,
+   "m": 2874.0,
+   "at": [
+    36.16004,
+    34.33726
+   ]
+  },
+  {
+   "name": null,
+   "m": 2860.0,
+   "at": [
+    36.14442,
+    34.33216
+   ]
+  }
+ ],
+ "extent_km": [
+  42.0,
+  58.8
+ ],
+ "bounds": [
+  35.6484,
+  34.1371,
+  36.2884,
+  34.5148
+ ],
+ "neighbors": [
+  [
+   "lb-aakkar",
+   "Aakkâr",
+   "lb"
+  ],
+  [
+   "lb-baalbekhermel",
+   "Baalbek-Hermel",
+   "lb"
+  ],
+  [
+   "lb-keserwanjbeil",
+   "Keserwan-Jbeil",
+   "lb"
+  ]
+ ],
+ "sample": {
+  "name": "Qurnet Al Sawda",
+  "at": [
+   36.11541,
+   34.30097
+  ]
+ }
+}

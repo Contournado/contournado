@@ -1,0 +1,166 @@
+{
+ "code": "lb-baalbekhermel",
+ "name": "Baalbek-Hermel",
+ "wikidata": "Q787753",
+ "area_km2": 2784.7,
+ "subdivisions": [
+  [
+   "Districts (Aqdya)",
+   [
+    "Baalbek",
+    "Hermel"
+   ]
+  ]
+ ],
+ "mean_m": 1398.3,
+ "high": {
+  "m": 3067.0,
+  "at": [
+   36.10854,
+   34.26863
+  ]
+ },
+ "low": {
+  "m": 544.0
+ },
+ "km": {
+  "roads": 4869.0,
+  "trails": 412.5,
+  "tracks": 1388.9,
+  "streams": 318.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 3067.0,
+   "at": [
+    36.10854,
+    34.26863
+   ]
+  },
+  {
+   "name": null,
+   "m": 3040.5,
+   "at": [
+    36.09962,
+    34.25728
+   ]
+  },
+  {
+   "name": "Qornet El Ghrab",
+   "m": 3017.0,
+   "at": [
+    36.13841,
+    34.28778
+   ]
+  },
+  {
+   "name": null,
+   "m": 2884.5,
+   "at": [
+    36.16141,
+    34.33627
+   ]
+  },
+  {
+   "name": null,
+   "m": 2743.0,
+   "at": [
+    36.07009,
+    34.22493
+   ]
+  },
+  {
+   "name": null,
+   "m": 2699.5,
+   "at": [
+    36.05206,
+    34.20619
+   ]
+  },
+  {
+   "name": null,
+   "m": 2613.0,
+   "at": [
+    35.88675,
+    33.95083
+   ]
+  },
+  {
+   "name": null,
+   "m": 2510.0,
+   "at": [
+    36.49375,
+    34.05727
+   ]
+  },
+  {
+   "name": null,
+   "m": 2455.5,
+   "at": [
+    36.61855,
+    34.20718
+   ]
+  },
+  {
+   "name": null,
+   "m": 2451.5,
+   "at": [
+    36.47521,
+    34.04774
+   ]
+  }
+ ],
+ "extent_km": [
+  78.2,
+  68.5
+ ],
+ "bounds": [
+  35.8756,
+  33.8157,
+  36.6192,
+  34.5188
+ ],
+ "neighbors": [
+  [
+   "lb-aakkar",
+   "Aakkâr",
+   "lb"
+  ],
+  [
+   "lb-beqaa",
+   "Béqaa",
+   "lb"
+  ],
+  [
+   "lb-keserwanjbeil",
+   "Keserwan-Jbeil",
+   "lb"
+  ],
+  [
+   "lb-libannord",
+   "Liban-Nord",
+   "lb"
+  ],
+  [
+   "sy-homs",
+   "Homs",
+   "sy"
+  ],
+  [
+   "sy-ruraldamascus",
+   "Rural Damascus",
+   "sy"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   36.10854,
+   34.26863
+  ]
+ }
+}

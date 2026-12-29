@@ -1,0 +1,163 @@
+{
+ "code": "lb-nabatiye",
+ "name": "Nabatîyé",
+ "area_km2": 1106.7,
+ "subdivisions": [
+  [
+   "Districts (Aqdya)",
+   [
+    "Bent Jbail",
+    "Hasbaya",
+    "Marjaayoun",
+    "Nabatiye"
+   ]
+  ]
+ ],
+ "mean_m": 668.8,
+ "high": {
+  "m": 2806.5,
+  "at": [
+   35.85689,
+   33.41661
+  ],
+  "name": "Jabal Ash Shaykh"
+ },
+ "low": {
+  "m": 53.0
+ },
+ "km": {
+  "roads": 4833.5,
+  "trails": 40.8,
+  "tracks": 468.7,
+  "streams": 447.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 26,
+ "summits": [
+  {
+   "name": "Jabal Ash Shaykh",
+   "m": 2806.5,
+   "at": [
+    35.85689,
+    33.41661
+   ]
+  },
+  {
+   "name": null,
+   "m": 2368.0,
+   "at": [
+    35.80762,
+    33.35326
+   ]
+  },
+  {
+   "name": null,
+   "m": 2260.0,
+   "at": [
+    35.81586,
+    33.37075
+   ]
+  },
+  {
+   "name": null,
+   "m": 1794.0,
+   "at": [
+    35.76453,
+    33.37949
+   ]
+  },
+  {
+   "name": null,
+   "m": 1763.5,
+   "at": [
+    35.77003,
+    33.39411
+   ]
+  },
+  {
+   "name": null,
+   "m": 1744.0,
+   "at": [
+    35.75509,
+    33.36759
+   ]
+  },
+  {
+   "name": null,
+   "m": 1670.0,
+   "at": [
+    35.78118,
+    33.40199
+   ]
+  },
+  {
+   "name": "Har Dov",
+   "m": 1528.0,
+   "at": [
+    35.71183,
+    33.31467
+   ]
+  },
+  {
+   "name": null,
+   "m": 1487.0,
+   "at": [
+    35.73003,
+    33.33002
+   ]
+  },
+  {
+   "name": null,
+   "m": 1393.0,
+   "at": [
+    35.55013,
+    33.49839
+   ]
+  }
+ ],
+ "extent_km": [
+  51.0,
+  52.5
+ ],
+ "bounds": [
+  35.2961,
+  33.05,
+  35.8604,
+  33.5083
+ ],
+ "neighbors": [
+  [
+   "lb-beqaa",
+   "Béqaa",
+   "lb"
+  ],
+  [
+   "lb-libansud",
+   "Liban-Sud",
+   "lb"
+  ],
+  [
+   "il-z",
+   "Northern District",
+   "il"
+  ],
+  [
+   "sy-quneitra",
+   "Quneitra",
+   "sy"
+  ],
+  [
+   "sy-ruraldamascus",
+   "Rural Damascus",
+   "sy"
+  ]
+ ],
+ "sample": {
+  "name": "Jabal Ash Shaykh",
+  "at": [
+   35.85689,
+   33.41661
+  ]
+ }
+}

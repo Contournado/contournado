@@ -1,0 +1,150 @@
+{
+ "code": "lb-keserwanjbeil",
+ "name": "Keserwan-Jbeil",
+ "area_km2": 758.9,
+ "subdivisions": [
+  [
+   "Districts (Aqdya)",
+   [
+    "Jbail",
+    "Kesrouan"
+   ]
+  ]
+ ],
+ "mean_m": 1176.8,
+ "high": {
+  "m": 2607.0,
+  "at": [
+   35.87834,
+   33.95112
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3156.4,
+  "trails": 140.3,
+  "tracks": 724.1,
+  "streams": 70.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 2607.0,
+   "at": [
+    35.87834,
+    33.95112
+   ]
+  },
+  {
+   "name": null,
+   "m": 2516.0,
+   "at": [
+    35.89173,
+    33.96108
+   ]
+  },
+  {
+   "name": null,
+   "m": 2451.5,
+   "at": [
+    35.84418,
+    33.96407
+   ]
+  },
+  {
+   "name": null,
+   "m": 2425.5,
+   "at": [
+    35.88761,
+    33.985
+   ]
+  },
+  {
+   "name": null,
+   "m": 2178.5,
+   "at": [
+    35.91216,
+    34.1518
+   ]
+  },
+  {
+   "name": null,
+   "m": 2153.0,
+   "at": [
+    36.00022,
+    34.1464
+   ]
+  },
+  {
+   "name": null,
+   "m": 2148.5,
+   "at": [
+    35.92177,
+    34.01133
+   ]
+  },
+  {
+   "name": null,
+   "m": 2127.5,
+   "at": [
+    35.93413,
+    34.01816
+   ]
+  },
+  {
+   "name": null,
+   "m": 2105.5,
+   "at": [
+    35.96177,
+    34.14967
+   ]
+  },
+  {
+   "name": null,
+   "m": 2103.0,
+   "at": [
+    35.84744,
+    34.0008
+   ]
+  }
+ ],
+ "extent_km": [
+  30.3,
+  38.6
+ ],
+ "bounds": [
+  35.5968,
+  33.9401,
+  36.015,
+  34.2121
+ ],
+ "neighbors": [
+  [
+   "lb-baalbekhermel",
+   "Baalbek-Hermel",
+   "lb"
+  ],
+  [
+   "lb-libannord",
+   "Liban-Nord",
+   "lb"
+  ],
+  [
+   "lb-montliban",
+   "Mont-Liban",
+   "lb"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   35.87834,
+   33.95112
+  ]
+ }
+}
