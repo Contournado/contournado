@@ -1,0 +1,199 @@
+{
+ "code": "mm-17",
+ "name": "Shan",
+ "wikidata": "Q456847",
+ "capital": [
+  "Taunggyi"
+ ],
+ "area_km2": 155718.7,
+ "population": 6517377,
+ "population_year": "2024",
+ "density_km2": 41.85,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Hopang",
+    "Kengtung",
+    "Kyaukme",
+    "Langkho",
+    "Lashio",
+    "Laukkaing",
+    "Loilen",
+    "Matman",
+    "Monghsat",
+    "Mongmit",
+    "Muse",
+    "Tachileik",
+    "Taunggyi"
+   ]
+  ]
+ ],
+ "mean_m": 983.1,
+ "high": {
+  "m": 2668.5,
+  "at": [
+   98.07384,
+   22.64245
+  ],
+  "name": "Loi Leng"
+ },
+ "low": {
+  "m": 90.0
+ },
+ "km": {
+  "roads": 78576.3,
+  "trails": 5353.9,
+  "tracks": 42090.3,
+  "streams": 20335.2,
+  "rail": 671.1
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 136,
+ "summits": [
+  {
+   "name": "Loi Leng",
+   "m": 2668.5,
+   "at": [
+    98.07384,
+    22.64245
+   ]
+  },
+  {
+   "name": "Mount Mong Ling",
+   "m": 2638.0,
+   "at": [
+    98.8767,
+    23.32957
+   ]
+  },
+  {
+   "name": null,
+   "m": 2613.5,
+   "at": [
+    98.08551,
+    22.63278
+   ]
+  },
+  {
+   "name": "大箐子山",
+   "m": 2612.5,
+   "at": [
+    98.90193,
+    23.35809
+   ]
+  },
+  {
+   "name": null,
+   "m": 2590.0,
+   "at": [
+    99.36387,
+    22.10481
+   ]
+  },
+  {
+   "name": null,
+   "m": 2555.5,
+   "at": [
+    100.31299,
+    21.30353
+   ]
+  },
+  {
+   "name": "大亮山",
+   "m": 2544.5,
+   "at": [
+    98.7531,
+    24.05359
+   ]
+  },
+  {
+   "name": null,
+   "m": 2514.5,
+   "at": [
+    97.34136,
+    20.68538
+   ]
+  },
+  {
+   "name": null,
+   "m": 2487.0,
+   "at": [
+    97.35698,
+    20.73339
+   ]
+  },
+  {
+   "name": "Gawng Moeg Nu 公明山",
+   "m": 2484.5,
+   "at": [
+    99.00218,
+    22.94614
+   ]
+  }
+ ],
+ "extent_km": [
+  540.4,
+  519.0
+ ],
+ "bounds": [
+  96.1511,
+  19.2993,
+  101.1699,
+  24.1591
+ ],
+ "neighbors": [
+  [
+   "mm-02",
+   "Bago",
+   "mm"
+  ],
+  [
+   "mm-11",
+   "Kachin",
+   "mm"
+  ],
+  [
+   "mm-04",
+   "Mandalay",
+   "mm"
+  ],
+  [
+   "mm-01",
+   "Saigang",
+   "mm"
+  ],
+  [
+   "la-bk",
+   "Bokeo",
+   "la"
+  ],
+  [
+   "th-50",
+   "Chiang Mai Province",
+   "th"
+  ],
+  [
+   "th-57",
+   "Chiang Rai Province",
+   "th"
+  ],
+  [
+   "la-lm",
+   "Luang Namtha",
+   "la"
+  ],
+  [
+   "th-58",
+   "Mae Hong Son Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Loi Leng",
+  "at": [
+   98.07384,
+   22.64245
+  ]
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "code": "mm-01",
+ "name": "Saigang",
+ "area_km2": 129634.6,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Falam",
+    "Hakha",
+    "Hkamti",
+    "Kale",
+    "Kanbalu",
+    "Katha",
+    "Mawlaik",
+    "Mindat",
+    "Monywa",
+    "Sagaing",
+    "Shwebo",
+    "Tamu",
+    "Yinmarbin"
+   ]
+  ]
+ ],
+ "mean_m": 575.6,
+ "high": {
+  "m": 3831.0,
+  "at": [
+   95.03715,
+   25.73998
+  ],
+  "name": "Mount Saramati"
+ },
+ "low": {
+  "m": 1.0
+ },
+ "km": {
+  "roads": 35291.1,
+  "trails": 1218.3,
+  "tracks": 6795.2,
+  "streams": 23227.7,
+  "rail": 692.1
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 59,
+ "summits": [
+  {
+   "name": "Mount Saramati",
+   "m": 3831.0,
+   "at": [
+    95.03715,
+    25.73998
+   ]
+  },
+  {
+   "name": null,
+   "m": 3467.0,
+   "at": [
+    95.14478,
+    26.0129
+   ]
+  },
+  {
+   "name": null,
+   "m": 3425.5,
+   "at": [
+    95.0756,
+    25.94392
+   ]
+  },
+  {
+   "name": null,
+   "m": 3406.0,
+   "at": [
+    95.0447,
+    25.76998
+   ]
+  },
+  {
+   "name": "Khelia Kingniu",
+   "m": 3391.0,
+   "at": [
+    95.18563,
+    26.07397
+   ]
+  },
+  {
+   "name": null,
+   "m": 3375.0,
+   "at": [
+    95.13173,
+    25.995
+   ]
+  },
+  {
+   "name": null,
+   "m": 3280.0,
+   "at": [
+    97.00885,
+    27.03764
+   ]
+  },
+  {
+   "name": null,
+   "m": 3278.5,
+   "at": [
+    95.10032,
+    25.75235
+   ]
+  },
+  {
+   "name": null,
+   "m": 3266.0,
+   "at": [
+    96.96559,
+    27.02984
+   ]
+  },
+  {
+   "name": null,
+   "m": 3250.5,
+   "at": [
+    95.07852,
+    25.74107
+   ]
+  }
+ ],
+ "extent_km": [
+  748.6,
+  454.0
+ ],
+ "bounds": [
+  92.6021,
+  20.6399,
+  97.0669,
+  27.372
+ ],
+ "neighbors": [
+  [
+   "mm-11",
+   "Kachin",
+   "mm"
+  ],
+  [
+   "mm-03",
+   "Magway",
+   "mm"
+  ],
+  [
+   "mm-04",
+   "Mandalay",
+   "mm"
+  ],
+  [
+   "mm-16",
+   "Rakhine",
+   "mm"
+  ],
+  [
+   "mm-17",
+   "Shan",
+   "mm"
+  ],
+  [
+   "in-ar",
+   "Arunachal Pradesh",
+   "in"
+  ],
+  [
+   "bd-b",
+   "Chittagong",
+   "bd"
+  ],
+  [
+   "in-mn",
+   "Manipur",
+   "in"
+  ],
+  [
+   "in-ma",
+   "Mizoram",
+   "in"
+  ],
+  [
+   "in-nl",
+   "Nagaland",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Saramati",
+  "at": [
+   95.03715,
+   25.73998
+  ]
+ }
+}
