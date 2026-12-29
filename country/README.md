@@ -107,7 +107,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [fm](fm/) | Micronesia | the whole country | 5 MB | [fm-v1](https://github.com/Contournado/contournado/releases/tag/fm-v1) | https://contournado.com/country/fm/ |
 | [md](md/) | Moldova | the whole country | 217 MB | [md-v1](https://github.com/Contournado/contournado/releases/tag/md-v1) | https://contournado.com/country/md/ |
 | [mc](mc/) | Monaco | the whole country | 8 MB | [mc-v1](https://github.com/Contournado/contournado/releases/tag/mc-v1) | https://contournado.com/country/mc/ |
-| [mn](mn/) | Mongolia | 9 districts | 4.7 GB | [mn-v1](https://github.com/Contournado/contournado/releases/tag/mn-v1) | https://contournado.com/country/mn/ |
+| [mn](mn/) | Mongolia | 16 districts | 8.3 GB | [mn-v1](https://github.com/Contournado/contournado/releases/tag/mn-v1) | https://contournado.com/country/mn/ |
 | [me](me/) | Montenegro | the whole country | 266 MB | [me-v1](https://github.com/Contournado/contournado/releases/tag/me-v1) | https://contournado.com/country/me/ |
 | [ms](ms/) | Montserrat | the whole country | 2 MB | [ms-v1](https://github.com/Contournado/contournado/releases/tag/ms-v1) | https://contournado.com/country/ms/ |
 | [nr](nr/) | Nauru | the whole country | 1 MB | [nr-v1](https://github.com/Contournado/contournado/releases/tag/nr-v1) | https://contournado.com/country/nr/ |
