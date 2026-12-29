@@ -1,0 +1,163 @@
+{
+ "code": "iq-bg",
+ "name": "Baghdad",
+ "wikidata": "Q191075",
+ "capital": [
+  "Baghdad"
+ ],
+ "area_km2": 912.9,
+ "population": 9780429,
+ "population_year": "2024",
+ "density_km2": 10713.32,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Al-Adhamiya",
+    "Al-Risafa",
+    "Al-Thawra"
+   ]
+  ]
+ ],
+ "mean_m": 35.3,
+ "high": {
+  "m": 97.5,
+  "at": [
+   44.34966,
+   33.31166
+  ]
+ },
+ "low": {
+  "m": 26.0
+ },
+ "km": {
+  "roads": 10308.4,
+  "trails": 206.9,
+  "tracks": 101.7,
+  "streams": 358.5,
+  "rail": 74.1
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 97.5,
+   "at": [
+    44.34966,
+    33.31166
+   ]
+  },
+  {
+   "name": null,
+   "m": 66.5,
+   "at": [
+    44.22847,
+    33.26589
+   ]
+  },
+  {
+   "name": null,
+   "m": 62.5,
+   "at": [
+    44.27018,
+    33.26359
+   ]
+  },
+  {
+   "name": "Strawberry Hill",
+   "m": 61.5,
+   "at": [
+    44.25113,
+    33.29918
+   ]
+  },
+  {
+   "name": null,
+   "m": 55.5,
+   "at": [
+    44.48218,
+    33.37691
+   ]
+  },
+  {
+   "name": null,
+   "m": 55.0,
+   "at": [
+    44.39052,
+    33.31352
+   ]
+  },
+  {
+   "name": null,
+   "m": 54.0,
+   "at": [
+    44.23928,
+    33.2521
+   ]
+  },
+  {
+   "name": null,
+   "m": 50.5,
+   "at": [
+    44.39137,
+    33.34035
+   ]
+  },
+  {
+   "name": null,
+   "m": 49.5,
+   "at": [
+    44.38605,
+    33.29875
+   ]
+  },
+  {
+   "name": null,
+   "m": 49.5,
+   "at": [
+    44.453,
+    33.28943
+   ]
+  }
+ ],
+ "extent_km": [
+  29.5,
+  44.0
+ ],
+ "bounds": [
+  44.1252,
+  33.2302,
+  44.5986,
+  33.4952
+ ],
+ "neighbors": [
+  [
+   "iq-an",
+   "Al-Anbar",
+   "iq"
+  ],
+  [
+   "iq-bb",
+   "Babil",
+   "iq"
+  ],
+  [
+   "iq-di",
+   "Diyala",
+   "iq"
+  ],
+  [
+   "iq-sd",
+   "Salah al-Din",
+   "iq"
+  ]
+ ],
+ "sample": {
+  "name": "Strawberry Hill",
+  "at": [
+   44.25113,
+   33.29918
+  ]
+ }
+}

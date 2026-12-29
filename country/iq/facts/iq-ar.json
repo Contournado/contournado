@@ -1,0 +1,182 @@
+{
+ "code": "iq-ar",
+ "name": "Erbil",
+ "wikidata": "Q213189",
+ "capital": [
+  "Erbil"
+ ],
+ "area_km2": 13585.8,
+ "population": 1532081,
+ "population_year": "2009",
+ "density_km2": 112.77,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Al-Zibar",
+    "Erbil",
+    "Koysinjaq",
+    "Makhmour",
+    "Rawanduz",
+    "Shaqlawa"
+   ]
+  ]
+ ],
+ "mean_m": 833.9,
+ "high": {
+  "m": 3594.5,
+  "at": [
+   44.86121,
+   36.74157
+  ],
+  "name": "Hallgurd mountain"
+ },
+ "low": {
+  "m": 172.0
+ },
+ "km": {
+  "roads": 15008.0,
+  "trails": 300.0,
+  "tracks": 7088.9,
+  "streams": 5465.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 109,
+ "summits": [
+  {
+   "name": "Hallgurd mountain",
+   "m": 3594.5,
+   "at": [
+    44.86121,
+    36.74157
+   ]
+  },
+  {
+   "name": null,
+   "m": 3585.5,
+   "at": [
+    44.9182,
+    36.77347
+   ]
+  },
+  {
+   "name": "بزمرگه سیر",
+   "m": 3584.5,
+   "at": [
+    45.00695,
+    36.54694
+   ]
+  },
+  {
+   "name": "مزگه وته",
+   "m": 3572.0,
+   "at": [
+    45.00249,
+    36.53536
+   ]
+  },
+  {
+   "name": "Siah Kuh",
+   "m": 3493.0,
+   "at": [
+    44.9043,
+    36.88463
+   ]
+  },
+  {
+   "name": "سکران",
+   "m": 3444.0,
+   "at": [
+    44.92558,
+    36.54763
+   ]
+  },
+  {
+   "name": null,
+   "m": 3441.5,
+   "at": [
+    44.98858,
+    36.55053
+   ]
+  },
+  {
+   "name": "قندیل کجکه",
+   "m": 3421.0,
+   "at": [
+    44.96902,
+    36.5417
+   ]
+  },
+  {
+   "name": "منداو",
+   "m": 3419.5,
+   "at": [
+    44.94498,
+    36.54887
+   ]
+  },
+  {
+   "name": null,
+   "m": 3410.5,
+   "at": [
+    45.03751,
+    36.56045
+   ]
+  }
+ ],
+ "extent_km": [
+  204.2,
+  157.9
+ ],
+ "bounds": [
+  43.3099,
+  35.4485,
+  45.0718,
+  37.2844
+ ],
+ "neighbors": [
+  [
+   "iq-su",
+   "Al-Sulaimaniyah",
+   "iq"
+  ],
+  [
+   "iq-da",
+   "Dohuk",
+   "iq"
+  ],
+  [
+   "iq-ki",
+   "Kirkuk",
+   "iq"
+  ],
+  [
+   "iq-ni",
+   "Ninawa",
+   "iq"
+  ],
+  [
+   "iq-sd",
+   "Salah al-Din",
+   "iq"
+  ],
+  [
+   "tr-30",
+   "Hakkâri",
+   "tr"
+  ],
+  [
+   "ir-westazerbaijan",
+   "West Azerbaijan",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Erbil",
+  "at": [
+   44.00944,
+   36.19111
+  ]
+ }
+}

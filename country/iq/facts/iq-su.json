@@ -1,0 +1,186 @@
+{
+ "code": "iq-su",
+ "name": "Al-Sulaimaniyah",
+ "wikidata": "Q213182",
+ "capital": [
+  "Sulaymaniyah"
+ ],
+ "also": "Sulaymaniyah Governorate",
+ "area_km2": 17134.3,
+ "population": 1694895,
+ "population_year": "2009",
+ "density_km2": 98.92,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Al-Sulaymaniyah",
+    "Chamchamal",
+    "Derbendikhan",
+    "Dokan",
+    "Halabcha",
+    "Kalar",
+    "Panjwin",
+    "Pshdar",
+    "Rania",
+    "Sharbazher"
+   ]
+  ]
+ ],
+ "mean_m": 916.1,
+ "high": {
+  "m": 3536.5,
+  "at": [
+   45.00335,
+   36.53453
+  ]
+ },
+ "low": {
+  "m": 230.0
+ },
+ "km": {
+  "roads": 13614.9,
+  "trails": 235.4,
+  "tracks": 7461.3,
+  "streams": 5514.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 160,
+ "summits": [
+  {
+   "name": null,
+   "m": 3536.5,
+   "at": [
+    45.00335,
+    36.53453
+   ]
+  },
+  {
+   "name": null,
+   "m": 3262.5,
+   "at": [
+    45.03081,
+    36.51301
+   ]
+  },
+  {
+   "name": "ساوین",
+   "m": 3161.5,
+   "at": [
+    45.05948,
+    36.47492
+   ]
+  },
+  {
+   "name": "گلاله",
+   "m": 3064.0,
+   "at": [
+    45.10411,
+    36.41582
+   ]
+  },
+  {
+   "name": null,
+   "m": 3063.5,
+   "at": [
+    44.98532,
+    36.50583
+   ]
+  },
+  {
+   "name": "قلاع دوکان",
+   "m": 3022.0,
+   "at": [
+    45.08729,
+    36.42245
+   ]
+  },
+  {
+   "name": "پانه سر",
+   "m": 2928.5,
+   "at": [
+    45.14789,
+    36.40491
+   ]
+  },
+  {
+   "name": "Qimmat Marmun",
+   "m": 2888.0,
+   "at": [
+    45.08008,
+    36.44607
+   ]
+  },
+  {
+   "name": null,
+   "m": 2762.5,
+   "at": [
+    44.93073,
+    36.52833
+   ]
+  },
+  {
+   "name": null,
+   "m": 2760.0,
+   "at": [
+    44.93022,
+    36.46305
+   ]
+  }
+ ],
+ "extent_km": [
+  211.4,
+  167.6
+ ],
+ "bounds": [
+  44.4901,
+  34.6339,
+  46.3408,
+  36.5347
+ ],
+ "neighbors": [
+  [
+   "iq-di",
+   "Diyala",
+   "iq"
+  ],
+  [
+   "iq-ar",
+   "Erbil",
+   "iq"
+  ],
+  [
+   "iq-ki",
+   "Kirkuk",
+   "iq"
+  ],
+  [
+   "iq-sd",
+   "Salah al-Din",
+   "iq"
+  ],
+  [
+   "ir-kermanshah",
+   "Kermanshah",
+   "ir"
+  ],
+  [
+   "ir-kurdistan",
+   "Kurdistan",
+   "ir"
+  ],
+  [
+   "ir-westazerbaijan",
+   "West Azerbaijan",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   44.93022,
+   36.46305
+  ]
+ }
+}

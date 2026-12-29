@@ -1,0 +1,183 @@
+{
+ "code": "iq-sd",
+ "name": "Salah al-Din",
+ "wikidata": "Q190131",
+ "capital": [
+  "Tikrit"
+ ],
+ "also": "Saladin Governorate",
+ "area_km2": 26303.4,
+ "population": 1337786,
+ "population_year": "2009",
+ "density_km2": 50.86,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Al-Daur",
+    "Al-Shirqat",
+    "Balad",
+    "Beygee",
+    "Samarra",
+    "Tikrit",
+    "Tooz Khurmato"
+   ]
+  ]
+ ],
+ "mean_m": 127.9,
+ "high": {
+  "m": 743.0,
+  "at": [
+   44.85915,
+   35.03456
+  ]
+ },
+ "low": {
+  "m": 28.5
+ },
+ "km": {
+  "roads": 10982.2,
+  "trails": 49.7,
+  "tracks": 1012.7,
+  "streams": 2971.9,
+  "rail": 584.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 743.0,
+   "at": [
+    44.85915,
+    35.03456
+   ]
+  },
+  {
+   "name": null,
+   "m": 732.5,
+   "at": [
+    44.87512,
+    35.01797
+   ]
+  },
+  {
+   "name": null,
+   "m": 726.0,
+   "at": [
+    44.8849,
+    35.00757
+   ]
+  },
+  {
+   "name": null,
+   "m": 675.5,
+   "at": [
+    44.79959,
+    35.0843
+   ]
+  },
+  {
+   "name": null,
+   "m": 672.5,
+   "at": [
+    44.78808,
+    35.08683
+   ]
+  },
+  {
+   "name": null,
+   "m": 545.0,
+   "at": [
+    44.73229,
+    35.09821
+   ]
+  },
+  {
+   "name": null,
+   "m": 517.5,
+   "at": [
+    43.67383,
+    35.02036
+   ]
+  },
+  {
+   "name": null,
+   "m": 514.5,
+   "at": [
+    43.68636,
+    35.01586
+   ]
+  },
+  {
+   "name": null,
+   "m": 511.5,
+   "at": [
+    43.72224,
+    34.99646
+   ]
+  },
+  {
+   "name": null,
+   "m": 502.5,
+   "at": [
+    43.65752,
+    35.02922
+   ]
+  }
+ ],
+ "extent_km": [
+  256.3,
+  230.7
+ ],
+ "bounds": [
+  42.4197,
+  33.4333,
+  44.9368,
+  35.7383
+ ],
+ "neighbors": [
+  [
+   "iq-an",
+   "Al-Anbar",
+   "iq"
+  ],
+  [
+   "iq-su",
+   "Al-Sulaimaniyah",
+   "iq"
+  ],
+  [
+   "iq-bg",
+   "Baghdad",
+   "iq"
+  ],
+  [
+   "iq-di",
+   "Diyala",
+   "iq"
+  ],
+  [
+   "iq-ar",
+   "Erbil",
+   "iq"
+  ],
+  [
+   "iq-ki",
+   "Kirkuk",
+   "iq"
+  ],
+  [
+   "iq-ni",
+   "Ninawa",
+   "iq"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   43.67383,
+   35.02036
+  ]
+ }
+}

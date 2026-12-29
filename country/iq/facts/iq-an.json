@@ -1,0 +1,203 @@
+{
+ "code": "iq-an",
+ "name": "Al-Anbar",
+ "wikidata": "Q187334",
+ "capital": [
+  "Ramadi"
+ ],
+ "area_km2": 137663.1,
+ "population": 1561400,
+ "population_year": "2011",
+ "density_km2": 11.34,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Al-Falluja",
+    "Al-Kadhmiyah",
+    "Al-Kaim",
+    "Al-Ramadi",
+    "Al-Rutba",
+    "Ana",
+    "Haditha",
+    "Heet"
+   ]
+  ]
+ ],
+ "mean_m": 395.8,
+ "high": {
+  "m": 940.5,
+  "at": [
+   39.30161,
+   32.22971
+  ]
+ },
+ "low": {
+  "m": 18.5
+ },
+ "km": {
+  "roads": 16137.3,
+  "trails": 27.1,
+  "tracks": 2172.1,
+  "streams": 9168.5,
+  "rail": 740.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 50,
+ "summits": [
+  {
+   "name": null,
+   "m": 940.5,
+   "at": [
+    39.30161,
+    32.22971
+   ]
+  },
+  {
+   "name": null,
+   "m": 940.5,
+   "at": [
+    39.22917,
+    32.17278
+   ]
+  },
+  {
+   "name": null,
+   "m": 938.5,
+   "at": [
+    39.26436,
+    32.17844
+   ]
+  },
+  {
+   "name": null,
+   "m": 935.5,
+   "at": [
+    39.22025,
+    32.18832
+   ]
+  },
+  {
+   "name": null,
+   "m": 934.5,
+   "at": [
+    39.27724,
+    32.2361
+   ]
+  },
+  {
+   "name": null,
+   "m": 933.5,
+   "at": [
+    39.28479,
+    32.20546
+   ]
+  },
+  {
+   "name": null,
+   "m": 929.0,
+   "at": [
+    39.2611,
+    32.21374
+   ]
+  },
+  {
+   "name": null,
+   "m": 928.5,
+   "at": [
+    39.22626,
+    32.38713
+   ]
+  },
+  {
+   "name": null,
+   "m": 924.0,
+   "at": [
+    39.30299,
+    32.17263
+   ]
+  },
+  {
+   "name": null,
+   "m": 923.0,
+   "at": [
+    39.19913,
+    32.39235
+   ]
+  }
+ ],
+ "extent_km": [
+  514.4,
+  511.3
+ ],
+ "bounds": [
+  38.7949,
+  30.5105,
+  44.2605,
+  35.1362
+ ],
+ "neighbors": [
+  [
+   "iq-na",
+   "An-Najaf",
+   "iq"
+  ],
+  [
+   "iq-bb",
+   "Babil",
+   "iq"
+  ],
+  [
+   "iq-bg",
+   "Baghdad",
+   "iq"
+  ],
+  [
+   "iq-ka",
+   "Karbala",
+   "iq"
+  ],
+  [
+   "iq-ni",
+   "Ninawa",
+   "iq"
+  ],
+  [
+   "iq-sd",
+   "Salah al-Din",
+   "iq"
+  ],
+  [
+   "sy-deirezzor",
+   "Deir-ez-Zor",
+   "sy"
+  ],
+  [
+   "sy-homs",
+   "Homs",
+   "sy"
+  ],
+  [
+   "jo-ma",
+   "Mafraq",
+   "jo"
+  ],
+  [
+   "sa-08",
+   "Northern Borders Region",
+   "sa"
+  ],
+  [
+   "sy-ruraldamascus",
+   "Rural Damascus",
+   "sy"
+  ]
+ ],
+ "sample": {
+  "name": "Ramadi",
+  "at": [
+   43.29917,
+   33.42583
+  ]
+ }
+}

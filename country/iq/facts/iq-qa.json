@@ -1,0 +1,170 @@
+{
+ "code": "iq-qa",
+ "name": "Al-Qadisiyah",
+ "wikidata": "Q62987",
+ "capital": [
+  "Al Diwaniyah"
+ ],
+ "also": "Al-Qādisiyyah Governorate",
+ "area_km2": 8965.1,
+ "population": 1077614,
+ "population_year": "2009",
+ "density_km2": 120.2,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Afaq",
+    "Al-Diwaniya",
+    "Al-Hamza",
+    "Al-Shamiya"
+   ]
+  ]
+ ],
+ "mean_m": 16.6,
+ "high": {
+  "m": 57.5,
+  "at": [
+   44.51085,
+   31.51072
+  ]
+ },
+ "low": {
+  "m": 5.0
+ },
+ "km": {
+  "roads": 4211.7,
+  "trails": 3.4,
+  "tracks": 69.8,
+  "streams": 2750.3,
+  "rail": 118.5
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 57.5,
+   "at": [
+    44.51085,
+    31.51072
+   ]
+  },
+  {
+   "name": null,
+   "m": 56.5,
+   "at": [
+    44.54844,
+    31.45597
+   ]
+  },
+  {
+   "name": null,
+   "m": 56.5,
+   "at": [
+    44.58072,
+    31.44309
+   ]
+  },
+  {
+   "name": null,
+   "m": 55.0,
+   "at": [
+    44.52664,
+    31.48555
+   ]
+  },
+  {
+   "name": null,
+   "m": 54.5,
+   "at": [
+    44.49471,
+    31.52667
+   ]
+  },
+  {
+   "name": null,
+   "m": 54.0,
+   "at": [
+    44.4863,
+    31.5356
+   ]
+  },
+  {
+   "name": null,
+   "m": 52.5,
+   "at": [
+    44.56475,
+    31.44821
+   ]
+  },
+  {
+   "name": null,
+   "m": 47.0,
+   "at": [
+    44.47497,
+    31.56061
+   ]
+  },
+  {
+   "name": null,
+   "m": 45.5,
+   "at": [
+    44.48853,
+    31.56778
+   ]
+  },
+  {
+   "name": null,
+   "m": 41.0,
+   "at": [
+    45.22771,
+    32.1267
+   ]
+  }
+ ],
+ "extent_km": [
+  129.9,
+  126.7
+ ],
+ "bounds": [
+  44.4431,
+  31.288,
+  45.7838,
+  32.4559
+ ],
+ "neighbors": [
+  [
+   "iq-mu",
+   "Al-Muthanna",
+   "iq"
+  ],
+  [
+   "iq-na",
+   "An-Najaf",
+   "iq"
+  ],
+  [
+   "iq-bb",
+   "Babil",
+   "iq"
+  ],
+  [
+   "iq-dq",
+   "Dhi Qar",
+   "iq"
+  ],
+  [
+   "iq-wa",
+   "Wasit",
+   "iq"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   45.22771,
+   32.1267
+  ]
+ }
+}

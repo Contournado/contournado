@@ -1,0 +1,170 @@
+{
+ "code": "iq-dq",
+ "name": "Dhi Qar",
+ "wikidata": "Q215649",
+ "capital": [
+  "Nasiriyah"
+ ],
+ "area_km2": 14283.6,
+ "population": 2000000,
+ "population_year": "2012",
+ "density_km2": 140.02,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Al-Chibayish",
+    "Al-Nasiriya",
+    "Al-Rifai",
+    "Al-Shatra",
+    "Suq Al-Shoyokh"
+   ]
+  ]
+ ],
+ "mean_m": 6.1,
+ "high": {
+  "m": 44.5,
+  "at": [
+   46.52942,
+   30.52271
+  ]
+ },
+ "low": {
+  "m": -3.5
+ },
+ "km": {
+  "roads": 7930.7,
+  "trails": 34.4,
+  "tracks": 138.0,
+  "streams": 4016.7,
+  "rail": 294.1
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 44.5,
+   "at": [
+    46.52942,
+    30.52271
+   ]
+  },
+  {
+   "name": null,
+   "m": 43.5,
+   "at": [
+    46.51929,
+    30.53247
+   ]
+  },
+  {
+   "name": null,
+   "m": 43.5,
+   "at": [
+    46.55225,
+    30.51798
+   ]
+  },
+  {
+   "name": null,
+   "m": 42.5,
+   "at": [
+    46.50624,
+    30.54326
+   ]
+  },
+  {
+   "name": null,
+   "m": 39.5,
+   "at": [
+    46.50693,
+    30.55686
+   ]
+  },
+  {
+   "name": null,
+   "m": 38.5,
+   "at": [
+    46.55293,
+    30.53676
+   ]
+  },
+  {
+   "name": null,
+   "m": 33.5,
+   "at": [
+    45.65806,
+    30.91599
+   ]
+  },
+  {
+   "name": null,
+   "m": 32.5,
+   "at": [
+    45.75128,
+    30.83555
+   ]
+  },
+  {
+   "name": null,
+   "m": 32.5,
+   "at": [
+    46.48187,
+    30.58568
+   ]
+  },
+  {
+   "name": null,
+   "m": 32.0,
+   "at": [
+    46.75653,
+    30.58051
+   ]
+  }
+ ],
+ "extent_km": [
+  167.2,
+  143.0
+ ],
+ "bounds": [
+  45.6356,
+  30.5114,
+  47.138,
+  32.0149
+ ],
+ "neighbors": [
+  [
+   "iq-ba",
+   "Al-Basrah",
+   "iq"
+  ],
+  [
+   "iq-mu",
+   "Al-Muthanna",
+   "iq"
+  ],
+  [
+   "iq-qa",
+   "Al-Qadisiyah",
+   "iq"
+  ],
+  [
+   "iq-ma",
+   "Maysan",
+   "iq"
+  ],
+  [
+   "iq-wa",
+   "Wasit",
+   "iq"
+  ]
+ ],
+ "sample": {
+  "name": "Nasiriyah",
+  "at": [
+   46.2575,
+   31.04389
+  ]
+ }
+}

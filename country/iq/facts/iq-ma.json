@@ -1,0 +1,171 @@
+{
+ "code": "iq-ma",
+ "name": "Maysan",
+ "wikidata": "Q213170",
+ "capital": [
+  "Amarah"
+ ],
+ "area_km2": 17408.2,
+ "population": 922890,
+ "population_year": "2009",
+ "density_km2": 53.01,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Al-Amara",
+    "Al-Kahla",
+    "Al-Maimouna",
+    "Al-Mejar Al-Kabir",
+    "Ali Al-Gharbi",
+    "Qalat Saleh"
+   ]
+  ]
+ ],
+ "mean_m": 19.7,
+ "high": {
+  "m": 346.0,
+  "at": [
+   46.75927,
+   32.81374
+  ]
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 5851.2,
+  "trails": 15.0,
+  "tracks": 214.1,
+  "streams": 3152.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 346.0,
+   "at": [
+    46.75927,
+    32.81374
+   ]
+  },
+  {
+   "name": null,
+   "m": 311.0,
+   "at": [
+    46.77197,
+    32.8022
+   ]
+  },
+  {
+   "name": null,
+   "m": 293.0,
+   "at": [
+    46.6676,
+    32.83957
+   ]
+  },
+  {
+   "name": null,
+   "m": 293.0,
+   "at": [
+    46.68271,
+    32.83351
+   ]
+  },
+  {
+   "name": null,
+   "m": 282.0,
+   "at": [
+    46.63928,
+    32.84938
+   ]
+  },
+  {
+   "name": null,
+   "m": 279.0,
+   "at": [
+    47.28026,
+    32.49911
+   ]
+  },
+  {
+   "name": null,
+   "m": 275.5,
+   "at": [
+    47.29777,
+    32.49173
+   ]
+  },
+  {
+   "name": null,
+   "m": 266.5,
+   "at": [
+    46.8003,
+    32.76815
+   ]
+  },
+  {
+   "name": null,
+   "m": 252.5,
+   "at": [
+    47.32558,
+    32.47957
+   ]
+  },
+  {
+   "name": null,
+   "m": 251.5,
+   "at": [
+    47.31254,
+    32.48724
+   ]
+  }
+ ],
+ "extent_km": [
+  197.8,
+  146.1
+ ],
+ "bounds": [
+  46.3162,
+  31.1383,
+  47.8642,
+  32.9167
+ ],
+ "neighbors": [
+  [
+   "iq-ba",
+   "Al-Basrah",
+   "iq"
+  ],
+  [
+   "iq-dq",
+   "Dhi Qar",
+   "iq"
+  ],
+  [
+   "iq-wa",
+   "Wasit",
+   "iq"
+  ],
+  [
+   "ir-ilam",
+   "Ilam",
+   "ir"
+  ],
+  [
+   "ir-khuzestan",
+   "Khuzestan",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Amarah",
+  "at": [
+   47.15,
+   31.83333
+  ]
+ }
+}

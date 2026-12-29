@@ -1,0 +1,182 @@
+{
+ "code": "iq-di",
+ "name": "Diyala",
+ "wikidata": "Q217075",
+ "capital": [
+  "Baqubah"
+ ],
+ "area_km2": 19964.8,
+ "population": 1371035,
+ "population_year": "2009",
+ "density_km2": 68.67,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Al-Khalis",
+    "Al-Mada'in",
+    "Al-Muqdadiya",
+    "Baladruz",
+    "Baquba",
+    "Khanaqin",
+    "Kifri"
+   ]
+  ]
+ ],
+ "mean_m": 132.2,
+ "high": {
+  "m": 1829.0,
+  "at": [
+   45.79162,
+   34.89797
+  ]
+ },
+ "low": {
+  "m": 24.0
+ },
+ "km": {
+  "roads": 13269.1,
+  "trails": 231.4,
+  "tracks": 3249.8,
+  "streams": 6907.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 25,
+ "summits": [
+  {
+   "name": null,
+   "m": 1829.0,
+   "at": [
+    45.79162,
+    34.89797
+   ]
+  },
+  {
+   "name": null,
+   "m": 1615.5,
+   "at": [
+    45.75917,
+    34.99182
+   ]
+  },
+  {
+   "name": "Jabal Qawālah, جبل قواله, Jabal Qawalah, جبل قواله",
+   "m": 1606.0,
+   "at": [
+    45.75093,
+    35.06308
+   ]
+  },
+  {
+   "name": null,
+   "m": 1605.5,
+   "at": [
+    45.76312,
+    35.00532
+   ]
+  },
+  {
+   "name": null,
+   "m": 1599.0,
+   "at": [
+    45.75625,
+    34.9703
+   ]
+  },
+  {
+   "name": null,
+   "m": 1592.5,
+   "at": [
+    45.74029,
+    34.98043
+   ]
+  },
+  {
+   "name": null,
+   "m": 1590.0,
+   "at": [
+    45.76638,
+    34.95624
+   ]
+  },
+  {
+   "name": null,
+   "m": 1569.5,
+   "at": [
+    45.76089,
+    35.03681
+   ]
+  },
+  {
+   "name": "Khoishk Mountain",
+   "m": 1569.5,
+   "at": [
+    45.76295,
+    35.02641
+   ]
+  },
+  {
+   "name": null,
+   "m": 1499.5,
+   "at": [
+    45.75711,
+    34.90585
+   ]
+  }
+ ],
+ "extent_km": [
+  235.4,
+  158.4
+ ],
+ "bounds": [
+  44.3004,
+  33.0578,
+  46.0193,
+  35.1748
+ ],
+ "neighbors": [
+  [
+   "iq-su",
+   "Al-Sulaimaniyah",
+   "iq"
+  ],
+  [
+   "iq-bb",
+   "Babil",
+   "iq"
+  ],
+  [
+   "iq-bg",
+   "Baghdad",
+   "iq"
+  ],
+  [
+   "iq-sd",
+   "Salah al-Din",
+   "iq"
+  ],
+  [
+   "iq-wa",
+   "Wasit",
+   "iq"
+  ],
+  [
+   "ir-ilam",
+   "Ilam",
+   "ir"
+  ],
+  [
+   "ir-kermanshah",
+   "Kermanshah",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Baqubah",
+  "at": [
+   44.64361,
+   33.74472
+  ]
+ }
+}

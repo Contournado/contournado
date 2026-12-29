@@ -1,0 +1,175 @@
+{
+ "code": "iq-wa",
+ "name": "Wasit",
+ "wikidata": "Q189747",
+ "capital": [
+  "Kut"
+ ],
+ "area_km2": 17625.9,
+ "population": 1149059,
+ "population_year": "2015",
+ "density_km2": 65.19,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Al-Hai",
+    "Al-Kut",
+    "Al-Namaniya",
+    "Al-Suwaira",
+    "Badra"
+   ]
+  ]
+ ],
+ "mean_m": 37.5,
+ "high": {
+  "m": 975.5,
+  "at": [
+   46.13614,
+   33.29072
+  ]
+ },
+ "low": {
+  "m": 6.5
+ },
+ "km": {
+  "roads": 6655.4,
+  "trails": 13.1,
+  "tracks": 462.9,
+  "streams": 3641.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 32,
+ "summits": [
+  {
+   "name": null,
+   "m": 975.5,
+   "at": [
+    46.13614,
+    33.29072
+   ]
+  },
+  {
+   "name": null,
+   "m": 968.5,
+   "at": [
+    46.18266,
+    33.26603
+   ]
+  },
+  {
+   "name": null,
+   "m": 959.5,
+   "at": [
+    46.16652,
+    33.27335
+   ]
+  },
+  {
+   "name": null,
+   "m": 847.5,
+   "at": [
+    46.10009,
+    33.32988
+   ]
+  },
+  {
+   "name": null,
+   "m": 798.0,
+   "at": [
+    46.11297,
+    33.35785
+   ]
+  },
+  {
+   "name": null,
+   "m": 794.5,
+   "at": [
+    46.12327,
+    33.34838
+   ]
+  },
+  {
+   "name": null,
+   "m": 772.0,
+   "at": [
+    46.03984,
+    33.45843
+   ]
+  },
+  {
+   "name": null,
+   "m": 748.5,
+   "at": [
+    46.19365,
+    33.31065
+   ]
+  },
+  {
+   "name": null,
+   "m": 736.0,
+   "at": [
+    46.08773,
+    33.38995
+   ]
+  },
+  {
+   "name": null,
+   "m": 729.5,
+   "at": [
+    46.14215,
+    33.26761
+   ]
+  }
+ ],
+ "extent_km": [
+  171.9,
+  195.7
+ ],
+ "bounds": [
+  44.4928,
+  31.9932,
+  46.5832,
+  33.5388
+ ],
+ "neighbors": [
+  [
+   "iq-qa",
+   "Al-Qadisiyah",
+   "iq"
+  ],
+  [
+   "iq-bb",
+   "Babil",
+   "iq"
+  ],
+  [
+   "iq-dq",
+   "Dhi Qar",
+   "iq"
+  ],
+  [
+   "iq-di",
+   "Diyala",
+   "iq"
+  ],
+  [
+   "iq-ma",
+   "Maysan",
+   "iq"
+  ],
+  [
+   "ir-ilam",
+   "Ilam",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Kut",
+  "at": [
+   45.81889,
+   32.51472
+  ]
+ }
+}

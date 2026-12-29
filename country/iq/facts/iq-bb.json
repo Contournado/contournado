@@ -1,0 +1,183 @@
+{
+ "code": "iq-bb",
+ "name": "Babil",
+ "wikidata": "Q59202",
+ "capital": [
+  "Hillah"
+ ],
+ "also": "Babylon Governorate",
+ "area_km2": 7952.2,
+ "population": 2000000,
+ "population_year": "2014",
+ "density_km2": 251.5,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Al-Hashimiya",
+    "Al-Hilla",
+    "Al-Hindiya",
+    "Al-Karkh",
+    "Al-Mahaweel",
+    "Al-Mahmoudiya",
+    "Al-Mussyab"
+   ]
+  ]
+ ],
+ "mean_m": 27.4,
+ "high": {
+  "m": 72.5,
+  "at": [
+   44.4173,
+   32.54327
+  ]
+ },
+ "low": {
+  "m": 17.0
+ },
+ "km": {
+  "roads": 15324.3,
+  "trails": 28.0,
+  "tracks": 550.7,
+  "streams": 4039.6,
+  "rail": 230.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 65,
+ "summits": [
+  {
+   "name": null,
+   "m": 72.5,
+   "at": [
+    44.4173,
+    32.54327
+   ]
+  },
+  {
+   "name": null,
+   "m": 69.0,
+   "at": [
+    44.21697,
+    33.21908
+   ]
+  },
+  {
+   "name": null,
+   "m": 59.5,
+   "at": [
+    44.50999,
+    33.20846
+   ]
+  },
+  {
+   "name": null,
+   "m": 59.5,
+   "at": [
+    44.52081,
+    33.20544
+   ]
+  },
+  {
+   "name": null,
+   "m": 58.0,
+   "at": [
+    44.11191,
+    33.09218
+   ]
+  },
+  {
+   "name": "جبـل بابلون BABYLONE",
+   "m": 58.0,
+   "at": [
+    44.42708,
+    32.52242
+   ]
+  },
+  {
+   "name": null,
+   "m": 56.5,
+   "at": [
+    44.20667,
+    33.01132
+   ]
+  },
+  {
+   "name": null,
+   "m": 56.0,
+   "at": [
+    44.44442,
+    32.54052
+   ]
+  },
+  {
+   "name": null,
+   "m": 54.0,
+   "at": [
+    44.2216,
+    32.98988
+   ]
+  },
+  {
+   "name": null,
+   "m": 53.0,
+   "at": [
+    44.09783,
+    33.01506
+   ]
+  }
+ ],
+ "extent_km": [
+  129.1,
+  117.1
+ ],
+ "bounds": [
+  43.9073,
+  32.1321,
+  45.158,
+  33.2932
+ ],
+ "neighbors": [
+  [
+   "iq-an",
+   "Al-Anbar",
+   "iq"
+  ],
+  [
+   "iq-qa",
+   "Al-Qadisiyah",
+   "iq"
+  ],
+  [
+   "iq-na",
+   "An-Najaf",
+   "iq"
+  ],
+  [
+   "iq-bg",
+   "Baghdad",
+   "iq"
+  ],
+  [
+   "iq-di",
+   "Diyala",
+   "iq"
+  ],
+  [
+   "iq-ka",
+   "Karbala",
+   "iq"
+  ],
+  [
+   "iq-wa",
+   "Wasit",
+   "iq"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   44.4173,
+   32.54327
+  ]
+ }
+}
