@@ -1,0 +1,159 @@
+{
+ "code": "id-pb",
+ "name": "West Papua",
+ "wikidata": "Q5096",
+ "capital": [
+  "Manokwari"
+ ],
+ "area_km2": 96038.5,
+ "population": 1205800,
+ "population_year": "2024",
+ "density_km2": 12.56,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Fakfak",
+    "Kaimana",
+    "Kota Sorong",
+    "Manokwari",
+    "Manokwari Selatan",
+    "Maybrat",
+    "Pegunungan Arfak",
+    "Raja Ampat",
+    "Sorong",
+    "Sorong Selatan",
+    "Tambrauw",
+    "Teluk Bintuni",
+    "Teluk Wondama"
+   ]
+  ]
+ ],
+ "mean_m": 362.6,
+ "high": {
+  "m": 2945.0,
+  "at": [
+   133.97956,
+   -1.1558
+  ],
+  "name": "Mount Arfak"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 10412.7,
+  "trails": 549.4,
+  "tracks": 2708.5,
+  "streams": 9810.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 66,
+ "summits": [
+  {
+   "name": "Mount Arfak",
+   "m": 2945.0,
+   "at": [
+    133.97956,
+    -1.1558
+   ]
+  },
+  {
+   "name": null,
+   "m": 2882.5,
+   "at": [
+    133.94917,
+    -1.20746
+   ]
+  },
+  {
+   "name": null,
+   "m": 2826.5,
+   "at": [
+    133.81064,
+    -1.45442
+   ]
+  },
+  {
+   "name": null,
+   "m": 2812.5,
+   "at": [
+    133.79725,
+    -1.44463
+   ]
+  },
+  {
+   "name": null,
+   "m": 2810.5,
+   "at": [
+    133.96308,
+    -1.18292
+   ]
+  },
+  {
+   "name": null,
+   "m": 2764.0,
+   "at": [
+    133.98797,
+    -1.17588
+   ]
+  },
+  {
+   "name": null,
+   "m": 2749.0,
+   "at": [
+    133.78455,
+    -1.4352
+   ]
+  },
+  {
+   "name": null,
+   "m": 2729.0,
+   "at": [
+    133.95381,
+    -1.27096
+   ]
+  },
+  {
+   "name": null,
+   "m": 2725.5,
+   "at": [
+    133.84137,
+    -1.38028
+   ]
+  },
+  {
+   "name": null,
+   "m": 2715.5,
+   "at": [
+    133.97389,
+    -1.27336
+   ]
+  }
+ ],
+ "extent_km": [
+  600.1,
+  662.3
+ ],
+ "bounds": [
+  129.3003,
+  -4.3152,
+  135.2526,
+  1.0813
+ ],
+ "neighbors": [
+  [
+   "id-pa",
+   "Papua",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Arfak",
+  "at": [
+   133.97956,
+   -1.1558
+  ]
+ }
+}

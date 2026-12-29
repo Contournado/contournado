@@ -1,0 +1,184 @@
+{
+ "code": "id-jb",
+ "name": "West Java",
+ "wikidata": "Q3724",
+ "capital": [
+  "Bandung"
+ ],
+ "area_km2": 37674.2,
+ "population": 50345200,
+ "population_year": "2024",
+ "density_km2": 1336.33,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Bandung",
+    "Bandung Barat",
+    "Bekasi",
+    "Bogor",
+    "Ciamis",
+    "Cianjur",
+    "Cirebon",
+    "Garut",
+    "Indramayu",
+    "Karawang",
+    "Kota Bandung",
+    "Kota Banjar",
+    "Kota Bekasi",
+    "Kota Bogor",
+    "Kota Cimahi",
+    "Kota Cirebon",
+    "Kota Depok",
+    "Kota Sukabumi",
+    "Kota Tasikmalaya",
+    "Kuningan",
+    "Majalengka",
+    "Pangandaran",
+    "Purwakarta",
+    "Subang",
+    "Sukabumi",
+    "Sumedang",
+    "Tasikmalaya",
+    "Waduk Cirata"
+   ]
+  ]
+ ],
+ "mean_m": 433.1,
+ "high": {
+  "m": 3059.0,
+  "at": [
+   108.40665,
+   -6.89311
+  ],
+  "name": "Gunung Cereme"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 126698.0,
+  "trails": 5037.4,
+  "tracks": 7424.6,
+  "streams": 21226.5,
+  "rail": 1505.9
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 1459,
+ "summits": [
+  {
+   "name": "Gunung Cereme",
+   "m": 3059.0,
+   "at": [
+    108.40665,
+    -6.89311
+   ]
+  },
+  {
+   "name": "Pangrango",
+   "m": 3017.0,
+   "at": [
+    106.96504,
+    -6.77039
+   ]
+  },
+  {
+   "name": "Mount Gede Summit",
+   "m": 2952.5,
+   "at": [
+    106.9822,
+    -6.78999
+   ]
+  },
+  {
+   "name": null,
+   "m": 2923.5,
+   "at": [
+    106.99182,
+    -6.798
+   ]
+  },
+  {
+   "name": "Mount Cikuray",
+   "m": 2806.5,
+   "at": [
+    107.85991,
+    -7.32254
+   ]
+  },
+  {
+   "name": "Malang",
+   "m": 2664.0,
+   "at": [
+    107.71588,
+    -7.32884
+   ]
+  },
+  {
+   "name": "Papandayan",
+   "m": 2632.0,
+   "at": [
+    107.73648,
+    -7.32526
+   ]
+  },
+  {
+   "name": "Mount Kendang",
+   "m": 2610.0,
+   "at": [
+    107.70833,
+    -7.24506
+   ]
+  },
+  {
+   "name": null,
+   "m": 2564.0,
+   "at": [
+    107.73116,
+    -7.29445
+   ]
+  },
+  {
+   "name": "Peak of Mount Patuha",
+   "m": 2427.0,
+   "at": [
+    107.4002,
+    -7.16264
+   ]
+  }
+ ],
+ "extent_km": [
+  211.9,
+  278.1
+ ],
+ "bounds": [
+  106.3708,
+  -7.8207,
+  108.8868,
+  -5.9147
+ ],
+ "neighbors": [
+  [
+   "id-bt",
+   "Banten",
+   "id"
+  ],
+  [
+   "id-jt",
+   "Central Java",
+   "id"
+  ],
+  [
+   "id-jk",
+   "Jakarta Special Capital Region",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Gunung Cereme",
+  "at": [
+   108.40665,
+   -6.89311
+  ]
+ }
+}

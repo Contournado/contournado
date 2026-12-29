@@ -1,0 +1,150 @@
+{
+ "code": "id-nb",
+ "name": "West Nusa Tenggara",
+ "wikidata": "Q5062",
+ "capital": [
+  "Mataram"
+ ],
+ "area_km2": 19611.8,
+ "population": 5646000,
+ "population_year": "2024",
+ "density_km2": 287.89,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Bima",
+    "Dompu",
+    "Kota Bima",
+    "Kota Mataram",
+    "Lombok Barat",
+    "Lombok Tengah",
+    "Lombok Timur",
+    "Lombok Utara",
+    "Sumbawa",
+    "Sumbawa Barat"
+   ]
+  ]
+ ],
+ "mean_m": 353.7,
+ "high": {
+  "m": 3699.0,
+  "at": [
+   116.45808,
+   -8.4115
+  ],
+  "name": "Rinjani"
+ },
+ "low": {
+  "m": -79.0
+ },
+ "km": {
+  "roads": 20329.9,
+  "trails": 1192.9,
+  "tracks": 1743.4,
+  "streams": 5920.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 1406,
+ "summits": [
+  {
+   "name": "Rinjani",
+   "m": 3699.0,
+   "at": [
+    116.45808,
+    -8.4115
+   ]
+  },
+  {
+   "name": "Gunung Timanuk",
+   "m": 2928.0,
+   "at": [
+    116.40281,
+    -8.44444
+   ]
+  },
+  {
+   "name": "Gunung Sengkereang",
+   "m": 2897.0,
+   "at": [
+    116.41585,
+    -8.37974
+   ]
+  },
+  {
+   "name": "Gunung Layur",
+   "m": 2888.0,
+   "at": [
+    116.38427,
+    -8.42101
+   ]
+  },
+  {
+   "name": "Gunung Tembesi",
+   "m": 2839.0,
+   "at": [
+    116.41637,
+    -8.4351
+   ]
+  },
+  {
+   "name": "Gunung Tambora",
+   "m": 2704.5,
+   "at": [
+    117.95806,
+    -8.24691
+   ]
+  },
+  {
+   "name": null,
+   "m": 2665.0,
+   "at": [
+    117.96613,
+    -8.22924
+   ]
+  },
+  {
+   "name": null,
+   "m": 2654.0,
+   "at": [
+    117.96681,
+    -8.26577
+   ]
+  },
+  {
+   "name": "Gunung Santong",
+   "m": 2598.5,
+   "at": [
+    116.38719,
+    -8.39519
+   ]
+  },
+  {
+   "name": null,
+   "m": 2582.0,
+   "at": [
+    117.97814,
+    -8.21939
+   ]
+  }
+ ],
+ "extent_km": [
+  181.2,
+  387.1
+ ],
+ "bounds": [
+  115.8212,
+  -9.109,
+  119.3351,
+  -7.4793
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Rinjani",
+  "at": [
+   116.45808,
+   -8.4115
+  ]
+ }
+}

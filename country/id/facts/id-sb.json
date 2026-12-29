@@ -1,0 +1,179 @@
+{
+ "code": "id-sb",
+ "name": "West Sumatra",
+ "wikidata": "Q2772",
+ "capital": [
+  "Padang"
+ ],
+ "area_km2": 42555.0,
+ "population": 5836200,
+ "population_year": "2024",
+ "density_km2": 137.14,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Agam",
+    "Dharmasraya",
+    "Kepulauan Mentawai",
+    "Kota Bukittinggi",
+    "Kota Padang",
+    "Kota Padang Panjang",
+    "Kota Pariaman",
+    "Kota Payakumbuh",
+    "Kota Sawah Lunto",
+    "Kota Solok",
+    "Lima Puluh Kota",
+    "Padang Pariaman",
+    "Pasaman",
+    "Pasaman Barat",
+    "Pesisir Selatan",
+    "Sijunjung",
+    "Solok",
+    "Solok Selatan",
+    "Tanah Datar"
+   ]
+  ]
+ ],
+ "mean_m": 479.6,
+ "high": {
+  "m": 3516.0,
+  "at": [
+   101.25764,
+   -1.69379
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 26338.9,
+  "trails": 621.1,
+  "tracks": 2314.0,
+  "streams": 9650.9,
+  "rail": 114.2
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 397,
+ "summits": [
+  {
+   "name": null,
+   "m": 3516.0,
+   "at": [
+    101.25764,
+    -1.69379
+   ]
+  },
+  {
+   "name": null,
+   "m": 3506.5,
+   "at": [
+    101.26691,
+    -1.69105
+   ]
+  },
+  {
+   "name": "Mount Talakmau",
+   "m": 2897.0,
+   "at": [
+    99.98408,
+    0.07871
+   ]
+  },
+  {
+   "name": "Mount Marapi",
+   "m": 2888.5,
+   "at": [
+    100.47349,
+    -0.38031
+   ]
+  },
+  {
+   "name": null,
+   "m": 2870.0,
+   "at": [
+    100.33101,
+    -0.38993
+   ]
+  },
+  {
+   "name": "Puncak Merpati",
+   "m": 2747.0,
+   "at": [
+    100.45718,
+    -0.39353
+   ]
+  },
+  {
+   "name": "Gunung Pantai Carmin",
+   "m": 2684.0,
+   "at": [
+    100.80222,
+    -1.27766
+   ]
+  },
+  {
+   "name": null,
+   "m": 2669.0,
+   "at": [
+    101.12237,
+    -1.67543
+   ]
+  },
+  {
+   "name": null,
+   "m": 2607.0,
+   "at": [
+    101.10744,
+    -1.66754
+   ]
+  },
+  {
+   "name": null,
+   "m": 2604.5,
+   "at": [
+    100.79896,
+    -1.26204
+   ]
+  }
+ ],
+ "extent_km": [
+  471.9,
+  366.1
+ ],
+ "bounds": [
+  98.5964,
+  -3.3486,
+  101.8861,
+  0.895
+ ],
+ "neighbors": [
+  [
+   "id-be",
+   "Bengkulu",
+   "id"
+  ],
+  [
+   "id-ja",
+   "Jambi",
+   "id"
+  ],
+  [
+   "id-su",
+   "North Sumatra",
+   "id"
+  ],
+  [
+   "id-ri",
+   "Riau",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Talakmau",
+  "at": [
+   99.98408,
+   0.07871
+  ]
+ }
+}

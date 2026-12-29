@@ -1,0 +1,156 @@
+{
+ "code": "id-sr",
+ "name": "West Sulawesi",
+ "wikidata": "Q5082",
+ "capital": [
+  "Mamuju"
+ ],
+ "area_km2": 16159.3,
+ "population": 1503200,
+ "population_year": "2024",
+ "density_km2": 93.02,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Majene",
+    "Mamasa",
+    "Mamuju",
+    "Mamuju Tengah",
+    "Mamuju Utara",
+    "Polewali Mandar"
+   ]
+  ]
+ ],
+ "mean_m": 647.9,
+ "high": {
+  "m": 3065.0,
+  "at": [
+   119.36843,
+   -2.74819
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 8096.0,
+  "trails": 146.2,
+  "tracks": 1983.8,
+  "streams": 4762.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 1066,
+ "summits": [
+  {
+   "name": null,
+   "m": 3065.0,
+   "at": [
+    119.36843,
+    -2.74819
+   ]
+  },
+  {
+   "name": "Tanete Gandangdewata",
+   "m": 3053.0,
+   "at": [
+    119.37821,
+    -2.74202
+   ]
+  },
+  {
+   "name": null,
+   "m": 2949.5,
+   "at": [
+    119.4558,
+    -2.70035
+   ]
+  },
+  {
+   "name": null,
+   "m": 2893.5,
+   "at": [
+    119.37221,
+    -2.72796
+   ]
+  },
+  {
+   "name": null,
+   "m": 2884.0,
+   "at": [
+    119.37118,
+    -2.85655
+   ]
+  },
+  {
+   "name": null,
+   "m": 2883.5,
+   "at": [
+    119.39727,
+    -2.75042
+   ]
+  },
+  {
+   "name": "Buttu Mambuliling",
+   "m": 2867.5,
+   "at": [
+    119.35761,
+    -2.86803
+   ]
+  },
+  {
+   "name": "Tanete Kapusan",
+   "m": 2820.0,
+   "at": [
+    119.36929,
+    -2.71132
+   ]
+  },
+  {
+   "name": null,
+   "m": 2806.5,
+   "at": [
+    119.36397,
+    -2.72007
+   ]
+  },
+  {
+   "name": null,
+   "m": 2792.5,
+   "at": [
+    119.45529,
+    -2.67737
+   ]
+  }
+ ],
+ "extent_km": [
+  301.3,
+  127.9
+ ],
+ "bounds": [
+  118.7575,
+  -3.5705,
+  119.9076,
+  -0.8609
+ ],
+ "neighbors": [
+  [
+   "id-st",
+   "Central Sulawesi",
+   "id"
+  ],
+  [
+   "id-sn",
+   "South Sulawesi",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   119.36843,
+   -2.74819
+  ]
+ }
+}
