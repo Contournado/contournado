@@ -1,0 +1,67 @@
+{
+ "code": "iq-ma",
+ "name": "Maysan",
+ "bounds": [
+  46.31622,
+  31.13834,
+  47.86416,
+  32.9167
+ ],
+ "made": "2026-12-29",
+ "files": [
+  {
+   "name": "iq-ma-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 2424486,
+   "sha256": "2fa9aa6ab41270d0595fe436dd5519c63398af5af0e5a68390e95e20a82a1f62"
+  },
+  {
+   "name": "iq-ma-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 3000514,
+   "sha256": "fe79f08a089e3609966159b96e9652f21fc976e0e7cfc8d8a1ff14a2837e7b2c"
+  },
+  {
+   "name": "iq-ma-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 41446503,
+   "sha256": "6701e07e3a82d624ff808e9f67a65c73b8d1cb4bc71b9d9f922a7d4d9e1714de"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "geoBoundaries, Wikimedia Commons, through geoBoundaries",
+   "license": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IRQ/ADM1/geoBoundaries-IRQ-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
