@@ -1,0 +1,180 @@
+{
+ "code": "id-sn",
+ "name": "South Sulawesi",
+ "wikidata": "Q5078",
+ "capital": [
+  "Makassar"
+ ],
+ "area_km2": 46163.3,
+ "population": 9463400,
+ "population_year": "2024",
+ "density_km2": 205.0,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Bantaeng",
+    "Barru",
+    "Bone",
+    "Bulukumba",
+    "Enrekang",
+    "Gowa",
+    "Jeneponto",
+    "Kepulauan Selayar",
+    "Kota Makassar",
+    "Kota Palopo",
+    "Kota Parepare",
+    "Luwu",
+    "Luwu Timur",
+    "Luwu Utara",
+    "Maros",
+    "Pangkajene Dan Kepulauan",
+    "Pinrang",
+    "Sidenreng Rappang",
+    "Sinjai",
+    "Soppeng",
+    "Takalar",
+    "Tana Toraja",
+    "Toraja Utara",
+    "Wajo"
+   ]
+  ]
+ ],
+ "mean_m": 590.8,
+ "high": {
+  "m": 3430.5,
+  "at": [
+   120.02418,
+   -3.38499
+  ],
+  "name": "Buntu Rantemario"
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 42567.8,
+  "trails": 1763.2,
+  "tracks": 8320.6,
+  "streams": 13156.5,
+  "rail": 119.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 2176,
+ "summits": [
+  {
+   "name": "Buntu Rantemario",
+   "m": 3430.5,
+   "at": [
+    120.02418,
+    -3.38499
+   ]
+  },
+  {
+   "name": "Buntu Nenemori",
+   "m": 3408.0,
+   "at": [
+    120.04031,
+    -3.40967
+   ]
+  },
+  {
+   "name": "Buntu Latimojong",
+   "m": 3310.0,
+   "at": [
+    120.09713,
+    -3.48626
+   ]
+  },
+  {
+   "name": null,
+   "m": 3203.0,
+   "at": [
+    120.0295,
+    -3.42338
+   ]
+  },
+  {
+   "name": "Buntu Rantekambola",
+   "m": 3091.5,
+   "at": [
+    120.04426,
+    -3.35106
+   ]
+  },
+  {
+   "name": "Botto Tallu",
+   "m": 3070.0,
+   "at": [
+    120.07104,
+    -3.5231
+   ]
+  },
+  {
+   "name": null,
+   "m": 3060.0,
+   "at": [
+    120.06795,
+    -3.42098
+   ]
+  },
+  {
+   "name": null,
+   "m": 3049.0,
+   "at": [
+    120.07447,
+    -3.44411
+   ]
+  },
+  {
+   "name": "Buyu Balease",
+   "m": 3016.0,
+   "at": [
+    120.54191,
+    -2.40744
+   ]
+  },
+  {
+   "name": null,
+   "m": 3008.0,
+   "at": [
+    120.041,
+    -3.37163
+   ]
+  }
+ ],
+ "extent_km": [
+  616.2,
+  464.6
+ ],
+ "bounds": [
+  117.6526,
+  -7.4242,
+  121.8399,
+  -1.8825
+ ],
+ "neighbors": [
+  [
+   "id-st",
+   "Central Sulawesi",
+   "id"
+  ],
+  [
+   "id-sg",
+   "Southeast Sulawesi",
+   "id"
+  ],
+  [
+   "id-sr",
+   "West Sulawesi",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Buntu Rantemario",
+  "at": [
+   120.02418,
+   -3.38499
+  ]
+ }
+}

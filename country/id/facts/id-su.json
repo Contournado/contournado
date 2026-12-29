@@ -1,0 +1,189 @@
+{
+ "code": "id-su",
+ "name": "North Sumatra",
+ "wikidata": "Q2140",
+ "capital": [
+  "Medan"
+ ],
+ "area_km2": 72299.9,
+ "population": 15588500,
+ "population_year": "2024",
+ "density_km2": 215.61,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Asahan",
+    "Batu Bara",
+    "Dairi",
+    "Danau Toba",
+    "Deli Serdang",
+    "Humbang Hasundutan",
+    "Karo",
+    "Kota Binjai",
+    "Kota Gunungsitoli",
+    "Kota Medan",
+    "Kota Padangsidimpuan",
+    "Kota Pematang Siantar",
+    "Kota Sibolga",
+    "Kota Tanjung Balai",
+    "Kota Tebing Tinggi",
+    "Labuhan Batu",
+    "Labuhan Batu Selatan",
+    "Labuhan Batu Utara",
+    "Langkat",
+    "Mandailing Natal",
+    "Nias",
+    "Nias Barat",
+    "Nias Selatan",
+    "Nias Utara",
+    "Padang Lawas",
+    "Padang Lawas Utara",
+    "Pakpak Bharat",
+    "Samosir",
+    "Serdang Bedagai",
+    "Simalungun",
+    "Tapanuli Selatan",
+    "Tapanuli Tengah",
+    "Tapanuli Utara",
+    "Toba Samosir"
+   ]
+  ]
+ ],
+ "mean_m": 444.2,
+ "high": {
+  "m": 2832.0,
+  "at": [
+   97.85256,
+   3.62949
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 65462.4,
+  "trails": 1217.3,
+  "tracks": 9429.6,
+  "streams": 17977.8,
+  "rail": 536.6
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 447,
+ "summits": [
+  {
+   "name": null,
+   "m": 2832.0,
+   "at": [
+    97.85256,
+    3.62949
+   ]
+  },
+  {
+   "name": null,
+   "m": 2811.5,
+   "at": [
+    97.85909,
+    3.62298
+   ]
+  },
+  {
+   "name": null,
+   "m": 2745.0,
+   "at": [
+    97.85651,
+    3.63977
+   ]
+  },
+  {
+   "name": "Deleng Gordor",
+   "m": 2722.5,
+   "at": [
+    97.81583,
+    3.69596
+   ]
+  },
+  {
+   "name": null,
+   "m": 2716.0,
+   "at": [
+    97.80021,
+    3.72303
+   ]
+  },
+  {
+   "name": null,
+   "m": 2707.0,
+   "at": [
+    97.80725,
+    3.70881
+   ]
+  },
+  {
+   "name": "Deleng Natam",
+   "m": 2659.0,
+   "at": [
+    97.82166,
+    3.685
+   ]
+  },
+  {
+   "name": null,
+   "m": 2545.5,
+   "at": [
+    97.92243,
+    3.51539
+   ]
+  },
+  {
+   "name": "Deleng Bulubiang",
+   "m": 2540.0,
+   "at": [
+    97.83883,
+    3.66873
+   ]
+  },
+  {
+   "name": null,
+   "m": 2539.5,
+   "at": [
+    97.82132,
+    3.73742
+   ]
+  }
+ ],
+ "extent_km": [
+  549.3,
+  376.2
+ ],
+ "bounds": [
+  97.0586,
+  -0.6383,
+  100.4402,
+  4.3017
+ ],
+ "neighbors": [
+  [
+   "id-ac",
+   "Aceh",
+   "id"
+  ],
+  [
+   "id-ri",
+   "Riau",
+   "id"
+  ],
+  [
+   "id-sb",
+   "West Sumatra",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Medan",
+  "at": [
+   98.67389,
+   3.58944
+  ]
+ }
+}

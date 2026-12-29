@@ -1,0 +1,185 @@
+{
+ "code": "id-pa",
+ "name": "Papua",
+ "wikidata": "Q5095",
+ "capital": [
+  "Jayapura"
+ ],
+ "area_km2": 315904.8,
+ "population": 4542600,
+ "population_year": "2024",
+ "density_km2": 14.38,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Asmat",
+    "Biak Numfor",
+    "Boven Digoel",
+    "Deiyai",
+    "Dogiyai",
+    "Intan Jaya",
+    "Jayapura",
+    "Jayawijaya",
+    "Keerom",
+    "Kepulauan Yapen",
+    "Kota Jayapura",
+    "Lanny Jaya",
+    "Mamberamo Raya",
+    "Mamberamo Tengah",
+    "Mappi",
+    "Merauke",
+    "Mimika",
+    "Nabire",
+    "Nduga",
+    "Paniai",
+    "Pegunungan Bintang",
+    "Puncak",
+    "Puncak Jaya",
+    "Sarmi",
+    "Supiori",
+    "Tolikara",
+    "Waropen",
+    "Yahukimo",
+    "Yalimo"
+   ]
+  ]
+ ],
+ "mean_m": 510.4,
+ "high": {
+  "m": 4800.5,
+  "at": [
+   137.18499,
+   -4.08319
+  ],
+  "name": "Carstensz East"
+ },
+ "low": {
+  "m": -3.5
+ },
+ "km": {
+  "roads": 20562.3,
+  "trails": 6465.6,
+  "tracks": 5807.8,
+  "streams": 60930.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 115,
+ "summits": [
+  {
+   "name": "Carstensz East",
+   "m": 4800.5,
+   "at": [
+    137.18499,
+    -4.08319
+   ]
+  },
+  {
+   "name": null,
+   "m": 4792.0,
+   "at": [
+    137.18122,
+    -4.06248
+   ]
+  },
+  {
+   "name": "Carstensz Pyramid",
+   "m": 4787.0,
+   "at": [
+    137.15941,
+    -4.07874
+   ]
+  },
+  {
+   "name": null,
+   "m": 4742.0,
+   "at": [
+    137.16044,
+    -4.04809
+   ]
+  },
+  {
+   "name": "Trikora",
+   "m": 4711.0,
+   "at": [
+    138.68188,
+    -4.26176
+   ]
+  },
+  {
+   "name": "Ngga Pilimsit",
+   "m": 4706.5,
+   "at": [
+    137.06105,
+    -4.03902
+   ]
+  },
+  {
+   "name": "Mandala",
+   "m": 4697.5,
+   "at": [
+    140.28983,
+    -4.70825
+   ]
+  },
+  {
+   "name": null,
+   "m": 4661.5,
+   "at": [
+    137.07238,
+    -4.04553
+   ]
+  },
+  {
+   "name": null,
+   "m": 4653.5,
+   "at": [
+    137.04955,
+    -4.0308
+   ]
+  },
+  {
+   "name": null,
+   "m": 4620.0,
+   "at": [
+    137.1462,
+    -4.03439
+   ]
+  }
+ ],
+ "extent_km": [
+  1108.9,
+  756.0
+ ],
+ "bounds": [
+  134.2105,
+  -9.1274,
+  141.0194,
+  0.8443
+ ],
+ "neighbors": [
+  [
+   "id-pb",
+   "West Papua",
+   "id"
+  ],
+  [
+   "pg-westsepiksandaun",
+   "West Sepik (Sandaun) Province",
+   "pg"
+  ],
+  [
+   "pg-western",
+   "Western Province",
+   "pg"
+  ]
+ ],
+ "sample": {
+  "name": "Carstensz East",
+  "at": [
+   137.18499,
+   -4.08319
+  ]
+ }
+}

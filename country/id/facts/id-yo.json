@@ -1,0 +1,151 @@
+{
+ "code": "id-yo",
+ "name": "Special Region of Yogyakarta",
+ "wikidata": "Q3741",
+ "capital": [
+  "Yogyakarta"
+ ],
+ "also": "Yogyakarta",
+ "area_km2": 3183.6,
+ "population": 3759500,
+ "population_year": "2024",
+ "density_km2": 1180.89,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Bantul",
+    "Gunung Kidul",
+    "Kota Yogyakarta",
+    "Kulon Progo",
+    "Sleman"
+   ]
+  ]
+ ],
+ "mean_m": 208.8,
+ "high": {
+  "m": 2887.0,
+  "at": [
+   110.44616,
+   -7.54144
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 20832.2,
+  "trails": 642.4,
+  "tracks": 882.6,
+  "streams": 2300.4,
+  "rail": 125.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 96,
+ "summits": [
+  {
+   "name": null,
+   "m": 2887.0,
+   "at": [
+    110.44616,
+    -7.54144
+   ]
+  },
+  {
+   "name": null,
+   "m": 1284.5,
+   "at": [
+    110.43208,
+    -7.58381
+   ]
+  },
+  {
+   "name": "Puncak Kendil",
+   "m": 962.5,
+   "at": [
+    110.18523,
+    -7.6483
+   ]
+  },
+  {
+   "name": null,
+   "m": 944.0,
+   "at": [
+    110.1588,
+    -7.64592
+   ]
+  },
+  {
+   "name": null,
+   "m": 941.5,
+   "at": [
+    110.14987,
+    -7.65153
+   ]
+  },
+  {
+   "name": null,
+   "m": 839.5,
+   "at": [
+    110.14283,
+    -7.72434
+   ]
+  },
+  {
+   "name": null,
+   "m": 830.0,
+   "at": [
+    110.1018,
+    -7.7752
+   ]
+  },
+  {
+   "name": null,
+   "m": 826.0,
+   "at": [
+    110.12755,
+    -7.72485
+   ]
+  },
+  {
+   "name": null,
+   "m": 818.5,
+   "at": [
+    110.14043,
+    -7.73387
+   ]
+  },
+  {
+   "name": "Gunung Sriten",
+   "m": 814.0,
+   "at": [
+    110.63396,
+    -7.83115
+   ]
+  }
+ ],
+ "extent_km": [
+  73.7,
+  92.1
+ ],
+ "bounds": [
+  110.0035,
+  -8.2042,
+  110.8387,
+  -7.5413
+ ],
+ "neighbors": [
+  [
+   "id-jt",
+   "Central Java",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Yogyakarta",
+  "at": [
+   110.39128,
+   -7.80046
+  ]
+ }
+}

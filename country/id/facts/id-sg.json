@@ -1,0 +1,165 @@
+{
+ "code": "id-sg",
+ "name": "Southeast Sulawesi",
+ "wikidata": "Q5075",
+ "area_km2": 36308.7,
+ "population": 2793100,
+ "population_year": "2024",
+ "density_km2": 76.93,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Bombana",
+    "Buton",
+    "Buton Selatan",
+    "Buton Tengah",
+    "Buton Utara",
+    "Kolaka",
+    "Kolaka Timur",
+    "Kolaka Utara",
+    "Konawe",
+    "Konawe Kepulauan",
+    "Konawe Selatan",
+    "Konawe Utara",
+    "Kota Baubau",
+    "Kota Kendari",
+    "Muna",
+    "Muna Barat",
+    "Wakatobi"
+   ]
+  ]
+ ],
+ "mean_m": 363.2,
+ "high": {
+  "m": 2636.0,
+  "at": [
+   121.23662,
+   -3.66427
+  ],
+  "name": "Menkongga"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 15957.1,
+  "trails": 438.1,
+  "tracks": 5523.2,
+  "streams": 3573.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 299,
+ "summits": [
+  {
+   "name": "Menkongga",
+   "m": 2636.0,
+   "at": [
+    121.23662,
+    -3.66427
+   ]
+  },
+  {
+   "name": null,
+   "m": 2622.5,
+   "at": [
+    121.25241,
+    -3.65691
+   ]
+  },
+  {
+   "name": null,
+   "m": 2590.0,
+   "at": [
+    121.24143,
+    -3.65434
+   ]
+  },
+  {
+   "name": null,
+   "m": 2449.0,
+   "at": [
+    121.21602,
+    -3.67729
+   ]
+  },
+  {
+   "name": "Osu Nondoto",
+   "m": 2422.5,
+   "at": [
+    121.55831,
+    -3.38619
+   ]
+  },
+  {
+   "name": null,
+   "m": 2374.0,
+   "at": [
+    121.54716,
+    -3.38928
+   ]
+  },
+  {
+   "name": null,
+   "m": 2347.5,
+   "at": [
+    121.53445,
+    -3.39665
+   ]
+  },
+  {
+   "name": null,
+   "m": 2246.0,
+   "at": [
+    121.58303,
+    -3.38499
+   ]
+  },
+  {
+   "name": null,
+   "m": 2242.5,
+   "at": [
+    121.22752,
+    -3.68877
+   ]
+  },
+  {
+   "name": "Bulu Mopeaanooleo",
+   "m": 2240.5,
+   "at": [
+    121.02651,
+    -3.45422
+   ]
+  }
+ ],
+ "extent_km": [
+  389.5,
+  415.8
+ ],
+ "bounds": [
+  120.8657,
+  -6.2131,
+  124.6119,
+  -2.7102
+ ],
+ "neighbors": [
+  [
+   "id-st",
+   "Central Sulawesi",
+   "id"
+  ],
+  [
+   "id-sn",
+   "South Sulawesi",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Menkongga",
+  "at": [
+   121.23662,
+   -3.66427
+  ]
+ }
+}

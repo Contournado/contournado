@@ -1,0 +1,151 @@
+{
+ "code": "id-ma",
+ "name": "Maluku",
+ "wikidata": "Q5093",
+ "capital": [
+  "Ambon"
+ ],
+ "area_km2": 46101.0,
+ "population": 1945600,
+ "population_year": "2024",
+ "density_km2": 42.2,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Buru",
+    "Buru Selatan",
+    "Kepulauan Aru",
+    "Kota Ambon",
+    "Kota Tual",
+    "Maluku Barat Daya",
+    "Maluku Tengah",
+    "Maluku Tenggara",
+    "Maluku Tenggara Barat",
+    "Seram Bagian Barat",
+    "Seram Bagian Timur"
+   ]
+  ]
+ ],
+ "mean_m": 292.5,
+ "high": {
+  "m": 3028.5,
+  "at": [
+   129.45542,
+   -3.17317
+  ],
+  "name": "Mount Binaiya"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 9527.6,
+  "trails": 986.3,
+  "tracks": 2144.6,
+  "streams": 7929.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 127,
+ "summits": [
+  {
+   "name": "Mount Binaiya",
+   "m": 3028.5,
+   "at": [
+    129.45542,
+    -3.17317
+   ]
+  },
+  {
+   "name": null,
+   "m": 3002.0,
+   "at": [
+    129.47362,
+    -3.17951
+   ]
+  },
+  {
+   "name": null,
+   "m": 2782.5,
+   "at": [
+    129.50967,
+    -3.16683
+   ]
+  },
+  {
+   "name": "Mount Kapalatmada",
+   "m": 2689.5,
+   "at": [
+    126.21961,
+    -3.30034
+   ]
+  },
+  {
+   "name": null,
+   "m": 2637.5,
+   "at": [
+    129.43414,
+    -3.15603
+   ]
+  },
+  {
+   "name": null,
+   "m": 2622.0,
+   "at": [
+    129.53422,
+    -3.19511
+   ]
+  },
+  {
+   "name": null,
+   "m": 2614.0,
+   "at": [
+    126.23471,
+    -3.29331
+   ]
+  },
+  {
+   "name": null,
+   "m": 2570.5,
+   "at": [
+    129.42521,
+    -3.16597
+   ]
+  },
+  {
+   "name": null,
+   "m": 2550.5,
+   "at": [
+    129.39534,
+    -3.13906
+   ]
+  },
+  {
+   "name": null,
+   "m": 2528.0,
+   "at": [
+    129.54606,
+    -3.20882
+   ]
+  }
+ ],
+ "extent_km": [
+  624.9,
+  1017.8
+ ],
+ "bounds": [
+  125.7227,
+  -8.3454,
+  134.9087,
+  -2.7256
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Mount Binaiya",
+  "at": [
+   129.45542,
+   -3.17317
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "code": "id-ks",
+ "name": "South Kalimantan",
+ "wikidata": "Q3906",
+ "capital": [
+  "Banjarbaru"
+ ],
+ "area_km2": 37286.3,
+ "population": 4273400,
+ "population_year": "2024",
+ "density_km2": 114.61,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Balangan",
+    "Banjar",
+    "Barito Kuala",
+    "Hulu Sungai Selatan",
+    "Hulu Sungai Tengah",
+    "Hulu Sungai Utara",
+    "Kota Banjar Baru",
+    "Kota Banjarmasin",
+    "Kota Baru",
+    "Tabalong",
+    "Tanah Bumbu",
+    "Tanah Laut",
+    "Tapin"
+   ]
+  ]
+ ],
+ "mean_m": 110.4,
+ "high": {
+  "m": 1901.0,
+  "at": [
+   115.62587,
+   -2.71047
+  ],
+  "name": "Mount Halau-Halau",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -135.0
+ },
+ "km": {
+  "roads": 22008.1,
+  "trails": 681.4,
+  "tracks": 2993.0,
+  "streams": 10718.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 97,
+ "summits": [
+  {
+   "name": "Mount Halau-Halau",
+   "m": 1901.0,
+   "at": [
+    115.62587,
+    -2.71047
+   ]
+  },
+  {
+   "name": null,
+   "m": 1692.5,
+   "at": [
+    115.56991,
+    -2.81489
+   ]
+  },
+  {
+   "name": null,
+   "m": 1691.5,
+   "at": [
+    115.58021,
+    -2.78231
+   ]
+  },
+  {
+   "name": null,
+   "m": 1592.0,
+   "at": [
+    115.8262,
+    -2.4769
+   ]
+  },
+  {
+   "name": null,
+   "m": 1591.5,
+   "at": [
+    115.8413,
+    -2.45752
+   ]
+  },
+  {
+   "name": null,
+   "m": 1587.5,
+   "at": [
+    115.74328,
+    -2.57208
+   ]
+  },
+  {
+   "name": null,
+   "m": 1498.0,
+   "at": [
+    115.60098,
+    -2.71767
+   ]
+  },
+  {
+   "name": null,
+   "m": 1496.5,
+   "at": [
+    115.65711,
+    -2.66863
+   ]
+  },
+  {
+   "name": null,
+   "m": 1485.0,
+   "at": [
+    115.596,
+    -2.73859
+   ]
+  },
+  {
+   "name": null,
+   "m": 1461.5,
+   "at": [
+    115.6384,
+    -2.68423
+   ]
+  }
+ ],
+ "extent_km": [
+  422.5,
+  301.2
+ ],
+ "bounds": [
+  114.3517,
+  -5.1015,
+  117.0617,
+  -1.3024
+ ],
+ "neighbors": [
+  [
+   "id-kt",
+   "Central Kalimantan",
+   "id"
+  ],
+  [
+   "id-ki",
+   "East Kalimantan",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Halau-Halau",
+  "at": [
+   115.62587,
+   -2.71047
+  ]
+ }
+}

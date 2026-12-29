@@ -1,0 +1,174 @@
+{
+ "code": "id-ss",
+ "name": "South Sumatra",
+ "wikidata": "Q2271",
+ "capital": [
+  "Palembang"
+ ],
+ "area_km2": 85799.4,
+ "population": 8837300,
+ "population_year": "2024",
+ "density_km2": 103.0,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Banyu Asin",
+    "Danau",
+    "Empat Lawang",
+    "Kota Lubuklinggau",
+    "Kota Pagar Alam",
+    "Kota Palembang",
+    "Kota Prabumulih",
+    "Lahat",
+    "Muara Enim",
+    "Musi Banyuasin",
+    "Musi Rawas",
+    "Musi Rawas Utara",
+    "Ogan Ilir",
+    "Ogan Komering Ilir",
+    "Ogan Komering Ulu",
+    "Ogan Komering Ulu Selatan",
+    "Ogan Komering Ulu Timur",
+    "Penukal Abab Lematang Ilir"
+   ]
+  ]
+ ],
+ "mean_m": 141.6,
+ "high": {
+  "m": 3152.5,
+  "at": [
+   103.12806,
+   -4.01556
+  ],
+  "name": "Mount Dempo"
+ },
+ "low": {
+  "m": -60.0
+ },
+ "km": {
+  "roads": 44926.7,
+  "trails": 711.7,
+  "tracks": 10117.2,
+  "streams": 13143.5,
+  "rail": 709.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 64,
+ "summits": [
+  {
+   "name": "Mount Dempo",
+   "m": 3152.5,
+   "at": [
+    103.12806,
+    -4.01556
+   ]
+  },
+  {
+   "name": null,
+   "m": 2863.5,
+   "at": [
+    103.10197,
+    -4.01847
+   ]
+  },
+  {
+   "name": "Gunung Patah",
+   "m": 2837.5,
+   "at": [
+    103.30642,
+    -4.25765
+   ]
+  },
+  {
+   "name": null,
+   "m": 2815.5,
+   "at": [
+    103.29337,
+    -4.25731
+   ]
+  },
+  {
+   "name": null,
+   "m": 2799.0,
+   "at": [
+    103.3162,
+    -4.26981
+   ]
+  },
+  {
+   "name": null,
+   "m": 2740.5,
+   "at": [
+    103.47276,
+    -4.32989
+   ]
+  },
+  {
+   "name": null,
+   "m": 2739.5,
+   "at": [
+    103.27123,
+    -4.25303
+   ]
+  },
+  {
+   "name": null,
+   "m": 2709.0,
+   "at": [
+    103.36598,
+    -4.24738
+   ]
+  },
+  {
+   "name": null,
+   "m": 2684.5,
+   "at": [
+    103.34693,
+    -4.25012
+   ]
+  },
+  {
+   "name": null,
+   "m": 2663.0,
+   "at": [
+    103.09407,
+    -4.00511
+   ]
+  }
+ ],
+ "extent_km": [
+  365.9,
+  448.3
+ ],
+ "bounds": [
+  102.0634,
+  -4.9202,
+  106.0974,
+  -1.6299
+ ],
+ "neighbors": [
+  [
+   "id-be",
+   "Bengkulu",
+   "id"
+  ],
+  [
+   "id-ja",
+   "Jambi",
+   "id"
+  ],
+  [
+   "id-la",
+   "Lampung",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Palembang",
+  "at": [
+   104.76444,
+   -2.98333
+  ]
+ }
+}

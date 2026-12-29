@@ -1,0 +1,150 @@
+{
+ "code": "id-mu",
+ "name": "North Maluku",
+ "wikidata": "Q5094",
+ "capital": [
+  "Sofifi"
+ ],
+ "area_km2": 31332.5,
+ "population": 1355600,
+ "population_year": "2024",
+ "density_km2": 43.26,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Halmahera Barat",
+    "Halmahera Selatan",
+    "Halmahera Tengah",
+    "Halmahera Timur",
+    "Halmahera Utara",
+    "Kepulauan Sula",
+    "Kota Ternate",
+    "Kota Tidore Kepulauan",
+    "Pulau Morotai",
+    "Pulau Taliabu"
+   ]
+  ]
+ ],
+ "mean_m": 271.0,
+ "high": {
+  "m": 2077.0,
+  "at": [
+   127.5244,
+   -0.73701
+  ],
+  "name": "Buku Sibela"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 7487.9,
+  "trails": 630.1,
+  "tracks": 2639.5,
+  "streams": 6716.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 276,
+ "summits": [
+  {
+   "name": "Buku Sibela",
+   "m": 2077.0,
+   "at": [
+    127.5244,
+    -0.73701
+   ]
+  },
+  {
+   "name": null,
+   "m": 2066.0,
+   "at": [
+    127.53436,
+    -0.73117
+   ]
+  },
+  {
+   "name": "Mount Kiematubu",
+   "m": 1735.5,
+   "at": [
+    127.40252,
+    0.66217
+   ]
+  },
+  {
+   "name": "Mount Gamalama",
+   "m": 1720.0,
+   "at": [
+    127.33317,
+    0.80893
+   ]
+  },
+  {
+   "name": "Puncak Pulau Obi",
+   "m": 1572.5,
+   "at": [
+    127.6686,
+    -1.53799
+   ]
+  },
+  {
+   "name": "Mount Gamkonora",
+   "m": 1544.5,
+   "at": [
+    127.53419,
+    1.37856
+   ]
+  },
+  {
+   "name": null,
+   "m": 1542.5,
+   "at": [
+    127.69246,
+    -1.55721
+   ]
+  },
+  {
+   "name": null,
+   "m": 1443.5,
+   "at": [
+    127.65813,
+    -1.5536
+   ]
+  },
+  {
+   "name": "Bukit Watowato",
+   "m": 1432.5,
+   "at": [
+    128.10943,
+    1.01335
+   ]
+  },
+  {
+   "name": null,
+   "m": 1408.0,
+   "at": [
+    127.96781,
+    0.74919
+   ]
+  }
+ ],
+ "extent_km": [
+  569.6,
+  613.7
+ ],
+ "bounds": [
+  124.1442,
+  -2.4771,
+  129.6571,
+  2.6454
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Puncak Pulau Obi",
+  "at": [
+   127.6686,
+   -1.53799
+  ]
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "code": "id-ku",
+ "name": "North Kalimantan",
+ "wikidata": "Q3903",
+ "capital": [
+  "Tanjung Selor"
+ ],
+ "area_km2": 71139.5,
+ "population": 739800,
+ "population_year": "2024",
+ "density_km2": 10.4,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Bulungan",
+    "Kota Tarakan",
+    "Malinau",
+    "Nunukan",
+    "Tana Tidung"
+   ]
+  ]
+ ],
+ "mean_m": 585.4,
+ "high": {
+  "m": 2240.5,
+  "at": [
+   115.27242,
+   1.81973
+  ]
+ },
+ "low": {
+  "m": -21.5
+ },
+ "km": {
+  "roads": 6034.3,
+  "trails": 201.3,
+  "tracks": 2225.9,
+  "streams": 10181.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 34,
+ "summits": [
+  {
+   "name": null,
+   "m": 2240.5,
+   "at": [
+    115.27242,
+    1.81973
+   ]
+  },
+  {
+   "name": null,
+   "m": 2208.0,
+   "at": [
+    115.96095,
+    2.27366
+   ]
+  },
+  {
+   "name": null,
+   "m": 2186.0,
+   "at": [
+    115.95117,
+    2.30093
+   ]
+  },
+  {
+   "name": null,
+   "m": 2160.5,
+   "at": [
+    115.80663,
+    4.1248
+   ]
+  },
+  {
+   "name": null,
+   "m": 2159.5,
+   "at": [
+    115.27791,
+    1.84015
+   ]
+  },
+  {
+   "name": null,
+   "m": 2097.0,
+   "at": [
+    115.9879,
+    2.26182
+   ]
+  },
+  {
+   "name": null,
+   "m": 2090.0,
+   "at": [
+    115.9946,
+    1.53404
+   ]
+  },
+  {
+   "name": null,
+   "m": 2083.0,
+   "at": [
+    115.58501,
+    3.44925
+   ]
+  },
+  {
+   "name": null,
+   "m": 2080.0,
+   "at": [
+    115.1265,
+    1.81356
+   ]
+  },
+  {
+   "name": null,
+   "m": 2074.0,
+   "at": [
+    116.0885,
+    1.8441
+   ]
+  }
+ ],
+ "extent_km": [
+  373.9,
+  382.2
+ ],
+ "bounds": [
+  114.5641,
+  1.0455,
+  118.0015,
+  4.4078
+ ],
+ "neighbors": [
+  [
+   "id-ki",
+   "East Kalimantan",
+   "id"
+  ],
+  [
+   "my-12",
+   "Sabah",
+   "my"
+  ],
+  [
+   "my-13",
+   "Sarawak",
+   "my"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   115.27242,
+   1.81973
+  ]
+ }
+}

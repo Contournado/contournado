@@ -1,0 +1,161 @@
+{
+ "code": "id-sa",
+ "name": "North Sulawesi",
+ "wikidata": "Q5068",
+ "capital": [
+  "Manado"
+ ],
+ "area_km2": 14492.4,
+ "population": 2701800,
+ "population_year": "2024",
+ "density_km2": 186.43,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Bolaang Mongondow",
+    "Bolaang Mongondow Selatan",
+    "Bolaang Mongondow Timur",
+    "Bolaang Mongondow Utara",
+    "Kepulauan Sangihe",
+    "Kepulauan Talaud",
+    "Kota Bitung",
+    "Kota Kotamobagu",
+    "Kota Manado",
+    "Kota Tomohon",
+    "Minahasa",
+    "Minahasa Selatan",
+    "Minahasa Tenggara",
+    "Minahasa Utara",
+    "Siau Tagulandang Biaro"
+   ]
+  ]
+ ],
+ "mean_m": 435.8,
+ "high": {
+  "m": 1987.0,
+  "at": [
+   125.03119,
+   1.45321
+  ],
+  "name": "Mount Klabat"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 11806.2,
+  "trails": 379.1,
+  "tracks": 1887.9,
+  "streams": 2675.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 880,
+ "summits": [
+  {
+   "name": "Mount Klabat",
+   "m": 1987.0,
+   "at": [
+    125.03119,
+    1.45321
+   ]
+  },
+  {
+   "name": "Huidu Matabulawa",
+   "m": 1955.5,
+   "at": [
+    123.67352,
+    0.48966
+   ]
+  },
+  {
+   "name": null,
+   "m": 1919.0,
+   "at": [
+    123.35252,
+    0.6644
+   ]
+  },
+  {
+   "name": "Gunung Soputan",
+   "m": 1910.5,
+   "at": [
+    124.73714,
+    1.1141
+   ]
+  },
+  {
+   "name": "Karangetang Volcano",
+   "m": 1821.0,
+   "at": [
+    125.40576,
+    2.77614
+   ]
+  },
+  {
+   "name": "Huidu Poniki",
+   "m": 1820.0,
+   "at": [
+    123.79764,
+    0.44091
+   ]
+  },
+  {
+   "name": null,
+   "m": 1816.0,
+   "at": [
+    123.2727,
+    0.70079
+   ]
+  },
+  {
+   "name": null,
+   "m": 1812.5,
+   "at": [
+    123.24935,
+    0.73701
+   ]
+  },
+  {
+   "name": null,
+   "m": 1804.0,
+   "at": [
+    123.24952,
+    0.74816
+   ]
+  },
+  {
+   "name": null,
+   "m": 1783.5,
+   "at": [
+    123.33964,
+    0.68414
+   ]
+  }
+ ],
+ "extent_km": [
+  586.5,
+  448.8
+ ],
+ "bounds": [
+  123.1123,
+  0.2916,
+  127.1491,
+  5.5661
+ ],
+ "neighbors": [
+  [
+   "id-go",
+   "Gorontalo",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Klabat",
+  "at": [
+   125.03119,
+   1.45321
+  ]
+ }
+}

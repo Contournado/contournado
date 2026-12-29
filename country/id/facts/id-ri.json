@@ -1,0 +1,167 @@
+{
+ "code": "id-ri",
+ "name": "Riau",
+ "wikidata": "Q2175",
+ "capital": [
+  "Pekanbaru"
+ ],
+ "area_km2": 89574.3,
+ "population": 6728100,
+ "population_year": "2024",
+ "density_km2": 75.11,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Bengkalis",
+    "Indragiri Hilir",
+    "Indragiri Hulu",
+    "Kampar",
+    "Kepulauan Meranti",
+    "Kota Dumai",
+    "Kota Pekanbaru",
+    "Kuantan Singingi",
+    "Pelalawan",
+    "Rokan Hilir",
+    "Rokan Hulu",
+    "Siak"
+   ]
+  ]
+ ],
+ "mean_m": 45.5,
+ "high": {
+  "m": 1326.5,
+  "at": [
+   100.88033,
+   -0.34426
+  ]
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 40667.8,
+  "trails": 630.2,
+  "tracks": 6691.6,
+  "streams": 15632.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 93,
+ "summits": [
+  {
+   "name": null,
+   "m": 1326.5,
+   "at": [
+    100.88033,
+    -0.34426
+   ]
+  },
+  {
+   "name": null,
+   "m": 1282.5,
+   "at": [
+    100.78832,
+    -0.23286
+   ]
+  },
+  {
+   "name": null,
+   "m": 1263.5,
+   "at": [
+    100.89835,
+    -0.36126
+   ]
+  },
+  {
+   "name": null,
+   "m": 1253.0,
+   "at": [
+    100.79278,
+    -0.20471
+   ]
+  },
+  {
+   "name": null,
+   "m": 1245.0,
+   "at": [
+    100.84205,
+    -0.29757
+   ]
+  },
+  {
+   "name": null,
+   "m": 1220.5,
+   "at": [
+    100.77561,
+    -0.2102
+   ]
+  },
+  {
+   "name": null,
+   "m": 1210.0,
+   "at": [
+    100.83484,
+    -0.28333
+   ]
+  },
+  {
+   "name": null,
+   "m": 1206.5,
+   "at": [
+    100.87432,
+    -0.33482
+   ]
+  },
+  {
+   "name": null,
+   "m": 1201.5,
+   "at": [
+    100.77029,
+    -0.17243
+   ]
+  },
+  {
+   "name": null,
+   "m": 1190.5,
+   "at": [
+    100.73476,
+    -0.04094
+   ]
+  }
+ ],
+ "extent_km": [
+  408.8,
+  416.5
+ ],
+ "bounds": [
+  100.0723,
+  -1.1204,
+  103.8138,
+  2.5556
+ ],
+ "neighbors": [
+  [
+   "id-ja",
+   "Jambi",
+   "id"
+  ],
+  [
+   "id-su",
+   "North Sumatra",
+   "id"
+  ],
+  [
+   "id-sb",
+   "West Sumatra",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Pekanbaru",
+  "at": [
+   101.45,
+   0.53333
+  ]
+ }
+}
