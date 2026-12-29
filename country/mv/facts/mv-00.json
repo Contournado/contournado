@@ -1,0 +1,53 @@
+{
+ "code": "mv-00",
+ "name": "Alif Dhaalu",
+ "area_km2": 1.7,
+ "mean_m": 4.5,
+ "high": {
+  "m": 13.5,
+  "at": [
+   72.83343,
+   3.4741
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 17.8,
+  "trails": 0.0,
+  "tracks": 0.0,
+  "streams": 0.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 13.5,
+   "at": [
+    72.83343,
+    3.4741
+   ]
+  }
+ ],
+ "extent_km": [
+  1.5,
+  2.2
+ ],
+ "bounds": [
+  72.8255,
+  3.4694,
+  72.8457,
+  3.4825
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": null,
+  "at": [
+   72.83343,
+   3.4741
+  ]
+ }
+}

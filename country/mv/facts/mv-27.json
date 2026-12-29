@@ -1,0 +1,53 @@
+{
+ "code": "mv-27",
+ "name": "Gaafu Alif",
+ "area_km2": 1.2,
+ "mean_m": 7.5,
+ "high": {
+  "m": 14.5,
+  "at": [
+   73.54926,
+   0.50013
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1.4,
+  "trails": 0.0,
+  "tracks": 0.0,
+  "streams": 0.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 14.5,
+   "at": [
+    73.54926,
+    0.50013
+   ]
+  }
+ ],
+ "extent_km": [
+  2.0,
+  1.4
+ ],
+ "bounds": [
+  73.5432,
+  0.4908,
+  73.5555,
+  0.5084
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": null,
+  "at": [
+   73.54926,
+   0.50013
+  ]
+ }
+}
