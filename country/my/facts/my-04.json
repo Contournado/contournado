@@ -1,0 +1,154 @@
+{
+ "code": "my-04",
+ "name": "Malacca",
+ "wikidata": "Q185221",
+ "capital": [
+  "Malacca City"
+ ],
+ "area_km2": 1664.7,
+ "population": 998400,
+ "population_year": "2020",
+ "density_km2": 599.73,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Alor Gajah",
+    "Jasin",
+    "Melaka Tengah"
+   ]
+  ]
+ ],
+ "mean_m": 40.3,
+ "high": {
+  "m": 496.0,
+  "at": [
+   102.43026,
+   2.44706
+  ],
+  "name": "Bukit Bemban"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5948.2,
+  "trails": 175.9,
+  "tracks": 560.1,
+  "streams": 443.5,
+  "rail": 66.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 80,
+ "summits": [
+  {
+   "name": "Bukit Bemban",
+   "m": 496.0,
+   "at": [
+    102.43026,
+    2.44706
+   ]
+  },
+  {
+   "name": null,
+   "m": 487.0,
+   "at": [
+    102.45172,
+    2.45203
+   ]
+  },
+  {
+   "name": "Bukit Batu Lebah",
+   "m": 450.5,
+   "at": [
+    102.44193,
+    2.40813
+   ]
+  },
+  {
+   "name": "Bukit Batu Tiga",
+   "m": 408.0,
+   "at": [
+    102.43747,
+    2.38154
+   ]
+  },
+  {
+   "name": "Bukit Punggor",
+   "m": 394.0,
+   "at": [
+    102.43335,
+    2.46764
+   ]
+  },
+  {
+   "name": "Bukit Sedanan",
+   "m": 354.5,
+   "at": [
+    102.36537,
+    2.41705
+   ]
+  },
+  {
+   "name": "Bukit Batu Hampar",
+   "m": 287.5,
+   "at": [
+    102.43455,
+    2.42048
+   ]
+  },
+  {
+   "name": "Bukit Payong",
+   "m": 280.0,
+   "at": [
+    102.1968,
+    2.47073
+   ]
+  },
+  {
+   "name": "Bukit Panchor",
+   "m": 265.0,
+   "at": [
+    102.25825,
+    2.36542
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.5,
+   "at": [
+    102.27954,
+    2.36508
+   ]
+  }
+ ],
+ "extent_km": [
+  44.4,
+  69.3
+ ],
+ "bounds": [
+  101.9701,
+  2.0991,
+  102.5929,
+  2.4981
+ ],
+ "neighbors": [
+  [
+   "my-01",
+   "Johor",
+   "my"
+  ],
+  [
+   "my-05",
+   "Negeri Sembilan",
+   "my"
+  ]
+ ],
+ "sample": {
+  "name": "Bukit Batu Tiga",
+  "at": [
+   102.43747,
+   2.38154
+  ]
+ }
+}

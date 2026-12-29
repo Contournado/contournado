@@ -1,0 +1,167 @@
+{
+ "code": "my-05",
+ "name": "Negeri Sembilan",
+ "wikidata": "Q213893",
+ "capital": [
+  "Seremban"
+ ],
+ "area_km2": 6661.1,
+ "population": 997071,
+ "population_year": "2010",
+ "density_km2": 149.69,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Jelebu",
+    "Jempol",
+    "Kuala Pilah",
+    "Port Dickson",
+    "Rembau",
+    "Seremban",
+    "Tampin"
+   ]
+  ]
+ ],
+ "mean_m": 168.7,
+ "high": {
+  "m": 1352.0,
+  "at": [
+   102.01535,
+   3.2263
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 9654.4,
+  "trails": 717.8,
+  "tracks": 1987.5,
+  "streams": 2574.2,
+  "rail": 250.5
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 243,
+ "summits": [
+  {
+   "name": null,
+   "m": 1352.0,
+   "at": [
+    102.01535,
+    3.2263
+   ]
+  },
+  {
+   "name": null,
+   "m": 1285.0,
+   "at": [
+    101.99801,
+    3.23367
+   ]
+  },
+  {
+   "name": "Bukit Jinjang",
+   "m": 1204.0,
+   "at": [
+    102.05569,
+    3.17094
+   ]
+  },
+  {
+   "name": null,
+   "m": 1203.0,
+   "at": [
+    101.95012,
+    3.16391
+   ]
+  },
+  {
+   "name": null,
+   "m": 1200.5,
+   "at": [
+    101.9163,
+    3.25818
+   ]
+  },
+  {
+   "name": "Gunung Telapak Buruk",
+   "m": 1186.0,
+   "at": [
+    102.06874,
+    2.84095
+   ]
+  },
+  {
+   "name": null,
+   "m": 1178.5,
+   "at": [
+    101.97227,
+    3.27274
+   ]
+  },
+  {
+   "name": null,
+   "m": 1170.0,
+   "at": [
+    102.07818,
+    3.15757
+   ]
+  },
+  {
+   "name": null,
+   "m": 1145.5,
+   "at": [
+    102.05054,
+    3.19099
+   ]
+  },
+  {
+   "name": null,
+   "m": 1126.0,
+   "at": [
+    101.93759,
+    3.28748
+   ]
+  }
+ ],
+ "extent_km": [
+  99.8,
+  111.0
+ ],
+ "bounds": [
+  101.7024,
+  2.3899,
+  102.701,
+  3.2878
+ ],
+ "neighbors": [
+  [
+   "my-01",
+   "Johor",
+   "my"
+  ],
+  [
+   "my-04",
+   "Malacca",
+   "my"
+  ],
+  [
+   "my-06",
+   "Pahang",
+   "my"
+  ],
+  [
+   "my-10",
+   "Selangor",
+   "my"
+  ]
+ ],
+ "sample": {
+  "name": "Gunung Telapak Buruk",
+  "at": [
+   102.06874,
+   2.84095
+  ]
+ }
+}

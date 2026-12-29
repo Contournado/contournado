@@ -1,0 +1,221 @@
+{
+ "code": "my-13",
+ "name": "Sarawak",
+ "wikidata": "Q170462",
+ "capital": [
+  "Kuching"
+ ],
+ "area_km2": 123769.1,
+ "population": 2453700,
+ "population_year": "2020",
+ "density_km2": 19.82,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Asajaya",
+    "Bau",
+    "Belaga",
+    "Beluru",
+    "Betong",
+    "Bintulu",
+    "Bukit Mabong",
+    "Dalat",
+    "Daro",
+    "Julau",
+    "Kabong",
+    "Kanowit",
+    "Kapit",
+    "Kuching",
+    "Lawas",
+    "Limbang",
+    "Lubok Antu",
+    "Lundu",
+    "Maradong",
+    "Marudi",
+    "Matu",
+    "Miri",
+    "Mukah",
+    "Pakan",
+    "Pusa",
+    "Samarahan",
+    "Saratok",
+    "Sarikei",
+    "Sebauh",
+    "Selangau",
+    "Serian",
+    "Sibu",
+    "Simunjan",
+    "Song",
+    "Sri Aman",
+    "Subis",
+    "Tanjung Manis",
+    "Tatau",
+    "Tebedu",
+    "Telang Usan"
+   ]
+  ]
+ ],
+ "mean_m": 305.8,
+ "high": {
+  "m": 2417.0,
+  "at": [
+   115.48837,
+   3.9051
+  ],
+  "name": "Mount Murud"
+ },
+ "low": {
+  "m": -5.5
+ },
+ "km": {
+  "roads": 32407.9,
+  "trails": 787.9,
+  "tracks": 35435.6,
+  "streams": 16934.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 310,
+ "summits": [
+  {
+   "name": "Mount Murud",
+   "m": 2417.0,
+   "at": [
+    115.48837,
+    3.9051
+   ]
+  },
+  {
+   "name": "Mulu Mountain",
+   "m": 2370.5,
+   "at": [
+    114.9303,
+    4.0457
+   ]
+  },
+  {
+   "name": null,
+   "m": 2233.0,
+   "at": [
+    115.51824,
+    3.93182
+   ]
+  },
+  {
+   "name": null,
+   "m": 2192.0,
+   "at": [
+    115.51034,
+    3.92599
+   ]
+  },
+  {
+   "name": null,
+   "m": 2098.0,
+   "at": [
+    115.43996,
+    3.81124
+   ]
+  },
+  {
+   "name": "Gunung Tama Abu",
+   "m": 2088.0,
+   "at": [
+    115.33301,
+    3.42269
+   ]
+  },
+  {
+   "name": "Mount Apad Runan",
+   "m": 2086.5,
+   "at": [
+    115.58673,
+    3.45062
+   ]
+  },
+  {
+   "name": null,
+   "m": 2056.0,
+   "at": [
+    115.60613,
+    3.45422
+   ]
+  },
+  {
+   "name": null,
+   "m": 2054.0,
+   "at": [
+    115.596,
+    3.44582
+   ]
+  },
+  {
+   "name": "Batu Buli Hill",
+   "m": 2053.0,
+   "at": [
+    115.43206,
+    3.8294
+   ]
+  }
+ ],
+ "extent_km": [
+  460.0,
+  682.6
+ ],
+ "bounds": [
+  109.538,
+  0.8538,
+  115.678,
+  4.9901
+ ],
+ "neighbors": [
+  [
+   "my-12",
+   "Sabah",
+   "my"
+  ],
+  [
+   "bn-belait",
+   "Belait",
+   "bn"
+  ],
+  [
+   "bn-bruneimuara",
+   "Brunei-Muara",
+   "bn"
+  ],
+  [
+   "id-ki",
+   "East Kalimantan",
+   "id"
+  ],
+  [
+   "id-ku",
+   "North Kalimantan",
+   "id"
+  ],
+  [
+   "bn-temburong",
+   "Temburong",
+   "bn"
+  ],
+  [
+   "bn-tutong",
+   "Tutong",
+   "bn"
+  ],
+  [
+   "id-kb",
+   "West Kalimantan",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Murud",
+  "at": [
+   115.48837,
+   3.9051
+  ]
+ }
+}

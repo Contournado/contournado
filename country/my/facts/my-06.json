@@ -1,0 +1,182 @@
+{
+ "code": "my-06",
+ "name": "Pahang",
+ "wikidata": "Q191346",
+ "capital": [
+  "Kuantan"
+ ],
+ "area_km2": 36132.3,
+ "population": 1443365,
+ "population_year": "",
+ "density_km2": 39.95,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bentong",
+    "Bera",
+    "Cameron Highlands",
+    "Jerantut",
+    "Kuantan",
+    "Lipis",
+    "Maran",
+    "Pekan",
+    "Raub",
+    "Rompin",
+    "Temerloh"
+   ]
+  ]
+ ],
+ "mean_m": 227.5,
+ "high": {
+  "m": 2181.0,
+  "at": [
+   102.23456,
+   4.63297
+  ],
+  "name": "Mount Tahan"
+ },
+ "low": {
+  "m": -21.5
+ },
+ "km": {
+  "roads": 16080.7,
+  "trails": 1061.8,
+  "tracks": 7848.7,
+  "streams": 10719.9,
+  "rail": 471.9
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 450,
+ "summits": [
+  {
+   "name": "Mount Tahan",
+   "m": 2181.0,
+   "at": [
+    102.23456,
+    4.63297
+   ]
+  },
+  {
+   "name": "Mount Benom",
+   "m": 2102.5,
+   "at": [
+    102.09414,
+    3.82306
+   ]
+  },
+  {
+   "name": null,
+   "m": 2080.5,
+   "at": [
+    101.36682,
+    4.52894
+   ]
+  },
+  {
+   "name": "Wray's Peak",
+   "m": 2071.5,
+   "at": [
+    101.44492,
+    4.32578
+   ]
+  },
+  {
+   "name": null,
+   "m": 2068.0,
+   "at": [
+    102.10324,
+    3.83008
+   ]
+  },
+  {
+   "name": "Mount Gedung",
+   "m": 2050.5,
+   "at": [
+    102.25259,
+    4.60594
+   ]
+  },
+  {
+   "name": null,
+   "m": 2031.0,
+   "at": [
+    101.4535,
+    4.22427
+   ]
+  },
+  {
+   "name": "Mount Brinchang",
+   "m": 2022.5,
+   "at": [
+    101.38278,
+    4.51747
+   ]
+  },
+  {
+   "name": "Gunung Tangga",
+   "m": 2008.5,
+   "at": [
+    101.53522,
+    4.60081
+   ]
+  },
+  {
+   "name": null,
+   "m": 1972.5,
+   "at": [
+    101.54294,
+    4.59499
+   ]
+  }
+ ],
+ "extent_km": [
+  259.6,
+  256.0
+ ],
+ "bounds": [
+  101.3346,
+  2.4579,
+  103.6385,
+  4.7923
+ ],
+ "neighbors": [
+  [
+   "my-01",
+   "Johor",
+   "my"
+  ],
+  [
+   "my-03",
+   "Kelantan",
+   "my"
+  ],
+  [
+   "my-05",
+   "Negeri Sembilan",
+   "my"
+  ],
+  [
+   "my-08",
+   "Perak",
+   "my"
+  ],
+  [
+   "my-10",
+   "Selangor",
+   "my"
+  ],
+  [
+   "my-11",
+   "Terengganu",
+   "my"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Benom",
+  "at": [
+   102.09414,
+   3.82306
+  ]
+ }
+}

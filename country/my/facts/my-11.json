@@ -1,0 +1,158 @@
+{
+ "code": "my-11",
+ "name": "Terengganu",
+ "wikidata": "Q189701",
+ "capital": [
+  "Kuala Terengganu"
+ ],
+ "area_km2": 12858.9,
+ "population": 1015776,
+ "population_year": "2010",
+ "density_km2": 78.99,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Besut",
+    "Dungun",
+    "Hulu Terengganu",
+    "Kemaman",
+    "Kuala Nerus",
+    "Kuala Terengganu",
+    "Marang",
+    "Setiu"
+   ]
+  ]
+ ],
+ "mean_m": 195.3,
+ "high": {
+  "m": 1562.0,
+  "at": [
+   102.85169,
+   4.73067
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 10592.2,
+  "trails": 381.2,
+  "tracks": 1942.4,
+  "streams": 5360.1,
+  "rail": 225.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 315,
+ "summits": [
+  {
+   "name": null,
+   "m": 1562.0,
+   "at": [
+    102.85169,
+    4.73067
+   ]
+  },
+  {
+   "name": null,
+   "m": 1559.0,
+   "at": [
+    102.87211,
+    4.73323
+   ]
+  },
+  {
+   "name": null,
+   "m": 1525.0,
+   "at": [
+    102.89889,
+    4.74966
+   ]
+  },
+  {
+   "name": "Gunung Lawit",
+   "m": 1519.0,
+   "at": [
+    102.59007,
+    5.4247
+   ]
+  },
+  {
+   "name": "Gunung Gelemat",
+   "m": 1472.0,
+   "at": [
+    102.88276,
+    4.61296
+   ]
+  },
+  {
+   "name": "Gunung Mandi Angin",
+   "m": 1455.5,
+   "at": [
+    102.84568,
+    4.68738
+   ]
+  },
+  {
+   "name": "Bukit Susu Dara",
+   "m": 1446.5,
+   "at": [
+    102.58922,
+    5.36796
+   ]
+  },
+  {
+   "name": "Gunung Batil",
+   "m": 1437.0,
+   "at": [
+    102.57428,
+    5.4165
+   ]
+  },
+  {
+   "name": "Gunung Ulu Perus",
+   "m": 1422.0,
+   "at": [
+    102.86662,
+    4.56402
+   ]
+  },
+  {
+   "name": null,
+   "m": 1420.0,
+   "at": [
+    102.84413,
+    4.70757
+   ]
+  }
+ ],
+ "extent_km": [
+  223.0,
+  145.9
+ ],
+ "bounds": [
+  102.3756,
+  3.9328,
+  103.691,
+  5.9384
+ ],
+ "neighbors": [
+  [
+   "my-03",
+   "Kelantan",
+   "my"
+  ],
+  [
+   "my-06",
+   "Pahang",
+   "my"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   102.89889,
+   4.74966
+  ]
+ }
+}

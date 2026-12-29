@@ -1,0 +1,172 @@
+{
+ "code": "my-03",
+ "name": "Kelantan",
+ "wikidata": "Q185944",
+ "capital": [
+  "Kota Bharu"
+ ],
+ "area_km2": 14865.5,
+ "population": 1792500,
+ "population_year": "2020",
+ "density_km2": 120.58,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bachok",
+    "Gua Musang",
+    "Jeli",
+    "Kecil Lojing",
+    "Kota Bharu",
+    "Kuala Krai",
+    "Machang",
+    "Pasir Mas",
+    "Pasir Puteh",
+    "Tanah Merah",
+    "Tumpat"
+   ]
+  ]
+ ],
+ "mean_m": 330.5,
+ "high": {
+  "m": 2165.5,
+  "at": [
+   101.57384,
+   5.22729
+  ],
+  "name": "Mount Chamah"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 13025.8,
+  "trails": 372.7,
+  "tracks": 2599.5,
+  "streams": 4725.1,
+  "rail": 288.5
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 116,
+ "summits": [
+  {
+   "name": "Mount Chamah",
+   "m": 2165.5,
+   "at": [
+    101.57384,
+    5.22729
+   ]
+  },
+  {
+   "name": null,
+   "m": 2141.5,
+   "at": [
+    101.36338,
+    4.65128
+   ]
+  },
+  {
+   "name": null,
+   "m": 2123.0,
+   "at": [
+    101.48561,
+    5.13617
+   ]
+  },
+  {
+   "name": null,
+   "m": 2072.5,
+   "at": [
+    101.50174,
+    5.12762
+   ]
+  },
+  {
+   "name": null,
+   "m": 2053.0,
+   "at": [
+    102.22941,
+    4.64512
+   ]
+  },
+  {
+   "name": "Gunung Bilah",
+   "m": 2046.5,
+   "at": [
+    101.45316,
+    5.00622
+   ]
+  },
+  {
+   "name": null,
+   "m": 1994.5,
+   "at": [
+    101.48234,
+    5.1507
+   ]
+  },
+  {
+   "name": "Puncak Anak Ulu Sepat",
+   "m": 1973.5,
+   "at": [
+    101.48973,
+    5.17224
+   ]
+  },
+  {
+   "name": "Gunung Shoid",
+   "m": 1941.0,
+   "at": [
+    101.585,
+    5.27635
+   ]
+  },
+  {
+   "name": "Gunung Berhid",
+   "m": 1939.0,
+   "at": [
+    101.39634,
+    4.763
+   ]
+  }
+ ],
+ "extent_km": [
+  187.4,
+  147.3
+ ],
+ "bounds": [
+  101.334,
+  4.559,
+  102.6633,
+  6.2442
+ ],
+ "neighbors": [
+  [
+   "my-06",
+   "Pahang",
+   "my"
+  ],
+  [
+   "my-08",
+   "Perak",
+   "my"
+  ],
+  [
+   "my-11",
+   "Terengganu",
+   "my"
+  ],
+  [
+   "th-96",
+   "Narathiwat Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Kota Bharu",
+  "at": [
+   102.25,
+   6.13333
+  ]
+ }
+}

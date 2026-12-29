@@ -1,0 +1,178 @@
+{
+ "code": "my-02",
+ "name": "Kedah",
+ "wikidata": "Q188947",
+ "capital": [
+  "Alor Setar"
+ ],
+ "area_km2": 9472.1,
+ "population": 2131400,
+ "population_year": "2020",
+ "density_km2": 225.02,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Baling",
+    "Bandar Baharu",
+    "Kota Setar",
+    "Kuala Muda",
+    "Kubang Pasu",
+    "Kulim",
+    "Langkawi",
+    "Padang Terap",
+    "Pendang",
+    "Pokok Sena",
+    "Sik",
+    "Yan"
+   ]
+  ]
+ ],
+ "mean_m": 155.7,
+ "high": {
+  "m": 1853.0,
+  "at": [
+   100.86574,
+   5.42863
+  ],
+  "name": "Gunung Bintang"
+ },
+ "low": {
+  "m": -7.5
+ },
+ "km": {
+  "roads": 17354.0,
+  "trails": 463.9,
+  "tracks": 3642.3,
+  "streams": 4047.2,
+  "rail": 193.2
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 172,
+ "summits": [
+  {
+   "name": "Gunung Bintang",
+   "m": 1853.0,
+   "at": [
+    100.86574,
+    5.42863
+   ]
+  },
+  {
+   "name": "Gunung Bintang Utara",
+   "m": 1833.5,
+   "at": [
+    100.86608,
+    5.46178
+   ]
+  },
+  {
+   "name": "Gunung Inas",
+   "m": 1448.0,
+   "at": [
+    100.83501,
+    5.49903
+   ]
+  },
+  {
+   "name": null,
+   "m": 1296.0,
+   "at": [
+    100.83484,
+    5.40573
+   ]
+  },
+  {
+   "name": null,
+   "m": 1268.5,
+   "at": [
+    101.04426,
+    5.91615
+   ]
+  },
+  {
+   "name": null,
+   "m": 1238.0,
+   "at": [
+    100.84977,
+    5.39941
+   ]
+  },
+  {
+   "name": "Mount Jerai",
+   "m": 1199.5,
+   "at": [
+    100.43469,
+    5.78705
+   ]
+  },
+  {
+   "name": null,
+   "m": 1164.0,
+   "at": [
+    101.04667,
+    5.92554
+   ]
+  },
+  {
+   "name": null,
+   "m": 1124.5,
+   "at": [
+    101.09319,
+    6.04932
+   ]
+  },
+  {
+   "name": null,
+   "m": 1121.0,
+   "at": [
+    101.11636,
+    6.18399
+   ]
+  }
+ ],
+ "extent_km": [
+  163.4,
+  164.7
+ ],
+ "bounds": [
+  99.6405,
+  5.0755,
+  101.1279,
+  6.5451
+ ],
+ "neighbors": [
+  [
+   "my-07",
+   "Penang",
+   "my"
+  ],
+  [
+   "my-08",
+   "Perak",
+   "my"
+  ],
+  [
+   "my-09",
+   "Perlis",
+   "my"
+  ],
+  [
+   "th-90",
+   "Songkhla Province",
+   "th"
+  ],
+  [
+   "th-95",
+   "Yala Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Jerai",
+  "at": [
+   100.43469,
+   5.78705
+  ]
+ }
+}

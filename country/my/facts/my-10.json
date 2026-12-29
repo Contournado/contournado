@@ -1,0 +1,175 @@
+{
+ "code": "my-10",
+ "name": "Selangor",
+ "wikidata": "Q189710",
+ "capital": [
+  "Shah Alam"
+ ],
+ "area_km2": 7938.1,
+ "population": 5411324,
+ "population_year": "2010",
+ "density_km2": 681.69,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Gombak",
+    "Klang",
+    "Kuala Langat",
+    "Kuala Selangor",
+    "Petaling",
+    "Sabak Bernam",
+    "Sepang",
+    "Ulu Langat",
+    "Ulu Selangor"
+   ]
+  ]
+ ],
+ "mean_m": 115.4,
+ "high": {
+  "m": 1828.0,
+  "at": [
+   101.65126,
+   3.73742
+  ],
+  "name": "Mount Semangkok"
+ },
+ "low": {
+  "m": -48.0
+ },
+ "km": {
+  "roads": 27641.4,
+  "trails": 2574.2,
+  "tracks": 4914.4,
+  "streams": 3602.7,
+  "rail": 685.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 153,
+ "summits": [
+  {
+   "name": "Mount Semangkok",
+   "m": 1828.0,
+   "at": [
+    101.65126,
+    3.73742
+   ]
+  },
+  {
+   "name": "Bukit Genting Chin Chin",
+   "m": 1782.0,
+   "at": [
+    101.78447,
+    3.43572
+   ]
+  },
+  {
+   "name": null,
+   "m": 1676.5,
+   "at": [
+    101.80593,
+    3.54966
+   ]
+  },
+  {
+   "name": "Tunggul Hill",
+   "m": 1647.5,
+   "at": [
+    101.7764,
+    3.46107
+   ]
+  },
+  {
+   "name": "Bukit Hulu Bernam",
+   "m": 1541.0,
+   "at": [
+    101.62585,
+    3.76311
+   ]
+  },
+  {
+   "name": null,
+   "m": 1527.0,
+   "at": [
+    101.80747,
+    3.56216
+   ]
+  },
+  {
+   "name": null,
+   "m": 1501.5,
+   "at": [
+    101.58191,
+    3.76996
+   ]
+  },
+  {
+   "name": null,
+   "m": 1486.0,
+   "at": [
+    101.76473,
+    3.51128
+   ]
+  },
+  {
+   "name": null,
+   "m": 1453.0,
+   "at": [
+    101.90412,
+    3.26383
+   ]
+  },
+  {
+   "name": null,
+   "m": 1447.5,
+   "at": [
+    101.64199,
+    3.71224
+   ]
+  }
+ ],
+ "extent_km": [
+  141.9,
+  129.1
+ ],
+ "bounds": [
+  100.8096,
+  2.5941,
+  101.9712,
+  3.8702
+ ],
+ "neighbors": [
+  [
+   "my-14",
+   "Kuala Lumpur",
+   "my"
+  ],
+  [
+   "my-05",
+   "Negeri Sembilan",
+   "my"
+  ],
+  [
+   "my-06",
+   "Pahang",
+   "my"
+  ],
+  [
+   "my-08",
+   "Perak",
+   "my"
+  ],
+  [
+   "my-16",
+   "Putrajaya",
+   "my"
+  ]
+ ],
+ "sample": {
+  "name": "Shah Alam",
+  "at": [
+   101.53333,
+   3.08333
+  ]
+ }
+}

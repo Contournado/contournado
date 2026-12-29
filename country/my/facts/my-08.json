@@ -1,0 +1,189 @@
+{
+ "code": "my-08",
+ "name": "Perak",
+ "wikidata": "Q188953",
+ "capital": [
+  "Ipoh"
+ ],
+ "area_km2": 20817.4,
+ "population": 2258428,
+ "population_year": "",
+ "density_km2": 108.49,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bagan Datuk",
+    "Batang Padang",
+    "Hilir Perak",
+    "Hulu Perak",
+    "Kampar",
+    "Kerian",
+    "Kinta",
+    "Kuala Kangsar",
+    "Larut dan Matang",
+    "Manjung",
+    "Muallim",
+    "Perak Tengah",
+    "Selama"
+   ]
+  ]
+ ],
+ "mean_m": 355.1,
+ "high": {
+  "m": 2178.0,
+  "at": [
+   101.36201,
+   4.6506
+  ],
+  "name": "Gunung Yong Belar"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 19878.7,
+  "trails": 1204.6,
+  "tracks": 9718.8,
+  "streams": 7118.1,
+  "rail": 531.5
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 294,
+ "summits": [
+  {
+   "name": "Gunung Yong Belar",
+   "m": 2178.0,
+   "at": [
+    101.36201,
+    4.6506
+   ]
+  },
+  {
+   "name": "Gunung Korbu",
+   "m": 2175.0,
+   "at": [
+    101.29729,
+    4.68978
+   ]
+  },
+  {
+   "name": "Gunung Gayong",
+   "m": 2166.0,
+   "at": [
+    101.31068,
+    4.67814
+   ]
+  },
+  {
+   "name": "Gunung Yong Yap",
+   "m": 2160.0,
+   "at": [
+    101.37368,
+    4.76078
+   ]
+  },
+  {
+   "name": "Gunung Ulu Sepat",
+   "m": 2157.0,
+   "at": [
+    101.48337,
+    5.1401
+   ]
+  },
+  {
+   "name": "Gunung Batu Putih",
+   "m": 2128.0,
+   "at": [
+    101.44149,
+    4.22393
+   ]
+  },
+  {
+   "name": "Gunung Irau",
+   "m": 2101.5,
+   "at": [
+    101.36527,
+    4.52894
+   ]
+  },
+  {
+   "name": "Gunung Gerah",
+   "m": 2096.0,
+   "at": [
+    101.44526,
+    5.01682
+   ]
+  },
+  {
+   "name": "Gunung Junction",
+   "m": 2077.5,
+   "at": [
+    101.33574,
+    4.68191
+   ]
+  },
+  {
+   "name": null,
+   "m": 1969.0,
+   "at": [
+    101.48475,
+    5.1772
+   ]
+  }
+ ],
+ "extent_km": [
+  252.1,
+  154.4
+ ],
+ "bounds": [
+  100.3608,
+  3.6676,
+  101.7523,
+  5.9344
+ ],
+ "neighbors": [
+  [
+   "my-02",
+   "Kedah",
+   "my"
+  ],
+  [
+   "my-03",
+   "Kelantan",
+   "my"
+  ],
+  [
+   "my-06",
+   "Pahang",
+   "my"
+  ],
+  [
+   "my-07",
+   "Penang",
+   "my"
+  ],
+  [
+   "my-10",
+   "Selangor",
+   "my"
+  ],
+  [
+   "th-96",
+   "Narathiwat Province",
+   "th"
+  ],
+  [
+   "th-95",
+   "Yala Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Ipoh",
+  "at": [
+   101.07,
+   4.6
+  ]
+ }
+}

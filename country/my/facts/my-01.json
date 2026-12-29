@@ -1,0 +1,171 @@
+{
+ "code": "my-01",
+ "name": "Johor",
+ "wikidata": "Q183032",
+ "capital": [
+  "Johor Bahru"
+ ],
+ "area_km2": 19168.7,
+ "population": 3348283,
+ "population_year": "2010",
+ "density_km2": 174.67,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Batu Pahat",
+    "Johor Bahru",
+    "Kluang",
+    "Kota Tinggi",
+    "Kulaijaya",
+    "Ledang",
+    "Mersing",
+    "Muar",
+    "Pontian",
+    "Segamat"
+   ]
+  ]
+ ],
+ "mean_m": 58.9,
+ "high": {
+  "m": 1230.5,
+  "at": [
+   102.60793,
+   2.37297
+  ],
+  "name": "Mount Ophir"
+ },
+ "low": {
+  "m": -4.0
+ },
+ "km": {
+  "roads": 26612.5,
+  "trails": 1370.9,
+  "tracks": 7274.2,
+  "streams": 4685.4,
+  "rail": 455.2
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 179,
+ "summits": [
+  {
+   "name": "Mount Ophir",
+   "m": 1230.5,
+   "at": [
+    102.60793,
+    2.37297
+   ]
+  },
+  {
+   "name": "Mount Kajang",
+   "m": 1039.5,
+   "at": [
+    104.1546,
+    2.76962
+   ]
+  },
+  {
+   "name": "Gunung Besar",
+   "m": 1032.5,
+   "at": [
+    103.1478,
+    2.51995
+   ]
+  },
+  {
+   "name": "Gunung Tiong",
+   "m": 1014.0,
+   "at": [
+    103.29406,
+    2.43128
+   ]
+  },
+  {
+   "name": "Gunung Belumut",
+   "m": 1000.5,
+   "at": [
+    103.56116,
+    2.04259
+   ]
+  },
+  {
+   "name": null,
+   "m": 992.5,
+   "at": [
+    103.14248,
+    2.50314
+   ]
+  },
+  {
+   "name": "Gunuung Bekok",
+   "m": 958.5,
+   "at": [
+    103.1811,
+    2.38738
+   ]
+  },
+  {
+   "name": null,
+   "m": 957.5,
+   "at": [
+    104.15477,
+    2.78488
+   ]
+  },
+  {
+   "name": "Bukit Seperuk",
+   "m": 916.5,
+   "at": [
+    104.18893,
+    2.74424
+   ]
+  },
+  {
+   "name": "Bukit Marong",
+   "m": 912.5,
+   "at": [
+    103.19535,
+    2.37468
+   ]
+  }
+ ],
+ "extent_km": [
+  183.9,
+  230.3
+ ],
+ "bounds": [
+  102.4709,
+  1.2659,
+  104.541,
+  2.92
+ ],
+ "neighbors": [
+  [
+   "my-04",
+   "Malacca",
+   "my"
+  ],
+  [
+   "my-05",
+   "Negeri Sembilan",
+   "my"
+  ],
+  [
+   "my-06",
+   "Pahang",
+   "my"
+  ],
+  [
+   "sg-all",
+   "Singapore",
+   "sg"
+  ]
+ ],
+ "sample": {
+  "name": "Gunung Tiong",
+  "at": [
+   103.29406,
+   2.43128
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "code": "my-07",
+ "name": "Penang",
+ "wikidata": "Q188096",
+ "capital": [
+  "George Town"
+ ],
+ "area_km2": 1053.0,
+ "population": 1740400,
+ "population_year": "2020",
+ "density_km2": 1652.77,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Barat Daya",
+    "Seberang Perai Selatan",
+    "Seberang Perai Tengah",
+    "Seberang Perai Utara",
+    "Timur Laut"
+   ]
+  ]
+ ],
+ "mean_m": 54.3,
+ "high": {
+  "m": 825.0,
+  "at": [
+   100.25239,
+   5.42692
+  ],
+  "name": "Western Hill"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 6530.9,
+  "trails": 776.7,
+  "tracks": 1523.9,
+  "streams": 725.0,
+  "rail": 141.2
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 128,
+ "summits": [
+  {
+   "name": "Western Hill",
+   "m": 825.0,
+   "at": [
+    100.25239,
+    5.42692
+   ]
+  },
+  {
+   "name": "Tiger Hill Peak 1",
+   "m": 800.5,
+   "at": [
+    100.25205,
+    5.41462
+   ]
+  },
+  {
+   "name": "Penang Hill",
+   "m": 781.0,
+   "at": [
+    100.26492,
+    5.4218
+   ]
+  },
+  {
+   "name": "Eagle Point",
+   "m": 759.0,
+   "at": [
+    100.23643,
+    5.42128
+   ]
+  },
+  {
+   "name": "Bukit Batu Itam",
+   "m": 729.0,
+   "at": [
+    100.239,
+    5.39052
+   ]
+  },
+  {
+   "name": null,
+   "m": 611.0,
+   "at": [
+    100.25685,
+    5.4464
+   ]
+  },
+  {
+   "name": "Bukit Penara",
+   "m": 573.0,
+   "at": [
+    100.26149,
+    5.3789
+   ]
+  },
+  {
+   "name": "Tokun Hill",
+   "m": 547.5,
+   "at": [
+    100.48362,
+    5.36694
+   ]
+  },
+  {
+   "name": "Itam Rock Hill",
+   "m": 470.5,
+   "at": [
+    100.20003,
+    5.43461
+   ]
+  },
+  {
+   "name": "Eagle Hill",
+   "m": 469.0,
+   "at": [
+    100.24947,
+    5.33908
+   ]
+  }
+ ],
+ "extent_km": [
+  51.6,
+  41.6
+ ],
+ "bounds": [
+  100.1751,
+  5.122,
+  100.5506,
+  5.5857
+ ],
+ "neighbors": [
+  [
+   "my-02",
+   "Kedah",
+   "my"
+  ],
+  [
+   "my-08",
+   "Perak",
+   "my"
+  ]
+ ],
+ "sample": {
+  "name": "Western Hill",
+  "at": [
+   100.25239,
+   5.42692
+  ]
+ }
+}
