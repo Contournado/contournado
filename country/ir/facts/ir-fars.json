@@ -1,0 +1,200 @@
+{
+ "code": "ir-fars",
+ "name": "Fars",
+ "wikidata": "Q1004666",
+ "capital": [
+  "Shiraz"
+ ],
+ "area_km2": 122544.6,
+ "population": 4851274,
+ "population_year": "2016",
+ "density_km2": 39.59,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Abadeh",
+    "Arsanjan",
+    "Bavanat",
+    "Darab",
+    "Eqlid",
+    "Estahban",
+    "Farashband",
+    "Fasa",
+    "Firuzabad",
+    "Gerash",
+    "Jahrom",
+    "Kavar",
+    "Kazerun",
+    "Kharameh",
+    "Khonj",
+    "Khorambid",
+    "Lamerd",
+    "Larestan",
+    "Mamasani",
+    "Marvdasht",
+    "Mehr",
+    "Neyriz",
+    "Pasargad",
+    "Qir and Karzin",
+    "Rostam",
+    "Sarvestan",
+    "Sepidan",
+    "Shiraz",
+    "Zarindasht"
+   ]
+  ]
+ ],
+ "mean_m": 1510.5,
+ "high": {
+  "m": 3933.5,
+  "at": [
+   52.7506,
+   30.77716
+  ],
+  "name": "Bel"
+ },
+ "low": {
+  "m": 126.5
+ },
+ "km": {
+  "roads": 41645.5,
+  "trails": 1051.2,
+  "tracks": 7616.5,
+  "streams": 11607.2,
+  "rail": 444.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 78,
+ "summits": [
+  {
+   "name": "Bel",
+   "m": 3933.5,
+   "at": [
+    52.7506,
+    30.77716
+   ]
+  },
+  {
+   "name": "Barm Firuz",
+   "m": 3707.5,
+   "at": [
+    51.94739,
+    30.40167
+   ]
+  },
+  {
+   "name": "رنج",
+   "m": 3666.5,
+   "at": [
+    51.99563,
+    30.34435
+   ]
+  },
+  {
+   "name": null,
+   "m": 3540.0,
+   "at": [
+    51.99529,
+    30.36273
+   ]
+  },
+  {
+   "name": null,
+   "m": 3521.5,
+   "at": [
+    52.83299,
+    30.78247
+   ]
+  },
+  {
+   "name": null,
+   "m": 3512.5,
+   "at": [
+    52.67524,
+    30.50171
+   ]
+  },
+  {
+   "name": null,
+   "m": 3504.5,
+   "at": [
+    52.6555,
+    30.50674
+   ]
+  },
+  {
+   "name": null,
+   "m": 3499.0,
+   "at": [
+    52.70665,
+    30.49283
+   ]
+  },
+  {
+   "name": null,
+   "m": 3492.0,
+   "at": [
+    52.61825,
+    30.52123
+   ]
+  },
+  {
+   "name": null,
+   "m": 3486.0,
+   "at": [
+    52.80055,
+    30.79176
+   ]
+  }
+ ],
+ "extent_km": [
+  514.2,
+  482.9
+ ],
+ "bounds": [
+  50.6032,
+  27.0456,
+  55.5801,
+  31.6696
+ ],
+ "neighbors": [
+  [
+   "ir-bushehr",
+   "Bushehr",
+   "ir"
+  ],
+  [
+   "ir-hormozgan",
+   "Hormozgan",
+   "ir"
+  ],
+  [
+   "ir-isfahan",
+   "Isfahan",
+   "ir"
+  ],
+  [
+   "ir-kerman",
+   "Kerman",
+   "ir"
+  ],
+  [
+   "ir-kohgiluyehboyerahmad",
+   "Kohgiluyeh and Boyer-Ahmad",
+   "ir"
+  ],
+  [
+   "ir-yazd",
+   "Yazd",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Bel",
+  "at": [
+   52.7506,
+   30.77716
+  ]
+ }
+}

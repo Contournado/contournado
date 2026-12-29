@@ -1,0 +1,170 @@
+{
+ "code": "ir-chaharmahalbakhtiari",
+ "name": "Chaharmahal and Bakhtiari",
+ "wikidata": "Q171702",
+ "capital": [
+  "Shahr-e Kord"
+ ],
+ "area_km2": 16295.0,
+ "population": 947763,
+ "population_year": "2016",
+ "density_km2": 58.16,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Ardal",
+    "Ben",
+    "Borujen",
+    "Farsan",
+    "Kiar",
+    "Kuhrang",
+    "Lordegan",
+    "Saman",
+    "Sharekurd"
+   ]
+  ]
+ ],
+ "mean_m": 2289.2,
+ "high": {
+  "m": 4181.5,
+  "at": [
+   50.07749,
+   32.36451
+  ],
+  "name": "Zard Kuh"
+ },
+ "low": {
+  "m": 810.0
+ },
+ "km": {
+  "roads": 7126.8,
+  "trails": 111.7,
+  "tracks": 1492.9,
+  "streams": 1665.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 42,
+ "summits": [
+  {
+   "name": "Zard Kuh",
+   "m": 4181.5,
+   "at": [
+    50.07749,
+    32.36451
+   ]
+  },
+  {
+   "name": "چگاله",
+   "m": 4125.5,
+   "at": [
+    50.11439,
+    32.29503
+   ]
+  },
+  {
+   "name": "Haft Tanan",
+   "m": 4085.0,
+   "at": [
+    49.95698,
+    32.50389
+   ]
+  },
+  {
+   "name": "چال تاو",
+   "m": 4065.5,
+   "at": [
+    50.10392,
+    32.28894
+   ]
+  },
+  {
+   "name": "سرشط نازی",
+   "m": 4062.5,
+   "at": [
+    50.11559,
+    32.27152
+   ]
+  },
+  {
+   "name": "درویش کزلی",
+   "m": 4057.0,
+   "at": [
+    50.14117,
+    32.28531
+   ]
+  },
+  {
+   "name": "Shahe Shahaidan",
+   "m": 4049.0,
+   "at": [
+    50.06942,
+    32.37829
+   ]
+  },
+  {
+   "name": "گینشه",
+   "m": 4008.5,
+   "at": [
+    50.08624,
+    32.34929
+   ]
+  },
+  {
+   "name": "پور سنان",
+   "m": 3997.5,
+   "at": [
+    50.12383,
+    32.28415
+   ]
+  },
+  {
+   "name": "Haft Cheshmeh",
+   "m": 3981.0,
+   "at": [
+    50.37927,
+    31.89016
+   ]
+  }
+ ],
+ "extent_km": [
+  184.5,
+  182.6
+ ],
+ "bounds": [
+  49.5001,
+  31.1499,
+  51.4343,
+  32.8091
+ ],
+ "neighbors": [
+  [
+   "ir-isfahan",
+   "Isfahan",
+   "ir"
+  ],
+  [
+   "ir-khuzestan",
+   "Khuzestan",
+   "ir"
+  ],
+  [
+   "ir-kohgiluyehboyerahmad",
+   "Kohgiluyeh and Boyer-Ahmad",
+   "ir"
+  ],
+  [
+   "ir-lorestan",
+   "Lorestan",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Zard Kuh",
+  "at": [
+   50.07749,
+   32.36451
+  ]
+ }
+}

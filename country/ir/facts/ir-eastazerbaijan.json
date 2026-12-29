@@ -1,0 +1,191 @@
+{
+ "code": "ir-eastazerbaijan",
+ "name": "East Azerbaijan",
+ "wikidata": "Q176081",
+ "capital": [
+  "Tabriz"
+ ],
+ "area_km2": 47563.8,
+ "population": 3909652,
+ "population_year": "2016",
+ "density_km2": 82.2,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Ahar",
+    "Ajabshir",
+    "Azarshahr",
+    "Bonab",
+    "Bostanabad",
+    "Charuymaq",
+    "Hashtrud",
+    "Heris",
+    "Jolfa",
+    "Kaleybar",
+    "Khoda Afarin",
+    "Malekan",
+    "Maragheh",
+    "Marand",
+    "Mianeh",
+    "Osku",
+    "Sarab",
+    "Shabestar",
+    "Tabriz",
+    "Varzaqan"
+   ]
+  ]
+ ],
+ "mean_m": 1661.7,
+ "high": {
+  "m": 4211.5,
+  "at": [
+   47.79233,
+   38.24053
+  ],
+  "name": "قبله"
+ },
+ "low": {
+  "m": 143.5
+ },
+ "km": {
+  "roads": 23193.6,
+  "trails": 843.9,
+  "tracks": 3599.8,
+  "streams": 6383.8,
+  "rail": 921.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 248,
+ "summits": [
+  {
+   "name": "قبله",
+   "m": 4211.5,
+   "at": [
+    47.79233,
+    38.24053
+   ]
+  },
+  {
+   "name": "Janavar",
+   "m": 3874.0,
+   "at": [
+    47.77568,
+    38.20264
+   ]
+  },
+  {
+   "name": null,
+   "m": 3743.0,
+   "at": [
+    47.80297,
+    38.21249
+   ]
+  },
+  {
+   "name": "بالاخان داغی",
+   "m": 3737.0,
+   "at": [
+    47.71628,
+    38.19886
+   ]
+  },
+  {
+   "name": "Kamal",
+   "m": 3701.0,
+   "at": [
+    46.49972,
+    37.73006
+   ]
+  },
+  {
+   "name": "قالا داش",
+   "m": 3695.0,
+   "at": [
+    47.82546,
+    38.18996
+   ]
+  },
+  {
+   "name": "آلادین",
+   "m": 3692.5,
+   "at": [
+    47.79765,
+    38.1909
+   ]
+  },
+  {
+   "name": "هزارمیخ",
+   "m": 3690.0,
+   "at": [
+    47.7307,
+    38.1994
+   ]
+  },
+  {
+   "name": null,
+   "m": 3683.0,
+   "at": [
+    47.70427,
+    38.21613
+   ]
+  },
+  {
+   "name": null,
+   "m": 3628.5,
+   "at": [
+    47.69654,
+    38.20008
+   ]
+  }
+ ],
+ "extent_km": [
+  297.6,
+  285.4
+ ],
+ "bounds": [
+  45.0821,
+  36.7453,
+  48.3394,
+  39.4217
+ ],
+ "neighbors": [
+  [
+   "ir-ardabil",
+   "Ardabil",
+   "ir"
+  ],
+  [
+   "ir-westazerbaijan",
+   "West Azerbaijan",
+   "ir"
+  ],
+  [
+   "ir-zanjan",
+   "Zanjan",
+   "ir"
+  ],
+  [
+   "az-contiguousazerbaijan",
+   "Contiguous Azerbaijan",
+   "az"
+  ],
+  [
+   "az-nakhchivanrepublic",
+   "Nakhchivan Autonomous Republic",
+   "az"
+  ],
+  [
+   "am-su",
+   "Syunik",
+   "am"
+  ]
+ ],
+ "sample": {
+  "name": "Kamal",
+  "at": [
+   46.49972,
+   37.73006
+  ]
+ }
+}

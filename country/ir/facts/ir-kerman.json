@@ -1,0 +1,189 @@
+{
+ "code": "ir-kerman",
+ "name": "Kerman",
+ "wikidata": "Q165352",
+ "capital": [
+  "Kerman"
+ ],
+ "area_km2": 179207.2,
+ "population": 3164718,
+ "population_year": "2016",
+ "density_km2": 17.66,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Anar",
+    "Anbarabad",
+    "Arzuiyeh",
+    "Baft",
+    "Bam",
+    "Bardsir",
+    "Fahraj",
+    "Faryab",
+    "Ghalehganj",
+    "Jiroft",
+    "Kahnuj",
+    "Kerman",
+    "Kuhbanan",
+    "Manujan",
+    "Narmashir",
+    "Rabor",
+    "Rafsanjan",
+    "Ravar",
+    "Rigan",
+    "Rudbar-e-Jonub",
+    "Shahr-e-Babak",
+    "Sirjan",
+    "Zarand"
+   ]
+  ]
+ ],
+ "mean_m": 1321.4,
+ "high": {
+  "m": 4482.5,
+  "at": [
+   57.27113,
+   29.5117
+  ],
+  "name": "Hezar"
+ },
+ "low": {
+  "m": 122.5
+ },
+ "km": {
+  "roads": 32348.9,
+  "trails": 577.5,
+  "tracks": 5043.2,
+  "streams": 9024.7,
+  "rail": 950.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 57,
+ "summits": [
+  {
+   "name": "Hezar",
+   "m": 4482.5,
+   "at": [
+    57.27113,
+    29.5117
+   ]
+  },
+  {
+   "name": "Lalezar",
+   "m": 4366.5,
+   "at": [
+    56.81468,
+    29.40303
+   ]
+  },
+  {
+   "name": "Kuh Shah",
+   "m": 4365.0,
+   "at": [
+    56.74687,
+    29.39003
+   ]
+  },
+  {
+   "name": null,
+   "m": 4222.5,
+   "at": [
+    56.82395,
+    29.41485
+   ]
+  },
+  {
+   "name": "Palvar",
+   "m": 4220.5,
+   "at": [
+    57.46545,
+    30.07006
+   ]
+  },
+  {
+   "name": null,
+   "m": 4180.5,
+   "at": [
+    56.8327,
+    29.40004
+   ]
+  },
+  {
+   "name": null,
+   "m": 4154.0,
+   "at": [
+    56.78344,
+    29.40887
+   ]
+  },
+  {
+   "name": "Jupar",
+   "m": 4118.0,
+   "at": [
+    57.20075,
+    29.91112
+   ]
+  },
+  {
+   "name": null,
+   "m": 4114.0,
+   "at": [
+    57.51695,
+    30.02146
+   ]
+  },
+  {
+   "name": null,
+   "m": 4100.5,
+   "at": [
+    56.76799,
+    29.43578
+   ]
+  }
+ ],
+ "extent_km": [
+  609.0,
+  508.5
+ ],
+ "bounds": [
+  54.3367,
+  26.4831,
+  59.5708,
+  31.9602
+ ],
+ "neighbors": [
+  [
+   "ir-fars",
+   "Fars",
+   "ir"
+  ],
+  [
+   "ir-hormozgan",
+   "Hormozgan",
+   "ir"
+  ],
+  [
+   "ir-sistanbaluchestan",
+   "Sistan and Baluchestan",
+   "ir"
+  ],
+  [
+   "ir-southkhorasan",
+   "South Khorasan",
+   "ir"
+  ],
+  [
+   "ir-yazd",
+   "Yazd",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Hezar",
+  "at": [
+   57.27113,
+   29.5117
+  ]
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "code": "ir-ardabil",
+ "name": "Ardabil",
+ "wikidata": "Q134228",
+ "capital": [
+  "Ardabil"
+ ],
+ "area_km2": 17881.0,
+ "population": 1270420,
+ "population_year": "2016",
+ "density_km2": 71.05,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Ardebil",
+    "Bilehsavar",
+    "Garmi",
+    "Kahlkhal",
+    "Kosar",
+    "Meshkinshahr",
+    "Namin",
+    "Nir",
+    "Parsabad",
+    "Sareyn"
+   ]
+  ]
+ ],
+ "mean_m": 1340.0,
+ "high": {
+  "m": 4801.5,
+  "at": [
+   47.83662,
+   38.26682
+  ],
+  "name": "Sabalan"
+ },
+ "low": {
+  "m": 17.5
+ },
+ "km": {
+  "roads": 10621.2,
+  "trails": 160.9,
+  "tracks": 1337.6,
+  "streams": 2326.7,
+  "rail": 132.1
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 38,
+ "summits": [
+  {
+   "name": "Sabalan",
+   "m": 4801.5,
+   "at": [
+    47.83662,
+    38.26682
+   ]
+  },
+  {
+   "name": "کسری",
+   "m": 4568.5,
+   "at": [
+    47.80503,
+    38.25294
+   ]
+  },
+  {
+   "name": "هرم 1",
+   "m": 4567.0,
+   "at": [
+    47.81705,
+    38.25671
+   ]
+  },
+  {
+   "name": "جاناوار داغی",
+   "m": 3949.0,
+   "at": [
+    47.77619,
+    38.24161
+   ]
+  },
+  {
+   "name": "نعوتدی",
+   "m": 3884.0,
+   "at": [
+    47.81636,
+    38.20979
+   ]
+  },
+  {
+   "name": "حاجی زال",
+   "m": 3878.0,
+   "at": [
+    47.82941,
+    38.20224
+   ]
+  },
+  {
+   "name": "jot baji",
+   "m": 3835.5,
+   "at": [
+    47.90305,
+    38.26413
+   ]
+  },
+  {
+   "name": "قیزیل بره(جنوبی)",
+   "m": 3835.0,
+   "at": [
+    47.89927,
+    38.29795
+   ]
+  },
+  {
+   "name": "qzldaqi",
+   "m": 3830.0,
+   "at": [
+    47.89412,
+    38.25536
+   ]
+  },
+  {
+   "name": "ککیل داغی",
+   "m": 3761.0,
+   "at": [
+    47.70307,
+    38.22166
+   ]
+  }
+ ],
+ "extent_km": [
+  289.8,
+  142.6
+ ],
+ "bounds": [
+  47.2872,
+  37.1031,
+  48.9223,
+  39.7091
+ ],
+ "neighbors": [
+  [
+   "ir-eastazerbaijan",
+   "East Azerbaijan",
+   "ir"
+  ],
+  [
+   "ir-gilan",
+   "Gilan",
+   "ir"
+  ],
+  [
+   "ir-zanjan",
+   "Zanjan",
+   "ir"
+  ],
+  [
+   "az-contiguousazerbaijan",
+   "Contiguous Azerbaijan",
+   "az"
+  ]
+ ],
+ "sample": {
+  "name": "jot baji",
+  "at": [
+   47.90305,
+   38.26413
+  ]
+ }
+}

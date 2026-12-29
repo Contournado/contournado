@@ -1,0 +1,181 @@
+{
+ "code": "ir-ilam",
+ "name": "Ilam",
+ "wikidata": "Q170570",
+ "capital": [
+  "Ilam"
+ ],
+ "area_km2": 19568.7,
+ "population": 580158,
+ "population_year": "2016",
+ "density_km2": 29.65,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Abdanan County",
+    "Badreh",
+    "Chardavol",
+    "Darreh Shahr County",
+    "Dehloran County",
+    "Eyvan County",
+    "Ilam",
+    "Malekshahi",
+    "Mehran County",
+    "Sirvan"
+   ]
+  ]
+ ],
+ "mean_m": 808.3,
+ "high": {
+  "m": 2796.5,
+  "at": [
+   46.7809,
+   33.39325
+  ],
+  "name": "Kan Seifi"
+ },
+ "low": {
+  "m": 34.5
+ },
+ "km": {
+  "roads": 6171.8,
+  "trails": 79.1,
+  "tracks": 1190.5,
+  "streams": 2347.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": "Kan Seifi",
+   "m": 2796.5,
+   "at": [
+    46.7809,
+    33.39325
+   ]
+  },
+  {
+   "name": null,
+   "m": 2778.5,
+   "at": [
+    46.77163,
+    33.39855
+   ]
+  },
+  {
+   "name": null,
+   "m": 2726.0,
+   "at": [
+    46.67087,
+    33.43223
+   ]
+  },
+  {
+   "name": null,
+   "m": 2635.0,
+   "at": [
+    46.45629,
+    33.69099
+   ]
+  },
+  {
+   "name": null,
+   "m": 2600.0,
+   "at": [
+    46.58452,
+    33.60067
+   ]
+  },
+  {
+   "name": null,
+   "m": 2585.5,
+   "at": [
+    46.63396,
+    33.53473
+   ]
+  },
+  {
+   "name": null,
+   "m": 2543.5,
+   "at": [
+    46.60684,
+    33.5695
+   ]
+  },
+  {
+   "name": null,
+   "m": 2533.5,
+   "at": [
+    46.62503,
+    33.44168
+   ]
+  },
+  {
+   "name": null,
+   "m": 2503.5,
+   "at": [
+    46.53182,
+    33.64756
+   ]
+  },
+  {
+   "name": null,
+   "m": 2497.5,
+   "at": [
+    47.09676,
+    33.20975
+   ]
+  }
+ ],
+ "extent_km": [
+  221.2,
+  218.6
+ ],
+ "bounds": [
+  45.6925,
+  32.0485,
+  48.0355,
+  34.0377
+ ],
+ "neighbors": [
+  [
+   "ir-kermanshah",
+   "Kermanshah",
+   "ir"
+  ],
+  [
+   "ir-khuzestan",
+   "Khuzestan",
+   "ir"
+  ],
+  [
+   "ir-lorestan",
+   "Lorestan",
+   "ir"
+  ],
+  [
+   "iq-di",
+   "Diyala",
+   "iq"
+  ],
+  [
+   "iq-ma",
+   "Maysan",
+   "iq"
+  ],
+  [
+   "iq-wa",
+   "Wasit",
+   "iq"
+  ]
+ ],
+ "sample": {
+  "name": "Kan Seifi",
+  "at": [
+   46.7809,
+   33.39325
+  ]
+ }
+}

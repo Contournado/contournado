@@ -1,0 +1,211 @@
+{
+ "code": "ir-isfahan",
+ "name": "Isfahan",
+ "wikidata": "Q1367759",
+ "capital": [
+  "Isfahan"
+ ],
+ "area_km2": 107172.8,
+ "population": 5120850,
+ "population_year": "2016",
+ "density_km2": 47.78,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Aran and Bidgol",
+    "Ardestan",
+    "Barkhar",
+    "Buin and Miandasht",
+    "Chadegan",
+    "Dehaqan",
+    "Falaverjan",
+    "Fereydan",
+    "Fereydunshahr",
+    "Golpayegan",
+    "Isfahan",
+    "Isfahan County",
+    "Kashan",
+    "Khansar",
+    "Khomeini Shahr",
+    "Khur and Biabanak",
+    "Lenjan",
+    "Mobarakeh",
+    "Nain",
+    "Najafabad",
+    "Natanz",
+    "Sahreza",
+    "Semirom",
+    "Shahin Shahr and Meymeh",
+    "Tiran and Karvan"
+   ]
+  ]
+ ],
+ "mean_m": 1563.2,
+ "high": {
+  "m": 4400.0,
+  "at": [
+   51.43601,
+   30.95177
+  ],
+  "name": "Dena"
+ },
+ "low": {
+  "m": 704.5
+ },
+ "km": {
+  "roads": 37262.5,
+  "trails": 1299.2,
+  "tracks": 12853.2,
+  "streams": 6211.7,
+  "rail": 960.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 243,
+ "summits": [
+  {
+   "name": "Dena",
+   "m": 4400.0,
+   "at": [
+    51.43601,
+    30.95177
+   ]
+  },
+  {
+   "name": "Mash",
+   "m": 4379.0,
+   "at": [
+    51.4688,
+    30.93263
+   ]
+  },
+  {
+   "name": "Seh Ghope Asemani",
+   "m": 4366.0,
+   "at": [
+    51.45146,
+    30.93763
+   ]
+  },
+  {
+   "name": "Morgol",
+   "m": 4338.5,
+   "at": [
+    51.424,
+    30.96281
+   ]
+  },
+  {
+   "name": "Central Howze Dal",
+   "m": 4306.0,
+   "at": [
+    51.48013,
+    30.90789
+   ]
+  },
+  {
+   "name": "Keresmi",
+   "m": 4295.0,
+   "at": [
+    51.48339,
+    30.92232
+   ]
+  },
+  {
+   "name": "Kale Qodveis",
+   "m": 4287.5,
+   "at": [
+    51.34727,
+    31.05242
+   ]
+  },
+  {
+   "name": "Pazane Pir",
+   "m": 4255.0,
+   "at": [
+    51.64939,
+    30.78851
+   ]
+  },
+  {
+   "name": "کل خرمن",
+   "m": 4210.5,
+   "at": [
+    51.58484,
+    30.83938
+   ]
+  },
+  {
+   "name": "Sichani",
+   "m": 4182.0,
+   "at": [
+    51.49507,
+    30.89655
+   ]
+  }
+ ],
+ "extent_km": [
+  423.7,
+  549.6
+ ],
+ "bounds": [
+  49.6373,
+  30.701,
+  55.4978,
+  34.511
+ ],
+ "neighbors": [
+  [
+   "ir-chaharmahalbakhtiari",
+   "Chaharmahal and Bakhtiari",
+   "ir"
+  ],
+  [
+   "ir-fars",
+   "Fars",
+   "ir"
+  ],
+  [
+   "ir-kohgiluyehboyerahmad",
+   "Kohgiluyeh and Boyer-Ahmad",
+   "ir"
+  ],
+  [
+   "ir-lorestan",
+   "Lorestan",
+   "ir"
+  ],
+  [
+   "ir-markazi",
+   "Markazi",
+   "ir"
+  ],
+  [
+   "ir-qom",
+   "Qom",
+   "ir"
+  ],
+  [
+   "ir-semnan",
+   "Semnan",
+   "ir"
+  ],
+  [
+   "ir-southkhorasan",
+   "South Khorasan",
+   "ir"
+  ],
+  [
+   "ir-yazd",
+   "Yazd",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Isfahan",
+  "at": [
+   51.67472,
+   32.6525
+  ]
+ }
+}

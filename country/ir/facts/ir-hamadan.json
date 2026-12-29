@@ -1,0 +1,180 @@
+{
+ "code": "ir-hamadan",
+ "name": "Hamadan",
+ "wikidata": "Q187373",
+ "capital": [
+  "Hamadan"
+ ],
+ "area_km2": 19355.9,
+ "population": 1738234,
+ "population_year": "2016",
+ "density_km2": 89.8,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Asadabad",
+    "Bahar",
+    "Famenin",
+    "Hamedan",
+    "Kabutarahang",
+    "Malayer",
+    "Nahavand",
+    "Razan",
+    "Tuyserkan"
+   ]
+  ]
+ ],
+ "mean_m": 1899.8,
+ "high": {
+  "m": 3575.0,
+  "at": [
+   48.48619,
+   34.6642
+  ],
+  "name": "یخچال شرقی (کوبری)"
+ },
+ "low": {
+  "m": 1443.0
+ },
+ "km": {
+  "roads": 10588.9,
+  "trails": 225.5,
+  "tracks": 2130.0,
+  "streams": 1598.4,
+  "rail": 263.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 42,
+ "summits": [
+  {
+   "name": "یخچال شرقی (کوبری)",
+   "m": 3575.0,
+   "at": [
+    48.48619,
+    34.6642
+   ]
+  },
+  {
+   "name": "Ardak Mardak",
+   "m": 3476.0,
+   "at": [
+    48.46181,
+    34.66152
+   ]
+  },
+  {
+   "name": "Kolah Qazi",
+   "m": 3470.0,
+   "at": [
+    48.54918,
+    34.61138
+   ]
+  },
+  {
+   "name": "Daem Barf",
+   "m": 3437.0,
+   "at": [
+    48.35006,
+    34.76467
+   ]
+  },
+  {
+   "name": "Shah Neshin",
+   "m": 3402.0,
+   "at": [
+    48.52275,
+    34.60785
+   ]
+  },
+  {
+   "name": null,
+   "m": 3398.5,
+   "at": [
+    48.3849,
+    34.00137
+   ]
+  },
+  {
+   "name": "کمرلرزان",
+   "m": 3387.5,
+   "at": [
+    48.46129,
+    34.69144
+   ]
+  },
+  {
+   "name": "Khaku",
+   "m": 3383.5,
+   "at": [
+    48.51468,
+    34.62635
+   ]
+  },
+  {
+   "name": "Tarik Darreh",
+   "m": 3382.0,
+   "at": [
+    48.44687,
+    34.70273
+   ]
+  },
+  {
+   "name": null,
+   "m": 3373.5,
+   "at": [
+    48.32654,
+    34.01674
+   ]
+  }
+ ],
+ "extent_km": [
+  192.7,
+  152.3
+ ],
+ "bounds": [
+  47.8003,
+  34.001,
+  49.4681,
+  35.7339
+ ],
+ "neighbors": [
+  [
+   "ir-kermanshah",
+   "Kermanshah",
+   "ir"
+  ],
+  [
+   "ir-kurdistan",
+   "Kurdistan",
+   "ir"
+  ],
+  [
+   "ir-lorestan",
+   "Lorestan",
+   "ir"
+  ],
+  [
+   "ir-markazi",
+   "Markazi",
+   "ir"
+  ],
+  [
+   "ir-qazvin",
+   "Qazvin",
+   "ir"
+  ],
+  [
+   "ir-zanjan",
+   "Zanjan",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "یخچال شرقی (کوبری)",
+  "at": [
+   48.48619,
+   34.6642
+  ]
+ }
+}

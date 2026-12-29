@@ -1,0 +1,167 @@
+{
+ "code": "ir-alborz",
+ "name": "Alborz",
+ "wikidata": "Q392522",
+ "capital": [
+  "Karaj"
+ ],
+ "area_km2": 5234.2,
+ "population": 2712400,
+ "population_year": "2016",
+ "density_km2": 518.2,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Eshtehard",
+    "Karaj",
+    "Nazarabad",
+    "Savojbolagh",
+    "Shahariar",
+    "Taleghan"
+   ]
+  ]
+ ],
+ "mean_m": 1919.8,
+ "high": {
+  "m": 4128.0,
+  "at": [
+   50.7528,
+   36.3145
+  ],
+  "name": "Shah Alborz"
+ },
+ "low": {
+  "m": 1130.0
+ },
+ "km": {
+  "roads": 9299.9,
+  "trails": 505.2,
+  "tracks": 790.7,
+  "streams": 1515.0,
+  "rail": 218.5
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 99,
+ "summits": [
+  {
+   "name": "Shah Alborz",
+   "m": 4128.0,
+   "at": [
+    50.7528,
+    36.3145
+   ]
+  },
+  {
+   "name": "Naz",
+   "m": 4061.0,
+   "at": [
+    51.04085,
+    36.10841
+   ]
+  },
+  {
+   "name": null,
+   "m": 4056.5,
+   "at": [
+    50.74164,
+    36.31865
+   ]
+  },
+  {
+   "name": "سفیدقطور",
+   "m": 4053.5,
+   "at": [
+    50.69924,
+    36.32114
+   ]
+  },
+  {
+   "name": "سفید آب",
+   "m": 4005.5,
+   "at": [
+    50.70851,
+    36.31519
+   ]
+  },
+  {
+   "name": null,
+   "m": 4005.0,
+   "at": [
+    51.45644,
+    36.05985
+   ]
+  },
+  {
+   "name": "Kahar",
+   "m": 4003.5,
+   "at": [
+    51.08479,
+    36.117
+   ]
+  },
+  {
+   "name": null,
+   "m": 3975.0,
+   "at": [
+    50.82044,
+    36.29471
+   ]
+  },
+  {
+   "name": "Sootak",
+   "m": 3948.5,
+   "at": [
+    51.45438,
+    36.12823
+   ]
+  },
+  {
+   "name": "هفت خان",
+   "m": 3930.0,
+   "at": [
+    51.18402,
+    36.10896
+   ]
+  }
+ ],
+ "extent_km": [
+  89.1,
+  116.9
+ ],
+ "bounds": [
+  50.1632,
+  35.5414,
+  51.4604,
+  36.3422
+ ],
+ "neighbors": [
+  [
+   "ir-markazi",
+   "Markazi",
+   "ir"
+  ],
+  [
+   "ir-mazandaranx1",
+   "Mazandaran",
+   "ir"
+  ],
+  [
+   "ir-qazvin",
+   "Qazvin",
+   "ir"
+  ],
+  [
+   "ir-tehran",
+   "Tehran",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Naz",
+  "at": [
+   51.04085,
+   36.10841
+  ]
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "code": "ir-hormozgan",
+ "name": "Hormozgan",
+ "wikidata": "Q633659",
+ "capital": [
+  "Bandar Abbas"
+ ],
+ "area_km2": 70726.3,
+ "population": 1776415,
+ "population_year": "2016",
+ "density_km2": 25.12,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Abumusa",
+    "Bandar-e-Abbas",
+    "Bandar-e-Lengeh",
+    "Bashagard",
+    "Bastak",
+    "Hajiabad",
+    "Jask",
+    "Khamir",
+    "Minab",
+    "Parsian",
+    "Qeshm",
+    "Rudan",
+    "Sirik"
+   ]
+  ]
+ ],
+ "mean_m": 541.6,
+ "high": {
+  "m": 3240.0,
+  "at": [
+   56.3469,
+   27.88665
+  ],
+  "name": "Hemag"
+ },
+ "low": {
+  "m": -5.0
+ },
+ "km": {
+  "roads": 18636.7,
+  "trails": 882.3,
+  "tracks": 2097.7,
+  "streams": 6360.2,
+  "rail": 309.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 73,
+ "summits": [
+  {
+   "name": "Hemag",
+   "m": 3240.0,
+   "at": [
+    56.3469,
+    27.88665
+   ]
+  },
+  {
+   "name": "تشگر",
+   "m": 3201.5,
+   "at": [
+    56.33094,
+    27.89469
+   ]
+  },
+  {
+   "name": "Boneh",
+   "m": 3128.5,
+   "at": [
+    56.28819,
+    27.92291
+   ]
+  },
+  {
+   "name": null,
+   "m": 3114.0,
+   "at": [
+    56.27755,
+    27.91972
+   ]
+  },
+  {
+   "name": null,
+   "m": 3083.0,
+   "at": [
+    56.25798,
+    27.88983
+   ]
+  },
+  {
+   "name": null,
+   "m": 3081.5,
+   "at": [
+    56.32545,
+    27.883
+   ]
+  },
+  {
+   "name": null,
+   "m": 3022.5,
+   "at": [
+    56.3742,
+    27.87071
+   ]
+  },
+  {
+   "name": "جائین",
+   "m": 2957.5,
+   "at": [
+    55.98968,
+    28.09537
+   ]
+  },
+  {
+   "name": null,
+   "m": 2913.5,
+   "at": [
+    55.97285,
+    28.11112
+   ]
+  },
+  {
+   "name": null,
+   "m": 2900.5,
+   "at": [
+    56.30776,
+    27.9267
+   ]
+  }
+ ],
+ "extent_km": [
+  386.8,
+  644.5
+ ],
+ "bounds": [
+  52.7379,
+  25.4028,
+  59.2435,
+  28.8815
+ ],
+ "neighbors": [
+  [
+   "ir-bushehr",
+   "Bushehr",
+   "ir"
+  ],
+  [
+   "ir-fars",
+   "Fars",
+   "ir"
+  ],
+  [
+   "ir-kerman",
+   "Kerman",
+   "ir"
+  ],
+  [
+   "ir-sistanbaluchestan",
+   "Sistan and Baluchestan",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Hemag",
+  "at": [
+   56.3469,
+   27.88665
+  ]
+ }
+}

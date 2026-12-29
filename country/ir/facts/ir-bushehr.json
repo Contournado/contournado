@@ -1,0 +1,171 @@
+{
+ "code": "ir-bushehr",
+ "name": "Bushehr",
+ "wikidata": "Q132945",
+ "capital": [
+  "Bushehr"
+ ],
+ "area_km2": 22894.5,
+ "population": 1163400,
+ "population_year": "2016",
+ "density_km2": 50.82,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Asaluyeh",
+    "Bushehr",
+    "Dashtestan",
+    "Dashti",
+    "Deylam",
+    "Deyr",
+    "Genaveh",
+    "Jam",
+    "Kangan",
+    "Tangestan"
+   ]
+  ]
+ ],
+ "mean_m": 303.2,
+ "high": {
+  "m": 1954.5,
+  "at": [
+   51.46726,
+   28.72032
+  ],
+  "name": "beirami"
+ },
+ "low": {
+  "m": -4.0
+ },
+ "km": {
+  "roads": 10119.1,
+  "trails": 131.1,
+  "tracks": 586.4,
+  "streams": 2888.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": "beirami",
+   "m": 1954.5,
+   "at": [
+    51.46726,
+    28.72032
+   ]
+  },
+  {
+   "name": null,
+   "m": 1786.0,
+   "at": [
+    51.384,
+    29.24678
+   ]
+  },
+  {
+   "name": null,
+   "m": 1770.0,
+   "at": [
+    51.49695,
+    28.70797
+   ]
+  },
+  {
+   "name": null,
+   "m": 1688.5,
+   "at": [
+    51.42108,
+    29.21083
+   ]
+  },
+  {
+   "name": null,
+   "m": 1687.5,
+   "at": [
+    51.70793,
+    28.66822
+   ]
+  },
+  {
+   "name": null,
+   "m": 1684.0,
+   "at": [
+    51.79049,
+    29.04468
+   ]
+  },
+  {
+   "name": null,
+   "m": 1680.0,
+   "at": [
+    51.3737,
+    29.26146
+   ]
+  },
+  {
+   "name": null,
+   "m": 1655.5,
+   "at": [
+    51.41061,
+    29.22867
+   ]
+  },
+  {
+   "name": null,
+   "m": 1653.5,
+   "at": [
+    51.71496,
+    28.65406
+   ]
+  },
+  {
+   "name": null,
+   "m": 1650.5,
+   "at": [
+    51.36203,
+    29.27284
+   ]
+  }
+ ],
+ "extent_km": [
+  335.9,
+  277.1
+ ],
+ "bounds": [
+  50.1034,
+  27.2743,
+  52.9438,
+  30.295
+ ],
+ "neighbors": [
+  [
+   "ir-fars",
+   "Fars",
+   "ir"
+  ],
+  [
+   "ir-hormozgan",
+   "Hormozgan",
+   "ir"
+  ],
+  [
+   "ir-khuzestan",
+   "Khuzestan",
+   "ir"
+  ],
+  [
+   "ir-kohgiluyehboyerahmad",
+   "Kohgiluyeh and Boyer-Ahmad",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "beirami",
+  "at": [
+   51.46726,
+   28.72032
+  ]
+ }
+}

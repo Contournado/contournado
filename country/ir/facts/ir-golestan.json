@@ -1,0 +1,179 @@
+{
+ "code": "ir-golestan",
+ "name": "Golestan",
+ "wikidata": "Q170041",
+ "capital": [
+  "Gorgan"
+ ],
+ "area_km2": 19941.3,
+ "population": 1868819,
+ "population_year": "2016",
+ "density_km2": 93.72,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Aliabad",
+    "Aqqala",
+    "Azadshahr",
+    "Galikash",
+    "Gomishan",
+    "Gonbad-e-Kavus",
+    "Gorgan",
+    "Kalaleh",
+    "Kordkuy",
+    "Maraveh Tapeh",
+    "Minudasht",
+    "Ramian",
+    "Turkman"
+   ]
+  ]
+ ],
+ "mean_m": 497.5,
+ "high": {
+  "m": 3823.0,
+  "at": [
+   54.45605,
+   36.52364
+  ],
+  "name": "Gavkoshan"
+ },
+ "low": {
+  "m": -28.5
+ },
+ "km": {
+  "roads": 10400.6,
+  "trails": 201.5,
+  "tracks": 1873.4,
+  "streams": 2471.5,
+  "rail": 136.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 25,
+ "summits": [
+  {
+   "name": "Gavkoshan",
+   "m": 3823.0,
+   "at": [
+    54.45605,
+    36.52364
+   ]
+  },
+  {
+   "name": null,
+   "m": 3693.5,
+   "at": [
+    54.43974,
+    36.51563
+   ]
+  },
+  {
+   "name": "برفکی",
+   "m": 3657.5,
+   "at": [
+    54.75955,
+    36.60457
+   ]
+  },
+  {
+   "name": null,
+   "m": 3643.5,
+   "at": [
+    54.73157,
+    36.61394
+   ]
+  },
+  {
+   "name": null,
+   "m": 3618.0,
+   "at": [
+    54.74084,
+    36.6076
+   ]
+  },
+  {
+   "name": null,
+   "m": 3611.5,
+   "at": [
+    54.48815,
+    36.52184
+   ]
+  },
+  {
+   "name": "Avãstã",
+   "m": 3609.5,
+   "at": [
+    54.78461,
+    36.60347
+   ]
+  },
+  {
+   "name": "Kahkeshan",
+   "m": 3573.0,
+   "at": [
+    54.51751,
+    36.51908
+   ]
+  },
+  {
+   "name": "Haft-Chila",
+   "m": 3353.0,
+   "at": [
+    54.83182,
+    36.63432
+   ]
+  },
+  {
+   "name": null,
+   "m": 3343.0,
+   "at": [
+    54.8253,
+    36.61848
+   ]
+  }
+ ],
+ "extent_km": [
+  181.7,
+  207.6
+ ],
+ "bounds": [
+  53.9694,
+  36.4917,
+  56.314,
+  38.1253
+ ],
+ "neighbors": [
+  [
+   "ir-mazandaranx1",
+   "Mazandaran",
+   "ir"
+  ],
+  [
+   "ir-mazandaran",
+   "Mazandaran",
+   "ir"
+  ],
+  [
+   "ir-northkhorasan",
+   "North Khorasan",
+   "ir"
+  ],
+  [
+   "ir-semnan",
+   "Semnan",
+   "ir"
+  ],
+  [
+   "tm-b",
+   "Balkan",
+   "tm"
+  ]
+ ],
+ "sample": {
+  "name": "Gorgan",
+  "at": [
+   54.43,
+   36.84667
+  ]
+ }
+}

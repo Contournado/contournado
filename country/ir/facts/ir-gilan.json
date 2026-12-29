@@ -1,0 +1,182 @@
+{
+ "code": "ir-gilan",
+ "name": "Gilan",
+ "wikidata": "Q928828",
+ "capital": [
+  "Rasht"
+ ],
+ "area_km2": 14061.6,
+ "population": 2530696,
+ "population_year": "2016",
+ "density_km2": 179.97,
+ "subdivisions": [
+  [
+   "Shahrestan",
+   [
+    "Amlash",
+    "Astan-e-Ashrafieh",
+    "Astara",
+    "Bandar-e-Anzali",
+    "Fuman",
+    "Lahijan",
+    "Langerud",
+    "Masal",
+    "Rasht",
+    "Rezvanshahr",
+    "Rudbar",
+    "Rudsar",
+    "Shaft",
+    "Siahkal",
+    "Sowme'eh Sara",
+    "Talesh"
+   ]
+  ]
+ ],
+ "mean_m": 779.0,
+ "high": {
+  "m": 3690.5,
+  "at": [
+   50.38407,
+   36.84081
+  ],
+  "name": "Somamoos"
+ },
+ "low": {
+  "m": -28.5
+ },
+ "km": {
+  "roads": 19088.2,
+  "trails": 1180.8,
+  "tracks": 1930.9,
+  "streams": 3325.3,
+  "rail": 138.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 22,
+ "summits": [
+  {
+   "name": "Somamoos",
+   "m": 3690.5,
+   "at": [
+    50.38407,
+    36.84081
+   ]
+  },
+  {
+   "name": null,
+   "m": 3558.0,
+   "at": [
+    50.41617,
+    36.84837
+   ]
+  },
+  {
+   "name": "تیر دز سنگ",
+   "m": 3542.0,
+   "at": [
+    50.39266,
+    36.81979
+   ]
+  },
+  {
+   "name": null,
+   "m": 3471.5,
+   "at": [
+    50.36742,
+    36.81279
+   ]
+  },
+  {
+   "name": null,
+   "m": 3419.5,
+   "at": [
+    50.19816,
+    36.68624
+   ]
+  },
+  {
+   "name": null,
+   "m": 3313.0,
+   "at": [
+    50.34528,
+    36.83326
+   ]
+  },
+  {
+   "name": null,
+   "m": 3220.0,
+   "at": [
+    48.58764,
+    37.93533
+   ]
+  },
+  {
+   "name": null,
+   "m": 3211.0,
+   "at": [
+    50.43128,
+    36.77622
+   ]
+  },
+  {
+   "name": null,
+   "m": 3168.5,
+   "at": [
+    50.33309,
+    36.82474
+   ]
+  },
+  {
+   "name": null,
+   "m": 3153.0,
+   "at": [
+    48.60429,
+    37.95279
+   ]
+  }
+ ],
+ "extent_km": [
+  211.4,
+  178.7
+ ],
+ "bounds": [
+  48.5692,
+  36.5594,
+  50.5927,
+  38.4603
+ ],
+ "neighbors": [
+  [
+   "ir-ardabil",
+   "Ardabil",
+   "ir"
+  ],
+  [
+   "ir-mazandaranx1",
+   "Mazandaran",
+   "ir"
+  ],
+  [
+   "ir-qazvin",
+   "Qazvin",
+   "ir"
+  ],
+  [
+   "ir-zanjan",
+   "Zanjan",
+   "ir"
+  ],
+  [
+   "az-contiguousazerbaijan",
+   "Contiguous Azerbaijan",
+   "az"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   50.34528,
+   36.83326
+  ]
+ }
+}
