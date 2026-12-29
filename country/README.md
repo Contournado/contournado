@@ -86,6 +86,8 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [jm](jm/) | Jamaica | the whole country | 97 MB | [jm-v1](https://github.com/Contournado/contournado/releases/tag/jm-v1) | https://contournado.com/country/jm/ |
 | [jp](jp/) | Japan | 48 districts | 10.5 GB | [jp-v1](https://github.com/Contournado/contournado/releases/tag/jp-v1) | https://contournado.com/country/jp/ |
 | [je](je/) | Jersey | the whole country | 3 MB | [je-v1](https://github.com/Contournado/contournado/releases/tag/je-v1) | https://contournado.com/country/je/ |
+| [jo](jo/) | Jordan | 12 districts | 577 MB | [jo-v1](https://github.com/Contournado/contournado/releases/tag/jo-v1) | https://contournado.com/country/jo/ |
+| [kz](kz/) | Kazakhstan | 7 districts | 5.0 GB | [kz-v1](https://github.com/Contournado/contournado/releases/tag/kz-v1) | https://contournado.com/country/kz/ |
 | [ki](ki/) | Kiribati | the whole country | 3 MB | [ki-v1](https://github.com/Contournado/contournado/releases/tag/ki-v1) | https://contournado.com/country/ki/ |
 | [xk](xk/) | Kosovo | 7 districts | 442 MB | [xk-v1](https://github.com/Contournado/contournado/releases/tag/xk-v1) | https://contournado.com/country/xk/ |
 | [lv](lv/) | Latvia | 43 districts | 925 MB | [lv-v1](https://github.com/Contournado/contournado/releases/tag/lv-v1) | https://contournado.com/country/lv/ |
