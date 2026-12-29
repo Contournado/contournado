@@ -1,0 +1,169 @@
+{
+ "code": "mn-051",
+ "name": "Sükhbaatar",
+ "wikidata": "Q244804",
+ "capital": [
+  "Baruun-Urt"
+ ],
+ "area_km2": 81954.0,
+ "population": 59034,
+ "population_year": "2015",
+ "density_km2": 0.72,
+ "subdivisions": [
+  [
+   "soum, düüregs",
+   [
+    "Asgat",
+    "Baruun-Urt",
+    "Bayandelger",
+    "Dariganga",
+    "Erdenecagaan",
+    "Mo'nxxaan",
+    "Naran",
+    "Ongon",
+    "Su'xbaatar",
+    "Tu'mencogt",
+    "Tu'vshinshiree",
+    "Uulbayan",
+    "Xalzan"
+   ]
+  ]
+ ],
+ "mean_m": 1078.9,
+ "high": {
+  "m": 1774.5,
+  "at": [
+   114.58903,
+   45.47247
+  ],
+  "name": "Shiliin Bogd"
+ },
+ "low": {
+  "m": 701.5
+ },
+ "km": {
+  "roads": 5380.5,
+  "trails": 32.0,
+  "tracks": 1483.0,
+  "streams": 70.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 37,
+ "summits": [
+  {
+   "name": "Shiliin Bogd",
+   "m": 1774.5,
+   "at": [
+    114.58903,
+    45.47247
+   ]
+  },
+  {
+   "name": null,
+   "m": 1747.0,
+   "at": [
+    114.07937,
+    45.04969
+   ]
+  },
+  {
+   "name": null,
+   "m": 1718.0,
+   "at": [
+    114.53891,
+    45.43321
+   ]
+  },
+  {
+   "name": null,
+   "m": 1667.0,
+   "at": [
+    114.55968,
+    45.44802
+   ]
+  },
+  {
+   "name": null,
+   "m": 1641.5,
+   "at": [
+    114.56912,
+    45.43309
+   ]
+  },
+  {
+   "name": null,
+   "m": 1640.0,
+   "at": [
+    114.58697,
+    45.45248
+   ]
+  },
+  {
+   "name": null,
+   "m": 1627.0,
+   "at": [
+    114.0138,
+    45.05163
+   ]
+  },
+  {
+   "name": null,
+   "m": 1623.0,
+   "at": [
+    114.5614,
+    45.46789
+   ]
+  },
+  {
+   "name": null,
+   "m": 1605.0,
+   "at": [
+    111.91232,
+    46.98745
+   ]
+  },
+  {
+   "name": "Senzhit",
+   "m": 1597.0,
+   "at": [
+    114.731,
+    45.4514
+   ]
+  }
+ ],
+ "extent_km": [
+  339.3,
+  413.7
+ ],
+ "bounds": [
+  111.1671,
+  44.7424,
+  116.5427,
+  47.7939
+ ],
+ "neighbors": [
+  [
+   "mn-061",
+   "Dornod",
+   "mn"
+  ],
+  [
+   "mn-063",
+   "Dornogovi",
+   "mn"
+  ],
+  [
+   "mn-039",
+   "Khentii",
+   "mn"
+  ]
+ ],
+ "sample": {
+  "name": "Shiliin Bogd",
+  "at": [
+   114.58903,
+   45.47247
+  ]
+ }
+}

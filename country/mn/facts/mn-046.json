@@ -1,0 +1,180 @@
+{
+ "code": "mn-046",
+ "name": "Uvs",
+ "wikidata": "Q192942",
+ "capital": [
+  "Ulaangom"
+ ],
+ "area_km2": 69786.1,
+ "population": 80763,
+ "population_year": "2015",
+ "density_km2": 1.16,
+ "subdivisions": [
+  [
+   "soum, düüregs",
+   [
+    "Baruunturuun",
+    "Bo'xmoron",
+    "Cagaanxairxan",
+    "Davst",
+    "Malchin",
+    "Naranbulag",
+    "O'lgii",
+    "O'mnogovi",
+    "O'ndorxangai",
+    "Sagil",
+    "Tarialan",
+    "Tes",
+    "Tu'rgen",
+    "Ulaangom",
+    "Xovd",
+    "Xyargas",
+    "Zavxan",
+    "Zu'ungovi",
+    "Zu'unxangai"
+   ]
+  ]
+ ],
+ "mean_m": 1450.8,
+ "high": {
+  "m": 4052.0,
+  "at": [
+   91.38574,
+   49.57003
+  ],
+  "name": "Harhiraa uul"
+ },
+ "low": {
+  "m": 748.0
+ },
+ "km": {
+  "roads": 6344.0,
+  "trails": 355.5,
+  "tracks": 1929.5,
+  "streams": 3077.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 51,
+ "summits": [
+  {
+   "name": "Harhiraa uul",
+   "m": 4052.0,
+   "at": [
+    91.38574,
+    49.57003
+   ]
+  },
+  {
+   "name": null,
+   "m": 4051.5,
+   "at": [
+    91.36634,
+    49.56001
+   ]
+  },
+  {
+   "name": null,
+   "m": 4002.5,
+   "at": [
+    91.39655,
+    49.55679
+   ]
+  },
+  {
+   "name": null,
+   "m": 3952.0,
+   "at": [
+    91.39861,
+    49.69211
+   ]
+  },
+  {
+   "name": null,
+   "m": 3946.0,
+   "at": [
+    91.31913,
+    49.70899
+   ]
+  },
+  {
+   "name": null,
+   "m": 3938.0,
+   "at": [
+    91.35861,
+    49.68389
+   ]
+  },
+  {
+   "name": null,
+   "m": 3914.0,
+   "at": [
+    91.33733,
+    49.58149
+   ]
+  },
+  {
+   "name": null,
+   "m": 3887.5,
+   "at": [
+    91.48255,
+    49.65423
+   ]
+  },
+  {
+   "name": null,
+   "m": 3858.5,
+   "at": [
+    91.37509,
+    49.52392
+   ]
+  },
+  {
+   "name": null,
+   "m": 3852.0,
+   "at": [
+    91.35776,
+    49.54531
+   ]
+  }
+ ],
+ "extent_km": [
+  273.6,
+  412.5
+ ],
+ "bounds": [
+  90.0023,
+  48.4243,
+  95.726,
+  50.8851
+ ],
+ "neighbors": [
+  [
+   "mn-071",
+   "Bayan-Ölgii",
+   "mn"
+  ],
+  [
+   "mn-043",
+   "Khovd",
+   "mn"
+  ],
+  [
+   "mn-057",
+   "Zavkhan",
+   "mn"
+  ],
+  [
+   "ru-ty",
+   "Tuva",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Harhiraa uul",
+  "at": [
+   91.38574,
+   49.57003
+  ]
+ }
+}

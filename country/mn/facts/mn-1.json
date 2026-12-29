@@ -1,0 +1,157 @@
+{
+ "code": "mn-1",
+ "name": "Ulaanbaatar",
+ "wikidata": "Q23430",
+ "area_km2": 4759.8,
+ "population": 1396288,
+ "population_year": "2015",
+ "density_km2": 293.35,
+ "subdivisions": [
+  [
+   "soum, düüregs",
+   [
+    "Baganuur",
+    "Bagaxangai",
+    "Bayangol",
+    "Bayanzu'rx",
+    "Chingeltei",
+    "Nalaix",
+    "Songinoxairxan",
+    "Su'xbaatar",
+    "Xan-Uul"
+   ]
+  ]
+ ],
+ "mean_m": 1514.2,
+ "high": {
+  "m": 2261.0,
+  "at": [
+   107.0028,
+   47.80825
+  ],
+  "name": "Tsetsee Gun"
+ },
+ "low": {
+  "m": 1188.5
+ },
+ "km": {
+  "roads": 7776.0,
+  "trails": 3799.9,
+  "tracks": 2846.8,
+  "streams": 2042.1,
+  "rail": 195.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": "Tsetsee Gun",
+   "m": 2261.0,
+   "at": [
+    107.0028,
+    47.80825
+   ]
+  },
+  {
+   "name": null,
+   "m": 2257.5,
+   "at": [
+    106.98581,
+    47.80329
+   ]
+  },
+  {
+   "name": null,
+   "m": 2203.0,
+   "at": [
+    107.41033,
+    47.94296
+   ]
+  },
+  {
+   "name": null,
+   "m": 2194.0,
+   "at": [
+    107.00984,
+    47.78818
+   ]
+  },
+  {
+   "name": null,
+   "m": 2141.0,
+   "at": [
+    107.02426,
+    48.19063
+   ]
+  },
+  {
+   "name": null,
+   "m": 2140.0,
+   "at": [
+    107.19197,
+    48.09304
+   ]
+  },
+  {
+   "name": null,
+   "m": 2136.0,
+   "at": [
+    107.03078,
+    48.16351
+   ]
+  },
+  {
+   "name": null,
+   "m": 2131.0,
+   "at": [
+    107.17,
+    48.13647
+   ]
+  },
+  {
+   "name": null,
+   "m": 2129.0,
+   "at": [
+    107.38166,
+    47.91513
+   ]
+  },
+  {
+   "name": null,
+   "m": 2124.5,
+   "at": [
+    107.00177,
+    48.1304
+   ]
+  }
+ ],
+ "extent_km": [
+  107.5,
+  159.2
+ ],
+ "bounds": [
+  106.3564,
+  47.2903,
+  108.4848,
+  48.2572
+ ],
+ "neighbors": [
+  [
+   "mn-039",
+   "Khentii",
+   "mn"
+  ],
+  [
+   "mn-047",
+   "Töv",
+   "mn"
+  ]
+ ],
+ "sample": {
+  "name": "Tsetsee Gun",
+  "at": [
+   107.0028,
+   47.80825
+  ]
+ }
+}
