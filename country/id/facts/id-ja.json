@@ -1,0 +1,172 @@
+{
+ "code": "id-ja",
+ "name": "Jambi",
+ "wikidata": "Q2051",
+ "capital": [
+  "Jambi"
+ ],
+ "area_km2": 49081.1,
+ "population": 3724300,
+ "population_year": "2024",
+ "density_km2": 75.88,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Batang Hari",
+    "Bungo",
+    "Kerinci",
+    "Kota Jambi",
+    "Kota Sungai Penuh",
+    "Merangin",
+    "Muaro Jambi",
+    "Sarolangun",
+    "Tanjung Jabung Barat",
+    "Tanjung Jabung Timur",
+    "Tebo"
+   ]
+  ]
+ ],
+ "mean_m": 249.7,
+ "high": {
+  "m": 3770.0,
+  "at": [
+   101.26451,
+   -1.69757
+  ],
+  "name": "Mount Kerinci"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 22975.0,
+  "trails": 1027.9,
+  "tracks": 14123.4,
+  "streams": 14389.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 220,
+ "summits": [
+  {
+   "name": "Mount Kerinci",
+   "m": 3770.0,
+   "at": [
+    101.26451,
+    -1.69757
+   ]
+  },
+  {
+   "name": "Gunung Masurai",
+   "m": 2931.5,
+   "at": [
+    101.85794,
+    -2.50246
+   ]
+  },
+  {
+   "name": null,
+   "m": 2765.0,
+   "at": [
+    101.87579,
+    -2.49302
+   ]
+  },
+  {
+   "name": "Gunung Hulu Kemarau",
+   "m": 2660.0,
+   "at": [
+    101.43977,
+    -1.70151
+   ]
+  },
+  {
+   "name": "Gunung Patah Sembilan",
+   "m": 2614.0,
+   "at": [
+    101.13748,
+    -1.68607
+   ]
+  },
+  {
+   "name": null,
+   "m": 2603.5,
+   "at": [
+    101.12409,
+    -1.67818
+   ]
+  },
+  {
+   "name": "Gunung Terembun",
+   "m": 2591.0,
+   "at": [
+    101.21335,
+    -1.7221
+   ]
+  },
+  {
+   "name": "Gunung Raya",
+   "m": 2549.0,
+   "at": [
+    101.43016,
+    -2.22855
+   ]
+  },
+  {
+   "name": "Gunung Hulu Tebo Kanan",
+   "m": 2516.0,
+   "at": [
+    101.41866,
+    -1.73188
+   ]
+  },
+  {
+   "name": "Mount Sumbing",
+   "m": 2498.0,
+   "at": [
+    101.72954,
+    -2.41482
+   ]
+  }
+ ],
+ "extent_km": [
+  225.1,
+  374.6
+ ],
+ "bounds": [
+  101.1226,
+  -2.7704,
+  104.4894,
+  -0.7463
+ ],
+ "neighbors": [
+  [
+   "id-be",
+   "Bengkulu",
+   "id"
+  ],
+  [
+   "id-ri",
+   "Riau",
+   "id"
+  ],
+  [
+   "id-ss",
+   "South Sumatra",
+   "id"
+  ],
+  [
+   "id-sb",
+   "West Sumatra",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Gunung Masurai",
+  "at": [
+   101.85794,
+   -2.50246
+  ]
+ }
+}

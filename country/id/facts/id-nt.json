@@ -1,0 +1,178 @@
+{
+ "code": "id-nt",
+ "name": "East Nusa Tenggara",
+ "wikidata": "Q5061",
+ "capital": [
+  "Kupang"
+ ],
+ "area_km2": 46224.0,
+ "population": 5656000,
+ "population_year": "2024",
+ "density_km2": 122.36,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Alor",
+    "Belu",
+    "Ende",
+    "Flores Timur",
+    "Kota Kupang",
+    "Kupang",
+    "Lembata",
+    "Malaka",
+    "Manggarai",
+    "Manggarai Barat",
+    "Manggarai Timur",
+    "Nagekeo",
+    "Ngada",
+    "Rote Ndao",
+    "Sabu Raijua",
+    "Sikka",
+    "Sumba Barat",
+    "Sumba Barat Daya",
+    "Sumba Tengah",
+    "Sumba Timur",
+    "Timor Tengah Selatan",
+    "Timor Tengah Utara"
+   ]
+  ]
+ ],
+ "mean_m": 389.8,
+ "high": {
+  "m": 2404.0,
+  "at": [
+   124.22765,
+   -9.56055
+  ],
+  "name": "Mount Mutis"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 39199.8,
+  "trails": 1431.7,
+  "tracks": 6004.3,
+  "streams": 13911.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 2387,
+ "summits": [
+  {
+   "name": "Mount Mutis",
+   "m": 2404.0,
+   "at": [
+    124.22765,
+    -9.56055
+   ]
+  },
+  {
+   "name": "Poco Ngandonalu",
+   "m": 2352.0,
+   "at": [
+    120.44818,
+    -8.65188
+   ]
+  },
+  {
+   "name": "Poco Ranaka",
+   "m": 2281.0,
+   "at": [
+    120.53041,
+    -8.6366
+   ]
+  },
+  {
+   "name": null,
+   "m": 2265.5,
+   "at": [
+    124.21958,
+    -9.54988
+   ]
+  },
+  {
+   "name": null,
+   "m": 2259.0,
+   "at": [
+    124.23812,
+    -9.52635
+   ]
+  },
+  {
+   "name": "Poco Nimparnos",
+   "m": 2236.5,
+   "at": [
+    120.4947,
+    -8.64611
+   ]
+  },
+  {
+   "name": "Poco Namparnos",
+   "m": 2231.0,
+   "at": [
+    120.51856,
+    -8.63779
+   ]
+  },
+  {
+   "name": "Poco Gurung",
+   "m": 2213.0,
+   "at": [
+    120.48165,
+    -8.65239
+   ]
+  },
+  {
+   "name": null,
+   "m": 2206.5,
+   "at": [
+    120.54139,
+    -8.62931
+   ]
+  },
+  {
+   "name": "Keli Inerie",
+   "m": 2199.5,
+   "at": [
+    120.95441,
+    -8.8782
+   ]
+  }
+ ],
+ "extent_km": [
+  359.1,
+  688.1
+ ],
+ "bounds": [
+  118.9272,
+  -11.0078,
+  125.1926,
+  -7.7783
+ ],
+ "neighbors": [
+  [
+   "tl-bo",
+   "Bobonaro",
+   "tl"
+  ],
+  [
+   "tl-co",
+   "Cova Lima",
+   "tl"
+  ],
+  [
+   "tl-oe",
+   "Oecusse",
+   "tl"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Mutis",
+  "at": [
+   124.22765,
+   -9.56055
+  ]
+ }
+}

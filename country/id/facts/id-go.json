@@ -1,0 +1,156 @@
+{
+ "code": "id-go",
+ "name": "Gorontalo",
+ "wikidata": "Q5067",
+ "capital": [
+  "Gorontalo"
+ ],
+ "area_km2": 11991.8,
+ "population": 1227800,
+ "population_year": "2024",
+ "density_km2": 102.39,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Boalemo",
+    "Bone Bolango",
+    "Gorontalo",
+    "Gorontalo Utara",
+    "Kota Gorontalo",
+    "Pohuwato"
+   ]
+  ]
+ ],
+ "mean_m": 402.7,
+ "high": {
+  "m": 2208.5,
+  "at": [
+   121.81306,
+   0.9507
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 6152.6,
+  "trails": 183.2,
+  "tracks": 1275.9,
+  "streams": 2057.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 553,
+ "summits": [
+  {
+   "name": null,
+   "m": 2208.5,
+   "at": [
+    121.81306,
+    0.9507
+   ]
+  },
+  {
+   "name": null,
+   "m": 2201.5,
+   "at": [
+    121.77735,
+    0.93766
+   ]
+  },
+  {
+   "name": null,
+   "m": 2080.5,
+   "at": [
+    121.8213,
+    0.96169
+   ]
+  },
+  {
+   "name": "Huido Ileile",
+   "m": 2069.0,
+   "at": [
+    122.50794,
+    0.88685
+   ]
+  },
+  {
+   "name": null,
+   "m": 2038.5,
+   "at": [
+    121.74491,
+    0.92993
+   ]
+  },
+  {
+   "name": "Huidu Pentolo",
+   "m": 2014.5,
+   "at": [
+    122.07725,
+    0.90402
+   ]
+  },
+  {
+   "name": null,
+   "m": 1962.0,
+   "at": [
+    121.2198,
+    0.63882
+   ]
+  },
+  {
+   "name": null,
+   "m": 1935.5,
+   "at": [
+    123.35235,
+    0.66406
+   ]
+  },
+  {
+   "name": null,
+   "m": 1917.0,
+   "at": [
+    121.22804,
+    0.64586
+   ]
+  },
+  {
+   "name": null,
+   "m": 1915.5,
+   "at": [
+    122.49885,
+    0.87072
+   ]
+  }
+ ],
+ "extent_km": [
+  81.5,
+  266.7
+ ],
+ "bounds": [
+  121.156,
+  0.3062,
+  123.5519,
+  1.0395
+ ],
+ "neighbors": [
+  [
+   "id-st",
+   "Central Sulawesi",
+   "id"
+  ],
+  [
+   "id-sa",
+   "North Sulawesi",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Huido Ileile",
+  "at": [
+   122.50794,
+   0.88685
+  ]
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "code": "id-st",
+ "name": "Central Sulawesi",
+ "wikidata": "Q5065",
+ "capital": [
+  "Palu"
+ ],
+ "area_km2": 60447.6,
+ "population": 3121800,
+ "population_year": "2024",
+ "density_km2": 51.64,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Banggai",
+    "Banggai Kepulauan",
+    "Banggai Laut",
+    "Buol",
+    "Donggala",
+    "Kota Palu",
+    "Morowali",
+    "Morowali Utara",
+    "Parigi Moutong",
+    "Poso",
+    "Sigi",
+    "Tojo Una-Una",
+    "Toli-Toli"
+   ]
+  ]
+ ],
+ "mean_m": 627.9,
+ "high": {
+  "m": 2888.5,
+  "at": [
+   121.54286,
+   -1.29894
+  ],
+  "name": "Buyu Kondorung"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 17987.2,
+  "trails": 469.6,
+  "tracks": 6316.1,
+  "streams": 9584.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 1318,
+ "summits": [
+  {
+   "name": "Buyu Kondorung",
+   "m": 2888.5,
+   "at": [
+    121.54286,
+    -1.29894
+   ]
+  },
+  {
+   "name": "Fuyul Sojol",
+   "m": 2872.5,
+   "at": [
+    120.20511,
+    0.57737
+   ]
+  },
+  {
+   "name": "Buyu Katapasa",
+   "m": 2824.0,
+   "at": [
+    121.42631,
+    -1.24024
+   ]
+  },
+  {
+   "name": null,
+   "m": 2813.5,
+   "at": [
+    121.50407,
+    -1.28212
+   ]
+  },
+  {
+   "name": null,
+   "m": 2775.0,
+   "at": [
+    121.50527,
+    -1.31129
+   ]
+  },
+  {
+   "name": null,
+   "m": 2766.5,
+   "at": [
+    121.52827,
+    -1.30271
+   ]
+  },
+  {
+   "name": null,
+   "m": 2745.0,
+   "at": [
+    121.43609,
+    -1.26753
+   ]
+  },
+  {
+   "name": null,
+   "m": 2690.5,
+   "at": [
+    121.43352,
+    -1.27766
+   ]
+  },
+  {
+   "name": null,
+   "m": 2678.5,
+   "at": [
+    120.17678,
+    0.54785
+   ]
+  },
+  {
+   "name": null,
+   "m": 2677.5,
+   "at": [
+    121.43575,
+    -1.25414
+   ]
+  }
+ ],
+ "extent_km": [
+  517.6,
+  513.2
+ ],
+ "bounds": [
+  119.4224,
+  -3.2807,
+  124.0334,
+  1.374
+ ],
+ "neighbors": [
+  [
+   "id-go",
+   "Gorontalo",
+   "id"
+  ],
+  [
+   "id-sn",
+   "South Sulawesi",
+   "id"
+  ],
+  [
+   "id-sg",
+   "Southeast Sulawesi",
+   "id"
+  ],
+  [
+   "id-sr",
+   "West Sulawesi",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Buyu Kondorung",
+  "at": [
+   121.54286,
+   -1.29894
+  ]
+ }
+}

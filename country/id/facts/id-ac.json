@@ -1,0 +1,169 @@
+{
+ "code": "id-ac",
+ "name": "Aceh",
+ "wikidata": "Q1823",
+ "capital": [
+  "Banda Aceh"
+ ],
+ "area_km2": 56801.3,
+ "population": 5554800,
+ "population_year": "2024",
+ "density_km2": 97.79,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Aceh Barat",
+    "Aceh Barat Daya",
+    "Aceh Besar",
+    "Aceh Jaya",
+    "Aceh Selatan",
+    "Aceh Singkil",
+    "Aceh Tamiang",
+    "Aceh Tengah",
+    "Aceh Tenggara",
+    "Aceh Timur",
+    "Aceh Utara",
+    "Bener Meriah",
+    "Bireuen",
+    "Gayo Lues",
+    "Kota Banda Aceh",
+    "Kota Langsa",
+    "Kota Lhokseumawe",
+    "Kota Sabang",
+    "Kota Subulussalam",
+    "Nagan Raya",
+    "Pidie",
+    "Pidie Jaya",
+    "Simeulue"
+   ]
+  ]
+ ],
+ "mean_m": 626.2,
+ "high": {
+  "m": 3455.0,
+  "at": [
+   97.21896,
+   3.79754
+  ],
+  "name": "Puncak Tanpa Nama"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 34737.5,
+  "trails": 837.8,
+  "tracks": 6132.0,
+  "streams": 15700.6,
+  "rail": 32.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 1714,
+ "summits": [
+  {
+   "name": "Puncak Tanpa Nama",
+   "m": 3455.0,
+   "at": [
+    97.21896,
+    3.79754
+   ]
+  },
+  {
+   "name": null,
+   "m": 3397.0,
+   "at": [
+    97.17364,
+    3.75643
+   ]
+  },
+  {
+   "name": null,
+   "m": 3389.5,
+   "at": [
+    97.47336,
+    3.53989
+   ]
+  },
+  {
+   "name": "Bur Karang Putih",
+   "m": 3367.5,
+   "at": [
+    97.25518,
+    3.78949
+   ]
+  },
+  {
+   "name": "Gunung Karang Putih",
+   "m": 3309.5,
+   "at": [
+    97.24162,
+    3.77459
+   ]
+  },
+  {
+   "name": null,
+   "m": 3309.0,
+   "at": [
+    97.47886,
+    3.74735
+   ]
+  },
+  {
+   "name": "Gunung Kemiri",
+   "m": 3307.5,
+   "at": [
+    97.48332,
+    3.76226
+   ]
+  },
+  {
+   "name": null,
+   "m": 3253.5,
+   "at": [
+    97.48401,
+    3.53064
+   ]
+  },
+  {
+   "name": null,
+   "m": 3228.5,
+   "at": [
+    97.47148,
+    3.76637
+   ]
+  },
+  {
+   "name": "Mount Kemiri",
+   "m": 3224.5,
+   "at": [
+    97.48246,
+    3.77425
+   ]
+  }
+ ],
+ "extent_km": [
+  434.2,
+  363.7
+ ],
+ "bounds": [
+  95.011,
+  2.0029,
+  98.2863,
+  5.9072
+ ],
+ "neighbors": [
+  [
+   "id-su",
+   "North Sumatra",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Puncak Tanpa Nama",
+  "at": [
+   97.21896,
+   3.79754
+  ]
+ }
+}

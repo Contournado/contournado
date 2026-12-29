@@ -1,0 +1,151 @@
+{
+ "code": "id-ba",
+ "name": "Bali",
+ "wikidata": "Q3125978",
+ "capital": [
+  "Singaraja",
+  "Denpasar"
+ ],
+ "area_km2": 5570.5,
+ "population": 4362700,
+ "population_year": "2021",
+ "density_km2": 783.18,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Badung",
+    "Bangli",
+    "Buleleng",
+    "Gianyar",
+    "Jembrana",
+    "Karang Asem",
+    "Klungkung",
+    "Kota Denpasar",
+    "Tabanan"
+   ]
+  ]
+ ],
+ "mean_m": 446.2,
+ "high": {
+  "m": 3031.0,
+  "at": [
+   115.4985,
+   -8.34034
+  ],
+  "name": "Mount Agung",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 19990.2,
+  "trails": 2123.4,
+  "tracks": 2277.7,
+  "streams": 4606.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 319,
+ "summits": [
+  {
+   "name": "Mount Agung",
+   "m": 3031.0,
+   "at": [
+    115.4985,
+    -8.34034
+   ]
+  },
+  {
+   "name": "Gunung Batukaru",
+   "m": 2264.5,
+   "at": [
+    115.08822,
+    -8.3349
+   ]
+  },
+  {
+   "name": "Gunung Abang",
+   "m": 2140.0,
+   "at": [
+    115.42966,
+    -8.28021
+   ]
+  },
+  {
+   "name": "Gunung Pengelengan",
+   "m": 2093.5,
+   "at": [
+    115.18453,
+    -8.24657
+   ]
+  },
+  {
+   "name": "Gunung Sanghyang south peak",
+   "m": 2082.5,
+   "at": [
+    115.10316,
+    -8.31112
+   ]
+  },
+  {
+   "name": "Gunung Pohen",
+   "m": 2058.0,
+   "at": [
+    115.13801,
+    -8.29719
+   ]
+  },
+  {
+   "name": "Gunung Tapak",
+   "m": 1902.0,
+   "at": [
+    115.13852,
+    -8.27052
+   ]
+  },
+  {
+   "name": "Gunung Catur",
+   "m": 1859.0,
+   "at": [
+    115.20118,
+    -8.24351
+   ]
+  },
+  {
+   "name": "Gunung Lesung",
+   "m": 1851.5,
+   "at": [
+    115.10608,
+    -8.27987
+   ]
+  },
+  {
+   "name": "Gunung Adeng",
+   "m": 1823.5,
+   "at": [
+    115.13972,
+    -8.31843
+   ]
+  }
+ ],
+ "extent_km": [
+  87.6,
+  140.9
+ ],
+ "bounds": [
+  114.4315,
+  -8.8492,
+  115.7116,
+  -8.0616
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Mount Agung",
+  "at": [
+   115.4985,
+   -8.34034
+  ]
+ }
+}

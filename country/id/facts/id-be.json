@@ -1,0 +1,170 @@
+{
+ "code": "id-be",
+ "name": "Bengkulu",
+ "wikidata": "Q1890",
+ "capital": [
+  "Bengkulu"
+ ],
+ "area_km2": 21013.4,
+ "population": 2112200,
+ "population_year": "2024",
+ "density_km2": 100.52,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Bengkulu Selatan",
+    "Bengkulu Tengah",
+    "Bengkulu Utara",
+    "Kaur",
+    "Kepahiang",
+    "Kota Bengkulu",
+    "Lebong",
+    "Mukomuko",
+    "Rejang Lebong",
+    "Seluma"
+   ]
+  ]
+ ],
+ "mean_m": 468.2,
+ "high": {
+  "m": 2988.5,
+  "at": [
+   103.12428,
+   -4.02326
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 10601.1,
+  "trails": 214.8,
+  "tracks": 1724.0,
+  "streams": 7511.2,
+  "rail": 46.5
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 80,
+ "summits": [
+  {
+   "name": null,
+   "m": 2988.5,
+   "at": [
+    103.12428,
+    -4.02326
+   ]
+  },
+  {
+   "name": null,
+   "m": 2825.5,
+   "at": [
+    103.29045,
+    -4.25988
+   ]
+  },
+  {
+   "name": null,
+   "m": 2810.5,
+   "at": [
+    103.10489,
+    -4.02207
+   ]
+  },
+  {
+   "name": null,
+   "m": 2790.0,
+   "at": [
+    103.27878,
+    -4.25748
+   ]
+  },
+  {
+   "name": null,
+   "m": 2656.5,
+   "at": [
+    103.31037,
+    -4.27186
+   ]
+  },
+  {
+   "name": null,
+   "m": 2646.5,
+   "at": [
+    103.28307,
+    -4.27751
+   ]
+  },
+  {
+   "name": null,
+   "m": 2643.5,
+   "at": [
+    103.49576,
+    -4.36036
+   ]
+  },
+  {
+   "name": null,
+   "m": 2642.0,
+   "at": [
+    103.45954,
+    -4.32048
+   ]
+  },
+  {
+   "name": null,
+   "m": 2622.0,
+   "at": [
+    103.25114,
+    -4.29377
+   ]
+  },
+  {
+   "name": "Bukit Belirang",
+   "m": 2576.5,
+   "at": [
+    103.31981,
+    -4.2972
+   ]
+  }
+ ],
+ "extent_km": [
+  360.0,
+  349.4
+ ],
+ "bounds": [
+  100.6352,
+  -5.5142,
+  103.7813,
+  -2.2771
+ ],
+ "neighbors": [
+  [
+   "id-ja",
+   "Jambi",
+   "id"
+  ],
+  [
+   "id-la",
+   "Lampung",
+   "id"
+  ],
+  [
+   "id-ss",
+   "South Sumatra",
+   "id"
+  ],
+  [
+   "id-sb",
+   "West Sumatra",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   103.12428,
+   -4.02326
+  ]
+ }
+}

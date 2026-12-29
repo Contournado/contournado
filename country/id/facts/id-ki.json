@@ -1,0 +1,175 @@
+{
+ "code": "id-ki",
+ "name": "East Kalimantan",
+ "wikidata": "Q3899",
+ "capital": [
+  "Samarinda"
+ ],
+ "area_km2": 126539.5,
+ "population": 4045900,
+ "population_year": "2024",
+ "density_km2": 31.97,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Berau",
+    "Kota Balikpapan",
+    "Kota Bontang",
+    "Kota Samarinda",
+    "Kutai Barat",
+    "Kutai Kartanegara",
+    "Kutai Timur",
+    "Mahakam Hulu",
+    "Paser",
+    "Penajam Paser Utara"
+   ]
+  ]
+ ],
+ "mean_m": 238.5,
+ "high": {
+  "m": 2222.5,
+  "at": [
+   114.36673,
+   1.04407
+  ]
+ },
+ "low": {
+  "m": -142.5
+ },
+ "km": {
+  "roads": 28574.4,
+  "trails": 723.4,
+  "tracks": 6330.4,
+  "streams": 15206.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 61,
+ "summits": [
+  {
+   "name": null,
+   "m": 2222.5,
+   "at": [
+    114.36673,
+    1.04407
+   ]
+  },
+  {
+   "name": null,
+   "m": 2191.0,
+   "at": [
+    115.99563,
+    1.5258
+   ]
+  },
+  {
+   "name": null,
+   "m": 2157.5,
+   "at": [
+    114.36999,
+    1.07926
+   ]
+  },
+  {
+   "name": null,
+   "m": 2128.5,
+   "at": [
+    116.01966,
+    1.51825
+   ]
+  },
+  {
+   "name": null,
+   "m": 2113.0,
+   "at": [
+    114.40158,
+    1.0935
+   ]
+  },
+  {
+   "name": null,
+   "m": 2035.5,
+   "at": [
+    116.0061,
+    1.52443
+   ]
+  },
+  {
+   "name": null,
+   "m": 2015.5,
+   "at": [
+    114.36673,
+    1.06433
+   ]
+  },
+  {
+   "name": null,
+   "m": 2015.0,
+   "at": [
+    114.37943,
+    1.0276
+   ]
+  },
+  {
+   "name": null,
+   "m": 2001.5,
+   "at": [
+    114.54869,
+    1.24213
+   ]
+  },
+  {
+   "name": null,
+   "m": 1998.0,
+   "at": [
+    114.3518,
+    1.02845
+   ]
+  }
+ ],
+ "extent_km": [
+  559.1,
+  573.5
+ ],
+ "bounds": [
+  113.8359,
+  -2.4191,
+  118.9873,
+  2.6087
+ ],
+ "neighbors": [
+  [
+   "id-kt",
+   "Central Kalimantan",
+   "id"
+  ],
+  [
+   "id-ku",
+   "North Kalimantan",
+   "id"
+  ],
+  [
+   "id-ks",
+   "South Kalimantan",
+   "id"
+  ],
+  [
+   "id-kb",
+   "West Kalimantan",
+   "id"
+  ],
+  [
+   "my-13",
+   "Sarawak",
+   "my"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   114.36673,
+   1.04407
+  ]
+ }
+}

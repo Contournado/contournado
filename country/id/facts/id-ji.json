@@ -1,0 +1,185 @@
+{
+ "code": "id-ji",
+ "name": "East Java",
+ "wikidata": "Q3586",
+ "capital": [
+  "Surabaya"
+ ],
+ "area_km2": 47929.9,
+ "population": 41814500,
+ "population_year": "2024",
+ "density_km2": 872.41,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Bangkalan",
+    "Banyuwangi",
+    "Blitar",
+    "Bojonegoro",
+    "Bondowoso",
+    "Gresik",
+    "Jember",
+    "Jombang",
+    "Kediri",
+    "Kota Batu",
+    "Kota Blitar",
+    "Kota Kediri",
+    "Kota Madiun",
+    "Kota Malang",
+    "Kota Mojokerto",
+    "Kota Pasuruan",
+    "Kota Probolinggo",
+    "Kota Surabaya",
+    "Lamongan",
+    "Lumajang",
+    "Madiun",
+    "Magetan",
+    "Malang",
+    "Mojokerto",
+    "Nganjuk",
+    "Ngawi",
+    "Pacitan",
+    "Pamekasan",
+    "Pasuruan",
+    "Ponorogo",
+    "Probolinggo",
+    "Sampang",
+    "Sidoarjo",
+    "Situbondo",
+    "Sumenep",
+    "Trenggalek",
+    "Tuban",
+    "Tulungagung"
+   ]
+  ]
+ ],
+ "mean_m": 300.3,
+ "high": {
+  "m": 3676.0,
+  "at": [
+   112.92203,
+   -8.10758
+  ],
+  "name": "Semeru",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 152937.0,
+  "trails": 3316.5,
+  "tracks": 10216.2,
+  "streams": 28008.0,
+  "rail": 1387.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 1225,
+ "summits": [
+  {
+   "name": "Semeru",
+   "m": 3676.0,
+   "at": [
+    112.92203,
+    -8.10758
+   ]
+  },
+  {
+   "name": "Gunung Arjuno",
+   "m": 3327.5,
+   "at": [
+    112.59021,
+    -7.76534
+   ]
+  },
+  {
+   "name": null,
+   "m": 3266.5,
+   "at": [
+    114.05482,
+    -8.12814
+   ]
+  },
+  {
+   "name": null,
+   "m": 3251.0,
+   "at": [
+    111.19443,
+    -7.62737
+   ]
+  },
+  {
+   "name": "Puncak Raung Via Sumberwringin",
+   "m": 3188.5,
+   "at": [
+    114.06152,
+    -8.11115
+   ]
+  },
+  {
+   "name": "Arjuno-Welirang",
+   "m": 3142.0,
+   "at": [
+    112.57442,
+    -7.73387
+   ]
+  },
+  {
+   "name": "Gunung Kembar Dua",
+   "m": 3114.5,
+   "at": [
+    112.58128,
+    -7.75037
+   ]
+  },
+  {
+   "name": "Puncak Argopuro",
+   "m": 3079.0,
+   "at": [
+    113.56645,
+    -7.96429
+   ]
+  },
+  {
+   "name": "Gunung Kelopo",
+   "m": 3034.0,
+   "at": [
+    112.92134,
+    -8.07801
+   ]
+  },
+  {
+   "name": "Gunung Jambangan",
+   "m": 3007.5,
+   "at": [
+    112.90332,
+    -8.07478
+   ]
+  }
+ ],
+ "extent_km": [
+  415.6,
+  593.8
+ ],
+ "bounds": [
+  110.8972,
+  -8.7808,
+  116.2703,
+  -5.0432
+ ],
+ "neighbors": [
+  [
+   "id-jt",
+   "Central Java",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Semeru",
+  "at": [
+   112.92203,
+   -8.10758
+  ]
+ }
+}

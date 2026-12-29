@@ -1,0 +1,146 @@
+{
+ "code": "id-bb",
+ "name": "Bangka-Belitung Islands",
+ "wikidata": "Q1866",
+ "capital": [
+  "Pangkal Pinang"
+ ],
+ "area_km2": 17280.7,
+ "population": 1531500,
+ "population_year": "2024",
+ "density_km2": 88.62,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Bangka",
+    "Bangka Barat",
+    "Bangka Selatan",
+    "Bangka Tengah",
+    "Belitung",
+    "Belitung Timur",
+    "Kota Pangkal Pinang"
+   ]
+  ]
+ ],
+ "mean_m": 29.5,
+ "high": {
+  "m": 995.5,
+  "at": [
+   108.90326,
+   -1.60337
+  ]
+ },
+ "low": {
+  "m": -6.5
+ },
+ "km": {
+  "roads": 10424.4,
+  "trails": 68.4,
+  "tracks": 2687.6,
+  "streams": 849.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 50,
+ "summits": [
+  {
+   "name": null,
+   "m": 995.5,
+   "at": [
+    108.90326,
+    -1.60337
+   ]
+  },
+  {
+   "name": null,
+   "m": 842.0,
+   "at": [
+    108.9194,
+    -1.59616
+   ]
+  },
+  {
+   "name": null,
+   "m": 804.0,
+   "at": [
+    108.92369,
+    -1.57745
+   ]
+  },
+  {
+   "name": "Gunung Maras",
+   "m": 694.0,
+   "at": [
+    105.84907,
+    -1.86434
+   ]
+  },
+  {
+   "name": null,
+   "m": 687.5,
+   "at": [
+    105.8398,
+    -1.85782
+   ]
+  },
+  {
+   "name": "Bukit Bebuluh",
+   "m": 660.0,
+   "at": [
+    106.55648,
+    -2.61032
+   ]
+  },
+  {
+   "name": null,
+   "m": 546.0,
+   "at": [
+    108.87271,
+    -1.65433
+   ]
+  },
+  {
+   "name": null,
+   "m": 499.0,
+   "at": [
+    107.87313,
+    -2.78591
+   ]
+  },
+  {
+   "name": null,
+   "m": 497.5,
+   "at": [
+    109.2368,
+    -1.23235
+   ]
+  },
+  {
+   "name": "Gunung Tajem",
+   "m": 492.0,
+   "at": [
+    107.85888,
+    -2.77511
+   ]
+  }
+ ],
+ "extent_km": [
+  236.0,
+  462.9
+ ],
+ "bounds": [
+  105.1097,
+  -3.3043,
+  109.271,
+  -1.182
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Gunung Maras",
+  "at": [
+   105.84907,
+   -1.86434
+  ]
+ }
+}

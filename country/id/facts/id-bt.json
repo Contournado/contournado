@@ -1,0 +1,158 @@
+{
+ "code": "id-bt",
+ "name": "Banten",
+ "wikidata": "Q3540",
+ "capital": [
+  "Serang"
+ ],
+ "area_km2": 9345.2,
+ "population": 12431400,
+ "population_year": "2024",
+ "density_km2": 1330.25,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Kota Cilegon",
+    "Kota Serang",
+    "Kota Tangerang",
+    "Kota Tangerang Selatan",
+    "Lebak",
+    "Pandeglang",
+    "Serang",
+    "Tangerang"
+   ]
+  ]
+ ],
+ "mean_m": 162.1,
+ "high": {
+  "m": 1914.5,
+  "at": [
+   106.44885,
+   -6.71805
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 30782.2,
+  "trails": 1030.6,
+  "tracks": 1190.3,
+  "streams": 2864.2,
+  "rail": 209.5
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 183,
+ "summits": [
+  {
+   "name": null,
+   "m": 1914.5,
+   "at": [
+    106.44885,
+    -6.71805
+   ]
+  },
+  {
+   "name": null,
+   "m": 1911.0,
+   "at": [
+    106.44336,
+    -6.72624
+   ]
+  },
+  {
+   "name": "Mount Karang",
+   "m": 1777.0,
+   "at": [
+    106.04922,
+    -6.26846
+   ]
+  },
+  {
+   "name": null,
+   "m": 1755.5,
+   "at": [
+    106.52627,
+    -6.76783
+   ]
+  },
+  {
+   "name": null,
+   "m": 1729.5,
+   "at": [
+    106.45829,
+    -6.7334
+   ]
+  },
+  {
+   "name": null,
+   "m": 1541.5,
+   "at": [
+    106.40422,
+    -6.69828
+   ]
+  },
+  {
+   "name": null,
+   "m": 1503.0,
+   "at": [
+    106.48782,
+    -6.75249
+   ]
+  },
+  {
+   "name": null,
+   "m": 1481.0,
+   "at": [
+    106.40971,
+    -6.67202
+   ]
+  },
+  {
+   "name": null,
+   "m": 1457.5,
+   "at": [
+    106.41091,
+    -6.73033
+   ]
+  },
+  {
+   "name": null,
+   "m": 1433.5,
+   "at": [
+    106.50035,
+    -6.753
+   ]
+  }
+ ],
+ "extent_km": [
+  136.7,
+  185.9
+ ],
+ "bounds": [
+  105.0996,
+  -7.0367,
+  106.78,
+  -5.8078
+ ],
+ "neighbors": [
+  [
+   "id-jk",
+   "Jakarta Special Capital Region",
+   "id"
+  ],
+  [
+   "id-jb",
+   "West Java",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Karang",
+  "at": [
+   106.04922,
+   -6.26846
+  ]
+ }
+}

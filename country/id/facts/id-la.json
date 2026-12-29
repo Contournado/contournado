@@ -1,0 +1,165 @@
+{
+ "code": "id-la",
+ "name": "Lampung",
+ "wikidata": "Q2110",
+ "capital": [
+  "Bandar Lampung"
+ ],
+ "area_km2": 33575.6,
+ "population": 9419600,
+ "population_year": "2024",
+ "density_km2": 280.55,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Kota Bandar Lampung",
+    "Kota Metro",
+    "Lampung Barat",
+    "Lampung Selatan",
+    "Lampung Tengah",
+    "Lampung Timur",
+    "Lampung Utara",
+    "Mesuji",
+    "Pesawaran",
+    "Pesisir Barat",
+    "Pringsewu",
+    "Tanggamus",
+    "Tulang Bawang Barat",
+    "Tulangbawang",
+    "Way Kanan"
+   ]
+  ]
+ ],
+ "mean_m": 186.5,
+ "high": {
+  "m": 2223.0,
+  "at": [
+   104.14636,
+   -4.92344
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 44722.3,
+  "trails": 477.1,
+  "tracks": 3903.2,
+  "streams": 4831.6,
+  "rail": 274.2
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 35,
+ "summits": [
+  {
+   "name": null,
+   "m": 2223.0,
+   "at": [
+    104.14636,
+    -4.92344
+   ]
+  },
+  {
+   "name": null,
+   "m": 2112.0,
+   "at": [
+    104.57637,
+    -5.00912
+   ]
+  },
+  {
+   "name": null,
+   "m": 2098.0,
+   "at": [
+    104.6749,
+    -5.42709
+   ]
+  },
+  {
+   "name": null,
+   "m": 1961.0,
+   "at": [
+    103.85951,
+    -4.97612
+   ]
+  },
+  {
+   "name": "Gunung Seminung",
+   "m": 1830.5,
+   "at": [
+    103.96319,
+    -4.91233
+   ]
+  },
+  {
+   "name": null,
+   "m": 1794.0,
+   "at": [
+    104.33621,
+    -4.87076
+   ]
+  },
+  {
+   "name": null,
+   "m": 1767.5,
+   "at": [
+    104.56418,
+    -5.26678
+   ]
+  },
+  {
+   "name": null,
+   "m": 1750.5,
+   "at": [
+    104.21931,
+    -4.86067
+   ]
+  },
+  {
+   "name": null,
+   "m": 1740.5,
+   "at": [
+    104.5901,
+    -4.98125
+   ]
+  },
+  {
+   "name": null,
+   "m": 1725.0,
+   "at": [
+    104.31664,
+    -5.10761
+   ]
+  }
+ ],
+ "extent_km": [
+  271.7,
+  257.7
+ ],
+ "bounds": [
+  103.5928,
+  -6.1678,
+  105.9164,
+  -3.7245
+ ],
+ "neighbors": [
+  [
+   "id-be",
+   "Bengkulu",
+   "id"
+  ],
+  [
+   "id-ss",
+   "South Sumatra",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   104.57637,
+   -5.00912
+  ]
+ }
+}

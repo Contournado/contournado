@@ -1,0 +1,170 @@
+{
+ "code": "id-kt",
+ "name": "Central Kalimantan",
+ "wikidata": "Q3891",
+ "capital": [
+  "Palangka Raya"
+ ],
+ "area_km2": 153509.0,
+ "population": 2809700,
+ "population_year": "2024",
+ "density_km2": 18.3,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Barito Selatan",
+    "Barito Timur",
+    "Barito Utara",
+    "Gunung Mas",
+    "Kapuas",
+    "Katingan",
+    "Kota Palangka Raya",
+    "Kotawaringin Barat",
+    "Kotawaringin Timur",
+    "Lamandau",
+    "Murung Raya",
+    "Pulang Pisau",
+    "Seruyan",
+    "Sukamara"
+   ]
+  ]
+ ],
+ "mean_m": 133.2,
+ "high": {
+  "m": 2307.5,
+  "at": [
+   112.68874,
+   -0.65959
+  ],
+  "name": "Bukit Raya"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 25395.6,
+  "trails": 1700.2,
+  "tracks": 7435.4,
+  "streams": 17551.9,
+  "rail": 1.4
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 25,
+ "summits": [
+  {
+   "name": "Bukit Raya",
+   "m": 2307.5,
+   "at": [
+    112.68874,
+    -0.65959
+   ]
+  },
+  {
+   "name": null,
+   "m": 2151.0,
+   "at": [
+    112.70265,
+    -0.63762
+   ]
+  },
+  {
+   "name": null,
+   "m": 1898.5,
+   "at": [
+    114.13018,
+    0.44606
+   ]
+  },
+  {
+   "name": null,
+   "m": 1890.0,
+   "at": [
+    112.69269,
+    -0.67968
+   ]
+  },
+  {
+   "name": null,
+   "m": 1880.0,
+   "at": [
+    114.31403,
+    0.53566
+   ]
+  },
+  {
+   "name": null,
+   "m": 1862.5,
+   "at": [
+    114.10821,
+    0.41241
+   ]
+  },
+  {
+   "name": null,
+   "m": 1853.0,
+   "at": [
+    114.0998,
+    0.39902
+   ]
+  },
+  {
+   "name": null,
+   "m": 1830.5,
+   "at": [
+    114.14752,
+    0.44228
+   ]
+  },
+  {
+   "name": null,
+   "m": 1797.5,
+   "at": [
+    112.73423,
+    -0.63059
+   ]
+  },
+  {
+   "name": null,
+   "m": 1790.0,
+   "at": [
+    114.16245,
+    0.44589
+   ]
+  }
+ ],
+ "extent_km": [
+  482.6,
+  569.5
+ ],
+ "bounds": [
+  110.7314,
+  -3.5441,
+  115.8487,
+  0.7954
+ ],
+ "neighbors": [
+  [
+   "id-ki",
+   "East Kalimantan",
+   "id"
+  ],
+  [
+   "id-ks",
+   "South Kalimantan",
+   "id"
+  ],
+  [
+   "id-kb",
+   "West Kalimantan",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   114.13018,
+   0.44606
+  ]
+ }
+}

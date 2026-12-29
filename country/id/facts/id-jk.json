@@ -1,0 +1,155 @@
+{
+ "code": "id-jk",
+ "name": "Jakarta Special Capital Region",
+ "wikidata": "Q3630",
+ "capital": [
+  "Jakarta"
+ ],
+ "area_km2": 648.3,
+ "population": 11135191,
+ "population_year": "2024",
+ "density_km2": 17175.11,
+ "subdivisions": [
+  [
+   "regency, city",
+   [
+    "Kota Jakarta Barat",
+    "Kota Jakarta Pusat",
+    "Kota Jakarta Selatan",
+    "Kota Jakarta Timur",
+    "Kota Jakarta Utara"
+   ]
+  ]
+ ],
+ "mean_m": 18.4,
+ "high": {
+  "m": 92.0,
+  "at": [
+   106.90221,
+   -6.37015
+  ]
+ },
+ "low": {
+  "m": -3.5
+ },
+ "km": {
+  "roads": 12416.3,
+  "trails": 424.8,
+  "tracks": 35.2,
+  "streams": 719.2,
+  "rail": 371.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 92.0,
+   "at": [
+    106.90221,
+    -6.37015
+   ]
+  },
+  {
+   "name": null,
+   "m": 80.0,
+   "at": [
+    106.79595,
+    -6.36179
+   ]
+  },
+  {
+   "name": null,
+   "m": 79.0,
+   "at": [
+    106.82736,
+    -6.35138
+   ]
+  },
+  {
+   "name": null,
+   "m": 77.5,
+   "at": [
+    106.88762,
+    -6.35513
+   ]
+  },
+  {
+   "name": null,
+   "m": 75.5,
+   "at": [
+    106.86084,
+    -6.35411
+   ]
+  },
+  {
+   "name": null,
+   "m": 75.0,
+   "at": [
+    106.91491,
+    -6.33415
+   ]
+  },
+  {
+   "name": null,
+   "m": 71.5,
+   "at": [
+    106.91045,
+    -6.32118
+   ]
+  },
+  {
+   "name": null,
+   "m": 69.0,
+   "at": [
+    106.80282,
+    -6.34029
+   ]
+  },
+  {
+   "name": null,
+   "m": 68.0,
+   "at": [
+    106.81741,
+    -6.30873
+   ]
+  },
+  {
+   "name": null,
+   "m": 68.0,
+   "at": [
+    106.84436,
+    -6.335
+   ]
+  }
+ ],
+ "extent_km": [
+  33.2,
+  31.9
+ ],
+ "bounds": [
+  106.6856,
+  -6.3726,
+  106.974,
+  -6.0742
+ ],
+ "neighbors": [
+  [
+   "id-bt",
+   "Banten",
+   "id"
+  ],
+  [
+   "id-jb",
+   "West Java",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": "Jakarta",
+  "at": [
+   106.82694,
+   -6.17528
+  ]
+ }
+}
