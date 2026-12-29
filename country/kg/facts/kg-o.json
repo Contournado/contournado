@@ -1,0 +1,183 @@
+{
+ "code": "kg-o",
+ "name": "Osh Region",
+ "wikidata": "Q231987",
+ "capital": [
+  "Osh"
+ ],
+ "area_km2": 28725.0,
+ "population": 1514900,
+ "population_year": "2025",
+ "density_km2": 52.74,
+ "subdivisions": [
+  [
+   "Raions",
+   [
+    "Alay",
+    "Aravan",
+    "Chong-Alay",
+    "Kara-Kulja",
+    "Kara-Suu",
+    "Nookat",
+    "Uzgen"
+   ]
+  ]
+ ],
+ "mean_m": 2815.0,
+ "high": {
+  "m": 7124.5,
+  "at": [
+   72.87927,
+   39.3471
+  ],
+  "name": "Lenin Peak"
+ },
+ "low": {
+  "m": 551.5
+ },
+ "km": {
+  "roads": 9454.4,
+  "trails": 2628.6,
+  "tracks": 3674.9,
+  "streams": 9438.6,
+  "rail": 32.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 151,
+ "summits": [
+  {
+   "name": "Lenin Peak",
+   "m": 7124.5,
+   "at": [
+    72.87927,
+    39.3471
+   ]
+  },
+  {
+   "name": null,
+   "m": 6742.0,
+   "at": [
+    72.89386,
+    39.36025
+   ]
+  },
+  {
+   "name": null,
+   "m": 6696.5,
+   "at": [
+    72.78485,
+    39.3467
+   ]
+  },
+  {
+   "name": "Unity Peak",
+   "m": 6611.0,
+   "at": [
+    72.95789,
+    39.34684
+   ]
+  },
+  {
+   "name": "Korumdu Mountain",
+   "m": 6597.0,
+   "at": [
+    73.56574,
+    39.456
+   ]
+  },
+  {
+   "name": "Korumdu West North",
+   "m": 6532.5,
+   "at": [
+    73.54308,
+    39.46223
+   ]
+  },
+  {
+   "name": null,
+   "m": 6483.5,
+   "at": [
+    73.06809,
+    39.36436
+   ]
+  },
+  {
+   "name": null,
+   "m": 6477.0,
+   "at": [
+    73.05419,
+    39.35852
+   ]
+  },
+  {
+   "name": null,
+   "m": 6345.5,
+   "at": [
+    73.60042,
+    39.46011
+   ]
+  },
+  {
+   "name": null,
+   "m": 6330.5,
+   "at": [
+    73.65363,
+    39.46952
+   ]
+  }
+ ],
+ "extent_km": [
+  218.2,
+  289.6
+ ],
+ "bounds": [
+  71.5072,
+  39.1728,
+  74.9106,
+  41.1349
+ ],
+ "neighbors": [
+  [
+   "kg-b",
+   "Batken Region",
+   "kg"
+  ],
+  [
+   "kg-j",
+   "Jalal-Abad Region",
+   "kg"
+  ],
+  [
+   "kg-n",
+   "Naryn Region",
+   "kg"
+  ],
+  [
+   "uz-an",
+   "Andijan Region",
+   "uz"
+  ],
+  [
+   "tj-ra",
+   "Districts of Republican Subordination",
+   "tj"
+  ],
+  [
+   "uz-fa",
+   "Fergana Region",
+   "uz"
+  ],
+  [
+   "tj-gb",
+   "Gorno-Badakhshan Autonomous Region",
+   "tj"
+  ]
+ ],
+ "sample": {
+  "name": "Lenin Peak",
+  "at": [
+   72.87927,
+   39.3471
+  ]
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "code": "kg-t",
+ "name": "Talas Region",
+ "wikidata": "Q109838",
+ "capital": [
+  "Talas"
+ ],
+ "area_km2": 11446.9,
+ "population": 280500,
+ "population_year": "2025",
+ "density_km2": 24.5,
+ "subdivisions": [
+  [
+   "Raions",
+   [
+    "Bakay-Ata",
+    "Kara-Buura",
+    "Manas",
+    "Talas"
+   ]
+  ]
+ ],
+ "mean_m": 2228.0,
+ "high": {
+  "m": 4487.5,
+  "at": [
+   71.02721,
+   42.30898
+  ],
+  "name": "Manas"
+ },
+ "low": {
+  "m": 690.0
+ },
+ "km": {
+  "roads": 2880.3,
+  "trails": 66.0,
+  "tracks": 497.0,
+  "streams": 1890.3,
+  "rail": 32.1
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": "Manas",
+   "m": 4487.5,
+   "at": [
+    71.02721,
+    42.30898
+   ]
+  },
+  {
+   "name": null,
+   "m": 4456.0,
+   "at": [
+    71.02189,
+    42.32206
+   ]
+  },
+  {
+   "name": "Bakayir-Choku",
+   "m": 4448.0,
+   "at": [
+    71.27149,
+    42.26822
+   ]
+  },
+  {
+   "name": null,
+   "m": 4363.5,
+   "at": [
+    71.25072,
+    42.25729
+   ]
+  },
+  {
+   "name": null,
+   "m": 4346.0,
+   "at": [
+    72.62452,
+    42.2921
+   ]
+  },
+  {
+   "name": null,
+   "m": 4345.0,
+   "at": [
+    71.08026,
+    42.31723
+   ]
+  },
+  {
+   "name": null,
+   "m": 4343.0,
+   "at": [
+    71.25072,
+    42.21103
+   ]
+  },
+  {
+   "name": null,
+   "m": 4306.0,
+   "at": [
+    73.54617,
+    42.42821
+   ]
+  },
+  {
+   "name": null,
+   "m": 4291.5,
+   "at": [
+    71.29998,
+    42.23849
+   ]
+  },
+  {
+   "name": null,
+   "m": 4287.5,
+   "at": [
+    71.26342,
+    42.23989
+   ]
+  }
+ ],
+ "extent_km": [
+  86.3,
+  230.1
+ ],
+ "bounds": [
+  70.8652,
+  42.0563,
+  73.6661,
+  42.8328
+ ],
+ "neighbors": [
+  [
+   "kg-c",
+   "Chuy Region",
+   "kg"
+  ],
+  [
+   "kg-j",
+   "Jalal-Abad Region",
+   "kg"
+  ],
+  [
+   "kz-zha",
+   "Jambyl Region",
+   "kz"
+  ],
+  [
+   "kz-yuz",
+   "South Kazakhstan Region",
+   "kz"
+  ],
+  [
+   "uz-to",
+   "Tashkent Region",
+   "uz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   72.62452,
+   42.2921
+  ]
+ }
+}

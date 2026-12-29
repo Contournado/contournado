@@ -1,0 +1,180 @@
+{
+ "code": "kg-c",
+ "name": "Chuy Region",
+ "wikidata": "Q486370",
+ "capital": [
+  "Bishkek"
+ ],
+ "area_km2": 20190.6,
+ "population": 1102100,
+ "population_year": "2025",
+ "density_km2": 54.58,
+ "subdivisions": [
+  [
+   "Raions",
+   [
+    "Alamudun",
+    "Chuy",
+    "City of Tomok",
+    "Jayyl",
+    "Kemin",
+    "Moskva",
+    "Panfilov",
+    "Sokuluk",
+    "Ysyk-Ata"
+   ]
+  ]
+ ],
+ "mean_m": 2149.3,
+ "high": {
+  "m": 4872.5,
+  "at": [
+   74.57013,
+   42.52012
+  ],
+  "name": "Semionova Tien-Shanskogo"
+ },
+ "low": {
+  "m": 532.0
+ },
+ "km": {
+  "roads": 11990.1,
+  "trails": 1528.0,
+  "tracks": 3879.4,
+  "streams": 7430.0,
+  "rail": 220.1
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 219,
+ "summits": [
+  {
+   "name": "Semionova Tien-Shanskogo",
+   "m": 4872.5,
+   "at": [
+    74.57013,
+    42.52012
+   ]
+  },
+  {
+   "name": "Pastukhova",
+   "m": 4846.5,
+   "at": [
+    74.71484,
+    42.48077
+   ]
+  },
+  {
+   "name": "Korona 4-ya",
+   "m": 4833.5,
+   "at": [
+    74.5667,
+    42.50722
+   ]
+  },
+  {
+   "name": "pik Lermontova",
+   "m": 4821.5,
+   "at": [
+    74.57957,
+    42.50684
+   ]
+  },
+  {
+   "name": null,
+   "m": 4741.5,
+   "at": [
+    74.72222,
+    42.46709
+   ]
+  },
+  {
+   "name": "Choktal",
+   "m": 4734.0,
+   "at": [
+    76.68981,
+    42.77605
+   ]
+  },
+  {
+   "name": null,
+   "m": 4680.5,
+   "at": [
+    74.73166,
+    42.4833
+   ]
+  },
+  {
+   "name": "Angela Davis peak",
+   "m": 4668.0,
+   "at": [
+    74.7502,
+    42.51531
+   ]
+  },
+  {
+   "name": "Zapadnaya Usechyonka",
+   "m": 4651.0,
+   "at": [
+    74.69218,
+    42.49785
+   ]
+  },
+  {
+   "name": "Turdakuna Usubalieva",
+   "m": 4636.0,
+   "at": [
+    74.74196,
+    42.52974
+   ]
+  }
+ ],
+ "extent_km": [
+  159.5,
+  341.9
+ ],
+ "bounds": [
+  73.0576,
+  41.8322,
+  77.2269,
+  43.2668
+ ],
+ "neighbors": [
+  [
+   "kg-y",
+   "Issyk-Kul Region",
+   "kg"
+  ],
+  [
+   "kg-j",
+   "Jalal-Abad Region",
+   "kg"
+  ],
+  [
+   "kg-n",
+   "Naryn Region",
+   "kg"
+  ],
+  [
+   "kg-t",
+   "Talas Region",
+   "kg"
+  ],
+  [
+   "kz-alm",
+   "Almaty Region",
+   "kz"
+  ],
+  [
+   "kz-zha",
+   "Jambyl Region",
+   "kz"
+  ]
+ ],
+ "sample": {
+  "name": "Semionova Tien-Shanskogo",
+  "at": [
+   74.57013,
+   42.52012
+  ]
+ }
+}

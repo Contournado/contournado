@@ -1,0 +1,182 @@
+{
+ "code": "kg-j",
+ "name": "Jalal-Abad Region",
+ "wikidata": "Q487640",
+ "capital": [
+  "Manas"
+ ],
+ "area_km2": 29683.8,
+ "population": 1358500,
+ "population_year": "2025",
+ "density_km2": 45.77,
+ "subdivisions": [
+  [
+   "Raions",
+   [
+    "Aksy",
+    "Ala-Buka",
+    "Bazar-Korgon",
+    "Chatkal",
+    "Nooken",
+    "Suzak",
+    "Toktogul"
+   ]
+  ]
+ ],
+ "mean_m": 2030.3,
+ "high": {
+  "m": 4466.0,
+  "at": [
+   71.67678,
+   41.88841
+  ]
+ },
+ "low": {
+  "m": 465.0
+ },
+ "km": {
+  "roads": 9047.3,
+  "trails": 1063.7,
+  "tracks": 2352.1,
+  "streams": 5060.2,
+  "rail": 41.5
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 20,
+ "summits": [
+  {
+   "name": null,
+   "m": 4466.0,
+   "at": [
+    71.67678,
+    41.88841
+   ]
+  },
+  {
+   "name": null,
+   "m": 4414.5,
+   "at": [
+    71.79471,
+    41.96479
+   ]
+  },
+  {
+   "name": null,
+   "m": 4406.0,
+   "at": [
+    72.91205,
+    41.41151
+   ]
+  },
+  {
+   "name": null,
+   "m": 4377.0,
+   "at": [
+    71.6385,
+    41.86962
+   ]
+  },
+  {
+   "name": null,
+   "m": 4351.5,
+   "at": [
+    71.25072,
+    42.18203
+   ]
+  },
+  {
+   "name": null,
+   "m": 4346.0,
+   "at": [
+    71.91264,
+    42.01977
+   ]
+  },
+  {
+   "name": null,
+   "m": 4316.0,
+   "at": [
+    71.85033,
+    41.98048
+   ]
+  },
+  {
+   "name": null,
+   "m": 4315.0,
+   "at": [
+    71.60966,
+    41.85044
+   ]
+  },
+  {
+   "name": null,
+   "m": 4314.5,
+   "at": [
+    71.61035,
+    41.79479
+   ]
+  },
+  {
+   "name": null,
+   "m": 4311.0,
+   "at": [
+    71.76759,
+    41.95776
+   ]
+  }
+ ],
+ "extent_km": [
+  157.9,
+  314.7
+ ],
+ "bounds": [
+  70.1693,
+  40.8004,
+  73.9441,
+  42.2201
+ ],
+ "neighbors": [
+  [
+   "kg-c",
+   "Chuy Region",
+   "kg"
+  ],
+  [
+   "kg-n",
+   "Naryn Region",
+   "kg"
+  ],
+  [
+   "kg-o",
+   "Osh Region",
+   "kg"
+  ],
+  [
+   "kg-t",
+   "Talas Region",
+   "kg"
+  ],
+  [
+   "uz-an",
+   "Andijan Region",
+   "uz"
+  ],
+  [
+   "uz-ng",
+   "Namangan Region",
+   "uz"
+  ],
+  [
+   "uz-to",
+   "Tashkent Region",
+   "uz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   71.67678,
+   41.88841
+  ]
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "code": "kg-b",
+ "name": "Batken Region",
+ "wikidata": "Q487631",
+ "capital": [
+  "Batken"
+ ],
+ "area_km2": 17302.6,
+ "population": 594700,
+ "population_year": "2025",
+ "density_km2": 34.37,
+ "subdivisions": [
+  [
+   "Raions",
+   [
+    "Batken",
+    "Kadamjay",
+    "Leilek"
+   ]
+  ]
+ ],
+ "mean_m": 2405.9,
+ "high": {
+  "m": 5637.5,
+  "at": [
+   70.71839,
+   39.6191
+  ],
+  "name": "Skalistiy"
+ },
+ "low": {
+  "m": 362.0
+ },
+ "km": {
+  "roads": 5510.1,
+  "trails": 1584.8,
+  "tracks": 1584.2,
+  "streams": 4551.8,
+  "rail": 4.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 141,
+ "summits": [
+  {
+   "name": "Skalistiy",
+   "m": 5637.5,
+   "at": [
+    70.71839,
+    39.6191
+   ]
+  },
+  {
+   "name": null,
+   "m": 5500.0,
+   "at": [
+    71.08541,
+    39.49894
+   ]
+  },
+  {
+   "name": "Minteke",
+   "m": 5451.5,
+   "at": [
+    70.46399,
+    39.58379
+   ]
+  },
+  {
+   "name": "Boec",
+   "m": 5388.0,
+   "at": [
+    70.70174,
+    39.647
+   ]
+  },
+  {
+   "name": null,
+   "m": 5351.0,
+   "at": [
+    70.22109,
+    39.56646
+   ]
+  },
+  {
+   "name": "Aylama",
+   "m": 5319.0,
+   "at": [
+    71.48486,
+    39.71689
+   ]
+  },
+  {
+   "name": null,
+   "m": 5307.0,
+   "at": [
+    70.43464,
+    39.59781
+   ]
+  },
+  {
+   "name": null,
+   "m": 5288.0,
+   "at": [
+    70.51789,
+    39.6072
+   ]
+  },
+  {
+   "name": "Varshava",
+   "m": 5287.5,
+   "at": [
+    70.53386,
+    39.62294
+   ]
+  },
+  {
+   "name": null,
+   "m": 5273.5,
+   "at": [
+    70.06814,
+    39.56421
+   ]
+  }
+ ],
+ "extent_km": [
+  107.1,
+  281.3
+ ],
+ "bounds": [
+  69.265,
+  39.3817,
+  72.5566,
+  40.3451
+ ],
+ "neighbors": [
+  [
+   "kg-o",
+   "Osh Region",
+   "kg"
+  ],
+  [
+   "tj-ra",
+   "Districts of Republican Subordination",
+   "tj"
+  ],
+  [
+   "uz-fa",
+   "Fergana Region",
+   "uz"
+  ],
+  [
+   "tj-su",
+   "Sughd Region",
+   "tj"
+  ]
+ ],
+ "sample": {
+  "name": "Skalistiy",
+  "at": [
+   70.71839,
+   39.6191
+  ]
+ }
+}

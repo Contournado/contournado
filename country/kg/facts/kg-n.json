@@ -1,0 +1,167 @@
+{
+ "code": "kg-n",
+ "name": "Naryn Region",
+ "wikidata": "Q486375",
+ "capital": [
+  "Naryn"
+ ],
+ "area_km2": 49256.0,
+ "population": 314900,
+ "population_year": "2025",
+ "density_km2": 6.39,
+ "subdivisions": [
+  [
+   "Raions",
+   [
+    "Ak-Talaa",
+    "At-Bashy",
+    "Jumgal",
+    "Kochkor",
+    "Naryn",
+    "Toguz-Toro"
+   ]
+  ]
+ ],
+ "mean_m": 3005.2,
+ "high": {
+  "m": 5873.5,
+  "at": [
+   77.6839,
+   41.05974
+  ],
+  "name": "Pik Dankova"
+ },
+ "low": {
+  "m": 1023.5
+ },
+ "km": {
+  "roads": 5875.5,
+  "trails": 1214.0,
+  "tracks": 3122.6,
+  "streams": 8167.4,
+  "rail": 34.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 133,
+ "summits": [
+  {
+   "name": "Pik Dankova",
+   "m": 5873.5,
+   "at": [
+    77.6839,
+    41.05974
+   ]
+  },
+  {
+   "name": null,
+   "m": 5854.5,
+   "at": [
+    77.61729,
+    41.00393
+   ]
+  },
+  {
+   "name": "GOELRO",
+   "m": 5784.0,
+   "at": [
+    77.69488,
+    41.05534
+   ]
+  },
+  {
+   "name": null,
+   "m": 5740.5,
+   "at": [
+    77.33525,
+    41.02828
+   ]
+  },
+  {
+   "name": "Chon-Turasu",
+   "m": 5710.5,
+   "at": [
+    77.68939,
+    41.08083
+   ]
+  },
+  {
+   "name": "Turist",
+   "m": 5642.0,
+   "at": [
+    77.76664,
+    41.07967
+   ]
+  },
+  {
+   "name": null,
+   "m": 5627.5,
+   "at": [
+    77.47567,
+    41.0174
+   ]
+  },
+  {
+   "name": null,
+   "m": 5561.5,
+   "at": [
+    77.31791,
+    41.01934
+   ]
+  },
+  {
+   "name": "Korzuna",
+   "m": 5536.5,
+   "at": [
+    77.47224,
+    41.02724
+   ]
+  },
+  {
+   "name": null,
+   "m": 5477.0,
+   "at": [
+    77.56185,
+    40.99861
+   ]
+  }
+ ],
+ "extent_km": [
+  241.8,
+  377.7
+ ],
+ "bounds": [
+  73.3861,
+  40.2798,
+  77.9069,
+  42.4546
+ ],
+ "neighbors": [
+  [
+   "kg-c",
+   "Chuy Region",
+   "kg"
+  ],
+  [
+   "kg-y",
+   "Issyk-Kul Region",
+   "kg"
+  ],
+  [
+   "kg-j",
+   "Jalal-Abad Region",
+   "kg"
+  ],
+  [
+   "kg-o",
+   "Osh Region",
+   "kg"
+  ]
+ ],
+ "sample": {
+  "name": "Chon-Turasu",
+  "at": [
+   77.68939,
+   41.08083
+  ]
+ }
+}

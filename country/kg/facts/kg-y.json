@@ -1,0 +1,160 @@
+{
+ "code": "kg-y",
+ "name": "Issyk-Kul Region",
+ "wikidata": "Q487413",
+ "capital": [
+  "Karakol"
+ ],
+ "area_km2": 42059.9,
+ "population": 549800,
+ "population_year": "2025",
+ "density_km2": 13.07,
+ "subdivisions": [
+  [
+   "Raions",
+   [
+    "Ak-Suu",
+    "Issyk Kul",
+    "Jeti-Oguz",
+    "Tong",
+    "Tup"
+   ]
+  ]
+ ],
+ "mean_m": 2959.0,
+ "high": {
+  "m": 7415.0,
+  "at": [
+   80.12441,
+   42.03571
+  ]
+ },
+ "low": {
+  "m": 1486.5
+ },
+ "km": {
+  "roads": 6133.7,
+  "trails": 2305.4,
+  "tracks": 5607.7,
+  "streams": 11229.6,
+  "rail": 75.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 273,
+ "summits": [
+  {
+   "name": null,
+   "m": 7415.0,
+   "at": [
+    80.12441,
+    42.03571
+   ]
+  },
+  {
+   "name": null,
+   "m": 7020.5,
+   "at": [
+    80.09917,
+    42.03941
+   ]
+  },
+  {
+   "name": null,
+   "m": 6958.0,
+   "at": [
+    80.17402,
+    42.21129
+   ]
+  },
+  {
+   "name": null,
+   "m": 6869.0,
+   "at": [
+    80.1493,
+    42.03571
+   ]
+  },
+  {
+   "name": "Pobeda East",
+   "m": 6787.5,
+   "at": [
+    80.1965,
+    42.03712
+   ]
+  },
+  {
+   "name": "Neru 涅鲁峰",
+   "m": 6715.5,
+   "at": [
+    80.04012,
+    42.04859
+   ]
+  },
+  {
+   "name": null,
+   "m": 6514.5,
+   "at": [
+    80.00579,
+    42.04196
+   ]
+  },
+  {
+   "name": "Çapaev çokusu",
+   "m": 6369.5,
+   "at": [
+    80.13608,
+    42.19857
+   ]
+  },
+  {
+   "name": null,
+   "m": 6220.0,
+   "at": [
+    80.22946,
+    42.06056
+   ]
+  },
+  {
+   "name": null,
+   "m": 6172.0,
+   "at": [
+    79.96991,
+    42.04107
+   ]
+  }
+ ],
+ "extent_km": [
+  195.7,
+  379.2
+ ],
+ "bounds": [
+  75.6415,
+  41.1813,
+  80.2296,
+  42.9411
+ ],
+ "neighbors": [
+  [
+   "kg-c",
+   "Chuy Region",
+   "kg"
+  ],
+  [
+   "kg-n",
+   "Naryn Region",
+   "kg"
+  ],
+  [
+   "kz-alm",
+   "Almaty Region",
+   "kz"
+  ]
+ ],
+ "sample": {
+  "name": "Karakol",
+  "at": [
+   78.39361,
+   42.49056
+  ]
+ }
+}

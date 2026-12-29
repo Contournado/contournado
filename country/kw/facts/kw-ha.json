@@ -1,0 +1,162 @@
+{
+ "code": "kw-ha",
+ "name": "Hawalli",
+ "wikidata": "Q747432",
+ "capital": [
+  "Hawally"
+ ],
+ "area_km2": 83.5,
+ "subdivisions": [
+  [
+   "Areas",
+   [
+    "Angafa",
+    "Bayan",
+    "Hawalli",
+    "Hitteen",
+    "Jabriya",
+    "Mishrift",
+    "MubarakAlAbdullah_MishriftWest",
+    "Rumaithiya",
+    "Salam",
+    "Salmiya",
+    "Salwa",
+    "Shaab",
+    "Shuhada",
+    "Siddiq",
+    "Zahra"
+   ]
+  ]
+ ],
+ "mean_m": 21.4,
+ "high": {
+  "m": 65.0,
+  "at": [
+   47.99352,
+   29.2676
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1327.0,
+  "trails": 162.8,
+  "tracks": 0.0,
+  "streams": 0.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 65.0,
+   "at": [
+    47.99352,
+    29.2676
+   ]
+  },
+  {
+   "name": null,
+   "m": 55.5,
+   "at": [
+    48.03901,
+    29.28422
+   ]
+  },
+  {
+   "name": null,
+   "m": 52.5,
+   "at": [
+    48.01721,
+    29.2682
+   ]
+  },
+  {
+   "name": null,
+   "m": 52.0,
+   "at": [
+    48.0306,
+    29.30339
+   ]
+  },
+  {
+   "name": null,
+   "m": 52.0,
+   "at": [
+    48.033,
+    29.267
+   ]
+  },
+  {
+   "name": null,
+   "m": 44.5,
+   "at": [
+    48.01394,
+    29.30219
+   ]
+  },
+  {
+   "name": null,
+   "m": 44.5,
+   "at": [
+    47.99695,
+    29.2998
+   ]
+  },
+  {
+   "name": null,
+   "m": 43.0,
+   "at": [
+    47.9882,
+    29.29455
+   ]
+  },
+  {
+   "name": null,
+   "m": 30.5,
+   "at": [
+    48.00759,
+    29.33107
+   ]
+  },
+  {
+   "name": null,
+   "m": 29.5,
+   "at": [
+    48.01806,
+    29.33482
+   ]
+  }
+ ],
+ "extent_km": [
+  10.7,
+  12.0
+ ],
+ "bounds": [
+  47.9788,
+  29.2645,
+  48.102,
+  29.3603
+ ],
+ "neighbors": [
+  [
+   "kw-ku",
+   "Al Asimah",
+   "kw"
+  ],
+  [
+   "kw-mu",
+   "Mubarak Al-Kabeer",
+   "kw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   47.99352,
+   29.2676
+  ]
+ }
+}
