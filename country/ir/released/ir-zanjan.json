@@ -1,0 +1,67 @@
+{
+ "code": "ir-zanjan",
+ "name": "Zanjan",
+ "bounds": [
+  47.17412,
+  35.55108,
+  49.43367,
+  37.25168
+ ],
+ "made": "2026-12-29",
+ "files": [
+  {
+   "name": "ir-zanjan-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 52399408,
+   "sha256": "d13f1384431a6edde55f213181790ceba0b16c966a4d189060f1d23184a55047"
+  },
+  {
+   "name": "ir-zanjan-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 137548476,
+   "sha256": "50fc61757dd2bb9f413fadaffe4e038209a7f06b13cb00f59b15feb717ba5bd8"
+  },
+  {
+   "name": "ir-zanjan-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 111931271,
+   "sha256": "6486f833a94d544acff67847bc367a035293f03f7dc3c39753e295f6e3bf2009"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IRN/ADM1/geoBoundaries-IRN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
