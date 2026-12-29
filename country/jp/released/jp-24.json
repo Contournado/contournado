@@ -1,0 +1,73 @@
+{
+ "code": "jp-24",
+ "name": "Mie Prefecture",
+ "bounds": [
+  135.8532,
+  33.72286,
+  136.9282,
+  35.25765
+ ],
+ "made": "2026-12-29",
+ "files": [
+  {
+   "name": "jp-24-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 31884925,
+   "sha256": "23ee6ca367ecd5f1505aebb1fe5d23dd7a59464383d92cf52431d38b05ad0a41"
+  },
+  {
+   "name": "jp-24-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 107809170,
+   "sha256": "1758c7601718d3bbc93312c56991a1dd784d2bc0408bb58b573cba2165e2e8b9"
+  },
+  {
+   "name": "jp-24-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 64850182,
+   "sha256": "66b22d675b850987ceeb38134839b5df69ba8f9346bca3cabe109b85850263b9"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "\u56fd\u571f\u4ea4\u901a\u7701\u56fd\u571f\u5730\u7406\u9662, \u57fa\u76e4\u5730\u56f3\u60c5\u5831\uff08\u6570\u5024\u6a19\u9ad8\u30e2\u30c7\u30eb\uff09",
+   "license": "\u56fd\u571f\u5730\u7406\u9662\u30b3\u30f3\u30c6\u30f3\u30c4\u5229\u7528\u898f\u7d04\uff0f\u6e2c\u91cf\u6cd5\u306b\u57fa\u3065\u304f\u56fd\u571f\u5730\u7406\u9662\u9577\u627f\u8a8d\uff08\u4f7f\u7528\uff09R 8JHs 131",
+   "url": "https://service.gsi.go.jp/kiban/app/",
+   "note": "10 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries; small islands from Natural Earth",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/JPN/ADM1/geoBoundaries-JPN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
