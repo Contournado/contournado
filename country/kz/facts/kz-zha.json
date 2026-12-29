@@ -1,0 +1,177 @@
+{
+ "code": "kz-zha",
+ "name": "Jambyl Region",
+ "wikidata": "Q486657",
+ "capital": [
+  "Taraz"
+ ],
+ "area_km2": 144247.8,
+ "population": 1199259,
+ "population_year": "2021",
+ "density_km2": 8.31,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Bayzakskiy",
+    "Kordayskiy",
+    "Lugovskoy",
+    "Merkenskiy",
+    "Moyynkumskiy",
+    "Sarysuskiy",
+    "Shuskiy",
+    "Talasskiy",
+    "Zhamb.",
+    "Zhambylskiy",
+    "Zhualy",
+    "Zhualynskiy"
+   ]
+  ]
+ ],
+ "mean_m": 526.7,
+ "high": {
+  "m": 4122.5,
+  "at": [
+   73.43888,
+   42.4448
+  ]
+ },
+ "low": {
+  "m": 198.5
+ },
+ "km": {
+  "roads": 12964.6,
+  "trails": 178.8,
+  "tracks": 8751.9,
+  "streams": 4508.9,
+  "rail": 1746.5
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": null,
+   "m": 4122.5,
+   "at": [
+    73.43888,
+    42.4448
+   ]
+  },
+  {
+   "name": null,
+   "m": 4095.0,
+   "at": [
+    73.42069,
+    42.4548
+   ]
+  },
+  {
+   "name": null,
+   "m": 4077.5,
+   "at": [
+    73.50394,
+    42.42719
+   ]
+  },
+  {
+   "name": null,
+   "m": 4031.5,
+   "at": [
+    73.44249,
+    42.42542
+   ]
+  },
+  {
+   "name": null,
+   "m": 4013.0,
+   "at": [
+    73.44455,
+    42.46202
+   ]
+  },
+  {
+   "name": null,
+   "m": 3991.5,
+   "at": [
+    73.41073,
+    42.47532
+   ]
+  },
+  {
+   "name": null,
+   "m": 3976.5,
+   "at": [
+    73.4236,
+    42.42719
+   ]
+  },
+  {
+   "name": null,
+   "m": 3962.0,
+   "at": [
+    70.77899,
+    42.39271
+   ]
+  },
+  {
+   "name": null,
+   "m": 3950.0,
+   "at": [
+    70.894,
+    42.36355
+   ]
+  },
+  {
+   "name": null,
+   "m": 3911.5,
+   "at": [
+    70.88731,
+    42.35328
+   ]
+  }
+ ],
+ "extent_km": [
+  410.0,
+  539.6
+ ],
+ "bounds": [
+  69.0671,
+  42.3201,
+  75.8241,
+  46.0073
+ ],
+ "neighbors": [
+  [
+   "kz-alm",
+   "Almaty Region",
+   "kz"
+  ],
+  [
+   "kz-kar",
+   "Karaganda Region",
+   "kz"
+  ],
+  [
+   "kz-yuz",
+   "South Kazakhstan Region",
+   "kz"
+  ],
+  [
+   "kg-c",
+   "Chuy Region",
+   "kg"
+  ],
+  [
+   "kg-t",
+   "Talas Region",
+   "kg"
+  ]
+ ],
+ "sample": {
+  "name": "Taraz",
+  "at": [
+   71.36667,
+   42.88333
+  ]
+ }
+}

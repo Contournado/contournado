@@ -1,0 +1,165 @@
+{
+ "code": "kz-man",
+ "name": "Mangystau Region",
+ "wikidata": "Q238931",
+ "capital": [
+  "Aktau"
+ ],
+ "area_km2": 155655.9,
+ "population": 735008,
+ "population_year": "2021",
+ "density_km2": 4.72,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Aqtau",
+    "Beyneuskiy",
+    "Karakiyanskiy",
+    "Manghystauskiy",
+    "Tupkaraganskiy"
+   ]
+  ]
+ ],
+ "mean_m": 106.7,
+ "high": {
+  "m": 547.0,
+  "at": [
+   52.5616,
+   44.07173
+  ]
+ },
+ "low": {
+  "m": -153.0
+ },
+ "km": {
+  "roads": 8238.7,
+  "trails": 433.6,
+  "tracks": 13523.6,
+  "streams": 612.3,
+  "rail": 1164.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 37,
+ "summits": [
+  {
+   "name": null,
+   "m": 547.0,
+   "at": [
+    52.5616,
+    44.07173
+   ]
+  },
+  {
+   "name": "Otpan",
+   "m": 530.5,
+   "at": [
+    51.88834,
+    44.19149
+   ]
+  },
+  {
+   "name": null,
+   "m": 522.0,
+   "at": [
+    52.50255,
+    44.08654
+   ]
+  },
+  {
+   "name": null,
+   "m": 511.0,
+   "at": [
+    52.5707,
+    44.0853
+   ]
+  },
+  {
+   "name": null,
+   "m": 504.0,
+   "at": [
+    52.53396,
+    44.0668
+   ]
+  },
+  {
+   "name": null,
+   "m": 486.5,
+   "at": [
+    52.33895,
+    44.10786
+   ]
+  },
+  {
+   "name": null,
+   "m": 485.5,
+   "at": [
+    52.49585,
+    44.07075
+   ]
+  },
+  {
+   "name": null,
+   "m": 479.0,
+   "at": [
+    52.46701,
+    44.11537
+   ]
+  },
+  {
+   "name": null,
+   "m": 478.0,
+   "at": [
+    52.35269,
+    44.11032
+   ]
+  },
+  {
+   "name": null,
+   "m": 472.5,
+   "at": [
+    52.45723,
+    44.07827
+   ]
+  }
+ ],
+ "extent_km": [
+  586.4,
+  540.8
+ ],
+ "bounds": [
+  50.0041,
+  41.2464,
+  56.7441,
+  46.5201
+ ],
+ "neighbors": [
+  [
+   "kz-akt",
+   "Aktobe Region",
+   "kz"
+  ],
+  [
+   "kz-aty",
+   "Atyrau Region",
+   "kz"
+  ],
+  [
+   "tm-b",
+   "Balkan",
+   "tm"
+  ],
+  [
+   "uz-qr",
+   "Republic of Karakalpakstan",
+   "uz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   52.5616,
+   44.07173
+  ]
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "code": "kz-zap",
+ "name": "West Kazakhstan Region",
+ "wikidata": "Q486007",
+ "capital": [
+  "Oral"
+ ],
+ "area_km2": 153340.1,
+ "population": 675655,
+ "population_year": "2021",
+ "density_km2": 4.41,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Akzhaikskiy",
+    "Burlinskiy",
+    "Chingirlauskiy",
+    "Dzhangalinskiy",
+    "Dzhanybekskiy",
+    "Karatobinskiy",
+    "Kaztalovskiy",
+    "Syrymskiy",
+    "Taskalinskiy",
+    "Terektinskiy",
+    "Urdinskiy",
+    "Zelenovskiy"
+   ]
+  ]
+ ],
+ "mean_m": 31.7,
+ "high": {
+  "m": 279.5,
+  "at": [
+   54.39031,
+   50.64483
+  ]
+ },
+ "low": {
+  "m": -20.5
+ },
+ "km": {
+  "roads": 13507.3,
+  "trails": 382.9,
+  "tracks": 6638.9,
+  "streams": 9699.4,
+  "rail": 448.3
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 279.5,
+   "at": [
+    54.39031,
+    50.64483
+   ]
+  },
+  {
+   "name": null,
+   "m": 274.0,
+   "at": [
+    54.31993,
+    50.66376
+   ]
+  },
+  {
+   "name": null,
+   "m": 273.5,
+   "at": [
+    54.41434,
+    50.63645
+   ]
+  },
+  {
+   "name": null,
+   "m": 273.0,
+   "at": [
+    54.35323,
+    50.65843
+   ]
+  },
+  {
+   "name": null,
+   "m": 270.5,
+   "at": [
+    54.29658,
+    50.66746
+   ]
+  },
+  {
+   "name": null,
+   "m": 260.5,
+   "at": [
+    54.42979,
+    50.60442
+   ]
+  },
+  {
+   "name": null,
+   "m": 260.0,
+   "at": [
+    54.22414,
+    50.66083
+   ]
+  },
+  {
+   "name": null,
+   "m": 259.5,
+   "at": [
+    53.47707,
+    50.91661
+   ]
+  },
+  {
+   "name": null,
+   "m": 259.0,
+   "at": [
+    54.46601,
+    50.56683
+   ]
+  },
+  {
+   "name": null,
+   "m": 256.5,
+   "at": [
+    50.25207,
+    51.20564
+   ]
+  }
+ ],
+ "extent_km": [
+  428.7,
+  579.5
+ ],
+ "bounds": [
+  46.4922,
+  47.9205,
+  54.5652,
+  51.7759
+ ],
+ "neighbors": [
+  [
+   "kz-akt",
+   "Aktobe Region",
+   "kz"
+  ],
+  [
+   "kz-aty",
+   "Atyrau Region",
+   "kz"
+  ],
+  [
+   "ru-ast",
+   "Astrakhan Oblast",
+   "ru"
+  ],
+  [
+   "ru-ore",
+   "Orenburg Oblast",
+   "ru"
+  ],
+  [
+   "ru-sar",
+   "Saratov Oblast",
+   "ru"
+  ],
+  [
+   "ru-vgg",
+   "Volgograd Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   54.31993,
+   50.66376
+  ]
+ }
+}

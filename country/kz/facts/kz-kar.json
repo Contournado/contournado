@@ -1,0 +1,195 @@
+{
+ "code": "kz-kar",
+ "name": "Karaganda Region",
+ "wikidata": "Q485429",
+ "capital": [
+  "Karaganda"
+ ],
+ "area_km2": 427702.0,
+ "population": 1348468,
+ "population_year": "2021",
+ "density_km2": 3.15,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Abayskiy",
+    "Aktogayskiy",
+    "Bukhar-Zhyrauskiy",
+    "Karkaralinskiy",
+    "Nurinskiy",
+    "Osakarovskiy",
+    "Shetskiy",
+    "Ulytauskiy",
+    "Zhanaarkinskiy"
+   ]
+  ]
+ ],
+ "mean_m": 486.6,
+ "high": {
+  "m": 1559.5,
+  "at": [
+   75.47118,
+   48.42378
+  ],
+  "name": "Aqsoran"
+ },
+ "low": {
+  "m": 59.0
+ },
+ "km": {
+  "roads": 22837.6,
+  "trails": 635.5,
+  "tracks": 19863.7,
+  "streams": 9235.8,
+  "rail": 3704.9
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 166,
+ "summits": [
+  {
+   "name": "Aqsoran",
+   "m": 1559.5,
+   "at": [
+    75.47118,
+    48.42378
+   ]
+  },
+  {
+   "name": "Qorğantas",
+   "m": 1551.5,
+   "at": [
+    76.12727,
+    48.99874
+   ]
+  },
+  {
+   "name": null,
+   "m": 1508.5,
+   "at": [
+    76.18409,
+    48.98917
+   ]
+  },
+  {
+   "name": "g. Tursun",
+   "m": 1464.0,
+   "at": [
+    76.05826,
+    49.12606
+   ]
+  },
+  {
+   "name": null,
+   "m": 1443.0,
+   "at": [
+    76.15937,
+    49.01248
+   ]
+  },
+  {
+   "name": null,
+   "m": 1420.5,
+   "at": [
+    75.96316,
+    49.11022
+   ]
+  },
+  {
+   "name": null,
+   "m": 1419.5,
+   "at": [
+    76.16761,
+    48.97576
+   ]
+  },
+  {
+   "name": null,
+   "m": 1416.5,
+   "at": [
+    76.16401,
+    49.02824
+   ]
+  },
+  {
+   "name": null,
+   "m": 1414.0,
+   "at": [
+    75.96848,
+    49.10011
+   ]
+  },
+  {
+   "name": null,
+   "m": 1412.5,
+   "at": [
+    75.45556,
+    48.43062
+   ]
+  }
+ ],
+ "extent_km": [
+  590.5,
+  1084.8
+ ],
+ "bounds": [
+  62.9501,
+  45.9996,
+  77.7023,
+  51.3098
+ ],
+ "neighbors": [
+  [
+   "kz-akm",
+   "Akmola Region",
+   "kz"
+  ],
+  [
+   "kz-akt",
+   "Aktobe Region",
+   "kz"
+  ],
+  [
+   "kz-alm",
+   "Almaty Region",
+   "kz"
+  ],
+  [
+   "kz-vos",
+   "East Kazakhstan Region",
+   "kz"
+  ],
+  [
+   "kz-zha",
+   "Jambyl Region",
+   "kz"
+  ],
+  [
+   "kz-kus",
+   "Kostanay Region",
+   "kz"
+  ],
+  [
+   "kz-kzy",
+   "Kyzylorda Region",
+   "kz"
+  ],
+  [
+   "kz-pav",
+   "Pavlodar Region",
+   "kz"
+  ],
+  [
+   "kz-yuz",
+   "South Kazakhstan Region",
+   "kz"
+  ]
+ ],
+ "sample": {
+  "name": "Aqsoran",
+  "at": [
+   75.47118,
+   48.42378
+  ]
+ }
+}

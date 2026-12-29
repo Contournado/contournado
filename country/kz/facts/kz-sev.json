@@ -1,0 +1,183 @@
+{
+ "code": "kz-sev",
+ "name": "North Kazakhstan Region",
+ "wikidata": "Q485088",
+ "capital": [
+  "Petropavl"
+ ],
+ "area_km2": 98030.0,
+ "population": 540786,
+ "population_year": "2021",
+ "density_km2": 5.52,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Akzharskiy",
+    "Ayyrtauskiy",
+    "Bulaevskiy",
+    "Esil`skiy",
+    "Kyzylzharskiy",
+    "Mamlyutskiy",
+    "Shal Akyna",
+    "Sovetskiy",
+    "Taiynshinskiy",
+    "Timiryazevskiy",
+    "Tselinniy",
+    "Ualikhanovskiy",
+    "Zhambylskiy"
+   ]
+  ]
+ ],
+ "mean_m": 168.5,
+ "high": {
+  "m": 741.5,
+  "at": [
+   68.10983,
+   52.59726
+  ]
+ },
+ "low": {
+  "m": 28.5
+ },
+ "km": {
+  "roads": 16149.3,
+  "trails": 156.8,
+  "tracks": 5547.2,
+  "streams": 2205.9,
+  "rail": 1100.2
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 741.5,
+   "at": [
+    68.10966,
+    52.59715
+   ]
+  },
+  {
+   "name": null,
+   "m": 724.0,
+   "at": [
+    68.13781,
+    52.59371
+   ]
+  },
+  {
+   "name": null,
+   "m": 616.5,
+   "at": [
+    68.28784,
+    52.94661
+   ]
+  },
+  {
+   "name": null,
+   "m": 590.5,
+   "at": [
+    68.27308,
+    52.94154
+   ]
+  },
+  {
+   "name": null,
+   "m": 580.0,
+   "at": [
+    68.29488,
+    52.95955
+   ]
+  },
+  {
+   "name": null,
+   "m": 578.5,
+   "at": [
+    68.25986,
+    52.94837
+   ]
+  },
+  {
+   "name": null,
+   "m": 574.0,
+   "at": [
+    68.42998,
+    52.77976
+   ]
+  },
+  {
+   "name": null,
+   "m": 563.5,
+   "at": [
+    68.24012,
+    52.94227
+   ]
+  },
+  {
+   "name": null,
+   "m": 557.0,
+   "at": [
+    68.63597,
+    52.80105
+   ]
+  },
+  {
+   "name": null,
+   "m": 553.5,
+   "at": [
+    68.60662,
+    53.09098
+   ]
+  }
+ ],
+ "extent_km": [
+  364.0,
+  530.1
+ ],
+ "bounds": [
+  65.9631,
+  52.207,
+  74.035,
+  55.4804
+ ],
+ "neighbors": [
+  [
+   "kz-akm",
+   "Akmola Region",
+   "kz"
+  ],
+  [
+   "kz-kus",
+   "Kostanay Region",
+   "kz"
+  ],
+  [
+   "kz-pav",
+   "Pavlodar Region",
+   "kz"
+  ],
+  [
+   "ru-kgn",
+   "Kurgan Oblast",
+   "ru"
+  ],
+  [
+   "ru-oms",
+   "Omsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-tyu",
+   "Tyumen Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   68.28784,
+   52.94661
+  ]
+ }
+}

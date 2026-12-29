@@ -1,0 +1,188 @@
+{
+ "code": "kz-pav",
+ "name": "Pavlodar Region",
+ "wikidata": "Q486144",
+ "capital": [
+  "Pavlodar"
+ ],
+ "area_km2": 124575.7,
+ "population": 756755,
+ "population_year": "2021",
+ "density_km2": 6.07,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Aksuskiy",
+    "Aktogayskiy",
+    "Bayanaul`skiy",
+    "Ekibastuz",
+    "Irtyshskiy",
+    "Kachirskiy",
+    "Lebyazhinskiy",
+    "Mayskiy",
+    "Pavlodarskiy",
+    "Sherbaktinskiy",
+    "Uspenskiy",
+    "Zhelezinskiy"
+   ]
+  ]
+ ],
+ "mean_m": 193.3,
+ "high": {
+  "m": 1048.5,
+  "at": [
+   76.19164,
+   50.39259
+  ],
+  "name": "Äwlïetas"
+ },
+ "low": {
+  "m": -72.0
+ },
+ "km": {
+  "roads": 12788.0,
+  "trails": 271.5,
+  "tracks": 8657.0,
+  "streams": 2707.8,
+  "rail": 1442.5
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": "Äwlïetas",
+   "m": 1048.5,
+   "at": [
+    76.19164,
+    50.39259
+   ]
+  },
+  {
+   "name": "Aқbet",
+   "m": 1011.5,
+   "at": [
+    75.66224,
+    50.84329
+   ]
+  },
+  {
+   "name": null,
+   "m": 969.0,
+   "at": [
+    76.21877,
+    50.38679
+   ]
+  },
+  {
+   "name": null,
+   "m": 958.5,
+   "at": [
+    75.7558,
+    50.22167
+   ]
+  },
+  {
+   "name": null,
+   "m": 946.5,
+   "at": [
+    75.71494,
+    50.8421
+   ]
+  },
+  {
+   "name": null,
+   "m": 940.5,
+   "at": [
+    76.20847,
+    50.37628
+   ]
+  },
+  {
+   "name": null,
+   "m": 939.5,
+   "at": [
+    75.55718,
+    50.77657
+   ]
+  },
+  {
+   "name": null,
+   "m": 924.0,
+   "at": [
+    75.78635,
+    50.22365
+   ]
+  },
+  {
+   "name": null,
+   "m": 922.5,
+   "at": [
+    76.24177,
+    50.3788
+   ]
+  },
+  {
+   "name": null,
+   "m": 906.0,
+   "at": [
+    75.51908,
+    50.76843
+   ]
+  }
+ ],
+ "extent_km": [
+  494.2,
+  404.5
+ ],
+ "bounds": [
+  73.4058,
+  50.0134,
+  79.3391,
+  54.4578
+ ],
+ "neighbors": [
+  [
+   "kz-akm",
+   "Akmola Region",
+   "kz"
+  ],
+  [
+   "kz-vos",
+   "East Kazakhstan Region",
+   "kz"
+  ],
+  [
+   "kz-kar",
+   "Karaganda Region",
+   "kz"
+  ],
+  [
+   "kz-sev",
+   "North Kazakhstan Region",
+   "kz"
+  ],
+  [
+   "ru-alt",
+   "Altai Krai",
+   "ru"
+  ],
+  [
+   "ru-nvs",
+   "Novosibirsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-oms",
+   "Omsk Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": "Äwlïetas",
+  "at": [
+   76.19164,
+   50.39259
+  ]
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "code": "kz-yuz",
+ "name": "South Kazakhstan Region",
+ "area_km2": 117375.8,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Arysskiy",
+    "Baydibekskiy",
+    "Chardarinskiy",
+    "Kazygurtskiy",
+    "Maktaaral`skiy",
+    "Ordabasynskiy",
+    "Otrarskiy",
+    "Saryagashskiy",
+    "Sayramskiy",
+    "Shymkent",
+    "Suzakskiy",
+    "Tolebiyskiy",
+    "Turkestan",
+    "Tyul`kubaskiy"
+   ]
+  ]
+ ],
+ "mean_m": 389.6,
+ "high": {
+  "m": 4321.5,
+  "at": [
+   70.76766,
+   42.19348
+  ]
+ },
+ "low": {
+  "m": 118.5
+ },
+ "km": {
+  "roads": 25524.0,
+  "trails": 816.7,
+  "tracks": 15188.9,
+  "streams": 8219.5,
+  "rail": 1089.1
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 35,
+ "summits": [
+  {
+   "name": null,
+   "m": 4321.5,
+   "at": [
+    70.76766,
+    42.19348
+   ]
+  },
+  {
+   "name": null,
+   "m": 4243.0,
+   "at": [
+    70.78122,
+    42.20442
+   ]
+  },
+  {
+   "name": null,
+   "m": 4230.5,
+   "at": [
+    70.80251,
+    42.21599
+   ]
+  },
+  {
+   "name": "Sairam",
+   "m": 4220.5,
+   "at": [
+    70.48064,
+    42.13775
+   ]
+  },
+  {
+   "name": null,
+   "m": 4207.0,
+   "at": [
+    70.75187,
+    42.19386
+   ]
+  },
+  {
+   "name": null,
+   "m": 4183.5,
+   "at": [
+    70.75067,
+    42.16639
+   ]
+  },
+  {
+   "name": null,
+   "m": 4175.0,
+   "at": [
+    70.7371,
+    42.16525
+   ]
+  },
+  {
+   "name": null,
+   "m": 4109.0,
+   "at": [
+    70.73985,
+    42.18458
+   ]
+  },
+  {
+   "name": null,
+   "m": 4108.0,
+   "at": [
+    70.72286,
+    42.14615
+   ]
+  },
+  {
+   "name": null,
+   "m": 4096.5,
+   "at": [
+    70.9431,
+    42.26365
+   ]
+  }
+ ],
+ "extent_km": [
+  604.0,
+  400.7
+ ],
+ "bounds": [
+  65.9987,
+  40.5686,
+  70.9433,
+  46.0005
+ ],
+ "neighbors": [
+  [
+   "kz-zha",
+   "Jambyl Region",
+   "kz"
+  ],
+  [
+   "kz-kar",
+   "Karaganda Region",
+   "kz"
+  ],
+  [
+   "kz-kzy",
+   "Kyzylorda Region",
+   "kz"
+  ],
+  [
+   "uz-ji",
+   "Jizzakh Region",
+   "uz"
+  ],
+  [
+   "uz-nw",
+   "Navoiy Region",
+   "uz"
+  ],
+  [
+   "uz-si",
+   "Sirdaryo Region",
+   "uz"
+  ],
+  [
+   "kg-t",
+   "Talas Region",
+   "kg"
+  ],
+  [
+   "uz-to",
+   "Tashkent Region",
+   "uz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   70.76766,
+   42.19348
+  ]
+ }
+}

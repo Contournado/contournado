@@ -1,0 +1,173 @@
+{
+ "code": "kz-kzy",
+ "name": "Kyzylorda Region",
+ "wikidata": "Q485322",
+ "capital": [
+  "Kyzylorda"
+ ],
+ "area_km2": 225085.2,
+ "population": 814931,
+ "population_year": "2021",
+ "density_km2": 3.62,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Aral`skiy",
+    "Karmakchinskiy",
+    "Kazalinskiy",
+    "Qyzylorda",
+    "Shieliyskiy",
+    "Terenozekskiy",
+    "Zhalagashskiy",
+    "Zhanakorganskiy"
+   ]
+  ]
+ ],
+ "mean_m": 111.9,
+ "high": {
+  "m": 1413.0,
+  "at": [
+   68.05919,
+   44.02658
+  ]
+ },
+ "low": {
+  "m": 27.0
+ },
+ "km": {
+  "roads": 11667.2,
+  "trails": 306.9,
+  "tracks": 4452.9,
+  "streams": 5032.4,
+  "rail": 1724.7
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 1413.0,
+   "at": [
+    68.05919,
+    44.02658
+   ]
+  },
+  {
+   "name": null,
+   "m": 1391.5,
+   "at": [
+    68.03533,
+    44.03583
+   ]
+  },
+  {
+   "name": null,
+   "m": 1374.5,
+   "at": [
+    68.01885,
+    44.04916
+   ]
+  },
+  {
+   "name": null,
+   "m": 1349.5,
+   "at": [
+    68.00357,
+    44.0631
+   ]
+  },
+  {
+   "name": null,
+   "m": 1186.5,
+   "at": [
+    67.93473,
+    44.0853
+   ]
+  },
+  {
+   "name": null,
+   "m": 1159.0,
+   "at": [
+    67.91654,
+    44.09812
+   ]
+  },
+  {
+   "name": null,
+   "m": 1069.0,
+   "at": [
+    67.89353,
+    44.11192
+   ]
+  },
+  {
+   "name": null,
+   "m": 1034.0,
+   "at": [
+    67.99773,
+    44.00979
+   ]
+  },
+  {
+   "name": null,
+   "m": 1022.0,
+   "at": [
+    67.87671,
+    44.13152
+   ]
+  },
+  {
+   "name": null,
+   "m": 1010.5,
+   "at": [
+    67.86178,
+    44.13928
+   ]
+  }
+ ],
+ "extent_km": [
+  612.2,
+  709.8
+ ],
+ "bounds": [
+  59.0306,
+  42.3227,
+  68.0603,
+  47.8277
+ ],
+ "neighbors": [
+  [
+   "kz-akt",
+   "Aktobe Region",
+   "kz"
+  ],
+  [
+   "kz-kar",
+   "Karaganda Region",
+   "kz"
+  ],
+  [
+   "kz-yuz",
+   "South Kazakhstan Region",
+   "kz"
+  ],
+  [
+   "uz-nw",
+   "Navoiy Region",
+   "uz"
+  ],
+  [
+   "uz-qr",
+   "Republic of Karakalpakstan",
+   "uz"
+  ]
+ ],
+ "sample": {
+  "name": "Kyzylorda",
+  "at": [
+   65.49989,
+   44.8479
+  ]
+ }
+}

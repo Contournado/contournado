@@ -1,0 +1,192 @@
+{
+ "code": "kz-kus",
+ "name": "Kostanay Region",
+ "wikidata": "Q485605",
+ "capital": [
+  "Kostanay"
+ ],
+ "area_km2": 196093.9,
+ "population": 833643,
+ "population_year": "2021",
+ "density_km2": 4.25,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Altynsarinskiy",
+    "Amangel`dinskiy",
+    "Arkalyk",
+    "Auliekol`skiy",
+    "Denisovskiy",
+    "Dzhangil`dinskiy",
+    "Fyodorovskiy",
+    "Kamystinskiy",
+    "Karabalykskiy",
+    "Karasuskiy",
+    "Mendykarinskiy",
+    "Naurzumskiy",
+    "Qostanay",
+    "Sarykol`skiy",
+    "Taranovskiy",
+    "Uzunkol`skiy",
+    "Zhitikarinskiy"
+   ]
+  ]
+ ],
+ "mean_m": 200.8,
+ "high": {
+  "m": 567.0,
+  "at": [
+   66.83661,
+   49.57905
+  ]
+ },
+ "low": {
+  "m": -267.0
+ },
+ "km": {
+  "roads": 18113.6,
+  "trails": 400.1,
+  "tracks": 9586.1,
+  "streams": 7427.6,
+  "rail": 1859.8
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 567.0,
+   "at": [
+    66.83661,
+    49.57905
+   ]
+  },
+  {
+   "name": null,
+   "m": 549.5,
+   "at": [
+    66.86906,
+    49.5993
+   ]
+  },
+  {
+   "name": null,
+   "m": 526.5,
+   "at": [
+    66.8591,
+    49.62377
+   ]
+  },
+  {
+   "name": null,
+   "m": 519.0,
+   "at": [
+    66.8924,
+    49.61899
+   ]
+  },
+  {
+   "name": null,
+   "m": 515.5,
+   "at": [
+    66.88468,
+    49.63333
+   ]
+  },
+  {
+   "name": null,
+   "m": 507.5,
+   "at": [
+    66.80915,
+    49.58372
+   ]
+  },
+  {
+   "name": null,
+   "m": 507.0,
+   "at": [
+    66.85121,
+    49.66735
+   ]
+  },
+  {
+   "name": null,
+   "m": 501.5,
+   "at": [
+    66.82031,
+    49.60253
+   ]
+  },
+  {
+   "name": null,
+   "m": 487.0,
+   "at": [
+    66.7616,
+    49.65134
+   ]
+  },
+  {
+   "name": null,
+   "m": 481.0,
+   "at": [
+    67.19985,
+    49.79395
+   ]
+  }
+ ],
+ "extent_km": [
+  728.0,
+  561.9
+ ],
+ "bounds": [
+  59.9935,
+  48.1703,
+  68.092,
+  54.717
+ ],
+ "neighbors": [
+  [
+   "kz-akm",
+   "Akmola Region",
+   "kz"
+  ],
+  [
+   "kz-akt",
+   "Aktobe Region",
+   "kz"
+  ],
+  [
+   "kz-kar",
+   "Karaganda Region",
+   "kz"
+  ],
+  [
+   "kz-sev",
+   "North Kazakhstan Region",
+   "kz"
+  ],
+  [
+   "ru-che",
+   "Chelyabinsk Oblast",
+   "ru"
+  ],
+  [
+   "ru-kgn",
+   "Kurgan Oblast",
+   "ru"
+  ],
+  [
+   "ru-ore",
+   "Orenburg Oblast",
+   "ru"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   66.85121,
+   49.66735
+  ]
+ }
+}
