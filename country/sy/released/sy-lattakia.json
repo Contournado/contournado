@@ -1,0 +1,67 @@
+{
+ "code": "sy-lattakia",
+ "name": "Lattakia",
+ "bounds": [
+  35.72724,
+  35.22099,
+  36.25918,
+  35.94089
+ ],
+ "made": "2026-12-30",
+ "files": [
+  {
+   "name": "sy-lattakia-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 7273420,
+   "sha256": "1d1cc83f83627f599d94cc63265662070a434485d0a09eaea5d239e5626d6d12"
+  },
+  {
+   "name": "sy-lattakia-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 9603625,
+   "sha256": "2f9b3c6894a0185cf010d531d8b330e45519efc3651b13aa31b518bfac518677"
+  },
+  {
+   "name": "sy-lattakia-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 20840886,
+   "sha256": "c396d54b6dccd1d31f5a4b256dda841f52cdaf404f90766241d187dc098ed173"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "United Nations Cartographic Section (UNCS) and United Nations Office for the Coordination of Humanitarian Affairs (UNOCHA), OCHA ROSC, through geoBoundaries",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SYR/ADM1/geoBoundaries-SYR-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
