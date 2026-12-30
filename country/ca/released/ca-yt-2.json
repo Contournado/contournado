@@ -1,0 +1,76 @@
+{
+ "code": "ca-yt-2",
+ "name": "Yukon, part 2",
+ "bounds": [
+  -141.00968,
+  65.94647,
+  -132.35012,
+  67.33986
+ ],
+ "made": "2026-12-30",
+ "files": [
+  {
+   "name": "ca-yt-2-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 199299470,
+   "sha256": "077e6e70610b501d9018b762779c479ae73b279dabbf48e4cec86bf18c3800df"
+  },
+  {
+   "name": "ca-yt-2-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 236255837,
+   "sha256": "a35ebd693fb030007d56accd48e795aab06043ed8dd113a6af9944c83b12fb39"
+  },
+  {
+   "name": "ca-yt-2-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 367921303,
+   "sha256": "16254ff864da5aca339c65daef3d46e1de8e3f26dc49e7d0892ac2db780cb2bf"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Natural Resources Canada, Canada DTM (HRDEM)",
+   "license": "Open Government Licence - Canada",
+   "note": "2 m elevation where Mapterhorn has it; contains information licensed under the Open Government Licence - Canada"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Statistics Canada provinces and territories (2023), through geoBoundaries",
+   "license": "Open Government Licence - Canada",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CAN/ADM1/geoBoundaries-CAN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed (Natural Resources Canada; Copernicus). Elevation: as its sources.",
+ "part_of": {
+  "code": "ca-yt",
+  "name": "Yukon"
+ }
+}
