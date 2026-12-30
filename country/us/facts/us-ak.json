@@ -1,0 +1,213 @@
+{
+ "code": "us-ak",
+ "name": "Alaska",
+ "wikidata": "Q797",
+ "capital": [
+  "Juneau"
+ ],
+ "land_km2": 1479509.0,
+ "water_km2": 244710.5,
+ "area_km2": 1479509.0,
+ "population": 737270,
+ "population_year": "2025",
+ "density_km2": 0.5,
+ "towns": {
+  "count": 149,
+  "year": 2025,
+  "largest": [
+   287155,
+   "Anchorage",
+   [
+    -149.284329,
+    61.17425
+   ]
+  ],
+  "smallest": [
+   18,
+   "Kupreanof",
+   [
+    -132.972152,
+    56.821295
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "boroughs",
+   [
+    "Aleutians East",
+    "Bristol Bay",
+    "Denali",
+    "Fairbanks North Star",
+    "Haines",
+    "Juneau",
+    "Kenai Peninsula",
+    "Ketchikan Gateway",
+    "Kodiak Island",
+    "Lake and Peninsula",
+    "Matanuska-Susitna",
+    "North Slope",
+    "Northwest Arctic",
+    "Petersburg",
+    "Sitka",
+    "Wrangell",
+    "Yakutat"
+   ]
+  ],
+  [
+   "census areas",
+   [
+    "Aleutians West",
+    "Bethel",
+    "Chugach",
+    "Copper River",
+    "Dillingham",
+    "Hoonah-Angoon",
+    "Kusilvak",
+    "Nome",
+    "Prince of Wales-Hyder",
+    "Southeast Fairbanks",
+    "Yukon-Koyukuk"
+   ]
+  ],
+  [
+   "municipalities",
+   [
+    "Anchorage",
+    "Skagway"
+   ]
+  ]
+ ],
+ "mean_m": 454.2,
+ "high": {
+  "m": 6193.54,
+  "at": [
+   -151.00648,
+   63.06915
+  ],
+  "name": "Denali",
+  "from": "usgs"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Pacific Ocean",
+  "from": "usgs"
+ },
+ "km": {
+  "roads": 26332.4,
+  "trails": 17122.2,
+  "tracks": 19056.5,
+  "streams": 325991.3,
+  "rail": 899.2
+ },
+ "osm_date": "2026-12-24",
+ "named_peaks": 2708,
+ "summits": [
+  {
+   "name": "Denali",
+   "m": 6193.54,
+   "at": [
+    -151.00648,
+    63.06915
+   ]
+  },
+  {
+   "name": "North Peak",
+   "m": 5912.5,
+   "at": [
+    -151.00648,
+    63.09743
+   ]
+  },
+  {
+   "name": "Mount Saint Elias",
+   "m": 5479.0,
+   "at": [
+    -140.92961,
+    60.29315
+   ]
+  },
+  {
+   "name": null,
+   "m": 5294.5,
+   "at": [
+    -150.95241,
+    63.08687
+   ]
+  },
+  {
+   "name": "Mount Foraker",
+   "m": 5291.5,
+   "at": [
+    -151.39855,
+    62.96049
+   ]
+  },
+  {
+   "name": null,
+   "m": 5153.0,
+   "at": [
+    -151.43632,
+    62.95518
+   ]
+  },
+  {
+   "name": null,
+   "m": 5121.5,
+   "at": [
+    -151.4104,
+    62.94722
+   ]
+  },
+  {
+   "name": "Mount Bona",
+   "m": 4991.5,
+   "at": [
+    -141.75256,
+    61.38451
+   ]
+  },
+  {
+   "name": "Mount Blackburn",
+   "m": 4987.0,
+   "at": [
+    -143.43844,
+    61.73173
+   ]
+  },
+  {
+   "name": "Mount Blackburn East Summit",
+   "m": 4959.0,
+   "at": [
+    -143.39107,
+    61.72392
+   ]
+  }
+ ],
+ "bounds": [
+  -179.1467,
+  51.2156,
+  179.7785,
+  71.3878
+ ],
+ "neighbors": [
+  [
+   "ca-bc",
+   "British Columbia",
+   "ca"
+  ],
+  [
+   "ca-yt",
+   "Yukon",
+   "ca"
+  ]
+ ],
+ "sample": {
+  "name": "Denali",
+  "at": [
+   -151.00648,
+   63.06915
+  ]
+ }
+}
