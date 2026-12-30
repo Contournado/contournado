@@ -155,10 +155,12 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [kr](kr/) | South Korea | 18 districts | 1.8 GB | [kr-v1](https://github.com/Contournado/contournado/releases/tag/kr-v1) | https://contournado.com/country/kr/ |
 | [xo](xo/) | South Ossetia | the whole country | 117 MB | [xo-v1](https://github.com/Contournado/contournado/releases/tag/xo-v1) | https://contournado.com/country/xo/ |
 | [es](es/) | Spain | 20 districts | 5.4 GB | [es-v1](https://github.com/Contournado/contournado/releases/tag/es-v1) | https://contournado.com/country/es/ |
+| [lk](lk/) | Sri Lanka | 10 districts | 704 MB | [lk-v1](https://github.com/Contournado/contournado/releases/tag/lk-v1) | https://contournado.com/country/lk/ |
 | [sr](sr/) | Suriname | 10 districts | 1.3 GB | [sr-v1](https://github.com/Contournado/contournado/releases/tag/sr-v1) | https://contournado.com/country/sr/ |
 | [sj](sj/) | Svalbard and Jan Mayen | the whole country | 1.7 GB | [sj-v1](https://github.com/Contournado/contournado/releases/tag/sj-v1) | https://contournado.com/country/sj/ |
 | [se](se/) | Sweden | 22 districts | 5.4 GB | [se-v1](https://github.com/Contournado/contournado/releases/tag/se-v1) | https://contournado.com/country/se/ |
 | [ch](ch/) | Switzerland | 26 districts | 1.7 GB | [ch-v1](https://github.com/Contournado/contournado/releases/tag/ch-v1) | https://contournado.com/country/ch/ |
+| [sy](sy/) | Syria | 14 districts | 924 MB | [sy-v1](https://github.com/Contournado/contournado/releases/tag/sy-v1) | https://contournado.com/country/sy/ |
 | [tk](tk/) | Tokelau | the whole country | 1 MB | [tk-v1](https://github.com/Contournado/contournado/releases/tag/tk-v1) | https://contournado.com/country/tk/ |
 | [to](to/) | Tonga | the whole country | 3 MB | [to-v1](https://github.com/Contournado/contournado/releases/tag/to-v1) | https://contournado.com/country/to/ |
 | [xt](xt/) | Transnistria | the whole country | 55 MB | [xt-v1](https://github.com/Contournado/contournado/releases/tag/xt-v1) | https://contournado.com/country/xt/ |
