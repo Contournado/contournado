@@ -1,0 +1,67 @@
+{
+ "code": "sa-06",
+ "name": "Hayel Region",
+ "bounds": [
+  39.36494,
+  25.29098,
+  43.92762,
+  28.89265
+ ],
+ "made": "2026-12-30",
+ "files": [
+  {
+   "name": "sa-06-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 81222789,
+   "sha256": "52fab70b2335d9f9a2e115e5324bab06ca7f6a87be1b69c92c501ba44680e209"
+  },
+  {
+   "name": "sa-06-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 151710731,
+   "sha256": "63b98d6d662adb8805c4a07045211a5067490c44d60c6fc4cc99481aed0cf949"
+  },
+  {
+   "name": "sa-06-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 222145747,
+   "sha256": "a38491e7aac38d2ab0725ca32a13742586de774f5db5889f296d9afc751f9d2b"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries; small islands from Natural Earth",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SAU/ADM1/geoBoundaries-SAU-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}

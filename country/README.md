@@ -145,7 +145,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [vc](vc/) | Saint Vincent and the Grenadines | the whole country | 5 MB | [vc-v1](https://github.com/Contournado/contournado/releases/tag/vc-v1) | https://contournado.com/country/vc/ |
 | [ws](ws/) | Samoa | the whole country | 15 MB | [ws-v1](https://github.com/Contournado/contournado/releases/tag/ws-v1) | https://contournado.com/country/ws/ |
 | [sm](sm/) | San Marino | the whole country | 11 MB | [sm-v1](https://github.com/Contournado/contournado/releases/tag/sm-v1) | https://contournado.com/country/sm/ |
-| [sa](sa/) | Saudi Arabia | 3 districts | 1.4 GB | [sa-v1](https://github.com/Contournado/contournado/releases/tag/sa-v1) | https://contournado.com/country/sa/ |
+| [sa](sa/) | Saudi Arabia | 14 districts | 7.7 GB | [sa-v1](https://github.com/Contournado/contournado/releases/tag/sa-v1) | https://contournado.com/country/sa/ |
 | [rs](rs/) | Serbia | 25 districts | 1.8 GB | [rs-v1](https://github.com/Contournado/contournado/releases/tag/rs-v1) | https://contournado.com/country/rs/ |
 | [sk](sk/) | Slovakia | 8 districts | 1.0 GB | [sk-v1](https://github.com/Contournado/contournado/releases/tag/sk-v1) | https://contournado.com/country/sk/ |
 | [si](si/) | Slovenia | 2 districts | 524 MB | [si-v1](https://github.com/Contournado/contournado/releases/tag/si-v1) | https://contournado.com/country/si/ |
