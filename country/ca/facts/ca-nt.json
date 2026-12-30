@@ -1,0 +1,183 @@
+{
+ "code": "ca-nt",
+ "name": "Northwest Territories",
+ "wikidata": "Q2007",
+ "capital": [
+  "Yellowknife"
+ ],
+ "area_km2": 1348713.2,
+ "population": 41070,
+ "population_year": "2021",
+ "density_km2": 0.03,
+ "towns": {
+  "count": 24,
+  "year": 2021,
+  "largest": [
+   20340,
+   "Yellowknife",
+   [
+    -114.40907,
+    62.47855
+   ]
+  ],
+  "smallest": [
+   75,
+   "Enterprise",
+   [
+    -116.20136,
+    60.55115
+   ]
+  ],
+  "as_small": []
+ },
+ "mean_m": 370.6,
+ "high": {
+  "m": 2773.0,
+  "at": [
+   -128.05072,
+   62.20462
+  ],
+  "name": "Mount Nirvana",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Arctic Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 5673.9,
+  "trails": 2762.6,
+  "tracks": 1574.2,
+  "streams": 530355.9,
+  "rail": 124.1
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 116,
+ "summits": [
+  {
+   "name": "Mount Nirvana",
+   "m": 2773.0,
+   "at": [
+    -128.05072,
+    62.20462
+   ]
+  },
+  {
+   "name": "Mount Sir James MacBrien",
+   "m": 2723.5,
+   "at": [
+    -127.67993,
+    62.12335
+   ]
+  },
+  {
+   "name": null,
+   "m": 2685.5,
+   "at": [
+    -127.52149,
+    61.857
+   ]
+  },
+  {
+   "name": null,
+   "m": 2678.5,
+   "at": [
+    -127.99029,
+    62.19534
+   ]
+  },
+  {
+   "name": null,
+   "m": 2674.5,
+   "at": [
+    -128.0454,
+    62.2793
+   ]
+  },
+  {
+   "name": null,
+   "m": 2670.5,
+   "at": [
+    -127.78447,
+    62.11492
+   ]
+  },
+  {
+   "name": null,
+   "m": 2662.5,
+   "at": [
+    -127.28391,
+    62.5487
+   ]
+  },
+  {
+   "name": null,
+   "m": 2660.0,
+   "at": [
+    -127.43051,
+    61.83172
+   ]
+  },
+  {
+   "name": null,
+   "m": 2655.5,
+   "at": [
+    -127.25696,
+    62.52455
+   ]
+  },
+  {
+   "name": null,
+   "m": 2653.5,
+   "at": [
+    -127.24803,
+    62.4458
+   ]
+  }
+ ],
+ "extent_km": [
+  2091.1,
+  1349.9
+ ],
+ "bounds": [
+  -136.4687,
+  60.0,
+  -102.0,
+  78.8046
+ ],
+ "neighbors": [
+  [
+   "ca-ab",
+   "Alberta",
+   "ca"
+  ],
+  [
+   "ca-bc",
+   "British Columbia",
+   "ca"
+  ],
+  [
+   "ca-nu",
+   "Nunavut",
+   "ca"
+  ],
+  [
+   "ca-sk",
+   "Saskatchewan",
+   "ca"
+  ],
+  [
+   "ca-yt",
+   "Yukon",
+   "ca"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Nirvana",
+  "at": [
+   -128.05072,
+   62.20462
+  ]
+ }
+}
