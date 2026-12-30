@@ -1,0 +1,206 @@
+{
+ "code": "ca-bc",
+ "name": "British Columbia",
+ "wikidata": "Q1973",
+ "capital": [
+  "Victoria"
+ ],
+ "area_km2": 941352.5,
+ "population": 5000879,
+ "population_year": "2021",
+ "density_km2": 5.31,
+ "towns": {
+  "count": 160,
+  "year": 2021,
+  "largest": [
+   662248,
+   "Vancouver",
+   [
+    -123.11461,
+    49.2575
+   ]
+  ],
+  "smallest": [
+   126,
+   "Zeballos",
+   [
+    -126.85045,
+    49.9842
+   ]
+  ],
+  "as_small": []
+ },
+ "subdivisions": [
+  [
+   "economic regions",
+   [
+    "Cariboo",
+    "Kootenay",
+    "Lower Mainland–Southwest",
+    "Nechako",
+    "North Coast",
+    "Northeast",
+    "Thompson–Okanagan",
+    "Vancouver Island and Coast"
+   ]
+  ]
+ ],
+ "mean_m": 1120.1,
+ "high": {
+  "m": 30770.5,
+  "at": [
+   -114.68139,
+   49.00155
+  ]
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Pacific Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 120081.9,
+  "trails": 55992.2,
+  "tracks": 104852.0,
+  "streams": 1608591.8,
+  "rail": 7075.9
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 6757,
+ "summits": [
+  {
+   "name": null,
+   "m": 30770.5,
+   "at": [
+    -114.68139,
+    49.00155
+   ]
+  },
+  {
+   "name": null,
+   "m": 25844.5,
+   "at": [
+    -114.6498,
+    49.00167
+   ]
+  },
+  {
+   "name": null,
+   "m": 11370.5,
+   "at": [
+    -114.28193,
+    49.00144
+   ]
+  },
+  {
+   "name": null,
+   "m": 4803.0,
+   "at": [
+    -137.50806,
+    58.90708
+   ]
+  },
+  {
+   "name": "Mount Quincy Adams",
+   "m": 4392.0,
+   "at": [
+    -137.45759,
+    58.90877
+   ]
+  },
+  {
+   "name": null,
+   "m": 4348.0,
+   "at": [
+    -137.47647,
+    58.90823
+   ]
+  },
+  {
+   "name": "Mount Waddington",
+   "m": 3938.5,
+   "at": [
+    -125.26654,
+    51.37558
+   ]
+  },
+  {
+   "name": "Mount Robson",
+   "m": 3911.0,
+   "at": [
+    -119.15694,
+    53.11066
+   ]
+  },
+  {
+   "name": null,
+   "m": 3874.5,
+   "at": [
+    -137.4993,
+    58.98536
+   ]
+  },
+  {
+   "name": null,
+   "m": 3761.0,
+   "at": [
+    -137.489,
+    58.92702
+   ]
+  }
+ ],
+ "extent_km": [
+  1301.4,
+  1629.9
+ ],
+ "bounds": [
+  -139.0522,
+  48.2968,
+  -114.0538,
+  60.0001
+ ],
+ "neighbors": [
+  [
+   "ca-ab",
+   "Alberta",
+   "ca"
+  ],
+  [
+   "ca-nt",
+   "Northwest Territories",
+   "ca"
+  ],
+  [
+   "ca-yt",
+   "Yukon",
+   "ca"
+  ],
+  [
+   "us-ak",
+   "Alaska",
+   "us"
+  ],
+  [
+   "us-id",
+   "Idaho",
+   "us"
+  ],
+  [
+   "us-mt",
+   "Montana",
+   "us"
+  ],
+  [
+   "us-wa",
+   "Washington",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Waddington",
+  "at": [
+   -125.26654,
+   51.37558
+  ]
+ }
+}
