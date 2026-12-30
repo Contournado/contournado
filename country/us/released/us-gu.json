@@ -1,0 +1,67 @@
+{
+ "code": "us-gu",
+ "name": "Guam",
+ "bounds": [
+  144.61807,
+  13.23419,
+  144.95671,
+  13.65438
+ ],
+ "made": "2026-12-30",
+ "files": [
+  {
+   "name": "us-gu-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 1203376,
+   "sha256": "b3862b5ef7c5b431549a48388138d6909a44e9616d83a758c2ff2ef5fe3703f5"
+  },
+  {
+   "name": "us-gu-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 2006988,
+   "sha256": "b1aa35cc342cffa0f3675156651d3383730accd3156a29412068f75b2635a384"
+  },
+  {
+   "name": "us-gu-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 1369803,
+   "sha256": "98c19576ca205827e2f1e39f8f789e67fc1e3efd0feb75a50a9f9430a5afb3f3"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States)."
+}
