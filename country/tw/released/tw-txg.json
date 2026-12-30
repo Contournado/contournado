@@ -1,0 +1,73 @@
+{
+ "code": "tw-txg",
+ "name": "Taichung",
+ "bounds": [
+  120.46077,
+  23.99856,
+  121.45094,
+  24.44149
+ ],
+ "made": "2026-12-30",
+ "files": [
+  {
+   "name": "tw-txg-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 13023317,
+   "sha256": "3c4395611ea8cea4cdf935d509e542b5f125b62d933b1326b505ed2d4211e5bf"
+  },
+  {
+   "name": "tw-txg-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 56277207,
+   "sha256": "81dc5c0208d4482f57aec0591fa26c8457f3e34effb7014b25f976c03bf27941"
+  },
+  {
+   "name": "tw-txg-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 33817498,
+   "sha256": "6ba43cfea5541c4061b745c79a6fd79fa84ac456ddeda233f33832ffeb1aa3ac"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Department of Land Administration, MOI, 2024 edition of the 20-meter grid digital terrain model Taiwan",
+   "license": "Open Government Data License, version 1.0",
+   "url": "https://data.gov.tw/en/datasets/169807",
+   "note": "20 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries; small islands from Natural Earth",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TWN/ADM1/geoBoundaries-TWN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}

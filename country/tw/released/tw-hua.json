@@ -1,0 +1,73 @@
+{
+ "code": "tw-hua",
+ "name": "Hualien County",
+ "bounds": [
+  120.9866,
+  23.09778,
+  121.77351,
+  24.37053
+ ],
+ "made": "2026-12-30",
+ "files": [
+  {
+   "name": "tw-hua-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 34062390,
+   "sha256": "2aa102c408e96437e08b670959e3d926c659b80a0b1cc503bd33214ba955a10a"
+  },
+  {
+   "name": "tw-hua-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 106688841,
+   "sha256": "4d44a5588e73e66b604ad94dd36a2da32b0addb083e9569b076cf53df5d4c6ae"
+  },
+  {
+   "name": "tw-hua-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 47823661,
+   "sha256": "2ed80f4c773a22d80b020061d425401e47983c1c5a13d380b8599169b150d60b"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Department of Land Administration, MOI, 2024 edition of the 20-meter grid digital terrain model Taiwan",
+   "license": "Open Government Data License, version 1.0",
+   "url": "https://data.gov.tw/en/datasets/169807",
+   "note": "20 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries; small islands from Natural Earth",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TWN/ADM1/geoBoundaries-TWN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
