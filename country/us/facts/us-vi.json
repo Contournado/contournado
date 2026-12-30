@@ -1,0 +1,138 @@
+{
+ "code": "us-vi",
+ "name": "United States Virgin Islands",
+ "wikidata": "Q11703",
+ "capital": [
+  "Charlotte Amalie"
+ ],
+ "land_km2": 348.0,
+ "water_km2": 1550.2,
+ "area_km2": 348.0,
+ "population": 87146,
+ "population_year": "2020",
+ "density_km2": 250.42,
+ "mean_m": 75.0,
+ "high": {
+  "m": 473.0,
+  "at": [
+   -64.97186,
+   18.35672
+  ],
+  "name": "Crown Mountain",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Caribbean Sea",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 1687.3,
+  "trails": 142.5,
+  "tracks": 317.6,
+  "streams": 37.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 111,
+ "summits": [
+  {
+   "name": "Crown Mountain",
+   "m": 473.0,
+   "at": [
+    -64.97186,
+    18.35672
+   ]
+  },
+  {
+   "name": "Signal Hill",
+   "m": 456.0,
+   "at": [
+    -64.94491,
+    18.35444
+   ]
+  },
+  {
+   "name": "Bordeaux Mountain",
+   "m": 390.0,
+   "at": [
+    -64.72775,
+    18.33407
+   ]
+  },
+  {
+   "name": "Camelberg Peak",
+   "m": 362.5,
+   "at": [
+    -64.75333,
+    18.33701
+   ]
+  },
+  {
+   "name": "Mount Eagle",
+   "m": 354.5,
+   "at": [
+    -64.8117,
+    17.76119
+   ]
+  },
+  {
+   "name": "Mamey Peak",
+   "m": 348.0,
+   "at": [
+    -64.7396,
+    18.34792
+   ]
+  },
+  {
+   "name": "Blue Mountain",
+   "m": 328.5,
+   "at": [
+    -64.79951,
+    17.75481
+   ]
+  },
+  {
+   "name": "Ajax Peak",
+   "m": 304.0,
+   "at": [
+    -64.72638,
+    18.35656
+   ]
+  },
+  {
+   "name": "Bodkin Hill",
+   "m": 303.5,
+   "at": [
+    -64.83693,
+    17.74778
+   ]
+  },
+  {
+   "name": "Minna Hill",
+   "m": 298.5,
+   "at": [
+    -64.71179,
+    18.32055
+   ]
+  }
+ ],
+ "extent_km": [
+  82.4,
+  55.0
+ ],
+ "bounds": [
+  -65.0854,
+  17.6747,
+  -64.5656,
+  18.4158
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Crown Mountain",
+  "at": [
+   -64.97186,
+   18.35672
+  ]
+ }
+}
