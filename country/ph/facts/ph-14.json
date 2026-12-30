@@ -1,0 +1,154 @@
+{
+ "code": "ph-14",
+ "name": "Armm",
+ "area_km2": 12836.8,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Basilan",
+    "Lanao del Sur",
+    "Maguindanao",
+    "Sulu",
+    "Tawi-Tawi"
+   ]
+  ]
+ ],
+ "mean_m": 416.9,
+ "high": {
+  "m": 2805.5,
+  "at": [
+   124.50763,
+   7.691
+  ],
+  "name": "Mount Piapayungan"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 8671.5,
+  "trails": 958.4,
+  "tracks": 1229.5,
+  "streams": 8326.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 228,
+ "summits": [
+  {
+   "name": "Mount Piapayungan",
+   "m": 2805.5,
+   "at": [
+    124.50763,
+    7.691
+   ]
+  },
+  {
+   "name": "Mount Ragang",
+   "m": 2652.0,
+   "at": [
+    124.53475,
+    7.70972
+   ]
+  },
+  {
+   "name": null,
+   "m": 2637.5,
+   "at": [
+    124.54041,
+    7.70138
+   ]
+  },
+  {
+   "name": null,
+   "m": 2617.5,
+   "at": [
+    124.51861,
+    7.70784
+   ]
+  },
+  {
+   "name": null,
+   "m": 2537.0,
+   "at": [
+    124.54247,
+    7.68539
+   ]
+  },
+  {
+   "name": "Mount Latukan",
+   "m": 2307.5,
+   "at": [
+    124.43845,
+    7.65459
+   ]
+  },
+  {
+   "name": null,
+   "m": 2177.0,
+   "at": [
+    124.39965,
+    7.63945
+   ]
+  },
+  {
+   "name": null,
+   "m": 2151.0,
+   "at": [
+    124.38111,
+    7.64081
+   ]
+  },
+  {
+   "name": null,
+   "m": 2150.0,
+   "at": [
+    124.47055,
+    7.66548
+   ]
+  },
+  {
+   "name": "Mount Makaturing",
+   "m": 1931.5,
+   "at": [
+    124.30318,
+    7.65459
+   ]
+  }
+ ],
+ "extent_km": [
+  397.7,
+  768.2
+ ],
+ "bounds": [
+  118.0643,
+  4.5874,
+  125.0077,
+  8.1635
+ ],
+ "neighbors": [
+  [
+   "ph-10",
+   "Northern Mindanao",
+   "ph"
+  ],
+  [
+   "ph-12",
+   "Soccsksargen",
+   "ph"
+  ],
+  [
+   "ph-09",
+   "Zamboanga Peninsula",
+   "ph"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Piapayungan",
+  "at": [
+   124.50763,
+   7.691
+  ]
+ }
+}

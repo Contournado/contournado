@@ -1,0 +1,159 @@
+{
+ "code": "ph-01",
+ "name": "Ilocos Region",
+ "wikidata": "Q12933",
+ "capital": [
+  "San Fernando"
+ ],
+ "area_km2": 12309.2,
+ "population": 5342453,
+ "population_year": "2024",
+ "density_km2": 434.02,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Ilocos Norte",
+    "Ilocos Sur",
+    "La Union",
+    "Pangasinan"
+   ]
+  ]
+ ],
+ "mean_m": 224.6,
+ "high": {
+  "m": 2331.0,
+  "at": [
+   120.93776,
+   18.01261
+  ]
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 20910.8,
+  "trails": 912.9,
+  "tracks": 1087.5,
+  "streams": 9842.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 93,
+ "summits": [
+  {
+   "name": null,
+   "m": 2331.0,
+   "at": [
+    120.93776,
+    18.01261
+   ]
+  },
+  {
+   "name": "Mount Namandiraan",
+   "m": 2330.5,
+   "at": [
+    120.6916,
+    16.91732
+   ]
+  },
+  {
+   "name": "Mount Namogoian",
+   "m": 2071.0,
+   "at": [
+    120.66653,
+    16.93095
+   ]
+  },
+  {
+   "name": null,
+   "m": 1982.5,
+   "at": [
+    120.89965,
+    17.95056
+   ]
+  },
+  {
+   "name": null,
+   "m": 1970.0,
+   "at": [
+    120.93158,
+    17.97588
+   ]
+  },
+  {
+   "name": null,
+   "m": 1869.0,
+   "at": [
+    120.65709,
+    16.95
+   ]
+  },
+  {
+   "name": "Mount Nagdubaduban",
+   "m": 1823.5,
+   "at": [
+    120.92299,
+    18.2578
+   ]
+  },
+  {
+   "name": null,
+   "m": 1787.5,
+   "at": [
+    120.929,
+    18.09111
+   ]
+  },
+  {
+   "name": null,
+   "m": 1782.0,
+   "at": [
+    120.91063,
+    18.25568
+   ]
+  },
+  {
+   "name": "Mount Aganmala",
+   "m": 1775.5,
+   "at": [
+    120.90068,
+    18.25926
+   ]
+  }
+ ],
+ "extent_km": [
+  337.3,
+  130.5
+ ],
+ "bounds": [
+  119.7497,
+  15.6178,
+  120.9765,
+  18.6512
+ ],
+ "neighbors": [
+  [
+   "ph-02",
+   "Cagayan Valley",
+   "ph"
+  ],
+  [
+   "ph-15",
+   "CAR",
+   "ph"
+  ],
+  [
+   "ph-03",
+   "Central Luzon",
+   "ph"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   120.93776,
+   18.01261
+  ]
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "code": "ph-02",
+ "name": "Cagayan Valley",
+ "wikidata": "Q13615",
+ "capital": [
+  "Tuguegarao"
+ ],
+ "area_km2": 26388.3,
+ "population": 3777608,
+ "population_year": "2024",
+ "density_km2": 143.15,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Batanes",
+    "Cagayan",
+    "Isabela",
+    "Nueva Vizcaya",
+    "Quirino"
+   ]
+  ]
+ ],
+ "mean_m": 360.7,
+ "high": {
+  "m": 2841.0,
+  "at": [
+   120.9048,
+   16.59399
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 22020.2,
+  "trails": 1392.8,
+  "tracks": 3656.6,
+  "streams": 14464.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 125,
+ "summits": [
+  {
+   "name": null,
+   "m": 2841.0,
+   "at": [
+    120.9048,
+    16.59399
+   ]
+  },
+  {
+   "name": null,
+   "m": 2720.5,
+   "at": [
+    120.89913,
+    16.57508
+   ]
+  },
+  {
+   "name": null,
+   "m": 2511.5,
+   "at": [
+    120.89948,
+    16.52489
+   ]
+  },
+  {
+   "name": null,
+   "m": 2342.5,
+   "at": [
+    120.88471,
+    16.503
+   ]
+  },
+  {
+   "name": "Mount Pack",
+   "m": 2292.5,
+   "at": [
+    120.89124,
+    16.45938
+   ]
+  },
+  {
+   "name": null,
+   "m": 2168.5,
+   "at": [
+    120.92351,
+    16.52538
+   ]
+  },
+  {
+   "name": "Mount Awa",
+   "m": 2166.0,
+   "at": [
+    120.89295,
+    16.44769
+   ]
+  },
+  {
+   "name": null,
+   "m": 2101.5,
+   "at": [
+    120.89021,
+    16.43518
+   ]
+  },
+  {
+   "name": null,
+   "m": 1992.0,
+   "at": [
+    120.93741,
+    16.44703
+   ]
+  },
+  {
+   "name": null,
+   "m": 1960.0,
+   "at": [
+    120.93518,
+    16.45642
+   ]
+  }
+ ],
+ "extent_km": [
+  596.9,
+  185.8
+ ],
+ "bounds": [
+  120.769,
+  15.7544,
+  122.5285,
+  21.1218
+ ],
+ "neighbors": [
+  [
+   "ph-15",
+   "CAR",
+   "ph"
+  ],
+  [
+   "ph-03",
+   "Central Luzon",
+   "ph"
+  ],
+  [
+   "ph-01",
+   "Ilocos Region",
+   "ph"
+  ]
+ ],
+ "sample": {
+  "name": "Tuguegarao",
+  "at": [
+   121.73028,
+   17.61333
+  ]
+ }
+}

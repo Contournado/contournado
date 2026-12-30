@@ -1,0 +1,171 @@
+{
+ "code": "ph-10",
+ "name": "Northern Mindanao",
+ "wikidata": "Q13690",
+ "capital": [
+  "Cagayan de Oro"
+ ],
+ "area_km2": 17489.4,
+ "population": 5178326,
+ "population_year": "2024",
+ "density_km2": 296.08,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Bukidnon",
+    "Camiguin",
+    "Lanao del Norte",
+    "Misamis Occidental",
+    "Misamis Oriental"
+   ]
+  ]
+ ],
+ "mean_m": 611.0,
+ "high": {
+  "m": 2918.5,
+  "at": [
+   124.92373,
+   8.11693
+  ],
+  "name": "Mount Dulang-Dulang"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 20749.1,
+  "trails": 1938.0,
+  "tracks": 7875.5,
+  "streams": 12894.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 174,
+ "summits": [
+  {
+   "name": "Mount Dulang-Dulang",
+   "m": 2918.5,
+   "at": [
+    124.92373,
+    8.11693
+   ]
+  },
+  {
+   "name": "Mount Kitanglad",
+   "m": 2870.5,
+   "at": [
+    124.9167,
+    8.13953
+   ]
+  },
+  {
+   "name": "Mount Kalatungan",
+   "m": 2870.5,
+   "at": [
+    124.80237,
+    7.95528
+   ]
+  },
+  {
+   "name": "Mount Wiji",
+   "m": 2804.5,
+   "at": [
+    124.78864,
+    7.94967
+   ]
+  },
+  {
+   "name": "Mount Maagnaw",
+   "m": 2741.5,
+   "at": [
+    124.87842,
+    8.12152
+   ]
+  },
+  {
+   "name": "Mount Alanib",
+   "m": 2712.0,
+   "at": [
+    124.93094,
+    8.13528
+   ]
+  },
+  {
+   "name": null,
+   "m": 2694.5,
+   "at": [
+    124.89163,
+    8.11472
+   ]
+  },
+  {
+   "name": "Mount Lumuluyaw",
+   "m": 2684.5,
+   "at": [
+    124.93884,
+    8.10792
+   ]
+  },
+  {
+   "name": null,
+   "m": 2605.5,
+   "at": [
+    124.82966,
+    8.1137
+   ]
+  },
+  {
+   "name": null,
+   "m": 2601.0,
+   "at": [
+    124.83979,
+    8.11115
+   ]
+  }
+ ],
+ "extent_km": [
+  206.5,
+  208.1
+ ],
+ "bounds": [
+  123.5538,
+  7.4009,
+  125.4435,
+  9.258
+ ],
+ "neighbors": [
+  [
+   "ph-14",
+   "Armm",
+   "ph"
+  ],
+  [
+   "ph-13",
+   "Caraga",
+   "ph"
+  ],
+  [
+   "ph-11",
+   "Davao Region",
+   "ph"
+  ],
+  [
+   "ph-12",
+   "Soccsksargen",
+   "ph"
+  ],
+  [
+   "ph-09",
+   "Zamboanga Peninsula",
+   "ph"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Dulang-Dulang",
+  "at": [
+   124.92373,
+   8.11693
+  ]
+ }
+}

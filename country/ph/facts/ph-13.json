@@ -1,0 +1,156 @@
+{
+ "code": "ph-13",
+ "name": "Caraga",
+ "wikidata": "Q13704",
+ "capital": [
+  "Butuan"
+ ],
+ "area_km2": 18747.9,
+ "population": 2865196,
+ "population_year": "2024",
+ "density_km2": 152.83,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Agusan del Norte",
+    "Agusan del Sur",
+    "Dinagat Islands",
+    "Surigao del Norte",
+    "Surigao del Sur"
+   ]
+  ]
+ ],
+ "mean_m": 234.8,
+ "high": {
+  "m": 1910.5,
+  "at": [
+   125.70376,
+   9.09625
+  ],
+  "name": "Mount Hilong-Hilong"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 12247.3,
+  "trails": 688.7,
+  "tracks": 1503.0,
+  "streams": 8759.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 51,
+ "summits": [
+  {
+   "name": "Mount Hilong-Hilong",
+   "m": 1910.5,
+   "at": [
+    125.70376,
+    9.09625
+   ]
+  },
+  {
+   "name": null,
+   "m": 1826.0,
+   "at": [
+    125.72419,
+    9.09998
+   ]
+  },
+  {
+   "name": null,
+   "m": 1777.0,
+   "at": [
+    125.71561,
+    9.24284
+   ]
+  },
+  {
+   "name": null,
+   "m": 1776.5,
+   "at": [
+    125.69003,
+    9.27926
+   ]
+  },
+  {
+   "name": "Mount Mabaho",
+   "m": 1772.0,
+   "at": [
+    125.6787,
+    9.3023
+   ]
+  },
+  {
+   "name": null,
+   "m": 1734.5,
+   "at": [
+    125.67544,
+    9.26266
+   ]
+  },
+  {
+   "name": null,
+   "m": 1660.5,
+   "at": [
+    125.66394,
+    9.24385
+   ]
+  },
+  {
+   "name": null,
+   "m": 1637.0,
+   "at": [
+    125.71286,
+    9.25775
+   ]
+  },
+  {
+   "name": "Mount Datu Masuyapa",
+   "m": 1625.5,
+   "at": [
+    125.41726,
+    8.2357
+   ]
+  },
+  {
+   "name": null,
+   "m": 1613.5,
+   "at": [
+    125.64574,
+    9.21132
+   ]
+  }
+ ],
+ "extent_km": [
+  283.9,
+  141.7
+ ],
+ "bounds": [
+  125.1698,
+  7.9188,
+  126.4596,
+  10.4716
+ ],
+ "neighbors": [
+  [
+   "ph-11",
+   "Davao Region",
+   "ph"
+  ],
+  [
+   "ph-10",
+   "Northern Mindanao",
+   "ph"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Hilong-Hilong",
+  "at": [
+   125.70376,
+   9.09625
+  ]
+ }
+}

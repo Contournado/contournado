@@ -1,0 +1,168 @@
+{
+ "code": "ph-03",
+ "name": "Central Luzon",
+ "wikidata": "Q13617",
+ "capital": [
+  "San Fernando"
+ ],
+ "area_km2": 21304.5,
+ "population": 12989074,
+ "population_year": "2024",
+ "density_km2": 609.69,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Aurora",
+    "Bataan",
+    "Bulacan",
+    "Nueva Ecija",
+    "Pampanga",
+    "Tarlac",
+    "Zambales"
+   ]
+  ]
+ ],
+ "mean_m": 266.4,
+ "high": {
+  "m": 2033.0,
+  "at": [
+   120.12065,
+   15.48205
+  ],
+  "name": "Mount Tapulao"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 36908.5,
+  "trails": 4768.8,
+  "tracks": 4566.9,
+  "streams": 19005.7,
+  "rail": 0.5
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 227,
+ "summits": [
+  {
+   "name": "Mount Tapulao",
+   "m": 2033.0,
+   "at": [
+    120.12065,
+    15.48205
+   ]
+  },
+  {
+   "name": null,
+   "m": 1886.0,
+   "at": [
+    121.36245,
+    15.61816
+   ]
+  },
+  {
+   "name": "Mount Mingan",
+   "m": 1886.0,
+   "at": [
+    121.40468,
+    15.48073
+   ]
+  },
+  {
+   "name": null,
+   "m": 1870.5,
+   "at": [
+    121.34425,
+    15.6041
+   ]
+  },
+  {
+   "name": "Mount Anacuao",
+   "m": 1841.0,
+   "at": [
+    121.88945,
+    16.25414
+   ]
+  },
+  {
+   "name": null,
+   "m": 1817.0,
+   "at": [
+    121.40983,
+    15.50968
+   ]
+  },
+  {
+   "name": null,
+   "m": 1798.5,
+   "at": [
+    121.3046,
+    15.58178
+   ]
+  },
+  {
+   "name": null,
+   "m": 1796.0,
+   "at": [
+    120.1567,
+    15.45095
+   ]
+  },
+  {
+   "name": null,
+   "m": 1769.0,
+   "at": [
+    121.4342,
+    15.56243
+   ]
+  },
+  {
+   "name": null,
+   "m": 1759.5,
+   "at": [
+    120.11275,
+    15.50405
+   ]
+  }
+ ],
+ "extent_km": [
+  233.7,
+  263.6
+ ],
+ "bounds": [
+  119.7859,
+  14.4075,
+  122.243,
+  16.5093
+ ],
+ "neighbors": [
+  [
+   "ph-02",
+   "Cagayan Valley",
+   "ph"
+  ],
+  [
+   "ph-40",
+   "Calabarzon",
+   "ph"
+  ],
+  [
+   "ph-01",
+   "Ilocos Region",
+   "ph"
+  ],
+  [
+   "ph-00",
+   "NCR",
+   "ph"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Tapulao",
+  "at": [
+   120.12065,
+   15.48205
+  ]
+ }
+}

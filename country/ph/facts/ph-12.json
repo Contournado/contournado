@@ -1,0 +1,160 @@
+{
+ "code": "ph-12",
+ "name": "Soccsksargen",
+ "wikidata": "Q13701",
+ "capital": [
+  "Koronadal"
+ ],
+ "area_km2": 17990.5,
+ "population": 4462776,
+ "population_year": "2024",
+ "density_km2": 248.06,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Cotabato",
+    "Cotabato City",
+    "Sarangani",
+    "South Cotabato",
+    "Sultan Kudarat"
+   ]
+  ]
+ ],
+ "mean_m": 425.0,
+ "high": {
+  "m": 2429.5,
+  "at": [
+   125.23753,
+   6.97695
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 23396.2,
+  "trails": 1733.9,
+  "tracks": 3658.1,
+  "streams": 10856.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 101,
+ "summits": [
+  {
+   "name": null,
+   "m": 2429.5,
+   "at": [
+    125.23753,
+    6.97695
+   ]
+  },
+  {
+   "name": "Mount Matutum",
+   "m": 2288.5,
+   "at": [
+    125.07583,
+    6.35991
+   ]
+  },
+  {
+   "name": null,
+   "m": 2180.0,
+   "at": [
+    125.25607,
+    7.01631
+   ]
+  },
+  {
+   "name": null,
+   "m": 2104.0,
+   "at": [
+    125.26654,
+    7.03062
+   ]
+  },
+  {
+   "name": null,
+   "m": 2022.0,
+   "at": [
+    124.68564,
+    6.10923
+   ]
+  },
+  {
+   "name": null,
+   "m": 2005.5,
+   "at": [
+    125.25212,
+    7.03351
+   ]
+  },
+  {
+   "name": null,
+   "m": 2001.0,
+   "at": [
+    125.28148,
+    7.04646
+   ]
+  },
+  {
+   "name": null,
+   "m": 1987.0,
+   "at": [
+    125.29023,
+    7.04152
+   ]
+  },
+  {
+   "name": null,
+   "m": 1965.5,
+   "at": [
+    124.7107,
+    6.09012
+   ]
+  },
+  {
+   "name": null,
+   "m": 1963.5,
+   "at": [
+    124.66332,
+    6.14457
+   ]
+  }
+ ],
+ "extent_km": [
+  230.1,
+  168.4
+ ],
+ "bounds": [
+  124.016,
+  5.5686,
+  125.5386,
+  7.6383
+ ],
+ "neighbors": [
+  [
+   "ph-14",
+   "Armm",
+   "ph"
+  ],
+  [
+   "ph-11",
+   "Davao Region",
+   "ph"
+  ],
+  [
+   "ph-10",
+   "Northern Mindanao",
+   "ph"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Matutum",
+  "at": [
+   125.07583,
+   6.35991
+  ]
+ }
+}

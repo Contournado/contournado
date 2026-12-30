@@ -1,0 +1,161 @@
+{
+ "code": "ph-11",
+ "name": "Davao Region",
+ "wikidata": "Q13694",
+ "capital": [
+  "Davao City"
+ ],
+ "area_km2": 18809.8,
+ "population": 5389422,
+ "population_year": "2024",
+ "density_km2": 286.52,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Compostela Valley",
+    "Davao del Norte",
+    "Davao del Sur",
+    "Davao Occidental",
+    "Davao Oriental"
+   ]
+  ]
+ ],
+ "mean_m": 433.9,
+ "high": {
+  "m": 2942.0,
+  "at": [
+   125.27101,
+   6.98734
+  ],
+  "name": "Mount Apo"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 23959.6,
+  "trails": 4575.2,
+  "tracks": 3250.4,
+  "streams": 15577.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 224,
+ "summits": [
+  {
+   "name": "Mount Apo",
+   "m": 2942.0,
+   "at": [
+    125.27101,
+    6.98734
+   ]
+  },
+  {
+   "name": "Mount Talomo",
+   "m": 2676.0,
+   "at": [
+    125.31701,
+    7.04101
+   ]
+  },
+  {
+   "name": "Mount Pandadagsaan",
+   "m": 2660.0,
+   "at": [
+    126.22441,
+    7.44358
+   ]
+  },
+  {
+   "name": "Mount Lipadas",
+   "m": 2635.5,
+   "at": [
+    125.32027,
+    7.0158
+   ]
+  },
+  {
+   "name": "Mount Zion",
+   "m": 2610.5,
+   "at": [
+    125.24629,
+    6.96775
+   ]
+  },
+  {
+   "name": null,
+   "m": 2445.0,
+   "at": [
+    125.33298,
+    7.01648
+   ]
+  },
+  {
+   "name": null,
+   "m": 2422.5,
+   "at": [
+    126.2596,
+    7.4446
+   ]
+  },
+  {
+   "name": null,
+   "m": 2409.5,
+   "at": [
+    125.26414,
+    7.00677
+   ]
+  },
+  {
+   "name": "Mount Kampalili",
+   "m": 2330.0,
+   "at": [
+    126.2802,
+    7.30943
+   ]
+  },
+  {
+   "name": null,
+   "m": 2312.5,
+   "at": [
+    126.2857,
+    7.29104
+   ]
+  }
+ ],
+ "extent_km": [
+  293.3,
+  172.3
+ ],
+ "bounds": [
+  125.0468,
+  5.3655,
+  126.605,
+  8.0032
+ ],
+ "neighbors": [
+  [
+   "ph-13",
+   "Caraga",
+   "ph"
+  ],
+  [
+   "ph-10",
+   "Northern Mindanao",
+   "ph"
+  ],
+  [
+   "ph-12",
+   "Soccsksargen",
+   "ph"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Pandadagsaan",
+  "at": [
+   126.22441,
+   7.44358
+  ]
+ }
+}

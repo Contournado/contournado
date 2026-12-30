@@ -1,0 +1,155 @@
+{
+ "code": "ph-00",
+ "name": "NCR",
+ "wikidata": "Q13580",
+ "capital": [
+  "Manila"
+ ],
+ "also": "Metro Manila",
+ "area_km2": 598.7,
+ "population": 14001751,
+ "population_year": "2024",
+ "density_km2": 23386.05,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "NCR, City of Manila, First District",
+    "NCR, Fourth District",
+    "NCR, Second District",
+    "NCR, Third District"
+   ]
+  ]
+ ],
+ "mean_m": 29.8,
+ "high": {
+  "m": 272.0,
+  "at": [
+   121.13397,
+   14.77679
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 8926.9,
+  "trails": 919.2,
+  "tracks": 75.0,
+  "streams": 676.5,
+  "rail": 167.1
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 272.0,
+   "at": [
+    121.13397,
+    14.77679
+   ]
+  },
+  {
+   "name": null,
+   "m": 172.0,
+   "at": [
+    121.10547,
+    14.76218
+   ]
+  },
+  {
+   "name": null,
+   "m": 151.5,
+   "at": [
+    121.118,
+    14.73861
+   ]
+  },
+  {
+   "name": null,
+   "m": 126.0,
+   "at": [
+    121.07285,
+    14.74143
+   ]
+  },
+  {
+   "name": null,
+   "m": 110.5,
+   "at": [
+    121.09534,
+    14.69196
+   ]
+  },
+  {
+   "name": null,
+   "m": 107.0,
+   "at": [
+    121.05947,
+    14.73446
+   ]
+  },
+  {
+   "name": null,
+   "m": 100.5,
+   "at": [
+    121.07955,
+    14.71271
+   ]
+  },
+  {
+   "name": null,
+   "m": 99.0,
+   "at": [
+    121.0871,
+    14.66788
+   ]
+  },
+  {
+   "name": null,
+   "m": 94.5,
+   "at": [
+    121.0859,
+    14.67817
+   ]
+  },
+  {
+   "name": null,
+   "m": 91.5,
+   "at": [
+    121.05226,
+    14.75969
+   ]
+  }
+ ],
+ "extent_km": [
+  48.2,
+  24.6
+ ],
+ "bounds": [
+  120.9064,
+  14.3518,
+  121.135,
+  14.7852
+ ],
+ "neighbors": [
+  [
+   "ph-40",
+   "Calabarzon",
+   "ph"
+  ],
+  [
+   "ph-03",
+   "Central Luzon",
+   "ph"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   121.13397,
+   14.77679
+  ]
+ }
+}

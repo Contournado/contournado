@@ -1,0 +1,145 @@
+{
+ "code": "ph-41",
+ "name": "Mimaropa",
+ "wikidata": "Q13658",
+ "capital": [
+  "Calapan"
+ ],
+ "area_km2": 26805.4,
+ "population": 3245446,
+ "population_year": "2024",
+ "density_km2": 121.07,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Marinduque",
+    "Occidental Mindoro",
+    "Oriental Mindoro",
+    "Palawan",
+    "Romblon"
+   ]
+  ]
+ ],
+ "mean_m": 258.6,
+ "high": {
+  "m": 2575.5,
+  "at": [
+   120.99526,
+   13.26242
+  ],
+  "name": "Mount Halcon"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 15371.7,
+  "trails": 2657.8,
+  "tracks": 1977.2,
+  "streams": 13551.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 309,
+ "summits": [
+  {
+   "name": "Mount Halcon",
+   "m": 2575.5,
+   "at": [
+    120.99526,
+    13.26242
+   ]
+  },
+  {
+   "name": null,
+   "m": 2440.5,
+   "at": [
+    120.97707,
+    13.27094
+   ]
+  },
+  {
+   "name": null,
+   "m": 2370.0,
+   "at": [
+    120.96539,
+    13.27344
+   ]
+  },
+  {
+   "name": null,
+   "m": 2317.5,
+   "at": [
+    121.17311,
+    12.82159
+   ]
+  },
+  {
+   "name": "Mount Baco",
+   "m": 2308.0,
+   "at": [
+    121.14289,
+    12.80636
+   ]
+  },
+  {
+   "name": null,
+   "m": 2294.0,
+   "at": [
+    120.91578,
+    13.22599
+   ]
+  },
+  {
+   "name": null,
+   "m": 2235.5,
+   "at": [
+    121.17654,
+    12.86293
+   ]
+  },
+  {
+   "name": null,
+   "m": 2207.5,
+   "at": [
+    121.17448,
+    12.84837
+   ]
+  },
+  {
+   "name": null,
+   "m": 2193.5,
+   "at": [
+    120.91046,
+    13.24287
+   ]
+  },
+  {
+   "name": null,
+   "m": 2190.5,
+   "at": [
+    120.94583,
+    13.26592
+   ]
+  }
+ ],
+ "extent_km": [
+  710.8,
+  921.1
+ ],
+ "bounds": [
+  114.2779,
+  7.5066,
+  122.6988,
+  13.8991
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Mount Halcon",
+  "at": [
+   120.99526,
+   13.26242
+  ]
+ }
+}

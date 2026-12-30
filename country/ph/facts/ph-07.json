@@ -1,0 +1,149 @@
+{
+ "code": "ph-07",
+ "name": "Central Visayas",
+ "wikidata": "Q13669",
+ "capital": [
+  "Cebu City"
+ ],
+ "area_km2": 14295.7,
+ "population": 6640875,
+ "population_year": "2024",
+ "density_km2": 464.54,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Bohol",
+    "Cebu",
+    "Negros Oriental",
+    "Siquijor"
+   ]
+  ]
+ ],
+ "mean_m": 249.7,
+ "high": {
+  "m": 2460.0,
+  "at": [
+   123.13245,
+   10.41142
+  ]
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 22730.7,
+  "trails": 3205.1,
+  "tracks": 3139.5,
+  "streams": 7698.6,
+  "rail": 18.0
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 106,
+ "summits": [
+  {
+   "name": null,
+   "m": 2460.0,
+   "at": [
+    123.13245,
+    10.41142
+   ]
+  },
+  {
+   "name": "Makawiwili Peak",
+   "m": 2395.0,
+   "at": [
+    123.14137,
+    10.42712
+   ]
+  },
+  {
+   "name": "Mount Talinis",
+   "m": 1851.5,
+   "at": [
+    123.17725,
+    9.24385
+   ]
+  },
+  {
+   "name": null,
+   "m": 1714.0,
+   "at": [
+    123.13416,
+    9.24351
+   ]
+  },
+  {
+   "name": "Mount Guinsayawan",
+   "m": 1711.0,
+   "at": [
+    123.14893,
+    9.33686
+   ]
+  },
+  {
+   "name": null,
+   "m": 1707.0,
+   "at": [
+    123.1285,
+    9.25351
+   ]
+  },
+  {
+   "name": "Yagumyum Peak",
+   "m": 1701.0,
+   "at": [
+    123.19184,
+    9.25825
+   ]
+  },
+  {
+   "name": null,
+   "m": 1637.5,
+   "at": [
+    123.13399,
+    9.26283
+   ]
+  },
+  {
+   "name": "Mount Irene",
+   "m": 1462.0,
+   "at": [
+    123.06327,
+    10.03638
+   ]
+  },
+  {
+   "name": null,
+   "m": 1448.5,
+   "at": [
+    123.03855,
+    10.01965
+   ]
+  }
+ ],
+ "extent_km": [
+  276.4,
+  225.2
+ ],
+ "bounds": [
+  122.5889,
+  9.0384,
+  124.6454,
+  11.5243
+ ],
+ "neighbors": [
+  [
+   "ph-06",
+   "Western Visayas",
+   "ph"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Talinis",
+  "at": [
+   123.17725,
+   9.24385
+  ]
+ }
+}

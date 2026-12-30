@@ -1,0 +1,180 @@
+{
+ "code": "ps-wbk",
+ "name": "West Bank",
+ "area_km2": 5641.9,
+ "subdivisions": [
+  [
+   "governorate",
+   [
+    "Bethlehem",
+    "Hebron",
+    "Jenin",
+    "Jericho & Al Aghwar",
+    "Jerusalem",
+    "Nablus",
+    "Qalqiliya",
+    "Ramallah & Al Bireh",
+    "Salfit",
+    "Tubas",
+    "Tulkarm"
+   ]
+  ]
+ ],
+ "mean_m": 362.5,
+ "high": {
+  "m": 1018.0,
+  "at": [
+   35.27839,
+   31.98063
+  ],
+  "name": "Tall Asur"
+ },
+ "low": {
+  "m": -430.5
+ },
+ "km": {
+  "roads": 15802.6,
+  "trails": 2162.5,
+  "tracks": 7401.3,
+  "streams": 4091.3,
+  "rail": 47.1
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 81,
+ "summits": [
+  {
+   "name": "Tall Asur",
+   "m": 1018.0,
+   "at": [
+    35.27839,
+    31.98063
+   ]
+  },
+  {
+   "name": "Mount Nabi Yunis",
+   "m": 1018.0,
+   "at": [
+    35.10209,
+    31.55198
+   ]
+  },
+  {
+   "name": null,
+   "m": 1017.5,
+   "at": [
+    35.10278,
+    31.56647
+   ]
+  },
+  {
+   "name": null,
+   "m": 1015.5,
+   "at": [
+    35.11668,
+    31.57217
+   ]
+  },
+  {
+   "name": null,
+   "m": 1013.0,
+   "at": [
+    35.10501,
+    31.5789
+   ]
+  },
+  {
+   "name": null,
+   "m": 1012.0,
+   "at": [
+    35.09179,
+    31.57027
+   ]
+  },
+  {
+   "name": null,
+   "m": 1009.5,
+   "at": [
+    35.11977,
+    31.58943
+   ]
+  },
+  {
+   "name": null,
+   "m": 1008.5,
+   "at": [
+    35.14243,
+    31.5672
+   ]
+  },
+  {
+   "name": null,
+   "m": 1008.5,
+   "at": [
+    35.13883,
+    31.55008
+   ]
+  },
+  {
+   "name": null,
+   "m": 1008.0,
+   "at": [
+    35.1493,
+    31.5941
+   ]
+  }
+ ],
+ "extent_km": [
+  134.5,
+  65.4
+ ],
+ "bounds": [
+  34.8811,
+  31.3423,
+  35.5735,
+  32.5521
+ ],
+ "neighbors": [
+  [
+   "jo-ba",
+   "Balqa",
+   "jo"
+  ],
+  [
+   "il-m",
+   "Central District",
+   "il"
+  ],
+  [
+   "il-ha",
+   "Haifa",
+   "il"
+  ],
+  [
+   "jo-ir",
+   "Irbid",
+   "jo"
+  ],
+  [
+   "il-jm",
+   "Jerusalem District",
+   "il"
+  ],
+  [
+   "il-z",
+   "Northern District",
+   "il"
+  ],
+  [
+   "il-d",
+   "Southern District",
+   "il"
+  ]
+ ],
+ "sample": {
+  "name": "Tall Asur",
+  "at": [
+   35.27839,
+   31.98063
+  ]
+ }
+}

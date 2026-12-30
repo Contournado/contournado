@@ -1,0 +1,152 @@
+{
+ "code": "ph-06",
+ "name": "Western Visayas",
+ "wikidata": "Q13665",
+ "capital": [
+  "Iloilo City"
+ ],
+ "area_km2": 20043.4,
+ "population": 4861911,
+ "population_year": "2024",
+ "density_km2": 242.57,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Aklan",
+    "Antique",
+    "Capiz",
+    "Guimaras",
+    "Iloilo",
+    "Negros Occidental"
+   ]
+  ]
+ ],
+ "mean_m": 215.3,
+ "high": {
+  "m": 2461.5,
+  "at": [
+   123.13142,
+   10.41075
+  ],
+  "name": "Mount Kanlaon"
+ },
+ "low": {
+  "m": -213.0
+ },
+ "km": {
+  "roads": 28855.1,
+  "trails": 3089.7,
+  "tracks": 7210.8,
+  "streams": 17261.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 239,
+ "summits": [
+  {
+   "name": "Mount Kanlaon",
+   "m": 2461.5,
+   "at": [
+    123.13142,
+    10.41075
+   ]
+  },
+  {
+   "name": null,
+   "m": 2385.5,
+   "at": [
+    123.14069,
+    10.42763
+   ]
+  },
+  {
+   "name": "Mount Madja-as",
+   "m": 2072.0,
+   "at": [
+    122.16205,
+    11.38908
+   ]
+  },
+  {
+   "name": "Mount Nangtud",
+   "m": 2052.0,
+   "at": [
+    122.20616,
+    11.26773
+   ]
+  },
+  {
+   "name": "Mount Baloy",
+   "m": 1946.5,
+   "at": [
+    122.25097,
+    11.1448
+   ]
+  },
+  {
+   "name": null,
+   "m": 1912.0,
+   "at": [
+    122.20599,
+    11.29584
+   ]
+  },
+  {
+   "name": "Mount Mandalagan",
+   "m": 1873.0,
+   "at": [
+    123.23579,
+    10.63741
+   ]
+  },
+  {
+   "name": null,
+   "m": 1862.0,
+   "at": [
+    123.19579,
+    10.63741
+   ]
+  },
+  {
+   "name": null,
+   "m": 1860.5,
+   "at": [
+    122.15364,
+    11.36821
+   ]
+  },
+  {
+   "name": null,
+   "m": 1769.0,
+   "at": [
+    122.17029,
+    11.40927
+   ]
+  }
+ ],
+ "extent_km": [
+  307.4,
+  250.4
+ ],
+ "bounds": [
+  121.2827,
+  9.4442,
+  123.5729,
+  12.209
+ ],
+ "neighbors": [
+  [
+   "ph-07",
+   "Central Visayas",
+   "ph"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Madja-as",
+  "at": [
+   122.16205,
+   11.38908
+  ]
+ }
+}

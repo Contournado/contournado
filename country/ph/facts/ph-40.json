@@ -1,0 +1,161 @@
+{
+ "code": "ph-40",
+ "name": "Calabarzon",
+ "wikidata": "Q13650",
+ "capital": [
+  "Calamba"
+ ],
+ "area_km2": 16197.7,
+ "population": 16933234,
+ "population_year": "2024",
+ "density_km2": 1045.41,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Batangas",
+    "Cavite",
+    "Laguna",
+    "Quezon",
+    "Rizal"
+   ]
+  ]
+ ],
+ "mean_m": 182.3,
+ "high": {
+  "m": 2165.0,
+  "at": [
+   121.49222,
+   14.0674
+  ],
+  "name": "Mount Banahaw"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 37723.8,
+  "trails": 2543.4,
+  "tracks": 1590.1,
+  "streams": 12688.8,
+  "rail": 225.7
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 219,
+ "summits": [
+  {
+   "name": "Mount Banahaw",
+   "m": 2165.0,
+   "at": [
+    121.49222,
+    14.0674
+   ]
+  },
+  {
+   "name": null,
+   "m": 2148.5,
+   "at": [
+    121.47935,
+    14.06473
+   ]
+  },
+  {
+   "name": null,
+   "m": 2090.5,
+   "at": [
+    121.49669,
+    14.05724
+   ]
+  },
+  {
+   "name": "Banahao De Lucban",
+   "m": 1871.5,
+   "at": [
+    121.51351,
+    14.07606
+   ]
+  },
+  {
+   "name": null,
+   "m": 1530.5,
+   "at": [
+    121.33687,
+    14.80915
+   ]
+  },
+  {
+   "name": "Mount Labo",
+   "m": 1506.5,
+   "at": [
+    122.78775,
+    14.01311
+   ]
+  },
+  {
+   "name": "Mount San Cristobal",
+   "m": 1494.0,
+   "at": [
+    121.42682,
+    14.06457
+   ]
+  },
+  {
+   "name": "Mount Irid",
+   "m": 1474.5,
+   "at": [
+    121.32777,
+    14.79023
+   ]
+  },
+  {
+   "name": "Mount Batay",
+   "m": 1407.5,
+   "at": [
+    121.29464,
+    14.77828
+   ]
+  },
+  {
+   "name": "Mount Minalunad",
+   "m": 1343.5,
+   "at": [
+    121.29739,
+    14.76484
+   ]
+  }
+ ],
+ "extent_km": [
+  228.5,
+  248.9
+ ],
+ "bounds": [
+  120.4864,
+  13.162,
+  122.7925,
+  15.2169
+ ],
+ "neighbors": [
+  [
+   "ph-05",
+   "Bicol Region",
+   "ph"
+  ],
+  [
+   "ph-03",
+   "Central Luzon",
+   "ph"
+  ],
+  [
+   "ph-00",
+   "NCR",
+   "ph"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Banahaw",
+  "at": [
+   121.49222,
+   14.0674
+  ]
+ }
+}

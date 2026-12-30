@@ -1,0 +1,152 @@
+{
+ "code": "ph-05",
+ "name": "Bicol Region",
+ "wikidata": "Q13662",
+ "capital": [
+  "Legazpi"
+ ],
+ "area_km2": 17341.9,
+ "population": 6064426,
+ "population_year": "2024",
+ "density_km2": 349.7,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Albay",
+    "Camarines Norte",
+    "Camarines Sur",
+    "Catanduanes",
+    "Masbate",
+    "Sorsogon"
+   ]
+  ]
+ ],
+ "mean_m": 133.9,
+ "high": {
+  "m": 2455.5,
+  "at": [
+   123.68571,
+   13.2559
+  ],
+  "name": "Mount Mayon"
+ },
+ "low": {
+  "m": -4.0
+ },
+ "km": {
+  "roads": 15998.1,
+  "trails": 1867.6,
+  "tracks": 2180.2,
+  "streams": 11146.3,
+  "rail": 199.3
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 101,
+ "summits": [
+  {
+   "name": "Mount Mayon",
+   "m": 2455.5,
+   "at": [
+    123.68571,
+    13.2559
+   ]
+  },
+  {
+   "name": "Mount Isarog",
+   "m": 1971.0,
+   "at": [
+    123.37243,
+    13.65808
+   ]
+  },
+  {
+   "name": null,
+   "m": 1956.0,
+   "at": [
+    123.38393,
+    13.66675
+   ]
+  },
+  {
+   "name": null,
+   "m": 1949.5,
+   "at": [
+    123.37689,
+    13.64724
+   ]
+  },
+  {
+   "name": "South Summit",
+   "m": 1624.5,
+   "at": [
+    123.60744,
+    13.40306
+   ]
+  },
+  {
+   "name": "Mount Bulusan",
+   "m": 1548.0,
+   "at": [
+    124.0565,
+    12.76852
+   ]
+  },
+  {
+   "name": null,
+   "m": 1500.5,
+   "at": [
+    122.79325,
+    14.01594
+   ]
+  },
+  {
+   "name": "Mount Masaraga",
+   "m": 1302.5,
+   "at": [
+    123.59748,
+    13.30986
+   ]
+  },
+  {
+   "name": "Sharp Peak",
+   "m": 1204.5,
+   "at": [
+    124.07264,
+    12.78024
+   ]
+  },
+  {
+   "name": "Mount Asog",
+   "m": 1174.0,
+   "at": [
+    123.4514,
+    13.45883
+   ]
+  }
+ ],
+ "extent_km": [
+  309.2,
+  230.5
+ ],
+ "bounds": [
+  122.2986,
+  11.7205,
+  124.4249,
+  14.5011
+ ],
+ "neighbors": [
+  [
+   "ph-40",
+   "Calabarzon",
+   "ph"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Mayon",
+  "at": [
+   123.68571,
+   13.2559
+  ]
+ }
+}

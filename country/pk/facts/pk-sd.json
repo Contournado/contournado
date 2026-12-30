@@ -1,0 +1,182 @@
+{
+ "code": "pk-sd",
+ "name": "Sindh",
+ "wikidata": "Q37211",
+ "capital": [
+  "Karachi"
+ ],
+ "area_km2": 137720.8,
+ "population": 55245497,
+ "population_year": "",
+ "density_km2": 401.14,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Badin",
+    "Dadu",
+    "Ghotki",
+    "Hyderabad",
+    "Jacobabad",
+    "Jamshoro",
+    "Karachi",
+    "Kashmore",
+    "Khairpur",
+    "Matiari",
+    "Mirpurkhas",
+    "Naushehro Feroze",
+    "Nawabshah",
+    "Qambar Shahdadkot",
+    "Sanghar",
+    "Shikarpur",
+    "Sukkur",
+    "Tando Allahyar",
+    "Tando Muhammad Khan",
+    "Tharparkar",
+    "Thatta",
+    "Umerkot"
+   ]
+  ]
+ ],
+ "mean_m": 61.7,
+ "high": {
+  "m": 1528.5,
+  "at": [
+   67.20122,
+   27.14203
+  ]
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 130819.0,
+  "trails": 760.2,
+  "tracks": 9959.0,
+  "streams": 17752.3,
+  "rail": 1897.6
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 14,
+ "summits": [
+  {
+   "name": null,
+   "m": 1528.5,
+   "at": [
+    67.20122,
+    27.14203
+   ]
+  },
+  {
+   "name": null,
+   "m": 1113.5,
+   "at": [
+    67.49373,
+    26.05007
+   ]
+  },
+  {
+   "name": null,
+   "m": 1099.0,
+   "at": [
+    67.25856,
+    26.47249
+   ]
+  },
+  {
+   "name": null,
+   "m": 1078.0,
+   "at": [
+    67.2462,
+    27.44209
+   ]
+  },
+  {
+   "name": null,
+   "m": 1069.5,
+   "at": [
+    67.44258,
+    26.12161
+   ]
+  },
+  {
+   "name": null,
+   "m": 1064.0,
+   "at": [
+    67.50575,
+    26.0348
+   ]
+  },
+  {
+   "name": null,
+   "m": 1061.5,
+   "at": [
+    67.4661,
+    26.09201
+   ]
+  },
+  {
+   "name": null,
+   "m": 1060.5,
+   "at": [
+    67.21049,
+    26.4668
+   ]
+  },
+  {
+   "name": null,
+   "m": 1052.5,
+   "at": [
+    67.268,
+    26.44852
+   ]
+  },
+  {
+   "name": null,
+   "m": 1024.5,
+   "at": [
+    67.42061,
+    26.12346
+   ]
+  }
+ ],
+ "extent_km": [
+  527.0,
+  443.5
+ ],
+ "bounds": [
+  66.6719,
+  23.7313,
+  71.108,
+  28.4706
+ ],
+ "neighbors": [
+  [
+   "pk-ba",
+   "Balochistan",
+   "pk"
+  ],
+  [
+   "pk-pb",
+   "Punjab",
+   "pk"
+  ],
+  [
+   "in-gj",
+   "Gujarat",
+   "in"
+  ],
+  [
+   "in-rj",
+   "Rajasthan",
+   "in"
+  ]
+ ],
+ "sample": {
+  "name": "Karachi",
+  "at": [
+   67.01,
+   24.86
+  ]
+ }
+}

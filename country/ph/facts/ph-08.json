@@ -1,0 +1,146 @@
+{
+ "code": "ph-08",
+ "name": "Eastern Visayas",
+ "wikidata": "Q13675",
+ "capital": [
+  "Tacloban"
+ ],
+ "area_km2": 20837.1,
+ "population": 4625929,
+ "population_year": "2024",
+ "density_km2": 222.0,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Biliran",
+    "Eastern Samar",
+    "Leyte",
+    "Northern Samar",
+    "Samar",
+    "Southern Leyte"
+   ]
+  ]
+ ],
+ "mean_m": 166.1,
+ "high": {
+  "m": 1346.0,
+  "at": [
+   124.46179,
+   11.64996
+  ],
+  "name": "Mount Naliwatan (Tres Marias Peak 3)"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 12899.7,
+  "trails": 2880.5,
+  "tracks": 1953.1,
+  "streams": 13679.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 174,
+ "summits": [
+  {
+   "name": "Mount Naliwatan (Tres Marias Peak 3)",
+   "m": 1346.0,
+   "at": [
+    124.46179,
+    11.64996
+   ]
+  },
+  {
+   "name": "Mount Lobi",
+   "m": 1329.0,
+   "at": [
+    124.81215,
+    11.0129
+   ]
+  },
+  {
+   "name": "Mount Suiro",
+   "m": 1285.5,
+   "at": [
+    124.57389,
+    11.52956
+   ]
+  },
+  {
+   "name": "Mount Aminduen",
+   "m": 1254.0,
+   "at": [
+    124.74263,
+    11.10337
+   ]
+  },
+  {
+   "name": null,
+   "m": 1235.5,
+   "at": [
+    124.6465,
+    11.19886
+   ]
+  },
+  {
+   "name": null,
+   "m": 1228.5,
+   "at": [
+    124.8264,
+    10.78938
+   ]
+  },
+  {
+   "name": null,
+   "m": 1210.0,
+   "at": [
+    124.69045,
+    11.11465
+   ]
+  },
+  {
+   "name": "Mount Janagdan",
+   "m": 1171.5,
+   "at": [
+    124.71585,
+    11.10219
+   ]
+  },
+  {
+   "name": "Tres Marias Peak 1",
+   "m": 1171.0,
+   "at": [
+    124.4484,
+    11.66156
+   ]
+  },
+  {
+   "name": null,
+   "m": 1166.5,
+   "at": [
+    124.67397,
+    11.16316
+   ]
+  }
+ ],
+ "extent_km": [
+  311.6,
+  214.7
+ ],
+ "bounds": [
+  124.0026,
+  9.8952,
+  125.9692,
+  12.6977
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Mount Lobi",
+  "at": [
+   124.81215,
+   11.0129
+  ]
+ }
+}

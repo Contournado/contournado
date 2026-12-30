@@ -1,0 +1,155 @@
+{
+ "code": "ps-gzz",
+ "name": "Gaza",
+ "wikidata": "Q762573",
+ "capital": [
+  "Gaza City"
+ ],
+ "area_km2": 364.8,
+ "population": 524001,
+ "population_year": "",
+ "density_km2": 1436.4,
+ "subdivisions": [
+  [
+   "governorate",
+   [
+    "Deir Al Balah",
+    "Gaza",
+    "Khan Yunis",
+    "North Gaza",
+    "Rafah"
+   ]
+  ]
+ ],
+ "mean_m": 45.6,
+ "high": {
+  "m": 109.0,
+  "at": [
+   34.36875,
+   31.33787
+  ]
+ },
+ "low": {
+  "m": 0.5
+ },
+ "km": {
+  "roads": 2367.4,
+  "trails": 31.3,
+  "tracks": 705.8,
+  "streams": 25.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-29",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 109.0,
+   "at": [
+    34.36875,
+    31.33787
+   ]
+  },
+  {
+   "name": null,
+   "m": 109.0,
+   "at": [
+    34.3703,
+    31.32775
+   ]
+  },
+  {
+   "name": null,
+   "m": 102.0,
+   "at": [
+    34.28069,
+    31.23856
+   ]
+  },
+  {
+   "name": null,
+   "m": 100.5,
+   "at": [
+    34.26833,
+    31.23401
+   ]
+  },
+  {
+   "name": null,
+   "m": 99.5,
+   "at": [
+    34.28824,
+    31.25191
+   ]
+  },
+  {
+   "name": null,
+   "m": 98.0,
+   "at": [
+    34.55501,
+    31.51848
+   ]
+  },
+  {
+   "name": null,
+   "m": 95.0,
+   "at": [
+    34.32652,
+    31.34198
+   ]
+  },
+  {
+   "name": null,
+   "m": 91.0,
+   "at": [
+    34.56599,
+    31.53311
+   ]
+  },
+  {
+   "name": "Hill 86",
+   "m": 90.0,
+   "at": [
+    34.36086,
+    31.37774
+   ]
+  },
+  {
+   "name": null,
+   "m": 87.5,
+   "at": [
+    34.53115,
+    31.51307
+   ]
+  }
+ ],
+ "extent_km": [
+  41.2,
+  33.2
+ ],
+ "bounds": [
+  34.2187,
+  31.2244,
+  34.568,
+  31.5949
+ ],
+ "neighbors": [
+  [
+   "eg-sin",
+   "North Sinai Governorate",
+   "eg"
+  ],
+  [
+   "il-d",
+   "Southern District",
+   "il"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   34.36875,
+   31.33787
+  ]
+ }
+}

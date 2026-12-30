@@ -1,0 +1,155 @@
+{
+ "code": "ph-09",
+ "name": "Zamboanga Peninsula",
+ "wikidata": "Q13682",
+ "capital": [
+  "Pagadian"
+ ],
+ "area_km2": 14596.9,
+ "population": 3943837,
+ "population_year": "2024",
+ "density_km2": 270.18,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "City of Isabela",
+    "Zamboanga del Norte",
+    "Zamboanga del Sur",
+    "Zamboanga Sibugay"
+   ]
+  ]
+ ],
+ "mean_m": 242.2,
+ "high": {
+  "m": 1523.0,
+  "at": [
+   123.22858,
+   7.97585
+  ],
+  "name": "Mount Pinukis"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 13278.3,
+  "trails": 627.7,
+  "tracks": 980.1,
+  "streams": 8642.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 70,
+ "summits": [
+  {
+   "name": "Mount Pinukis",
+   "m": 1523.0,
+   "at": [
+    123.22858,
+    7.97585
+   ]
+  },
+  {
+   "name": null,
+   "m": 1414.5,
+   "at": [
+    123.25896,
+    7.98911
+   ]
+  },
+  {
+   "name": null,
+   "m": 1409.0,
+   "at": [
+    123.55783,
+    8.28649
+   ]
+  },
+  {
+   "name": "Tabu-tabu Peak",
+   "m": 1357.5,
+   "at": [
+    122.02334,
+    7.07321
+   ]
+  },
+  {
+   "name": null,
+   "m": 1320.0,
+   "at": [
+    121.98026,
+    7.08905
+   ]
+  },
+  {
+   "name": null,
+   "m": 1310.5,
+   "at": [
+    121.97442,
+    7.08173
+   ]
+  },
+  {
+   "name": null,
+   "m": 1258.0,
+   "at": [
+    121.98884,
+    7.11307
+   ]
+  },
+  {
+   "name": null,
+   "m": 1240.5,
+   "at": [
+    123.24763,
+    7.96106
+   ]
+  },
+  {
+   "name": null,
+   "m": 1219.0,
+   "at": [
+    123.18377,
+    7.94236
+   ]
+  },
+  {
+   "name": null,
+   "m": 1196.5,
+   "at": [
+    122.96937,
+    8.02464
+   ]
+  }
+ ],
+ "extent_km": [
+  255.8,
+  197.6
+ ],
+ "bounds": [
+  121.8746,
+  6.5598,
+  123.6662,
+  8.8602
+ ],
+ "neighbors": [
+  [
+   "ph-14",
+   "Armm",
+   "ph"
+  ],
+  [
+   "ph-10",
+   "Northern Mindanao",
+   "ph"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Pinukis",
+  "at": [
+   123.22858,
+   7.97585
+  ]
+ }
+}

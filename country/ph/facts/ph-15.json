@@ -1,0 +1,158 @@
+{
+ "code": "ph-15",
+ "name": "CAR",
+ "wikidata": "Q13606",
+ "capital": [
+  "Baguio"
+ ],
+ "also": "Cordillera Administrative Region",
+ "area_km2": 18192.8,
+ "population": 1808985,
+ "population_year": "2024",
+ "density_km2": 99.43,
+ "subdivisions": [
+  [
+   "Provinces",
+   [
+    "Abra",
+    "Apayao",
+    "Benguet",
+    "Ifugao",
+    "Kalinga",
+    "Mountain Province"
+   ]
+  ]
+ ],
+ "mean_m": 803.8,
+ "high": {
+  "m": 2918.0,
+  "at": [
+   120.89879,
+   16.59778
+  ],
+  "name": "Mount Pulag"
+ },
+ "low": {
+  "m": 3.5
+ },
+ "km": {
+  "roads": 10086.2,
+  "trails": 1662.2,
+  "tracks": 729.8,
+  "streams": 10548.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 236,
+ "summits": [
+  {
+   "name": "Mount Pulag",
+   "m": 2918.0,
+   "at": [
+    120.89879,
+    16.59778
+   ]
+  },
+  {
+   "name": "Mount Tabayoc",
+   "m": 2843.5,
+   "at": [
+    120.88592,
+    16.68922
+   ]
+  },
+  {
+   "name": null,
+   "m": 2712.5,
+   "at": [
+    120.78618,
+    16.65403
+   ]
+  },
+  {
+   "name": null,
+   "m": 2695.0,
+   "at": [
+    120.89759,
+    16.57491
+   ]
+  },
+  {
+   "name": "Mount Amuyao",
+   "m": 2689.0,
+   "at": [
+    121.12967,
+    17.01173
+   ]
+  },
+  {
+   "name": "Mount Panotoan",
+   "m": 2681.5,
+   "at": [
+    120.88334,
+    16.6463
+   ]
+  },
+  {
+   "name": "Mount Kalawitan",
+   "m": 2669.0,
+   "at": [
+    120.97054,
+    16.96083
+   ]
+  },
+  {
+   "name": "Mount Kapiligan",
+   "m": 2664.5,
+   "at": [
+    120.94033,
+    16.84537
+   ]
+  },
+  {
+   "name": null,
+   "m": 2654.5,
+   "at": [
+    120.91853,
+    16.84159
+   ]
+  },
+  {
+   "name": null,
+   "m": 2643.0,
+   "at": [
+    120.89828,
+    16.63841
+   ]
+  }
+ ],
+ "extent_km": [
+  262.9,
+  127.8
+ ],
+ "bounds": [
+  120.4446,
+  16.1803,
+  121.6472,
+  18.5441
+ ],
+ "neighbors": [
+  [
+   "ph-02",
+   "Cagayan Valley",
+   "ph"
+  ],
+  [
+   "ph-01",
+   "Ilocos Region",
+   "ph"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Tabayoc",
+  "at": [
+   120.88592,
+   16.68922
+  ]
+ }
+}
