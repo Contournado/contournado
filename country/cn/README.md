@@ -7,7 +7,7 @@ over 100 MB in a repository.
 - The web page: https://contournado.com/country/cn/
 - For programs: [cn.json](https://github.com/Contournado/contournado/releases/download/cn-v1/cn.json), every area and file with its size and SHA-256
 
-33 districts, 99.2 GB in all, updated 2026-12-30, in alphabetical order (large ones come in pieces):
+33 districts, 101.4 GB in all, updated 2026-12-30, in alphabetical order (large ones come in pieces):
 
 | Area | Vector tiles | GeoPackage | Elevation | Made |
 |---|---|---|---|---|
@@ -67,6 +67,7 @@ over 100 MB in a repository.
 | Yunnan, part 1a (`cn-yn-1a`) | [cn-yn-1a-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-yn-1a-contours.pmtiles) (444 MB) | [cn-yn-1a-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-yn-1a-contours.gpkg.zip) (987 MB) | [cn-yn-1a-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-yn-1a-elevation.pmtiles) (391 MB) | 2026-12-30 |
 | Yunnan, part 1b (`cn-yn-1b`) | [cn-yn-1b-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-yn-1b-contours.pmtiles) (343 MB) | [cn-yn-1b-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-yn-1b-contours.gpkg.zip) (933 MB) | [cn-yn-1b-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-yn-1b-elevation.pmtiles) (443 MB) | 2026-12-30 |
 | Yunnan, part 2a (`cn-yn-2a`) | [cn-yn-2a-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-yn-2a-contours.pmtiles) (434 MB) | [cn-yn-2a-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-yn-2a-contours.gpkg.zip) (1.0 GB) | [cn-yn-2a-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-yn-2a-elevation.pmtiles) (432 MB) | 2026-12-30 |
+| Yunnan, part 2b (`cn-yn-2b`) | [cn-yn-2b-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-yn-2b-contours.pmtiles) (495 MB) | [cn-yn-2b-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-yn-2b-contours.gpkg.zip) (1.2 GB) | [cn-yn-2b-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-yn-2b-elevation.pmtiles) (514 MB) | 2026-12-30 |
 | Zhejiang (`cn-zj`) | [cn-zj-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-zj-contours.pmtiles) (393 MB) | [cn-zj-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-zj-contours.gpkg.zip) (762 MB) | [cn-zj-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/cn-v1/cn-zj-elevation.pmtiles) (325 MB) | 2026-12-28 |
 
 Contour lines: CC BY 4.0, with credit: *Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data*. The elevation files keep their sources' terms,
