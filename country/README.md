@@ -147,10 +147,12 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [sm](sm/) | San Marino | the whole country | 11 MB | [sm-v1](https://github.com/Contournado/contournado/releases/tag/sm-v1) | https://contournado.com/country/sm/ |
 | [sa](sa/) | Saudi Arabia | 14 districts | 7.7 GB | [sa-v1](https://github.com/Contournado/contournado/releases/tag/sa-v1) | https://contournado.com/country/sa/ |
 | [rs](rs/) | Serbia | 25 districts | 1.8 GB | [rs-v1](https://github.com/Contournado/contournado/releases/tag/rs-v1) | https://contournado.com/country/rs/ |
+| [sg](sg/) | Singapore | the whole country | 22 MB | [sg-v1](https://github.com/Contournado/contournado/releases/tag/sg-v1) | https://contournado.com/country/sg/ |
 | [sk](sk/) | Slovakia | 8 districts | 1.0 GB | [sk-v1](https://github.com/Contournado/contournado/releases/tag/sk-v1) | https://contournado.com/country/sk/ |
 | [si](si/) | Slovenia | 2 districts | 524 MB | [si-v1](https://github.com/Contournado/contournado/releases/tag/si-v1) | https://contournado.com/country/si/ |
 | [sb](sb/) | Solomon Islands | 11 districts | 297 MB | [sb-v1](https://github.com/Contournado/contournado/releases/tag/sb-v1) | https://contournado.com/country/sb/ |
 | [gs](gs/) | South Georgia and the South Sandwich Islands | the whole country | 54 MB | [gs-v1](https://github.com/Contournado/contournado/releases/tag/gs-v1) | https://contournado.com/country/gs/ |
+| [kr](kr/) | South Korea | 18 districts | 1.8 GB | [kr-v1](https://github.com/Contournado/contournado/releases/tag/kr-v1) | https://contournado.com/country/kr/ |
 | [xo](xo/) | South Ossetia | the whole country | 117 MB | [xo-v1](https://github.com/Contournado/contournado/releases/tag/xo-v1) | https://contournado.com/country/xo/ |
 | [es](es/) | Spain | 20 districts | 5.4 GB | [es-v1](https://github.com/Contournado/contournado/releases/tag/es-v1) | https://contournado.com/country/es/ |
 | [sr](sr/) | Suriname | 10 districts | 1.3 GB | [sr-v1](https://github.com/Contournado/contournado/releases/tag/sr-v1) | https://contournado.com/country/sr/ |
