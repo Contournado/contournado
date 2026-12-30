@@ -1,0 +1,71 @@
+{
+ "code": "cn-yn-1b",
+ "name": "Yunnan, part 1b",
+ "bounds": [
+  100.89844,
+  25.16517,
+  105.31258,
+  28.67164
+ ],
+ "made": "2026-12-30",
+ "files": [
+  {
+   "name": "cn-yn-1b-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 342503897,
+   "sha256": "7e63483a2389c33478fab931e717a17864b89e2fab8e626b996ff36666dc1d59"
+  },
+  {
+   "name": "cn-yn-1b-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 933182789,
+   "sha256": "e31619145d7ba48f74e1272560d4eb064ab7e078d211cfd5d3a0fe3027519a25"
+  },
+  {
+   "name": "cn-yn-1b-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 443082787,
+   "sha256": "8685009434867a800d0e71b689cb648b153e24e556da47de54684e36e9c13711"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "part_of": {
+  "code": "cn-yn",
+  "name": "Yunnan"
+ }
+}
