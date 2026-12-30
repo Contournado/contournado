@@ -1,0 +1,76 @@
+{
+ "code": "ca-nu-45",
+ "name": "Nunavut, part 45",
+ "bounds": [
+  -99.84375,
+  64.47279,
+  -95.625,
+  67.74276
+ ],
+ "made": "2026-12-30",
+ "files": [
+  {
+   "name": "ca-nu-45-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 84848177,
+   "sha256": "ea6b076b07d6efb7e8e7dbcec38f0b4ecb0a7c40aad2e399f100fba34fb1c9ff"
+  },
+  {
+   "name": "ca-nu-45-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 104878082,
+   "sha256": "ddf4519d335ca44915579e2e6e3629920b21795e25b7247908ede7b8a8c4ac97"
+  },
+  {
+   "name": "ca-nu-45-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 300538555,
+   "sha256": "19ba2b75beef8939415f94204ed8adf661a498e99d00b60cccdd89915255d6a4"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Natural Resources Canada, Canada DTM (HRDEM)",
+   "license": "Open Government Licence - Canada",
+   "note": "2 m elevation where Mapterhorn has it; contains information licensed under the Open Government Licence - Canada"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Statistics Canada provinces and territories (2023), through geoBoundaries",
+   "license": "Open Government Licence - Canada",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CAN/ADM1/geoBoundaries-CAN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed (Natural Resources Canada; Copernicus). Elevation: as its sources.",
+ "part_of": {
+  "code": "ca-nu",
+  "name": "Nunavut"
+ }
+}
