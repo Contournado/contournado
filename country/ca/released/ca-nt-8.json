@@ -1,0 +1,76 @@
+{
+ "code": "ca-nt-8",
+ "name": "Northwest Territories, part 8",
+ "bounds": [
+  -129.375,
+  68.65655,
+  -124.10156,
+  72.1818
+ ],
+ "made": "2026-12-30",
+ "files": [
+  {
+   "name": "ca-nt-8-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 59902590,
+   "sha256": "fdb982472e434bb6d23a175f0364d7eb1081a490e1c9c29024b5369c5ac1c111"
+  },
+  {
+   "name": "ca-nt-8-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 72280581,
+   "sha256": "eaca1852f3ab4cb36ee4ab2d27211b0b22f4ac70a9176b6b9418bb09c89f89c7"
+  },
+  {
+   "name": "ca-nt-8-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 204116387,
+   "sha256": "05cd7a8d99549fe851e43210a1bb24a91eb2dfeeed01cd243a9a303592a265d0"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Natural Resources Canada, Canada DTM (HRDEM)",
+   "license": "Open Government Licence - Canada",
+   "note": "2 m elevation where Mapterhorn has it; contains information licensed under the Open Government Licence - Canada"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Statistics Canada provinces and territories (2023), through geoBoundaries",
+   "license": "Open Government Licence - Canada",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CAN/ADM1/geoBoundaries-CAN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed (Natural Resources Canada; Copernicus). Elevation: as its sources.",
+ "part_of": {
+  "code": "ca-nt",
+  "name": "Northwest Territories"
+ }
+}
