@@ -1,0 +1,71 @@
+{
+ "code": "cn-sc-2b",
+ "name": "Sichuan, part 2b",
+ "bounds": [
+  102.30469,
+  26.20908,
+  108.05457,
+  31.05293
+ ],
+ "made": "2026-12-30",
+ "files": [
+  {
+   "name": "cn-sc-2b-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 545621859,
+   "sha256": "5c925ecc298a28e1176d39f289a0274699f6cbce8641631690874ee769da9d39"
+  },
+  {
+   "name": "cn-sc-2b-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 1348886175,
+   "sha256": "b5a5180d2164bb12828b4e1d1499511c9a9c2dfa7c6b423cfcc0c5dd8523664f"
+  },
+  {
+   "name": "cn-sc-2b-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 633386812,
+   "sha256": "94874e9997f9b8c023ec1cb8eedda4a3ff1f4a51ce8400f90e6d74ac3138e477"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "part_of": {
+  "code": "cn-sc",
+  "name": "Sichuan"
+ }
+}
