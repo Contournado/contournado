@@ -1,0 +1,67 @@
+{
+ "code": "us-vi",
+ "name": "United States Virgin Islands",
+ "bounds": [
+  -65.08536,
+  17.67468,
+  -64.56559,
+  18.41581
+ ],
+ "made": "2026-12-30",
+ "files": [
+  {
+   "name": "us-vi-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 1469557,
+   "sha256": "306732c99ce9a10beac642c1541c27cac2b66b455ed3e824919d2f87f9d497be"
+  },
+  {
+   "name": "us-vi-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 2257416,
+   "sha256": "41195554722c9834e8739fb3f033e96db89510ff9afc94180377d9c86936ac18"
+  },
+  {
+   "name": "us-vi-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 1804286,
+   "sha256": "efcc3f5921b9ef68c22b0e9c0c26a507b36b1080b58b42b21f053d1fefea91c9"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States)."
+}

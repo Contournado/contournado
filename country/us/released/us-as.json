@@ -1,0 +1,67 @@
+{
+ "code": "us-as",
+ "name": "American Samoa",
+ "bounds": [
+  -171.08987,
+  -14.5487,
+  -168.1433,
+  -11.04693
+ ],
+ "made": "2026-12-30",
+ "files": [
+  {
+   "name": "us-as-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 1293312,
+   "sha256": "9616bd989b6d4a67143629fa568a8651b7bb9b320d6c106167bad223c8fff3c2"
+  },
+  {
+   "name": "us-as-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 1837328,
+   "sha256": "1705c22457ec3a83735ce78ecbe040b4994900a27c624c30d75e343760bf1f08"
+  },
+  {
+   "name": "us-as-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 675565,
+   "sha256": "321b66441b965591d2f9b13bea69123c6800ab5dc0ae3c374f99166740eca442"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States)."
+}

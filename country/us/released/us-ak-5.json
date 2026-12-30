@@ -1,0 +1,71 @@
+{
+ "code": "us-ak-5",
+ "name": "Alaska, part 5",
+ "bounds": [
+  -171.84692,
+  61.10079,
+  -159.60938,
+  64.77413
+ ],
+ "made": "2026-12-30",
+ "files": [
+  {
+   "name": "us-ak-5-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 205996908,
+   "sha256": "4d34b7af1745a057601c8053388363dd5bc3e1296a829f3b68a110d19debd7f7"
+  },
+  {
+   "name": "us-ak-5-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 271169094,
+   "sha256": "7caa3832b3861244ce27516fc807c43e74f335b2f8a7f57c245fa359b1d6ac55"
+  },
+  {
+   "name": "us-ak-5-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 424743201,
+   "sha256": "679cde26764d0228cc9e6af637fab09ac30ae69b85907bada6c33651d8fe58f2"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States).",
+ "part_of": {
+  "code": "us-ak",
+  "name": "Alaska"
+ }
+}
