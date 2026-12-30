@@ -1,0 +1,67 @@
+{
+ "code": "qa-sh",
+ "name": "Al Sheehaniya",
+ "bounds": [
+  50.74999,
+  25.08093,
+  51.32629,
+  25.80846
+ ],
+ "made": "2026-12-29",
+ "files": [
+  {
+   "name": "qa-sh-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 642940,
+   "sha256": "8896b509c9963d1b1755ff12832d6ae1020bbcb455fb63cfa804bc324329b62e"
+  },
+  {
+   "name": "qa-sh-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 834800,
+   "sha256": "491f8581d9529d45c630182427fd5f4903ab88eff5dc584387aa7372cc6ef2e1"
+  },
+  {
+   "name": "qa-sh-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 11723452,
+   "sha256": "57abb121a7a5adcf46fee370c6d98df81782926d0023fe6bf6f2394f9122de76"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "geoBoundaries, Qatar Open Data Portal, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/QAT/ADM1/geoBoundaries-QAT-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
