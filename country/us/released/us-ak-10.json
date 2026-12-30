@@ -1,0 +1,71 @@
+{
+ "code": "us-ak-10",
+ "name": "Alaska, part 10",
+ "bounds": [
+  -148.71094,
+  67.87554,
+  -141.00061,
+  70.4096
+ ],
+ "made": "2026-12-30",
+ "files": [
+  {
+   "name": "us-ak-10-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 685053582,
+   "sha256": "91c2118f3df8cb92c21d714587f57420846047f5a8f29d6a8627be44311e2de7"
+  },
+  {
+   "name": "us-ak-10-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 905752829,
+   "sha256": "337cf0e97632af0354baef3a94b4b278ad9151b6a080d2080daedc6fc6a5bd1c"
+  },
+  {
+   "name": "us-ak-10-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 628161153,
+   "sha256": "a8b35420007105b3768385becc95893ab299a37fd2fc32edde0b5df3790e9fcb"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States).",
+ "part_of": {
+  "code": "us-ak",
+  "name": "Alaska"
+ }
+}
