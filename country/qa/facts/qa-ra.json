@@ -1,0 +1,177 @@
+{
+ "code": "qa-ra",
+ "name": "Al Rayyan",
+ "wikidata": "Q311272",
+ "capital": [
+  "Ar Rayyan"
+ ],
+ "area_km2": 2448.5,
+ "population": 605712,
+ "population_year": "",
+ "density_km2": 247.38,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "58",
+    "81",
+    "83",
+    "96",
+    "97"
+   ]
+  ]
+ ],
+ "mean_m": 37.2,
+ "high": {
+  "m": 101.5,
+  "at": [
+   51.04754,
+   24.7179
+  ],
+  "name": "Qurayn Abu al Bawl"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 4397.3,
+  "trails": 1430.0,
+  "tracks": 1162.4,
+  "streams": 183.7,
+  "rail": 42.2
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": "Qurayn Abu al Bawl",
+   "m": 101.5,
+   "at": [
+    51.04754,
+    24.7179
+   ]
+  },
+  {
+   "name": null,
+   "m": 96.5,
+   "at": [
+    50.97133,
+    24.80535
+   ]
+  },
+  {
+   "name": null,
+   "m": 96.0,
+   "at": [
+    50.98042,
+    24.76031
+   ]
+  },
+  {
+   "name": null,
+   "m": 94.0,
+   "at": [
+    50.97047,
+    24.82467
+   ]
+  },
+  {
+   "name": null,
+   "m": 92.0,
+   "at": [
+    50.97802,
+    24.74519
+   ]
+  },
+  {
+   "name": null,
+   "m": 91.5,
+   "at": [
+    50.89992,
+    24.88028
+   ]
+  },
+  {
+   "name": null,
+   "m": 89.0,
+   "at": [
+    50.9442,
+    24.98115
+   ]
+  },
+  {
+   "name": null,
+   "m": 89.0,
+   "at": [
+    50.98557,
+    24.80192
+   ]
+  },
+  {
+   "name": null,
+   "m": 87.5,
+   "at": [
+    50.98935,
+    24.79242
+   ]
+  },
+  {
+   "name": null,
+   "m": 87.5,
+   "at": [
+    50.99536,
+    24.77699
+   ]
+  }
+ ],
+ "extent_km": [
+  102.0,
+  75.4
+ ],
+ "bounds": [
+  50.7959,
+  24.4708,
+  51.5424,
+  25.3881
+ ],
+ "neighbors": [
+  [
+   "qa-sh",
+   "Al Sheehaniya",
+   "qa"
+  ],
+  [
+   "qa-wa",
+   "Al Wakra",
+   "qa"
+  ],
+  [
+   "qa-da",
+   "Doha",
+   "qa"
+  ],
+  [
+   "qa-us",
+   "Umm Slal",
+   "qa"
+  ],
+  [
+   "sa-04",
+   "Eastern Region",
+   "sa"
+  ]
+ ],
+ "sample": {
+  "name": "Qurayn Abu al Bawl",
+  "at": [
+   51.04754,
+   24.7179
+  ]
+ }
+}

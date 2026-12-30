@@ -1,0 +1,171 @@
+{
+ "code": "sa-12",
+ "name": "Al Jawf Region",
+ "wikidata": "Q1471266",
+ "capital": [
+  "Sakakah"
+ ],
+ "also": "Al-Jowf Province",
+ "area_km2": 81847.5,
+ "population": 508475,
+ "population_year": "2017",
+ "density_km2": 6.21,
+ "subdivisions": [
+  [
+   "Governorate",
+   [
+    "Al Qurayyat",
+    "Dawamat Al Jandal",
+    "Sakaka",
+    "Tubarjal"
+   ]
+  ]
+ ],
+ "mean_m": 699.7,
+ "high": {
+  "m": 1052.0,
+  "at": [
+   39.53988,
+   29.21758
+  ]
+ },
+ "low": {
+  "m": 465.0
+ },
+ "summits": [
+  {
+   "name": null,
+   "m": 1052.0,
+   "at": [
+    39.53988,
+    29.21758
+   ]
+  },
+  {
+   "name": null,
+   "m": 1048.5,
+   "at": [
+    39.52271,
+    29.21518
+   ]
+  },
+  {
+   "name": null,
+   "m": 1037.0,
+   "at": [
+    39.58486,
+    29.24484
+   ]
+  },
+  {
+   "name": null,
+   "m": 1036.5,
+   "at": [
+    39.50675,
+    29.21578
+   ]
+  },
+  {
+   "name": null,
+   "m": 1034.5,
+   "at": [
+    39.64545,
+    29.24678
+   ]
+  },
+  {
+   "name": null,
+   "m": 1032.5,
+   "at": [
+    39.53868,
+    29.25307
+   ]
+  },
+  {
+   "name": null,
+   "m": 1027.5,
+   "at": [
+    39.2175,
+    30.87091
+   ]
+  },
+  {
+   "name": null,
+   "m": 1023.0,
+   "at": [
+    39.55602,
+    29.24244
+   ]
+  },
+  {
+   "name": null,
+   "m": 1018.0,
+   "at": [
+    37.90858,
+    31.58241
+   ]
+  },
+  {
+   "name": null,
+   "m": 1018.0,
+   "at": [
+    37.58775,
+    29.91187
+   ]
+  }
+ ],
+ "extent_km": [
+  356.0,
+  479.2
+ ],
+ "bounds": [
+  37.0009,
+  28.5448,
+  41.9786,
+  31.7459
+ ],
+ "neighbors": [
+  [
+   "sa-06",
+   "Hayel Region",
+   "sa"
+  ],
+  [
+   "sa-08",
+   "Northern Borders Region",
+   "sa"
+  ],
+  [
+   "sa-07",
+   "Tabuk Region",
+   "sa"
+  ],
+  [
+   "jo-am",
+   "Amman",
+   "jo"
+  ],
+  [
+   "jo-mn",
+   "Ma'an",
+   "jo"
+  ],
+  [
+   "jo-ma",
+   "Mafraq",
+   "jo"
+  ],
+  [
+   "jo-az",
+   "Zarqa",
+   "jo"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   39.53988,
+   29.21758
+  ]
+ }
+}

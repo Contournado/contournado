@@ -1,0 +1,166 @@
+{
+ "code": "sa-03",
+ "name": "Al Madinah Region",
+ "wikidata": "Q236027",
+ "capital": [
+  "Medina"
+ ],
+ "also": "Medina Province",
+ "area_km2": 146883.6,
+ "population": 2132679,
+ "population_year": "2017",
+ "density_km2": 14.52,
+ "subdivisions": [
+  [
+   "Governorate",
+   [
+    "Al Hinakiyah",
+    "Al Is",
+    "Al Madinah Al Munawwarah",
+    "Al Mahd",
+    "Al Ula",
+    "Badr",
+    "Khaybar",
+    "Wadi Al Fara",
+    "Yanbu"
+   ]
+  ]
+ ],
+ "mean_m": 869.5,
+ "high": {
+  "m": 2371.0,
+  "at": [
+   39.28239,
+   23.9766
+  ]
+ },
+ "low": {
+  "m": -1.0
+ },
+ "summits": [
+  {
+   "name": null,
+   "m": 2371.0,
+   "at": [
+    39.28239,
+    23.9766
+   ]
+  },
+  {
+   "name": null,
+   "m": 2280.5,
+   "at": [
+    38.215,
+    24.55469
+   ]
+  },
+  {
+   "name": null,
+   "m": 2273.5,
+   "at": [
+    39.28153,
+    23.99793
+   ]
+  },
+  {
+   "name": null,
+   "m": 2269.0,
+   "at": [
+    38.22839,
+    24.56421
+   ]
+  },
+  {
+   "name": null,
+   "m": 2263.5,
+   "at": [
+    39.28445,
+    23.95103
+   ]
+  },
+  {
+   "name": null,
+   "m": 2197.0,
+   "at": [
+    38.22324,
+    24.52237
+   ]
+  },
+  {
+   "name": null,
+   "m": 2184.0,
+   "at": [
+    39.29526,
+    24.00593
+   ]
+  },
+  {
+   "name": null,
+   "m": 2179.0,
+   "at": [
+    38.28298,
+    24.58732
+   ]
+  },
+  {
+   "name": null,
+   "m": 2150.5,
+   "at": [
+    39.4937,
+    23.57492
+   ]
+  },
+  {
+   "name": null,
+   "m": 2131.5,
+   "at": [
+    38.32898,
+    24.56343
+   ]
+  }
+ ],
+ "extent_km": [
+  560.2,
+  544.8
+ ],
+ "bounds": [
+  36.7384,
+  22.4892,
+  42.1391,
+  27.5266
+ ],
+ "neighbors": [
+  [
+   "sa-05",
+   "Al-Qassim Region",
+   "sa"
+  ],
+  [
+   "sa-06",
+   "Hayel Region",
+   "sa"
+  ],
+  [
+   "sa-02",
+   "Makkah Region",
+   "sa"
+  ],
+  [
+   "sa-01",
+   "Riyadh Region",
+   "sa"
+  ],
+  [
+   "sa-07",
+   "Tabuk Region",
+   "sa"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   39.28239,
+   23.9766
+  ]
+ }
+}

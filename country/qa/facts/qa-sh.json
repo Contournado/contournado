@@ -1,0 +1,163 @@
+{
+ "code": "qa-sh",
+ "name": "Al Sheehaniya",
+ "wikidata": "Q12188815",
+ "capital": [
+  "Al-Shahaniya"
+ ],
+ "also": "Al-Shahaniya",
+ "area_km2": 3322.4,
+ "population": 161240,
+ "population_year": "2020",
+ "density_km2": 48.53,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "72",
+    "73",
+    "80",
+    "82",
+    "84",
+    "85",
+    "86"
+   ]
+  ]
+ ],
+ "mean_m": 30.2,
+ "high": {
+  "m": 85.0,
+  "at": [
+   50.83983,
+   25.13168
+  ]
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 1818.6,
+  "trails": 5401.3,
+  "tracks": 4014.7,
+  "streams": 736.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 85.0,
+   "at": [
+    50.83983,
+    25.13168
+   ]
+  },
+  {
+   "name": null,
+   "m": 83.0,
+   "at": [
+    50.84928,
+    25.12049
+   ]
+  },
+  {
+   "name": null,
+   "m": 83.0,
+   "at": [
+    51.16221,
+    25.12593
+   ]
+  },
+  {
+   "name": null,
+   "m": 81.5,
+   "at": [
+    50.8594,
+    25.10977
+   ]
+  },
+  {
+   "name": null,
+   "m": 79.5,
+   "at": [
+    50.857,
+    25.09749
+   ]
+  },
+  {
+   "name": null,
+   "m": 77.5,
+   "at": [
+    50.83314,
+    25.14676
+   ]
+  },
+  {
+   "name": null,
+   "m": 74.0,
+   "at": [
+    50.78679,
+    25.4235
+   ]
+  },
+  {
+   "name": null,
+   "m": 72.0,
+   "at": [
+    50.80859,
+    25.2061
+   ]
+  },
+  {
+   "name": null,
+   "m": 66.5,
+   "at": [
+    50.88859,
+    25.08599
+   ]
+  },
+  {
+   "name": null,
+   "m": 66.0,
+   "at": [
+    50.88326,
+    25.09391
+   ]
+  }
+ ],
+ "extent_km": [
+  80.9,
+  57.9
+ ],
+ "bounds": [
+  50.75,
+  25.0809,
+  51.3263,
+  25.8085
+ ],
+ "neighbors": [
+  [
+   "qa-kh",
+   "Al Khor and Al Thakhira",
+   "qa"
+  ],
+  [
+   "qa-ra",
+   "Al Rayyan",
+   "qa"
+  ],
+  [
+   "qa-us",
+   "Umm Slal",
+   "qa"
+  ]
+ ],
+ "sample": {
+  "name": "Al-Shahaniya",
+  "at": [
+   51.20472,
+   25.37222
+  ]
+ }
+}
