@@ -1,0 +1,71 @@
+{
+ "code": "us-ak-20",
+ "name": "Alaska, part 20",
+ "bounds": [
+  -146.60156,
+  56.98281,
+  -135.70312,
+  60.93043
+ ],
+ "made": "2026-12-30",
+ "files": [
+  {
+   "name": "us-ak-20-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 477036450,
+   "sha256": "915c6734f5162a0b5142dbd4b9703a810b34122f4976529ff3a1fd994c489002"
+  },
+  {
+   "name": "us-ak-20-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 620696035,
+   "sha256": "e1ab876165fc790cc751e026da085f51b5369b434340d462f2beaab85ce95ceb"
+  },
+  {
+   "name": "us-ak-20-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 435159853,
+   "sha256": "61b22b8345788aea27548715e79d841c943221dd4a590194b203ae3b39d26bfa"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States).",
+ "part_of": {
+  "code": "us-ak",
+  "name": "Alaska"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "code": "us-ak-22",
+ "name": "Alaska, part 22",
+ "bounds": [
+  172.46167,
+  51.3577,
+  179.77847,
+  53.01076
+ ],
+ "made": "2026-12-30",
+ "files": [
+  {
+   "name": "us-ak-22-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 15177794,
+   "sha256": "de17f318f69c7064ba6471a230d5883051d8799f10823c0bd83d6dbab9f50527"
+  },
+  {
+   "name": "us-ak-22-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 20552719,
+   "sha256": "981f6c3480406c72d85045a2a66ec59f28c18778841d2ef232e91e42cc68a8af"
+  },
+  {
+   "name": "us-ak-22-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 9362701,
+   "sha256": "e46e3dbc94755a4ba460637dda85bc93268151efc95ac4e672486d76cf89ebe0"
+  }
+ ],
+ "contours": {
+  "interval_ft": 20,
+  "index_every_ft": 100,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 100 ft)"
+  },
+  "zooms": {
+   "500 ft lines": 9,
+   "100 ft lines": 11,
+   "20 ft lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "USGS 3D Elevation Program (3DEP)",
+   "license": "Public domain (U.S. Government work)",
+   "note": "the elevation data Mapterhorn uses in the United States"
+  },
+  {
+   "name": "U.S. Census Bureau cartographic boundaries 2024",
+   "license": "Public domain",
+   "url": "https://www2.census.gov/geo/tiger/GENZ2024/shp/cb_2024_us_state_500k.zip",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Elevation: as its sources (public domain in the United States).",
+ "part_of": {
+  "code": "us-ak",
+  "name": "Alaska"
+ }
+}
