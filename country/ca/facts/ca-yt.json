@@ -1,0 +1,173 @@
+{
+ "code": "ca-yt",
+ "name": "Yukon",
+ "wikidata": "Q2009",
+ "capital": [
+  "Whitehorse"
+ ],
+ "area_km2": 483842.8,
+ "population": 40232,
+ "population_year": "2021",
+ "density_km2": 0.08,
+ "towns": {
+  "count": 10,
+  "year": 2021,
+  "largest": [
+   28201,
+   "Whitehorse",
+   [
+    -135.05846,
+    60.6833
+   ]
+  ],
+  "smallest": [
+   188,
+   "Mayo",
+   [
+    -135.89706,
+    63.5986
+   ]
+  ],
+  "as_small": []
+ },
+ "mean_m": 999.4,
+ "high": {
+  "m": 5959.0,
+  "at": [
+   -140.40484,
+   60.56769
+  ],
+  "name": "Mount Logan",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Arctic Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 7324.7,
+  "trails": 4466.6,
+  "tracks": 3636.9,
+  "streams": 130458.1,
+  "rail": 25.8
+ },
+ "osm_date": "2026-12-30",
+ "named_peaks": 472,
+ "summits": [
+  {
+   "name": "Mount Logan",
+   "m": 5959.0,
+   "at": [
+    -140.40484,
+    60.56769
+   ]
+  },
+  {
+   "name": null,
+   "m": 5916.5,
+   "at": [
+    -140.43128,
+    60.579
+   ]
+  },
+  {
+   "name": null,
+   "m": 5781.0,
+   "at": [
+    -140.36605,
+    60.57436
+   ]
+  },
+  {
+   "name": null,
+   "m": 5616.0,
+   "at": [
+    -140.51642,
+    60.60403
+   ]
+  },
+  {
+   "name": null,
+   "m": 5591.5,
+   "at": [
+    -140.49136,
+    60.6154
+   ]
+  },
+  {
+   "name": null,
+   "m": 5579.0,
+   "at": [
+    -140.48312,
+    60.59215
+   ]
+  },
+  {
+   "name": null,
+   "m": 5543.0,
+   "at": [
+    -140.46235,
+    60.6197
+   ]
+  },
+  {
+   "name": null,
+   "m": 5365.0,
+   "at": [
+    -140.58595,
+    60.61001
+   ]
+  },
+  {
+   "name": null,
+   "m": 5335.5,
+   "at": [
+    -140.92807,
+    60.29527
+   ]
+  },
+  {
+   "name": null,
+   "m": 5234.0,
+   "at": [
+    -140.95965,
+    60.30828
+   ]
+  }
+ ],
+ "extent_km": [
+  1072.7,
+  815.9
+ ],
+ "bounds": [
+  -141.0181,
+  60.0,
+  -123.7893,
+  69.6467
+ ],
+ "neighbors": [
+  [
+   "ca-bc",
+   "British Columbia",
+   "ca"
+  ],
+  [
+   "ca-nt",
+   "Northwest Territories",
+   "ca"
+  ],
+  [
+   "us-ak",
+   "Alaska",
+   "us"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Logan",
+  "at": [
+   -140.40484,
+   60.56769
+  ]
+ }
+}
