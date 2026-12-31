@@ -1,0 +1,67 @@
+{
+ "code": "bw-ce",
+ "name": "Central District",
+ "bounds": [
+  23.88413,
+  -23.96232,
+  29.3753,
+  -19.00003
+ ],
+ "made": "2026-12-31",
+ "files": [
+  {
+   "name": "bw-ce-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 23703699,
+   "sha256": "88cdc442202a486b2e81c8c7acda648c9127f4f16bdc6882c15093cc03a9b278"
+  },
+  {
+   "name": "bw-ce-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 41362931,
+   "sha256": "1da4c0a5c6ee66388422c5da90b9678a71769504839085f63c7c9f8e04048e5a"
+  },
+  {
+   "name": "bw-ce-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 167859579,
+   "sha256": "d726f32a55e1cd3571f8564c03df46404a6cc0d5332cc262b9e2b94bb53fd5b2"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Creative Commons Attribution-ShareAlike 2.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BWA/ADM1/geoBoundaries-BWA-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
