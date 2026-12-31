@@ -8,6 +8,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [xa](xa/) | Abkhazia | the whole country | 161 MB | [xa-v1](https://github.com/Contournado/contournado/releases/tag/xa-v1) | https://contournado.com/country/xa/ |
 | [af](af/) | Afghanistan | 34 districts | 8.3 GB | [af-v1](https://github.com/Contournado/contournado/releases/tag/af-v1) | https://contournado.com/country/af/ |
 | [al](al/) | Albania | 12 districts | 713 MB | [al-v1](https://github.com/Contournado/contournado/releases/tag/al-v1) | https://contournado.com/country/al/ |
+| [dz](dz/) | Algeria | 23 districts | 5.0 GB | [dz-v1](https://github.com/Contournado/contournado/releases/tag/dz-v1) | https://contournado.com/country/dz/ |
 | [ad](ad/) | Andorra | the whole country | 36 MB | [ad-v1](https://github.com/Contournado/contournado/releases/tag/ad-v1) | https://contournado.com/country/ad/ |
 | [ai](ai/) | Anguilla | the whole country | 1 MB | [ai-v1](https://github.com/Contournado/contournado/releases/tag/ai-v1) | https://contournado.com/country/ai/ |
 | [ag](ag/) | Antigua and Barbuda | the whole country | 2 MB | [ag-v1](https://github.com/Contournado/contournado/releases/tag/ag-v1) | https://contournado.com/country/ag/ |
@@ -29,6 +30,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [bo](bo/) | Bolivia | 10 districts | 6.5 GB | [bo-v1](https://github.com/Contournado/contournado/releases/tag/bo-v1) | https://contournado.com/country/bo/ |
 | [bq](bq/) | Bonaire, Sint Eustatius, and Saba | the whole country | 2 MB | [bq-v1](https://github.com/Contournado/contournado/releases/tag/bq-v1) | https://contournado.com/country/bq/ |
 | [ba](ba/) | Bosnia and Herzegovina | 3 districts | 829 MB | [ba-v1](https://github.com/Contournado/contournado/releases/tag/ba-v1) | https://contournado.com/country/ba/ |
+| [bv](bv/) | Bouvet Island | the whole country | 1 MB | [bv-v1](https://github.com/Contournado/contournado/releases/tag/bv-v1) | https://contournado.com/country/bv/ |
 | [br](br/) | Brazil | 28 districts | 38.7 GB | [br-v1](https://github.com/Contournado/contournado/releases/tag/br-v1) | https://contournado.com/country/br/ |
 | [io](io/) | British Indian Ocean Territory | the whole country | 1 MB | [io-v1](https://github.com/Contournado/contournado/releases/tag/io-v1) | https://contournado.com/country/io/ |
 | [vg](vg/) | British Virgin Islands | the whole country | 2 MB | [vg-v1](https://github.com/Contournado/contournado/releases/tag/vg-v1) | https://contournado.com/country/vg/ |
@@ -60,6 +62,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [fr](fr/) | France | 13 districts | 4.4 GB | [fr-v1](https://github.com/Contournado/contournado/releases/tag/fr-v1) | https://contournado.com/country/fr/ |
 | [gf](gf/) | French Guiana | the whole country | 571 MB | [gf-v1](https://github.com/Contournado/contournado/releases/tag/gf-v1) | https://contournado.com/country/gf/ |
 | [pf](pf/) | French Polynesia | the whole country | 37 MB | [pf-v1](https://github.com/Contournado/contournado/releases/tag/pf-v1) | https://contournado.com/country/pf/ |
+| [tf](tf/) | French Southern and Antarctic Lands | the whole country | 72 MB | [tf-v1](https://github.com/Contournado/contournado/releases/tag/tf-v1) | https://contournado.com/country/tf/ |
 | [ge](ge/) | Georgia | 12 districts | 1.4 GB | [ge-v1](https://github.com/Contournado/contournado/releases/tag/ge-v1) | https://contournado.com/country/ge/ |
 | [de](de/) | Germany | 17 districts | 2.7 GB | [de-v1](https://github.com/Contournado/contournado/releases/tag/de-v1) | https://contournado.com/country/de/ |
 | [gi](gi/) | Gibraltar | the whole country | 7 MB | [gi-v1](https://github.com/Contournado/contournado/releases/tag/gi-v1) | https://contournado.com/country/gi/ |

@@ -1,0 +1,67 @@
+{
+ "code": "bv-all",
+ "name": "Bouvet Island",
+ "bounds": [
+  3.34555,
+  -54.4625,
+  3.48666,
+  -54.38014
+ ],
+ "made": "2026-12-31",
+ "files": [
+  {
+   "name": "bv-all-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 87472,
+   "sha256": "449c5dfc3c8f1eea15e63798ab99d42973ce13087c9f9f00867d262e316a3aeb"
+  },
+  {
+   "name": "bv-all-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 61879,
+   "sha256": "d9f417fde1ee31afbc9b25c047bc71807c387295644c62c9a90d1fe0cd1bd94d"
+  },
+  {
+   "name": "bv-all-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 433724,
+   "sha256": "bdb9a2017ab8e62a958daef1f335b965cc8c9a33404e08b216743524e32723bb"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Natural Earth",
+   "license": "Public domain",
+   "url": "https://www.naturalearthdata.com/",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
