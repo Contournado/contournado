@@ -68,6 +68,8 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [ec](ec/) | Ecuador | 24 districts | 3.3 GB | [ec-v1](https://github.com/Contournado/contournado/releases/tag/ec-v1) | https://contournado.com/country/ec/ |
 | [eg](eg/) | Egypt | 27 districts | 3.9 GB | [eg-v1](https://github.com/Contournado/contournado/releases/tag/eg-v1) | https://contournado.com/country/eg/ |
 | [sv](sv/) | El Salvador | 14 districts | 707 MB | [sv-v1](https://github.com/Contournado/contournado/releases/tag/sv-v1) | https://contournado.com/country/sv/ |
+| [gq](gq/) | Equatorial Guinea | 7 districts | 507 MB | [gq-v1](https://github.com/Contournado/contournado/releases/tag/gq-v1) | https://contournado.com/country/gq/ |
+| [er](er/) | Eritrea | 6 districts | 1.4 GB | [er-v1](https://github.com/Contournado/contournado/releases/tag/er-v1) | https://contournado.com/country/er/ |
 | [ee](ee/) | Estonia | 15 districts | 413 MB | [ee-v1](https://github.com/Contournado/contournado/releases/tag/ee-v1) | https://contournado.com/country/ee/ |
 | [fk](fk/) | Falkland Islands | the whole country | 58 MB | [fk-v1](https://github.com/Contournado/contournado/releases/tag/fk-v1) | https://contournado.com/country/fk/ |
 | [fo](fo/) | Faroe Islands | the whole country | 28 MB | [fo-v1](https://github.com/Contournado/contournado/releases/tag/fo-v1) | https://contournado.com/country/fo/ |
