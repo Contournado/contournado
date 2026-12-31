@@ -164,10 +164,12 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [tw](tw/) | Taiwan | 22 districts | 1.3 GB | [tw-v1](https://github.com/Contournado/contournado/releases/tag/tw-v1) | https://contournado.com/country/tw/ |
 | [tj](tj/) | Tajikistan | 5 districts | 3.2 GB | [tj-v1](https://github.com/Contournado/contournado/releases/tag/tj-v1) | https://contournado.com/country/tj/ |
 | [th](th/) | Thailand | 78 districts | 7.2 GB | [th-v1](https://github.com/Contournado/contournado/releases/tag/th-v1) | https://contournado.com/country/th/ |
+| [tl](tl/) | Timor-Leste | 13 districts | 416 MB | [tl-v1](https://github.com/Contournado/contournado/releases/tag/tl-v1) | https://contournado.com/country/tl/ |
 | [tk](tk/) | Tokelau | the whole country | 1 MB | [tk-v1](https://github.com/Contournado/contournado/releases/tag/tk-v1) | https://contournado.com/country/tk/ |
 | [to](to/) | Tonga | the whole country | 3 MB | [to-v1](https://github.com/Contournado/contournado/releases/tag/to-v1) | https://contournado.com/country/to/ |
 | [xt](xt/) | Transnistria | the whole country | 55 MB | [xt-v1](https://github.com/Contournado/contournado/releases/tag/xt-v1) | https://contournado.com/country/xt/ |
 | [tt](tt/) | Trinidad and Tobago | the whole country | 36 MB | [tt-v1](https://github.com/Contournado/contournado/releases/tag/tt-v1) | https://contournado.com/country/tt/ |
+| [tr](tr/) | Turkey | 19 districts | 3.2 GB | [tr-v1](https://github.com/Contournado/contournado/releases/tag/tr-v1) | https://contournado.com/country/tr/ |
 | [tc](tc/) | Turks and Caicos Islands | the whole country | 2 MB | [tc-v1](https://github.com/Contournado/contournado/releases/tag/tc-v1) | https://contournado.com/country/tc/ |
 | [tv](tv/) | Tuvalu | the whole country | 1 MB | [tv-v1](https://github.com/Contournado/contournado/releases/tag/tv-v1) | https://contournado.com/country/tv/ |
 | [ua](ua/) | Ukraine | 27 districts | 4.1 GB | [ua-v1](https://github.com/Contournado/contournado/releases/tag/ua-v1) | https://contournado.com/country/ua/ |
