@@ -1,0 +1,179 @@
+{
+ "code": "ao-lno",
+ "name": "Lunda Norte",
+ "wikidata": "Q214221",
+ "capital": [
+  "Dundo"
+ ],
+ "area_km2": 99000.1,
+ "population": 1742217,
+ "population_year": "2024",
+ "density_km2": 17.6,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Cambulo",
+    "Capenda-Camulemba",
+    "Caungula",
+    "Chitato",
+    "Cuango",
+    "Cuilo",
+    "Lubalo",
+    "Lucapa",
+    "Xa-Muteba"
+   ]
+  ]
+ ],
+ "mean_m": 945.4,
+ "high": {
+  "m": 1361.5,
+  "at": [
+   19.19715,
+   -10.06816
+  ]
+ },
+ "low": {
+  "m": 564.5
+ },
+ "km": {
+  "roads": 11319.4,
+  "trails": 845.9,
+  "tracks": 3537.2,
+  "streams": 7941.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1361.5,
+   "at": [
+    19.19715,
+    -10.06816
+   ]
+  },
+  {
+   "name": null,
+   "m": 1357.5,
+   "at": [
+    19.20093,
+    -9.99886
+   ]
+  },
+  {
+   "name": null,
+   "m": 1356.0,
+   "at": [
+    19.24024,
+    -10.0472
+   ]
+  },
+  {
+   "name": null,
+   "m": 1355.5,
+   "at": [
+    19.18891,
+    -9.9828
+   ]
+  },
+  {
+   "name": null,
+   "m": 1355.0,
+   "at": [
+    19.19234,
+    -9.94983
+   ]
+  },
+  {
+   "name": null,
+   "m": 1355.0,
+   "at": [
+    19.2205,
+    -10.03419
+   ]
+  },
+  {
+   "name": null,
+   "m": 1353.0,
+   "at": [
+    19.18771,
+    -9.93816
+   ]
+  },
+  {
+   "name": null,
+   "m": 1352.5,
+   "at": [
+    19.25225,
+    -10.04585
+   ]
+  },
+  {
+   "name": null,
+   "m": 1352.0,
+   "at": [
+    19.15303,
+    -9.98432
+   ]
+  },
+  {
+   "name": null,
+   "m": 1351.0,
+   "at": [
+    19.17466,
+    -9.97333
+   ]
+  }
+ ],
+ "extent_km": [
+  374.3,
+  506.2
+ ],
+ "bounds": [
+  17.3294,
+  -10.2827,
+  21.9287,
+  -6.9167
+ ],
+ "neighbors": [
+  [
+   "ao-lsu",
+   "Lunda Sul",
+   "ao"
+  ],
+  [
+   "ao-mal",
+   "Malanje",
+   "ao"
+  ],
+  [
+   "cd-kc",
+   "Central Kasai",
+   "cd"
+  ],
+  [
+   "cd-ks",
+   "Kasai",
+   "cd"
+  ],
+  [
+   "cd-kg",
+   "Kwango",
+   "cd"
+  ],
+  [
+   "cd-lu",
+   "Lualaba",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   19.20093,
+   -9.99886
+  ]
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "code": "ao-cab",
+ "name": "Cabinda",
+ "wikidata": "Q168787",
+ "capital": [
+  "Cabinda"
+ ],
+ "area_km2": 6990.3,
+ "population": 903370,
+ "population_year": "2024",
+ "density_km2": 129.23,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Belize",
+    "Buco Zau",
+    "Cabinda",
+    "Cacongo (Landana)"
+   ]
+  ]
+ ],
+ "mean_m": 143.8,
+ "high": {
+  "m": 882.0,
+  "at": [
+   12.76414,
+   -4.41445
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2767.4,
+  "trails": 106.2,
+  "tracks": 379.6,
+  "streams": 754.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 882.0,
+   "at": [
+    12.76414,
+    -4.41445
+   ]
+  },
+  {
+   "name": null,
+   "m": 850.0,
+   "at": [
+    12.8316,
+    -4.44269
+   ]
+  },
+  {
+   "name": null,
+   "m": 849.5,
+   "at": [
+    12.96138,
+    -4.57463
+   ]
+  },
+  {
+   "name": null,
+   "m": 847.5,
+   "at": [
+    12.97477,
+    -4.58301
+   ]
+  },
+  {
+   "name": null,
+   "m": 840.0,
+   "at": [
+    12.82199,
+    -4.43943
+   ]
+  },
+  {
+   "name": null,
+   "m": 839.0,
+   "at": [
+    12.77375,
+    -4.43926
+   ]
+  },
+  {
+   "name": null,
+   "m": 833.0,
+   "at": [
+    12.76105,
+    -4.40144
+   ]
+  },
+  {
+   "name": null,
+   "m": 813.5,
+   "at": [
+    12.77993,
+    -4.48684
+   ]
+  },
+  {
+   "name": null,
+   "m": 812.0,
+   "at": [
+    12.93065,
+    -4.49677
+   ]
+  },
+  {
+   "name": null,
+   "m": 812.0,
+   "at": [
+    12.97769,
+    -4.54537
+   ]
+  }
+ ],
+ "extent_km": [
+  154.1,
+  120.7
+ ],
+ "bounds": [
+  12.0138,
+  -5.7742,
+  13.1027,
+  -4.3881
+ ],
+ "neighbors": [
+  [
+   "cd-bc",
+   "Kongo-Central",
+   "cd"
+  ],
+  [
+   "cg-5",
+   "Kouilou",
+   "cg"
+  ],
+  [
+   "cg-9",
+   "Niari",
+   "cg"
+  ],
+  [
+   "cg-16",
+   "Pointe-Noire",
+   "cg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   12.76414,
+   -4.41445
+  ]
+ }
+}

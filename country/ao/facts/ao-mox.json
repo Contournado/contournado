@@ -1,0 +1,179 @@
+{
+ "code": "ao-mox",
+ "name": "Moxico",
+ "wikidata": "Q173988",
+ "capital": [
+  "Luena"
+ ],
+ "area_km2": 199954.5,
+ "population": 574253,
+ "population_year": "2024",
+ "density_km2": 2.87,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Alto Zambeze",
+    "Bundas",
+    "Camanongue",
+    "Cameia (Lumeje)",
+    "Leua",
+    "Luacano",
+    "Luau",
+    "Luchazes",
+    "Luena"
+   ]
+  ]
+ ],
+ "mean_m": 1222.0,
+ "high": {
+  "m": 1677.5,
+  "at": [
+   17.98711,
+   -13.47953
+  ]
+ },
+ "low": {
+  "m": 978.0
+ },
+ "km": {
+  "roads": 14549.0,
+  "trails": 4602.4,
+  "tracks": 11810.2,
+  "streams": 24668.7,
+  "rail": 477.7
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1677.5,
+   "at": [
+    17.98711,
+    -13.47953
+   ]
+  },
+  {
+   "name": null,
+   "m": 1672.5,
+   "at": [
+    18.68508,
+    -12.96031
+   ]
+  },
+  {
+   "name": null,
+   "m": 1659.5,
+   "at": [
+    18.66397,
+    -12.94559
+   ]
+  },
+  {
+   "name": null,
+   "m": 1646.0,
+   "at": [
+    18.68577,
+    -12.93271
+   ]
+  },
+  {
+   "name": null,
+   "m": 1646.0,
+   "at": [
+    18.6626,
+    -12.98223
+   ]
+  },
+  {
+   "name": null,
+   "m": 1645.5,
+   "at": [
+    23.57692,
+    -12.03705
+   ]
+  },
+  {
+   "name": null,
+   "m": 1644.0,
+   "at": [
+    18.64543,
+    -12.99176
+   ]
+  },
+  {
+   "name": null,
+   "m": 1643.0,
+   "at": [
+    18.6468,
+    -12.96232
+   ]
+  },
+  {
+   "name": null,
+   "m": 1643.0,
+   "at": [
+    23.56713,
+    -12.02681
+   ]
+  },
+  {
+   "name": null,
+   "m": 1642.5,
+   "at": [
+    18.81829,
+    -13.03909
+   ]
+  }
+ ],
+ "extent_km": [
+  621.3,
+  666.1
+ ],
+ "bounds": [
+  17.9368,
+  -16.1735,
+  24.0879,
+  -10.5861
+ ],
+ "neighbors": [
+  [
+   "ao-bie",
+   "Bié",
+   "ao"
+  ],
+  [
+   "ao-ccu",
+   "Cuando Cubango",
+   "ao"
+  ],
+  [
+   "ao-lsu",
+   "Lunda Sul",
+   "ao"
+  ],
+  [
+   "cd-lu",
+   "Lualaba",
+   "cd"
+  ],
+  [
+   "zm-06",
+   "North-Western",
+   "zm"
+  ],
+  [
+   "zm-01",
+   "Western",
+   "zm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   18.68508,
+   -12.96031
+  ]
+ }
+}

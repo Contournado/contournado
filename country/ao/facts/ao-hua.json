@@ -1,0 +1,172 @@
+{
+ "code": "ao-hua",
+ "name": "Huambo",
+ "wikidata": "Q218848",
+ "capital": [
+  "Huambo"
+ ],
+ "area_km2": 33133.5,
+ "population": 2691902,
+ "population_year": "2024",
+ "density_km2": 81.24,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Bailundo",
+    "Caala",
+    "Catchiungo",
+    "Ecunha (Ekunha)",
+    "Huambo",
+    "Londuimbale",
+    "Longonjo",
+    "Mungo",
+    "Tchikala-Tcholohanga",
+    "Tchinjenje",
+    "Ukuma"
+   ]
+  ]
+ ],
+ "mean_m": 1630.9,
+ "high": {
+  "m": 2616.5,
+  "at": [
+   15.17358,
+   -12.46281
+  ],
+  "name": "Monte Morro de Moco"
+ },
+ "low": {
+  "m": 1252.5
+ },
+ "km": {
+  "roads": 14726.8,
+  "trails": 74.3,
+  "tracks": 1576.6,
+  "streams": 4220.4,
+  "rail": 225.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 59,
+ "summits": [
+  {
+   "name": "Monte Morro de Moco",
+   "m": 2616.5,
+   "at": [
+    15.17358,
+    -12.46281
+   ]
+  },
+  {
+   "name": null,
+   "m": 2579.0,
+   "at": [
+    15.18474,
+    -12.42207
+   ]
+  },
+  {
+   "name": null,
+   "m": 2567.0,
+   "at": [
+    15.17581,
+    -12.47706
+   ]
+  },
+  {
+   "name": null,
+   "m": 2520.0,
+   "at": [
+    15.37047,
+    -12.71595
+   ]
+  },
+  {
+   "name": null,
+   "m": 2503.0,
+   "at": [
+    15.3667,
+    -12.70138
+   ]
+  },
+  {
+   "name": null,
+   "m": 2497.0,
+   "at": [
+    15.44961,
+    -12.3488
+   ]
+  },
+  {
+   "name": null,
+   "m": 2495.0,
+   "at": [
+    15.35451,
+    -12.71244
+   ]
+  },
+  {
+   "name": null,
+   "m": 2471.5,
+   "at": [
+    15.19229,
+    -12.40933
+   ]
+  },
+  {
+   "name": null,
+   "m": 2468.0,
+   "at": [
+    15.41047,
+    -12.36473
+   ]
+  },
+  {
+   "name": null,
+   "m": 2447.5,
+   "at": [
+    15.40051,
+    -12.67258
+   ]
+  }
+ ],
+ "extent_km": [
+  259.4,
+  194.3
+ ],
+ "bounds": [
+  14.7994,
+  -13.7674,
+  16.5881,
+  -11.4347
+ ],
+ "neighbors": [
+  [
+   "ao-bgu",
+   "Benguela",
+   "ao"
+  ],
+  [
+   "ao-bie",
+   "Bié",
+   "ao"
+  ],
+  [
+   "ao-cus",
+   "Cuanza Sul",
+   "ao"
+  ],
+  [
+   "ao-hui",
+   "Huíla",
+   "ao"
+  ]
+ ],
+ "sample": {
+  "name": "Monte Morro de Moco",
+  "at": [
+   15.17358,
+   -12.46281
+  ]
+ }
+}

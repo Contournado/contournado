@@ -1,0 +1,170 @@
+{
+ "code": "ao-bgu",
+ "name": "Benguela",
+ "wikidata": "Q212786",
+ "capital": [
+  "Benguela"
+ ],
+ "area_km2": 39508.0,
+ "population": 2597638,
+ "population_year": "2024",
+ "density_km2": 65.75,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Baia Farta",
+    "Balombo",
+    "Benguela",
+    "Bocoio",
+    "Caimbambo",
+    "Catumbela",
+    "Chongoroi",
+    "Cubal",
+    "Ganda",
+    "Lobito"
+   ]
+  ]
+ ],
+ "mean_m": 898.0,
+ "high": {
+  "m": 2577.0,
+  "at": [
+   14.65619,
+   -12.46834
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 12194.2,
+  "trails": 102.1,
+  "tracks": 2389.5,
+  "streams": 7009.4,
+  "rail": 292.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": null,
+   "m": 2577.0,
+   "at": [
+    14.65619,
+    -12.46834
+   ]
+  },
+  {
+   "name": "Lupangue",
+   "m": 2550.0,
+   "at": [
+    14.89652,
+    -12.21412
+   ]
+  },
+  {
+   "name": null,
+   "m": 2492.5,
+   "at": [
+    14.98338,
+    -12.21529
+   ]
+  },
+  {
+   "name": null,
+   "m": 2481.0,
+   "at": [
+    14.96278,
+    -12.22452
+   ]
+  },
+  {
+   "name": null,
+   "m": 2454.0,
+   "at": [
+    14.63525,
+    -12.52431
+   ]
+  },
+  {
+   "name": null,
+   "m": 2433.0,
+   "at": [
+    14.7858,
+    -12.76266
+   ]
+  },
+  {
+   "name": null,
+   "m": 2419.0,
+   "at": [
+    15.00466,
+    -12.32063
+   ]
+  },
+  {
+   "name": null,
+   "m": 2413.5,
+   "at": [
+    14.18893,
+    -13.78548
+   ]
+  },
+  {
+   "name": null,
+   "m": 2367.5,
+   "at": [
+    14.97582,
+    -12.23777
+   ]
+  },
+  {
+   "name": "Londumbo",
+   "m": 2360.5,
+   "at": [
+    14.75129,
+    -12.23911
+   ]
+  }
+ ],
+ "extent_km": [
+  234.9,
+  281.7
+ ],
+ "bounds": [
+  12.521,
+  -13.8753,
+  15.1165,
+  -11.7631
+ ],
+ "neighbors": [
+  [
+   "ao-cus",
+   "Cuanza Sul",
+   "ao"
+  ],
+  [
+   "ao-hua",
+   "Huambo",
+   "ao"
+  ],
+  [
+   "ao-hui",
+   "Huíla",
+   "ao"
+  ],
+  [
+   "ao-nam",
+   "Namibe",
+   "ao"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   14.65619,
+   -12.46834
+  ]
+ }
+}

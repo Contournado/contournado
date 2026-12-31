@@ -1,0 +1,182 @@
+{
+ "code": "ao-cus",
+ "name": "Cuanza Sul",
+ "wikidata": "Q216998",
+ "capital": [
+  "Sumbe"
+ ],
+ "area_km2": 55257.3,
+ "population": 2327981,
+ "population_year": "2024",
+ "density_km2": 42.13,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Amboim (Gabela)",
+    "Cassongue",
+    "Cela (Waku Kungo)",
+    "Conda",
+    "Ebo",
+    "Libolo (Calulo)",
+    "Mussende",
+    "Porto Amboim",
+    "Quibala",
+    "Quilenda",
+    "Seles (Uku Seles)",
+    "Sumbe (Ngangula)"
+   ]
+  ]
+ ],
+ "mean_m": 1091.9,
+ "high": {
+  "m": 2475.0,
+  "at": [
+   14.92141,
+   -11.71872
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 15184.2,
+  "trails": 428.5,
+  "tracks": 3061.7,
+  "streams": 6261.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 46,
+ "summits": [
+  {
+   "name": null,
+   "m": 2475.0,
+   "at": [
+    14.92141,
+    -11.71872
+   ]
+  },
+  {
+   "name": null,
+   "m": 2474.5,
+   "at": [
+    14.919,
+    -11.70897
+   ]
+  },
+  {
+   "name": null,
+   "m": 2403.0,
+   "at": [
+    14.83111,
+    -11.87063
+   ]
+  },
+  {
+   "name": null,
+   "m": 2381.0,
+   "at": [
+    14.92896,
+    -11.70174
+   ]
+  },
+  {
+   "name": null,
+   "m": 2363.5,
+   "at": [
+    14.78116,
+    -11.85467
+   ]
+  },
+  {
+   "name": null,
+   "m": 2360.5,
+   "at": [
+    14.93651,
+    -11.67535
+   ]
+  },
+  {
+   "name": null,
+   "m": 2355.5,
+   "at": [
+    14.98355,
+    -12.18861
+   ]
+  },
+  {
+   "name": null,
+   "m": 2310.5,
+   "at": [
+    14.75764,
+    -11.6614
+   ]
+  },
+  {
+   "name": null,
+   "m": 2309.5,
+   "at": [
+    14.9233,
+    -11.65955
+   ]
+  },
+  {
+   "name": null,
+   "m": 2289.5,
+   "at": [
+    14.76056,
+    -11.84274
+   ]
+  }
+ ],
+ "extent_km": [
+  281.3,
+  339.8
+ ],
+ "bounds": [
+  13.4993,
+  -12.207,
+  16.6087,
+  -9.6772
+ ],
+ "neighbors": [
+  [
+   "ao-bgu",
+   "Benguela",
+   "ao"
+  ],
+  [
+   "ao-bie",
+   "Bié",
+   "ao"
+  ],
+  [
+   "ao-cno",
+   "Cuanza Norte",
+   "ao"
+  ],
+  [
+   "ao-hua",
+   "Huambo",
+   "ao"
+  ],
+  [
+   "ao-lua",
+   "Luanda",
+   "ao"
+  ],
+  [
+   "ao-mal",
+   "Malanje",
+   "ao"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   14.92141,
+   -11.71872
+  ]
+ }
+}

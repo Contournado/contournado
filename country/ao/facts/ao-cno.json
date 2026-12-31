@@ -1,0 +1,176 @@
+{
+ "code": "ao-cno",
+ "name": "Cuanza Norte",
+ "wikidata": "Q216834",
+ "capital": [
+  "N'dalatando"
+ ],
+ "area_km2": 20270.7,
+ "population": 659097,
+ "population_year": "2024",
+ "density_km2": 32.51,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Ambaca",
+    "Banga",
+    "Bolongongo",
+    "Cambambe",
+    "Cazengo",
+    "Golungo Alto",
+    "Lucala",
+    "Ngonguembo",
+    "Pango-Aluquem",
+    "Quiculongo",
+    "Samba Caju"
+   ]
+  ]
+ ],
+ "mean_m": 723.4,
+ "high": {
+  "m": 1528.0,
+  "at": [
+   15.49476,
+   -8.7542
+  ]
+ },
+ "low": {
+  "m": 9.5
+ },
+ "km": {
+  "roads": 3743.4,
+  "trails": 180.1,
+  "tracks": 986.4,
+  "streams": 1782.0,
+  "rail": 207.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 1528.0,
+   "at": [
+    15.49476,
+    -8.7542
+   ]
+  },
+  {
+   "name": null,
+   "m": 1527.5,
+   "at": [
+    15.47175,
+    -8.62031
+   ]
+  },
+  {
+   "name": null,
+   "m": 1508.5,
+   "at": [
+    15.46489,
+    -8.58331
+   ]
+  },
+  {
+   "name": null,
+   "m": 1507.5,
+   "at": [
+    15.45648,
+    -8.61692
+   ]
+  },
+  {
+   "name": null,
+   "m": 1505.0,
+   "at": [
+    15.46866,
+    -8.59417
+   ]
+  },
+  {
+   "name": null,
+   "m": 1503.5,
+   "at": [
+    15.45648,
+    -8.63049
+   ]
+  },
+  {
+   "name": null,
+   "m": 1502.0,
+   "at": [
+    15.52016,
+    -8.78219
+   ]
+  },
+  {
+   "name": null,
+   "m": 1492.0,
+   "at": [
+    15.48017,
+    -8.75742
+   ]
+  },
+  {
+   "name": null,
+   "m": 1491.5,
+   "at": [
+    15.44549,
+    -8.5755
+   ]
+  },
+  {
+   "name": null,
+   "m": 1487.0,
+   "at": [
+    15.4757,
+    -8.69074
+   ]
+  }
+ ],
+ "extent_km": [
+  205.7,
+  194.5
+ ],
+ "bounds": [
+  14.0624,
+  -9.7838,
+  15.8306,
+  -7.9337
+ ],
+ "neighbors": [
+  [
+   "ao-bgo",
+   "Bengo",
+   "ao"
+  ],
+  [
+   "ao-cus",
+   "Cuanza Sul",
+   "ao"
+  ],
+  [
+   "ao-lua",
+   "Luanda",
+   "ao"
+  ],
+  [
+   "ao-mal",
+   "Malanje",
+   "ao"
+  ],
+  [
+   "ao-uig",
+   "Uíge",
+   "ao"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   15.49476,
+   -8.7542
+  ]
+ }
+}

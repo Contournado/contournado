@@ -1,0 +1,176 @@
+{
+ "code": "ao-cnn",
+ "name": "Cunene",
+ "wikidata": "Q216987",
+ "capital": [
+  "Ondjiva"
+ ],
+ "area_km2": 77242.8,
+ "population": 1806417,
+ "population_year": "2024",
+ "density_km2": 23.39,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Cahama",
+    "Cuanhama",
+    "Curoca",
+    "Cuvelai",
+    "Namacunde",
+    "Ombadja"
+   ]
+  ]
+ ],
+ "mean_m": 1162.3,
+ "high": {
+  "m": 1529.0,
+  "at": [
+   13.55584,
+   -16.71767
+  ]
+ },
+ "low": {
+  "m": 634.5
+ },
+ "km": {
+  "roads": 5608.7,
+  "trails": 444.1,
+  "tracks": 4516.6,
+  "streams": 4615.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": null,
+   "m": 1529.0,
+   "at": [
+    13.55584,
+    -16.71767
+   ]
+  },
+  {
+   "name": null,
+   "m": 1490.5,
+   "at": [
+    14.02671,
+    -16.87478
+   ]
+  },
+  {
+   "name": null,
+   "m": 1474.0,
+   "at": [
+    13.55927,
+    -16.72786
+   ]
+  },
+  {
+   "name": null,
+   "m": 1458.0,
+   "at": [
+    13.55996,
+    -16.96215
+   ]
+  },
+  {
+   "name": null,
+   "m": 1454.0,
+   "at": [
+    16.37692,
+    -15.21934
+   ]
+  },
+  {
+   "name": null,
+   "m": 1452.0,
+   "at": [
+    16.46722,
+    -15.17975
+   ]
+  },
+  {
+   "name": null,
+   "m": 1451.5,
+   "at": [
+    16.45778,
+    -15.17644
+   ]
+  },
+  {
+   "name": null,
+   "m": 1451.0,
+   "at": [
+    16.42259,
+    -15.21437
+   ]
+  },
+  {
+   "name": null,
+   "m": 1450.5,
+   "at": [
+    16.44387,
+    -15.18124
+   ]
+  },
+  {
+   "name": null,
+   "m": 1450.5,
+   "at": [
+    16.43735,
+    -15.19566
+   ]
+  }
+ ],
+ "extent_km": [
+  255.0,
+  457.9
+ ],
+ "bounds": [
+  13.135,
+  -17.4388,
+  17.4204,
+  -15.1457
+ ],
+ "neighbors": [
+  [
+   "ao-ccu",
+   "Cuando Cubango",
+   "ao"
+  ],
+  [
+   "ao-hui",
+   "Huíla",
+   "ao"
+  ],
+  [
+   "ao-nam",
+   "Namibe",
+   "ao"
+  ],
+  [
+   "na-ku",
+   "Kunene",
+   "na"
+  ],
+  [
+   "na-ow",
+   "Ohangwena",
+   "na"
+  ],
+  [
+   "na-os",
+   "Omusati",
+   "na"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   13.55584,
+   -16.71767
+  ]
+ }
+}

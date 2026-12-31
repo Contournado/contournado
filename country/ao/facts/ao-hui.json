@@ -1,0 +1,184 @@
+{
+ "code": "ao-hui",
+ "name": "Huíla",
+ "wikidata": "Q214572",
+ "capital": [
+  "Lubango"
+ ],
+ "area_km2": 78684.3,
+ "population": 3302866,
+ "population_year": "2024",
+ "density_km2": 41.98,
+ "subdivisions": [
+  [
+   "Municipality",
+   [
+    "Caconda",
+    "Caluquembe",
+    "Chibia",
+    "Chicomba",
+    "Chipindo",
+    "Cuvango",
+    "Gambos(Chiange)",
+    "Humpata",
+    "Jamba",
+    "Lubango",
+    "Matala",
+    "Quilengues",
+    "Quipungo"
+   ]
+  ]
+ ],
+ "mean_m": 1387.1,
+ "high": {
+  "m": 2383.5,
+  "at": [
+   13.89144,
+   -14.32219
+  ],
+  "name": "Tchivira"
+ },
+ "low": {
+  "m": 692.5
+ },
+ "km": {
+  "roads": 15911.9,
+  "trails": 159.4,
+  "tracks": 4289.3,
+  "streams": 8404.9,
+  "rail": 500.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 19,
+ "summits": [
+  {
+   "name": "Tchivira",
+   "m": 2383.5,
+   "at": [
+    13.89144,
+    -14.32219
+   ]
+  },
+  {
+   "name": "Chela",
+   "m": 2323.0,
+   "at": [
+    13.44134,
+    -14.8133
+   ]
+  },
+  {
+   "name": null,
+   "m": 2320.0,
+   "at": [
+    13.39482,
+    -14.87652
+   ]
+  },
+  {
+   "name": null,
+   "m": 2312.0,
+   "at": [
+    13.26213,
+    -14.94006
+   ]
+  },
+  {
+   "name": null,
+   "m": 2304.5,
+   "at": [
+    13.32015,
+    -15.00705
+   ]
+  },
+  {
+   "name": null,
+   "m": 2300.5,
+   "at": [
+    13.34899,
+    -14.87702
+   ]
+  },
+  {
+   "name": null,
+   "m": 2297.5,
+   "at": [
+    13.29629,
+    -14.94221
+   ]
+  },
+  {
+   "name": null,
+   "m": 2296.0,
+   "at": [
+    13.40135,
+    -14.90937
+   ]
+  },
+  {
+   "name": null,
+   "m": 2295.5,
+   "at": [
+    13.38693,
+    -14.89079
+   ]
+  },
+  {
+   "name": null,
+   "m": 2293.5,
+   "at": [
+    13.40581,
+    -14.81878
+   ]
+  }
+ ],
+ "extent_km": [
+  338.0,
+  380.5
+ ],
+ "bounds": [
+  13.2126,
+  -16.3725,
+  16.7484,
+  -13.3329
+ ],
+ "neighbors": [
+  [
+   "ao-bgu",
+   "Benguela",
+   "ao"
+  ],
+  [
+   "ao-bie",
+   "Bié",
+   "ao"
+  ],
+  [
+   "ao-ccu",
+   "Cuando Cubango",
+   "ao"
+  ],
+  [
+   "ao-cnn",
+   "Cunene",
+   "ao"
+  ],
+  [
+   "ao-hua",
+   "Huambo",
+   "ao"
+  ],
+  [
+   "ao-nam",
+   "Namibe",
+   "ao"
+  ]
+ ],
+ "sample": {
+  "name": "Tchivira",
+  "at": [
+   13.89144,
+   -14.32219
+  ]
+ }
+}
