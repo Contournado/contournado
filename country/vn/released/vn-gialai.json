@@ -1,0 +1,67 @@
+{
+ "code": "vn-gialai",
+ "name": "Gia Lai",
+ "bounds": [
+  107.44319,
+  12.99627,
+  108.87815,
+  14.63163
+ ],
+ "made": "2026-12-31",
+ "files": [
+  {
+   "name": "vn-gialai-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 31751901,
+   "sha256": "9ec0afd8767ab004e765b9b173a0c0483ed568e87fad81ac6324373e8f4ec6de"
+  },
+  {
+   "name": "vn-gialai-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 45195432,
+   "sha256": "1720a82c5847f8b4e31ef727ab1483e9703d086967da6004e531402d2848dfc6"
+  },
+  {
+   "name": "vn-gialai-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 80388818,
+   "sha256": "984d6a1384c7f9398ab58b8a5237e140162279ccf5a8daa8e51b17306f4662bb"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "geoBoundaries, Wikipedia, through geoBoundaries; small islands from Natural Earth",
+   "license": "Public Domain",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/VNM/ADM1/geoBoundaries-VNM-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
