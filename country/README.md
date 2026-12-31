@@ -40,6 +40,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [bn](bn/) | Brunei | 4 districts | 108 MB | [bn-v1](https://github.com/Contournado/contournado/releases/tag/bn-v1) | https://contournado.com/country/bn/ |
 | [bg](bg/) | Bulgaria | 28 districts | 1.7 GB | [bg-v1](https://github.com/Contournado/contournado/releases/tag/bg-v1) | https://contournado.com/country/bg/ |
 | [bf](bf/) | Burkina Faso | 13 districts | 872 MB | [bf-v1](https://github.com/Contournado/contournado/releases/tag/bf-v1) | https://contournado.com/country/bf/ |
+| [bi](bi/) | Burundi | 18 districts | 573 MB | [bi-v1](https://github.com/Contournado/contournado/releases/tag/bi-v1) | https://contournado.com/country/bi/ |
 | [kh](kh/) | Cambodia | 25 districts | 1.5 GB | [kh-v1](https://github.com/Contournado/contournado/releases/tag/kh-v1) | https://contournado.com/country/kh/ |
 | [ca](ca/) | Canada | 13 provinces and territories | 114.3 GB | [ca-v1](https://github.com/Contournado/contournado/releases/tag/ca-v1) | https://contournado.com/country/ca/ |
 | [ky](ky/) | Cayman Islands | the whole country | 1 MB | [ky-v1](https://github.com/Contournado/contournado/releases/tag/ky-v1) | https://contournado.com/country/ky/ |
