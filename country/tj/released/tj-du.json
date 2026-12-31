@@ -1,0 +1,67 @@
+{
+ "code": "tj-du",
+ "name": "Dushanbe",
+ "bounds": [
+  68.65766,
+  38.4511,
+  68.96423,
+  38.64056
+ ],
+ "made": "2026-12-30",
+ "files": [
+  {
+   "name": "tj-du-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 1124849,
+   "sha256": "644bd17617774a1434ef388358d225cf0fb4e22d1672294565e701ee6c2cc535"
+  },
+  {
+   "name": "tj-du-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 22005338,
+   "sha256": "d4dee5def4fb53d2dc88582877be29f178b7a5e4060e7978aee378b7ae58dbe2"
+  },
+  {
+   "name": "tj-du-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 26908154,
+   "sha256": "27ff9baedc56fb7ea4bc223184ee9d5ee6076c422e6107f2fa9430f6fafa562c"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TJK/ADM1/geoBoundaries-TJK-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}

@@ -162,6 +162,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [ch](ch/) | Switzerland | 26 districts | 1.7 GB | [ch-v1](https://github.com/Contournado/contournado/releases/tag/ch-v1) | https://contournado.com/country/ch/ |
 | [sy](sy/) | Syria | 14 districts | 924 MB | [sy-v1](https://github.com/Contournado/contournado/releases/tag/sy-v1) | https://contournado.com/country/sy/ |
 | [tw](tw/) | Taiwan | 22 districts | 1.3 GB | [tw-v1](https://github.com/Contournado/contournado/releases/tag/tw-v1) | https://contournado.com/country/tw/ |
+| [tj](tj/) | Tajikistan | 5 districts | 3.2 GB | [tj-v1](https://github.com/Contournado/contournado/releases/tag/tj-v1) | https://contournado.com/country/tj/ |
 | [tk](tk/) | Tokelau | the whole country | 1 MB | [tk-v1](https://github.com/Contournado/contournado/releases/tag/tk-v1) | https://contournado.com/country/tk/ |
 | [to](to/) | Tonga | the whole country | 3 MB | [to-v1](https://github.com/Contournado/contournado/releases/tag/to-v1) | https://contournado.com/country/to/ |
 | [xt](xt/) | Transnistria | the whole country | 55 MB | [xt-v1](https://github.com/Contournado/contournado/releases/tag/xt-v1) | https://contournado.com/country/xt/ |
