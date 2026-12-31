@@ -1,0 +1,165 @@
+{
+ "code": "cd-hl",
+ "name": "Haut-Lomami",
+ "wikidata": "Q605672",
+ "capital": [
+  "Kamina"
+ ],
+ "area_km2": 109383.8,
+ "population": 3662800,
+ "population_year": "2020",
+ "density_km2": 33.49,
+ "subdivisions": [
+  [
+   "territory, city",
+   [
+    "Bukama",
+    "Kabongo",
+    "Kamina",
+    "Kaniama",
+    "Malemba-Nkulu"
+   ]
+  ]
+ ],
+ "mean_m": 889.2,
+ "high": {
+  "m": 1725.0,
+  "at": [
+   27.01289,
+   -8.56209
+  ]
+ },
+ "low": {
+  "m": 557.0
+ },
+ "km": {
+  "roads": 16677.8,
+  "trails": 787.0,
+  "tracks": 3326.0,
+  "streams": 8031.8,
+  "rail": 743.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 1725.0,
+   "at": [
+    27.01221,
+    -8.56294
+   ]
+  },
+  {
+   "name": null,
+   "m": 1718.0,
+   "at": [
+    26.98337,
+    -8.60079
+   ]
+  },
+  {
+   "name": null,
+   "m": 1703.0,
+   "at": [
+    27.09769,
+    -8.55564
+   ]
+  },
+  {
+   "name": null,
+   "m": 1698.0,
+   "at": [
+    26.94835,
+    -8.64577
+   ]
+  },
+  {
+   "name": null,
+   "m": 1680.5,
+   "at": [
+    26.92826,
+    -8.67275
+   ]
+  },
+  {
+   "name": null,
+   "m": 1677.5,
+   "at": [
+    26.40504,
+    -9.44661
+   ]
+  },
+  {
+   "name": null,
+   "m": 1674.5,
+   "at": [
+    26.3314,
+    -9.54836
+   ]
+  },
+  {
+   "name": null,
+   "m": 1671.0,
+   "at": [
+    26.34376,
+    -9.53939
+   ]
+  },
+  {
+   "name": null,
+   "m": 1669.0,
+   "at": [
+    26.36899,
+    -9.48589
+   ]
+  },
+  {
+   "name": null,
+   "m": 1665.0,
+   "at": [
+    26.41723,
+    -9.45338
+   ]
+  }
+ ],
+ "extent_km": [
+  430.9,
+  467.0
+ ],
+ "bounds": [
+  23.6266,
+  -10.0347,
+  27.8641,
+  -6.1599
+ ],
+ "neighbors": [
+  [
+   "cd-hk",
+   "Haut-Katanga",
+   "cd"
+  ],
+  [
+   "cd-lo",
+   "Lomami",
+   "cd"
+  ],
+  [
+   "cd-lu",
+   "Lualaba",
+   "cd"
+  ],
+  [
+   "cd-ta",
+   "Tanganyika",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": "Kamina",
+  "at": [
+   24.99798,
+   -8.73508
+  ]
+ }
+}

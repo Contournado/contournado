@@ -1,0 +1,194 @@
+{
+ "code": "cd-bc",
+ "name": "Kongo-Central",
+ "wikidata": "Q1043494",
+ "capital": [
+  "Matadi"
+ ],
+ "area_km2": 53457.3,
+ "population": 6838500,
+ "population_year": "2020",
+ "density_km2": 127.92,
+ "subdivisions": [
+  [
+   "territory, city",
+   [
+    "Bangu",
+    "Boma",
+    "Inkisi",
+    "Kasangulu",
+    "Kimvula",
+    "Lukula",
+    "Luozi",
+    "Madimba",
+    "Matadi",
+    "Mbanza-Ngungu",
+    "Moanda",
+    "Seke-Banza",
+    "Songololo",
+    "Tshela"
+   ]
+  ]
+ ],
+ "mean_m": 444.4,
+ "high": {
+  "m": 973.5,
+  "at": [
+   15.61355,
+   -5.83385
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 21236.0,
+  "trails": 2369.2,
+  "tracks": 4528.9,
+  "streams": 5332.1,
+  "rail": 355.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": null,
+   "m": 973.5,
+   "at": [
+    15.61355,
+    -5.83385
+   ]
+  },
+  {
+   "name": null,
+   "m": 967.0,
+   "at": [
+    15.70504,
+    -5.85246
+   ]
+  },
+  {
+   "name": null,
+   "m": 966.5,
+   "at": [
+    15.68358,
+    -5.8458
+   ]
+  },
+  {
+   "name": null,
+   "m": 965.5,
+   "at": [
+    15.81508,
+    -5.87586
+   ]
+  },
+  {
+   "name": null,
+   "m": 963.0,
+   "at": [
+    15.69131,
+    -5.85451
+   ]
+  },
+  {
+   "name": null,
+   "m": 962.5,
+   "at": [
+    15.60462,
+    -5.86185
+   ]
+  },
+  {
+   "name": null,
+   "m": 961.0,
+   "at": [
+    15.62213,
+    -5.8154
+   ]
+  },
+  {
+   "name": null,
+   "m": 961.0,
+   "at": [
+    15.79757,
+    -5.8499
+   ]
+  },
+  {
+   "name": null,
+   "m": 960.5,
+   "at": [
+    15.56205,
+    -5.85622
+   ]
+  },
+  {
+   "name": null,
+   "m": 959.0,
+   "at": [
+    15.63552,
+    -5.83128
+   ]
+  }
+ ],
+ "extent_km": [
+  194.3,
+  450.9
+ ],
+ "bounds": [
+  12.201,
+  -6.0257,
+  16.2675,
+  -4.2783
+ ],
+ "neighbors": [
+  [
+   "cd-kn",
+   "Kinshasa",
+   "cd"
+  ],
+  [
+   "cd-kg",
+   "Kwango",
+   "cd"
+  ],
+  [
+   "cg-11",
+   "Bouenza",
+   "cg"
+  ],
+  [
+   "ao-cab",
+   "Cabinda",
+   "ao"
+  ],
+  [
+   "cg-9",
+   "Niari",
+   "cg"
+  ],
+  [
+   "cg-12",
+   "Pool",
+   "cg"
+  ],
+  [
+   "ao-uig",
+   "Uíge",
+   "ao"
+  ],
+  [
+   "ao-zai",
+   "Zaire",
+   "ao"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   15.62213,
+   -5.8154
+  ]
+ }
+}

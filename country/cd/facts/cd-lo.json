@@ -1,0 +1,181 @@
+{
+ "code": "cd-lo",
+ "name": "Lomami",
+ "wikidata": "Q241886",
+ "capital": [
+  "Kabinda"
+ ],
+ "area_km2": 53483.4,
+ "population": 3001900,
+ "population_year": "2020",
+ "density_km2": 56.13,
+ "subdivisions": [
+  [
+   "territory, city",
+   [
+    "Kabinda",
+    "Kamiji",
+    "Lubao",
+    "Luilu",
+    "Mwene-Ditu",
+    "Ngandajika"
+   ]
+  ]
+ ],
+ "mean_m": 736.3,
+ "high": {
+  "m": 1072.0,
+  "at": [
+   23.4595,
+   -7.94661
+  ]
+ },
+ "low": {
+  "m": 499.5
+ },
+ "km": {
+  "roads": 10906.9,
+  "trails": 283.3,
+  "tracks": 1494.7,
+  "streams": 3306.2,
+  "rail": 119.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 1072.0,
+   "at": [
+    23.4595,
+    -7.94661
+   ]
+  },
+  {
+   "name": null,
+   "m": 1064.0,
+   "at": [
+    23.82274,
+    -7.72656
+   ]
+  },
+  {
+   "name": null,
+   "m": 1061.5,
+   "at": [
+    23.46551,
+    -7.958
+   ]
+  },
+  {
+   "name": null,
+   "m": 1061.5,
+   "at": [
+    23.86222,
+    -7.74901
+   ]
+  },
+  {
+   "name": null,
+   "m": 1057.5,
+   "at": [
+    23.46259,
+    -7.92944
+   ]
+  },
+  {
+   "name": null,
+   "m": 1057.0,
+   "at": [
+    23.66172,
+    -7.98724
+   ]
+  },
+  {
+   "name": null,
+   "m": 1055.5,
+   "at": [
+    23.63683,
+    -7.98163
+   ]
+  },
+  {
+   "name": null,
+   "m": 1055.0,
+   "at": [
+    23.84437,
+    -7.74135
+   ]
+  },
+  {
+   "name": null,
+   "m": 1054.5,
+   "at": [
+    23.85724,
+    -7.72332
+   ]
+  },
+  {
+   "name": null,
+   "m": 1054.5,
+   "at": [
+    23.84196,
+    -7.75275
+   ]
+  }
+ ],
+ "extent_km": [
+  354.0,
+  361.0
+ ],
+ "bounds": [
+  23.0152,
+  -7.997,
+  26.2783,
+  -4.8137
+ ],
+ "neighbors": [
+  [
+   "cd-kc",
+   "Central Kasai",
+   "cd"
+  ],
+  [
+   "cd-hl",
+   "Haut-Lomami",
+   "cd"
+  ],
+  [
+   "cd-ke",
+   "Kasai-Oriental",
+   "cd"
+  ],
+  [
+   "cd-lu",
+   "Lualaba",
+   "cd"
+  ],
+  [
+   "cd-ma",
+   "Maniema",
+   "cd"
+  ],
+  [
+   "cd-sa",
+   "Sankuru",
+   "cd"
+  ],
+  [
+   "cd-ta",
+   "Tanganyika",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   23.82274,
+   -7.72656
+  ]
+ }
+}

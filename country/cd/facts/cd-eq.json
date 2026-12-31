@@ -1,0 +1,183 @@
+{
+ "code": "cd-eq",
+ "name": "Équateur",
+ "wikidata": "Q988104",
+ "capital": [
+  "Mbandaka"
+ ],
+ "area_km2": 104616.4,
+ "population": 1856000,
+ "population_year": "2020",
+ "density_km2": 17.74,
+ "subdivisions": [
+  [
+   "territory, city",
+   [
+    "Basankusu",
+    "Bikoro",
+    "Bolomba",
+    "Bomongo",
+    "Ingende",
+    "Lukolela",
+    "Makanza",
+    "Mbandaka"
+   ]
+  ]
+ ],
+ "mean_m": 337.7,
+ "high": {
+  "m": 464.5,
+  "at": [
+   20.56443,
+   1.66668
+  ]
+ },
+ "low": {
+  "m": 283.0
+ },
+ "km": {
+  "roads": 6087.9,
+  "trails": 594.1,
+  "tracks": 1415.2,
+  "streams": 6095.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 464.5,
+   "at": [
+    20.56443,
+    1.66668
+   ]
+  },
+  {
+   "name": null,
+   "m": 463.5,
+   "at": [
+    20.44358,
+    1.67904
+   ]
+  },
+  {
+   "name": null,
+   "m": 461.5,
+   "at": [
+    20.20755,
+    1.6962
+   ]
+  },
+  {
+   "name": null,
+   "m": 461.5,
+   "at": [
+    17.19987,
+    -1.6418
+   ]
+  },
+  {
+   "name": null,
+   "m": 457.5,
+   "at": [
+    17.20502,
+    -1.60079
+   ]
+  },
+  {
+   "name": null,
+   "m": 454.0,
+   "at": [
+    17.19626,
+    -1.62945
+   ]
+  },
+  {
+   "name": null,
+   "m": 453.5,
+   "at": [
+    17.18717,
+    -1.64987
+   ]
+  },
+  {
+   "name": null,
+   "m": 453.0,
+   "at": [
+    17.1839,
+    -1.62825
+   ]
+  },
+  {
+   "name": null,
+   "m": 452.5,
+   "at": [
+    17.14528,
+    -1.63614
+   ]
+  },
+  {
+   "name": null,
+   "m": 451.0,
+   "at": [
+    17.13481,
+    -1.69019
+   ]
+  }
+ ],
+ "extent_km": [
+  458.9,
+  473.5
+ ],
+ "bounds": [
+  16.5281,
+  -2.0006,
+  20.7818,
+  2.1264
+ ],
+ "neighbors": [
+  [
+   "cd-mn",
+   "Mai-Ndombe",
+   "cd"
+  ],
+  [
+   "cd-mo",
+   "Mongala",
+   "cd"
+  ],
+  [
+   "cd-su",
+   "Sud-Ubangi",
+   "cd"
+  ],
+  [
+   "cd-tu",
+   "Tshuapa",
+   "cd"
+  ],
+  [
+   "cg-8",
+   "Cuvette",
+   "cg"
+  ],
+  [
+   "cg-7",
+   "Likouala",
+   "cg"
+  ],
+  [
+   "cg-14",
+   "Plateaux",
+   "cg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   20.20755,
+   1.6962
+  ]
+ }
+}

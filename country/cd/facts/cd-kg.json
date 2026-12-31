@@ -1,0 +1,180 @@
+{
+ "code": "cd-kg",
+ "name": "Kwango",
+ "wikidata": "Q24205498",
+ "capital": [
+  "Kenge"
+ ],
+ "area_km2": 89295.8,
+ "population": 2618700,
+ "population_year": "2020",
+ "density_km2": 29.33,
+ "subdivisions": [
+  [
+   "territory, city",
+   [
+    "Feshi",
+    "Kahemba",
+    "Kasongo-Lunda",
+    "Kenge",
+    "Popokabaka"
+   ]
+  ]
+ ],
+ "mean_m": 784.1,
+ "high": {
+  "m": 1169.0,
+  "at": [
+   18.68852,
+   -7.89968
+  ]
+ },
+ "low": {
+  "m": 330.5
+ },
+ "km": {
+  "roads": 13668.5,
+  "trails": 5442.2,
+  "tracks": 3410.2,
+  "streams": 8682.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1169.0,
+   "at": [
+    18.68852,
+    -7.89968
+   ]
+  },
+  {
+   "name": null,
+   "m": 1167.5,
+   "at": [
+    18.61951,
+    -7.82316
+   ]
+  },
+  {
+   "name": null,
+   "m": 1167.0,
+   "at": [
+    18.69607,
+    -7.91023
+   ]
+  },
+  {
+   "name": null,
+   "m": 1166.0,
+   "at": [
+    18.68165,
+    -7.91023
+   ]
+  },
+  {
+   "name": null,
+   "m": 1160.5,
+   "at": [
+    18.58895,
+    -7.73064
+   ]
+  },
+  {
+   "name": null,
+   "m": 1160.0,
+   "at": [
+    18.62672,
+    -7.89509
+   ]
+  },
+  {
+   "name": null,
+   "m": 1158.0,
+   "at": [
+    18.59067,
+    -7.76942
+   ]
+  },
+  {
+   "name": null,
+   "m": 1157.5,
+   "at": [
+    18.58603,
+    -7.76006
+   ]
+  },
+  {
+   "name": null,
+   "m": 1157.5,
+   "at": [
+    18.82945,
+    -7.99863
+   ]
+  },
+  {
+   "name": null,
+   "m": 1157.0,
+   "at": [
+    18.93125,
+    -7.98537
+   ]
+  }
+ ],
+ "extent_km": [
+  427.1,
+  429.3
+ ],
+ "bounds": [
+  16.096,
+  -8.131,
+  19.9752,
+  -4.2899
+ ],
+ "neighbors": [
+  [
+   "cd-ks",
+   "Kasai",
+   "cd"
+  ],
+  [
+   "cd-kn",
+   "Kinshasa",
+   "cd"
+  ],
+  [
+   "cd-bc",
+   "Kongo-Central",
+   "cd"
+  ],
+  [
+   "cd-kl",
+   "Kwilu",
+   "cd"
+  ],
+  [
+   "ao-lno",
+   "Lunda Norte",
+   "ao"
+  ],
+  [
+   "ao-mal",
+   "Malanje",
+   "ao"
+  ],
+  [
+   "ao-uig",
+   "Uíge",
+   "ao"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   18.61951,
+   -7.82316
+  ]
+ }
+}

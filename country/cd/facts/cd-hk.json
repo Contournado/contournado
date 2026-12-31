@@ -1,0 +1,183 @@
+{
+ "code": "cd-hk",
+ "name": "Haut-Katanga",
+ "wikidata": "Q130268",
+ "capital": [
+  "Lubumbashi"
+ ],
+ "area_km2": 122713.0,
+ "population": 5718800,
+ "population_year": "2020",
+ "density_km2": 46.6,
+ "subdivisions": [
+  [
+   "territory, city",
+   [
+    "Kambove",
+    "Kasenga",
+    "Kipushi",
+    "Likasi",
+    "Lubumbashi",
+    "Mitwaba",
+    "Pweto",
+    "Sakania"
+   ]
+  ]
+ ],
+ "mean_m": 1236.1,
+ "high": {
+  "m": 1930.0,
+  "at": [
+   29.61785,
+   -7.93437
+  ]
+ },
+ "low": {
+  "m": 590.0
+ },
+ "km": {
+  "roads": 20369.0,
+  "trails": 1121.4,
+  "tracks": 3130.7,
+  "streams": 31620.0,
+  "rail": 482.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 21,
+ "summits": [
+  {
+   "name": null,
+   "m": 1930.0,
+   "at": [
+    29.61785,
+    -7.93437
+   ]
+  },
+  {
+   "name": null,
+   "m": 1910.5,
+   "at": [
+    29.62867,
+    -7.97126
+   ]
+  },
+  {
+   "name": null,
+   "m": 1908.0,
+   "at": [
+    27.06525,
+    -8.86056
+   ]
+  },
+  {
+   "name": null,
+   "m": 1893.5,
+   "at": [
+    29.60807,
+    -7.97483
+   ]
+  },
+  {
+   "name": null,
+   "m": 1891.0,
+   "at": [
+    29.63656,
+    -7.96004
+   ]
+  },
+  {
+   "name": null,
+   "m": 1891.0,
+   "at": [
+    29.58678,
+    -7.9733
+   ]
+  },
+  {
+   "name": null,
+   "m": 1887.5,
+   "at": [
+    27.10816,
+    -8.75708
+   ]
+  },
+  {
+   "name": null,
+   "m": 1883.5,
+   "at": [
+    27.10713,
+    -8.77354
+   ]
+  },
+  {
+   "name": null,
+   "m": 1878.0,
+   "at": [
+    29.59828,
+    -7.98639
+   ]
+  },
+  {
+   "name": null,
+   "m": 1871.5,
+   "at": [
+    29.61991,
+    -7.98707
+   ]
+  }
+ ],
+ "extent_km": [
+  653.7,
+  473.7
+ ],
+ "bounds": [
+  25.4868,
+  -13.459,
+  29.8148,
+  -7.5803
+ ],
+ "neighbors": [
+  [
+   "cd-hl",
+   "Haut-Lomami",
+   "cd"
+  ],
+  [
+   "cd-lu",
+   "Lualaba",
+   "cd"
+  ],
+  [
+   "cd-ta",
+   "Tanganyika",
+   "cd"
+  ],
+  [
+   "zm-02",
+   "Central",
+   "zm"
+  ],
+  [
+   "zm-08",
+   "Copperbelt",
+   "zm"
+  ],
+  [
+   "zm-04",
+   "Luapula",
+   "zm"
+  ],
+  [
+   "zm-06",
+   "North-Western",
+   "zm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   27.06525,
+   -8.86056
+  ]
+ }
+}

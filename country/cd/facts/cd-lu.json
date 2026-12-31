@@ -1,0 +1,187 @@
+{
+ "code": "cd-lu",
+ "name": "Lualaba",
+ "wikidata": "Q1159531",
+ "capital": [
+  "Kolwezi"
+ ],
+ "area_km2": 122688.3,
+ "population": 3183300,
+ "population_year": "2020",
+ "density_km2": 25.95,
+ "subdivisions": [
+  [
+   "territory, city",
+   [
+    "Dilolo",
+    "Kapanga",
+    "Kasaji",
+    "Kolwezi",
+    "Lubudi",
+    "Mutshatsha",
+    "Sandoa"
+   ]
+  ]
+ ],
+ "mean_m": 1104.3,
+ "high": {
+  "m": 1729.5,
+  "at": [
+   26.25896,
+   -10.19845
+  ]
+ },
+ "low": {
+  "m": 670.5
+ },
+ "km": {
+  "roads": 15861.5,
+  "trails": 1347.6,
+  "tracks": 2643.3,
+  "streams": 21904.8,
+  "rail": 783.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1729.5,
+   "at": [
+    26.25896,
+    -10.19845
+   ]
+  },
+  {
+   "name": null,
+   "m": 1727.5,
+   "at": [
+    26.27234,
+    -10.2243
+   ]
+  },
+  {
+   "name": null,
+   "m": 1725.0,
+   "at": [
+    26.28522,
+    -10.23849
+   ]
+  },
+  {
+   "name": null,
+   "m": 1721.5,
+   "at": [
+    26.31217,
+    -10.24828
+   ]
+  },
+  {
+   "name": null,
+   "m": 1719.5,
+   "at": [
+    26.30754,
+    -10.23697
+   ]
+  },
+  {
+   "name": null,
+   "m": 1717.5,
+   "at": [
+    25.70981,
+    -10.11447
+   ]
+  },
+  {
+   "name": null,
+   "m": 1716.5,
+   "at": [
+    26.34908,
+    -10.2248
+   ]
+  },
+  {
+   "name": null,
+   "m": 1716.0,
+   "at": [
+    26.29054,
+    -10.25082
+   ]
+  },
+  {
+   "name": null,
+   "m": 1710.5,
+   "at": [
+    26.15699,
+    -10.39589
+   ]
+  },
+  {
+   "name": null,
+   "m": 1710.0,
+   "at": [
+    26.22994,
+    -10.38508
+   ]
+  }
+ ],
+ "extent_km": [
+  450.4,
+  592.4
+ ],
+ "bounds": [
+  21.7515,
+  -11.7083,
+  27.15,
+  -7.6576
+ ],
+ "neighbors": [
+  [
+   "cd-kc",
+   "Central Kasai",
+   "cd"
+  ],
+  [
+   "cd-hk",
+   "Haut-Katanga",
+   "cd"
+  ],
+  [
+   "cd-hl",
+   "Haut-Lomami",
+   "cd"
+  ],
+  [
+   "cd-lo",
+   "Lomami",
+   "cd"
+  ],
+  [
+   "ao-lno",
+   "Lunda Norte",
+   "ao"
+  ],
+  [
+   "ao-lsu",
+   "Lunda Sul",
+   "ao"
+  ],
+  [
+   "ao-mox",
+   "Moxico",
+   "ao"
+  ],
+  [
+   "zm-06",
+   "North-Western",
+   "zm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   26.25896,
+   -10.19845
+  ]
+ }
+}

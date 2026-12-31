@@ -1,0 +1,180 @@
+{
+ "code": "cd-ma",
+ "name": "Maniema",
+ "wikidata": "Q130566",
+ "capital": [
+  "Kindu"
+ ],
+ "area_km2": 129632.8,
+ "population": 2856300,
+ "population_year": "2020",
+ "density_km2": 22.03,
+ "subdivisions": [
+  [
+   "territory, city",
+   [
+    "Kabambare",
+    "Kailo",
+    "Kalima",
+    "Kasongo",
+    "Kibombo",
+    "Kindu",
+    "Lubutu",
+    "Namoya",
+    "Pangi",
+    "Punia"
+   ]
+  ]
+ ],
+ "mean_m": 599.1,
+ "high": {
+  "m": 1422.0,
+  "at": [
+   27.79326,
+   -4.00408
+  ]
+ },
+ "low": {
+  "m": 420.5
+ },
+ "km": {
+  "roads": 8396.8,
+  "trails": 1343.8,
+  "tracks": 1865.3,
+  "streams": 10635.7,
+  "rail": 281.5
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1422.0,
+   "at": [
+    27.79326,
+    -4.00408
+   ]
+  },
+  {
+   "name": null,
+   "m": 1400.5,
+   "at": [
+    27.49681,
+    -1.93846
+   ]
+  },
+  {
+   "name": null,
+   "m": 1392.0,
+   "at": [
+    27.48565,
+    -1.94258
+   ]
+  },
+  {
+   "name": null,
+   "m": 1388.0,
+   "at": [
+    27.45629,
+    -1.97363
+   ]
+  },
+  {
+   "name": null,
+   "m": 1387.5,
+   "at": [
+    27.47861,
+    -1.92165
+   ]
+  },
+  {
+   "name": null,
+   "m": 1387.0,
+   "at": [
+    27.5126,
+    -1.97346
+   ]
+  },
+  {
+   "name": null,
+   "m": 1386.5,
+   "at": [
+    27.46642,
+    -1.98392
+   ]
+  },
+  {
+   "name": null,
+   "m": 1383.5,
+   "at": [
+    27.47054,
+    -1.93966
+   ]
+  },
+  {
+   "name": null,
+   "m": 1382.0,
+   "at": [
+    27.48942,
+    -1.95304
+   ]
+  },
+  {
+   "name": null,
+   "m": 1381.5,
+   "at": [
+    27.45955,
+    -1.95733
+   ]
+  }
+ ],
+ "extent_km": [
+  557.1,
+  481.5
+ ],
+ "bounds": [
+  24.4708,
+  -5.0,
+  28.7998,
+  0.0095
+ ],
+ "neighbors": [
+  [
+   "cd-lo",
+   "Lomami",
+   "cd"
+  ],
+  [
+   "cd-nk",
+   "North Kivu",
+   "cd"
+  ],
+  [
+   "cd-sa",
+   "Sankuru",
+   "cd"
+  ],
+  [
+   "cd-sk",
+   "South Kivu",
+   "cd"
+  ],
+  [
+   "cd-ta",
+   "Tanganyika",
+   "cd"
+  ],
+  [
+   "cd-to",
+   "Tshopo",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   27.49681,
+   -1.93846
+  ]
+ }
+}
