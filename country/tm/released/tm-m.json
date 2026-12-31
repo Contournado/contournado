@@ -1,0 +1,67 @@
+{
+ "code": "tm-m",
+ "name": "Mary",
+ "bounds": [
+  60.37643,
+  35.12909,
+  64.74783,
+  39.52334
+ ],
+ "made": "2026-12-31",
+ "files": [
+  {
+   "name": "tm-m-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 73027258,
+   "sha256": "83bfbe2361196072b599aa4b1caebf5f99040fd4b6ad2536bae53385cade818a"
+  },
+  {
+   "name": "tm-m-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 164803261,
+   "sha256": "9ab562ae93c1858412c57b3087b8ba01a977c28611fdbbcf6bbc6bb5e19e1827"
+  },
+  {
+   "name": "tm-m-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 246301280,
+   "sha256": "4e7c7c4e4b8ee51d735039fd2de1c2e05ed1e144c2c24ab3249bfa28bf775ec0"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
