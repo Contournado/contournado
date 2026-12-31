@@ -1,0 +1,161 @@
+{
+ "code": "tl-di",
+ "name": "Dili",
+ "wikidata": "Q860901",
+ "capital": [
+  "Dili"
+ ],
+ "area_km2": 345.8,
+ "population": 268005,
+ "population_year": "2022",
+ "density_km2": 775.1,
+ "subdivisions": [
+  [
+   "Administrative Posts",
+   [
+    "Atauro",
+    "Cristo Rei",
+    "Dom Aleixo",
+    "Metinaro",
+    "Nain Feto",
+    "Vera Cruz"
+   ]
+  ]
+ ],
+ "mean_m": 269.9,
+ "high": {
+  "m": 979.0,
+  "at": [
+   125.57588,
+   -8.27001
+  ]
+ },
+ "low": {
+  "m": 0.5
+ },
+ "km": {
+  "roads": 611.4,
+  "trails": 61.0,
+  "tracks": 41.3,
+  "streams": 175.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 979.0,
+   "at": [
+    125.57588,
+    -8.27001
+   ]
+  },
+  {
+   "name": null,
+   "m": 919.0,
+   "at": [
+    125.76608,
+    -8.57109
+   ]
+  },
+  {
+   "name": null,
+   "m": 837.0,
+   "at": [
+    125.53193,
+    -8.27358
+   ]
+  },
+  {
+   "name": null,
+   "m": 833.0,
+   "at": [
+    125.57313,
+    -8.60351
+   ]
+  },
+  {
+   "name": null,
+   "m": 758.5,
+   "at": [
+    125.54807,
+    -8.60283
+   ]
+  },
+  {
+   "name": null,
+   "m": 749.0,
+   "at": [
+    125.63098,
+    -8.59316
+   ]
+  },
+  {
+   "name": null,
+   "m": 742.5,
+   "at": [
+    125.53948,
+    -8.25405
+   ]
+  },
+  {
+   "name": null,
+   "m": 735.0,
+   "at": [
+    125.6042,
+    -8.59723
+   ]
+  },
+  {
+   "name": null,
+   "m": 733.0,
+   "at": [
+    125.85071,
+    -8.51473
+   ]
+  },
+  {
+   "name": null,
+   "m": 729.0,
+   "at": [
+    125.72591,
+    -8.57618
+   ]
+  }
+ ],
+ "extent_km": [
+  54.4,
+  38.7
+ ],
+ "bounds": [
+  125.5011,
+  -8.6157,
+  125.8529,
+  -8.1269
+ ],
+ "neighbors": [
+  [
+   "tl-al",
+   "Aileu",
+   "tl"
+  ],
+  [
+   "tl-li",
+   "Liquiçá",
+   "tl"
+  ],
+  [
+   "tl-mt",
+   "Manatuto",
+   "tl"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   125.57588,
+   -8.27001
+  ]
+ }
+}

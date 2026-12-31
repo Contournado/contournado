@@ -1,0 +1,161 @@
+{
+ "code": "tl-co",
+ "name": "Cova Lima",
+ "wikidata": "Q165575",
+ "capital": [
+  "Suai"
+ ],
+ "area_km2": 806.8,
+ "population": 65301,
+ "population_year": "2015",
+ "density_km2": 80.94,
+ "subdivisions": [
+  [
+   "Administrative Posts",
+   [
+    "Fatululic",
+    "Fatumean",
+    "Forohem",
+    "Maukatar",
+    "Tilomar"
+   ]
+  ]
+ ],
+ "mean_m": 415.5,
+ "high": {
+  "m": 1744.5,
+  "at": [
+   125.14483,
+   -9.21301
+  ],
+  "name": "Foho Taroman"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 457.8,
+  "trails": 41.0,
+  "tracks": 60.1,
+  "streams": 510.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": "Foho Taroman",
+   "m": 1744.5,
+   "at": [
+    125.14483,
+    -9.21301
+   ]
+  },
+  {
+   "name": null,
+   "m": 1667.0,
+   "at": [
+    125.09351,
+    -9.23555
+   ]
+  },
+  {
+   "name": null,
+   "m": 1654.5,
+   "at": [
+    125.10415,
+    -9.22623
+   ]
+  },
+  {
+   "name": null,
+   "m": 1447.5,
+   "at": [
+    125.08441,
+    -9.25385
+   ]
+  },
+  {
+   "name": null,
+   "m": 1297.5,
+   "at": [
+    125.07703,
+    -9.20082
+   ]
+  },
+  {
+   "name": null,
+   "m": 1184.5,
+   "at": [
+    125.05059,
+    -9.22725
+   ]
+  },
+  {
+   "name": null,
+   "m": 1095.0,
+   "at": [
+    125.03737,
+    -9.19489
+   ]
+  },
+  {
+   "name": null,
+   "m": 1070.5,
+   "at": [
+    125.00579,
+    -9.26893
+   ]
+  },
+  {
+   "name": null,
+   "m": 1064.0,
+   "at": [
+    125.01763,
+    -9.26029
+   ]
+  },
+  {
+   "name": null,
+   "m": 997.0,
+   "at": [
+    125.0003,
+    -9.2364
+   ]
+  }
+ ],
+ "extent_km": [
+  32.7,
+  41.5
+ ],
+ "bounds": [
+  124.9819,
+  -9.463,
+  125.3593,
+  -9.1688
+ ],
+ "neighbors": [
+  [
+   "tl-an",
+   "Ainaro",
+   "tl"
+  ],
+  [
+   "tl-bo",
+   "Bobonaro",
+   "tl"
+  ],
+  [
+   "id-nt",
+   "East Nusa Tenggara",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   125.08441,
+   -9.25385
+  ]
+ }
+}

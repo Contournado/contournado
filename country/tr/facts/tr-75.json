@@ -1,0 +1,176 @@
+{
+ "code": "tr-75",
+ "name": "Ardahan",
+ "wikidata": "Q79840",
+ "capital": [
+  "Ardahan"
+ ],
+ "area_km2": 4935.2,
+ "population": 87748,
+ "population_year": "2021",
+ "density_km2": 17.78,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Ardahan",
+    "Damal",
+    "Göle",
+    "Hanak",
+    "Posof",
+    "Çıldır"
+   ]
+  ]
+ ],
+ "mean_m": 2147.2,
+ "high": {
+  "m": 3136.5,
+  "at": [
+   43.07164,
+   40.97231
+  ]
+ },
+ "low": {
+  "m": 1133.5
+ },
+ "km": {
+  "roads": 1847.0,
+  "trails": 25.8,
+  "tracks": 917.0,
+  "streams": 1295.3,
+  "rail": 12.5
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 21,
+ "summits": [
+  {
+   "name": null,
+   "m": 3136.5,
+   "at": [
+    43.07164,
+    40.97231
+   ]
+  },
+  {
+   "name": null,
+   "m": 3124.5,
+   "at": [
+    43.08572,
+    40.97789
+   ]
+  },
+  {
+   "name": null,
+   "m": 3113.5,
+   "at": [
+    43.10271,
+    40.97568
+   ]
+  },
+  {
+   "name": null,
+   "m": 3067.5,
+   "at": [
+    43.05465,
+    40.99861
+   ]
+  },
+  {
+   "name": "Kabak Tepe",
+   "m": 3054.0,
+   "at": [
+    42.77707,
+    40.704
+   ]
+  },
+  {
+   "name": "Kel Dağı",
+   "m": 3029.0,
+   "at": [
+    43.05018,
+    41.32159
+   ]
+  },
+  {
+   "name": null,
+   "m": 3024.0,
+   "at": [
+    42.68764,
+    40.66885
+   ]
+  },
+  {
+   "name": null,
+   "m": 3016.5,
+   "at": [
+    42.67425,
+    40.6557
+   ]
+  },
+  {
+   "name": null,
+   "m": 3009.5,
+   "at": [
+    43.04212,
+    40.96557
+   ]
+  },
+  {
+   "name": "Yerakatar",
+   "m": 3006.5,
+   "at": [
+    43.45874,
+    41.1199
+   ]
+  }
+ ],
+ "extent_km": [
+  108.0,
+  97.1
+ ],
+ "bounds": [
+  42.3159,
+  40.6292,
+  43.4741,
+  41.6002
+ ],
+ "neighbors": [
+  [
+   "tr-08",
+   "Artvin",
+   "tr"
+  ],
+  [
+   "tr-25",
+   "Erzurum",
+   "tr"
+  ],
+  [
+   "tr-36",
+   "Kars",
+   "tr"
+  ],
+  [
+   "ge-aj",
+   "Adjara",
+   "ge"
+  ],
+  [
+   "ge-sj",
+   "Samtskhe–Javakheti",
+   "ge"
+  ],
+  [
+   "am-sh",
+   "Shirak",
+   "am"
+  ]
+ ],
+ "sample": {
+  "name": "Ardahan",
+  "at": [
+   42.7,
+   41.11667
+  ]
+ }
+}

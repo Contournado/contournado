@@ -1,0 +1,174 @@
+{
+ "code": "tr-13",
+ "name": "Bitlis",
+ "wikidata": "Q83239",
+ "capital": [
+  "Bitlis"
+ ],
+ "area_km2": 8352.4,
+ "population": 307483,
+ "population_year": "2021",
+ "density_km2": 36.81,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Adilcevaz",
+    "Ahlat",
+    "Bitlis merkez",
+    "Güroymak",
+    "Hizan",
+    "Mutki",
+    "Tatvan"
+   ]
+  ]
+ ],
+ "mean_m": 1830.2,
+ "high": {
+  "m": 4058.0,
+  "at": [
+   42.82754,
+   38.92649
+  ],
+  "name": "Mount Süphan",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 769.0
+ },
+ "km": {
+  "roads": 3323.8,
+  "trails": 96.0,
+  "tracks": 1056.8,
+  "streams": 1315.2,
+  "rail": 50.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 37,
+ "summits": [
+  {
+   "name": "Mount Süphan",
+   "m": 4058.0,
+   "at": [
+    42.82754,
+    38.92649
+   ]
+  },
+  {
+   "name": null,
+   "m": 4023.5,
+   "at": [
+    42.81072,
+    38.92555
+   ]
+  },
+  {
+   "name": "Hasun Dağı",
+   "m": 3447.5,
+   "at": [
+    42.73536,
+    38.22395
+   ]
+  },
+  {
+   "name": null,
+   "m": 3280.0,
+   "at": [
+    42.73295,
+    38.20143
+   ]
+  },
+  {
+   "name": "Mirceladin Dağı",
+   "m": 3182.0,
+   "at": [
+    42.70188,
+    38.18091
+   ]
+  },
+  {
+   "name": null,
+   "m": 3132.5,
+   "at": [
+    42.68918,
+    38.19252
+   ]
+  },
+  {
+   "name": null,
+   "m": 3127.5,
+   "at": [
+    42.67802,
+    38.19765
+   ]
+  },
+  {
+   "name": "Gözeli Dağı",
+   "m": 3105.5,
+   "at": [
+    42.65553,
+    38.20251
+   ]
+  },
+  {
+   "name": null,
+   "m": 3095.0,
+   "at": [
+    42.63528,
+    38.19563
+   ]
+  },
+  {
+   "name": null,
+   "m": 3050.5,
+   "at": [
+    42.77741,
+    38.41089
+   ]
+  }
+ ],
+ "extent_km": [
+  117.3,
+  148.6
+ ],
+ "bounds": [
+  41.4937,
+  37.9692,
+  43.1991,
+  39.0241
+ ],
+ "neighbors": [
+  [
+   "tr-04",
+   "Ağrı",
+   "tr"
+  ],
+  [
+   "tr-72",
+   "Batman",
+   "tr"
+  ],
+  [
+   "tr-49",
+   "Muş",
+   "tr"
+  ],
+  [
+   "tr-56",
+   "Siirt",
+   "tr"
+  ],
+  [
+   "tr-65",
+   "Van",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Bitlis",
+  "at": [
+   42.11667,
+   38.4
+  ]
+ }
+}

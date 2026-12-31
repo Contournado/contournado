@@ -1,0 +1,160 @@
+{
+ "code": "tl-vi",
+ "name": "Viqueque",
+ "wikidata": "Q610726",
+ "capital": [
+  "Viqueque"
+ ],
+ "area_km2": 1812.9,
+ "population": 73033,
+ "population_year": "2015",
+ "density_km2": 40.29,
+ "subdivisions": [
+  [
+   "Administrative Posts",
+   [
+    "Lacluta",
+    "Ossu",
+    "Uato-Lari",
+    "Uatucarbau",
+    "Viqueque"
+   ]
+  ]
+ ],
+ "mean_m": 303.5,
+ "high": {
+  "m": 1762.5,
+  "at": [
+   126.32346,
+   -8.72298
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 641.5,
+  "trails": 29.3,
+  "tracks": 82.2,
+  "streams": 1057.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1762.5,
+   "at": [
+    126.32346,
+    -8.72298
+   ]
+  },
+  {
+   "name": null,
+   "m": 1493.0,
+   "at": [
+    126.60413,
+    -8.68039
+   ]
+  },
+  {
+   "name": null,
+   "m": 1409.0,
+   "at": [
+    126.39419,
+    -8.69006
+   ]
+  },
+  {
+   "name": null,
+   "m": 1322.0,
+   "at": [
+    126.59005,
+    -8.68548
+   ]
+  },
+  {
+   "name": null,
+   "m": 1251.5,
+   "at": [
+    126.63726,
+    -8.70313
+   ]
+  },
+  {
+   "name": null,
+   "m": 1243.5,
+   "at": [
+    126.46989,
+    -8.762
+   ]
+  },
+  {
+   "name": null,
+   "m": 1236.5,
+   "at": [
+    126.11094,
+    -8.73791
+   ]
+  },
+  {
+   "name": null,
+   "m": 1179.5,
+   "at": [
+    126.62593,
+    -8.69583
+   ]
+  },
+  {
+   "name": null,
+   "m": 1165.5,
+   "at": [
+    126.57907,
+    -8.67258
+   ]
+  },
+  {
+   "name": null,
+   "m": 1116.0,
+   "at": [
+    126.2893,
+    -8.72468
+   ]
+  }
+ ],
+ "extent_km": [
+  37.6,
+  76.4
+ ],
+ "bounds": [
+  126.0464,
+  -8.993,
+  126.7405,
+  -8.6549
+ ],
+ "neighbors": [
+  [
+   "tl-ba",
+   "Baucau",
+   "tl"
+  ],
+  [
+   "tl-la",
+   "Lautém",
+   "tl"
+  ],
+  [
+   "tl-mt",
+   "Manatuto",
+   "tl"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   126.46989,
+   -8.762
+  ]
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "code": "tr-10",
+ "name": "Balıkesir",
+ "wikidata": "Q47117",
+ "capital": [
+  "Balıkesir"
+ ],
+ "area_km2": 14572.2,
+ "population": 1175324,
+ "population_year": "2021",
+ "density_km2": 80.66,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Altıeylül",
+    "Ayvalık",
+    "Balya",
+    "Bandırma",
+    "Bigadiç",
+    "Burhaniye",
+    "Dursunbey",
+    "Edremit",
+    "Erdek",
+    "Gömeç",
+    "Gönen",
+    "Havran",
+    "İvrindi",
+    "Karesi",
+    "Kepsut",
+    "Manyas",
+    "Marmara",
+    "Savaştepe",
+    "Susurluk",
+    "Sındırgı"
+   ]
+  ]
+ ],
+ "mean_m": 436.0,
+ "high": {
+  "m": 1766.5,
+  "at": [
+   26.85702,
+   39.69959
+  ],
+  "name": "Mount Ida"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 13853.8,
+  "trails": 749.3,
+  "tracks": 10224.5,
+  "streams": 2922.7,
+  "rail": 285.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 276,
+ "summits": [
+  {
+   "name": "Mount Ida",
+   "m": 1766.5,
+   "at": [
+    26.85702,
+    39.69959
+   ]
+  },
+  {
+   "name": "Ulus Dağı",
+   "m": 1763.0,
+   "at": [
+    28.38601,
+    39.31656
+   ]
+  },
+  {
+   "name": "Ida",
+   "m": 1761.5,
+   "at": [
+    26.82956,
+    39.70448
+   ]
+  },
+  {
+   "name": null,
+   "m": 1692.5,
+   "at": [
+    28.74976,
+    39.28521
+   ]
+  },
+  {
+   "name": null,
+   "m": 1654.0,
+   "at": [
+    28.79748,
+    39.30302
+   ]
+  },
+  {
+   "name": "Civana Dağı",
+   "m": 1630.0,
+   "at": [
+    28.85791,
+    39.37816
+   ]
+  },
+  {
+   "name": null,
+   "m": 1623.5,
+   "at": [
+    26.86337,
+    39.68017
+   ]
+  },
+  {
+   "name": null,
+   "m": 1614.5,
+   "at": [
+    28.61243,
+    39.38254
+   ]
+  },
+  {
+   "name": null,
+   "m": 1606.0,
+   "at": [
+    28.38017,
+    39.34139
+   ]
+  },
+  {
+   "name": null,
+   "m": 1606.0,
+   "at": [
+    28.65621,
+    39.30687
+   ]
+  }
+ ],
+ "extent_km": [
+  177.5,
+  211.4
+ ],
+ "bounds": [
+  26.5253,
+  39.072,
+  28.9995,
+  40.6684
+ ],
+ "neighbors": [
+  [
+   "tr-16",
+   "Bursa",
+   "tr"
+  ],
+  [
+   "tr-35",
+   "İzmir",
+   "tr"
+  ],
+  [
+   "tr-43",
+   "Kütahya",
+   "tr"
+  ],
+  [
+   "tr-45",
+   "Manisa",
+   "tr"
+  ],
+  [
+   "tr-17",
+   "Çanakkale",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Ida",
+  "at": [
+   26.85702,
+   39.69959
+  ]
+ }
+}

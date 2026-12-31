@@ -1,0 +1,174 @@
+{
+ "code": "tr-68",
+ "name": "Aksaray",
+ "wikidata": "Q83073",
+ "capital": [
+  "Aksaray"
+ ],
+ "area_km2": 7824.6,
+ "population": 429069,
+ "population_year": "2021",
+ "density_km2": 54.84,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Aksaray merkez",
+    "Ağaçören",
+    "Eskil",
+    "Gülağaç",
+    "Güzelyurt",
+    "Ortaköy",
+    "Sarıyahşi",
+    "Sultanhanı"
+   ]
+  ]
+ ],
+ "mean_m": 1088.9,
+ "high": {
+  "m": 3261.5,
+  "at": [
+   34.16499,
+   38.12652
+  ],
+  "name": "Mount Hasan"
+ },
+ "low": {
+  "m": 848.0
+ },
+ "km": {
+  "roads": 6433.1,
+  "trails": 124.8,
+  "tracks": 2597.4,
+  "streams": 321.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 28,
+ "summits": [
+  {
+   "name": "Mount Hasan",
+   "m": 3261.5,
+   "at": [
+    34.16499,
+    38.12652
+   ]
+  },
+  {
+   "name": "Küçük Hasan Dağı",
+   "m": 3066.0,
+   "at": [
+    34.20568,
+    38.11963
+   ]
+  },
+  {
+   "name": "Kılıç Tepesi",
+   "m": 2154.5,
+   "at": [
+    34.25975,
+    38.13543
+   ]
+  },
+  {
+   "name": "Ekecek Dağı",
+   "m": 2132.5,
+   "at": [
+    34.04243,
+    38.64228
+   ]
+  },
+  {
+   "name": null,
+   "m": 2023.0,
+   "at": [
+    34.43467,
+    38.28407
+   ]
+  },
+  {
+   "name": null,
+   "m": 1971.5,
+   "at": [
+    34.41957,
+    38.29
+   ]
+  },
+  {
+   "name": "Sivrihisar",
+   "m": 1958.5,
+   "at": [
+    34.40892,
+    38.2679
+   ]
+  },
+  {
+   "name": null,
+   "m": 1895.5,
+   "at": [
+    34.16001,
+    38.56232
+   ]
+  },
+  {
+   "name": null,
+   "m": 1843.5,
+   "at": [
+    34.4163,
+    38.2501
+   ]
+  },
+  {
+   "name": null,
+   "m": 1830.0,
+   "at": [
+    34.43553,
+    38.25348
+   ]
+  }
+ ],
+ "extent_km": [
+  119.1,
+  115.8
+ ],
+ "bounds": [
+  33.1712,
+  37.9799,
+  34.5006,
+  39.0509
+ ],
+ "neighbors": [
+  [
+   "tr-06",
+   "Ankara",
+   "tr"
+  ],
+  [
+   "tr-42",
+   "Konya",
+   "tr"
+  ],
+  [
+   "tr-40",
+   "Kırşehir",
+   "tr"
+  ],
+  [
+   "tr-50",
+   "Nevşehir",
+   "tr"
+  ],
+  [
+   "tr-51",
+   "Niğde",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Ekecek Dağı",
+  "at": [
+   34.04243,
+   38.64228
+  ]
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "code": "tr-07",
+ "name": "Antalya",
+ "wikidata": "Q40249",
+ "capital": [
+  "Antalya"
+ ],
+ "area_km2": 20328.5,
+ "population": 2418651,
+ "population_year": "2021",
+ "density_km2": 118.98,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Akseki",
+    "Aksu",
+    "Alanya",
+    "Demre",
+    "Döşemealtı",
+    "Elmalı",
+    "Finike",
+    "Gazipaşa",
+    "Gündoğmuş",
+    "İbradi",
+    "Kaş",
+    "Kemer",
+    "Kepez",
+    "Konyaaltı",
+    "Korkuteli",
+    "Kumluca",
+    "Manavgat",
+    "Muratpaşa",
+    "Serik"
+   ]
+  ]
+ ],
+ "mean_m": 965.6,
+ "high": {
+  "m": 3059.0,
+  "at": [
+   30.12065,
+   36.60526
+  ],
+  "name": "Kızlarsivrisi Dağı"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 22101.1,
+  "trails": 3144.4,
+  "tracks": 12405.1,
+  "streams": 3420.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 155,
+ "summits": [
+  {
+   "name": "Kızlarsivrisi Dağı",
+   "m": 3059.0,
+   "at": [
+    30.12065,
+    36.60526
+   ]
+  },
+  {
+   "name": null,
+   "m": 2974.0,
+   "at": [
+    29.56979,
+    36.53826
+   ]
+  },
+  {
+   "name": "Kartalkaya Tepesi",
+   "m": 2942.5,
+   "at": [
+    30.11344,
+    36.58927
+   ]
+  },
+  {
+   "name": null,
+   "m": 2931.5,
+   "at": [
+    29.5667,
+    36.52322
+   ]
+  },
+  {
+   "name": "Çeştepe",
+   "m": 2927.0,
+   "at": [
+    30.10159,
+    36.56818
+   ]
+  },
+  {
+   "name": null,
+   "m": 2913.5,
+   "at": [
+    30.11241,
+    36.57741
+   ]
+  },
+  {
+   "name": "Geyik Dağı",
+   "m": 2872.5,
+   "at": [
+    32.17149,
+    36.88957
+   ]
+  },
+  {
+   "name": "Oyuklu Tepesi",
+   "m": 2854.0,
+   "at": [
+    30.13164,
+    36.58913
+   ]
+  },
+  {
+   "name": "Ziyaret Dağı",
+   "m": 2820.0,
+   "at": [
+    30.2391,
+    36.68597
+   ]
+  },
+  {
+   "name": "Kartal Dağı",
+   "m": 2819.5,
+   "at": [
+    30.07911,
+    36.57245
+   ]
+  }
+ ],
+ "extent_km": [
+  148.3,
+  299.8
+ ],
+ "bounds": [
+  29.262,
+  36.0934,
+  32.6236,
+  37.4269
+ ],
+ "neighbors": [
+  [
+   "tr-15",
+   "Burdur",
+   "tr"
+  ],
+  [
+   "tr-32",
+   "Isparta",
+   "tr"
+  ],
+  [
+   "tr-70",
+   "Karaman",
+   "tr"
+  ],
+  [
+   "tr-42",
+   "Konya",
+   "tr"
+  ],
+  [
+   "tr-33",
+   "Mersin",
+   "tr"
+  ],
+  [
+   "tr-48",
+   "Muğla",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Kızlarsivrisi Dağı",
+  "at": [
+   30.12065,
+   36.60526
+  ]
+ }
+}

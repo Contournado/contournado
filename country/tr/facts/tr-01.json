@@ -1,0 +1,186 @@
+{
+ "code": "tr-01",
+ "name": "Adana",
+ "wikidata": "Q40549",
+ "capital": [
+  "Adana"
+ ],
+ "area_km2": 13692.3,
+ "population": 2059893,
+ "population_year": "2021",
+ "density_km2": 150.44,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Aladağ",
+    "Ceyhan",
+    "Feke",
+    "İmamoğlu",
+    "Karaisalı",
+    "Karataş",
+    "Kozan",
+    "Pozantı",
+    "Saimbeyli",
+    "Sarıçam",
+    "Seyhan",
+    "Tufanbeyli",
+    "Yumurtalık",
+    "Yüreğir",
+    "Çukurova"
+   ]
+  ]
+ ],
+ "mean_m": 669.2,
+ "high": {
+  "m": 3043.0,
+  "at": [
+   35.04132,
+   37.60029
+  ],
+  "name": "Karanfil Dağı"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 13509.1,
+  "trails": 265.9,
+  "tracks": 4515.7,
+  "streams": 2123.7,
+  "rail": 128.5
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 273,
+ "summits": [
+  {
+   "name": "Karanfil Dağı",
+   "m": 3043.0,
+   "at": [
+    35.04132,
+    37.60029
+   ]
+  },
+  {
+   "name": null,
+   "m": 2975.5,
+   "at": [
+    36.05464,
+    38.27532
+   ]
+  },
+  {
+   "name": null,
+   "m": 2949.0,
+   "at": [
+    35.05694,
+    37.60668
+   ]
+  },
+  {
+   "name": null,
+   "m": 2881.5,
+   "at": [
+    35.02192,
+    37.59158
+   ]
+  },
+  {
+   "name": null,
+   "m": 2872.5,
+   "at": [
+    36.22836,
+    38.39959
+   ]
+  },
+  {
+   "name": null,
+   "m": 2850.0,
+   "at": [
+    36.20605,
+    38.393
+   ]
+  },
+  {
+   "name": null,
+   "m": 2819.5,
+   "at": [
+    34.77456,
+    37.42054
+   ]
+  },
+  {
+   "name": null,
+   "m": 2712.0,
+   "at": [
+    35.78959,
+    38.08127
+   ]
+  },
+  {
+   "name": null,
+   "m": 2665.0,
+   "at": [
+    36.03318,
+    38.25051
+   ]
+  },
+  {
+   "name": null,
+   "m": 2648.5,
+   "at": [
+    36.18733,
+    38.35962
+   ]
+  }
+ ],
+ "extent_km": [
+  207.5,
+  144.9
+ ],
+ "bounds": [
+  34.7697,
+  36.5388,
+  36.4096,
+  38.4046
+ ],
+ "neighbors": [
+  [
+   "tr-31",
+   "Hatay",
+   "tr"
+  ],
+  [
+   "tr-46",
+   "Kahramanmaraş",
+   "tr"
+  ],
+  [
+   "tr-38",
+   "Kayseri",
+   "tr"
+  ],
+  [
+   "tr-33",
+   "Mersin",
+   "tr"
+  ],
+  [
+   "tr-51",
+   "Niğde",
+   "tr"
+  ],
+  [
+   "tr-80",
+   "Osmaniye",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Karanfil Dağı",
+  "at": [
+   35.04132,
+   37.60029
+  ]
+ }
+}

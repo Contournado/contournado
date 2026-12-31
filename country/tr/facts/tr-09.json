@@ -1,0 +1,177 @@
+{
+ "code": "tr-09",
+ "name": "Aydın",
+ "wikidata": "Q79846",
+ "capital": [
+  "Aydın"
+ ],
+ "area_km2": 8090.2,
+ "population": 1054769,
+ "population_year": "2021",
+ "density_km2": 130.38,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bozdoğan",
+    "Buharkent",
+    "Didim",
+    "Efeler",
+    "Germencik",
+    "İncirliova",
+    "Karacasu",
+    "Karpuzlu",
+    "Koçarlı",
+    "Kuyucak",
+    "Kuşadası",
+    "Köşk",
+    "Nazilli",
+    "Sultanhisar",
+    "Söke",
+    "Yenipazar",
+    "Çine"
+   ]
+  ]
+ ],
+ "mean_m": 439.4,
+ "high": {
+  "m": 2220.5,
+  "at": [
+   28.87593,
+   37.73047
+  ]
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 9898.9,
+  "trails": 231.1,
+  "tracks": 4397.3,
+  "streams": 1374.8,
+  "rail": 152.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 84,
+ "summits": [
+  {
+   "name": null,
+   "m": 2220.5,
+   "at": [
+    28.87593,
+    37.73047
+   ]
+  },
+  {
+   "name": null,
+   "m": 1946.5,
+   "at": [
+    28.90254,
+    37.71418
+   ]
+  },
+  {
+   "name": null,
+   "m": 1926.5,
+   "at": [
+    28.8646,
+    37.74241
+   ]
+  },
+  {
+   "name": "Kartal Tepesi",
+   "m": 1829.0,
+   "at": [
+    28.82478,
+    37.77091
+   ]
+  },
+  {
+   "name": null,
+   "m": 1828.5,
+   "at": [
+    28.042,
+    38.02882
+   ]
+  },
+  {
+   "name": null,
+   "m": 1807.0,
+   "at": [
+    28.844,
+    37.76223
+   ]
+  },
+  {
+   "name": "Madranbaba",
+   "m": 1789.5,
+   "at": [
+    28.24147,
+    37.64638
+   ]
+  },
+  {
+   "name": "Karlık Tepe",
+   "m": 1727.0,
+   "at": [
+    28.59887,
+    38.02165
+   ]
+  },
+  {
+   "name": null,
+   "m": 1718.5,
+   "at": [
+    28.208,
+    37.65277
+   ]
+  },
+  {
+   "name": null,
+   "m": 1706.0,
+   "at": [
+    27.94124,
+    37.99785
+   ]
+  }
+ ],
+ "extent_km": [
+  89.7,
+  167.7
+ ],
+ "bounds": [
+  26.9999,
+  37.3227,
+  28.9045,
+  38.1293
+ ],
+ "neighbors": [
+  [
+   "tr-20",
+   "Denizli",
+   "tr"
+  ],
+  [
+   "tr-35",
+   "İzmir",
+   "tr"
+  ],
+  [
+   "tr-45",
+   "Manisa",
+   "tr"
+  ],
+  [
+   "tr-48",
+   "Muğla",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Madranbaba",
+  "at": [
+   28.24147,
+   37.64638
+  ]
+ }
+}

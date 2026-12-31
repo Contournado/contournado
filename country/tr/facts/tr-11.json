@@ -1,0 +1,179 @@
+{
+ "code": "tr-11",
+ "name": "Bilecik",
+ "wikidata": "Q46763",
+ "capital": [
+  "Bilecik"
+ ],
+ "area_km2": 4158.0,
+ "population": 212486,
+ "population_year": "2021",
+ "density_km2": 51.1,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bilecik (merkez)",
+    "Bozüyük",
+    "Gölpazarı",
+    "İnhisar",
+    "Osmaneli",
+    "Pazaryeri",
+    "Söğüt",
+    "Yenipazar"
+   ]
+  ]
+ ],
+ "mean_m": 735.2,
+ "high": {
+  "m": 1779.0,
+  "at": [
+   29.81132,
+   39.79778
+  ],
+  "name": "Kaletepe"
+ },
+ "low": {
+  "m": 78.5
+ },
+ "km": {
+  "roads": 3154.5,
+  "trails": 110.5,
+  "tracks": 2446.4,
+  "streams": 410.2,
+  "rail": 276.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 16,
+ "summits": [
+  {
+   "name": "Kaletepe",
+   "m": 1779.0,
+   "at": [
+    29.81132,
+    39.79778
+   ]
+  },
+  {
+   "name": null,
+   "m": 1764.0,
+   "at": [
+    29.75862,
+    39.86936
+   ]
+  },
+  {
+   "name": null,
+   "m": 1629.0,
+   "at": [
+    29.79363,
+    39.84341
+   ]
+  },
+  {
+   "name": null,
+   "m": 1614.0,
+   "at": [
+    29.76531,
+    39.88451
+   ]
+  },
+  {
+   "name": null,
+   "m": 1596.0,
+   "at": [
+    29.8235,
+    39.83233
+   ]
+  },
+  {
+   "name": null,
+   "m": 1582.0,
+   "at": [
+    29.77029,
+    39.79712
+   ]
+  },
+  {
+   "name": null,
+   "m": 1568.5,
+   "at": [
+    29.79844,
+    39.88398
+   ]
+  },
+  {
+   "name": null,
+   "m": 1544.5,
+   "at": [
+    29.84857,
+    39.82811
+   ]
+  },
+  {
+   "name": null,
+   "m": 1539.5,
+   "at": [
+    29.74334,
+    39.80015
+   ]
+  },
+  {
+   "name": null,
+   "m": 1538.0,
+   "at": [
+    29.86196,
+    39.78248
+   ]
+  }
+ ],
+ "extent_km": [
+  99.1,
+  80.2
+ ],
+ "bounds": [
+  29.7206,
+  39.6599,
+  30.6624,
+  40.5514
+ ],
+ "neighbors": [
+  [
+   "tr-14",
+   "Bolu",
+   "tr"
+  ],
+  [
+   "tr-16",
+   "Bursa",
+   "tr"
+  ],
+  [
+   "tr-26",
+   "Eskişehir",
+   "tr"
+  ],
+  [
+   "tr-41",
+   "Kocaeli",
+   "tr"
+  ],
+  [
+   "tr-43",
+   "Kütahya",
+   "tr"
+  ],
+  [
+   "tr-54",
+   "Sakarya",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   29.84857,
+   39.82811
+  ]
+ }
+}

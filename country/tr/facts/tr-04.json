@@ -1,0 +1,183 @@
+{
+ "code": "tr-04",
+ "name": "Ağrı",
+ "wikidata": "Q80051",
+ "capital": [
+  "Ağrı"
+ ],
+ "area_km2": 11331.9,
+ "population": 454387,
+ "population_year": "2021",
+ "density_km2": 40.1,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Ağrı merkez",
+    "Diyadin",
+    "Doğubayazıt",
+    "Eleşkirt",
+    "Hamur",
+    "Patnos",
+    "Taşlıçay",
+    "Tutak"
+   ]
+  ]
+ ],
+ "mean_m": 2068.4,
+ "high": {
+  "m": 4039.5,
+  "at": [
+   42.83183,
+   38.9309
+  ]
+ },
+ "low": {
+  "m": 1401.0
+ },
+ "km": {
+  "roads": 5293.0,
+  "trails": 143.8,
+  "tracks": 1528.8,
+  "streams": 2939.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 60,
+ "summits": [
+  {
+   "name": null,
+   "m": 4039.5,
+   "at": [
+    42.83183,
+    38.9309
+   ]
+  },
+  {
+   "name": "Mount Little Ararat",
+   "m": 3887.5,
+   "at": [
+    44.41403,
+    39.64846
+   ]
+  },
+  {
+   "name": null,
+   "m": 3803.0,
+   "at": [
+    44.2767,
+    39.68624
+   ]
+  },
+  {
+   "name": null,
+   "m": 3749.0,
+   "at": [
+    44.26469,
+    39.69338
+   ]
+  },
+  {
+   "name": null,
+   "m": 3558.0,
+   "at": [
+    44.32357,
+    39.66775
+   ]
+  },
+  {
+   "name": null,
+   "m": 3524.5,
+   "at": [
+    43.87382,
+    39.356
+   ]
+  },
+  {
+   "name": "Koçbaşı",
+   "m": 3503.0,
+   "at": [
+    43.3439,
+    39.40761
+   ]
+  },
+  {
+   "name": null,
+   "m": 3472.0,
+   "at": [
+    43.33291,
+    39.40071
+   ]
+  },
+  {
+   "name": null,
+   "m": 3454.0,
+   "at": [
+    43.86025,
+    39.35268
+   ]
+  },
+  {
+   "name": "Büyükköse Dağı",
+   "m": 3424.5,
+   "at": [
+    42.64352,
+    39.89518
+   ]
+  }
+ ],
+ "extent_km": [
+  119.2,
+  189.8
+ ],
+ "bounds": [
+  42.279,
+  38.93,
+  44.4871,
+  40.0023
+ ],
+ "neighbors": [
+  [
+   "tr-13",
+   "Bitlis",
+   "tr"
+  ],
+  [
+   "tr-25",
+   "Erzurum",
+   "tr"
+  ],
+  [
+   "tr-76",
+   "Iğdır",
+   "tr"
+  ],
+  [
+   "tr-36",
+   "Kars",
+   "tr"
+  ],
+  [
+   "tr-49",
+   "Muş",
+   "tr"
+  ],
+  [
+   "tr-65",
+   "Van",
+   "tr"
+  ],
+  [
+   "ir-westazerbaijan",
+   "West Azerbaijan",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Ağrı",
+  "at": [
+   43.05444,
+   39.7225
+  ]
+ }
+}

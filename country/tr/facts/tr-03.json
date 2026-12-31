@@ -1,0 +1,194 @@
+{
+ "code": "tr-03",
+ "name": "Afyonkarahisar",
+ "wikidata": "Q45220",
+ "capital": [
+  "Afyonkarahisar"
+ ],
+ "area_km2": 13985.2,
+ "population": 709015,
+ "population_year": "2015",
+ "density_km2": 50.7,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Afyonkarahisar (Merkez İlçe)",
+    "Bayat",
+    "Başmakçı",
+    "Bolvadin",
+    "Dazkırı",
+    "Dinar",
+    "Emirdağ",
+    "Evciler",
+    "Hocalar",
+    "İhsaniye",
+    "İscehisar",
+    "Kızılören",
+    "Sandıklı",
+    "Sinanpaşa",
+    "Sultandağı",
+    "Çay",
+    "Çobanlar",
+    "Şuhut"
+   ]
+  ]
+ ],
+ "mean_m": 1193.8,
+ "high": {
+  "m": 2600.0,
+  "at": [
+   31.09809,
+   38.50458
+  ],
+  "name": "Gelincikana Tepesi"
+ },
+ "low": {
+  "m": 820.0
+ },
+ "km": {
+  "roads": 10447.9,
+  "trails": 160.0,
+  "tracks": 6175.0,
+  "streams": 1200.9,
+  "rail": 393.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 74,
+ "summits": [
+  {
+   "name": "Gelincikana Tepesi",
+   "m": 2600.0,
+   "at": [
+    31.09809,
+    38.50458
+   ]
+  },
+  {
+   "name": null,
+   "m": 2531.5,
+   "at": [
+    31.08401,
+    38.50821
+   ]
+  },
+  {
+   "name": null,
+   "m": 2509.5,
+   "at": [
+    31.06771,
+    38.51788
+   ]
+  },
+  {
+   "name": "Başyurt Tepesi",
+   "m": 2418.0,
+   "at": [
+    31.23954,
+    38.4234
+   ]
+  },
+  {
+   "name": null,
+   "m": 2330.0,
+   "at": [
+    31.2428,
+    38.40524
+   ]
+  },
+  {
+   "name": null,
+   "m": 2323.0,
+   "at": [
+    31.19834,
+    38.4441
+   ]
+  },
+  {
+   "name": null,
+   "m": 2321.0,
+   "at": [
+    31.18976,
+    38.45123
+   ]
+  },
+  {
+   "name": "Sultandede Tepesi",
+   "m": 2305.5,
+   "at": [
+    30.99046,
+    38.53896
+   ]
+  },
+  {
+   "name": null,
+   "m": 2294.5,
+   "at": [
+    31.19542,
+    38.81945
+   ]
+  },
+  {
+   "name": null,
+   "m": 2294.0,
+   "at": [
+    31.23696,
+    38.8248
+   ]
+  }
+ ],
+ "extent_km": [
+  165.6,
+  180.6
+ ],
+ "bounds": [
+  29.6589,
+  37.7775,
+  31.732,
+  39.267
+ ],
+ "neighbors": [
+  [
+   "tr-15",
+   "Burdur",
+   "tr"
+  ],
+  [
+   "tr-20",
+   "Denizli",
+   "tr"
+  ],
+  [
+   "tr-26",
+   "Eskişehir",
+   "tr"
+  ],
+  [
+   "tr-32",
+   "Isparta",
+   "tr"
+  ],
+  [
+   "tr-42",
+   "Konya",
+   "tr"
+  ],
+  [
+   "tr-43",
+   "Kütahya",
+   "tr"
+  ],
+  [
+   "tr-64",
+   "Uşak",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   31.19542,
+   38.81945
+  ]
+ }
+}

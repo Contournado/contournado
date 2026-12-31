@@ -1,0 +1,172 @@
+{
+ "code": "tl-an",
+ "name": "Ainaro",
+ "wikidata": "Q405926",
+ "capital": [
+  "Ainaro"
+ ],
+ "area_km2": 1143.1,
+ "population": 63136,
+ "population_year": "2015",
+ "density_km2": 55.23,
+ "subdivisions": [
+  [
+   "Administrative Posts",
+   [
+    "Ainaro",
+    "Hatu-Builico",
+    "Hatu-Udo",
+    "Maubisse",
+    "Suai",
+    "Zumalai"
+   ]
+  ]
+ ],
+ "mean_m": 680.8,
+ "high": {
+  "m": 2948.0,
+  "at": [
+   125.49331,
+   -8.90652
+  ],
+  "name": "Mount Ramelau"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 934.2,
+  "trails": 72.9,
+  "tracks": 63.6,
+  "streams": 781.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": "Mount Ramelau",
+   "m": 2948.0,
+   "at": [
+    125.49331,
+    -8.90652
+   ]
+  },
+  {
+   "name": null,
+   "m": 2818.0,
+   "at": [
+    125.4861,
+    -8.9189
+   ]
+  },
+  {
+   "name": null,
+   "m": 2695.5,
+   "at": [
+    125.48009,
+    -8.93061
+   ]
+  },
+  {
+   "name": null,
+   "m": 2484.0,
+   "at": [
+    125.53811,
+    -8.87345
+   ]
+  },
+  {
+   "name": null,
+   "m": 2391.5,
+   "at": [
+    125.44885,
+    -8.97656
+   ]
+  },
+  {
+   "name": null,
+   "m": 2354.0,
+   "at": [
+    125.51064,
+    -8.85513
+   ]
+  },
+  {
+   "name": null,
+   "m": 2317.0,
+   "at": [
+    125.54137,
+    -8.90517
+   ]
+  },
+  {
+   "name": null,
+   "m": 2297.0,
+   "at": [
+    125.56592,
+    -8.89499
+   ]
+  },
+  {
+   "name": null,
+   "m": 2296.0,
+   "at": [
+    125.45743,
+    -8.9652
+   ]
+  },
+  {
+   "name": null,
+   "m": 2268.0,
+   "at": [
+    125.56369,
+    -8.88278
+   ]
+  }
+ ],
+ "extent_km": [
+  57.1,
+  41.9
+ ],
+ "bounds": [
+  125.3258,
+  -9.2831,
+  125.7066,
+  -8.7693
+ ],
+ "neighbors": [
+  [
+   "tl-al",
+   "Aileu",
+   "tl"
+  ],
+  [
+   "tl-bo",
+   "Bobonaro",
+   "tl"
+  ],
+  [
+   "tl-co",
+   "Cova Lima",
+   "tl"
+  ],
+  [
+   "tl-er",
+   "Ermera",
+   "tl"
+  ],
+  [
+   "tl-mf",
+   "Manufahi",
+   "tl"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Ramelau",
+  "at": [
+   125.49331,
+   -8.90652
+  ]
+ }
+}

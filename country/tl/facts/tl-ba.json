@@ -1,0 +1,162 @@
+{
+ "code": "tl-ba",
+ "name": "Baucau",
+ "wikidata": "Q811132",
+ "capital": [
+  "Baucau"
+ ],
+ "area_km2": 1546.3,
+ "population": 123203,
+ "population_year": "2015",
+ "density_km2": 79.68,
+ "subdivisions": [
+  [
+   "Administrative Posts",
+   [
+    "Baguia",
+    "Baucau",
+    "Laga",
+    "Quelicai",
+    "Vemasse",
+    "Venilale"
+   ]
+  ]
+ ],
+ "mean_m": 421.5,
+ "high": {
+  "m": 2359.5,
+  "at": [
+   126.5964,
+   -8.64136
+  ],
+  "name": "Mount Matebean Mane"
+ },
+ "low": {
+  "m": 0.5
+ },
+ "km": {
+  "roads": 937.5,
+  "trails": 257.0,
+  "tracks": 283.0,
+  "streams": 1041.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": "Mount Matebean Mane",
+   "m": 2359.5,
+   "at": [
+    126.5964,
+    -8.64136
+   ]
+  },
+  {
+   "name": null,
+   "m": 1946.0,
+   "at": [
+    126.59383,
+    -8.66834
+   ]
+  },
+  {
+   "name": "Matebian Feto",
+   "m": 1933.5,
+   "at": [
+    126.60293,
+    -8.6159
+   ]
+  },
+  {
+   "name": null,
+   "m": 1905.0,
+   "at": [
+    126.62164,
+    -8.61929
+   ]
+  },
+  {
+   "name": null,
+   "m": 1896.5,
+   "at": [
+    126.61305,
+    -8.61284
+   ]
+  },
+  {
+   "name": null,
+   "m": 1321.0,
+   "at": [
+    126.62593,
+    -8.56736
+   ]
+  },
+  {
+   "name": null,
+   "m": 1274.5,
+   "at": [
+    126.62936,
+    -8.59316
+   ]
+  },
+  {
+   "name": null,
+   "m": 1256.5,
+   "at": [
+    126.64052,
+    -8.5531
+   ]
+  },
+  {
+   "name": null,
+   "m": 1248.0,
+   "at": [
+    126.40019,
+    -8.68395
+   ]
+  },
+  {
+   "name": null,
+   "m": 1244.5,
+   "at": [
+    126.65065,
+    -8.56786
+   ]
+  }
+ ],
+ "extent_km": [
+  31.0,
+  68.0
+ ],
+ "bounds": [
+  126.1824,
+  -8.691,
+  126.8002,
+  -8.4119
+ ],
+ "neighbors": [
+  [
+   "tl-la",
+   "Lautém",
+   "tl"
+  ],
+  [
+   "tl-mt",
+   "Manatuto",
+   "tl"
+  ],
+  [
+   "tl-vi",
+   "Viqueque",
+   "tl"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   126.62164,
+   -8.61929
+  ]
+ }
+}

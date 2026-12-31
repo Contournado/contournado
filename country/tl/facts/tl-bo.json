@@ -1,0 +1,171 @@
+{
+ "code": "tl-bo",
+ "name": "Bobonaro",
+ "wikidata": "Q860913",
+ "capital": [
+  "Maliana"
+ ],
+ "area_km2": 1347.3,
+ "population": 97762,
+ "population_year": "2015",
+ "density_km2": 72.56,
+ "subdivisions": [
+  [
+   "Administrative Posts",
+   [
+    "Atabae",
+    "Balibo",
+    "Bobonaro",
+    "Cailaco",
+    "Lolotoe",
+    "Maliana"
+   ]
+  ]
+ ],
+ "mean_m": 456.9,
+ "high": {
+  "m": 2388.0,
+  "at": [
+   125.42619,
+   -8.99012
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 998.8,
+  "trails": 299.3,
+  "tracks": 119.4,
+  "streams": 1839.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": null,
+   "m": 2388.0,
+   "at": [
+    125.42619,
+    -8.99012
+   ]
+  },
+  {
+   "name": null,
+   "m": 1927.5,
+   "at": [
+    125.22998,
+    -9.08472
+   ]
+  },
+  {
+   "name": null,
+   "m": 1908.5,
+   "at": [
+    125.24251,
+    -9.07285
+   ]
+  },
+  {
+   "name": null,
+   "m": 1861.0,
+   "at": [
+    125.27444,
+    -8.95875
+   ]
+  },
+  {
+   "name": null,
+   "m": 1783.0,
+   "at": [
+    125.26654,
+    -9.04166
+   ]
+  },
+  {
+   "name": null,
+   "m": 1708.5,
+   "at": [
+    125.23015,
+    -9.06506
+   ]
+  },
+  {
+   "name": null,
+   "m": 1646.0,
+   "at": [
+    125.21487,
+    -9.07591
+   ]
+  },
+  {
+   "name": null,
+   "m": 1476.0,
+   "at": [
+    125.24302,
+    -9.10998
+   ]
+  },
+  {
+   "name": null,
+   "m": 1400.0,
+   "at": [
+    125.29418,
+    -9.08625
+   ]
+  },
+  {
+   "name": null,
+   "m": 1274.0,
+   "at": [
+    125.26671,
+    -9.15082
+   ]
+  }
+ ],
+ "extent_km": [
+  51.9,
+  55.6
+ ],
+ "bounds": [
+  124.9318,
+  -9.208,
+  125.4374,
+  -8.7409
+ ],
+ "neighbors": [
+  [
+   "tl-an",
+   "Ainaro",
+   "tl"
+  ],
+  [
+   "tl-co",
+   "Cova Lima",
+   "tl"
+  ],
+  [
+   "tl-er",
+   "Ermera",
+   "tl"
+  ],
+  [
+   "tl-li",
+   "Liquiçá",
+   "tl"
+  ],
+  [
+   "id-nt",
+   "East Nusa Tenggara",
+   "id"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   125.27444,
+   -8.95875
+  ]
+ }
+}

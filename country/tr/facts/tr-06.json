@@ -1,0 +1,201 @@
+{
+ "code": "tr-06",
+ "name": "Ankara",
+ "wikidata": "Q2297724",
+ "capital": [
+  "Ankara"
+ ],
+ "area_km2": 25647.6,
+ "population": 5317215,
+ "population_year": "2021",
+ "density_km2": 207.32,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Akyurt",
+    "Altındağ",
+    "Ayaş",
+    "Bala",
+    "Beypazarı",
+    "Elmadağ",
+    "Etimesgut",
+    "Evren",
+    "Gölbaşı",
+    "Güdül",
+    "Haymana",
+    "Kahramankazan",
+    "Kalecik",
+    "Keçiören",
+    "Kızılcahamam",
+    "Mamak",
+    "Nallıhan",
+    "Polatlı",
+    "Pursaklar",
+    "Sincan",
+    "Yenimahalle",
+    "Çamlıdere",
+    "Çankaya",
+    "Çubuk",
+    "Şereflikoçhisar"
+   ]
+  ]
+ ],
+ "mean_m": 1043.0,
+ "high": {
+  "m": 2075.0,
+  "at": [
+   32.85041,
+   40.61987
+  ],
+  "name": "Emekli Dede Zirvesi"
+ },
+ "low": {
+  "m": 242.0
+ },
+ "km": {
+  "roads": 27735.7,
+  "trails": 1199.8,
+  "tracks": 6838.8,
+  "streams": 3704.2,
+  "rail": 937.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 341,
+ "summits": [
+  {
+   "name": "Emekli Dede Zirvesi",
+   "m": 2075.0,
+   "at": [
+    32.85041,
+    40.61987
+   ]
+  },
+  {
+   "name": null,
+   "m": 2064.5,
+   "at": [
+    32.86019,
+    40.62743
+   ]
+  },
+  {
+   "name": null,
+   "m": 2050.5,
+   "at": [
+    31.99279,
+    40.48266
+   ]
+  },
+  {
+   "name": "Haramitepe",
+   "m": 2045.0,
+   "at": [
+    32.81899,
+    40.53069
+   ]
+  },
+  {
+   "name": "Mahya Tepesi",
+   "m": 2038.5,
+   "at": [
+    32.11381,
+    40.45002
+   ]
+  },
+  {
+   "name": "Işık Dağı",
+   "m": 2032.5,
+   "at": [
+    32.76715,
+    40.66507
+   ]
+  },
+  {
+   "name": "Cezirdede Tepesi",
+   "m": 2014.0,
+   "at": [
+    32.83788,
+    40.52117
+   ]
+  },
+  {
+   "name": null,
+   "m": 1998.0,
+   "at": [
+    32.85813,
+    40.52847
+   ]
+  },
+  {
+   "name": "Tokludağ T.",
+   "m": 1990.0,
+   "at": [
+    32.8008,
+    40.54465
+   ]
+  },
+  {
+   "name": null,
+   "m": 1988.0,
+   "at": [
+    32.64802,
+    40.73587
+   ]
+  }
+ ],
+ "extent_km": [
+  232.6,
+  261.1
+ ],
+ "bounds": [
+  30.8361,
+  38.6619,
+  33.8852,
+  40.7539
+ ],
+ "neighbors": [
+  [
+   "tr-68",
+   "Aksaray",
+   "tr"
+  ],
+  [
+   "tr-14",
+   "Bolu",
+   "tr"
+  ],
+  [
+   "tr-26",
+   "Eskişehir",
+   "tr"
+  ],
+  [
+   "tr-42",
+   "Konya",
+   "tr"
+  ],
+  [
+   "tr-71",
+   "Kırıkkale",
+   "tr"
+  ],
+  [
+   "tr-40",
+   "Kırşehir",
+   "tr"
+  ],
+  [
+   "tr-18",
+   "Çankırı",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Mahya Tepesi",
+  "at": [
+   32.11381,
+   40.45002
+  ]
+ }
+}

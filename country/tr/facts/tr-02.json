@@ -1,0 +1,175 @@
+{
+ "code": "tr-02",
+ "name": "Adıyaman",
+ "wikidata": "Q43924",
+ "capital": [
+  "Adıyaman"
+ ],
+ "area_km2": 7435.2,
+ "population": 632148,
+ "population_year": "2021",
+ "density_km2": 85.02,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Adıyaman merkez",
+    "Besni",
+    "Gerger",
+    "Gölbaşı",
+    "Kahta",
+    "Samsat",
+    "Sincik",
+    "Tut",
+    "Çelikhan"
+   ]
+  ]
+ ],
+ "mean_m": 932.1,
+ "high": {
+  "m": 2599.5,
+  "at": [
+   38.4718,
+   38.12395
+  ],
+  "name": "Türkdağı Tepesi"
+ },
+ "low": {
+  "m": 380.5
+ },
+ "km": {
+  "roads": 7435.0,
+  "trails": 203.5,
+  "tracks": 5151.2,
+  "streams": 1317.2,
+  "rail": 53.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 49,
+ "summits": [
+  {
+   "name": "Türkdağı Tepesi",
+   "m": 2599.5,
+   "at": [
+    38.4718,
+    38.12395
+   ]
+  },
+  {
+   "name": null,
+   "m": 2577.0,
+   "at": [
+    38.39284,
+    38.10774
+   ]
+  },
+  {
+   "name": "Karlık Dağı",
+   "m": 2539.0,
+   "at": [
+    38.37567,
+    38.1176
+   ]
+  },
+  {
+   "name": "Tucak Dağı",
+   "m": 2530.0,
+   "at": [
+    38.15543,
+    37.95008
+   ]
+  },
+  {
+   "name": null,
+   "m": 2508.0,
+   "at": [
+    37.93571,
+    37.87952
+   ]
+  },
+  {
+   "name": null,
+   "m": 2505.5,
+   "at": [
+    38.33121,
+    38.02192
+   ]
+  },
+  {
+   "name": null,
+   "m": 2450.5,
+   "at": [
+    38.49103,
+    38.10842
+   ]
+  },
+  {
+   "name": "Kelebek Tepesi",
+   "m": 2423.0,
+   "at": [
+    38.25671,
+    38.09369
+   ]
+  },
+  {
+   "name": null,
+   "m": 2369.0,
+   "at": [
+    38.41413,
+    38.10274
+   ]
+  },
+  {
+   "name": null,
+   "m": 2351.0,
+   "at": [
+    38.15663,
+    38.07802
+   ]
+  }
+ ],
+ "extent_km": [
+  89.0,
+  160.7
+ ],
+ "bounds": [
+  37.436,
+  37.4097,
+  39.2633,
+  38.2101
+ ],
+ "neighbors": [
+  [
+   "tr-21",
+   "Diyarbakır",
+   "tr"
+  ],
+  [
+   "tr-27",
+   "Gaziantep",
+   "tr"
+  ],
+  [
+   "tr-46",
+   "Kahramanmaraş",
+   "tr"
+  ],
+  [
+   "tr-44",
+   "Malatya",
+   "tr"
+  ],
+  [
+   "tr-63",
+   "Şanlıurfa",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   38.33121,
+   38.02192
+  ]
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "code": "tr-08",
+ "name": "Artvin",
+ "wikidata": "Q43745",
+ "capital": [
+  "Artvin"
+ ],
+ "area_km2": 7368.7,
+ "population": 174010,
+ "population_year": "2018",
+ "density_km2": 23.61,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Ardanuç",
+    "Arhavi",
+    "Artvin Merkez",
+    "Borçka",
+    "Hopa",
+    "Kemalpaşa",
+    "Murgul",
+    "Yusufeli",
+    "Şavşat"
+   ]
+  ]
+ ],
+ "mean_m": 1615.0,
+ "high": {
+  "m": 3932.0,
+  "at": [
+   41.16122,
+   40.83543
+  ],
+  "name": "Mount Kaçkar",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 1.5
+ },
+ "km": {
+  "roads": 4200.9,
+  "trails": 290.7,
+  "tracks": 1730.5,
+  "streams": 2073.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 110,
+ "summits": [
+  {
+   "name": "Mount Kaçkar",
+   "m": 3932.0,
+   "at": [
+    41.16122,
+    40.83543
+   ]
+  },
+  {
+   "name": "Sönmez",
+   "m": 3790.0,
+   "at": [
+    41.15109,
+    40.82244
+   ]
+  },
+  {
+   "name": null,
+   "m": 3517.0,
+   "at": [
+    41.3437,
+    40.814
+   ]
+  },
+  {
+   "name": null,
+   "m": 3509.5,
+   "at": [
+    41.37649,
+    40.81594
+   ]
+  },
+  {
+   "name": "Kemerli",
+   "m": 3486.5,
+   "at": [
+    41.21564,
+    40.92693
+   ]
+  },
+  {
+   "name": "Altıparmak Dağı",
+   "m": 3452.5,
+   "at": [
+    41.23864,
+    40.96116
+   ]
+  },
+  {
+   "name": null,
+   "m": 3438.0,
+   "at": [
+    41.37546,
+    40.82868
+   ]
+  },
+  {
+   "name": null,
+   "m": 3402.0,
+   "at": [
+    41.23178,
+    40.82023
+   ]
+  },
+  {
+   "name": null,
+   "m": 3397.5,
+   "at": [
+    41.20294,
+    40.88347
+   ]
+  },
+  {
+   "name": "Dua Tepe",
+   "m": 3396.5,
+   "at": [
+    41.27572,
+    40.98566
+   ]
+  }
+ ],
+ "extent_km": [
+  107.6,
+  122.8
+ ],
+ "bounds": [
+  41.1293,
+  40.5572,
+  42.5916,
+  41.5245
+ ],
+ "neighbors": [
+  [
+   "tr-75",
+   "Ardahan",
+   "tr"
+  ],
+  [
+   "tr-25",
+   "Erzurum",
+   "tr"
+  ],
+  [
+   "tr-53",
+   "Rize",
+   "tr"
+  ],
+  [
+   "ge-aj",
+   "Adjara",
+   "ge"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   41.3437,
+   40.814
+  ]
+ }
+}

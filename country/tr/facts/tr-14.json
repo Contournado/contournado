@@ -1,0 +1,190 @@
+{
+ "code": "tr-14",
+ "name": "Bolu",
+ "wikidata": "Q82089",
+ "capital": [
+  "Bolu"
+ ],
+ "area_km2": 8207.8,
+ "population": 299413,
+ "population_year": "2021",
+ "density_km2": 36.48,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bolu Merkez",
+    "Dörtdivan",
+    "Gerede",
+    "Göynük",
+    "Kıbrıscık",
+    "Mengen",
+    "Mudurnu",
+    "Seben",
+    "Yeniçağa"
+   ]
+  ]
+ ],
+ "mean_m": 1176.0,
+ "high": {
+  "m": 2382.5,
+  "at": [
+   31.874,
+   40.51582
+  ],
+  "name": "Köroğlu Dağları"
+ },
+ "low": {
+  "m": 245.5
+ },
+ "km": {
+  "roads": 6446.7,
+  "trails": 222.4,
+  "tracks": 3084.5,
+  "streams": 936.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 38,
+ "summits": [
+  {
+   "name": "Köroğlu Dağları",
+   "m": 2382.5,
+   "at": [
+    31.874,
+    40.51582
+   ]
+  },
+  {
+   "name": null,
+   "m": 2281.5,
+   "at": [
+    31.89786,
+    40.5573
+   ]
+  },
+  {
+   "name": null,
+   "m": 2281.5,
+   "at": [
+    31.85426,
+    40.52743
+   ]
+  },
+  {
+   "name": null,
+   "m": 2278.5,
+   "at": [
+    31.90799,
+    40.51164
+   ]
+  },
+  {
+   "name": null,
+   "m": 2263.0,
+   "at": [
+    31.93717,
+    40.53747
+   ]
+  },
+  {
+   "name": null,
+   "m": 2220.5,
+   "at": [
+    31.81357,
+    40.56943
+   ]
+  },
+  {
+   "name": "Dorukkaya",
+   "m": 2213.0,
+   "at": [
+    31.78971,
+    40.59199
+   ]
+  },
+  {
+   "name": null,
+   "m": 2200.5,
+   "at": [
+    31.83469,
+    40.52913
+   ]
+  },
+  {
+   "name": null,
+   "m": 2162.5,
+   "at": [
+    31.90833,
+    40.4871
+   ]
+  },
+  {
+   "name": null,
+   "m": 2155.5,
+   "at": [
+    31.77701,
+    40.60098
+   ]
+  }
+ ],
+ "extent_km": [
+  105.7,
+  171.7
+ ],
+ "bounds": [
+  30.5648,
+  40.0979,
+  32.5958,
+  41.0487
+ ],
+ "neighbors": [
+  [
+   "tr-06",
+   "Ankara",
+   "tr"
+  ],
+  [
+   "tr-11",
+   "Bilecik",
+   "tr"
+  ],
+  [
+   "tr-81",
+   "Düzce",
+   "tr"
+  ],
+  [
+   "tr-26",
+   "Eskişehir",
+   "tr"
+  ],
+  [
+   "tr-78",
+   "Karabük",
+   "tr"
+  ],
+  [
+   "tr-54",
+   "Sakarya",
+   "tr"
+  ],
+  [
+   "tr-67",
+   "Zonguldak",
+   "tr"
+  ],
+  [
+   "tr-18",
+   "Çankırı",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Köroğlu Dağları",
+  "at": [
+   31.874,
+   40.51582
+  ]
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "code": "tr-12",
+ "name": "Bingöl",
+ "wikidata": "Q79760",
+ "capital": [
+  "Bingöl"
+ ],
+ "area_km2": 8258.1,
+ "population": 253359,
+ "population_year": "2021",
+ "density_km2": 30.68,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Adaklı",
+    "Bingöl merkez",
+    "Genç",
+    "Karlıova",
+    "Kiğı",
+    "Solhan",
+    "Yayladere",
+    "Yedisu"
+   ]
+  ]
+ ],
+ "mean_m": 1750.0,
+ "high": {
+  "m": 3066.0,
+  "at": [
+   40.42205,
+   39.5286
+  ]
+ },
+ "low": {
+  "m": 805.5
+ },
+ "km": {
+  "roads": 3881.6,
+  "trails": 20.1,
+  "tracks": 1042.0,
+  "streams": 1784.0,
+  "rail": 103.7
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 53,
+ "summits": [
+  {
+   "name": null,
+   "m": 3066.0,
+   "at": [
+    40.42205,
+    39.5286
+   ]
+  },
+  {
+   "name": null,
+   "m": 3010.5,
+   "at": [
+    40.54273,
+    39.52952
+   ]
+  },
+  {
+   "name": "Kanatlı Dağı",
+   "m": 2941.0,
+   "at": [
+    40.98355,
+    39.44501
+   ]
+  },
+  {
+   "name": "Kenek Tepesi",
+   "m": 2933.5,
+   "at": [
+    40.89429,
+    38.70245
+   ]
+  },
+  {
+   "name": null,
+   "m": 2913.0,
+   "at": [
+    40.47973,
+    39.51562
+   ]
+  },
+  {
+   "name": "Şeytan Dağı",
+   "m": 2906.5,
+   "at": [
+    40.52642,
+    39.36795
+   ]
+  },
+  {
+   "name": null,
+   "m": 2890.5,
+   "at": [
+    40.52007,
+    39.52727
+   ]
+  },
+  {
+   "name": null,
+   "m": 2877.5,
+   "at": [
+    40.39784,
+    39.53482
+   ]
+  },
+  {
+   "name": null,
+   "m": 2868.0,
+   "at": [
+    40.54839,
+    39.5143
+   ]
+  },
+  {
+   "name": null,
+   "m": 2860.5,
+   "at": [
+    40.97051,
+    38.67445
+   ]
+  }
+ ],
+ "extent_km": [
+  121.0,
+  115.2
+ ],
+ "bounds": [
+  39.9346,
+  38.4767,
+  41.266,
+  39.565
+ ],
+ "neighbors": [
+  [
+   "tr-21",
+   "Diyarbakır",
+   "tr"
+  ],
+  [
+   "tr-23",
+   "Elazığ",
+   "tr"
+  ],
+  [
+   "tr-24",
+   "Erzincan",
+   "tr"
+  ],
+  [
+   "tr-25",
+   "Erzurum",
+   "tr"
+  ],
+  [
+   "tr-49",
+   "Muş",
+   "tr"
+  ],
+  [
+   "tr-62",
+   "Tunceli",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Kenek Tepesi",
+  "at": [
+   40.89429,
+   38.70245
+  ]
+ }
+}

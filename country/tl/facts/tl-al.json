@@ -1,0 +1,169 @@
+{
+ "code": "tl-al",
+ "name": "Aileu",
+ "wikidata": "Q405100",
+ "capital": [
+  "Aileu"
+ ],
+ "area_km2": 659.1,
+ "population": 48837,
+ "population_year": "2015",
+ "density_km2": 74.1,
+ "subdivisions": [
+  [
+   "Administrative Posts",
+   [
+    "Aileu Vila",
+    "Laulara",
+    "Liquidoe",
+    "Remexio"
+   ]
+  ]
+ ],
+ "mean_m": 1005.2,
+ "high": {
+  "m": 2327.5,
+  "at": [
+   125.50996,
+   -8.84632
+  ]
+ },
+ "low": {
+  "m": 118.5
+ },
+ "km": {
+  "roads": 667.0,
+  "trails": 108.6,
+  "tracks": 24.9,
+  "streams": 888.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 2327.5,
+   "at": [
+    125.50996,
+    -8.84632
+   ]
+  },
+  {
+   "name": null,
+   "m": 2066.0,
+   "at": [
+    125.54824,
+    -8.83766
+   ]
+  },
+  {
+   "name": null,
+   "m": 1961.0,
+   "at": [
+    125.53966,
+    -8.84598
+   ]
+  },
+  {
+   "name": null,
+   "m": 1842.5,
+   "at": [
+    125.58206,
+    -8.82121
+   ]
+  },
+  {
+   "name": null,
+   "m": 1616.5,
+   "at": [
+    125.47391,
+    -8.78304
+   ]
+  },
+  {
+   "name": null,
+   "m": 1539.5,
+   "at": [
+    125.5297,
+    -8.79
+   ]
+  },
+  {
+   "name": null,
+   "m": 1472.0,
+   "at": [
+    125.63579,
+    -8.65765
+   ]
+  },
+  {
+   "name": null,
+   "m": 1453.0,
+   "at": [
+    125.6363,
+    -8.71483
+   ]
+  },
+  {
+   "name": null,
+   "m": 1442.0,
+   "at": [
+    125.63115,
+    -8.70533
+   ]
+  },
+  {
+   "name": null,
+   "m": 1427.0,
+   "at": [
+    125.59356,
+    -8.6473
+   ]
+  }
+ ],
+ "extent_km": [
+  30.3,
+  34.7
+ ],
+ "bounds": [
+  125.4624,
+  -8.8494,
+  125.7775,
+  -8.5767
+ ],
+ "neighbors": [
+  [
+   "tl-an",
+   "Ainaro",
+   "tl"
+  ],
+  [
+   "tl-di",
+   "Dili",
+   "tl"
+  ],
+  [
+   "tl-er",
+   "Ermera",
+   "tl"
+  ],
+  [
+   "tl-mt",
+   "Manatuto",
+   "tl"
+  ],
+  [
+   "tl-mf",
+   "Manufahi",
+   "tl"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   125.63579,
+   -8.65765
+  ]
+ }
+}
