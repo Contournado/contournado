@@ -1,0 +1,189 @@
+{
+ "code": "tm-l",
+ "name": "Lebap",
+ "wikidata": "Q487389",
+ "capital": [
+  "Türkmenabat"
+ ],
+ "area_km2": 93773.4,
+ "population": 1447298,
+ "population_year": "2022",
+ "density_km2": 15.43,
+ "mean_m": 235.9,
+ "high": {
+  "m": 3134.5,
+  "at": [
+   66.56917,
+   37.81568
+  ],
+  "name": "Ayribobo (Beýik Saparmyrat Türkmenbaşy)"
+ },
+ "low": {
+  "m": 98.5
+ },
+ "km": {
+  "roads": 10699.8,
+  "trails": 70.1,
+  "tracks": 1706.2,
+  "streams": 3382.6,
+  "rail": 1107.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 23,
+ "summits": [
+  {
+   "name": "Ayribobo (Beýik Saparmyrat Türkmenbaşy)",
+   "m": 3134.5,
+   "at": [
+    66.56917,
+    37.81568
+   ]
+  },
+  {
+   "name": null,
+   "m": 3118.5,
+   "at": [
+    66.55578,
+    37.78883
+   ]
+  },
+  {
+   "name": null,
+   "m": 3112.0,
+   "at": [
+    66.55972,
+    37.80157
+   ]
+  },
+  {
+   "name": null,
+   "m": 3072.0,
+   "at": [
+    66.58513,
+    37.84185
+   ]
+  },
+  {
+   "name": null,
+   "m": 2795.5,
+   "at": [
+    66.6356,
+    37.88575
+   ]
+  },
+  {
+   "name": null,
+   "m": 2765.5,
+   "at": [
+    66.54531,
+    37.75042
+   ]
+  },
+  {
+   "name": null,
+   "m": 2750.5,
+   "at": [
+    66.54531,
+    37.76304
+   ]
+  },
+  {
+   "name": null,
+   "m": 2677.5,
+   "at": [
+    66.69585,
+    37.91312
+   ]
+  },
+  {
+   "name": null,
+   "m": 2564.5,
+   "at": [
+    66.54994,
+    37.69611
+   ]
+  },
+  {
+   "name": null,
+   "m": 1961.5,
+   "at": [
+    66.47149,
+    37.71431
+   ]
+  }
+ ],
+ "extent_km": [
+  493.8,
+  558.1
+ ],
+ "bounds": [
+  60.2493,
+  36.8507,
+  66.7075,
+  41.2909
+ ],
+ "neighbors": [
+  [
+   "tm-a",
+   "Ahal",
+   "tm"
+  ],
+  [
+   "tm-d",
+   "Daşoguz",
+   "tm"
+  ],
+  [
+   "tm-m",
+   "Mary",
+   "tm"
+  ],
+  [
+   "af-balkh",
+   "Balkh",
+   "af"
+  ],
+  [
+   "uz-bu",
+   "Bukhara Region",
+   "uz"
+  ],
+  [
+   "af-faryab",
+   "Faryab",
+   "af"
+  ],
+  [
+   "af-jowzjan",
+   "Jowzjan",
+   "af"
+  ],
+  [
+   "uz-qa",
+   "Qashqadaryo Region",
+   "uz"
+  ],
+  [
+   "uz-qr",
+   "Republic of Karakalpakstan",
+   "uz"
+  ],
+  [
+   "uz-su",
+   "Surxondaryo Region",
+   "uz"
+  ],
+  [
+   "uz-xo",
+   "Xorazm Region",
+   "uz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   66.47149,
+   37.71431
+  ]
+ }
+}

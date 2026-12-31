@@ -1,0 +1,173 @@
+{
+ "code": "tm-a",
+ "name": "Ahal",
+ "wikidata": "Q399899",
+ "capital": [
+  "Arkadag"
+ ],
+ "area_km2": 96517.0,
+ "population": 886845,
+ "population_year": "2022",
+ "density_km2": 9.19,
+ "mean_m": 195.9,
+ "high": {
+  "m": 2910.5,
+  "at": [
+   58.10214,
+   37.78788
+  ]
+ },
+ "low": {
+  "m": 34.0
+ },
+ "km": {
+  "roads": 9631.9,
+  "trails": 173.3,
+  "tracks": 4102.5,
+  "streams": 4037.7,
+  "rail": 791.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 20,
+ "summits": [
+  {
+   "name": null,
+   "m": 2910.5,
+   "at": [
+    58.10214,
+    37.78788
+   ]
+  },
+  {
+   "name": null,
+   "m": 2910.0,
+   "at": [
+    58.09184,
+    37.79873
+   ]
+  },
+  {
+   "name": null,
+   "m": 2879.5,
+   "at": [
+    58.04343,
+    37.80523
+   ]
+  },
+  {
+   "name": null,
+   "m": 2856.0,
+   "at": [
+    58.07467,
+    37.80618
+   ]
+  },
+  {
+   "name": null,
+   "m": 2843.0,
+   "at": [
+    58.126,
+    37.78367
+   ]
+  },
+  {
+   "name": null,
+   "m": 2705.0,
+   "at": [
+    58.01322,
+    37.81581
+   ]
+  },
+  {
+   "name": null,
+   "m": 2689.0,
+   "at": [
+    58.20119,
+    37.77566
+   ]
+  },
+  {
+   "name": null,
+   "m": 2634.0,
+   "at": [
+    58.27123,
+    37.6722
+   ]
+  },
+  {
+   "name": null,
+   "m": 2617.0,
+   "at": [
+    58.2302,
+    37.6832
+   ]
+  },
+  {
+   "name": null,
+   "m": 2581.0,
+   "at": [
+    58.25114,
+    37.75123
+   ]
+  }
+ ],
+ "extent_km": [
+  521.7,
+  447.2
+ ],
+ "bounds": [
+  56.5391,
+  35.5056,
+  61.6264,
+  40.1974
+ ],
+ "neighbors": [
+  [
+   "tm-s",
+   "Ashgabat",
+   "tm"
+  ],
+  [
+   "tm-b",
+   "Balkan",
+   "tm"
+  ],
+  [
+   "tm-d",
+   "Daşoguz",
+   "tm"
+  ],
+  [
+   "tm-l",
+   "Lebap",
+   "tm"
+  ],
+  [
+   "tm-m",
+   "Mary",
+   "tm"
+  ],
+  [
+   "af-herat",
+   "Herat",
+   "af"
+  ],
+  [
+   "ir-northkhorasan",
+   "North Khorasan",
+   "ir"
+  ],
+  [
+   "ir-razavikhorasan",
+   "Razavi Khorasan",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   58.10214,
+   37.78788
+  ]
+ }
+}

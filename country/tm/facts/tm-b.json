@@ -1,0 +1,163 @@
+{
+ "code": "tm-b",
+ "name": "Balkan",
+ "wikidata": "Q486073",
+ "capital": [
+  "Balkanabat"
+ ],
+ "area_km2": 136357.7,
+ "population": 529895,
+ "population_year": "2022",
+ "density_km2": 3.89,
+ "mean_m": 116.5,
+ "high": {
+  "m": 1954.0,
+  "at": [
+   57.11406,
+   38.27464
+  ]
+ },
+ "low": {
+  "m": -40.5
+ },
+ "km": {
+  "roads": 6555.1,
+  "trails": 96.2,
+  "tracks": 4002.8,
+  "streams": 2723.9,
+  "rail": 1258.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 85,
+ "summits": [
+  {
+   "name": null,
+   "m": 1954.0,
+   "at": [
+    57.11406,
+    38.27464
+   ]
+  },
+  {
+   "name": null,
+   "m": 1907.0,
+   "at": [
+    57.14427,
+    38.27222
+   ]
+  },
+  {
+   "name": null,
+   "m": 1905.5,
+   "at": [
+    57.0217,
+    38.31074
+   ]
+  },
+  {
+   "name": null,
+   "m": 1884.0,
+   "at": [
+    57.04007,
+    38.30576
+   ]
+  },
+  {
+   "name": "Mount Arlan",
+   "m": 1875.5,
+   "at": [
+    54.5436,
+    39.67343
+   ]
+  },
+  {
+   "name": null,
+   "m": 1867.5,
+   "at": [
+    57.05226,
+    38.30239
+   ]
+  },
+  {
+   "name": null,
+   "m": 1795.5,
+   "at": [
+    54.49313,
+    39.69021
+   ]
+  },
+  {
+   "name": null,
+   "m": 1748.5,
+   "at": [
+    54.53502,
+    39.65216
+   ]
+  },
+  {
+   "name": null,
+   "m": 1741.5,
+   "at": [
+    56.95098,
+    38.33863
+   ]
+  },
+  {
+   "name": null,
+   "m": 1732.5,
+   "at": [
+    54.58961,
+    39.66524
+   ]
+  }
+ ],
+ "extent_km": [
+  562.6,
+  409.7
+ ],
+ "bounds": [
+  52.45,
+  37.32,
+  57.2443,
+  42.3792
+ ],
+ "neighbors": [
+  [
+   "tm-a",
+   "Ahal",
+   "tm"
+  ],
+  [
+   "tm-d",
+   "Daşoguz",
+   "tm"
+  ],
+  [
+   "ir-golestan",
+   "Golestan",
+   "ir"
+  ],
+  [
+   "kz-man",
+   "Mangystau Region",
+   "kz"
+  ],
+  [
+   "ir-northkhorasan",
+   "North Khorasan",
+   "ir"
+  ],
+  [
+   "uz-qr",
+   "Republic of Karakalpakstan",
+   "uz"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Arlan",
+  "at": [
+   54.5436,
+   39.67343
+  ]
+ }
+}
