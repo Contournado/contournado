@@ -1,0 +1,189 @@
+{
+ "code": "th-47",
+ "name": "Sakon Nakhon Province",
+ "wikidata": "Q382125",
+ "capital": [
+  "Sakon Nakhon"
+ ],
+ "area_km2": 9557.1,
+ "population": 1146936,
+ "population_year": "2020",
+ "density_km2": 120.01,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Akat Amnuai",
+    "Ban Muang",
+    "Charoen Sin",
+    "Kham Ta Kla",
+    "Khok Si Suphan",
+    "Kusuman",
+    "Kut Bak",
+    "Mueang Sakon Nakhon",
+    "Nikhom Nam Un",
+    "Phang Khon",
+    "Phanna Nikhom",
+    "Phon Na Kaeo",
+    "Phu Phan",
+    "Sawang Daen Din",
+    "Song Dao",
+    "Tao Ngoi",
+    "Wanon Niwat",
+    "Waritchaphum"
+   ]
+  ]
+ ],
+ "mean_m": 197.9,
+ "high": {
+  "m": 671.0,
+  "at": [
+   103.59275,
+   17.17269
+  ],
+  "name": "Phu Ang So"
+ },
+ "low": {
+  "m": 141.0
+ },
+ "km": {
+  "roads": 9634.5,
+  "trails": 22.4,
+  "tracks": 5570.1,
+  "streams": 1344.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 29,
+ "summits": [
+  {
+   "name": "Phu Ang So",
+   "m": 671.0,
+   "at": [
+    103.59275,
+    17.17269
+   ]
+  },
+  {
+   "name": "Phu San Ta Saeng",
+   "m": 656.5,
+   "at": [
+    103.68012,
+    17.03274
+   ]
+  },
+  {
+   "name": null,
+   "m": 655.5,
+   "at": [
+    103.66021,
+    17.03536
+   ]
+  },
+  {
+   "name": "Phu Pha Daeng",
+   "m": 633.0,
+   "at": [
+    103.66244,
+    17.0544
+   ]
+  },
+  {
+   "name": "Phu Ko",
+   "m": 629.0,
+   "at": [
+    104.25021,
+    16.93341
+   ]
+  },
+  {
+   "name": "Phu Lom",
+   "m": 617.0,
+   "at": [
+    104.26686,
+    16.94113
+   ]
+  },
+  {
+   "name": "Phu Pha Lek",
+   "m": 616.5,
+   "at": [
+    103.45902,
+    17.25697
+   ]
+  },
+  {
+   "name": null,
+   "m": 598.5,
+   "at": [
+    104.22206,
+    16.89285
+   ]
+  },
+  {
+   "name": null,
+   "m": 597.0,
+   "at": [
+    103.65764,
+    17.07048
+   ]
+  },
+  {
+   "name": null,
+   "m": 596.5,
+   "at": [
+    103.78175,
+    16.92323
+   ]
+  }
+ ],
+ "extent_km": [
+  143.3,
+  127.4
+ ],
+ "bounds": [
+  103.2455,
+  16.7761,
+  104.4447,
+  18.0647
+ ],
+ "neighbors": [
+  [
+   "th-38",
+   "Bueng Kan Province",
+   "th"
+  ],
+  [
+   "th-46",
+   "Kalasin",
+   "th"
+  ],
+  [
+   "th-49",
+   "Mukdahan Province",
+   "th"
+  ],
+  [
+   "th-48",
+   "Nakhon Phanom Province",
+   "th"
+  ],
+  [
+   "th-43",
+   "Nong Khai Province",
+   "th"
+  ],
+  [
+   "th-41",
+   "Udon Thani Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Sakon Nakhon",
+  "at": [
+   104.14556,
+   17.15639
+  ]
+ }
+}

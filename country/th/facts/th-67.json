@@ -1,0 +1,187 @@
+{
+ "code": "th-67",
+ "name": "Phetchabun Province",
+ "wikidata": "Q240520",
+ "capital": [
+  "Phetchabun"
+ ],
+ "area_km2": 12443.7,
+ "population": 995807,
+ "population_year": "2014",
+ "density_km2": 80.03,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Bueng Sam Phan",
+    "Chon Daen",
+    "Khao Kho",
+    "Lam Sonthi",
+    "Lom Kao",
+    "Lom Sak",
+    "Mueang Phetchabun",
+    "Nam Nao",
+    "Nong Phai",
+    "Si Thep",
+    "Wang Pong",
+    "Wichian Buri"
+   ]
+  ]
+ ],
+ "mean_m": 330.7,
+ "high": {
+  "m": 1772.0,
+  "at": [
+   101.08495,
+   16.8935
+  ]
+ },
+ "low": {
+  "m": 47.0
+ },
+ "km": {
+  "roads": 10072.8,
+  "trails": 120.0,
+  "tracks": 4785.4,
+  "streams": 1333.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 24,
+ "summits": [
+  {
+   "name": null,
+   "m": 1772.0,
+   "at": [
+    101.08495,
+    16.8935
+   ]
+  },
+  {
+   "name": null,
+   "m": 1519.0,
+   "at": [
+    101.10469,
+    16.91847
+   ]
+  },
+  {
+   "name": null,
+   "m": 1501.0,
+   "at": [
+    101.0568,
+    16.8222
+   ]
+  },
+  {
+   "name": null,
+   "m": 1398.0,
+   "at": [
+    101.12803,
+    16.92865
+   ]
+  },
+  {
+   "name": null,
+   "m": 1376.0,
+   "at": [
+    101.03431,
+    16.80364
+   ]
+  },
+  {
+   "name": null,
+   "m": 1355.5,
+   "at": [
+    101.00358,
+    16.4714
+   ]
+  },
+  {
+   "name": null,
+   "m": 1355.0,
+   "at": [
+    100.97285,
+    16.54414
+   ]
+  },
+  {
+   "name": null,
+   "m": 1325.5,
+   "at": [
+    101.4087,
+    16.3838
+   ]
+  },
+  {
+   "name": null,
+   "m": 1314.0,
+   "at": [
+    101.71752,
+    16.8733
+   ]
+  },
+  {
+   "name": null,
+   "m": 1307.0,
+   "at": [
+    101.03671,
+    16.90664
+   ]
+  }
+ ],
+ "extent_km": [
+  201.9,
+  125.0
+ ],
+ "bounds": [
+  100.6272,
+  15.302,
+  101.7964,
+  17.1172
+ ],
+ "neighbors": [
+  [
+   "th-36",
+   "Chaiyaphum Province",
+   "th"
+  ],
+  [
+   "th-40",
+   "Khon Kaen Province",
+   "th"
+  ],
+  [
+   "th-42",
+   "Loei Province",
+   "th"
+  ],
+  [
+   "th-16",
+   "Lopburi Province",
+   "th"
+  ],
+  [
+   "th-60",
+   "Nakhon Sawan Province",
+   "th"
+  ],
+  [
+   "th-66",
+   "Phichit Province",
+   "th"
+  ],
+  [
+   "th-65",
+   "Phitsanulok Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   101.00358,
+   16.4714
+  ]
+ }
+}

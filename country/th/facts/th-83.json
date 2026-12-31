@@ -1,0 +1,150 @@
+{
+ "code": "th-83",
+ "name": "Phuket Province",
+ "wikidata": "Q182565",
+ "capital": [
+  "Phuket"
+ ],
+ "area_km2": 540.3,
+ "population": 418785,
+ "population_year": "2021",
+ "density_km2": 775.16,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Kathu",
+    "Mueang Phuket",
+    "Thalang"
+   ]
+  ]
+ ],
+ "mean_m": 66.8,
+ "high": {
+  "m": 529.0,
+  "at": [
+   98.30987,
+   7.924
+  ],
+  "name": "Khao Mai Thao Sip Song",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2565.5,
+  "trails": 460.3,
+  "tracks": 500.6,
+  "streams": 186.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": "Khao Mai Thao Sip Song",
+   "m": 529.0,
+   "at": [
+    98.30987,
+    7.924
+   ]
+  },
+  {
+   "name": null,
+   "m": 524.5,
+   "at": [
+    98.30918,
+    7.96208
+   ]
+  },
+  {
+   "name": null,
+   "m": 512.5,
+   "at": [
+    98.31656,
+    7.88166
+   ]
+  },
+  {
+   "name": null,
+   "m": 463.5,
+   "at": [
+    98.31845,
+    7.94933
+   ]
+  },
+  {
+   "name": null,
+   "m": 449.0,
+   "at": [
+    98.37012,
+    8.06033
+   ]
+  },
+  {
+   "name": "Khao Krabok",
+   "m": 446.5,
+   "at": [
+    98.30764,
+    7.85751
+   ]
+  },
+  {
+   "name": null,
+   "m": 441.0,
+   "at": [
+    98.37991,
+    8.05422
+   ]
+  },
+  {
+   "name": null,
+   "m": 383.0,
+   "at": [
+    98.37287,
+    8.02396
+   ]
+  },
+  {
+   "name": "Khao Tut",
+   "m": 383.0,
+   "at": [
+    98.31279,
+    7.82758
+   ]
+  },
+  {
+   "name": null,
+   "m": 362.0,
+   "at": [
+    98.36686,
+    7.93505
+   ]
+  }
+ ],
+ "extent_km": [
+  79.1,
+  23.7
+ ],
+ "bounds": [
+  98.258,
+  7.4887,
+  98.4727,
+  8.2003
+ ],
+ "neighbors": [
+  [
+   "th-82",
+   "Phangnga Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Khao Mai Thao Sip Song",
+  "at": [
+   98.30987,
+   7.924
+  ]
+ }
+}

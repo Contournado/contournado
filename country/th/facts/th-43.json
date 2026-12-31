@@ -1,0 +1,180 @@
+{
+ "code": "th-43",
+ "name": "Nong Khai Province",
+ "wikidata": "Q327737",
+ "capital": [
+  "Nong Khai"
+ ],
+ "area_km2": 3313.6,
+ "population": 517435,
+ "population_year": "2020",
+ "density_km2": 156.15,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Fao Rai",
+    "Mueang Nong Khai",
+    "Pho Tak",
+    "Phon Phisai",
+    "Rattanawapi",
+    "Sakhrai",
+    "Sangkhom",
+    "Si Chiang Mai",
+    "Tha Bo"
+   ]
+  ]
+ ],
+ "mean_m": 191.7,
+ "high": {
+  "m": 919.0,
+  "at": [
+   102.0811,
+   18.1058
+  ],
+  "name": "Phu Pha"
+ },
+ "low": {
+  "m": 149.0
+ },
+ "km": {
+  "roads": 6154.1,
+  "trails": 70.0,
+  "tracks": 1372.3,
+  "streams": 452.7,
+  "rail": 31.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 27,
+ "summits": [
+  {
+   "name": "Phu Pha",
+   "m": 919.0,
+   "at": [
+    102.0811,
+    18.1058
+   ]
+  },
+  {
+   "name": "Phu Ya Ao",
+   "m": 847.0,
+   "at": [
+    102.17792,
+    18.10351
+   ]
+  },
+  {
+   "name": null,
+   "m": 791.5,
+   "at": [
+    102.08144,
+    18.08116
+   ]
+  },
+  {
+   "name": null,
+   "m": 782.5,
+   "at": [
+    102.08934,
+    18.11722
+   ]
+  },
+  {
+   "name": null,
+   "m": 757.5,
+   "at": [
+    102.12264,
+    18.04085
+   ]
+  },
+  {
+   "name": "Phu Huai Dinso",
+   "m": 755.5,
+   "at": [
+    102.07595,
+    18.15001
+   ]
+  },
+  {
+   "name": "Phu Pa Thoi",
+   "m": 748.5,
+   "at": [
+    102.09672,
+    18.08589
+   ]
+  },
+  {
+   "name": null,
+   "m": 637.5,
+   "at": [
+    102.06204,
+    18.10123
+   ]
+  },
+  {
+   "name": null,
+   "m": 624.0,
+   "at": [
+    102.15457,
+    18.10857
+   ]
+  },
+  {
+   "name": null,
+   "m": 619.5,
+   "at": [
+    102.17311,
+    18.0774
+   ]
+  }
+ ],
+ "extent_km": [
+  79.3,
+  143.1
+ ],
+ "bounds": [
+  102.0583,
+  17.5908,
+  103.4094,
+  18.304
+ ],
+ "neighbors": [
+  [
+   "th-38",
+   "Bueng Kan Province",
+   "th"
+  ],
+  [
+   "th-42",
+   "Loei Province",
+   "th"
+  ],
+  [
+   "th-47",
+   "Sakon Nakhon Province",
+   "th"
+  ],
+  [
+   "th-41",
+   "Udon Thani Province",
+   "th"
+  ],
+  [
+   "la-bl",
+   "Bolikhamsai",
+   "la"
+  ],
+  [
+   "la-vt",
+   "Vientiane Capital",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": "Phu Pha",
+  "at": [
+   102.0811,
+   18.1058
+  ]
+ }
+}

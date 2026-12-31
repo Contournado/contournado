@@ -1,0 +1,163 @@
+{
+ "code": "th-74",
+ "name": "Samut Sakhon Province",
+ "wikidata": "Q334686",
+ "capital": [
+  "Samut Sakhon"
+ ],
+ "area_km2": 839.7,
+ "population": 531887,
+ "population_year": "2014",
+ "density_km2": 633.42,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ban Phaeo",
+    "Krathum Baen",
+    "Mueang Samut Sakhon"
+   ]
+  ]
+ ],
+ "mean_m": 2.8,
+ "high": {
+  "m": 30.0,
+  "at": [
+   100.12536,
+   13.5049
+  ]
+ },
+ "low": {
+  "m": -13.0
+ },
+ "km": {
+  "roads": 3963.8,
+  "trails": 68.4,
+  "tracks": 131.2,
+  "streams": 867.0,
+  "rail": 37.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 30.0,
+   "at": [
+    100.12536,
+    13.5049
+   ]
+  },
+  {
+   "name": null,
+   "m": 25.0,
+   "at": [
+    100.20106,
+    13.54128
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.0,
+   "at": [
+    100.33359,
+    13.63672
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.0,
+   "at": [
+    100.23763,
+    13.59118
+   ]
+  },
+  {
+   "name": null,
+   "m": 20.0,
+   "at": [
+    100.3305,
+    13.69527
+   ]
+  },
+  {
+   "name": null,
+   "m": 20.0,
+   "at": [
+    100.13532,
+    13.50223
+   ]
+  },
+  {
+   "name": null,
+   "m": 19.0,
+   "at": [
+    100.33925,
+    13.59669
+   ]
+  },
+  {
+   "name": null,
+   "m": 17.5,
+   "at": [
+    100.22595,
+    13.63956
+   ]
+  },
+  {
+   "name": null,
+   "m": 17.0,
+   "at": [
+    100.30269,
+    13.69978
+   ]
+  },
+  {
+   "name": null,
+   "m": 17.0,
+   "at": [
+    100.21394,
+    13.55831
+   ]
+  }
+ ],
+ "extent_km": [
+  32.6,
+  41.7
+ ],
+ "bounds": [
+  100.0347,
+  13.4282,
+  100.4203,
+  13.7211
+ ],
+ "neighbors": [
+  [
+   "th-10",
+   "Bangkok",
+   "th"
+  ],
+  [
+   "th-73",
+   "Nakhon Pathom Province",
+   "th"
+  ],
+  [
+   "th-70",
+   "Ratchaburi Province",
+   "th"
+  ],
+  [
+   "th-75",
+   "Samut Songkhram Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   100.20106,
+   13.54128
+  ]
+ }
+}

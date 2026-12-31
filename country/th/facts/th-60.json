@@ -1,0 +1,197 @@
+{
+ "code": "th-60",
+ "name": "Nakhon Sawan Province",
+ "wikidata": "Q239844",
+ "capital": [
+  "Nakhon Sawan"
+ ],
+ "area_km2": 9719.3,
+ "population": 1072756,
+ "population_year": "2014",
+ "density_km2": 110.37,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Banphot Phisai",
+    "Bueng Samakkhi",
+    "Chum Saeng",
+    "Chum Ta Bong",
+    "Kao Liao",
+    "Krok Phra",
+    "Lat Yao",
+    "Mae Poen",
+    "Mae Wong",
+    "Mueang Nakhon Sawan",
+    "Nong Bua",
+    "Phaisali",
+    "Phayuha Khiri",
+    "Tak Fa",
+    "Takhli",
+    "Tha Tako"
+   ]
+  ]
+ ],
+ "mean_m": 86.6,
+ "high": {
+  "m": 1762.0,
+  "at": [
+   99.09917,
+   15.85394
+  ],
+  "name": "Khao Ta U Cho"
+ },
+ "low": {
+  "m": 9.5
+ },
+ "km": {
+  "roads": 12187.0,
+  "trails": 26.2,
+  "tracks": 4915.4,
+  "streams": 1074.9,
+  "rail": 195.7
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 55,
+ "summits": [
+  {
+   "name": "Khao Ta U Cho",
+   "m": 1762.0,
+   "at": [
+    99.09917,
+    15.85394
+   ]
+  },
+  {
+   "name": null,
+   "m": 1746.5,
+   "at": [
+    99.09556,
+    15.86384
+   ]
+  },
+  {
+   "name": null,
+   "m": 1628.5,
+   "at": [
+    99.13522,
+    15.79812
+   ]
+  },
+  {
+   "name": null,
+   "m": 1608.0,
+   "at": [
+    99.13264,
+    15.7854
+   ]
+  },
+  {
+   "name": null,
+   "m": 1400.0,
+   "at": [
+    99.08904,
+    15.88729
+   ]
+  },
+  {
+   "name": null,
+   "m": 1377.5,
+   "at": [
+    99.15959,
+    15.793
+   ]
+  },
+  {
+   "name": null,
+   "m": 1366.5,
+   "at": [
+    99.10792,
+    15.8214
+   ]
+  },
+  {
+   "name": null,
+   "m": 1302.0,
+   "at": [
+    99.16869,
+    15.77879
+   ]
+  },
+  {
+   "name": null,
+   "m": 1294.0,
+   "at": [
+    99.2068,
+    15.76623
+   ]
+  },
+  {
+   "name": null,
+   "m": 1272.0,
+   "at": [
+    99.24422,
+    15.72708
+   ]
+  }
+ ],
+ "extent_km": [
+  142.1,
+  187.2
+ ],
+ "bounds": [
+  99.088,
+  15.0603,
+  100.835,
+  16.3381
+ ],
+ "neighbors": [
+  [
+   "th-18",
+   "Chai Nat Province",
+   "th"
+  ],
+  [
+   "th-62",
+   "Kamphaeng Phet Province",
+   "th"
+  ],
+  [
+   "th-16",
+   "Lopburi Province",
+   "th"
+  ],
+  [
+   "th-67",
+   "Phetchabun Province",
+   "th"
+  ],
+  [
+   "th-66",
+   "Phichit Province",
+   "th"
+  ],
+  [
+   "th-17",
+   "Sing Buri Province",
+   "th"
+  ],
+  [
+   "th-63",
+   "Tak Province",
+   "th"
+  ],
+  [
+   "th-61",
+   "Uthai Thani Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Nakhon Sawan",
+  "at": [
+   100.13528,
+   15.71333
+  ]
+ }
+}

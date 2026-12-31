@@ -1,0 +1,192 @@
+{
+ "code": "th-80",
+ "name": "Nakhon Si Thammarat Province",
+ "wikidata": "Q244691",
+ "capital": [
+  "Nakhon Si Thammarat"
+ ],
+ "area_km2": 10191.7,
+ "population": 1550721,
+ "population_year": "2020",
+ "density_km2": 152.16,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Bang Khan",
+    "Cha-Uat",
+    "Chaloem Phra Kiat",
+    "Chang Klang",
+    "Chawang",
+    "Chian Yai",
+    "Chulabhorn",
+    "Hua Sai",
+    "Khanom",
+    "Lam Thap",
+    "Lan Saka",
+    "Mueang Nakhon Si Thammarat",
+    "Na Bon",
+    "Nopphitam",
+    "Pak Phanang",
+    "Phipun",
+    "Phra Phrom",
+    "Phrom Khiri",
+    "Ron Phibun",
+    "Sichon",
+    "Tha Sala",
+    "Tham Phannara",
+    "Thung Song",
+    "Thung Yai"
+   ]
+  ]
+ ],
+ "mean_m": 129.0,
+ "high": {
+  "m": 1780.5,
+  "at": [
+   99.72968,
+   8.49402
+  ],
+  "name": "Khao Luang (west peak)"
+ },
+ "low": {
+  "m": 0,
+  "name": "Gulf of Thailand",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 15082.2,
+  "trails": 102.9,
+  "tracks": 1594.2,
+  "streams": 4167.7,
+  "rail": 179.5
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 17,
+ "summits": [
+  {
+   "name": "Khao Luang (west peak)",
+   "m": 1780.5,
+   "at": [
+    99.72968,
+    8.49402
+   ]
+  },
+  {
+   "name": "Khao Luang",
+   "m": 1780.0,
+   "at": [
+    99.7405,
+    8.49419
+   ]
+  },
+  {
+   "name": null,
+   "m": 1652.5,
+   "at": [
+    99.70342,
+    8.48553
+   ]
+  },
+  {
+   "name": "Promlok peak",
+   "m": 1617.5,
+   "at": [
+    99.74204,
+    8.53578
+   ]
+  },
+  {
+   "name": "Fami",
+   "m": 1617.0,
+   "at": [
+    99.7326,
+    8.548
+   ]
+  },
+  {
+   "name": null,
+   "m": 1560.5,
+   "at": [
+    99.69604,
+    8.4317
+   ]
+  },
+  {
+   "name": null,
+   "m": 1421.5,
+   "at": [
+    99.6878,
+    8.45004
+   ]
+  },
+  {
+   "name": null,
+   "m": 1418.5,
+   "at": [
+    99.69621,
+    8.45531
+   ]
+  },
+  {
+   "name": null,
+   "m": 1405.5,
+   "at": [
+    99.67269,
+    8.4132
+   ]
+  },
+  {
+   "name": null,
+   "m": 1399.5,
+   "at": [
+    99.66651,
+    8.40165
+   ]
+  }
+ ],
+ "extent_km": [
+  169.3,
+  120.7
+ ],
+ "bounds": [
+  99.2397,
+  7.8011,
+  100.3361,
+  9.3231
+ ],
+ "neighbors": [
+  [
+   "th-81",
+   "Krabi Province",
+   "th"
+  ],
+  [
+   "th-93",
+   "Phatthalung Province",
+   "th"
+  ],
+  [
+   "th-90",
+   "Songkhla Province",
+   "th"
+  ],
+  [
+   "th-84",
+   "Surat Thani Province",
+   "th"
+  ],
+  [
+   "th-92",
+   "Trang Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Khao Luang (west peak)",
+  "at": [
+   99.72968,
+   8.49402
+  ]
+ }
+}

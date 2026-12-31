@@ -1,0 +1,174 @@
+{
+ "code": "th-56",
+ "name": "Phayao Province",
+ "wikidata": "Q244618",
+ "capital": [
+  "Phayao"
+ ],
+ "area_km2": 6048.6,
+ "population": 467356,
+ "population_year": "2020",
+ "density_km2": 77.27,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Chiang Kham",
+    "Chiang Muan",
+    "Chun",
+    "Dok Khamtai",
+    "Mae Chai",
+    "Mueang Phayao",
+    "Phu Kamyao",
+    "Phu Sang",
+    "Pong"
+   ]
+  ]
+ ],
+ "mean_m": 537.4,
+ "high": {
+  "m": 1723.0,
+  "at": [
+   100.48121,
+   19.39755
+  ]
+ },
+ "low": {
+  "m": 246.0
+ },
+ "km": {
+  "roads": 5581.0,
+  "trails": 84.7,
+  "tracks": 2760.8,
+  "streams": 688.9,
+  "rail": 15.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": null,
+   "m": 1723.0,
+   "at": [
+    100.48121,
+    19.39755
+   ]
+  },
+  {
+   "name": null,
+   "m": 1704.5,
+   "at": [
+    100.53803,
+    19.41762
+   ]
+  },
+  {
+   "name": null,
+   "m": 1699.5,
+   "at": [
+    100.52344,
+    19.40791
+   ]
+  },
+  {
+   "name": "Doi Luang",
+   "m": 1683.5,
+   "at": [
+    99.75886,
+    19.13325
+   ]
+  },
+  {
+   "name": null,
+   "m": 1662.0,
+   "at": [
+    100.51297,
+    19.40661
+   ]
+  },
+  {
+   "name": null,
+   "m": 1646.5,
+   "at": [
+    100.52979,
+    19.45275
+   ]
+  },
+  {
+   "name": null,
+   "m": 1610.5,
+   "at": [
+    100.56087,
+    19.45437
+   ]
+  },
+  {
+   "name": null,
+   "m": 1602.0,
+   "at": [
+    100.47074,
+    19.55858
+   ]
+  },
+  {
+   "name": null,
+   "m": 1600.5,
+   "at": [
+    100.50593,
+    19.45582
+   ]
+  },
+  {
+   "name": null,
+   "m": 1559.5,
+   "at": [
+    100.54456,
+    19.4602
+   ]
+  }
+ ],
+ "extent_km": [
+  103.3,
+  99.5
+ ],
+ "bounds": [
+  99.6872,
+  18.8066,
+  100.6342,
+  19.7355
+ ],
+ "neighbors": [
+  [
+   "th-57",
+   "Chiang Rai Province",
+   "th"
+  ],
+  [
+   "th-52",
+   "Lampang Province",
+   "th"
+  ],
+  [
+   "th-55",
+   "Nan Province",
+   "th"
+  ],
+  [
+   "th-54",
+   "Phrae Province",
+   "th"
+  ],
+  [
+   "la-xa",
+   "Xaignabouli",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": "Phayao",
+  "at": [
+   99.9036,
+   19.16523
+  ]
+ }
+}

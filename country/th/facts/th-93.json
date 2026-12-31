@@ -1,0 +1,166 @@
+{
+ "code": "th-93",
+ "name": "Phatthalung Province",
+ "wikidata": "Q243808",
+ "capital": [
+  "Phatthalung"
+ ],
+ "area_km2": 3757.3,
+ "population": 520419,
+ "population_year": "2014",
+ "density_km2": 138.51,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Bang Kaeo",
+    "Khao Chaison",
+    "Khuan Khanun",
+    "Kong Ra",
+    "Mueang Phatthalung",
+    "Pa Bon",
+    "Pa Phayom",
+    "Pak Phayun",
+    "Si Banphot",
+    "Srinagarindra",
+    "Tamot"
+   ]
+  ]
+ ],
+ "mean_m": 89.0,
+ "high": {
+  "m": 1298.5,
+  "at": [
+   99.83422,
+   7.50451
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4885.8,
+  "trails": 17.1,
+  "tracks": 964.4,
+  "streams": 1992.2,
+  "rail": 74.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 1298.5,
+   "at": [
+    99.83422,
+    7.50451
+   ]
+  },
+  {
+   "name": null,
+   "m": 1227.0,
+   "at": [
+    99.85345,
+    7.4732
+   ]
+  },
+  {
+   "name": null,
+   "m": 1140.0,
+   "at": [
+    99.86856,
+    7.44239
+   ]
+  },
+  {
+   "name": null,
+   "m": 1088.0,
+   "at": [
+    99.87937,
+    7.42213
+   ]
+  },
+  {
+   "name": null,
+   "m": 1085.5,
+   "at": [
+    99.94477,
+    7.29717
+   ]
+  },
+  {
+   "name": null,
+   "m": 1081.0,
+   "at": [
+    99.86014,
+    7.46332
+   ]
+  },
+  {
+   "name": null,
+   "m": 1057.5,
+   "at": [
+    99.90735,
+    7.35046
+   ]
+  },
+  {
+   "name": null,
+   "m": 1044.5,
+   "at": [
+    99.88589,
+    7.45482
+   ]
+  },
+  {
+   "name": null,
+   "m": 1021.0,
+   "at": [
+    99.91336,
+    7.32833
+   ]
+  },
+  {
+   "name": null,
+   "m": 1006.5,
+   "at": [
+    99.9985,
+    7.20896
+   ]
+  }
+ ],
+ "extent_km": [
+  90.5,
+  75.5
+ ],
+ "bounds": [
+  99.7442,
+  7.0916,
+  100.4286,
+  7.9056
+ ],
+ "neighbors": [
+  [
+   "th-80",
+   "Nakhon Si Thammarat Province",
+   "th"
+  ],
+  [
+   "th-90",
+   "Songkhla Province",
+   "th"
+  ],
+  [
+   "th-92",
+   "Trang Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Phatthalung",
+  "at": [
+   100.07778,
+   7.61778
+  ]
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "code": "th-25",
+ "name": "Prachin Buri Province",
+ "wikidata": "Q321324",
+ "capital": [
+  "Prachin Buri"
+ ],
+ "area_km2": 5569.7,
+ "population": 479314,
+ "population_year": "2014",
+ "density_km2": 86.06,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ban Sang",
+    "Kabin Buri",
+    "Mueang Prachin Buri",
+    "Na Di",
+    "Prachantakham",
+    "Si Maha Phot",
+    "Si Mahosot"
+   ]
+  ]
+ ],
+ "mean_m": 146.6,
+ "high": {
+  "m": 1327.0,
+  "at": [
+   101.5014,
+   14.44141
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 7274.8,
+  "trails": 85.5,
+  "tracks": 1320.9,
+  "streams": 971.7,
+  "rail": 102.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 1327.0,
+   "at": [
+    101.5014,
+    14.44141
+   ]
+  },
+  {
+   "name": "Khao Laem",
+   "m": 1317.5,
+   "at": [
+    101.4923,
+    14.45188
+   ]
+  },
+  {
+   "name": null,
+   "m": 1270.5,
+   "at": [
+    101.4317,
+    14.38987
+   ]
+  },
+  {
+   "name": null,
+   "m": 1108.5,
+   "at": [
+    101.505,
+    14.40932
+   ]
+  },
+  {
+   "name": null,
+   "m": 1097.0,
+   "at": [
+    101.53161,
+    14.42612
+   ]
+  },
+  {
+   "name": null,
+   "m": 1092.5,
+   "at": [
+    101.4693,
+    14.37441
+   ]
+  },
+  {
+   "name": null,
+   "m": 1056.5,
+   "at": [
+    101.48955,
+    14.37391
+   ]
+  },
+  {
+   "name": null,
+   "m": 1020.5,
+   "at": [
+    101.48852,
+    14.35146
+   ]
+  },
+  {
+   "name": "Khao Lamang",
+   "m": 991.5,
+   "at": [
+    101.96797,
+    14.22736
+   ]
+  },
+  {
+   "name": null,
+   "m": 988.5,
+   "at": [
+    101.50758,
+    14.332
+   ]
+  }
+ ],
+ "extent_km": [
+  97.9,
+  106.6
+ ],
+ "bounds": [
+  101.1327,
+  13.5814,
+  102.1197,
+  14.4617
+ ],
+ "neighbors": [
+  [
+   "th-24",
+   "Chachoengsao Province",
+   "th"
+  ],
+  [
+   "th-26",
+   "Nakhon Nayok Province",
+   "th"
+  ],
+  [
+   "th-30",
+   "Nakhon Ratchasima Province",
+   "th"
+  ],
+  [
+   "th-27",
+   "Sa Kaeo Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   101.5014,
+   14.44141
+  ]
+ }
+}

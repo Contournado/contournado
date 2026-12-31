@@ -1,0 +1,180 @@
+{
+ "code": "th-64",
+ "name": "Sukhothai Province",
+ "wikidata": "Q380764",
+ "capital": [
+  "Sukhothai Thani"
+ ],
+ "area_km2": 7078.8,
+ "population": 602460,
+ "population_year": "2014",
+ "density_km2": 85.11,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ban Dan Lan Hoi",
+    "Khiri Mat",
+    "Kong Krailat",
+    "Mueang Sukhothai",
+    "Sawankhalok",
+    "Si Nakhon",
+    "Si Samrong",
+    "Si Satchanalai",
+    "Thung Saliam"
+   ]
+  ]
+ ],
+ "mean_m": 135.0,
+ "high": {
+  "m": 1231.5,
+  "at": [
+   99.66943,
+   16.86558
+  ],
+  "name": "Khao Luang Sukhothai"
+ },
+ "low": {
+  "m": 39.0
+ },
+ "km": {
+  "roads": 6543.9,
+  "trails": 77.8,
+  "tracks": 4706.0,
+  "streams": 1693.2,
+  "rail": 20.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": "Khao Luang Sukhothai",
+   "m": 1231.5,
+   "at": [
+    99.66943,
+    16.86558
+   ]
+  },
+  {
+   "name": null,
+   "m": 1135.0,
+   "at": [
+    99.46189,
+    17.59502
+   ]
+  },
+  {
+   "name": null,
+   "m": 972.5,
+   "at": [
+    99.42052,
+    17.59076
+   ]
+  },
+  {
+   "name": null,
+   "m": 951.5,
+   "at": [
+    99.47751,
+    17.72604
+   ]
+  },
+  {
+   "name": null,
+   "m": 945.0,
+   "at": [
+    99.44936,
+    17.63396
+   ]
+  },
+  {
+   "name": null,
+   "m": 917.5,
+   "at": [
+    99.47391,
+    17.66553
+   ]
+  },
+  {
+   "name": null,
+   "m": 898.0,
+   "at": [
+    99.4358,
+    17.56327
+   ]
+  },
+  {
+   "name": null,
+   "m": 896.5,
+   "at": [
+    99.47682,
+    17.6773
+   ]
+  },
+  {
+   "name": null,
+   "m": 882.0,
+   "at": [
+    99.92452,
+    17.73977
+   ]
+  },
+  {
+   "name": null,
+   "m": 872.0,
+   "at": [
+    99.43254,
+    17.59894
+   ]
+  }
+ ],
+ "extent_km": [
+  125.6,
+  92.0
+ ],
+ "bounds": [
+  99.2669,
+  16.688,
+  100.1322,
+  17.8172
+ ],
+ "neighbors": [
+  [
+   "th-62",
+   "Kamphaeng Phet Province",
+   "th"
+  ],
+  [
+   "th-52",
+   "Lampang Province",
+   "th"
+  ],
+  [
+   "th-65",
+   "Phitsanulok Province",
+   "th"
+  ],
+  [
+   "th-54",
+   "Phrae Province",
+   "th"
+  ],
+  [
+   "th-63",
+   "Tak Province",
+   "th"
+  ],
+  [
+   "th-53",
+   "Uttaradit Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Khao Luang Sukhothai",
+  "at": [
+   99.66943,
+   16.86558
+  ]
+ }
+}

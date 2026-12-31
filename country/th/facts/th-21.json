@@ -1,0 +1,158 @@
+{
+ "code": "th-21",
+ "name": "Rayong Province",
+ "wikidata": "Q335221",
+ "capital": [
+  "Rayong"
+ ],
+ "area_km2": 3663.2,
+ "population": 741524,
+ "population_year": "2020",
+ "density_km2": 202.43,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ban Chang",
+    "Ban Khai",
+    "Khao Chamao",
+    "Klaeng",
+    "Mueang Rayong",
+    "Nikhom Phatthana",
+    "Pluak Daeng",
+    "Wang Chan"
+   ]
+  ]
+ ],
+ "mean_m": 65.2,
+ "high": {
+  "m": 1011.0,
+  "at": [
+   101.74842,
+   12.9491
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 9240.0,
+  "trails": 137.2,
+  "tracks": 1340.1,
+  "streams": 927.1,
+  "rail": 17.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 1011.0,
+   "at": [
+    101.74842,
+    12.9491
+   ]
+  },
+  {
+   "name": null,
+   "m": 889.5,
+   "at": [
+    101.73863,
+    12.96014
+   ]
+  },
+  {
+   "name": null,
+   "m": 811.5,
+   "at": [
+    101.76129,
+    12.9302
+   ]
+  },
+  {
+   "name": null,
+   "m": 722.0,
+   "at": [
+    101.75271,
+    12.91731
+   ]
+  },
+  {
+   "name": null,
+   "m": 713.0,
+   "at": [
+    101.7316,
+    12.98306
+   ]
+  },
+  {
+   "name": null,
+   "m": 709.5,
+   "at": [
+    101.39977,
+    12.81272
+   ]
+  },
+  {
+   "name": null,
+   "m": 683.0,
+   "at": [
+    101.42243,
+    12.7332
+   ]
+  },
+  {
+   "name": null,
+   "m": 583.0,
+   "at": [
+    101.41419,
+    12.80586
+   ]
+  },
+  {
+   "name": null,
+   "m": 561.0,
+   "at": [
+    101.69229,
+    13.1339
+   ]
+  },
+  {
+   "name": null,
+   "m": 550.0,
+   "at": [
+    101.41437,
+    12.67475
+   ]
+  }
+ ],
+ "extent_km": [
+  70.3,
+  91.9
+ ],
+ "bounds": [
+  100.9842,
+  12.5217,
+  101.8306,
+  13.1542
+ ],
+ "neighbors": [
+  [
+   "th-22",
+   "Chanthaburi Province",
+   "th"
+  ],
+  [
+   "th-20",
+   "Chon Buri Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   101.39977,
+   12.81272
+  ]
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "code": "th-12",
+ "name": "Nonthaburi Province",
+ "wikidata": "Q242932",
+ "capital": [
+  "Nonthaburi"
+ ],
+ "area_km2": 639.3,
+ "population": 1295916,
+ "population_year": "2022",
+ "density_km2": 2027.0,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Bang Bua Thong",
+    "Bang Kruai",
+    "Bang Yai",
+    "Mueang Nonthaburi",
+    "Pak Kret",
+    "Sai Noi"
+   ]
+  ]
+ ],
+ "mean_m": 3.6,
+ "high": {
+  "m": 38.0,
+  "at": [
+   100.54713,
+   13.91449
+  ]
+ },
+ "low": {
+  "m": -6.5
+ },
+ "km": {
+  "roads": 6862.8,
+  "trails": 170.6,
+  "tracks": 86.0,
+  "streams": 774.1,
+  "rail": 39.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 38.0,
+   "at": [
+    100.54713,
+    13.91449
+   ]
+  },
+  {
+   "name": null,
+   "m": 25.0,
+   "at": [
+    100.39676,
+    13.97446
+   ]
+  },
+  {
+   "name": null,
+   "m": 24.0,
+   "at": [
+    100.51864,
+    13.85816
+   ]
+  },
+  {
+   "name": null,
+   "m": 23.0,
+   "at": [
+    100.3056,
+    14.11768
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.0,
+   "at": [
+    100.54267,
+    13.85533
+   ]
+  },
+  {
+   "name": null,
+   "m": 20.5,
+   "at": [
+    100.49684,
+    13.86666
+   ]
+  },
+  {
+   "name": null,
+   "m": 19.0,
+   "at": [
+    100.38474,
+    13.97063
+   ]
+  },
+  {
+   "name": null,
+   "m": 19.0,
+   "at": [
+    100.48688,
+    13.88283
+   ]
+  },
+  {
+   "name": null,
+   "m": 19.0,
+   "at": [
+    100.52121,
+    13.846
+   ]
+  },
+  {
+   "name": null,
+   "m": 18.0,
+   "at": [
+    100.31041,
+    14.04492
+   ]
+  }
+ ],
+ "extent_km": [
+  39.1,
+  33.0
+ ],
+ "bounds": [
+  100.2624,
+  13.7892,
+  100.5676,
+  14.1408
+ ],
+ "neighbors": [
+  [
+   "th-10",
+   "Bangkok",
+   "th"
+  ],
+  [
+   "th-73",
+   "Nakhon Pathom Province",
+   "th"
+  ],
+  [
+   "th-13",
+   "Pathum Thani Province",
+   "th"
+  ],
+  [
+   "th-14",
+   "Phra Nakhon Si Ayutthaya Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   100.54713,
+   13.91449
+  ]
+ }
+}

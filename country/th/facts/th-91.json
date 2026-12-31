@@ -1,0 +1,162 @@
+{
+ "code": "th-91",
+ "name": "Satun Province",
+ "wikidata": "Q236263",
+ "capital": [
+  "Satun"
+ ],
+ "area_km2": 2657.2,
+ "population": 324098,
+ "population_year": "2020",
+ "density_km2": 121.97,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Khuan Don",
+    "Khuan Kalong",
+    "La-Ngu",
+    "Manang",
+    "Mueang Satun",
+    "Tha Phae",
+    "Thung Wa"
+   ]
+  ]
+ ],
+ "mean_m": 96.8,
+ "high": {
+  "m": 757.0,
+  "at": [
+   100.19025,
+   6.76817
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2436.0,
+  "trails": 29.0,
+  "tracks": 558.1,
+  "streams": 1616.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 16,
+ "summits": [
+  {
+   "name": null,
+   "m": 757.0,
+   "at": [
+    100.19025,
+    6.76817
+   ]
+  },
+  {
+   "name": null,
+   "m": 751.5,
+   "at": [
+    100.0706,
+    7.03079
+   ]
+  },
+  {
+   "name": "Gunung Perlis",
+   "m": 744.0,
+   "at": [
+    100.20501,
+    6.72709
+   ]
+  },
+  {
+   "name": null,
+   "m": 742.5,
+   "at": [
+    100.19128,
+    6.73766
+   ]
+  },
+  {
+   "name": null,
+   "m": 734.5,
+   "at": [
+    100.19248,
+    6.72061
+   ]
+  },
+  {
+   "name": null,
+   "m": 720.5,
+   "at": [
+    100.19917,
+    6.77585
+   ]
+  },
+  {
+   "name": null,
+   "m": 702.5,
+   "at": [
+    100.17257,
+    6.91237
+   ]
+  },
+  {
+   "name": null,
+   "m": 698.0,
+   "at": [
+    99.64849,
+    6.61985
+   ]
+  },
+  {
+   "name": null,
+   "m": 690.5,
+   "at": [
+    99.30602,
+    6.52827
+   ]
+  },
+  {
+   "name": null,
+   "m": 688.5,
+   "at": [
+    99.66668,
+    6.57432
+   ]
+  }
+ ],
+ "extent_km": [
+  80.5,
+  117.9
+ ],
+ "bounds": [
+  99.1538,
+  6.4227,
+  100.2203,
+  7.1467
+ ],
+ "neighbors": [
+  [
+   "th-90",
+   "Songkhla Province",
+   "th"
+  ],
+  [
+   "th-92",
+   "Trang Province",
+   "th"
+  ],
+  [
+   "my-09",
+   "Perlis",
+   "my"
+  ]
+ ],
+ "sample": {
+  "name": "Satun",
+  "at": [
+   100.06806,
+   6.61472
+  ]
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "code": "th-70",
+ "name": "Ratchaburi Province",
+ "wikidata": "Q335492",
+ "capital": [
+  "Ratchaburi"
+ ],
+ "area_km2": 5289.6,
+ "population": 853217,
+ "population_year": "2014",
+ "density_km2": 161.3,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ban Kha",
+    "Ban Pong",
+    "Bang Phae",
+    "Chom Bueng",
+    "Damnoen Saduak",
+    "Mueang Ratchaburi",
+    "Pak Tho",
+    "Photharam",
+    "Suan Phueng",
+    "Wat Phleng"
+   ]
+  ]
+ ],
+ "mean_m": 189.8,
+ "high": {
+  "m": 1200.0,
+  "at": [
+   99.50772,
+   13.1807
+  ]
+ },
+ "low": {
+  "m": -9.5
+ },
+ "km": {
+  "roads": 8898.0,
+  "trails": 103.8,
+  "tracks": 1950.8,
+  "streams": 1099.1,
+  "rail": 158.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": null,
+   "m": 1200.0,
+   "at": [
+    99.50772,
+    13.1807
+   ]
+  },
+  {
+   "name": null,
+   "m": 1163.0,
+   "at": [
+    99.19101,
+    13.50023
+   ]
+  },
+  {
+   "name": null,
+   "m": 1162.5,
+   "at": [
+    99.17676,
+    13.60269
+   ]
+  },
+  {
+   "name": null,
+   "m": 1139.0,
+   "at": [
+    99.1929,
+    13.54145
+   ]
+  },
+  {
+   "name": null,
+   "m": 1130.5,
+   "at": [
+    99.20749,
+    13.53861
+   ]
+  },
+  {
+   "name": "Min ma baw Taung",
+   "m": 1111.0,
+   "at": [
+    99.20526,
+    13.48237
+   ]
+  },
+  {
+   "name": null,
+   "m": 1104.0,
+   "at": [
+    99.19204,
+    13.51675
+   ]
+  },
+  {
+   "name": null,
+   "m": 1087.5,
+   "at": [
+    99.27529,
+    13.15045
+   ]
+  },
+  {
+   "name": null,
+   "m": 1080.5,
+   "at": [
+    99.5151,
+    13.19407
+   ]
+  },
+  {
+   "name": null,
+   "m": 1071.5,
+   "at": [
+    99.23066,
+    13.20092
+   ]
+  }
+ ],
+ "extent_km": [
+  89.3,
+  99.0
+ ],
+ "bounds": [
+  99.1636,
+  13.1417,
+  100.0783,
+  13.9444
+ ],
+ "neighbors": [
+  [
+   "th-71",
+   "Kanchanaburi Province",
+   "th"
+  ],
+  [
+   "th-73",
+   "Nakhon Pathom Province",
+   "th"
+  ],
+  [
+   "th-76",
+   "Phetchaburi Province",
+   "th"
+  ],
+  [
+   "th-74",
+   "Samut Sakhon Province",
+   "th"
+  ],
+  [
+   "th-75",
+   "Samut Songkhram Province",
+   "th"
+  ],
+  [
+   "mm-05",
+   "Tanitharyi",
+   "mm"
+  ]
+ ],
+ "sample": {
+  "name": "Ratchaburi",
+  "at": [
+   99.81694,
+   13.53667
+  ]
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "code": "th-85",
+ "name": "Ranong Province",
+ "wikidata": "Q236802",
+ "capital": [
+  "Ranong"
+ ],
+ "area_km2": 3378.2,
+ "population": 194372,
+ "population_year": "2020",
+ "density_km2": 57.54,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Kapoe",
+    "Kra Buri",
+    "La-Un",
+    "Mueang Ranong",
+    "Suk Samran"
+   ]
+  ]
+ ],
+ "mean_m": 186.1,
+ "high": {
+  "m": 1385.5,
+  "at": [
+   98.61577,
+   9.34296
+  ],
+  "name": "Khao Langkha Tuek"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 1789.8,
+  "trails": 53.5,
+  "tracks": 633.1,
+  "streams": 648.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 19,
+ "summits": [
+  {
+   "name": "Khao Langkha Tuek",
+   "m": 1385.5,
+   "at": [
+    98.61577,
+    9.34296
+   ]
+  },
+  {
+   "name": null,
+   "m": 1339.5,
+   "at": [
+    98.6386,
+    9.35566
+   ]
+  },
+  {
+   "name": null,
+   "m": 1328.5,
+   "at": [
+    98.50556,
+    9.30891
+   ]
+  },
+  {
+   "name": null,
+   "m": 1325.5,
+   "at": [
+    98.65954,
+    9.3477
+   ]
+  },
+  {
+   "name": null,
+   "m": 1320.5,
+   "at": [
+    98.62864,
+    9.35414
+   ]
+  },
+  {
+   "name": null,
+   "m": 1260.0,
+   "at": [
+    98.66572,
+    9.45931
+   ]
+  },
+  {
+   "name": null,
+   "m": 1161.5,
+   "at": [
+    98.56582,
+    9.35871
+   ]
+  },
+  {
+   "name": null,
+   "m": 1153.0,
+   "at": [
+    98.51501,
+    9.32873
+   ]
+  },
+  {
+   "name": null,
+   "m": 1104.0,
+   "at": [
+    98.64959,
+    9.45219
+   ]
+  },
+  {
+   "name": "Khao Nom Sao",
+   "m": 1087.5,
+   "at": [
+    98.78915,
+    9.9456
+   ]
+  }
+ ],
+ "extent_km": [
+  164.8,
+  65.7
+ ],
+ "bounds": [
+  98.3791,
+  9.3061,
+  98.9783,
+  10.7886
+ ],
+ "neighbors": [
+  [
+   "th-86",
+   "Chumphon Province",
+   "th"
+  ],
+  [
+   "th-82",
+   "Phangnga Province",
+   "th"
+  ],
+  [
+   "th-84",
+   "Surat Thani Province",
+   "th"
+  ],
+  [
+   "mm-05",
+   "Tanitharyi",
+   "mm"
+  ]
+ ],
+ "sample": {
+  "name": "Khao Langkha Tuek",
+  "at": [
+   98.61577,
+   9.34296
+  ]
+ }
+}

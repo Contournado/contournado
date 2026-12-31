@@ -1,0 +1,161 @@
+{
+ "code": "th-39",
+ "name": "Nong Bua Lam Phu Province",
+ "wikidata": "Q261241",
+ "capital": [
+  "Nong Bua Lam Phu"
+ ],
+ "area_km2": 4317.1,
+ "population": 509470,
+ "population_year": "2020",
+ "density_km2": 118.01,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Mueang Nong Bua Lam Phu",
+    "Na Klang",
+    "Na Wang",
+    "Non Sang",
+    "Si Bun Rueang",
+    "Suwannakhuha"
+   ]
+  ]
+ ],
+ "mean_m": 248.7,
+ "high": {
+  "m": 691.0,
+  "at": [
+   102.03269,
+   16.95098
+  ]
+ },
+ "low": {
+  "m": 176.5
+ },
+ "km": {
+  "roads": 4351.2,
+  "trails": 6.5,
+  "tracks": 1787.7,
+  "streams": 274.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 22,
+ "summits": [
+  {
+   "name": null,
+   "m": 691.0,
+   "at": [
+    102.03269,
+    16.95098
+   ]
+  },
+  {
+   "name": "Phu Wiang",
+   "m": 677.0,
+   "at": [
+    102.07664,
+    17.44065
+   ]
+  },
+  {
+   "name": null,
+   "m": 653.5,
+   "at": [
+    102.01707,
+    17.37497
+   ]
+  },
+  {
+   "name": null,
+   "m": 618.5,
+   "at": [
+    101.9999,
+    17.39315
+   ]
+  },
+  {
+   "name": null,
+   "m": 615.5,
+   "at": [
+    102.67642,
+    16.98218
+   ]
+  },
+  {
+   "name": "Phu Dok Khu",
+   "m": 602.5,
+   "at": [
+    102.04505,
+    16.94967
+   ]
+  },
+  {
+   "name": null,
+   "m": 601.0,
+   "at": [
+    102.67024,
+    16.99203
+   ]
+  },
+  {
+   "name": "Phu Sam Yot",
+   "m": 598.5,
+   "at": [
+    102.04436,
+    17.16646
+   ]
+  },
+  {
+   "name": null,
+   "m": 595.0,
+   "at": [
+    102.45772,
+    17.28221
+   ]
+  },
+  {
+   "name": "Phu Plaek",
+   "m": 591.5,
+   "at": [
+    102.15011,
+    17.41887
+   ]
+  }
+ ],
+ "extent_km": [
+  102.4,
+  79.0
+ ],
+ "bounds": [
+  101.945,
+  16.7597,
+  102.6884,
+  17.6809
+ ],
+ "neighbors": [
+  [
+   "th-40",
+   "Khon Kaen Province",
+   "th"
+  ],
+  [
+   "th-42",
+   "Loei Province",
+   "th"
+  ],
+  [
+   "th-41",
+   "Udon Thani Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Nong Bua Lam Phu",
+  "at": [
+   102.44444,
+   17.20417
+  ]
+ }
+}

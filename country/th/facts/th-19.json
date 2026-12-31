@@ -1,0 +1,179 @@
+{
+ "code": "th-19",
+ "name": "Saraburi Province",
+ "wikidata": "Q337627",
+ "capital": [
+  "Saraburi"
+ ],
+ "area_km2": 3485.6,
+ "population": 633460,
+ "population_year": "2014",
+ "density_km2": 181.74,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ban Mo",
+    "Chaloem Phra Kiat",
+    "Don Phut",
+    "Kaeng Khoi",
+    "Muak Lek",
+    "Mueang Saraburi",
+    "Nong Don",
+    "Nong Khae",
+    "Nong Saeng",
+    "Phra Phutthabat",
+    "Sao Hai",
+    "Wang Muang",
+    "Wihan Daeng"
+   ]
+  ]
+ ],
+ "mean_m": 126.6,
+ "high": {
+  "m": 1029.0,
+  "at": [
+   101.22725,
+   14.47366
+  ],
+  "name": "Khao Inthani"
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 6490.5,
+  "trails": 113.3,
+  "tracks": 1441.1,
+  "streams": 779.6,
+  "rail": 277.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": "Khao Inthani",
+   "m": 1029.0,
+   "at": [
+    101.22725,
+    14.47366
+   ]
+  },
+  {
+   "name": null,
+   "m": 1022.5,
+   "at": [
+    101.22914,
+    14.46302
+   ]
+  },
+  {
+   "name": "Khao Kaeo",
+   "m": 1017.0,
+   "at": [
+    101.2106,
+    14.41597
+   ]
+  },
+  {
+   "name": null,
+   "m": 985.5,
+   "at": [
+    101.22949,
+    14.43393
+   ]
+  },
+  {
+   "name": null,
+   "m": 888.0,
+   "at": [
+    101.20408,
+    14.39153
+   ]
+  },
+  {
+   "name": null,
+   "m": 862.0,
+   "at": [
+    101.20305,
+    14.48296
+   ]
+  },
+  {
+   "name": null,
+   "m": 769.5,
+   "at": [
+    101.20425,
+    14.51321
+   ]
+  },
+  {
+   "name": null,
+   "m": 753.0,
+   "at": [
+    101.20597,
+    14.37158
+   ]
+  },
+  {
+   "name": null,
+   "m": 747.5,
+   "at": [
+    101.20992,
+    14.50291
+   ]
+  },
+  {
+   "name": null,
+   "m": 710.5,
+   "at": [
+    101.17902,
+    14.51986
+   ]
+  }
+ ],
+ "extent_km": [
+  84.1,
+  95.2
+ ],
+ "bounds": [
+  100.5711,
+  14.2434,
+  101.4553,
+  15.0
+ ],
+ "neighbors": [
+  [
+   "th-16",
+   "Lopburi Province",
+   "th"
+  ],
+  [
+   "th-26",
+   "Nakhon Nayok Province",
+   "th"
+  ],
+  [
+   "th-30",
+   "Nakhon Ratchasima Province",
+   "th"
+  ],
+  [
+   "th-13",
+   "Pathum Thani Province",
+   "th"
+  ],
+  [
+   "th-14",
+   "Phra Nakhon Si Ayutthaya Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Saraburi",
+  "at": [
+   100.91139,
+   14.52861
+  ]
+ }
+}

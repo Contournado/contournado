@@ -1,0 +1,168 @@
+{
+ "code": "th-82",
+ "name": "Phangnga Province",
+ "wikidata": "Q273306",
+ "capital": [
+  "Phang Nga"
+ ],
+ "area_km2": 4053.4,
+ "population": 268229,
+ "population_year": "2020",
+ "density_km2": 66.17,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Kapong",
+    "Khura Buri",
+    "Ko Yao",
+    "Mueang Phangnga",
+    "Takua Pa",
+    "Takua Thung",
+    "Thai Mueang",
+    "Thap Put"
+   ]
+  ]
+ ],
+ "mean_m": 134.7,
+ "high": {
+  "m": 1318.5,
+  "at": [
+   98.49921,
+   9.3062
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2738.1,
+  "trails": 128.5,
+  "tracks": 1286.8,
+  "streams": 1273.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 1318.5,
+   "at": [
+    98.49921,
+    9.3062
+   ]
+  },
+  {
+   "name": null,
+   "m": 1111.5,
+   "at": [
+    98.43329,
+    9.27994
+   ]
+  },
+  {
+   "name": null,
+   "m": 1100.0,
+   "at": [
+    98.43947,
+    9.30264
+   ]
+  },
+  {
+   "name": null,
+   "m": 1098.0,
+   "at": [
+    98.51895,
+    9.29908
+   ]
+  },
+  {
+   "name": null,
+   "m": 1089.0,
+   "at": [
+    98.51415,
+    8.58671
+   ]
+  },
+  {
+   "name": null,
+   "m": 1063.5,
+   "at": [
+    98.5078,
+    8.6069
+   ]
+  },
+  {
+   "name": null,
+   "m": 1061.5,
+   "at": [
+    98.52771,
+    8.60045
+   ]
+  },
+  {
+   "name": null,
+   "m": 1044.5,
+   "at": [
+    98.4769,
+    8.60045
+   ]
+  },
+  {
+   "name": null,
+   "m": 996.0,
+   "at": [
+    98.50917,
+    9.273
+   ]
+  },
+  {
+   "name": null,
+   "m": 991.0,
+   "at": [
+    98.49252,
+    9.27283
+   ]
+  }
+ ],
+ "extent_km": [
+  175.3,
+  118.4
+ ],
+ "bounds": [
+  97.6374,
+  7.8876,
+  98.7133,
+  9.4636
+ ],
+ "neighbors": [
+  [
+   "th-81",
+   "Krabi Province",
+   "th"
+  ],
+  [
+   "th-83",
+   "Phuket Province",
+   "th"
+  ],
+  [
+   "th-85",
+   "Ranong Province",
+   "th"
+  ],
+  [
+   "th-84",
+   "Surat Thani Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   98.51415,
+   8.58671
+  ]
+ }
+}

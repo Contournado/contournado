@@ -1,0 +1,186 @@
+{
+ "code": "th-72",
+ "name": "Suphan Buri Province",
+ "wikidata": "Q272247",
+ "capital": [
+  "Suphan Buri"
+ ],
+ "area_km2": 5387.1,
+ "population": 849053,
+ "population_year": "2014",
+ "density_km2": 157.61,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Bang Pla Ma",
+    "Dan Chang",
+    "Doem Bang Nang Buat",
+    "Don Chedi",
+    "Mueang Suphan Buri",
+    "Nong Ya Sai",
+    "Sam Chuk",
+    "Si Prachan",
+    "Song Phi Nong",
+    "U Thong"
+   ]
+  ]
+ ],
+ "mean_m": 73.8,
+ "high": {
+  "m": 1123.5,
+  "at": [
+   99.3031,
+   15.00058
+  ],
+  "name": "Thewada"
+ },
+ "low": {
+  "m": -5.0
+ },
+ "km": {
+  "roads": 10639.2,
+  "trails": 21.5,
+  "tracks": 3796.5,
+  "streams": 1780.9,
+  "rail": 41.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": "Thewada",
+   "m": 1123.5,
+   "at": [
+    99.3031,
+    15.00058
+   ]
+  },
+  {
+   "name": null,
+   "m": 966.5,
+   "at": [
+    99.33108,
+    14.92015
+   ]
+  },
+  {
+   "name": null,
+   "m": 951.5,
+   "at": [
+    99.29126,
+    14.84151
+   ]
+  },
+  {
+   "name": null,
+   "m": 929.0,
+   "at": [
+    99.31769,
+    14.89593
+   ]
+  },
+  {
+   "name": null,
+   "m": 923.5,
+   "at": [
+    99.33349,
+    14.89527
+   ]
+  },
+  {
+   "name": null,
+   "m": 922.0,
+   "at": [
+    99.30104,
+    14.9835
+   ]
+  },
+  {
+   "name": null,
+   "m": 922.0,
+   "at": [
+    99.31151,
+    14.96825
+   ]
+  },
+  {
+   "name": null,
+   "m": 905.5,
+   "at": [
+    99.31941,
+    14.94537
+   ]
+  },
+  {
+   "name": null,
+   "m": 891.5,
+   "at": [
+    99.28903,
+    14.86358
+   ]
+  },
+  {
+   "name": null,
+   "m": 861.5,
+   "at": [
+    99.31735,
+    14.9311
+   ]
+  }
+ ],
+ "extent_km": [
+  112.9,
+  109.0
+ ],
+ "bounds": [
+  99.2726,
+  14.0603,
+  100.2841,
+  15.0758
+ ],
+ "neighbors": [
+  [
+   "th-15",
+   "Ang Thong Province",
+   "th"
+  ],
+  [
+   "th-18",
+   "Chai Nat Province",
+   "th"
+  ],
+  [
+   "th-71",
+   "Kanchanaburi Province",
+   "th"
+  ],
+  [
+   "th-73",
+   "Nakhon Pathom Province",
+   "th"
+  ],
+  [
+   "th-14",
+   "Phra Nakhon Si Ayutthaya Province",
+   "th"
+  ],
+  [
+   "th-17",
+   "Sing Buri Province",
+   "th"
+  ],
+  [
+   "th-61",
+   "Uthai Thani Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Suphan Buri",
+  "at": [
+   100.11694,
+   14.4675
+  ]
+ }
+}

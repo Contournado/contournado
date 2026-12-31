@@ -1,0 +1,185 @@
+{
+ "code": "th-65",
+ "name": "Phitsanulok Province",
+ "wikidata": "Q275781",
+ "capital": [
+  "Phitsanulok"
+ ],
+ "area_km2": 10669.6,
+ "population": 858988,
+ "population_year": "2014",
+ "density_km2": 80.51,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Bang Krathum",
+    "Bang Rakam",
+    "Chat Trakan",
+    "Mueang Phitsanulok",
+    "Nakhon Thai",
+    "Noen Maprang",
+    "Phrom Phiram",
+    "Wachirabarami",
+    "Wang Thong",
+    "Wat Bot"
+   ]
+  ]
+ ],
+ "mean_m": 293.8,
+ "high": {
+  "m": 2104.5,
+  "at": [
+   101.00633,
+   17.728
+  ]
+ },
+ "low": {
+  "m": 32.5
+ },
+ "km": {
+  "roads": 11271.0,
+  "trails": 69.1,
+  "tracks": 3523.7,
+  "streams": 2227.8,
+  "rail": 78.5
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 2104.5,
+   "at": [
+    101.00633,
+    17.728
+   ]
+  },
+  {
+   "name": null,
+   "m": 1839.0,
+   "at": [
+    100.99946,
+    17.69922
+   ]
+  },
+  {
+   "name": "Khao Tua Khong",
+   "m": 1759.5,
+   "at": [
+    101.06744,
+    16.90286
+   ]
+  },
+  {
+   "name": null,
+   "m": 1690.5,
+   "at": [
+    101.03499,
+    16.93062
+   ]
+  },
+  {
+   "name": null,
+   "m": 1686.0,
+   "at": [
+    101.04083,
+    16.91699
+   ]
+  },
+  {
+   "name": "Khao Ko Po",
+   "m": 1677.0,
+   "at": [
+    101.05388,
+    16.91929
+   ]
+  },
+  {
+   "name": null,
+   "m": 1666.0,
+   "at": [
+    100.7466,
+    17.55836
+   ]
+  },
+  {
+   "name": null,
+   "m": 1660.5,
+   "at": [
+    101.02813,
+    16.94491
+   ]
+  },
+  {
+   "name": null,
+   "m": 1645.0,
+   "at": [
+    100.98744,
+    17.74582
+   ]
+  },
+  {
+   "name": null,
+   "m": 1627.0,
+   "at": [
+    101.05044,
+    16.95903
+   ]
+  }
+ ],
+ "extent_km": [
+  155.8,
+  128.8
+ ],
+ "bounds": [
+  99.8853,
+  16.3471,
+  101.0953,
+  17.7481
+ ],
+ "neighbors": [
+  [
+   "th-62",
+   "Kamphaeng Phet Province",
+   "th"
+  ],
+  [
+   "th-42",
+   "Loei Province",
+   "th"
+  ],
+  [
+   "th-67",
+   "Phetchabun Province",
+   "th"
+  ],
+  [
+   "th-66",
+   "Phichit Province",
+   "th"
+  ],
+  [
+   "th-64",
+   "Sukhothai Province",
+   "th"
+  ],
+  [
+   "th-53",
+   "Uttaradit Province",
+   "th"
+  ],
+  [
+   "la-xa",
+   "Xaignabouli",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": "Phitsanulok",
+  "at": [
+   100.26361,
+   16.81583
+  ]
+ }
+}

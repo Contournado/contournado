@@ -1,0 +1,187 @@
+{
+ "code": "th-84",
+ "name": "Surat Thani Province",
+ "wikidata": "Q240463",
+ "capital": [
+  "Surat Thani"
+ ],
+ "area_km2": 13438.0,
+ "population": 1067726,
+ "population_year": "2020",
+ "density_km2": 79.46,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ban Na Doem",
+    "Ban Na San",
+    "Ban Ta Khun",
+    "Chai Buri",
+    "Chaiya",
+    "Don Sak",
+    "Kanchanadit",
+    "Khian Sa",
+    "Khiri Rat Nikhom",
+    "Ko Pha-Ngan",
+    "Ko Samui",
+    "Mueang Surat Thani",
+    "Phanom",
+    "Phrasaeng",
+    "Phunphin",
+    "Tha Chana",
+    "Tha Chang",
+    "Vibhavadi",
+    "Wiang Sa"
+   ]
+  ]
+ ],
+ "mean_m": 145.1,
+ "high": {
+  "m": 1538.0,
+  "at": [
+   99.49433,
+   8.83325
+  ],
+  "name": "Khao Nong"
+ },
+ "low": {
+  "m": 0,
+  "name": "Gulf of Thailand",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 13082.5,
+  "trails": 260.3,
+  "tracks": 2883.0,
+  "streams": 2587.2,
+  "rail": 181.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 36,
+ "summits": [
+  {
+   "name": "Khao Nong",
+   "m": 1538.0,
+   "at": [
+    99.49433,
+    8.83325
+   ]
+  },
+  {
+   "name": null,
+   "m": 1392.0,
+   "at": [
+    99.51201,
+    8.83342
+   ]
+  },
+  {
+   "name": null,
+   "m": 1373.5,
+   "at": [
+    98.61611,
+    9.34194
+   ]
+  },
+  {
+   "name": null,
+   "m": 1325.5,
+   "at": [
+    98.65954,
+    9.34753
+   ]
+  },
+  {
+   "name": null,
+   "m": 1313.5,
+   "at": [
+    99.51974,
+    8.72213
+   ]
+  },
+  {
+   "name": null,
+   "m": 1290.0,
+   "at": [
+    98.65577,
+    9.31687
+   ]
+  },
+  {
+   "name": null,
+   "m": 1276.5,
+   "at": [
+    99.52695,
+    8.75471
+   ]
+  },
+  {
+   "name": null,
+   "m": 1273.0,
+   "at": [
+    99.69363,
+    8.97334
+   ]
+  },
+  {
+   "name": null,
+   "m": 1257.0,
+   "at": [
+    98.64924,
+    9.29925
+   ]
+  },
+  {
+   "name": null,
+   "m": 1247.5,
+   "at": [
+    99.4921,
+    8.68005
+   ]
+  }
+ ],
+ "extent_km": [
+  202.2,
+  179.9
+ ],
+ "bounds": [
+  98.4533,
+  8.3089,
+  100.0904,
+  10.1269
+ ],
+ "neighbors": [
+  [
+   "th-86",
+   "Chumphon Province",
+   "th"
+  ],
+  [
+   "th-81",
+   "Krabi Province",
+   "th"
+  ],
+  [
+   "th-80",
+   "Nakhon Si Thammarat Province",
+   "th"
+  ],
+  [
+   "th-82",
+   "Phangnga Province",
+   "th"
+  ],
+  [
+   "th-85",
+   "Ranong Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Surat Thani",
+  "at": [
+   99.33056,
+   9.13972
+  ]
+ }
+}

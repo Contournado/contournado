@@ -1,0 +1,156 @@
+{
+ "code": "th-11",
+ "name": "Samut Prakan Province",
+ "wikidata": "Q271529",
+ "capital": [
+  "Samut Prakan"
+ ],
+ "area_km2": 952.9,
+ "population": 1351479,
+ "population_year": "2020",
+ "density_km2": 1418.27,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Bang Bo",
+    "Bang Phli",
+    "Bang Sao Thong",
+    "Mueang Samut Prakan",
+    "Phra Pradaeng",
+    "Phra Samut Chedi"
+   ]
+  ]
+ ],
+ "mean_m": 2.4,
+ "high": {
+  "m": 22.5,
+  "at": [
+   100.74935,
+   13.70628
+  ]
+ },
+ "low": {
+  "m": -14.5
+ },
+ "km": {
+  "roads": 6378.6,
+  "trails": 515.1,
+  "tracks": 465.5,
+  "streams": 1479.2,
+  "rail": 32.5
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 22.5,
+   "at": [
+    100.74935,
+    13.70628
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.5,
+   "at": [
+    100.75175,
+    13.69627
+   ]
+  },
+  {
+   "name": null,
+   "m": 20.5,
+   "at": [
+    100.53254,
+    13.63572
+   ]
+  },
+  {
+   "name": null,
+   "m": 20.5,
+   "at": [
+    100.56396,
+    13.60152
+   ]
+  },
+  {
+   "name": null,
+   "m": 20.5,
+   "at": [
+    100.6812,
+    13.64774
+   ]
+  },
+  {
+   "name": null,
+   "m": 20.5,
+   "at": [
+    100.80102,
+    13.6152
+   ]
+  },
+  {
+   "name": null,
+   "m": 20.5,
+   "at": [
+    100.81407,
+    13.58451
+   ]
+  },
+  {
+   "name": null,
+   "m": 20.0,
+   "at": [
+    100.76137,
+    13.71412
+   ]
+  },
+  {
+   "name": null,
+   "m": 19.5,
+   "at": [
+    100.5746,
+    13.6067
+   ]
+  },
+  {
+   "name": null,
+   "m": 19.5,
+   "at": [
+    100.6479,
+    13.65007
+   ]
+  }
+ ],
+ "extent_km": [
+  26.6,
+  56.2
+ ],
+ "bounds": [
+  100.4448,
+  13.4791,
+  100.9639,
+  13.7185
+ ],
+ "neighbors": [
+  [
+   "th-10",
+   "Bangkok",
+   "th"
+  ],
+  [
+   "th-24",
+   "Chachoengsao Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   100.80102,
+   13.6152
+  ]
+ }
+}

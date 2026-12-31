@@ -1,0 +1,171 @@
+{
+ "code": "th-66",
+ "name": "Phichit Province",
+ "wikidata": "Q237874",
+ "capital": [
+  "Phichit"
+ ],
+ "area_km2": 4249.1,
+ "population": 547543,
+ "population_year": "2014",
+ "density_km2": 128.86,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Bang Mun Nak",
+    "Bueng Na Rang",
+    "Dong Charoen",
+    "Mueang Phichit",
+    "Pho Prathap Chang",
+    "Pho Thale",
+    "Sak Lek",
+    "Sam Ngam",
+    "Tap Khlo",
+    "Taphan Hin",
+    "Wang Sai Phun"
+   ]
+  ]
+ ],
+ "mean_m": 39.0,
+ "high": {
+  "m": 223.0,
+  "at": [
+   100.61597,
+   16.12655
+  ]
+ },
+ "low": {
+  "m": 23.5
+ },
+ "km": {
+  "roads": 6746.5,
+  "trails": 31.0,
+  "tracks": 2223.5,
+  "streams": 1148.5,
+  "rail": 72.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": null,
+   "m": 223.0,
+   "at": [
+    100.61597,
+    16.12655
+   ]
+  },
+  {
+   "name": null,
+   "m": 203.0,
+   "at": [
+    100.53855,
+    16.22778
+   ]
+  },
+  {
+   "name": null,
+   "m": 182.5,
+   "at": [
+    100.6606,
+    16.03633
+   ]
+  },
+  {
+   "name": "Khao Chet Luk",
+   "m": 181.0,
+   "at": [
+    100.55966,
+    16.28496
+   ]
+  },
+  {
+   "name": "Khao Taphan Nak",
+   "m": 178.5,
+   "at": [
+    100.56739,
+    16.27507
+   ]
+  },
+  {
+   "name": null,
+   "m": 167.0,
+   "at": [
+    100.64944,
+    16.30819
+   ]
+  },
+  {
+   "name": null,
+   "m": 165.0,
+   "at": [
+    100.48087,
+    16.29567
+   ]
+  },
+  {
+   "name": "Khao Phanom Pha",
+   "m": 158.0,
+   "at": [
+    100.55125,
+    16.30177
+   ]
+  },
+  {
+   "name": null,
+   "m": 147.5,
+   "at": [
+    100.75673,
+    15.935
+   ]
+  },
+  {
+   "name": null,
+   "m": 144.0,
+   "at": [
+    100.64343,
+    16.28908
+   ]
+  }
+ ],
+ "extent_km": [
+  76.7,
+  85.2
+ ],
+ "bounds": [
+  99.9761,
+  15.9089,
+  100.773,
+  16.5987
+ ],
+ "neighbors": [
+  [
+   "th-62",
+   "Kamphaeng Phet Province",
+   "th"
+  ],
+  [
+   "th-60",
+   "Nakhon Sawan Province",
+   "th"
+  ],
+  [
+   "th-67",
+   "Phetchabun Province",
+   "th"
+  ],
+  [
+   "th-65",
+   "Phitsanulok Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   100.53855,
+   16.22778
+  ]
+ }
+}

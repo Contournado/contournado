@@ -1,0 +1,184 @@
+{
+ "code": "th-27",
+ "name": "Sa Kaeo Province",
+ "wikidata": "Q381889",
+ "capital": [
+  "Sa Kaeo"
+ ],
+ "area_km2": 6327.0,
+ "population": 560925,
+ "population_year": "2020",
+ "density_km2": 88.66,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Aranyaprathet",
+    "Khao Chakan",
+    "Khlong Hat",
+    "Khok Sung",
+    "Mueang Sa Kaeo",
+    "Ta Phraya",
+    "Wang Nam Yen",
+    "Wang Sombun",
+    "Watthana Nakhon"
+   ]
+  ]
+ ],
+ "mean_m": 135.4,
+ "high": {
+  "m": 844.5,
+  "at": [
+   102.20023,
+   14.18077
+  ]
+ },
+ "low": {
+  "m": 25.5
+ },
+ "km": {
+  "roads": 5786.8,
+  "trails": 11.3,
+  "tracks": 3242.9,
+  "streams": 592.0,
+  "rail": 59.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 844.5,
+   "at": [
+    102.20023,
+    14.18077
+   ]
+  },
+  {
+   "name": null,
+   "m": 835.5,
+   "at": [
+    102.21053,
+    14.1553
+   ]
+  },
+  {
+   "name": null,
+   "m": 825.5,
+   "at": [
+    102.27937,
+    14.13149
+   ]
+  },
+  {
+   "name": null,
+   "m": 820.5,
+   "at": [
+    102.17105,
+    14.15763
+   ]
+  },
+  {
+   "name": null,
+   "m": 814.5,
+   "at": [
+    102.25499,
+    14.11318
+   ]
+  },
+  {
+   "name": null,
+   "m": 813.5,
+   "at": [
+    102.17431,
+    14.17577
+   ]
+  },
+  {
+   "name": null,
+   "m": 813.5,
+   "at": [
+    102.27988,
+    14.11951
+   ]
+  },
+  {
+   "name": null,
+   "m": 808.5,
+   "at": [
+    102.30048,
+    14.1275
+   ]
+  },
+  {
+   "name": null,
+   "m": 805.0,
+   "at": [
+    102.2222,
+    14.14614
+   ]
+  },
+  {
+   "name": null,
+   "m": 799.0,
+   "at": [
+    102.29138,
+    14.10053
+   ]
+  }
+ ],
+ "extent_km": [
+  114.6,
+  107.9
+ ],
+ "bounds": [
+  101.9439,
+  13.1578,
+  102.941,
+  14.1881
+ ],
+ "neighbors": [
+  [
+   "th-31",
+   "Buri Ram Province",
+   "th"
+  ],
+  [
+   "th-24",
+   "Chachoengsao Province",
+   "th"
+  ],
+  [
+   "th-22",
+   "Chanthaburi Province",
+   "th"
+  ],
+  [
+   "th-30",
+   "Nakhon Ratchasima Province",
+   "th"
+  ],
+  [
+   "th-25",
+   "Prachin Buri Province",
+   "th"
+  ],
+  [
+   "kh-1",
+   "Bantey Meanchey",
+   "kh"
+  ],
+  [
+   "kh-2",
+   "Battambang",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   102.20023,
+   14.18077
+  ]
+ }
+}

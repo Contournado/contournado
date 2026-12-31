@@ -1,0 +1,174 @@
+{
+ "code": "th-54",
+ "name": "Phrae Province",
+ "wikidata": "Q244652",
+ "capital": [
+  "Phrae",
+  "Mueang Phrae"
+ ],
+ "area_km2": 6595.6,
+ "population": 437350,
+ "population_year": "2020",
+ "density_km2": 66.31,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Den Chai",
+    "Long",
+    "Mueang Phrae",
+    "Nong Muang Khai",
+    "Rong Kwang",
+    "Song",
+    "Sung Men",
+    "Wang Chin"
+   ]
+  ]
+ ],
+ "mean_m": 370.0,
+ "high": {
+  "m": 1689.0,
+  "at": [
+   100.50216,
+   18.27035
+  ]
+ },
+ "low": {
+  "m": 87.5
+ },
+ "km": {
+  "roads": 5084.3,
+  "trails": 41.1,
+  "tracks": 4125.1,
+  "streams": 813.9,
+  "rail": 201.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 1689.0,
+   "at": [
+    100.50216,
+    18.27035
+   ]
+  },
+  {
+   "name": "Doi Ku Sathan",
+   "m": 1631.5,
+   "at": [
+    100.47555,
+    18.26383
+   ]
+  },
+  {
+   "name": null,
+   "m": 1533.0,
+   "at": [
+    100.48551,
+    18.27149
+   ]
+  },
+  {
+   "name": null,
+   "m": 1420.0,
+   "at": [
+    100.46165,
+    18.30099
+   ]
+  },
+  {
+   "name": null,
+   "m": 1394.5,
+   "at": [
+    100.468,
+    18.24133
+   ]
+  },
+  {
+   "name": null,
+   "m": 1386.0,
+   "at": [
+    100.35779,
+    18.7512
+   ]
+  },
+  {
+   "name": null,
+   "m": 1370.5,
+   "at": [
+    100.2675,
+    17.95922
+   ]
+  },
+  {
+   "name": null,
+   "m": 1345.5,
+   "at": [
+    100.2826,
+    17.96297
+   ]
+  },
+  {
+   "name": null,
+   "m": 1322.5,
+   "at": [
+    100.32414,
+    17.99204
+   ]
+  },
+  {
+   "name": null,
+   "m": 1308.0,
+   "at": [
+    100.51726,
+    18.39224
+   ]
+  }
+ ],
+ "extent_km": [
+  128.8,
+  130.2
+ ],
+ "bounds": [
+  99.3103,
+  17.6764,
+  100.5422,
+  18.8346
+ ],
+ "neighbors": [
+  [
+   "th-52",
+   "Lampang Province",
+   "th"
+  ],
+  [
+   "th-55",
+   "Nan Province",
+   "th"
+  ],
+  [
+   "th-56",
+   "Phayao Province",
+   "th"
+  ],
+  [
+   "th-64",
+   "Sukhothai Province",
+   "th"
+  ],
+  [
+   "th-53",
+   "Uttaradit Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Phrae",
+  "at": [
+   100.14167,
+   18.14361
+  ]
+ }
+}

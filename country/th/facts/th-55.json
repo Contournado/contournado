@@ -1,0 +1,175 @@
+{
+ "code": "th-55",
+ "name": "Nan Province",
+ "wikidata": "Q244698",
+ "capital": [
+  "Nan"
+ ],
+ "area_km2": 12246.6,
+ "population": 478264,
+ "population_year": "2014",
+ "density_km2": 39.05,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ban Luang",
+    "Bo Kluea",
+    "Chaloem Phra Kiat",
+    "Chiang Klang",
+    "Mae Charim",
+    "Mueang Nan",
+    "Na Muen",
+    "Na Noi",
+    "Phu Phiang",
+    "Pua",
+    "Santi Suk",
+    "Song Khwae",
+    "Tha Wang Pha",
+    "Thung Chang",
+    "Wiang Sa"
+   ]
+  ]
+ ],
+ "mean_m": 592.5,
+ "high": {
+  "m": 2072.0,
+  "at": [
+   101.24133,
+   19.32451
+  ]
+ },
+ "low": {
+  "m": 144.0
+ },
+ "km": {
+  "roads": 5854.4,
+  "trails": 290.9,
+  "tracks": 4788.7,
+  "streams": 1168.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": null,
+   "m": 2072.0,
+   "at": [
+    101.24133,
+    19.32451
+   ]
+  },
+  {
+   "name": null,
+   "m": 2063.0,
+   "at": [
+    101.25884,
+    19.2281
+   ]
+  },
+  {
+   "name": null,
+   "m": 2028.5,
+   "at": [
+    101.25215,
+    19.19227
+   ]
+  },
+  {
+   "name": null,
+   "m": 1999.5,
+   "at": [
+    101.23292,
+    19.33471
+   ]
+  },
+  {
+   "name": null,
+   "m": 1959.5,
+   "at": [
+    101.24717,
+    19.25613
+   ]
+  },
+  {
+   "name": null,
+   "m": 1949.5,
+   "at": [
+    101.24579,
+    19.17865
+   ]
+  },
+  {
+   "name": "Doi Phu Kha",
+   "m": 1942.5,
+   "at": [
+    101.10606,
+    19.19356
+   ]
+  },
+  {
+   "name": null,
+   "m": 1920.5,
+   "at": [
+    101.00856,
+    19.07372
+   ]
+  },
+  {
+   "name": null,
+   "m": 1918.5,
+   "at": [
+    101.11259,
+    19.34475
+   ]
+  },
+  {
+   "name": null,
+   "m": 1861.0,
+   "at": [
+    101.05989,
+    19.12838
+   ]
+  }
+ ],
+ "extent_km": [
+  180.3,
+  107.6
+ ],
+ "bounds": [
+  100.3359,
+  18.0125,
+  101.3572,
+  19.6341
+ ],
+ "neighbors": [
+  [
+   "th-56",
+   "Phayao Province",
+   "th"
+  ],
+  [
+   "th-54",
+   "Phrae Province",
+   "th"
+  ],
+  [
+   "th-53",
+   "Uttaradit Province",
+   "th"
+  ],
+  [
+   "la-xa",
+   "Xaignabouli",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": "Doi Phu Kha",
+  "at": [
+   101.10606,
+   19.19356
+  ]
+ }
+}

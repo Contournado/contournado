@@ -1,0 +1,168 @@
+{
+ "code": "th-76",
+ "name": "Phetchaburi Province",
+ "wikidata": "Q244699",
+ "capital": [
+  "Phetchaburi"
+ ],
+ "area_km2": 6229.1,
+ "population": 482875,
+ "population_year": "2021",
+ "density_km2": 77.52,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ban Laem",
+    "Ban Lat",
+    "Cha-Am",
+    "Kaeng Krachan",
+    "Khao Yoi",
+    "Mueang Phetchaburi",
+    "Nong Ya Plong",
+    "Tha Yang"
+   ]
+  ]
+ ],
+ "mean_m": 283.2,
+ "high": {
+  "m": 1509.5,
+  "at": [
+   99.18895,
+   12.8805
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 7464.7,
+  "trails": 224.1,
+  "tracks": 2094.0,
+  "streams": 955.0,
+  "rail": 157.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 24,
+ "summits": [
+  {
+   "name": null,
+   "m": 1509.5,
+   "at": [
+    99.18895,
+    12.8805
+   ]
+  },
+  {
+   "name": null,
+   "m": 1455.0,
+   "at": [
+    99.1874,
+    12.86895
+   ]
+  },
+  {
+   "name": null,
+   "m": 1422.0,
+   "at": [
+    99.20989,
+    12.82829
+   ]
+  },
+  {
+   "name": "Ye gyo Taung",
+   "m": 1325.0,
+   "at": [
+    99.25487,
+    12.72449
+   ]
+  },
+  {
+   "name": null,
+   "m": 1313.5,
+   "at": [
+    99.37898,
+    12.61613
+   ]
+  },
+  {
+   "name": null,
+   "m": 1298.0,
+   "at": [
+    99.23066,
+    12.79514
+   ]
+  },
+  {
+   "name": null,
+   "m": 1246.5,
+   "at": [
+    99.10483,
+    13.08458
+   ]
+  },
+  {
+   "name": "Khao Phanoen Thung",
+   "m": 1230.0,
+   "at": [
+    99.37194,
+    12.86745
+   ]
+  },
+  {
+   "name": null,
+   "m": 1222.0,
+   "at": [
+    99.1105,
+    13.06317
+   ]
+  },
+  {
+   "name": null,
+   "m": 1197.0,
+   "at": [
+    99.50789,
+    13.18036
+   ]
+  }
+ ],
+ "extent_km": [
+  87.9,
+  109.2
+ ],
+ "bounds": [
+  99.0994,
+  12.5425,
+  100.1061,
+  13.3333
+ ],
+ "neighbors": [
+  [
+   "th-77",
+   "Prachuap Khiri Khan Province",
+   "th"
+  ],
+  [
+   "th-70",
+   "Ratchaburi Province",
+   "th"
+  ],
+  [
+   "th-75",
+   "Samut Songkhram Province",
+   "th"
+  ],
+  [
+   "mm-05",
+   "Tanitharyi",
+   "mm"
+  ]
+ ],
+ "sample": {
+  "name": "Khao Phanoen Thung",
+  "at": [
+   99.37194,
+   12.86745
+  ]
+ }
+}
