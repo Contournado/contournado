@@ -1,0 +1,71 @@
+{
+ "code": "dz-11-2",
+ "name": "Tamanrasset, part 2",
+ "bounds": [
+  1.41672,
+  18.96815,
+  10.27055,
+  23.88584
+ ],
+ "made": "2026-12-31",
+ "files": [
+  {
+   "name": "dz-11-2-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 150871141,
+   "sha256": "00a19242d87da96806125aa5bb25b938a5c80753d1e37fe0f3678294c3adb767"
+  },
+  {
+   "name": "dz-11-2-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 283004361,
+   "sha256": "a212ccceeed0d122e0a6dd4efd4dd5c914359e2ce98776e2ff4d34cc8febe5df"
+  },
+  {
+   "name": "dz-11-2-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 445571350,
+   "sha256": "f19875a984e3402fd9ad08bffc019e0fbd887b94b9d0342a04a219834e2d51a8"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/DZA/ADM1/geoBoundaries-DZA-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources.",
+ "part_of": {
+  "code": "dz-11",
+  "name": "Tamanrasset"
+ }
+}
