@@ -1,0 +1,182 @@
+{
+ "code": "et-am",
+ "name": "Amhara",
+ "wikidata": "Q203009",
+ "capital": [
+  "Bahir Dar"
+ ],
+ "area_km2": 152251.2,
+ "population": 19120005,
+ "population_year": "2005",
+ "density_km2": 125.58,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Awi/Agew",
+    "East Gojam",
+    "North Gonder",
+    "North Shewa(R3)",
+    "North Wollo",
+    "Oromia",
+    "South Gonder",
+    "South Wollo",
+    "Special Woreda",
+    "Wag Himra",
+    "West Gojam"
+   ]
+  ]
+ ],
+ "mean_m": 1897.8,
+ "high": {
+  "m": 4521.0,
+  "at": [
+   38.36812,
+   13.23602
+  ],
+  "name": "Ras Dashen"
+ },
+ "low": {
+  "m": 512.0
+ },
+ "km": {
+  "roads": 38758.9,
+  "trails": 3987.0,
+  "tracks": 7875.3,
+  "streams": 27138.2,
+  "rail": 187.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 91,
+ "summits": [
+  {
+   "name": "Ras Dashen",
+   "m": 4521.0,
+   "at": [
+    38.36812,
+    13.23602
+   ]
+  },
+  {
+   "name": null,
+   "m": 4493.0,
+   "at": [
+    38.37327,
+    13.24788
+   ]
+  },
+  {
+   "name": "Ancua",
+   "m": 4449.0,
+   "at": [
+    38.41207,
+    13.26943
+   ]
+  },
+  {
+   "name": null,
+   "m": 4449.0,
+   "at": [
+    38.34992,
+    13.22749
+   ]
+  },
+  {
+   "name": "Lagada",
+   "m": 4446.0,
+   "at": [
+    38.32761,
+    13.30051
+   ]
+  },
+  {
+   "name": null,
+   "m": 4443.0,
+   "at": [
+    38.37876,
+    13.25573
+   ]
+  },
+  {
+   "name": null,
+   "m": 4438.5,
+   "at": [
+    38.34718,
+    13.20644
+   ]
+  },
+  {
+   "name": "Ras Bwahit",
+   "m": 4412.5,
+   "at": [
+    38.21757,
+    13.24354
+   ]
+  },
+  {
+   "name": null,
+   "m": 4412.0,
+   "at": [
+    38.26564,
+    13.3406
+   ]
+  },
+  {
+   "name": null,
+   "m": 4379.5,
+   "at": [
+    38.28057,
+    13.33743
+   ]
+  }
+ ],
+ "extent_km": [
+  561.9,
+  541.1
+ ],
+ "bounds": [
+  35.2579,
+  8.7159,
+  40.2133,
+  13.7693
+ ],
+ "neighbors": [
+  [
+   "et-be",
+   "Beneshangul Gumu",
+   "et"
+  ],
+  [
+   "et-or",
+   "Oromia",
+   "et"
+  ],
+  [
+   "et-so",
+   "Somali",
+   "et"
+  ],
+  [
+   "et-ti",
+   "Tigray",
+   "et"
+  ],
+  [
+   "sd-gedaref",
+   "Gedaref",
+   "sd"
+  ],
+  [
+   "sd-sennar",
+   "Sennar",
+   "sd"
+  ]
+ ],
+ "sample": {
+  "name": "Ras Dashen",
+  "at": [
+   38.36812,
+   13.23602
+  ]
+ }
+}

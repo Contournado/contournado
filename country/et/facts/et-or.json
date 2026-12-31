@@ -1,0 +1,311 @@
+{
+ "code": "et-or",
+ "name": "Oromia",
+ "wikidata": "Q202107",
+ "capital": [
+  "Adama",
+  "Addis Ababa"
+ ],
+ "capital_outside": true,
+ "area_km2": 775887.9,
+ "population": 35467001,
+ "population_year": "2017",
+ "density_km2": 45.71,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Afder",
+    "Agnuak",
+    "Alaba",
+    "Arsi",
+    "Bale",
+    "Basketo",
+    "Bench Maji",
+    "Borena",
+    "Dawro",
+    "Dire Dawa",
+    "Doolo",
+    "East Harerge",
+    "East Shewa",
+    "East Wellega",
+    "Fafan",
+    "Gamo Gofa",
+    "Gedio",
+    "Guji",
+    "Gurage",
+    "Hadiya",
+    "Horo Guduru",
+    "Ilubabor",
+    "Jarar",
+    "Jimma",
+    "Keffa",
+    "Kelem Wellega",
+    "Konta",
+    "Korahe",
+    "KT",
+    "Liben",
+    "Majang",
+    "Nogob",
+    "North Shewa(R4)",
+    "Nuer",
+    "Segen Peoples'",
+    "Selti",
+    "Shabelle",
+    "Sheka",
+    "Sidama",
+    "Siti",
+    "South Omo",
+    "South West Shewa",
+    "West Arsi",
+    "West Harerge",
+    "West Shewa",
+    "West Wellega",
+    "Wolayita",
+    "Yem"
+   ]
+  ]
+ ],
+ "mean_m": 1204.2,
+ "high": {
+  "m": 4386.0,
+  "at": [
+   39.819,
+   6.82681
+  ],
+  "name": "Tullu Dimtu"
+ },
+ "low": {
+  "m": 166.0
+ },
+ "km": {
+  "roads": 206523.3,
+  "trails": 20017.8,
+  "tracks": 42909.1,
+  "streams": 53924.0,
+  "rail": 737.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 120,
+ "summits": [
+  {
+   "name": "Tullu Dimtu",
+   "m": 4386.0,
+   "at": [
+    39.819,
+    6.82681
+   ]
+  },
+  {
+   "name": null,
+   "m": 4353.0,
+   "at": [
+    39.83462,
+    6.87777
+   ]
+  },
+  {
+   "name": null,
+   "m": 4340.5,
+   "at": [
+    39.83102,
+    6.82937
+   ]
+  },
+  {
+   "name": null,
+   "m": 4265.0,
+   "at": [
+    39.76613,
+    6.93231
+   ]
+  },
+  {
+   "name": null,
+   "m": 4261.0,
+   "at": [
+    39.77506,
+    6.89567
+   ]
+  },
+  {
+   "name": null,
+   "m": 4260.0,
+   "at": [
+    39.72939,
+    6.83636
+   ]
+  },
+  {
+   "name": null,
+   "m": 4227.0,
+   "at": [
+    39.77849,
+    6.9473
+   ]
+  },
+  {
+   "name": null,
+   "m": 4220.0,
+   "at": [
+    39.796,
+    6.88357
+   ]
+  },
+  {
+   "name": null,
+   "m": 4219.5,
+   "at": [
+    39.77677,
+    6.91612
+   ]
+  },
+  {
+   "name": null,
+   "m": 4210.5,
+   "at": [
+    39.78707,
+    6.94117
+   ]
+  }
+ ],
+ "extent_km": [
+  854.2,
+  1651.7
+ ],
+ "bounds": [
+  33.0022,
+  3.4004,
+  47.9593,
+  11.0821
+ ],
+ "neighbors": [
+  [
+   "et-aa",
+   "Addis Ababa",
+   "et"
+  ],
+  [
+   "et-am",
+   "Amhara",
+   "et"
+  ],
+  [
+   "et-be",
+   "Beneshangul Gumu",
+   "et"
+  ],
+  [
+   "et-so",
+   "Somali",
+   "et"
+  ],
+  [
+   "dj-as",
+   "Ali Sabieh",
+   "dj"
+  ],
+  [
+   "so-aw",
+   "Awdal",
+   "so"
+  ],
+  [
+   "so-bk",
+   "Bakool",
+   "so"
+  ],
+  [
+   "dj-di",
+   "Dikhil",
+   "dj"
+  ],
+  [
+   "ss-ee",
+   "Eastern Equatoria",
+   "ss"
+  ],
+  [
+   "so-ga",
+   "Galgaduud",
+   "so"
+  ],
+  [
+   "so-ge",
+   "Gedo",
+   "so"
+  ],
+  [
+   "so-hi",
+   "Hiiraan",
+   "so"
+  ],
+  [
+   "ss-jg",
+   "Jonglei",
+   "ss"
+  ],
+  [
+   "ke-24",
+   "Mandera",
+   "ke"
+  ],
+  [
+   "ke-25",
+   "Marsabit",
+   "ke"
+  ],
+  [
+   "so-mu",
+   "Mudug",
+   "so"
+  ],
+  [
+   "so-nu",
+   "Nugaal",
+   "so"
+  ],
+  [
+   "xs-all",
+   "Somaliland",
+   "xs"
+  ],
+  [
+   "so-so",
+   "Sool",
+   "so"
+  ],
+  [
+   "so-to",
+   "Togdheer",
+   "so"
+  ],
+  [
+   "ke-43",
+   "Turkana",
+   "ke"
+  ],
+  [
+   "ss-nu",
+   "Upper Nile",
+   "ss"
+  ],
+  [
+   "ke-46",
+   "Wajir",
+   "ke"
+  ],
+  [
+   "so-wo",
+   "Woqooyi Galbeed",
+   "so"
+  ]
+ ],
+ "sample": {
+  "name": "Tullu Dimtu",
+  "at": [
+   39.819,
+   6.82681
+  ]
+ }
+}

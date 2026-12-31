@@ -1,0 +1,181 @@
+{
+ "code": "et-ti",
+ "name": "Tigray",
+ "wikidata": "Q200127",
+ "capital": [
+  "Mekele"
+ ],
+ "area_km2": 52549.0,
+ "population": 4960003,
+ "population_year": "2014",
+ "density_km2": 94.39,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Central",
+    "Eastern\n",
+    "North Western",
+    "Southern",
+    "Western"
+   ]
+  ]
+ ],
+ "mean_m": 1570.6,
+ "high": {
+  "m": 3943.0,
+  "at": [
+   39.49782,
+   12.85875
+  ],
+  "name": "Tigray HP"
+ },
+ "low": {
+  "m": 160.5
+ },
+ "km": {
+  "roads": 15023.4,
+  "trails": 1288.5,
+  "tracks": 2507.2,
+  "streams": 15261.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 142,
+ "summits": [
+  {
+   "name": "Tigray HP",
+   "m": 3943.0,
+   "at": [
+    39.49782,
+    12.85875
+   ]
+  },
+  {
+   "name": null,
+   "m": 3909.5,
+   "at": [
+    39.47997,
+    12.86042
+   ]
+  },
+  {
+   "name": null,
+   "m": 3698.5,
+   "at": [
+    39.49611,
+    12.6704
+   ]
+  },
+  {
+   "name": null,
+   "m": 3687.5,
+   "at": [
+    39.48512,
+    12.67643
+   ]
+  },
+  {
+   "name": null,
+   "m": 3613.5,
+   "at": [
+    39.46727,
+    12.64645
+   ]
+  },
+  {
+   "name": null,
+   "m": 3596.5,
+   "at": [
+    39.4362,
+    12.7265
+   ]
+  },
+  {
+   "name": null,
+   "m": 3545.5,
+   "at": [
+    39.57026,
+    12.96249
+   ]
+  },
+  {
+   "name": null,
+   "m": 3529.0,
+   "at": [
+    39.5852,
+    12.97219
+   ]
+  },
+  {
+   "name": null,
+   "m": 3520.5,
+   "at": [
+    39.60237,
+    12.97135
+   ]
+  },
+  {
+   "name": null,
+   "m": 3501.0,
+   "at": [
+    39.44804,
+    12.6426
+   ]
+  }
+ ],
+ "extent_km": [
+  288.0,
+  383.1
+ ],
+ "bounds": [
+  36.452,
+  12.2563,
+  39.9917,
+  14.846
+ ],
+ "neighbors": [
+  [
+   "et-am",
+   "Amhara",
+   "et"
+  ],
+  [
+   "et-so",
+   "Somali",
+   "et"
+  ],
+  [
+   "er-du",
+   "Debub Region",
+   "er"
+  ],
+  [
+   "er-gb",
+   "Gash-Barka Region",
+   "er"
+  ],
+  [
+   "sd-gedaref",
+   "Gedaref",
+   "sd"
+  ],
+  [
+   "sd-kassala",
+   "Kassala",
+   "sd"
+  ],
+  [
+   "er-sk",
+   "Northen Red Sea Region",
+   "er"
+  ]
+ ],
+ "sample": {
+  "name": "Tigray HP",
+  "at": [
+   39.49782,
+   12.85875
+  ]
+ }
+}

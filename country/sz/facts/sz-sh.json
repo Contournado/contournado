@@ -1,0 +1,174 @@
+{
+ "code": "sz-sh",
+ "name": "Shiselweni",
+ "wikidata": "Q845934",
+ "capital": [
+  "Nhlangano"
+ ],
+ "area_km2": 3778.2,
+ "population": 204111,
+ "population_year": "2017",
+ "density_km2": 54.02,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Inkhundla Gege",
+    "Inkhundla Hosea",
+    "Inkhundla Kubuta",
+    "Inkhundla Maseyisini",
+    "Inkhundla Matsanjeni",
+    "Inkhundla Mbangweni",
+    "Inkhundla Mtsambama",
+    "Inkhundla Ngudzeni",
+    "Inkhundla Nkwene",
+    "Inkhundla Sandleni",
+    "Inkhundla Shiselweni",
+    "Inkhundla Sigwe",
+    "Inkhundla Somntongo",
+    "Inkhundla Zombodze"
+   ]
+  ]
+ ],
+ "mean_m": 730.2,
+ "high": {
+  "m": 1428.0,
+  "at": [
+   31.10135,
+   -26.90118
+  ]
+ },
+ "low": {
+  "m": 132.0
+ },
+ "km": {
+  "roads": 4084.7,
+  "trails": 459.1,
+  "tracks": 1538.6,
+  "streams": 1376.7,
+  "rail": 19.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 1428.0,
+   "at": [
+    31.10135,
+    -26.90118
+   ]
+  },
+  {
+   "name": null,
+   "m": 1392.0,
+   "at": [
+    31.06101,
+    -26.95458
+   ]
+  },
+  {
+   "name": null,
+   "m": 1387.5,
+   "at": [
+    31.09912,
+    -26.87652
+   ]
+  },
+  {
+   "name": null,
+   "m": 1385.5,
+   "at": [
+    31.17036,
+    -26.8341
+   ]
+  },
+  {
+   "name": null,
+   "m": 1385.0,
+   "at": [
+    30.94205,
+    -26.86856
+   ]
+  },
+  {
+   "name": null,
+   "m": 1384.0,
+   "at": [
+    31.05037,
+    -27.03183
+   ]
+  },
+  {
+   "name": null,
+   "m": 1383.0,
+   "at": [
+    31.03269,
+    -26.91724
+   ]
+  },
+  {
+   "name": null,
+   "m": 1378.0,
+   "at": [
+    31.03715,
+    -26.822
+   ]
+  },
+  {
+   "name": null,
+   "m": 1375.5,
+   "at": [
+    31.01295,
+    -27.02953
+   ]
+  },
+  {
+   "name": null,
+   "m": 1375.0,
+   "at": [
+    31.13345,
+    -26.90684
+   ]
+  }
+ ],
+ "extent_km": [
+  62.6,
+  107.8
+ ],
+ "bounds": [
+  30.8904,
+  -27.3175,
+  31.9778,
+  -26.7541
+ ],
+ "neighbors": [
+  [
+   "sz-lu",
+   "Lubombo",
+   "sz"
+  ],
+  [
+   "sz-ma",
+   "Manzini",
+   "sz"
+  ],
+  [
+   "za-kwazulunatal",
+   "KwaZulu-Natal",
+   "za"
+  ],
+  [
+   "za-mpumalanga",
+   "Mpumalanga",
+   "za"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   31.06101,
+   -26.95458
+  ]
+ }
+}
