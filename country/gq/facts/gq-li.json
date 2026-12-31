@@ -1,0 +1,158 @@
+{
+ "code": "gq-li",
+ "name": "Litoral Province",
+ "wikidata": "Q203873",
+ "capital": [
+  "Bata"
+ ],
+ "area_km2": 7066.4,
+ "population": 400415,
+ "population_year": "2013",
+ "density_km2": 56.66,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "BATA",
+    "BITICA",
+    "COGO",
+    "CORISCO",
+    "Isla de Ebongo",
+    "Isla de Ngande",
+    "MACHINDA",
+    "MBINI"
+   ]
+  ]
+ ],
+ "mean_m": 156.8,
+ "high": {
+  "m": 1164.0,
+  "at": [
+   10.04846,
+   1.48548
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2137.1,
+  "trails": 34.9,
+  "tracks": 1028.7,
+  "streams": 917.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1164.0,
+   "at": [
+    10.04846,
+    1.48548
+   ]
+  },
+  {
+   "name": null,
+   "m": 1163.0,
+   "at": [
+    10.04863,
+    1.50538
+   ]
+  },
+  {
+   "name": null,
+   "m": 1144.5,
+   "at": [
+    10.03078,
+    1.45613
+   ]
+  },
+  {
+   "name": null,
+   "m": 1144.0,
+   "at": [
+    9.95833,
+    1.36398
+   ]
+  },
+  {
+   "name": null,
+   "m": 1129.5,
+   "at": [
+    10.05429,
+    1.45716
+   ]
+  },
+  {
+   "name": null,
+   "m": 1070.0,
+   "at": [
+    9.95799,
+    1.3741
+   ]
+  },
+  {
+   "name": null,
+   "m": 1063.5,
+   "at": [
+    10.07489,
+    1.45304
+   ]
+  },
+  {
+   "name": null,
+   "m": 1049.5,
+   "at": [
+    9.94975,
+    1.37942
+   ]
+  },
+  {
+   "name": null,
+   "m": 1031.0,
+   "at": [
+    10.08605,
+    1.47707
+   ]
+  },
+  {
+   "name": null,
+   "m": 1025.5,
+   "at": [
+    9.98031,
+    1.4086
+   ]
+  }
+ ],
+ "extent_km": [
+  162.3,
+  106.3
+ ],
+ "bounds": [
+  9.3024,
+  0.8889,
+  10.2575,
+  2.3489
+ ],
+ "neighbors": [
+  [
+   "gq-cs",
+   "Centro Sur Province",
+   "gq"
+  ],
+  [
+   "cm-su",
+   "South",
+   "cm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   9.95833,
+   1.36398
+  ]
+ }
+}

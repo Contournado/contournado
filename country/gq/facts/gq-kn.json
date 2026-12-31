@@ -1,0 +1,161 @@
+{
+ "code": "gq-kn",
+ "name": "Kié-Ntem Province",
+ "wikidata": "Q853393",
+ "capital": [
+  "Ebibeyin"
+ ],
+ "area_km2": 3564.3,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "EBEBIYIN",
+    "MICOMISENG",
+    "NKUE",
+    "NSOC NSOMO"
+   ]
+  ]
+ ],
+ "mean_m": 581.4,
+ "high": {
+  "m": 1064.0,
+  "at": [
+   11.0592,
+   1.82351
+  ]
+ },
+ "low": {
+  "m": 347.0
+ },
+ "km": {
+  "roads": 1120.1,
+  "trails": 1.2,
+  "tracks": 295.7,
+  "streams": 55.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1064.0,
+   "at": [
+    11.0592,
+    1.82351
+   ]
+  },
+  {
+   "name": null,
+   "m": 973.0,
+   "at": [
+    10.65202,
+    2.05357
+   ]
+  },
+  {
+   "name": null,
+   "m": 962.5,
+   "at": [
+    10.98624,
+    1.80995
+   ]
+  },
+  {
+   "name": null,
+   "m": 945.5,
+   "at": [
+    11.04495,
+    1.8501
+   ]
+  },
+  {
+   "name": null,
+   "m": 938.5,
+   "at": [
+    10.97491,
+    1.82557
+   ]
+  },
+  {
+   "name": null,
+   "m": 938.5,
+   "at": [
+    10.99551,
+    1.81459
+   ]
+  },
+  {
+   "name": null,
+   "m": 930.5,
+   "at": [
+    11.0168,
+    1.8779
+   ]
+  },
+  {
+   "name": null,
+   "m": 918.0,
+   "at": [
+    11.00513,
+    1.89402
+   ]
+  },
+  {
+   "name": null,
+   "m": 914.0,
+   "at": [
+    11.03379,
+    1.84324
+   ]
+  },
+  {
+   "name": null,
+   "m": 895.5,
+   "at": [
+    11.02006,
+    1.88819
+   ]
+  }
+ ],
+ "extent_km": [
+  49.6,
+  107.3
+ ],
+ "bounds": [
+  10.3958,
+  1.7276,
+  11.3599,
+  2.174
+ ],
+ "neighbors": [
+  [
+   "gq-cs",
+   "Centro Sur Province",
+   "gq"
+  ],
+  [
+   "gq-wn",
+   "Wele-Nzas Province",
+   "gq"
+  ],
+  [
+   "cm-su",
+   "South",
+   "cm"
+  ],
+  [
+   "ga-9",
+   "Woleu-Ntem",
+   "ga"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   11.0592,
+   1.82351
+  ]
+ }
+}

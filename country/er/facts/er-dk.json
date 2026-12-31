@@ -1,0 +1,161 @@
+{
+ "code": "er-dk",
+ "name": "Southern Red Sea Region",
+ "wikidata": "Q27928",
+ "capital": [
+  "Assab"
+ ],
+ "area_km2": 21503.6,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Araeta",
+    "Asseb",
+    "Debub Deb.Keih Bahri",
+    "Maekel Deb.Keih Bahri"
+   ]
+  ]
+ ],
+ "mean_m": 311.5,
+ "high": {
+  "m": 2180.0,
+  "at": [
+   41.72822,
+   13.39137
+  ]
+ },
+ "low": {
+  "m": -114.5
+ },
+ "km": {
+  "roads": 1148.5,
+  "trails": 23.2,
+  "tracks": 386.4,
+  "streams": 3332.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 2180.0,
+   "at": [
+    41.72822,
+    13.39137
+   ]
+  },
+  {
+   "name": null,
+   "m": 2026.5,
+   "at": [
+    41.73079,
+    13.36866
+   ]
+  },
+  {
+   "name": null,
+   "m": 2000.0,
+   "at": [
+    42.40422,
+    12.46884
+   ]
+  },
+  {
+   "name": null,
+   "m": 1891.5,
+   "at": [
+    41.70522,
+    13.39621
+   ]
+  },
+  {
+   "name": null,
+   "m": 1863.0,
+   "at": [
+    41.70848,
+    13.38402
+   ]
+  },
+  {
+   "name": null,
+   "m": 1859.5,
+   "at": [
+    41.67226,
+    13.39137
+   ]
+  },
+  {
+   "name": "Dubbi",
+   "m": 1638.0,
+   "at": [
+    41.8089,
+    13.57933
+   ]
+  },
+  {
+   "name": null,
+   "m": 1614.0,
+   "at": [
+    41.66831,
+    13.32423
+   ]
+  },
+  {
+   "name": null,
+   "m": 1606.0,
+   "at": [
+    41.69148,
+    13.36031
+   ]
+  },
+  {
+   "name": null,
+   "m": 1569.5,
+   "at": [
+    42.39306,
+    12.49164
+   ]
+  }
+ ],
+ "extent_km": [
+  296.3,
+  299.8
+ ],
+ "bounds": [
+  40.365,
+  12.3548,
+  43.1371,
+  15.0192
+ ],
+ "neighbors": [
+  [
+   "er-sk",
+   "Northen Red Sea Region",
+   "er"
+  ],
+  [
+   "dj-ob",
+   "Obock",
+   "dj"
+  ],
+  [
+   "et-so",
+   "Somali",
+   "et"
+  ],
+  [
+   "dj-ta",
+   "Tadjourah",
+   "dj"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   41.72822,
+   13.39137
+  ]
+ }
+}

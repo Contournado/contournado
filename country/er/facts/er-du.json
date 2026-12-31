@@ -1,0 +1,169 @@
+{
+ "code": "er-du",
+ "name": "Debub Region",
+ "wikidata": "Q27728",
+ "capital": [
+  "Mendefera"
+ ],
+ "area_km2": 9568.0,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Adi Keyh",
+    "Adi Quala",
+    "Areza",
+    "Dbarwa",
+    "Dekemhare",
+    "Emni Haili",
+    "Maimine",
+    "May Aini",
+    "Mendefera",
+    "Segeneity",
+    "Senafe",
+    "Tsorona"
+   ]
+  ]
+ ],
+ "mean_m": 1783.4,
+ "high": {
+  "m": 3003.0,
+  "at": [
+   39.51636,
+   14.73761
+  ]
+ },
+ "low": {
+  "m": 958.5
+ },
+ "km": {
+  "roads": 3399.8,
+  "trails": 1087.9,
+  "tracks": 2077.0,
+  "streams": 3523.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 25,
+ "summits": [
+  {
+   "name": null,
+   "m": 3003.0,
+   "at": [
+    39.51636,
+    14.73761
+   ]
+  },
+  {
+   "name": null,
+   "m": 2994.5,
+   "at": [
+    39.53336,
+    14.75836
+   ]
+  },
+  {
+   "name": null,
+   "m": 2915.0,
+   "at": [
+    39.53198,
+    14.74425
+   ]
+  },
+  {
+   "name": null,
+   "m": 2910.5,
+   "at": [
+    39.54314,
+    14.74741
+   ]
+  },
+  {
+   "name": null,
+   "m": 2881.0,
+   "at": [
+    39.50332,
+    14.73479
+   ]
+  },
+  {
+   "name": null,
+   "m": 2862.5,
+   "at": [
+    39.32771,
+    15.09408
+   ]
+  },
+  {
+   "name": null,
+   "m": 2856.0,
+   "at": [
+    39.48821,
+    14.72748
+   ]
+  },
+  {
+   "name": null,
+   "m": 2854.5,
+   "at": [
+    39.31174,
+    15.1153
+   ]
+  },
+  {
+   "name": "Mont Socarā",
+   "m": 2832.0,
+   "at": [
+    39.54366,
+    14.70823
+   ]
+  },
+  {
+   "name": null,
+   "m": 2791.0,
+   "at": [
+    39.42521,
+    14.94155
+   ]
+  }
+ ],
+ "extent_km": [
+  97.7,
+  150.8
+ ],
+ "bounds": [
+  38.2615,
+  14.4073,
+  39.6628,
+  15.2863
+ ],
+ "neighbors": [
+  [
+   "er-gb",
+   "Gash-Barka Region",
+   "er"
+  ],
+  [
+   "er-ma",
+   "Maekel Region",
+   "er"
+  ],
+  [
+   "er-sk",
+   "Northen Red Sea Region",
+   "er"
+  ],
+  [
+   "et-ti",
+   "Tigray",
+   "et"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   39.51636,
+   14.73761
+  ]
+ }
+}

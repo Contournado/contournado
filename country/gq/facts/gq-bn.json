@@ -1,0 +1,148 @@
+{
+ "code": "gq-bn",
+ "name": "Bioko Norte",
+ "wikidata": "Q845834",
+ "capital": [
+  "Malabo"
+ ],
+ "area_km2": 613.8,
+ "population": 410541,
+ "population_year": "2013",
+ "density_km2": 668.86,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "BANEY",
+    "MALABO"
+   ]
+  ]
+ ],
+ "mean_m": 586.8,
+ "high": {
+  "m": 3003.5,
+  "at": [
+   8.76185,
+   3.58786
+  ],
+  "name": "Pico Basilé"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 772.2,
+  "trails": 37.2,
+  "tracks": 116.0,
+  "streams": 92.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": "Pico Basilé",
+   "m": 3003.5,
+   "at": [
+    8.76185,
+    3.58786
+   ]
+  },
+  {
+   "name": null,
+   "m": 1543.5,
+   "at": [
+    8.8355,
+    3.63515
+   ]
+  },
+  {
+   "name": null,
+   "m": 783.0,
+   "at": [
+    8.88906,
+    3.67404
+   ]
+  },
+  {
+   "name": null,
+   "m": 192.5,
+   "at": [
+    8.89575,
+    3.74718
+   ]
+  },
+  {
+   "name": null,
+   "m": 113.0,
+   "at": [
+    8.64959,
+    3.69425
+   ]
+  },
+  {
+   "name": null,
+   "m": 101.5,
+   "at": [
+    8.75499,
+    3.74067
+   ]
+  },
+  {
+   "name": null,
+   "m": 77.0,
+   "at": [
+    8.7004,
+    3.77904
+   ]
+  },
+  {
+   "name": null,
+   "m": 72.5,
+   "at": [
+    8.69765,
+    3.76277
+   ]
+  },
+  {
+   "name": null,
+   "m": 70.0,
+   "at": [
+    8.71156,
+    3.77425
+   ]
+  },
+  {
+   "name": null,
+   "m": 64.5,
+   "at": [
+    8.66727,
+    3.72063
+   ]
+  }
+ ],
+ "extent_km": [
+  31.5,
+  36.3
+ ],
+ "bounds": [
+  8.6111,
+  3.5052,
+  8.9381,
+  3.7882
+ ],
+ "neighbors": [
+  [
+   "gq-bs",
+   "Bioko Sur",
+   "gq"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   8.8355,
+   3.63515
+  ]
+ }
+}

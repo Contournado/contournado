@@ -1,0 +1,176 @@
+{
+ "code": "er-gb",
+ "name": "Gash-Barka Region",
+ "wikidata": "Q873012",
+ "capital": [
+  "Barentu"
+ ],
+ "area_km2": 33439.5,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Akurdet",
+    "Barentu",
+    "Dige",
+    "Forto",
+    "Gogne",
+    "Haykota",
+    "Lalay Gash",
+    "Logo Anseba",
+    "Mensura",
+    "Mogolo",
+    "Molqi",
+    "Omhajer",
+    "Shambuko",
+    "Tesseney"
+   ]
+  ]
+ ],
+ "mean_m": 829.2,
+ "high": {
+  "m": 2384.0,
+  "at": [
+   38.69256,
+   15.221
+  ]
+ },
+ "low": {
+  "m": 414.0
+ },
+ "km": {
+  "roads": 3533.5,
+  "trails": 275.4,
+  "tracks": 1269.9,
+  "streams": 10400.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": null,
+   "m": 2384.0,
+   "at": [
+    38.69256,
+    15.221
+   ]
+  },
+  {
+   "name": null,
+   "m": 2322.0,
+   "at": [
+    38.72294,
+    15.43291
+   ]
+  },
+  {
+   "name": null,
+   "m": 2303.5,
+   "at": [
+    38.67848,
+    15.23822
+   ]
+  },
+  {
+   "name": null,
+   "m": 2289.0,
+   "at": [
+    38.73582,
+    15.31672
+   ]
+  },
+  {
+   "name": null,
+   "m": 2283.0,
+   "at": [
+    38.63952,
+    15.49198
+   ]
+  },
+  {
+   "name": null,
+   "m": 2283.0,
+   "at": [
+    38.72363,
+    15.31705
+   ]
+  },
+  {
+   "name": null,
+   "m": 2275.0,
+   "at": [
+    38.73479,
+    15.34221
+   ]
+  },
+  {
+   "name": null,
+   "m": 2272.5,
+   "at": [
+    38.74217,
+    15.42629
+   ]
+  },
+  {
+   "name": null,
+   "m": 2261.0,
+   "at": [
+    38.71488,
+    15.40676
+   ]
+  },
+  {
+   "name": null,
+   "m": 2252.0,
+   "at": [
+    38.74148,
+    15.45012
+   ]
+  }
+ ],
+ "extent_km": [
+  235.5,
+  250.1
+ ],
+ "bounds": [
+  36.4334,
+  14.181,
+  38.7623,
+  16.2986
+ ],
+ "neighbors": [
+  [
+   "er-an",
+   "Anseba Region",
+   "er"
+  ],
+  [
+   "er-du",
+   "Debub Region",
+   "er"
+  ],
+  [
+   "er-ma",
+   "Maekel Region",
+   "er"
+  ],
+  [
+   "sd-kassala",
+   "Kassala",
+   "sd"
+  ],
+  [
+   "et-ti",
+   "Tigray",
+   "et"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   38.63952,
+   15.49198
+  ]
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "code": "gq-wn",
+ "name": "Wele-Nzas Province",
+ "wikidata": "Q853400",
+ "capital": [
+  "Mongomo"
+ ],
+ "area_km2": 6021.1,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "ACONIBE",
+    "AYENE",
+    "AÑISOC",
+    "MONGOMO",
+    "MONGOMOYEN",
+    "NSORK"
+   ]
+  ]
+ ],
+ "mean_m": 631.8,
+ "high": {
+  "m": 1044.0,
+  "at": [
+   10.83432,
+   1.78525
+  ]
+ },
+ "low": {
+  "m": 408.5
+ },
+ "km": {
+  "roads": 1251.8,
+  "trails": 6.3,
+  "tracks": 1218.7,
+  "streams": 334.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1044.0,
+   "at": [
+    10.83432,
+    1.78525
+   ]
+  },
+  {
+   "name": null,
+   "m": 1040.0,
+   "at": [
+    10.83587,
+    1.80395
+   ]
+  },
+  {
+   "name": null,
+   "m": 1030.0,
+   "at": [
+    10.67279,
+    1.95664
+   ]
+  },
+  {
+   "name": null,
+   "m": 1028.0,
+   "at": [
+    10.93904,
+    1.82677
+   ]
+  },
+  {
+   "name": null,
+   "m": 995.5,
+   "at": [
+    10.6848,
+    1.96797
+   ]
+  },
+  {
+   "name": null,
+   "m": 985.0,
+   "at": [
+    10.65511,
+    1.94395
+   ]
+  },
+  {
+   "name": null,
+   "m": 970.0,
+   "at": [
+    10.69425,
+    1.94069
+   ]
+  },
+  {
+   "name": null,
+   "m": 939.0,
+   "at": [
+    10.72291,
+    1.61726
+   ]
+  },
+  {
+   "name": null,
+   "m": 931.0,
+   "at": [
+    10.62249,
+    1.60508
+   ]
+  },
+  {
+   "name": null,
+   "m": 923.0,
+   "at": [
+    11.1531,
+    1.14654
+   ]
+  }
+ ],
+ "extent_km": [
+  109.7,
+  91.7
+ ],
+ "bounds": [
+  10.5291,
+  1.0022,
+  11.3533,
+  1.9884
+ ],
+ "neighbors": [
+  [
+   "gq-cs",
+   "Centro Sur Province",
+   "gq"
+  ],
+  [
+   "gq-kn",
+   "Kié-Ntem Province",
+   "gq"
+  ],
+  [
+   "ga-9",
+   "Woleu-Ntem",
+   "ga"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   10.83432,
+   1.78525
+  ]
+ }
+}

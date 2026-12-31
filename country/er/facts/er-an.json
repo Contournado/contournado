@@ -1,0 +1,173 @@
+{
+ "code": "er-an",
+ "name": "Anseba Region",
+ "wikidata": "Q569468",
+ "capital": [
+  "Keren"
+ ],
+ "area_km2": 21066.4,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Adi Tekeliezan",
+    "Asmat",
+    "Elabered",
+    "Gheleb",
+    "Habero",
+    "Hagaz",
+    "Halhal",
+    "Hamelmalo",
+    "Keren",
+    "Kerkebet",
+    "Sela"
+   ]
+  ]
+ ],
+ "mean_m": 867.4,
+ "high": {
+  "m": 2662.5,
+  "at": [
+   37.99802,
+   17.36874
+  ]
+ },
+ "low": {
+  "m": 170.0
+ },
+ "km": {
+  "roads": 1313.1,
+  "trails": 494.8,
+  "tracks": 863.3,
+  "streams": 10125.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 17,
+ "summits": [
+  {
+   "name": null,
+   "m": 2662.5,
+   "at": [
+    37.99802,
+    17.36874
+   ]
+  },
+  {
+   "name": null,
+   "m": 2661.0,
+   "at": [
+    38.01776,
+    17.33368
+   ]
+  },
+  {
+   "name": null,
+   "m": 2625.0,
+   "at": [
+    37.98635,
+    17.31713
+   ]
+  },
+  {
+   "name": null,
+   "m": 2612.0,
+   "at": [
+    38.74543,
+    15.68675
+   ]
+  },
+  {
+   "name": "Mont Saül",
+   "m": 2601.0,
+   "at": [
+    38.72363,
+    15.74244
+   ]
+  },
+  {
+   "name": null,
+   "m": 2596.5,
+   "at": [
+    37.98858,
+    17.35334
+   ]
+  },
+  {
+   "name": null,
+   "m": 2592.5,
+   "at": [
+    38.02789,
+    17.5343
+   ]
+  },
+  {
+   "name": null,
+   "m": 2589.5,
+   "at": [
+    38.80414,
+    15.80324
+   ]
+  },
+  {
+   "name": null,
+   "m": 2580.5,
+   "at": [
+    38.78457,
+    15.80968
+   ]
+  },
+  {
+   "name": null,
+   "m": 2577.5,
+   "at": [
+    37.9975,
+    17.30303
+   ]
+  }
+ ],
+ "extent_km": [
+  224.1,
+  211.0
+ ],
+ "bounds": [
+  36.8964,
+  15.5306,
+  38.8738,
+  17.5456
+ ],
+ "neighbors": [
+  [
+   "er-gb",
+   "Gash-Barka Region",
+   "er"
+  ],
+  [
+   "er-ma",
+   "Maekel Region",
+   "er"
+  ],
+  [
+   "er-sk",
+   "Northen Red Sea Region",
+   "er"
+  ],
+  [
+   "sd-kassala",
+   "Kassala",
+   "sd"
+  ],
+  [
+   "sd-redsea",
+   "Red Sea",
+   "sd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   38.74543,
+   15.68675
+  ]
+ }
+}

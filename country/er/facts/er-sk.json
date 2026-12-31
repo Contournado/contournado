@@ -1,0 +1,183 @@
+{
+ "code": "er-sk",
+ "name": "Northen Red Sea Region",
+ "wikidata": "Q27910",
+ "capital": [
+  "Massawa"
+ ],
+ "also": "Northern Red Sea Region",
+ "area_km2": 33577.7,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Adobha",
+    "Afabet",
+    "Dahlak",
+    "Foro",
+    "Ghelaelo",
+    "Ghinda",
+    "Karura",
+    "Massawa",
+    "Nakfa",
+    "Shieb"
+   ]
+  ]
+ ],
+ "mean_m": 574.5,
+ "high": {
+  "m": 2815.0,
+  "at": [
+   39.62502,
+   14.71055
+  ]
+ },
+ "low": {
+  "m": -124.0
+ },
+ "km": {
+  "roads": 2346.9,
+  "trails": 511.8,
+  "tracks": 1542.9,
+  "streams": 8472.8,
+  "rail": 74.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 2815.0,
+   "at": [
+    39.62502,
+    14.71055
+   ]
+  },
+  {
+   "name": null,
+   "m": 2789.0,
+   "at": [
+    39.65575,
+    14.66771
+   ]
+  },
+  {
+   "name": null,
+   "m": 2761.0,
+   "at": [
+    39.63,
+    14.69876
+   ]
+  },
+  {
+   "name": null,
+   "m": 2680.0,
+   "at": [
+    38.36194,
+    16.62739
+   ]
+  },
+  {
+   "name": null,
+   "m": 2671.5,
+   "at": [
+    38.39576,
+    16.79213
+   ]
+  },
+  {
+   "name": null,
+   "m": 2671.0,
+   "at": [
+    38.36864,
+    16.61884
+   ]
+  },
+  {
+   "name": null,
+   "m": 2667.5,
+   "at": [
+    38.0696,
+    17.48454
+   ]
+  },
+  {
+   "name": null,
+   "m": 2666.0,
+   "at": [
+    38.35799,
+    16.61505
+   ]
+  },
+  {
+   "name": null,
+   "m": 2659.0,
+   "at": [
+    38.36417,
+    16.59202
+   ]
+  },
+  {
+   "name": null,
+   "m": 2651.0,
+   "at": [
+    38.38941,
+    16.78145
+   ]
+  }
+ ],
+ "extent_km": [
+  406.3,
+  312.2
+ ],
+ "bounds": [
+  37.9577,
+  14.3663,
+  40.8779,
+  18.0196
+ ],
+ "neighbors": [
+  [
+   "er-an",
+   "Anseba Region",
+   "er"
+  ],
+  [
+   "er-du",
+   "Debub Region",
+   "er"
+  ],
+  [
+   "er-ma",
+   "Maekel Region",
+   "er"
+  ],
+  [
+   "er-dk",
+   "Southern Red Sea Region",
+   "er"
+  ],
+  [
+   "sd-redsea",
+   "Red Sea",
+   "sd"
+  ],
+  [
+   "et-so",
+   "Somali",
+   "et"
+  ],
+  [
+   "et-ti",
+   "Tigray",
+   "et"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   38.36194,
+   16.62739
+  ]
+ }
+}

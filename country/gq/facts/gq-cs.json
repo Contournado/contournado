@@ -1,0 +1,172 @@
+{
+ "code": "gq-cs",
+ "name": "Centro Sur Province",
+ "wikidata": "Q845823",
+ "capital": [
+  "Evinayong"
+ ],
+ "area_km2": 8415.9,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "ACURENAM",
+    "BICURGA",
+    "EVINAYONG",
+    "NIEFANG",
+    "NKIMI"
+   ]
+  ]
+ ],
+ "mean_m": 589.0,
+ "high": {
+  "m": 1219.5,
+  "at": [
+   10.28483,
+   1.62945
+  ]
+ },
+ "low": {
+  "m": 9.5
+ },
+ "km": {
+  "roads": 1449.0,
+  "trails": 46.7,
+  "tracks": 1164.6,
+  "streams": 492.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1219.5,
+   "at": [
+    10.28483,
+    1.62945
+   ]
+  },
+  {
+   "name": null,
+   "m": 1213.0,
+   "at": [
+    10.30097,
+    1.62928
+   ]
+  },
+  {
+   "name": null,
+   "m": 1209.0,
+   "at": [
+    10.27024,
+    1.62447
+   ]
+  },
+  {
+   "name": null,
+   "m": 1205.5,
+   "at": [
+    10.29462,
+    1.66085
+   ]
+  },
+  {
+   "name": null,
+   "m": 1186.5,
+   "at": [
+    10.28003,
+    1.67286
+   ]
+  },
+  {
+   "name": null,
+   "m": 1186.0,
+   "at": [
+    10.29651,
+    1.67166
+   ]
+  },
+  {
+   "name": null,
+   "m": 1179.0,
+   "at": [
+    10.26183,
+    1.61229
+   ]
+  },
+  {
+   "name": null,
+   "m": 1176.5,
+   "at": [
+    10.27522,
+    1.68607
+   ]
+  },
+  {
+   "name": null,
+   "m": 1176.5,
+   "at": [
+    10.36517,
+    1.65604
+   ]
+  },
+  {
+   "name": null,
+   "m": 1172.0,
+   "at": [
+    10.26681,
+    1.66274
+   ]
+  }
+ ],
+ "extent_km": [
+  130.3,
+  121.3
+ ],
+ "bounds": [
+  9.8984,
+  1.0022,
+  10.9888,
+  2.174
+ ],
+ "neighbors": [
+  [
+   "gq-kn",
+   "Kié-Ntem Province",
+   "gq"
+  ],
+  [
+   "gq-li",
+   "Litoral Province",
+   "gq"
+  ],
+  [
+   "gq-wn",
+   "Wele-Nzas Province",
+   "gq"
+  ],
+  [
+   "ga-1",
+   "Estuaire",
+   "ga"
+  ],
+  [
+   "cm-su",
+   "South",
+   "cm"
+  ],
+  [
+   "ga-9",
+   "Woleu-Ntem",
+   "ga"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   10.28483,
+   1.62945
+  ]
+ }
+}
