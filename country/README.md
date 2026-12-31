@@ -82,8 +82,10 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [pf](pf/) | French Polynesia | the whole country | 37 MB | [pf-v1](https://github.com/Contournado/contournado/releases/tag/pf-v1) | https://contournado.com/country/pf/ |
 | [tf](tf/) | French Southern and Antarctic Lands | the whole country | 72 MB | [tf-v1](https://github.com/Contournado/contournado/releases/tag/tf-v1) | https://contournado.com/country/tf/ |
 | [ga](ga/) | Gabon | 10 districts | 2.8 GB | [ga-v1](https://github.com/Contournado/contournado/releases/tag/ga-v1) | https://contournado.com/country/ga/ |
+| [gm](gm/) | Gambia | 8 districts | 108 MB | [gm-v1](https://github.com/Contournado/contournado/releases/tag/gm-v1) | https://contournado.com/country/gm/ |
 | [ge](ge/) | Georgia | 12 districts | 1.4 GB | [ge-v1](https://github.com/Contournado/contournado/releases/tag/ge-v1) | https://contournado.com/country/ge/ |
 | [de](de/) | Germany | 17 districts | 2.7 GB | [de-v1](https://github.com/Contournado/contournado/releases/tag/de-v1) | https://contournado.com/country/de/ |
+| [gh](gh/) | Ghana | 16 districts | 1.4 GB | [gh-v1](https://github.com/Contournado/contournado/releases/tag/gh-v1) | https://contournado.com/country/gh/ |
 | [gi](gi/) | Gibraltar | the whole country | 7 MB | [gi-v1](https://github.com/Contournado/contournado/releases/tag/gi-v1) | https://contournado.com/country/gi/ |
 | [gr](gr/) | Greece | 9 districts | 1.6 GB | [gr-v1](https://github.com/Contournado/contournado/releases/tag/gr-v1) | https://contournado.com/country/gr/ |
 | [gl](gl/) | Greenland | 7 districts | 33.2 GB | [gl-v1](https://github.com/Contournado/contournado/releases/tag/gl-v1) | https://contournado.com/country/gl/ |

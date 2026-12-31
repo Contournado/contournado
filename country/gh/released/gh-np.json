@@ -1,0 +1,67 @@
+{
+ "code": "gh-np",
+ "name": "Northern Region",
+ "bounds": [
+  -1.3678,
+  8.23156,
+  0.567,
+  10.32168
+ ],
+ "made": "2026-12-31",
+ "files": [
+  {
+   "name": "gh-np-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 5730058,
+   "sha256": "cae60ccdad936e586e717f9dfe7d9f8cd1618a9691bb107f368b49c2d3a42746"
+  },
+  {
+   "name": "gh-np-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 17201731,
+   "sha256": "c824e745d4b51baef94d984f91b1befa20a98752929ef88c424a5641e43cdb24"
+  },
+  {
+   "name": "gh-np-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 64150826,
+   "sha256": "32d14f0ec403fc89c3f76c39ff5e38caf7c7be97575ed0ba4181b53d1e071313"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Open Street Map, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution-ShareAlike 2.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GHA/ADM1/geoBoundaries-GHA-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
