@@ -1,0 +1,171 @@
+{
+ "code": "th-92",
+ "name": "Trang Province",
+ "wikidata": "Q243805",
+ "capital": [
+  "Trang"
+ ],
+ "area_km2": 4794.5,
+ "population": 638746,
+ "population_year": "2014",
+ "density_km2": 133.23,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Hat Samran",
+    "Huai Yot",
+    "Kantang",
+    "Mueang Trang",
+    "Na Yong",
+    "Palian",
+    "Ratsada",
+    "Sikao",
+    "Wang Wiset",
+    "Yan Ta Khao"
+   ]
+  ]
+ ],
+ "mean_m": 101.2,
+ "high": {
+  "m": 1336.0,
+  "at": [
+   99.83371,
+   7.50332
+  ],
+  "name": "Khao Lak"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 6587.3,
+  "trails": 32.9,
+  "tracks": 629.6,
+  "streams": 2316.7,
+  "rail": 71.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": "Khao Lak",
+   "m": 1336.0,
+   "at": [
+    99.83371,
+    7.50332
+   ]
+  },
+  {
+   "name": null,
+   "m": 1269.0,
+   "at": [
+    99.84864,
+    7.47558
+   ]
+  },
+  {
+   "name": null,
+   "m": 1250.0,
+   "at": [
+    99.86495,
+    7.43984
+   ]
+  },
+  {
+   "name": null,
+   "m": 1170.5,
+   "at": [
+    99.87405,
+    7.42435
+   ]
+  },
+  {
+   "name": null,
+   "m": 1170.5,
+   "at": [
+    99.9125,
+    7.32118
+   ]
+  },
+  {
+   "name": null,
+   "m": 1062.5,
+   "at": [
+    99.90066,
+    7.34433
+   ]
+  },
+  {
+   "name": null,
+   "m": 1048.5,
+   "at": [
+    99.94374,
+    7.29649
+   ]
+  },
+  {
+   "name": null,
+   "m": 1018.0,
+   "at": [
+    99.80401,
+    7.51898
+   ]
+  },
+  {
+   "name": null,
+   "m": 1016.0,
+   "at": [
+    99.8186,
+    7.52102
+   ]
+  },
+  {
+   "name": null,
+   "m": 993.0,
+   "at": [
+    99.89053,
+    7.36783
+   ]
+  }
+ ],
+ "extent_km": [
+  104.3,
+  89.8
+ ],
+ "bounds": [
+  99.2327,
+  7.0556,
+  100.0464,
+  7.9933
+ ],
+ "neighbors": [
+  [
+   "th-81",
+   "Krabi Province",
+   "th"
+  ],
+  [
+   "th-80",
+   "Nakhon Si Thammarat Province",
+   "th"
+  ],
+  [
+   "th-93",
+   "Phatthalung Province",
+   "th"
+  ],
+  [
+   "th-91",
+   "Satun Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Trang",
+  "at": [
+   99.61139,
+   7.55611
+  ]
+ }
+}

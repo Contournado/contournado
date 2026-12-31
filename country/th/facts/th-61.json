@@ -1,0 +1,173 @@
+{
+ "code": "th-61",
+ "name": "Uthai Thani Province",
+ "wikidata": "Q244649",
+ "capital": [
+  "Uthai Thani"
+ ],
+ "area_km2": 6498.3,
+ "population": 330179,
+ "population_year": "2014",
+ "density_km2": 50.81,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ban Rai",
+    "Huai Khot",
+    "Lan Sak",
+    "Mueang Uthai Thani",
+    "Nong Chang",
+    "Nong Khayang",
+    "Sawang Arom",
+    "Thap Than"
+   ]
+  ]
+ ],
+ "mean_m": 343.9,
+ "high": {
+  "m": 1597.5,
+  "at": [
+   99.13299,
+   15.78259
+  ]
+ },
+ "low": {
+  "m": 15.0
+ },
+ "km": {
+  "roads": 3590.0,
+  "trails": 15.5,
+  "tracks": 2218.2,
+  "streams": 529.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 14,
+ "summits": [
+  {
+   "name": null,
+   "m": 1597.5,
+   "at": [
+    99.13299,
+    15.78259
+   ]
+  },
+  {
+   "name": null,
+   "m": 1559.0,
+   "at": [
+    99.34138,
+    15.41057
+   ]
+  },
+  {
+   "name": "Khao Nam Yen",
+   "m": 1542.5,
+   "at": [
+    99.37091,
+    15.32334
+   ]
+  },
+  {
+   "name": null,
+   "m": 1495.5,
+   "at": [
+    99.36748,
+    15.28642
+   ]
+  },
+  {
+   "name": null,
+   "m": 1408.0,
+   "at": [
+    99.34516,
+    15.16368
+   ]
+  },
+  {
+   "name": null,
+   "m": 1406.5,
+   "at": [
+    99.34979,
+    15.43589
+   ]
+  },
+  {
+   "name": null,
+   "m": 1404.0,
+   "at": [
+    99.36164,
+    15.27102
+   ]
+  },
+  {
+   "name": null,
+   "m": 1395.5,
+   "at": [
+    99.34052,
+    15.4531
+   ]
+  },
+  {
+   "name": null,
+   "m": 1354.5,
+   "at": [
+    99.09453,
+    15.58261
+   ]
+  },
+  {
+   "name": null,
+   "m": 1354.0,
+   "at": [
+    99.33057,
+    15.46385
+   ]
+  }
+ ],
+ "extent_km": [
+  93.9,
+  116.7
+ ],
+ "bounds": [
+  98.9853,
+  14.9379,
+  100.0723,
+  15.7828
+ ],
+ "neighbors": [
+  [
+   "th-18",
+   "Chai Nat Province",
+   "th"
+  ],
+  [
+   "th-71",
+   "Kanchanaburi Province",
+   "th"
+  ],
+  [
+   "th-60",
+   "Nakhon Sawan Province",
+   "th"
+  ],
+  [
+   "th-72",
+   "Suphan Buri Province",
+   "th"
+  ],
+  [
+   "th-63",
+   "Tak Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   99.34138,
+   15.41057
+  ]
+ }
+}

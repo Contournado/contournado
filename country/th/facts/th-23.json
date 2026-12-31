@@ -1,0 +1,172 @@
+{
+ "code": "th-23",
+ "name": "Trat Province",
+ "wikidata": "Q241884",
+ "capital": [
+  "Trat"
+ ],
+ "area_km2": 2835.7,
+ "population": 224730,
+ "population_year": "2014",
+ "density_km2": 79.25,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Bo Rai",
+    "Khao Saming",
+    "Khlong Yai",
+    "Ko Chang",
+    "Ko Kut",
+    "Laem Ngop",
+    "Mueang Trat"
+   ]
+  ]
+ ],
+ "mean_m": 76.9,
+ "high": {
+  "m": 1225.5,
+  "at": [
+   102.78491,
+   12.40045
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2534.8,
+  "trails": 108.2,
+  "tracks": 1074.3,
+  "streams": 611.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 1225.5,
+   "at": [
+    102.78491,
+    12.40045
+   ]
+  },
+  {
+   "name": null,
+   "m": 954.5,
+   "at": [
+    102.75401,
+    12.39257
+   ]
+  },
+  {
+   "name": null,
+   "m": 919.5,
+   "at": [
+    102.49995,
+    12.7399
+   ]
+  },
+  {
+   "name": null,
+   "m": 911.0,
+   "at": [
+    102.50407,
+    12.73052
+   ]
+  },
+  {
+   "name": null,
+   "m": 842.5,
+   "at": [
+    102.58132,
+    12.65148
+   ]
+  },
+  {
+   "name": null,
+   "m": 819.0,
+   "at": [
+    102.50339,
+    12.71511
+   ]
+  },
+  {
+   "name": null,
+   "m": 769.0,
+   "at": [
+    102.73255,
+    12.37111
+   ]
+  },
+  {
+   "name": null,
+   "m": 743.5,
+   "at": [
+    102.64277,
+    12.61177
+   ]
+  },
+  {
+   "name": "Khao Salak Phet",
+   "m": 743.0,
+   "at": [
+    102.33979,
+    12.02261
+   ]
+  },
+  {
+   "name": null,
+   "m": 734.0,
+   "at": [
+    102.66114,
+    12.58313
+   ]
+  }
+ ],
+ "extent_km": [
+  132.3,
+  72.3
+ ],
+ "bounds": [
+  102.2496,
+  11.5615,
+  102.9141,
+  12.7513
+ ],
+ "neighbors": [
+  [
+   "th-22",
+   "Chanthaburi Province",
+   "th"
+  ],
+  [
+   "kh-2",
+   "Battambang",
+   "kh"
+  ],
+  [
+   "kh-9",
+   "Koh Kong",
+   "kh"
+  ],
+  [
+   "kh-24",
+   "Pailin",
+   "kh"
+  ],
+  [
+   "kh-15",
+   "Pursat",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   102.78491,
+   12.40045
+  ]
+ }
+}

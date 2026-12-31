@@ -1,0 +1,175 @@
+{
+ "code": "th-35",
+ "name": "Yasothon Province",
+ "wikidata": "Q506598",
+ "capital": [
+  "Yasothon"
+ ],
+ "area_km2": 4089.9,
+ "population": 534500,
+ "population_year": "2020",
+ "density_km2": 130.69,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Kham Khuean Kaeo",
+    "Kho Wang",
+    "Kut Chum",
+    "Loeng Nok Tha",
+    "Maha Chana Chai",
+    "Mueang Yasothon",
+    "Pa Tio",
+    "Sai Mun",
+    "Thai Charoen"
+   ]
+  ]
+ ],
+ "mean_m": 149.2,
+ "high": {
+  "m": 476.0,
+  "at": [
+   104.76554,
+   16.19646
+  ],
+  "name": "Phu Krasa"
+ },
+ "low": {
+  "m": 115.0
+ },
+ "km": {
+  "roads": 5426.5,
+  "trails": 4.3,
+  "tracks": 3128.8,
+  "streams": 464.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": "Phu Krasa",
+   "m": 476.0,
+   "at": [
+    104.76554,
+    16.19646
+   ]
+  },
+  {
+   "name": "Phu Salun",
+   "m": 451.5,
+   "at": [
+    104.7997,
+    16.19975
+   ]
+  },
+  {
+   "name": null,
+   "m": 446.5,
+   "at": [
+    104.79712,
+    16.19052
+   ]
+  },
+  {
+   "name": "Phu Wai",
+   "m": 409.0,
+   "at": [
+    104.7506,
+    16.17502
+   ]
+  },
+  {
+   "name": "Phu Sa Dok Bua",
+   "m": 397.0,
+   "at": [
+    104.7858,
+    16.20041
+   ]
+  },
+  {
+   "name": null,
+   "m": 385.0,
+   "at": [
+    104.29261,
+    16.17436
+   ]
+  },
+  {
+   "name": null,
+   "m": 370.0,
+   "at": [
+    104.55045,
+    16.30935
+   ]
+  },
+  {
+   "name": null,
+   "m": 367.5,
+   "at": [
+    104.33999,
+    16.223
+   ]
+  },
+  {
+   "name": null,
+   "m": 359.0,
+   "at": [
+    104.75678,
+    16.16249
+   ]
+  },
+  {
+   "name": null,
+   "m": 355.0,
+   "at": [
+    104.27613,
+    16.15969
+   ]
+  }
+ ],
+ "extent_km": [
+  117.9,
+  87.3
+ ],
+ "bounds": [
+  103.9976,
+  15.2847,
+  104.8128,
+  16.3453
+ ],
+ "neighbors": [
+  [
+   "th-37",
+   "Amnat Charoen Province",
+   "th"
+  ],
+  [
+   "th-49",
+   "Mukdahan Province",
+   "th"
+  ],
+  [
+   "th-45",
+   "Roi Et Province",
+   "th"
+  ],
+  [
+   "th-33",
+   "Si Sa Ket Province",
+   "th"
+  ],
+  [
+   "th-34",
+   "Ubon Ratchathani Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Phu Krasa",
+  "at": [
+   104.76554,
+   16.19646
+  ]
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "code": "th-32",
+ "name": "Surin Province",
+ "wikidata": "Q380757",
+ "capital": [
+  "Surin"
+ ],
+ "area_km2": 8730.7,
+ "population": 1391636,
+ "population_year": "2014",
+ "density_km2": 159.39,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Buachet",
+    "Chom Phra",
+    "Chumphon Buri",
+    "Kap Choeng",
+    "Khwao Sin Rin",
+    "Lamduan",
+    "Mueang Surin",
+    "Non Narai",
+    "Phanom Dong Rak",
+    "Prasat",
+    "Rattanaburi",
+    "Samrong Thap",
+    "Sangkha",
+    "Sanom",
+    "Si Narong",
+    "Sikhoraphum",
+    "Tha Tum"
+   ]
+  ]
+ ],
+ "mean_m": 163.6,
+ "high": {
+  "m": 489.5,
+  "at": [
+   103.92646,
+   14.35811
+  ]
+ },
+ "low": {
+  "m": 117.5
+ },
+ "km": {
+  "roads": 13609.6,
+  "trails": 14.7,
+  "tracks": 3536.7,
+  "streams": 754.8,
+  "rail": 70.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 489.5,
+   "at": [
+    103.92646,
+    14.35811
+   ]
+  },
+  {
+   "name": null,
+   "m": 474.0,
+   "at": [
+    104.02173,
+    14.36975
+   ]
+  },
+  {
+   "name": null,
+   "m": 464.5,
+   "at": [
+    103.95083,
+    14.35079
+   ]
+  },
+  {
+   "name": null,
+   "m": 463.5,
+   "at": [
+    103.73883,
+    14.37906
+   ]
+  },
+  {
+   "name": null,
+   "m": 463.5,
+   "at": [
+    104.02001,
+    14.38738
+   ]
+  },
+  {
+   "name": null,
+   "m": 460.0,
+   "at": [
+    104.01057,
+    14.35296
+   ]
+  },
+  {
+   "name": null,
+   "m": 459.0,
+   "at": [
+    104.02551,
+    14.34131
+   ]
+  },
+  {
+   "name": null,
+   "m": 454.0,
+   "at": [
+    103.95925,
+    14.35977
+   ]
+  },
+  {
+   "name": null,
+   "m": 450.5,
+   "at": [
+    103.98757,
+    14.34647
+   ]
+  },
+  {
+   "name": null,
+   "m": 440.5,
+   "at": [
+    103.88371,
+    14.36726
+   ]
+  }
+ ],
+ "extent_km": [
+  128.2,
+  106.5
+ ],
+ "bounds": [
+  103.0896,
+  14.3302,
+  104.0797,
+  15.4829
+ ],
+ "neighbors": [
+  [
+   "th-31",
+   "Buri Ram Province",
+   "th"
+  ],
+  [
+   "th-44",
+   "Maha Sarakham Province",
+   "th"
+  ],
+  [
+   "th-45",
+   "Roi Et Province",
+   "th"
+  ],
+  [
+   "th-33",
+   "Si Sa Ket Province",
+   "th"
+  ],
+  [
+   "kh-22",
+   "Oddar Meanchey",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": "Surin",
+  "at": [
+   103.49317,
+   14.88636
+  ]
+ }
+}

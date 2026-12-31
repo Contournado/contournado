@@ -1,0 +1,174 @@
+{
+ "code": "th-53",
+ "name": "Uttaradit Province",
+ "wikidata": "Q273794",
+ "capital": [
+  "Uttaradit"
+ ],
+ "area_km2": 7749.0,
+ "population": 460400,
+ "population_year": "2014",
+ "density_km2": 59.41,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ban Khok",
+    "Fak Tha",
+    "Laplae",
+    "Mueang Uttaradit",
+    "Nam Pat",
+    "Phichai",
+    "Tha Pla",
+    "Thong Saen Khan",
+    "Tron"
+   ]
+  ]
+ ],
+ "mean_m": 315.3,
+ "high": {
+  "m": 1745.0,
+  "at": [
+   100.97766,
+   17.76266
+  ]
+ },
+ "low": {
+  "m": 47.5
+ },
+ "km": {
+  "roads": 5123.1,
+  "trails": 26.2,
+  "tracks": 2126.6,
+  "streams": 921.1,
+  "rail": 94.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 1745.0,
+   "at": [
+    100.97766,
+    17.76266
+   ]
+  },
+  {
+   "name": null,
+   "m": 1637.5,
+   "at": [
+    100.74437,
+    17.5564
+   ]
+  },
+  {
+   "name": null,
+   "m": 1615.0,
+   "at": [
+    100.75896,
+    17.56998
+   ]
+  },
+  {
+   "name": "Phu Miang",
+   "m": 1582.0,
+   "at": [
+    100.79055,
+    17.61645
+   ]
+  },
+  {
+   "name": null,
+   "m": 1468.0,
+   "at": [
+    100.96101,
+    17.72898
+   ]
+  },
+  {
+   "name": null,
+   "m": 1448.0,
+   "at": [
+    100.99174,
+    17.805
+   ]
+  },
+  {
+   "name": null,
+   "m": 1439.0,
+   "at": [
+    100.26544,
+    17.95448
+   ]
+  },
+  {
+   "name": null,
+   "m": 1436.5,
+   "at": [
+    100.28003,
+    17.95758
+   ]
+  },
+  {
+   "name": null,
+   "m": 1393.5,
+   "at": [
+    101.00049,
+    17.82314
+   ]
+  },
+  {
+   "name": null,
+   "m": 1372.0,
+   "at": [
+    101.00307,
+    17.77901
+   ]
+  }
+ ],
+ "extent_km": [
+  135.6,
+  137.4
+ ],
+ "bounds": [
+  99.8964,
+  17.1617,
+  101.1927,
+  18.3813
+ ],
+ "neighbors": [
+  [
+   "th-55",
+   "Nan Province",
+   "th"
+  ],
+  [
+   "th-65",
+   "Phitsanulok Province",
+   "th"
+  ],
+  [
+   "th-54",
+   "Phrae Province",
+   "th"
+  ],
+  [
+   "th-64",
+   "Sukhothai Province",
+   "th"
+  ],
+  [
+   "la-xa",
+   "Xaignabouli",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": "Uttaradit",
+  "at": [
+   100.09417,
+   17.62556
+  ]
+ }
+}

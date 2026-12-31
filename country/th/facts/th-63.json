@@ -1,0 +1,199 @@
+{
+ "code": "th-63",
+ "name": "Tak Province",
+ "wikidata": "Q275758",
+ "capital": [
+  "Tak"
+ ],
+ "area_km2": 16036.7,
+ "population": 670265,
+ "population_year": "2020",
+ "density_km2": 41.8,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ban Tak",
+    "Mae Ramat",
+    "Mae Sot",
+    "Mueang Tak",
+    "Phop Phra",
+    "Sam Ngao",
+    "Tha Song Yang",
+    "Umphang",
+    "Wang Chao"
+   ]
+  ]
+ ],
+ "mean_m": 604.2,
+ "high": {
+  "m": 2115.5,
+  "at": [
+   99.03686,
+   16.17123
+  ]
+ },
+ "low": {
+  "m": 85.5
+ },
+ "km": {
+  "roads": 6449.9,
+  "trails": 171.3,
+  "tracks": 4484.9,
+  "streams": 1629.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 37,
+ "summits": [
+  {
+   "name": null,
+   "m": 2115.5,
+   "at": [
+    99.03686,
+    16.17123
+   ]
+  },
+  {
+   "name": null,
+   "m": 2002.0,
+   "at": [
+    99.03977,
+    16.12226
+   ]
+  },
+  {
+   "name": null,
+   "m": 1945.5,
+   "at": [
+    99.05042,
+    16.13908
+   ]
+  },
+  {
+   "name": "เขาโมโกจู",
+   "m": 1943.5,
+   "at": [
+    99.09574,
+    15.9246
+   ]
+  },
+  {
+   "name": null,
+   "m": 1895.5,
+   "at": [
+    99.04819,
+    16.31939
+   ]
+  },
+  {
+   "name": null,
+   "m": 1830.0,
+   "at": [
+    99.03686,
+    16.38232
+   ]
+  },
+  {
+   "name": null,
+   "m": 1830.0,
+   "at": [
+    99.06672,
+    16.16497
+   ]
+  },
+  {
+   "name": null,
+   "m": 1827.5,
+   "at": [
+    99.0154,
+    16.16612
+   ]
+  },
+  {
+   "name": null,
+   "m": 1815.5,
+   "at": [
+    99.00235,
+    16.1526
+   ]
+  },
+  {
+   "name": null,
+   "m": 1778.5,
+   "at": [
+    98.54127,
+    17.45146
+   ]
+  }
+ ],
+ "extent_km": [
+  285.9,
+  153.3
+ ],
+ "bounds": [
+  97.91,
+  15.1808,
+  99.3458,
+  17.7519
+ ],
+ "neighbors": [
+  [
+   "th-50",
+   "Chiang Mai Province",
+   "th"
+  ],
+  [
+   "th-62",
+   "Kamphaeng Phet Province",
+   "th"
+  ],
+  [
+   "th-71",
+   "Kanchanaburi Province",
+   "th"
+  ],
+  [
+   "th-52",
+   "Lampang Province",
+   "th"
+  ],
+  [
+   "th-51",
+   "Lamphun Province",
+   "th"
+  ],
+  [
+   "th-58",
+   "Mae Hong Son Province",
+   "th"
+  ],
+  [
+   "th-60",
+   "Nakhon Sawan Province",
+   "th"
+  ],
+  [
+   "th-64",
+   "Sukhothai Province",
+   "th"
+  ],
+  [
+   "th-61",
+   "Uthai Thani Province",
+   "th"
+  ],
+  [
+   "mm-02",
+   "Bago",
+   "mm"
+  ]
+ ],
+ "sample": {
+  "name": "Tak",
+  "at": [
+   99.125,
+   16.87111
+  ]
+ }
+}

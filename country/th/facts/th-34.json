@@ -1,0 +1,202 @@
+{
+ "code": "th-34",
+ "name": "Ubon Ratchathani Province",
+ "wikidata": "Q629024",
+ "capital": [
+  "Ubon Ratchathani"
+ ],
+ "area_km2": 15327.8,
+ "population": 1844669,
+ "population_year": "2014",
+ "density_km2": 120.35,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Buntharik",
+    "Det Udom",
+    "Don Mot Daeng",
+    "Khemarat",
+    "Khong Chiam",
+    "Khueang Nai",
+    "Kut Khaopun",
+    "Lao Suea Kok",
+    "Muang Sam Sip",
+    "Mueang Ubon Ratchathani",
+    "Na Chaluai",
+    "Na Tan",
+    "Na Yia",
+    "Nam Khun",
+    "Nam Yuen",
+    "Phibun Mangsahan",
+    "Pho Sai",
+    "Samrong",
+    "Sawang Wirawong",
+    "Si Mueang Mai",
+    "Sirindhorn",
+    "Tan Sum",
+    "Thung Si Udom",
+    "Trakan Phuet Phon",
+    "Warin Chamrap"
+   ]
+  ]
+ ],
+ "mean_m": 168.5,
+ "high": {
+  "m": 753.0,
+  "at": [
+   105.13169,
+   14.22986
+  ],
+  "name": "Phu Khi Suk",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 97.0
+ },
+ "km": {
+  "roads": 18635.3,
+  "trails": 145.1,
+  "tracks": 9592.9,
+  "streams": 1971.3,
+  "rail": 21.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 15,
+ "summits": [
+  {
+   "name": "Phu Khi Suk",
+   "m": 753.0,
+   "at": [
+    105.13169,
+    14.22986
+   ]
+  },
+  {
+   "name": null,
+   "m": 753.5,
+   "at": [
+    104.98527,
+    14.31753
+   ]
+  },
+  {
+   "name": null,
+   "m": 751.5,
+   "at": [
+    105.14577,
+    14.32418
+   ]
+  },
+  {
+   "name": null,
+   "m": 751.5,
+   "at": [
+    105.62402,
+    14.97554
+   ]
+  },
+  {
+   "name": null,
+   "m": 750.0,
+   "at": [
+    105.14405,
+    14.25831
+   ]
+  },
+  {
+   "name": null,
+   "m": 748.5,
+   "at": [
+    104.99299,
+    14.32684
+   ]
+  },
+  {
+   "name": null,
+   "m": 748.0,
+   "at": [
+    105.17169,
+    14.30938
+   ]
+  },
+  {
+   "name": null,
+   "m": 736.0,
+   "at": [
+    105.01548,
+    14.28992
+   ]
+  },
+  {
+   "name": null,
+   "m": 735.0,
+   "at": [
+    105.00157,
+    14.30472
+   ]
+  },
+  {
+   "name": null,
+   "m": 725.0,
+   "at": [
+    105.12826,
+    14.30755
+   ]
+  }
+ ],
+ "extent_km": [
+  210.0,
+  134.6
+ ],
+ "bounds": [
+  104.3839,
+  14.2096,
+  105.6368,
+  16.0979
+ ],
+ "neighbors": [
+  [
+   "th-37",
+   "Amnat Charoen Province",
+   "th"
+  ],
+  [
+   "th-33",
+   "Si Sa Ket Province",
+   "th"
+  ],
+  [
+   "th-35",
+   "Yasothon Province",
+   "th"
+  ],
+  [
+   "la-ch",
+   "Champasak",
+   "la"
+  ],
+  [
+   "kh-13",
+   "Preah Vihear",
+   "kh"
+  ],
+  [
+   "la-sl",
+   "Salavan",
+   "la"
+  ],
+  [
+   "la-sv",
+   "Savannakhet",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": "Ubon Ratchathani",
+  "at": [
+   104.85944,
+   15.22806
+  ]
+ }
+}
