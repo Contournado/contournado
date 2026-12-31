@@ -1,0 +1,177 @@
+{
+ "code": "tr-60",
+ "name": "Tokat",
+ "wikidata": "Q483195",
+ "capital": [
+  "Tokat"
+ ],
+ "area_km2": 10047.8,
+ "population": 562116,
+ "population_year": "2021",
+ "density_km2": 55.94,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Almus",
+    "Artova",
+    "Başçiftlik",
+    "Erbaa",
+    "Niksar",
+    "Pazar",
+    "Reşadiye",
+    "Sulusaray",
+    "Tokat merkez",
+    "Turhal",
+    "Yeşilyurt",
+    "Zile"
+   ]
+  ]
+ ],
+ "mean_m": 1076.1,
+ "high": {
+  "m": 2411.5,
+  "at": [
+   37.31034,
+   40.20542
+  ]
+ },
+ "low": {
+  "m": 164.0
+ },
+ "km": {
+  "roads": 8807.5,
+  "trails": 68.3,
+  "tracks": 3211.3,
+  "streams": 1681.4,
+  "rail": 142.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 57,
+ "summits": [
+  {
+   "name": null,
+   "m": 2411.5,
+   "at": [
+    37.31034,
+    40.20542
+   ]
+  },
+  {
+   "name": null,
+   "m": 2367.0,
+   "at": [
+    37.27344,
+    40.21263
+   ]
+  },
+  {
+   "name": "Yılanlı Dağ",
+   "m": 2222.0,
+   "at": [
+    37.44458,
+    40.25169
+   ]
+  },
+  {
+   "name": null,
+   "m": 2181.0,
+   "at": [
+    37.46037,
+    40.19677
+   ]
+  },
+  {
+   "name": "Erdembaba Tepesi",
+   "m": 2180.5,
+   "at": [
+    37.57848,
+    40.39068
+   ]
+  },
+  {
+   "name": null,
+   "m": 2175.0,
+   "at": [
+    37.24854,
+    40.21564
+   ]
+  },
+  {
+   "name": null,
+   "m": 2165.5,
+   "at": [
+    37.44939,
+    40.20371
+   ]
+  },
+  {
+   "name": null,
+   "m": 2109.0,
+   "at": [
+    36.98607,
+    40.21984
+   ]
+  },
+  {
+   "name": null,
+   "m": 2098.5,
+   "at": [
+    37.30691,
+    40.24003
+   ]
+  },
+  {
+   "name": "Peyikbaba Tepesi",
+   "m": 2086.0,
+   "at": [
+    37.09371,
+    40.24946
+   ]
+  }
+ ],
+ "extent_km": [
+  113.1,
+  189.3
+ ],
+ "bounds": [
+  35.4326,
+  39.8932,
+  37.6654,
+  40.9103
+ ],
+ "neighbors": [
+  [
+   "tr-05",
+   "Amasya",
+   "tr"
+  ],
+  [
+   "tr-52",
+   "Ordu",
+   "tr"
+  ],
+  [
+   "tr-55",
+   "Samsun",
+   "tr"
+  ],
+  [
+   "tr-58",
+   "Sivas",
+   "tr"
+  ],
+  [
+   "tr-66",
+   "Yozgat",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Tokat",
+  "at": [
+   36.55417,
+   40.30972
+  ]
+ }
+}

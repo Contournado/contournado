@@ -1,0 +1,184 @@
+{
+ "code": "tr-65",
+ "name": "Van",
+ "wikidata": "Q80550",
+ "capital": [
+  "Van"
+ ],
+ "area_km2": 20723.6,
+ "population": 994436,
+ "population_year": "2021",
+ "density_km2": 47.99,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bahçesaray",
+    "Başkale",
+    "Edremit",
+    "Erciş",
+    "Gevaş",
+    "Gürpınar",
+    "İpekyolu",
+    "Muradiye",
+    "Saray",
+    "Tuşba",
+    "Çaldıran",
+    "Çatak",
+    "Özalp"
+   ]
+  ]
+ ],
+ "mean_m": 2252.4,
+ "high": {
+  "m": 3679.0,
+  "at": [
+   43.64448,
+   38.20224
+  ],
+  "name": "Başet Tepesi"
+ },
+ "low": {
+  "m": 1106.5
+ },
+ "km": {
+  "roads": 8957.8,
+  "trails": 82.1,
+  "tracks": 2656.2,
+  "streams": 3665.4,
+  "rail": 117.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 123,
+ "summits": [
+  {
+   "name": "Başet Tepesi",
+   "m": 3679.0,
+   "at": [
+    43.64448,
+    38.20224
+   ]
+  },
+  {
+   "name": "Başkale Dağı",
+   "m": 3656.0,
+   "at": [
+    43.94763,
+    38.08072
+   ]
+  },
+  {
+   "name": null,
+   "m": 3638.0,
+   "at": [
+    43.84549,
+    38.0322
+   ]
+  },
+  {
+   "name": null,
+   "m": 3631.0,
+   "at": [
+    43.9466,
+    38.071
+   ]
+  },
+  {
+   "name": "Kepçe Dağı",
+   "m": 3625.5,
+   "at": [
+    42.95302,
+    38.06005
+   ]
+  },
+  {
+   "name": null,
+   "m": 3621.0,
+   "at": [
+    43.92566,
+    38.04261
+   ]
+  },
+  {
+   "name": null,
+   "m": 3617.0,
+   "at": [
+    43.91364,
+    38.0518
+   ]
+  },
+  {
+   "name": "Gök Dağ",
+   "m": 3600.5,
+   "at": [
+    43.8424,
+    37.78516
+   ]
+  },
+  {
+   "name": null,
+   "m": 3585.5,
+   "at": [
+    43.85098,
+    38.05248
+   ]
+  },
+  {
+   "name": "Puroma Dağı",
+   "m": 3579.5,
+   "at": [
+    43.8606,
+    38.06505
+   ]
+  }
+ ],
+ "extent_km": [
+  183.6,
+  161.1
+ ],
+ "bounds": [
+  42.6622,
+  37.7201,
+  44.5125,
+  39.371
+ ],
+ "neighbors": [
+  [
+   "tr-04",
+   "Ağrı",
+   "tr"
+  ],
+  [
+   "tr-13",
+   "Bitlis",
+   "tr"
+  ],
+  [
+   "tr-30",
+   "Hakkâri",
+   "tr"
+  ],
+  [
+   "tr-56",
+   "Siirt",
+   "tr"
+  ],
+  [
+   "tr-73",
+   "Şırnak",
+   "tr"
+  ],
+  [
+   "ir-westazerbaijan",
+   "West Azerbaijan",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Başet Tepesi",
+  "at": [
+   43.64448,
+   38.20224
+  ]
+ }
+}

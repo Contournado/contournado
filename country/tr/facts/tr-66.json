@@ -1,0 +1,195 @@
+{
+ "code": "tr-66",
+ "name": "Yozgat",
+ "wikidata": "Q75445",
+ "capital": [
+  "Yozgat"
+ ],
+ "area_km2": 13429.1,
+ "population": 420699,
+ "population_year": "2023",
+ "density_km2": 31.33,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Akdağmadeni",
+    "Aydıncık",
+    "Boğazlıyan",
+    "Kadışehri",
+    "Saraykent",
+    "Sarıkaya",
+    "Sorgun",
+    "Yenifakılı",
+    "Yerköy",
+    "Yozgat merkez",
+    "Çandır",
+    "Çayıralan",
+    "Çekerek",
+    "Şefaatli"
+   ]
+  ]
+ ],
+ "mean_m": 1196.3,
+ "high": {
+  "m": 2249.0,
+  "at": [
+   35.74067,
+   39.25903
+  ],
+  "name": "Büyükkaraplı"
+ },
+ "low": {
+  "m": 624.5
+ },
+ "km": {
+  "roads": 7646.7,
+  "trails": 33.4,
+  "tracks": 2968.5,
+  "streams": 1462.6,
+  "rail": 495.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 183,
+ "summits": [
+  {
+   "name": "Büyükkaraplı",
+   "m": 2249.0,
+   "at": [
+    35.74067,
+    39.25903
+   ]
+  },
+  {
+   "name": "Büyükgüney",
+   "m": 2238.0,
+   "at": [
+    35.74822,
+    39.2399
+   ]
+  },
+  {
+   "name": "Sivri",
+   "m": 2235.0,
+   "at": [
+    35.73106,
+    39.24601
+   ]
+  },
+  {
+   "name": "Küçükaraplı",
+   "m": 2191.0,
+   "at": [
+    35.71424,
+    39.22274
+   ]
+  },
+  {
+   "name": null,
+   "m": 2176.0,
+   "at": [
+    36.10065,
+    39.52171
+   ]
+  },
+  {
+   "name": null,
+   "m": 2170.5,
+   "at": [
+    36.06048,
+    39.50848
+   ]
+  },
+  {
+   "name": null,
+   "m": 2161.5,
+   "at": [
+    36.01499,
+    39.53998
+   ]
+  },
+  {
+   "name": null,
+   "m": 2136.0,
+   "at": [
+    36.05224,
+    39.55057
+   ]
+  },
+  {
+   "name": null,
+   "m": 2135.0,
+   "at": [
+    36.03026,
+    39.50848
+   ]
+  },
+  {
+   "name": null,
+   "m": 2128.5,
+   "at": [
+    36.0452,
+    39.51192
+   ]
+  }
+ ],
+ "extent_km": [
+  141.1,
+  180.7
+ ],
+ "bounds": [
+  34.0607,
+  38.986,
+  36.1683,
+  40.2551
+ ],
+ "neighbors": [
+  [
+   "tr-05",
+   "Amasya",
+   "tr"
+  ],
+  [
+   "tr-38",
+   "Kayseri",
+   "tr"
+  ],
+  [
+   "tr-71",
+   "Kırıkkale",
+   "tr"
+  ],
+  [
+   "tr-40",
+   "Kırşehir",
+   "tr"
+  ],
+  [
+   "tr-50",
+   "Nevşehir",
+   "tr"
+  ],
+  [
+   "tr-58",
+   "Sivas",
+   "tr"
+  ],
+  [
+   "tr-60",
+   "Tokat",
+   "tr"
+  ],
+  [
+   "tr-19",
+   "Çorum",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Yozgat",
+  "at": [
+   34.80833,
+   39.82083
+  ]
+ }
+}

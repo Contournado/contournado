@@ -1,0 +1,164 @@
+{
+ "code": "tr-62",
+ "name": "Tunceli",
+ "wikidata": "Q620742",
+ "capital": [
+  "Tunceli"
+ ],
+ "area_km2": 7612.5,
+ "population": 78056,
+ "population_year": "2021",
+ "density_km2": 10.25,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Hozat",
+    "Mazgirt",
+    "Nazımiye",
+    "Ovacık",
+    "Pertek",
+    "Pülümür",
+    "Tunceli merkez",
+    "Çemişgezek"
+   ]
+  ]
+ ],
+ "mean_m": 1613.3,
+ "high": {
+  "m": 3353.5,
+  "at": [
+   39.06421,
+   39.4279
+  ],
+  "name": "Gedik Tepe"
+ },
+ "low": {
+  "m": 835.5
+ },
+ "km": {
+  "roads": 3021.1,
+  "trails": 49.6,
+  "tracks": 1601.0,
+  "streams": 2740.5,
+  "rail": 6.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 23,
+ "summits": [
+  {
+   "name": "Gedik Tepe",
+   "m": 3353.5,
+   "at": [
+    39.06421,
+    39.4279
+   ]
+  },
+  {
+   "name": "Mercan Dağları",
+   "m": 3306.5,
+   "at": [
+    39.0788,
+    39.43241
+   ]
+  },
+  {
+   "name": null,
+   "m": 3283.0,
+   "at": [
+    40.11992,
+    39.4833
+   ]
+  },
+  {
+   "name": null,
+   "m": 3280.0,
+   "at": [
+    39.07674,
+    39.45309
+   ]
+  },
+  {
+   "name": null,
+   "m": 3255.0,
+   "at": [
+    39.12532,
+    39.46806
+   ]
+  },
+  {
+   "name": null,
+   "m": 3240.5,
+   "at": [
+    39.12978,
+    39.44964
+   ]
+  },
+  {
+   "name": null,
+   "m": 3223.5,
+   "at": [
+    39.53284,
+    39.5139
+   ]
+  },
+  {
+   "name": null,
+   "m": 3221.0,
+   "at": [
+    39.54125,
+    39.44381
+   ]
+  },
+  {
+   "name": null,
+   "m": 3210.0,
+   "at": [
+    39.60391,
+    39.44739
+   ]
+  },
+  {
+   "name": null,
+   "m": 3206.0,
+   "at": [
+    39.10455,
+    39.45494
+   ]
+  }
+ ],
+ "extent_km": [
+  94.7,
+  144.3
+ ],
+ "bounds": [
+  38.7319,
+  38.7632,
+  40.4038,
+  39.615
+ ],
+ "neighbors": [
+  [
+   "tr-12",
+   "Bingöl",
+   "tr"
+  ],
+  [
+   "tr-23",
+   "Elazığ",
+   "tr"
+  ],
+  [
+   "tr-24",
+   "Erzincan",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   40.11992,
+   39.4833
+  ]
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "code": "tr-77",
+ "name": "Yalova",
+ "wikidata": "Q483083",
+ "capital": [
+  "Yalova"
+ ],
+ "area_km2": 787.2,
+ "population": 269342,
+ "population_year": "2021",
+ "density_km2": 342.16,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Altınova",
+    "Armutlu",
+    "Termal",
+    "Yalova merkez",
+    "Çiftlikköy",
+    "Çınarcık"
+   ]
+  ]
+ ],
+ "mean_m": 282.3,
+ "high": {
+  "m": 923.0,
+  "at": [
+   28.98717,
+   40.56865
+  ],
+  "name": "Çatal T"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1965.0,
+  "trails": 53.2,
+  "tracks": 865.0,
+  "streams": 174.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 99,
+ "summits": [
+  {
+   "name": "Çatal T",
+   "m": 923.0,
+   "at": [
+    28.98717,
+    40.56865
+   ]
+  },
+  {
+   "name": null,
+   "m": 916.0,
+   "at": [
+    29.06425,
+    40.56304
+   ]
+  },
+  {
+   "name": "Taz Dağı",
+   "m": 915.5,
+   "at": [
+    28.91833,
+    40.544
+   ]
+  },
+  {
+   "name": "Karlık T",
+   "m": 898.5,
+   "at": [
+    29.00004,
+    40.58273
+   ]
+  },
+  {
+   "name": null,
+   "m": 894.5,
+   "at": [
+    28.9676,
+    40.57556
+   ]
+  },
+  {
+   "name": "Dumanlı Tepe",
+   "m": 890.5,
+   "at": [
+    29.37135,
+    40.56513
+   ]
+  },
+  {
+   "name": "Davlunbaz Tepe",
+   "m": 884.0,
+   "at": [
+    29.03008,
+    40.57882
+   ]
+  },
+  {
+   "name": null,
+   "m": 860.0,
+   "at": [
+    29.17668,
+    40.53852
+   ]
+  },
+  {
+   "name": null,
+   "m": 852.0,
+   "at": [
+    29.2287,
+    40.52078
+   ]
+  },
+  {
+   "name": null,
+   "m": 835.5,
+   "at": [
+    29.16003,
+    40.55195
+   ]
+  }
+ ],
+ "extent_km": [
+  31.9,
+  65.8
+ ],
+ "bounds": [
+  28.7796,
+  40.4562,
+  29.5583,
+  40.7431
+ ],
+ "neighbors": [
+  [
+   "tr-16",
+   "Bursa",
+   "tr"
+  ],
+  [
+   "tr-41",
+   "Kocaeli",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Çatal T",
+  "at": [
+   28.98717,
+   40.56865
+  ]
+ }
+}

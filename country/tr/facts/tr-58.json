@@ -1,0 +1,197 @@
+{
+ "code": "tr-58",
+ "name": "Sivas",
+ "wikidata": "Q483100",
+ "capital": [
+  "Sivas"
+ ],
+ "area_km2": 28596.6,
+ "population": 634924,
+ "population_year": "2022",
+ "density_km2": 22.2,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Akıncılar",
+    "Altınyayla",
+    "Divriği",
+    "Doğanşar",
+    "Gemerek",
+    "Gölova",
+    "Gürün",
+    "Hafik",
+    "İmranlı",
+    "Kangal",
+    "Koyulhisar",
+    "Sivas merkez",
+    "Suşehri",
+    "Ulaş",
+    "Yıldızeli",
+    "Zara",
+    "Şarkışla"
+   ]
+  ]
+ ],
+ "mean_m": 1597.2,
+ "high": {
+  "m": 3066.0,
+  "at": [
+   38.15423,
+   40.52156
+  ]
+ },
+ "low": {
+  "m": 586.0
+ },
+ "km": {
+  "roads": 13267.5,
+  "trails": 220.9,
+  "tracks": 4921.6,
+  "streams": 4412.8,
+  "rail": 729.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 274,
+ "summits": [
+  {
+   "name": null,
+   "m": 3066.0,
+   "at": [
+    38.15423,
+    40.52156
+   ]
+  },
+  {
+   "name": "Kızıldağ",
+   "m": 3016.5,
+   "at": [
+    38.3549,
+    39.92204
+   ]
+  },
+  {
+   "name": null,
+   "m": 2986.5,
+   "at": [
+    38.17964,
+    40.51178
+   ]
+  },
+  {
+   "name": null,
+   "m": 2871.0,
+   "at": [
+    38.16951,
+    40.50042
+   ]
+  },
+  {
+   "name": "Kösedağ",
+   "m": 2807.5,
+   "at": [
+    37.97124,
+    40.07708
+   ]
+  },
+  {
+   "name": "Beydağı",
+   "m": 2798.5,
+   "at": [
+    37.87871,
+    39.68426
+   ]
+  },
+  {
+   "name": null,
+   "m": 2795.0,
+   "at": [
+    37.86567,
+    39.68228
+   ]
+  },
+  {
+   "name": null,
+   "m": 2765.0,
+   "at": [
+    38.32915,
+    39.93691
+   ]
+  },
+  {
+   "name": null,
+   "m": 2750.0,
+   "at": [
+    37.97141,
+    40.04082
+   ]
+  },
+  {
+   "name": null,
+   "m": 2746.5,
+   "at": [
+    37.9733,
+    40.05028
+   ]
+  }
+ ],
+ "extent_km": [
+  224.1,
+  250.5
+ ],
+ "bounds": [
+  35.8538,
+  38.5371,
+  38.7724,
+  40.5526
+ ],
+ "neighbors": [
+  [
+   "tr-24",
+   "Erzincan",
+   "tr"
+  ],
+  [
+   "tr-28",
+   "Giresun",
+   "tr"
+  ],
+  [
+   "tr-46",
+   "Kahramanmaraş",
+   "tr"
+  ],
+  [
+   "tr-38",
+   "Kayseri",
+   "tr"
+  ],
+  [
+   "tr-44",
+   "Malatya",
+   "tr"
+  ],
+  [
+   "tr-52",
+   "Ordu",
+   "tr"
+  ],
+  [
+   "tr-60",
+   "Tokat",
+   "tr"
+  ],
+  [
+   "tr-66",
+   "Yozgat",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Kösedağ",
+  "at": [
+   37.97124,
+   40.07708
+  ]
+ }
+}

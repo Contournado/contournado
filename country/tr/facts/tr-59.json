@@ -1,0 +1,172 @@
+{
+ "code": "tr-59",
+ "name": "Tekirdağ",
+ "wikidata": "Q129387",
+ "capital": [
+  "Tekirdağ"
+ ],
+ "area_km2": 6199.8,
+ "population": 1167059,
+ "population_year": "2023",
+ "density_km2": 188.24,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Ergene",
+    "Hayrabolu",
+    "Kapaklı",
+    "Malkara",
+    "Marmaraereğlisi",
+    "Muratlı",
+    "Saray",
+    "Süleymanpaşa",
+    "Çerkezköy",
+    "Çorlu",
+    "Şarköy"
+   ]
+  ]
+ ],
+ "mean_m": 158.6,
+ "high": {
+  "m": 922.5,
+  "at": [
+   27.29665,
+   40.78554
+  ],
+  "name": "Uçaktaşı Tepe"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 7959.6,
+  "trails": 695.0,
+  "tracks": 8964.2,
+  "streams": 3110.6,
+  "rail": 205.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 395,
+ "summits": [
+  {
+   "name": "Uçaktaşı Tepe",
+   "m": 922.5,
+   "at": [
+    27.29665,
+    40.78554
+   ]
+  },
+  {
+   "name": "Kartalbakacak Tepe",
+   "m": 872.0,
+   "at": [
+    27.31484,
+    40.80477
+   ]
+  },
+  {
+   "name": "Tumba Tepe",
+   "m": 774.0,
+   "at": [
+    27.25528,
+    40.76799
+   ]
+  },
+  {
+   "name": "Laleli Tepe",
+   "m": 761.0,
+   "at": [
+    27.22884,
+    40.76656
+   ]
+  },
+  {
+   "name": "Gavurunkotarı Tepe",
+   "m": 745.0,
+   "at": [
+    27.34231,
+    40.81763
+   ]
+  },
+  {
+   "name": "Sivri Tepe",
+   "m": 715.5,
+   "at": [
+    27.35862,
+    40.81893
+   ]
+  },
+  {
+   "name": "Doluca Tepe",
+   "m": 687.0,
+   "at": [
+    27.17803,
+    40.68759
+   ]
+  },
+  {
+   "name": "Kuş Tepe",
+   "m": 672.5,
+   "at": [
+    26.90681,
+    40.75369
+   ]
+  },
+  {
+   "name": "Beşik Tepe",
+   "m": 669.0,
+   "at": [
+    27.20807,
+    40.74484
+   ]
+  },
+  {
+   "name": null,
+   "m": 643.5,
+   "at": [
+    27.18284,
+    40.73275
+   ]
+  }
+ ],
+ "extent_km": [
+  119.1,
+  121.8
+ ],
+ "bounds": [
+  26.6933,
+  40.5383,
+  28.1443,
+  41.6097
+ ],
+ "neighbors": [
+  [
+   "tr-22",
+   "Edirne",
+   "tr"
+  ],
+  [
+   "tr-34",
+   "İstanbul",
+   "tr"
+  ],
+  [
+   "tr-39",
+   "Kırklareli",
+   "tr"
+  ],
+  [
+   "tr-17",
+   "Çanakkale",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Tumba Tepe",
+  "at": [
+   27.25528,
+   40.76799
+  ]
+ }
+}
