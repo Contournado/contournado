@@ -62,9 +62,11 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [ci](ci/) | Côte d'Ivoire | 14 districts | 1.7 GB | [ci-v1](https://github.com/Contournado/contournado/releases/tag/ci-v1) | https://contournado.com/country/ci/ |
 | [cd](cd/) | Democratic Republic of the Congo | 25 districts | 13.6 GB | [cd-v1](https://github.com/Contournado/contournado/releases/tag/cd-v1) | https://contournado.com/country/cd/ |
 | [dk](dk/) | Denmark | 5 districts | 255 MB | [dk-v1](https://github.com/Contournado/contournado/releases/tag/dk-v1) | https://contournado.com/country/dk/ |
+| [dj](dj/) | Djibouti | 7 districts | 231 MB | [dj-v1](https://github.com/Contournado/contournado/releases/tag/dj-v1) | https://contournado.com/country/dj/ |
 | [dm](dm/) | Dominica | the whole country | 12 MB | [dm-v1](https://github.com/Contournado/contournado/releases/tag/dm-v1) | https://contournado.com/country/dm/ |
 | [do](do/) | Dominican Republic | 33 districts | 992 MB | [do-v1](https://github.com/Contournado/contournado/releases/tag/do-v1) | https://contournado.com/country/do/ |
 | [ec](ec/) | Ecuador | 24 districts | 3.3 GB | [ec-v1](https://github.com/Contournado/contournado/releases/tag/ec-v1) | https://contournado.com/country/ec/ |
+| [eg](eg/) | Egypt | 27 districts | 3.9 GB | [eg-v1](https://github.com/Contournado/contournado/releases/tag/eg-v1) | https://contournado.com/country/eg/ |
 | [sv](sv/) | El Salvador | 14 districts | 707 MB | [sv-v1](https://github.com/Contournado/contournado/releases/tag/sv-v1) | https://contournado.com/country/sv/ |
 | [ee](ee/) | Estonia | 15 districts | 413 MB | [ee-v1](https://github.com/Contournado/contournado/releases/tag/ee-v1) | https://contournado.com/country/ee/ |
 | [fk](fk/) | Falkland Islands | the whole country | 58 MB | [fk-v1](https://github.com/Contournado/contournado/releases/tag/fk-v1) | https://contournado.com/country/fk/ |
