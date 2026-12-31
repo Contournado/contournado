@@ -174,10 +174,12 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [tc](tc/) | Turks and Caicos Islands | the whole country | 2 MB | [tc-v1](https://github.com/Contournado/contournado/releases/tag/tc-v1) | https://contournado.com/country/tc/ |
 | [tv](tv/) | Tuvalu | the whole country | 1 MB | [tv-v1](https://github.com/Contournado/contournado/releases/tag/tv-v1) | https://contournado.com/country/tv/ |
 | [ua](ua/) | Ukraine | 27 districts | 4.1 GB | [ua-v1](https://github.com/Contournado/contournado/releases/tag/ua-v1) | https://contournado.com/country/ua/ |
+| [ae](ae/) | United Arab Emirates | 8 districts | 528 MB | [ae-v1](https://github.com/Contournado/contournado/releases/tag/ae-v1) | https://contournado.com/country/ae/ |
 | [gb](gb/) | United Kingdom | 4 districts | 1.7 GB | [gb-v1](https://github.com/Contournado/contournado/releases/tag/gb-v1) | https://contournado.com/country/gb/ |
 | [um](um/) | United States Minor Outlying Islands | the whole country | 1 MB | [um-v1](https://github.com/Contournado/contournado/releases/tag/um-v1) | https://contournado.com/country/um/ |
 | [us](us/) | United States of America | 56 states and territories | 89.8 GB | [us-v1](https://github.com/Contournado/contournado/releases/tag/us-v1) | https://contournado.com/country/us/ |
 | [uy](uy/) | Uruguay | 19 districts | 1.2 GB | [uy-v1](https://github.com/Contournado/contournado/releases/tag/uy-v1) | https://contournado.com/country/uy/ |
+| [uz](uz/) | Uzbekistan | 14 districts | 2.8 GB | [uz-v1](https://github.com/Contournado/contournado/releases/tag/uz-v1) | https://contournado.com/country/uz/ |
 | [vu](vu/) | Vanuatu | 6 districts | 123 MB | [vu-v1](https://github.com/Contournado/contournado/releases/tag/vu-v1) | https://contournado.com/country/vu/ |
 | [va](va/) | Vatican City | the whole country | 9 MB | [va-v1](https://github.com/Contournado/contournado/releases/tag/va-v1) | https://contournado.com/country/va/ |
 | [ve](ve/) | Venezuela | 26 districts | 5.7 GB | [ve-v1](https://github.com/Contournado/contournado/releases/tag/ve-v1) | https://contournado.com/country/ve/ |
