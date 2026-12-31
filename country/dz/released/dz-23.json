@@ -1,0 +1,67 @@
+{
+ "code": "dz-23",
+ "name": "Annaba",
+ "bounds": [
+  7.28447,
+  36.6029,
+  7.83014,
+  37.08471
+ ],
+ "made": "2026-12-31",
+ "files": [
+  {
+   "name": "dz-23-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 2810691,
+   "sha256": "aa4e5bde6492dfb9cdfa20daf2ad146ce9a9e26fabe0e19919b8d926501112dc"
+  },
+  {
+   "name": "dz-23-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 8269985,
+   "sha256": "116deb2cc68984af0bf2828af3dd9347e9b8ed2db1c5a85284ab5441d8be54db"
+  },
+  {
+   "name": "dz-23-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 15103394,
+   "sha256": "183840a6e9c9037ffc404efb1d0140884d89ac709e5f81abfc4ad68c1dcbaf97"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/DZA/ADM1/geoBoundaries-DZA-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
