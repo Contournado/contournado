@@ -1,0 +1,180 @@
+{
+ "code": "eg-mt",
+ "name": "Matrouh Governorate",
+ "wikidata": "Q30682",
+ "capital": [
+  "Marsa Matruh"
+ ],
+ "also": "Matruh Governorate",
+ "area_km2": 154153.6,
+ "population": 425624,
+ "population_year": "2017",
+ "density_km2": 2.76,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Al-Hammam",
+    "Alamn",
+    "Burg al-Arab",
+    "Daba",
+    "Marsa Matruh",
+    "North Coast",
+    "Salloum",
+    "Sidi Barani",
+    "Siwa"
+   ]
+  ]
+ ],
+ "mean_m": 108.1,
+ "high": {
+  "m": 270.0,
+  "at": [
+   29.03798,
+   29.20484
+  ]
+ },
+ "low": {
+  "m": -133.5
+ },
+ "km": {
+  "roads": 20435.6,
+  "trails": 990.2,
+  "tracks": 4327.7,
+  "streams": 1255.7,
+  "rail": 543.5
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 66,
+ "summits": [
+  {
+   "name": null,
+   "m": 270.0,
+   "at": [
+    29.03798,
+    29.20484
+   ]
+  },
+  {
+   "name": null,
+   "m": 267.0,
+   "at": [
+    27.61954,
+    30.3802
+   ]
+  },
+  {
+   "name": null,
+   "m": 267.0,
+   "at": [
+    29.01567,
+    29.20783
+   ]
+  },
+  {
+   "name": null,
+   "m": 265.5,
+   "at": [
+    27.60821,
+    30.46827
+   ]
+  },
+  {
+   "name": null,
+   "m": 265.5,
+   "at": [
+    29.26114,
+    29.28692
+   ]
+  },
+  {
+   "name": null,
+   "m": 265.0,
+   "at": [
+    27.48204,
+    30.30287
+   ]
+  },
+  {
+   "name": null,
+   "m": 265.0,
+   "at": [
+    27.63104,
+    30.43409
+   ]
+  },
+  {
+   "name": null,
+   "m": 265.0,
+   "at": [
+    29.24895,
+    29.2953
+   ]
+  },
+  {
+   "name": null,
+   "m": 264.5,
+   "at": [
+    27.59208,
+    30.46739
+   ]
+  },
+  {
+   "name": null,
+   "m": 264.5,
+   "at": [
+    27.60066,
+    30.45807
+   ]
+  }
+ ],
+ "extent_km": [
+  438.0,
+  541.9
+ ],
+ "bounds": [
+  24.7064,
+  27.738,
+  30.3112,
+  31.6766
+ ],
+ "neighbors": [
+  [
+   "eg-alx",
+   "Alexandria Governorate",
+   "eg"
+  ],
+  [
+   "eg-bh",
+   "Beheira Governorate",
+   "eg"
+  ],
+  [
+   "eg-gz",
+   "Giza Governorate",
+   "eg"
+  ],
+  [
+   "eg-wad",
+   "New Valley Governorate",
+   "eg"
+  ],
+  [
+   "ly-wa",
+   "Al Wahat",
+   "ly"
+  ],
+  [
+   "ly-bu",
+   "Butnan",
+   "ly"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   29.03798,
+   29.20484
+  ]
+ }
+}

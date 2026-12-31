@@ -1,0 +1,180 @@
+{
+ "code": "eg-suz",
+ "name": "Suez Governorate",
+ "wikidata": "Q31070",
+ "capital": [
+  "Suez"
+ ],
+ "area_km2": 9029.8,
+ "population": 728180,
+ "population_year": "2017",
+ "density_km2": 80.64,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Al-Arbiin",
+    "Al-Ganayin",
+    "Ataqa",
+    "Faysal",
+    "Suez"
+   ]
+  ]
+ ],
+ "mean_m": 362.4,
+ "high": {
+  "m": 1274.0,
+  "at": [
+   32.384,
+   29.33721
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4085.9,
+  "trails": 290.3,
+  "tracks": 479.0,
+  "streams": 267.7,
+  "rail": 200.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1274.0,
+   "at": [
+    32.384,
+    29.33721
+   ]
+  },
+  {
+   "name": null,
+   "m": 1261.0,
+   "at": [
+    32.39568,
+    29.36968
+   ]
+  },
+  {
+   "name": null,
+   "m": 1254.5,
+   "at": [
+    32.22934,
+    29.44012
+   ]
+  },
+  {
+   "name": null,
+   "m": 1249.0,
+   "at": [
+    32.37319,
+    29.35502
+   ]
+  },
+  {
+   "name": null,
+   "m": 1245.5,
+   "at": [
+    32.30504,
+    29.37851
+   ]
+  },
+  {
+   "name": null,
+   "m": 1244.0,
+   "at": [
+    32.33594,
+    29.36489
+   ]
+  },
+  {
+   "name": null,
+   "m": 1243.5,
+   "at": [
+    32.3138,
+    29.36848
+   ]
+  },
+  {
+   "name": null,
+   "m": 1230.0,
+   "at": [
+    32.23655,
+    29.42606
+   ]
+  },
+  {
+   "name": null,
+   "m": 1229.0,
+   "at": [
+    32.38624,
+    29.31761
+   ]
+  },
+  {
+   "name": null,
+   "m": 1226.0,
+   "at": [
+    32.31603,
+    29.39317
+   ]
+  }
+ ],
+ "extent_km": [
+  141.4,
+  95.6
+ ],
+ "bounds": [
+  31.8445,
+  28.9895,
+  32.833,
+  30.2615
+ ],
+ "neighbors": [
+  [
+   "eg-bns",
+   "Beni Suef Governorate",
+   "eg"
+  ],
+  [
+   "eg-c",
+   "Cairo Governorate",
+   "eg"
+  ],
+  [
+   "eg-gz",
+   "Giza Governorate",
+   "eg"
+  ],
+  [
+   "eg-is",
+   "Ismailia Governorate",
+   "eg"
+  ],
+  [
+   "eg-sin",
+   "North Sinai Governorate",
+   "eg"
+  ],
+  [
+   "eg-ba",
+   "Red Sea Governorate",
+   "eg"
+  ],
+  [
+   "eg-js",
+   "South Sinai Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   32.384,
+   29.33721
+  ]
+ }
+}

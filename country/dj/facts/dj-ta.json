@@ -1,0 +1,167 @@
+{
+ "code": "dj-ta",
+ "name": "Tadjourah",
+ "wikidata": "Q645896",
+ "capital": [
+  "Tadjoura"
+ ],
+ "area_km2": 6645.5,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Balha",
+    "Dorra",
+    "Randa",
+    "Tadjourah"
+   ]
+  ]
+ ],
+ "mean_m": 563.6,
+ "high": {
+  "m": 2000.0,
+  "at": [
+   42.40422,
+   12.46884
+  ],
+  "name": "Mousa Ali"
+ },
+ "low": {
+  "m": -154.0
+ },
+ "km": {
+  "roads": 498.5,
+  "trails": 63.0,
+  "tracks": 744.9,
+  "streams": 3868.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 312,
+ "summits": [
+  {
+   "name": "Mousa Ali",
+   "m": 2000.0,
+   "at": [
+    42.40422,
+    12.46884
+   ]
+  },
+  {
+   "name": "‘Êli Dâba",
+   "m": 1781.0,
+   "at": [
+    42.63768,
+    11.75317
+   ]
+  },
+  {
+   "name": null,
+   "m": 1753.5,
+   "at": [
+    42.6509,
+    11.752
+   ]
+  },
+  {
+   "name": null,
+   "m": 1691.5,
+   "at": [
+    42.60798,
+    11.76796
+   ]
+  },
+  {
+   "name": "Mêgo Aroug",
+   "m": 1688.0,
+   "at": [
+    42.24818,
+    11.83736
+   ]
+  },
+  {
+   "name": "Ganga Bagou",
+   "m": 1644.5,
+   "at": [
+    42.61966,
+    11.75233
+   ]
+  },
+  {
+   "name": "Masgilde",
+   "m": 1634.0,
+   "at": [
+    42.62412,
+    11.76948
+   ]
+  },
+  {
+   "name": null,
+   "m": 1632.0,
+   "at": [
+    42.26329,
+    11.82325
+   ]
+  },
+  {
+   "name": "‘Asdorri Kôma",
+   "m": 1615.0,
+   "at": [
+    42.61245,
+    11.79132
+   ]
+  },
+  {
+   "name": null,
+   "m": 1613.0,
+   "at": [
+    42.62412,
+    11.80359
+   ]
+  }
+ ],
+ "extent_km": [
+  108.5,
+  121.0
+ ],
+ "bounds": [
+  41.9747,
+  11.5475,
+  43.086,
+  12.5234
+ ],
+ "neighbors": [
+  [
+   "dj-ar",
+   "Arta",
+   "dj"
+  ],
+  [
+   "dj-di",
+   "Dikhil",
+   "dj"
+  ],
+  [
+   "dj-ob",
+   "Obock",
+   "dj"
+  ],
+  [
+   "et-so",
+   "Somali",
+   "et"
+  ],
+  [
+   "er-dk",
+   "Southern Red Sea Region",
+   "er"
+  ]
+ ],
+ "sample": {
+  "name": "‘Êli Dâba",
+  "at": [
+   42.63768,
+   11.75317
+  ]
+ }
+}

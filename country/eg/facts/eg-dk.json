@@ -1,0 +1,188 @@
+{
+ "code": "eg-dk",
+ "name": "Dakahlia Governorate",
+ "wikidata": "Q31068",
+ "capital": [
+  "Mansoura"
+ ],
+ "area_km2": 4271.4,
+ "population": 6492381,
+ "population_year": "2017",
+ "density_km2": 1519.96,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Aga",
+    "Al-Manasra",
+    "Bany Abeed",
+    "Bilqas",
+    "Dikirnis",
+    "E Mansora 2",
+    "El Mansora",
+    "El Mansora 1",
+    "Gamaliyya",
+    "Gamsa",
+    "Mahalet Demna",
+    "Manzala",
+    "Matariyya",
+    "Mit Ghamr",
+    "Nebro",
+    "Sinbillawin",
+    "Talkha",
+    "Tamy Al-Amdid"
+   ]
+  ]
+ ],
+ "mean_m": 2.8,
+ "high": {
+  "m": 37.5,
+  "at": [
+   31.39661,
+   31.03241
+  ]
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 21354.8,
+  "trails": 625.3,
+  "tracks": 2442.1,
+  "streams": 1468.2,
+  "rail": 212.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 37.5,
+   "at": [
+    31.39661,
+    31.03241
+   ]
+  },
+  {
+   "name": null,
+   "m": 32.5,
+   "at": [
+    31.37103,
+    31.0458
+   ]
+  },
+  {
+   "name": null,
+   "m": 30.5,
+   "at": [
+    31.26203,
+    30.70531
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.5,
+   "at": [
+    31.39884,
+    31.01314
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.5,
+   "at": [
+    31.25585,
+    30.71947
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.0,
+   "at": [
+    31.40433,
+    31.05727
+   ]
+  },
+  {
+   "name": null,
+   "m": 27.0,
+   "at": [
+    31.37206,
+    31.03035
+   ]
+  },
+  {
+   "name": null,
+   "m": 27.0,
+   "at": [
+    31.38356,
+    31.05257
+   ]
+  },
+  {
+   "name": null,
+   "m": 26.5,
+   "at": [
+    31.36022,
+    31.03432
+   ]
+  },
+  {
+   "name": null,
+   "m": 25.0,
+   "at": [
+    31.39232,
+    31.0433
+   ]
+  }
+ ],
+ "extent_km": [
+  106.5,
+  95.4
+ ],
+ "bounds": [
+  31.2004,
+  30.5582,
+  32.2011,
+  31.516
+ ],
+ "neighbors": [
+  [
+   "eg-shr",
+   "Al Sharqia Governorate",
+   "eg"
+  ],
+  [
+   "eg-dt",
+   "Damietta Governorate",
+   "eg"
+  ],
+  [
+   "eg-gh",
+   "Gharbiyya Governorate",
+   "eg"
+  ],
+  [
+   "eg-kfs",
+   "Kafr el-Sheikh Governorate",
+   "eg"
+  ],
+  [
+   "eg-pts",
+   "Port Said Governorate",
+   "eg"
+  ],
+  [
+   "eg-kb",
+   "Qalyubia Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   31.39661,
+   31.03241
+  ]
+ }
+}

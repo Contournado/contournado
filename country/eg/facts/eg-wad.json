@@ -1,0 +1,202 @@
+{
+ "code": "eg-wad",
+ "name": "New Valley Governorate",
+ "wikidata": "Q30650",
+ "capital": [
+  "El-Kharga Town"
+ ],
+ "area_km2": 439086.6,
+ "population": 241247,
+ "population_year": "2017",
+ "density_km2": 0.55,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "A-Dakhla Oasis",
+    "Al Farafra Oasis",
+    "Al Waqf",
+    "Al-Kharga Oasis",
+    "Guhayna Al-Gharbiyya",
+    "Paris Paris",
+    "Suhag City"
+   ]
+  ]
+ ],
+ "mean_m": 358.0,
+ "high": {
+  "m": 1287.0,
+  "at": [
+   25.02076,
+   22.00282
+  ]
+ },
+ "low": {
+  "m": 0.5
+ },
+ "km": {
+  "roads": 17213.8,
+  "trails": 832.8,
+  "tracks": 5211.3,
+  "streams": 1359.2,
+  "rail": 539.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 22,
+ "summits": [
+  {
+   "name": null,
+   "m": 1287.0,
+   "at": [
+    25.02076,
+    22.00282
+   ]
+  },
+  {
+   "name": null,
+   "m": 1138.5,
+   "at": [
+    25.03999,
+    22.04372
+   ]
+  },
+  {
+   "name": null,
+   "m": 1109.0,
+   "at": [
+    25.39069,
+    22.52358
+   ]
+  },
+  {
+   "name": null,
+   "m": 1103.0,
+   "at": [
+    25.81435,
+    22.78259
+   ]
+  },
+  {
+   "name": null,
+   "m": 1100.0,
+   "at": [
+    25.8183,
+    22.80585
+   ]
+  },
+  {
+   "name": null,
+   "m": 1099.5,
+   "at": [
+    25.18092,
+    22.43999
+   ]
+  },
+  {
+   "name": null,
+   "m": 1093.0,
+   "at": [
+    25.85246,
+    22.78654
+   ]
+  },
+  {
+   "name": null,
+   "m": 1092.0,
+   "at": [
+    25.84319,
+    22.75632
+   ]
+  },
+  {
+   "name": null,
+   "m": 1091.0,
+   "at": [
+    25.01664,
+    22.6228
+   ]
+  },
+  {
+   "name": null,
+   "m": 1088.5,
+   "at": [
+    25.831,
+    22.93128
+   ]
+  }
+ ],
+ "extent_km": [
+  639.3,
+  782.0
+ ],
+ "bounds": [
+  24.9969,
+  22.0,
+  32.7402,
+  27.7489
+ ],
+ "neighbors": [
+  [
+   "eg-asn",
+   "Aswan Governorate",
+   "eg"
+  ],
+  [
+   "eg-ast",
+   "Asyut Governorate",
+   "eg"
+  ],
+  [
+   "eg-gz",
+   "Giza Governorate",
+   "eg"
+  ],
+  [
+   "eg-lx",
+   "Luxor Governate",
+   "eg"
+  ],
+  [
+   "eg-mt",
+   "Matrouh Governorate",
+   "eg"
+  ],
+  [
+   "eg-mn",
+   "Minya Governate",
+   "eg"
+  ],
+  [
+   "eg-kn",
+   "Qena Governorate",
+   "eg"
+  ],
+  [
+   "eg-shg",
+   "Sohag Governorate",
+   "eg"
+  ],
+  [
+   "ly-wa",
+   "Al Wahat",
+   "ly"
+  ],
+  [
+   "ly-kf",
+   "Kufra",
+   "ly"
+  ],
+  [
+   "sd-northern",
+   "Northern",
+   "sd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.39069,
+   22.52358
+  ]
+ }
+}

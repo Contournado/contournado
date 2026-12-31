@@ -1,0 +1,178 @@
+{
+ "code": "eg-shg",
+ "name": "Sohag Governorate",
+ "wikidata": "Q30669",
+ "capital": [
+  "Sohag"
+ ],
+ "area_km2": 10172.6,
+ "population": 4967409,
+ "population_year": "2017",
+ "density_km2": 488.31,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Akhmim",
+    "Akhmim City",
+    "Al Usayrat",
+    "Al- Badari",
+    "Al-Balyana",
+    "Al-Maragha",
+    "Al-Minshat",
+    "Dar al-Salam",
+    "Girga",
+    "Kawther",
+    "Kesm Tahta",
+    "Saqulta",
+    "Sidfa",
+    "Suhag",
+    "Suhag-2",
+    "Tahta",
+    "Tama",
+    "Zemam Out"
+   ]
+  ]
+ ],
+ "mean_m": 366.8,
+ "high": {
+  "m": 701.0,
+  "at": [
+   32.53181,
+   27.21823
+  ]
+ },
+ "low": {
+  "m": 49.5
+ },
+ "km": {
+  "roads": 9063.4,
+  "trails": 142.6,
+  "tracks": 402.6,
+  "streams": 394.6,
+  "rail": 112.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 701.0,
+   "at": [
+    32.53181,
+    27.21823
+   ]
+  },
+  {
+   "name": null,
+   "m": 699.0,
+   "at": [
+    32.52648,
+    27.23501
+   ]
+  },
+  {
+   "name": null,
+   "m": 692.0,
+   "at": [
+    32.53661,
+    27.18967
+   ]
+  },
+  {
+   "name": null,
+   "m": 689.5,
+   "at": [
+    32.56597,
+    27.16478
+   ]
+  },
+  {
+   "name": null,
+   "m": 687.5,
+   "at": [
+    32.55309,
+    27.17929
+   ]
+  },
+  {
+   "name": null,
+   "m": 684.5,
+   "at": [
+    32.50176,
+    27.26508
+   ]
+  },
+  {
+   "name": null,
+   "m": 684.5,
+   "at": [
+    32.54691,
+    27.15776
+   ]
+  },
+  {
+   "name": null,
+   "m": 683.5,
+   "at": [
+    32.55927,
+    27.14951
+   ]
+  },
+  {
+   "name": null,
+   "m": 680.5,
+   "at": [
+    32.51155,
+    27.21807
+   ]
+  },
+  {
+   "name": null,
+   "m": 672.0,
+   "at": [
+    32.5694,
+    27.11223
+   ]
+  }
+ ],
+ "extent_km": [
+  131.5,
+  149.3
+ ],
+ "bounds": [
+  31.2963,
+  26.1918,
+  32.7987,
+  27.3743
+ ],
+ "neighbors": [
+  [
+   "eg-ast",
+   "Asyut Governorate",
+   "eg"
+  ],
+  [
+   "eg-wad",
+   "New Valley Governorate",
+   "eg"
+  ],
+  [
+   "eg-kn",
+   "Qena Governorate",
+   "eg"
+  ],
+  [
+   "eg-ba",
+   "Red Sea Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   32.53661,
+   27.18967
+  ]
+ }
+}

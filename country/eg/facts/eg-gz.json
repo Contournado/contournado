@@ -1,0 +1,211 @@
+{
+ "code": "eg-gz",
+ "name": "Giza Governorate",
+ "wikidata": "Q30832",
+ "capital": [
+  "Giza"
+ ],
+ "area_km2": 38184.3,
+ "population": 8632021,
+ "population_year": "2017",
+ "density_km2": 226.06,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "6 October-1",
+    "6 October-2",
+    "Al-Aguza",
+    "Al-Ahram",
+    "Atfeh",
+    "Auseem",
+    "Ayat",
+    "Badrashain",
+    "Bahariya Oasis",
+    "Bulaq Al-DakrUr",
+    "DuqqI",
+    "Giza",
+    "Hwamdeia",
+    "Imbaba",
+    "Kardasa",
+    "Saf",
+    "Shaykh Zayed",
+    "Umraniyya",
+    "Waraq",
+    "Zamalik",
+    "Zemam Out"
+   ]
+  ]
+ ],
+ "mean_m": 210.1,
+ "high": {
+  "m": 769.5,
+  "at": [
+   31.8764,
+   29.45043
+  ]
+ },
+ "low": {
+  "m": -37.5
+ },
+ "km": {
+  "roads": 25243.3,
+  "trails": 1801.7,
+  "tracks": 2305.2,
+  "streams": 1156.7,
+  "rail": 567.5
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 30,
+ "summits": [
+  {
+   "name": null,
+   "m": 769.5,
+   "at": [
+    31.8764,
+    29.45043
+   ]
+  },
+  {
+   "name": null,
+   "m": 769.0,
+   "at": [
+    31.8213,
+    29.50617
+   ]
+  },
+  {
+   "name": null,
+   "m": 764.5,
+   "at": [
+    31.82576,
+    29.52529
+   ]
+  },
+  {
+   "name": null,
+   "m": 759.0,
+   "at": [
+    31.82645,
+    29.49496
+   ]
+  },
+  {
+   "name": null,
+   "m": 757.5,
+   "at": [
+    31.85597,
+    29.4289
+   ]
+  },
+  {
+   "name": null,
+   "m": 753.5,
+   "at": [
+    31.80791,
+    29.50826
+   ]
+  },
+  {
+   "name": null,
+   "m": 753.0,
+   "at": [
+    31.80842,
+    29.49601
+   ]
+  },
+  {
+   "name": null,
+   "m": 752.0,
+   "at": [
+    31.86147,
+    29.41858
+   ]
+  },
+  {
+   "name": null,
+   "m": 751.5,
+   "at": [
+    31.87297,
+    29.35816
+   ]
+  },
+  {
+   "name": null,
+   "m": 748.0,
+   "at": [
+    31.87623,
+    29.40273
+   ]
+  }
+ ],
+ "extent_km": [
+  289.4,
+  447.3
+ ],
+ "bounds": [
+  27.3106,
+  27.738,
+  31.9063,
+  30.3401
+ ],
+ "neighbors": [
+  [
+   "eg-bh",
+   "Beheira Governorate",
+   "eg"
+  ],
+  [
+   "eg-bns",
+   "Beni Suef Governorate",
+   "eg"
+  ],
+  [
+   "eg-c",
+   "Cairo Governorate",
+   "eg"
+  ],
+  [
+   "eg-fym",
+   "Faiyum Governorate",
+   "eg"
+  ],
+  [
+   "eg-mt",
+   "Matrouh Governorate",
+   "eg"
+  ],
+  [
+   "eg-mn",
+   "Minya Governate",
+   "eg"
+  ],
+  [
+   "eg-mnf",
+   "Monufia Governorate",
+   "eg"
+  ],
+  [
+   "eg-wad",
+   "New Valley Governorate",
+   "eg"
+  ],
+  [
+   "eg-kb",
+   "Qalyubia Governorate",
+   "eg"
+  ],
+  [
+   "eg-suz",
+   "Suez Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   31.8213,
+   29.50617
+  ]
+ }
+}

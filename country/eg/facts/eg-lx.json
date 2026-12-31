@@ -1,0 +1,156 @@
+{
+ "code": "eg-lx",
+ "name": "Luxor Governate",
+ "wikidata": "Q30797",
+ "capital": [
+  "Luxor"
+ ],
+ "area_km2": 1889.7,
+ "population": 1250209,
+ "population_year": "2017",
+ "density_km2": 661.6,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Armant",
+    "Luxor",
+    "Naqada",
+    "Qus",
+    "Tiba police station",
+    "Zemam Out"
+   ]
+  ]
+ ],
+ "mean_m": 127.9,
+ "high": {
+  "m": 629.5,
+  "at": [
+   32.6427,
+   25.48969
+  ]
+ },
+ "low": {
+  "m": 67.0
+ },
+ "km": {
+  "roads": 5700.2,
+  "trails": 376.5,
+  "tracks": 385.0,
+  "streams": 596.4,
+  "rail": 166.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 629.5,
+   "at": [
+    32.6427,
+    25.48969
+   ]
+  },
+  {
+   "name": null,
+   "m": 607.0,
+   "at": [
+    32.69248,
+    25.51308
+   ]
+  },
+  {
+   "name": null,
+   "m": 602.5,
+   "at": [
+    32.7002,
+    25.53446
+   ]
+  },
+  {
+   "name": null,
+   "m": 592.0,
+   "at": [
+    32.71617,
+    25.55367
+   ]
+  },
+  {
+   "name": null,
+   "m": 569.0,
+   "at": [
+    32.57421,
+    25.46582
+   ]
+  },
+  {
+   "name": null,
+   "m": 564.0,
+   "at": [
+    32.71068,
+    25.5422
+   ]
+  },
+  {
+   "name": null,
+   "m": 556.0,
+   "at": [
+    32.56459,
+    25.48256
+   ]
+  },
+  {
+   "name": null,
+   "m": 556.0,
+   "at": [
+    32.59446,
+    25.45296
+   ]
+  },
+  {
+   "name": null,
+   "m": 533.0,
+   "at": [
+    32.54914,
+    25.47962
+   ]
+  },
+  {
+   "name": null,
+   "m": 509.0,
+   "at": [
+    32.6197,
+    25.51184
+   ]
+  }
+ ],
+ "extent_km": [
+  64.1,
+  53.7
+ ],
+ "bounds": [
+  32.4321,
+  25.4084,
+  32.9679,
+  25.9846
+ ],
+ "neighbors": [
+  [
+   "eg-wad",
+   "New Valley Governorate",
+   "eg"
+  ],
+  [
+   "eg-kn",
+   "Qena Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": "Luxor",
+  "at": [
+   32.64444,
+   25.69667
+  ]
+ }
+}

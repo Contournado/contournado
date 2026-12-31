@@ -1,0 +1,179 @@
+{
+ "code": "eg-kb",
+ "name": "Qalyubia Governorate",
+ "wikidata": "Q31075",
+ "capital": [
+  "Benha"
+ ],
+ "area_km2": 1178.1,
+ "population": 6182750,
+ "population_year": "2024",
+ "density_km2": 5248.26,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Abour",
+    "Al Khanka",
+    "Al Salam",
+    "Banha",
+    "Kafr Shukr",
+    "Khsos",
+    "Marg",
+    "Qaha",
+    "Qalyub",
+    "Qanatir Al-Khayriyya",
+    "Shibin al-Qanatir",
+    "Shubra Al-Khayma 1",
+    "Shubra Al-Khayma 2",
+    "Tukh"
+   ]
+  ]
+ ],
+ "mean_m": 23.6,
+ "high": {
+  "m": 176.5,
+  "at": [
+   31.49119,
+   30.24698
+  ]
+ },
+ "low": {
+  "m": 5.5
+ },
+ "km": {
+  "roads": 14084.7,
+  "trails": 287.9,
+  "tracks": 306.7,
+  "streams": 363.5,
+  "rail": 216.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 176.5,
+   "at": [
+    31.49119,
+    30.24698
+   ]
+  },
+  {
+   "name": null,
+   "m": 138.0,
+   "at": [
+    31.59385,
+    30.17325
+   ]
+  },
+  {
+   "name": null,
+   "m": 132.5,
+   "at": [
+    31.53239,
+    30.17696
+   ]
+  },
+  {
+   "name": null,
+   "m": 131.0,
+   "at": [
+    31.46853,
+    30.25988
+   ]
+  },
+  {
+   "name": null,
+   "m": 130.5,
+   "at": [
+    31.52106,
+    30.1771
+   ]
+  },
+  {
+   "name": null,
+   "m": 126.0,
+   "at": [
+    31.50716,
+    30.17681
+   ]
+  },
+  {
+   "name": null,
+   "m": 125.0,
+   "at": [
+    31.49549,
+    30.18037
+   ]
+  },
+  {
+   "name": null,
+   "m": 96.0,
+   "at": [
+    31.44399,
+    30.22384
+   ]
+  },
+  {
+   "name": null,
+   "m": 89.0,
+   "at": [
+    31.45926,
+    30.17414
+   ]
+  },
+  {
+   "name": null,
+   "m": 79.0,
+   "at": [
+    31.54407,
+    30.2274
+   ]
+  }
+ ],
+ "extent_km": [
+  53.6,
+  55.3
+ ],
+ "bounds": [
+  31.0548,
+  30.093,
+  31.6301,
+  30.5746
+ ],
+ "neighbors": [
+  [
+   "eg-shr",
+   "Al Sharqia Governorate",
+   "eg"
+  ],
+  [
+   "eg-c",
+   "Cairo Governorate",
+   "eg"
+  ],
+  [
+   "eg-dk",
+   "Dakahlia Governorate",
+   "eg"
+  ],
+  [
+   "eg-gz",
+   "Giza Governorate",
+   "eg"
+  ],
+  [
+   "eg-mnf",
+   "Monufia Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   31.49119,
+   30.24698
+  ]
+ }
+}

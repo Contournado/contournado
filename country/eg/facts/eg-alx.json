@@ -1,0 +1,167 @@
+{
+ "code": "eg-alx",
+ "name": "Alexandria Governorate",
+ "wikidata": "Q29943",
+ "capital": [
+  "Alexandria"
+ ],
+ "area_km2": 2584.8,
+ "population": 5163750,
+ "population_year": "2017",
+ "density_km2": 1997.72,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "A L Labban",
+    "Al Amreia",
+    "Al Attarin",
+    "Al Dikhila",
+    "Al Gumruk",
+    "Al Manshiyya",
+    "Al Raml",
+    "Bab Sharqi",
+    "Burg Al-Arab City",
+    "Karmuz",
+    "Kesm than Al Raml",
+    "Mina Al-Basal",
+    "Muharam Bik",
+    "Muntazah",
+    "Port Alexandria Police Department",
+    "Sidi Gabir",
+    "Zemam Out"
+   ]
+  ]
+ ],
+ "mean_m": 41.8,
+ "high": {
+  "m": 181.5,
+  "at": [
+   29.64292,
+   30.399
+  ]
+ },
+ "low": {
+  "m": -6.5
+ },
+ "km": {
+  "roads": 11036.8,
+  "trails": 301.4,
+  "tracks": 1165.9,
+  "streams": 469.5,
+  "rail": 225.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 18,
+ "summits": [
+  {
+   "name": null,
+   "m": 181.5,
+   "at": [
+    29.64292,
+    30.399
+   ]
+  },
+  {
+   "name": null,
+   "m": 176.0,
+   "at": [
+    29.66437,
+    30.40567
+   ]
+  },
+  {
+   "name": null,
+   "m": 161.5,
+   "at": [
+    29.65716,
+    30.4369
+   ]
+  },
+  {
+   "name": null,
+   "m": 147.5,
+   "at": [
+    29.69665,
+    30.50688
+   ]
+  },
+  {
+   "name": null,
+   "m": 147.5,
+   "at": [
+    29.70609,
+    30.50185
+   ]
+  },
+  {
+   "name": null,
+   "m": 147.5,
+   "at": [
+    29.67759,
+    30.45304
+   ]
+  },
+  {
+   "name": null,
+   "m": 147.0,
+   "at": [
+    29.70265,
+    30.46251
+   ]
+  },
+  {
+   "name": null,
+   "m": 146.5,
+   "at": [
+    29.79999,
+    30.50348
+   ]
+  },
+  {
+   "name": null,
+   "m": 144.0,
+   "at": [
+    29.7054,
+    30.4804
+   ]
+  },
+  {
+   "name": null,
+   "m": 144.0,
+   "at": [
+    29.73115,
+    30.50333
+   ]
+  }
+ ],
+ "extent_km": [
+  108.2,
+  48.3
+ ],
+ "bounds": [
+  29.5875,
+  30.3597,
+  30.0931,
+  31.3323
+ ],
+ "neighbors": [
+  [
+   "eg-bh",
+   "Beheira Governorate",
+   "eg"
+  ],
+  [
+   "eg-mt",
+   "Matrouh Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   29.64292,
+   30.399
+  ]
+ }
+}

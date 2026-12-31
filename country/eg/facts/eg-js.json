@@ -1,0 +1,169 @@
+{
+ "code": "eg-js",
+ "name": "South Sinai Governorate",
+ "wikidata": "Q30815",
+ "capital": [
+  "El-Tor"
+ ],
+ "area_km2": 29144.2,
+ "population": 150088,
+ "population_year": "2006",
+ "density_km2": 5.15,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Abu Radis",
+    "Al-Tur",
+    "Dahab",
+    "Nuweiba",
+    "Ras Sidr",
+    "Sant Katrin",
+    "Sharm el-Sheikh",
+    "Taba"
+   ]
+  ]
+ ],
+ "mean_m": 684.9,
+ "high": {
+  "m": 2622.5,
+  "at": [
+   33.95556,
+   28.5095
+  ],
+  "name": "Mount Catherine"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 5289.3,
+  "trails": 2721.7,
+  "tracks": 2531.9,
+  "streams": 8241.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 102,
+ "summits": [
+  {
+   "name": "Mount Catherine",
+   "m": 2622.5,
+   "at": [
+    33.95556,
+    28.5095
+   ]
+  },
+  {
+   "name": null,
+   "m": 2604.5,
+   "at": [
+    33.95299,
+    28.49637
+   ]
+  },
+  {
+   "name": null,
+   "m": 2554.5,
+   "at": [
+    33.91728,
+    28.36187
+   ]
+  },
+  {
+   "name": null,
+   "m": 2534.0,
+   "at": [
+    33.93394,
+    28.45277
+   ]
+  },
+  {
+   "name": null,
+   "m": 2472.5,
+   "at": [
+    33.95625,
+    28.4757
+   ]
+  },
+  {
+   "name": null,
+   "m": 2426.0,
+   "at": [
+    34.01633,
+    28.26076
+   ]
+  },
+  {
+   "name": null,
+   "m": 2384.0,
+   "at": [
+    33.95127,
+    28.34117
+   ]
+  },
+  {
+   "name": "Jebel Tinya",
+   "m": 2333.5,
+   "at": [
+    33.92072,
+    28.5561
+   ]
+  },
+  {
+   "name": null,
+   "m": 2329.0,
+   "at": [
+    33.93016,
+    28.37985
+   ]
+  },
+  {
+   "name": "Jabel Achmar",
+   "m": 2314.0,
+   "at": [
+    33.95127,
+    28.53409
+   ]
+  }
+ ],
+ "extent_km": [
+  244.5,
+  221.5
+ ],
+ "bounds": [
+  32.6322,
+  27.7241,
+  34.9036,
+  29.9233
+ ],
+ "neighbors": [
+  [
+   "eg-sin",
+   "North Sinai Governorate",
+   "eg"
+  ],
+  [
+   "eg-suz",
+   "Suez Governorate",
+   "eg"
+  ],
+  [
+   "il-d",
+   "Southern District",
+   "il"
+  ],
+  [
+   "sa-07",
+   "Tabuk Region",
+   "sa"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Catherine",
+  "at": [
+   33.95556,
+   28.5095
+  ]
+ }
+}

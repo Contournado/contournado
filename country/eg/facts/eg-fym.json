@@ -1,0 +1,157 @@
+{
+ "code": "eg-fym",
+ "name": "Faiyum Governorate",
+ "wikidata": "Q30656",
+ "capital": [
+  "Faiyum"
+ ],
+ "area_km2": 5688.3,
+ "population": 3596954,
+ "population_year": "2017",
+ "density_km2": 632.34,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Abshaway",
+    "Atsa",
+    "Fayyum",
+    "Sinuras",
+    "Tamya",
+    "Yousef El sadeq",
+    "Zemam Out"
+   ]
+  ]
+ ],
+ "mean_m": 35.5,
+ "high": {
+  "m": 327.5,
+  "at": [
+   30.62259,
+   29.65889
+  ]
+ },
+ "low": {
+  "m": -48.0
+ },
+ "km": {
+  "roads": 9490.1,
+  "trails": 115.8,
+  "tracks": 771.1,
+  "streams": 507.0,
+  "rail": 23.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 29,
+ "summits": [
+  {
+   "name": null,
+   "m": 327.5,
+   "at": [
+    30.62259,
+    29.65889
+   ]
+  },
+  {
+   "name": null,
+   "m": 265.5,
+   "at": [
+    29.86659,
+    29.10484
+   ]
+  },
+  {
+   "name": null,
+   "m": 263.0,
+   "at": [
+    30.58173,
+    29.62278
+   ]
+  },
+  {
+   "name": null,
+   "m": 261.0,
+   "at": [
+    30.60336,
+    29.64829
+   ]
+  },
+  {
+   "name": null,
+   "m": 256.0,
+   "at": [
+    30.60473,
+    29.63174
+   ]
+  },
+  {
+   "name": null,
+   "m": 255.0,
+   "at": [
+    30.61778,
+    29.63561
+   ]
+  },
+  {
+   "name": null,
+   "m": 252.0,
+   "at": [
+    29.91225,
+    29.07605
+   ]
+  },
+  {
+   "name": null,
+   "m": 251.0,
+   "at": [
+    30.91407,
+    29.70169
+   ]
+  },
+  {
+   "name": "Qaret Gahannam",
+   "m": 222.5,
+   "at": [
+    30.15309,
+    29.31506
+   ]
+  },
+  {
+   "name": null,
+   "m": 219.0,
+   "at": [
+    29.89818,
+    29.12839
+   ]
+  }
+ ],
+ "extent_km": [
+  83.9,
+  123.5
+ ],
+ "bounds": [
+  29.85,
+  28.9615,
+  31.1224,
+  29.7163
+ ],
+ "neighbors": [
+  [
+   "eg-bns",
+   "Beni Suef Governorate",
+   "eg"
+  ],
+  [
+   "eg-gz",
+   "Giza Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": "Faiyum",
+  "at": [
+   30.83333,
+   29.3
+  ]
+ }
+}

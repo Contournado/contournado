@@ -1,0 +1,174 @@
+{
+ "code": "eg-gh",
+ "name": "Gharbiyya Governorate",
+ "wikidata": "Q30835",
+ "capital": [
+  "Tanta"
+ ],
+ "also": "Gharbia Governorate",
+ "area_km2": 1844.7,
+ "population": 4999633,
+ "population_year": "2017",
+ "density_km2": 2710.23,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Basyun",
+    "Birkat Al-Sab",
+    "El Mahalla El Kobra",
+    "El Mahalla El Kobra 1",
+    "El Mahalla El Kobra 2",
+    "Kafr Al-Zayyat",
+    "Qutur",
+    "Samannud",
+    "Santa",
+    "Tanta",
+    "Tanta 1",
+    "Tanta 2",
+    "Zifta"
+   ]
+  ]
+ ],
+ "mean_m": 7.4,
+ "high": {
+  "m": 31.0,
+  "at": [
+   30.98702,
+   30.79028
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 11940.1,
+  "trails": 404.2,
+  "tracks": 653.8,
+  "streams": 758.4,
+  "rail": 265.5
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 31.0,
+   "at": [
+    30.98702,
+    30.79028
+   ]
+  },
+  {
+   "name": null,
+   "m": 30.5,
+   "at": [
+    31.17499,
+    30.97857
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.5,
+   "at": [
+    31.01174,
+    30.79426
+   ]
+  },
+  {
+   "name": null,
+   "m": 27.5,
+   "at": [
+    31.24503,
+    30.9104
+   ]
+  },
+  {
+   "name": null,
+   "m": 27.0,
+   "at": [
+    30.99767,
+    30.78483
+   ]
+  },
+  {
+   "name": null,
+   "m": 26.5,
+   "at": [
+    30.99715,
+    30.80326
+   ]
+  },
+  {
+   "name": null,
+   "m": 26.5,
+   "at": [
+    31.24812,
+    30.71268
+   ]
+  },
+  {
+   "name": null,
+   "m": 26.0,
+   "at": [
+    31.24366,
+    30.95957
+   ]
+  },
+  {
+   "name": null,
+   "m": 25.5,
+   "at": [
+    31.2452,
+    30.72257
+   ]
+  },
+  {
+   "name": null,
+   "m": 25.0,
+   "at": [
+    31.16315,
+    30.97606
+   ]
+  }
+ ],
+ "extent_km": [
+  58.8,
+  53.0
+ ],
+ "bounds": [
+  30.7472,
+  30.5746,
+  31.3013,
+  31.1038
+ ],
+ "neighbors": [
+  [
+   "eg-bh",
+   "Beheira Governorate",
+   "eg"
+  ],
+  [
+   "eg-dk",
+   "Dakahlia Governorate",
+   "eg"
+  ],
+  [
+   "eg-kfs",
+   "Kafr el-Sheikh Governorate",
+   "eg"
+  ],
+  [
+   "eg-mnf",
+   "Monufia Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   30.98702,
+   30.79028
+  ]
+ }
+}

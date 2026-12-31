@@ -1,0 +1,174 @@
+{
+ "code": "eg-kn",
+ "name": "Qena Governorate",
+ "wikidata": "Q31065",
+ "capital": [
+  "Qena"
+ ],
+ "area_km2": 12320.0,
+ "population": 3164281,
+ "population_year": "2017",
+ "density_km2": 256.84,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Abu Tisht",
+    "Dishna",
+    "Farshut",
+    "Isna",
+    "Nag Hammadi",
+    "Qift",
+    "Qina",
+    "Qina City",
+    "Zemam Out"
+   ]
+  ]
+ ],
+ "mean_m": 270.2,
+ "high": {
+  "m": 850.0,
+  "at": [
+   33.37827,
+   26.47279
+  ]
+ },
+ "low": {
+  "m": 58.0
+ },
+ "km": {
+  "roads": 7937.4,
+  "trails": 455.8,
+  "tracks": 431.1,
+  "streams": 426.4,
+  "rail": 172.7
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 850.0,
+   "at": [
+    33.37827,
+    26.47279
+   ]
+  },
+  {
+   "name": null,
+   "m": 840.5,
+   "at": [
+    33.37209,
+    26.48248
+   ]
+  },
+  {
+   "name": null,
+   "m": 816.5,
+   "at": [
+    33.02379,
+    25.52129
+   ]
+  },
+  {
+   "name": null,
+   "m": 807.5,
+   "at": [
+    33.47028,
+    26.20712
+   ]
+  },
+  {
+   "name": null,
+   "m": 802.0,
+   "at": [
+    33.44676,
+    26.21897
+   ]
+  },
+  {
+   "name": null,
+   "m": 789.5,
+   "at": [
+    33.00508,
+    25.54282
+   ]
+  },
+  {
+   "name": null,
+   "m": 776.5,
+   "at": [
+    33.00508,
+    25.56002
+   ]
+  },
+  {
+   "name": null,
+   "m": 775.0,
+   "at": [
+    33.42702,
+    26.36472
+   ]
+  },
+  {
+   "name": null,
+   "m": 765.5,
+   "at": [
+    33.40058,
+    26.39625
+   ]
+  },
+  {
+   "name": null,
+   "m": 762.0,
+   "at": [
+    33.38737,
+    26.45405
+   ]
+  }
+ ],
+ "extent_km": [
+  176.8,
+  163.7
+ ],
+ "bounds": [
+  31.9299,
+  25.2101,
+  33.5662,
+  26.8003
+ ],
+ "neighbors": [
+  [
+   "eg-asn",
+   "Aswan Governorate",
+   "eg"
+  ],
+  [
+   "eg-lx",
+   "Luxor Governate",
+   "eg"
+  ],
+  [
+   "eg-wad",
+   "New Valley Governorate",
+   "eg"
+  ],
+  [
+   "eg-ba",
+   "Red Sea Governorate",
+   "eg"
+  ],
+  [
+   "eg-shg",
+   "Sohag Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   33.02379,
+   25.52129
+  ]
+ }
+}

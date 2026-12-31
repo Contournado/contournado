@@ -1,0 +1,170 @@
+{
+ "code": "eg-pts",
+ "name": "Port Said Governorate",
+ "wikidata": "Q31079",
+ "capital": [
+  "Port Said"
+ ],
+ "area_km2": 1402.4,
+ "population": 749371,
+ "population_year": "2017",
+ "density_km2": 534.35,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Al-Arab",
+    "Al-Dawahy",
+    "Al-Ganoub",
+    "Al-Ganoub 2",
+    "Al-Munakh",
+    "Al-Sharq",
+    "Al-Zohour",
+    "Mubark-Sharq Tafrea",
+    "Port Fuad",
+    "Port Fuad 2"
+   ]
+  ]
+ ],
+ "mean_m": 0.6,
+ "high": {
+  "m": 43.5,
+  "at": [
+   32.58399,
+   30.95898
+  ]
+ },
+ "low": {
+  "m": -7.5
+ },
+ "km": {
+  "roads": 4104.4,
+  "trails": 115.1,
+  "tracks": 233.8,
+  "streams": 701.5,
+  "rail": 53.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 43.5,
+   "at": [
+    32.58399,
+    30.95898
+   ]
+  },
+  {
+   "name": null,
+   "m": 35.0,
+   "at": [
+    32.57901,
+    31.00446
+   ]
+  },
+  {
+   "name": null,
+   "m": 25.0,
+   "at": [
+    32.56974,
+    30.97562
+   ]
+  },
+  {
+   "name": null,
+   "m": 24.0,
+   "at": [
+    32.32049,
+    31.23738
+   ]
+  },
+  {
+   "name": null,
+   "m": 24.0,
+   "at": [
+    32.56288,
+    30.99622
+   ]
+  },
+  {
+   "name": null,
+   "m": 23.0,
+   "at": [
+    32.55446,
+    30.97327
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.5,
+   "at": [
+    32.31156,
+    31.26292
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.5,
+   "at": [
+    32.3095,
+    31.21713
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.5,
+   "at": [
+    32.5797,
+    30.98916
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.0,
+   "at": [
+    32.31809,
+    30.90981
+   ]
+  }
+ ],
+ "extent_km": [
+  48.0,
+  53.4
+ ],
+ "bounds": [
+  32.0336,
+  30.8685,
+  32.594,
+  31.2999
+ ],
+ "neighbors": [
+  [
+   "eg-shr",
+   "Al Sharqia Governorate",
+   "eg"
+  ],
+  [
+   "eg-dk",
+   "Dakahlia Governorate",
+   "eg"
+  ],
+  [
+   "eg-is",
+   "Ismailia Governorate",
+   "eg"
+  ],
+  [
+   "eg-sin",
+   "North Sinai Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   32.58399,
+   30.95898
+  ]
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "code": "eg-ba",
+ "name": "Red Sea Governorate",
+ "wikidata": "Q30831",
+ "capital": [
+  "Hurghada"
+ ],
+ "area_km2": 120564.0,
+ "population": 359888,
+ "population_year": "2017",
+ "density_km2": 2.99,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Halayib",
+    "Hurghada 1",
+    "Hurghada 2",
+    "Marsa Alam",
+    "Qusir",
+    "Ras Gharib",
+    "Safaga",
+    "Shallatin"
+   ]
+  ]
+ ],
+ "mean_m": 410.0,
+ "high": {
+  "m": 2116.5,
+  "at": [
+   33.4895,
+   26.97739
+  ],
+  "name": "Gebel al Sheyib"
+ },
+ "low": {
+  "m": -8.0
+ },
+ "km": {
+  "roads": 6851.9,
+  "trails": 813.8,
+  "tracks": 2563.3,
+  "streams": 2043.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 151,
+ "summits": [
+  {
+   "name": "Gebel al Sheyib",
+   "m": 2116.5,
+   "at": [
+    33.4895,
+    26.97739
+   ]
+  },
+  {
+   "name": "Jebel Wadi Lehama",
+   "m": 1965.0,
+   "at": [
+    35.00596,
+    24.20431
+   ]
+  },
+  {
+   "name": null,
+   "m": 1931.5,
+   "at": [
+    33.36368,
+    27.09053
+   ]
+  },
+  {
+   "name": null,
+   "m": 1877.0,
+   "at": [
+    33.45157,
+    26.96545
+   ]
+  },
+  {
+   "name": null,
+   "m": 1871.5,
+   "at": [
+    33.36762,
+    27.06852
+   ]
+  },
+  {
+   "name": null,
+   "m": 1843.5,
+   "at": [
+    33.34943,
+    27.0861
+   ]
+  },
+  {
+   "name": null,
+   "m": 1829.5,
+   "at": [
+    36.27368,
+    22.01555
+   ]
+  },
+  {
+   "name": null,
+   "m": 1817.5,
+   "at": [
+    35.02038,
+    24.20806
+   ]
+  },
+  {
+   "name": null,
+   "m": 1748.0,
+   "at": [
+    35.04579,
+    24.19553
+   ]
+  },
+  {
+   "name": null,
+   "m": 1726.0,
+   "at": [
+    35.46859,
+    22.04244
+   ]
+  }
+ ],
+ "extent_km": [
+  793.7,
+  512.8
+ ],
+ "bounds": [
+  31.7881,
+  22.0,
+  36.8946,
+  29.1372
+ ],
+ "neighbors": [
+  [
+   "eg-asn",
+   "Aswan Governorate",
+   "eg"
+  ],
+  [
+   "eg-ast",
+   "Asyut Governorate",
+   "eg"
+  ],
+  [
+   "eg-bns",
+   "Beni Suef Governorate",
+   "eg"
+  ],
+  [
+   "eg-mn",
+   "Minya Governate",
+   "eg"
+  ],
+  [
+   "eg-kn",
+   "Qena Governorate",
+   "eg"
+  ],
+  [
+   "eg-shg",
+   "Sohag Governorate",
+   "eg"
+  ],
+  [
+   "eg-suz",
+   "Suez Governorate",
+   "eg"
+  ],
+  [
+   "sd-redsea",
+   "Red Sea",
+   "sd"
+  ]
+ ],
+ "sample": {
+  "name": "Gebel al Sheyib",
+  "at": [
+   33.4895,
+   26.97739
+  ]
+ }
+}

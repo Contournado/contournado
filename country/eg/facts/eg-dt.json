@@ -1,0 +1,157 @@
+{
+ "code": "eg-dt",
+ "name": "Damietta Governorate",
+ "wikidata": "Q30644",
+ "capital": [
+  "Damietta"
+ ],
+ "area_km2": 1016.5,
+ "population": 1496765,
+ "population_year": "2017",
+ "density_km2": 1472.53,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Dumyat",
+    "Dumyat 1",
+    "Dumyat 2",
+    "Dumyat Al-Gadida",
+    "Fariskur",
+    "Kafr Sad",
+    "Minya Al-Nasr",
+    "MIt Salsil",
+    "Police Department Port of Damietta",
+    "Ras al-Bar",
+    "Shirbin",
+    "Zarqa"
+   ]
+  ]
+ ],
+ "mean_m": 0.9,
+ "high": {
+  "m": 23.5,
+  "at": [
+   31.80465,
+   31.41042
+  ]
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 5325.9,
+  "trails": 249.5,
+  "tracks": 465.5,
+  "streams": 388.6,
+  "rail": 42.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 23.5,
+   "at": [
+    31.80465,
+    31.41042
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.5,
+   "at": [
+    31.74783,
+    31.46929
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.0,
+   "at": [
+    31.8043,
+    31.43825
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.5,
+   "at": [
+    31.81031,
+    31.422
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.0,
+   "at": [
+    31.82284,
+    31.41628
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.0,
+   "at": [
+    31.71367,
+    31.33113
+   ]
+  },
+  {
+   "name": null,
+   "m": 18.0,
+   "at": [
+    31.75178,
+    31.45568
+   ]
+  },
+  {
+   "name": null,
+   "m": 17.0,
+   "at": [
+    31.77958,
+    31.46607
+   ]
+  },
+  {
+   "name": null,
+   "m": 17.0,
+   "at": [
+    31.87125,
+    31.40939
+   ]
+  },
+  {
+   "name": null,
+   "m": 17.0,
+   "at": [
+    31.64861,
+    31.24722
+   ]
+  }
+ ],
+ "extent_km": [
+  47.0,
+  44.8
+ ],
+ "bounds": [
+  31.4909,
+  31.1053,
+  31.9617,
+  31.5278
+ ],
+ "neighbors": [
+  [
+   "eg-dk",
+   "Dakahlia Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   31.71367,
+   31.33113
+  ]
+ }
+}

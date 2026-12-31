@@ -1,0 +1,206 @@
+{
+ "code": "eg-c",
+ "name": "Cairo Governorate",
+ "wikidata": "Q30805",
+ "capital": [
+  "Cairo"
+ ],
+ "area_km2": 3002.1,
+ "population": 9539673,
+ "population_year": "2017",
+ "density_km2": 3177.63,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "10 Ramadan 1",
+    "10 Ramadan 2",
+    "15 Mayu",
+    "Abdin",
+    "Ain Shams",
+    "Al Azbakiyya",
+    "Al Darb al-Ahmar",
+    "Al Khalifa",
+    "Al Matariyya",
+    "Al Sahil",
+    "Al Sharabiyya",
+    "Al Tibbin",
+    "Al Wayli",
+    "Al Zahir",
+    "Al Zaytun",
+    "Bab Al-Shariyya",
+    "Badr",
+    "Basatin",
+    "Bulaq",
+    "Gamaliyya",
+    "Hadaiq Al-Qubba",
+    "Hilwan",
+    "Maadi",
+    "Madinat Nasr-2",
+    "Minshat Nasir",
+    "Misr al-Gadida",
+    "Misr Al-Qadima",
+    "Muski",
+    "Nasr City",
+    "New Cairo-1",
+    "New Cairo-2",
+    "New Cairo-3",
+    "Nuzha",
+    "Qasr Al-Nile",
+    "Rud Al-Farag",
+    "Sayyida Zainab",
+    "Shroq",
+    "Shubra",
+    "Tura",
+    "Zawiyya Al-Hamra",
+    "Zemam Out"
+   ]
+  ]
+ ],
+ "mean_m": 259.3,
+ "high": {
+  "m": 624.0,
+  "at": [
+   31.72603,
+   29.80005
+  ]
+ },
+ "low": {
+  "m": 3.0
+ },
+ "km": {
+  "roads": 16905.3,
+  "trails": 2916.7,
+  "tracks": 245.0,
+  "streams": 139.5,
+  "rail": 398.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": null,
+   "m": 624.0,
+   "at": [
+    31.72603,
+    29.80005
+   ]
+  },
+  {
+   "name": null,
+   "m": 620.0,
+   "at": [
+    31.73753,
+    29.7999
+   ]
+  },
+  {
+   "name": null,
+   "m": 602.0,
+   "at": [
+    31.69564,
+    29.81495
+   ]
+  },
+  {
+   "name": null,
+   "m": 600.5,
+   "at": [
+    31.73684,
+    29.78024
+   ]
+  },
+  {
+   "name": null,
+   "m": 587.0,
+   "at": [
+    31.67624,
+    29.8081
+   ]
+  },
+  {
+   "name": null,
+   "m": 579.5,
+   "at": [
+    31.71126,
+    29.78784
+   ]
+  },
+  {
+   "name": null,
+   "m": 577.5,
+   "at": [
+    31.66011,
+    29.84042
+   ]
+  },
+  {
+   "name": null,
+   "m": 577.0,
+   "at": [
+    31.63367,
+    29.87346
+   ]
+  },
+  {
+   "name": null,
+   "m": 573.0,
+   "at": [
+    31.64809,
+    29.84816
+   ]
+  },
+  {
+   "name": null,
+   "m": 572.5,
+   "at": [
+    31.63745,
+    29.85575
+   ]
+  }
+ ],
+ "extent_km": [
+  63.7,
+  66.4
+ ],
+ "bounds": [
+  31.2205,
+  29.7483,
+  31.909,
+  30.3209
+ ],
+ "neighbors": [
+  [
+   "eg-shr",
+   "Al Sharqia Governorate",
+   "eg"
+  ],
+  [
+   "eg-gz",
+   "Giza Governorate",
+   "eg"
+  ],
+  [
+   "eg-is",
+   "Ismailia Governorate",
+   "eg"
+  ],
+  [
+   "eg-kb",
+   "Qalyubia Governorate",
+   "eg"
+  ],
+  [
+   "eg-suz",
+   "Suez Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   31.69564,
+   29.81495
+  ]
+ }
+}

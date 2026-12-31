@@ -1,0 +1,178 @@
+{
+ "code": "eg-mn",
+ "name": "Minya Governate",
+ "wikidata": "Q30675",
+ "capital": [
+  "Minya"
+ ],
+ "area_km2": 29104.9,
+ "population": 5497095,
+ "population_year": "2017",
+ "density_km2": 188.87,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Kesm Al-minya",
+    "Kesm Mallawi",
+    "Markz Abu Qurqas",
+    "Markz Al Idwa",
+    "Markz Al Minya",
+    "Markz Bani Mazar",
+    "Markz Dir Mawas",
+    "Markz Maghagha",
+    "Markz Mallawi",
+    "Markz Matay",
+    "Markz Samalut",
+    "New Minya",
+    "Zemam Out"
+   ]
+  ]
+ ],
+ "mean_m": 223.7,
+ "high": {
+  "m": 905.0,
+  "at": [
+   32.29491,
+   28.0519
+  ]
+ },
+ "low": {
+  "m": 26.0
+ },
+ "km": {
+  "roads": 14902.9,
+  "trails": 361.6,
+  "tracks": 1241.8,
+  "streams": 1029.8,
+  "rail": 132.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": null,
+   "m": 905.0,
+   "at": [
+    32.29491,
+    28.0519
+   ]
+  },
+  {
+   "name": null,
+   "m": 896.0,
+   "at": [
+    32.315,
+    27.97522
+   ]
+  },
+  {
+   "name": null,
+   "m": 895.5,
+   "at": [
+    32.32718,
+    28.00175
+   ]
+  },
+  {
+   "name": null,
+   "m": 892.5,
+   "at": [
+    32.2992,
+    28.01417
+   ]
+  },
+  {
+   "name": null,
+   "m": 892.5,
+   "at": [
+    32.32787,
+    27.90303
+   ]
+  },
+  {
+   "name": null,
+   "m": 889.0,
+   "at": [
+    32.30006,
+    27.96825
+   ]
+  },
+  {
+   "name": null,
+   "m": 886.0,
+   "at": [
+    32.32718,
+    27.89044
+   ]
+  },
+  {
+   "name": null,
+   "m": 883.5,
+   "at": [
+    32.2865,
+    27.97082
+   ]
+  },
+  {
+   "name": null,
+   "m": 881.0,
+   "at": [
+    32.2738,
+    28.1305
+   ]
+  },
+  {
+   "name": null,
+   "m": 880.0,
+   "at": [
+    32.27225,
+    28.00872
+   ]
+  }
+ ],
+ "extent_km": [
+  131.7,
+  395.2
+ ],
+ "bounds": [
+  28.6251,
+  27.6182,
+  32.6539,
+  28.8026
+ ],
+ "neighbors": [
+  [
+   "eg-ast",
+   "Asyut Governorate",
+   "eg"
+  ],
+  [
+   "eg-bns",
+   "Beni Suef Governorate",
+   "eg"
+  ],
+  [
+   "eg-gz",
+   "Giza Governorate",
+   "eg"
+  ],
+  [
+   "eg-wad",
+   "New Valley Governorate",
+   "eg"
+  ],
+  [
+   "eg-ba",
+   "Red Sea Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   32.29491,
+   28.0519
+  ]
+ }
+}

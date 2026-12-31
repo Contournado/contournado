@@ -1,0 +1,187 @@
+{
+ "code": "eg-bh",
+ "name": "Beheira Governorate",
+ "wikidata": "Q30630",
+ "capital": [
+  "Damanhur"
+ ],
+ "area_km2": 10983.4,
+ "population": 6171613,
+ "population_year": "2017",
+ "density_km2": 561.9,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Abu Hummus",
+    "Abu-l-Matamir",
+    "Al-Dilingat",
+    "Al-Mahmudiyya",
+    "Al-Rahmaniyya",
+    "Badr",
+    "Damanhur",
+    "Hush Isa",
+    "Idku",
+    "Itay Al-Barud",
+    "Kafr Al-Dawwar",
+    "Kum Hamada",
+    "Nubariyya West",
+    "Rashid",
+    "Shubra Khît",
+    "Wadi Al-NatrUn",
+    "Zemam Out"
+   ]
+  ]
+ ],
+ "mean_m": 43.9,
+ "high": {
+  "m": 215.0,
+  "at": [
+   30.14503,
+   30.01626
+  ]
+ },
+ "low": {
+  "m": -23.5
+ },
+ "km": {
+  "roads": 35070.0,
+  "trails": 358.2,
+  "tracks": 4236.6,
+  "streams": 1912.0,
+  "rail": 388.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": null,
+   "m": 215.0,
+   "at": [
+    30.14503,
+    30.01626
+   ]
+  },
+  {
+   "name": null,
+   "m": 214.5,
+   "at": [
+    30.21369,
+    29.99085
+   ]
+  },
+  {
+   "name": null,
+   "m": 209.5,
+   "at": [
+    30.15378,
+    30.00318
+   ]
+  },
+  {
+   "name": null,
+   "m": 207.5,
+   "at": [
+    30.23051,
+    29.96259
+   ]
+  },
+  {
+   "name": null,
+   "m": 198.0,
+   "at": [
+    30.32733,
+    29.95872
+   ]
+  },
+  {
+   "name": null,
+   "m": 196.5,
+   "at": [
+    30.19412,
+    30.03142
+   ]
+  },
+  {
+   "name": null,
+   "m": 196.0,
+   "at": [
+    30.43393,
+    30.0179
+   ]
+  },
+  {
+   "name": null,
+   "m": 195.5,
+   "at": [
+    30.24493,
+    30.15692
+   ]
+  },
+  {
+   "name": null,
+   "m": 193.5,
+   "at": [
+    30.26896,
+    29.94608
+   ]
+  },
+  {
+   "name": null,
+   "m": 193.5,
+   "at": [
+    30.31119,
+    29.92109
+   ]
+  }
+ ],
+ "extent_km": [
+  172.0,
+  118.2
+ ],
+ "bounds": [
+  29.6169,
+  29.9203,
+  30.8518,
+  31.4669
+ ],
+ "neighbors": [
+  [
+   "eg-alx",
+   "Alexandria Governorate",
+   "eg"
+  ],
+  [
+   "eg-gh",
+   "Gharbiyya Governorate",
+   "eg"
+  ],
+  [
+   "eg-gz",
+   "Giza Governorate",
+   "eg"
+  ],
+  [
+   "eg-kfs",
+   "Kafr el-Sheikh Governorate",
+   "eg"
+  ],
+  [
+   "eg-mt",
+   "Matrouh Governorate",
+   "eg"
+  ],
+  [
+   "eg-mnf",
+   "Monufia Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   30.24493,
+   30.15692
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "code": "eg-kfs",
+ "name": "Kafr el-Sheikh Governorate",
+ "wikidata": "Q30946",
+ "capital": [
+  "Kafr el-Sheikh"
+ ],
+ "area_km2": 4207.4,
+ "population": 3362185,
+ "population_year": "2017",
+ "density_km2": 799.11,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Al Hamul",
+    "Biyalu",
+    "Burullus",
+    "Disuq",
+    "Fuwwa",
+    "Kafr Al-Shaykh",
+    "Mitubas",
+    "Qillin",
+    "Riyad",
+    "Sidi Salim"
+   ]
+  ]
+ ],
+ "mean_m": 1.3,
+ "high": {
+  "m": 24.5,
+  "at": [
+   31.08624,
+   31.5552
+  ]
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 17968.8,
+  "trails": 344.5,
+  "tracks": 2275.4,
+  "streams": 1451.7,
+  "rail": 135.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 24.5,
+   "at": [
+    31.08624,
+    31.5552
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.5,
+   "at": [
+    30.63821,
+    31.13459
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.0,
+   "at": [
+    30.55169,
+    31.20245
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.0,
+   "at": [
+    30.93192,
+    31.10887
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.5,
+   "at": [
+    30.64748,
+    31.12974
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.5,
+   "at": [
+    31.07509,
+    31.59615
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.0,
+   "at": [
+    31.00522,
+    31.5884
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.0,
+   "at": [
+    31.04865,
+    31.59513
+   ]
+  },
+  {
+   "name": null,
+   "m": 20.5,
+   "at": [
+    30.94651,
+    31.11254
+   ]
+  },
+  {
+   "name": null,
+   "m": 20.5,
+   "at": [
+    30.94394,
+    31.10255
+   ]
+  }
+ ],
+ "extent_km": [
+  71.0,
+  96.1
+ ],
+ "bounds": [
+  30.368,
+  30.9629,
+  31.3786,
+  31.6016
+ ],
+ "neighbors": [
+  [
+   "eg-bh",
+   "Beheira Governorate",
+   "eg"
+  ],
+  [
+   "eg-dk",
+   "Dakahlia Governorate",
+   "eg"
+  ],
+  [
+   "eg-gh",
+   "Gharbiyya Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   30.93192,
+   31.10887
+  ]
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "code": "eg-shr",
+ "name": "Al Sharqia Governorate",
+ "wikidata": "Q31074",
+ "capital": [
+  "Zagazig"
+ ],
+ "also": "Sharqia Governorate",
+ "area_km2": 4795.1,
+ "population": 7163824,
+ "population_year": "2017",
+ "density_km2": 1494.0,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Abu Hammad",
+    "Abu Kabir",
+    "Al-Husayniya",
+    "Al-Qanayat",
+    "Al-Salhiyya",
+    "Awlad Saqr",
+    "Bilbis",
+    "Dyarb Nigm",
+    "El-Ibrahimiya",
+    "Faqus",
+    "Hihya",
+    "Kafr Saqr",
+    "Mashtul Al-Suq",
+    "Minya al-Qamh",
+    "Qurin",
+    "Zaqaziq",
+    "Zaqaziq 1",
+    "Zaqaziq 2",
+    "Zemam Out"
+   ]
+  ]
+ ],
+ "mean_m": 20.2,
+ "high": {
+  "m": 225.5,
+  "at": [
+   31.6462,
+   30.2452
+  ]
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 25391.8,
+  "trails": 970.6,
+  "tracks": 1596.7,
+  "streams": 1169.9,
+  "rail": 355.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 225.5,
+   "at": [
+    31.64603,
+    30.24505
+   ]
+  },
+  {
+   "name": null,
+   "m": 210.5,
+   "at": [
+    31.60466,
+    30.26922
+   ]
+  },
+  {
+   "name": null,
+   "m": 199.0,
+   "at": [
+    31.64105,
+    30.2667
+   ]
+  },
+  {
+   "name": null,
+   "m": 194.0,
+   "at": [
+    31.68277,
+    30.25113
+   ]
+  },
+  {
+   "name": null,
+   "m": 189.5,
+   "at": [
+    31.57977,
+    30.27722
+   ]
+  },
+  {
+   "name": null,
+   "m": 189.5,
+   "at": [
+    31.66903,
+    30.25988
+   ]
+  },
+  {
+   "name": null,
+   "m": 187.0,
+   "at": [
+    31.70646,
+    30.2581
+   ]
+  },
+  {
+   "name": null,
+   "m": 183.5,
+   "at": [
+    31.5602,
+    30.28167
+   ]
+  },
+  {
+   "name": null,
+   "m": 181.5,
+   "at": [
+    31.55694,
+    30.27203
+   ]
+  },
+  {
+   "name": null,
+   "m": 175.0,
+   "at": [
+    31.53823,
+    30.27678
+   ]
+  }
+ ],
+ "extent_km": [
+  96.1,
+  90.7
+ ],
+ "bounds": [
+  31.279,
+  30.198,
+  32.2255,
+  31.0622
+ ],
+ "neighbors": [
+  [
+   "eg-c",
+   "Cairo Governorate",
+   "eg"
+  ],
+  [
+   "eg-dk",
+   "Dakahlia Governorate",
+   "eg"
+  ],
+  [
+   "eg-is",
+   "Ismailia Governorate",
+   "eg"
+  ],
+  [
+   "eg-pts",
+   "Port Said Governorate",
+   "eg"
+  ],
+  [
+   "eg-kb",
+   "Qalyubia Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": "Zagazig",
+  "at": [
+   31.5,
+   30.56667
+  ]
+ }
+}

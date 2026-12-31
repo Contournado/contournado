@@ -1,0 +1,61 @@
+{
+ "code": "dj-rest",
+ "name": "Other parts of Djibouti",
+ "area_km2": 2.3,
+ "mean_m": 7.1,
+ "high": {
+  "m": 94.5,
+  "at": [
+   43.43247,
+   12.46951
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 0.0,
+  "trails": 0.0,
+  "tracks": 0.0,
+  "streams": 0.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 94.5,
+   "at": [
+    43.43247,
+    12.46951
+   ]
+  },
+  {
+   "name": null,
+   "m": 12.0,
+   "at": [
+    43.18786,
+    11.72578
+   ]
+  }
+ ],
+ "extent_km": [
+  84.9,
+  27.9
+ ],
+ "bounds": [
+  43.1785,
+  11.7125,
+  43.4351,
+  12.476
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": null,
+  "at": [
+   43.43247,
+   12.46951
+  ]
+ }
+}

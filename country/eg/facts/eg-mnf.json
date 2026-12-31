@@ -1,0 +1,170 @@
+{
+ "code": "eg-mnf",
+ "name": "Monufia Governorate",
+ "wikidata": "Q30786",
+ "capital": [
+  "Shibin Al Kawm"
+ ],
+ "area_km2": 2062.6,
+ "population": 4301601,
+ "population_year": "2017",
+ "density_km2": 2085.48,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Al-Bagur",
+    "Al-Shuhada",
+    "Ashmun",
+    "Minuf",
+    "Minuf City",
+    "Quwisna",
+    "Sadat City",
+    "Shibin al-Kum",
+    "Sirs Al-Layyana City",
+    "Tala"
+   ]
+  ]
+ ],
+ "mean_m": 22.8,
+ "high": {
+  "m": 97.0,
+  "at": [
+   30.7091,
+   30.23704
+  ]
+ },
+ "low": {
+  "m": 1.5
+ },
+ "km": {
+  "roads": 12178.4,
+  "trails": 322.1,
+  "tracks": 196.4,
+  "streams": 520.9,
+  "rail": 201.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 97.0,
+   "at": [
+    30.7091,
+    30.23704
+   ]
+  },
+  {
+   "name": null,
+   "m": 95.5,
+   "at": [
+    30.68507,
+    30.2489
+   ]
+  },
+  {
+   "name": null,
+   "m": 94.0,
+   "at": [
+    30.72232,
+    30.23393
+   ]
+  },
+  {
+   "name": null,
+   "m": 92.5,
+   "at": [
+    30.76524,
+    30.25913
+   ]
+  },
+  {
+   "name": null,
+   "m": 90.5,
+   "at": [
+    30.7467,
+    30.26877
+   ]
+  },
+  {
+   "name": null,
+   "m": 89.5,
+   "at": [
+    30.66739,
+    30.26833
+   ]
+  },
+  {
+   "name": null,
+   "m": 86.0,
+   "at": [
+    30.71992,
+    30.26907
+   ]
+  },
+  {
+   "name": null,
+   "m": 76.0,
+   "at": [
+    30.7455,
+    30.30909
+   ]
+  },
+  {
+   "name": null,
+   "m": 75.5,
+   "at": [
+    30.76112,
+    30.2925
+   ]
+  },
+  {
+   "name": null,
+   "m": 75.0,
+   "at": [
+    30.79837,
+    30.29487
+   ]
+  }
+ ],
+ "extent_km": [
+  59.1,
+  74.1
+ ],
+ "bounds": [
+  30.4859,
+  30.1709,
+  31.2576,
+  30.7022
+ ],
+ "neighbors": [
+  [
+   "eg-bh",
+   "Beheira Governorate",
+   "eg"
+  ],
+  [
+   "eg-gh",
+   "Gharbiyya Governorate",
+   "eg"
+  ],
+  [
+   "eg-gz",
+   "Giza Governorate",
+   "eg"
+  ],
+  [
+   "eg-kb",
+   "Qalyubia Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": "Shibin Al Kawm",
+  "at": [
+   31.0,
+   30.55
+  ]
+ }
+}

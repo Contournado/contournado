@@ -1,0 +1,173 @@
+{
+ "code": "eg-ast",
+ "name": "Asyut Governorate",
+ "wikidata": "Q29965",
+ "capital": [
+  "Asyut"
+ ],
+ "area_km2": 13934.7,
+ "population": 4383289,
+ "population_year": "2017",
+ "density_km2": 314.56,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Abnub",
+    "Abu Tig",
+    "Al-Ghanayem",
+    "Al-Qusia",
+    "Alfath",
+    "Assuit",
+    "Assuit City",
+    "Dayrut",
+    "Kesm Awal Assuit",
+    "Kesm Than Assuit",
+    "Manfalut",
+    "Sahil Silim",
+    "Zemam Out"
+   ]
+  ]
+ ],
+ "mean_m": 389.9,
+ "high": {
+  "m": 878.5,
+  "at": [
+   32.3174,
+   27.88407
+  ]
+ },
+ "low": {
+  "m": 36.0
+ },
+ "km": {
+  "roads": 10157.6,
+  "trails": 901.2,
+  "tracks": 855.9,
+  "streams": 619.9,
+  "rail": 118.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 878.5,
+   "at": [
+    32.3174,
+    27.88407
+   ]
+  },
+  {
+   "name": null,
+   "m": 873.5,
+   "at": [
+    32.42846,
+    27.69652
+   ]
+  },
+  {
+   "name": null,
+   "m": 873.0,
+   "at": [
+    32.43499,
+    27.68087
+   ]
+  },
+  {
+   "name": null,
+   "m": 871.0,
+   "at": [
+    32.30916,
+    27.86874
+   ]
+  },
+  {
+   "name": null,
+   "m": 869.5,
+   "at": [
+    32.41851,
+    27.70138
+   ]
+  },
+  {
+   "name": null,
+   "m": 855.5,
+   "at": [
+    32.44906,
+    27.62977
+   ]
+  },
+  {
+   "name": null,
+   "m": 850.0,
+   "at": [
+    32.38709,
+    27.7418
+   ]
+  },
+  {
+   "name": null,
+   "m": 847.0,
+   "at": [
+    32.45988,
+    27.6059
+   ]
+  },
+  {
+   "name": null,
+   "m": 845.0,
+   "at": [
+    32.44683,
+    27.65441
+   ]
+  },
+  {
+   "name": null,
+   "m": 841.5,
+   "at": [
+    32.31328,
+    27.84886
+   ]
+  }
+ ],
+ "extent_km": [
+  113.1,
+  207.5
+ ],
+ "bounds": [
+  30.6542,
+  26.8931,
+  32.7536,
+  27.9098
+ ],
+ "neighbors": [
+  [
+   "eg-mn",
+   "Minya Governate",
+   "eg"
+  ],
+  [
+   "eg-wad",
+   "New Valley Governorate",
+   "eg"
+  ],
+  [
+   "eg-ba",
+   "Red Sea Governorate",
+   "eg"
+  ],
+  [
+   "eg-shg",
+   "Sohag Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   32.42846,
+   27.69652
+  ]
+ }
+}

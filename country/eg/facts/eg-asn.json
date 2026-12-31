@@ -1,0 +1,174 @@
+{
+ "code": "eg-asn",
+ "name": "Aswan Governorate",
+ "wikidata": "Q29937",
+ "capital": [
+  "Aswan"
+ ],
+ "area_km2": 56424.7,
+ "population": 1473975,
+ "population_year": "2017",
+ "density_km2": 26.12,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Abu Simbel",
+    "Adfu",
+    "Aswan",
+    "Aswan City",
+    "Daraw",
+    "Kum Umbu",
+    "Nasr",
+    "Tushaka",
+    "Zemam Out"
+   ]
+  ]
+ ],
+ "mean_m": 249.2,
+ "high": {
+  "m": 644.0,
+  "at": [
+   32.68029,
+   22.03099
+  ]
+ },
+ "low": {
+  "m": 77.0
+ },
+ "km": {
+  "roads": 8913.6,
+  "trails": 278.7,
+  "tracks": 1399.2,
+  "streams": 1847.8,
+  "rail": 208.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 644.0,
+   "at": [
+    32.68029,
+    22.03099
+   ]
+  },
+  {
+   "name": null,
+   "m": 643.5,
+   "at": [
+    32.66845,
+    22.03003
+   ]
+  },
+  {
+   "name": null,
+   "m": 641.5,
+   "at": [
+    33.37827,
+    23.06923
+   ]
+  },
+  {
+   "name": null,
+   "m": 638.5,
+   "at": [
+    32.66347,
+    22.01794
+   ]
+  },
+  {
+   "name": null,
+   "m": 634.5,
+   "at": [
+    32.65883,
+    22.00186
+   ]
+  },
+  {
+   "name": null,
+   "m": 626.0,
+   "at": [
+    32.6863,
+    22.00011
+   ]
+  },
+  {
+   "name": null,
+   "m": 621.0,
+   "at": [
+    32.63532,
+    22.01157
+   ]
+  },
+  {
+   "name": null,
+   "m": 616.0,
+   "at": [
+    32.64871,
+    22.07824
+   ]
+  },
+  {
+   "name": null,
+   "m": 613.5,
+   "at": [
+    32.68956,
+    22.05231
+   ]
+  },
+  {
+   "name": null,
+   "m": 613.0,
+   "at": [
+    32.69214,
+    22.0819
+   ]
+  }
+ ],
+ "extent_km": [
+  371.1,
+  241.7
+ ],
+ "bounds": [
+  31.0981,
+  22.0,
+  33.4691,
+  25.3369
+ ],
+ "neighbors": [
+  [
+   "eg-wad",
+   "New Valley Governorate",
+   "eg"
+  ],
+  [
+   "eg-kn",
+   "Qena Governorate",
+   "eg"
+  ],
+  [
+   "eg-ba",
+   "Red Sea Governorate",
+   "eg"
+  ],
+  [
+   "sd-northern",
+   "Northern",
+   "sd"
+  ],
+  [
+   "sd-rivernile",
+   "River Nile",
+   "sd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   32.64871,
+   22.07824
+  ]
+ }
+}

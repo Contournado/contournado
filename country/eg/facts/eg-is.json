@@ -1,0 +1,173 @@
+{
+ "code": "eg-is",
+ "name": "Ismailia Governorate",
+ "wikidata": "Q31067",
+ "capital": [
+  "Ismailia"
+ ],
+ "area_km2": 4335.0,
+ "population": 1303993,
+ "population_year": "2017",
+ "density_km2": 300.8,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Fayid",
+    "Ismailiyya",
+    "Ismailiyya 1",
+    "Ismailiyya 2",
+    "Ismailiyya 3",
+    "Qantara Gharb, al-",
+    "Qantara Sharq, al-",
+    "Tal al-Kabir, al-"
+   ]
+  ]
+ ],
+ "mean_m": 63.1,
+ "high": {
+  "m": 261.5,
+  "at": [
+   32.76956,
+   30.29531
+  ]
+ },
+ "low": {
+  "m": -8.5
+ },
+ "km": {
+  "roads": 6933.9,
+  "trails": 95.2,
+  "tracks": 386.3,
+  "streams": 561.1,
+  "rail": 209.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 261.5,
+   "at": [
+    32.76956,
+    30.29531
+   ]
+  },
+  {
+   "name": null,
+   "m": 259.5,
+   "at": [
+    32.77951,
+    30.26862
+   ]
+  },
+  {
+   "name": null,
+   "m": 256.5,
+   "at": [
+    32.75445,
+    30.32865
+   ]
+  },
+  {
+   "name": null,
+   "m": 256.5,
+   "at": [
+    32.76612,
+    30.3128
+   ]
+  },
+  {
+   "name": null,
+   "m": 237.5,
+   "at": [
+    31.86954,
+    30.23467
+   ]
+  },
+  {
+   "name": null,
+   "m": 233.5,
+   "at": [
+    31.88018,
+    30.23244
+   ]
+  },
+  {
+   "name": null,
+   "m": 233.5,
+   "at": [
+    32.73643,
+    30.32376
+   ]
+  },
+  {
+   "name": null,
+   "m": 230.5,
+   "at": [
+    32.71926,
+    30.30998
+   ]
+  },
+  {
+   "name": null,
+   "m": 225.5,
+   "at": [
+    32.04274,
+    30.26862
+   ]
+  },
+  {
+   "name": null,
+   "m": 225.5,
+   "at": [
+    32.06248,
+    30.25617
+   ]
+  }
+ ],
+ "extent_km": [
+  84.7,
+  99.3
+ ],
+ "bounds": [
+  31.7458,
+  30.2027,
+  32.7818,
+  30.9643
+ ],
+ "neighbors": [
+  [
+   "eg-shr",
+   "Al Sharqia Governorate",
+   "eg"
+  ],
+  [
+   "eg-c",
+   "Cairo Governorate",
+   "eg"
+  ],
+  [
+   "eg-sin",
+   "North Sinai Governorate",
+   "eg"
+  ],
+  [
+   "eg-pts",
+   "Port Said Governorate",
+   "eg"
+  ],
+  [
+   "eg-suz",
+   "Suez Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   32.76956,
+   30.29531
+  ]
+ }
+}

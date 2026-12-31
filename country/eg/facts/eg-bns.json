@@ -1,0 +1,175 @@
+{
+ "code": "eg-bns",
+ "name": "Beni Suef Governorate",
+ "wikidata": "Q30683",
+ "capital": [
+  "Beni Suef"
+ ],
+ "area_km2": 11005.9,
+ "population": 3154100,
+ "population_year": "2017",
+ "density_km2": 286.58,
+ "subdivisions": [
+  [
+   "marakiz and aqsam",
+   [
+    "Ahnasya",
+    "Al Fashn",
+    "Al Wasta",
+    "Bani Swayf",
+    "Bani Swayf City",
+    "Biba",
+    "Fayyum City",
+    "Nasir",
+    "Sumusta",
+    "Zemam Out"
+   ]
+  ]
+ ],
+ "mean_m": 203.9,
+ "high": {
+  "m": 643.0,
+  "at": [
+   31.84808,
+   28.35885
+  ]
+ },
+ "low": {
+  "m": 14.0
+ },
+ "km": {
+  "roads": 9382.2,
+  "trails": 109.6,
+  "tracks": 523.6,
+  "streams": 649.8,
+  "rail": 124.5
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": null,
+   "m": 643.0,
+   "at": [
+    31.84808,
+    28.35885
+   ]
+  },
+  {
+   "name": null,
+   "m": 633.0,
+   "at": [
+    31.85924,
+    28.35416
+   ]
+  },
+  {
+   "name": null,
+   "m": 625.0,
+   "at": [
+    31.84293,
+    28.37154
+   ]
+  },
+  {
+   "name": null,
+   "m": 616.5,
+   "at": [
+    31.87091,
+    28.33513
+   ]
+  },
+  {
+   "name": null,
+   "m": 603.5,
+   "at": [
+    31.83469,
+    28.38664
+   ]
+  },
+  {
+   "name": null,
+   "m": 600.5,
+   "at": [
+    31.82216,
+    28.39147
+   ]
+  },
+  {
+   "name": null,
+   "m": 595.0,
+   "at": [
+    31.84052,
+    28.3176
+   ]
+  },
+  {
+   "name": null,
+   "m": 548.0,
+   "at": [
+    31.77649,
+    28.3806
+   ]
+  },
+  {
+   "name": null,
+   "m": 546.0,
+   "at": [
+    31.82782,
+    28.29478
+   ]
+  },
+  {
+   "name": null,
+   "m": 542.5,
+   "at": [
+    31.76276,
+    28.40083
+   ]
+  }
+ ],
+ "extent_km": [
+  129.8,
+  213.7
+ ],
+ "bounds": [
+  29.7797,
+  28.2691,
+  31.9711,
+  29.4362
+ ],
+ "neighbors": [
+  [
+   "eg-fym",
+   "Faiyum Governorate",
+   "eg"
+  ],
+  [
+   "eg-gz",
+   "Giza Governorate",
+   "eg"
+  ],
+  [
+   "eg-mn",
+   "Minya Governate",
+   "eg"
+  ],
+  [
+   "eg-ba",
+   "Red Sea Governorate",
+   "eg"
+  ],
+  [
+   "eg-suz",
+   "Suez Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": "Beni Suef",
+  "at": [
+   31.08333,
+   29.06667
+  ]
+ }
+}
