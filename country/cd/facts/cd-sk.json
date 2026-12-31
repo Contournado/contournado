@@ -1,0 +1,187 @@
+{
+ "code": "cd-sk",
+ "name": "South Kivu",
+ "wikidata": "Q488326",
+ "capital": [
+  "Bukavu"
+ ],
+ "area_km2": 60539.7,
+ "population": 7066400,
+ "population_year": "2020",
+ "density_km2": 116.72,
+ "subdivisions": [
+  [
+   "territory, city",
+   [
+    "Baraka",
+    "Bukavu",
+    "Fizi",
+    "Idjwi",
+    "Kabare",
+    "Kalehe",
+    "Kamituga",
+    "Mwenga",
+    "Shabunda",
+    "Uvira",
+    "Walungu"
+   ]
+  ]
+ ],
+ "mean_m": 1269.4,
+ "high": {
+  "m": 3469.5,
+  "at": [
+   28.78461,
+   -2.95358
+  ],
+  "name": "Mont Mohi"
+ },
+ "low": {
+  "m": 515.0
+ },
+ "km": {
+  "roads": 14758.1,
+  "trails": 14873.1,
+  "tracks": 14081.2,
+  "streams": 25876.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 17,
+ "summits": [
+  {
+   "name": "Mont Mohi",
+   "m": 3469.5,
+   "at": [
+    28.78461,
+    -2.95358
+   ]
+  },
+  {
+   "name": null,
+   "m": 3352.0,
+   "at": [
+    28.80401,
+    -2.96764
+   ]
+  },
+  {
+   "name": null,
+   "m": 3305.5,
+   "at": [
+    28.91387,
+    -3.29845
+   ]
+  },
+  {
+   "name": null,
+   "m": 3298.0,
+   "at": [
+    28.96176,
+    -3.34078
+   ]
+  },
+  {
+   "name": null,
+   "m": 3295.5,
+   "at": [
+    28.94786,
+    -3.32159
+   ]
+  },
+  {
+   "name": "Kahuzi",
+   "m": 3294.5,
+   "at": [
+    28.68882,
+    -2.24999
+   ]
+  },
+  {
+   "name": null,
+   "m": 3292.5,
+   "at": [
+    28.91644,
+    -3.27189
+   ]
+  },
+  {
+   "name": null,
+   "m": 3282.5,
+   "at": [
+    28.93773,
+    -3.31268
+   ]
+  },
+  {
+   "name": null,
+   "m": 3273.5,
+   "at": [
+    28.78152,
+    -3.10649
+   ]
+  },
+  {
+   "name": null,
+   "m": 3267.0,
+   "at": [
+    28.77414,
+    -3.08112
+   ]
+  }
+ ],
+ "extent_km": [
+  381.0,
+  272.7
+ ],
+ "bounds": [
+  26.8106,
+  -5.0103,
+  29.2645,
+  -1.5838
+ ],
+ "neighbors": [
+  [
+   "cd-ma",
+   "Maniema",
+   "cd"
+  ],
+  [
+   "cd-nk",
+   "North Kivu",
+   "cd"
+  ],
+  [
+   "cd-ta",
+   "Tanganyika",
+   "cd"
+  ],
+  [
+   "bi-bb",
+   "Bubanza",
+   "bi"
+  ],
+  [
+   "bi-bl",
+   "Bujumbura Rural",
+   "bi"
+  ],
+  [
+   "bi-ci",
+   "Cibitoke",
+   "bi"
+  ],
+  [
+   "rw-04",
+   "Western Province",
+   "rw"
+  ]
+ ],
+ "sample": {
+  "name": "Mont Mohi",
+  "at": [
+   28.78461,
+   -2.95358
+  ]
+ }
+}

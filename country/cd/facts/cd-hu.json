@@ -1,0 +1,179 @@
+{
+ "code": "cd-hu",
+ "name": "Upper Uele",
+ "wikidata": "Q751632",
+ "capital": [
+  "Isiro"
+ ],
+ "also": "Haut-Uele",
+ "area_km2": 91450.3,
+ "population": 2242500,
+ "population_year": "2020",
+ "density_km2": 24.52,
+ "subdivisions": [
+  [
+   "territory, city",
+   [
+    "Aba",
+    "Dungu",
+    "Faradje",
+    "Isiro",
+    "Niangara",
+    "Rungu",
+    "Wamba",
+    "Watsa"
+   ]
+  ]
+ ],
+ "mean_m": 794.3,
+ "high": {
+  "m": 1506.0,
+  "at": [
+   29.99963,
+   3.0045
+  ]
+ },
+ "low": {
+  "m": 485.5
+ },
+ "km": {
+  "roads": 9334.4,
+  "trails": 1375.1,
+  "tracks": 1191.4,
+  "streams": 8633.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": null,
+   "m": 1506.0,
+   "at": [
+    29.99963,
+    3.0045
+   ]
+  },
+  {
+   "name": "Mont Tina",
+   "m": 1472.5,
+   "at": [
+    28.6974,
+    2.9685
+   ]
+  },
+  {
+   "name": null,
+   "m": 1440.0,
+   "at": [
+    30.01353,
+    2.98513
+   ]
+  },
+  {
+   "name": null,
+   "m": 1439.5,
+   "at": [
+    30.10417,
+    2.54859
+   ]
+  },
+  {
+   "name": null,
+   "m": 1436.5,
+   "at": [
+    30.08494,
+    2.57483
+   ]
+  },
+  {
+   "name": null,
+   "m": 1425.0,
+   "at": [
+    29.78471,
+    2.516
+   ]
+  },
+  {
+   "name": null,
+   "m": 1425.0,
+   "at": [
+    30.09645,
+    2.56334
+   ]
+  },
+  {
+   "name": null,
+   "m": 1412.5,
+   "at": [
+    30.10777,
+    2.56419
+   ]
+  },
+  {
+   "name": null,
+   "m": 1411.0,
+   "at": [
+    30.01731,
+    3.08489
+   ]
+  },
+  {
+   "name": null,
+   "m": 1399.0,
+   "at": [
+    29.62575,
+    2.44912
+   ]
+  }
+ ],
+ "extent_km": [
+  415.9,
+  412.2
+ ],
+ "bounds": [
+  26.8698,
+  1.4698,
+  30.5788,
+  5.2095
+ ],
+ "neighbors": [
+  [
+   "cd-it",
+   "Ituri",
+   "cd"
+  ],
+  [
+   "cd-bu",
+   "Lower Uele",
+   "cd"
+  ],
+  [
+   "cd-to",
+   "Tshopo",
+   "cd"
+  ],
+  [
+   "ss-ec",
+   "Central Equatoria",
+   "ss"
+  ],
+  [
+   "cf-hautmbomou",
+   "Haut-Mbomou",
+   "cf"
+  ],
+  [
+   "ss-ew",
+   "Western Equatoria",
+   "ss"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   29.99963,
+   3.0045
+  ]
+ }
+}

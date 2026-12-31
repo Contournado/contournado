@@ -1,0 +1,177 @@
+{
+ "code": "cd-ta",
+ "name": "Tanganyika",
+ "wikidata": "Q826585",
+ "capital": [
+  "Kalemie"
+ ],
+ "area_km2": 118891.1,
+ "population": 3792200,
+ "population_year": "2020",
+ "density_km2": 31.9,
+ "subdivisions": [
+  [
+   "territory, city",
+   [
+    "Kabalo",
+    "Kalemie",
+    "Kaoze",
+    "Kongolo",
+    "Manono",
+    "Moba",
+    "Nyunzu"
+   ]
+  ]
+ ],
+ "mean_m": 913.4,
+ "high": {
+  "m": 2717.0,
+  "at": [
+   29.05343,
+   -5.13668
+  ]
+ },
+ "low": {
+  "m": 501.0
+ },
+ "km": {
+  "roads": 16560.6,
+  "trails": 2243.9,
+  "tracks": 3749.6,
+  "streams": 8120.7,
+  "rail": 562.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": null,
+   "m": 2717.0,
+   "at": [
+    29.05343,
+    -5.13668
+   ]
+  },
+  {
+   "name": null,
+   "m": 2695.5,
+   "at": [
+    29.06699,
+    -5.15446
+   ]
+  },
+  {
+   "name": null,
+   "m": 2625.0,
+   "at": [
+    29.04605,
+    -5.12232
+   ]
+  },
+  {
+   "name": null,
+   "m": 2615.0,
+   "at": [
+    29.00348,
+    -5.11719
+   ]
+  },
+  {
+   "name": null,
+   "m": 2589.0,
+   "at": [
+    28.99575,
+    -5.09992
+   ]
+  },
+  {
+   "name": null,
+   "m": 2589.0,
+   "at": [
+    29.00554,
+    -5.10471
+   ]
+  },
+  {
+   "name": null,
+   "m": 2582.5,
+   "at": [
+    29.03678,
+    -5.15788
+   ]
+  },
+  {
+   "name": null,
+   "m": 2579.5,
+   "at": [
+    29.02785,
+    -5.13429
+   ]
+  },
+  {
+   "name": null,
+   "m": 2557.5,
+   "at": [
+    28.98923,
+    -5.08881
+   ]
+  },
+  {
+   "name": null,
+   "m": 2554.5,
+   "at": [
+    29.02202,
+    -5.12642
+   ]
+  }
+ ],
+ "extent_km": [
+  377.6,
+  514.4
+ ],
+ "bounds": [
+  25.9415,
+  -8.3956,
+  30.5938,
+  -5.0
+ ],
+ "neighbors": [
+  [
+   "cd-hk",
+   "Haut-Katanga",
+   "cd"
+  ],
+  [
+   "cd-hl",
+   "Haut-Lomami",
+   "cd"
+  ],
+  [
+   "cd-lo",
+   "Lomami",
+   "cd"
+  ],
+  [
+   "cd-ma",
+   "Maniema",
+   "cd"
+  ],
+  [
+   "cd-sk",
+   "South Kivu",
+   "cd"
+  ],
+  [
+   "zm-05",
+   "Northern",
+   "zm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   29.04605,
+   -5.12232
+  ]
+ }
+}

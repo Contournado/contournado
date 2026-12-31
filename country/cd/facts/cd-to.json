@@ -1,0 +1,189 @@
+{
+ "code": "cd-to",
+ "name": "Tshopo",
+ "wikidata": "Q630900",
+ "capital": [
+  "Kisangani"
+ ],
+ "area_km2": 194537.6,
+ "population": 2829700,
+ "population_year": "2020",
+ "density_km2": 14.55,
+ "subdivisions": [
+  [
+   "territory, city",
+   [
+    "Bafwasende",
+    "Banalia",
+    "Basoko",
+    "Isangi",
+    "Kisangani",
+    "Opala",
+    "Ubundu",
+    "Yahuma",
+    "Yangambi"
+   ]
+  ]
+ ],
+ "mean_m": 504.9,
+ "high": {
+  "m": 1121.0,
+  "at": [
+   27.77953,
+   -0.54184
+  ]
+ },
+ "low": {
+  "m": 342.5
+ },
+ "km": {
+  "roads": 8557.6,
+  "trails": 752.0,
+  "tracks": 2349.5,
+  "streams": 11538.4,
+  "rail": 125.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1121.0,
+   "at": [
+    27.77953,
+    -0.54184
+   ]
+  },
+  {
+   "name": null,
+   "m": 1088.0,
+   "at": [
+    28.02415,
+    0.2126
+   ]
+  },
+  {
+   "name": null,
+   "m": 1081.0,
+   "at": [
+    28.03496,
+    0.24487
+   ]
+  },
+  {
+   "name": null,
+   "m": 1080.5,
+   "at": [
+    28.06415,
+    0.21775
+   ]
+  },
+  {
+   "name": null,
+   "m": 1080.5,
+   "at": [
+    27.95583,
+    0.16969
+   ]
+  },
+  {
+   "name": null,
+   "m": 1076.5,
+   "at": [
+    27.72889,
+    -0.56107
+   ]
+  },
+  {
+   "name": null,
+   "m": 1073.0,
+   "at": [
+    27.97591,
+    0.1805
+   ]
+  },
+  {
+   "name": null,
+   "m": 1069.5,
+   "at": [
+    28.05333,
+    0.22736
+   ]
+  },
+  {
+   "name": null,
+   "m": 1069.0,
+   "at": [
+    27.74657,
+    -0.52811
+   ]
+  },
+  {
+   "name": null,
+   "m": 1068.5,
+   "at": [
+    27.96647,
+    0.17432
+   ]
+  }
+ ],
+ "extent_km": [
+  487.2,
+  659.2
+ ],
+ "bounds": [
+  22.2607,
+  -1.981,
+  28.1823,
+  2.3999
+ ],
+ "neighbors": [
+  [
+   "cd-it",
+   "Ituri",
+   "cd"
+  ],
+  [
+   "cd-bu",
+   "Lower Uele",
+   "cd"
+  ],
+  [
+   "cd-ma",
+   "Maniema",
+   "cd"
+  ],
+  [
+   "cd-mo",
+   "Mongala",
+   "cd"
+  ],
+  [
+   "cd-nk",
+   "North Kivu",
+   "cd"
+  ],
+  [
+   "cd-sa",
+   "Sankuru",
+   "cd"
+  ],
+  [
+   "cd-tu",
+   "Tshuapa",
+   "cd"
+  ],
+  [
+   "cd-hu",
+   "Upper Uele",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   28.02415,
+   0.2126
+  ]
+ }
+}

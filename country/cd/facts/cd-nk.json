@@ -1,0 +1,185 @@
+{
+ "code": "cd-nk",
+ "name": "North Kivu",
+ "wikidata": "Q130625",
+ "capital": [
+  "Goma"
+ ],
+ "area_km2": 58346.3,
+ "population": 8147400,
+ "population_year": "2020",
+ "density_km2": 139.64,
+ "subdivisions": [
+  [
+   "territory, city",
+   [
+    "Beni",
+    "Butembo",
+    "Goma",
+    "Lubero",
+    "Masisi",
+    "Nyiragongo",
+    "Oïcha",
+    "Rutshuru",
+    "Walikale"
+   ]
+  ]
+ ],
+ "mean_m": 1199.5,
+ "high": {
+  "m": 4996.5,
+  "at": [
+   29.87191,
+   0.38598
+  ],
+  "name": "Alexandra Peak (Mount Stanley)"
+ },
+ "low": {
+  "m": 543.0
+ },
+ "km": {
+  "roads": 22248.9,
+  "trails": 12243.3,
+  "tracks": 9479.5,
+  "streams": 19822.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 43,
+ "summits": [
+  {
+   "name": "Alexandra Peak (Mount Stanley)",
+   "m": 4996.5,
+   "at": [
+    29.87191,
+    0.38598
+   ]
+  },
+  {
+   "name": null,
+   "m": 4761.5,
+   "at": [
+    29.89972,
+    0.42872
+   ]
+  },
+  {
+   "name": null,
+   "m": 4734.5,
+   "at": [
+    29.88959,
+    0.40984
+   ]
+  },
+  {
+   "name": null,
+   "m": 4505.0,
+   "at": [
+    29.45014,
+    -1.50607
+   ]
+  },
+  {
+   "name": null,
+   "m": 4468.5,
+   "at": [
+    29.91431,
+    0.44091
+   ]
+  },
+  {
+   "name": null,
+   "m": 4464.5,
+   "at": [
+    29.87277,
+    0.4167
+   ]
+  },
+  {
+   "name": null,
+   "m": 4438.0,
+   "at": [
+    29.84427,
+    0.38151
+   ]
+  },
+  {
+   "name": null,
+   "m": 4368.0,
+   "at": [
+    29.86367,
+    0.36521
+   ]
+  },
+  {
+   "name": "Mont Mikeno",
+   "m": 4332.0,
+   "at": [
+    29.41993,
+    -1.46334
+   ]
+  },
+  {
+   "name": null,
+   "m": 4133.5,
+   "at": [
+    29.87758,
+    0.44829
+   ]
+  }
+ ],
+ "extent_km": [
+  336.9,
+  309.6
+ ],
+ "bounds": [
+  27.2062,
+  -2.0658,
+  29.9873,
+  0.9642
+ ],
+ "neighbors": [
+  [
+   "cd-it",
+   "Ituri",
+   "cd"
+  ],
+  [
+   "cd-ma",
+   "Maniema",
+   "cd"
+  ],
+  [
+   "cd-sk",
+   "South Kivu",
+   "cd"
+  ],
+  [
+   "cd-to",
+   "Tshopo",
+   "cd"
+  ],
+  [
+   "rw-03",
+   "Northern Province",
+   "rw"
+  ],
+  [
+   "rw-04",
+   "Western Province",
+   "rw"
+  ],
+  [
+   "ug-w",
+   "Western Region",
+   "ug"
+  ]
+ ],
+ "sample": {
+  "name": "Alexandra Peak (Mount Stanley)",
+  "at": [
+   29.87191,
+   0.38598
+  ]
+ }
+}

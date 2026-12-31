@@ -1,0 +1,183 @@
+{
+ "code": "cd-sa",
+ "name": "Sankuru",
+ "wikidata": "Q209829",
+ "capital": [
+  "Lusambo"
+ ],
+ "area_km2": 105824.9,
+ "population": 2593400,
+ "population_year": "2020",
+ "density_km2": 24.51,
+ "subdivisions": [
+  [
+   "territory, city",
+   [
+    "Bena-Dibele",
+    "Katako-Kombe",
+    "Kole",
+    "Lodja",
+    "Lomela",
+    "Lubefu",
+    "Lusambo",
+    "Tshumbe"
+   ]
+  ]
+ ],
+ "mean_m": 524.8,
+ "high": {
+  "m": 858.5,
+  "at": [
+   24.10151,
+   -5.72557
+  ]
+ },
+ "low": {
+  "m": 356.0
+ },
+ "km": {
+  "roads": 9711.8,
+  "trails": 1516.8,
+  "tracks": 2303.1,
+  "streams": 6205.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 858.5,
+   "at": [
+    24.10151,
+    -5.72557
+   ]
+  },
+  {
+   "name": null,
+   "m": 832.0,
+   "at": [
+    24.10272,
+    -5.73564
+   ]
+  },
+  {
+   "name": null,
+   "m": 824.5,
+   "at": [
+    24.10512,
+    -5.75477
+   ]
+  },
+  {
+   "name": null,
+   "m": 811.5,
+   "at": [
+    24.07422,
+    -5.73291
+   ]
+  },
+  {
+   "name": null,
+   "m": 804.0,
+   "at": [
+    24.1355,
+    -5.81011
+   ]
+  },
+  {
+   "name": null,
+   "m": 803.0,
+   "at": [
+    24.05105,
+    -5.69824
+   ]
+  },
+  {
+   "name": null,
+   "m": 800.5,
+   "at": [
+    24.52603,
+    -5.38813
+   ]
+  },
+  {
+   "name": null,
+   "m": 798.0,
+   "at": [
+    24.04435,
+    -5.68543
+   ]
+  },
+  {
+   "name": null,
+   "m": 794.5,
+   "at": [
+    24.08813,
+    -5.7061
+   ]
+  },
+  {
+   "name": null,
+   "m": 794.0,
+   "at": [
+    24.05139,
+    -5.67859
+   ]
+  }
+ ],
+ "extent_km": [
+  463.0,
+  379.5
+ ],
+ "bounds": [
+  21.7006,
+  -5.8574,
+  25.1167,
+  -1.6939
+ ],
+ "neighbors": [
+  [
+   "cd-kc",
+   "Central Kasai",
+   "cd"
+  ],
+  [
+   "cd-ks",
+   "Kasai",
+   "cd"
+  ],
+  [
+   "cd-ke",
+   "Kasai-Oriental",
+   "cd"
+  ],
+  [
+   "cd-lo",
+   "Lomami",
+   "cd"
+  ],
+  [
+   "cd-ma",
+   "Maniema",
+   "cd"
+  ],
+  [
+   "cd-to",
+   "Tshopo",
+   "cd"
+  ],
+  [
+   "cd-tu",
+   "Tshuapa",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": "Lusambo",
+  "at": [
+   23.43676,
+   -4.97291
+  ]
+ }
+}
