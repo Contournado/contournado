@@ -1,0 +1,149 @@
+{
+ "code": "dz-15",
+ "name": "Tizi Ouzou",
+ "wikidata": "Q233645",
+ "capital": [
+  "Tizi-Ouzou"
+ ],
+ "area_km2": 2967.3,
+ "population": 1127607,
+ "population_year": "2008",
+ "density_km2": 380.02,
+ "mean_m": 531.6,
+ "high": {
+  "m": 2293.0,
+  "at": [
+   4.1421,
+   36.46995
+  ],
+  "name": "Icc n tmedwin"
+ },
+ "low": {
+  "m": 1.0
+ },
+ "km": {
+  "roads": 6344.8,
+  "trails": 336.9,
+  "tracks": 812.5,
+  "streams": 928.9,
+  "rail": 32.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 51,
+ "summits": [
+  {
+   "name": "Icc n tmedwin",
+   "m": 2293.0,
+   "at": [
+    4.1421,
+    36.46995
+   ]
+  },
+  {
+   "name": "Azṛu agugam",
+   "m": 2136.0,
+   "at": [
+    4.17609,
+    36.4723
+   ]
+  },
+  {
+   "name": "Pic Fisher",
+   "m": 2105.0,
+   "at": [
+    4.03567,
+    36.46692
+   ]
+  },
+  {
+   "name": "Isqewqawen",
+   "m": 2102.0,
+   "at": [
+    4.09112,
+    36.4683
+   ]
+  },
+  {
+   "name": "Ticcewt n yissig",
+   "m": 2094.5,
+   "at": [
+    4.1009,
+    36.47782
+   ]
+  },
+  {
+   "name": null,
+   "m": 2084.0,
+   "at": [
+    4.02589,
+    36.45933
+   ]
+  },
+  {
+   "name": null,
+   "m": 1994.5,
+   "at": [
+    4.06194,
+    36.46926
+   ]
+  },
+  {
+   "name": null,
+   "m": 1978.0,
+   "at": [
+    4.24132,
+    36.45891
+   ]
+  },
+  {
+   "name": "Azṛu n Trurda",
+   "m": 1945.0,
+   "at": [
+    4.33505,
+    36.47741
+   ]
+  },
+  {
+   "name": null,
+   "m": 1944.5,
+   "at": [
+    4.29488,
+    36.46195
+   ]
+  }
+ ],
+ "extent_km": [
+  51.0,
+  83.7
+ ],
+ "bounds": [
+  3.7154,
+  36.4525,
+  4.653,
+  36.9107
+ ],
+ "neighbors": [
+  [
+   "dz-06",
+   "Bejaia",
+   "dz"
+  ],
+  [
+   "dz-10",
+   "Bouira",
+   "dz"
+  ],
+  [
+   "dz-35",
+   "Boumerdès",
+   "dz"
+  ]
+ ],
+ "sample": {
+  "name": "Tizi-Ouzou",
+  "at": [
+   4.04972,
+   36.71694
+  ]
+ }
+}

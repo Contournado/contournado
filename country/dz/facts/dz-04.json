@@ -1,0 +1,169 @@
+{
+ "code": "dz-04",
+ "name": "Oum El Bouaghi",
+ "wikidata": "Q235705",
+ "capital": [
+  "Oum El Bouaghi"
+ ],
+ "area_km2": 6263.0,
+ "population": 621612,
+ "population_year": "2008",
+ "density_km2": 99.25,
+ "mean_m": 900.0,
+ "high": {
+  "m": 1722.5,
+  "at": [
+   6.68733,
+   36.01112
+  ],
+  "name": "Djebel Guerioun"
+ },
+ "low": {
+  "m": 693.0
+ },
+ "km": {
+  "roads": 4563.0,
+  "trails": 12.9,
+  "tracks": 256.2,
+  "streams": 242.9,
+  "rail": 237.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": "Djebel Guerioun",
+   "m": 1722.5,
+   "at": [
+    6.68733,
+    36.01112
+   ]
+  },
+  {
+   "name": "Mountain Sidi Rghiss",
+   "m": 1618.5,
+   "at": [
+    7.13279,
+    35.9083
+   ]
+  },
+  {
+   "name": null,
+   "m": 1576.0,
+   "at": [
+    7.11923,
+    35.90983
+   ]
+  },
+  {
+   "name": null,
+   "m": 1500.5,
+   "at": [
+    6.69711,
+    36.02876
+   ]
+  },
+  {
+   "name": "Djebel Nif Ennasr",
+   "m": 1485.0,
+   "at": [
+    6.48871,
+    35.95543
+   ]
+  },
+  {
+   "name": null,
+   "m": 1483.5,
+   "at": [
+    6.47618,
+    35.96015
+   ]
+  },
+  {
+   "name": "Djebel Fertas",
+   "m": 1473.0,
+   "at": [
+    6.71033,
+    36.05513
+   ]
+  },
+  {
+   "name": null,
+   "m": 1422.5,
+   "at": [
+    6.70964,
+    35.97571
+   ]
+  },
+  {
+   "name": null,
+   "m": 1377.0,
+   "at": [
+    6.50537,
+    35.97099
+   ]
+  },
+  {
+   "name": null,
+   "m": 1376.5,
+   "at": [
+    6.41404,
+    35.97251
+   ]
+  }
+ ],
+ "extent_km": [
+  86.3,
+  154.7
+ ],
+ "bounds": [
+  6.1541,
+  35.4225,
+  7.8682,
+  36.1987
+ ],
+ "neighbors": [
+  [
+   "dz-05",
+   "Batna",
+   "dz"
+  ],
+  [
+   "dz-25",
+   "Constantine",
+   "dz"
+  ],
+  [
+   "dz-24",
+   "Guelma",
+   "dz"
+  ],
+  [
+   "dz-40",
+   "Khenchela",
+   "dz"
+  ],
+  [
+   "dz-43",
+   "Mila",
+   "dz"
+  ],
+  [
+   "dz-41",
+   "Souk Ahras",
+   "dz"
+  ],
+  [
+   "dz-12",
+   "Tébessa",
+   "dz"
+  ]
+ ],
+ "sample": {
+  "name": "Djebel Guerioun",
+  "at": [
+   6.68733,
+   36.01112
+  ]
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "code": "dz-38",
+ "name": "Tissemsilt",
+ "wikidata": "Q235805",
+ "capital": [
+  "Tissemsilt"
+ ],
+ "area_km2": 3209.7,
+ "population": 294476,
+ "population_year": "2008",
+ "density_km2": 91.75,
+ "mean_m": 892.5,
+ "high": {
+  "m": 1971.0,
+  "at": [
+   1.63224,
+   35.87437
+  ],
+  "name": "Kef Sidi Amar"
+ },
+ "low": {
+  "m": 365.5
+ },
+ "km": {
+  "roads": 2097.5,
+  "trails": 5.3,
+  "tracks": 176.7,
+  "streams": 222.9,
+  "rail": 21.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": "Kef Sidi Amar",
+   "m": 1971.0,
+   "at": [
+    1.63224,
+    35.87437
+   ]
+  },
+  {
+   "name": "Djebel Chaouan",
+   "m": 1806.0,
+   "at": [
+    2.31116,
+    35.87688
+   ]
+  },
+  {
+   "name": "Ras El Braret",
+   "m": 1782.5,
+   "at": [
+    1.94947,
+    35.86254
+   ]
+  },
+  {
+   "name": null,
+   "m": 1744.5,
+   "at": [
+    1.96527,
+    35.86046
+   ]
+  },
+  {
+   "name": "Djebel Sidi Abdelkader",
+   "m": 1712.5,
+   "at": [
+    1.64512,
+    35.88787
+   ]
+  },
+  {
+   "name": "Kef Siga",
+   "m": 1695.5,
+   "at": [
+    1.93213,
+    35.87701
+   ]
+  },
+  {
+   "name": null,
+   "m": 1627.0,
+   "at": [
+    1.63774,
+    35.85893
+   ]
+  },
+  {
+   "name": null,
+   "m": 1626.5,
+   "at": [
+    1.66263,
+    35.88731
+   ]
+  },
+  {
+   "name": null,
+   "m": 1614.0,
+   "at": [
+    2.15426,
+    35.87173
+   ]
+  },
+  {
+   "name": null,
+   "m": 1603.0,
+   "at": [
+    2.14156,
+    35.88787
+   ]
+  }
+ ],
+ "extent_km": [
+  55.5,
+  95.5
+ ],
+ "bounds": [
+  1.2571,
+  35.5363,
+  2.3144,
+  36.0355
+ ],
+ "neighbors": [
+  [
+   "dz-44",
+   "Aïn Defla",
+   "dz"
+  ],
+  [
+   "dz-02",
+   "Chlef",
+   "dz"
+  ],
+  [
+   "dz-17",
+   "Djelfa",
+   "dz"
+  ],
+  [
+   "dz-26",
+   "Médéa",
+   "dz"
+  ],
+  [
+   "dz-48",
+   "Relizane",
+   "dz"
+  ],
+  [
+   "dz-14",
+   "Tiaret",
+   "dz"
+  ]
+ ],
+ "sample": {
+  "name": "Kef Sidi Amar",
+  "at": [
+   1.63224,
+   35.87437
+  ]
+ }
+}
