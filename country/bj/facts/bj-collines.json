@@ -1,0 +1,188 @@
+{
+ "code": "bj-collines",
+ "name": "Collines",
+ "wikidata": "Q29141",
+ "capital": [
+  "Dassa-Zoumé"
+ ],
+ "area_km2": 14234.0,
+ "subdivisions": [
+  [
+   "Commune",
+   [
+    "Bante",
+    "Dassa-Zoume",
+    "Glazoue",
+    "Ouesse",
+    "Savalou",
+    "Save"
+   ]
+  ]
+ ],
+ "mean_m": 194.2,
+ "high": {
+  "m": 561.5,
+  "at": [
+   1.97265,
+   8.06679
+  ]
+ },
+ "low": {
+  "m": 22.5
+ },
+ "km": {
+  "roads": 5745.0,
+  "trails": 113.4,
+  "tracks": 777.4,
+  "streams": 935.0,
+  "rail": 197.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 561.5,
+   "at": [
+    1.97265,
+    8.06679
+   ]
+  },
+  {
+   "name": null,
+   "m": 547.5,
+   "at": [
+    1.97316,
+    7.94491
+   ]
+  },
+  {
+   "name": null,
+   "m": 485.0,
+   "at": [
+    2.2243,
+    8.75844
+   ]
+  },
+  {
+   "name": null,
+   "m": 462.0,
+   "at": [
+    1.97488,
+    7.96242
+   ]
+  },
+  {
+   "name": null,
+   "m": 457.5,
+   "at": [
+    2.20834,
+    7.83881
+   ]
+  },
+  {
+   "name": null,
+   "m": 433.5,
+   "at": [
+    2.6332,
+    8.46617
+   ]
+  },
+  {
+   "name": null,
+   "m": 430.0,
+   "at": [
+    1.97745,
+    7.97993
+   ]
+  },
+  {
+   "name": "Okouta Ala",
+   "m": 419.5,
+   "at": [
+    2.69208,
+    8.23145
+   ]
+  },
+  {
+   "name": "Mammelles de Savè",
+   "m": 418.0,
+   "at": [
+    2.5048,
+    8.04011
+   ]
+  },
+  {
+   "name": null,
+   "m": 415.5,
+   "at": [
+    1.97179,
+    8.04436
+   ]
+  }
+ ],
+ "extent_km": [
+  147.5,
+  124.9
+ ],
+ "bounds": [
+  1.6127,
+  7.4389,
+  2.7463,
+  8.7656
+ ],
+ "neighbors": [
+  [
+   "bj-borgou",
+   "Borgou",
+   "bj"
+  ],
+  [
+   "bj-donga",
+   "Donga",
+   "bj"
+  ],
+  [
+   "bj-plateau",
+   "Plateau",
+   "bj"
+  ],
+  [
+   "bj-zou",
+   "Zou",
+   "bj"
+  ],
+  [
+   "tg-c",
+   "Centrale Region",
+   "tg"
+  ],
+  [
+   "ng-kw",
+   "Kwara",
+   "ng"
+  ],
+  [
+   "ng-og",
+   "Ogun",
+   "ng"
+  ],
+  [
+   "ng-oy",
+   "Oyo",
+   "ng"
+  ],
+  [
+   "tg-p",
+   "Plateaux Region",
+   "tg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   1.97265,
+   8.06679
+  ]
+ }
+}

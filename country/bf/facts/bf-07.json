@@ -1,0 +1,166 @@
+{
+ "code": "bf-07",
+ "name": "Centre-Sud",
+ "wikidata": "Q853405",
+ "capital": [
+  "Manga"
+ ],
+ "also": "Nazinon",
+ "area_km2": 11512.2,
+ "subdivisions": [
+  [
+   "Province",
+   [
+    "Bazega",
+    "Nahouri",
+    "Zoundweogo"
+   ]
+  ]
+ ],
+ "mean_m": 286.9,
+ "high": {
+  "m": 438.5,
+  "at": [
+   -0.97615,
+   11.08989
+  ]
+ },
+ "low": {
+  "m": 186.5
+ },
+ "km": {
+  "roads": 8171.4,
+  "trails": 673.2,
+  "tracks": 2920.7,
+  "streams": 2480.4,
+  "rail": 1.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 438.5,
+   "at": [
+    -0.97615,
+    11.08989
+   ]
+  },
+  {
+   "name": null,
+   "m": 434.5,
+   "at": [
+    -1.0146,
+    11.08804
+   ]
+  },
+  {
+   "name": null,
+   "m": 417.5,
+   "at": [
+    -1.00001,
+    11.09343
+   ]
+  },
+  {
+   "name": null,
+   "m": 414.5,
+   "at": [
+    -0.9686,
+    11.22024
+   ]
+  },
+  {
+   "name": null,
+   "m": 405.0,
+   "at": [
+    -0.988,
+    11.19684
+   ]
+  },
+  {
+   "name": null,
+   "m": 402.5,
+   "at": [
+    -0.99727,
+    11.19398
+   ]
+  },
+  {
+   "name": null,
+   "m": 398.5,
+   "at": [
+    -1.48616,
+    11.4054
+   ]
+  },
+  {
+   "name": null,
+   "m": 396.0,
+   "at": [
+    -1.13082,
+    11.28321
+   ]
+  },
+  {
+   "name": "Pic de Nahouri",
+   "m": 394.5,
+   "at": [
+    -1.08533,
+    11.07153
+   ]
+  },
+  {
+   "name": null,
+   "m": 393.0,
+   "at": [
+    -0.96843,
+    11.06007
+   ]
+  }
+ ],
+ "extent_km": [
+  138.5,
+  162.8
+ ],
+ "bounds": [
+  -2.0514,
+  10.9591,
+  -0.5583,
+  12.2043
+ ],
+ "neighbors": [
+  [
+   "bf-03",
+   "Centre",
+   "bf"
+  ],
+  [
+   "bf-04",
+   "Centre-Est",
+   "bf"
+  ],
+  [
+   "bf-06",
+   "Centre-Ouest",
+   "bf"
+  ],
+  [
+   "bf-11",
+   "Plateau Central",
+   "bf"
+  ],
+  [
+   "gh-ue",
+   "Upper East Region",
+   "gh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -0.97615,
+   11.08989
+  ]
+ }
+}

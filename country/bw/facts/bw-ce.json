@@ -1,0 +1,193 @@
+{
+ "code": "bw-ce",
+ "name": "Central District",
+ "wikidata": "Q57525",
+ "capital": [
+  "Serowe"
+ ],
+ "area_km2": 146664.9,
+ "population": 563260,
+ "population_year": "2001",
+ "density_km2": 3.84,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Bobonong",
+    "Lethlakane",
+    "Machaneng",
+    "Mahalapye",
+    "Palapye",
+    "Serowe",
+    "Tuli",
+    "Tutume"
+   ]
+  ]
+ ],
+ "mean_m": 975.7,
+ "high": {
+  "m": 1374.5,
+  "at": [
+   27.44754,
+   -22.66051
+  ]
+ },
+ "low": {
+  "m": 508.0
+ },
+ "km": {
+  "roads": 21630.7,
+  "trails": 3062.1,
+  "tracks": 24999.0,
+  "streams": 7744.2,
+  "rail": 527.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": null,
+   "m": 1374.5,
+   "at": [
+    27.44754,
+    -22.66051
+   ]
+  },
+  {
+   "name": null,
+   "m": 1369.0,
+   "at": [
+    27.38574,
+    -22.65354
+   ]
+  },
+  {
+   "name": null,
+   "m": 1368.5,
+   "at": [
+    27.39621,
+    -22.65576
+   ]
+  },
+  {
+   "name": null,
+   "m": 1356.0,
+   "at": [
+    27.3581,
+    -22.66954
+   ]
+  },
+  {
+   "name": null,
+   "m": 1355.5,
+   "at": [
+    26.74613,
+    -22.7617
+   ]
+  },
+  {
+   "name": null,
+   "m": 1349.5,
+   "at": [
+    26.65412,
+    -22.77531
+   ]
+  },
+  {
+   "name": null,
+   "m": 1346.5,
+   "at": [
+    26.36367,
+    -22.96985
+   ]
+  },
+  {
+   "name": null,
+   "m": 1340.0,
+   "at": [
+    26.52537,
+    -22.93776
+   ]
+  },
+  {
+   "name": null,
+   "m": 1330.5,
+   "at": [
+    27.326,
+    -22.67524
+   ]
+  },
+  {
+   "name": null,
+   "m": 1329.5,
+   "at": [
+    26.41379,
+    -22.89032
+   ]
+  }
+ ],
+ "extent_km": [
+  551.8,
+  568.8
+ ],
+ "bounds": [
+  23.8841,
+  -23.9623,
+  29.3753,
+  -19.0
+ ],
+ "neighbors": [
+  [
+   "bw-ch",
+   "Chobe District",
+   "bw"
+  ],
+  [
+   "bw-gh",
+   "Ghanzi District",
+   "bw"
+  ],
+  [
+   "bw-kl",
+   "Kgatleng District",
+   "bw"
+  ],
+  [
+   "bw-kw",
+   "Kweneng District",
+   "bw"
+  ],
+  [
+   "bw-ne",
+   "North-East District",
+   "bw"
+  ],
+  [
+   "bw-nw",
+   "North-West District",
+   "bw"
+  ],
+  [
+   "za-limpopo",
+   "Limpopo",
+   "za"
+  ],
+  [
+   "zw-matabelelandnorth",
+   "Matabeleland North",
+   "zw"
+  ],
+  [
+   "zw-matabelelandsouth",
+   "Matabeleland South",
+   "zw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   27.44754,
+   -22.66051
+  ]
+ }
+}

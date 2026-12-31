@@ -1,0 +1,165 @@
+{
+ "code": "bj-atlanique",
+ "name": "Atlanique",
+ "area_km2": 3203.3,
+ "subdivisions": [
+  [
+   "Commune",
+   [
+    "Abomey-Calavi",
+    "Allada",
+    "Kpomasse",
+    "Ouidah",
+    "Toffo",
+    "Tori-Bossito",
+    "Ze"
+   ]
+  ]
+ ],
+ "mean_m": 47.6,
+ "high": {
+  "m": 176.0,
+  "at": [
+   2.17263,
+   6.85408
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 7759.0,
+  "trails": 267.3,
+  "tracks": 966.6,
+  "streams": 177.6,
+  "rail": 79.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 176.0,
+   "at": [
+    2.17263,
+    6.85408
+   ]
+  },
+  {
+   "name": null,
+   "m": 172.5,
+   "at": [
+    2.2116,
+    6.85408
+   ]
+  },
+  {
+   "name": null,
+   "m": 171.0,
+   "at": [
+    2.18087,
+    6.84113
+   ]
+  },
+  {
+   "name": null,
+   "m": 171.0,
+   "at": [
+    2.20061,
+    6.8551
+   ]
+  },
+  {
+   "name": null,
+   "m": 170.0,
+   "at": [
+    2.19993,
+    6.84454
+   ]
+  },
+  {
+   "name": null,
+   "m": 169.5,
+   "at": [
+    2.28696,
+    6.88919
+   ]
+  },
+  {
+   "name": null,
+   "m": 168.5,
+   "at": [
+    2.17195,
+    6.83346
+   ]
+  },
+  {
+   "name": null,
+   "m": 168.0,
+   "at": [
+    2.16233,
+    6.84335
+   ]
+  },
+  {
+   "name": null,
+   "m": 168.0,
+   "at": [
+    2.15341,
+    6.83823
+   ]
+  },
+  {
+   "name": null,
+   "m": 166.0,
+   "at": [
+    2.30378,
+    6.87556
+   ]
+  }
+ ],
+ "extent_km": [
+  82.3,
+  56.8
+ ],
+ "bounds": [
+  1.9666,
+  6.2517,
+  2.4799,
+  6.9921
+ ],
+ "neighbors": [
+  [
+   "bj-kouffo",
+   "Kouffo",
+   "bj"
+  ],
+  [
+   "bj-littoral",
+   "Littoral",
+   "bj"
+  ],
+  [
+   "bj-mono",
+   "Mono",
+   "bj"
+  ],
+  [
+   "bj-oueme",
+   "Oueme",
+   "bj"
+  ],
+  [
+   "bj-zou",
+   "Zou",
+   "bj"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   2.17263,
+   6.85408
+  ]
+ }
+}

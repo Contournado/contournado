@@ -1,0 +1,177 @@
+{
+ "code": "bf-13",
+ "name": "Sud-Ouest",
+ "wikidata": "Q429149",
+ "capital": [
+  "Gaoua"
+ ],
+ "also": "Djôrô",
+ "area_km2": 16338.8,
+ "subdivisions": [
+  [
+   "Province",
+   [
+    "Bougouriba",
+    "Ioba",
+    "Noumbiel",
+    "Poni"
+   ]
+  ]
+ ],
+ "mean_m": 307.0,
+ "high": {
+  "m": 581.0,
+  "at": [
+   -3.05583,
+   10.2368
+  ]
+ },
+ "low": {
+  "m": 215.5
+ },
+ "km": {
+  "roads": 4105.6,
+  "trails": 385.1,
+  "tracks": 1076.9,
+  "streams": 1987.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 581.0,
+   "at": [
+    -3.05583,
+    10.2368
+   ]
+  },
+  {
+   "name": null,
+   "m": 565.5,
+   "at": [
+    -3.20621,
+    11.13722
+   ]
+  },
+  {
+   "name": null,
+   "m": 557.0,
+   "at": [
+    -3.53786,
+    10.05177
+   ]
+  },
+  {
+   "name": null,
+   "m": 550.5,
+   "at": [
+    -3.52378,
+    10.06782
+   ]
+  },
+  {
+   "name": null,
+   "m": 550.5,
+   "at": [
+    -3.56275,
+    9.94459
+   ]
+  },
+  {
+   "name": null,
+   "m": 550.0,
+   "at": [
+    -3.48189,
+    9.99362
+   ]
+  },
+  {
+   "name": null,
+   "m": 548.5,
+   "at": [
+    -3.48155,
+    10.05768
+   ]
+  },
+  {
+   "name": null,
+   "m": 543.5,
+   "at": [
+    -3.4867,
+    9.9319
+   ]
+  },
+  {
+   "name": null,
+   "m": 533.0,
+   "at": [
+    -3.52223,
+    9.94983
+   ]
+  },
+  {
+   "name": null,
+   "m": 518.0,
+   "at": [
+    -3.49082,
+    10.0041
+   ]
+  }
+ ],
+ "extent_km": [
+  218.7,
+  152.6
+ ],
+ "bounds": [
+  -4.0,
+  9.4011,
+  -2.6062,
+  11.3681
+ ],
+ "neighbors": [
+  [
+   "bf-01",
+   "Boucle du Mouhoun",
+   "bf"
+  ],
+  [
+   "bf-02",
+   "Cascades",
+   "bf"
+  ],
+  [
+   "bf-06",
+   "Centre-Ouest",
+   "bf"
+  ],
+  [
+   "bf-09",
+   "Hauts-Bassins",
+   "bf"
+  ],
+  [
+   "gh-sv",
+   "Savannah Region",
+   "gh"
+  ],
+  [
+   "gh-uw",
+   "Upper West Region",
+   "gh"
+  ],
+  [
+   "ci-zanzan",
+   "Zanzan",
+   "ci"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -3.05583,
+   10.2368
+  ]
+ }
+}

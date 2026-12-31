@@ -1,0 +1,177 @@
+{
+ "code": "bf-06",
+ "name": "Centre-Ouest",
+ "wikidata": "Q850075",
+ "capital": [
+  "Koudougou"
+ ],
+ "also": "Nando",
+ "area_km2": 21823.9,
+ "subdivisions": [
+  [
+   "Province",
+   [
+    "Boulkiemde",
+    "Sanguie",
+    "Sissili",
+    "Ziro"
+   ]
+  ]
+ ],
+ "mean_m": 305.6,
+ "high": {
+  "m": 521.0,
+  "at": [
+   -2.56196,
+   12.33757
+  ]
+ },
+ "low": {
+  "m": 236.5
+ },
+ "km": {
+  "roads": 15071.7,
+  "trails": 7723.7,
+  "tracks": 3201.4,
+  "streams": 4223.4,
+  "rail": 134.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 521.0,
+   "at": [
+    -2.56196,
+    12.33757
+   ]
+  },
+  {
+   "name": null,
+   "m": 440.0,
+   "at": [
+    -2.56419,
+    12.32767
+   ]
+  },
+  {
+   "name": null,
+   "m": 428.0,
+   "at": [
+    -2.68779,
+    11.94168
+   ]
+  },
+  {
+   "name": null,
+   "m": 426.5,
+   "at": [
+    -1.74966,
+    11.08686
+   ]
+  },
+  {
+   "name": null,
+   "m": 410.5,
+   "at": [
+    -1.73284,
+    11.09629
+   ]
+  },
+  {
+   "name": null,
+   "m": 410.0,
+   "at": [
+    -2.26327,
+    12.6781
+   ]
+  },
+  {
+   "name": null,
+   "m": 408.5,
+   "at": [
+    -2.59406,
+    11.99323
+   ]
+  },
+  {
+   "name": null,
+   "m": 408.0,
+   "at": [
+    -2.69414,
+    11.95629
+   ]
+  },
+  {
+   "name": null,
+   "m": 404.0,
+   "at": [
+    -1.71258,
+    11.11448
+   ]
+  },
+  {
+   "name": null,
+   "m": 395.5,
+   "at": [
+    -2.59114,
+    12.32683
+   ]
+  }
+ ],
+ "extent_km": [
+  207.5,
+  176.4
+ ],
+ "bounds": [
+  -2.9289,
+  10.9761,
+  -1.3093,
+  12.8417
+ ],
+ "neighbors": [
+  [
+   "bf-01",
+   "Boucle du Mouhoun",
+   "bf"
+  ],
+  [
+   "bf-03",
+   "Centre",
+   "bf"
+  ],
+  [
+   "bf-07",
+   "Centre-Sud",
+   "bf"
+  ],
+  [
+   "bf-10",
+   "Nord",
+   "bf"
+  ],
+  [
+   "bf-11",
+   "Plateau Central",
+   "bf"
+  ],
+  [
+   "bf-13",
+   "Sud-Ouest",
+   "bf"
+  ],
+  [
+   "gh-uw",
+   "Upper West Region",
+   "gh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -2.56196,
+   12.33757
+  ]
+ }
+}

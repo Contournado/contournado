@@ -1,0 +1,175 @@
+{
+ "code": "bj-borgou",
+ "name": "Borgou",
+ "wikidata": "Q29136",
+ "capital": [
+  "Parakou"
+ ],
+ "area_km2": 25015.5,
+ "subdivisions": [
+  [
+   "Commune",
+   [
+    "Bembereke",
+    "Kalale",
+    "N'dali",
+    "Nikki",
+    "Parakou",
+    "Perere",
+    "Sinende",
+    "Tchaourou"
+   ]
+  ]
+ ],
+ "mean_m": 343.1,
+ "high": {
+  "m": 619.5,
+  "at": [
+   2.2346,
+   8.76319
+  ]
+ },
+ "low": {
+  "m": 210.5
+ },
+ "km": {
+  "roads": 8985.0,
+  "trails": 1443.6,
+  "tracks": 2670.8,
+  "streams": 4540.1,
+  "rail": 75.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 619.5,
+   "at": [
+    2.2346,
+    8.76319
+   ]
+  },
+  {
+   "name": null,
+   "m": 611.5,
+   "at": [
+    2.16079,
+    9.14642
+   ]
+  },
+  {
+   "name": null,
+   "m": 590.0,
+   "at": [
+    2.21177,
+    9.30654
+   ]
+  },
+  {
+   "name": null,
+   "m": 578.5,
+   "at": [
+    2.15014,
+    9.03556
+   ]
+  },
+  {
+   "name": null,
+   "m": 575.5,
+   "at": [
+    2.22156,
+    9.30772
+   ]
+  },
+  {
+   "name": null,
+   "m": 575.5,
+   "at": [
+    2.14156,
+    9.13676
+   ]
+  },
+  {
+   "name": null,
+   "m": 569.0,
+   "at": [
+    2.27958,
+    8.87074
+   ]
+  },
+  {
+   "name": null,
+   "m": 566.5,
+   "at": [
+    2.31185,
+    8.92586
+   ]
+  },
+  {
+   "name": null,
+   "m": 560.5,
+   "at": [
+    2.27735,
+    8.857
+   ]
+  },
+  {
+   "name": null,
+   "m": 554.0,
+   "at": [
+    2.15873,
+    9.05489
+   ]
+  }
+ ],
+ "extent_km": [
+  215.0,
+  205.6
+ ],
+ "bounds": [
+  1.9696,
+  8.7577,
+  3.8433,
+  10.6914
+ ],
+ "neighbors": [
+  [
+   "bj-alibori",
+   "Alibori",
+   "bj"
+  ],
+  [
+   "bj-atakora",
+   "Atakora",
+   "bj"
+  ],
+  [
+   "bj-collines",
+   "Collines",
+   "bj"
+  ],
+  [
+   "bj-donga",
+   "Donga",
+   "bj"
+  ],
+  [
+   "ng-kw",
+   "Kwara",
+   "ng"
+  ],
+  [
+   "ng-ni",
+   "Niger",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   2.16079,
+   9.14642
+  ]
+ }
+}

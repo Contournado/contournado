@@ -1,0 +1,178 @@
+{
+ "code": "bw-kg",
+ "name": "Kgalagadi District",
+ "wikidata": "Q57581",
+ "capital": [
+  "Tshabong"
+ ],
+ "area_km2": 104937.1,
+ "population": 50492,
+ "population_year": "2011",
+ "density_km2": 0.48,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Gemsbok",
+    "Hukunsti",
+    "Tshabong"
+   ]
+  ]
+ ],
+ "mean_m": 1062.4,
+ "high": {
+  "m": 1276.5,
+  "at": [
+   19.99967,
+   -23.32169
+  ]
+ },
+ "low": {
+  "m": 844.5
+ },
+ "km": {
+  "roads": 4570.4,
+  "trails": 173.1,
+  "tracks": 4145.9,
+  "streams": 636.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1276.5,
+   "at": [
+    19.99967,
+    -23.32169
+   ]
+  },
+  {
+   "name": null,
+   "m": 1276.0,
+   "at": [
+    20.00001,
+    -23.33146
+   ]
+  },
+  {
+   "name": null,
+   "m": 1274.5,
+   "at": [
+    20.0558,
+    -23.33114
+   ]
+  },
+  {
+   "name": null,
+   "m": 1274.5,
+   "at": [
+    20.38659,
+    -23.45592
+   ]
+  },
+  {
+   "name": null,
+   "m": 1274.0,
+   "at": [
+    20.03039,
+    -23.35068
+   ]
+  },
+  {
+   "name": null,
+   "m": 1272.5,
+   "at": [
+    20.08498,
+    -23.32358
+   ]
+  },
+  {
+   "name": null,
+   "m": 1271.5,
+   "at": [
+    20.02233,
+    -23.39244
+   ]
+  },
+  {
+   "name": null,
+   "m": 1271.5,
+   "at": [
+    20.0067,
+    -23.39323
+   ]
+  },
+  {
+   "name": null,
+   "m": 1271.5,
+   "at": [
+    20.04413,
+    -23.37826
+   ]
+  },
+  {
+   "name": null,
+   "m": 1271.0,
+   "at": [
+    20.09648,
+    -23.3209
+   ]
+  }
+ ],
+ "extent_km": [
+  398.9,
+  454.6
+ ],
+ "bounds": [
+  19.9986,
+  -26.906,
+  24.5082,
+  -23.3185
+ ],
+ "neighbors": [
+  [
+   "bw-gh",
+   "Ghanzi District",
+   "bw"
+  ],
+  [
+   "bw-kw",
+   "Kweneng District",
+   "bw"
+  ],
+  [
+   "bw-so",
+   "Southern District",
+   "bw"
+  ],
+  [
+   "na-ha",
+   "Hardap",
+   "na"
+  ],
+  [
+   "za-northwest",
+   "North West",
+   "za"
+  ],
+  [
+   "za-notherncape",
+   "Nothern Cape",
+   "za"
+  ],
+  [
+   "na-oh",
+   "Omaheke",
+   "na"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   20.38659,
+   -23.45592
+  ]
+ }
+}

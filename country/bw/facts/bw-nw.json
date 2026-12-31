@@ -1,0 +1,173 @@
+{
+ "code": "bw-nw",
+ "name": "North-West District",
+ "wikidata": "Q57617",
+ "capital": [
+  "Maun"
+ ],
+ "area_km2": 111460.3,
+ "population": 152284,
+ "population_year": "2011",
+ "density_km2": 1.37,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Ngamiland East",
+    "Ngamiland West"
+   ]
+  ]
+ ],
+ "mean_m": 974.8,
+ "high": {
+  "m": 1383.5,
+  "at": [
+   21.75336,
+   -18.772
+  ],
+  "name": "Male Hill"
+ },
+ "low": {
+  "m": 911.0
+ },
+ "km": {
+  "roads": 5174.1,
+  "trails": 2468.0,
+  "tracks": 24318.8,
+  "streams": 5854.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": "Male Hill",
+   "m": 1383.5,
+   "at": [
+    21.75336,
+    -18.772
+   ]
+  },
+  {
+   "name": null,
+   "m": 1274.5,
+   "at": [
+    21.73842,
+    -18.73722
+   ]
+  },
+  {
+   "name": "Aha Hills",
+   "m": 1266.0,
+   "at": [
+    21.01178,
+    -19.7873
+   ]
+  },
+  {
+   "name": null,
+   "m": 1257.5,
+   "at": [
+    21.73104,
+    -18.74632
+   ]
+  },
+  {
+   "name": null,
+   "m": 1257.0,
+   "at": [
+    21.03839,
+    -19.77938
+   ]
+  },
+  {
+   "name": null,
+   "m": 1255.0,
+   "at": [
+    21.02963,
+    -19.77389
+   ]
+  },
+  {
+   "name": null,
+   "m": 1251.5,
+   "at": [
+    21.0032,
+    -19.76904
+   ]
+  },
+  {
+   "name": null,
+   "m": 1250.5,
+   "at": [
+    21.01367,
+    -19.77195
+   ]
+  },
+  {
+   "name": null,
+   "m": 1242.5,
+   "at": [
+    21.01264,
+    -19.79747
+   ]
+  },
+  {
+   "name": null,
+   "m": 1240.5,
+   "at": [
+    21.07633,
+    -19.78374
+   ]
+  }
+ ],
+ "extent_km": [
+  333.9,
+  438.6
+ ],
+ "bounds": [
+  20.9989,
+  -21.0032,
+  25.1784,
+  -18.0008
+ ],
+ "neighbors": [
+  [
+   "bw-ce",
+   "Central District",
+   "bw"
+  ],
+  [
+   "bw-ch",
+   "Chobe District",
+   "bw"
+  ],
+  [
+   "bw-gh",
+   "Ghanzi District",
+   "bw"
+  ],
+  [
+   "na-ca",
+   "Caprivi",
+   "na"
+  ],
+  [
+   "na-oh",
+   "Omaheke",
+   "na"
+  ],
+  [
+   "na-od",
+   "Otjozondjupa",
+   "na"
+  ]
+ ],
+ "sample": {
+  "name": "Male Hill",
+  "at": [
+   21.75336,
+   -18.772
+  ]
+ }
+}

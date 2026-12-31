@@ -1,0 +1,158 @@
+{
+ "code": "bw-kl",
+ "name": "Kgatleng District",
+ "wikidata": "Q57593",
+ "capital": [
+  "Mochudi"
+ ],
+ "area_km2": 7619.1,
+ "population": 91660,
+ "population_year": "2011",
+ "density_km2": 12.03,
+ "mean_m": 953.0,
+ "high": {
+  "m": 1329.5,
+  "at": [
+   26.15184,
+   -24.64631
+  ]
+ },
+ "low": {
+  "m": 838.0
+ },
+ "km": {
+  "roads": 5042.9,
+  "trails": 511.4,
+  "tracks": 2428.0,
+  "streams": 530.5,
+  "rail": 110.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1329.5,
+   "at": [
+    26.15184,
+    -24.64631
+   ]
+  },
+  {
+   "name": null,
+   "m": 1286.0,
+   "at": [
+    25.90842,
+    -24.38579
+   ]
+  },
+  {
+   "name": null,
+   "m": 1219.5,
+   "at": [
+    25.94516,
+    -24.38845
+   ]
+  },
+  {
+   "name": null,
+   "m": 1196.5,
+   "at": [
+    25.93331,
+    -24.37751
+   ]
+  },
+  {
+   "name": null,
+   "m": 1182.5,
+   "at": [
+    26.18857,
+    -24.68672
+   ]
+  },
+  {
+   "name": null,
+   "m": 1176.0,
+   "at": [
+    25.92233,
+    -24.37047
+   ]
+  },
+  {
+   "name": null,
+   "m": 1175.0,
+   "at": [
+    26.02395,
+    -24.36969
+   ]
+  },
+  {
+   "name": null,
+   "m": 1164.5,
+   "at": [
+    26.03305,
+    -24.57951
+   ]
+  },
+  {
+   "name": null,
+   "m": 1138.5,
+   "at": [
+    26.01554,
+    -23.83866
+   ]
+  },
+  {
+   "name": null,
+   "m": 1138.0,
+   "at": [
+    26.03185,
+    -23.825
+   ]
+  }
+ ],
+ "extent_km": [
+  122.9,
+  109.9
+ ],
+ "bounds": [
+  25.8839,
+  -24.6868,
+  26.9655,
+  -23.5811
+ ],
+ "neighbors": [
+  [
+   "bw-ce",
+   "Central District",
+   "bw"
+  ],
+  [
+   "bw-kw",
+   "Kweneng District",
+   "bw"
+  ],
+  [
+   "bw-se",
+   "South-East District",
+   "bw"
+  ],
+  [
+   "za-limpopo",
+   "Limpopo",
+   "za"
+  ],
+  [
+   "za-northwest",
+   "North West",
+   "za"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   26.02395,
+   -24.36969
+  ]
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "code": "bf-04",
+ "name": "Centre-Est",
+ "wikidata": "Q543006",
+ "capital": [
+  "Tenkodogo"
+ ],
+ "also": "Nakambé",
+ "area_km2": 14697.9,
+ "subdivisions": [
+  [
+   "Province",
+   [
+    "Boulgou",
+    "Koulpelogo",
+    "Kouritenga"
+   ]
+  ]
+ ],
+ "mean_m": 263.6,
+ "high": {
+  "m": 463.0,
+  "at": [
+   -0.45945,
+   11.0284
+  ]
+ },
+ "low": {
+  "m": 166.5
+ },
+ "km": {
+  "roads": 7401.4,
+  "trails": 73.4,
+  "tracks": 637.3,
+  "streams": 4053.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 463.0,
+   "at": [
+    -0.45945,
+    11.0284
+   ]
+  },
+  {
+   "name": null,
+   "m": 459.5,
+   "at": [
+    -0.50202,
+    11.01492
+   ]
+  },
+  {
+   "name": null,
+   "m": 454.5,
+   "at": [
+    -0.49104,
+    11.01728
+   ]
+  },
+  {
+   "name": null,
+   "m": 445.5,
+   "at": [
+    -0.47387,
+    11.038
+   ]
+  },
+  {
+   "name": null,
+   "m": 443.0,
+   "at": [
+    -0.51215,
+    10.9888
+   ]
+  },
+  {
+   "name": null,
+   "m": 433.5,
+   "at": [
+    -0.48057,
+    11.02452
+   ]
+  },
+  {
+   "name": "Mont Boulgou",
+   "m": 421.0,
+   "at": [
+    -0.55438,
+    11.78527
+   ]
+  },
+  {
+   "name": null,
+   "m": 411.0,
+   "at": [
+    -0.53138,
+    11.00397
+   ]
+  },
+  {
+   "name": null,
+   "m": 383.0,
+   "at": [
+    -0.71317,
+    11.60457
+   ]
+  },
+  {
+   "name": null,
+   "m": 370.0,
+   "at": [
+    -0.72965,
+    11.58304
+   ]
+  }
+ ],
+ "extent_km": [
+  184.4,
+  162.5
+ ],
+ "bounds": [
+  -0.9023,
+  10.9022,
+  0.5883,
+  12.5607
+ ],
+ "neighbors": [
+  [
+   "bf-05",
+   "Centre-Nord",
+   "bf"
+  ],
+  [
+   "bf-07",
+   "Centre-Sud",
+   "bf"
+  ],
+  [
+   "bf-08",
+   "Est",
+   "bf"
+  ],
+  [
+   "bf-11",
+   "Plateau Central",
+   "bf"
+  ],
+  [
+   "tg-s",
+   "Savanes Region",
+   "tg"
+  ],
+  [
+   "gh-ue",
+   "Upper East Region",
+   "gh"
+  ]
+ ],
+ "sample": {
+  "name": "Mont Boulgou",
+  "at": [
+   -0.55438,
+   11.78527
+  ]
+ }
+}

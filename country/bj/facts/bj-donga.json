@@ -1,0 +1,166 @@
+{
+ "code": "bj-donga",
+ "name": "Donga",
+ "wikidata": "Q29161",
+ "capital": [
+  "Djougou"
+ ],
+ "area_km2": 11199.8,
+ "subdivisions": [
+  [
+   "Commune",
+   [
+    "Bassila",
+    "Copargo",
+    "Djougou",
+    "Ouake"
+   ]
+  ]
+ ],
+ "mean_m": 364.3,
+ "high": {
+  "m": 650.5,
+  "at": [
+   1.50109,
+   9.84972
+  ]
+ },
+ "low": {
+  "m": 190.5
+ },
+ "km": {
+  "roads": 3388.0,
+  "trails": 180.7,
+  "tracks": 491.1,
+  "streams": 661.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 650.5,
+   "at": [
+    1.50109,
+    9.84972
+   ]
+  },
+  {
+   "name": null,
+   "m": 638.5,
+   "at": [
+    1.49251,
+    9.83838
+   ]
+  },
+  {
+   "name": null,
+   "m": 619.0,
+   "at": [
+    1.73249,
+    9.0698
+   ]
+  },
+  {
+   "name": null,
+   "m": 618.5,
+   "at": [
+    1.45852,
+    9.81893
+   ]
+  },
+  {
+   "name": null,
+   "m": 616.5,
+   "at": [
+    1.98415,
+    9.42307
+   ]
+  },
+  {
+   "name": null,
+   "m": 615.0,
+   "at": [
+    1.73455,
+    9.07896
+   ]
+  },
+  {
+   "name": null,
+   "m": 596.0,
+   "at": [
+    1.47637,
+    9.8306
+   ]
+  },
+  {
+   "name": null,
+   "m": 586.0,
+   "at": [
+    1.41509,
+    9.34296
+   ]
+  },
+  {
+   "name": null,
+   "m": 580.0,
+   "at": [
+    1.41904,
+    9.33398
+   ]
+  },
+  {
+   "name": null,
+   "m": 575.0,
+   "at": [
+    1.54487,
+    9.99159
+   ]
+  }
+ ],
+ "extent_km": [
+  183.1,
+  94.9
+ ],
+ "bounds": [
+  1.346,
+  8.4575,
+  2.2095,
+  10.1043
+ ],
+ "neighbors": [
+  [
+   "bj-atakora",
+   "Atakora",
+   "bj"
+  ],
+  [
+   "bj-borgou",
+   "Borgou",
+   "bj"
+  ],
+  [
+   "bj-collines",
+   "Collines",
+   "bj"
+  ],
+  [
+   "tg-c",
+   "Centrale Region",
+   "tg"
+  ],
+  [
+   "tg-k",
+   "Kara Region",
+   "tg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   1.50109,
+   9.84972
+  ]
+ }
+}

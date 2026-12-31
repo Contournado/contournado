@@ -1,0 +1,163 @@
+{
+ "code": "bj-plateau",
+ "name": "Plateau",
+ "wikidata": "Q32108",
+ "capital": [
+  "Pobè"
+ ],
+ "area_km2": 3140.2,
+ "subdivisions": [
+  [
+   "Commune",
+   [
+    "Adja-Ouere",
+    "Avrankou",
+    "Ifangni",
+    "Ketou",
+    "Pobe",
+    "Sakete"
+   ]
+  ]
+ ],
+ "mean_m": 105.5,
+ "high": {
+  "m": 316.0,
+  "at": [
+   2.7144,
+   7.60304
+  ]
+ },
+ "low": {
+  "m": 9.0
+ },
+ "km": {
+  "roads": 4551.6,
+  "trails": 189.0,
+  "tracks": 499.8,
+  "streams": 77.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 316.0,
+   "at": [
+    2.7144,
+    7.60304
+   ]
+  },
+  {
+   "name": null,
+   "m": 289.5,
+   "at": [
+    2.65517,
+    7.63639
+   ]
+  },
+  {
+   "name": null,
+   "m": 286.0,
+   "at": [
+    2.67612,
+    7.617
+   ]
+  },
+  {
+   "name": null,
+   "m": 284.5,
+   "at": [
+    2.66427,
+    7.55625
+   ]
+  },
+  {
+   "name": null,
+   "m": 283.5,
+   "at": [
+    2.66032,
+    7.5748
+   ]
+  },
+  {
+   "name": null,
+   "m": 283.0,
+   "at": [
+    2.67303,
+    7.53872
+   ]
+  },
+  {
+   "name": null,
+   "m": 282.0,
+   "at": [
+    2.69242,
+    7.53106
+   ]
+  },
+  {
+   "name": null,
+   "m": 282.0,
+   "at": [
+    2.70255,
+    7.52221
+   ]
+  },
+  {
+   "name": null,
+   "m": 281.5,
+   "at": [
+    2.62685,
+    7.58756
+   ]
+  },
+  {
+   "name": null,
+   "m": 279.0,
+   "at": [
+    2.65706,
+    7.60508
+   ]
+  }
+ ],
+ "extent_km": [
+  121.6,
+  42.7
+ ],
+ "bounds": [
+  2.4019,
+  6.5537,
+  2.7881,
+  7.6474
+ ],
+ "neighbors": [
+  [
+   "bj-collines",
+   "Collines",
+   "bj"
+  ],
+  [
+   "bj-oueme",
+   "Oueme",
+   "bj"
+  ],
+  [
+   "bj-zou",
+   "Zou",
+   "bj"
+  ],
+  [
+   "ng-og",
+   "Ogun",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   2.66427,
+   7.55625
+  ]
+ }
+}

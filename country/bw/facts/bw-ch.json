@@ -1,0 +1,153 @@
+{
+ "code": "bw-ch",
+ "name": "Chobe District",
+ "wikidata": "Q165536",
+ "capital": [
+  "Kasane"
+ ],
+ "area_km2": 21067.6,
+ "population": 23347,
+ "population_year": "2011",
+ "density_km2": 1.11,
+ "mean_m": 993.8,
+ "high": {
+  "m": 1121.5,
+  "at": [
+   25.60458,
+   -18.62957
+  ]
+ },
+ "low": {
+  "m": 917.5
+ },
+ "km": {
+  "roads": 1631.2,
+  "trails": 684.3,
+  "tracks": 4385.3,
+  "streams": 556.5,
+  "rail": 0.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": null,
+   "m": 1121.5,
+   "at": [
+    25.60458,
+    -18.62957
+   ]
+  },
+  {
+   "name": null,
+   "m": 1112.0,
+   "at": [
+    25.74002,
+    -18.60907
+   ]
+  },
+  {
+   "name": null,
+   "m": 1111.5,
+   "at": [
+    25.64767,
+    -18.61916
+   ]
+  },
+  {
+   "name": null,
+   "m": 1107.0,
+   "at": [
+    25.49592,
+    -18.61444
+   ]
+  },
+  {
+   "name": null,
+   "m": 1106.0,
+   "at": [
+    25.54845,
+    -18.63234
+   ]
+  },
+  {
+   "name": null,
+   "m": 1106.0,
+   "at": [
+    25.71616,
+    -18.59117
+   ]
+  },
+  {
+   "name": null,
+   "m": 1105.5,
+   "at": [
+    25.49163,
+    -18.62404
+   ]
+  },
+  {
+   "name": null,
+   "m": 1103.5,
+   "at": [
+    24.23129,
+    -18.42416
+   ]
+  },
+  {
+   "name": null,
+   "m": 1103.5,
+   "at": [
+    25.61145,
+    -18.61135
+   ]
+  },
+  {
+   "name": null,
+   "m": 1102.5,
+   "at": [
+    25.56304,
+    -18.63282
+   ]
+  }
+ ],
+ "extent_km": [
+  136.1,
+  222.6
+ ],
+ "bounds": [
+  23.8819,
+  -19.0019,
+  25.9888,
+  -17.7782
+ ],
+ "neighbors": [
+  [
+   "bw-ce",
+   "Central District",
+   "bw"
+  ],
+  [
+   "bw-nw",
+   "North-West District",
+   "bw"
+  ],
+  [
+   "na-ca",
+   "Caprivi",
+   "na"
+  ],
+  [
+   "zw-matabelelandnorth",
+   "Matabeleland North",
+   "zw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.60458,
+   -18.62957
+  ]
+ }
+}

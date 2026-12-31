@@ -1,0 +1,173 @@
+{
+ "code": "bf-10",
+ "name": "Nord",
+ "wikidata": "Q502320",
+ "capital": [
+  "Ouahigouya"
+ ],
+ "also": "Yaadga",
+ "area_km2": 16407.5,
+ "subdivisions": [
+  [
+   "Province",
+   [
+    "Loroum",
+    "Passore",
+    "Yatenga",
+    "Zondoma"
+   ]
+  ]
+ ],
+ "mean_m": 316.2,
+ "high": {
+  "m": 542.5,
+  "at": [
+   -2.30309,
+   12.75814
+  ],
+  "name": "Tanmiougou"
+ },
+ "low": {
+  "m": 263.0
+ },
+ "km": {
+  "roads": 12248.8,
+  "trails": 4142.9,
+  "tracks": 2326.0,
+  "streams": 2280.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": "Tanmiougou",
+   "m": 542.5,
+   "at": [
+    -2.30309,
+    12.75814
+   ]
+  },
+  {
+   "name": "Tantyengé",
+   "m": 540.0,
+   "at": [
+    -2.27185,
+    12.74073
+   ]
+  },
+  {
+   "name": null,
+   "m": 530.5,
+   "at": [
+    -2.27237,
+    12.76685
+   ]
+  },
+  {
+   "name": null,
+   "m": 510.5,
+   "at": [
+    -2.22859,
+    12.81155
+   ]
+  },
+  {
+   "name": null,
+   "m": 510.5,
+   "at": [
+    -2.29777,
+    12.70741
+   ]
+  },
+  {
+   "name": "Pipiléré",
+   "m": 499.0,
+   "at": [
+    -2.28507,
+    12.72148
+   ]
+  },
+  {
+   "name": null,
+   "m": 496.5,
+   "at": [
+    -2.35545,
+    13.81332
+   ]
+  },
+  {
+   "name": null,
+   "m": 494.5,
+   "at": [
+    -2.20782,
+    12.84636
+   ]
+  },
+  {
+   "name": null,
+   "m": 493.5,
+   "at": [
+    -2.24662,
+    12.74425
+   ]
+  },
+  {
+   "name": null,
+   "m": 482.0,
+   "at": [
+    -2.32593,
+    13.81682
+   ]
+  }
+ ],
+ "extent_km": [
+  187.0,
+  153.9
+ ],
+ "bounds": [
+  -2.9537,
+  12.6162,
+  -1.5321,
+  14.2979
+ ],
+ "neighbors": [
+  [
+   "bf-01",
+   "Boucle du Mouhoun",
+   "bf"
+  ],
+  [
+   "bf-05",
+   "Centre-Nord",
+   "bf"
+  ],
+  [
+   "bf-06",
+   "Centre-Ouest",
+   "bf"
+  ],
+  [
+   "bf-11",
+   "Plateau Central",
+   "bf"
+  ],
+  [
+   "bf-12",
+   "Sahel",
+   "bf"
+  ],
+  [
+   "ml-5",
+   "Mopti",
+   "ml"
+  ]
+ ],
+ "sample": {
+  "name": "Tanmiougou",
+  "at": [
+   -2.30309,
+   12.75814
+  ]
+ }
+}

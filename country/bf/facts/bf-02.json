@@ -1,0 +1,166 @@
+{
+ "code": "bf-02",
+ "name": "Cascades",
+ "wikidata": "Q850043",
+ "capital": [
+  "Banfora"
+ ],
+ "also": "Tannounyan",
+ "area_km2": 18574.0,
+ "subdivisions": [
+  [
+   "Province",
+   [
+    "Comoe",
+    "Leraba"
+   ]
+  ]
+ ],
+ "mean_m": 324.3,
+ "high": {
+  "m": 756.5,
+  "at": [
+   -5.41841,
+   10.76172
+  ],
+  "name": "Mount Tenakourou"
+ },
+ "low": {
+  "m": 214.5
+ },
+ "km": {
+  "roads": 5764.8,
+  "trails": 1526.0,
+  "tracks": 2713.8,
+  "streams": 2439.2,
+  "rail": 99.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": "Mount Tenakourou",
+   "m": 756.5,
+   "at": [
+    -5.41841,
+    10.76172
+   ]
+  },
+  {
+   "name": null,
+   "m": 718.0,
+   "at": [
+    -5.41188,
+    10.74014
+   ]
+  },
+  {
+   "name": null,
+   "m": 709.5,
+   "at": [
+    -4.80437,
+    10.77268
+   ]
+  },
+  {
+   "name": null,
+   "m": 689.5,
+   "at": [
+    -4.78978,
+    10.77521
+   ]
+  },
+  {
+   "name": null,
+   "m": 678.5,
+   "at": [
+    -5.46063,
+    10.74301
+   ]
+  },
+  {
+   "name": null,
+   "m": 656.0,
+   "at": [
+    -5.43111,
+    10.77319
+   ]
+  },
+  {
+   "name": null,
+   "m": 634.5,
+   "at": [
+    -5.37892,
+    10.74317
+   ]
+  },
+  {
+   "name": null,
+   "m": 632.5,
+   "at": [
+    -5.44175,
+    10.7651
+   ]
+  },
+  {
+   "name": null,
+   "m": 620.0,
+   "at": [
+    -5.01861,
+    10.814
+   ]
+  },
+  {
+   "name": null,
+   "m": 620.0,
+   "at": [
+    -4.96711,
+    10.75768
+   ]
+  }
+ ],
+ "extent_km": [
+  158.9,
+  202.2
+ ],
+ "bounds": [
+  -5.5189,
+  9.5941,
+  -3.6731,
+  11.0228
+ ],
+ "neighbors": [
+  [
+   "bf-09",
+   "Hauts-Bassins",
+   "bf"
+  ],
+  [
+   "bf-13",
+   "Sud-Ouest",
+   "bf"
+  ],
+  [
+   "ci-savanes",
+   "Savanes",
+   "ci"
+  ],
+  [
+   "ml-3",
+   "Sikasso",
+   "ml"
+  ],
+  [
+   "ci-zanzan",
+   "Zanzan",
+   "ci"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -4.80437,
+   10.77268
+  ]
+ }
+}

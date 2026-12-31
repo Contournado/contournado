@@ -1,0 +1,181 @@
+{
+ "code": "bj-alibori",
+ "name": "Alibori",
+ "wikidata": "Q29165",
+ "capital": [
+  "Kandi"
+ ],
+ "area_km2": 26517.3,
+ "population": 867463,
+ "population_year": "2013",
+ "density_km2": 32.71,
+ "subdivisions": [
+  [
+   "Commune",
+   [
+    "Banikoara",
+    "Gogounou",
+    "Kandi",
+    "Karimama",
+    "Malanville",
+    "Segbana"
+   ]
+  ]
+ ],
+ "mean_m": 265.2,
+ "high": {
+  "m": 407.0,
+  "at": [
+   2.55578,
+   10.64838
+  ]
+ },
+ "low": {
+  "m": 153.5
+ },
+ "km": {
+  "roads": 5900.2,
+  "trails": 1019.0,
+  "tracks": 2931.6,
+  "streams": 3648.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 407.0,
+   "at": [
+    2.55578,
+    10.64838
+   ]
+  },
+  {
+   "name": null,
+   "m": 403.0,
+   "at": [
+    2.05607,
+    11.45285
+   ]
+  },
+  {
+   "name": null,
+   "m": 402.5,
+   "at": [
+    2.70169,
+    10.6531
+   ]
+  },
+  {
+   "name": null,
+   "m": 389.5,
+   "at": [
+    2.80143,
+    10.80051
+   ]
+  },
+  {
+   "name": null,
+   "m": 388.5,
+   "at": [
+    2.80023,
+    10.78887
+   ]
+  },
+  {
+   "name": null,
+   "m": 388.5,
+   "at": [
+    2.90717,
+    10.73626
+   ]
+  },
+  {
+   "name": null,
+   "m": 388.0,
+   "at": [
+    3.61545,
+    10.74958
+   ]
+  },
+  {
+   "name": null,
+   "m": 386.5,
+   "at": [
+    2.96571,
+    10.73879
+   ]
+  },
+  {
+   "name": null,
+   "m": 386.0,
+   "at": [
+    2.7465,
+    10.48249
+   ]
+  },
+  {
+   "name": null,
+   "m": 385.5,
+   "at": [
+    2.97275,
+    10.71973
+   ]
+  }
+ ],
+ "extent_km": [
+  218.2,
+  197.0
+ ],
+ "bounds": [
+  2.0328,
+  10.4492,
+  3.8385,
+  12.4114
+ ],
+ "neighbors": [
+  [
+   "bj-atakora",
+   "Atakora",
+   "bj"
+  ],
+  [
+   "bj-borgou",
+   "Borgou",
+   "bj"
+  ],
+  [
+   "ne-3",
+   "Dossa",
+   "ne"
+  ],
+  [
+   "bf-08",
+   "Est",
+   "bf"
+  ],
+  [
+   "ng-ke",
+   "Kebbi",
+   "ng"
+  ],
+  [
+   "ng-ni",
+   "Niger",
+   "ng"
+  ],
+  [
+   "ne-5",
+   "Tillaberi",
+   "ne"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   2.55578,
+   10.64838
+  ]
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "code": "bw-kw",
+ "name": "Kweneng District",
+ "wikidata": "Q57599",
+ "capital": [
+  "Molepolole"
+ ],
+ "area_km2": 37013.5,
+ "population": 230335,
+ "population_year": "2001",
+ "density_km2": 6.22,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Kweneng North",
+    "Kweneng South"
+   ]
+  ]
+ ],
+ "mean_m": 1098.7,
+ "high": {
+  "m": 1327.0,
+  "at": [
+   25.74689,
+   -24.75673
+  ]
+ },
+ "low": {
+  "m": 960.5
+ },
+ "km": {
+  "roads": 7757.7,
+  "trails": 968.9,
+  "tracks": 5647.1,
+  "streams": 925.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1327.0,
+   "at": [
+    25.74689,
+    -24.75673
+   ]
+  },
+  {
+   "name": null,
+   "m": 1314.0,
+   "at": [
+    25.73367,
+    -24.41956
+   ]
+  },
+  {
+   "name": null,
+   "m": 1297.0,
+   "at": [
+    25.6844,
+    -24.74441
+   ]
+  },
+  {
+   "name": null,
+   "m": 1295.5,
+   "at": [
+    25.77127,
+    -24.74597
+   ]
+  },
+  {
+   "name": null,
+   "m": 1286.0,
+   "at": [
+    25.90533,
+    -24.38579
+   ]
+  },
+  {
+   "name": null,
+   "m": 1284.5,
+   "at": [
+    25.6741,
+    -24.75205
+   ]
+  },
+  {
+   "name": null,
+   "m": 1264.5,
+   "at": [
+    25.32323,
+    -24.48425
+   ]
+  },
+  {
+   "name": null,
+   "m": 1262.5,
+   "at": [
+    25.2465,
+    -24.59154
+   ]
+  },
+  {
+   "name": null,
+   "m": 1262.0,
+   "at": [
+    25.3416,
+    -24.49191
+   ]
+  },
+  {
+   "name": null,
+   "m": 1262.0,
+   "at": [
+    25.88937,
+    -24.37688
+   ]
+  }
+ ],
+ "extent_km": [
+  204.6,
+  312.3
+ ],
+ "bounds": [
+  22.9645,
+  -24.7873,
+  26.0322,
+  -22.9473
+ ],
+ "neighbors": [
+  [
+   "bw-ce",
+   "Central District",
+   "bw"
+  ],
+  [
+   "bw-gh",
+   "Ghanzi District",
+   "bw"
+  ],
+  [
+   "bw-kg",
+   "Kgalagadi District",
+   "bw"
+  ],
+  [
+   "bw-kl",
+   "Kgatleng District",
+   "bw"
+  ],
+  [
+   "bw-se",
+   "South-East District",
+   "bw"
+  ],
+  [
+   "bw-so",
+   "Southern District",
+   "bw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.73367,
+   -24.41956
+  ]
+ }
+}

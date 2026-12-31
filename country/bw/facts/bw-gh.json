@@ -1,0 +1,158 @@
+{
+ "code": "bw-gh",
+ "name": "Ghanzi District",
+ "wikidata": "Q57571",
+ "capital": [
+  "Ghanzi"
+ ],
+ "area_km2": 114943.3,
+ "population": 43355,
+ "population_year": "2011",
+ "density_km2": 0.38,
+ "mean_m": 1085.4,
+ "high": {
+  "m": 1400.5,
+  "at": [
+   20.00001,
+   -22.16491
+  ]
+ },
+ "low": {
+  "m": 936.0
+ },
+ "km": {
+  "roads": 3447.7,
+  "trails": 364.0,
+  "tracks": 10441.3,
+  "streams": 1936.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1400.5,
+   "at": [
+    20.00001,
+    -22.16491
+   ]
+  },
+  {
+   "name": null,
+   "m": 1399.5,
+   "at": [
+    20.00087,
+    -22.14774
+   ]
+  },
+  {
+   "name": null,
+   "m": 1399.0,
+   "at": [
+    20.00207,
+    -22.13772
+   ]
+  },
+  {
+   "name": null,
+   "m": 1399.0,
+   "at": [
+    20.0019,
+    -22.19622
+   ]
+  },
+  {
+   "name": null,
+   "m": 1385.0,
+   "at": [
+    19.99949,
+    -22.22705
+   ]
+  },
+  {
+   "name": null,
+   "m": 1380.5,
+   "at": [
+    20.03245,
+    -22.20735
+   ]
+  },
+  {
+   "name": null,
+   "m": 1373.5,
+   "at": [
+    20.08121,
+    -22.08699
+   ]
+  },
+  {
+   "name": null,
+   "m": 1370.5,
+   "at": [
+    20.09631,
+    -22.07824
+   ]
+  },
+  {
+   "name": null,
+   "m": 1356.0,
+   "at": [
+    20.14043,
+    -22.08349
+   ]
+  },
+  {
+   "name": null,
+   "m": 1349.5,
+   "at": [
+    20.17905,
+    -22.07649
+   ]
+  }
+ ],
+ "extent_km": [
+  258.8,
+  561.6
+ ],
+ "bounds": [
+  19.9991,
+  -23.3223,
+  25.4466,
+  -20.9954
+ ],
+ "neighbors": [
+  [
+   "bw-ce",
+   "Central District",
+   "bw"
+  ],
+  [
+   "bw-kg",
+   "Kgalagadi District",
+   "bw"
+  ],
+  [
+   "bw-kw",
+   "Kweneng District",
+   "bw"
+  ],
+  [
+   "bw-nw",
+   "North-West District",
+   "bw"
+  ],
+  [
+   "na-oh",
+   "Omaheke",
+   "na"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   20.08121,
+   -22.08699
+  ]
+ }
+}

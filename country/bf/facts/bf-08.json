@@ -1,0 +1,178 @@
+{
+ "code": "bf-08",
+ "name": "Est",
+ "wikidata": "Q850088",
+ "capital": [
+  "Fada N’Gourma"
+ ],
+ "also": "Goulmou",
+ "area_km2": 46561.0,
+ "subdivisions": [
+  [
+   "Province",
+   [
+    "Gnagna",
+    "Gourma",
+    "Komonjdjari",
+    "Kompienga",
+    "Tapoa"
+   ]
+  ]
+ ],
+ "mean_m": 257.4,
+ "high": {
+  "m": 436.5,
+  "at": [
+   0.78441,
+   11.16872
+  ]
+ },
+ "low": {
+  "m": 138.5
+ },
+ "km": {
+  "roads": 15032.6,
+  "trails": 896.3,
+  "tracks": 3742.5,
+  "streams": 9149.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 436.5,
+   "at": [
+    0.78441,
+    11.16872
+   ]
+  },
+  {
+   "name": null,
+   "m": 425.0,
+   "at": [
+    0.77033,
+    11.16569
+   ]
+  },
+  {
+   "name": null,
+   "m": 420.0,
+   "at": [
+    -0.20041,
+    13.38619
+   ]
+  },
+  {
+   "name": null,
+   "m": 416.5,
+   "at": [
+    -0.24779,
+    13.36365
+   ]
+  },
+  {
+   "name": null,
+   "m": 404.5,
+   "at": [
+    0.4028,
+    12.87816
+   ]
+  },
+  {
+   "name": null,
+   "m": 398.0,
+   "at": [
+    0.41997,
+    12.8887
+   ]
+  },
+  {
+   "name": null,
+   "m": 392.5,
+   "at": [
+    -0.11235,
+    12.5213
+   ]
+  },
+  {
+   "name": null,
+   "m": 390.5,
+   "at": [
+    0.73068,
+    11.15575
+   ]
+  },
+  {
+   "name": null,
+   "m": 388.5,
+   "at": [
+    -0.23269,
+    13.36081
+   ]
+  },
+  {
+   "name": null,
+   "m": 385.5,
+   "at": [
+    2.04663,
+    11.45588
+   ]
+  }
+ ],
+ "extent_km": [
+  294.4,
+  304.2
+ ],
+ "bounds": [
+  -0.3906,
+  10.931,
+  2.4054,
+  13.5783
+ ],
+ "neighbors": [
+  [
+   "bf-04",
+   "Centre-Est",
+   "bf"
+  ],
+  [
+   "bf-05",
+   "Centre-Nord",
+   "bf"
+  ],
+  [
+   "bf-12",
+   "Sahel",
+   "bf"
+  ],
+  [
+   "bj-alibori",
+   "Alibori",
+   "bj"
+  ],
+  [
+   "bj-atakora",
+   "Atakora",
+   "bj"
+  ],
+  [
+   "tg-s",
+   "Savanes Region",
+   "tg"
+  ],
+  [
+   "ne-5",
+   "Tillaberi",
+   "ne"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   0.78441,
+   11.16872
+  ]
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "code": "bw-se",
+ "name": "South-East District",
+ "wikidata": "Q57695",
+ "capital": [
+  "Ramotswa"
+ ],
+ "area_km2": 1749.4,
+ "population": 276319,
+ "population_year": "2026",
+ "density_km2": 157.95,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Gaborone",
+    "South East"
+   ]
+  ]
+ ],
+ "mean_m": 1120.7,
+ "high": {
+  "m": 1487.0,
+  "at": [
+   25.71548,
+   -25.00761
+  ],
+  "name": "Otse Hill"
+ },
+ "low": {
+  "m": 956.0
+ },
+ "km": {
+  "roads": 3434.7,
+  "trails": 122.9,
+  "tracks": 623.4,
+  "streams": 220.3,
+  "rail": 121.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": "Otse Hill",
+   "m": 1487.0,
+   "at": [
+    25.71548,
+    -25.00761
+   ]
+  },
+  {
+   "name": null,
+   "m": 1474.5,
+   "at": [
+    25.7323,
+    -25.02051
+   ]
+  },
+  {
+   "name": null,
+   "m": 1464.0,
+   "at": [
+    25.66827,
+    -25.17457
+   ]
+  },
+  {
+   "name": null,
+   "m": 1448.0,
+   "at": [
+    25.72389,
+    -25.25067
+   ]
+  },
+  {
+   "name": null,
+   "m": 1443.5,
+   "at": [
+    25.67496,
+    -24.87062
+   ]
+  },
+  {
+   "name": null,
+   "m": 1429.5,
+   "at": [
+    25.64321,
+    -25.22722
+   ]
+  },
+  {
+   "name": null,
+   "m": 1426.0,
+   "at": [
+    25.67771,
+    -25.24338
+   ]
+  },
+  {
+   "name": null,
+   "m": 1425.0,
+   "at": [
+    25.66398,
+    -25.15251
+   ]
+  },
+  {
+   "name": null,
+   "m": 1420.0,
+   "at": [
+    25.69179,
+    -25.27659
+   ]
+  },
+  {
+   "name": null,
+   "m": 1418.0,
+   "at": [
+    25.64647,
+    -25.21713
+   ]
+  }
+ ],
+ "extent_km": [
+  106.2,
+  65.5
+ ],
+ "bounds": [
+  25.539,
+  -25.4673,
+  26.1886,
+  -24.5126
+ ],
+ "neighbors": [
+  [
+   "bw-kl",
+   "Kgatleng District",
+   "bw"
+  ],
+  [
+   "bw-kw",
+   "Kweneng District",
+   "bw"
+  ],
+  [
+   "bw-so",
+   "Southern District",
+   "bw"
+  ],
+  [
+   "za-northwest",
+   "North West",
+   "za"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.7323,
+   -25.02051
+  ]
+ }
+}

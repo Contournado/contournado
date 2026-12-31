@@ -1,0 +1,165 @@
+{
+ "code": "bw-so",
+ "name": "Southern District",
+ "wikidata": "Q57609",
+ "capital": [
+  "Kanye"
+ ],
+ "area_km2": 27369.3,
+ "population": 215775,
+ "population_year": "2011",
+ "density_km2": 7.88,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Barolong",
+    "Ngwaketse Central",
+    "Ngwaketse North",
+    "Ngwaketse South"
+   ]
+  ]
+ ],
+ "mean_m": 1147.5,
+ "high": {
+  "m": 1490.0,
+  "at": [
+   25.66998,
+   -24.8387
+  ],
+  "name": "Monalanong Hill"
+ },
+ "low": {
+  "m": 920.5
+ },
+ "km": {
+  "roads": 8002.5,
+  "trails": 927.5,
+  "tracks": 5697.9,
+  "streams": 608.9,
+  "rail": 22.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": "Monalanong Hill",
+   "m": 1490.0,
+   "at": [
+    25.66346,
+    -24.84103
+   ]
+  },
+  {
+   "name": null,
+   "m": 1471.0,
+   "at": [
+    25.30932,
+    -25.002
+   ]
+  },
+  {
+   "name": null,
+   "m": 1470.0,
+   "at": [
+    25.66741,
+    -24.86299
+   ]
+  },
+  {
+   "name": null,
+   "m": 1468.5,
+   "at": [
+    25.27225,
+    -25.02145
+   ]
+  },
+  {
+   "name": null,
+   "m": 1457.0,
+   "at": [
+    25.25422,
+    -25.01756
+   ]
+  },
+  {
+   "name": null,
+   "m": 1452.0,
+   "at": [
+    25.64664,
+    -24.85848
+   ]
+  },
+  {
+   "name": null,
+   "m": 1441.0,
+   "at": [
+    25.23963,
+    -25.01507
+   ]
+  },
+  {
+   "name": null,
+   "m": 1431.5,
+   "at": [
+    25.26778,
+    -25.00745
+   ]
+  },
+  {
+   "name": null,
+   "m": 1415.5,
+   "at": [
+    25.6202,
+    -24.85225
+   ]
+  },
+  {
+   "name": null,
+   "m": 1413.5,
+   "at": [
+    25.61042,
+    -24.85848
+   ]
+  }
+ ],
+ "extent_km": [
+  202.4,
+  268.2
+ ],
+ "bounds": [
+  23.059,
+  -25.8253,
+  25.7156,
+  -24.0051
+ ],
+ "neighbors": [
+  [
+   "bw-kg",
+   "Kgalagadi District",
+   "bw"
+  ],
+  [
+   "bw-kw",
+   "Kweneng District",
+   "bw"
+  ],
+  [
+   "bw-se",
+   "South-East District",
+   "bw"
+  ],
+  [
+   "za-northwest",
+   "North West",
+   "za"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.30932,
+   -25.002
+  ]
+ }
+}
