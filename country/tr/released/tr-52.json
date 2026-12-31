@@ -1,0 +1,67 @@
+{
+ "code": "tr-52",
+ "name": "Ordu",
+ "bounds": [
+  36.68241,
+  40.32577,
+  38.11604,
+  41.14767
+ ],
+ "made": "2026-12-31",
+ "files": [
+  {
+   "name": "tr-52-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 26500095,
+   "sha256": "0102bda8ef0ea1c5f00af8300a9c5a45c11340dd02efb9e05f6ec2076c063be8"
+  },
+  {
+   "name": "tr-52-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 63267698,
+   "sha256": "c19760b1ed049c808316fc67ead0bd5e0f91d101c0cda4f335f1c245c2a51641"
+  },
+  {
+   "name": "tr-52-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 50029869,
+   "sha256": "2b9e8491b751c5414c3c051d789f97648c0532c0aefcc189e49c0e9e9979bf3d"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Open Street Map, through geoBoundaries; small islands from Natural Earth",
+   "license": "Creative Commons Attribution-ShareAlike 2.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TUR/ADM1/geoBoundaries-TUR-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
