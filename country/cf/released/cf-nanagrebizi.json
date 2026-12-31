@@ -1,0 +1,67 @@
+{
+ "code": "cf-nanagrebizi",
+ "name": "Nana-Gr\u00e9bizi",
+ "bounds": [
+  18.6836,
+  6.43492,
+  20.13236,
+  8.55451
+ ],
+ "made": "2026-12-31",
+ "files": [
+  {
+   "name": "cf-nanagrebizi-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 11862526,
+   "sha256": "ece0e47046d43d5d6d5603d173e2181dbc57ae353db86fcca7a916fabed41e58"
+  },
+  {
+   "name": "cf-nanagrebizi-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 18260247,
+   "sha256": "671a5cf54c7e30d4aa91f740a7e3b15aea9ebc9cdb19490faa52de386078b952"
+  },
+  {
+   "name": "cf-nanagrebizi-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 68579278,
+   "sha256": "3b915a31a77e0e1ef053376791a4edcc17a4aad0b43de2916c1e69113b735015"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "geoBoundaries, Wikimedia, through geoBoundaries",
+   "license": "Creative Commons Attribution 2.5 Generic",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/CAF/ADM1/geoBoundaries-CAF-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}

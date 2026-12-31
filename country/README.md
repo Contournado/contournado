@@ -46,6 +46,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [cm](cm/) | Cameroon | 9 districts | 2.6 GB | [cm-v1](https://github.com/Contournado/contournado/releases/tag/cm-v1) | https://contournado.com/country/cm/ |
 | [ca](ca/) | Canada | 13 provinces and territories | 114.3 GB | [ca-v1](https://github.com/Contournado/contournado/releases/tag/ca-v1) | https://contournado.com/country/ca/ |
 | [ky](ky/) | Cayman Islands | the whole country | 1 MB | [ky-v1](https://github.com/Contournado/contournado/releases/tag/ky-v1) | https://contournado.com/country/ky/ |
+| [cf](cf/) | Central African Republic | 17 districts | 2.8 GB | [cf-v1](https://github.com/Contournado/contournado/releases/tag/cf-v1) | https://contournado.com/country/cf/ |
 | [cl](cl/) | Chile | 17 districts | 8.3 GB | [cl-v1](https://github.com/Contournado/contournado/releases/tag/cl-v1) | https://contournado.com/country/cl/ |
 | [cn](cn/) | China | 33 districts | 101.4 GB | [cn-v1](https://github.com/Contournado/contournado/releases/tag/cn-v1) | https://contournado.com/country/cn/ |
 | [co](co/) | Colombia | 34 districts | 9.1 GB | [co-v1](https://github.com/Contournado/contournado/releases/tag/co-v1) | https://contournado.com/country/co/ |
