@@ -1,0 +1,53 @@
+{
+ "code": "ga-rest",
+ "name": "Other parts of Gabon",
+ "area_km2": 0.1,
+ "mean_m": 0.9,
+ "high": {
+  "m": 12.5,
+  "at": [
+   9.37915,
+   0.80979
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 0.0,
+  "trails": 0.0,
+  "tracks": 0.0,
+  "streams": 0.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 12.5,
+   "at": [
+    9.37915,
+    0.80979
+   ]
+  }
+ ],
+ "extent_km": [
+  0.3,
+  0.8
+ ],
+ "bounds": [
+  9.3768,
+  0.807,
+  9.3841,
+  0.81
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": null,
+  "at": [
+   9.37915,
+   0.80979
+  ]
+ }
+}

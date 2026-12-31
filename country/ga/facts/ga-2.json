@@ -1,0 +1,181 @@
+{
+ "code": "ga-2",
+ "name": "Haut-Ogooué",
+ "wikidata": "Q654438",
+ "capital": [
+  "Franceville"
+ ],
+ "area_km2": 33749.6,
+ "population": 250799,
+ "population_year": "2013",
+ "density_km2": 7.43,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Bayi-Brikolo",
+    "Djouori-Agnili",
+    "Djouè",
+    "Lèbombi-Leyou",
+    "Lèkabi-Lèwolo",
+    "Lèkoko",
+    "Lèkoni-Lèkori",
+    "Mpassa",
+    "Ogoouè-Lètili",
+    "Plateaux",
+    "Sèbè-Brikolo"
+   ]
+  ]
+ ],
+ "mean_m": 491.4,
+ "high": {
+  "m": 847.0,
+  "at": [
+   14.157,
+   -2.39972
+  ]
+ },
+ "low": {
+  "m": 246.0
+ },
+ "km": {
+  "roads": 2328.5,
+  "trails": 10.9,
+  "tracks": 5486.9,
+  "streams": 1745.0,
+  "rail": 91.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 847.0,
+   "at": [
+    14.157,
+    -2.39972
+   ]
+  },
+  {
+   "name": null,
+   "m": 830.5,
+   "at": [
+    14.23579,
+    -2.32391
+   ]
+  },
+  {
+   "name": null,
+   "m": 829.0,
+   "at": [
+    14.21914,
+    -2.15067
+   ]
+  },
+  {
+   "name": null,
+   "m": 824.5,
+   "at": [
+    13.95564,
+    -2.46232
+   ]
+  },
+  {
+   "name": null,
+   "m": 823.5,
+   "at": [
+    14.266,
+    -2.32066
+   ]
+  },
+  {
+   "name": null,
+   "m": 820.5,
+   "at": [
+    13.91444,
+    -2.44466
+   ]
+  },
+  {
+   "name": null,
+   "m": 820.0,
+   "at": [
+    14.1697,
+    -2.38274
+   ]
+  },
+  {
+   "name": null,
+   "m": 818.0,
+   "at": [
+    14.2085,
+    -2.15479
+   ]
+  },
+  {
+   "name": null,
+   "m": 814.0,
+   "at": [
+    12.79933,
+    -1.82848
+   ]
+  },
+  {
+   "name": null,
+   "m": 813.5,
+   "at": [
+    14.23236,
+    -2.30762
+   ]
+  }
+ ],
+ "extent_km": [
+  283.9,
+  194.2
+ ],
+ "bounds": [
+  12.7794,
+  -2.4766,
+  14.5244,
+  0.0763
+ ],
+ "neighbors": [
+  [
+   "ga-6",
+   "Ogooué-Ivindo",
+   "ga"
+  ],
+  [
+   "ga-7",
+   "Ogooué-Lolo",
+   "ga"
+  ],
+  [
+   "cg-15",
+   "Cuvette-Ouest",
+   "cg"
+  ],
+  [
+   "cg-2",
+   "Lékoumou",
+   "cg"
+  ],
+  [
+   "cg-9",
+   "Niari",
+   "cg"
+  ],
+  [
+   "cg-14",
+   "Plateaux",
+   "cg"
+  ]
+ ],
+ "sample": {
+  "name": "Franceville",
+  "at": [
+   13.58333,
+   -1.63333
+  ]
+ }
+}

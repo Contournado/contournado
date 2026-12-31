@@ -1,0 +1,180 @@
+{
+ "code": "ga-9",
+ "name": "Woleu-Ntem",
+ "wikidata": "Q823800",
+ "capital": [
+  "Oyem"
+ ],
+ "area_km2": 36715.8,
+ "population": 154986,
+ "population_year": "2013",
+ "density_km2": 4.22,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Haut-Komo",
+    "Haut-Ntem",
+    "Ntem",
+    "Okano",
+    "Woleu"
+   ]
+  ]
+ ],
+ "mean_m": 569.7,
+ "high": {
+  "m": 1023.5,
+  "at": [
+   11.0192,
+   0.39748
+  ]
+ },
+ "low": {
+  "m": 157.0
+ },
+ "km": {
+  "roads": 2117.5,
+  "trails": 72.3,
+  "tracks": 5069.1,
+  "streams": 1226.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 14,
+ "summits": [
+  {
+   "name": null,
+   "m": 1023.5,
+   "at": [
+    11.0192,
+    0.39748
+   ]
+  },
+  {
+   "name": null,
+   "m": 1011.5,
+   "at": [
+    11.00049,
+    0.42082
+   ]
+  },
+  {
+   "name": null,
+   "m": 980.5,
+   "at": [
+    11.00289,
+    0.4325
+   ]
+  },
+  {
+   "name": null,
+   "m": 957.0,
+   "at": [
+    11.22983,
+    0.43164
+   ]
+  },
+  {
+   "name": null,
+   "m": 948.0,
+   "at": [
+    12.83813,
+    1.60765
+   ]
+  },
+  {
+   "name": "Mont Misséké",
+   "m": 945.0,
+   "at": [
+    13.12188,
+    1.90672
+   ]
+  },
+  {
+   "name": null,
+   "m": 943.5,
+   "at": [
+    13.09098,
+    1.8863
+   ]
+  },
+  {
+   "name": null,
+   "m": 939.0,
+   "at": [
+    12.80328,
+    1.69551
+   ]
+  },
+  {
+   "name": null,
+   "m": 933.5,
+   "at": [
+    12.83383,
+    1.62052
+   ]
+  },
+  {
+   "name": null,
+   "m": 928.5,
+   "at": [
+    11.47513,
+    1.7952
+   ]
+  }
+ ],
+ "extent_km": [
+  232.9,
+  324.8
+ ],
+ "bounds": [
+  10.3668,
+  0.2248,
+  13.2855,
+  2.319
+ ],
+ "neighbors": [
+  [
+   "ga-1",
+   "Estuaire",
+   "ga"
+  ],
+  [
+   "ga-3",
+   "Moyen-Ogooué",
+   "ga"
+  ],
+  [
+   "ga-6",
+   "Ogooué-Ivindo",
+   "ga"
+  ],
+  [
+   "gq-cs",
+   "Centro Sur Province",
+   "gq"
+  ],
+  [
+   "gq-kn",
+   "Kié-Ntem Province",
+   "gq"
+  ],
+  [
+   "cm-su",
+   "South",
+   "cm"
+  ],
+  [
+   "gq-wn",
+   "Wele-Nzas Province",
+   "gq"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   11.0192,
+   0.39748
+  ]
+ }
+}

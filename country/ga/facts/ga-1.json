@@ -1,0 +1,165 @@
+{
+ "code": "ga-1",
+ "name": "Estuaire",
+ "wikidata": "Q281109",
+ "capital": [
+  "Akanda"
+ ],
+ "area_km2": 19652.9,
+ "population": 933162,
+ "population_year": "2018",
+ "density_km2": 47.48,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Komo",
+    "Komo-Mondah",
+    "Komo-Ocèan",
+    "Libreville",
+    "Noya"
+   ]
+  ]
+ ],
+ "mean_m": 174.8,
+ "high": {
+  "m": 919.0,
+  "at": [
+   10.45203,
+   0.47369
+  ]
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 2571.0,
+  "trails": 36.4,
+  "tracks": 4142.1,
+  "streams": 2240.3,
+  "rail": 148.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 919.0,
+   "at": [
+    10.45203,
+    0.47369
+   ]
+  },
+  {
+   "name": null,
+   "m": 915.0,
+   "at": [
+    10.28707,
+    0.56381
+   ]
+  },
+  {
+   "name": null,
+   "m": 911.5,
+   "at": [
+    10.32483,
+    0.74216
+   ]
+  },
+  {
+   "name": null,
+   "m": 904.5,
+   "at": [
+    10.57975,
+    0.58527
+   ]
+  },
+  {
+   "name": null,
+   "m": 899.0,
+   "at": [
+    10.35127,
+    0.64088
+   ]
+  },
+  {
+   "name": null,
+   "m": 883.5,
+   "at": [
+    10.24999,
+    0.46219
+   ]
+  },
+  {
+   "name": null,
+   "m": 881.0,
+   "at": [
+    10.39229,
+    0.98812
+   ]
+  },
+  {
+   "name": null,
+   "m": 880.0,
+   "at": [
+    10.41203,
+    0.93937
+   ]
+  },
+  {
+   "name": null,
+   "m": 867.5,
+   "at": [
+    10.50714,
+    0.67109
+   ]
+  },
+  {
+   "name": null,
+   "m": 854.5,
+   "at": [
+    10.18029,
+    0.60089
+   ]
+  }
+ ],
+ "extent_km": [
+  181.1,
+  183.8
+ ],
+ "bounds": [
+  9.314,
+  -0.5994,
+  10.9654,
+  1.0293
+ ],
+ "neighbors": [
+  [
+   "ga-3",
+   "Moyen-Ogooué",
+   "ga"
+  ],
+  [
+   "ga-8",
+   "Ogooué-Maritime",
+   "ga"
+  ],
+  [
+   "ga-9",
+   "Woleu-Ntem",
+   "ga"
+  ],
+  [
+   "gq-cs",
+   "Centro Sur Province",
+   "gq"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   10.45203,
+   0.47369
+  ]
+ }
+}

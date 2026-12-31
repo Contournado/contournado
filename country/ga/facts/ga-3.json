@@ -1,0 +1,167 @@
+{
+ "code": "ga-3",
+ "name": "Moyen-Ogooué",
+ "wikidata": "Q590802",
+ "capital": [
+  "Lambaréné"
+ ],
+ "area_km2": 17975.4,
+ "population": 69287,
+ "population_year": "2013",
+ "density_km2": 3.85,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Abanga-Bignè",
+    "Ogoouè et Lacs"
+   ]
+  ]
+ ],
+ "mean_m": 189.8,
+ "high": {
+  "m": 985.5,
+  "at": [
+   10.88737,
+   0.03699
+  ]
+ },
+ "low": {
+  "m": 4.0
+ },
+ "km": {
+  "roads": 1019.8,
+  "trails": 3.3,
+  "tracks": 3891.5,
+  "streams": 1273.4,
+  "rail": 107.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 985.5,
+   "at": [
+    10.88737,
+    0.03699
+   ]
+  },
+  {
+   "name": null,
+   "m": 925.0,
+   "at": [
+    11.15842,
+    -0.43541
+   ]
+  },
+  {
+   "name": null,
+   "m": 924.5,
+   "at": [
+    10.89526,
+    0.18994
+   ]
+  },
+  {
+   "name": null,
+   "m": 917.5,
+   "at": [
+    11.0259,
+    -0.37722
+   ]
+  },
+  {
+   "name": null,
+   "m": 895.0,
+   "at": [
+    11.17267,
+    -0.5106
+   ]
+  },
+  {
+   "name": null,
+   "m": 893.0,
+   "at": [
+    10.87569,
+    -0.52622
+   ]
+  },
+  {
+   "name": null,
+   "m": 889.5,
+   "at": [
+    11.02658,
+    -0.30118
+   ]
+  },
+  {
+   "name": null,
+   "m": 889.0,
+   "at": [
+    11.0889,
+    -0.39473
+   ]
+  },
+  {
+   "name": null,
+   "m": 884.5,
+   "at": [
+    11.15293,
+    -0.47232
+   ]
+  },
+  {
+   "name": null,
+   "m": 880.5,
+   "at": [
+    11.17936,
+    -0.50116
+   ]
+  }
+ ],
+ "extent_km": [
+  169.1,
+  223.1
+ ],
+ "bounds": [
+  9.5816,
+  -1.281,
+  11.5855,
+  0.2398
+ ],
+ "neighbors": [
+  [
+   "ga-1",
+   "Estuaire",
+   "ga"
+  ],
+  [
+   "ga-4",
+   "Ngounié",
+   "ga"
+  ],
+  [
+   "ga-6",
+   "Ogooué-Ivindo",
+   "ga"
+  ],
+  [
+   "ga-8",
+   "Ogooué-Maritime",
+   "ga"
+  ],
+  [
+   "ga-9",
+   "Woleu-Ntem",
+   "ga"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   10.88737,
+   0.03699
+  ]
+ }
+}

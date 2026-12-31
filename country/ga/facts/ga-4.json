@@ -1,0 +1,174 @@
+{
+ "code": "ga-4",
+ "name": "Ngounié",
+ "wikidata": "Q823774",
+ "capital": [
+  "Mouila"
+ ],
+ "area_km2": 37489.3,
+ "population": 100838,
+ "population_year": "2013",
+ "density_km2": 2.69,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Boumi-Louetsi",
+    "Dola",
+    "Douya-Onoyè",
+    "Louetsi-Bibaka",
+    "Louetsi-Wano",
+    "Mougalaba",
+    "Ndolou",
+    "Ogoulou",
+    "Tsamba-Magotsi"
+   ]
+  ]
+ ],
+ "mean_m": 394.3,
+ "high": {
+  "m": 1036.5,
+  "at": [
+   11.7649,
+   -1.61658
+  ]
+ },
+ "low": {
+  "m": 3.0
+ },
+ "km": {
+  "roads": 3840.7,
+  "trails": 2.6,
+  "tracks": 4733.6,
+  "streams": 2920.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": null,
+   "m": 1036.5,
+   "at": [
+    11.7649,
+    -1.61658
+   ]
+  },
+  {
+   "name": null,
+   "m": 1028.0,
+   "at": [
+    11.93536,
+    -1.666
+   ]
+  },
+  {
+   "name": "Mont Iboundji",
+   "m": 1021.0,
+   "at": [
+    12.02102,
+    -1.67663
+   ]
+  },
+  {
+   "name": null,
+   "m": 1016.0,
+   "at": [
+    11.96609,
+    -1.62258
+   ]
+  },
+  {
+   "name": null,
+   "m": 1008.5,
+   "at": [
+    11.98703,
+    -1.68247
+   ]
+  },
+  {
+   "name": null,
+   "m": 1008.0,
+   "at": [
+    11.86103,
+    -1.59461
+   ]
+  },
+  {
+   "name": null,
+   "m": 1007.5,
+   "at": [
+    12.01398,
+    -1.69002
+   ]
+  },
+  {
+   "name": null,
+   "m": 1000.0,
+   "at": [
+    11.8188,
+    -1.59942
+   ]
+  },
+  {
+   "name": null,
+   "m": 995.5,
+   "at": [
+    11.83288,
+    -1.60439
+   ]
+  },
+  {
+   "name": null,
+   "m": 989.0,
+   "at": [
+    11.86206,
+    -1.56647
+   ]
+  }
+ ],
+ "extent_km": [
+  249.1,
+  292.7
+ ],
+ "bounds": [
+  9.8954,
+  -2.8212,
+  12.5256,
+  -0.5809
+ ],
+ "neighbors": [
+  [
+   "ga-3",
+   "Moyen-Ogooué",
+   "ga"
+  ],
+  [
+   "ga-5",
+   "Nyanga",
+   "ga"
+  ],
+  [
+   "ga-7",
+   "Ogooué-Lolo",
+   "ga"
+  ],
+  [
+   "ga-8",
+   "Ogooué-Maritime",
+   "ga"
+  ],
+  [
+   "cg-9",
+   "Niari",
+   "cg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   11.7649,
+   -1.61658
+  ]
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "code": "ga-7",
+ "name": "Ogooué-Lolo",
+ "wikidata": "Q823762",
+ "capital": [
+  "Koulamoutou"
+ ],
+ "area_km2": 29316.8,
+ "population": 65771,
+ "population_year": "2013",
+ "density_km2": 2.24,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Lolo-Bouenguidi",
+    "Lombo-Bouenguidi",
+    "Mouloundou",
+    "Offouè-Onoyè"
+   ]
+  ]
+ ],
+ "mean_m": 452.7,
+ "high": {
+  "m": 989.0,
+  "at": [
+   12.28177,
+   -1.79657
+  ]
+ },
+ "low": {
+  "m": 198.0
+ },
+ "km": {
+  "roads": 1451.4,
+  "trails": 2.5,
+  "tracks": 7620.4,
+  "streams": 1716.6,
+  "rail": 142.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 989.0,
+   "at": [
+    12.28177,
+    -1.79657
+   ]
+  },
+  {
+   "name": null,
+   "m": 988.0,
+   "at": [
+    11.67495,
+    -1.0935
+   ]
+  },
+  {
+   "name": null,
+   "m": 987.0,
+   "at": [
+    12.28812,
+    -1.77735
+   ]
+  },
+  {
+   "name": null,
+   "m": 986.0,
+   "at": [
+    12.26615,
+    -1.76946
+   ]
+  },
+  {
+   "name": "Mont Iboundji",
+   "m": 985.0,
+   "at": [
+    11.79957,
+    -1.15683
+   ]
+  },
+  {
+   "name": null,
+   "m": 981.5,
+   "at": [
+    12.19405,
+    -1.71867
+   ]
+  },
+  {
+   "name": null,
+   "m": 979.5,
+   "at": [
+    11.65092,
+    -1.0276
+   ]
+  },
+  {
+   "name": null,
+   "m": 977.5,
+   "at": [
+    12.3537,
+    -1.79503
+   ]
+  },
+  {
+   "name": null,
+   "m": 976.0,
+   "at": [
+    11.65177,
+    -1.01078
+   ]
+  },
+  {
+   "name": null,
+   "m": 973.0,
+   "at": [
+    12.36176,
+    -1.80944
+   ]
+  }
+ ],
+ "extent_km": [
+  248.1,
+  231.0
+ ],
+ "bounds": [
+  11.5068,
+  -1.9083,
+  13.5823,
+  0.3224
+ ],
+ "neighbors": [
+  [
+   "ga-2",
+   "Haut-Ogooué",
+   "ga"
+  ],
+  [
+   "ga-4",
+   "Ngounié",
+   "ga"
+  ],
+  [
+   "ga-6",
+   "Ogooué-Ivindo",
+   "ga"
+  ],
+  [
+   "cg-9",
+   "Niari",
+   "cg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   11.65092,
+   -1.0276
+  ]
+ }
+}

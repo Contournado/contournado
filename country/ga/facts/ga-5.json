@@ -1,0 +1,165 @@
+{
+ "code": "ga-5",
+ "name": "Nyanga",
+ "wikidata": "Q846017",
+ "capital": [
+  "Tchibanga"
+ ],
+ "area_km2": 19510.3,
+ "population": 52854,
+ "population_year": "2013",
+ "density_km2": 2.71,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Basse-Banio",
+    "Douigni",
+    "Haute-Banio",
+    "Mongo",
+    "Mougoutsi"
+   ]
+  ]
+ ],
+ "mean_m": 214.6,
+ "high": {
+  "m": 923.5,
+  "at": [
+   11.19189,
+   -3.32501
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1259.3,
+  "trails": 8.1,
+  "tracks": 3657.2,
+  "streams": 1912.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": null,
+   "m": 923.5,
+   "at": [
+    11.15258,
+    -3.31439
+   ]
+  },
+  {
+   "name": null,
+   "m": 923.5,
+   "at": [
+    11.19189,
+    -3.32501
+   ]
+  },
+  {
+   "name": null,
+   "m": 876.5,
+   "at": [
+    11.13061,
+    -3.32262
+   ]
+  },
+  {
+   "name": null,
+   "m": 872.5,
+   "at": [
+    11.11224,
+    -3.32159
+   ]
+  },
+  {
+   "name": null,
+   "m": 869.0,
+   "at": [
+    11.419,
+    -3.43931
+   ]
+  },
+  {
+   "name": null,
+   "m": 862.0,
+   "at": [
+    11.04856,
+    -3.21773
+   ]
+  },
+  {
+   "name": null,
+   "m": 857.5,
+   "at": [
+    11.45883,
+    -3.49312
+   ]
+  },
+  {
+   "name": null,
+   "m": 856.5,
+   "at": [
+    11.16889,
+    -3.34061
+   ]
+  },
+  {
+   "name": null,
+   "m": 854.0,
+   "at": [
+    11.46552,
+    -3.46861
+   ]
+  },
+  {
+   "name": null,
+   "m": 852.5,
+   "at": [
+    11.44595,
+    -3.50305
+   ]
+  }
+ ],
+ "extent_km": [
+  187.3,
+  218.6
+ ],
+ "bounds": [
+  10.052,
+  -3.9534,
+  12.0184,
+  -2.2694
+ ],
+ "neighbors": [
+  [
+   "ga-4",
+   "Ngounié",
+   "ga"
+  ],
+  [
+   "ga-8",
+   "Ogooué-Maritime",
+   "ga"
+  ],
+  [
+   "cg-5",
+   "Kouilou",
+   "cg"
+  ],
+  [
+   "cg-9",
+   "Niari",
+   "cg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   11.19189,
+   -3.32501
+  ]
+ }
+}
