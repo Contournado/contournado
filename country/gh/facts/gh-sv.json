@@ -1,0 +1,184 @@
+{
+ "code": "gh-sv",
+ "name": "Savannah Region",
+ "wikidata": "Q60764352",
+ "capital": [
+  "Damongo"
+ ],
+ "area_km2": 35066.3,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bole",
+    "Central Gonja",
+    "East Gonja Municipal",
+    "North East Gonja",
+    "North Gonja",
+    "Sawla-tuna-kalba",
+    "West Gonja"
+   ]
+  ]
+ ],
+ "mean_m": 181.1,
+ "high": {
+  "m": 491.5,
+  "at": [
+   -1.67258,
+   9.84414
+  ]
+ },
+ "low": {
+  "m": 79.0
+ },
+ "km": {
+  "roads": 5993.9,
+  "trails": 724.6,
+  "tracks": 2544.2,
+  "streams": 3043.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 491.5,
+   "at": [
+    -1.67258,
+    9.84414
+   ]
+  },
+  {
+   "name": null,
+   "m": 482.5,
+   "at": [
+    -1.7682,
+    9.66717
+   ]
+  },
+  {
+   "name": null,
+   "m": 481.0,
+   "at": [
+    -1.65456,
+    9.87559
+   ]
+  },
+  {
+   "name": null,
+   "m": 473.5,
+   "at": [
+    -1.63585,
+    9.87509
+   ]
+  },
+  {
+   "name": null,
+   "m": 472.0,
+   "at": [
+    -1.78966,
+    9.66836
+   ]
+  },
+  {
+   "name": null,
+   "m": 467.0,
+   "at": [
+    -1.61113,
+    10.01627
+   ]
+  },
+  {
+   "name": null,
+   "m": 465.0,
+   "at": [
+    -1.69301,
+    9.86511
+   ]
+  },
+  {
+   "name": null,
+   "m": 457.5,
+   "at": [
+    -1.59619,
+    10.03283
+   ]
+  },
+  {
+   "name": null,
+   "m": 454.5,
+   "at": [
+    -1.58538,
+    10.0232
+   ]
+  },
+  {
+   "name": null,
+   "m": 451.5,
+   "at": [
+    -1.6331,
+    9.85868
+   ]
+  }
+ ],
+ "extent_km": [
+  232.4,
+  290.0
+ ],
+ "bounds": [
+  -2.7802,
+  7.9926,
+  -0.1422,
+  10.0824
+ ],
+ "neighbors": [
+  [
+   "gh-be",
+   "Bono East Region",
+   "gh"
+  ],
+  [
+   "gh-bo",
+   "Bono Region",
+   "gh"
+  ],
+  [
+   "gh-ne",
+   "North East Region",
+   "gh"
+  ],
+  [
+   "gh-np",
+   "Northern Region",
+   "gh"
+  ],
+  [
+   "gh-ot",
+   "Oti Region",
+   "gh"
+  ],
+  [
+   "gh-uw",
+   "Upper West Region",
+   "gh"
+  ],
+  [
+   "bf-13",
+   "Sud-Ouest",
+   "bf"
+  ],
+  [
+   "ci-zanzan",
+   "Zanzan",
+   "ci"
+  ]
+ ],
+ "sample": {
+  "name": "Damongo",
+  "at": [
+   -1.81884,
+   9.08296
+  ]
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "code": "gh-ep",
+ "name": "Eastern Region",
+ "wikidata": "Q405670",
+ "capital": [
+  "Koforidua"
+ ],
+ "area_km2": 18680.4,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Abuakwa North",
+    "Abuakwa South",
+    "Achiase",
+    "Akwapem North",
+    "Akwapem South",
+    "Akyem Mansa",
+    "Asene Akroso Manso",
+    "Asuogyaman",
+    "Atiwa East",
+    "Atiwa West",
+    "Ayensuano",
+    "Birim Central Municipal",
+    "Birim North",
+    "Birim South",
+    "Denkyembour",
+    "Fanteakwa North",
+    "Fanteakwa South",
+    "Kwaebibirem",
+    "Kwahu Afram Plains North",
+    "Kwahu Afram Plains South",
+    "Kwahu East",
+    "Kwahu South",
+    "Kwahu West",
+    "Lower Manya",
+    "New Juaben North Municipal",
+    "New Juaben South Municipal",
+    "Nsawam Adoagyiri",
+    "Okere",
+    "Suhum Municipal",
+    "Upper Manya",
+    "Upper West Akim",
+    "West Akim",
+    "Yilo Krobo"
+   ]
+  ]
+ ],
+ "mean_m": 190.8,
+ "high": {
+  "m": 844.5,
+  "at": [
+   -0.57584,
+   6.25071
+  ]
+ },
+ "low": {
+  "m": 2.0
+ },
+ "km": {
+  "roads": 14083.3,
+  "trails": 262.9,
+  "tracks": 914.4,
+  "streams": 1428.2,
+  "rail": 44.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 32,
+ "summits": [
+  {
+   "name": null,
+   "m": 844.5,
+   "at": [
+    -0.57584,
+    6.25071
+   ]
+  },
+  {
+   "name": null,
+   "m": 842.0,
+   "at": [
+    -0.56485,
+    6.25839
+   ]
+  },
+  {
+   "name": null,
+   "m": 828.0,
+   "at": [
+    -0.58047,
+    6.22529
+   ]
+  },
+  {
+   "name": null,
+   "m": 827.0,
+   "at": [
+    -0.55198,
+    6.26334
+   ]
+  },
+  {
+   "name": null,
+   "m": 825.5,
+   "at": [
+    -0.57687,
+    6.23792
+   ]
+  },
+  {
+   "name": null,
+   "m": 819.5,
+   "at": [
+    -0.57584,
+    6.20037
+   ]
+  },
+  {
+   "name": null,
+   "m": 808.5,
+   "at": [
+    -0.54511,
+    6.30395
+   ]
+  },
+  {
+   "name": null,
+   "m": 808.5,
+   "at": [
+    -0.5597,
+    6.28962
+   ]
+  },
+  {
+   "name": "Akwawa Hill",
+   "m": 805.5,
+   "at": [
+    -0.42443,
+    6.44811
+   ]
+  },
+  {
+   "name": null,
+   "m": 805.5,
+   "at": [
+    -0.53618,
+    6.28348
+   ]
+  }
+ ],
+ "extent_km": [
+  163.6,
+  170.6
+ ],
+ "bounds": [
+  -1.2471,
+  5.7249,
+  0.2953,
+  7.1965
+ ],
+ "neighbors": [
+  [
+   "gh-ah",
+   "Ashanti Region",
+   "gh"
+  ],
+  [
+   "gh-be",
+   "Bono East Region",
+   "gh"
+  ],
+  [
+   "gh-cp",
+   "Central Region",
+   "gh"
+  ],
+  [
+   "gh-aa",
+   "Greater Accra Region",
+   "gh"
+  ],
+  [
+   "gh-tv",
+   "Volta Region",
+   "gh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -0.57584,
+   6.25071
+  ]
+ }
+}

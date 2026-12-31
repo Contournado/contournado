@@ -1,0 +1,160 @@
+{
+ "code": "gm-basse",
+ "name": "Basse",
+ "area_km2": 2027.6,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Basse",
+    "Jimara",
+    "Kantora",
+    "Sandu",
+    "Tumana",
+    "Wuli East",
+    "Wuli West"
+   ]
+  ]
+ ],
+ "mean_m": 29.9,
+ "high": {
+  "m": 60.5,
+  "at": [
+   -13.80166,
+   13.39638
+  ]
+ },
+ "low": {
+  "m": 1.0
+ },
+ "km": {
+  "roads": 2288.9,
+  "trails": 333.0,
+  "tracks": 1538.3,
+  "streams": 247.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 60.5,
+   "at": [
+    -13.80166,
+    13.39638
+   ]
+  },
+  {
+   "name": null,
+   "m": 59.5,
+   "at": [
+    -13.8305,
+    13.34494
+   ]
+  },
+  {
+   "name": null,
+   "m": 59.0,
+   "at": [
+    -13.80355,
+    13.38385
+   ]
+  },
+  {
+   "name": null,
+   "m": 58.5,
+   "at": [
+    -13.82037,
+    13.37083
+   ]
+  },
+  {
+   "name": null,
+   "m": 58.5,
+   "at": [
+    -13.87839,
+    13.36164
+   ]
+  },
+  {
+   "name": null,
+   "m": 58.0,
+   "at": [
+    -14.18773,
+    13.2188
+   ]
+  },
+  {
+   "name": null,
+   "m": 58.0,
+   "at": [
+    -13.81917,
+    13.38586
+   ]
+  },
+  {
+   "name": null,
+   "m": 57.5,
+   "at": [
+    -14.23682,
+    13.23184
+   ]
+  },
+  {
+   "name": null,
+   "m": 57.0,
+   "at": [
+    -14.16661,
+    13.22699
+   ]
+  },
+  {
+   "name": null,
+   "m": 57.0,
+   "at": [
+    -13.88921,
+    13.34594
+   ]
+  }
+ ],
+ "extent_km": [
+  40.3,
+  81.8
+ ],
+ "bounds": [
+  -14.5461,
+  13.2169,
+  -13.7911,
+  13.5795
+ ],
+ "neighbors": [
+  [
+   "gm-janjanbureh",
+   "Janjanbureh",
+   "gm"
+  ],
+  [
+   "gm-kuntaur",
+   "Kuntaur",
+   "gm"
+  ],
+  [
+   "sn-kd",
+   "Kolda",
+   "sn"
+  ],
+  [
+   "sn-tc",
+   "Tambacounda",
+   "sn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -13.80166,
+   13.39638
+  ]
+ }
+}

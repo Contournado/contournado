@@ -1,0 +1,173 @@
+{
+ "code": "gh-ne",
+ "name": "North East Region",
+ "wikidata": "Q60764359",
+ "capital": [
+  "Nalerigu"
+ ],
+ "area_km2": 9241.3,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bunkpurugu Nakpanduri",
+    "Chereponi",
+    "East Mamprusi",
+    "Mamprugu Moagduri",
+    "West Mamprusi Municipal",
+    "Yunyoo-nasuan"
+   ]
+  ]
+ ],
+ "mean_m": 183.7,
+ "high": {
+  "m": 528.5,
+  "at": [
+   -0.09433,
+   10.67689
+  ]
+ },
+ "low": {
+  "m": 104.5
+ },
+ "km": {
+  "roads": 2706.2,
+  "trails": 124.8,
+  "tracks": 326.0,
+  "streams": 1212.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 528.5,
+   "at": [
+    -0.09433,
+    10.67689
+   ]
+  },
+  {
+   "name": null,
+   "m": 519.5,
+   "at": [
+    -0.10737,
+    10.66828
+   ]
+  },
+  {
+   "name": null,
+   "m": 498.5,
+   "at": [
+    -0.07768,
+    10.66474
+   ]
+  },
+  {
+   "name": null,
+   "m": 495.5,
+   "at": [
+    -0.1405,
+    10.64669
+   ]
+  },
+  {
+   "name": null,
+   "m": 493.5,
+   "at": [
+    -0.11184,
+    10.64382
+   ]
+  },
+  {
+   "name": null,
+   "m": 491.0,
+   "at": [
+    -0.14068,
+    10.63741
+   ]
+  },
+  {
+   "name": null,
+   "m": 487.5,
+   "at": [
+    -0.12506,
+    10.65293
+   ]
+  },
+  {
+   "name": null,
+   "m": 487.5,
+   "at": [
+    -0.07939,
+    10.63403
+   ]
+  },
+  {
+   "name": null,
+   "m": 487.0,
+   "at": [
+    -0.08197,
+    10.62526
+   ]
+  },
+  {
+   "name": null,
+   "m": 485.0,
+   "at": [
+    -0.15149,
+    10.60738
+   ]
+  }
+ ],
+ "extent_km": [
+  87.0,
+  225.1
+ ],
+ "bounds": [
+  -1.6378,
+  9.9315,
+  0.4177,
+  10.7135
+ ],
+ "neighbors": [
+  [
+   "gh-np",
+   "Northern Region",
+   "gh"
+  ],
+  [
+   "gh-sv",
+   "Savannah Region",
+   "gh"
+  ],
+  [
+   "gh-ue",
+   "Upper East Region",
+   "gh"
+  ],
+  [
+   "gh-uw",
+   "Upper West Region",
+   "gh"
+  ],
+  [
+   "tg-k",
+   "Kara Region",
+   "tg"
+  ],
+  [
+   "tg-s",
+   "Savanes Region",
+   "tg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -0.15149,
+   10.60738
+  ]
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "code": "gh-uw",
+ "name": "Upper West Region",
+ "wikidata": "Q715805",
+ "capital": [
+  "Wa"
+ ],
+ "area_km2": 19483.9,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Daffiama Bussie Issa",
+    "Jirapa",
+    "Lambussie-karni",
+    "Lawra",
+    "Nadowli-kaleo",
+    "Nandom",
+    "Sissala East",
+    "Sissala West",
+    "Wa East",
+    "Wa Municipal",
+    "Wa West"
+   ]
+  ]
+ ],
+ "mean_m": 273.1,
+ "high": {
+  "m": 474.0,
+  "at": [
+   -1.687,
+   9.83399
+  ]
+ },
+ "low": {
+  "m": 142.0
+ },
+ "km": {
+  "roads": 6338.2,
+  "trails": 682.1,
+  "tracks": 826.2,
+  "streams": 2797.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 474.0,
+   "at": [
+    -1.687,
+    9.83399
+   ]
+  },
+  {
+   "name": null,
+   "m": 471.0,
+   "at": [
+    -1.68941,
+    9.84566
+   ]
+  },
+  {
+   "name": null,
+   "m": 466.5,
+   "at": [
+    -1.69456,
+    9.86342
+   ]
+  },
+  {
+   "name": null,
+   "m": 465.5,
+   "at": [
+    -1.61336,
+    10.01559
+   ]
+  },
+  {
+   "name": null,
+   "m": 465.5,
+   "at": [
+    -1.69507,
+    9.81487
+   ]
+  },
+  {
+   "name": null,
+   "m": 459.0,
+   "at": [
+    -1.70537,
+    9.80151
+   ]
+  },
+  {
+   "name": null,
+   "m": 457.5,
+   "at": [
+    -2.70066,
+    10.94751
+   ]
+  },
+  {
+   "name": null,
+   "m": 454.0,
+   "at": [
+    -1.78657,
+    9.6736
+   ]
+  },
+  {
+   "name": "Ombo Mountain",
+   "m": 435.5,
+   "at": [
+    -2.50119,
+    10.18105
+   ]
+  },
+  {
+   "name": null,
+   "m": 433.0,
+   "at": [
+    -1.75704,
+    9.68223
+   ]
+  }
+ ],
+ "extent_km": [
+  154.0,
+  166.2
+ ],
+ "bounds": [
+  -2.9414,
+  9.6359,
+  -1.4239,
+  11.021
+ ],
+ "neighbors": [
+  [
+   "gh-ne",
+   "North East Region",
+   "gh"
+  ],
+  [
+   "gh-sv",
+   "Savannah Region",
+   "gh"
+  ],
+  [
+   "gh-ue",
+   "Upper East Region",
+   "gh"
+  ],
+  [
+   "bf-06",
+   "Centre-Ouest",
+   "bf"
+  ],
+  [
+   "bf-13",
+   "Sud-Ouest",
+   "bf"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -2.70066,
+   10.94751
+  ]
+ }
+}

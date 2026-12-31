@@ -1,0 +1,158 @@
+{
+ "code": "gh-af",
+ "name": "Ahafo Region",
+ "wikidata": "Q48804007",
+ "capital": [
+  "Goaso"
+ ],
+ "area_km2": 5046.3,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Asunafo North Municipal",
+    "Asunafo South",
+    "Asutifi North",
+    "Asutifi South",
+    "Tano North Municipal",
+    "Tano South Municipal"
+   ]
+  ]
+ ],
+ "mean_m": 242.1,
+ "high": {
+  "m": 795.5,
+  "at": [
+   -1.88664,
+   7.13334
+  ]
+ },
+ "low": {
+  "m": 112.0
+ },
+ "km": {
+  "roads": 3114.8,
+  "trails": 86.2,
+  "tracks": 349.8,
+  "streams": 362.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 795.5,
+   "at": [
+    -1.88664,
+    7.13334
+   ]
+  },
+  {
+   "name": null,
+   "m": 705.5,
+   "at": [
+    -2.21658,
+    7.15174
+   ]
+  },
+  {
+   "name": null,
+   "m": 656.0,
+   "at": [
+    -2.6986,
+    6.63639
+   ]
+  },
+  {
+   "name": null,
+   "m": 638.0,
+   "at": [
+    -2.67766,
+    6.66691
+   ]
+  },
+  {
+   "name": null,
+   "m": 601.0,
+   "at": [
+    -2.21606,
+    7.16894
+   ]
+  },
+  {
+   "name": null,
+   "m": 555.0,
+   "at": [
+    -2.72504,
+    6.60075
+   ]
+  },
+  {
+   "name": null,
+   "m": 454.5,
+   "at": [
+    -2.71852,
+    6.61831
+   ]
+  },
+  {
+   "name": null,
+   "m": 453.0,
+   "at": [
+    -2.43785,
+    7.12414
+   ]
+  },
+  {
+   "name": null,
+   "m": 443.5,
+   "at": [
+    -2.16268,
+    7.26942
+   ]
+  },
+  {
+   "name": null,
+   "m": 436.0,
+   "at": [
+    -2.22825,
+    7.1284
+   ]
+  }
+ ],
+ "extent_km": [
+  106.1,
+  112.4
+ ],
+ "bounds": [
+  -2.8678,
+  6.3872,
+  -1.8508,
+  7.3417
+ ],
+ "neighbors": [
+  [
+   "gh-ah",
+   "Ashanti Region",
+   "gh"
+  ],
+  [
+   "gh-bo",
+   "Bono Region",
+   "gh"
+  ],
+  [
+   "gh-wn",
+   "Western North Region",
+   "gh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -2.21658,
+   7.15174
+  ]
+ }
+}

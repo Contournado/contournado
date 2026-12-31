@@ -1,0 +1,164 @@
+{
+ "code": "gm-janjanbureh",
+ "name": "Janjanbureh",
+ "area_km2": 1472.6,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Janjanbureh",
+    "Lower Fuladu West",
+    "Niamina Dankunku",
+    "Niamina East",
+    "Niamina West",
+    "Upper Fuladu West"
+   ]
+  ]
+ ],
+ "mean_m": 19.2,
+ "high": {
+  "m": 55.5,
+  "at": [
+   -14.63645,
+   13.34528
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 1249.1,
+  "trails": 206.7,
+  "tracks": 770.2,
+  "streams": 210.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 55.5,
+   "at": [
+    -14.71868,
+    13.40139
+   ]
+  },
+  {
+   "name": null,
+   "m": 55.5,
+   "at": [
+    -14.63645,
+    13.34528
+   ]
+  },
+  {
+   "name": null,
+   "m": 55.0,
+   "at": [
+    -14.724,
+    13.41091
+   ]
+  },
+  {
+   "name": null,
+   "m": 54.5,
+   "at": [
+    -14.73069,
+    13.37684
+   ]
+  },
+  {
+   "name": null,
+   "m": 54.5,
+   "at": [
+    -14.65739,
+    13.34494
+   ]
+  },
+  {
+   "name": null,
+   "m": 54.0,
+   "at": [
+    -14.75215,
+    13.43078
+   ]
+  },
+  {
+   "name": null,
+   "m": 53.5,
+   "at": [
+    -14.66975,
+    13.35663
+   ]
+  },
+  {
+   "name": null,
+   "m": 53.0,
+   "at": [
+    -14.70649,
+    13.41308
+   ]
+  },
+  {
+   "name": null,
+   "m": 53.0,
+   "at": [
+    -14.71541,
+    13.38502
+   ]
+  },
+  {
+   "name": null,
+   "m": 52.5,
+   "at": [
+    -14.66683,
+    13.37116
+   ]
+  }
+ ],
+ "extent_km": [
+  44.8,
+  94.6
+ ],
+ "bounds": [
+  -15.3719,
+  13.3214,
+  -14.4981,
+  13.7243
+ ],
+ "neighbors": [
+  [
+   "gm-basse",
+   "Basse",
+   "gm"
+  ],
+  [
+   "gm-kerewan",
+   "Kerewan",
+   "gm"
+  ],
+  [
+   "gm-kuntaur",
+   "Kuntaur",
+   "gm"
+  ],
+  [
+   "gm-mansakonko",
+   "Mansakonko",
+   "gm"
+  ],
+  [
+   "sn-kd",
+   "Kolda",
+   "sn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -14.63645,
+   13.34528
+  ]
+ }
+}

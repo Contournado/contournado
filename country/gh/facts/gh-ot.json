@@ -1,0 +1,178 @@
+{
+ "code": "gh-ot",
+ "name": "Oti Region",
+ "wikidata": "Q48804004",
+ "capital": [
+  "Dambai"
+ ],
+ "area_km2": 11028.0,
+ "population": 742700,
+ "population_year": "2019",
+ "density_km2": 67.35,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Biakoye",
+    "Jasikan",
+    "Kadjebi",
+    "Krachi East Municipal",
+    "Krachi Nchumuru",
+    "Krachi West",
+    "Nkwanta North",
+    "Nkwanta South Municipal"
+   ]
+  ]
+ ],
+ "mean_m": 181.5,
+ "high": {
+  "m": 912.5,
+  "at": [
+   0.6251,
+   7.84833
+  ]
+ },
+ "low": {
+  "m": 79.5
+ },
+ "km": {
+  "roads": 2953.6,
+  "trails": 603.4,
+  "tracks": 1022.5,
+  "streams": 1776.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 912.5,
+   "at": [
+    0.6251,
+    7.84833
+   ]
+  },
+  {
+   "name": null,
+   "m": 885.5,
+   "at": [
+    0.42512,
+    8.01138
+   ]
+  },
+  {
+   "name": null,
+   "m": 881.5,
+   "at": [
+    0.60107,
+    8.34866
+   ]
+  },
+  {
+   "name": null,
+   "m": 877.0,
+   "at": [
+    0.61515,
+    8.33575
+   ]
+  },
+  {
+   "name": null,
+   "m": 873.5,
+   "at": [
+    0.6191,
+    8.25693
+   ]
+  },
+  {
+   "name": null,
+   "m": 871.5,
+   "at": [
+    0.44555,
+    8.18167
+   ]
+  },
+  {
+   "name": null,
+   "m": 868.0,
+   "at": [
+    0.58476,
+    8.13103
+   ]
+  },
+  {
+   "name": null,
+   "m": 867.5,
+   "at": [
+    0.63815,
+    8.26798
+   ]
+  },
+  {
+   "name": null,
+   "m": 859.0,
+   "at": [
+    0.59163,
+    8.11319
+   ]
+  },
+  {
+   "name": null,
+   "m": 856.5,
+   "at": [
+    0.42443,
+    7.99642
+   ]
+  }
+ ],
+ "extent_km": [
+  187.5,
+  123.7
+ ],
+ "bounds": [
+  -0.3908,
+  7.0893,
+  0.7315,
+  8.7753
+ ],
+ "neighbors": [
+  [
+   "gh-be",
+   "Bono East Region",
+   "gh"
+  ],
+  [
+   "gh-np",
+   "Northern Region",
+   "gh"
+  ],
+  [
+   "gh-sv",
+   "Savannah Region",
+   "gh"
+  ],
+  [
+   "gh-tv",
+   "Volta Region",
+   "gh"
+  ],
+  [
+   "tg-c",
+   "Centrale Region",
+   "tg"
+  ],
+  [
+   "tg-p",
+   "Plateaux Region",
+   "tg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   0.42512,
+   8.01138
+  ]
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "code": "gn-n",
+ "name": "Nzerekore",
+ "wikidata": "Q870146",
+ "capital": [
+  "Nzérékoré"
+ ],
+ "area_km2": 36575.6,
+ "subdivisions": [
+  [
+   "prefecture",
+   [
+    "Beyla",
+    "Gueckedou",
+    "Lola",
+    "Macenta",
+    "Nzerekore",
+    "Yomou"
+   ]
+  ]
+ ],
+ "mean_m": 556.1,
+ "high": {
+  "m": 1750.0,
+  "at": [
+   -8.4084,
+   7.62193
+  ],
+  "name": "Nimba"
+ },
+ "low": {
+  "m": 185.5
+ },
+ "km": {
+  "roads": 13210.5,
+  "trails": 12260.2,
+  "tracks": 7529.2,
+  "streams": 8286.9,
+  "rail": 27.7
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 24,
+ "summits": [
+  {
+   "name": "Nimba",
+   "m": 1750.0,
+   "at": [
+    -8.4084,
+    7.62193
+   ]
+  },
+  {
+   "name": null,
+   "m": 1679.5,
+   "at": [
+    -8.37991,
+    7.65647
+   ]
+  },
+  {
+   "name": null,
+   "m": 1658.0,
+   "at": [
+    -8.39587,
+    7.63962
+   ]
+  },
+  {
+   "name": null,
+   "m": 1648.0,
+   "at": [
+    -8.90416,
+    8.53901
+   ]
+  },
+  {
+   "name": "Simandou",
+   "m": 1627.0,
+   "at": [
+    -8.90708,
+    8.55462
+   ]
+  },
+  {
+   "name": null,
+   "m": 1607.0,
+   "at": [
+    -8.36377,
+    7.67382
+   ]
+  },
+  {
+   "name": null,
+   "m": 1566.0,
+   "at": [
+    -8.40137,
+    7.66599
+   ]
+  },
+  {
+   "name": null,
+   "m": 1476.0,
+   "at": [
+    -8.42694,
+    7.60168
+   ]
+  },
+  {
+   "name": null,
+   "m": 1444.0,
+   "at": [
+    -8.89953,
+    8.52339
+   ]
+  },
+  {
+   "name": null,
+   "m": 1433.0,
+   "at": [
+    -8.4369,
+    7.59062
+   ]
+  }
+ ],
+ "extent_km": [
+  266.2,
+  339.0
+ ],
+ "bounds": [
+  -10.7189,
+  7.1936,
+  -7.6411,
+  9.5872
+ ],
+ "neighbors": [
+  [
+   "gn-f",
+   "Faranah",
+   "gn"
+  ],
+  [
+   "gn-k",
+   "Kankan",
+   "gn"
+  ],
+  [
+   "lr-bg",
+   "Bong",
+   "lr"
+  ],
+  [
+   "ci-denguele",
+   "Denguele",
+   "ci"
+  ],
+  [
+   "sl-e",
+   "Eastern",
+   "sl"
+  ],
+  [
+   "lr-lo",
+   "Lofa",
+   "lr"
+  ],
+  [
+   "ci-montagnes",
+   "Montagnes",
+   "ci"
+  ],
+  [
+   "lr-ni",
+   "Nimba",
+   "lr"
+  ],
+  [
+   "ci-woroba",
+   "Woroba",
+   "ci"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -8.90416,
+   8.53901
+  ]
+ }
+}

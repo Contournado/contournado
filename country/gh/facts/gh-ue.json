@@ -1,0 +1,180 @@
+{
+ "code": "gh-ue",
+ "name": "Upper East Region",
+ "wikidata": "Q712828",
+ "capital": [
+  "Bolgatanga"
+ ],
+ "area_km2": 8678.7,
+ "population": 1273700,
+ "population_year": "2019",
+ "density_km2": 146.76,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bawku Municipal",
+    "Bawku West",
+    "Binduri",
+    "Bolga  East",
+    "Bolgatanga Municipal",
+    "Bongo",
+    "Builsa North",
+    "Builsa South",
+    "Garu",
+    "Kasena Nankana East",
+    "Kasena Nankana West",
+    "Nabdam",
+    "Pusiga",
+    "Talensi",
+    "Tempane"
+   ]
+  ]
+ ],
+ "mean_m": 197.3,
+ "high": {
+  "m": 463.0,
+  "at": [
+   -0.45945,
+   11.0284
+  ]
+ },
+ "low": {
+  "m": 119.5
+ },
+ "km": {
+  "roads": 5660.0,
+  "trails": 795.4,
+  "tracks": 492.2,
+  "streams": 2373.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 463.0,
+   "at": [
+    -0.45945,
+    11.0284
+   ]
+  },
+  {
+   "name": null,
+   "m": 459.5,
+   "at": [
+    -0.50202,
+    11.01492
+   ]
+  },
+  {
+   "name": null,
+   "m": 459.0,
+   "at": [
+    -0.50941,
+    10.98475
+   ]
+  },
+  {
+   "name": null,
+   "m": 454.5,
+   "at": [
+    -0.49104,
+    11.01728
+   ]
+  },
+  {
+   "name": null,
+   "m": 443.0,
+   "at": [
+    -0.47988,
+    11.02418
+   ]
+  },
+  {
+   "name": null,
+   "m": 429.0,
+   "at": [
+    -0.46168,
+    11.01189
+   ]
+  },
+  {
+   "name": null,
+   "m": 398.0,
+   "at": [
+    -0.52897,
+    10.99908
+   ]
+  },
+  {
+   "name": null,
+   "m": 389.5,
+   "at": [
+    -0.81788,
+    10.68987
+   ]
+  },
+  {
+   "name": null,
+   "m": 383.0,
+   "at": [
+    -0.30015,
+    11.08298
+   ]
+  },
+  {
+   "name": null,
+   "m": 376.0,
+   "at": [
+    -1.30248,
+    10.87688
+   ]
+  }
+ ],
+ "extent_km": [
+  100.1,
+  175.8
+ ],
+ "bounds": [
+  -1.5731,
+  10.2744,
+  0.0344,
+  11.1749
+ ],
+ "neighbors": [
+  [
+   "gh-ne",
+   "North East Region",
+   "gh"
+  ],
+  [
+   "gh-uw",
+   "Upper West Region",
+   "gh"
+  ],
+  [
+   "bf-04",
+   "Centre-Est",
+   "bf"
+  ],
+  [
+   "bf-07",
+   "Centre-Sud",
+   "bf"
+  ],
+  [
+   "tg-s",
+   "Savanes Region",
+   "tg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -1.30248,
+   10.87688
+  ]
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "code": "gh-ah",
+ "name": "Ashanti Region",
+ "wikidata": "Q398417",
+ "capital": [
+  "Kumasi"
+ ],
+ "area_km2": 24550.1,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Adansi Akrofuom",
+    "Adansi Asokwa",
+    "Adansi North",
+    "Adansi South",
+    "Afigya Kwabre North",
+    "Afigya Kwabre South",
+    "Ahafo Ano North",
+    "Ahafo Ano South East",
+    "Ahafo Ano South West",
+    "Amansie Central",
+    "Amansie South",
+    "Amansie West",
+    "Asante Akim Central Municipal",
+    "Asante Akim North",
+    "Asante Akim South",
+    "Asokore Mampong Municipal",
+    "Asokwa  Municipal",
+    "Atwima Kwanwoma",
+    "Atwima Mponua",
+    "Atwima Nwabiagya North",
+    "Atwima Nwabiagya South",
+    "Bekwai Municipal",
+    "Bosome Freho",
+    "Bosomtwe",
+    "Ejisu Municipal",
+    "Ejura-sekyedumase",
+    "Juaben Municipal",
+    "Kumasi Metropolitan",
+    "Kwabre East",
+    "Kwadaso Municipal",
+    "Mampong Municipal",
+    "Obuasi East",
+    "Obuasi Municipal",
+    "Offinso Municipal",
+    "Offinso North",
+    "Oforikrom Municipal",
+    "Old Tafo Municipal",
+    "Sekyere Afram Plains North",
+    "Sekyere Central",
+    "Sekyere East",
+    "Sekyere Kumawu",
+    "Sekyere South",
+    "Suame Municipal"
+   ]
+  ]
+ ],
+ "mean_m": 222.3,
+ "high": {
+  "m": 803.5,
+  "at": [
+   -1.8863,
+   7.13283
+  ]
+ },
+ "low": {
+  "m": 79.5
+ },
+ "km": {
+  "roads": 21893.2,
+  "trails": 484.7,
+  "tracks": 1007.1,
+  "streams": 3184.1,
+  "rail": 100.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 19,
+ "summits": [
+  {
+   "name": null,
+   "m": 803.5,
+   "at": [
+    -1.8863,
+    7.13283
+   ]
+  },
+  {
+   "name": "Aya Mountain",
+   "m": 773.0,
+   "at": [
+    -2.0741,
+    6.80874
+   ]
+  },
+  {
+   "name": null,
+   "m": 731.5,
+   "at": [
+    -2.10826,
+    6.73152
+   ]
+  },
+  {
+   "name": null,
+   "m": 727.0,
+   "at": [
+    -1.42659,
+    6.3536
+   ]
+  },
+  {
+   "name": null,
+   "m": 721.5,
+   "at": [
+    -2.15564,
+    6.74977
+   ]
+  },
+  {
+   "name": null,
+   "m": 721.5,
+   "at": [
+    -2.09144,
+    6.77141
+   ]
+  },
+  {
+   "name": null,
+   "m": 717.5,
+   "at": [
+    -2.09779,
+    6.75488
+   ]
+  },
+  {
+   "name": null,
+   "m": 714.5,
+   "at": [
+    -2.12131,
+    6.73596
+   ]
+  },
+  {
+   "name": null,
+   "m": 711.5,
+   "at": [
+    -2.06517,
+    6.83653
+   ]
+  },
+  {
+   "name": null,
+   "m": 703.5,
+   "at": [
+    -2.13984,
+    6.71652
+   ]
+  }
+ ],
+ "extent_km": [
+  196.4,
+  248.5
+ ],
+ "bounds": [
+  -2.4485,
+  5.8548,
+  -0.2005,
+  7.6209
+ ],
+ "neighbors": [
+  [
+   "gh-af",
+   "Ahafo Region",
+   "gh"
+  ],
+  [
+   "gh-be",
+   "Bono East Region",
+   "gh"
+  ],
+  [
+   "gh-bo",
+   "Bono Region",
+   "gh"
+  ],
+  [
+   "gh-cp",
+   "Central Region",
+   "gh"
+  ],
+  [
+   "gh-ep",
+   "Eastern Region",
+   "gh"
+  ],
+  [
+   "gh-wn",
+   "Western North Region",
+   "gh"
+  ]
+ ],
+ "sample": {
+  "name": "Aya Mountain",
+  "at": [
+   -2.0741,
+   6.80874
+  ]
+ }
+}

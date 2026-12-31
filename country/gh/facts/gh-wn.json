@@ -1,0 +1,176 @@
+{
+ "code": "gh-wn",
+ "name": "Western North Region",
+ "wikidata": "Q60764360",
+ "capital": [
+  "Wiawso"
+ ],
+ "area_km2": 10269.2,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Aowin",
+    "Bia East",
+    "Bia West",
+    "Bibiani-anhwiaso-bekwai Municipal",
+    "Bodi",
+    "Juaboso",
+    "Sefwi Akontombra",
+    "Sefwi-wiawso",
+    "Suaman"
+   ]
+  ]
+ ],
+ "mean_m": 177.5,
+ "high": {
+  "m": 620.5,
+  "at": [
+   -2.85138,
+   6.53936
+  ]
+ },
+ "low": {
+  "m": 12.0
+ },
+ "km": {
+  "roads": 4322.4,
+  "trails": 35.3,
+  "tracks": 280.1,
+  "streams": 1086.0,
+  "rail": 20.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 620.5,
+   "at": [
+    -2.85138,
+    6.53936
+   ]
+  },
+  {
+   "name": null,
+   "m": 620.0,
+   "at": [
+    -2.35957,
+    6.42218
+   ]
+  },
+  {
+   "name": null,
+   "m": 610.0,
+   "at": [
+    -2.86941,
+    6.52469
+   ]
+  },
+  {
+   "name": null,
+   "m": 599.0,
+   "at": [
+    -2.83834,
+    6.56494
+   ]
+  },
+  {
+   "name": null,
+   "m": 595.0,
+   "at": [
+    -2.36197,
+    6.40717
+   ]
+  },
+  {
+   "name": null,
+   "m": 594.5,
+   "at": [
+    -2.82855,
+    6.57415
+   ]
+  },
+  {
+   "name": null,
+   "m": 586.5,
+   "at": [
+    -2.66015,
+    6.29525
+   ]
+  },
+  {
+   "name": null,
+   "m": 583.5,
+   "at": [
+    -2.66547,
+    6.28689
+   ]
+  },
+  {
+   "name": null,
+   "m": 582.0,
+   "at": [
+    -2.65534,
+    6.30429
+   ]
+  },
+  {
+   "name": null,
+   "m": 579.5,
+   "at": [
+    -2.68144,
+    6.24867
+   ]
+  }
+ ],
+ "extent_km": [
+  186.2,
+  131.0
+ ],
+ "bounds": [
+  -3.2608,
+  5.3413,
+  -2.0773,
+  7.0157
+ ],
+ "neighbors": [
+  [
+   "gh-af",
+   "Ahafo Region",
+   "gh"
+  ],
+  [
+   "gh-ah",
+   "Ashanti Region",
+   "gh"
+  ],
+  [
+   "gh-bo",
+   "Bono Region",
+   "gh"
+  ],
+  [
+   "gh-cp",
+   "Central Region",
+   "gh"
+  ],
+  [
+   "gh-wp",
+   "Western Region",
+   "gh"
+  ],
+  [
+   "ci-comoe",
+   "Comoe",
+   "ci"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -2.85138,
+   6.53936
+  ]
+ }
+}

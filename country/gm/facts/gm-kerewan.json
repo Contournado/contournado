@@ -1,0 +1,165 @@
+{
+ "code": "gm-kerewan",
+ "name": "Kerewan",
+ "area_km2": 2208.1,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Central Badibu",
+    "Illiasa",
+    "Jokadu",
+    "Lower Badibu",
+    "Lower Niumi",
+    "Sabach Sanjar",
+    "Upper Niumi"
+   ]
+  ]
+ ],
+ "mean_m": 16.1,
+ "high": {
+  "m": 47.0,
+  "at": [
+   -15.45373,
+   13.60953
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 2736.4,
+  "trails": 130.9,
+  "tracks": 1409.5,
+  "streams": 350.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 47.0,
+   "at": [
+    -16.26586,
+    13.59018
+   ]
+  },
+  {
+   "name": null,
+   "m": 47.0,
+   "at": [
+    -15.45373,
+    13.60953
+   ]
+  },
+  {
+   "name": null,
+   "m": 46.5,
+   "at": [
+    -16.21213,
+    13.59201
+   ]
+  },
+  {
+   "name": null,
+   "m": 46.5,
+   "at": [
+    -15.43347,
+    13.62671
+   ]
+  },
+  {
+   "name": null,
+   "m": 46.5,
+   "at": [
+    -15.46866,
+    13.59352
+   ]
+  },
+  {
+   "name": null,
+   "m": 46.0,
+   "at": [
+    -15.67346,
+    13.57767
+   ]
+  },
+  {
+   "name": null,
+   "m": 46.0,
+   "at": [
+    -15.64925,
+    13.57833
+   ]
+  },
+  {
+   "name": null,
+   "m": 45.5,
+   "at": [
+    -16.40336,
+    13.54178
+   ]
+  },
+  {
+   "name": null,
+   "m": 45.5,
+   "at": [
+    -16.0245,
+    13.55781
+   ]
+  },
+  {
+   "name": null,
+   "m": 45.5,
+   "at": [
+    -15.66865,
+    13.55447
+   ]
+  }
+ ],
+ "extent_km": [
+  35.4,
+  134.8
+ ],
+ "bounds": [
+  -16.5498,
+  13.3282,
+  -15.3043,
+  13.6465
+ ],
+ "neighbors": [
+  [
+   "gm-janjanbureh",
+   "Janjanbureh",
+   "gm"
+  ],
+  [
+   "gm-kuntaur",
+   "Kuntaur",
+   "gm"
+  ],
+  [
+   "gm-mansakonko",
+   "Mansakonko",
+   "gm"
+  ],
+  [
+   "sn-fk",
+   "Fatick",
+   "sn"
+  ],
+  [
+   "sn-kl",
+   "Kaolack",
+   "sn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -16.40336,
+   13.54178
+  ]
+ }
+}

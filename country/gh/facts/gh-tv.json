@@ -1,0 +1,183 @@
+{
+ "code": "gh-tv",
+ "name": "Volta Region",
+ "wikidata": "Q712832",
+ "capital": [
+  "Ho"
+ ],
+ "area_km2": 10330.5,
+ "population": 1878316,
+ "population_year": "2009",
+ "density_km2": 181.82,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Adaklu",
+    "Afadzato South",
+    "Agotime Ziope",
+    "Akatsi North",
+    "Akatsi South",
+    "Anloga",
+    "Central Tongu",
+    "Ho Municipal",
+    "Ho West",
+    "Hohoe Municipal",
+    "Keta Municipal",
+    "Ketu North",
+    "Ketu South",
+    "Kpando Municipal",
+    "North Dayi",
+    "North Tongu",
+    "South Dayi",
+    "South Tongu"
+   ]
+  ]
+ ],
+ "mean_m": 96.4,
+ "high": {
+  "m": 907.0,
+  "at": [
+   0.6033,
+   7.02687
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 7112.6,
+  "trails": 265.4,
+  "tracks": 694.2,
+  "streams": 1004.7,
+  "rail": 24.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 19,
+ "summits": [
+  {
+   "name": null,
+   "m": 907.0,
+   "at": [
+    0.6033,
+    7.02687
+   ]
+  },
+  {
+   "name": null,
+   "m": 882.5,
+   "at": [
+    0.63952,
+    7.23553
+   ]
+  },
+  {
+   "name": null,
+   "m": 872.5,
+   "at": [
+    0.49155,
+    6.89311
+   ]
+  },
+  {
+   "name": null,
+   "m": 849.5,
+   "at": [
+    0.52159,
+    6.92498
+   ]
+  },
+  {
+   "name": null,
+   "m": 848.5,
+   "at": [
+    0.5779,
+    6.99348
+   ]
+  },
+  {
+   "name": null,
+   "m": 847.5,
+   "at": [
+    0.58665,
+    6.99774
+   ]
+  },
+  {
+   "name": null,
+   "m": 837.5,
+   "at": [
+    0.63369,
+    7.20811
+   ]
+  },
+  {
+   "name": null,
+   "m": 819.5,
+   "at": [
+    0.50838,
+    6.90913
+   ]
+  },
+  {
+   "name": null,
+   "m": 819.5,
+   "at": [
+    0.51044,
+    6.89941
+   ]
+  },
+  {
+   "name": null,
+   "m": 807.5,
+   "at": [
+    0.43782,
+    6.828
+   ]
+  }
+ ],
+ "extent_km": [
+  170.6,
+  126.2
+ ],
+ "bounds": [
+  0.0587,
+  5.771,
+  1.1996,
+  7.3052
+ ],
+ "neighbors": [
+  [
+   "gh-ep",
+   "Eastern Region",
+   "gh"
+  ],
+  [
+   "gh-aa",
+   "Greater Accra Region",
+   "gh"
+  ],
+  [
+   "gh-ot",
+   "Oti Region",
+   "gh"
+  ],
+  [
+   "tg-m",
+   "Maritime Region",
+   "tg"
+  ],
+  [
+   "tg-p",
+   "Plateaux Region",
+   "tg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   0.43782,
+   6.828
+  ]
+ }
+}

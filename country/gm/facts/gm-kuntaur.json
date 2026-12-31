@@ -1,0 +1,168 @@
+{
+ "code": "gm-kuntaur",
+ "name": "Kuntaur",
+ "area_km2": 1494.0,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Lower Saloum",
+    "Niani",
+    "Nianija",
+    "Sami",
+    "Upper Saloum"
+   ]
+  ]
+ ],
+ "mean_m": 25.4,
+ "high": {
+  "m": 57.0,
+  "at": [
+   -14.63061,
+   13.59001
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 1611.3,
+  "trails": 103.6,
+  "tracks": 909.5,
+  "streams": 179.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 57.0,
+   "at": [
+    -14.63061,
+    13.59001
+   ]
+  },
+  {
+   "name": null,
+   "m": 55.0,
+   "at": [
+    -14.89961,
+    13.75781
+   ]
+  },
+  {
+   "name": null,
+   "m": 55.0,
+   "at": [
+    -14.7597,
+    13.62538
+   ]
+  },
+  {
+   "name": null,
+   "m": 55.0,
+   "at": [
+    -14.60744,
+    13.59468
+   ]
+  },
+  {
+   "name": null,
+   "m": 54.5,
+   "at": [
+    -14.66838,
+    13.58768
+   ]
+  },
+  {
+   "name": null,
+   "m": 54.5,
+   "at": [
+    -14.64126,
+    13.58834
+   ]
+  },
+  {
+   "name": null,
+   "m": 54.0,
+   "at": [
+    -14.84485,
+    13.75798
+   ]
+  },
+  {
+   "name": null,
+   "m": 53.5,
+   "at": [
+    -14.91248,
+    13.76298
+   ]
+  },
+  {
+   "name": null,
+   "m": 53.0,
+   "at": [
+    -14.86768,
+    13.76398
+   ]
+  },
+  {
+   "name": null,
+   "m": 53.0,
+   "at": [
+    -14.75266,
+    13.59819
+   ]
+  }
+ ],
+ "extent_km": [
+  43.2,
+  109.9
+ ],
+ "bounds": [
+  -15.4628,
+  13.4347,
+  -14.4469,
+  13.8232
+ ],
+ "neighbors": [
+  [
+   "gm-basse",
+   "Basse",
+   "gm"
+  ],
+  [
+   "gm-janjanbureh",
+   "Janjanbureh",
+   "gm"
+  ],
+  [
+   "gm-kerewan",
+   "Kerewan",
+   "gm"
+  ],
+  [
+   "sn-ka",
+   "Kaffrine",
+   "sn"
+  ],
+  [
+   "sn-kl",
+   "Kaolack",
+   "sn"
+  ],
+  [
+   "sn-tc",
+   "Tambacounda",
+   "sn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -14.63061,
+   13.59001
+  ]
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "code": "gh-np",
+ "name": "Northern Region",
+ "wikidata": "Q502215",
+ "capital": [
+  "Tamale"
+ ],
+ "area_km2": 24508.0,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Gushegu",
+    "Karaga",
+    "Kpandai",
+    "Kumbungu",
+    "Mion",
+    "Nanton",
+    "Nanumba North",
+    "Nanumba South",
+    "Saboba",
+    "Sagnerigu",
+    "Savelugu",
+    "Tamale Metropolitan",
+    "Tatale Sanguli",
+    "Tolon",
+    "Yendi Municipal",
+    "Zabzugu"
+   ]
+  ]
+ ],
+ "mean_m": 152.7,
+ "high": {
+  "m": 477.0,
+  "at": [
+   0.54357,
+   9.304
+  ]
+ },
+ "low": {
+  "m": 79.5
+ },
+ "km": {
+  "roads": 10928.4,
+  "trails": 1282.7,
+  "tracks": 2169.9,
+  "streams": 2251.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 477.0,
+   "at": [
+    0.54357,
+    9.304
+   ]
+  },
+  {
+   "name": null,
+   "m": 473.0,
+   "at": [
+    0.44795,
+    9.15675
+   ]
+  },
+  {
+   "name": null,
+   "m": 449.5,
+   "at": [
+    0.5173,
+    9.27435
+   ]
+  },
+  {
+   "name": null,
+   "m": 421.5,
+   "at": [
+    0.55043,
+    9.32432
+   ]
+  },
+  {
+   "name": null,
+   "m": 414.0,
+   "at": [
+    0.45207,
+    9.11981
+   ]
+  },
+  {
+   "name": null,
+   "m": 408.5,
+   "at": [
+    0.52554,
+    9.28214
+   ]
+  },
+  {
+   "name": null,
+   "m": 404.0,
+   "at": [
+    0.45173,
+    9.13676
+   ]
+  },
+  {
+   "name": null,
+   "m": 403.5,
+   "at": [
+    0.45653,
+    9.0459
+   ]
+  },
+  {
+   "name": null,
+   "m": 402.0,
+   "at": [
+    0.46065,
+    9.07167
+   ]
+  },
+  {
+   "name": null,
+   "m": 355.0,
+   "at": [
+    0.5058,
+    9.25487
+   ]
+  }
+ ],
+ "extent_km": [
+  232.4,
+  212.6
+ ],
+ "bounds": [
+  -1.3678,
+  8.2316,
+  0.567,
+  10.3217
+ ],
+ "neighbors": [
+  [
+   "gh-ne",
+   "North East Region",
+   "gh"
+  ],
+  [
+   "gh-ot",
+   "Oti Region",
+   "gh"
+  ],
+  [
+   "gh-sv",
+   "Savannah Region",
+   "gh"
+  ],
+  [
+   "tg-c",
+   "Centrale Region",
+   "tg"
+  ],
+  [
+   "tg-k",
+   "Kara Region",
+   "tg"
+  ]
+ ],
+ "sample": {
+  "name": "Tamale",
+  "at": [
+   -0.85333,
+   9.4075
+  ]
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "code": "gh-cp",
+ "name": "Central Region",
+ "wikidata": "Q846323",
+ "capital": [
+  "Cape Coast"
+ ],
+ "area_km2": 10013.9,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Abura-asebu-kwamankese",
+    "Agona East",
+    "Agona West Municipal",
+    "Ajumako-enyan-essiam",
+    "Asikuma-odoben-brakwa",
+    "Assin Fosu",
+    "Assin North",
+    "Assin South",
+    "Awutu Senya",
+    "Awutu Senya East",
+    "Cape Coast Metropolitan",
+    "Effutu Municipal",
+    "Ekumfi",
+    "Gomoa Central",
+    "Gomoa East",
+    "Gomoa West",
+    "Komenda-edina-eguafo-abirem Municipal",
+    "Mfantseman Municipal",
+    "Twifo Atti-morkwa",
+    "Twifo Hemang Lower Denkyira",
+    "Upper Denkyira East Municipal",
+    "Upper Denkyira West"
+   ]
+  ]
+ ],
+ "mean_m": 98.7,
+ "high": {
+  "m": 446.0,
+  "at": [
+   -1.83738,
+   5.83658
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 10773.9,
+  "trails": 183.2,
+  "tracks": 685.9,
+  "streams": 687.0,
+  "rail": 78.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": null,
+   "m": 446.0,
+   "at": [
+    -1.83738,
+    5.83658
+   ]
+  },
+  {
+   "name": null,
+   "m": 407.0,
+   "at": [
+    -1.83995,
+    5.8224
+   ]
+  },
+  {
+   "name": null,
+   "m": 394.0,
+   "at": [
+    -1.82811,
+    5.86493
+   ]
+  },
+  {
+   "name": null,
+   "m": 390.5,
+   "at": [
+    -1.83068,
+    5.85485
+   ]
+  },
+  {
+   "name": null,
+   "m": 376.5,
+   "at": [
+    -1.82261,
+    5.83265
+   ]
+  },
+  {
+   "name": null,
+   "m": 358.0,
+   "at": [
+    -1.79275,
+    5.93084
+   ]
+  },
+  {
+   "name": null,
+   "m": 357.0,
+   "at": [
+    -1.78674,
+    5.67671
+   ]
+  },
+  {
+   "name": null,
+   "m": 351.5,
+   "at": [
+    -1.80905,
+    5.9054
+   ]
+  },
+  {
+   "name": null,
+   "m": 344.0,
+   "at": [
+    -1.80081,
+    5.91615
+   ]
+  },
+  {
+   "name": null,
+   "m": 326.5,
+   "at": [
+    -0.54219,
+    5.6229
+   ]
+  }
+ ],
+ "extent_km": [
+  141.0,
+  198.4
+ ],
+ "bounds": [
+  -2.1786,
+  5.0317,
+  -0.388,
+  6.2993
+ ],
+ "neighbors": [
+  [
+   "gh-ah",
+   "Ashanti Region",
+   "gh"
+  ],
+  [
+   "gh-ep",
+   "Eastern Region",
+   "gh"
+  ],
+  [
+   "gh-aa",
+   "Greater Accra Region",
+   "gh"
+  ],
+  [
+   "gh-wn",
+   "Western North Region",
+   "gh"
+  ],
+  [
+   "gh-wp",
+   "Western Region",
+   "gh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -1.83738,
+   5.83658
+  ]
+ }
+}

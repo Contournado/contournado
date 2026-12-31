@@ -1,0 +1,184 @@
+{
+ "code": "gh-aa",
+ "name": "Greater Accra Region",
+ "wikidata": "Q431729",
+ "capital": [
+  "Accra"
+ ],
+ "area_km2": 3203.1,
+ "population": 5455692,
+ "population_year": "2021",
+ "density_km2": 1703.27,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Ablekuma Central Municipal",
+    "Ablekuma North Municipal",
+    "Ablekuma West Municipal",
+    "Accra Metropolis",
+    "Ada East",
+    "Ada West",
+    "Adenta Municipal",
+    "Ashaiman Municipal",
+    "Ayawaso Central Municipal",
+    "Ayawaso East Municipal",
+    "Ayawaso North Municipal",
+    "Ayawaso West",
+    "Ga Central Municipal",
+    "Ga East",
+    "Ga North Municipal",
+    "Ga South Municipal",
+    "Ga West Municipal",
+    "Korle Klottey Municipal",
+    "Kpone Katamanso",
+    "Krowor Municipal",
+    "La Dade-kotopon",
+    "La-nkwantanang-madina",
+    "Ledzokuku Municipal",
+    "Ningo/prampram",
+    "Okaikwei North Municipal",
+    "Shai Osudoku",
+    "Tema Metropolitan",
+    "Tema West Municipal",
+    "Weija Gbawe Municipal"
+   ]
+  ]
+ ],
+ "mean_m": 37.4,
+ "high": {
+  "m": 386.5,
+  "at": [
+   -0.22977,
+   5.76383
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 18862.0,
+  "trails": 288.2,
+  "tracks": 276.2,
+  "streams": 526.3,
+  "rail": 97.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 386.5,
+   "at": [
+    -0.22977,
+    5.76383
+   ]
+  },
+  {
+   "name": null,
+   "m": 364.0,
+   "at": [
+    -0.21827,
+    5.76263
+   ]
+  },
+  {
+   "name": null,
+   "m": 355.5,
+   "at": [
+    -0.1872,
+    5.8002
+   ]
+  },
+  {
+   "name": null,
+   "m": 353.0,
+   "at": [
+    -0.19938,
+    5.77732
+   ]
+  },
+  {
+   "name": null,
+   "m": 337.5,
+   "at": [
+    -0.21981,
+    5.78278
+   ]
+  },
+  {
+   "name": null,
+   "m": 323.0,
+   "at": [
+    -0.27801,
+    5.76126
+   ]
+  },
+  {
+   "name": null,
+   "m": 322.0,
+   "at": [
+    -0.26891,
+    5.76126
+   ]
+  },
+  {
+   "name": null,
+   "m": 316.0,
+   "at": [
+    -0.24693,
+    5.72932
+   ]
+  },
+  {
+   "name": null,
+   "m": 312.5,
+   "at": [
+    -0.25174,
+    5.72061
+   ]
+  },
+  {
+   "name": null,
+   "m": 310.5,
+   "at": [
+    -0.14445,
+    5.8195
+   ]
+  }
+ ],
+ "extent_km": [
+  61.5,
+  129.8
+ ],
+ "bounds": [
+  -0.4994,
+  5.4821,
+  0.6723,
+  6.035
+ ],
+ "neighbors": [
+  [
+   "gh-cp",
+   "Central Region",
+   "gh"
+  ],
+  [
+   "gh-ep",
+   "Eastern Region",
+   "gh"
+  ],
+  [
+   "gh-tv",
+   "Volta Region",
+   "gh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -0.25174,
+   5.72061
+  ]
+ }
+}

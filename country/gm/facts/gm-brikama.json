@@ -1,0 +1,162 @@
+{
+ "code": "gm-brikama",
+ "name": "Brikama",
+ "area_km2": 1764.6,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Foni Bintang Karanai",
+    "Foni Bondali",
+    "Foni Brefet",
+    "Foni Jarrol",
+    "Foni Kansala",
+    "Kombo Central",
+    "Kombo East",
+    "Kombo North",
+    "Kombo South"
+   ]
+  ]
+ ],
+ "mean_m": 17.8,
+ "high": {
+  "m": 49.5,
+  "at": [
+   -15.96854,
+   13.17401
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 6249.5,
+  "trails": 402.3,
+  "tracks": 1153.2,
+  "streams": 468.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 49.5,
+   "at": [
+    -15.96854,
+    13.17401
+   ]
+  },
+  {
+   "name": null,
+   "m": 49.0,
+   "at": [
+    -15.95601,
+    13.18321
+   ]
+  },
+  {
+   "name": null,
+   "m": 48.5,
+   "at": [
+    -16.09488,
+    13.17886
+   ]
+  },
+  {
+   "name": null,
+   "m": 48.5,
+   "at": [
+    -15.97198,
+    13.19123
+   ]
+  },
+  {
+   "name": null,
+   "m": 48.0,
+   "at": [
+    -15.98313,
+    13.19691
+   ]
+  },
+  {
+   "name": null,
+   "m": 46.5,
+   "at": [
+    -16.05163,
+    13.19724
+   ]
+  },
+  {
+   "name": null,
+   "m": 45.5,
+   "at": [
+    -15.85319,
+    13.19139
+   ]
+  },
+  {
+   "name": null,
+   "m": 45.0,
+   "at": [
+    -16.03257,
+    13.19507
+   ]
+  },
+  {
+   "name": null,
+   "m": 45.0,
+   "at": [
+    -16.07205,
+    13.19206
+   ]
+  },
+  {
+   "name": null,
+   "m": 45.0,
+   "at": [
+    -16.00905,
+    13.1939
+   ]
+  }
+ ],
+ "extent_km": [
+  44.5,
+  109.8
+ ],
+ "bounds": [
+  -16.8143,
+  13.0435,
+  -15.8012,
+  13.444
+ ],
+ "neighbors": [
+  [
+   "gm-kanifing",
+   "Kanifing",
+   "gm"
+  ],
+  [
+   "gm-mansakonko",
+   "Mansakonko",
+   "gm"
+  ],
+  [
+   "sn-se",
+   "Sedhiou",
+   "sn"
+  ],
+  [
+   "sn-zg",
+   "Ziguinchor",
+   "sn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -15.96854,
+   13.17401
+  ]
+ }
+}

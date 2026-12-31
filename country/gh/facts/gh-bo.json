@@ -1,0 +1,184 @@
+{
+ "code": "gh-bo",
+ "name": "Bono Region",
+ "wikidata": "Q64685186",
+ "capital": [
+  "Sunyani"
+ ],
+ "area_km2": 11647.1,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Banda",
+    "Berekum East Municipal",
+    "Berekum West",
+    "Dormaa East",
+    "Dormaa Municipal",
+    "Dormaa West",
+    "Jaman North",
+    "Jaman South Municipal",
+    "Sunyani Municipal",
+    "Sunyani West",
+    "Tain",
+    "Wenchi Municipal"
+   ]
+  ]
+ ],
+ "mean_m": 261.2,
+ "high": {
+  "m": 737.0,
+  "at": [
+   -2.82769,
+   7.71363
+  ]
+ },
+ "low": {
+  "m": 91.0
+ },
+ "km": {
+  "roads": 6416.5,
+  "trails": 155.3,
+  "tracks": 1346.0,
+  "streams": 1269.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 737.0,
+   "at": [
+    -2.82769,
+    7.71363
+   ]
+  },
+  {
+   "name": null,
+   "m": 666.0,
+   "at": [
+    -2.81774,
+    7.699
+   ]
+  },
+  {
+   "name": null,
+   "m": 650.5,
+   "at": [
+    -2.84057,
+    7.68828
+   ]
+  },
+  {
+   "name": null,
+   "m": 625.5,
+   "at": [
+    -2.88245,
+    7.6893
+   ]
+  },
+  {
+   "name": null,
+   "m": 619.0,
+   "at": [
+    -2.88262,
+    7.66208
+   ]
+  },
+  {
+   "name": null,
+   "m": 611.5,
+   "at": [
+    -2.86803,
+    7.66174
+   ]
+  },
+  {
+   "name": null,
+   "m": 591.5,
+   "at": [
+    -2.37245,
+    8.17708
+   ]
+  },
+  {
+   "name": null,
+   "m": 576.0,
+   "at": [
+    -2.58702,
+    7.77656
+   ]
+  },
+  {
+   "name": null,
+   "m": 570.0,
+   "at": [
+    -2.80847,
+    7.6762
+   ]
+  },
+  {
+   "name": null,
+   "m": 566.0,
+   "at": [
+    -2.84417,
+    7.67552
+   ]
+  }
+ ],
+ "extent_km": [
+  216.9,
+  134.1
+ ],
+ "bounds": [
+  -3.1098,
+  6.8357,
+  -1.8938,
+  8.7866
+ ],
+ "neighbors": [
+  [
+   "gh-af",
+   "Ahafo Region",
+   "gh"
+  ],
+  [
+   "gh-ah",
+   "Ashanti Region",
+   "gh"
+  ],
+  [
+   "gh-be",
+   "Bono East Region",
+   "gh"
+  ],
+  [
+   "gh-sv",
+   "Savannah Region",
+   "gh"
+  ],
+  [
+   "gh-wn",
+   "Western North Region",
+   "gh"
+  ],
+  [
+   "ci-comoe",
+   "Comoe",
+   "ci"
+  ],
+  [
+   "ci-zanzan",
+   "Zanzan",
+   "ci"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -2.37245,
+   8.17708
+  ]
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "code": "gh-wp",
+ "name": "Western Region",
+ "wikidata": "Q870155",
+ "capital": [
+  "Sekondi-Takoradi"
+ ],
+ "area_km2": 13852.8,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Ahanta West Municipal",
+    "Effia Kwesimintsim Municipal",
+    "Ellembelle",
+    "Jomoro",
+    "Mpohor",
+    "Nzema East",
+    "Prestea/huni Valley",
+    "Sekondi Takoradi Metropolis",
+    "Shama",
+    "Tarkwa Nsuaem",
+    "Wassa Amenfi Central",
+    "Wassa Amenfi East",
+    "Wassa Amenfi West",
+    "Wassa East"
+   ]
+  ]
+ ],
+ "mean_m": 84.5,
+ "high": {
+  "m": 486.5,
+  "at": [
+   -1.87875,
+   5.74982
+  ]
+ },
+ "low": {
+  "m": -50.5
+ },
+ "km": {
+  "roads": 7702.4,
+  "trails": 147.1,
+  "tracks": 1286.6,
+  "streams": 1036.0,
+  "rail": 157.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 486.5,
+   "at": [
+    -1.87875,
+    5.74982
+   ]
+  },
+  {
+   "name": null,
+   "m": 459.5,
+   "at": [
+    -1.86467,
+    5.77066
+   ]
+  },
+  {
+   "name": null,
+   "m": 454.5,
+   "at": [
+    -1.85523,
+    5.80225
+   ]
+  },
+  {
+   "name": null,
+   "m": 447.5,
+   "at": [
+    -1.87188,
+    5.78364
+   ]
+  },
+  {
+   "name": null,
+   "m": 441.0,
+   "at": [
+    -1.97265,
+    5.84512
+   ]
+  },
+  {
+   "name": null,
+   "m": 440.5,
+   "at": [
+    -1.89763,
+    5.73274
+   ]
+  },
+  {
+   "name": null,
+   "m": 440.0,
+   "at": [
+    -1.83806,
+    5.83692
+   ]
+  },
+  {
+   "name": null,
+   "m": 436.5,
+   "at": [
+    -1.84167,
+    5.82258
+   ]
+  },
+  {
+   "name": null,
+   "m": 427.5,
+   "at": [
+    -1.98003,
+    5.8207
+   ]
+  },
+  {
+   "name": null,
+   "m": 419.5,
+   "at": [
+    -1.90776,
+    5.71344
+   ]
+  }
+ ],
+ "extent_km": [
+  155.2,
+  185.2
+ ],
+ "bounds": [
+  -3.1105,
+  4.7393,
+  -1.4393,
+  6.1351
+ ],
+ "neighbors": [
+  [
+   "gh-cp",
+   "Central Region",
+   "gh"
+  ],
+  [
+   "gh-wn",
+   "Western North Region",
+   "gh"
+  ],
+  [
+   "ci-comoe",
+   "Comoe",
+   "ci"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -1.97265,
+   5.84512
+  ]
+ }
+}

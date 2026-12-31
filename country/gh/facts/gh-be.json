@@ -1,0 +1,173 @@
+{
+ "code": "gh-be",
+ "name": "Bono East Region",
+ "wikidata": "Q60764358",
+ "capital": [
+  "Techiman"
+ ],
+ "area_km2": 23147.6,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Atebubu Amantin",
+    "Kintampo North Municipal",
+    "Kintampo South",
+    "Nkoranza North",
+    "Nkoranza South",
+    "Pru East",
+    "Pru West",
+    "Sene East",
+    "Sene West",
+    "Techiman Municipal",
+    "Techiman North"
+   ]
+  ]
+ ],
+ "mean_m": 158.5,
+ "high": {
+  "m": 554.5,
+  "at": [
+   -1.97522,
+   7.71312
+  ]
+ },
+ "low": {
+  "m": 79.5
+ },
+ "km": {
+  "roads": 6286.1,
+  "trails": 99.0,
+  "tracks": 1165.5,
+  "streams": 2330.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 554.5,
+   "at": [
+    -1.97522,
+    7.71312
+   ]
+  },
+  {
+   "name": null,
+   "m": 552.0,
+   "at": [
+    -1.96132,
+    7.68386
+   ]
+  },
+  {
+   "name": null,
+   "m": 544.5,
+   "at": [
+    -1.95222,
+    7.69236
+   ]
+  },
+  {
+   "name": null,
+   "m": 542.0,
+   "at": [
+    -1.94535,
+    7.66157
+   ]
+  },
+  {
+   "name": null,
+   "m": 541.5,
+   "at": [
+    -1.93093,
+    7.66957
+   ]
+  },
+  {
+   "name": null,
+   "m": 541.0,
+   "at": [
+    -1.98192,
+    7.69389
+   ]
+  },
+  {
+   "name": null,
+   "m": 539.5,
+   "at": [
+    -1.91051,
+    7.76108
+   ]
+  },
+  {
+   "name": null,
+   "m": 526.0,
+   "at": [
+    -1.90106,
+    7.74578
+   ]
+  },
+  {
+   "name": null,
+   "m": 525.0,
+   "at": [
+    -1.91205,
+    7.78132
+   ]
+  },
+  {
+   "name": null,
+   "m": 521.0,
+   "at": [
+    -1.90913,
+    7.72775
+   ]
+  }
+ ],
+ "extent_km": [
+  178.2,
+  257.6
+ ],
+ "bounds": [
+  -2.1217,
+  7.1721,
+  0.215,
+  8.7748
+ ],
+ "neighbors": [
+  [
+   "gh-ah",
+   "Ashanti Region",
+   "gh"
+  ],
+  [
+   "gh-bo",
+   "Bono Region",
+   "gh"
+  ],
+  [
+   "gh-ep",
+   "Eastern Region",
+   "gh"
+  ],
+  [
+   "gh-ot",
+   "Oti Region",
+   "gh"
+  ],
+  [
+   "gh-sv",
+   "Savannah Region",
+   "gh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -1.97522,
+   7.71312
+  ]
+ }
+}

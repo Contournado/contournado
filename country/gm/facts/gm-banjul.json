@@ -1,0 +1,86 @@
+{
+ "code": "gm-banjul",
+ "name": "Banjul",
+ "wikidata": "Q3726",
+ "capital": [
+  "Banjul"
+ ],
+ "area_km2": 9.3,
+ "population": 31356,
+ "population_year": "2013",
+ "density_km2": 3357.3,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Banjul Central",
+    "Banjul North",
+    "Banjul South"
+   ]
+  ]
+ ],
+ "mean_m": 2.6,
+ "high": {
+  "m": 10.5,
+  "at": [
+   -16.57897,
+   13.45999
+  ]
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 45.2,
+  "trails": 1.6,
+  "tracks": 0.5,
+  "streams": 16.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 10.5,
+   "at": [
+    -16.57897,
+    13.45999
+   ]
+  },
+  {
+   "name": null,
+   "m": 8.5,
+   "at": [
+    -16.62206,
+    13.47018
+   ]
+  },
+  {
+   "name": null,
+   "m": 8.5,
+   "at": [
+    -16.60369,
+    13.4655
+   ]
+  }
+ ],
+ "extent_km": [
+  3.5,
+  6.2
+ ],
+ "bounds": [
+  -16.6271,
+  13.4424,
+  -16.5703,
+  13.4736
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": null,
+  "at": [
+   -16.57897,
+   13.45999
+  ]
+ }
+}

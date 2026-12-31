@@ -1,0 +1,175 @@
+{
+ "code": "gn-k",
+ "name": "Kankan",
+ "wikidata": "Q870191",
+ "capital": [
+  "Kankan"
+ ],
+ "area_km2": 71735.2,
+ "population": 1467000,
+ "population_year": "2009",
+ "density_km2": 20.45,
+ "subdivisions": [
+  [
+   "prefecture",
+   [
+    "Kankan",
+    "Kerouane",
+    "Kouroussa",
+    "Mandiana",
+    "Siguiri"
+   ]
+  ]
+ ],
+ "mean_m": 449.3,
+ "high": {
+  "m": 1486.0,
+  "at": [
+   -8.90811,
+   8.93705
+  ]
+ },
+ "low": {
+  "m": 289.5
+ },
+ "km": {
+  "roads": 21207.0,
+  "trails": 8008.1,
+  "tracks": 21412.5,
+  "streams": 18718.5,
+  "rail": 229.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 61,
+ "summits": [
+  {
+   "name": null,
+   "m": 1486.0,
+   "at": [
+    -8.90811,
+    8.93705
+   ]
+  },
+  {
+   "name": "Pic de Tibé",
+   "m": 1479.5,
+   "at": [
+    -8.88545,
+    8.86056
+   ]
+  },
+  {
+   "name": null,
+   "m": 1460.0,
+   "at": [
+    -8.94313,
+    9.12049
+   ]
+  },
+  {
+   "name": null,
+   "m": 1451.5,
+   "at": [
+    -8.94279,
+    9.12964
+   ]
+  },
+  {
+   "name": null,
+   "m": 1429.5,
+   "at": [
+    -8.92802,
+    9.22166
+   ]
+  },
+  {
+   "name": null,
+   "m": 1423.0,
+   "at": [
+    -8.94399,
+    9.10845
+   ]
+  },
+  {
+   "name": null,
+   "m": 1348.0,
+   "at": [
+    -8.9397,
+    9.15048
+   ]
+  },
+  {
+   "name": null,
+   "m": 1340.5,
+   "at": [
+    -8.94227,
+    9.09557
+   ]
+  },
+  {
+   "name": null,
+   "m": 1329.0,
+   "at": [
+    -8.91086,
+    9.26114
+   ]
+  },
+  {
+   "name": null,
+   "m": 1313.5,
+   "at": [
+    -8.90038,
+    9.3128
+   ]
+  }
+ ],
+ "extent_km": [
+  415.7,
+  324.0
+ ],
+ "bounds": [
+  -10.9088,
+  8.7643,
+  -7.9472,
+  12.5026
+ ],
+ "neighbors": [
+  [
+   "gn-f",
+   "Faranah",
+   "gn"
+  ],
+  [
+   "gn-n",
+   "Nzerekore",
+   "gn"
+  ],
+  [
+   "ci-denguele",
+   "Denguele",
+   "ci"
+  ],
+  [
+   "ml-1",
+   "Kayes",
+   "ml"
+  ],
+  [
+   "ml-2",
+   "Koulikouro",
+   "ml"
+  ],
+  [
+   "ml-3",
+   "Sikasso",
+   "ml"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -8.90811,
+   8.93705
+  ]
+ }
+}

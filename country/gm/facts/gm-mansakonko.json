@@ -1,0 +1,164 @@
+{
+ "code": "gm-mansakonko",
+ "name": "Mansakonko",
+ "area_km2": 1539.0,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Jarra central",
+    "Jarra East",
+    "Jarra West",
+    "Kiang Central",
+    "Kiang East",
+    "Kiang West"
+   ]
+  ]
+ ],
+ "mean_m": 18.3,
+ "high": {
+  "m": 49.5,
+  "at": [
+   -15.59844,
+   13.36632
+  ]
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 1151.8,
+  "trails": 202.3,
+  "tracks": 568.6,
+  "streams": 160.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 49.5,
+   "at": [
+    -15.59844,
+    13.36632
+   ]
+  },
+  {
+   "name": null,
+   "m": 49.5,
+   "at": [
+    -15.5902,
+    13.36031
+   ]
+  },
+  {
+   "name": null,
+   "m": 49.0,
+   "at": [
+    -15.3358,
+    13.37751
+   ]
+  },
+  {
+   "name": null,
+   "m": 49.0,
+   "at": [
+    -15.35022,
+    13.3593
+   ]
+  },
+  {
+   "name": null,
+   "m": 48.5,
+   "at": [
+    -15.65114,
+    13.36164
+   ]
+  },
+  {
+   "name": null,
+   "m": 48.5,
+   "at": [
+    -15.64479,
+    13.34895
+   ]
+  },
+  {
+   "name": null,
+   "m": 48.5,
+   "at": [
+    -15.62453,
+    13.35045
+   ]
+  },
+  {
+   "name": null,
+   "m": 48.5,
+   "at": [
+    -15.33477,
+    13.35964
+   ]
+  },
+  {
+   "name": null,
+   "m": 48.5,
+   "at": [
+    -15.33837,
+    13.34795
+   ]
+  },
+  {
+   "name": null,
+   "m": 48.0,
+   "at": [
+    -15.40103,
+    13.3558
+   ]
+  }
+ ],
+ "extent_km": [
+  35.3,
+  114.3
+ ],
+ "bounds": [
+  -16.2239,
+  13.2412,
+  -15.1686,
+  13.5586
+ ],
+ "neighbors": [
+  [
+   "gm-brikama",
+   "Brikama",
+   "gm"
+  ],
+  [
+   "gm-janjanbureh",
+   "Janjanbureh",
+   "gm"
+  ],
+  [
+   "gm-kerewan",
+   "Kerewan",
+   "gm"
+  ],
+  [
+   "sn-kd",
+   "Kolda",
+   "sn"
+  ],
+  [
+   "sn-se",
+   "Sedhiou",
+   "sn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -15.59844,
+   13.36632
+  ]
+ }
+}
