@@ -1,0 +1,192 @@
+{
+ "code": "cm-en",
+ "name": "Far North",
+ "wikidata": "Q823976",
+ "capital": [
+  "Maroua"
+ ],
+ "area_km2": 34874.2,
+ "population": 3142883,
+ "population_year": "2007",
+ "density_km2": 90.12,
+ "subdivisions": [
+  [
+   "department",
+   [
+    "Diamare",
+    "Logone-Et-Chari",
+    "Mayo-Danay",
+    "Mayo-Kani",
+    "Mayo-Sava",
+    "Mayo-Tsanaga"
+   ]
+  ]
+ ],
+ "mean_m": 391.1,
+ "high": {
+  "m": 1469.5,
+  "at": [
+   13.78072,
+   10.88784
+  ],
+  "name": "Mont Oupay"
+ },
+ "low": {
+  "m": 280.0
+ },
+ "km": {
+  "roads": 20524.2,
+  "trails": 3059.9,
+  "tracks": 6965.8,
+  "streams": 8006.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 37,
+ "summits": [
+  {
+   "name": "Mont Oupay",
+   "m": 1469.5,
+   "at": [
+    13.78072,
+    10.88784
+   ]
+  },
+  {
+   "name": null,
+   "m": 1417.5,
+   "at": [
+    13.77213,
+    10.84182
+   ]
+  },
+  {
+   "name": null,
+   "m": 1393.0,
+   "at": [
+    13.77849,
+    10.86559
+   ]
+  },
+  {
+   "name": null,
+   "m": 1344.5,
+   "at": [
+    13.74999,
+    10.91616
+   ]
+  },
+  {
+   "name": null,
+   "m": 1326.0,
+   "at": [
+    13.78844,
+    10.86222
+   ]
+  },
+  {
+   "name": null,
+   "m": 1320.5,
+   "at": [
+    13.80595,
+    10.82496
+   ]
+  },
+  {
+   "name": null,
+   "m": 1299.5,
+   "at": [
+    13.80527,
+    10.80439
+   ]
+  },
+  {
+   "name": null,
+   "m": 1294.0,
+   "at": [
+    13.63154,
+    10.4965
+   ]
+  },
+  {
+   "name": null,
+   "m": 1264.5,
+   "at": [
+    13.64013,
+    10.76408
+   ]
+  },
+  {
+   "name": null,
+   "m": 1261.0,
+   "at": [
+    13.65575,
+    10.47439
+   ]
+  }
+ ],
+ "extent_km": [
+  351.0,
+  249.3
+ ],
+ "bounds": [
+  13.3984,
+  9.9227,
+  15.684,
+  13.079
+ ],
+ "neighbors": [
+  [
+   "cm-no",
+   "North",
+   "cm"
+  ],
+  [
+   "ng-ad",
+   "Adamawa",
+   "ng"
+  ],
+  [
+   "ng-bo",
+   "Borno",
+   "ng"
+  ],
+  [
+   "td-cb",
+   "Chari-Baguirmi",
+   "td"
+  ],
+  [
+   "td-hl",
+   "Hadjer-Lamis",
+   "td"
+  ],
+  [
+   "td-lc",
+   "Lac",
+   "td"
+  ],
+  [
+   "td-me",
+   "Mayo-Kebbi Est",
+   "td"
+  ],
+  [
+   "td-mo",
+   "Mayo-Kebbi Ouest",
+   "td"
+  ],
+  [
+   "td-nd",
+   "N'Djamena",
+   "td"
+  ]
+ ],
+ "sample": {
+  "name": "Mont Oupay",
+  "at": [
+   13.78072,
+   10.88784
+  ]
+ }
+}

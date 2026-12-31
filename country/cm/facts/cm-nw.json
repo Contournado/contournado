@@ -1,0 +1,168 @@
+{
+ "code": "cm-nw",
+ "name": "North-West",
+ "wikidata": "Q823946",
+ "capital": [
+  "Bamenda"
+ ],
+ "area_km2": 17120.2,
+ "population": 2095538,
+ "population_year": "2007",
+ "density_km2": 122.4,
+ "subdivisions": [
+  [
+   "department",
+   [
+    "Boyo",
+    "Bui",
+    "Donga-Mantung",
+    "Menchum",
+    "Mezam",
+    "Momo",
+    "Ngo-ketunjia"
+   ]
+  ]
+ ],
+ "mean_m": 1127.2,
+ "high": {
+  "m": 3001.5,
+  "at": [
+   10.51864,
+   6.20003
+  ],
+  "name": "Mount Oku"
+ },
+ "low": {
+  "m": 173.5
+ },
+ "km": {
+  "roads": 10961.4,
+  "trails": 989.6,
+  "tracks": 1337.9,
+  "streams": 2212.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": "Mount Oku",
+   "m": 3001.5,
+   "at": [
+    10.51864,
+    6.20003
+   ]
+  },
+  {
+   "name": null,
+   "m": 2912.5,
+   "at": [
+    10.5116,
+    6.17631
+   ]
+  },
+  {
+   "name": null,
+   "m": 2867.5,
+   "at": [
+    10.49838,
+    6.17989
+   ]
+  },
+  {
+   "name": "Neshele Mount",
+   "m": 2613.0,
+   "at": [
+    10.23522,
+    5.92418
+   ]
+  },
+  {
+   "name": null,
+   "m": 2571.5,
+   "at": [
+    10.43813,
+    6.21846
+   ]
+  },
+  {
+   "name": null,
+   "m": 2554.0,
+   "at": [
+    10.42594,
+    6.23365
+   ]
+  },
+  {
+   "name": null,
+   "m": 2544.5,
+   "at": [
+    10.44122,
+    6.20925
+   ]
+  },
+  {
+   "name": "Mont Lefo",
+   "m": 2529.5,
+   "at": [
+    10.21531,
+    5.8277
+   ]
+  },
+  {
+   "name": null,
+   "m": 2526.5,
+   "at": [
+    10.39899,
+    6.25105
+   ]
+  },
+  {
+   "name": null,
+   "m": 2520.0,
+   "at": [
+    10.46474,
+    6.18279
+   ]
+  }
+ ],
+ "extent_km": [
+  159.3,
+  179.7
+ ],
+ "bounds": [
+  9.5866,
+  5.7293,
+  11.211,
+  7.1616
+ ],
+ "neighbors": [
+  [
+   "cm-ad",
+   "Adamaoua",
+   "cm"
+  ],
+  [
+   "cm-sw",
+   "South-West",
+   "cm"
+  ],
+  [
+   "cm-ou",
+   "West",
+   "cm"
+  ],
+  [
+   "ng-ta",
+   "Taraba",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Oku",
+  "at": [
+   10.51864,
+   6.20003
+  ]
+ }
+}

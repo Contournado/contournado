@@ -1,0 +1,191 @@
+{
+ "code": "cm-ad",
+ "name": "Adamaoua",
+ "wikidata": "Q351514",
+ "capital": [
+  "Ngaoundéré"
+ ],
+ "also": "Adamawa",
+ "area_km2": 62071.2,
+ "population": 838689,
+ "population_year": "2007",
+ "density_km2": 13.51,
+ "subdivisions": [
+  [
+   "department",
+   [
+    "Djerem",
+    "Faro-et-Deo",
+    "Mayo-Banyo",
+    "Mbere",
+    "Vina"
+   ]
+  ]
+ ],
+ "mean_m": 1003.3,
+ "high": {
+  "m": 2422.0,
+  "at": [
+   11.71597,
+   7.03675
+  ]
+ },
+ "low": {
+  "m": 343.5
+ },
+ "km": {
+  "roads": 19931.4,
+  "trails": 13637.3,
+  "tracks": 8007.5,
+  "streams": 13201.4,
+  "rail": 196.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 2422.0,
+   "at": [
+    11.71597,
+    7.03675
+   ]
+  },
+  {
+   "name": null,
+   "m": 2421.5,
+   "at": [
+    11.72267,
+    7.04663
+   ]
+  },
+  {
+   "name": null,
+   "m": 2386.5,
+   "at": [
+    12.15766,
+    7.24506
+   ]
+  },
+  {
+   "name": null,
+   "m": 2263.5,
+   "at": [
+    12.22289,
+    7.32084
+   ]
+  },
+  {
+   "name": null,
+   "m": 2246.0,
+   "at": [
+    12.11526,
+    7.21594
+   ]
+  },
+  {
+   "name": null,
+   "m": 2223.0,
+   "at": [
+    12.24143,
+    7.2999
+   ]
+  },
+  {
+   "name": null,
+   "m": 2222.0,
+   "at": [
+    11.78,
+    7.05123
+   ]
+  },
+  {
+   "name": null,
+   "m": 2211.5,
+   "at": [
+    12.0514,
+    7.24966
+   ]
+  },
+  {
+   "name": null,
+   "m": 2208.5,
+   "at": [
+    11.78636,
+    7.06111
+   ]
+  },
+  {
+   "name": null,
+   "m": 2208.0,
+   "at": [
+    12.13843,
+    7.24217
+   ]
+  }
+ ],
+ "extent_km": [
+  244.2,
+  447.3
+ ],
+ "bounds": [
+  11.1945,
+  5.9874,
+  15.2437,
+  8.1834
+ ],
+ "neighbors": [
+  [
+   "cm-ce",
+   "Centre",
+   "cm"
+  ],
+  [
+   "cm-es",
+   "East",
+   "cm"
+  ],
+  [
+   "cm-no",
+   "North",
+   "cm"
+  ],
+  [
+   "cm-nw",
+   "North-West",
+   "cm"
+  ],
+  [
+   "cm-ou",
+   "West",
+   "cm"
+  ],
+  [
+   "ng-ad",
+   "Adamawa",
+   "ng"
+  ],
+  [
+   "cf-nanamambere",
+   "Nana-Mambéré",
+   "cf"
+  ],
+  [
+   "cf-ouhampende",
+   "Ouham-Pendé",
+   "cf"
+  ],
+  [
+   "ng-ta",
+   "Taraba",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   12.15766,
+   7.24506
+  ]
+ }
+}

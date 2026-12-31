@@ -1,0 +1,174 @@
+{
+ "code": "cm-ou",
+ "name": "West",
+ "wikidata": "Q165784",
+ "capital": [
+  "Bafoussam"
+ ],
+ "area_km2": 13993.6,
+ "population": 2269136,
+ "population_year": "2007",
+ "density_km2": 162.15,
+ "subdivisions": [
+  [
+   "department",
+   [
+    "Bamboutos",
+    "Haut-Nkam",
+    "Hauts-Plateaux",
+    "Koung-Khi",
+    "Menoua",
+    "Mifi",
+    "Nde",
+    "Noun"
+   ]
+  ]
+ ],
+ "mean_m": 1077.1,
+ "high": {
+  "m": 2741.0,
+  "at": [
+   10.08159,
+   5.63555
+  ],
+  "name": "Mont Meleta"
+ },
+ "low": {
+  "m": 244.0
+ },
+ "km": {
+  "roads": 16235.9,
+  "trails": 1068.3,
+  "tracks": 1315.9,
+  "streams": 3580.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 40,
+ "summits": [
+  {
+   "name": "Mont Meleta",
+   "m": 2741.0,
+   "at": [
+    10.08159,
+    5.63555
+   ]
+  },
+  {
+   "name": "Mont Mangwa",
+   "m": 2708.5,
+   "at": [
+    10.10098,
+    5.66851
+   ]
+  },
+  {
+   "name": null,
+   "m": 2679.5,
+   "at": [
+    10.05893,
+    5.63435
+   ]
+  },
+  {
+   "name": null,
+   "m": 2662.0,
+   "at": [
+    10.09189,
+    5.64716
+   ]
+  },
+  {
+   "name": null,
+   "m": 2455.5,
+   "at": [
+    10.03695,
+    5.61402
+   ]
+  },
+  {
+   "name": null,
+   "m": 2396.5,
+   "at": [
+    10.02494,
+    5.61846
+   ]
+  },
+  {
+   "name": null,
+   "m": 2333.5,
+   "at": [
+    10.11592,
+    5.68833
+   ]
+  },
+  {
+   "name": "Mont Mbam",
+   "m": 2320.5,
+   "at": [
+    10.71691,
+    5.95167
+   ]
+  },
+  {
+   "name": null,
+   "m": 2290.5,
+   "at": [
+    10.7466,
+    5.96003
+   ]
+  },
+  {
+   "name": null,
+   "m": 2270.0,
+   "at": [
+    10.13034,
+    5.63725
+   ]
+  }
+ ],
+ "extent_km": [
+  155.7,
+  160.9
+ ],
+ "bounds": [
+  9.858,
+  4.8978,
+  11.3104,
+  6.2983
+ ],
+ "neighbors": [
+  [
+   "cm-ad",
+   "Adamaoua",
+   "cm"
+  ],
+  [
+   "cm-ce",
+   "Centre",
+   "cm"
+  ],
+  [
+   "cm-lt",
+   "Littoral",
+   "cm"
+  ],
+  [
+   "cm-nw",
+   "North-West",
+   "cm"
+  ],
+  [
+   "cm-sw",
+   "South-West",
+   "cm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   10.7466,
+   5.96003
+  ]
+ }
+}

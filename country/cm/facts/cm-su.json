@@ -1,0 +1,184 @@
+{
+ "code": "cm-su",
+ "name": "South",
+ "wikidata": "Q857122",
+ "capital": [
+  "Ebolowa"
+ ],
+ "area_km2": 47392.6,
+ "population": 633082,
+ "population_year": "2007",
+ "density_km2": 13.36,
+ "subdivisions": [
+  [
+   "department",
+   [
+    "Dja-Et-Lobo",
+    "Mvila",
+    "Ocean",
+    "Vallee-du-Ntem"
+   ]
+  ]
+ ],
+ "mean_m": 543.9,
+ "high": {
+  "m": 1109.5,
+  "at": [
+   10.57597,
+   3.25903
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 7001.9,
+  "trails": 442.3,
+  "tracks": 4189.9,
+  "streams": 6424.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": null,
+   "m": 1109.5,
+   "at": [
+    10.57597,
+    3.25903
+   ]
+  },
+  {
+   "name": null,
+   "m": 1095.5,
+   "at": [
+    11.19945,
+    3.07615
+   ]
+  },
+  {
+   "name": null,
+   "m": 1093.5,
+   "at": [
+    10.52928,
+    2.72933
+   ]
+  },
+  {
+   "name": null,
+   "m": 1090.0,
+   "at": [
+    10.53134,
+    2.73876
+   ]
+  },
+  {
+   "name": null,
+   "m": 1079.0,
+   "at": [
+    10.71158,
+    2.89992
+   ]
+  },
+  {
+   "name": null,
+   "m": 1078.0,
+   "at": [
+    10.81132,
+    2.98307
+   ]
+  },
+  {
+   "name": null,
+   "m": 1076.0,
+   "at": [
+    10.60292,
+    3.26915
+   ]
+  },
+  {
+   "name": null,
+   "m": 1075.5,
+   "at": [
+    10.59812,
+    3.29245
+   ]
+  },
+  {
+   "name": null,
+   "m": 1075.0,
+   "at": [
+    10.45598,
+    2.59558
+   ]
+  },
+  {
+   "name": null,
+   "m": 1074.5,
+   "at": [
+    10.89303,
+    2.73704
+   ]
+  }
+ ],
+ "extent_km": [
+  167.5,
+  428.4
+ ],
+ "bounds": [
+  9.8211,
+  2.1622,
+  13.6747,
+  3.6682
+ ],
+ "neighbors": [
+  [
+   "cm-ce",
+   "Centre",
+   "cm"
+  ],
+  [
+   "cm-es",
+   "East",
+   "cm"
+  ],
+  [
+   "cm-lt",
+   "Littoral",
+   "cm"
+  ],
+  [
+   "gq-cs",
+   "Centro Sur Province",
+   "gq"
+  ],
+  [
+   "gq-kn",
+   "Kié-Ntem Province",
+   "gq"
+  ],
+  [
+   "gq-li",
+   "Litoral Province",
+   "gq"
+  ],
+  [
+   "cg-13",
+   "Sangha",
+   "cg"
+  ],
+  [
+   "ga-9",
+   "Woleu-Ntem",
+   "ga"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   10.57597,
+   3.25903
+  ]
+ }
+}

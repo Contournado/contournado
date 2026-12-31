@@ -1,0 +1,168 @@
+{
+ "code": "cv-all",
+ "name": "Cabo Verde",
+ "wikidata": "Q1011",
+ "capital": [
+  "Praia"
+ ],
+ "also": "Cape Verde",
+ "area_km2": 4060.8,
+ "population": 555988,
+ "population_year": "2020",
+ "density_km2": 136.92,
+ "subdivisions": [
+  [
+   "freguesia",
+   [
+    "Nossa Senhora Da Ajuda",
+    "Nossa Senhora Da Conceicao",
+    "Nossa Senhora Da Graca",
+    "Nossa Senhora Da Lapa",
+    "Nossa Senhora Da Luz",
+    "Nossa Senhora Das Dores",
+    "Nossa Senhora Do Livramento",
+    "Nossa Senhora Do Monte",
+    "Nossa Senhora Do Rosario",
+    "Santa Catarina",
+    "Santa Catarina Do Fogo",
+    "Santa Isabel",
+    "Santiago Maior",
+    "Santissimo Nome De Jesus",
+    "Santo Amaro Abade",
+    "Santo Andre",
+    "Santo Antonio Das Pombas",
+    "Santo Crucifixo",
+    "Sao Francisco De Assis",
+    "Sao Joao Baptista",
+    "Sao Lourenco",
+    "Sao Lourenco Dos Orgaos",
+    "Sao Miguel Arcanjo",
+    "Sao Nicolau Tolentino",
+    "Sao Pedro Apostolo",
+    "Sao Salvador Do Mundo"
+   ]
+  ]
+ ],
+ "mean_m": 342.2,
+ "high": {
+  "m": 2829.0,
+  "at": [
+   -24.3427,
+   14.95017
+  ],
+  "name": "Pico do Fogo",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 2977.2,
+  "trails": 2621.0,
+  "tracks": 1926.6,
+  "streams": 5178.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 274,
+ "summits": [
+  {
+   "name": "Pico do Fogo",
+   "m": 2829.0,
+   "at": [
+    -24.3427,
+    14.95017
+   ]
+  },
+  {
+   "name": "Pico de Caldeira",
+   "m": 2683.0,
+   "at": [
+    -24.39214,
+    14.96128
+   ]
+  },
+  {
+   "name": null,
+   "m": 2665.0,
+   "at": [
+    -24.38287,
+    14.97438
+   ]
+  },
+  {
+   "name": null,
+   "m": 2429.5,
+   "at": [
+    -24.3863,
+    14.92513
+   ]
+  },
+  {
+   "name": "Topo da Coroa",
+   "m": 1977.5,
+   "at": [
+    -25.29164,
+    17.03733
+   ]
+  },
+  {
+   "name": "Monte Beco",
+   "m": 1927.5,
+   "at": [
+    -24.3645,
+    14.93226
+   ]
+  },
+  {
+   "name": null,
+   "m": 1856.0,
+   "at": [
+    -25.22985,
+    17.01255
+   ]
+  },
+  {
+   "name": "Gudo de Cavaleiro",
+   "m": 1796.0,
+   "at": [
+    -25.17234,
+    17.08082
+   ]
+  },
+  {
+   "name": null,
+   "m": 1780.0,
+   "at": [
+    -25.2247,
+    17.06523
+   ]
+  },
+  {
+   "name": "Monte Aranha Perna",
+   "m": 1720.5,
+   "at": [
+    -25.25662,
+    17.02141
+   ]
+  }
+ ],
+ "extent_km": [
+  267.1,
+  288.2
+ ],
+ "bounds": [
+  -25.3609,
+  14.8032,
+  -22.6673,
+  17.2047
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Pico de Caldeira",
+  "at": [
+   -24.39214,
+   14.96128
+  ]
+ }
+}

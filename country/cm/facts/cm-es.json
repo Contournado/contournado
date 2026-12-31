@@ -1,0 +1,179 @@
+{
+ "code": "cm-es",
+ "name": "East",
+ "wikidata": "Q845168",
+ "capital": [
+  "Bertoua"
+ ],
+ "area_km2": 109024.9,
+ "population": 875949,
+ "population_year": "2007",
+ "density_km2": 8.03,
+ "subdivisions": [
+  [
+   "department",
+   [
+    "Boumba-Et-Ngoko",
+    "Haut-Nyong",
+    "Kadei",
+    "Lom-Et-Djerem"
+   ]
+  ]
+ ],
+ "mean_m": 651.7,
+ "high": {
+  "m": 1101.5,
+  "at": [
+   14.21777,
+   6.02764
+  ]
+ },
+ "low": {
+  "m": 328.0
+ },
+ "km": {
+  "roads": 10237.4,
+  "trails": 2319.3,
+  "tracks": 8137.4,
+  "streams": 13696.2,
+  "rail": 153.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 15,
+ "summits": [
+  {
+   "name": null,
+   "m": 1101.5,
+   "at": [
+    14.21777,
+    6.02764
+   ]
+  },
+  {
+   "name": null,
+   "m": 1098.0,
+   "at": [
+    14.03066,
+    5.94791
+   ]
+  },
+  {
+   "name": null,
+   "m": 1094.5,
+   "at": [
+    14.06293,
+    5.97369
+   ]
+  },
+  {
+   "name": null,
+   "m": 1090.5,
+   "at": [
+    14.53877,
+    5.75067
+   ]
+  },
+  {
+   "name": null,
+   "m": 1081.0,
+   "at": [
+    14.06671,
+    5.9643
+   ]
+  },
+  {
+   "name": null,
+   "m": 1080.0,
+   "at": [
+    14.05314,
+    5.96789
+   ]
+  },
+  {
+   "name": null,
+   "m": 1076.0,
+   "at": [
+    14.23974,
+    5.75033
+   ]
+  },
+  {
+   "name": null,
+   "m": 1072.5,
+   "at": [
+    14.1776,
+    6.02849
+   ]
+  },
+  {
+   "name": null,
+   "m": 1068.5,
+   "at": [
+    14.24815,
+    6.03139
+   ]
+  },
+  {
+   "name": null,
+   "m": 1065.5,
+   "at": [
+    14.24214,
+    5.73889
+   ]
+  }
+ ],
+ "extent_km": [
+  495.8,
+  408.2
+ ],
+ "bounds": [
+  12.5123,
+  1.6559,
+  16.1878,
+  6.1142
+ ],
+ "neighbors": [
+  [
+   "cm-ad",
+   "Adamaoua",
+   "cm"
+  ],
+  [
+   "cm-ce",
+   "Centre",
+   "cm"
+  ],
+  [
+   "cm-su",
+   "South",
+   "cm"
+  ],
+  [
+   "cf-mamberekadei",
+   "Mambéré-Kadéï",
+   "cf"
+  ],
+  [
+   "cf-nanamambere",
+   "Nana-Mambéré",
+   "cf"
+  ],
+  [
+   "cg-13",
+   "Sangha",
+   "cg"
+  ],
+  [
+   "cf-sanghambaere",
+   "Sangha-Mbaéré",
+   "cf"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   14.03066,
+   5.94791
+  ]
+ }
+}

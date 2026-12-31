@@ -1,0 +1,177 @@
+{
+ "code": "cm-sw",
+ "name": "South-West",
+ "wikidata": "Q607499",
+ "capital": [
+  "Buea"
+ ],
+ "area_km2": 24886.4,
+ "population": 1419269,
+ "population_year": "2007",
+ "density_km2": 57.03,
+ "subdivisions": [
+  [
+   "department",
+   [
+    "Fako",
+    "Kupe-Manenguba",
+    "Lebialem",
+    "Manyu",
+    "Meme",
+    "Ndian"
+   ]
+  ]
+ ],
+ "mean_m": 394.2,
+ "high": {
+  "m": 4026.0,
+  "at": [
+   9.17264,
+   4.21657
+  ],
+  "name": "Mount Cameroon"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5652.2,
+  "trails": 977.4,
+  "tracks": 1624.4,
+  "streams": 5410.5,
+  "rail": 20.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": "Mount Cameroon",
+   "m": 4026.0,
+   "at": [
+    9.17264,
+    4.21657
+   ]
+  },
+  {
+   "name": null,
+   "m": 3619.5,
+   "at": [
+    9.16131,
+    4.2027
+   ]
+  },
+  {
+   "name": null,
+   "m": 3352.0,
+   "at": [
+    9.14826,
+    4.18062
+   ]
+  },
+  {
+   "name": null,
+   "m": 3100.0,
+   "at": [
+    9.19152,
+    4.25714
+   ]
+  },
+  {
+   "name": null,
+   "m": 3021.0,
+   "at": [
+    9.21212,
+    4.26211
+   ]
+  },
+  {
+   "name": "Mont mekua",
+   "m": 2699.0,
+   "at": [
+    10.07266,
+    5.71139
+   ]
+  },
+  {
+   "name": null,
+   "m": 2690.0,
+   "at": [
+    10.09652,
+    5.68372
+   ]
+  },
+  {
+   "name": null,
+   "m": 2644.5,
+   "at": [
+    10.07283,
+    5.69995
+   ]
+  },
+  {
+   "name": null,
+   "m": 2640.0,
+   "at": [
+    10.06116,
+    5.72078
+   ]
+  },
+  {
+   "name": null,
+   "m": 2636.0,
+   "at": [
+    10.08399,
+    5.71122
+   ]
+  }
+ ],
+ "extent_km": [
+  290.7,
+  179.1
+ ],
+ "bounds": [
+  8.5012,
+  3.9169,
+  10.1171,
+  6.5311
+ ],
+ "neighbors": [
+  [
+   "cm-lt",
+   "Littoral",
+   "cm"
+  ],
+  [
+   "cm-nw",
+   "North-West",
+   "cm"
+  ],
+  [
+   "cm-ou",
+   "West",
+   "cm"
+  ],
+  [
+   "ng-be",
+   "Benue",
+   "ng"
+  ],
+  [
+   "ng-cr",
+   "Cross River",
+   "ng"
+  ],
+  [
+   "ng-ta",
+   "Taraba",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Cameroon",
+  "at": [
+   9.17264,
+   4.21657
+  ]
+ }
+}

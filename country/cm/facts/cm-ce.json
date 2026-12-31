@@ -1,0 +1,175 @@
+{
+ "code": "cm-ce",
+ "name": "Centre",
+ "wikidata": "Q739951",
+ "capital": [
+  "Yaoundé"
+ ],
+ "area_km2": 68683.0,
+ "population": 2797212,
+ "population_year": "2007",
+ "density_km2": 40.73,
+ "subdivisions": [
+  [
+   "department",
+   [
+    "Haute-Sanaga",
+    "Lekie",
+    "Mbam-et-Inoubou",
+    "Mbam-et-Kim",
+    "Mefou-et-Afamba",
+    "Mefou-et-Akono",
+    "Mfoundi",
+    "Nyong-et-Kelle",
+    "Nyong-et-Mfoumou",
+    "Nyong-et-So"
+   ]
+  ]
+ ],
+ "mean_m": 652.3,
+ "high": {
+  "m": 1565.0,
+  "at": [
+   11.25695,
+   5.08316
+  ]
+ },
+ "low": {
+  "m": 40.0
+ },
+ "km": {
+  "roads": 23129.3,
+  "trails": 1238.0,
+  "tracks": 6095.4,
+  "streams": 14142.4,
+  "rail": 460.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 28,
+ "summits": [
+  {
+   "name": null,
+   "m": 1565.0,
+   "at": [
+    11.25695,
+    5.08316
+   ]
+  },
+  {
+   "name": null,
+   "m": 1514.0,
+   "at": [
+    11.72456,
+    5.91376
+   ]
+  },
+  {
+   "name": null,
+   "m": 1474.5,
+   "at": [
+    11.73486,
+    5.88474
+   ]
+  },
+  {
+   "name": null,
+   "m": 1458.5,
+   "at": [
+    11.33317,
+    5.09838
+   ]
+  },
+  {
+   "name": null,
+   "m": 1436.5,
+   "at": [
+    11.34536,
+    5.13736
+   ]
+  },
+  {
+   "name": null,
+   "m": 1390.5,
+   "at": [
+    11.33094,
+    5.08299
+   ]
+  },
+  {
+   "name": null,
+   "m": 1346.5,
+   "at": [
+    11.31532,
+    5.10915
+   ]
+  },
+  {
+   "name": null,
+   "m": 1329.5,
+   "at": [
+    11.28304,
+    5.07513
+   ]
+  },
+  {
+   "name": null,
+   "m": 1327.5,
+   "at": [
+    10.50061,
+    4.56299
+   ]
+  },
+  {
+   "name": null,
+   "m": 1327.0,
+   "at": [
+    11.72902,
+    5.85144
+   ]
+  }
+ ],
+ "extent_km": [
+  348.4,
+  332.1
+ ],
+ "bounds": [
+  10.2395,
+  3.1371,
+  13.2328,
+  6.2703
+ ],
+ "neighbors": [
+  [
+   "cm-ad",
+   "Adamaoua",
+   "cm"
+  ],
+  [
+   "cm-es",
+   "East",
+   "cm"
+  ],
+  [
+   "cm-lt",
+   "Littoral",
+   "cm"
+  ],
+  [
+   "cm-su",
+   "South",
+   "cm"
+  ],
+  [
+   "cm-ou",
+   "West",
+   "cm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   11.25695,
+   5.08316
+  ]
+ }
+}
