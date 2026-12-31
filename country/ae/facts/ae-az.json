@@ -1,0 +1,155 @@
+{
+ "code": "ae-az",
+ "name": "Abu Dhabi",
+ "wikidata": "Q187712",
+ "capital": [
+  "Abu Dhabi"
+ ],
+ "also": "Emirate of Abu Dhabi",
+ "area_km2": 59451.1,
+ "population": 2908173,
+ "population_year": "2016",
+ "density_km2": 48.92,
+ "mean_m": 104.0,
+ "high": {
+  "m": 1108.5,
+  "at": [
+   55.78214,
+   24.05657
+  ],
+  "name": "Jabal Hafit"
+ },
+ "low": {
+  "m": -3.5
+ },
+ "km": {
+  "roads": 34958.8,
+  "trails": 2343.8,
+  "tracks": 9017.0,
+  "streams": 236.0,
+  "rail": 907.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": "Jabal Hafit",
+   "m": 1108.5,
+   "at": [
+    55.78214,
+    24.05657
+   ]
+  },
+  {
+   "name": null,
+   "m": 1093.0,
+   "at": [
+    55.78712,
+    24.0478
+   ]
+  },
+  {
+   "name": null,
+   "m": 561.0,
+   "at": [
+    56.00238,
+    24.10312
+   ]
+  },
+  {
+   "name": null,
+   "m": 526.5,
+   "at": [
+    55.74746,
+    24.0945
+   ]
+  },
+  {
+   "name": null,
+   "m": 526.5,
+   "at": [
+    55.9986,
+    24.11628
+   ]
+  },
+  {
+   "name": "Jabal Malaqat",
+   "m": 516.0,
+   "at": [
+    55.95466,
+    24.15998
+   ]
+  },
+  {
+   "name": null,
+   "m": 444.0,
+   "at": [
+    56.01113,
+    24.07663
+   ]
+  },
+  {
+   "name": null,
+   "m": 426.0,
+   "at": [
+    56.01697,
+    24.0677
+   ]
+  },
+  {
+   "name": null,
+   "m": 417.5,
+   "at": [
+    55.96221,
+    24.2162
+   ]
+  },
+  {
+   "name": null,
+   "m": 410.5,
+   "at": [
+    55.93406,
+    24.21902
+   ]
+  }
+ ],
+ "extent_km": [
+  291.5,
+  456.4
+ ],
+ "bounds": [
+  51.5318,
+  22.6316,
+  56.0174,
+  25.2528
+ ],
+ "neighbors": [
+  [
+   "ae-du",
+   "Dubai",
+   "ae"
+  ],
+  [
+   "ae-sh",
+   "Sharjah",
+   "ae"
+  ],
+  [
+   "om-azzahirah",
+   "Az Zahirah",
+   "om"
+  ],
+  [
+   "sa-04",
+   "Eastern Region",
+   "sa"
+  ]
+ ],
+ "sample": {
+  "name": "Jabal Hafit",
+  "at": [
+   55.78214,
+   24.05657
+  ]
+ }
+}

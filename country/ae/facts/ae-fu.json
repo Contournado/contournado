@@ -1,0 +1,159 @@
+{
+ "code": "ae-fu",
+ "name": "Fujairah",
+ "wikidata": "Q4091",
+ "capital": [
+  "Fujairah"
+ ],
+ "also": "Emirate of Fujairah",
+ "area_km2": 1675.9,
+ "population": 256256,
+ "population_year": "2019",
+ "density_km2": 152.91,
+ "mean_m": 321.3,
+ "high": {
+  "m": 1501.5,
+  "at": [
+   56.1313,
+   25.64547
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2343.5,
+  "trails": 96.3,
+  "tracks": 733.2,
+  "streams": 1660.6,
+  "rail": 36.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 110,
+ "summits": [
+  {
+   "name": null,
+   "m": 1501.5,
+   "at": [
+    56.1313,
+    25.64547
+   ]
+  },
+  {
+   "name": null,
+   "m": 1330.0,
+   "at": [
+    56.14795,
+    25.65166
+   ]
+  },
+  {
+   "name": "Aqabat Nikid",
+   "m": 1203.0,
+   "at": [
+    56.14846,
+    25.63742
+   ]
+  },
+  {
+   "name": "Jabal Masafi",
+   "m": 1121.0,
+   "at": [
+    56.2094,
+    25.31105
+   ]
+  },
+  {
+   "name": "Jabal Dad",
+   "m": 1089.5,
+   "at": [
+    56.22519,
+    25.45497
+   ]
+  },
+  {
+   "name": "Jabal Al Itim",
+   "m": 1036.0,
+   "at": [
+    56.17009,
+    25.10402
+   ]
+  },
+  {
+   "name": "Jabal Al Ghunah",
+   "m": 1033.0,
+   "at": [
+    56.1646,
+    25.06701
+   ]
+  },
+  {
+   "name": "Jabal Ayuzah",
+   "m": 1023.5,
+   "at": [
+    56.19515,
+    25.61916
+   ]
+  },
+  {
+   "name": null,
+   "m": 1023.0,
+   "at": [
+    56.21129,
+    25.04789
+   ]
+  },
+  {
+   "name": "Jabal Shiela",
+   "m": 1019.0,
+   "at": [
+    56.17919,
+    25.07246
+   ]
+  }
+ ],
+ "extent_km": [
+  88.4,
+  41.5
+ ],
+ "bounds": [
+  55.9644,
+  24.8661,
+  56.3769,
+  25.6608
+ ],
+ "neighbors": [
+  [
+   "ae-aj",
+   "Ajman",
+   "ae"
+  ],
+  [
+   "ae-rk",
+   "Ras al-Khaimah",
+   "ae"
+  ],
+  [
+   "ae-sh",
+   "Sharjah",
+   "ae"
+  ],
+  [
+   "om-albatinah",
+   "Al Batinah",
+   "om"
+  ],
+  [
+   "om-azzahirah",
+   "Az Zahirah",
+   "om"
+  ]
+ ],
+ "sample": {
+  "name": "Jabal Dad",
+  "at": [
+   56.22519,
+   25.45497
+  ]
+ }
+}

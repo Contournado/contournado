@@ -1,0 +1,184 @@
+{
+ "code": "uz-fa",
+ "name": "Fergana Region",
+ "wikidata": "Q487089",
+ "capital": [
+  "Fergana"
+ ],
+ "area_km2": 6730.6,
+ "population": 3564800,
+ "population_year": "2017",
+ "density_km2": 529.64,
+ "subdivisions": [
+  [
+   "Tuman",
+   [
+    "Altiarik",
+    "Bagdad",
+    "Besharik",
+    "Buvayda",
+    "Dangara",
+    "Fergana",
+    "Fergana city",
+    "Furkat",
+    "Kokand city",
+    "Kushtepa",
+    "Kuva",
+    "Kuvasay city",
+    "Margilan city",
+    "Rishtan",
+    "Sokh",
+    "Tashlak",
+    "Uchkuprik",
+    "Uzbekistan",
+    "Yazyavan"
+   ]
+  ]
+ ],
+ "mean_m": 532.3,
+ "high": {
+  "m": 2688.5,
+  "at": [
+   71.81136,
+   39.95639
+  ]
+ },
+ "low": {
+  "m": 346.5
+ },
+ "km": {
+  "roads": 18750.6,
+  "trails": 94.6,
+  "tracks": 605.1,
+  "streams": 1499.9,
+  "rail": 243.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 2688.5,
+   "at": [
+    71.81136,
+    39.95639
+   ]
+  },
+  {
+   "name": null,
+   "m": 2563.5,
+   "at": [
+    71.73652,
+    39.97521
+   ]
+  },
+  {
+   "name": null,
+   "m": 2412.5,
+   "at": [
+    71.20728,
+    40.03753
+   ]
+  },
+  {
+   "name": null,
+   "m": 2352.0,
+   "at": [
+    71.84381,
+    39.98547
+   ]
+  },
+  {
+   "name": null,
+   "m": 2334.5,
+   "at": [
+    71.75094,
+    39.93494
+   ]
+  },
+  {
+   "name": null,
+   "m": 2124.0,
+   "at": [
+    71.0497,
+    40.04003
+   ]
+  },
+  {
+   "name": null,
+   "m": 2081.0,
+   "at": [
+    71.15476,
+    39.88648
+   ]
+  },
+  {
+   "name": null,
+   "m": 2056.5,
+   "at": [
+    71.01039,
+    40.05107
+   ]
+  },
+  {
+   "name": null,
+   "m": 2039.0,
+   "at": [
+    71.74716,
+    39.95126
+   ]
+  },
+  {
+   "name": null,
+   "m": 2037.0,
+   "at": [
+    71.71935,
+    39.95257
+   ]
+  }
+ ],
+ "extent_km": [
+  98.7,
+  160.8
+ ],
+ "bounds": [
+  70.3283,
+  39.8854,
+  72.2233,
+  40.7727
+ ],
+ "neighbors": [
+  [
+   "uz-an",
+   "Andijan Region",
+   "uz"
+  ],
+  [
+   "uz-ng",
+   "Namangan Region",
+   "uz"
+  ],
+  [
+   "kg-b",
+   "Batken Region",
+   "kg"
+  ],
+  [
+   "kg-o",
+   "Osh Region",
+   "kg"
+  ],
+  [
+   "tj-su",
+   "Sughd Region",
+   "tj"
+  ]
+ ],
+ "sample": {
+  "name": "Fergana",
+  "at": [
+   71.78639,
+   40.38639
+  ]
+ }
+}

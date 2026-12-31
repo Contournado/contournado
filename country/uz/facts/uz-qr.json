@@ -1,0 +1,201 @@
+{
+ "code": "uz-qr",
+ "name": "Republic of Karakalpakstan",
+ "wikidata": "Q484245",
+ "capital": [
+  "Nukus"
+ ],
+ "area_km2": 163302.3,
+ "population": 2149932,
+ "population_year": "2026",
+ "density_km2": 13.17,
+ "subdivisions": [
+  [
+   "Tuman",
+   [
+    "Amudarya",
+    "Beruniy",
+    "Chimbay",
+    "Ellikkala",
+    "Kanlikul",
+    "Karauzyak",
+    "Kegeyli",
+    "Khojeyli",
+    "Kungrad",
+    "Muynak",
+    "Nukus",
+    "Nukus city",
+    "Shumanay",
+    "Takhtakupir",
+    "Turtkul"
+   ]
+  ]
+ ],
+ "mean_m": 102.6,
+ "high": {
+  "m": 470.0,
+  "at": [
+   60.42163,
+   42.14042
+  ],
+  "name": "Ashıtaw"
+ },
+ "low": {
+  "m": -31.0
+ },
+ "km": {
+  "roads": 18042.9,
+  "trails": 231.9,
+  "tracks": 10802.7,
+  "streams": 5071.8,
+  "rail": 896.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 21,
+ "summits": [
+  {
+   "name": "Ashıtaw",
+   "m": 470.0,
+   "at": [
+    60.42163,
+    42.14042
+   ]
+  },
+  {
+   "name": null,
+   "m": 463.5,
+   "at": [
+    60.42798,
+    42.15417
+   ]
+  },
+  {
+   "name": null,
+   "m": 444.0,
+   "at": [
+    60.78177,
+    42.05661
+   ]
+  },
+  {
+   "name": null,
+   "m": 435.5,
+   "at": [
+    60.43605,
+    42.11649
+   ]
+  },
+  {
+   "name": null,
+   "m": 408.0,
+   "at": [
+    60.75345,
+    42.05725
+   ]
+  },
+  {
+   "name": null,
+   "m": 404.0,
+   "at": [
+    60.44171,
+    42.13304
+   ]
+  },
+  {
+   "name": null,
+   "m": 398.5,
+   "at": [
+    60.62316,
+    42.05955
+   ]
+  },
+  {
+   "name": null,
+   "m": 397.0,
+   "at": [
+    60.63226,
+    42.06859
+   ]
+  },
+  {
+   "name": null,
+   "m": 396.0,
+   "at": [
+    60.68873,
+    42.06299
+   ]
+  },
+  {
+   "name": null,
+   "m": 395.5,
+   "at": [
+    60.65886,
+    42.06388
+   ]
+  }
+ ],
+ "extent_km": [
+  512.6,
+  525.5
+ ],
+ "bounds": [
+  55.9978,
+  40.9804,
+  62.483,
+  45.5901
+ ],
+ "neighbors": [
+  [
+   "uz-bu",
+   "Bukhara Region",
+   "uz"
+  ],
+  [
+   "uz-nw",
+   "Navoiy Region",
+   "uz"
+  ],
+  [
+   "uz-xo",
+   "Xorazm Region",
+   "uz"
+  ],
+  [
+   "kz-akt",
+   "Aktobe Region",
+   "kz"
+  ],
+  [
+   "tm-b",
+   "Balkan",
+   "tm"
+  ],
+  [
+   "tm-d",
+   "Daşoguz",
+   "tm"
+  ],
+  [
+   "kz-kzy",
+   "Kyzylorda Region",
+   "kz"
+  ],
+  [
+   "tm-l",
+   "Lebap",
+   "tm"
+  ],
+  [
+   "kz-man",
+   "Mangystau Region",
+   "kz"
+  ]
+ ],
+ "sample": {
+  "name": "Ashıtaw",
+  "at": [
+   60.42163,
+   42.14042
+  ]
+ }
+}

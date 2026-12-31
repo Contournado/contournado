@@ -1,0 +1,169 @@
+{
+ "code": "ae-rk",
+ "name": "Ras al-Khaimah",
+ "wikidata": "Q170024",
+ "capital": [
+  "Ras al-Khaimah"
+ ],
+ "area_km2": 2482.9,
+ "population": 241000,
+ "population_year": "2009",
+ "density_km2": 97.06,
+ "mean_m": 278.7,
+ "high": {
+  "m": 1898.0,
+  "at": [
+   56.18279,
+   25.95334
+  ],
+  "name": "Jabal Jais (UAE peak)"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4911.5,
+  "trails": 307.8,
+  "tracks": 1753.1,
+  "streams": 2455.7,
+  "rail": 21.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 93,
+ "summits": [
+  {
+   "name": "Jabal Jais (UAE peak)",
+   "m": 1898.0,
+   "at": [
+    56.18279,
+    25.95334
+   ]
+  },
+  {
+   "name": "Jabal as Sayh",
+   "m": 1733.5,
+   "at": [
+    56.19121,
+    25.97201
+   ]
+  },
+  {
+   "name": null,
+   "m": 1680.0,
+   "at": [
+    56.18211,
+    26.01475
+   ]
+  },
+  {
+   "name": "Jabal ar Rahrah",
+   "m": 1675.5,
+   "at": [
+    56.15207,
+    25.94423
+   ]
+  },
+  {
+   "name": "Jabal Rahabah",
+   "m": 1533.5,
+   "at": [
+    56.11705,
+    25.92632
+   ]
+  },
+  {
+   "name": "Jabal Yibir / Jabal Al-Mebrah",
+   "m": 1511.5,
+   "at": [
+    56.12855,
+    25.64903
+   ]
+  },
+  {
+   "name": null,
+   "m": 1505.0,
+   "at": [
+    56.17387,
+    25.92307
+   ]
+  },
+  {
+   "name": "Jabal Al Kharas",
+   "m": 1489.5,
+   "at": [
+    56.13782,
+    25.6662
+   ]
+  },
+  {
+   "name": "Jabal Yabana (major)",
+   "m": 1467.0,
+   "at": [
+    56.15979,
+    25.87536
+   ]
+  },
+  {
+   "name": "Jabal Harf",
+   "m": 1426.5,
+   "at": [
+    56.11207,
+    25.66589
+   ]
+  }
+ ],
+ "extent_km": [
+  138.9,
+  54.3
+ ],
+ "bounds": [
+  55.7311,
+  24.8203,
+  56.2717,
+  26.0695
+ ],
+ "neighbors": [
+  [
+   "ae-aj",
+   "Ajman",
+   "ae"
+  ],
+  [
+   "ae-du",
+   "Dubai",
+   "ae"
+  ],
+  [
+   "ae-fu",
+   "Fujairah",
+   "ae"
+  ],
+  [
+   "ae-sh",
+   "Sharjah",
+   "ae"
+  ],
+  [
+   "ae-uq",
+   "Umm al-Quwain",
+   "ae"
+  ],
+  [
+   "om-albatinah",
+   "Al Batinah",
+   "om"
+  ],
+  [
+   "om-azzahirah",
+   "Az Zahirah",
+   "om"
+  ]
+ ],
+ "sample": {
+  "name": "Jabal Jais (UAE peak)",
+  "at": [
+   56.18279,
+   25.95334
+  ]
+ }
+}

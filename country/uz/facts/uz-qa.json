@@ -1,0 +1,185 @@
+{
+ "code": "uz-qa",
+ "name": "Qashqadaryo Region",
+ "wikidata": "Q487577",
+ "capital": [
+  "Qarshi"
+ ],
+ "area_km2": 28761.2,
+ "population": 3088800,
+ "population_year": "2017",
+ "density_km2": 107.39,
+ "subdivisions": [
+  [
+   "Tuman",
+   [
+    "Chirakchi",
+    "Dehkanabad",
+    "Guzar",
+    "Kamashi",
+    "Karshi",
+    "Karshi city",
+    "Kasan",
+    "Kasbi",
+    "Kitab",
+    "Mirishkar",
+    "Mubarek",
+    "Nishan",
+    "Shakhrisabz",
+    "Shakhrisabz city",
+    "Yakkabag"
+   ]
+  ]
+ ],
+ "mean_m": 813.9,
+ "high": {
+  "m": 4378.5,
+  "at": [
+   67.54506,
+   39.01311
+  ]
+ },
+ "low": {
+  "m": 195.0
+ },
+ "km": {
+  "roads": 19905.6,
+  "trails": 220.0,
+  "tracks": 4974.0,
+  "streams": 7712.2,
+  "rail": 494.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": null,
+   "m": 4378.5,
+   "at": [
+    67.54506,
+    39.01311
+   ]
+  },
+  {
+   "name": null,
+   "m": 4362.0,
+   "at": [
+    67.57733,
+    39.03618
+   ]
+  },
+  {
+   "name": null,
+   "m": 4330.0,
+   "at": [
+    67.66866,
+    39.08257
+   ]
+  },
+  {
+   "name": null,
+   "m": 4329.5,
+   "at": [
+    67.57854,
+    39.04831
+   ]
+  },
+  {
+   "name": null,
+   "m": 4311.5,
+   "at": [
+    67.67072,
+    39.06897
+   ]
+  },
+  {
+   "name": null,
+   "m": 4284.0,
+   "at": [
+    67.67741,
+    39.05898
+   ]
+  },
+  {
+   "name": null,
+   "m": 4278.0,
+   "at": [
+    67.54077,
+    38.86396
+   ]
+  },
+  {
+   "name": null,
+   "m": 4258.0,
+   "at": [
+    67.55656,
+    39.00257
+   ]
+  },
+  {
+   "name": null,
+   "m": 4250.5,
+   "at": [
+    67.62746,
+    39.02765
+   ]
+  },
+  {
+   "name": null,
+   "m": 4228.0,
+   "at": [
+    67.6242,
+    39.05924
+   ]
+  }
+ ],
+ "extent_km": [
+  172.8,
+  287.0
+ ],
+ "bounds": [
+  64.3865,
+  37.9661,
+  67.6925,
+  39.5203
+ ],
+ "neighbors": [
+  [
+   "uz-bu",
+   "Bukhara Region",
+   "uz"
+  ],
+  [
+   "uz-nw",
+   "Navoiy Region",
+   "uz"
+  ],
+  [
+   "uz-sa",
+   "Samarqand Region",
+   "uz"
+  ],
+  [
+   "uz-su",
+   "Surxondaryo Region",
+   "uz"
+  ],
+  [
+   "tm-l",
+   "Lebap",
+   "tm"
+  ],
+  [
+   "tj-su",
+   "Sughd Region",
+   "tj"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   67.57733,
+   39.03618
+  ]
+ }
+}

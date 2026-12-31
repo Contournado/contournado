@@ -1,0 +1,167 @@
+{
+ "code": "uz-si",
+ "name": "Sirdaryo Region",
+ "wikidata": "Q487547",
+ "capital": [
+  "Guliston"
+ ],
+ "area_km2": 4355.1,
+ "subdivisions": [
+  [
+   "Tuman",
+   [
+    "Akaltin",
+    "Bayaut",
+    "Gulistan",
+    "Gulistan city",
+    "Khavas",
+    "Mirzaabad",
+    "Sardoba",
+    "Saykhunabad",
+    "Sirdarya",
+    "Yangiyer city"
+   ]
+  ]
+ ],
+ "mean_m": 281.9,
+ "high": {
+  "m": 395.0,
+  "at": [
+   68.81021,
+   40.17802
+  ]
+ },
+ "low": {
+  "m": 250.5
+ },
+ "km": {
+  "roads": 5251.1,
+  "trails": 84.1,
+  "tracks": 578.4,
+  "streams": 1315.3,
+  "rail": 234.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 395.0,
+   "at": [
+    68.80935,
+    40.17763
+   ]
+  },
+  {
+   "name": null,
+   "m": 394.5,
+   "at": [
+    68.8411,
+    40.18261
+   ]
+  },
+  {
+   "name": null,
+   "m": 394.0,
+   "at": [
+    68.8272,
+    40.17999
+   ]
+  },
+  {
+   "name": null,
+   "m": 384.0,
+   "at": [
+    68.81072,
+    40.20136
+   ]
+  },
+  {
+   "name": null,
+   "m": 375.5,
+   "at": [
+    68.95766,
+    40.22089
+   ]
+  },
+  {
+   "name": null,
+   "m": 374.0,
+   "at": [
+    68.98753,
+    40.22403
+   ]
+  },
+  {
+   "name": null,
+   "m": 372.0,
+   "at": [
+    68.88831,
+    40.21538
+   ]
+  },
+  {
+   "name": null,
+   "m": 372.0,
+   "at": [
+    68.65211,
+    40.17277
+   ]
+  },
+  {
+   "name": null,
+   "m": 370.0,
+   "at": [
+    68.91818,
+    40.21669
+   ]
+  },
+  {
+   "name": null,
+   "m": 368.5,
+   "at": [
+    68.6885,
+    40.17959
+   ]
+  }
+ ],
+ "extent_km": [
+  95.8,
+  91.4
+ ],
+ "bounds": [
+  68.0886,
+  40.1698,
+  69.1698,
+  41.0313
+ ],
+ "neighbors": [
+  [
+   "uz-ji",
+   "Jizzakh Region",
+   "uz"
+  ],
+  [
+   "uz-to",
+   "Tashkent Region",
+   "uz"
+  ],
+  [
+   "kz-yuz",
+   "South Kazakhstan Region",
+   "kz"
+  ],
+  [
+   "tj-su",
+   "Sughd Region",
+   "tj"
+  ]
+ ],
+ "sample": {
+  "name": "Guliston",
+  "at": [
+   68.7833,
+   40.5153
+  ]
+ }
+}

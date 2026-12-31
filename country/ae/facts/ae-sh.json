@@ -1,0 +1,174 @@
+{
+ "code": "ae-sh",
+ "name": "Sharjah",
+ "wikidata": "Q188810",
+ "capital": [
+  "Sharjah"
+ ],
+ "also": "Emirate of Sharjah",
+ "area_km2": 2394.4,
+ "population": 1405843,
+ "population_year": "2015",
+ "density_km2": 587.14,
+ "mean_m": 142.7,
+ "high": {
+  "m": 954.0,
+  "at": [
+   56.21215,
+   25.30329
+  ]
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 7090.9,
+  "trails": 734.4,
+  "tracks": 2085.9,
+  "streams": 439.2,
+  "rail": 47.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 33,
+ "summits": [
+  {
+   "name": null,
+   "m": 954.0,
+   "at": [
+    56.21215,
+    25.30329
+   ]
+  },
+  {
+   "name": null,
+   "m": 905.0,
+   "at": [
+    56.17885,
+    25.04742
+   ]
+  },
+  {
+   "name": "Jabal Al Lattan",
+   "m": 856.0,
+   "at": [
+    56.17473,
+    25.02751
+   ]
+  },
+  {
+   "name": null,
+   "m": 851.0,
+   "at": [
+    56.18503,
+    25.03513
+   ]
+  },
+  {
+   "name": null,
+   "m": 850.0,
+   "at": [
+    56.22622,
+    25.30888
+   ]
+  },
+  {
+   "name": null,
+   "m": 831.0,
+   "at": [
+    56.25026,
+    24.97679
+   ]
+  },
+  {
+   "name": null,
+   "m": 825.0,
+   "at": [
+    56.26073,
+    25.33122
+   ]
+  },
+  {
+   "name": null,
+   "m": 798.0,
+   "at": [
+    56.2379,
+    25.28591
+   ]
+  },
+  {
+   "name": null,
+   "m": 786.5,
+   "at": [
+    56.19876,
+    25.01663
+   ]
+  },
+  {
+   "name": "Jabal Siha",
+   "m": 779.0,
+   "at": [
+    56.27687,
+    25.33867
+   ]
+  }
+ ],
+ "extent_km": [
+  97.4,
+  103.9
+ ],
+ "bounds": [
+  55.3498,
+  24.7534,
+  56.3816,
+  25.6291
+ ],
+ "neighbors": [
+  [
+   "ae-az",
+   "Abu Dhabi",
+   "ae"
+  ],
+  [
+   "ae-aj",
+   "Ajman",
+   "ae"
+  ],
+  [
+   "ae-du",
+   "Dubai",
+   "ae"
+  ],
+  [
+   "ae-fu",
+   "Fujairah",
+   "ae"
+  ],
+  [
+   "ae-rk",
+   "Ras al-Khaimah",
+   "ae"
+  ],
+  [
+   "ae-uq",
+   "Umm al-Quwain",
+   "ae"
+  ],
+  [
+   "om-albatinah",
+   "Al Batinah",
+   "om"
+  ],
+  [
+   "om-azzahirah",
+   "Az Zahirah",
+   "om"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   56.21215,
+   25.30329
+  ]
+ }
+}

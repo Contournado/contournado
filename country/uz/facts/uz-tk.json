@@ -1,0 +1,150 @@
+{
+ "code": "uz-tk",
+ "name": "Tashkent",
+ "wikidata": "Q269",
+ "capital": [
+  "Tashkent"
+ ],
+ "area_km2": 337.4,
+ "population": 2956384,
+ "population_year": "2023",
+ "density_km2": 8762.6,
+ "subdivisions": [
+  [
+   "Tuman",
+   [
+    "Almazar",
+    "Mirzo Ulugbek",
+    "Shaykhantokhur",
+    "Yakkasaray",
+    "Yunusabad"
+   ]
+  ]
+ ],
+ "mean_m": 440.3,
+ "high": {
+  "m": 562.5,
+  "at": [
+   69.46818,
+   41.41382
+  ]
+ },
+ "low": {
+  "m": 372.0
+ },
+ "km": {
+  "roads": 3161.0,
+  "trails": 1013.5,
+  "tracks": 19.5,
+  "streams": 164.6,
+  "rail": 215.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 562.5,
+   "at": [
+    69.46818,
+    41.41382
+   ]
+  },
+  {
+   "name": null,
+   "m": 559.0,
+   "at": [
+    69.44329,
+    41.40751
+   ]
+  },
+  {
+   "name": null,
+   "m": 526.5,
+   "at": [
+    69.38802,
+    41.36411
+   ]
+  },
+  {
+   "name": null,
+   "m": 526.5,
+   "at": [
+    69.37669,
+    41.35754
+   ]
+  },
+  {
+   "name": null,
+   "m": 517.5,
+   "at": [
+    69.40433,
+    41.36785
+   ]
+  },
+  {
+   "name": null,
+   "m": 511.5,
+   "at": [
+    69.40038,
+    41.34427
+   ]
+  },
+  {
+   "name": null,
+   "m": 503.5,
+   "at": [
+    69.30785,
+    41.35922
+   ]
+  },
+  {
+   "name": null,
+   "m": 497.0,
+   "at": [
+    69.28056,
+    41.34568
+   ]
+  },
+  {
+   "name": null,
+   "m": 496.5,
+   "at": [
+    69.3415,
+    41.31707
+   ]
+  },
+  {
+   "name": null,
+   "m": 489.0,
+   "at": [
+    69.32502,
+    41.30173
+   ]
+  }
+ ],
+ "extent_km": [
+  27.4,
+  29.4
+ ],
+ "bounds": [
+  69.1219,
+  41.1691,
+  69.4735,
+  41.4157
+ ],
+ "neighbors": [
+  [
+   "uz-to",
+   "Tashkent Region",
+   "uz"
+  ]
+ ],
+ "sample": {
+  "name": "Tashkent",
+  "at": [
+   69.27972,
+   41.31111
+  ]
+ }
+}

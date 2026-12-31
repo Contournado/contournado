@@ -1,0 +1,181 @@
+{
+ "code": "uz-su",
+ "name": "Surxondaryo Region",
+ "wikidata": "Q487537",
+ "capital": [
+  "Termez"
+ ],
+ "area_km2": 19668.6,
+ "subdivisions": [
+  [
+   "Tuman",
+   [
+    "Altinsay",
+    "Angor",
+    "Baysun",
+    "Denau",
+    "Dzharkurgan",
+    "Kizirik",
+    "Kumkurgan",
+    "Muzrabad",
+    "Sariasiya",
+    "Sherabad",
+    "Shurchi",
+    "Termez",
+    "Termez city",
+    "Uzun"
+   ]
+  ]
+ ],
+ "mean_m": 1090.5,
+ "high": {
+  "m": 4512.5,
+  "at": [
+   67.98657,
+   39.03338
+  ]
+ },
+ "low": {
+  "m": 273.5
+ },
+ "km": {
+  "roads": 16611.8,
+  "trails": 429.0,
+  "tracks": 918.6,
+  "streams": 5243.9,
+  "rail": 471.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 53,
+ "summits": [
+  {
+   "name": null,
+   "m": 4512.5,
+   "at": [
+    67.98657,
+    39.03338
+   ]
+  },
+  {
+   "name": "Alpomish",
+   "m": 4504.0,
+   "at": [
+    68.17695,
+    38.89177
+   ]
+  },
+  {
+   "name": null,
+   "m": 4497.0,
+   "at": [
+    68.1627,
+    38.88482
+   ]
+  },
+  {
+   "name": "Hazrati-Sulton",
+   "m": 4491.0,
+   "at": [
+    68.17231,
+    38.94706
+   ]
+  },
+  {
+   "name": null,
+   "m": 4470.0,
+   "at": [
+    68.17626,
+    38.90205
+   ]
+  },
+  {
+   "name": null,
+   "m": 4425.5,
+   "at": [
+    68.15291,
+    38.90766
+   ]
+  },
+  {
+   "name": null,
+   "m": 4421.5,
+   "at": [
+    68.18484,
+    38.94198
+   ]
+  },
+  {
+   "name": null,
+   "m": 4420.5,
+   "at": [
+    67.8616,
+    38.9919
+   ]
+  },
+  {
+   "name": null,
+   "m": 4413.0,
+   "at": [
+    68.17815,
+    38.88121
+   ]
+  },
+  {
+   "name": "Kharbittau",
+   "m": 4400.5,
+   "at": [
+    68.06691,
+    38.82092
+   ]
+  }
+ ],
+ "extent_km": [
+  206.4,
+  165.1
+ ],
+ "bounds": [
+  66.5207,
+  37.1772,
+  68.4053,
+  39.0337
+ ],
+ "neighbors": [
+  [
+   "uz-qa",
+   "Qashqadaryo Region",
+   "uz"
+  ],
+  [
+   "af-balkh",
+   "Balkh",
+   "af"
+  ],
+  [
+   "tj-ra",
+   "Districts of Republican Subordination",
+   "tj"
+  ],
+  [
+   "tj-kt",
+   "Khatlon Region",
+   "tj"
+  ],
+  [
+   "tm-l",
+   "Lebap",
+   "tm"
+  ],
+  [
+   "tj-su",
+   "Sughd Region",
+   "tj"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   67.98657,
+   39.03338
+  ]
+ }
+}

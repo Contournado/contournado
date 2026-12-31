@@ -1,0 +1,176 @@
+{
+ "code": "uz-an",
+ "name": "Andijan Region",
+ "wikidata": "Q487384",
+ "capital": [
+  "Andijan"
+ ],
+ "area_km2": 4222.0,
+ "population": 1899500,
+ "population_year": "2005",
+ "density_km2": 449.91,
+ "subdivisions": [
+  [
+   "Tuman",
+   [
+    "Altinkul",
+    "Andijan",
+    "Andijan city",
+    "Asaka",
+    "Balikchi",
+    "Boz",
+    "Bulakbashi",
+    "Djalalkuduk",
+    "Izboskan",
+    "Khadjaabad",
+    "Khanabad city",
+    "Kurgantepa",
+    "Markhamat",
+    "Paxtaabad",
+    "Shakhrixan",
+    "Ulugnar"
+   ]
+  ]
+ ],
+ "mean_m": 557.8,
+ "high": {
+  "m": 1538.0,
+  "at": [
+   72.64255,
+   40.54726
+  ]
+ },
+ "low": {
+  "m": 386.0
+ },
+ "km": {
+  "roads": 12960.2,
+  "trails": 68.0,
+  "tracks": 260.4,
+  "streams": 1082.9,
+  "rail": 161.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 1538.0,
+   "at": [
+    72.64255,
+    40.54726
+   ]
+  },
+  {
+   "name": null,
+   "m": 1455.0,
+   "at": [
+    72.66795,
+    40.53969
+   ]
+  },
+  {
+   "name": null,
+   "m": 1454.5,
+   "at": [
+    72.55569,
+    40.53787
+   ]
+  },
+  {
+   "name": null,
+   "m": 1398.5,
+   "at": [
+    72.57628,
+    40.54347
+   ]
+  },
+  {
+   "name": "Karatog",
+   "m": 1346.0,
+   "at": [
+    73.08612,
+    40.79996
+   ]
+  },
+  {
+   "name": null,
+   "m": 1333.5,
+   "at": [
+    72.56392,
+    40.54934
+   ]
+  },
+  {
+   "name": null,
+   "m": 1285.5,
+   "at": [
+    73.13024,
+    40.81309
+   ]
+  },
+  {
+   "name": null,
+   "m": 1190.0,
+   "at": [
+    72.42076,
+    40.40558
+   ]
+  },
+  {
+   "name": null,
+   "m": 1183.0,
+   "at": [
+    72.58864,
+    40.56134
+   ]
+  },
+  {
+   "name": null,
+   "m": 1162.5,
+   "at": [
+    72.50796,
+    40.56004
+   ]
+  }
+ ],
+ "extent_km": [
+  73.3,
+  138.7
+ ],
+ "bounds": [
+  71.4954,
+  40.4012,
+  73.1397,
+  41.0604
+ ],
+ "neighbors": [
+  [
+   "uz-fa",
+   "Fergana Region",
+   "uz"
+  ],
+  [
+   "uz-ng",
+   "Namangan Region",
+   "uz"
+  ],
+  [
+   "kg-j",
+   "Jalal-Abad Region",
+   "kg"
+  ],
+  [
+   "kg-o",
+   "Osh Region",
+   "kg"
+  ]
+ ],
+ "sample": {
+  "name": "Andijan",
+  "at": [
+   72.35056,
+   40.78333
+  ]
+ }
+}

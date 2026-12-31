@@ -1,0 +1,185 @@
+{
+ "code": "uz-nw",
+ "name": "Navoiy Region",
+ "wikidata": "Q487570",
+ "capital": [
+  "Navoiy"
+ ],
+ "area_km2": 109846.3,
+ "population": 767500,
+ "population_year": "2010",
+ "density_km2": 6.99,
+ "subdivisions": [
+  [
+   "Tuman",
+   [
+    "Kanimekh",
+    "Karmana",
+    "Khatirchi",
+    "Kiziltepa",
+    "Navbakhor",
+    "Navoi city",
+    "Nurata",
+    "Tamdi",
+    "Uchkuduk",
+    "Zarafshan city"
+   ]
+  ]
+ ],
+ "mean_m": 252.0,
+ "high": {
+  "m": 2129.0,
+  "at": [
+   66.61757,
+   40.51634
+  ]
+ },
+ "low": {
+  "m": -16.0
+ },
+ "km": {
+  "roads": 10893.8,
+  "trails": 512.6,
+  "tracks": 8348.0,
+  "streams": 2190.0,
+  "rail": 778.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 22,
+ "summits": [
+  {
+   "name": null,
+   "m": 2129.0,
+   "at": [
+    66.61757,
+    40.51634
+   ]
+  },
+  {
+   "name": null,
+   "m": 2071.5,
+   "at": [
+    66.6174,
+    40.50068
+   ]
+  },
+  {
+   "name": "Takhku",
+   "m": 1989.0,
+   "at": [
+    65.95204,
+    40.39578
+   ]
+  },
+  {
+   "name": null,
+   "m": 1972.0,
+   "at": [
+    65.87548,
+    40.42728
+   ]
+  },
+  {
+   "name": null,
+   "m": 1942.5,
+   "at": [
+    65.83617,
+    40.43054
+   ]
+  },
+  {
+   "name": null,
+   "m": 1875.5,
+   "at": [
+    65.8566,
+    40.43094
+   ]
+  },
+  {
+   "name": null,
+   "m": 1872.5,
+   "at": [
+    65.94707,
+    40.40924
+   ]
+  },
+  {
+   "name": null,
+   "m": 1726.0,
+   "at": [
+    66.54857,
+    40.61779
+   ]
+  },
+  {
+   "name": null,
+   "m": 1721.0,
+   "at": [
+    65.91187,
+    40.3848
+   ]
+  },
+  {
+   "name": null,
+   "m": 1718.5,
+   "at": [
+    66.53518,
+    40.61805
+   ]
+  }
+ ],
+ "extent_km": [
+  476.7,
+  417.2
+ ],
+ "bounds": [
+  61.794,
+  39.4489,
+  66.8053,
+  43.7354
+ ],
+ "neighbors": [
+  [
+   "uz-bu",
+   "Bukhara Region",
+   "uz"
+  ],
+  [
+   "uz-ji",
+   "Jizzakh Region",
+   "uz"
+  ],
+  [
+   "uz-qa",
+   "Qashqadaryo Region",
+   "uz"
+  ],
+  [
+   "uz-qr",
+   "Republic of Karakalpakstan",
+   "uz"
+  ],
+  [
+   "uz-sa",
+   "Samarqand Region",
+   "uz"
+  ],
+  [
+   "kz-kzy",
+   "Kyzylorda Region",
+   "kz"
+  ],
+  [
+   "kz-yuz",
+   "South Kazakhstan Region",
+   "kz"
+  ]
+ ],
+ "sample": {
+  "name": "Takhku",
+  "at": [
+   65.95204,
+   40.39578
+  ]
+ }
+}

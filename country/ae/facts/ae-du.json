@@ -1,0 +1,160 @@
+{
+ "code": "ae-du",
+ "name": "Dubai",
+ "wikidata": "Q613",
+ "capital": [
+  "Dubai"
+ ],
+ "also": "Emirate of Dubai",
+ "area_km2": 3962.0,
+ "population": 3825000,
+ "population_year": "2025",
+ "density_km2": 965.42,
+ "mean_m": 94.3,
+ "high": {
+  "m": 1280.0,
+  "at": [
+   56.08134,
+   24.74347
+  ],
+  "name": "Um Alnosoor / Jabal Hatta"
+ },
+ "low": {
+  "m": -11.0
+ },
+ "km": {
+  "roads": 12507.5,
+  "trails": 4012.2,
+  "tracks": 1871.5,
+  "streams": 235.6,
+  "rail": 357.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": "Um Alnosoor / Jabal Hatta",
+   "m": 1280.0,
+   "at": [
+    56.08134,
+    24.74347
+   ]
+  },
+  {
+   "name": null,
+   "m": 1085.5,
+   "at": [
+    56.12666,
+    24.73802
+   ]
+  },
+  {
+   "name": null,
+   "m": 984.0,
+   "at": [
+    56.13936,
+    24.75267
+   ]
+  },
+  {
+   "name": null,
+   "m": 895.5,
+   "at": [
+    56.10984,
+    24.75158
+   ]
+  },
+  {
+   "name": null,
+   "m": 751.5,
+   "at": [
+    56.11516,
+    24.77013
+   ]
+  },
+  {
+   "name": "Jabal Qallat Sabba",
+   "m": 665.0,
+   "at": [
+    56.18108,
+    24.78914
+   ]
+  },
+  {
+   "name": "Jabal Al Khanfariyyah",
+   "m": 664.0,
+   "at": [
+    56.09405,
+    24.78556
+   ]
+  },
+  {
+   "name": null,
+   "m": 654.5,
+   "at": [
+    56.1325,
+    24.77621
+   ]
+  },
+  {
+   "name": "Jabal Qimah",
+   "m": 638.0,
+   "at": [
+    56.15636,
+    24.79475
+   ]
+  },
+  {
+   "name": null,
+   "m": 635.5,
+   "at": [
+    56.17198,
+    24.79507
+   ]
+  }
+ ],
+ "extent_km": [
+  82.9,
+  132.5
+ ],
+ "bounds": [
+  54.8905,
+  24.6245,
+  56.2036,
+  25.3697
+ ],
+ "neighbors": [
+  [
+   "ae-az",
+   "Abu Dhabi",
+   "ae"
+  ],
+  [
+   "ae-aj",
+   "Ajman",
+   "ae"
+  ],
+  [
+   "ae-rk",
+   "Ras al-Khaimah",
+   "ae"
+  ],
+  [
+   "ae-sh",
+   "Sharjah",
+   "ae"
+  ],
+  [
+   "om-azzahirah",
+   "Az Zahirah",
+   "om"
+  ]
+ ],
+ "sample": {
+  "name": "Um Alnosoor / Jabal Hatta",
+  "at": [
+   56.08134,
+   24.74347
+  ]
+ }
+}

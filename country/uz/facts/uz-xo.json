@@ -1,0 +1,172 @@
+{
+ "code": "uz-xo",
+ "name": "Xorazm Region",
+ "wikidata": "Q487561",
+ "capital": [
+  "Urgench"
+ ],
+ "area_km2": 6837.1,
+ "population": 1715600,
+ "population_year": "2015",
+ "density_km2": 250.93,
+ "subdivisions": [
+  [
+   "Tuman",
+   [
+    "Bagat",
+    "Gurlen",
+    "Khanka",
+    "Khazarasp",
+    "Khiva",
+    "Khiva city",
+    "Koshkupir",
+    "Shavat",
+    "Urgench",
+    "Urgench city",
+    "Yangiarik",
+    "Yangibazar"
+   ]
+  ]
+ ],
+ "mean_m": 115.1,
+ "high": {
+  "m": 244.0,
+  "at": [
+   61.99868,
+   41.04304
+  ]
+ },
+ "low": {
+  "m": 82.5
+ },
+ "km": {
+  "roads": 10660.3,
+  "trails": 116.6,
+  "tracks": 1597.5,
+  "streams": 2555.8,
+  "rail": 268.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 244.0,
+   "at": [
+    61.99868,
+    41.04304
+   ]
+  },
+  {
+   "name": null,
+   "m": 208.5,
+   "at": [
+    61.6715,
+    41.26793
+   ]
+  },
+  {
+   "name": null,
+   "m": 207.0,
+   "at": [
+    61.81329,
+    41.18053
+   ]
+  },
+  {
+   "name": null,
+   "m": 206.5,
+   "at": [
+    61.74514,
+    41.25554
+   ]
+  },
+  {
+   "name": null,
+   "m": 201.0,
+   "at": [
+    61.60455,
+    41.28999
+   ]
+  },
+  {
+   "name": null,
+   "m": 200.0,
+   "at": [
+    61.56558,
+    41.29128
+   ]
+  },
+  {
+   "name": null,
+   "m": 196.5,
+   "at": [
+    61.9247,
+    41.1146
+   ]
+  },
+  {
+   "name": null,
+   "m": 194.5,
+   "at": [
+    61.54653,
+    41.29244
+   ]
+  },
+  {
+   "name": null,
+   "m": 194.0,
+   "at": [
+    62.06786,
+    41.08394
+   ]
+  },
+  {
+   "name": null,
+   "m": 193.0,
+   "at": [
+    61.53314,
+    41.30973
+   ]
+  }
+ ],
+ "extent_km": [
+  163.5,
+  200.4
+ ],
+ "bounds": [
+  60.0573,
+  40.5177,
+  62.4519,
+  41.9883
+ ],
+ "neighbors": [
+  [
+   "uz-bu",
+   "Bukhara Region",
+   "uz"
+  ],
+  [
+   "uz-qr",
+   "Republic of Karakalpakstan",
+   "uz"
+  ],
+  [
+   "tm-d",
+   "Daşoguz",
+   "tm"
+  ],
+  [
+   "tm-l",
+   "Lebap",
+   "tm"
+  ]
+ ],
+ "sample": {
+  "name": "Urgench",
+  "at": [
+   60.6249,
+   41.5345
+  ]
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "code": "uz-ng",
+ "name": "Namangan Region",
+ "wikidata": "Q474876",
+ "capital": [
+  "Namangan"
+ ],
+ "area_km2": 7360.0,
+ "population": 2554200,
+ "population_year": "2015",
+ "density_km2": 347.04,
+ "subdivisions": [
+  [
+   "Tuman",
+   [
+    "Chartak",
+    "Chust",
+    "Kasansay",
+    "Mingbulak",
+    "Namangan",
+    "Namangan city",
+    "Narin",
+    "Pap",
+    "Turakurgan",
+    "Uchkurgan",
+    "Uychi",
+    "Yangikurgan"
+   ]
+  ]
+ ],
+ "mean_m": 1051.1,
+ "high": {
+  "m": 4066.5,
+  "at": [
+   70.56973,
+   41.4258
+  ],
+  "name": "Zekir-bobo"
+ },
+ "low": {
+  "m": 360.5
+ },
+ "km": {
+  "roads": 14494.5,
+  "trails": 422.5,
+  "tracks": 419.6,
+  "streams": 4363.1,
+  "rail": 239.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 15,
+ "summits": [
+  {
+   "name": "Zekir-bobo",
+   "m": 4066.5,
+   "at": [
+    70.56973,
+    41.4258
+   ]
+  },
+  {
+   "name": null,
+   "m": 4035.0,
+   "at": [
+    70.58553,
+    41.44292
+   ]
+  },
+  {
+   "name": "Chingul",
+   "m": 4010.0,
+   "at": [
+    70.54879,
+    41.40854
+   ]
+  },
+  {
+   "name": null,
+   "m": 4006.5,
+   "at": [
+    70.56802,
+    41.43558
+   ]
+  },
+  {
+   "name": null,
+   "m": 3922.0,
+   "at": [
+    70.59411,
+    41.45668
+   ]
+  },
+  {
+   "name": null,
+   "m": 3854.5,
+   "at": [
+    70.40151,
+    41.31243
+   ]
+  },
+  {
+   "name": null,
+   "m": 3809.5,
+   "at": [
+    70.61952,
+    41.45938
+   ]
+  },
+  {
+   "name": null,
+   "m": 3805.5,
+   "at": [
+    70.41541,
+    41.30779
+   ]
+  },
+  {
+   "name": null,
+   "m": 3802.0,
+   "at": [
+    70.39447,
+    41.29683
+   ]
+  },
+  {
+   "name": "Arashan",
+   "m": 3760.5,
+   "at": [
+    70.47412,
+    41.36476
+   ]
+  }
+ ],
+ "extent_km": [
+  103.8,
+  152.9
+ ],
+ "bounds": [
+  70.3876,
+  40.6133,
+  72.2101,
+  41.5468
+ ],
+ "neighbors": [
+  [
+   "uz-an",
+   "Andijan Region",
+   "uz"
+  ],
+  [
+   "uz-fa",
+   "Fergana Region",
+   "uz"
+  ],
+  [
+   "uz-to",
+   "Tashkent Region",
+   "uz"
+  ],
+  [
+   "kg-j",
+   "Jalal-Abad Region",
+   "kg"
+  ],
+  [
+   "tj-su",
+   "Sughd Region",
+   "tj"
+  ]
+ ],
+ "sample": {
+  "name": "Namangan",
+  "at": [
+   71.6725,
+   40.99528
+  ]
+ }
+}

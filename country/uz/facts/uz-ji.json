@@ -1,0 +1,180 @@
+{
+ "code": "uz-ji",
+ "name": "Jizzakh Region",
+ "wikidata": "Q488811",
+ "capital": [
+  "Jizzakh"
+ ],
+ "area_km2": 21016.9,
+ "population": 1250100,
+ "population_year": "2015",
+ "density_km2": 59.48,
+ "subdivisions": [
+  [
+   "Tuman",
+   [
+    "Arnasay",
+    "Bakhmal",
+    "Bulungur",
+    "Dustlik",
+    "Dzhizak city",
+    "Farish",
+    "Gallyaaral",
+    "Mirzachul",
+    "Paxtakor",
+    "Sharof Rashidov",
+    "Yangiabad",
+    "Zafarabad",
+    "Zarbdar",
+    "Zaаmin"
+   ]
+  ]
+ ],
+ "mean_m": 641.7,
+ "high": {
+  "m": 4019.5,
+  "at": [
+   68.44817,
+   39.53654
+  ],
+  "name": "Shaukartau"
+ },
+ "low": {
+  "m": 220.5
+ },
+ "km": {
+  "roads": 10892.1,
+  "trails": 547.3,
+  "tracks": 3726.0,
+  "streams": 6188.6,
+  "rail": 410.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 28,
+ "summits": [
+  {
+   "name": "Shaukartau",
+   "m": 4019.5,
+   "at": [
+    68.44817,
+    39.53654
+   ]
+  },
+  {
+   "name": null,
+   "m": 3963.5,
+   "at": [
+    68.52422,
+    39.53244
+   ]
+  },
+  {
+   "name": null,
+   "m": 3954.0,
+   "at": [
+    68.47959,
+    39.53628
+   ]
+  },
+  {
+   "name": null,
+   "m": 3917.0,
+   "at": [
+    68.46448,
+    39.53906
+   ]
+  },
+  {
+   "name": null,
+   "m": 3766.0,
+   "at": [
+    68.56919,
+    39.60191
+   ]
+  },
+  {
+   "name": null,
+   "m": 3557.0,
+   "at": [
+    68.29865,
+    39.54978
+   ]
+  },
+  {
+   "name": null,
+   "m": 3509.5,
+   "at": [
+    68.51666,
+    39.58551
+   ]
+  },
+  {
+   "name": null,
+   "m": 3481.0,
+   "at": [
+    68.36886,
+    39.53005
+   ]
+  },
+  {
+   "name": null,
+   "m": 3456.0,
+   "at": [
+    68.53744,
+    39.58445
+   ]
+  },
+  {
+   "name": null,
+   "m": 3451.0,
+   "at": [
+    68.40165,
+    39.54223
+   ]
+  }
+ ],
+ "extent_km": [
+  188.2,
+  205.1
+ ],
+ "bounds": [
+  66.608,
+  39.4903,
+  69.0257,
+  41.1831
+ ],
+ "neighbors": [
+  [
+   "uz-nw",
+   "Navoiy Region",
+   "uz"
+  ],
+  [
+   "uz-sa",
+   "Samarqand Region",
+   "uz"
+  ],
+  [
+   "uz-si",
+   "Sirdaryo Region",
+   "uz"
+  ],
+  [
+   "kz-yuz",
+   "South Kazakhstan Region",
+   "kz"
+  ],
+  [
+   "tj-su",
+   "Sughd Region",
+   "tj"
+  ]
+ ],
+ "sample": {
+  "name": "Jizzakh",
+  "at": [
+   67.85,
+   40.11667
+  ]
+ }
+}

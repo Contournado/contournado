@@ -1,0 +1,175 @@
+{
+ "code": "uz-sa",
+ "name": "Samarqand Region",
+ "wikidata": "Q487532",
+ "capital": [
+  "Samarkand"
+ ],
+ "area_km2": 16545.2,
+ "population": 3444800,
+ "population_year": "2014",
+ "density_km2": 208.21,
+ "subdivisions": [
+  [
+   "Tuman",
+   [
+    "Akdarya",
+    "Dzhambay",
+    "Ishtikhan",
+    "Kattakurgan",
+    "Kattakurgan city",
+    "Koshrabad",
+    "Narpay",
+    "Nurabad",
+    "Pakhtachi",
+    "Pastdargom",
+    "Payarik",
+    "Samarkand",
+    "Samarkand city",
+    "Taylak",
+    "Urgut"
+   ]
+  ]
+ ],
+ "mean_m": 701.9,
+ "high": {
+  "m": 2790.0,
+  "at": [
+   67.47382,
+   39.3232
+  ]
+ },
+ "low": {
+  "m": 262.5
+ },
+ "km": {
+  "roads": 21288.4,
+  "trails": 479.2,
+  "tracks": 755.5,
+  "streams": 2786.3,
+  "rail": 527.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": null,
+   "m": 2790.0,
+   "at": [
+    67.47382,
+    39.3232
+   ]
+  },
+  {
+   "name": null,
+   "m": 2580.0,
+   "at": [
+    67.28002,
+    39.31271
+   ]
+  },
+  {
+   "name": "Yaktosh",
+   "m": 2576.5,
+   "at": [
+    67.20672,
+    39.32758
+   ]
+  },
+  {
+   "name": null,
+   "m": 2567.5,
+   "at": [
+    67.37803,
+    39.31338
+   ]
+  },
+  {
+   "name": null,
+   "m": 2562.5,
+   "at": [
+    67.25787,
+    39.31802
+   ]
+  },
+  {
+   "name": null,
+   "m": 2504.5,
+   "at": [
+    67.35555,
+    39.31006
+   ]
+  },
+  {
+   "name": null,
+   "m": 2462.5,
+   "at": [
+    67.13462,
+    39.34577
+   ]
+  },
+  {
+   "name": null,
+   "m": 2459.0,
+   "at": [
+    67.33718,
+    39.30581
+   ]
+  },
+  {
+   "name": null,
+   "m": 2360.5,
+   "at": [
+    67.41426,
+    39.31364
+   ]
+  },
+  {
+   "name": null,
+   "m": 2334.0,
+   "at": [
+    67.25289,
+    39.33608
+   ]
+  }
+ ],
+ "extent_km": [
+  147.5,
+  203.5
+ ],
+ "bounds": [
+  65.1197,
+  39.2928,
+  67.5044,
+  40.6192
+ ],
+ "neighbors": [
+  [
+   "uz-ji",
+   "Jizzakh Region",
+   "uz"
+  ],
+  [
+   "uz-nw",
+   "Navoiy Region",
+   "uz"
+  ],
+  [
+   "uz-qa",
+   "Qashqadaryo Region",
+   "uz"
+  ],
+  [
+   "tj-su",
+   "Sughd Region",
+   "tj"
+  ]
+ ],
+ "sample": {
+  "name": "Samarkand",
+  "at": [
+   66.97583,
+   39.65472
+  ]
+ }
+}

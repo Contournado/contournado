@@ -1,0 +1,178 @@
+{
+ "code": "uz-bu",
+ "name": "Bukhara Region",
+ "wikidata": "Q487372",
+ "capital": [
+  "Bukhara"
+ ],
+ "area_km2": 39495.9,
+ "population": 1543900,
+ "population_year": "2009",
+ "density_km2": 39.09,
+ "subdivisions": [
+  [
+   "Tuman",
+   [
+    "Alat",
+    "Bukhara",
+    "Bukhara city",
+    "Gijduvan",
+    "Jondor",
+    "Kagan",
+    "Kagan city",
+    "Karakul",
+    "Karaulbazar",
+    "Peshku",
+    "Rаmitan",
+    "Shafirkan",
+    "Vabkent"
+   ]
+  ]
+ ],
+ "mean_m": 210.9,
+ "high": {
+  "m": 769.5,
+  "at": [
+   63.55153,
+   40.85894
+  ]
+ },
+ "low": {
+  "m": 127.5
+ },
+ "km": {
+  "roads": 15747.8,
+  "trails": 153.4,
+  "tracks": 3164.7,
+  "streams": 2778.7,
+  "rail": 560.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 769.5,
+   "at": [
+    63.55153,
+    40.85894
+   ]
+  },
+  {
+   "name": "Boshgujumdi",
+   "m": 764.5,
+   "at": [
+    64.02566,
+    40.79321
+   ]
+  },
+  {
+   "name": null,
+   "m": 697.0,
+   "at": [
+    64.04489,
+    40.7962
+   ]
+  },
+  {
+   "name": null,
+   "m": 686.5,
+   "at": [
+    63.51874,
+    40.84401
+   ]
+  },
+  {
+   "name": null,
+   "m": 681.0,
+   "at": [
+    64.0581,
+    40.78217
+   ]
+  },
+  {
+   "name": null,
+   "m": 666.0,
+   "at": [
+    64.0739,
+    40.77059
+   ]
+  },
+  {
+   "name": null,
+   "m": 657.5,
+   "at": [
+    63.97365,
+    40.79776
+   ]
+  },
+  {
+   "name": null,
+   "m": 655.0,
+   "at": [
+    63.9503,
+    40.80256
+   ]
+  },
+  {
+   "name": null,
+   "m": 653.5,
+   "at": [
+    63.93142,
+    40.80698
+   ]
+  },
+  {
+   "name": null,
+   "m": 640.5,
+   "at": [
+    63.89915,
+    40.80529
+   ]
+  }
+ ],
+ "extent_km": [
+  279.8,
+  271.1
+ ],
+ "bounds": [
+  62.199,
+  38.9522,
+  65.3879,
+  41.468
+ ],
+ "neighbors": [
+  [
+   "uz-nw",
+   "Navoiy Region",
+   "uz"
+  ],
+  [
+   "uz-qa",
+   "Qashqadaryo Region",
+   "uz"
+  ],
+  [
+   "uz-qr",
+   "Republic of Karakalpakstan",
+   "uz"
+  ],
+  [
+   "uz-xo",
+   "Xorazm Region",
+   "uz"
+  ],
+  [
+   "tm-l",
+   "Lebap",
+   "tm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   63.97365,
+   40.79776
+  ]
+ }
+}
