@@ -1,0 +1,178 @@
+{
+ "code": "cn-yn",
+ "name": "Yunnan",
+ "wikidata": "Q43194",
+ "capital": [
+  "Kunming"
+ ],
+ "area_km2": 383201.9,
+ "population": 47209277,
+ "population_year": "2020",
+ "density_km2": 123.2,
+ "mean_m": 1884.2,
+ "high": {
+  "m": 6608.5,
+  "at": [
+   98.68461,
+   28.43933
+  ]
+ },
+ "low": {
+  "m": 78.0
+ },
+ "km": {
+  "roads": 227537.8,
+  "trails": 20710.9,
+  "tracks": 44749.0,
+  "streams": 42383.8,
+  "rail": 7329.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2441,
+ "summits": [
+  {
+   "name": null,
+   "m": 6608.5,
+   "at": [
+    98.68461,
+    28.43933
+   ]
+  },
+  {
+   "name": "Mount Dradul Wangchuk",
+   "m": 6306.5,
+   "at": [
+    98.67602,
+    28.48325
+   ]
+  },
+  {
+   "name": "Nairi Dengka",
+   "m": 6304.5,
+   "at": [
+    98.66418,
+    28.48219
+   ]
+  },
+  {
+   "name": null,
+   "m": 6200.5,
+   "at": [
+    98.62023,
+    28.51478
+   ]
+  },
+  {
+   "name": "Magai Laka",
+   "m": 6032.0,
+   "at": [
+    98.63448,
+    28.49049
+   ]
+  },
+  {
+   "name": null,
+   "m": 5964.5,
+   "at": [
+    98.67826,
+    28.46997
+   ]
+  },
+  {
+   "name": null,
+   "m": 5923.5,
+   "at": [
+    98.71945,
+    28.39147
+   ]
+  },
+  {
+   "name": "Mount Men Tsunmo",
+   "m": 5870.0,
+   "at": [
+    98.75018,
+    28.33467
+   ]
+  },
+  {
+   "name": "Phakpa Neten Chudruk",
+   "m": 5824.0,
+   "at": [
+    98.70452,
+    28.42106
+   ]
+  },
+  {
+   "name": null,
+   "m": 5762.5,
+   "at": [
+    98.70984,
+    28.4114
+   ]
+  }
+ ],
+ "extent_km": [
+  898.9,
+  873.3
+ ],
+ "bounds": [
+  97.5275,
+  21.1422,
+  106.1968,
+  29.2257
+ ],
+ "neighbors": [
+  [
+   "vn-hagiang",
+   "Hà Giang",
+   "vn"
+  ],
+  [
+   "mm-11",
+   "Kachin",
+   "mm"
+  ],
+  [
+   "vn-laichau",
+   "Lai Châu",
+   "vn"
+  ],
+  [
+   "la-lm",
+   "Luang Namtha",
+   "la"
+  ],
+  [
+   "vn-laocai",
+   "Lào Cai",
+   "vn"
+  ],
+  [
+   "la-ou",
+   "Oudomxay",
+   "la"
+  ],
+  [
+   "la-ph",
+   "Phongsaly",
+   "la"
+  ],
+  [
+   "mm-17",
+   "Shan",
+   "mm"
+  ],
+  [
+   "vn-dienbien",
+   "Điện Biên",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": "Kunming",
+  "at": [
+   102.70611,
+   25.04333
+  ]
+ }
+}
