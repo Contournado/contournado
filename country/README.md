@@ -94,6 +94,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [gt](gt/) | Guatemala | 23 districts | 2.4 GB | [gt-v1](https://github.com/Contournado/contournado/releases/tag/gt-v1) | https://contournado.com/country/gt/ |
 | [gg](gg/) | Guernsey | the whole country | 1 MB | [gg-v1](https://github.com/Contournado/contournado/releases/tag/gg-v1) | https://contournado.com/country/gg/ |
 | [gn](gn/) | Guinea | 9 districts | 1.5 GB | [gn-v1](https://github.com/Contournado/contournado/releases/tag/gn-v1) | https://contournado.com/country/gn/ |
+| [gw](gw/) | Guinea-Bissau | 9 districts | 266 MB | [gw-v1](https://github.com/Contournado/contournado/releases/tag/gw-v1) | https://contournado.com/country/gw/ |
 | [gy](gy/) | Guyana | 11 districts | 1.9 GB | [gy-v1](https://github.com/Contournado/contournado/releases/tag/gy-v1) | https://contournado.com/country/gy/ |
 | [ht](ht/) | Haiti | 10 districts | 584 MB | [ht-v1](https://github.com/Contournado/contournado/releases/tag/ht-v1) | https://contournado.com/country/ht/ |
 | [hm](hm/) | Heard Island and McDonald Islands | the whole country | 5 MB | [hm-v1](https://github.com/Contournado/contournado/releases/tag/hm-v1) | https://contournado.com/country/hm/ |
@@ -113,6 +114,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [je](je/) | Jersey | the whole country | 3 MB | [je-v1](https://github.com/Contournado/contournado/releases/tag/je-v1) | https://contournado.com/country/je/ |
 | [jo](jo/) | Jordan | 12 districts | 577 MB | [jo-v1](https://github.com/Contournado/contournado/releases/tag/jo-v1) | https://contournado.com/country/jo/ |
 | [kz](kz/) | Kazakhstan | 17 districts | 9.9 GB | [kz-v1](https://github.com/Contournado/contournado/releases/tag/kz-v1) | https://contournado.com/country/kz/ |
+| [ke](ke/) | Kenya | 36 districts | 1.9 GB | [ke-v1](https://github.com/Contournado/contournado/releases/tag/ke-v1) | https://contournado.com/country/ke/ |
 | [ki](ki/) | Kiribati | the whole country | 3 MB | [ki-v1](https://github.com/Contournado/contournado/releases/tag/ki-v1) | https://contournado.com/country/ki/ |
 | [xk](xk/) | Kosovo | 7 districts | 442 MB | [xk-v1](https://github.com/Contournado/contournado/releases/tag/xk-v1) | https://contournado.com/country/xk/ |
 | [kw](kw/) | Kuwait | 6 districts | 74 MB | [kw-v1](https://github.com/Contournado/contournado/releases/tag/kw-v1) | https://contournado.com/country/kw/ |
