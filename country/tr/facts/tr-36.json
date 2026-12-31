@@ -1,0 +1,184 @@
+{
+ "code": "tr-36",
+ "name": "Kars",
+ "wikidata": "Q83077",
+ "capital": [
+  "Kars"
+ ],
+ "area_km2": 10279.5,
+ "population": 253403,
+ "population_year": "2021",
+ "density_km2": 24.65,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Akyaka",
+    "Arpaçay",
+    "Digor",
+    "Kars merkez",
+    "Kağızman",
+    "Sarıkamış",
+    "Selim",
+    "Susuz"
+   ]
+  ]
+ ],
+ "mean_m": 1972.0,
+ "high": {
+  "m": 3263.5,
+  "at": [
+   43.1997,
+   40.02491
+  ],
+  "name": "Aşıkdede Tepesi"
+ },
+ "low": {
+  "m": 958.5
+ },
+ "km": {
+  "roads": 3844.7,
+  "trails": 137.2,
+  "tracks": 1356.7,
+  "streams": 1882.9,
+  "rail": 219.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 119,
+ "summits": [
+  {
+   "name": "Aşıkdede Tepesi",
+   "m": 3263.5,
+   "at": [
+    43.1997,
+    40.02491
+   ]
+  },
+  {
+   "name": null,
+   "m": 3193.0,
+   "at": [
+    43.07937,
+    40.94729
+   ]
+  },
+  {
+   "name": null,
+   "m": 3160.0,
+   "at": [
+    43.06941,
+    40.96246
+   ]
+  },
+  {
+   "name": "Ala Dağ",
+   "m": 3135.0,
+   "at": [
+    42.83681,
+    40.18497
+   ]
+  },
+  {
+   "name": null,
+   "m": 3128.5,
+   "at": [
+    43.10203,
+    40.97465
+   ]
+  },
+  {
+   "name": "Allahuekber Tepesi",
+   "m": 3117.5,
+   "at": [
+    42.5316,
+    40.56891
+   ]
+  },
+  {
+   "name": null,
+   "m": 3110.5,
+   "at": [
+    43.08967,
+    40.9753
+   ]
+  },
+  {
+   "name": null,
+   "m": 3109.5,
+   "at": [
+    43.11782,
+    40.96025
+   ]
+  },
+  {
+   "name": null,
+   "m": 3106.5,
+   "at": [
+    43.08177,
+    40.01282
+   ]
+  },
+  {
+   "name": null,
+   "m": 3102.0,
+   "at": [
+    43.13498,
+    40.01663
+   ]
+  }
+ ],
+ "extent_km": [
+  129.2,
+  139.4
+ ],
+ "bounds": [
+  42.1007,
+  39.9346,
+  43.7483,
+  41.0965
+ ],
+ "neighbors": [
+  [
+   "tr-75",
+   "Ardahan",
+   "tr"
+  ],
+  [
+   "tr-04",
+   "Ağrı",
+   "tr"
+  ],
+  [
+   "tr-25",
+   "Erzurum",
+   "tr"
+  ],
+  [
+   "tr-76",
+   "Iğdır",
+   "tr"
+  ],
+  [
+   "am-ag",
+   "Aragatsotn",
+   "am"
+  ],
+  [
+   "am-av",
+   "Armavir",
+   "am"
+  ],
+  [
+   "am-sh",
+   "Shirak",
+   "am"
+  ]
+ ],
+ "sample": {
+  "name": "Ala Dağ",
+  "at": [
+   42.83681,
+   40.18497
+  ]
+ }
+}

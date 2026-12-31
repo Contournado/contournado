@@ -1,0 +1,187 @@
+{
+ "code": "tr-38",
+ "name": "Kayseri",
+ "wikidata": "Q483472",
+ "capital": [
+  "Kayseri"
+ ],
+ "area_km2": 17193.4,
+ "population": 1389680,
+ "population_year": "2018",
+ "density_km2": 80.83,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Akkışla",
+    "Bünyan",
+    "Develi",
+    "Felahiye",
+    "Hacılar",
+    "İncesu",
+    "Kocasinan",
+    "Melikgazi",
+    "Pınarbaşı",
+    "Sarıoğlan",
+    "Sarız",
+    "Talas",
+    "Tomarza",
+    "Yahyalı",
+    "Yeşilhisar",
+    "Özvatan"
+   ]
+  ]
+ ],
+ "mean_m": 1565.9,
+ "high": {
+  "m": 3883.5,
+  "at": [
+   35.44696,
+   38.53158
+  ],
+  "name": "Ketintepe"
+ },
+ "low": {
+  "m": 532.0
+ },
+ "km": {
+  "roads": 12230.1,
+  "trails": 261.8,
+  "tracks": 20390.9,
+  "streams": 5375.0,
+  "rail": 259.5
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2380,
+ "summits": [
+  {
+   "name": "Ketintepe",
+   "m": 3883.5,
+   "at": [
+    35.44696,
+    38.53158
+   ]
+  },
+  {
+   "name": null,
+   "m": 3669.5,
+   "at": [
+    35.16149,
+    37.78937
+   ]
+  },
+  {
+   "name": null,
+   "m": 3621.0,
+   "at": [
+    35.15136,
+    37.80876
+   ]
+  },
+  {
+   "name": "H3/Uğur Uluocak Tepesi",
+   "m": 3618.5,
+   "at": [
+    35.18844,
+    37.77648
+   ]
+  },
+  {
+   "name": "Kızılyar Doğu",
+   "m": 3595.5,
+   "at": [
+    35.20766,
+    37.79412
+   ]
+  },
+  {
+   "name": "Çağalınbaşı",
+   "m": 3562.0,
+   "at": [
+    35.18603,
+    37.83656
+   ]
+  },
+  {
+   "name": null,
+   "m": 3554.5,
+   "at": [
+    35.17024,
+    37.823
+   ]
+  },
+  {
+   "name": null,
+   "m": 3537.5,
+   "at": [
+    35.19942,
+    37.77078
+   ]
+  },
+  {
+   "name": "Boruklu",
+   "m": 3523.0,
+   "at": [
+    35.20972,
+    37.76508
+   ]
+  },
+  {
+   "name": "Aşı",
+   "m": 3520.5,
+   "at": [
+    35.21556,
+    37.8314
+   ]
+  }
+ ],
+ "extent_km": [
+  181.4,
+  184.1
+ ],
+ "bounds": [
+  34.8469,
+  37.6914,
+  36.9598,
+  39.3223
+ ],
+ "neighbors": [
+  [
+   "tr-01",
+   "Adana",
+   "tr"
+  ],
+  [
+   "tr-46",
+   "Kahramanmaraş",
+   "tr"
+  ],
+  [
+   "tr-50",
+   "Nevşehir",
+   "tr"
+  ],
+  [
+   "tr-51",
+   "Niğde",
+   "tr"
+  ],
+  [
+   "tr-58",
+   "Sivas",
+   "tr"
+  ],
+  [
+   "tr-66",
+   "Yozgat",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Ketintepe",
+  "at": [
+   35.44696,
+   38.53158
+  ]
+ }
+}

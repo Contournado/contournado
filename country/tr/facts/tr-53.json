@@ -1,0 +1,173 @@
+{
+ "code": "tr-53",
+ "name": "Rize",
+ "wikidata": "Q483481",
+ "capital": [
+  "Rize"
+ ],
+ "area_km2": 3837.1,
+ "population": 348608,
+ "population_year": "2018",
+ "density_km2": 90.85,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Ardeşen",
+    "Derepazarı",
+    "Fındıklı",
+    "Güneysu",
+    "Hemşin",
+    "İkizdere",
+    "İyidere",
+    "Kalkandere",
+    "Pazar",
+    "Rize merkezi",
+    "Çamlıhemşin",
+    "Çayeli"
+   ]
+  ]
+ ],
+ "mean_m": 1462.8,
+ "high": {
+  "m": 3497.5,
+  "at": [
+   41.21478,
+   40.92719
+  ],
+  "name": "Kemerli"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4828.9,
+  "trails": 781.1,
+  "tracks": 1195.0,
+  "streams": 4049.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 76,
+ "summits": [
+  {
+   "name": "Kemerli",
+   "m": 3497.5,
+   "at": [
+    41.21478,
+    40.92719
+   ]
+  },
+  {
+   "name": "Vaçakar",
+   "m": 3442.5,
+   "at": [
+    40.98836,
+    40.81945
+   ]
+  },
+  {
+   "name": null,
+   "m": 3427.5,
+   "at": [
+    41.08586,
+    40.79048
+   ]
+  },
+  {
+   "name": "Kızılbel",
+   "m": 3417.5,
+   "at": [
+    40.87266,
+    40.73561
+   ]
+  },
+  {
+   "name": null,
+   "m": 3412.0,
+   "at": [
+    41.02441,
+    40.77801
+   ]
+  },
+  {
+   "name": null,
+   "m": 3403.0,
+   "at": [
+    41.05205,
+    40.78009
+   ]
+  },
+  {
+   "name": "Soğanlı Tepe",
+   "m": 3374.5,
+   "at": [
+    40.76159,
+    40.59485
+   ]
+  },
+  {
+   "name": null,
+   "m": 3366.0,
+   "at": [
+    41.07162,
+    40.78554
+   ]
+  },
+  {
+   "name": null,
+   "m": 3362.5,
+   "at": [
+    40.74683,
+    40.5972
+   ]
+  },
+  {
+   "name": null,
+   "m": 3355.5,
+   "at": [
+    41.01136,
+    40.78918
+   ]
+  }
+ ],
+ "extent_km": [
+  89.9,
+  88.0
+ ],
+ "bounds": [
+  40.3298,
+  40.516,
+  41.3758,
+  41.3243
+ ],
+ "neighbors": [
+  [
+   "tr-08",
+   "Artvin",
+   "tr"
+  ],
+  [
+   "tr-69",
+   "Bayburt",
+   "tr"
+  ],
+  [
+   "tr-25",
+   "Erzurum",
+   "tr"
+  ],
+  [
+   "tr-61",
+   "Trabzon",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Vaçakar",
+  "at": [
+   40.98836,
+   40.81945
+  ]
+ }
+}

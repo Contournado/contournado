@@ -1,0 +1,217 @@
+{
+ "code": "tr-42",
+ "name": "Konya",
+ "wikidata": "Q81551",
+ "capital": [
+  "Konya"
+ ],
+ "area_km2": 40820.7,
+ "population": 2296347,
+ "population_year": "2022",
+ "density_km2": 56.25,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Ahırlı",
+    "Akören",
+    "Akşehir",
+    "Altınekin",
+    "Beyşehir",
+    "Bozkır",
+    "Cihanbeyli",
+    "Derbent",
+    "Derebucak",
+    "Doğanhisar",
+    "Emirgazi",
+    "Ereğli",
+    "Güneysınır",
+    "Hadim",
+    "Halkapınar",
+    "Hüyük",
+    "Ilgın",
+    "Kadınhanı",
+    "Karapınar",
+    "Karatay",
+    "Kulu",
+    "Meram",
+    "Sarayönü",
+    "Selçuklu",
+    "Seydişehir",
+    "Taşkent",
+    "Tuzlukçu",
+    "Yalıhüyük",
+    "Yunak",
+    "Çeltik",
+    "Çumra"
+   ]
+  ]
+ ],
+ "mean_m": 1182.3,
+ "high": {
+  "m": 3418.5,
+  "at": [
+   34.35931,
+   37.34538
+  ],
+  "name": "Aydos Dağı"
+ },
+ "low": {
+  "m": 690.5
+ },
+ "km": {
+  "roads": 26143.5,
+  "trails": 696.6,
+  "tracks": 11961.1,
+  "streams": 2115.0,
+  "rail": 645.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 217,
+ "summits": [
+  {
+   "name": "Aydos Dağı",
+   "m": 3418.5,
+   "at": [
+    34.35931,
+    37.34538
+   ]
+  },
+  {
+   "name": null,
+   "m": 3248.0,
+   "at": [
+    34.40738,
+    37.35685
+   ]
+  },
+  {
+   "name": null,
+   "m": 3223.5,
+   "at": [
+    34.37665,
+    37.33747
+   ]
+  },
+  {
+   "name": null,
+   "m": 3172.0,
+   "at": [
+    34.37562,
+    37.34689
+   ]
+  },
+  {
+   "name": null,
+   "m": 3128.0,
+   "at": [
+    34.20087,
+    37.31481
+   ]
+  },
+  {
+   "name": null,
+   "m": 3110.0,
+   "at": [
+    34.23881,
+    37.31972
+   ]
+  },
+  {
+   "name": null,
+   "m": 3103.5,
+   "at": [
+    34.40394,
+    37.33474
+   ]
+  },
+  {
+   "name": null,
+   "m": 3030.5,
+   "at": [
+    34.32755,
+    37.32546
+   ]
+  },
+  {
+   "name": null,
+   "m": 2988.5,
+   "at": [
+    34.28378,
+    37.33406
+   ]
+  },
+  {
+   "name": null,
+   "m": 2973.5,
+   "at": [
+    31.29327,
+    37.65522
+   ]
+  }
+ ],
+ "extent_km": [
+  283.9,
+  278.7
+ ],
+ "bounds": [
+  31.2586,
+  36.7514,
+  34.4365,
+  39.3049
+ ],
+ "neighbors": [
+  [
+   "tr-03",
+   "Afyonkarahisar",
+   "tr"
+  ],
+  [
+   "tr-68",
+   "Aksaray",
+   "tr"
+  ],
+  [
+   "tr-06",
+   "Ankara",
+   "tr"
+  ],
+  [
+   "tr-07",
+   "Antalya",
+   "tr"
+  ],
+  [
+   "tr-26",
+   "Eskişehir",
+   "tr"
+  ],
+  [
+   "tr-32",
+   "Isparta",
+   "tr"
+  ],
+  [
+   "tr-70",
+   "Karaman",
+   "tr"
+  ],
+  [
+   "tr-33",
+   "Mersin",
+   "tr"
+  ],
+  [
+   "tr-51",
+   "Niğde",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Konya",
+  "at": [
+   32.5161,
+   37.84705
+  ]
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "code": "tr-52",
+ "name": "Ordu",
+ "wikidata": "Q483180",
+ "capital": [
+  "Ordu"
+ ],
+ "area_km2": 5785.4,
+ "population": 710463,
+ "population_year": "2021",
+ "density_km2": 122.8,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Akkuş",
+    "Altınordu",
+    "Aybastı",
+    "Fatsa",
+    "Gölköy",
+    "Gülyalı",
+    "Gürgentepe",
+    "İkizce",
+    "Kabadüz",
+    "Kabataş",
+    "Korgan",
+    "Kumru",
+    "Mesudiye",
+    "Perşembe",
+    "Ulubey",
+    "Çamaş",
+    "Çatalpınar",
+    "Çaybaşı",
+    "Ünye"
+   ]
+  ]
+ ],
+ "mean_m": 885.2,
+ "high": {
+  "m": 2729.5,
+  "at": [
+   38.01003,
+   40.52469
+  ]
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 14181.6,
+  "trails": 170.2,
+  "tracks": 2005.6,
+  "streams": 1386.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 84,
+ "summits": [
+  {
+   "name": null,
+   "m": 2729.5,
+   "at": [
+    38.01003,
+    40.52469
+   ]
+  },
+  {
+   "name": null,
+   "m": 2563.0,
+   "at": [
+    37.98669,
+    40.51882
+   ]
+  },
+  {
+   "name": null,
+   "m": 2443.0,
+   "at": [
+    37.9654,
+    40.52378
+   ]
+  },
+  {
+   "name": null,
+   "m": 2438.5,
+   "at": [
+    37.92111,
+    40.54047
+   ]
+  },
+  {
+   "name": null,
+   "m": 2429.0,
+   "at": [
+    38.10754,
+    40.51269
+   ]
+  },
+  {
+   "name": "Göndeliç Tepesi",
+   "m": 2357.0,
+   "at": [
+    38.01021,
+    40.55926
+   ]
+  },
+  {
+   "name": null,
+   "m": 2341.5,
+   "at": [
+    37.94789,
+    40.5213
+   ]
+  },
+  {
+   "name": null,
+   "m": 2288.5,
+   "at": [
+    37.86,
+    40.59707
+   ]
+  },
+  {
+   "name": null,
+   "m": 2285.5,
+   "at": [
+    38.0466,
+    40.55704
+   ]
+  },
+  {
+   "name": "Giresun Dağları",
+   "m": 2265.5,
+   "at": [
+    37.99544,
+    40.58169
+   ]
+  }
+ ],
+ "extent_km": [
+  91.4,
+  120.9
+ ],
+ "bounds": [
+  36.6824,
+  40.3258,
+  38.116,
+  41.1477
+ ],
+ "neighbors": [
+  [
+   "tr-28",
+   "Giresun",
+   "tr"
+  ],
+  [
+   "tr-55",
+   "Samsun",
+   "tr"
+  ],
+  [
+   "tr-58",
+   "Sivas",
+   "tr"
+  ],
+  [
+   "tr-60",
+   "Tokat",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   37.92111,
+   40.54047
+  ]
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "code": "tr-51",
+ "name": "Niğde",
+ "wikidata": "Q155219",
+ "capital": [
+  "Niğde"
+ ],
+ "area_km2": 7282.1,
+ "population": 364707,
+ "population_year": "2018",
+ "density_km2": 50.08,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Altunhisar",
+    "Bor",
+    "Niğde (merkez)",
+    "Ulukisla",
+    "Çamardı",
+    "Çiftlik"
+   ]
+  ]
+ ],
+ "mean_m": 1609.1,
+ "high": {
+  "m": 3697.5,
+  "at": [
+   35.14827,
+   37.80591
+  ],
+  "name": "Emler"
+ },
+ "low": {
+  "m": 872.0
+ },
+ "km": {
+  "roads": 4951.4,
+  "trails": 297.1,
+  "tracks": 2705.0,
+  "streams": 718.9,
+  "rail": 141.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 219,
+ "summits": [
+  {
+   "name": "Emler",
+   "m": 3697.5,
+   "at": [
+    35.14827,
+    37.80591
+   ]
+  },
+  {
+   "name": "Süner Tepe",
+   "m": 3693.5,
+   "at": [
+    35.15857,
+    37.78245
+   ]
+  },
+  {
+   "name": "Sematepe/Akkale/Kuruboğaz",
+   "m": 3612.0,
+   "at": [
+    35.16921,
+    37.82422
+   ]
+  },
+  {
+   "name": null,
+   "m": 3585.5,
+   "at": [
+    35.18912,
+    37.77553
+   ]
+  },
+  {
+   "name": "Gürtepe",
+   "m": 3584.0,
+   "at": [
+    35.18397,
+    37.76494
+   ]
+  },
+  {
+   "name": "Alaca (Lorut)",
+   "m": 3550.5,
+   "at": [
+    35.12286,
+    37.72097
+   ]
+  },
+  {
+   "name": null,
+   "m": 3501.5,
+   "at": [
+    35.20921,
+    37.7644
+   ]
+  },
+  {
+   "name": null,
+   "m": 3484.5,
+   "at": [
+    35.23341,
+    37.75761
+   ]
+  },
+  {
+   "name": "Kaldı",
+   "m": 3479.5,
+   "at": [
+    35.15908,
+    37.73386
+   ]
+  },
+  {
+   "name": "Yıldızbaşı",
+   "m": 3465.0,
+   "at": [
+    35.1862,
+    37.84768
+   ]
+  }
+ ],
+ "extent_km": [
+  117.6,
+  117.4
+ ],
+ "bounds": [
+  33.9755,
+  37.3314,
+  35.3111,
+  38.3887
+ ],
+ "neighbors": [
+  [
+   "tr-01",
+   "Adana",
+   "tr"
+  ],
+  [
+   "tr-68",
+   "Aksaray",
+   "tr"
+  ],
+  [
+   "tr-38",
+   "Kayseri",
+   "tr"
+  ],
+  [
+   "tr-42",
+   "Konya",
+   "tr"
+  ],
+  [
+   "tr-33",
+   "Mersin",
+   "tr"
+  ],
+  [
+   "tr-50",
+   "Nevşehir",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Niğde",
+  "at": [
+   34.67917,
+   37.96667
+  ]
+ }
+}

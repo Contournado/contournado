@@ -1,0 +1,183 @@
+{
+ "code": "tr-44",
+ "name": "Malatya",
+ "wikidata": "Q131384",
+ "capital": [
+  "Malatya"
+ ],
+ "area_km2": 12297.0,
+ "population": 743558,
+ "population_year": "2021",
+ "density_km2": 60.47,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Akçadağ",
+    "Arapgir",
+    "Arguvan",
+    "Battalgazi",
+    "Darende",
+    "Doğanyol",
+    "Doğanşehir",
+    "Hekimhan",
+    "Kale",
+    "Kuluncak",
+    "Pütürge",
+    "Yazıhan",
+    "Yeşilyurt"
+   ]
+  ]
+ ],
+ "mean_m": 1392.3,
+ "high": {
+  "m": 2715.5,
+  "at": [
+   38.06085,
+   39.0963
+  ]
+ },
+ "low": {
+  "m": 546.0
+ },
+ "km": {
+  "roads": 13312.6,
+  "trails": 257.1,
+  "tracks": 4456.1,
+  "streams": 1458.3,
+  "rail": 229.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 63,
+ "summits": [
+  {
+   "name": null,
+   "m": 2715.5,
+   "at": [
+    38.06085,
+    39.0963
+   ]
+  },
+  {
+   "name": null,
+   "m": 2684.5,
+   "at": [
+    38.05484,
+    39.08537
+   ]
+  },
+  {
+   "name": null,
+   "m": 2681.5,
+   "at": [
+    37.93519,
+    39.06857
+   ]
+  },
+  {
+   "name": null,
+   "m": 2678.5,
+   "at": [
+    37.74997,
+    38.21855
+   ]
+  },
+  {
+   "name": null,
+   "m": 2670.5,
+   "at": [
+    37.72113,
+    38.12814
+   ]
+  },
+  {
+   "name": "Keklicek Dağı",
+   "m": 2657.5,
+   "at": [
+    37.69984,
+    38.10599
+   ]
+  },
+  {
+   "name": null,
+   "m": 2628.5,
+   "at": [
+    37.99253,
+    39.0795
+   ]
+  },
+  {
+   "name": null,
+   "m": 2615.0,
+   "at": [
+    37.74688,
+    38.24188
+   ]
+  },
+  {
+   "name": null,
+   "m": 2577.0,
+   "at": [
+    37.76164,
+    38.16526
+   ]
+  },
+  {
+   "name": null,
+   "m": 2573.5,
+   "at": [
+    38.06239,
+    38.07181
+   ]
+  }
+ ],
+ "extent_km": [
+  143.0,
+  164.7
+ ],
+ "bounds": [
+  37.2608,
+  37.8666,
+  39.1514,
+  39.1528
+ ],
+ "neighbors": [
+  [
+   "tr-02",
+   "Adıyaman",
+   "tr"
+  ],
+  [
+   "tr-21",
+   "Diyarbakır",
+   "tr"
+  ],
+  [
+   "tr-23",
+   "Elazığ",
+   "tr"
+  ],
+  [
+   "tr-24",
+   "Erzincan",
+   "tr"
+  ],
+  [
+   "tr-46",
+   "Kahramanmaraş",
+   "tr"
+  ],
+  [
+   "tr-58",
+   "Sivas",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Malatya",
+  "at": [
+   38.3094,
+   38.35062
+  ]
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "code": "tr-43",
+ "name": "Kütahya",
+ "wikidata": "Q126874",
+ "capital": [
+  "Kütahya"
+ ],
+ "area_km2": 11809.0,
+ "population": 577941,
+ "population_year": "2018",
+ "density_km2": 48.94,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Altıntaş",
+    "Aslanapa",
+    "Domaniç",
+    "Dumlupınar",
+    "Emet",
+    "Gediz Merkez",
+    "Hisarcık",
+    "Kütahya merkez",
+    "Pazarlar",
+    "Simav",
+    "Tavşanlı",
+    "Çavdarhisar",
+    "Şaphane"
+   ]
+  ]
+ ],
+ "mean_m": 1102.5,
+ "high": {
+  "m": 2306.0,
+  "at": [
+   29.70952,
+   38.93357
+  ],
+  "name": "Murat Dağı"
+ },
+ "low": {
+  "m": 377.0
+ },
+ "km": {
+  "roads": 7896.5,
+  "trails": 57.2,
+  "tracks": 4059.2,
+  "streams": 1347.7,
+  "rail": 267.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 35,
+ "summits": [
+  {
+   "name": "Murat Dağı",
+   "m": 2306.0,
+   "at": [
+    29.70952,
+    38.93357
+   ]
+  },
+  {
+   "name": null,
+   "m": 2284.0,
+   "at": [
+    29.68841,
+    38.94679
+   ]
+  },
+  {
+   "name": null,
+   "m": 2225.0,
+   "at": [
+    29.75415,
+    38.92155
+   ]
+  },
+  {
+   "name": null,
+   "m": 2178.5,
+   "at": [
+    29.73304,
+    38.9305
+   ]
+  },
+  {
+   "name": null,
+   "m": 2140.0,
+   "at": [
+    29.68377,
+    38.92369
+   ]
+  },
+  {
+   "name": "Şaphane Dağı",
+   "m": 2112.5,
+   "at": [
+    29.2747,
+    39.04805
+   ]
+  },
+  {
+   "name": null,
+   "m": 2090.5,
+   "at": [
+    29.64858,
+    38.95066
+   ]
+  },
+  {
+   "name": null,
+   "m": 2082.0,
+   "at": [
+    28.80967,
+    39.26687
+   ]
+  },
+  {
+   "name": null,
+   "m": 2072.5,
+   "at": [
+    29.78574,
+    38.91514
+   ]
+  },
+  {
+   "name": null,
+   "m": 2070.0,
+   "at": [
+    29.11283,
+    39.39302
+   ]
+  }
+ ],
+ "extent_km": [
+  120.9,
+  158.2
+ ],
+ "bounds": [
+  28.6086,
+  38.7914,
+  30.4462,
+  39.8789
+ ],
+ "neighbors": [
+  [
+   "tr-03",
+   "Afyonkarahisar",
+   "tr"
+  ],
+  [
+   "tr-10",
+   "Balıkesir",
+   "tr"
+  ],
+  [
+   "tr-11",
+   "Bilecik",
+   "tr"
+  ],
+  [
+   "tr-16",
+   "Bursa",
+   "tr"
+  ],
+  [
+   "tr-26",
+   "Eskişehir",
+   "tr"
+  ],
+  [
+   "tr-45",
+   "Manisa",
+   "tr"
+  ],
+  [
+   "tr-64",
+   "Uşak",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Şaphane Dağı",
+  "at": [
+   29.2747,
+   39.04805
+  ]
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "code": "tr-54",
+ "name": "Sakarya",
+ "wikidata": "Q83069",
+ "capital": [
+  "Adapazarı"
+ ],
+ "area_km2": 4820.3,
+ "population": 973995,
+ "population_year": "2021",
+ "density_km2": 202.06,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Adapazarı",
+    "Akyazı",
+    "Arifiye",
+    "Erenler",
+    "Ferizli",
+    "Geyve",
+    "Hendek",
+    "Karapürçek",
+    "Karasu",
+    "Kaynarca",
+    "Kocaali",
+    "Pamukova",
+    "Sapanca",
+    "Serdivan",
+    "Söğütlü",
+    "Taraklı"
+   ]
+  ]
+ ],
+ "mean_m": 356.2,
+ "high": {
+  "m": 1724.5,
+  "at": [
+   30.89862,
+   40.66312
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 11057.5,
+  "trails": 252.1,
+  "tracks": 1572.3,
+  "streams": 733.0,
+  "rail": 232.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": null,
+   "m": 1724.5,
+   "at": [
+    30.89862,
+    40.66312
+   ]
+  },
+  {
+   "name": null,
+   "m": 1721.0,
+   "at": [
+    30.86669,
+    40.64802
+   ]
+  },
+  {
+   "name": null,
+   "m": 1581.0,
+   "at": [
+    30.79202,
+    40.65219
+   ]
+  },
+  {
+   "name": null,
+   "m": 1579.0,
+   "at": [
+    30.52749,
+    40.55378
+   ]
+  },
+  {
+   "name": null,
+   "m": 1556.5,
+   "at": [
+    30.8406,
+    40.64854
+   ]
+  },
+  {
+   "name": null,
+   "m": 1551.5,
+   "at": [
+    30.82566,
+    40.6419
+   ]
+  },
+  {
+   "name": null,
+   "m": 1533.5,
+   "at": [
+    30.75545,
+    40.65075
+   ]
+  },
+  {
+   "name": null,
+   "m": 1533.5,
+   "at": [
+    30.77399,
+    40.66039
+   ]
+  },
+  {
+   "name": null,
+   "m": 1524.0,
+   "at": [
+    30.47376,
+    40.4978
+   ]
+  },
+  {
+   "name": null,
+   "m": 1512.5,
+   "at": [
+    30.4535,
+    40.49088
+   ]
+  }
+ ],
+ "extent_km": [
+  99.3,
+  88.2
+ ],
+ "bounds": [
+  29.967,
+  40.2861,
+  31.0125,
+  41.1792
+ ],
+ "neighbors": [
+  [
+   "tr-11",
+   "Bilecik",
+   "tr"
+  ],
+  [
+   "tr-14",
+   "Bolu",
+   "tr"
+  ],
+  [
+   "tr-81",
+   "Düzce",
+   "tr"
+  ],
+  [
+   "tr-41",
+   "Kocaeli",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   30.79202,
+   40.65219
+  ]
+ }
+}

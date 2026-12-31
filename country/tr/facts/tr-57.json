@@ -1,0 +1,164 @@
+{
+ "code": "tr-57",
+ "name": "Sinop",
+ "wikidata": "Q134413",
+ "capital": [
+  "Sinop"
+ ],
+ "area_km2": 5630.0,
+ "population": 229716,
+ "population_year": "2023",
+ "density_km2": 40.8,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Ayancık",
+    "Boyabat",
+    "Dikmen",
+    "Durağan",
+    "Erfelek",
+    "Gerze",
+    "Saraydüzü",
+    "Sinop merkez",
+    "Türkeli"
+   ]
+  ]
+ ],
+ "mean_m": 687.9,
+ "high": {
+  "m": 1853.5,
+  "at": [
+   34.30524,
+   41.74589
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 7939.9,
+  "trails": 17.9,
+  "tracks": 3585.8,
+  "streams": 977.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 80,
+ "summits": [
+  {
+   "name": null,
+   "m": 1853.5,
+   "at": [
+    34.30524,
+    41.74589
+   ]
+  },
+  {
+   "name": null,
+   "m": 1770.0,
+   "at": [
+    34.32618,
+    41.74179
+   ]
+  },
+  {
+   "name": null,
+   "m": 1716.5,
+   "at": [
+    34.40446,
+    41.75396
+   ]
+  },
+  {
+   "name": null,
+   "m": 1690.5,
+   "at": [
+    34.42197,
+    41.75216
+   ]
+  },
+  {
+   "name": null,
+   "m": 1651.5,
+   "at": [
+    34.33751,
+    41.76356
+   ]
+  },
+  {
+   "name": null,
+   "m": 1651.0,
+   "at": [
+    34.53818,
+    41.73384
+   ]
+  },
+  {
+   "name": null,
+   "m": 1650.0,
+   "at": [
+    34.24378,
+    41.74281
+   ]
+  },
+  {
+   "name": null,
+   "m": 1626.0,
+   "at": [
+    34.26438,
+    41.73871
+   ]
+  },
+  {
+   "name": "Bakacak Tepesi",
+   "m": 1611.0,
+   "at": [
+    34.67809,
+    41.68348
+   ]
+  },
+  {
+   "name": "Çangal Dağı",
+   "m": 1596.0,
+   "at": [
+    34.6853,
+    41.71015
+   ]
+  }
+ ],
+ "extent_km": [
+  99.6,
+  104.4
+ ],
+ "bounds": [
+  34.2237,
+  41.202,
+  35.4783,
+  42.098
+ ],
+ "neighbors": [
+  [
+   "tr-37",
+   "Kastamonu",
+   "tr"
+  ],
+  [
+   "tr-55",
+   "Samsun",
+   "tr"
+  ],
+  [
+   "tr-19",
+   "Çorum",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Bakacak Tepesi",
+  "at": [
+   34.67809,
+   41.68348
+  ]
+ }
+}

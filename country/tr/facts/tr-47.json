@@ -1,0 +1,175 @@
+{
+ "code": "tr-47",
+ "name": "Mardin",
+ "wikidata": "Q131293",
+ "capital": [
+  "Mardin"
+ ],
+ "area_km2": 8610.8,
+ "population": 829195,
+ "population_year": "2018",
+ "density_km2": 96.3,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Artuklu",
+    "Dargeçit",
+    "Derik",
+    "Kızıltepe",
+    "Mazıdağı",
+    "Midyat",
+    "Nusaybin",
+    "Savur",
+    "Yeşilli",
+    "Ömerli"
+   ]
+  ]
+ ],
+ "mean_m": 802.3,
+ "high": {
+  "m": 1453.0,
+  "at": [
+   41.07436,
+   37.57131
+  ]
+ },
+ "low": {
+  "m": 358.5
+ },
+ "km": {
+  "roads": 6371.0,
+  "trails": 135.4,
+  "tracks": 1362.2,
+  "streams": 803.5,
+  "rail": 101.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 23,
+ "summits": [
+  {
+   "name": null,
+   "m": 1453.0,
+   "at": [
+    41.07436,
+    37.57131
+   ]
+  },
+  {
+   "name": "Akça Dağ",
+   "m": 1413.0,
+   "at": [
+    41.78212,
+    37.56927
+   ]
+  },
+  {
+   "name": null,
+   "m": 1383.0,
+   "at": [
+    41.00003,
+    37.56396
+   ]
+  },
+  {
+   "name": null,
+   "m": 1363.0,
+   "at": [
+    41.72925,
+    37.6707
+   ]
+  },
+  {
+   "name": null,
+   "m": 1361.0,
+   "at": [
+    41.03694,
+    37.56886
+   ]
+  },
+  {
+   "name": null,
+   "m": 1359.0,
+   "at": [
+    41.66728,
+    37.59145
+   ]
+  },
+  {
+   "name": null,
+   "m": 1342.0,
+   "at": [
+    41.01909,
+    37.56886
+   ]
+  },
+  {
+   "name": null,
+   "m": 1341.5,
+   "at": [
+    41.66368,
+    37.6064
+   ]
+  },
+  {
+   "name": null,
+   "m": 1341.0,
+   "at": [
+    41.04655,
+    37.5626
+   ]
+  },
+  {
+   "name": null,
+   "m": 1341.0,
+   "at": [
+    41.70281,
+    37.60736
+   ]
+  }
+ ],
+ "extent_km": [
+  91.7,
+  178.2
+ ],
+ "bounds": [
+  39.8848,
+  36.9114,
+  41.8974,
+  37.7364
+ ],
+ "neighbors": [
+  [
+   "tr-72",
+   "Batman",
+   "tr"
+  ],
+  [
+   "tr-21",
+   "Diyarbakır",
+   "tr"
+  ],
+  [
+   "tr-63",
+   "Şanlıurfa",
+   "tr"
+  ],
+  [
+   "tr-73",
+   "Şırnak",
+   "tr"
+  ],
+  [
+   "sy-alhasakeh",
+   "Al-Hasakeh",
+   "sy"
+  ]
+ ],
+ "sample": {
+  "name": "Akça Dağ",
+  "at": [
+   41.78212,
+   37.56927
+  ]
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "code": "tr-50",
+ "name": "Nevşehir",
+ "wikidata": "Q430693",
+ "capital": [
+  "Nevşehir"
+ ],
+ "area_km2": 5475.9,
+ "population": 298339,
+ "population_year": "2018",
+ "density_km2": 54.48,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Acıgöl",
+    "Avanos",
+    "Derinkuyu",
+    "Gülşehir",
+    "Hacıbektaş",
+    "Kozaklı",
+    "Nevşehir merkez",
+    "Ürgüp"
+   ]
+  ]
+ ],
+ "mean_m": 1211.5,
+ "high": {
+  "m": 1977.0,
+  "at": [
+   34.62745,
+   38.45203
+  ],
+  "name": "Erdaş Dağı"
+ },
+ "low": {
+  "m": 866.0
+ },
+ "km": {
+  "roads": 4336.0,
+  "trails": 265.8,
+  "tracks": 3297.3,
+  "streams": 477.8,
+  "rail": 18.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 119,
+ "summits": [
+  {
+   "name": "Erdaş Dağı",
+   "m": 1977.0,
+   "at": [
+    34.62745,
+    38.45203
+   ]
+  },
+  {
+   "name": "Hodul Dağı",
+   "m": 1938.0,
+   "at": [
+    35.02776,
+    38.5121
+   ]
+  },
+  {
+   "name": null,
+   "m": 1906.0,
+   "at": [
+    34.58968,
+    38.45526
+   ]
+  },
+  {
+   "name": null,
+   "m": 1851.5,
+   "at": [
+    34.65989,
+    38.44854
+   ]
+  },
+  {
+   "name": "Berçene",
+   "m": 1804.0,
+   "at": [
+    34.85885,
+    38.44195
+   ]
+  },
+  {
+   "name": null,
+   "m": 1792.0,
+   "at": [
+    34.55878,
+    38.44652
+   ]
+  },
+  {
+   "name": "Asarkaya",
+   "m": 1767.0,
+   "at": [
+    35.09299,
+    38.58097
+   ]
+  },
+  {
+   "name": "İsmail Sivrisi",
+   "m": 1761.0,
+   "at": [
+    34.88185,
+    38.92141
+   ]
+  },
+  {
+   "name": null,
+   "m": 1747.0,
+   "at": [
+    35.04115,
+    38.48631
+   ]
+  },
+  {
+   "name": "Sivri Dağ",
+   "m": 1745.5,
+   "at": [
+    34.78314,
+    38.40605
+   ]
+  }
+ ],
+ "extent_km": [
+  122.6,
+  80.4
+ ],
+ "bounds": [
+  34.2388,
+  38.2812,
+  35.1664,
+  39.3836
+ ],
+ "neighbors": [
+  [
+   "tr-68",
+   "Aksaray",
+   "tr"
+  ],
+  [
+   "tr-38",
+   "Kayseri",
+   "tr"
+  ],
+  [
+   "tr-40",
+   "Kırşehir",
+   "tr"
+  ],
+  [
+   "tr-51",
+   "Niğde",
+   "tr"
+  ],
+  [
+   "tr-66",
+   "Yozgat",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Erdaş Dağı",
+  "at": [
+   34.62745,
+   38.45203
+  ]
+ }
+}

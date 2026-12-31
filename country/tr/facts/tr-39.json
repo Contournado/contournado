@@ -1,0 +1,169 @@
+{
+ "code": "tr-39",
+ "name": "Kırklareli",
+ "wikidata": "Q131597",
+ "capital": [
+  "Kırklareli"
+ ],
+ "area_km2": 6371.8,
+ "population": 344825,
+ "population_year": "2021",
+ "density_km2": 54.12,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Babaeski",
+    "Demirköy",
+    "Kofçaz",
+    "Kırklareli merkez",
+    "Lüleburgaz",
+    "Pehlivanköy",
+    "Pınarhisar",
+    "Vize"
+   ]
+  ]
+ ],
+ "mean_m": 252.8,
+ "high": {
+  "m": 1029.5,
+  "at": [
+   27.61851,
+   41.78315
+  ],
+  "name": "Mahya Dağı"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5366.1,
+  "trails": 947.9,
+  "tracks": 9129.2,
+  "streams": 4145.0,
+  "rail": 190.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 573,
+ "summits": [
+  {
+   "name": "Mahya Dağı",
+   "m": 1029.5,
+   "at": [
+    27.61851,
+    41.78315
+   ]
+  },
+  {
+   "name": "Karamanbayır Tepe",
+   "m": 993.5,
+   "at": [
+    27.67585,
+    41.75972
+   ]
+  },
+  {
+   "name": "Boyunduruk Tepe",
+   "m": 974.5,
+   "at": [
+    27.63328,
+    41.77509
+   ]
+  },
+  {
+   "name": null,
+   "m": 900.0,
+   "at": [
+    27.59053,
+    41.79441
+   ]
+  },
+  {
+   "name": "Kaynak Tepe",
+   "m": 897.5,
+   "at": [
+    27.69319,
+    41.75139
+   ]
+  },
+  {
+   "name": "Kale Tepe",
+   "m": 858.5,
+   "at": [
+    27.55448,
+    41.8081
+   ]
+  },
+  {
+   "name": "Sivri Tepe",
+   "m": 857.0,
+   "at": [
+    27.59791,
+    41.81987
+   ]
+  },
+  {
+   "name": "Çotuğun Tepe",
+   "m": 853.5,
+   "at": [
+    27.70795,
+    41.74371
+   ]
+  },
+  {
+   "name": "Koç Tepe",
+   "m": 825.0,
+   "at": [
+    27.74022,
+    41.77061
+   ]
+  },
+  {
+   "name": null,
+   "m": 799.5,
+   "at": [
+    27.66658,
+    41.79147
+   ]
+  }
+ ],
+ "extent_km": [
+  98.7,
+  105.0
+ ],
+ "bounds": [
+  26.8841,
+  41.2171,
+  28.1467,
+  42.1048
+ ],
+ "neighbors": [
+  [
+   "tr-22",
+   "Edirne",
+   "tr"
+  ],
+  [
+   "tr-59",
+   "Tekirdağ",
+   "tr"
+  ],
+  [
+   "bg-02",
+   "Burgas",
+   "bg"
+  ],
+  [
+   "bg-28",
+   "Yambol",
+   "bg"
+  ]
+ ],
+ "sample": {
+  "name": "Mahya Dağı",
+  "at": [
+   27.61851,
+   41.78315
+  ]
+ }
+}

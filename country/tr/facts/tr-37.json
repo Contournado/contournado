@@ -1,0 +1,186 @@
+{
+ "code": "tr-37",
+ "name": "Kastamonu",
+ "wikidata": "Q483191",
+ "capital": [
+  "Kastamonu"
+ ],
+ "area_km2": 13142.9,
+ "population": 354122,
+ "population_year": "2021",
+ "density_km2": 26.94,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Abana",
+    "Araç",
+    "Azdavay",
+    "Ağlı",
+    "Bozkurt",
+    "Cide",
+    "Daday",
+    "Devrekani",
+    "Doğanyurt",
+    "Hanönü",
+    "İhsangazi",
+    "İnebolu",
+    "Kastamonu merkez",
+    "Küre",
+    "Pınarbaşı",
+    "Seydiler",
+    "Taşköprü",
+    "Tosya",
+    "Çatalzeytin",
+    "Şenpazar"
+   ]
+  ]
+ ],
+ "mean_m": 1033.3,
+ "high": {
+  "m": 2579.0,
+  "at": [
+   33.86338,
+   41.09998
+  ],
+  "name": "Ilgaz Dağı"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 13086.6,
+  "trails": 101.3,
+  "tracks": 4889.0,
+  "streams": 1821.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 107,
+ "summits": [
+  {
+   "name": "Ilgaz Dağı",
+   "m": 2579.0,
+   "at": [
+    33.86338,
+    41.09998
+   ]
+  },
+  {
+   "name": null,
+   "m": 2494.5,
+   "at": [
+    33.81394,
+    41.08329
+   ]
+  },
+  {
+   "name": null,
+   "m": 2428.0,
+   "at": [
+    33.88999,
+    41.1124
+   ]
+  },
+  {
+   "name": null,
+   "m": 2401.5,
+   "at": [
+    33.64263,
+    41.0288
+   ]
+  },
+  {
+   "name": "Çeş Tepesi",
+   "m": 2392.0,
+   "at": [
+    33.91814,
+    41.12637
+   ]
+  },
+  {
+   "name": null,
+   "m": 2330.5,
+   "at": [
+    33.67782,
+    41.0512
+   ]
+  },
+  {
+   "name": null,
+   "m": 2309.5,
+   "at": [
+    33.55542,
+    41.02646
+   ]
+  },
+  {
+   "name": null,
+   "m": 2288.0,
+   "at": [
+    33.84845,
+    41.04654
+   ]
+  },
+  {
+   "name": null,
+   "m": 2230.5,
+   "at": [
+    33.85257,
+    41.08031
+   ]
+  },
+  {
+   "name": null,
+   "m": 2225.0,
+   "at": [
+    33.57224,
+    41.02491
+   ]
+  }
+ ],
+ "extent_km": [
+  133.4,
+  155.3
+ ],
+ "bounds": [
+  32.7468,
+  40.8197,
+  34.6068,
+  42.0196
+ ],
+ "neighbors": [
+  [
+   "tr-74",
+   "Bartın",
+   "tr"
+  ],
+  [
+   "tr-78",
+   "Karabük",
+   "tr"
+  ],
+  [
+   "tr-57",
+   "Sinop",
+   "tr"
+  ],
+  [
+   "tr-18",
+   "Çankırı",
+   "tr"
+  ],
+  [
+   "tr-19",
+   "Çorum",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Çeş Tepesi",
+  "at": [
+   33.91814,
+   41.12637
+  ]
+ }
+}

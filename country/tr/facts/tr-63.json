@@ -1,0 +1,189 @@
+{
+ "code": "tr-63",
+ "name": "Şanlıurfa",
+ "wikidata": "Q388469",
+ "capital": [
+  "Şanlıurfa"
+ ],
+ "area_km2": 19256.1,
+ "population": 1789868,
+ "population_year": "2021",
+ "density_km2": 92.95,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Akçakale",
+    "Birecik",
+    "Bozova",
+    "Ceylanpınar",
+    "Eyyübiye",
+    "Halfeti",
+    "Haliliye",
+    "Harran",
+    "Hilvan",
+    "Karaköprü",
+    "Siverek",
+    "Suruç",
+    "Viranşehir"
+   ]
+  ]
+ ],
+ "mean_m": 625.8,
+ "high": {
+  "m": 1955.5,
+  "at": [
+   39.82862,
+   37.71214
+  ],
+  "name": "Karacadağ"
+ },
+ "low": {
+  "m": 327.0
+ },
+ "km": {
+  "roads": 17630.5,
+  "trails": 120.4,
+  "tracks": 9303.8,
+  "streams": 3996.8,
+  "rail": 112.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 65,
+ "summits": [
+  {
+   "name": "Karacadağ",
+   "m": 1955.5,
+   "at": [
+    39.82862,
+    37.71214
+   ]
+  },
+  {
+   "name": null,
+   "m": 1899.5,
+   "at": [
+    39.82896,
+    37.66024
+   ]
+  },
+  {
+   "name": null,
+   "m": 1879.0,
+   "at": [
+    39.82793,
+    37.68524
+   ]
+  },
+  {
+   "name": null,
+   "m": 1855.5,
+   "at": [
+    39.83085,
+    37.7306
+   ]
+  },
+  {
+   "name": null,
+   "m": 1855.0,
+   "at": [
+    39.83994,
+    37.74282
+   ]
+  },
+  {
+   "name": null,
+   "m": 1822.0,
+   "at": [
+    39.836,
+    37.63809
+   ]
+  },
+  {
+   "name": null,
+   "m": 1776.5,
+   "at": [
+    39.8099,
+    37.67288
+   ]
+  },
+  {
+   "name": null,
+   "m": 1671.0,
+   "at": [
+    39.83308,
+    37.60504
+   ]
+  },
+  {
+   "name": null,
+   "m": 1626.0,
+   "at": [
+    39.82038,
+    37.77838
+   ]
+  },
+  {
+   "name": null,
+   "m": 1597.5,
+   "at": [
+    39.83068,
+    37.58914
+   ]
+  }
+ ],
+ "extent_km": [
+  150.3,
+  212.7
+ ],
+ "bounds": [
+  37.8352,
+  36.6691,
+  40.2385,
+  38.0205
+ ],
+ "neighbors": [
+  [
+   "tr-02",
+   "Adıyaman",
+   "tr"
+  ],
+  [
+   "tr-21",
+   "Diyarbakır",
+   "tr"
+  ],
+  [
+   "tr-27",
+   "Gaziantep",
+   "tr"
+  ],
+  [
+   "tr-47",
+   "Mardin",
+   "tr"
+  ],
+  [
+   "sy-alhasakeh",
+   "Al-Hasakeh",
+   "sy"
+  ],
+  [
+   "sy-aleppo",
+   "Aleppo",
+   "sy"
+  ],
+  [
+   "sy-arraqqa",
+   "Ar-Raqqa",
+   "sy"
+  ]
+ ],
+ "sample": {
+  "name": "Şanlıurfa",
+  "at": [
+   38.79167,
+   37.15833
+  ]
+ }
+}

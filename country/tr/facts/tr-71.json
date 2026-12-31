@@ -1,0 +1,175 @@
+{
+ "code": "tr-71",
+ "name": "Kırıkkale",
+ "wikidata": "Q484392",
+ "capital": [
+  "Kırıkkale"
+ ],
+ "area_km2": 4770.9,
+ "population": 257654,
+ "population_year": "2021",
+ "density_km2": 54.0,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bahşılı",
+    "Balışeyh",
+    "Delice",
+    "Karakeçeli",
+    "Keskin",
+    "Kırıkkale (merkez)",
+    "Sulakyurt",
+    "Yahşihan",
+    "Çelebi"
+   ]
+  ]
+ ],
+ "mean_m": 948.3,
+ "high": {
+  "m": 1743.0,
+  "at": [
+   33.72777,
+   39.79765
+  ],
+  "name": "Dinek Dağı"
+ },
+ "low": {
+  "m": 563.0
+ },
+ "km": {
+  "roads": 3443.7,
+  "trails": 11.8,
+  "tracks": 1022.7,
+  "streams": 506.8,
+  "rail": 270.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 15,
+ "summits": [
+  {
+   "name": "Dinek Dağı",
+   "m": 1743.0,
+   "at": [
+    33.72777,
+    39.79765
+   ]
+  },
+  {
+   "name": null,
+   "m": 1740.0,
+   "at": [
+    33.73258,
+    39.80833
+   ]
+  },
+  {
+   "name": null,
+   "m": 1582.0,
+   "at": [
+    33.65687,
+    39.73537
+   ]
+  },
+  {
+   "name": null,
+   "m": 1552.5,
+   "at": [
+    33.30153,
+    39.70421
+   ]
+  },
+  {
+   "name": null,
+   "m": 1537.5,
+   "at": [
+    33.28128,
+    39.7095
+   ]
+  },
+  {
+   "name": null,
+   "m": 1531.0,
+   "at": [
+    33.27321,
+    39.6803
+   ]
+  },
+  {
+   "name": "Barek Dağı",
+   "m": 1512.0,
+   "at": [
+    33.5053,
+    39.56487
+   ]
+  },
+  {
+   "name": null,
+   "m": 1509.5,
+   "at": [
+    33.24695,
+    39.677
+   ]
+  },
+  {
+   "name": null,
+   "m": 1504.0,
+   "at": [
+    33.69927,
+    39.79673
+   ]
+  },
+  {
+   "name": null,
+   "m": 1494.0,
+   "at": [
+    33.50169,
+    39.47721
+   ]
+  }
+ ],
+ "extent_km": [
+  104.5,
+  87.3
+ ],
+ "bounds": [
+  33.1861,
+  39.3952,
+  34.2081,
+  40.335
+ ],
+ "neighbors": [
+  [
+   "tr-06",
+   "Ankara",
+   "tr"
+  ],
+  [
+   "tr-40",
+   "Kırşehir",
+   "tr"
+  ],
+  [
+   "tr-66",
+   "Yozgat",
+   "tr"
+  ],
+  [
+   "tr-18",
+   "Çankırı",
+   "tr"
+  ],
+  [
+   "tr-19",
+   "Çorum",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Dinek Dağı",
+  "at": [
+   33.72777,
+   39.79765
+  ]
+ }
+}

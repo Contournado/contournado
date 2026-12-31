@@ -1,0 +1,178 @@
+{
+ "code": "tr-41",
+ "name": "Kocaeli",
+ "wikidata": "Q83965",
+ "capital": [
+  "İzmit"
+ ],
+ "area_km2": 3425.7,
+ "population": 1851790,
+ "population_year": "2021",
+ "density_km2": 540.56,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Başiskele",
+    "Darıca",
+    "Derince",
+    "Dilovası",
+    "Gebze",
+    "Gölcük",
+    "İzmit",
+    "Kandıra",
+    "Karamürsel",
+    "Kartepe",
+    "Körfez",
+    "Çayırova"
+   ]
+  ]
+ ],
+ "mean_m": 268.6,
+ "high": {
+  "m": 1597.0,
+  "at": [
+   30.10022,
+   40.64255
+  ],
+  "name": "Kartepe"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 9418.1,
+  "trails": 660.8,
+  "tracks": 2517.5,
+  "streams": 563.1,
+  "rail": 232.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 31,
+ "summits": [
+  {
+   "name": "Kartepe",
+   "m": 1597.0,
+   "at": [
+    30.10022,
+    40.64255
+   ]
+  },
+  {
+   "name": null,
+   "m": 1458.5,
+   "at": [
+    30.10777,
+    40.65245
+   ]
+  },
+  {
+   "name": null,
+   "m": 1403.0,
+   "at": [
+    30.12357,
+    40.64489
+   ]
+  },
+  {
+   "name": null,
+   "m": 1392.0,
+   "at": [
+    30.06228,
+    40.5929
+   ]
+  },
+  {
+   "name": null,
+   "m": 1374.5,
+   "at": [
+    29.99362,
+    40.58482
+   ]
+  },
+  {
+   "name": null,
+   "m": 1358.0,
+   "at": [
+    29.97783,
+    40.56878
+   ]
+  },
+  {
+   "name": null,
+   "m": 1327.0,
+   "at": [
+    29.961,
+    40.57217
+   ]
+  },
+  {
+   "name": null,
+   "m": 1303.0,
+   "at": [
+    30.00031,
+    40.59837
+   ]
+  },
+  {
+   "name": null,
+   "m": 1267.0,
+   "at": [
+    30.02143,
+    40.57987
+   ]
+  },
+  {
+   "name": null,
+   "m": 1253.5,
+   "at": [
+    29.92633,
+    40.54126
+   ]
+  }
+ ],
+ "extent_km": [
+  77.1,
+  87.0
+ ],
+ "bounds": [
+  29.3334,
+  40.5248,
+  30.3671,
+  41.2177
+ ],
+ "neighbors": [
+  [
+   "tr-11",
+   "Bilecik",
+   "tr"
+  ],
+  [
+   "tr-16",
+   "Bursa",
+   "tr"
+  ],
+  [
+   "tr-34",
+   "İstanbul",
+   "tr"
+  ],
+  [
+   "tr-54",
+   "Sakarya",
+   "tr"
+  ],
+  [
+   "tr-77",
+   "Yalova",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Kartepe",
+  "at": [
+   30.10022,
+   40.64255
+  ]
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "code": "tr-48",
+ "name": "Muğla",
+ "wikidata": "Q123934",
+ "capital": [
+  "Muğla"
+ ],
+ "area_km2": 12564.9,
+ "population": 1021141,
+ "population_year": "2021",
+ "density_km2": 81.27,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bodrum",
+    "Dalaman",
+    "Datça",
+    "Fethiye",
+    "Kavaklıdere",
+    "Köyceğiz",
+    "Marmaris",
+    "Menteşe",
+    "Milas",
+    "Ortaca",
+    "Seydikemer",
+    "Ula",
+    "Yatağan"
+   ]
+  ]
+ ],
+ "mean_m": 604.9,
+ "high": {
+  "m": 3012.0,
+  "at": [
+   29.56773,
+   36.54405
+  ],
+  "name": "Uyluk Tepesi"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 12153.9,
+  "trails": 1619.9,
+  "tracks": 8349.9,
+  "streams": 1482.9,
+  "rail": 0.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 163,
+ "summits": [
+  {
+   "name": "Uyluk Tepesi",
+   "m": 3012.0,
+   "at": [
+    29.56773,
+    36.54405
+   ]
+  },
+  {
+   "name": null,
+   "m": 2871.5,
+   "at": [
+    29.53752,
+    36.55218
+   ]
+  },
+  {
+   "name": "Yumru Dağı",
+   "m": 2759.5,
+   "at": [
+    29.62764,
+    36.59396
+   ]
+  },
+  {
+   "name": null,
+   "m": 2714.0,
+   "at": [
+    29.57356,
+    36.56514
+   ]
+  },
+  {
+   "name": "Eren Dağı",
+   "m": 2692.0,
+   "at": [
+    29.62541,
+    36.72781
+   ]
+  },
+  {
+   "name": null,
+   "m": 2685.0,
+   "at": [
+    29.53202,
+    36.56928
+   ]
+  },
+  {
+   "name": null,
+   "m": 2681.5,
+   "at": [
+    29.59279,
+    36.55728
+   ]
+  },
+  {
+   "name": "Salurtepe Dağı",
+   "m": 2588.0,
+   "at": [
+    29.71398,
+    36.78515
+   ]
+  },
+  {
+   "name": null,
+   "m": 2554.0,
+   "at": [
+    29.52104,
+    36.52143
+   ]
+  },
+  {
+   "name": null,
+   "m": 2528.5,
+   "at": [
+    29.59983,
+    36.71088
+   ]
+  }
+ ],
+ "extent_km": [
+  145.4,
+  233.7
+ ],
+ "bounds": [
+  27.1444,
+  36.2932,
+  29.7718,
+  37.6007
+ ],
+ "neighbors": [
+  [
+   "tr-07",
+   "Antalya",
+   "tr"
+  ],
+  [
+   "tr-09",
+   "Aydın",
+   "tr"
+  ],
+  [
+   "tr-15",
+   "Burdur",
+   "tr"
+  ],
+  [
+   "tr-20",
+   "Denizli",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Eren Dağı",
+  "at": [
+   29.62541,
+   36.72781
+  ]
+ }
+}

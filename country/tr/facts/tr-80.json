@@ -1,0 +1,168 @@
+{
+ "code": "tr-80",
+ "name": "Osmaniye",
+ "wikidata": "Q281206",
+ "capital": [
+  "Osmaniye"
+ ],
+ "area_km2": 3349.7,
+ "population": 502018,
+ "population_year": "2021",
+ "density_km2": 149.87,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bahçe",
+    "Düziçi",
+    "Hasanbeyli",
+    "Kadirli",
+    "Osmaniye (merkez)",
+    "Sumbas",
+    "Toprakkale"
+   ]
+  ]
+ ],
+ "mean_m": 565.2,
+ "high": {
+  "m": 2238.5,
+  "at": [
+   36.51452,
+   37.34798
+  ],
+  "name": "Düldül Dağı"
+ },
+ "low": {
+  "m": 26.0
+ },
+ "km": {
+  "roads": 5553.0,
+  "trails": 37.7,
+  "tracks": 2096.7,
+  "streams": 702.8,
+  "rail": 92.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 19,
+ "summits": [
+  {
+   "name": "Düldül Dağı",
+   "m": 2238.5,
+   "at": [
+    36.51452,
+    37.34798
+   ]
+  },
+  {
+   "name": null,
+   "m": 2221.5,
+   "at": [
+    36.18184,
+    37.72056
+   ]
+  },
+  {
+   "name": null,
+   "m": 2168.0,
+   "at": [
+    36.20639,
+    37.74892
+   ]
+  },
+  {
+   "name": null,
+   "m": 2164.5,
+   "at": [
+    36.41067,
+    36.96587
+   ]
+  },
+  {
+   "name": null,
+   "m": 2136.0,
+   "at": [
+    36.19506,
+    37.73182
+   ]
+  },
+  {
+   "name": null,
+   "m": 2099.0,
+   "at": [
+    36.37736,
+    36.95956
+   ]
+  },
+  {
+   "name": null,
+   "m": 2091.0,
+   "at": [
+    36.48534,
+    36.99507
+   ]
+  },
+  {
+   "name": null,
+   "m": 2076.5,
+   "at": [
+    36.57254,
+    37.39504
+   ]
+  },
+  {
+   "name": null,
+   "m": 2065.5,
+   "at": [
+    36.53169,
+    37.36094
+   ]
+  },
+  {
+   "name": null,
+   "m": 2060.5,
+   "at": [
+    36.17583,
+    37.73481
+   ]
+  }
+ ],
+ "extent_km": [
+  91.2,
+  72.6
+ ],
+ "bounds": [
+  35.8765,
+  36.9297,
+  36.6965,
+  37.7498
+ ],
+ "neighbors": [
+  [
+   "tr-01",
+   "Adana",
+   "tr"
+  ],
+  [
+   "tr-27",
+   "Gaziantep",
+   "tr"
+  ],
+  [
+   "tr-31",
+   "Hatay",
+   "tr"
+  ],
+  [
+   "tr-46",
+   "Kahramanmaraş",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Osmaniye",
+  "at": [
+   36.25,
+   37.075
+  ]
+ }
+}

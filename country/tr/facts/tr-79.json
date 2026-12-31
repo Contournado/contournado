@@ -1,0 +1,155 @@
+{
+ "code": "tr-79",
+ "name": "Kilis",
+ "wikidata": "Q128978",
+ "capital": [
+  "Kilis"
+ ],
+ "area_km2": 1394.7,
+ "population": 129263,
+ "population_year": "2021",
+ "density_km2": 92.68,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Elbeyli",
+    "Kilis (merkez)",
+    "Musabeyli",
+    "Polateli"
+   ]
+  ]
+ ],
+ "mean_m": 655.5,
+ "high": {
+  "m": 1263.0,
+  "at": [
+   36.93629,
+   36.97012
+  ],
+  "name": "Büyükkaruca Tepe"
+ },
+ "low": {
+  "m": 362.5
+ },
+ "km": {
+  "roads": 2286.8,
+  "trails": 18.3,
+  "tracks": 1894.8,
+  "streams": 236.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 15,
+ "summits": [
+  {
+   "name": "Büyükkaruca Tepe",
+   "m": 1263.0,
+   "at": [
+    36.93629,
+    36.97012
+   ]
+  },
+  {
+   "name": "Darmıkdağı Tepe",
+   "m": 1262.5,
+   "at": [
+    36.80823,
+    36.79437
+   ]
+  },
+  {
+   "name": null,
+   "m": 1075.5,
+   "at": [
+    36.95088,
+    37.01372
+   ]
+  },
+  {
+   "name": null,
+   "m": 1070.5,
+   "at": [
+    36.81493,
+    36.91977
+   ]
+  },
+  {
+   "name": null,
+   "m": 1051.0,
+   "at": [
+    36.97715,
+    36.99905
+   ]
+  },
+  {
+   "name": null,
+   "m": 1030.0,
+   "at": [
+    36.99552,
+    36.99713
+   ]
+  },
+  {
+   "name": "Acar Dağ",
+   "m": 1019.0,
+   "at": [
+    37.16186,
+    36.7626
+   ]
+  },
+  {
+   "name": null,
+   "m": 1002.0,
+   "at": [
+    37.17696,
+    36.77017
+   ]
+  },
+  {
+   "name": "Resülosman Tepesi",
+   "m": 970.5,
+   "at": [
+    37.13078,
+    36.74569
+   ]
+  },
+  {
+   "name": null,
+   "m": 969.0,
+   "at": [
+    37.19018,
+    36.75435
+   ]
+  }
+ ],
+ "extent_km": [
+  44.7,
+  76.7
+ ],
+ "bounds": [
+  36.7124,
+  36.6327,
+  37.5727,
+  37.0346
+ ],
+ "neighbors": [
+  [
+   "tr-27",
+   "Gaziantep",
+   "tr"
+  ],
+  [
+   "sy-aleppo",
+   "Aleppo",
+   "sy"
+  ]
+ ],
+ "sample": {
+  "name": "Acar Dağ",
+  "at": [
+   37.16186,
+   36.7626
+  ]
+ }
+}

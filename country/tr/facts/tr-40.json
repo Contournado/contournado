@@ -1,0 +1,173 @@
+{
+ "code": "tr-40",
+ "name": "Kırşehir",
+ "wikidata": "Q134187",
+ "capital": [
+  "Kırşehir"
+ ],
+ "area_km2": 6578.8,
+ "population": 225754,
+ "population_year": "2021",
+ "density_km2": 34.32,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Akpınar",
+    "Akçakent",
+    "Boztepe",
+    "Kaman",
+    "Kırşehir merkez",
+    "Mucur",
+    "Çiçekdağı"
+   ]
+  ]
+ ],
+ "mean_m": 1108.1,
+ "high": {
+  "m": 1804.0,
+  "at": [
+   33.95951,
+   39.27445
+  ],
+  "name": "Kalkanlı Dağı"
+ },
+ "low": {
+  "m": 671.0
+ },
+ "km": {
+  "roads": 4162.4,
+  "trails": 38.5,
+  "tracks": 1278.4,
+  "streams": 390.2,
+  "rail": 9.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 20,
+ "summits": [
+  {
+   "name": "Kalkanlı Dağı",
+   "m": 1804.0,
+   "at": [
+    33.95951,
+    39.27445
+   ]
+  },
+  {
+   "name": null,
+   "m": 1776.5,
+   "at": [
+    33.92467,
+    39.28442
+   ]
+  },
+  {
+   "name": null,
+   "m": 1749.5,
+   "at": [
+    33.97119,
+    39.26488
+   ]
+  },
+  {
+   "name": null,
+   "m": 1719.5,
+   "at": [
+    34.00775,
+    39.22514
+   ]
+  },
+  {
+   "name": null,
+   "m": 1709.5,
+   "at": [
+    33.8675,
+    39.30979
+   ]
+  },
+  {
+   "name": "Buzluk Tepesi",
+   "m": 1702.5,
+   "at": [
+    34.11212,
+    39.41504
+   ]
+  },
+  {
+   "name": null,
+   "m": 1693.0,
+   "at": [
+    34.01015,
+    39.18483
+   ]
+  },
+  {
+   "name": null,
+   "m": 1686.0,
+   "at": [
+    34.20499,
+    39.63273
+   ]
+  },
+  {
+   "name": null,
+   "m": 1682.0,
+   "at": [
+    34.21477,
+    39.61209
+   ]
+  },
+  {
+   "name": "Kervansaray Dağı",
+   "m": 1676.0,
+   "at": [
+    34.2316,
+    39.19241
+   ]
+  }
+ ],
+ "extent_km": [
+  108.8,
+  111.8
+ ],
+ "bounds": [
+  33.4063,
+  38.8199,
+  34.7048,
+  39.7988
+ ],
+ "neighbors": [
+  [
+   "tr-68",
+   "Aksaray",
+   "tr"
+  ],
+  [
+   "tr-06",
+   "Ankara",
+   "tr"
+  ],
+  [
+   "tr-71",
+   "Kırıkkale",
+   "tr"
+  ],
+  [
+   "tr-50",
+   "Nevşehir",
+   "tr"
+  ],
+  [
+   "tr-66",
+   "Yozgat",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Kalkanlı Dağı",
+  "at": [
+   33.95951,
+   39.27445
+  ]
+ }
+}

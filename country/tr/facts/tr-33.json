@@ -1,0 +1,179 @@
+{
+ "code": "tr-33",
+ "name": "Mersin",
+ "wikidata": "Q132637",
+ "capital": [
+  "Mersin"
+ ],
+ "area_km2": 16150.7,
+ "population": 1733188,
+ "population_year": "2021",
+ "density_km2": 107.31,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Akdeniz",
+    "Anamur",
+    "Aydıncık",
+    "Bozyazı",
+    "Erdemli",
+    "Gülnar",
+    "Mezitli",
+    "Mut",
+    "Silifke",
+    "Tarsus",
+    "Toroslar",
+    "Yenişehir",
+    "Çamlıyayla"
+   ]
+  ]
+ ],
+ "mean_m": 1031.1,
+ "high": {
+  "m": 3510.0,
+  "at": [
+   34.63071,
+   37.393
+  ],
+  "name": "Medetsiz Mountain"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 19897.7,
+  "trails": 445.0,
+  "tracks": 5285.9,
+  "streams": 1661.8,
+  "rail": 16.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 154,
+ "summits": [
+  {
+   "name": "Medetsiz Mountain",
+   "m": 3510.0,
+   "at": [
+    34.63071,
+    37.393
+   ]
+  },
+  {
+   "name": null,
+   "m": 3468.0,
+   "at": [
+    34.60856,
+    37.38604
+   ]
+  },
+  {
+   "name": "Arpalığın Tepesi",
+   "m": 3432.5,
+   "at": [
+    34.65423,
+    37.39954
+   ]
+  },
+  {
+   "name": "Kopükgöl Tepesi",
+   "m": 3422.5,
+   "at": [
+    34.64307,
+    37.39791
+   ]
+  },
+  {
+   "name": null,
+   "m": 3388.5,
+   "at": [
+    34.6762,
+    37.40827
+   ]
+  },
+  {
+   "name": null,
+   "m": 3229.0,
+   "at": [
+    34.58333,
+    37.38332
+   ]
+  },
+  {
+   "name": null,
+   "m": 3215.0,
+   "at": [
+    34.64067,
+    37.37963
+   ]
+  },
+  {
+   "name": "Kekrecik Dağı",
+   "m": 3146.0,
+   "at": [
+    34.47003,
+    37.32532
+   ]
+  },
+  {
+   "name": null,
+   "m": 3132.5,
+   "at": [
+    34.72444,
+    37.42763
+   ]
+  },
+  {
+   "name": null,
+   "m": 3127.0,
+   "at": [
+    34.27228,
+    37.2103
+   ]
+  }
+ ],
+ "extent_km": [
+  157.8,
+  235.6
+ ],
+ "bounds": [
+  32.5109,
+  36.0167,
+  35.1516,
+  37.4356
+ ],
+ "neighbors": [
+  [
+   "tr-01",
+   "Adana",
+   "tr"
+  ],
+  [
+   "tr-07",
+   "Antalya",
+   "tr"
+  ],
+  [
+   "tr-70",
+   "Karaman",
+   "tr"
+  ],
+  [
+   "tr-42",
+   "Konya",
+   "tr"
+  ],
+  [
+   "tr-51",
+   "Niğde",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Medetsiz Mountain",
+  "at": [
+   34.63071,
+   37.393
+  ]
+ }
+}
