@@ -1,0 +1,67 @@
+{
+ "code": "ye-ja",
+ "name": "Al Jawf Governorate",
+ "bounds": [
+  44.04878,
+  15.76146,
+  47.00022,
+  17.43518
+ ],
+ "made": "2026-12-31",
+ "files": [
+  {
+   "name": "ye-ja-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 31788862,
+   "sha256": "32215d71b469fa31e10cb6d3157780d6eb12695502100a5b2b11733c04afaa03"
+  },
+  {
+   "name": "ye-ja-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 69719556,
+   "sha256": "f8a0c8cbf6c2d60ac7a84e20f22bf8d36e8c6f3de20dfc8e789c312eaa1d3209"
+  },
+  {
+   "name": "ye-ja-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 94199340,
+   "sha256": "a8b3bc8c30d8205ee1ba690b636df992b966d8205e0c13e32cc45b9f3f0a7134"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/YEM/ADM1/geoBoundaries-YEM-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
