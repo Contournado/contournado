@@ -10,6 +10,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [al](al/) | Albania | 12 districts | 713 MB | [al-v1](https://github.com/Contournado/contournado/releases/tag/al-v1) | https://contournado.com/country/al/ |
 | [dz](dz/) | Algeria | 47 districts | 9.7 GB | [dz-v1](https://github.com/Contournado/contournado/releases/tag/dz-v1) | https://contournado.com/country/dz/ |
 | [ad](ad/) | Andorra | the whole country | 36 MB | [ad-v1](https://github.com/Contournado/contournado/releases/tag/ad-v1) | https://contournado.com/country/ad/ |
+| [ao](ao/) | Angola | 18 districts | 4.8 GB | [ao-v1](https://github.com/Contournado/contournado/releases/tag/ao-v1) | https://contournado.com/country/ao/ |
 | [ai](ai/) | Anguilla | the whole country | 1 MB | [ai-v1](https://github.com/Contournado/contournado/releases/tag/ai-v1) | https://contournado.com/country/ai/ |
 | [ag](ag/) | Antigua and Barbuda | the whole country | 2 MB | [ag-v1](https://github.com/Contournado/contournado/releases/tag/ag-v1) | https://contournado.com/country/ag/ |
 | [ar](ar/) | Argentina | 24 districts | 12.7 GB | [ar-v1](https://github.com/Contournado/contournado/releases/tag/ar-v1) | https://contournado.com/country/ar/ |
