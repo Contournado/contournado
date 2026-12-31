@@ -1,0 +1,179 @@
+{
+ "code": "ye-dh",
+ "name": "Dhamar Governorate",
+ "wikidata": "Q328193",
+ "capital": [
+  "Dhamar",
+  "Sanaa"
+ ],
+ "capital_outside": true,
+ "area_km2": 7587.9,
+ "population": 1645436,
+ "population_year": "2012",
+ "density_km2": 216.85,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Al Hada",
+    "Al Manar",
+    "Ans",
+    "Dawran Anis",
+    "Dhamar City",
+    "Jabal Ash sharq",
+    "Jahran",
+    "Maghrib Ans",
+    "Mayfa'at Ans",
+    "Otmah",
+    "Wusab Al Aali",
+    "Wusab As Safil"
+   ]
+  ]
+ ],
+ "mean_m": 1939.3,
+ "high": {
+  "m": 3206.0,
+  "at": [
+   44.66105,
+   14.57253
+  ]
+ },
+ "low": {
+  "m": 249.0
+ },
+ "km": {
+  "roads": 7543.6,
+  "trails": 83.7,
+  "tracks": 618.1,
+  "streams": 743.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 308,
+ "summits": [
+  {
+   "name": null,
+   "m": 3206.0,
+   "at": [
+    44.66105,
+    14.57253
+   ]
+  },
+  {
+   "name": null,
+   "m": 3143.5,
+   "at": [
+    44.66294,
+    14.56007
+   ]
+  },
+  {
+   "name": null,
+   "m": 3065.5,
+   "at": [
+    44.69419,
+    14.57419
+   ]
+  },
+  {
+   "name": null,
+   "m": 3039.0,
+   "at": [
+    44.68457,
+    14.55907
+   ]
+  },
+  {
+   "name": null,
+   "m": 3025.0,
+   "at": [
+    44.55548,
+    14.61323
+   ]
+  },
+  {
+   "name": null,
+   "m": 3017.5,
+   "at": [
+    44.70689,
+    14.56439
+   ]
+  },
+  {
+   "name": null,
+   "m": 2967.0,
+   "at": [
+    44.22555,
+    14.85612
+   ]
+  },
+  {
+   "name": null,
+   "m": 2967.0,
+   "at": [
+    44.11071,
+    14.50839
+   ]
+  },
+  {
+   "name": null,
+   "m": 2967.0,
+   "at": [
+    44.6868,
+    14.58499
+   ]
+  },
+  {
+   "name": "Jabal Sha`b Dawran",
+   "m": 2966.5,
+   "at": [
+    44.20684,
+    14.84865
+   ]
+  }
+ ],
+ "extent_km": [
+  105.8,
+  146.7
+ ],
+ "bounds": [
+  43.4751,
+  14.0663,
+  44.8365,
+  15.0181
+ ],
+ "neighbors": [
+  [
+   "ye-ba",
+   "Al Bayda' Governorate",
+   "ye"
+  ],
+  [
+   "ye-hu",
+   "Al Hudaydah Governorate",
+   "ye"
+  ],
+  [
+   "ye-ib",
+   "Ibb Governorate",
+   "ye"
+  ],
+  [
+   "ye-ra",
+   "Raymah Governorate",
+   "ye"
+  ],
+  [
+   "ye-sn",
+   "Sanʿaʾ Governorate",
+   "ye"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   44.55548,
+   14.61323
+  ]
+ }
+}

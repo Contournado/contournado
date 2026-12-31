@@ -1,0 +1,181 @@
+{
+ "code": "ye-la",
+ "name": "Lahij Governorate",
+ "wikidata": "Q388318",
+ "capital": [
+  "Lahij"
+ ],
+ "area_km2": 12639.4,
+ "population": 865791,
+ "population_year": "2012",
+ "density_km2": 68.5,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Al Had",
+    "Al Hawtah",
+    "Al Madaribah Wa Al Aarah",
+    "Al Maflahi",
+    "Al Malah",
+    "Al Maqatirah",
+    "Al Musaymir",
+    "Al Qubaytah",
+    "Habil Jabr",
+    "Halmin",
+    "Radfan",
+    "Tuban",
+    "Tur Al Bahah",
+    "Yafi'",
+    "Yahr"
+   ]
+  ]
+ ],
+ "mean_m": 561.1,
+ "high": {
+  "m": 2511.0,
+  "at": [
+   45.22513,
+   13.87349
+  ],
+  "name": "Jabal Thamar"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3644.0,
+  "trails": 35.0,
+  "tracks": 1759.7,
+  "streams": 934.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 115,
+ "summits": [
+  {
+   "name": "Jabal Thamar",
+   "m": 2511.0,
+   "at": [
+    45.22513,
+    13.87349
+   ]
+  },
+  {
+   "name": null,
+   "m": 2503.0,
+   "at": [
+    45.12471,
+    13.76931
+   ]
+  },
+  {
+   "name": null,
+   "m": 2470.0,
+   "at": [
+    45.21466,
+    13.84216
+   ]
+  },
+  {
+   "name": null,
+   "m": 2446.0,
+   "at": [
+    45.27577,
+    13.81766
+   ]
+  },
+  {
+   "name": null,
+   "m": 2443.5,
+   "at": [
+    45.22445,
+    13.80632
+   ]
+  },
+  {
+   "name": null,
+   "m": 2429.5,
+   "at": [
+    45.209,
+    13.83433
+   ]
+  },
+  {
+   "name": null,
+   "m": 2417.0,
+   "at": [
+    45.2665,
+    13.81199
+   ]
+  },
+  {
+   "name": null,
+   "m": 2416.0,
+   "at": [
+    45.23784,
+    13.81649
+   ]
+  },
+  {
+   "name": null,
+   "m": 2415.0,
+   "at": [
+    45.21157,
+    13.80082
+   ]
+  },
+  {
+   "name": null,
+   "m": 2408.0,
+   "at": [
+    45.1599,
+    13.80182
+   ]
+  }
+ ],
+ "extent_km": [
+  162.6,
+  201.8
+ ],
+ "bounds": [
+  43.5232,
+  12.5934,
+  45.3858,
+  14.0559
+ ],
+ "neighbors": [
+  [
+   "ye-ab",
+   "Abyan Governorate",
+   "ye"
+  ],
+  [
+   "ye-da",
+   "Ad Dali' Governorate",
+   "ye"
+  ],
+  [
+   "ye-ba",
+   "Al Bayda' Governorate",
+   "ye"
+  ],
+  [
+   "ye-ta",
+   "Ta'izz Governorate",
+   "ye"
+  ],
+  [
+   "ye-ad",
+   "‘Adan Governorate",
+   "ye"
+  ]
+ ],
+ "sample": {
+  "name": "Jabal Thamar",
+  "at": [
+   45.22513,
+   13.87349
+  ]
+ }
+}

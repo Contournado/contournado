@@ -1,0 +1,179 @@
+{
+ "code": "ye-ma",
+ "name": "Ma'rib Governorate",
+ "wikidata": "Q498465",
+ "capital": [
+  "Marib"
+ ],
+ "area_km2": 17491.5,
+ "population": 291403,
+ "population_year": "2012",
+ "density_km2": 16.66,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Al Abdiyah",
+    "Al Jubah",
+    "Bidbadah",
+    "Harib",
+    "Harib Al Qaramish",
+    "Jabal Murad",
+    "Ma'rib",
+    "Ma'rib City",
+    "Madghal Al Jid'an",
+    "Mahliyah",
+    "Majzar",
+    "Raghwan",
+    "Rahabah",
+    "Sirwah"
+   ]
+  ]
+ ],
+ "mean_m": 1219.7,
+ "high": {
+  "m": 3063.5,
+  "at": [
+   44.55497,
+   15.40908
+  ]
+ },
+ "low": {
+  "m": 815.0
+ },
+ "km": {
+  "roads": 1967.2,
+  "trails": 45.2,
+  "tracks": 910.2,
+  "streams": 950.9,
+  "rail": 0.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 56,
+ "summits": [
+  {
+   "name": null,
+   "m": 3063.5,
+   "at": [
+    44.55497,
+    15.40908
+   ]
+  },
+  {
+   "name": null,
+   "m": 2966.5,
+   "at": [
+    44.58621,
+    15.41603
+   ]
+  },
+  {
+   "name": null,
+   "m": 2743.5,
+   "at": [
+    44.51823,
+    15.43755
+   ]
+  },
+  {
+   "name": null,
+   "m": 2685.5,
+   "at": [
+    44.52939,
+    15.42199
+   ]
+  },
+  {
+   "name": null,
+   "m": 2549.0,
+   "at": [
+    44.6226,
+    15.41454
+   ]
+  },
+  {
+   "name": null,
+   "m": 2515.0,
+   "at": [
+    44.5239,
+    15.46236
+   ]
+  },
+  {
+   "name": null,
+   "m": 2504.5,
+   "at": [
+    44.69951,
+    15.45161
+   ]
+  },
+  {
+   "name": null,
+   "m": 2472.0,
+   "at": [
+    44.7759,
+    15.38591
+   ]
+  },
+  {
+   "name": null,
+   "m": 2460.5,
+   "at": [
+    45.18479,
+    15.13667
+   ]
+  },
+  {
+   "name": null,
+   "m": 2458.0,
+   "at": [
+    44.6444,
+    15.42546
+   ]
+  }
+ ],
+ "extent_km": [
+  184.4,
+  246.6
+ ],
+ "bounds": [
+  44.5144,
+  14.504,
+  46.811,
+  16.1618
+ ],
+ "neighbors": [
+  [
+   "ye-ba",
+   "Al Bayda' Governorate",
+   "ye"
+  ],
+  [
+   "ye-ja",
+   "Al Jawf Governorate",
+   "ye"
+  ],
+  [
+   "ye-hd",
+   "Hadhramaut",
+   "ye"
+  ],
+  [
+   "ye-sn",
+   "Sanʿaʾ Governorate",
+   "ye"
+  ],
+  [
+   "ye-sh",
+   "Shabwah Governorate",
+   "ye"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   45.18479,
+   15.13667
+  ]
+ }
+}

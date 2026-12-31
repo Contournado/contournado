@@ -1,0 +1,215 @@
+{
+ "code": "vn-yenbai",
+ "name": "Yên Bái",
+ "area_km2": 7025.0,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Au Lau",
+    "Bao Ai",
+    "Cam Nhan",
+    "Cat Thinh",
+    "Cau Thia",
+    "Chan Thinh",
+    "Chau Que",
+    "Che Tao",
+    "Dong Cuong",
+    "Gia Hoi",
+    "Hanh Phuc",
+    "Hung Duc",
+    "Hung Khanh",
+    "Khanh Hoa",
+    "Khao Mang",
+    "Lam Giang",
+    "Lam Thuong",
+    "Lao Chai",
+    "Lien Son",
+    "Luc Yen",
+    "Luong Thinh",
+    "Mau A",
+    "Mo Vang",
+    "Mu Cang Chai",
+    "Muong Lai",
+    "Nam Co",
+    "Nam Cuong",
+    "Nghia Lo",
+    "Nghia Tam",
+    "Phinh Ho",
+    "Phong Du Ha",
+    "Phong Du Thuong",
+    "Phuc Loi",
+    "Pung Luong",
+    "Quy Mong",
+    "Son Luong",
+    "Ta Xi Lang",
+    "Tan Hop",
+    "Tan Linh",
+    "Thac Ba",
+    "Thuong Bang La",
+    "Tram Tau",
+    "Tran Yen",
+    "Trung Tam",
+    "Tu Le",
+    "Van Chan",
+    "Van Phu",
+    "Viet Hong",
+    "Xuan Ai",
+    "Yen Bai",
+    "Yen Binh",
+    "Yen Thanh"
+   ]
+  ]
+ ],
+ "mean_m": 632.7,
+ "high": {
+  "m": 2742.5,
+  "at": [
+   104.32729,
+   21.41495
+  ]
+ },
+ "low": {
+  "m": 17.0
+ },
+ "km": {
+  "roads": 8692.4,
+  "trails": 698.6,
+  "tracks": 915.9,
+  "streams": 1472.2,
+  "rail": 86.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": null,
+   "m": 2742.5,
+   "at": [
+    104.32729,
+    21.41495
+   ]
+  },
+  {
+   "name": null,
+   "m": 2655.0,
+   "at": [
+    104.33261,
+    21.56079
+   ]
+  },
+  {
+   "name": null,
+   "m": 2635.5,
+   "at": [
+    104.346,
+    21.64123
+   ]
+  },
+  {
+   "name": null,
+   "m": 2634.5,
+   "at": [
+    104.44779,
+    21.35693
+   ]
+  },
+  {
+   "name": null,
+   "m": 2598.5,
+   "at": [
+    104.43801,
+    21.35549
+   ]
+  },
+  {
+   "name": null,
+   "m": 2593.5,
+   "at": [
+    104.25673,
+    21.8877
+   ]
+  },
+  {
+   "name": null,
+   "m": 2588.5,
+   "at": [
+    104.14241,
+    21.89439
+   ]
+  },
+  {
+   "name": null,
+   "m": 2579.0,
+   "at": [
+    104.3436,
+    21.41
+   ]
+  },
+  {
+   "name": null,
+   "m": 2529.0,
+   "at": [
+    104.16266,
+    21.88786
+   ]
+  },
+  {
+   "name": null,
+   "m": 2502.5,
+   "at": [
+    104.13674,
+    21.69276
+   ]
+  }
+ ],
+ "extent_km": [
+  106.1,
+  128.7
+ ],
+ "bounds": [
+  103.8932,
+  21.3162,
+  105.1386,
+  22.2704
+ ],
+ "neighbors": [
+  [
+   "vn-hagiang",
+   "Hà Giang",
+   "vn"
+  ],
+  [
+   "vn-laichau",
+   "Lai Châu",
+   "vn"
+  ],
+  [
+   "vn-laocai",
+   "Lào Cai",
+   "vn"
+  ],
+  [
+   "vn-phutho",
+   "Phú Thọ",
+   "vn"
+  ],
+  [
+   "vn-son",
+   "Sơn La",
+   "vn"
+  ],
+  [
+   "vn-tuyenquang",
+   "Tuyên Quang",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   104.13674,
+   21.69276
+  ]
+ }
+}

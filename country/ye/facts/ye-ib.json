@@ -1,0 +1,185 @@
+{
+ "code": "ye-ib",
+ "name": "Ibb Governorate",
+ "wikidata": "Q388274",
+ "capital": [
+  "Ibb"
+ ],
+ "area_km2": 5347.4,
+ "population": 2505816,
+ "population_year": "2012",
+ "density_km2": 468.61,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Adh Dhihar",
+    "Al Makhadir",
+    "Al Mashannah",
+    "Al Odayn",
+    "Al Qafr",
+    "An Nadirah",
+    "Ar Radmah",
+    "As Sabrah",
+    "As Saddah",
+    "As Saiyani",
+    "Ash Sha'ir",
+    "Ba'dan",
+    "Dhi As Sufal",
+    "Far' Al Odayn",
+    "Hazm Al Odayn",
+    "Hobeish",
+    "Ibb",
+    "Jiblah",
+    "Mudhaykhirah",
+    "Yarim"
+   ]
+  ]
+ ],
+ "mean_m": 1855.2,
+ "high": {
+  "m": 3241.5,
+  "at": [
+   44.32065,
+   14.0594
+  ]
+ },
+ "low": {
+  "m": 417.0
+ },
+ "km": {
+  "roads": 4447.7,
+  "trails": 7.1,
+  "tracks": 496.7,
+  "streams": 427.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 215,
+ "summits": [
+  {
+   "name": null,
+   "m": 3241.5,
+   "at": [
+    44.32065,
+    14.0594
+   ]
+  },
+  {
+   "name": "Jabal al Qullah",
+   "m": 3227.5,
+   "at": [
+    44.28769,
+    14.31187
+   ]
+  },
+  {
+   "name": null,
+   "m": 3212.0,
+   "at": [
+    44.27413,
+    14.04142
+   ]
+  },
+  {
+   "name": "Jabal ash Sha`r",
+   "m": 3195.0,
+   "at": [
+    44.34262,
+    14.04908
+   ]
+  },
+  {
+   "name": null,
+   "m": 3166.0,
+   "at": [
+    44.27018,
+    14.06007
+   ]
+  },
+  {
+   "name": "Jabal Shakhab `Ammar",
+   "m": 3157.5,
+   "at": [
+    44.49197,
+    14.14465
+   ]
+  },
+  {
+   "name": null,
+   "m": 3138.0,
+   "at": [
+    44.33061,
+    14.03026
+   ]
+  },
+  {
+   "name": null,
+   "m": 3126.0,
+   "at": [
+    44.27138,
+    14.09837
+   ]
+  },
+  {
+   "name": null,
+   "m": 3089.5,
+   "at": [
+    44.25645,
+    14.13066
+   ]
+  },
+  {
+   "name": "Jabal al `Ajma'",
+   "m": 3078.0,
+   "at": [
+    44.29336,
+    14.29025
+   ]
+  }
+ ],
+ "extent_km": [
+  84.6,
+  111.2
+ ],
+ "bounds": [
+  43.6517,
+  13.7049,
+  44.6815,
+  14.4656
+ ],
+ "neighbors": [
+  [
+   "ye-da",
+   "Ad Dali' Governorate",
+   "ye"
+  ],
+  [
+   "ye-ba",
+   "Al Bayda' Governorate",
+   "ye"
+  ],
+  [
+   "ye-hu",
+   "Al Hudaydah Governorate",
+   "ye"
+  ],
+  [
+   "ye-dh",
+   "Dhamar Governorate",
+   "ye"
+  ],
+  [
+   "ye-ta",
+   "Ta'izz Governorate",
+   "ye"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   44.32065,
+   14.0594
+  ]
+ }
+}

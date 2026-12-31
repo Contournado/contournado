@@ -1,0 +1,154 @@
+{
+ "code": "ye-ad",
+ "name": "‘Adan Governorate",
+ "wikidata": "Q275729",
+ "capital": [
+  "Aden"
+ ],
+ "also": "Aden Governorate",
+ "area_km2": 733.9,
+ "population": 835000,
+ "population_year": "2014",
+ "density_km2": 1137.71,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Al Burayqah",
+    "Al Mansurah",
+    "Al Mu'alla",
+    "Ash Shaykh Othman",
+    "At Tawahi",
+    "Dar Sa'd",
+    "Khur Maksar",
+    "Kritar - Sirah"
+   ]
+  ]
+ ],
+ "mean_m": 24.5,
+ "high": {
+  "m": 518.5,
+  "at": [
+   45.01777,
+   12.76484
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1912.0,
+  "trails": 17.2,
+  "tracks": 480.7,
+  "streams": 8.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 518.5,
+   "at": [
+    45.01777,
+    12.76484
+   ]
+  },
+  {
+   "name": "Mount Al-Mazlaqam",
+   "m": 329.5,
+   "at": [
+    44.87117,
+    12.75848
+   ]
+  },
+  {
+   "name": "Jabal Al-Tawahi",
+   "m": 289.0,
+   "at": [
+    44.99305,
+    12.78075
+   ]
+  },
+  {
+   "name": null,
+   "m": 245.5,
+   "at": [
+    44.84748,
+    12.75446
+   ]
+  },
+  {
+   "name": null,
+   "m": 210.5,
+   "at": [
+    44.8334,
+    12.74542
+   ]
+  },
+  {
+   "name": null,
+   "m": 209.0,
+   "at": [
+    44.72611,
+    12.74391
+   ]
+  },
+  {
+   "name": null,
+   "m": 204.0,
+   "at": [
+    44.84817,
+    12.73805
+   ]
+  },
+  {
+   "name": "Mount Ihsan",
+   "m": 182.5,
+   "at": [
+    44.90584,
+    12.75681
+   ]
+  },
+  {
+   "name": null,
+   "m": 124.5,
+   "at": [
+    44.90344,
+    12.74576
+   ]
+  },
+  {
+   "name": null,
+   "m": 122.5,
+   "at": [
+    44.58123,
+    12.85674
+   ]
+  }
+ ],
+ "extent_km": [
+  34.4,
+  185.8
+ ],
+ "bounds": [
+  43.3872,
+  12.632,
+  45.0988,
+  12.9412
+ ],
+ "neighbors": [
+  [
+   "ye-la",
+   "Lahij Governorate",
+   "ye"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   45.01777,
+   12.76484
+  ]
+ }
+}

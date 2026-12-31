@@ -1,0 +1,156 @@
+{
+ "code": "vn-rest",
+ "name": "Other parts of Vietnam",
+ "area_km2": 381.2,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Bach Long Vi",
+    "Cat Hai",
+    "Co To",
+    "Con Co",
+    "Hon Nghe",
+    "Kien Hai",
+    "Nhon Chau",
+    "Phu Quy",
+    "Son Hai",
+    "Tan Hiep",
+    "Tho Chau",
+    "Tien Hai"
+   ]
+  ]
+ ],
+ "mean_m": 48.1,
+ "high": {
+  "m": 510.5,
+  "at": [
+   108.52424,
+   15.95052
+  ],
+  "name": "Hòn Biền"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 195.1,
+  "trails": 84.6,
+  "tracks": 37.6,
+  "streams": 4.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": "Hòn Biền",
+   "m": 510.5,
+   "at": [
+    108.52424,
+    15.95052
+   ]
+  },
+  {
+   "name": null,
+   "m": 402.0,
+   "at": [
+    104.64452,
+    9.80591
+   ]
+  },
+  {
+   "name": null,
+   "m": 347.5,
+   "at": [
+    104.6301,
+    9.81301
+   ]
+  },
+  {
+   "name": null,
+   "m": 334.0,
+   "at": [
+    108.50192,
+    15.97065
+   ]
+  },
+  {
+   "name": null,
+   "m": 319.5,
+   "at": [
+    104.55251,
+    10.02709
+   ]
+  },
+  {
+   "name": null,
+   "m": 309.0,
+   "at": [
+    104.82785,
+    8.42712
+   ]
+  },
+  {
+   "name": null,
+   "m": 303.0,
+   "at": [
+    106.97122,
+    20.80562
+   ]
+  },
+  {
+   "name": "Núi Cao Vọng",
+   "m": 294.0,
+   "at": [
+    107.00675,
+    20.83996
+   ]
+  },
+  {
+   "name": null,
+   "m": 289.5,
+   "at": [
+    106.96332,
+    20.81573
+   ]
+  },
+  {
+   "name": null,
+   "m": 273.5,
+   "at": [
+    106.9889,
+    20.8252
+   ]
+  }
+ ],
+ "extent_km": [
+  1442.1,
+  639.8
+ ],
+ "bounds": [
+  103.4492,
+  8.4031,
+  109.3961,
+  21.3714
+ ],
+ "neighbors": [
+  [
+   "vn-haiphong",
+   "Hải Phòng",
+   "vn"
+  ],
+  [
+   "vn-khanhhoa",
+   "Khánh Hòa",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": "Hòn Biền",
+  "at": [
+   108.52424,
+   15.95052
+  ]
+ }
+}

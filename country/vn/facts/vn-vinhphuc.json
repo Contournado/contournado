@@ -1,0 +1,192 @@
+{
+ "code": "vn-vinhphuc",
+ "name": "Vĩnh Phúc",
+ "area_km2": 1502.0,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Binh Nguyen",
+    "Binh Tuyen",
+    "Binh Xuyen",
+    "Dai Dinh",
+    "Dai Tu",
+    "Dao Tru",
+    "Hoang An",
+    "Hoi Thinh",
+    "Hop Ly",
+    "Kim Anh",
+    "Lap Thach",
+    "Lien Chau",
+    "Lien Hoa",
+    "Nguyet Duc",
+    "Noi Bai",
+    "Phuc Thinh",
+    "Phuc Yen",
+    "Quan Chu",
+    "Quang Minh",
+    "Tam Dao",
+    "Tam Duong",
+    "Tam Duong Bac",
+    "Tam Hong",
+    "Tam Son",
+    "Te Lo",
+    "Thai Hoa",
+    "Thanh Cong",
+    "Tien Lu",
+    "Tien Thang",
+    "Trung Gia",
+    "Van Phu",
+    "Vinh An",
+    "Vinh Phuc",
+    "Vinh Tuong",
+    "Vinh Yen",
+    "Xuan Hoa",
+    "Xuan Lang",
+    "Yen Lac",
+    "Yen Lang"
+   ]
+  ]
+ ],
+ "mean_m": 109.8,
+ "high": {
+  "m": 1437.5,
+  "at": [
+   105.57681,
+   21.53237
+  ]
+ },
+ "low": {
+  "m": 3.0
+ },
+ "km": {
+  "roads": 7945.7,
+  "trails": 165.5,
+  "tracks": 687.4,
+  "streams": 445.7,
+  "rail": 54.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": null,
+   "m": 1437.5,
+   "at": [
+    105.57681,
+    21.53237
+   ]
+  },
+  {
+   "name": "Núi Phù Nghĩa",
+   "m": 1421.5,
+   "at": [
+    105.635,
+    21.49308
+   ]
+  },
+  {
+   "name": null,
+   "m": 1402.5,
+   "at": [
+    105.61234,
+    21.50554
+   ]
+  },
+  {
+   "name": null,
+   "m": 1370.0,
+   "at": [
+    105.56668,
+    21.5552
+   ]
+  },
+  {
+   "name": null,
+   "m": 1300.0,
+   "at": [
+    105.68719,
+    21.44276
+   ]
+  },
+  {
+   "name": null,
+   "m": 1250.0,
+   "at": [
+    105.64633,
+    21.46385
+   ]
+  },
+  {
+   "name": null,
+   "m": 1088.0,
+   "at": [
+    105.60548,
+    21.5263
+   ]
+  },
+  {
+   "name": null,
+   "m": 1069.0,
+   "at": [
+    105.60205,
+    21.54403
+   ]
+  },
+  {
+   "name": null,
+   "m": 645.0,
+   "at": [
+    105.72255,
+    21.4402
+   ]
+  },
+  {
+   "name": null,
+   "m": 630.5,
+   "at": [
+    105.41923,
+    21.48749
+   ]
+  }
+ ],
+ "extent_km": [
+  49.6,
+  51.4
+ ],
+ "bounds": [
+  105.3663,
+  21.1401,
+  105.8624,
+  21.5865
+ ],
+ "neighbors": [
+  [
+   "vn-hanoi",
+   "Hà Nội",
+   "vn"
+  ],
+  [
+   "vn-phutho",
+   "Phú Thọ",
+   "vn"
+  ],
+  [
+   "vn-thainguyen",
+   "Thái Nguyên",
+   "vn"
+  ],
+  [
+   "vn-tuyenquang",
+   "Tuyên Quang",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   105.57681,
+   21.53237
+  ]
+ }
+}

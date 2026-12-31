@@ -1,0 +1,159 @@
+{
+ "code": "ye-mr",
+ "name": "Al Mahrah Governorate",
+ "wikidata": "Q275752",
+ "capital": [
+  "Al Ghaydah"
+ ],
+ "area_km2": 66446.3,
+ "population": 122453,
+ "population_year": "2012",
+ "density_km2": 1.84,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Al Ghaydhah",
+    "Al Masilah",
+    "Haswin",
+    "Hat",
+    "Hawf",
+    "Man'ar",
+    "Qishn",
+    "Sayhut",
+    "Shahin"
+   ]
+  ]
+ ],
+ "mean_m": 622.8,
+ "high": {
+  "m": 1492.0,
+  "at": [
+   51.22985,
+   15.52274
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2061.5,
+  "trails": 28.7,
+  "tracks": 1414.2,
+  "streams": 4904.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 42,
+ "summits": [
+  {
+   "name": null,
+   "m": 1492.0,
+   "at": [
+    51.22985,
+    15.52274
+   ]
+  },
+  {
+   "name": null,
+   "m": 1488.0,
+   "at": [
+    51.22298,
+    15.50653
+   ]
+  },
+  {
+   "name": null,
+   "m": 1479.0,
+   "at": [
+    51.21285,
+    15.51844
+   ]
+  },
+  {
+   "name": null,
+   "m": 1464.5,
+   "at": [
+    51.24564,
+    15.51149
+   ]
+  },
+  {
+   "name": null,
+   "m": 1462.0,
+   "at": [
+    50.72328,
+    15.27698
+   ]
+  },
+  {
+   "name": null,
+   "m": 1415.5,
+   "at": [
+    52.53928,
+    16.71718
+   ]
+  },
+  {
+   "name": null,
+   "m": 1415.0,
+   "at": [
+    52.53001,
+    16.70501
+   ]
+  },
+  {
+   "name": null,
+   "m": 1414.0,
+   "at": [
+    52.50564,
+    16.7226
+   ]
+  },
+  {
+   "name": null,
+   "m": 1414.0,
+   "at": [
+    51.26555,
+    15.48073
+   ]
+  },
+  {
+   "name": null,
+   "m": 1412.5,
+   "at": [
+    52.5113,
+    16.71077
+   ]
+  }
+ ],
+ "extent_km": [
+  435.6,
+  317.2
+ ],
+ "bounds": [
+  50.1288,
+  15.0831,
+  53.109,
+  19.0
+ ],
+ "neighbors": [
+  [
+   "ye-hd",
+   "Hadhramaut",
+   "ye"
+  ],
+  [
+   "om-dhofar",
+   "Dhofar",
+   "om"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   51.22985,
+   15.52274
+  ]
+ }
+}

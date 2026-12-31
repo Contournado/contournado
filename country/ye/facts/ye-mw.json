@@ -1,0 +1,169 @@
+{
+ "code": "ye-mw",
+ "name": "Al Mahwit Governorate",
+ "wikidata": "Q388280",
+ "capital": [
+  "Al Mahwit"
+ ],
+ "area_km2": 2327.0,
+ "population": 599340,
+ "population_year": "2012",
+ "density_km2": 257.56,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Al Khabt",
+    "Al Mahwit",
+    "Al Mahwit City",
+    "Ar Rujum",
+    "At Tawilah",
+    "Bani Sa'd",
+    "Hufash",
+    "Melhan",
+    "Shibam Kawkaban"
+   ]
+  ]
+ ],
+ "mean_m": 1299.2,
+ "high": {
+  "m": 3213.0,
+  "at": [
+   43.79022,
+   15.56359
+  ]
+ },
+ "low": {
+  "m": 153.5
+ },
+ "km": {
+  "roads": 1652.0,
+  "trails": 2.5,
+  "tracks": 6.7,
+  "streams": 206.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 84,
+ "summits": [
+  {
+   "name": null,
+   "m": 3213.0,
+   "at": [
+    43.79022,
+    15.56359
+   ]
+  },
+  {
+   "name": null,
+   "m": 3132.5,
+   "at": [
+    43.78438,
+    15.50719
+   ]
+  },
+  {
+   "name": null,
+   "m": 3122.5,
+   "at": [
+    43.80189,
+    15.53565
+   ]
+  },
+  {
+   "name": null,
+   "m": 3114.0,
+   "at": [
+    43.76241,
+    15.50471
+   ]
+  },
+  {
+   "name": null,
+   "m": 3104.5,
+   "at": [
+    43.79588,
+    15.52489
+   ]
+  },
+  {
+   "name": null,
+   "m": 3103.5,
+   "at": [
+    43.83931,
+    15.54706
+   ]
+  },
+  {
+   "name": "Kawlat Tiriyah",
+   "m": 3100.0,
+   "at": [
+    43.79863,
+    15.48006
+   ]
+  },
+  {
+   "name": null,
+   "m": 3050.5,
+   "at": [
+    43.8273,
+    15.51927
+   ]
+  },
+  {
+   "name": null,
+   "m": 3029.5,
+   "at": [
+    43.8388,
+    15.50686
+   ]
+  },
+  {
+   "name": null,
+   "m": 2998.0,
+   "at": [
+    43.87021,
+    15.5191
+   ]
+  }
+ ],
+ "extent_km": [
+  58.0,
+  72.4
+ ],
+ "bounds": [
+  43.2409,
+  15.0495,
+  43.9148,
+  15.5712
+ ],
+ "neighbors": [
+  [
+   "ye-am",
+   "'Amran Governorate",
+   "ye"
+  ],
+  [
+   "ye-hu",
+   "Al Hudaydah Governorate",
+   "ye"
+  ],
+  [
+   "ye-hj",
+   "Hajjah Governorate",
+   "ye"
+  ],
+  [
+   "ye-sn",
+   "Sanʿaʾ Governorate",
+   "ye"
+  ]
+ ],
+ "sample": {
+  "name": "Kawlat Tiriyah",
+  "at": [
+   43.79863,
+   15.48006
+  ]
+ }
+}

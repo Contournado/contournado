@@ -1,0 +1,200 @@
+{
+ "code": "ye-hu",
+ "name": "Al Hudaydah Governorate",
+ "wikidata": "Q275755",
+ "capital": [
+  "Al Hudaydah"
+ ],
+ "area_km2": 13203.3,
+ "population": 2687674,
+ "population_year": "2012",
+ "density_km2": 203.56,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Ad Dohi",
+    "Ad Durayhimi",
+    "Al Hali",
+    "Al Hawak",
+    "Al Hujjaylah",
+    "Al Jarrahi",
+    "Al Khukhah",
+    "Al Mansuriyah",
+    "Al Marawi'ah",
+    "Al Mighlaf",
+    "Al Munirah",
+    "Al Qanawis",
+    "Alluhayah",
+    "As Salif",
+    "As Sukhnah",
+    "At Tuhayta",
+    "Az Zaydiah",
+    "Az Zuhrah",
+    "Bajil",
+    "Bayt Al Faqih",
+    "Bura'",
+    "Hays",
+    "Jabal Ras",
+    "Kamaran",
+    "Zabid"
+   ]
+  ]
+ ],
+ "mean_m": 128.0,
+ "high": {
+  "m": 2232.0,
+  "at": [
+   43.48208,
+   14.89361
+  ]
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 8148.5,
+  "trails": 578.0,
+  "tracks": 5261.4,
+  "streams": 1035.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 83,
+ "summits": [
+  {
+   "name": null,
+   "m": 2232.0,
+   "at": [
+    43.48208,
+    14.89361
+   ]
+  },
+  {
+   "name": null,
+   "m": 2118.5,
+   "at": [
+    43.49496,
+    14.89328
+   ]
+  },
+  {
+   "name": null,
+   "m": 2024.5,
+   "at": [
+    43.46612,
+    14.88432
+   ]
+  },
+  {
+   "name": "Jabal Zafar",
+   "m": 1979.5,
+   "at": [
+    43.50423,
+    14.91766
+   ]
+  },
+  {
+   "name": null,
+   "m": 1845.0,
+   "at": [
+    43.47436,
+    14.86972
+   ]
+  },
+  {
+   "name": null,
+   "m": 1492.5,
+   "at": [
+    43.43659,
+    14.9092
+   ]
+  },
+  {
+   "name": "Jabal al Maqfa`",
+   "m": 1487.5,
+   "at": [
+    43.52277,
+    14.94503
+   ]
+  },
+  {
+   "name": null,
+   "m": 1431.5,
+   "at": [
+    43.59984,
+    14.06124
+   ]
+  },
+  {
+   "name": "Jabal al Qurayn",
+   "m": 1429.0,
+   "at": [
+    43.52912,
+    14.92148
+   ]
+  },
+  {
+   "name": null,
+   "m": 1389.5,
+   "at": [
+    43.58731,
+    14.04825
+   ]
+  }
+ ],
+ "extent_km": [
+  252.7,
+  211.2
+ ],
+ "bounds": [
+  41.8154,
+  13.6039,
+  43.777,
+  15.8762
+ ],
+ "neighbors": [
+  [
+   "ye-mw",
+   "Al Mahwit Governorate",
+   "ye"
+  ],
+  [
+   "ye-dh",
+   "Dhamar Governorate",
+   "ye"
+  ],
+  [
+   "ye-hj",
+   "Hajjah Governorate",
+   "ye"
+  ],
+  [
+   "ye-ib",
+   "Ibb Governorate",
+   "ye"
+  ],
+  [
+   "ye-ra",
+   "Raymah Governorate",
+   "ye"
+  ],
+  [
+   "ye-sn",
+   "Sanʿaʾ Governorate",
+   "ye"
+  ],
+  [
+   "ye-ta",
+   "Ta'izz Governorate",
+   "ye"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   43.43659,
+   14.9092
+  ]
+ }
+}

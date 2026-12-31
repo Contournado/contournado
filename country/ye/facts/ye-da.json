@@ -1,0 +1,171 @@
+{
+ "code": "ye-da",
+ "name": "Ad Dali' Governorate",
+ "wikidata": "Q328187",
+ "capital": [
+  "Ad Dali'"
+ ],
+ "also": "Dhale Governorate",
+ "area_km2": 3999.5,
+ "population": 597936,
+ "population_year": "2012",
+ "density_km2": 149.5,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Ad Dali'",
+    "Al Azariq",
+    "Al Hasayn",
+    "Al Husha",
+    "Ash Shu'ayb",
+    "Damt",
+    "Jahaf",
+    "Juban",
+    "Qa'tabah"
+   ]
+  ]
+ ],
+ "mean_m": 1708.9,
+ "high": {
+  "m": 3101.0,
+  "at": [
+   44.80594,
+   14.18393
+  ],
+  "name": "Jabal Mudir ad Dar"
+ },
+ "low": {
+  "m": 778.0
+ },
+ "km": {
+  "roads": 2175.5,
+  "trails": 24.3,
+  "tracks": 282.6,
+  "streams": 298.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 93,
+ "summits": [
+  {
+   "name": "Jabal Mudir ad Dar",
+   "m": 3101.0,
+   "at": [
+    44.80594,
+    14.18393
+   ]
+  },
+  {
+   "name": "Jabal Barkan",
+   "m": 3023.0,
+   "at": [
+    44.80886,
+    14.1528
+   ]
+  },
+  {
+   "name": null,
+   "m": 3007.5,
+   "at": [
+    44.79804,
+    14.14997
+   ]
+  },
+  {
+   "name": null,
+   "m": 2972.0,
+   "at": [
+    44.79615,
+    14.19757
+   ]
+  },
+  {
+   "name": null,
+   "m": 2928.0,
+   "at": [
+    44.78259,
+    14.19391
+   ]
+  },
+  {
+   "name": "Jabal Buklan",
+   "m": 2860.5,
+   "at": [
+    44.75804,
+    14.1801
+   ]
+  },
+  {
+   "name": "Jabal Manqir",
+   "m": 2836.0,
+   "at": [
+    44.58621,
+    14.03925
+   ]
+  },
+  {
+   "name": null,
+   "m": 2829.0,
+   "at": [
+    44.76714,
+    14.21621
+   ]
+  },
+  {
+   "name": "Jabal Shaybah",
+   "m": 2820.5,
+   "at": [
+    44.60252,
+    14.02044
+   ]
+  },
+  {
+   "name": null,
+   "m": 2802.0,
+   "at": [
+    44.61419,
+    14.01627
+   ]
+  }
+ ],
+ "extent_km": [
+  76.1,
+  85.1
+ ],
+ "bounds": [
+  44.3688,
+  13.5501,
+  45.1564,
+  14.2346
+ ],
+ "neighbors": [
+  [
+   "ye-ba",
+   "Al Bayda' Governorate",
+   "ye"
+  ],
+  [
+   "ye-ib",
+   "Ibb Governorate",
+   "ye"
+  ],
+  [
+   "ye-la",
+   "Lahij Governorate",
+   "ye"
+  ],
+  [
+   "ye-ta",
+   "Ta'izz Governorate",
+   "ye"
+  ]
+ ],
+ "sample": {
+  "name": "Jabal Barkan",
+  "at": [
+   44.80886,
+   14.1528
+  ]
+ }
+}
