@@ -1,0 +1,184 @@
+{
+ "code": "ye-ta",
+ "name": "Ta'izz Governorate",
+ "wikidata": "Q388330",
+ "capital": [
+  "Ta'izz"
+ ],
+ "area_km2": 10001.3,
+ "population": 2393425,
+ "population_year": "2004",
+ "density_km2": 239.31,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Al Ma'afer",
+    "Al Makha",
+    "Al Mawasit",
+    "Al Misrakh",
+    "Al Mudhaffar",
+    "Al Qahirah",
+    "Al Wazi'yah",
+    "As Silw",
+    "Ash Shamayatayn",
+    "At Ta'iziyah",
+    "Dhubab",
+    "Dimnat Khadir",
+    "Hayfan",
+    "Jabal Habashi",
+    "Maqbanah",
+    "Mashr'ah Wa Hadnan",
+    "Mawiyah",
+    "Mawza'",
+    "Sabir Al Mawadim",
+    "Salah",
+    "Sami'",
+    "Shar'ab Ar Rawnah",
+    "Shar'ab As Salam"
+   ]
+  ]
+ ],
+ "mean_m": 753.0,
+ "high": {
+  "m": 2993.5,
+  "at": [
+   44.052,
+   13.51692
+  ],
+  "name": "Jabal al Arus"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4970.4,
+  "trails": 123.4,
+  "tracks": 2863.7,
+  "streams": 1706.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 213,
+ "summits": [
+  {
+   "name": "Jabal al Arus",
+   "m": 2993.5,
+   "at": [
+    44.052,
+    13.51692
+   ]
+  },
+  {
+   "name": null,
+   "m": 2678.5,
+   "at": [
+    44.35241,
+    13.72913
+   ]
+  },
+  {
+   "name": null,
+   "m": 2652.0,
+   "at": [
+    44.10384,
+    13.38335
+   ]
+  },
+  {
+   "name": null,
+   "m": 2648.0,
+   "at": [
+    44.01441,
+    13.5316
+   ]
+  },
+  {
+   "name": "Jabal al Ayfu`",
+   "m": 2540.0,
+   "at": [
+    43.91519,
+    13.85766
+   ]
+  },
+  {
+   "name": null,
+   "m": 2490.5,
+   "at": [
+    44.11157,
+    13.36582
+   ]
+  },
+  {
+   "name": null,
+   "m": 2419.5,
+   "at": [
+    44.36082,
+    13.70494
+   ]
+  },
+  {
+   "name": null,
+   "m": 2385.5,
+   "at": [
+    44.22744,
+    13.32741
+   ]
+  },
+  {
+   "name": null,
+   "m": 2376.5,
+   "at": [
+    44.35327,
+    13.71595
+   ]
+  },
+  {
+   "name": null,
+   "m": 2355.0,
+   "at": [
+    43.93664,
+    13.85349
+   ]
+  }
+ ],
+ "extent_km": [
+  138.1,
+  139.7
+ ],
+ "bounds": [
+  43.2263,
+  12.6726,
+  44.5161,
+  13.9147
+ ],
+ "neighbors": [
+  [
+   "ye-da",
+   "Ad Dali' Governorate",
+   "ye"
+  ],
+  [
+   "ye-hu",
+   "Al Hudaydah Governorate",
+   "ye"
+  ],
+  [
+   "ye-ib",
+   "Ibb Governorate",
+   "ye"
+  ],
+  [
+   "ye-la",
+   "Lahij Governorate",
+   "ye"
+  ]
+ ],
+ "sample": {
+  "name": "Jabal al Arus",
+  "at": [
+   44.052,
+   13.51692
+  ]
+ }
+}

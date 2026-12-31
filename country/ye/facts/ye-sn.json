@@ -1,0 +1,203 @@
+{
+ "code": "ye-sn",
+ "name": "Sanʿaʾ Governorate",
+ "wikidata": "Q388291",
+ "capital": [
+  "Sanaa"
+ ],
+ "capital_outside": true,
+ "area_km2": 11769.6,
+ "population": 1042468,
+ "population_year": "2012",
+ "density_km2": 88.57,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Al Haymah Ad Dakhiliyah",
+    "Al Haymah Al Kharijiyah",
+    "Al Hissn",
+    "Arhab",
+    "At Tyal",
+    "Bani Dabyan",
+    "Bani Hushaysh",
+    "Bani Matar",
+    "Bilad Ar Rus",
+    "Hamdan",
+    "Jihanah",
+    "Khawlan",
+    "Manakhah",
+    "Nihm",
+    "Sa'fan",
+    "Sanhan wa Bani Bahlul"
+   ]
+  ]
+ ],
+ "mean_m": 2078.6,
+ "high": {
+  "m": 3662.0,
+  "at": [
+   43.97784,
+   15.28013
+  ],
+  "name": "Jabal An-Nabi Shu'ayb"
+ },
+ "low": {
+  "m": 462.5
+ },
+ "km": {
+  "roads": 4127.6,
+  "trails": 27.4,
+  "tracks": 529.3,
+  "streams": 720.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 430,
+ "summits": [
+  {
+   "name": "Jabal An-Nabi Shu'ayb",
+   "m": 3662.0,
+   "at": [
+    43.97784,
+    15.28013
+   ]
+  },
+  {
+   "name": null,
+   "m": 3593.0,
+   "at": [
+    43.95673,
+    15.28129
+   ]
+  },
+  {
+   "name": "Jabal Tiyal",
+   "m": 3513.0,
+   "at": [
+    44.55102,
+    15.39849
+   ]
+  },
+  {
+   "name": "Jabal `Asham",
+   "m": 3431.0,
+   "at": [
+    44.53042,
+    15.38227
+   ]
+  },
+  {
+   "name": null,
+   "m": 3362.0,
+   "at": [
+    44.61213,
+    15.38409
+   ]
+  },
+  {
+   "name": "Jabal al Lawz",
+   "m": 3340.5,
+   "at": [
+    44.48321,
+    15.37499
+   ]
+  },
+  {
+   "name": null,
+   "m": 3334.5,
+   "at": [
+    44.53282,
+    15.39204
+   ]
+  },
+  {
+   "name": null,
+   "m": 3315.5,
+   "at": [
+    43.95484,
+    15.25446
+   ]
+  },
+  {
+   "name": null,
+   "m": 3284.5,
+   "at": [
+    44.52836,
+    15.40279
+   ]
+  },
+  {
+   "name": "Jabal Zalm",
+   "m": 3277.5,
+   "at": [
+    44.00943,
+    15.27681
+   ]
+  }
+ ],
+ "extent_km": [
+  144.4,
+  172.0
+ ],
+ "bounds": [
+  43.5062,
+  14.7473,
+  45.1086,
+  16.0455
+ ],
+ "neighbors": [
+  [
+   "ye-am",
+   "'Amran Governorate",
+   "ye"
+  ],
+  [
+   "ye-ba",
+   "Al Bayda' Governorate",
+   "ye"
+  ],
+  [
+   "ye-hu",
+   "Al Hudaydah Governorate",
+   "ye"
+  ],
+  [
+   "ye-ja",
+   "Al Jawf Governorate",
+   "ye"
+  ],
+  [
+   "ye-mw",
+   "Al Mahwit Governorate",
+   "ye"
+  ],
+  [
+   "ye-dh",
+   "Dhamar Governorate",
+   "ye"
+  ],
+  [
+   "ye-ma",
+   "Ma'rib Governorate",
+   "ye"
+  ],
+  [
+   "ye-ra",
+   "Raymah Governorate",
+   "ye"
+  ],
+  [
+   "ye-sa",
+   "Sanʿaʾ",
+   "ye"
+  ]
+ ],
+ "sample": {
+  "name": "Jabal An-Nabi Shu'ayb",
+  "at": [
+   43.97784,
+   15.28013
+  ]
+ }
+}

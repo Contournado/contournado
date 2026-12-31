@@ -1,0 +1,177 @@
+{
+ "code": "ye-sh",
+ "name": "Shabwah Governorate",
+ "wikidata": "Q328180",
+ "capital": [
+  "Ataq"
+ ],
+ "area_km2": 38835.8,
+ "population": 546467,
+ "population_year": "2012",
+ "density_km2": 14.07,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Ar Rawdah",
+    "Arma'a",
+    "As Sa'id",
+    "At Talh",
+    "Ataq",
+    "Ayn",
+    "Bayhan",
+    "Dahr",
+    "Habban",
+    "Hatib",
+    "Jardan",
+    "Markhah Al Olya",
+    "Markhah As Sufla",
+    "Mayfa'ah",
+    "Nisab",
+    "Osaylan",
+    "Radum"
+   ]
+  ]
+ ],
+ "mean_m": 997.9,
+ "high": {
+  "m": 2457.0,
+  "at": [
+   46.45663,
+   14.1508
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3689.5,
+  "trails": 10.1,
+  "tracks": 2458.4,
+  "streams": 2373.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 136,
+ "summits": [
+  {
+   "name": null,
+   "m": 2457.0,
+   "at": [
+    46.45663,
+    14.1508
+   ]
+  },
+  {
+   "name": null,
+   "m": 2425.0,
+   "at": [
+    46.47603,
+    14.15696
+   ]
+  },
+  {
+   "name": null,
+   "m": 2416.5,
+   "at": [
+    46.45062,
+    14.1037
+   ]
+  },
+  {
+   "name": null,
+   "m": 2388.0,
+   "at": [
+    46.46625,
+    14.10586
+   ]
+  },
+  {
+   "name": null,
+   "m": 2381.5,
+   "at": [
+    46.39586,
+    14.13932
+   ]
+  },
+  {
+   "name": null,
+   "m": 2381.0,
+   "at": [
+    46.43363,
+    14.13815
+   ]
+  },
+  {
+   "name": null,
+   "m": 2380.5,
+   "at": [
+    46.44118,
+    14.11252
+   ]
+  },
+  {
+   "name": null,
+   "m": 2377.5,
+   "at": [
+    46.31278,
+    14.12151
+   ]
+  },
+  {
+   "name": null,
+   "m": 2354.5,
+   "at": [
+    46.49388,
+    14.16013
+   ]
+  },
+  {
+   "name": null,
+   "m": 2338.0,
+   "at": [
+    46.48993,
+    14.20356
+   ]
+  }
+ ],
+ "extent_km": [
+  236.1,
+  334.2
+ ],
+ "bounds": [
+  45.4746,
+  13.5989,
+  48.578,
+  15.7225
+ ],
+ "neighbors": [
+  [
+   "ye-ab",
+   "Abyan Governorate",
+   "ye"
+  ],
+  [
+   "ye-ba",
+   "Al Bayda' Governorate",
+   "ye"
+  ],
+  [
+   "ye-hd",
+   "Hadhramaut",
+   "ye"
+  ],
+  [
+   "ye-ma",
+   "Ma'rib Governorate",
+   "ye"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   46.45663,
+   14.1508
+  ]
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "code": "ye-sd",
+ "name": "Sa'dah Governorate",
+ "wikidata": "Q275732",
+ "capital": [
+  "Saada"
+ ],
+ "also": "Saada Governorate",
+ "area_km2": 12393.8,
+ "population": 887482,
+ "population_year": "2012",
+ "density_km2": 71.61,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Adh Dhahir",
+    "Al Hashwah",
+    "As Safra",
+    "Baqim",
+    "Ghamr",
+    "Haydan",
+    "Kitaf wa Al Boqa'",
+    "Majz",
+    "Monabbih",
+    "Qatabir",
+    "Razih",
+    "Sa'dah",
+    "Sahar",
+    "Saqin",
+    "Shada'a"
+   ]
+  ]
+ ],
+ "mean_m": 1734.6,
+ "high": {
+  "m": 2890.5,
+  "at": [
+   43.44346,
+   17.14071
+  ]
+ },
+ "low": {
+  "m": 243.5
+ },
+ "km": {
+  "roads": 2475.6,
+  "trails": 38.8,
+  "tracks": 290.7,
+  "streams": 2109.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 389,
+ "summits": [
+  {
+   "name": null,
+   "m": 2890.5,
+   "at": [
+    43.44346,
+    17.14071
+   ]
+  },
+  {
+   "name": null,
+   "m": 2881.0,
+   "at": [
+    43.43762,
+    17.1635
+   ]
+  },
+  {
+   "name": "Jabal Ya`sum",
+   "m": 2879.0,
+   "at": [
+    43.43162,
+    17.20024
+   ]
+  },
+  {
+   "name": null,
+   "m": 2877.0,
+   "at": [
+    43.43711,
+    17.06441
+   ]
+  },
+  {
+   "name": null,
+   "m": 2851.0,
+   "at": [
+    43.4505,
+    17.04373
+   ]
+  },
+  {
+   "name": "Jabal Rughat",
+   "m": 2834.5,
+   "at": [
+    43.49273,
+    16.96198
+   ]
+  },
+  {
+   "name": null,
+   "m": 2831.0,
+   "at": [
+    43.46166,
+    17.04373
+   ]
+  },
+  {
+   "name": "Jabal an Naw`ah",
+   "m": 2830.5,
+   "at": [
+    43.4232,
+    16.88102
+   ]
+  },
+  {
+   "name": "Jabal al Marhah",
+   "m": 2821.0,
+   "at": [
+    43.44295,
+    17.18843
+   ]
+  },
+  {
+   "name": "Jabal Jadha`",
+   "m": 2816.0,
+   "at": [
+    43.44655,
+    17.09411
+   ]
+  }
+ ],
+ "extent_km": [
+  106.4,
+  186.3
+ ],
+ "bounds": [
+  43.1375,
+  16.609,
+  44.8886,
+  17.5658
+ ],
+ "neighbors": [
+  [
+   "ye-am",
+   "'Amran Governorate",
+   "ye"
+  ],
+  [
+   "ye-ja",
+   "Al Jawf Governorate",
+   "ye"
+  ],
+  [
+   "ye-hj",
+   "Hajjah Governorate",
+   "ye"
+  ],
+  [
+   "sa-14",
+   "'Asir Region",
+   "sa"
+  ],
+  [
+   "sa-09",
+   "Jazan Region",
+   "sa"
+  ],
+  [
+   "sa-10",
+   "Najran Region",
+   "sa"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   43.44346,
+   17.14071
+  ]
+ }
+}
