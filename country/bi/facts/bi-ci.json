@@ -1,0 +1,165 @@
+{
+ "code": "bi-ci",
+ "name": "Cibitoke",
+ "area_km2": 1565.0,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Buganda",
+    "Bukinanyan",
+    "Mabayi",
+    "Mugina",
+    "Murwi",
+    "Rugombo"
+   ]
+  ]
+ ],
+ "mean_m": 1446.5,
+ "high": {
+  "m": 2658.0,
+  "at": [
+   29.3341,
+   -2.67188
+  ],
+  "name": "Umusozi Twinyoni"
+ },
+ "low": {
+  "m": 792.5
+ },
+ "km": {
+  "roads": 1943.4,
+  "trails": 789.3,
+  "tracks": 247.6,
+  "streams": 1544.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": "Umusozi Twinyoni",
+   "m": 2658.0,
+   "at": [
+    29.3341,
+    -2.67188
+   ]
+  },
+  {
+   "name": null,
+   "m": 2657.5,
+   "at": [
+    29.32963,
+    -2.68131
+   ]
+  },
+  {
+   "name": null,
+   "m": 2629.0,
+   "at": [
+    29.35006,
+    -2.72367
+   ]
+  },
+  {
+   "name": null,
+   "m": 2627.0,
+   "at": [
+    29.34354,
+    -2.71167
+   ]
+  },
+  {
+   "name": null,
+   "m": 2614.0,
+   "at": [
+    29.44688,
+    -2.83083
+   ]
+  },
+  {
+   "name": null,
+   "m": 2605.0,
+   "at": [
+    29.33135,
+    -2.70155
+   ]
+  },
+  {
+   "name": null,
+   "m": 2530.5,
+   "at": [
+    29.31436,
+    -2.6664
+   ]
+  },
+  {
+   "name": null,
+   "m": 2520.0,
+   "at": [
+    29.28981,
+    -2.64633
+   ]
+  },
+  {
+   "name": null,
+   "m": 2518.5,
+   "at": [
+    29.29736,
+    -2.65251
+   ]
+  },
+  {
+   "name": null,
+   "m": 2511.5,
+   "at": [
+    29.31092,
+    -2.65114
+   ]
+  }
+ ],
+ "extent_km": [
+  57.0,
+  53.9
+ ],
+ "bounds": [
+  29.0007,
+  -3.103,
+  29.4851,
+  -2.5907
+ ],
+ "neighbors": [
+  [
+   "bi-bb",
+   "Bubanza",
+   "bi"
+  ],
+  [
+   "bi-ky",
+   "Kayanza",
+   "bi"
+  ],
+  [
+   "cd-sk",
+   "South Kivu",
+   "cd"
+  ],
+  [
+   "rw-05",
+   "Southern Province",
+   "rw"
+  ],
+  [
+   "rw-04",
+   "Western Province",
+   "rw"
+  ]
+ ],
+ "sample": {
+  "name": "Umusozi Twinyoni",
+  "at": [
+   29.3341,
+   -2.67188
+  ]
+ }
+}

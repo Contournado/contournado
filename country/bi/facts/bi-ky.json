@@ -1,0 +1,172 @@
+{
+ "code": "bi-ky",
+ "name": "Kayanza",
+ "area_km2": 1177.7,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Butaganzwa",
+    "Gahombo",
+    "Gatara",
+    "Kabarore",
+    "Kayanza",
+    "Matongo",
+    "Muhanga",
+    "Muruta",
+    "Rango"
+   ]
+  ]
+ ],
+ "mean_m": 1847.1,
+ "high": {
+  "m": 2661.5,
+  "at": [
+   29.49306,
+   -2.87404
+  ]
+ },
+ "low": {
+  "m": 1528.0
+ },
+ "km": {
+  "roads": 2407.1,
+  "trails": 568.6,
+  "tracks": 13.9,
+  "streams": 1811.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 2661.5,
+   "at": [
+    29.49306,
+    -2.87404
+   ]
+  },
+  {
+   "name": null,
+   "m": 2607.0,
+   "at": [
+    29.50936,
+    -2.88175
+   ]
+  },
+  {
+   "name": null,
+   "m": 2584.5,
+   "at": [
+    29.4558,
+    -2.8358
+   ]
+  },
+  {
+   "name": null,
+   "m": 2584.0,
+   "at": [
+    29.45907,
+    -2.82089
+   ]
+  },
+  {
+   "name": null,
+   "m": 2578.5,
+   "at": [
+    29.53855,
+    -3.00416
+   ]
+  },
+  {
+   "name": null,
+   "m": 2569.0,
+   "at": [
+    29.46799,
+    -2.8514
+   ]
+  },
+  {
+   "name": null,
+   "m": 2549.5,
+   "at": [
+    29.52292,
+    -2.9589
+   ]
+  },
+  {
+   "name": null,
+   "m": 2525.5,
+   "at": [
+    29.54112,
+    -3.0153
+   ]
+  },
+  {
+   "name": null,
+   "m": 2509.5,
+   "at": [
+    29.56429,
+    -3.09758
+   ]
+  },
+  {
+   "name": null,
+   "m": 2505.0,
+   "at": [
+    29.55966,
+    -3.06535
+   ]
+  }
+ ],
+ "extent_km": [
+  48.9,
+  49.5
+ ],
+ "bounds": [
+  29.4317,
+  -3.2284,
+  29.8772,
+  -2.789
+ ],
+ "neighbors": [
+  [
+   "bi-bb",
+   "Bubanza",
+   "bi"
+  ],
+  [
+   "bi-ci",
+   "Cibitoke",
+   "bi"
+  ],
+  [
+   "bi-gi",
+   "Gitega",
+   "bi"
+  ],
+  [
+   "bi-mu",
+   "Muramvya",
+   "bi"
+  ],
+  [
+   "bi-ng",
+   "Ngozi",
+   "bi"
+  ],
+  [
+   "rw-05",
+   "Southern Province",
+   "rw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   29.49306,
+   -2.87404
+  ]
+ }
+}

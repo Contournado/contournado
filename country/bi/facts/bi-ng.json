@@ -1,0 +1,172 @@
+{
+ "code": "bi-ng",
+ "name": "Ngozi",
+ "area_km2": 1409.0,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Busiga",
+    "Gashikanwa",
+    "Kiremba",
+    "Marangara",
+    "Mwumba",
+    "Ngozi",
+    "Nyamurenza",
+    "Ruhororo",
+    "Tangara"
+   ]
+  ]
+ ],
+ "mean_m": 1605.6,
+ "high": {
+  "m": 2026.5,
+  "at": [
+   29.7672,
+   -2.97021
+  ]
+ },
+ "low": {
+  "m": 1357.5
+ },
+ "km": {
+  "roads": 3056.2,
+  "trails": 154.1,
+  "tracks": 3.6,
+  "streams": 1327.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 2026.5,
+   "at": [
+    29.7672,
+    -2.97021
+   ]
+  },
+  {
+   "name": null,
+   "m": 1952.0,
+   "at": [
+    29.77973,
+    -2.98393
+   ]
+  },
+  {
+   "name": null,
+   "m": 1949.0,
+   "at": [
+    29.72617,
+    -2.91244
+   ]
+  },
+  {
+   "name": null,
+   "m": 1923.5,
+   "at": [
+    29.9507,
+    -2.77596
+   ]
+  },
+  {
+   "name": null,
+   "m": 1907.0,
+   "at": [
+    29.74351,
+    -2.85861
+   ]
+  },
+  {
+   "name": null,
+   "m": 1901.5,
+   "at": [
+    29.64257,
+    -2.84283
+   ]
+  },
+  {
+   "name": null,
+   "m": 1899.0,
+   "at": [
+    29.78608,
+    -2.85535
+   ]
+  },
+  {
+   "name": null,
+   "m": 1898.5,
+   "at": [
+    29.82419,
+    -2.97073
+   ]
+  },
+  {
+   "name": null,
+   "m": 1898.0,
+   "at": [
+    29.65236,
+    -2.83169
+   ]
+  },
+  {
+   "name": null,
+   "m": 1897.5,
+   "at": [
+    29.80823,
+    -2.9769
+   ]
+  }
+ ],
+ "extent_km": [
+  48.7,
+  61.9
+ ],
+ "bounds": [
+  29.6364,
+  -3.0864,
+  30.1928,
+  -2.6482
+ ],
+ "neighbors": [
+  [
+   "bi-gi",
+   "Gitega",
+   "bi"
+  ],
+  [
+   "bi-kr",
+   "Karuzi",
+   "bi"
+  ],
+  [
+   "bi-ky",
+   "Kayanza",
+   "bi"
+  ],
+  [
+   "bi-ki",
+   "Kirundo",
+   "bi"
+  ],
+  [
+   "bi-my",
+   "Muyinga",
+   "bi"
+  ],
+  [
+   "rw-05",
+   "Southern Province",
+   "rw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   29.7672,
+   -2.97021
+  ]
+ }
+}

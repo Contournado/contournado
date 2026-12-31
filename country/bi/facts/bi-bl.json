@@ -1,0 +1,178 @@
+{
+ "code": "bi-bl",
+ "name": "Bujumbura Rural",
+ "area_km2": 913.5,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Isale",
+    "Kabezi",
+    "Kanyosha1",
+    "Mubimbi",
+    "Mugongoman",
+    "Mukike",
+    "Mutambu",
+    "Mutimbuzi",
+    "Nyabiraba"
+   ]
+  ]
+ ],
+ "mean_m": 1584.0,
+ "high": {
+  "m": 2669.0,
+  "at": [
+   29.49924,
+   -3.60346
+  ],
+  "name": "Mount Heha"
+ },
+ "low": {
+  "m": 770.0
+ },
+ "km": {
+  "roads": 1450.2,
+  "trails": 340.2,
+  "tracks": 39.5,
+  "streams": 1195.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": "Mount Heha",
+   "m": 2669.0,
+   "at": [
+    29.49924,
+    -3.60346
+   ]
+  },
+  {
+   "name": null,
+   "m": 2636.0,
+   "at": [
+    29.53734,
+    -3.53886
+   ]
+  },
+  {
+   "name": null,
+   "m": 2610.0,
+   "at": [
+    29.52498,
+    -3.55034
+   ]
+  },
+  {
+   "name": null,
+   "m": 2598.5,
+   "at": [
+    29.50782,
+    -3.63035
+   ]
+  },
+  {
+   "name": null,
+   "m": 2594.0,
+   "at": [
+    29.54404,
+    -3.51539
+   ]
+  },
+  {
+   "name": null,
+   "m": 2577.0,
+   "at": [
+    29.54644,
+    -3.55171
+   ]
+  },
+  {
+   "name": null,
+   "m": 2559.0,
+   "at": [
+    29.50284,
+    -3.64234
+   ]
+  },
+  {
+   "name": null,
+   "m": 2538.0,
+   "at": [
+    29.5073,
+    -3.43315
+   ]
+  },
+  {
+   "name": null,
+   "m": 2513.0,
+   "at": [
+    29.55554,
+    -3.40401
+   ]
+  },
+  {
+   "name": "Mugongo",
+   "m": 2509.0,
+   "at": [
+    29.537,
+    -3.40247
+   ]
+  }
+ ],
+ "extent_km": [
+  47.3,
+  44.9
+ ],
+ "bounds": [
+  29.1939,
+  -3.6758,
+  29.598,
+  -3.2503
+ ],
+ "neighbors": [
+  [
+   "bi-bb",
+   "Bubanza",
+   "bi"
+  ],
+  [
+   "bi-bm",
+   "Bujumbura Mairie",
+   "bi"
+  ],
+  [
+   "bi-br",
+   "Bururi",
+   "bi"
+  ],
+  [
+   "bi-mu",
+   "Muramvya",
+   "bi"
+  ],
+  [
+   "bi-mw",
+   "Mwaro",
+   "bi"
+  ],
+  [
+   "bi-rm",
+   "Rumonge",
+   "bi"
+  ],
+  [
+   "cd-sk",
+   "South Kivu",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Heha",
+  "at": [
+   29.49924,
+   -3.60346
+  ]
+ }
+}

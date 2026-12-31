@@ -1,0 +1,170 @@
+{
+ "code": "bi-my",
+ "name": "Muyinga",
+ "area_km2": 1774.9,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Buhinyuza",
+    "Butihinda",
+    "Gashoho",
+    "Gasorwe",
+    "Giteranyi",
+    "Muyinga",
+    "Mwakiro"
+   ]
+  ]
+ ],
+ "mean_m": 1534.5,
+ "high": {
+  "m": 1876.0,
+  "at": [
+   30.29523,
+   -3.00878
+  ]
+ },
+ "low": {
+  "m": 1322.5
+ },
+ "km": {
+  "roads": 2739.0,
+  "trails": 510.4,
+  "tracks": 9.0,
+  "streams": 1199.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1876.0,
+   "at": [
+    30.29523,
+    -3.00878
+   ]
+  },
+  {
+   "name": null,
+   "m": 1869.5,
+   "at": [
+    30.31566,
+    -2.71544
+   ]
+  },
+  {
+   "name": null,
+   "m": 1857.0,
+   "at": [
+    30.23103,
+    -2.79997
+   ]
+  },
+  {
+   "name": null,
+   "m": 1851.0,
+   "at": [
+    30.26313,
+    -2.79088
+   ]
+  },
+  {
+   "name": null,
+   "m": 1845.0,
+   "at": [
+    30.29111,
+    -2.97501
+   ]
+  },
+  {
+   "name": null,
+   "m": 1827.0,
+   "at": [
+    30.27841,
+    -2.73824
+   ]
+  },
+  {
+   "name": null,
+   "m": 1827.0,
+   "at": [
+    30.24459,
+    -2.8166
+   ]
+  },
+  {
+   "name": null,
+   "m": 1825.0,
+   "at": [
+    30.27686,
+    -3.06415
+   ]
+  },
+  {
+   "name": null,
+   "m": 1821.5,
+   "at": [
+    30.2221,
+    -2.8466
+   ]
+  },
+  {
+   "name": null,
+   "m": 1821.5,
+   "at": [
+    30.23566,
+    -2.82672
+   ]
+  }
+ ],
+ "extent_km": [
+  93.8,
+  51.6
+ ],
+ "bounds": [
+  30.0771,
+  -3.1562,
+  30.5409,
+  -2.3123
+ ],
+ "neighbors": [
+  [
+   "bi-ca",
+   "Cankuzo",
+   "bi"
+  ],
+  [
+   "bi-kr",
+   "Karuzi",
+   "bi"
+  ],
+  [
+   "bi-ki",
+   "Kirundo",
+   "bi"
+  ],
+  [
+   "bi-ng",
+   "Ngozi",
+   "bi"
+  ],
+  [
+   "rw-02",
+   "Eastern Province",
+   "rw"
+  ],
+  [
+   "tz-kagera",
+   "Kagera",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   30.23103,
+   -2.79997
+  ]
+ }
+}
