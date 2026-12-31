@@ -1,0 +1,67 @@
+{
+ "code": "gq-li",
+ "name": "Litoral Province",
+ "bounds": [
+  9.30236,
+  0.88889,
+  10.25746,
+  2.34886
+ ],
+ "made": "2026-12-31",
+ "files": [
+  {
+   "name": "gq-li-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 12897877,
+   "sha256": "3bba29377166e398f1b53975c2d85a5d24637ba6ac307d8c31dbd1f370279199"
+  },
+  {
+   "name": "gq-li-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 42502522,
+   "sha256": "0f11a145e68eef33d28568845849082b78cb093895873a836fecd8c2d7e51091"
+  },
+  {
+   "name": "gq-li-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 39121440,
+   "sha256": "dd270d71b22be4a726bb7f1163c784c03f287fb064157604610b919f0e261fc3"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GNQ/ADM1/geoBoundaries-GNQ-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
