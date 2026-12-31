@@ -183,8 +183,9 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [vu](vu/) | Vanuatu | 6 districts | 123 MB | [vu-v1](https://github.com/Contournado/contournado/releases/tag/vu-v1) | https://contournado.com/country/vu/ |
 | [va](va/) | Vatican City | the whole country | 9 MB | [va-v1](https://github.com/Contournado/contournado/releases/tag/va-v1) | https://contournado.com/country/va/ |
 | [ve](ve/) | Venezuela | 26 districts | 5.7 GB | [ve-v1](https://github.com/Contournado/contournado/releases/tag/ve-v1) | https://contournado.com/country/ve/ |
-| [vn](vn/) | Vietnam | 61 districts | 4.7 GB | [vn-v1](https://github.com/Contournado/contournado/releases/tag/vn-v1) | https://contournado.com/country/vn/ |
+| [vn](vn/) | Vietnam | 65 districts | 5.0 GB | [vn-v1](https://github.com/Contournado/contournado/releases/tag/vn-v1) | https://contournado.com/country/vn/ |
 | [wf](wf/) | Wallis and Futuna Islands | the whole country | 1 MB | [wf-v1](https://github.com/Contournado/contournado/releases/tag/wf-v1) | https://contournado.com/country/wf/ |
+| [ye](ye/) | Yemen | 16 districts | 3.6 GB | [ye-v1](https://github.com/Contournado/contournado/releases/tag/ye-v1) | https://contournado.com/country/ye/ |
 
 For programs: the catalog [countries.json](https://github.com/Contournado/contournado/releases/download/catalog/countries.json) lists every
 country and where its own list is. This file is made by `tools/site.py`.
