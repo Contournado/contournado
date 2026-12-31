@@ -1,0 +1,227 @@
+{
+ "code": "vn-lamdong",
+ "name": "Lâm Đồng",
+ "wikidata": "Q36721",
+ "capital": [
+  "Đà Lạt"
+ ],
+ "area_km2": 9706.9,
+ "population": 3324400,
+ "population_year": "2024",
+ "density_km2": 342.48,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "1 Bao Loc",
+    "2 Bao Loc",
+    "3 Bao Loc",
+    "B'Lao",
+    "Bao Lam 1",
+    "Bao Lam 2",
+    "Bao Lam 3",
+    "Bao Lam 4",
+    "Bao Lam 5",
+    "Bao Thuan",
+    "Cam Ly - Da Lat",
+    "Cat Tien",
+    "Cat Tien 2",
+    "Cat Tien 3",
+    "D'Ran",
+    "Da Huoai",
+    "Da Huoai 2",
+    "Da Huoai 3",
+    "Da Teh",
+    "Da Teh 2",
+    "Da Teh 3",
+    "Dam Rong 1",
+    "Dam Rong 2",
+    "Dam Rong 3",
+    "Dam Rong 4",
+    "Di Linh",
+    "Dinh Trang Thuong",
+    "Dinh Van Lam Ha",
+    "Don Duong",
+    "Duc Trong",
+    "Gia Hiep",
+    "Hiep Thanh",
+    "Hoa Bac",
+    "Hoa Ninh",
+    "Ka Do",
+    "Lac Duong",
+    "Lam Vien - Da Lat",
+    "Lang Biang - Da Lat",
+    "Nam Ban Lam Ha",
+    "Nam Ha Lam Ha",
+    "Ninh Gia",
+    "Phu Son Lam Ha",
+    "Phuc Tho Lam Ha",
+    "Quang Lap",
+    "Son Dien",
+    "Ta Hine",
+    "Ta Nang",
+    "Tan Ha Lam Ha",
+    "Tan Hoi",
+    "Xuan Huong - Da Lat",
+    "Xuan Truong - Da Lat"
+   ]
+  ]
+ ],
+ "mean_m": 909.6,
+ "high": {
+  "m": 2293.0,
+  "at": [
+   108.66225,
+   12.09127
+  ],
+  "name": "Bi Doup Mountain"
+ },
+ "low": {
+  "m": 115.0
+ },
+ "km": {
+  "roads": 9635.0,
+  "trails": 493.0,
+  "tracks": 7011.6,
+  "streams": 2047.6,
+  "rail": 7.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 110,
+ "summits": [
+  {
+   "name": "Bi Doup Mountain",
+   "m": 2293.0,
+   "at": [
+    108.66225,
+    12.09127
+   ]
+  },
+  {
+   "name": "Lang Biang Mountain",
+   "m": 2148.0,
+   "at": [
+    108.44081,
+    12.04746
+   ]
+  },
+  {
+   "name": "Núi Chư Yen Du",
+   "m": 2079.5,
+   "at": [
+    108.46261,
+    12.1532
+   ]
+  },
+  {
+   "name": null,
+   "m": 2069.0,
+   "at": [
+    108.58226,
+    12.15673
+   ]
+  },
+  {
+   "name": null,
+   "m": 2027.0,
+   "at": [
+    108.67375,
+    12.123
+   ]
+  },
+  {
+   "name": null,
+   "m": 2009.5,
+   "at": [
+    108.69882,
+    12.04998
+   ]
+  },
+  {
+   "name": null,
+   "m": 2007.0,
+   "at": [
+    108.43274,
+    12.14045
+   ]
+  },
+  {
+   "name": null,
+   "m": 2000.0,
+   "at": [
+    108.43841,
+    12.11914
+   ]
+  },
+  {
+   "name": "Núi Yan Cung Klang",
+   "m": 2000.0,
+   "at": [
+    108.56801,
+    12.14767
+   ]
+  },
+  {
+   "name": "Hòn Nga",
+   "m": 1992.0,
+   "at": [
+    108.22726,
+    12.01623
+   ]
+  }
+ ],
+ "extent_km": [
+  121.6,
+  160.0
+ ],
+ "bounds": [
+  107.2611,
+  11.2272,
+  108.7291,
+  12.3211
+ ],
+ "neighbors": [
+  [
+   "vn-binhphuoc",
+   "Bình Phước",
+   "vn"
+  ],
+  [
+   "vn-binhthuan",
+   "Bình Thuận",
+   "vn"
+  ],
+  [
+   "vn-khanhhoa",
+   "Khánh Hòa",
+   "vn"
+  ],
+  [
+   "vn-ninhthuan",
+   "Ninh Thuận",
+   "vn"
+  ],
+  [
+   "vn-daklak",
+   "Đắk Lắk",
+   "vn"
+  ],
+  [
+   "vn-daknong",
+   "Đắk Nông",
+   "vn"
+  ],
+  [
+   "vn-dongnai",
+   "Đồng Nai",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": "Lang Biang Mountain",
+  "at": [
+   108.44081,
+   12.04746
+  ]
+ }
+}

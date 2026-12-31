@@ -1,0 +1,199 @@
+{
+ "code": "vn-thuathienhue",
+ "name": "Thừa Thiên Huế",
+ "area_km2": 4805.5,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "A Luoi 1",
+    "A Luoi 2",
+    "A Luoi 3",
+    "A Luoi 4",
+    "A Luoi 5",
+    "An Cuu",
+    "Binh Dien",
+    "Chan May - Lang Co",
+    "Dan Dien",
+    "Duong No",
+    "Hoa Chau",
+    "Hung Loc",
+    "Huong An",
+    "Huong Thuy",
+    "Huong Tra",
+    "Khe Tre",
+    "Kim Long",
+    "Kim Tra",
+    "Loc An",
+    "Long Quang",
+    "My Thuong",
+    "Nam Dong",
+    "Phong Dien",
+    "Phong Dinh",
+    "Phong Phu",
+    "Phong Quang",
+    "Phong Thai",
+    "Phu Bai",
+    "Phu Ho",
+    "Phu Loc",
+    "Phu Vang",
+    "Phu Vinh",
+    "Phu Xuan",
+    "Quang Dien",
+    "Thanh Thuy",
+    "Thuan An",
+    "Thuan Hoa",
+    "Thuy Xuan",
+    "Vinh Loc",
+    "Vy Da"
+   ]
+  ]
+ ],
+ "mean_m": 275.3,
+ "high": {
+  "m": 1771.5,
+  "at": [
+   107.2251,
+   16.34657
+  ],
+  "name": "Núi Động Ngại"
+ },
+ "low": {
+  "m": -14.0
+ },
+ "km": {
+  "roads": 6852.8,
+  "trails": 130.4,
+  "tracks": 931.5,
+  "streams": 2316.2,
+  "rail": 111.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 30,
+ "summits": [
+  {
+   "name": "Núi Động Ngại",
+   "m": 1771.5,
+   "at": [
+    107.2251,
+    16.34657
+   ]
+  },
+  {
+   "name": null,
+   "m": 1666.5,
+   "at": [
+    107.22253,
+    16.14601
+   ]
+  },
+  {
+   "name": null,
+   "m": 1664.5,
+   "at": [
+    107.21755,
+    16.36288
+   ]
+  },
+  {
+   "name": null,
+   "m": 1642.0,
+   "at": [
+    107.81854,
+    16.05794
+   ]
+  },
+  {
+   "name": "Núi Co Pung",
+   "m": 1584.5,
+   "at": [
+    107.18253,
+    16.37013
+   ]
+  },
+  {
+   "name": null,
+   "m": 1555.0,
+   "at": [
+    107.20811,
+    16.14864
+   ]
+  },
+  {
+   "name": "Núi Hòng Chan",
+   "m": 1515.5,
+   "at": [
+    107.96874,
+    16.19365
+   ]
+  },
+  {
+   "name": null,
+   "m": 1505.0,
+   "at": [
+    107.20365,
+    16.36008
+   ]
+  },
+  {
+   "name": null,
+   "m": 1503.5,
+   "at": [
+    107.2457,
+    16.14634
+   ]
+  },
+  {
+   "name": null,
+   "m": 1482.0,
+   "at": [
+    107.24776,
+    16.30391
+   ]
+  }
+ ],
+ "extent_km": [
+  83.2,
+  119.9
+ ],
+ "bounds": [
+  107.0726,
+  15.9939,
+  108.1955,
+  16.7423
+ ],
+ "neighbors": [
+  [
+   "vn-quangnam",
+   "Quảng Nam",
+   "vn"
+  ],
+  [
+   "vn-quangtri",
+   "Quảng Trị",
+   "vn"
+  ],
+  [
+   "vn-danang",
+   "Đà Nẵng",
+   "vn"
+  ],
+  [
+   "la-sl",
+   "Salavan",
+   "la"
+  ],
+  [
+   "la-xe",
+   "Xekong",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": "Núi Động Ngại",
+  "at": [
+   107.2251,
+   16.34657
+  ]
+ }
+}

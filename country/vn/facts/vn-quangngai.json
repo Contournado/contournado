@@ -1,0 +1,208 @@
+{
+ "code": "vn-quangngai",
+ "name": "Quảng Ngãi",
+ "wikidata": "Q33304",
+ "capital": [
+  "Quảng Ngãi"
+ ],
+ "area_km2": 4380.0,
+ "population": 1861700,
+ "population_year": "2024",
+ "density_km2": 425.04,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "An Phu",
+    "Ba Dinh",
+    "Ba Dong",
+    "Ba Gia",
+    "Ba To",
+    "Ba Vinh",
+    "Binh Chuong",
+    "Binh Minh",
+    "Binh Son",
+    "Ca Dam",
+    "Cam Thanh",
+    "Dang Thuy Tram",
+    "Dinh Cuong",
+    "Dong Son",
+    "Dong Tra Bong",
+    "Duc Pho",
+    "Khanh Cuong",
+    "Lan Phong",
+    "Long Phung",
+    "Ly Son",
+    "Minh Long",
+    "Mo Cay",
+    "Mo Duc",
+    "Nghia Giang",
+    "Nghia Hanh",
+    "Nghia Lo",
+    "Nguyen Nghiem",
+    "Phuoc Giang",
+    "Son Ha",
+    "Son Ky",
+    "Son Linh",
+    "Son Mai",
+    "Son Thuy",
+    "Son Tinh",
+    "Tay Tra Bong",
+    "Thanh Bong",
+    "Thien Tin",
+    "Tho Phong",
+    "Tinh Khe",
+    "Tra Bong",
+    "Tra Cau",
+    "Tra Giang",
+    "Truong Giang",
+    "Truong Quang Trong",
+    "Tu Nghia",
+    "Van Tuong",
+    "Ve Giang"
+   ]
+  ]
+ ],
+ "mean_m": 216.9,
+ "high": {
+  "m": 1433.0,
+  "at": [
+   108.38777,
+   15.23955
+  ],
+  "name": "Núi Tà Cút"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 8348.9,
+  "trails": 23.1,
+  "tracks": 1879.4,
+  "streams": 1070.6,
+  "rail": 109.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 23,
+ "summits": [
+  {
+   "name": "Núi Tà Cút",
+   "m": 1433.0,
+   "at": [
+    108.38777,
+    15.23955
+   ]
+  },
+  {
+   "name": "Núi Cà Đam",
+   "m": 1410.5,
+   "at": [
+    108.46793,
+    15.15887
+   ]
+  },
+  {
+   "name": null,
+   "m": 1345.5,
+   "at": [
+    108.52664,
+    15.32003
+   ]
+  },
+  {
+   "name": null,
+   "m": 1337.0,
+   "at": [
+    108.48699,
+    15.16948
+   ]
+  },
+  {
+   "name": null,
+   "m": 1232.0,
+   "at": [
+    108.40253,
+    15.21355
+   ]
+  },
+  {
+   "name": null,
+   "m": 1225.5,
+   "at": [
+    108.32528,
+    15.07635
+   ]
+  },
+  {
+   "name": null,
+   "m": 1210.0,
+   "at": [
+    108.32305,
+    15.06541
+   ]
+  },
+  {
+   "name": null,
+   "m": 1179.5,
+   "at": [
+    108.33713,
+    15.08264
+   ]
+  },
+  {
+   "name": null,
+   "m": 1176.5,
+   "at": [
+    108.33404,
+    15.05745
+   ]
+  },
+  {
+   "name": null,
+   "m": 1151.0,
+   "at": [
+    108.50776,
+    15.16368
+   ]
+  }
+ ],
+ "extent_km": [
+  95.7,
+  89.7
+ ],
+ "bounds": [
+  108.3156,
+  14.5649,
+  109.15,
+  15.4256
+ ],
+ "neighbors": [
+  [
+   "vn-binhdinh",
+   "Bình Định",
+   "vn"
+  ],
+  [
+   "vn-gialai",
+   "Gia Lai",
+   "vn"
+  ],
+  [
+   "vn-kontum",
+   "Kon Tum",
+   "vn"
+  ],
+  [
+   "vn-quangnam",
+   "Quảng Nam",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": "Núi Cà Đam",
+  "at": [
+   108.46793,
+   15.15887
+  ]
+ }
+}

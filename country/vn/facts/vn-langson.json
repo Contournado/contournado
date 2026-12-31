@@ -1,0 +1,227 @@
+{
+ "code": "vn-langson",
+ "name": "Lạng Sơn",
+ "wikidata": "Q33403",
+ "capital": [
+  "Lạng Sơn"
+ ],
+ "area_km2": 7876.3,
+ "population": 814000,
+ "population_year": "2024",
+ "density_km2": 103.35,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Ba Son",
+    "Bac Son",
+    "Bang Mac",
+    "Binh Gia",
+    "Cai Kinh",
+    "Cao Loc",
+    "Chau Son",
+    "Chi Lang",
+    "Chien Thang",
+    "Cong Son",
+    "Diem He",
+    "Dien Xa",
+    "Dinh Lap",
+    "Doan Ket",
+    "Dong Dang",
+    "Dong Kinh",
+    "Hoa Tham",
+    "Hoang Van Thu",
+    "Hoi Hoan",
+    "Hong Phong",
+    "Hung Vu",
+    "Huu Lien",
+    "Huu Lung",
+    "Khang Chien",
+    "Khanh Khe",
+    "Khuat Xa",
+    "Kien Moc",
+    "Ky Lua",
+    "Loc Binh",
+    "Loi Bac",
+    "Luong Van Tri",
+    "Mau Son",
+    "Na Duong",
+    "Na Sam",
+    "Nhan Ly",
+    "Nhat Hoa",
+    "Quoc Khanh",
+    "Quoc Viet",
+    "Quy Hoa",
+    "Tam Thanh",
+    "Tan Doan",
+    "Tan Thanh",
+    "Tan Tien",
+    "Tan Tri",
+    "Tan Van",
+    "That Khe",
+    "Thien Long",
+    "Thien Thuat",
+    "Thong Nhat",
+    "Thuy Hung",
+    "Trang Dinh",
+    "Tri Le",
+    "Van Lang",
+    "Van Linh",
+    "Van Nham",
+    "Van Quan",
+    "Vu Lang",
+    "Vu Le",
+    "Xuan Duong",
+    "Yen Binh",
+    "Yen Phuc"
+   ]
+  ]
+ ],
+ "mean_m": 353.2,
+ "high": {
+  "m": 1517.0,
+  "at": [
+   106.97963,
+   21.84373
+  ],
+  "name": "Núi Phia Mè"
+ },
+ "low": {
+  "m": 15.5
+ },
+ "km": {
+  "roads": 9505.1,
+  "trails": 371.5,
+  "tracks": 984.1,
+  "streams": 1225.6,
+  "rail": 119.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 42,
+ "summits": [
+  {
+   "name": "Núi Phia Mè",
+   "m": 1517.0,
+   "at": [
+    106.97963,
+    21.84373
+   ]
+  },
+  {
+   "name": "Núi Phia Pò",
+   "m": 1476.0,
+   "at": [
+    106.96057,
+    21.83608
+   ]
+  },
+  {
+   "name": null,
+   "m": 1351.5,
+   "at": [
+    107.00658,
+    21.84931
+   ]
+  },
+  {
+   "name": null,
+   "m": 1166.5,
+   "at": [
+    107.31093,
+    21.59335
+   ]
+  },
+  {
+   "name": "Núi Pá Sắn",
+   "m": 1161.0,
+   "at": [
+    106.91628,
+    21.84979
+   ]
+  },
+  {
+   "name": "Núi Khau Kiêng",
+   "m": 1103.5,
+   "at": [
+    106.19548,
+    21.86206
+   ]
+  },
+  {
+   "name": null,
+   "m": 1072.0,
+   "at": [
+    106.93191,
+    21.84724
+   ]
+  },
+  {
+   "name": "Phặt Chỉ",
+   "m": 1068.5,
+   "at": [
+    106.91148,
+    21.83273
+   ]
+  },
+  {
+   "name": null,
+   "m": 1041.5,
+   "at": [
+    106.69621,
+    22.30331
+   ]
+  },
+  {
+   "name": null,
+   "m": 1027.0,
+   "at": [
+    106.41898,
+    21.99947
+   ]
+  }
+ ],
+ "extent_km": [
+  117.7,
+  131.1
+ ],
+ "bounds": [
+  106.1222,
+  21.3725,
+  107.3914,
+  22.4312
+ ],
+ "neighbors": [
+  [
+   "vn-bacgiang",
+   "Bắc Giang",
+   "vn"
+  ],
+  [
+   "vn-backan",
+   "Bắc Kạn",
+   "vn"
+  ],
+  [
+   "vn-caobang",
+   "Cao Bằng",
+   "vn"
+  ],
+  [
+   "vn-quangninh",
+   "Quảng Ninh",
+   "vn"
+  ],
+  [
+   "vn-thainguyen",
+   "Thái Nguyên",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": "Núi Phia Pò",
+  "at": [
+   106.96057,
+   21.83608
+  ]
+ }
+}

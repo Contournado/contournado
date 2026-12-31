@@ -1,0 +1,195 @@
+{
+ "code": "vn-soctrang",
+ "name": "Sóc Trăng",
+ "area_km2": 3301.3,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "An Lac Thon",
+    "An Ninh",
+    "An Thanh",
+    "Cu Lao Dung",
+    "Dai Hai",
+    "Dai Ngai",
+    "Gia Hoa",
+    "Ho Dac Kien",
+    "Hoa Tu",
+    "Ke Sach",
+    "Khanh Hoa",
+    "Lai Hoa",
+    "Lam Tan",
+    "Lich Hoi Thuong",
+    "Lieu Tu",
+    "Long Hung",
+    "Long Phu",
+    "My Huong",
+    "My Phuoc",
+    "My Quoi",
+    "My Tu",
+    "My Xuyen",
+    "Nga Nam",
+    "Ngoc To",
+    "Nhon My",
+    "Nhu Gia",
+    "Phong Nam",
+    "Phu Loc",
+    "Phu Loi",
+    "Phu Tam",
+    "Soc Trang",
+    "Tai Van",
+    "Tan Long",
+    "Tan Thanh",
+    "Thanh Thoi An",
+    "Thoi An Hoi",
+    "Thuan Hoa",
+    "Tran De",
+    "Truong Khanh",
+    "Vinh Chau",
+    "Vinh Hai",
+    "Vinh Phuoc"
+   ]
+  ]
+ ],
+ "mean_m": 2.4,
+ "high": {
+  "m": 22.5,
+  "at": [
+   105.97249,
+   9.57934
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5969.0,
+  "trails": 326.3,
+  "tracks": 34.4,
+  "streams": 3150.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 22.5,
+   "at": [
+    105.97249,
+    9.57934
+   ]
+  },
+  {
+   "name": null,
+   "m": 21.5,
+   "at": [
+    106.23479,
+    9.49859
+   ]
+  },
+  {
+   "name": null,
+   "m": 20.0,
+   "at": [
+    106.21745,
+    9.53888
+   ]
+  },
+  {
+   "name": null,
+   "m": 19.5,
+   "at": [
+    106.28457,
+    9.5509
+   ]
+  },
+  {
+   "name": null,
+   "m": 18.5,
+   "at": [
+    106.12544,
+    9.33652
+   ]
+  },
+  {
+   "name": null,
+   "m": 18.0,
+   "at": [
+    106.20973,
+    9.5057
+   ]
+  },
+  {
+   "name": null,
+   "m": 17.0,
+   "at": [
+    105.94657,
+    9.66616
+   ]
+  },
+  {
+   "name": null,
+   "m": 16.5,
+   "at": [
+    105.97215,
+    9.60219
+   ]
+  },
+  {
+   "name": null,
+   "m": 16.0,
+   "at": [
+    105.96185,
+    9.69543
+   ]
+  },
+  {
+   "name": null,
+   "m": 16.0,
+   "at": [
+    105.93043,
+    9.64247
+   ]
+  }
+ ],
+ "extent_km": [
+  148.0,
+  82.0
+ ],
+ "bounds": [
+  105.5496,
+  8.6109,
+  106.2963,
+  9.9414
+ ],
+ "neighbors": [
+  [
+   "vn-baclieu",
+   "Bạc Liêu",
+   "vn"
+  ],
+  [
+   "vn-cantho",
+   "Cần Thơ",
+   "vn"
+  ],
+  [
+   "vn-haugiang",
+   "Hậu Giang",
+   "vn"
+  ],
+  [
+   "vn-travinh",
+   "Trà Vinh",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   105.97249,
+   9.57934
+  ]
+ }
+}

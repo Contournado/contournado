@@ -1,0 +1,194 @@
+{
+ "code": "vn-quangbinh",
+ "name": "Quảng Bình",
+ "area_km2": 7940.4,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Ba Don",
+    "Bac Gianh",
+    "Bac Trach",
+    "Bo Trach",
+    "Cam Hong",
+    "Dan Hoa",
+    "Dong Hoi",
+    "Dong Le",
+    "Dong Son",
+    "Dong Thuan",
+    "Dong Trach",
+    "Hoa Trach",
+    "Hoan Lao",
+    "Kim Dien",
+    "Kim Ngan",
+    "Kim Phu",
+    "Le Ninh",
+    "Le Thuy",
+    "Minh Hoa",
+    "Nam Ba Don",
+    "Nam Gianh",
+    "Nam Trach",
+    "Ninh Chau",
+    "Phong Nha",
+    "Phu Trach",
+    "Quang Ninh",
+    "Quang Trach",
+    "Sen Ngu",
+    "Tan Gianh",
+    "Tan My",
+    "Tan Thanh",
+    "Thuong Trach",
+    "Trung Thuan",
+    "Truong Ninh",
+    "Truong Phu",
+    "Truong Son",
+    "Tuyen Binh",
+    "Tuyen Hoa",
+    "Tuyen Lam",
+    "Tuyen Phu",
+    "Tuyen Son"
+   ]
+  ]
+ ],
+ "mean_m": 274.4,
+ "high": {
+  "m": 1975.0,
+  "at": [
+   105.68753,
+   17.81088
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 9103.5,
+  "trails": 157.1,
+  "tracks": 1417.9,
+  "streams": 2689.2,
+  "rail": 173.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1975.0,
+   "at": [
+    105.68753,
+    17.81088
+   ]
+  },
+  {
+   "name": null,
+   "m": 1620.0,
+   "at": [
+    106.29985,
+    17.29418
+   ]
+  },
+  {
+   "name": null,
+   "m": 1521.0,
+   "at": [
+    105.71277,
+    17.82706
+   ]
+  },
+  {
+   "name": null,
+   "m": 1481.5,
+   "at": [
+    106.29384,
+    17.32155
+   ]
+  },
+  {
+   "name": null,
+   "m": 1420.0,
+   "at": [
+    106.30637,
+    17.31434
+   ]
+  },
+  {
+   "name": null,
+   "m": 1399.0,
+   "at": [
+    105.71826,
+    17.75661
+   ]
+  },
+  {
+   "name": null,
+   "m": 1263.5,
+   "at": [
+    106.53502,
+    17.0137
+   ]
+  },
+  {
+   "name": null,
+   "m": 1246.5,
+   "at": [
+    106.54567,
+    17.00631
+   ]
+  },
+  {
+   "name": null,
+   "m": 1237.5,
+   "at": [
+    106.49743,
+    16.97955
+   ]
+  },
+  {
+   "name": null,
+   "m": 1222.5,
+   "at": [
+    106.32817,
+    17.19762
+   ]
+  }
+ ],
+ "extent_km": [
+  128.5,
+  146.7
+ ],
+ "bounds": [
+  105.6193,
+  16.9344,
+  107.0015,
+  18.0895
+ ],
+ "neighbors": [
+  [
+   "vn-hatinh",
+   "Hà Tĩnh",
+   "vn"
+  ],
+  [
+   "vn-quangtri",
+   "Quảng Trị",
+   "vn"
+  ],
+  [
+   "la-kh",
+   "Khammouane",
+   "la"
+  ],
+  [
+   "la-sv",
+   "Savannakhet",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   105.68753,
+   17.81088
+  ]
+ }
+}

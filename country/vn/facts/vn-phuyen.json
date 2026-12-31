@@ -1,0 +1,187 @@
+{
+ "code": "vn-phuyen",
+ "name": "Phú Yên",
+ "area_km2": 5139.5,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Binh Kien",
+    "Dong Hoa",
+    "Dong Xuan",
+    "Duc Binh",
+    "Ea Ba",
+    "Ea Ly",
+    "Hoa Hiep",
+    "Hoa My",
+    "Hoa Thinh",
+    "Hoa Xuan",
+    "O Loan",
+    "Phu Hoa 1",
+    "Phu Hoa 2",
+    "Phu Mo",
+    "Phu Yen",
+    "Son Hoa",
+    "Son Thanh",
+    "Song Cau",
+    "Song Hinh",
+    "Suoi Trai",
+    "Tay Hoa",
+    "Tay Son",
+    "Tuy An Bac",
+    "Tuy An Dong",
+    "Tuy An Nam",
+    "Tuy An Tay",
+    "Tuy Hoa",
+    "Van Hoa",
+    "Xuan Canh",
+    "Xuan Dai",
+    "Xuan Lanh",
+    "Xuan Loc",
+    "Xuan Phuoc",
+    "Xuan Tho"
+   ]
+  ]
+ ],
+ "mean_m": 253.9,
+ "high": {
+  "m": 1626.5,
+  "at": [
+   109.01965,
+   12.72299
+  ]
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 5252.4,
+  "trails": 18.1,
+  "tracks": 1726.8,
+  "streams": 969.5,
+  "rail": 98.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": null,
+   "m": 1626.5,
+   "at": [
+    109.01965,
+    12.72299
+   ]
+  },
+  {
+   "name": null,
+   "m": 1548.0,
+   "at": [
+    109.08523,
+    12.74073
+   ]
+  },
+  {
+   "name": null,
+   "m": 1448.0,
+   "at": [
+    109.1151,
+    12.79816
+   ]
+  },
+  {
+   "name": null,
+   "m": 1373.0,
+   "at": [
+    109.13844,
+    12.77991
+   ]
+  },
+  {
+   "name": null,
+   "m": 1357.0,
+   "at": [
+    109.08591,
+    12.77941
+   ]
+  },
+  {
+   "name": null,
+   "m": 1355.5,
+   "at": [
+    109.10171,
+    12.80469
+   ]
+  },
+  {
+   "name": null,
+   "m": 1326.0,
+   "at": [
+    108.73126,
+    13.50807
+   ]
+  },
+  {
+   "name": null,
+   "m": 1287.5,
+   "at": [
+    108.87082,
+    13.42961
+   ]
+  },
+  {
+   "name": null,
+   "m": 1267.0,
+   "at": [
+    108.85108,
+    13.4226
+   ]
+  },
+  {
+   "name": null,
+   "m": 1240.5,
+   "at": [
+    108.72663,
+    13.52309
+   ]
+  }
+ ],
+ "extent_km": [
+  109.1,
+  85.1
+ ],
+ "bounds": [
+  108.6735,
+  12.7139,
+  109.459,
+  13.6952
+ ],
+ "neighbors": [
+  [
+   "vn-binhdinh",
+   "Bình Định",
+   "vn"
+  ],
+  [
+   "vn-gialai",
+   "Gia Lai",
+   "vn"
+  ],
+  [
+   "vn-khanhhoa",
+   "Khánh Hòa",
+   "vn"
+  ],
+  [
+   "vn-daklak",
+   "Đắk Lắk",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   108.87082,
+   13.42961
+  ]
+ }
+}

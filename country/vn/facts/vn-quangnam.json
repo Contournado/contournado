@@ -1,0 +1,234 @@
+{
+ "code": "vn-quangnam",
+ "name": "Quảng Nam",
+ "area_km2": 10522.0,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "An Thang",
+    "Avuong",
+    "Ban Thach",
+    "Ben Giang",
+    "Ben Hien",
+    "Chien Dan",
+    "Dac Pring",
+    "Dai Loc",
+    "Dien Ban",
+    "Dien Ban Bac",
+    "Dien Ban Dong",
+    "Dien Ban Tay",
+    "Dong Duong",
+    "Dong Giang",
+    "Duc Phu",
+    "Duy Nghia",
+    "Duy Xuyen",
+    "Go Noi",
+    "Ha Nha",
+    "Hiep Duc",
+    "Hoi An",
+    "Hoi An Dong",
+    "Hoi An Tay",
+    "Hung Son",
+    "Huong Tra",
+    "Kham Duc",
+    "La Dee",
+    "La Ee",
+    "Lanh Ngoc",
+    "Nam Giang",
+    "Nam Phuoc",
+    "Nam Tra My",
+    "Nong Son",
+    "Nui Thanh",
+    "Phu Ninh",
+    "Phu Thuan",
+    "Phuoc Chanh",
+    "Phuoc Hiep",
+    "Phuoc Nang",
+    "Phuoc Thanh",
+    "Phuoc Tra",
+    "Quang Phu",
+    "Que Phuoc",
+    "Que Son",
+    "Que Son Trung",
+    "Son Cam Ha",
+    "Song Kon",
+    "Song Vang",
+    "Tam Anh",
+    "Tam Hai",
+    "Tam Ky",
+    "Tam My",
+    "Tam Xuan",
+    "Tay Giang",
+    "Tay Ho",
+    "Tay Tra",
+    "Thang An",
+    "Thang Binh",
+    "Thang Dien",
+    "Thang Phu",
+    "Thang Truong",
+    "Thanh Binh",
+    "Thanh My",
+    "Thu Bon",
+    "Thuong Duc",
+    "Tien Phuoc",
+    "Tra Doc",
+    "Tra Giap",
+    "Tra Leng",
+    "Tra Lien",
+    "Tra My",
+    "Tra Tan",
+    "Tra Van",
+    "Viet An",
+    "Vu Gia",
+    "Xuan Phu"
+   ]
+  ]
+ ],
+ "mean_m": 436.4,
+ "high": {
+  "m": 1978.0,
+  "at": [
+   107.36466,
+   15.89059
+  ]
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 11806.0,
+  "trails": 246.3,
+  "tracks": 3112.8,
+  "streams": 5510.4,
+  "rail": 90.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 1978.0,
+   "at": [
+    107.36466,
+    15.89059
+   ]
+  },
+  {
+   "name": null,
+   "m": 1898.5,
+   "at": [
+    107.91089,
+    15.21967
+   ]
+  },
+  {
+   "name": null,
+   "m": 1852.0,
+   "at": [
+    107.89201,
+    15.3975
+   ]
+  },
+  {
+   "name": null,
+   "m": 1841.0,
+   "at": [
+    107.88051,
+    15.22895
+   ]
+  },
+  {
+   "name": null,
+   "m": 1839.0,
+   "at": [
+    107.38509,
+    15.8868
+   ]
+  },
+  {
+   "name": null,
+   "m": 1836.5,
+   "at": [
+    107.37737,
+    15.89241
+   ]
+  },
+  {
+   "name": null,
+   "m": 1816.5,
+   "at": [
+    107.89733,
+    15.22547
+   ]
+  },
+  {
+   "name": null,
+   "m": 1789.0,
+   "at": [
+    107.93612,
+    15.38906
+   ]
+  },
+  {
+   "name": null,
+   "m": 1756.0,
+   "at": [
+    107.92874,
+    15.21388
+   ]
+  },
+  {
+   "name": null,
+   "m": 1755.0,
+   "at": [
+    107.77596,
+    15.25048
+   ]
+  }
+ ],
+ "extent_km": [
+  119.6,
+  164.0
+ ],
+ "bounds": [
+  107.2175,
+  14.9832,
+  108.7467,
+  16.0584
+ ],
+ "neighbors": [
+  [
+   "vn-kontum",
+   "Kon Tum",
+   "vn"
+  ],
+  [
+   "vn-quangngai",
+   "Quảng Ngãi",
+   "vn"
+  ],
+  [
+   "vn-thuathienhue",
+   "Thừa Thiên Huế",
+   "vn"
+  ],
+  [
+   "vn-danang",
+   "Đà Nẵng",
+   "vn"
+  ],
+  [
+   "la-xe",
+   "Xekong",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   107.89201,
+   15.3975
+  ]
+ }
+}

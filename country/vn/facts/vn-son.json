@@ -1,0 +1,258 @@
+{
+ "code": "vn-son",
+ "name": "Sơn La",
+ "wikidata": "Q33379",
+ "capital": [
+  "Sơn La"
+ ],
+ "area_km2": 14411.6,
+ "population": 1330600,
+ "population_year": "2024",
+ "density_km2": 92.33,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Bac Yen",
+    "Binh Thuan",
+    "Bo Sinh",
+    "Chieng An",
+    "Chieng Coi",
+    "Chieng Hac",
+    "Chieng Hoa",
+    "Chieng Khoong",
+    "Chieng Khuong",
+    "Chieng La",
+    "Chieng Lao",
+    "Chieng Mai",
+    "Chieng Mung",
+    "Chieng Sai",
+    "Chieng Sinh",
+    "Chieng So",
+    "Chieng Son",
+    "Chieng Sung",
+    "Co Ma",
+    "Doan Ket",
+    "Duc Nhan",
+    "Gia Phu",
+    "Huoi Mot",
+    "Kim Bon",
+    "Long He",
+    "Long Phieng",
+    "Long Sap",
+    "Mai Son",
+    "Moc Chau",
+    "Moc Son",
+    "Muoi Noi",
+    "Muong Bam",
+    "Muong Bang",
+    "Muong Bu",
+    "Muong Chanh",
+    "Muong Chien",
+    "Muong Coi",
+    "Muong E",
+    "Muong Gion",
+    "Muong Hung",
+    "Muong Khieng",
+    "Muong La",
+    "Muong Lam",
+    "Muong Lan",
+    "Muong Leo",
+    "Muong Sai",
+    "Nam Lau",
+    "Nam Ty",
+    "Ngoc Chien",
+    "Pac Nga",
+    "Phieng Cam",
+    "Phieng Khoai",
+    "Phieng Pan",
+    "Phu Yen",
+    "Pung Banh",
+    "Quynh Nhai",
+    "Song Khua",
+    "Song Ma",
+    "Sop Cop",
+    "Suoi To",
+    "Ta Hoc",
+    "Ta Khoa",
+    "Ta Xua",
+    "Tan Mai",
+    "Tan Phong",
+    "Tan Yen",
+    "Thao Nguyen",
+    "Thuan Chau",
+    "To Hieu",
+    "To Mua",
+    "Tuong Ha",
+    "Van Ho",
+    "Van Son",
+    "Xim Vang",
+    "Xuan Nha",
+    "Yen Chau",
+    "Yen Son"
+   ]
+  ]
+ ],
+ "mean_m": 820.9,
+ "high": {
+  "m": 2970.0,
+  "at": [
+   104.30652,
+   21.57068
+  ],
+  "name": "Núi Pú Luông"
+ },
+ "low": {
+  "m": 116.0
+ },
+ "km": {
+  "roads": 15837.1,
+  "trails": 298.8,
+  "tracks": 1771.8,
+  "streams": 1523.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": "Núi Pú Luông",
+   "m": 2970.0,
+   "at": [
+    104.30652,
+    21.57068
+   ]
+  },
+  {
+   "name": null,
+   "m": 2923.0,
+   "at": [
+    104.29639,
+    21.57723
+   ]
+  },
+  {
+   "name": null,
+   "m": 2885.5,
+   "at": [
+    104.29158,
+    21.59511
+   ]
+  },
+  {
+   "name": "Núi Phu Sa Phìn",
+   "m": 2874.5,
+   "at": [
+    104.32557,
+    21.40888
+   ]
+  },
+  {
+   "name": null,
+   "m": 2869.0,
+   "at": [
+    104.30377,
+    21.43365
+   ]
+  },
+  {
+   "name": "Núi Phu Chiêm Ban",
+   "m": 2762.5,
+   "at": [
+    104.42994,
+    21.35437
+   ]
+  },
+  {
+   "name": null,
+   "m": 2749.5,
+   "at": [
+    104.30995,
+    21.59878
+   ]
+  },
+  {
+   "name": null,
+   "m": 2647.0,
+   "at": [
+    104.43475,
+    21.33583
+   ]
+  },
+  {
+   "name": null,
+   "m": 2634.5,
+   "at": [
+    104.28575,
+    21.48685
+   ]
+  },
+  {
+   "name": null,
+   "m": 2631.5,
+   "at": [
+    104.27682,
+    21.55089
+   ]
+  }
+ ],
+ "extent_km": [
+  161.4,
+  192.8
+ ],
+ "bounds": [
+  103.2122,
+  20.5648,
+  105.0711,
+  22.0159
+ ],
+ "neighbors": [
+  [
+   "vn-hoabinh",
+   "Hòa Bình",
+   "vn"
+  ],
+  [
+   "vn-laichau",
+   "Lai Châu",
+   "vn"
+  ],
+  [
+   "vn-phutho",
+   "Phú Thọ",
+   "vn"
+  ],
+  [
+   "vn-thanhhoa",
+   "Thanh Hóa",
+   "vn"
+  ],
+  [
+   "vn-yenbai",
+   "Yên Bái",
+   "vn"
+  ],
+  [
+   "vn-dienbien",
+   "Điện Biên",
+   "vn"
+  ],
+  [
+   "la-ho",
+   "Houaphan",
+   "la"
+  ],
+  [
+   "la-lp",
+   "Luang Prabang",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": "Sơn La",
+  "at": [
+   103.91413,
+   21.32703
+  ]
+ }
+}

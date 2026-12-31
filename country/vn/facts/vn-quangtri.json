@@ -1,0 +1,197 @@
+{
+ "code": "vn-quangtri",
+ "name": "Quảng Trị",
+ "wikidata": "Q36579",
+ "capital": [
+  "Đông Hà"
+ ],
+ "area_km2": 4800.4,
+ "population": 1584000,
+ "population_year": "2024",
+ "density_km2": 329.97,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "A Doi",
+    "Ai Tu",
+    "Ba Long",
+    "Ben Hai",
+    "Ben Quan",
+    "Cam Lo",
+    "Con Tien",
+    "Cua Tung",
+    "Cua Viet",
+    "Dakrong",
+    "Dien Sanh",
+    "Dong Ha",
+    "Gio Linh",
+    "Hai Lang",
+    "Hieu Giang",
+    "Huong Hiep",
+    "Huong Lap",
+    "Huong Phung",
+    "Khe Sanh",
+    "La Lay",
+    "Lao Bao",
+    "Lia",
+    "My Thuy",
+    "Nam Cua Viet",
+    "Nam Dong Ha",
+    "Nam Hai Lang",
+    "Quang Tri",
+    "Ta Rut",
+    "Tan Lap",
+    "Trieu Binh",
+    "Trieu Co",
+    "Trieu Phong",
+    "Vinh Dinh",
+    "Vinh Hoang",
+    "Vinh Linh",
+    "Vinh Thuy"
+   ]
+  ]
+ ],
+ "mean_m": 265.8,
+ "high": {
+  "m": 1688.5,
+  "at": [
+   106.71321,
+   16.76961
+  ],
+  "name": "Núi Voi Mẹp"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 6887.5,
+  "trails": 147.2,
+  "tracks": 1742.8,
+  "streams": 1867.2,
+  "rail": 74.7
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": "Núi Voi Mẹp",
+   "m": 1688.5,
+   "at": [
+    106.71321,
+    16.76961
+   ]
+  },
+  {
+   "name": "Núi Sá Mùi",
+   "m": 1584.0,
+   "at": [
+    106.61038,
+    16.81547
+   ]
+  },
+  {
+   "name": null,
+   "m": 1555.0,
+   "at": [
+    106.59116,
+    16.81037
+   ]
+  },
+  {
+   "name": null,
+   "m": 1460.0,
+   "at": [
+    106.62944,
+    16.79608
+   ]
+  },
+  {
+   "name": "Núi Ca Cút",
+   "m": 1377.5,
+   "at": [
+    107.13017,
+    16.44868
+   ]
+  },
+  {
+   "name": "Núi Ko Va La Dut",
+   "m": 1355.0,
+   "at": [
+    107.15627,
+    16.40718
+   ]
+  },
+  {
+   "name": null,
+   "m": 1337.0,
+   "at": [
+    107.14837,
+    16.43369
+   ]
+  },
+  {
+   "name": null,
+   "m": 1302.5,
+   "at": [
+    106.96349,
+    16.35712
+   ]
+  },
+  {
+   "name": null,
+   "m": 1271.5,
+   "at": [
+    106.56833,
+    16.79591
+   ]
+  },
+  {
+   "name": null,
+   "m": 1255.0,
+   "at": [
+    106.7139,
+    16.78473
+   ]
+  }
+ ],
+ "extent_km": [
+  95.8,
+  92.6
+ ],
+ "bounds": [
+  106.5199,
+  16.3032,
+  107.389,
+  17.1644
+ ],
+ "neighbors": [
+  [
+   "vn-quangbinh",
+   "Quảng Bình",
+   "vn"
+  ],
+  [
+   "vn-thuathienhue",
+   "Thừa Thiên Huế",
+   "vn"
+  ],
+  [
+   "la-sl",
+   "Salavan",
+   "la"
+  ],
+  [
+   "la-sv",
+   "Savannakhet",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": "Núi Voi Mẹp",
+  "at": [
+   106.71321,
+   16.76961
+  ]
+ }
+}

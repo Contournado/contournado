@@ -1,0 +1,246 @@
+{
+ "code": "vn-phutho",
+ "name": "Phú Thọ",
+ "wikidata": "Q36610",
+ "capital": [
+  "Việt Trì"
+ ],
+ "area_km2": 3686.9,
+ "population": 3663700,
+ "population_year": "2024",
+ "density_km2": 993.71,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Au Co",
+    "Ba Vi",
+    "Ban Nguyen",
+    "Bang Luan",
+    "Bat Bat",
+    "Binh Phu",
+    "Cam Khe",
+    "Chan Mong",
+    "Chi Dam",
+    "Chi Tien",
+    "Co Do",
+    "Cu Dong",
+    "Dan Chu",
+    "Dan Thuong",
+    "Dao Xa",
+    "Doan Hung",
+    "Dong Luong",
+    "Dong Thanh",
+    "Ha Hoa",
+    "Hai Luu",
+    "Hien Luong",
+    "Hien Quan",
+    "Hoang Cuong",
+    "Hong Son",
+    "Hung Viet",
+    "Huong Can",
+    "Hy Cuong",
+    "Kha Cuu",
+    "Lai Dong",
+    "Lam Thao",
+    "Lien Minh",
+    "Long Coc",
+    "Minh Dai",
+    "Minh Hoa",
+    "Nhu Khe",
+    "Nong Trang",
+    "Phong Chau",
+    "Phu Khe",
+    "Phu My",
+    "Phu Ninh",
+    "Phu Tho",
+    "Phung Nguyen",
+    "Quang Yen",
+    "Son Dong",
+    "Son Luong",
+    "Song Lo",
+    "Tam Nong",
+    "Tan Son",
+    "Tay Coc",
+    "Thanh Ba",
+    "Thanh Son",
+    "Thanh Thuy",
+    "Thinh Minh",
+    "Tho Van",
+    "Thu Cuc",
+    "Thuong Long",
+    "Tien Luong",
+    "Tram Than",
+    "Trung Son",
+    "Tu Vu",
+    "Van Ban",
+    "Van Lang",
+    "Van Mieu",
+    "Van Phu",
+    "Van Xuan",
+    "Vat Lai",
+    "Viet Tri",
+    "Vinh Chan",
+    "Vo Mieu",
+    "Xuan Dai",
+    "Xuan Lung",
+    "Xuan Vien",
+    "Yen Ky",
+    "Yen Lap",
+    "Yen Son"
+   ]
+  ]
+ ],
+ "mean_m": 114.7,
+ "high": {
+  "m": 1272.0,
+  "at": [
+   105.36756,
+   21.05799
+  ],
+  "name": "Đỉnh Vua"
+ },
+ "low": {
+  "m": 7.5
+ },
+ "km": {
+  "roads": 13653.2,
+  "trails": 263.9,
+  "tracks": 682.9,
+  "streams": 591.7,
+  "rail": 73.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": "Đỉnh Vua",
+   "m": 1272.0,
+   "at": [
+    105.36756,
+    21.05799
+   ]
+  },
+  {
+   "name": "Núi Ten",
+   "m": 1247.0,
+   "at": [
+    104.93428,
+    21.11357
+   ]
+  },
+  {
+   "name": null,
+   "m": 1126.5,
+   "at": [
+    104.90424,
+    21.14655
+   ]
+  },
+  {
+   "name": null,
+   "m": 1077.0,
+   "at": [
+    104.90819,
+    21.16896
+   ]
+  },
+  {
+   "name": null,
+   "m": 1076.0,
+   "at": [
+    104.91986,
+    21.16208
+   ]
+  },
+  {
+   "name": null,
+   "m": 1053.5,
+   "at": [
+    105.16191,
+    20.94372
+   ]
+  },
+  {
+   "name": null,
+   "m": 1040.5,
+   "at": [
+    105.19418,
+    21.08441
+   ]
+  },
+  {
+   "name": null,
+   "m": 1031.0,
+   "at": [
+    104.9978,
+    21.04309
+   ]
+  },
+  {
+   "name": null,
+   "m": 956.0,
+   "at": [
+    104.98681,
+    21.04982
+   ]
+  },
+  {
+   "name": null,
+   "m": 874.0,
+   "at": [
+    105.04724,
+    21.26466
+   ]
+  }
+ ],
+ "extent_km": [
+  87.9,
+  65.3
+ ],
+ "bounds": [
+  104.8727,
+  20.9172,
+  105.5025,
+  21.708
+ ],
+ "neighbors": [
+  [
+   "vn-hanoi",
+   "Hà Nội",
+   "vn"
+  ],
+  [
+   "vn-hoabinh",
+   "Hòa Bình",
+   "vn"
+  ],
+  [
+   "vn-son",
+   "Sơn La",
+   "vn"
+  ],
+  [
+   "vn-tuyenquang",
+   "Tuyên Quang",
+   "vn"
+  ],
+  [
+   "vn-vinhphuc",
+   "Vĩnh Phúc",
+   "vn"
+  ],
+  [
+   "vn-yenbai",
+   "Yên Bái",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   105.19418,
+   21.08441
+  ]
+ }
+}

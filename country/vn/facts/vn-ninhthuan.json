@@ -1,0 +1,172 @@
+{
+ "code": "vn-ninhthuan",
+ "name": "Ninh Thuận",
+ "area_km2": 3356.5,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Anh Dung",
+    "Bac Ai",
+    "Bac Ai Dong",
+    "Bac Ai Tay",
+    "Bao An",
+    "Ca Na",
+    "Cong Hai",
+    "Do Vinh",
+    "Dong Hai",
+    "Lam Son",
+    "My Son",
+    "Ninh Chu",
+    "Ninh Hai",
+    "Ninh Phuoc",
+    "Ninh Son",
+    "Phan Rang",
+    "Phuoc Dinh",
+    "Phuoc Ha",
+    "Phuoc Hau",
+    "Phuoc Huu",
+    "Thuan Bac",
+    "Thuan Nam",
+    "Vinh Hai",
+    "Xuan Hai"
+   ]
+  ]
+ ],
+ "mean_m": 339.1,
+ "high": {
+  "m": 1883.0,
+  "at": [
+   108.74688,
+   12.15505
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3164.4,
+  "trails": 198.9,
+  "tracks": 1588.0,
+  "streams": 822.5,
+  "rail": 64.7
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 29,
+ "summits": [
+  {
+   "name": null,
+   "m": 1883.0,
+   "at": [
+    108.74688,
+    12.15505
+   ]
+  },
+  {
+   "name": null,
+   "m": 1877.0,
+   "at": [
+    108.71821,
+    12.15488
+   ]
+  },
+  {
+   "name": null,
+   "m": 1840.0,
+   "at": [
+    108.70517,
+    12.04092
+   ]
+  },
+  {
+   "name": null,
+   "m": 1807.0,
+   "at": [
+    108.76765,
+    12.15236
+   ]
+  },
+  {
+   "name": null,
+   "m": 1799.5,
+   "at": [
+    108.71152,
+    12.05636
+   ]
+  },
+  {
+   "name": null,
+   "m": 1778.5,
+   "at": [
+    108.69641,
+    12.09983
+   ]
+  },
+  {
+   "name": null,
+   "m": 1748.0,
+   "at": [
+    108.6959,
+    12.11477
+   ]
+  },
+  {
+   "name": null,
+   "m": 1721.0,
+   "at": [
+    108.68955,
+    12.01892
+   ]
+  },
+  {
+   "name": null,
+   "m": 1716.0,
+   "at": [
+    108.70997,
+    12.07885
+   ]
+  },
+  {
+   "name": null,
+   "m": 1667.0,
+   "at": [
+    108.73538,
+    12.14599
+   ]
+  }
+ ],
+ "extent_km": [
+  96.4,
+  74.1
+ ],
+ "bounds": [
+  108.5567,
+  11.2938,
+  109.2365,
+  12.1608
+ ],
+ "neighbors": [
+  [
+   "vn-binhthuan",
+   "Bình Thuận",
+   "vn"
+  ],
+  [
+   "vn-khanhhoa",
+   "Khánh Hòa",
+   "vn"
+  ],
+  [
+   "vn-lamdong",
+   "Lâm Đồng",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   108.74688,
+   12.15505
+  ]
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "code": "vn-quangninh",
+ "name": "Quảng Ninh",
+ "wikidata": "Q33396",
+ "capital": [
+  "Hạ Long"
+ ],
+ "area_km2": 5508.2,
+ "population": 1396500,
+ "population_year": "2024",
+ "density_km2": 253.53,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Ba Che",
+    "Bai Chay",
+    "Binh Khe",
+    "Binh Lieu",
+    "Cai Chien",
+    "Cam Pha",
+    "Cao Xanh",
+    "Cua Ong",
+    "Dam Ha",
+    "Dong Ngu",
+    "Duong Hoa",
+    "Duong Huu",
+    "Ha Lam",
+    "Ha Long",
+    "Ha Tu",
+    "Hai Hoa",
+    "Hai Lang",
+    "Hai Ninh",
+    "Hai Son",
+    "Hoanh Bo",
+    "Hoanh Mo",
+    "Ky Thuong",
+    "Luc Hon",
+    "Luc Son",
+    "Luong Minh",
+    "Mong Cai 1",
+    "Mong Cai 2",
+    "Mong Cai 3",
+    "Mong Duong",
+    "Quang Duc",
+    "Quang Ha",
+    "Quang Hanh",
+    "Quang La",
+    "Quang Tan",
+    "Tay Yen Tu",
+    "Thong Nhat",
+    "Tien Yen",
+    "Vang Danh",
+    "Viet Hung",
+    "Vinh Thuc",
+    "Yen Tu"
+   ]
+  ]
+ ],
+ "mean_m": 165.8,
+ "high": {
+  "m": 1501.0,
+  "at": [
+   107.61134,
+   21.56669
+  ],
+  "name": "Núi Quảng Nam Châu"
+ },
+ "low": {
+  "m": -90.0
+ },
+ "km": {
+  "roads": 6111.9,
+  "trails": 61.2,
+  "tracks": 608.9,
+  "streams": 998.1,
+  "rail": 38.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 19,
+ "summits": [
+  {
+   "name": "Núi Quảng Nam Châu",
+   "m": 1501.0,
+   "at": [
+    107.61134,
+    21.56669
+   ]
+  },
+  {
+   "name": null,
+   "m": 1464.5,
+   "at": [
+    107.59503,
+    21.55999
+   ]
+  },
+  {
+   "name": "Núi Cao Xiêm",
+   "m": 1424.5,
+   "at": [
+    107.48809,
+    21.52039
+   ]
+  },
+  {
+   "name": null,
+   "m": 1367.0,
+   "at": [
+    107.51847,
+    21.51017
+   ]
+  },
+  {
+   "name": null,
+   "m": 1357.5,
+   "at": [
+    107.46852,
+    21.51464
+   ]
+  },
+  {
+   "name": null,
+   "m": 1356.5,
+   "at": [
+    107.59778,
+    21.54546
+   ]
+  },
+  {
+   "name": null,
+   "m": 1323.0,
+   "at": [
+    107.55435,
+    21.52598
+   ]
+  },
+  {
+   "name": null,
+   "m": 1266.5,
+   "at": [
+    107.54268,
+    21.52566
+   ]
+  },
+  {
+   "name": null,
+   "m": 1246.0,
+   "at": [
+    107.49804,
+    21.46082
+   ]
+  },
+  {
+   "name": null,
+   "m": 1246.0,
+   "at": [
+    107.64276,
+    21.5983
+   ]
+  }
+ ],
+ "extent_km": [
+  93.0,
+  156.9
+ ],
+ "bounds": [
+  106.5666,
+  20.8218,
+  108.0787,
+  21.6585
+ ],
+ "neighbors": [
+  [
+   "vn-bacgiang",
+   "Bắc Giang",
+   "vn"
+  ],
+  [
+   "vn-haiduong",
+   "Hải Dương",
+   "vn"
+  ],
+  [
+   "vn-haiphong",
+   "Hải Phòng",
+   "vn"
+  ],
+  [
+   "vn-langson",
+   "Lạng Sơn",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": "Núi Cao Xiêm",
+  "at": [
+   107.48809,
+   21.52039
+  ]
+ }
+}

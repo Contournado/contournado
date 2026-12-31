@@ -1,0 +1,208 @@
+{
+ "code": "vn-tayninh",
+ "name": "Tây Ninh",
+ "wikidata": "Q36608",
+ "capital": [
+  "Long An"
+ ],
+ "capital_outside": true,
+ "area_km2": 4239.8,
+ "population": 2959000,
+ "population_year": "2024",
+ "density_km2": 697.9,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "An Tinh",
+    "Ben Cau",
+    "Binh Minh",
+    "Cau Khoi",
+    "Chau Thanh",
+    "Duong Minh Chau",
+    "Gia Loc",
+    "Go Dau",
+    "Hao Duoc",
+    "Hoa Hoi",
+    "Hoa Thanh",
+    "Hung Thuan",
+    "Loc Ninh",
+    "Long Chu",
+    "Long Hoa",
+    "Long Thuan",
+    "Ninh Dien",
+    "Ninh Thanh",
+    "Phuoc Chi",
+    "Phuoc Thanh",
+    "Phuoc Vinh",
+    "Tan Bien",
+    "Tan Chau",
+    "Tan Dong",
+    "Tan Hoa",
+    "Tan Hoi",
+    "Tan Lap",
+    "Tan Ninh",
+    "Tan Phu",
+    "Tan Thanh",
+    "Thanh Binh",
+    "Thanh Dien",
+    "Thanh Duc",
+    "Tra Vong",
+    "Trang Bang",
+    "Truong Mit"
+   ]
+  ]
+ ],
+ "mean_m": 25.4,
+ "high": {
+  "m": 973.0,
+  "at": [
+   106.17024,
+   11.38218
+  ],
+  "name": "Ba Den Mountain"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 9141.1,
+  "trails": 494.3,
+  "tracks": 269.0,
+  "streams": 1169.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": "Ba Den Mountain",
+   "m": 973.0,
+   "at": [
+    106.17024,
+    11.38218
+   ]
+  },
+  {
+   "name": null,
+   "m": 269.0,
+   "at": [
+    106.38911,
+    11.38538
+   ]
+  },
+  {
+   "name": "Núi Tha La",
+   "m": 203.5,
+   "at": [
+    106.36199,
+    11.346
+   ]
+  },
+  {
+   "name": "Núi Cửa Ông",
+   "m": 190.0,
+   "at": [
+    106.37109,
+    11.36384
+   ]
+  },
+  {
+   "name": null,
+   "m": 123.0,
+   "at": [
+    106.38036,
+    11.6081
+   ]
+  },
+  {
+   "name": null,
+   "m": 85.5,
+   "at": [
+    106.39581,
+    11.68174
+   ]
+  },
+  {
+   "name": null,
+   "m": 84.5,
+   "at": [
+    106.3498,
+    11.65635
+   ]
+  },
+  {
+   "name": null,
+   "m": 84.0,
+   "at": [
+    106.01987,
+    11.51796
+   ]
+  },
+  {
+   "name": null,
+   "m": 83.5,
+   "at": [
+    106.40988,
+    11.66224
+   ]
+  },
+  {
+   "name": null,
+   "m": 82.5,
+   "at": [
+    106.43821,
+    11.66123
+   ]
+  }
+ ],
+ "extent_km": [
+  94.5,
+  74.5
+ ],
+ "bounds": [
+  105.8088,
+  10.9287,
+  106.4914,
+  11.7786
+ ],
+ "neighbors": [
+  [
+   "vn-binhduong",
+   "Bình Dương",
+   "vn"
+  ],
+  [
+   "vn-binhphuoc",
+   "Bình Phước",
+   "vn"
+  ],
+  [
+   "vn-hochiminh",
+   "Ho Chi Minh",
+   "vn"
+  ],
+  [
+   "vn-longan",
+   "Long An",
+   "vn"
+  ],
+  [
+   "kh-20",
+   "Svay Rieng",
+   "kh"
+  ],
+  [
+   "kh-25",
+   "Tbong Khmum",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": "Ba Den Mountain",
+  "at": [
+   106.17024,
+   11.38218
+  ]
+ }
+}

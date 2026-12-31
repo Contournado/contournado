@@ -1,0 +1,191 @@
+{
+ "code": "vn-travinh",
+ "name": "Trà Vinh",
+ "area_km2": 2329.7,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "An Phu Tan",
+    "An Truong",
+    "Binh Phu",
+    "Cang Long",
+    "Cau Ke",
+    "Cau Ngang",
+    "Chau Thanh",
+    "Dai An",
+    "Don Chau",
+    "Dong Hai",
+    "Duyen Hai",
+    "Ham Giang",
+    "Hiep My",
+    "Hieu Thanh",
+    "Hoa Minh",
+    "Hoa Thuan",
+    "Hung Hoa",
+    "Hung My",
+    "Long Duc",
+    "Long Hiep",
+    "Long Hoa",
+    "Long Huu",
+    "Long Thanh",
+    "Long Vinh",
+    "Luu Nghiep Anh",
+    "My Long",
+    "Ngu Lac",
+    "Nguyet Hoa",
+    "Nhi Long",
+    "Nhi Truong",
+    "Phong Thanh",
+    "Song Loc",
+    "Tam Ngai",
+    "Tan An",
+    "Tan Hoa",
+    "Tap Ngai",
+    "Tap Son",
+    "Tieu Can",
+    "Tra Cu",
+    "Tra Vinh",
+    "Truong Long Hoa",
+    "Vinh Kim",
+    "Vinh Xuan"
+   ]
+  ]
+ ],
+ "mean_m": 3.0,
+ "high": {
+  "m": 31.0,
+  "at": [
+   106.39581,
+   9.77715
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5152.8,
+  "trails": 7.3,
+  "tracks": 15.0,
+  "streams": 950.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 31.0,
+   "at": [
+    106.39581,
+    9.77715
+   ]
+  },
+  {
+   "name": null,
+   "m": 29.5,
+   "at": [
+    106.34482,
+    9.88811
+   ]
+  },
+  {
+   "name": null,
+   "m": 29.0,
+   "at": [
+    106.38396,
+    9.75076
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.5,
+   "at": [
+    106.38448,
+    9.90265
+   ]
+  },
+  {
+   "name": null,
+   "m": 27.5,
+   "at": [
+    106.30363,
+    9.91871
+   ]
+  },
+  {
+   "name": null,
+   "m": 27.5,
+   "at": [
+    106.34173,
+    9.90468
+   ]
+  },
+  {
+   "name": null,
+   "m": 25.0,
+   "at": [
+    106.40954,
+    9.84464
+   ]
+  },
+  {
+   "name": null,
+   "m": 25.0,
+   "at": [
+    106.49932,
+    9.83703
+   ]
+  },
+  {
+   "name": null,
+   "m": 24.0,
+   "at": [
+    106.34482,
+    9.86578
+   ]
+  },
+  {
+   "name": null,
+   "m": 24.0,
+   "at": [
+    106.33195,
+    9.65753
+   ]
+  }
+ ],
+ "extent_km": [
+  60.6,
+  73.9
+ ],
+ "bounds": [
+  105.921,
+  9.5452,
+  106.5951,
+  10.0899
+ ],
+ "neighbors": [
+  [
+   "vn-bentre",
+   "Bến Tre",
+   "vn"
+  ],
+  [
+   "vn-soctrang",
+   "Sóc Trăng",
+   "vn"
+  ],
+  [
+   "vn-vinhlong",
+   "Vĩnh Long",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   106.39581,
+   9.77715
+  ]
+ }
+}

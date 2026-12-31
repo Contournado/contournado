@@ -1,0 +1,210 @@
+{
+ "code": "vn-tiengiang",
+ "name": "Tiền Giang",
+ "area_km2": 2223.7,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "An Huu",
+    "An Thanh Thuy",
+    "Binh Ninh",
+    "Binh Phu",
+    "Binh Trung",
+    "Binh Xuan",
+    "Cai Be",
+    "Cai Lay",
+    "Chau Thanh",
+    "Cho Gao",
+    "Dao Thanh",
+    "Gia Thuan",
+    "Go Cong",
+    "Go Cong Dong",
+    "Hau My",
+    "Hiep Duc",
+    "Hoi Cu",
+    "Hung Thanh",
+    "Kim Son",
+    "Long Binh",
+    "Long Dinh",
+    "Long Hung",
+    "Long Thuan",
+    "Long Tien",
+    "Luong Hoa Lac",
+    "My Duc Tay",
+    "My Loi",
+    "My Phong",
+    "My Phuoc Tay",
+    "My Thanh",
+    "My Thien",
+    "My Tho",
+    "Ngu Hiep",
+    "Nhi Quy",
+    "Phu Thanh",
+    "Tan Dien",
+    "Tan Dong",
+    "Tan Hoa",
+    "Tan Phu",
+    "Tan Phu Dong",
+    "Tan Phuoc 1",
+    "Tan Phuoc 2",
+    "Tan Phuoc 3",
+    "Tan Thoi",
+    "Thanh Hoa",
+    "Thanh Hung",
+    "Thanh Phu",
+    "Thoi Son",
+    "Trung An",
+    "Vinh Binh",
+    "Vinh Huu",
+    "Vinh Kim"
+   ]
+  ]
+ ],
+ "mean_m": 3.2,
+ "high": {
+  "m": 16.5,
+  "at": [
+   106.5661,
+   10.33763
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 10471.8,
+  "trails": 161.1,
+  "tracks": 54.2,
+  "streams": 2117.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 16.5,
+   "at": [
+    106.3062,
+    10.46764
+   ]
+  },
+  {
+   "name": null,
+   "m": 16.5,
+   "at": [
+    106.36731,
+    10.35857
+   ]
+  },
+  {
+   "name": null,
+   "m": 16.5,
+   "at": [
+    106.4334,
+    10.3405
+   ]
+  },
+  {
+   "name": null,
+   "m": 16.5,
+   "at": [
+    106.44439,
+    10.33611
+   ]
+  },
+  {
+   "name": null,
+   "m": 16.5,
+   "at": [
+    106.5661,
+    10.33763
+   ]
+  },
+  {
+   "name": null,
+   "m": 16.0,
+   "at": [
+    105.9131,
+    10.28392
+   ]
+  },
+  {
+   "name": null,
+   "m": 16.0,
+   "at": [
+    106.40611,
+    10.33864
+   ]
+  },
+  {
+   "name": null,
+   "m": 15.5,
+   "at": [
+    106.29367,
+    10.34
+   ]
+  },
+  {
+   "name": null,
+   "m": 15.5,
+   "at": [
+    106.26603,
+    10.32953
+   ]
+  },
+  {
+   "name": null,
+   "m": 15.5,
+   "at": [
+    106.47923,
+    10.34067
+   ]
+  }
+ ],
+ "extent_km": [
+  37.3,
+  111.1
+ ],
+ "bounds": [
+  105.7996,
+  10.2367,
+  106.8139,
+  10.5725
+ ],
+ "neighbors": [
+  [
+   "vn-bentre",
+   "Bến Tre",
+   "vn"
+  ],
+  [
+   "vn-hochiminh",
+   "Ho Chi Minh",
+   "vn"
+  ],
+  [
+   "vn-longan",
+   "Long An",
+   "vn"
+  ],
+  [
+   "vn-vinhlong",
+   "Vĩnh Long",
+   "vn"
+  ],
+  [
+   "vn-dongthap",
+   "Đồng Tháp",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   106.5661,
+   10.33763
+  ]
+ }
+}

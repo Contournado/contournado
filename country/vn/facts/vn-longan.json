@@ -1,0 +1,223 @@
+{
+ "code": "vn-longan",
+ "name": "Long An",
+ "area_km2": 4465.0,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "An Luc Long",
+    "An Ninh",
+    "Ben Luc",
+    "Binh Duc",
+    "Binh Hiep",
+    "Binh Hoa",
+    "Binh Thanh",
+    "Can Duoc",
+    "Dong Son",
+    "Dong Thanh",
+    "Duc Hoa",
+    "Duc Hue",
+    "Hau Nghia",
+    "Hau Thanh",
+    "Hiep Hoa",
+    "Hoa Khanh",
+    "Hung Dien",
+    "Khanh Hau",
+    "Khanh Hung",
+    "Kien Tuong",
+    "Long An",
+    "Long Cang",
+    "Long Huu",
+    "Luong Hoa",
+    "Moc Hoa",
+    "My An",
+    "My Hanh",
+    "My Le",
+    "My Loc",
+    "My Quy",
+    "My Thanh",
+    "My Tinh An",
+    "Nhon Hoa Lap",
+    "Nhon Ninh",
+    "Nhut Tao",
+    "Phuoc Vinh Tay",
+    "Son Qui",
+    "Tam Vu",
+    "Tan An",
+    "Tan Hung",
+    "Tan Huong",
+    "Tan Lan",
+    "Tan Long",
+    "Tan Tap",
+    "Tan Tay",
+    "Tan Thanh",
+    "Tan Thuan Binh",
+    "Tan Tru",
+    "Thanh Hoa",
+    "Thanh Loi",
+    "Thanh Phuoc",
+    "Thu Thua",
+    "Thuan My",
+    "Tuyen Binh",
+    "Tuyen Thanh",
+    "Vam Co",
+    "Vinh Chau",
+    "Vinh Cong",
+    "Vinh Hung",
+    "Vinh Thanh"
+   ]
+  ]
+ ],
+ "mean_m": 2.9,
+ "high": {
+  "m": 19.5,
+  "at": [
+   106.39838,
+   10.89391
+  ]
+ },
+ "low": {
+  "m": -3.5
+ },
+ "km": {
+  "roads": 13483.9,
+  "trails": 135.3,
+  "tracks": 335.4,
+  "streams": 5499.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 19.5,
+   "at": [
+    106.39838,
+    10.89391
+   ]
+  },
+  {
+   "name": null,
+   "m": 19.0,
+   "at": [
+    106.50945,
+    10.76729
+   ]
+  },
+  {
+   "name": null,
+   "m": 18.5,
+   "at": [
+    106.29968,
+    10.98863
+   ]
+  },
+  {
+   "name": null,
+   "m": 18.5,
+   "at": [
+    106.4655,
+    10.68329
+   ]
+  },
+  {
+   "name": null,
+   "m": 18.0,
+   "at": [
+    106.34225,
+    10.93318
+   ]
+  },
+  {
+   "name": null,
+   "m": 18.0,
+   "at": [
+    106.4025,
+    10.91464
+   ]
+  },
+  {
+   "name": null,
+   "m": 18.0,
+   "at": [
+    106.47614,
+    10.62509
+   ]
+  },
+  {
+   "name": null,
+   "m": 17.5,
+   "at": [
+    106.34311,
+    10.96217
+   ]
+  },
+  {
+   "name": null,
+   "m": 17.0,
+   "at": [
+    106.44044,
+    10.87671
+   ]
+  },
+  {
+   "name": null,
+   "m": 17.0,
+   "at": [
+    106.42791,
+    10.73811
+   ]
+  }
+ ],
+ "extent_km": [
+  73.4,
+  135.4
+ ],
+ "bounds": [
+  105.508,
+  10.3767,
+  106.746,
+  11.0363
+ ],
+ "neighbors": [
+  [
+   "vn-hochiminh",
+   "Ho Chi Minh",
+   "vn"
+  ],
+  [
+   "vn-tiengiang",
+   "Tiền Giang",
+   "vn"
+  ],
+  [
+   "vn-tayninh",
+   "Tây Ninh",
+   "vn"
+  ],
+  [
+   "vn-dongthap",
+   "Đồng Tháp",
+   "vn"
+  ],
+  [
+   "kh-14",
+   "Prey Veng",
+   "kh"
+  ],
+  [
+   "kh-20",
+   "Svay Rieng",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   106.39838,
+   10.89391
+  ]
+ }
+}
