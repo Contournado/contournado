@@ -1,0 +1,169 @@
+{
+ "code": "dz-10",
+ "name": "Bouira",
+ "wikidata": "Q233655",
+ "capital": [
+  "Bouïra"
+ ],
+ "area_km2": 4468.8,
+ "population": 695583,
+ "population_year": "2008",
+ "density_km2": 155.65,
+ "mean_m": 752.0,
+ "high": {
+  "m": 2293.5,
+  "at": [
+   4.22793,
+   36.44786
+  ],
+  "name": "Tamgout Igaouaouen"
+ },
+ "low": {
+  "m": 96.0
+ },
+ "km": {
+  "roads": 5525.7,
+  "trails": 35.3,
+  "tracks": 989.0,
+  "streams": 999.9,
+  "rail": 102.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 36,
+ "summits": [
+  {
+   "name": "Tamgout Igaouaouen",
+   "m": 2293.5,
+   "at": [
+    4.22793,
+    36.44786
+   ]
+  },
+  {
+   "name": null,
+   "m": 2267.0,
+   "at": [
+    4.14382,
+    36.46954
+   ]
+  },
+  {
+   "name": null,
+   "m": 2181.0,
+   "at": [
+    4.1627,
+    36.46871
+   ]
+  },
+  {
+   "name": "Mount Haizer",
+   "m": 2149.0,
+   "at": [
+    4.03722,
+    36.46071
+   ]
+  },
+  {
+   "name": "Ingel aḍerfi",
+   "m": 2115.5,
+   "at": [
+    4.08975,
+    36.4683
+   ]
+  },
+  {
+   "name": "La Dent du Lion",
+   "m": 2099.0,
+   "at": [
+    4.01628,
+    36.45795
+   ]
+  },
+  {
+   "name": null,
+   "m": 2019.5,
+   "at": [
+    3.99671,
+    36.4614
+   ]
+  },
+  {
+   "name": null,
+   "m": 1949.0,
+   "at": [
+    4.33505,
+    36.47727
+   ]
+  },
+  {
+   "name": null,
+   "m": 1938.5,
+   "at": [
+    4.29471,
+    36.46167
+   ]
+  },
+  {
+   "name": null,
+   "m": 1920.0,
+   "at": [
+    4.26518,
+    36.46043
+   ]
+  }
+ ],
+ "extent_km": [
+  84.8,
+  98.9
+ ],
+ "bounds": [
+  3.2933,
+  35.8503,
+  4.3951,
+  36.613
+ ],
+ "neighbors": [
+  [
+   "dz-06",
+   "Bejaia",
+   "dz"
+  ],
+  [
+   "dz-09",
+   "Blida",
+   "dz"
+  ],
+  [
+   "dz-34",
+   "Bordj Bou Arreridj‎",
+   "dz"
+  ],
+  [
+   "dz-35",
+   "Boumerdès",
+   "dz"
+  ],
+  [
+   "dz-28",
+   "M'Sila",
+   "dz"
+  ],
+  [
+   "dz-26",
+   "Médéa",
+   "dz"
+  ],
+  [
+   "dz-15",
+   "Tizi Ouzou",
+   "dz"
+  ]
+ ],
+ "sample": {
+  "name": "Bouïra",
+  "at": [
+   3.8925,
+   36.37833
+  ]
+ }
+}

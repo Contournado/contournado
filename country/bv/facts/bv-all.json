@@ -1,0 +1,55 @@
+{
+ "code": "bv-all",
+ "name": "Bouvet Island",
+ "wikidata": "Q23408",
+ "area_km2": 55.2,
+ "mean_m": 140.4,
+ "high": {
+  "m": 712.0,
+  "at": [
+   3.35332,
+   -54.41188
+  ]
+ },
+ "low": {
+  "m": 0.0,
+  "name": "South Atlantic Ocean",
+  "from": "wikidata"
+ },
+ "summits": [
+  {
+   "name": null,
+   "m": 712.0,
+   "at": [
+    3.35332,
+    -54.41188
+   ]
+  },
+  {
+   "name": null,
+   "m": 0.0,
+   "at": [
+    3.42198,
+    -54.3802
+   ]
+  }
+ ],
+ "extent_km": [
+  9.2,
+  9.1
+ ],
+ "bounds": [
+  3.3456,
+  -54.4625,
+  3.4867,
+  -54.3801
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": null,
+  "at": [
+   3.35332,
+   -54.41188
+  ]
+ }
+}
