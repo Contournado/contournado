@@ -1,0 +1,67 @@
+{
+ "code": "eg-is",
+ "name": "Ismailia Governorate",
+ "bounds": [
+  31.74582,
+  30.20272,
+  32.78179,
+  30.96434
+ ],
+ "made": "2026-12-31",
+ "files": [
+  {
+   "name": "eg-is-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 1854167,
+   "sha256": "0011545e4a29344040af422afaea0b0e8e2a742dcdcfe8f19a44b58f202543ea"
+  },
+  {
+   "name": "eg-is-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 5609125,
+   "sha256": "23f2d28348b661a42d84bbf246c707ecdb02eac2f4132e4882296f16b5b280a2"
+  },
+  {
+   "name": "eg-is-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 23269732,
+   "sha256": "5fd5977397714f0a65c1c8aa807c2e31f6cb462c27b875e0f2607003561b7c28"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries; small islands from Natural Earth",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/EGY/ADM1/geoBoundaries-EGY-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
