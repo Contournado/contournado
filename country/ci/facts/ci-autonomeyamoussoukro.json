@@ -1,0 +1,141 @@
+{
+ "code": "ci-autonomeyamoussoukro",
+ "name": "District Autonome De Yamoussoukro",
+ "area_km2": 2069.5,
+ "mean_m": 196.0,
+ "high": {
+  "m": 523.0,
+  "at": [
+   -5.01981,
+   6.79715
+  ]
+ },
+ "low": {
+  "m": 118.0
+ },
+ "km": {
+  "roads": 1985.6,
+  "trails": 169.7,
+  "tracks": 1463.6,
+  "streams": 958.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 523.0,
+   "at": [
+    -5.01981,
+    6.79715
+   ]
+  },
+  {
+   "name": null,
+   "m": 509.5,
+   "at": [
+    -4.98805,
+    6.79425
+   ]
+  },
+  {
+   "name": null,
+   "m": 476.0,
+   "at": [
+    -5.45068,
+    6.97746
+   ]
+  },
+  {
+   "name": null,
+   "m": 463.5,
+   "at": [
+    -5.4548,
+    7.00183
+   ]
+  },
+  {
+   "name": null,
+   "m": 438.0,
+   "at": [
+    -5.47711,
+    6.96655
+   ]
+  },
+  {
+   "name": "Mont Soiena",
+   "m": 431.5,
+   "at": [
+    -5.01328,
+    6.84215
+   ]
+  },
+  {
+   "name": null,
+   "m": 427.0,
+   "at": [
+    -4.98221,
+    6.80925
+   ]
+  },
+  {
+   "name": null,
+   "m": 409.0,
+   "at": [
+    -5.45222,
+    6.96264
+   ]
+  },
+  {
+   "name": null,
+   "m": 399.0,
+   "at": [
+    -5.02101,
+    6.82221
+   ]
+  },
+  {
+   "name": null,
+   "m": 387.5,
+   "at": [
+    -5.03577,
+    6.76988
+   ]
+  }
+ ],
+ "extent_km": [
+  58.7,
+  63.8
+ ],
+ "bounds": [
+  -5.5315,
+  6.5512,
+  -4.9544,
+  7.0794
+ ],
+ "neighbors": [
+  [
+   "ci-gohdjiboua",
+   "Goh-Djiboua",
+   "ci"
+  ],
+  [
+   "ci-lacs",
+   "Lacs",
+   "ci"
+  ],
+  [
+   "ci-sassandramarahoue",
+   "Sassandra-Marahoue",
+   "ci"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -5.01981,
+   6.79715
+  ]
+ }
+}

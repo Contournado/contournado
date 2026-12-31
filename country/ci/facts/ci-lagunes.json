@@ -1,0 +1,166 @@
+{
+ "code": "ci-lagunes",
+ "name": "Lagunes",
+ "wikidata": "Q20980365",
+ "capital": [
+  "Dabou"
+ ],
+ "area_km2": 20587.9,
+ "subdivisions": [
+  [
+   "régions de Côte d'Ivoire",
+   [
+    "Agneby-Tiassa",
+    "Grands Ponts",
+    "Me"
+   ]
+  ]
+ ],
+ "mean_m": 77.1,
+ "high": {
+  "m": 485.0,
+  "at": [
+   -4.48474,
+   6.23041
+  ],
+  "name": "Collines de M'Blibo"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 9706.8,
+  "trails": 130.4,
+  "tracks": 1796.3,
+  "streams": 9688.9,
+  "rail": 96.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": "Collines de M'Blibo",
+   "m": 485.0,
+   "at": [
+    -4.48474,
+    6.23041
+   ]
+  },
+  {
+   "name": null,
+   "m": 408.0,
+   "at": [
+    -4.55049,
+    6.11435
+   ]
+  },
+  {
+   "name": null,
+   "m": 405.5,
+   "at": [
+    -5.13688,
+    6.19628
+   ]
+  },
+  {
+   "name": null,
+   "m": 401.5,
+   "at": [
+    -5.15216,
+    6.18177
+   ]
+  },
+  {
+   "name": null,
+   "m": 373.0,
+   "at": [
+    -5.13019,
+    6.21215
+   ]
+  },
+  {
+   "name": null,
+   "m": 340.0,
+   "at": [
+    -4.54104,
+    6.13211
+   ]
+  },
+  {
+   "name": null,
+   "m": 245.5,
+   "at": [
+    -4.88059,
+    6.11384
+   ]
+  },
+  {
+   "name": null,
+   "m": 233.5,
+   "at": [
+    -4.90153,
+    6.08073
+   ]
+  },
+  {
+   "name": null,
+   "m": 227.0,
+   "at": [
+    -4.8866,
+    6.10497
+   ]
+  },
+  {
+   "name": null,
+   "m": 219.0,
+   "at": [
+    -4.04889,
+    6.17426
+   ]
+  }
+ ],
+ "extent_km": [
+  172.8,
+  244.6
+ ],
+ "bounds": [
+  -5.5083,
+  5.0901,
+  -3.2993,
+  6.6441
+ ],
+ "neighbors": [
+  [
+   "ci-bassassandra",
+   "Bas-Sassandra",
+   "ci"
+  ],
+  [
+   "ci-comoe",
+   "Comoe",
+   "ci"
+  ],
+  [
+   "ci-autonomedabidjan",
+   "District Autonome D'Abidjan",
+   "ci"
+  ],
+  [
+   "ci-gohdjiboua",
+   "Goh-Djiboua",
+   "ci"
+  ],
+  [
+   "ci-lacs",
+   "Lacs",
+   "ci"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -4.55049,
+   6.11435
+  ]
+ }
+}

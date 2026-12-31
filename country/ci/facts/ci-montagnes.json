@@ -1,0 +1,166 @@
+{
+ "code": "ci-montagnes",
+ "name": "Montagnes",
+ "area_km2": 30646.5,
+ "subdivisions": [
+  [
+   "régions de Côte d'Ivoire",
+   [
+    "Cavally",
+    "Guemon",
+    "Tonkpi"
+   ]
+  ]
+ ],
+ "mean_m": 331.3,
+ "high": {
+  "m": 1447.5,
+  "at": [
+   -8.40154,
+   7.62278
+  ]
+ },
+ "low": {
+  "m": 110.0
+ },
+ "km": {
+  "roads": 12673.6,
+  "trails": 1027.2,
+  "tracks": 2122.6,
+  "streams": 14031.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 74,
+ "summits": [
+  {
+   "name": null,
+   "m": 1447.5,
+   "at": [
+    -8.40154,
+    7.62278
+   ]
+  },
+  {
+   "name": "Mont Zo",
+   "m": 1375.0,
+   "at": [
+    -7.92706,
+    7.43728
+   ]
+  },
+  {
+   "name": "Tuoton",
+   "m": 1265.0,
+   "at": [
+    -8.04877,
+    7.55982
+   ]
+  },
+  {
+   "name": null,
+   "m": 1259.5,
+   "at": [
+    -7.56675,
+    7.54927
+   ]
+  },
+  {
+   "name": null,
+   "m": 1255.5,
+   "at": [
+    -7.88415,
+    7.528
+   ]
+  },
+  {
+   "name": "Mont Momi",
+   "m": 1248.0,
+   "at": [
+    -8.08431,
+    7.43456
+   ]
+  },
+  {
+   "name": null,
+   "m": 1238.0,
+   "at": [
+    -8.07366,
+    7.43881
+   ]
+  },
+  {
+   "name": null,
+   "m": 1227.5,
+   "at": [
+    -7.94646,
+    7.44222
+   ]
+  },
+  {
+   "name": null,
+   "m": 1217.0,
+   "at": [
+    -8.05478,
+    7.57088
+   ]
+  },
+  {
+   "name": null,
+   "m": 1216.0,
+   "at": [
+    -8.05787,
+    7.55148
+   ]
+  }
+ ],
+ "extent_km": [
+  282.1,
+  178.1
+ ],
+ "bounds": [
+  -8.5841,
+  5.6179,
+  -6.9731,
+  8.1546
+ ],
+ "neighbors": [
+  [
+   "ci-bassassandra",
+   "Bas-Sassandra",
+   "ci"
+  ],
+  [
+   "ci-sassandramarahoue",
+   "Sassandra-Marahoue",
+   "ci"
+  ],
+  [
+   "ci-woroba",
+   "Woroba",
+   "ci"
+  ],
+  [
+   "lr-gg",
+   "Grand Gedeh",
+   "lr"
+  ],
+  [
+   "lr-ni",
+   "Nimba",
+   "lr"
+  ],
+  [
+   "gn-n",
+   "Nzerekore",
+   "gn"
+  ]
+ ],
+ "sample": {
+  "name": "Mont Zo",
+  "at": [
+   -7.92706,
+   7.43728
+  ]
+ }
+}

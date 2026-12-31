@@ -1,0 +1,174 @@
+{
+ "code": "ci-sassandramarahoue",
+ "name": "Sassandra-Marahoue",
+ "wikidata": "Q20365127",
+ "capital": [
+  "Daloa"
+ ],
+ "area_km2": 23876.0,
+ "subdivisions": [
+  [
+   "régions de Côte d'Ivoire",
+   [
+    "Haut-Sassandra",
+    "Marahoue"
+   ]
+  ]
+ ],
+ "mean_m": 243.8,
+ "high": {
+  "m": 651.5,
+  "at": [
+   -5.53685,
+   6.65958
+  ]
+ },
+ "low": {
+  "m": 141.0
+ },
+ "km": {
+  "roads": 12623.1,
+  "trails": 164.5,
+  "tracks": 2052.8,
+  "streams": 10357.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 651.5,
+   "at": [
+    -5.53685,
+    6.65958
+   ]
+  },
+  {
+   "name": null,
+   "m": 618.5,
+   "at": [
+    -5.62354,
+    6.98087
+   ]
+  },
+  {
+   "name": null,
+   "m": 598.5,
+   "at": [
+    -5.60363,
+    6.9732
+   ]
+  },
+  {
+   "name": null,
+   "m": 596.0,
+   "at": [
+    -6.58055,
+    7.71703
+   ]
+  },
+  {
+   "name": null,
+   "m": 594.0,
+   "at": [
+    -5.58663,
+    6.98172
+   ]
+  },
+  {
+   "name": null,
+   "m": 583.0,
+   "at": [
+    -6.84834,
+    7.69253
+   ]
+  },
+  {
+   "name": null,
+   "m": 554.0,
+   "at": [
+    -5.57067,
+    6.99518
+   ]
+  },
+  {
+   "name": null,
+   "m": 537.5,
+   "at": [
+    -5.57977,
+    7.01256
+   ]
+  },
+  {
+   "name": null,
+   "m": 527.5,
+   "at": [
+    -6.85744,
+    7.11392
+   ]
+  },
+  {
+   "name": null,
+   "m": 527.0,
+   "at": [
+    -6.7917,
+    7.80054
+   ]
+  }
+ ],
+ "extent_km": [
+  171.5,
+  186.3
+ ],
+ "bounds": [
+  -7.0863,
+  6.261,
+  -5.3997,
+  7.8032
+ ],
+ "neighbors": [
+  [
+   "ci-bassassandra",
+   "Bas-Sassandra",
+   "ci"
+  ],
+  [
+   "ci-autonomeyamoussoukro",
+   "District Autonome De Yamoussoukro",
+   "ci"
+  ],
+  [
+   "ci-gohdjiboua",
+   "Goh-Djiboua",
+   "ci"
+  ],
+  [
+   "ci-lacs",
+   "Lacs",
+   "ci"
+  ],
+  [
+   "ci-montagnes",
+   "Montagnes",
+   "ci"
+  ],
+  [
+   "ci-vallebandama",
+   "Valle Du Bandama",
+   "ci"
+  ],
+  [
+   "ci-woroba",
+   "Woroba",
+   "ci"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -5.62354,
+   6.98087
+  ]
+ }
+}

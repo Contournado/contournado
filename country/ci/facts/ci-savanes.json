@@ -1,0 +1,170 @@
+{
+ "code": "ci-savanes",
+ "name": "Savanes",
+ "wikidata": "Q21002161",
+ "capital": [
+  "Korhogo"
+ ],
+ "area_km2": 40092.5,
+ "subdivisions": [
+  [
+   "régions de Côte d'Ivoire",
+   [
+    "Bagoue",
+    "Poro",
+    "Tchologo"
+   ]
+  ]
+ ],
+ "mean_m": 340.2,
+ "high": {
+  "m": 800.5,
+  "at": [
+   -6.78929,
+   9.44745
+  ]
+ },
+ "low": {
+  "m": 183.0
+ },
+ "km": {
+  "roads": 14451.2,
+  "trails": 859.9,
+  "tracks": 2476.7,
+  "streams": 15716.1,
+  "rail": 94.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 36,
+ "summits": [
+  {
+   "name": null,
+   "m": 800.5,
+   "at": [
+    -6.78929,
+    9.44745
+   ]
+  },
+  {
+   "name": "Miniankourou",
+   "m": 790.0,
+   "at": [
+    -6.74209,
+    9.55682
+   ]
+  },
+  {
+   "name": "Borné Dakélé",
+   "m": 781.5,
+   "at": [
+    -6.74861,
+    9.59643
+   ]
+  },
+  {
+   "name": "Kourouba",
+   "m": 777.0,
+   "at": [
+    -6.69677,
+    9.99193
+   ]
+  },
+  {
+   "name": "Méréoué",
+   "m": 742.0,
+   "at": [
+    -6.71582,
+    9.4334
+   ]
+  },
+  {
+   "name": "Niangologo",
+   "m": 731.0,
+   "at": [
+    -6.7699,
+    9.34363
+   ]
+  },
+  {
+   "name": "Niaborogo",
+   "m": 715.0,
+   "at": [
+    -6.70226,
+    9.96065
+   ]
+  },
+  {
+   "name": "Siakoro",
+   "m": 711.5,
+   "at": [
+    -6.77608,
+    9.44762
+   ]
+  },
+  {
+   "name": null,
+   "m": 711.0,
+   "at": [
+    -6.75754,
+    9.49317
+   ]
+  },
+  {
+   "name": "Konfla",
+   "m": 691.5,
+   "at": [
+    -6.72835,
+    9.63367
+   ]
+  }
+ ],
+ "extent_km": [
+  245.4,
+  348.2
+ ],
+ "bounds": [
+  -6.9678,
+  8.5386,
+  -3.7946,
+  10.7457
+ ],
+ "neighbors": [
+  [
+   "ci-denguele",
+   "Denguele",
+   "ci"
+  ],
+  [
+   "ci-vallebandama",
+   "Valle Du Bandama",
+   "ci"
+  ],
+  [
+   "ci-woroba",
+   "Woroba",
+   "ci"
+  ],
+  [
+   "ci-zanzan",
+   "Zanzan",
+   "ci"
+  ],
+  [
+   "bf-02",
+   "Cascades",
+   "bf"
+  ],
+  [
+   "ml-3",
+   "Sikasso",
+   "ml"
+  ]
+ ],
+ "sample": {
+  "name": "Kourouba",
+  "at": [
+   -6.69677,
+   9.99193
+  ]
+ }
+}

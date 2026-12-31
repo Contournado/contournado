@@ -1,0 +1,151 @@
+{
+ "code": "km-all",
+ "name": "Comoros",
+ "wikidata": "Q970",
+ "capital": [
+  "Moroni"
+ ],
+ "area_km2": 1649.2,
+ "population": 902348,
+ "population_year": "2022",
+ "density_km2": 547.15,
+ "subdivisions": [
+  [
+   "Prefecture",
+   [
+    "Djando",
+    "Domoni",
+    "Fomboni",
+    "Hamahamet-Mboinkou",
+    "Hambou",
+    "Itsandra-Hamanvou",
+    "Kartala",
+    "Mbadjini Est",
+    "Mbadjini Ouest",
+    "Mitsamiouli-Mboudé",
+    "Moroni-Bambao",
+    "Mrémani",
+    "Mutsamudu",
+    "Nioumachioi",
+    "Oichili-Dimani",
+    "Ouani",
+    "Sima"
+   ]
+  ]
+ ],
+ "mean_m": 500.7,
+ "high": {
+  "m": 2361.0,
+  "at": [
+   43.36707,
+   -11.75872
+  ],
+  "name": "Mount Karthala",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Indian Ocean",
+  "from": "wikidata"
+ },
+ "summits": [
+  {
+   "name": "Mount Karthala",
+   "m": 2361.0,
+   "at": [
+    43.36707,
+    -11.75872
+   ]
+  },
+  {
+   "name": null,
+   "m": 2344.5,
+   "at": [
+    43.35299,
+    -11.76242
+   ]
+  },
+  {
+   "name": null,
+   "m": 2340.0,
+   "at": [
+    43.37737,
+    -11.76763
+   ]
+  },
+  {
+   "name": null,
+   "m": 1586.0,
+   "at": [
+    44.42451,
+    -12.21495
+   ]
+  },
+  {
+   "name": null,
+   "m": 1468.5,
+   "at": [
+    44.44957,
+    -12.24817
+   ]
+  },
+  {
+   "name": null,
+   "m": 1280.5,
+   "at": [
+    44.44579,
+    -12.23693
+   ]
+  },
+  {
+   "name": null,
+   "m": 1278.5,
+   "at": [
+    44.42605,
+    -12.2267
+   ]
+  },
+  {
+   "name": null,
+   "m": 1225.0,
+   "at": [
+    44.47927,
+    -12.20942
+   ]
+  },
+  {
+   "name": null,
+   "m": 1223.0,
+   "at": [
+    44.45746,
+    -12.26645
+   ]
+  },
+  {
+   "name": null,
+   "m": 1212.0,
+   "at": [
+    44.48115,
+    -12.25471
+   ]
+  }
+ ],
+ "extent_km": [
+  117.5,
+  142.9
+ ],
+ "bounds": [
+  43.2287,
+  -12.4225,
+  44.5406,
+  -11.3655
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Mount Karthala",
+  "at": [
+   43.36707,
+   -11.75872
+  ]
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "code": "ci-zanzan",
+ "name": "Zanzan",
+ "wikidata": "Q21003689",
+ "capital": [
+  "Bondoukou"
+ ],
+ "area_km2": 38182.7,
+ "population": 1344865,
+ "population_year": "2021",
+ "density_km2": 35.22,
+ "subdivisions": [
+  [
+   "régions de Côte d'Ivoire",
+   [
+    "Bounkani",
+    "Gontougo"
+   ]
+  ]
+ ],
+ "mean_m": 288.9,
+ "high": {
+  "m": 740.5,
+  "at": [
+   -2.83027,
+   8.14837
+  ]
+ },
+ "low": {
+  "m": 141.0
+ },
+ "km": {
+  "roads": 9337.2,
+  "trails": 558.1,
+  "tracks": 1622.0,
+  "streams": 14697.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": null,
+   "m": 740.5,
+   "at": [
+    -2.83027,
+    8.14837
+   ]
+  },
+  {
+   "name": null,
+   "m": 738.0,
+   "at": [
+    -2.95815,
+    8.16978
+   ]
+  },
+  {
+   "name": null,
+   "m": 730.0,
+   "at": [
+    -2.91747,
+    8.08923
+   ]
+  },
+  {
+   "name": null,
+   "m": 729.5,
+   "at": [
+    -2.94271,
+    8.13817
+   ]
+  },
+  {
+   "name": null,
+   "m": 727.0,
+   "at": [
+    -2.9106,
+    8.16723
+   ]
+  },
+  {
+   "name": null,
+   "m": 720.5,
+   "at": [
+    -2.92159,
+    8.19883
+   ]
+  },
+  {
+   "name": null,
+   "m": 718.0,
+   "at": [
+    -2.93704,
+    8.04555
+   ]
+  },
+  {
+   "name": null,
+   "m": 717.0,
+   "at": [
+    -2.90648,
+    8.15397
+   ]
+  },
+  {
+   "name": null,
+   "m": 712.0,
+   "at": [
+    -2.87215,
+    8.19475
+   ]
+  },
+  {
+   "name": null,
+   "m": 703.5,
+   "at": [
+    -2.97034,
+    8.12678
+   ]
+  }
+ ],
+ "extent_km": [
+  322.6,
+  199.8
+ ],
+ "bounds": [
+  -4.307,
+  7.0567,
+  -2.4923,
+  9.9581
+ ],
+ "neighbors": [
+  [
+   "ci-comoe",
+   "Comoe",
+   "ci"
+  ],
+  [
+   "ci-lacs",
+   "Lacs",
+   "ci"
+  ],
+  [
+   "ci-savanes",
+   "Savanes",
+   "ci"
+  ],
+  [
+   "ci-vallebandama",
+   "Valle Du Bandama",
+   "ci"
+  ],
+  [
+   "gh-bo",
+   "Bono Region",
+   "gh"
+  ],
+  [
+   "bf-02",
+   "Cascades",
+   "bf"
+  ],
+  [
+   "gh-sv",
+   "Savannah Region",
+   "gh"
+  ],
+  [
+   "bf-13",
+   "Sud-Ouest",
+   "bf"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -2.83027,
+   8.14837
+  ]
+ }
+}

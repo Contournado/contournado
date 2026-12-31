@@ -1,0 +1,165 @@
+{
+ "code": "ci-denguele",
+ "name": "Denguele",
+ "wikidata": "Q20980374",
+ "capital": [
+  "Odienné"
+ ],
+ "area_km2": 20789.4,
+ "subdivisions": [
+  [
+   "régions de Côte d'Ivoire",
+   [
+    "Folon",
+    "Kabadougou"
+   ]
+  ]
+ ],
+ "mean_m": 426.6,
+ "high": {
+  "m": 905.5,
+  "at": [
+   -7.15081,
+   9.48402
+  ],
+  "name": "Mont Tyouri"
+ },
+ "low": {
+  "m": 286.0
+ },
+ "km": {
+  "roads": 3838.7,
+  "trails": 114.3,
+  "tracks": 331.2,
+  "streams": 9037.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 90,
+ "summits": [
+  {
+   "name": "Mont Tyouri",
+   "m": 905.5,
+   "at": [
+    -7.15081,
+    9.48402
+   ]
+  },
+  {
+   "name": "Mont Foula Kourou",
+   "m": 874.0,
+   "at": [
+    -7.73669,
+    9.34279
+   ]
+  },
+  {
+   "name": "Bougouri",
+   "m": 847.0,
+   "at": [
+    -6.83101,
+    9.46896
+   ]
+  },
+  {
+   "name": "Saratigikourou",
+   "m": 842.0,
+   "at": [
+    -6.99168,
+    9.84701
+   ]
+  },
+  {
+   "name": null,
+   "m": 838.5,
+   "at": [
+    -7.75643,
+    9.3394
+   ]
+  },
+  {
+   "name": "Tougoukoli",
+   "m": 811.5,
+   "at": [
+    -7.28454,
+    9.5465
+   ]
+  },
+  {
+   "name": "Tangue",
+   "m": 811.0,
+   "at": [
+    -6.84749,
+    9.1076
+   ]
+  },
+  {
+   "name": "Kondala-Kourou",
+   "m": 802.5,
+   "at": [
+    -7.13502,
+    9.4698
+   ]
+  },
+  {
+   "name": null,
+   "m": 798.0,
+   "at": [
+    -6.85744,
+    9.86173
+   ]
+  },
+  {
+   "name": "Dyengélé",
+   "m": 795.0,
+   "at": [
+    -7.66202,
+    9.51399
+   ]
+  }
+ ],
+ "extent_km": [
+  216.6,
+  172.7
+ ],
+ "bounds": [
+  -8.1593,
+  8.5118,
+  -6.5862,
+  10.4596
+ ],
+ "neighbors": [
+  [
+   "ci-savanes",
+   "Savanes",
+   "ci"
+  ],
+  [
+   "ci-woroba",
+   "Woroba",
+   "ci"
+  ],
+  [
+   "gn-k",
+   "Kankan",
+   "gn"
+  ],
+  [
+   "gn-n",
+   "Nzerekore",
+   "gn"
+  ],
+  [
+   "ml-3",
+   "Sikasso",
+   "ml"
+  ]
+ ],
+ "sample": {
+  "name": "Mont Tyouri",
+  "at": [
+   -7.15081,
+   9.48402
+  ]
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "code": "ci-bassassandra",
+ "name": "Bas-Sassandra",
+ "wikidata": "Q20980352",
+ "capital": [
+  "San-Pédro"
+ ],
+ "area_km2": 28234.1,
+ "subdivisions": [
+  [
+   "régions de Côte d'Ivoire",
+   [
+    "Gbokle",
+    "Nawa",
+    "San Pedro"
+   ]
+  ]
+ ],
+ "mean_m": 119.5,
+ "high": {
+  "m": 478.5,
+  "at": [
+   -7.2339,
+   5.20831
+  ],
+  "name": "Mont Haglé"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 13013.7,
+  "trails": 1110.9,
+  "tracks": 2791.9,
+  "streams": 13745.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 16,
+ "summits": [
+  {
+   "name": "Mont Haglé",
+   "m": 478.5,
+   "at": [
+    -7.2339,
+    5.20831
+   ]
+  },
+  {
+   "name": null,
+   "m": 462.0,
+   "at": [
+    -6.36186,
+    5.76963
+   ]
+  },
+  {
+   "name": null,
+   "m": 458.0,
+   "at": [
+    -7.20317,
+    5.24626
+   ]
+  },
+  {
+   "name": "Mont Klon",
+   "m": 444.0,
+   "at": [
+    -7.11287,
+    5.18814
+   ]
+  },
+  {
+   "name": null,
+   "m": 442.0,
+   "at": [
+    -7.17072,
+    4.98467
+   ]
+  },
+  {
+   "name": null,
+   "m": 437.5,
+   "at": [
+    -6.08016,
+    5.58993
+   ]
+  },
+  {
+   "name": null,
+   "m": 431.0,
+   "at": [
+    -7.24437,
+    5.19498
+   ]
+  },
+  {
+   "name": null,
+   "m": 429.5,
+   "at": [
+    -7.17587,
+    4.96415
+   ]
+  },
+  {
+   "name": "Mont Troquoi",
+   "m": 426.5,
+   "at": [
+    -6.31534,
+    5.78261
+   ]
+  },
+  {
+   "name": null,
+   "m": 426.5,
+   "at": [
+    -7.19287,
+    5.25806
+   ]
+  }
+ ],
+ "extent_km": [
+  244.4,
+  248.2
+ ],
+ "bounds": [
+  -7.6072,
+  4.3606,
+  -5.3675,
+  6.5583
+ ],
+ "neighbors": [
+  [
+   "ci-gohdjiboua",
+   "Goh-Djiboua",
+   "ci"
+  ],
+  [
+   "ci-lagunes",
+   "Lagunes",
+   "ci"
+  ],
+  [
+   "ci-montagnes",
+   "Montagnes",
+   "ci"
+  ],
+  [
+   "ci-sassandramarahoue",
+   "Sassandra-Marahoue",
+   "ci"
+  ],
+  [
+   "lr-gg",
+   "Grand Gedeh",
+   "lr"
+  ],
+  [
+   "lr-my",
+   "Maryland",
+   "lr"
+  ],
+  [
+   "lr-ri",
+   "River Gee",
+   "lr"
+  ]
+ ],
+ "sample": {
+  "name": "Mont Haglé",
+  "at": [
+   -7.2339,
+   5.20831
+  ]
+ }
+}

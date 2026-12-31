@@ -1,0 +1,174 @@
+{
+ "code": "ci-comoe",
+ "name": "Comoe",
+ "wikidata": "Q16629374",
+ "capital": [
+  "Abengourou"
+ ],
+ "area_km2": 13986.0,
+ "subdivisions": [
+  [
+   "régions de Côte d'Ivoire",
+   [
+    "Indenie-Djuablin",
+    "Sud-Comoe"
+   ]
+  ]
+ ],
+ "mean_m": 124.6,
+ "high": {
+  "m": 519.5,
+  "at": [
+   -3.45374,
+   6.96246
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 7686.0,
+  "trails": 98.7,
+  "tracks": 1601.5,
+  "streams": 6495.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 519.5,
+   "at": [
+    -3.45374,
+    6.96246
+   ]
+  },
+  {
+   "name": null,
+   "m": 477.5,
+   "at": [
+    -3.42593,
+    6.94662
+   ]
+  },
+  {
+   "name": null,
+   "m": 458.5,
+   "at": [
+    -3.43486,
+    6.99279
+   ]
+  },
+  {
+   "name": null,
+   "m": 458.0,
+   "at": [
+    -3.4879,
+    6.95803
+   ]
+  },
+  {
+   "name": null,
+   "m": 455.5,
+   "at": [
+    -3.39108,
+    6.95599
+   ]
+  },
+  {
+   "name": null,
+   "m": 436.5,
+   "at": [
+    -3.45185,
+    6.98274
+   ]
+  },
+  {
+   "name": null,
+   "m": 431.0,
+   "at": [
+    -3.47228,
+    6.93435
+   ]
+  },
+  {
+   "name": null,
+   "m": 426.0,
+   "at": [
+    -3.40173,
+    6.9703
+   ]
+  },
+  {
+   "name": null,
+   "m": 418.5,
+   "at": [
+    -3.30543,
+    7.01256
+   ]
+  },
+  {
+   "name": null,
+   "m": 413.0,
+   "at": [
+    -3.3401,
+    7.00762
+   ]
+  }
+ ],
+ "extent_km": [
+  253.7,
+  124.7
+ ],
+ "bounds": [
+  -3.852,
+  5.0748,
+  -2.725,
+  7.3565
+ ],
+ "neighbors": [
+  [
+   "ci-autonomedabidjan",
+   "District Autonome D'Abidjan",
+   "ci"
+  ],
+  [
+   "ci-lacs",
+   "Lacs",
+   "ci"
+  ],
+  [
+   "ci-lagunes",
+   "Lagunes",
+   "ci"
+  ],
+  [
+   "ci-zanzan",
+   "Zanzan",
+   "ci"
+  ],
+  [
+   "gh-bo",
+   "Bono Region",
+   "gh"
+  ],
+  [
+   "gh-wn",
+   "Western North Region",
+   "gh"
+  ],
+  [
+   "gh-wp",
+   "Western Region",
+   "gh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -3.45374,
+   6.96246
+  ]
+ }
+}

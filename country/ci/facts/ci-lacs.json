@@ -1,0 +1,176 @@
+{
+ "code": "ci-lacs",
+ "name": "Lacs",
+ "wikidata": "Q20980363",
+ "capital": [
+  "Dimbokro"
+ ],
+ "area_km2": 26064.0,
+ "subdivisions": [
+  [
+   "régions de Côte d'Ivoire",
+   [
+    "Belier",
+    "Iffou",
+    "Moronou",
+    "N'Zi"
+   ]
+  ]
+ ],
+ "mean_m": 170.2,
+ "high": {
+  "m": 624.5,
+  "at": [
+   -4.07275,
+   6.94679
+  ]
+ },
+ "low": {
+  "m": 44.5
+ },
+ "km": {
+  "roads": 9316.7,
+  "trails": 129.3,
+  "tracks": 1344.8,
+  "streams": 11866.7,
+  "rail": 178.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": null,
+   "m": 624.5,
+   "at": [
+    -4.07275,
+    6.94679
+   ]
+  },
+  {
+   "name": null,
+   "m": 575.5,
+   "at": [
+    -4.13644,
+    6.82988
+   ]
+  },
+  {
+   "name": "Mont Orumbo-Boka",
+   "m": 556.5,
+   "at": [
+    -4.88763,
+    6.36367
+   ]
+  },
+  {
+   "name": null,
+   "m": 545.5,
+   "at": [
+    -4.18605,
+    6.74567
+   ]
+  },
+  {
+   "name": null,
+   "m": 545.0,
+   "at": [
+    -4.87029,
+    6.36964
+   ]
+  },
+  {
+   "name": "Mont Dié Oka",
+   "m": 541.5,
+   "at": [
+    -5.08521,
+    6.72897
+   ]
+  },
+  {
+   "name": null,
+   "m": 537.0,
+   "at": [
+    -4.97569,
+    6.91407
+   ]
+  },
+  {
+   "name": null,
+   "m": 533.0,
+   "at": [
+    -4.14794,
+    6.81812
+   ]
+  },
+  {
+   "name": null,
+   "m": 523.0,
+   "at": [
+    -4.1603,
+    6.76664
+   ]
+  },
+  {
+   "name": "Monts Kokoumbo",
+   "m": 517.0,
+   "at": [
+    -5.23181,
+    6.58319
+   ]
+  }
+ ],
+ "extent_km": [
+  207.0,
+  240.9
+ ],
+ "bounds": [
+  -5.6766,
+  6.1864,
+  -3.4957,
+  8.048
+ ],
+ "neighbors": [
+  [
+   "ci-comoe",
+   "Comoe",
+   "ci"
+  ],
+  [
+   "ci-autonomeyamoussoukro",
+   "District Autonome De Yamoussoukro",
+   "ci"
+  ],
+  [
+   "ci-gohdjiboua",
+   "Goh-Djiboua",
+   "ci"
+  ],
+  [
+   "ci-lagunes",
+   "Lagunes",
+   "ci"
+  ],
+  [
+   "ci-sassandramarahoue",
+   "Sassandra-Marahoue",
+   "ci"
+  ],
+  [
+   "ci-vallebandama",
+   "Valle Du Bandama",
+   "ci"
+  ],
+  [
+   "ci-zanzan",
+   "Zanzan",
+   "ci"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -4.07275,
+   6.94679
+  ]
+ }
+}

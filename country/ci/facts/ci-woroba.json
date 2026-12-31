@@ -1,0 +1,171 @@
+{
+ "code": "ci-woroba",
+ "name": "Woroba",
+ "wikidata": "Q20980371",
+ "capital": [
+  "Séguéla"
+ ],
+ "area_km2": 30991.6,
+ "subdivisions": [
+  [
+   "régions de Côte d'Ivoire",
+   [
+    "Bafing",
+    "Bere",
+    "Worodougou"
+   ]
+  ]
+ ],
+ "mean_m": 367.8,
+ "high": {
+  "m": 1009.5,
+  "at": [
+   -7.54083,
+   8.16876
+  ],
+  "name": "Ta"
+ },
+ "low": {
+  "m": 181.5
+ },
+ "km": {
+  "roads": 7311.4,
+  "trails": 69.8,
+  "tracks": 788.1,
+  "streams": 14311.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 21,
+ "summits": [
+  {
+   "name": "Ta",
+   "m": 1009.5,
+   "at": [
+    -7.54083,
+    8.16876
+   ]
+  },
+  {
+   "name": null,
+   "m": 980.0,
+   "at": [
+    -7.74957,
+    8.92162
+   ]
+  },
+  {
+   "name": "Mont Kourouba",
+   "m": 970.0,
+   "at": [
+    -7.7336,
+    8.91212
+   ]
+  },
+  {
+   "name": "Daatini",
+   "m": 969.0,
+   "at": [
+    -8.09976,
+    8.30382
+   ]
+  },
+  {
+   "name": "Bendi",
+   "m": 946.0,
+   "at": [
+    -7.63833,
+    8.22092
+   ]
+  },
+  {
+   "name": null,
+   "m": 914.0,
+   "at": [
+    -8.10456,
+    8.31316
+   ]
+  },
+  {
+   "name": "Bengoro",
+   "m": 910.0,
+   "at": [
+    -7.6773,
+    8.57245
+   ]
+  },
+  {
+   "name": null,
+   "m": 904.5,
+   "at": [
+    -8.02457,
+    8.29108
+   ]
+  },
+  {
+   "name": "Bo",
+   "m": 901.0,
+   "at": [
+    -7.85153,
+    9.0164
+   ]
+  },
+  {
+   "name": null,
+   "m": 900.5,
+   "at": [
+    -8.08722,
+    8.28547
+   ]
+  }
+ ],
+ "extent_km": [
+  185.3,
+  319.9
+ ],
+ "bounds": [
+  -8.2421,
+  7.5437,
+  -5.3374,
+  9.2102
+ ],
+ "neighbors": [
+  [
+   "ci-denguele",
+   "Denguele",
+   "ci"
+  ],
+  [
+   "ci-montagnes",
+   "Montagnes",
+   "ci"
+  ],
+  [
+   "ci-sassandramarahoue",
+   "Sassandra-Marahoue",
+   "ci"
+  ],
+  [
+   "ci-savanes",
+   "Savanes",
+   "ci"
+  ],
+  [
+   "ci-vallebandama",
+   "Valle Du Bandama",
+   "ci"
+  ],
+  [
+   "gn-n",
+   "Nzerekore",
+   "gn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -7.74957,
+   8.92162
+  ]
+ }
+}

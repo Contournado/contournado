@@ -1,0 +1,161 @@
+{
+ "code": "ci-vallebandama",
+ "name": "Valle Du Bandama",
+ "area_km2": 28271.9,
+ "subdivisions": [
+  [
+   "régions de Côte d'Ivoire",
+   [
+    "Gbeke",
+    "Hambol"
+   ]
+  ]
+ ],
+ "mean_m": 278.5,
+ "high": {
+  "m": 670.0,
+  "at": [
+   -4.66395,
+   8.12457
+  ],
+  "name": "Nangbion"
+ },
+ "low": {
+  "m": 139.5
+ },
+ "km": {
+  "roads": 9291.1,
+  "trails": 218.9,
+  "tracks": 1438.1,
+  "streams": 12152.3,
+  "rail": 255.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 15,
+ "summits": [
+  {
+   "name": "Nangbion",
+   "m": 670.0,
+   "at": [
+    -4.66395,
+    8.12457
+   ]
+  },
+  {
+   "name": "Mont Niangbo",
+   "m": 640.0,
+   "at": [
+    -5.18872,
+    8.81069
+   ]
+  },
+  {
+   "name": null,
+   "m": 629.0,
+   "at": [
+    -4.65777,
+    8.14446
+   ]
+  },
+  {
+   "name": null,
+   "m": 627.5,
+   "at": [
+    -4.66224,
+    8.1052
+   ]
+  },
+  {
+   "name": null,
+   "m": 603.0,
+   "at": [
+    -4.6806,
+    8.14004
+   ]
+  },
+  {
+   "name": null,
+   "m": 586.5,
+   "at": [
+    -4.73125,
+    8.08855
+   ]
+  },
+  {
+   "name": null,
+   "m": 577.5,
+   "at": [
+    -4.65451,
+    8.17232
+   ]
+  },
+  {
+   "name": "Akowa",
+   "m": 574.5,
+   "at": [
+    -4.70807,
+    8.02736
+   ]
+  },
+  {
+   "name": null,
+   "m": 573.5,
+   "at": [
+    -4.72627,
+    8.06985
+   ]
+  },
+  {
+   "name": null,
+   "m": 568.5,
+   "at": [
+    -5.17259,
+    8.8285
+   ]
+  }
+ ],
+ "extent_km": [
+  244.6,
+  206.2
+ ],
+ "bounds": [
+  -5.7722,
+  7.228,
+  -3.9,
+  9.4276
+ ],
+ "neighbors": [
+  [
+   "ci-lacs",
+   "Lacs",
+   "ci"
+  ],
+  [
+   "ci-sassandramarahoue",
+   "Sassandra-Marahoue",
+   "ci"
+  ],
+  [
+   "ci-savanes",
+   "Savanes",
+   "ci"
+  ],
+  [
+   "ci-woroba",
+   "Woroba",
+   "ci"
+  ],
+  [
+   "ci-zanzan",
+   "Zanzan",
+   "ci"
+  ]
+ ],
+ "sample": {
+  "name": "Nangbion",
+  "at": [
+   -4.66395,
+   8.12457
+  ]
+ }
+}
