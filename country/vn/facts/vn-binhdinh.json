@@ -1,0 +1,204 @@
+{
+ "code": "vn-binhdinh",
+ "name": "Bình Định",
+ "area_km2": 5642.3,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "An Hao",
+    "An Hoa",
+    "An Lao",
+    "An Luong",
+    "An Nhon",
+    "An Nhon Bac",
+    "An Nhon Dong",
+    "An Nhon Nam",
+    "An Nhon Tay",
+    "An Toan",
+    "An Tuong",
+    "An Vinh",
+    "Binh An",
+    "Binh Dinh",
+    "Binh Duong",
+    "Binh Hiep",
+    "Binh Khe",
+    "Binh Phu",
+    "Bong Son",
+    "Canh Lien",
+    "Canh Vinh",
+    "Cat Tien",
+    "De Gi",
+    "Hoa Hoi",
+    "Hoai An",
+    "Hoai Nhon",
+    "Hoai Nhon Bac",
+    "Hoai Nhon Dong",
+    "Hoai Nhon Nam",
+    "Hoai Nhon Tay",
+    "Hoi Son",
+    "Kim Son",
+    "Ngo May",
+    "Phu Cat",
+    "Phu My",
+    "Phu My Bac",
+    "Phu My Dong",
+    "Phu My Nam",
+    "Phu My Tay",
+    "Quy Nhon",
+    "Quy Nhon Bac",
+    "Quy Nhon Dong",
+    "Quy Nhon Nam",
+    "Quy Nhon Tay",
+    "Sa Huynh",
+    "Tam Quan",
+    "Tay Son",
+    "Tuy Phuoc",
+    "Tuy Phuoc Bac",
+    "Tuy Phuoc Dong",
+    "Tuy Phuoc Tay",
+    "Van Canh",
+    "Van Duc",
+    "Vinh Son",
+    "Vinh Thinh",
+    "Xuan An"
+   ]
+  ]
+ ],
+ "mean_m": 221.0,
+ "high": {
+  "m": 1158.5,
+  "at": [
+   108.7098,
+   14.5732
+  ]
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 10967.4,
+  "trails": 63.0,
+  "tracks": 1215.7,
+  "streams": 1076.1,
+  "rail": 154.5
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 18,
+ "summits": [
+  {
+   "name": null,
+   "m": 1158.5,
+   "at": [
+    108.7098,
+    14.5732
+   ]
+  },
+  {
+   "name": null,
+   "m": 1152.0,
+   "at": [
+    108.71135,
+    14.58931
+   ]
+  },
+  {
+   "name": null,
+   "m": 1129.5,
+   "at": [
+    108.9376,
+    13.64473
+   ]
+  },
+  {
+   "name": "Núi Am",
+   "m": 1092.5,
+   "at": [
+    108.97347,
+    13.68493
+   ]
+  },
+  {
+   "name": null,
+   "m": 1088.0,
+   "at": [
+    108.86619,
+    13.61721
+   ]
+  },
+  {
+   "name": null,
+   "m": 1085.0,
+   "at": [
+    108.68886,
+    14.45853
+   ]
+  },
+  {
+   "name": null,
+   "m": 1070.5,
+   "at": [
+    108.86756,
+    13.59552
+   ]
+  },
+  {
+   "name": null,
+   "m": 1041.5,
+   "at": [
+    108.85949,
+    13.6414
+   ]
+  },
+  {
+   "name": null,
+   "m": 1040.0,
+   "at": [
+    108.67839,
+    14.45055
+   ]
+  },
+  {
+   "name": null,
+   "m": 1037.5,
+   "at": [
+    108.71427,
+    14.55691
+   ]
+  }
+ ],
+ "extent_km": [
+  131.5,
+  69.8
+ ],
+ "bounds": [
+  108.6555,
+  13.5335,
+  109.3017,
+  14.7161
+ ],
+ "neighbors": [
+  [
+   "vn-gialai",
+   "Gia Lai",
+   "vn"
+  ],
+  [
+   "vn-phuyen",
+   "Phú Yên",
+   "vn"
+  ],
+  [
+   "vn-quangngai",
+   "Quảng Ngãi",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   108.9376,
+   13.64473
+  ]
+ }
+}

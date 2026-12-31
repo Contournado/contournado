@@ -1,0 +1,211 @@
+{
+ "code": "vn-kontum",
+ "name": "Kon Tum",
+ "area_km2": 10321.7,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Ba Vi",
+    "Ba Xa",
+    "Bo Y",
+    "Dak Bla",
+    "Dak Cam",
+    "Dak Ha",
+    "Dak Koi",
+    "Dak Long",
+    "Dak Mar",
+    "Dak Mon",
+    "Dak Pek",
+    "Dak Plo",
+    "Dak Pxi",
+    "Dak Ro Wa",
+    "Dak Rve",
+    "Dak Sao",
+    "Dak To",
+    "Dak To Kan",
+    "Dak Ui",
+    "Duc Nong",
+    "Ia Chim",
+    "Ia Dal",
+    "Ia Toi",
+    "Kon Braih",
+    "Kon Dao",
+    "Kon Plong",
+    "Kon Tum",
+    "Mang But",
+    "Mang Den",
+    "Mang Ri",
+    "Mo Rai",
+    "Ngoc Linh",
+    "Ngok Bay",
+    "Ngok Reo",
+    "Ngok Tu",
+    "Ro Koi",
+    "Sa Binh",
+    "Sa Loong",
+    "Sa Thay",
+    "Son Tay",
+    "Son Tay Ha",
+    "Son Tay Thuong",
+    "Tra Linh",
+    "Tra Tap",
+    "Tu Mo Rong",
+    "Xop",
+    "Ya Ly"
+   ]
+  ]
+ ],
+ "mean_m": 884.9,
+ "high": {
+  "m": 2590.0,
+  "at": [
+   107.97509,
+   15.06905
+  ],
+  "name": "Núi Ngok Linh"
+ },
+ "low": {
+  "m": 82.5
+ },
+ "km": {
+  "roads": 7899.4,
+  "trails": 52.0,
+  "tracks": 328.1,
+  "streams": 2474.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 28,
+ "summits": [
+  {
+   "name": "Núi Ngok Linh",
+   "m": 2590.0,
+   "at": [
+    107.97509,
+    15.06905
+   ]
+  },
+  {
+   "name": null,
+   "m": 2433.5,
+   "at": [
+    107.98882,
+    15.09591
+   ]
+  },
+  {
+   "name": null,
+   "m": 2411.0,
+   "at": [
+    107.99586,
+    15.1148
+   ]
+  },
+  {
+   "name": null,
+   "m": 2405.0,
+   "at": [
+    107.88445,
+    15.04518
+   ]
+  },
+  {
+   "name": null,
+   "m": 2404.0,
+   "at": [
+    107.99827,
+    15.12773
+   ]
+  },
+  {
+   "name": null,
+   "m": 2383.5,
+   "at": [
+    107.89149,
+    14.95034
+   ]
+  },
+  {
+   "name": null,
+   "m": 2377.0,
+   "at": [
+    107.90643,
+    14.99826
+   ]
+  },
+  {
+   "name": null,
+   "m": 2376.0,
+   "at": [
+    107.95861,
+    15.03822
+   ]
+  },
+  {
+   "name": null,
+   "m": 2366.5,
+   "at": [
+    107.8733,
+    15.05447
+   ]
+  },
+  {
+   "name": null,
+   "m": 2365.0,
+   "at": [
+    107.94831,
+    15.03043
+   ]
+  }
+ ],
+ "extent_km": [
+  163.0,
+  140.1
+ ],
+ "bounds": [
+  107.3298,
+  13.9484,
+  108.6311,
+  15.4142
+ ],
+ "neighbors": [
+  [
+   "vn-gialai",
+   "Gia Lai",
+   "vn"
+  ],
+  [
+   "vn-quangnam",
+   "Quảng Nam",
+   "vn"
+  ],
+  [
+   "vn-quangngai",
+   "Quảng Ngãi",
+   "vn"
+  ],
+  [
+   "la-at",
+   "Attapeu",
+   "la"
+  ],
+  [
+   "kh-16",
+   "Ratanakiri Province",
+   "kh"
+  ],
+  [
+   "la-xe",
+   "Xekong",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   107.88445,
+   15.04518
+  ]
+ }
+}

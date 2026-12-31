@@ -1,0 +1,177 @@
+{
+ "code": "vn-bariavungtau",
+ "name": "Bà Rịa–Vũng Tàu",
+ "area_km2": 1668.0,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Ba Ria",
+    "Bau Lam",
+    "Binh Gia",
+    "Chau Duc",
+    "Chau Pha",
+    "Dat Do",
+    "Ho Tram",
+    "Hoa Hiep",
+    "Hoa Hoi",
+    "Kim Long",
+    "Long Dien",
+    "Long Hai",
+    "Long Huong",
+    "Long Son",
+    "Ngai Giao",
+    "Nghia Thanh",
+    "Phu My",
+    "Phuoc Hai",
+    "Phuoc Thang",
+    "Rach Dua",
+    "Tam Long",
+    "Tam Thang",
+    "Tan Hai",
+    "Tan Phuoc",
+    "Tan Thanh",
+    "Vung Tau",
+    "Xuan Son",
+    "Xuyen Moc"
+   ]
+  ]
+ ],
+ "mean_m": 48.2,
+ "high": {
+  "m": 521.0,
+  "at": [
+   107.13292,
+   10.55692
+  ],
+  "name": "Núi Bao Quan"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 6110.4,
+  "trails": 248.5,
+  "tracks": 635.5,
+  "streams": 707.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 42,
+ "summits": [
+  {
+   "name": "Núi Bao Quan",
+   "m": 521.0,
+   "at": [
+    107.13292,
+    10.55692
+   ]
+  },
+  {
+   "name": "Núi Ông Câu",
+   "m": 506.5,
+   "at": [
+    107.15404,
+    10.54376
+   ]
+  },
+  {
+   "name": "Núi Dinh",
+   "m": 491.5,
+   "at": [
+    107.12966,
+    10.5392
+   ]
+  },
+  {
+   "name": "Núi Thị Vải",
+   "m": 461.0,
+   "at": [
+    107.09258,
+    10.59034
+   ]
+  },
+  {
+   "name": "Núi Tóc Tiên",
+   "m": 425.5,
+   "at": [
+    107.10683,
+    10.58477
+   ]
+  },
+  {
+   "name": "Hòn Dung",
+   "m": 329.5,
+   "at": [
+    107.25909,
+    10.41075
+   ]
+  },
+  {
+   "name": "Núi Châu Viên",
+   "m": 315.0,
+   "at": [
+    107.2536,
+    10.40079
+   ]
+  },
+  {
+   "name": "Núi Điện Bà",
+   "m": 302.5,
+   "at": [
+    107.2445,
+    10.4256
+   ]
+  },
+  {
+   "name": "Tương Kỳ",
+   "m": 246.5,
+   "at": [
+    107.06941,
+    10.35941
+   ]
+  },
+  {
+   "name": "Núi Đá Dựng",
+   "m": 225.0,
+   "at": [
+    107.23111,
+    10.45109
+   ]
+  }
+ ],
+ "extent_km": [
+  47.8,
+  59.3
+ ],
+ "bounds": [
+  107.0037,
+  10.3268,
+  107.5459,
+  10.7571
+ ],
+ "neighbors": [
+  [
+   "vn-binhthuan",
+   "Bình Thuận",
+   "vn"
+  ],
+  [
+   "vn-hochiminh",
+   "Ho Chi Minh",
+   "vn"
+  ],
+  [
+   "vn-dongnai",
+   "Đồng Nai",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": "Núi Bao Quan",
+  "at": [
+   107.13292,
+   10.55692
+  ]
+ }
+}

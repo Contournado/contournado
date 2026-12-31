@@ -1,0 +1,158 @@
+{
+ "code": "vn-danang",
+ "name": "Đà Nẵng",
+ "area_km2": 949.5,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "An Hai",
+    "An Khe",
+    "Ba Na",
+    "Cam Le",
+    "Hai Chau",
+    "Hai Van",
+    "Hoa Cuong",
+    "Hoa Khanh",
+    "Hoa Tien",
+    "Hoa Vang",
+    "Hoa Xuan",
+    "Lien Chieu",
+    "Ngu Hanh Son",
+    "Son Tra",
+    "Thanh Khe"
+   ]
+  ]
+ ],
+ "mean_m": 230.3,
+ "high": {
+  "m": 1607.0,
+  "at": [
+   107.81957,
+   16.0581
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3502.9,
+  "trails": 133.9,
+  "tracks": 452.7,
+  "streams": 439.0,
+  "rail": 41.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": null,
+   "m": 1607.0,
+   "at": [
+    107.81957,
+    16.0581
+   ]
+  },
+  {
+   "name": null,
+   "m": 1503.0,
+   "at": [
+    107.96702,
+    16.19299
+   ]
+  },
+  {
+   "name": null,
+   "m": 1312.0,
+   "at": [
+    108.01526,
+    16.19398
+   ]
+  },
+  {
+   "name": null,
+   "m": 1175.0,
+   "at": [
+    107.93612,
+    16.18986
+   ]
+  },
+  {
+   "name": null,
+   "m": 1172.0,
+   "at": [
+    107.99483,
+    16.20635
+   ]
+  },
+  {
+   "name": "Núi Hoi",
+   "m": 1165.0,
+   "at": [
+    108.10985,
+    16.18327
+   ]
+  },
+  {
+   "name": "Núi Khe Xương",
+   "m": 1151.5,
+   "at": [
+    107.96393,
+    16.0647
+   ]
+  },
+  {
+   "name": null,
+   "m": 1136.0,
+   "at": [
+    108.0738,
+    16.18195
+   ]
+  },
+  {
+   "name": null,
+   "m": 1090.0,
+   "at": [
+    108.00273,
+    15.92807
+   ]
+  },
+  {
+   "name": null,
+   "m": 1070.0,
+   "at": [
+    107.99638,
+    16.07014
+   ]
+  }
+ ],
+ "extent_km": [
+  127.7,
+  531.4
+ ],
+ "bounds": [
+  107.8194,
+  15.7609,
+  112.7941,
+  16.9092
+ ],
+ "neighbors": [
+  [
+   "vn-quangnam",
+   "Quảng Nam",
+   "vn"
+  ],
+  [
+   "vn-thuathienhue",
+   "Thừa Thiên Huế",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   107.81957,
+   16.0581
+  ]
+ }
+}

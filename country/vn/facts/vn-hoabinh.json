@@ -1,0 +1,216 @@
+{
+ "code": "vn-hoabinh",
+ "name": "Hòa Bình",
+ "area_km2": 4937.1,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "An Binh",
+    "An Nghia",
+    "Bao La",
+    "Cao Duong",
+    "Cao Phong",
+    "Cao Son",
+    "Da Bac",
+    "Dai Dong",
+    "Dung Tien",
+    "Hoa Binh",
+    "Hoa Lac",
+    "Hong Son",
+    "Hop Kim",
+    "Kim Boi",
+    "Ky Son",
+    "Lac Luong",
+    "Lac Son",
+    "Lac Thuy",
+    "Lien Son",
+    "Luong Son",
+    "Mai Chau",
+    "Mai Ha",
+    "Muong Bi",
+    "Muong Dong",
+    "Muong Hoa",
+    "Muong Thang",
+    "Muong Vang",
+    "My Duc",
+    "Nat Son",
+    "Ngoc Son",
+    "Nhan Nghia",
+    "Nho Quan",
+    "Pa Co",
+    "Phu Cat",
+    "Phu Nghia",
+    "Phuc Son",
+    "Quy Duc",
+    "Quyet Thang",
+    "Tam Chuc",
+    "Tan Hoa",
+    "Tan Lac",
+    "Tan Pheo",
+    "Thong Nhat",
+    "Thung Nai",
+    "Thuong Coc",
+    "Tien Phong",
+    "Toan Thang",
+    "Van Son",
+    "Xuan Mai",
+    "Yen Phu",
+    "Yen Thuy",
+    "Yen Tri",
+    "Yen Xuan"
+   ]
+  ]
+ ],
+ "mean_m": 292.5,
+ "high": {
+  "m": 1467.0,
+  "at": [
+   104.88656,
+   20.73436
+  ]
+ },
+ "low": {
+  "m": 1.5
+ },
+ "km": {
+  "roads": 9166.3,
+  "trails": 337.2,
+  "tracks": 562.2,
+  "streams": 791.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 17,
+ "summits": [
+  {
+   "name": null,
+   "m": 1467.0,
+   "at": [
+    104.88656,
+    20.73436
+   ]
+  },
+  {
+   "name": null,
+   "m": 1454.0,
+   "at": [
+    104.8845,
+    20.75202
+   ]
+  },
+  {
+   "name": "Núi Phu Canh",
+   "m": 1377.0,
+   "at": [
+    105.02269,
+    20.92127
+   ]
+  },
+  {
+   "name": null,
+   "m": 1368.5,
+   "at": [
+    104.89291,
+    20.75956
+   ]
+  },
+  {
+   "name": null,
+   "m": 1310.0,
+   "at": [
+    105.02955,
+    20.69502
+   ]
+  },
+  {
+   "name": null,
+   "m": 1285.0,
+   "at": [
+    104.93154,
+    20.72794
+   ]
+  },
+  {
+   "name": null,
+   "m": 1281.5,
+   "at": [
+    104.8857,
+    20.67751
+   ]
+  },
+  {
+   "name": null,
+   "m": 1280.5,
+   "at": [
+    104.91231,
+    20.73356
+   ]
+  },
+  {
+   "name": null,
+   "m": 1267.5,
+   "at": [
+    104.92553,
+    20.73628
+   ]
+  },
+  {
+   "name": null,
+   "m": 1259.5,
+   "at": [
+    104.91179,
+    20.76357
+   ]
+  }
+ ],
+ "extent_km": [
+  89.4,
+  108.0
+ ],
+ "bounds": [
+  104.8505,
+  20.2874,
+  105.888,
+  21.0912
+ ],
+ "neighbors": [
+  [
+   "vn-hanam",
+   "Hà Nam",
+   "vn"
+  ],
+  [
+   "vn-hanoi",
+   "Hà Nội",
+   "vn"
+  ],
+  [
+   "vn-ninhbinh",
+   "Ninh Bình",
+   "vn"
+  ],
+  [
+   "vn-phutho",
+   "Phú Thọ",
+   "vn"
+  ],
+  [
+   "vn-son",
+   "Sơn La",
+   "vn"
+  ],
+  [
+   "vn-thanhhoa",
+   "Thanh Hóa",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   104.88656,
+   20.73436
+  ]
+ }
+}

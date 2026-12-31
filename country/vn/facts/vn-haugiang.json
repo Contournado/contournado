@@ -1,0 +1,176 @@
+{
+ "code": "vn-haugiang",
+ "name": "Hậu Giang",
+ "area_km2": 1271.1,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Dai Thanh",
+    "Hiep Hung",
+    "Hoa An",
+    "Hoa Luu",
+    "Long Binh",
+    "Long My",
+    "Long Phu 1",
+    "Nga Bay",
+    "Phu Huu",
+    "Phung Hiep",
+    "Phuong Binh",
+    "Tan Binh",
+    "Tan Hoa",
+    "Tan Phuoc Hung",
+    "Thanh Hoa",
+    "Vi Tan",
+    "Vi Thanh",
+    "Vi Thanh 1",
+    "Vi Thuy",
+    "Vinh Thuan Dong",
+    "Vinh Tuong",
+    "Vinh Vien",
+    "Xa Phien"
+   ]
+  ]
+ ],
+ "mean_m": 2.6,
+ "high": {
+  "m": 18.5,
+  "at": [
+   105.64874,
+   9.72386
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2213.8,
+  "trails": 928.6,
+  "tracks": 12.6,
+  "streams": 1518.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 18.5,
+   "at": [
+    105.58574,
+    9.77986
+   ]
+  },
+  {
+   "name": null,
+   "m": 18.5,
+   "at": [
+    105.64874,
+    9.72386
+   ]
+  },
+  {
+   "name": null,
+   "m": 17.0,
+   "at": [
+    105.47433,
+    9.79322
+   ]
+  },
+  {
+   "name": null,
+   "m": 16.5,
+   "at": [
+    105.71122,
+    9.71997
+   ]
+  },
+  {
+   "name": null,
+   "m": 16.0,
+   "at": [
+    105.67826,
+    9.7105
+   ]
+  },
+  {
+   "name": null,
+   "m": 15.5,
+   "at": [
+    105.46351,
+    9.80405
+   ]
+  },
+  {
+   "name": null,
+   "m": 15.5,
+   "at": [
+    105.44789,
+    9.78426
+   ]
+  },
+  {
+   "name": null,
+   "m": 15.5,
+   "at": [
+    105.5557,
+    9.68663
+   ]
+  },
+  {
+   "name": null,
+   "m": 15.5,
+   "at": [
+    105.6865,
+    9.74095
+   ]
+  },
+  {
+   "name": null,
+   "m": 14.0,
+   "at": [
+    105.45081,
+    9.77089
+   ]
+  }
+ ],
+ "extent_km": [
+  36.5,
+  58.0
+ ],
+ "bounds": [
+  105.3436,
+  9.6145,
+  105.8722,
+  9.9427
+ ],
+ "neighbors": [
+  [
+   "vn-baclieu",
+   "Bạc Liêu",
+   "vn"
+  ],
+  [
+   "vn-cantho",
+   "Cần Thơ",
+   "vn"
+  ],
+  [
+   "vn-kiengiang",
+   "Kiên Giang",
+   "vn"
+  ],
+  [
+   "vn-soctrang",
+   "Sóc Trăng",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   105.64874,
+   9.72386
+  ]
+ }
+}

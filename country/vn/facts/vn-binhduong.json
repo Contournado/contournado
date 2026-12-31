@@ -1,0 +1,190 @@
+{
+ "code": "vn-binhduong",
+ "name": "Bình Dương",
+ "area_km2": 2401.9,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "An Long",
+    "An Phu",
+    "Bac Tan Uyen",
+    "Bau Bang",
+    "Ben Cat",
+    "Binh Co",
+    "Binh Duong",
+    "Binh Hoa",
+    "Chanh Hiep",
+    "Chanh Phu Hoa",
+    "Dau Tieng",
+    "Di An",
+    "Dong Hoa",
+    "Hoa Loi",
+    "Lai Thieu",
+    "Long Hoa",
+    "Long Nguyen",
+    "Minh Thanh",
+    "Phu An",
+    "Phu Loi",
+    "Phuoc Hoa",
+    "Phuoc Thanh",
+    "Tam Binh",
+    "Tan Dong Hiep",
+    "Tan Hiep",
+    "Tan Khanh",
+    "Tan Uyen",
+    "Tay Nam",
+    "Thanh An",
+    "Thoi Hoa",
+    "Thu Dau Mot",
+    "Thuan An",
+    "Thuan Giao",
+    "Thuong Tan",
+    "Tru Van Tho",
+    "Vinh Tan"
+   ]
+  ]
+ ],
+ "mean_m": 40.3,
+ "high": {
+  "m": 288.0,
+  "at": [
+   106.39203,
+   11.38723
+  ],
+  "name": "Núi Ông"
+ },
+ "low": {
+  "m": -27.5
+ },
+ "km": {
+  "roads": 8818.7,
+  "trails": 56.5,
+  "tracks": 69.2,
+  "streams": 640.0,
+  "rail": 7.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": "Núi Ông",
+   "m": 288.0,
+   "at": [
+    106.39203,
+    11.38723
+   ]
+  },
+  {
+   "name": null,
+   "m": 140.0,
+   "at": [
+    106.37298,
+    11.3391
+   ]
+  },
+  {
+   "name": null,
+   "m": 111.5,
+   "at": [
+    106.45692,
+    11.46211
+   ]
+  },
+  {
+   "name": null,
+   "m": 109.5,
+   "at": [
+    106.85414,
+    11.15659
+   ]
+  },
+  {
+   "name": null,
+   "m": 108.5,
+   "at": [
+    106.84058,
+    11.16333
+   ]
+  },
+  {
+   "name": null,
+   "m": 95.5,
+   "at": [
+    106.84041,
+    11.1192
+   ]
+  },
+  {
+   "name": null,
+   "m": 92.0,
+   "at": [
+    106.94255,
+    11.30072
+   ]
+  },
+  {
+   "name": null,
+   "m": 91.5,
+   "at": [
+    106.92504,
+    11.30577
+   ]
+  },
+  {
+   "name": null,
+   "m": 90.0,
+   "at": [
+    106.91628,
+    11.30021
+   ]
+  },
+  {
+   "name": null,
+   "m": 89.5,
+   "at": [
+    106.79235,
+    11.42593
+   ]
+  }
+ ],
+ "extent_km": [
+  68.0,
+  64.1
+ ],
+ "bounds": [
+  106.3629,
+  10.8633,
+  106.9495,
+  11.4751
+ ],
+ "neighbors": [
+  [
+   "vn-binhphuoc",
+   "Bình Phước",
+   "vn"
+  ],
+  [
+   "vn-hochiminh",
+   "Ho Chi Minh",
+   "vn"
+  ],
+  [
+   "vn-tayninh",
+   "Tây Ninh",
+   "vn"
+  ],
+  [
+   "vn-dongnai",
+   "Đồng Nai",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   106.84041,
+   11.1192
+  ]
+ }
+}

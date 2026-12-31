@@ -1,0 +1,205 @@
+{
+ "code": "vn-cantho",
+ "name": "Cần Thơ",
+ "wikidata": "Q216075",
+ "area_km2": 1819.3,
+ "population": 3207000,
+ "population_year": "2024",
+ "density_km2": 1762.74,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "An Binh",
+    "Binh Thuy",
+    "Cai Khe",
+    "Cai Rang",
+    "Chau Thanh",
+    "Co Do",
+    "Dong Hiep",
+    "Dong Phuoc",
+    "Dong Thuan",
+    "Hung Phu",
+    "Lai Vung",
+    "Long Tuyen",
+    "Nhon Ai",
+    "Ninh Kieu",
+    "O Mon",
+    "Phong Dien",
+    "Phuoc Thoi",
+    "Tan An",
+    "Tan Loc",
+    "Thanh An",
+    "Thanh Phu",
+    "Thanh Quoi",
+    "Thanh Xuan",
+    "Thoi An Dong",
+    "Thoi Hung",
+    "Thoi Lai",
+    "Thoi Long",
+    "Thot Not",
+    "Thuan Hung",
+    "Trung Hung",
+    "Trung Nhut",
+    "Truong Long",
+    "Truong Long Tay",
+    "Truong Thanh",
+    "Truong Xuan",
+    "Vinh Thanh",
+    "Vinh Trinh"
+   ]
+  ]
+ ],
+ "mean_m": 2.7,
+ "high": {
+  "m": 104.5,
+  "at": [
+   105.27263,
+   10.2645
+  ],
+  "name": "Núi Sập"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4484.1,
+  "trails": 867.1,
+  "tracks": 110.4,
+  "streams": 3117.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": "Núi Sập",
+   "m": 104.5,
+   "at": [
+    105.27263,
+    10.2645
+   ]
+  },
+  {
+   "name": null,
+   "m": 19.0,
+   "at": [
+    105.70401,
+    10.10179
+   ]
+  },
+  {
+   "name": null,
+   "m": 19.0,
+   "at": [
+    105.78246,
+    10.03064
+   ]
+  },
+  {
+   "name": null,
+   "m": 18.5,
+   "at": [
+    105.49321,
+    10.31399
+   ]
+  },
+  {
+   "name": null,
+   "m": 18.5,
+   "at": [
+    105.71208,
+    10.08067
+   ]
+  },
+  {
+   "name": null,
+   "m": 17.5,
+   "at": [
+    105.84769,
+    9.96268
+   ]
+  },
+  {
+   "name": null,
+   "m": 16.5,
+   "at": [
+    105.77147,
+    10.0303
+   ]
+  },
+  {
+   "name": null,
+   "m": 16.0,
+   "at": [
+    105.48823,
+    10.33898
+   ]
+  },
+  {
+   "name": null,
+   "m": 15.5,
+   "at": [
+    105.59896,
+    10.24812
+   ]
+  },
+  {
+   "name": null,
+   "m": 15.5,
+   "at": [
+    105.62865,
+    10.19524
+   ]
+  }
+ ],
+ "extent_km": [
+  49.8,
+  75.4
+ ],
+ "bounds": [
+  105.2151,
+  9.896,
+  105.9028,
+  10.3441
+ ],
+ "neighbors": [
+  [
+   "vn-angiang",
+   "An Giang",
+   "vn"
+  ],
+  [
+   "vn-haugiang",
+   "Hậu Giang",
+   "vn"
+  ],
+  [
+   "vn-kiengiang",
+   "Kiên Giang",
+   "vn"
+  ],
+  [
+   "vn-soctrang",
+   "Sóc Trăng",
+   "vn"
+  ],
+  [
+   "vn-vinhlong",
+   "Vĩnh Long",
+   "vn"
+  ],
+  [
+   "vn-dongthap",
+   "Đồng Tháp",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": "Núi Sập",
+  "at": [
+   105.27263,
+   10.2645
+  ]
+ }
+}

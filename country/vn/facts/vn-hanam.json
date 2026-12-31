@@ -1,0 +1,198 @@
+{
+ "code": "vn-hanam",
+ "name": "Hà Nam",
+ "area_km2": 881.5,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Bac Ly",
+    "Binh An",
+    "Binh Giang",
+    "Binh Luc",
+    "Binh My",
+    "Binh Son",
+    "Chau Son",
+    "Duy Ha",
+    "Duy Tan",
+    "Duy Tien",
+    "Ha Nam",
+    "Hong Chau",
+    "Hong Minh",
+    "Kim Bang",
+    "Kim Thanh",
+    "Le Quy Don",
+    "Liem Ha",
+    "Liem Tuyen",
+    "Ly Nhan",
+    "Ly Thuong Kiet",
+    "Nam Ly",
+    "Nam Xang",
+    "Nhan Ha",
+    "Pho Hien",
+    "Phu Ly",
+    "Phu Van",
+    "Tan Hung",
+    "Tan Thanh",
+    "Thanh Binh",
+    "Thanh Lam",
+    "Thanh Liem",
+    "Tien Son",
+    "Tran Thuong",
+    "Van Xuan",
+    "Vinh Tru"
+   ]
+  ]
+ ],
+ "mean_m": 10.9,
+ "high": {
+  "m": 418.5,
+  "at": [
+   105.84477,
+   20.50991
+  ]
+ },
+ "low": {
+  "m": 1.0
+ },
+ "km": {
+  "roads": 5318.4,
+  "trails": 11.2,
+  "tracks": 19.0,
+  "streams": 321.8,
+  "rail": 34.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 418.5,
+   "at": [
+    105.84477,
+    20.50991
+   ]
+  },
+  {
+   "name": null,
+   "m": 408.0,
+   "at": [
+    105.83722,
+    20.51618
+   ]
+  },
+  {
+   "name": null,
+   "m": 389.5,
+   "at": [
+    105.83945,
+    20.52695
+   ]
+  },
+  {
+   "name": null,
+   "m": 371.5,
+   "at": [
+    105.83877,
+    20.53596
+   ]
+  },
+  {
+   "name": null,
+   "m": 343.5,
+   "at": [
+    105.86898,
+    20.48338
+   ]
+  },
+  {
+   "name": null,
+   "m": 341.5,
+   "at": [
+    105.85765,
+    20.49126
+   ]
+  },
+  {
+   "name": null,
+   "m": 313.0,
+   "at": [
+    105.87653,
+    20.46473
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.0,
+   "at": [
+    105.88906,
+    20.43384
+   ]
+  },
+  {
+   "name": null,
+   "m": 179.5,
+   "at": [
+    105.89215,
+    20.388
+   ]
+  },
+  {
+   "name": null,
+   "m": 170.5,
+   "at": [
+    105.90142,
+    20.39524
+   ]
+  }
+ ],
+ "extent_km": [
+  36.9,
+  43.8
+ ],
+ "bounds": [
+  105.8143,
+  20.3658,
+  106.2344,
+  20.6973
+ ],
+ "neighbors": [
+  [
+   "vn-hanoi",
+   "Hà Nội",
+   "vn"
+  ],
+  [
+   "vn-hoabinh",
+   "Hòa Bình",
+   "vn"
+  ],
+  [
+   "vn-hungyen",
+   "Hưng Yên",
+   "vn"
+  ],
+  [
+   "vn-namdinh",
+   "Nam Định",
+   "vn"
+  ],
+  [
+   "vn-ninhbinh",
+   "Ninh Bình",
+   "vn"
+  ],
+  [
+   "vn-thaibinh",
+   "Thái Bình",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   105.84477,
+   20.50991
+  ]
+ }
+}

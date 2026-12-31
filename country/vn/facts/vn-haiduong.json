@@ -1,0 +1,227 @@
+{
+ "code": "vn-haiduong",
+ "name": "Hải Dương",
+ "area_km2": 2015.4,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Ai Quoc",
+    "An Lao",
+    "An Phong",
+    "An Phu",
+    "An Quang",
+    "An Sinh",
+    "An Thanh",
+    "An Truong",
+    "Bac An Phu",
+    "Binh Giang",
+    "Chi Minh",
+    "Dai Son",
+    "Dong Trieu",
+    "Gia Loc",
+    "Gia Phuc",
+    "Ha Bac",
+    "Ha Dong",
+    "Ha Nam",
+    "Ha Tay",
+    "Hai Duong",
+    "Hoang Que",
+    "Hong An",
+    "Hong Chau",
+    "Khuc Thua Du",
+    "Kim Thanh",
+    "Kinh Mon",
+    "Lac Phuong",
+    "Lai Khe",
+    "Le Dai Hanh",
+    "Le Ich Moc",
+    "Le Thanh Nghi",
+    "Luu Kiem",
+    "Mao Dien",
+    "Mao Khe",
+    "Nam An Phu",
+    "Nam Dong",
+    "Nam Sach",
+    "Nguyen Dai Nang",
+    "Nguyen Giap",
+    "Nguyen Luong Bang",
+    "Nguyen Trai",
+    "Nhi Chieu",
+    "Ninh Giang",
+    "Pham Su Manh",
+    "Phu Thai",
+    "Quyet Thang",
+    "Tan An",
+    "Tan Hung",
+    "Tan Ky",
+    "Thach Khoi",
+    "Thai Tan",
+    "Thanh Dong",
+    "Thanh Ha",
+    "Tran Lieu",
+    "Tran Nhan Tong",
+    "Truong Son",
+    "Truong Tan",
+    "Tu Ky",
+    "Tu Minh",
+    "Tue Tinh",
+    "Viet Hoa",
+    "Viet Khe",
+    "Vinh Lai",
+    "Yet Kieu"
+   ]
+  ]
+ ],
+ "mean_m": 27.4,
+ "high": {
+  "m": 829.5,
+  "at": [
+   106.58498,
+   21.17792
+  ]
+ },
+ "low": {
+  "m": -4.0
+ },
+ "km": {
+  "roads": 11457.0,
+  "trails": 25.2,
+  "tracks": 456.0,
+  "streams": 1013.2,
+  "rail": 90.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 22,
+ "summits": [
+  {
+   "name": null,
+   "m": 829.5,
+   "at": [
+    106.58498,
+    21.17792
+   ]
+  },
+  {
+   "name": null,
+   "m": 759.0,
+   "at": [
+    106.60403,
+    21.17984
+   ]
+  },
+  {
+   "name": null,
+   "m": 696.5,
+   "at": [
+    106.57743,
+    21.19201
+   ]
+  },
+  {
+   "name": null,
+   "m": 603.5,
+   "at": [
+    106.45246,
+    21.23058
+   ]
+  },
+  {
+   "name": null,
+   "m": 563.5,
+   "at": [
+    106.54721,
+    21.19121
+   ]
+  },
+  {
+   "name": null,
+   "m": 562.5,
+   "at": [
+    106.51975,
+    21.18577
+   ]
+  },
+  {
+   "name": null,
+   "m": 528.5,
+   "at": [
+    106.67253,
+    21.08714
+   ]
+  },
+  {
+   "name": null,
+   "m": 527.5,
+   "at": [
+    106.48953,
+    21.18033
+   ]
+  },
+  {
+   "name": null,
+   "m": 522.0,
+   "at": [
+    106.48902,
+    21.2373
+   ]
+  },
+  {
+   "name": null,
+   "m": 514.0,
+   "at": [
+    106.51958,
+    21.2245
+   ]
+  }
+ ],
+ "extent_km": [
+  65.0,
+  56.9
+ ],
+ "bounds": [
+  106.1853,
+  20.6921,
+  106.7328,
+  21.2769
+ ],
+ "neighbors": [
+  [
+   "vn-bacgiang",
+   "Bắc Giang",
+   "vn"
+  ],
+  [
+   "vn-bacninh",
+   "Bắc Ninh",
+   "vn"
+  ],
+  [
+   "vn-hungyen",
+   "Hưng Yên",
+   "vn"
+  ],
+  [
+   "vn-haiphong",
+   "Hải Phòng",
+   "vn"
+  ],
+  [
+   "vn-quangninh",
+   "Quảng Ninh",
+   "vn"
+  ],
+  [
+   "vn-thaibinh",
+   "Thái Bình",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   106.58498,
+   21.17792
+  ]
+ }
+}

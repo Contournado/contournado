@@ -1,0 +1,214 @@
+{
+ "code": "vn-binhphuoc",
+ "name": "Bình Phước",
+ "area_km2": 7127.4,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "An Loc",
+    "Binh Long",
+    "Binh Phuoc",
+    "Binh Tan",
+    "Bom Bo",
+    "Bu Dang",
+    "Bu Gia Map",
+    "Chon Thanh",
+    "Da Kia",
+    "Dak Nhau",
+    "Dak O",
+    "Dong Phu",
+    "Dong Tam",
+    "Dong Xoai",
+    "Hung Phuoc",
+    "Loc Hung",
+    "Loc Ninh",
+    "Loc Quang",
+    "Loc Tan",
+    "Loc Thanh",
+    "Long Ha",
+    "Minh Duc",
+    "Minh Hung",
+    "Nghia Trung",
+    "Nha Bich",
+    "Phu Giao",
+    "Phu Nghia",
+    "Phu Rieng",
+    "Phu Trung",
+    "Phuoc Binh",
+    "Phuoc Long",
+    "Phuoc Son",
+    "Tan Hung",
+    "Tan Khai",
+    "Tan Loi",
+    "Tan Quan",
+    "Tan Tien",
+    "Thien Hung",
+    "Tho Son",
+    "Thuan Loi"
+   ]
+  ]
+ ],
+ "mean_m": 176.9,
+ "high": {
+  "m": 811.5,
+  "at": [
+   107.23575,
+   12.23693
+  ],
+  "name": "Núi Yok Cun Bum"
+ },
+ "low": {
+  "m": 20.5
+ },
+ "km": {
+  "roads": 9861.1,
+  "trails": 487.8,
+  "tracks": 1286.8,
+  "streams": 1245.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": "Núi Yok Cun Bum",
+   "m": 811.5,
+   "at": [
+    107.23575,
+    12.23693
+   ]
+  },
+  {
+   "name": null,
+   "m": 740.5,
+   "at": [
+    107.21274,
+    12.23156
+   ]
+  },
+  {
+   "name": null,
+   "m": 735.5,
+   "at": [
+    107.19918,
+    12.25387
+   ]
+  },
+  {
+   "name": "Ba Ra Mountain",
+   "m": 723.5,
+   "at": [
+    106.99988,
+    11.8172
+   ]
+  },
+  {
+   "name": null,
+   "m": 720.5,
+   "at": [
+    107.23248,
+    12.25186
+   ]
+  },
+  {
+   "name": null,
+   "m": 712.5,
+   "at": [
+    107.19832,
+    12.18576
+   ]
+  },
+  {
+   "name": null,
+   "m": 709.0,
+   "at": [
+    107.22802,
+    12.22116
+   ]
+  },
+  {
+   "name": null,
+   "m": 701.5,
+   "at": [
+    107.1839,
+    12.18358
+   ]
+  },
+  {
+   "name": null,
+   "m": 698.5,
+   "at": [
+    107.21206,
+    12.28373
+   ]
+  },
+  {
+   "name": null,
+   "m": 698.5,
+   "at": [
+    107.24381,
+    12.20237
+   ]
+  }
+ ],
+ "extent_km": [
+  111.6,
+  111.0
+ ],
+ "bounds": [
+  106.4122,
+  11.291,
+  107.4313,
+  12.2942
+ ],
+ "neighbors": [
+  [
+   "vn-binhduong",
+   "Bình Dương",
+   "vn"
+  ],
+  [
+   "vn-lamdong",
+   "Lâm Đồng",
+   "vn"
+  ],
+  [
+   "vn-tayninh",
+   "Tây Ninh",
+   "vn"
+  ],
+  [
+   "vn-daknong",
+   "Đắk Nông",
+   "vn"
+  ],
+  [
+   "vn-dongnai",
+   "Đồng Nai",
+   "vn"
+  ],
+  [
+   "kh-10",
+   "Kratie",
+   "kh"
+  ],
+  [
+   "kh-11",
+   "Mondulkiri",
+   "kh"
+  ],
+  [
+   "kh-25",
+   "Tbong Khmum",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": "Ba Ra Mountain",
+  "at": [
+   106.99988,
+   11.8172
+  ]
+ }
+}

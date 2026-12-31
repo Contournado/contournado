@@ -1,0 +1,209 @@
+{
+ "code": "vn-kiengiang",
+ "name": "Kiên Giang",
+ "area_km2": 6127.8,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "An Bien",
+    "An Minh",
+    "Binh An",
+    "Binh Giang",
+    "Binh Son",
+    "Chau Thanh",
+    "Dinh Hoa",
+    "Dong Hoa",
+    "Dong Hung",
+    "Dong Thai",
+    "Giang Thanh",
+    "Giong Rieng",
+    "Go Quao",
+    "Ha Tien",
+    "Hoa Dien",
+    "Hoa Hung",
+    "Hoa Thuan",
+    "Hon Dat",
+    "Kien Luong",
+    "Long Thanh",
+    "My Thuan",
+    "Ngoc Chuc",
+    "Phu Quoc",
+    "Son Kien",
+    "Tan Hiep",
+    "Tan Hoi",
+    "Tan Thanh",
+    "Tay Yen",
+    "Thanh Dong",
+    "Thanh Hung",
+    "Thanh Loc",
+    "To Chau",
+    "U Minh Thuong",
+    "Vinh Binh",
+    "Vinh Dieu",
+    "Vinh Hoa",
+    "Vinh Hoa Hung",
+    "Vinh Phong",
+    "Vinh Thong",
+    "Vinh Thuan",
+    "Vinh Tuy"
+   ]
+  ]
+ ],
+ "mean_m": 9.0,
+ "high": {
+  "m": 551.5,
+  "at": [
+   104.03134,
+   10.37934
+  ]
+ },
+ "low": {
+  "m": -13.0
+ },
+ "km": {
+  "roads": 7125.3,
+  "trails": 4117.7,
+  "tracks": 190.9,
+  "streams": 3783.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 58,
+ "summits": [
+  {
+   "name": null,
+   "m": 551.5,
+   "at": [
+    104.03134,
+    10.37934
+   ]
+  },
+  {
+   "name": "Núi Chúa",
+   "m": 548.5,
+   "at": [
+    104.04113,
+    10.37563
+   ]
+  },
+  {
+   "name": "Núi Vo Quấp",
+   "m": 467.5,
+   "at": [
+    104.05881,
+    10.34152
+   ]
+  },
+  {
+   "name": null,
+   "m": 449.5,
+   "at": [
+    104.03272,
+    10.35063
+   ]
+  },
+  {
+   "name": "Núi Đá Bạc",
+   "m": 435.0,
+   "at": [
+    104.06997,
+    10.2547
+   ]
+  },
+  {
+   "name": null,
+   "m": 430.0,
+   "at": [
+    104.01898,
+    10.35806
+   ]
+  },
+  {
+   "name": "Núi Ông Thầy",
+   "m": 425.0,
+   "at": [
+    104.06138,
+    10.2949
+   ]
+  },
+  {
+   "name": null,
+   "m": 416.0,
+   "at": [
+    104.06379,
+    10.27041
+   ]
+  },
+  {
+   "name": null,
+   "m": 390.0,
+   "at": [
+    104.05761,
+    10.32784
+   ]
+  },
+  {
+   "name": null,
+   "m": 388.5,
+   "at": [
+    104.00353,
+    10.36144
+   ]
+  }
+ ],
+ "extent_km": [
+  124.2,
+  187.6
+ ],
+ "bounds": [
+  103.838,
+  9.4256,
+  105.5488,
+  10.542
+ ],
+ "neighbors": [
+  [
+   "vn-angiang",
+   "An Giang",
+   "vn"
+  ],
+  [
+   "vn-baclieu",
+   "Bạc Liêu",
+   "vn"
+  ],
+  [
+   "vn-camau",
+   "Cà Mau",
+   "vn"
+  ],
+  [
+   "vn-cantho",
+   "Cần Thơ",
+   "vn"
+  ],
+  [
+   "vn-haugiang",
+   "Hậu Giang",
+   "vn"
+  ],
+  [
+   "kh-7",
+   "Kampot",
+   "kh"
+  ],
+  [
+   "kh-21",
+   "Takeo",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   104.03134,
+   10.37934
+  ]
+ }
+}

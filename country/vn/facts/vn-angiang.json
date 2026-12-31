@@ -1,0 +1,220 @@
+{
+ "code": "vn-angiang",
+ "name": "An Giang",
+ "wikidata": "Q36592",
+ "capital": [
+  "Long Xuyên"
+ ],
+ "area_km2": 3490.2,
+ "population": 3679300,
+ "population_year": "2024",
+ "density_km2": 1054.18,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "An Chau",
+    "An Cu",
+    "An Phu",
+    "Ba Chuc",
+    "Binh Duc",
+    "Binh Hoa",
+    "Binh My",
+    "Binh Thanh Dong",
+    "Can Dang",
+    "Chau Doc",
+    "Chau Phong",
+    "Chau Phu",
+    "Chi Lang",
+    "Cho Moi",
+    "Cho Vam",
+    "Co To",
+    "Cu Lao Gieng",
+    "Dinh My",
+    "Hoa Lac",
+    "Hoi An",
+    "Khanh Binh",
+    "Long Dien",
+    "Long Kien",
+    "Long Phu",
+    "Long Xuyen",
+    "My Duc",
+    "My Hoa Hung",
+    "My Thoi",
+    "Nhon Hoi",
+    "Nhon My",
+    "Nui Cam",
+    "O Lam",
+    "Oc Eo",
+    "Phu An",
+    "Phu Hoa",
+    "Phu Huu",
+    "Phu Lam",
+    "Phu Tan",
+    "Tan An",
+    "Tan Chau",
+    "Tay Phu",
+    "Thanh My Tay",
+    "Thoai Son",
+    "Thoi Son",
+    "Tinh Bien",
+    "Tri Ton",
+    "Vinh An",
+    "Vinh Gia",
+    "Vinh Hanh",
+    "Vinh Hau",
+    "Vinh Te",
+    "Vinh Thanh Trung",
+    "Vinh Trach",
+    "Vinh Xuong"
+   ]
+  ]
+ ],
+ "mean_m": 9.1,
+ "high": {
+  "m": 702.0,
+  "at": [
+   104.9796,
+   10.49684
+  ],
+  "name": "Vồ Bồ Hong"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5607.9,
+  "trails": 193.0,
+  "tracks": 316.9,
+  "streams": 1561.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 26,
+ "summits": [
+  {
+   "name": "Vồ Bồ Hong",
+   "m": 702.0,
+   "at": [
+    104.9796,
+    10.49684
+   ]
+  },
+  {
+   "name": "Núi Cô Tô",
+   "m": 605.0,
+   "at": [
+    104.99265,
+    10.37748
+   ]
+  },
+  {
+   "name": "Vồ Chư Thần",
+   "m": 594.0,
+   "at": [
+    104.98904,
+    10.47456
+   ]
+  },
+  {
+   "name": "Vồ Bà Cửu",
+   "m": 590.5,
+   "at": [
+    105.0002,
+    10.48283
+   ]
+  },
+  {
+   "name": "Vồ Đầu",
+   "m": 580.0,
+   "at": [
+    104.97565,
+    10.51254
+   ]
+  },
+  {
+   "name": null,
+   "m": 568.5,
+   "at": [
+    104.92467,
+    10.47355
+   ]
+  },
+  {
+   "name": "Núi Dài",
+   "m": 565.0,
+   "at": [
+    104.94304,
+    10.47591
+   ]
+  },
+  {
+   "name": null,
+   "m": 335.0,
+   "at": [
+    104.95677,
+    10.45852
+   ]
+  },
+  {
+   "name": "Núi Tà Pạ",
+   "m": 270.0,
+   "at": [
+    104.97428,
+    10.40754
+   ]
+  },
+  {
+   "name": "Núi Két",
+   "m": 268.5,
+   "at": [
+    104.98767,
+    10.60721
+   ]
+  }
+ ],
+ "extent_km": [
+  84.3,
+  86.9
+ ],
+ "bounds": [
+  104.7768,
+  10.2031,
+  105.5706,
+  10.9607
+ ],
+ "neighbors": [
+  [
+   "vn-cantho",
+   "Cần Thơ",
+   "vn"
+  ],
+  [
+   "vn-kiengiang",
+   "Kiên Giang",
+   "vn"
+  ],
+  [
+   "vn-dongthap",
+   "Đồng Tháp",
+   "vn"
+  ],
+  [
+   "kh-8",
+   "Kandal",
+   "kh"
+  ],
+  [
+   "kh-21",
+   "Takeo",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": "Vồ Bồ Hong",
+  "at": [
+   104.9796,
+   10.49684
+  ]
+ }
+}

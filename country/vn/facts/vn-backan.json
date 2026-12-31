@@ -1,0 +1,192 @@
+{
+ "code": "vn-backan",
+ "name": "Bắc Kạn",
+ "area_km2": 4856.1,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Ba Be",
+    "Bac Kan",
+    "Bach Thong",
+    "Bang Thanh",
+    "Bang Van",
+    "Cam Giang",
+    "Cao Minh",
+    "Cho Don",
+    "Cho Moi",
+    "Cho Ra",
+    "Con Minh",
+    "Cuong Loi",
+    "Dong Phuc",
+    "Duc Xuan",
+    "Hiep Luc",
+    "Na Phac",
+    "Na Ri",
+    "Nam Cuong",
+    "Ngan Son",
+    "Nghia Ta",
+    "Nghien Loan",
+    "Phong Quang",
+    "Phu Thong",
+    "Phuc Loc",
+    "Quang Bach",
+    "Tan Ky",
+    "Thanh Mai",
+    "Thanh Thinh",
+    "Thien Hoa",
+    "Thuong Minh",
+    "Thuong Quan",
+    "Tran Phu",
+    "Van Lang",
+    "Vinh Thong",
+    "Xuan Duong",
+    "Yen Binh",
+    "Yen Phong",
+    "Yen Thinh"
+   ]
+  ]
+ ],
+ "mean_m": 486.3,
+ "high": {
+  "m": 1562.0,
+  "at": [
+   105.74727,
+   22.36047
+  ],
+  "name": "Núi Phja Bjoóc"
+ },
+ "low": {
+  "m": 49.0
+ },
+ "km": {
+  "roads": 3910.6,
+  "trails": 124.3,
+  "tracks": 97.0,
+  "streams": 706.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": "Núi Phja Bjoóc",
+   "m": 1562.0,
+   "at": [
+    105.74727,
+    22.36047
+   ]
+  },
+  {
+   "name": null,
+   "m": 1561.5,
+   "at": [
+    105.75757,
+    22.35381
+   ]
+  },
+  {
+   "name": "Núi Hoa San",
+   "m": 1526.5,
+   "at": [
+    105.78813,
+    22.28187
+   ]
+  },
+  {
+   "name": null,
+   "m": 1517.0,
+   "at": [
+    105.78727,
+    22.3014
+   ]
+  },
+  {
+   "name": null,
+   "m": 1516.5,
+   "at": [
+    105.71517,
+    22.26312
+   ]
+  },
+  {
+   "name": null,
+   "m": 1504.0,
+   "at": [
+    105.59363,
+    22.65274
+   ]
+  },
+  {
+   "name": null,
+   "m": 1498.5,
+   "at": [
+    105.60325,
+    22.66732
+   ]
+  },
+  {
+   "name": null,
+   "m": 1489.0,
+   "at": [
+    105.73302,
+    22.37825
+   ]
+  },
+  {
+   "name": null,
+   "m": 1453.5,
+   "at": [
+    105.72221,
+    22.3819
+   ]
+  },
+  {
+   "name": null,
+   "m": 1453.0,
+   "at": [
+    105.70693,
+    22.39825
+   ]
+  }
+ ],
+ "extent_km": [
+  102.5,
+  85.0
+ ],
+ "bounds": [
+  105.4398,
+  21.8093,
+  106.2651,
+  22.7308
+ ],
+ "neighbors": [
+  [
+   "vn-caobang",
+   "Cao Bằng",
+   "vn"
+  ],
+  [
+   "vn-langson",
+   "Lạng Sơn",
+   "vn"
+  ],
+  [
+   "vn-thainguyen",
+   "Thái Nguyên",
+   "vn"
+  ],
+  [
+   "vn-tuyenquang",
+   "Tuyên Quang",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": "Núi Phja Bjoóc",
+  "at": [
+   105.74727,
+   22.36047
+  ]
+ }
+}

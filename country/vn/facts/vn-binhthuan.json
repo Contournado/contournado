@@ -1,0 +1,199 @@
+{
+ "code": "vn-binhthuan",
+ "name": "Bình Thuận",
+ "area_km2": 8265.0,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Bac Binh",
+    "Bac Ruong",
+    "Binh Chau",
+    "Binh Thuan",
+    "Dong Giang",
+    "Dong Kho",
+    "Duc Linh",
+    "Hai Ninh",
+    "Ham Kiem",
+    "Ham Liem",
+    "Ham Tan",
+    "Ham Thang",
+    "Ham Thanh",
+    "Ham Thuan",
+    "Ham Thuan Bac",
+    "Ham Thuan Nam",
+    "Hoa Thang",
+    "Hoai Duc",
+    "Hong Son",
+    "Hong Thai",
+    "La Da",
+    "La Gi",
+    "Lien Huong",
+    "Luong Son",
+    "Mui Ne",
+    "Nam Thanh",
+    "Nghi Duc",
+    "Phan Ri Cua",
+    "Phan Son",
+    "Phan Thiet",
+    "Phu Thuy",
+    "Phuoc Hoi",
+    "Son My",
+    "Song Luy",
+    "Suoi Kiet",
+    "Tan Hai",
+    "Tan Lap",
+    "Tan Minh",
+    "Tan Thanh",
+    "Tanh Linh",
+    "Tien Thanh",
+    "Tra Tan",
+    "Tuy Phong",
+    "Tuyen Quang",
+    "Vinh Hao"
+   ]
+  ]
+ ],
+ "mean_m": 209.8,
+ "high": {
+  "m": 1638.0,
+  "at": [
+   107.82025,
+   11.33556
+  ],
+  "name": "Núi Mơ Hai"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 9847.4,
+  "trails": 339.2,
+  "tracks": 4367.3,
+  "streams": 1583.5,
+  "rail": 183.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 56,
+ "summits": [
+  {
+   "name": "Núi Mơ Hai",
+   "m": 1638.0,
+   "at": [
+    107.81974,
+    11.33472
+   ]
+  },
+  {
+   "name": "Núi Sơ Rơ Lung",
+   "m": 1547.0,
+   "at": [
+    107.78884,
+    11.35054
+   ]
+  },
+  {
+   "name": null,
+   "m": 1511.5,
+   "at": [
+    107.79347,
+    11.36131
+   ]
+  },
+  {
+   "name": null,
+   "m": 1511.0,
+   "at": [
+    107.80429,
+    11.37124
+   ]
+  },
+  {
+   "name": "Núi B'Nom Pang Hya",
+   "m": 1440.0,
+   "at": [
+    107.73803,
+    11.31116
+   ]
+  },
+  {
+   "name": null,
+   "m": 1406.5,
+   "at": [
+    107.85407,
+    11.35189
+   ]
+  },
+  {
+   "name": null,
+   "m": 1371.0,
+   "at": [
+    108.59908,
+    11.55042
+   ]
+  },
+  {
+   "name": "Núi Mù Pang Hong",
+   "m": 1337.5,
+   "at": [
+    107.71125,
+    11.33506
+   ]
+  },
+  {
+   "name": null,
+   "m": 1310.5,
+   "at": [
+    108.58037,
+    11.53562
+   ]
+  },
+  {
+   "name": null,
+   "m": 1305.0,
+   "at": [
+    108.6341,
+    11.54453
+   ]
+  }
+ ],
+ "extent_km": [
+  182.1,
+  181.2
+ ],
+ "bounds": [
+  107.3983,
+  9.9151,
+  109.0547,
+  11.5524
+ ],
+ "neighbors": [
+  [
+   "vn-bariavungtau",
+   "Bà Rịa–Vũng Tàu",
+   "vn"
+  ],
+  [
+   "vn-lamdong",
+   "Lâm Đồng",
+   "vn"
+  ],
+  [
+   "vn-ninhthuan",
+   "Ninh Thuận",
+   "vn"
+  ],
+  [
+   "vn-dongnai",
+   "Đồng Nai",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": "Núi Mơ Hai",
+  "at": [
+   107.82025,
+   11.33556
+  ]
+ }
+}

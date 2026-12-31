@@ -1,0 +1,203 @@
+{
+ "code": "vn-bacninh",
+ "name": "Bắc Ninh",
+ "wikidata": "Q33408",
+ "capital": [
+  "Bắc Ninh"
+ ],
+ "area_km2": 1012.3,
+ "population": 3509200,
+ "population_year": "2024",
+ "density_km2": 3466.54,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Bong Lai",
+    "Canh Thuy",
+    "Cao Duc",
+    "Chi Lang",
+    "Chi Linh",
+    "Chu Van An",
+    "Dai Lai",
+    "Dao Vien",
+    "Dong Cuu",
+    "Dong Viet",
+    "Gia Binh",
+    "Hap Linh",
+    "Hop Tien",
+    "Kinh Bac",
+    "Lam Thao",
+    "Lien Bao",
+    "Luong Tai",
+    "Mao Dien",
+    "Nam Son",
+    "Nenh",
+    "Nhan Hoa",
+    "Nhan Thang",
+    "Phat Tich",
+    "Phu Lang",
+    "Phuong Lieu",
+    "Que Vo",
+    "Tam Da",
+    "Tam Son",
+    "Tan Chi",
+    "Thuan Thanh",
+    "Tien Du",
+    "Tien Phong",
+    "Tran Hung Dao",
+    "Tran Phu",
+    "Trung Chinh",
+    "Trung Kenh",
+    "Van Ha",
+    "Vo Cuong",
+    "Vu Ninh",
+    "Yen Dung",
+    "Yen Phong",
+    "Yen Trung"
+   ]
+  ]
+ ],
+ "mean_m": 9.2,
+ "high": {
+  "m": 255.0,
+  "at": [
+   106.23513,
+   21.21522
+  ],
+  "name": "Núi Nham Biền"
+ },
+ "low": {
+  "m": 0.5
+ },
+ "km": {
+  "roads": 7021.8,
+  "trails": 122.5,
+  "tracks": 501.4,
+  "streams": 573.4,
+  "rail": 31.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 16,
+ "summits": [
+  {
+   "name": "Núi Nham Biền",
+   "m": 255.0,
+   "at": [
+    106.23513,
+    21.21522
+   ]
+  },
+  {
+   "name": null,
+   "m": 246.0,
+   "at": [
+    106.351,
+    21.13214
+   ]
+  },
+  {
+   "name": null,
+   "m": 245.0,
+   "at": [
+    106.37195,
+    21.15855
+   ]
+  },
+  {
+   "name": null,
+   "m": 238.0,
+   "at": [
+    106.21488,
+    21.21826
+   ]
+  },
+  {
+   "name": null,
+   "m": 227.0,
+   "at": [
+    106.18295,
+    21.21058
+   ]
+  },
+  {
+   "name": null,
+   "m": 219.0,
+   "at": [
+    106.19445,
+    21.20706
+   ]
+  },
+  {
+   "name": null,
+   "m": 201.0,
+   "at": [
+    106.20355,
+    21.22114
+   ]
+  },
+  {
+   "name": null,
+   "m": 190.5,
+   "at": [
+    106.15256,
+    21.22482
+   ]
+  },
+  {
+   "name": null,
+   "m": 171.5,
+   "at": [
+    106.10072,
+    21.14591
+   ]
+  },
+  {
+   "name": null,
+   "m": 153.0,
+   "at": [
+    106.139,
+    21.23266
+   ]
+  }
+ ],
+ "extent_km": [
+  33.7,
+  44.8
+ ],
+ "bounds": [
+  105.9594,
+  20.9775,
+  106.3908,
+  21.2805
+ ],
+ "neighbors": [
+  [
+   "vn-bacgiang",
+   "Bắc Giang",
+   "vn"
+  ],
+  [
+   "vn-hanoi",
+   "Hà Nội",
+   "vn"
+  ],
+  [
+   "vn-hungyen",
+   "Hưng Yên",
+   "vn"
+  ],
+  [
+   "vn-haiduong",
+   "Hải Dương",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   106.10072,
+   21.14591
+  ]
+ }
+}

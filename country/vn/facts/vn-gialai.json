@@ -1,0 +1,251 @@
+{
+ "code": "vn-gialai",
+ "name": "Gia Lai",
+ "wikidata": "Q36662",
+ "capital": [
+  "Quy Nhon"
+ ],
+ "capital_outside": true,
+ "area_km2": 16045.4,
+ "population": 3153400,
+ "population_year": "2024",
+ "density_km2": 196.53,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Al Ba",
+    "An Binh",
+    "An Khe",
+    "An Phu",
+    "Ayun",
+    "Ayun Pa",
+    "Bau Can",
+    "Bien Ho",
+    "Bo Ngoong",
+    "Cho Long",
+    "Chu A Thai",
+    "Chu Krey",
+    "Chu Pah",
+    "Chu Prong",
+    "Chu Puh",
+    "Chu Se",
+    "Cuu An",
+    "Dak Doa",
+    "Dak Po",
+    "Dak Rong",
+    "Dak Somei",
+    "Dak Song",
+    "Dien Hong",
+    "Duc Co",
+    "Gao",
+    "Hoi Phu",
+    "Hra",
+    "Ia Bang",
+    "Ia Boong",
+    "Ia Chia",
+    "Ia Dok",
+    "Ia Dom",
+    "Ia Dreh",
+    "Ia Grai",
+    "Ia Hiao",
+    "Ia Hru",
+    "Ia Hrung",
+    "Ia Khuol",
+    "Ia Ko",
+    "Ia Krai",
+    "Ia Krel",
+    "Ia Lau",
+    "Ia Le",
+    "Ia Ly",
+    "Ia Mo",
+    "Ia Nan",
+    "Ia O",
+    "Ia Pa",
+    "Ia Phi",
+    "Ia Pia",
+    "Ia Pnon",
+    "Ia Puch",
+    "Ia Rbol",
+    "Ia Rsai",
+    "Ia Sao",
+    "Ia Tor",
+    "Ia Tul",
+    "Kbang",
+    "KDang",
+    "Kon Chieng",
+    "Kon Gang",
+    "Kong Bo La",
+    "Kong Chro",
+    "Krong",
+    "Lo Pang",
+    "Mang Yang",
+    "Phu Thien",
+    "Phu Tuc",
+    "Pleiku",
+    "Po To",
+    "Son Lang",
+    "SRo",
+    "Thong Nhat",
+    "To Tung",
+    "Uar",
+    "Vinh Quang",
+    "Vinh Thanh",
+    "Ya Hoi",
+    "Ya Ma"
+   ]
+  ]
+ ],
+ "mean_m": 533.2,
+ "high": {
+  "m": 1758.5,
+  "at": [
+   108.39772,
+   14.32102
+  ],
+  "name": "Núi Kon Ka Kinh"
+ },
+ "low": {
+  "m": 53.5
+ },
+ "km": {
+  "roads": 15204.9,
+  "trails": 185.4,
+  "tracks": 7808.3,
+  "streams": 2909.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 31,
+ "summits": [
+  {
+   "name": "Núi Kon Ka Kinh",
+   "m": 1758.5,
+   "at": [
+    108.39772,
+    14.32102
+   ]
+  },
+  {
+   "name": null,
+   "m": 1730.0,
+   "at": [
+    108.34176,
+    14.25581
+   ]
+  },
+  {
+   "name": null,
+   "m": 1708.0,
+   "at": [
+    108.37729,
+    14.33699
+   ]
+  },
+  {
+   "name": null,
+   "m": 1675.0,
+   "at": [
+    108.36751,
+    14.27744
+   ]
+  },
+  {
+   "name": null,
+   "m": 1627.5,
+   "at": [
+    108.40184,
+    14.33483
+   ]
+  },
+  {
+   "name": null,
+   "m": 1624.5,
+   "at": [
+    108.39944,
+    14.29258
+   ]
+  },
+  {
+   "name": null,
+   "m": 1602.5,
+   "at": [
+    108.37403,
+    14.26047
+   ]
+  },
+  {
+   "name": "Núi Kon N'Gouk",
+   "m": 1581.5,
+   "at": [
+    108.31069,
+    14.30555
+   ]
+  },
+  {
+   "name": null,
+   "m": 1580.0,
+   "at": [
+    108.36305,
+    14.39087
+   ]
+  },
+  {
+   "name": null,
+   "m": 1571.5,
+   "at": [
+    108.36322,
+    14.3754
+   ]
+  }
+ ],
+ "extent_km": [
+  181.9,
+  155.1
+ ],
+ "bounds": [
+  107.4432,
+  12.9963,
+  108.8781,
+  14.6316
+ ],
+ "neighbors": [
+  [
+   "vn-binhdinh",
+   "Bình Định",
+   "vn"
+  ],
+  [
+   "vn-kontum",
+   "Kon Tum",
+   "vn"
+  ],
+  [
+   "vn-phuyen",
+   "Phú Yên",
+   "vn"
+  ],
+  [
+   "vn-quangngai",
+   "Quảng Ngãi",
+   "vn"
+  ],
+  [
+   "vn-daklak",
+   "Đắk Lắk",
+   "vn"
+  ],
+  [
+   "kh-16",
+   "Ratanakiri Province",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": "Núi Kon Ka Kinh",
+  "at": [
+   108.39772,
+   14.32102
+  ]
+ }
+}

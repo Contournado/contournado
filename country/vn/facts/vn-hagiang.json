@@ -1,0 +1,227 @@
+{
+ "code": "vn-hagiang",
+ "name": "Hà Giang",
+ "area_km2": 7910.4,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Bac Me",
+    "Bac Quang",
+    "Bach Dich",
+    "Bach Ngoc",
+    "Ban May",
+    "Bang Hanh",
+    "Bang Lang",
+    "Can Ty",
+    "Cao Bo",
+    "Dong Tam",
+    "Dong Van",
+    "Dong Yen",
+    "Du Gia",
+    "Duong Hong",
+    "Duong Thuong",
+    "Giap Trung",
+    "Ha Giang 1",
+    "Ha Giang 2",
+    "Ho Thau",
+    "Hoang Su Phi",
+    "Hung An",
+    "Khau Vai",
+    "Khuon Lung",
+    "Lao Chai",
+    "Lien Hiep",
+    "Linh Ho",
+    "Lung Cu",
+    "Lung Phin",
+    "Lung Tam",
+    "Mau Due",
+    "Meo Vac",
+    "Minh Ngoc",
+    "Minh Son",
+    "Minh Tan",
+    "Nam Dan",
+    "Nam Dich",
+    "Nghia Thuan",
+    "Ngoc Duong",
+    "Ngoc Long",
+    "Niem Son",
+    "Pa Vay Su",
+    "Pho Bang",
+    "Phu Linh",
+    "Po Ly Ngai",
+    "Quan Ba",
+    "Quang Binh",
+    "Quang Nguyen",
+    "Sa Phin",
+    "Son Vi",
+    "Sung Mang",
+    "Tan Quang",
+    "Tan Tien",
+    "Tan Trinh",
+    "Tat Nga",
+    "Thang Mo",
+    "Thang Tin",
+    "Thanh Thuy",
+    "Thong Nguyen",
+    "Thuan Hoa",
+    "Thuong Son",
+    "Tien Nguyen",
+    "Tien Yen",
+    "Trung Thinh",
+    "Tung Ba",
+    "Tung Vai",
+    "Vi Xuyen",
+    "Viet Lam",
+    "Vinh Tuy",
+    "Xin Man",
+    "Xuan Giang",
+    "Yen Cuong",
+    "Yen Minh",
+    "Yen Thanh"
+   ]
+  ]
+ ],
+ "mean_m": 717.7,
+ "high": {
+  "m": 2425.5,
+  "at": [
+   104.80605,
+   22.80205
+  ],
+  "name": "Tsi Con Ling"
+ },
+ "low": {
+  "m": 40.5
+ },
+ "km": {
+  "roads": 10308.9,
+  "trails": 533.9,
+  "tracks": 1097.8,
+  "streams": 1208.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 28,
+ "summits": [
+  {
+   "name": "Tsi Con Ling",
+   "m": 2425.5,
+   "at": [
+    104.80605,
+    22.80205
+   ]
+  },
+  {
+   "name": "Kiou Leou Ti",
+   "m": 2382.5,
+   "at": [
+    104.60349,
+    22.66209
+   ]
+  },
+  {
+   "name": null,
+   "m": 2333.5,
+   "at": [
+    104.76468,
+    22.79525
+   ]
+  },
+  {
+   "name": null,
+   "m": 2254.5,
+   "at": [
+    104.78116,
+    22.80696
+   ]
+  },
+  {
+   "name": "Núi Pu Tha Ca",
+   "m": 2247.0,
+   "at": [
+    105.13598,
+    22.94993
+   ]
+  },
+  {
+   "name": null,
+   "m": 2226.0,
+   "at": [
+    104.80622,
+    22.77135
+   ]
+  },
+  {
+   "name": null,
+   "m": 2223.0,
+   "at": [
+    104.81326,
+    23.13017
+   ]
+  },
+  {
+   "name": null,
+   "m": 2198.0,
+   "at": [
+    104.81103,
+    22.74935
+   ]
+  },
+  {
+   "name": null,
+   "m": 2194.5,
+   "at": [
+    104.80382,
+    22.75806
+   ]
+  },
+  {
+   "name": null,
+   "m": 2076.0,
+   "at": [
+    104.85257,
+    22.80585
+   ]
+  }
+ ],
+ "extent_km": [
+  136.1,
+  125.3
+ ],
+ "bounds": [
+  104.3592,
+  22.1673,
+  105.5796,
+  23.391
+ ],
+ "neighbors": [
+  [
+   "vn-caobang",
+   "Cao Bằng",
+   "vn"
+  ],
+  [
+   "vn-laocai",
+   "Lào Cai",
+   "vn"
+  ],
+  [
+   "vn-tuyenquang",
+   "Tuyên Quang",
+   "vn"
+  ],
+  [
+   "vn-yenbai",
+   "Yên Bái",
+   "vn"
+  ]
+ ],
+ "sample": {
+  "name": "Tsi Con Ling",
+  "at": [
+   104.80605,
+   22.80205
+  ]
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "code": "vn-daknong",
+ "name": "Đắk Nông",
+ "area_km2": 6825.0,
+ "subdivisions": [
+  [
+   "Ward, Commune, or Special Zone",
+   [
+    "Bac Gia Nghia",
+    "Cu Jut",
+    "Dak Mil",
+    "Dak Sak",
+    "Dak Song",
+    "Dak Wil",
+    "Dong Gia Nghia",
+    "Duc An",
+    "Duc Lap",
+    "Hoa Phu",
+    "Kien Duc",
+    "Krong No",
+    "Nam Da",
+    "Nam Dong",
+    "Nam Gia Nghia",
+    "Nam Ka",
+    "Nam Nung",
+    "Nhan Co",
+    "Quang Hoa",
+    "Quang Khe",
+    "Quang Phu",
+    "Quang Son",
+    "Quang Tan",
+    "Quang Tin",
+    "Quang Truc",
+    "Ta Dung",
+    "Thanh Nhat",
+    "Thuan An",
+    "Thuan Hanh",
+    "Truong Xuan",
+    "Tuy Duc"
+   ]
+  ]
+ ],
+ "mean_m": 625.7,
+ "high": {
+  "m": 1974.5,
+  "at": [
+   108.03569,
+   11.85803
+  ],
+  "name": "Núi Tà Đùng"
+ },
+ "low": {
+  "m": 182.0
+ },
+ "km": {
+  "roads": 7003.4,
+  "trails": 70.7,
+  "tracks": 5028.2,
+  "streams": 1499.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 24,
+ "summits": [
+  {
+   "name": "Núi Tà Đùng",
+   "m": 1974.5,
+   "at": [
+    108.03569,
+    11.85803
+   ]
+  },
+  {
+   "name": null,
+   "m": 1649.0,
+   "at": [
+    108.075,
+    11.87818
+   ]
+  },
+  {
+   "name": "Núi Nam Jer Bri",
+   "m": 1585.0,
+   "at": [
+    107.76584,
+    12.26763
+   ]
+  },
+  {
+   "name": null,
+   "m": 1581.5,
+   "at": [
+    107.75794,
+    12.24767
+   ]
+  },
+  {
+   "name": null,
+   "m": 1579.5,
+   "at": [
+    107.75691,
+    12.2574
+   ]
+  },
+  {
+   "name": null,
+   "m": 1547.5,
+   "at": [
+    107.78523,
+    12.2678
+   ]
+  },
+  {
+   "name": "Núi Nam Nung",
+   "m": 1507.0,
+   "at": [
+    107.71605,
+    12.22754
+   ]
+  },
+  {
+   "name": null,
+   "m": 1486.0,
+   "at": [
+    108.00496,
+    11.81518
+   ]
+  },
+  {
+   "name": null,
+   "m": 1414.5,
+   "at": [
+    108.00427,
+    11.84022
+   ]
+  },
+  {
+   "name": null,
+   "m": 1370.5,
+   "at": [
+    107.72962,
+    12.24515
+   ]
+  }
+ ],
+ "extent_km": [
+  116.7,
+  100.4
+ ],
+ "bounds": [
+  107.2107,
+  11.7543,
+  108.1334,
+  12.8034
+ ],
+ "neighbors": [
+  [
+   "vn-binhphuoc",
+   "Bình Phước",
+   "vn"
+  ],
+  [
+   "vn-lamdong",
+   "Lâm Đồng",
+   "vn"
+  ],
+  [
+   "vn-daklak",
+   "Đắk Lắk",
+   "vn"
+  ],
+  [
+   "kh-11",
+   "Mondulkiri",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": "Núi Nam Jer Bri",
+  "at": [
+   107.76584,
+   12.26763
+  ]
+ }
+}
