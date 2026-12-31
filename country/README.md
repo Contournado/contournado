@@ -26,11 +26,13 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [by](by/) | Belarus | 7 districts | 1.6 GB | [by-v1](https://github.com/Contournado/contournado/releases/tag/by-v1) | https://contournado.com/country/by/ |
 | [be](be/) | Belgium | 3 districts | 264 MB | [be-v1](https://github.com/Contournado/contournado/releases/tag/be-v1) | https://contournado.com/country/be/ |
 | [bz](bz/) | Belize | 7 districts | 251 MB | [bz-v1](https://github.com/Contournado/contournado/releases/tag/bz-v1) | https://contournado.com/country/bz/ |
+| [bj](bj/) | Benin | 12 districts | 507 MB | [bj-v1](https://github.com/Contournado/contournado/releases/tag/bj-v1) | https://contournado.com/country/bj/ |
 | [bm](bm/) | Bermuda | the whole country | 1 MB | [bm-v1](https://github.com/Contournado/contournado/releases/tag/bm-v1) | https://contournado.com/country/bm/ |
 | [bt](bt/) | Bhutan | 20 districts | 1.4 GB | [bt-v1](https://github.com/Contournado/contournado/releases/tag/bt-v1) | https://contournado.com/country/bt/ |
 | [bo](bo/) | Bolivia | 10 districts | 6.5 GB | [bo-v1](https://github.com/Contournado/contournado/releases/tag/bo-v1) | https://contournado.com/country/bo/ |
 | [bq](bq/) | Bonaire, Sint Eustatius, and Saba | the whole country | 2 MB | [bq-v1](https://github.com/Contournado/contournado/releases/tag/bq-v1) | https://contournado.com/country/bq/ |
 | [ba](ba/) | Bosnia and Herzegovina | 3 districts | 829 MB | [ba-v1](https://github.com/Contournado/contournado/releases/tag/ba-v1) | https://contournado.com/country/ba/ |
+| [bw](bw/) | Botswana | 10 districts | 1.0 GB | [bw-v1](https://github.com/Contournado/contournado/releases/tag/bw-v1) | https://contournado.com/country/bw/ |
 | [bv](bv/) | Bouvet Island | the whole country | 1 MB | [bv-v1](https://github.com/Contournado/contournado/releases/tag/bv-v1) | https://contournado.com/country/bv/ |
 | [br](br/) | Brazil | 28 districts | 38.7 GB | [br-v1](https://github.com/Contournado/contournado/releases/tag/br-v1) | https://contournado.com/country/br/ |
 | [io](io/) | British Indian Ocean Territory | the whole country | 1 MB | [io-v1](https://github.com/Contournado/contournado/releases/tag/io-v1) | https://contournado.com/country/io/ |
