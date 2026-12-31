@@ -1,0 +1,155 @@
+{
+ "code": "cf-nanagrebizi",
+ "name": "Nana-Grébizi",
+ "area_km2": 19719.3,
+ "subdivisions": [
+  [
+   "Sub-Prefectures",
+   [
+    "Kaga-Bandoro",
+    "Mbrès"
+   ]
+  ]
+ ],
+ "mean_m": 472.3,
+ "high": {
+  "m": 735.5,
+  "at": [
+   19.87023,
+   6.81335
+  ]
+ },
+ "low": {
+  "m": 369.5
+ },
+ "km": {
+  "roads": 651.0,
+  "trails": 538.4,
+  "tracks": 1233.3,
+  "streams": 2675.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 735.5,
+   "at": [
+    19.87023,
+    6.81335
+   ]
+  },
+  {
+   "name": null,
+   "m": 727.0,
+   "at": [
+    19.86732,
+    6.80244
+   ]
+  },
+  {
+   "name": null,
+   "m": 703.5,
+   "at": [
+    19.86234,
+    6.77261
+   ]
+  },
+  {
+   "name": null,
+   "m": 698.5,
+   "at": [
+    19.82337,
+    6.68515
+   ]
+  },
+  {
+   "name": null,
+   "m": 696.0,
+   "at": [
+    19.83933,
+    6.70868
+   ]
+  },
+  {
+   "name": null,
+   "m": 696.0,
+   "at": [
+    19.82921,
+    6.69623
+   ]
+  },
+  {
+   "name": null,
+   "m": 694.5,
+   "at": [
+    19.81462,
+    6.67935
+   ]
+  },
+  {
+   "name": null,
+   "m": 686.0,
+   "at": [
+    19.66063,
+    6.80738
+   ]
+  },
+  {
+   "name": null,
+   "m": 684.0,
+   "at": [
+    19.85169,
+    6.73698
+   ]
+  },
+  {
+   "name": null,
+   "m": 681.0,
+   "at": [
+    19.47198,
+    6.49706
+   ]
+  }
+ ],
+ "extent_km": [
+  235.7,
+  159.9
+ ],
+ "bounds": [
+  18.6836,
+  6.4349,
+  20.1324,
+  8.5545
+ ],
+ "neighbors": [
+  [
+   "cf-baminguibangoran",
+   "Bamingui-Bangoran",
+   "cf"
+  ],
+  [
+   "cf-kemo",
+   "Kémo",
+   "cf"
+  ],
+  [
+   "cf-ouaka",
+   "Ouaka",
+   "cf"
+  ],
+  [
+   "cf-ouham",
+   "Ouham",
+   "cf"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   19.87023,
+   6.81335
+  ]
+ }
+}

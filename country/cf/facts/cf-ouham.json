@@ -1,0 +1,182 @@
+{
+ "code": "cf-ouham",
+ "name": "Ouham",
+ "wikidata": "Q726620",
+ "capital": [
+  "Bossangoa"
+ ],
+ "area_km2": 52963.2,
+ "population": 369220,
+ "population_year": "2003",
+ "density_km2": 6.97,
+ "subdivisions": [
+  [
+   "Sub-Prefectures",
+   [
+    "Batangafo",
+    "Bossangoa",
+    "Bouca",
+    "Kabo",
+    "Markounda",
+    "Nagha Boguila",
+    "Nana-Bakassa"
+   ]
+  ]
+ ],
+ "mean_m": 498.9,
+ "high": {
+  "m": 761.0,
+  "at": [
+   17.21635,
+   5.77168
+  ]
+ },
+ "low": {
+  "m": 371.5
+ },
+ "km": {
+  "roads": 3173.5,
+  "trails": 6102.8,
+  "tracks": 4365.4,
+  "streams": 7545.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 761.0,
+   "at": [
+    17.21635,
+    5.77168
+   ]
+  },
+  {
+   "name": null,
+   "m": 757.0,
+   "at": [
+    17.19575,
+    5.77817
+   ]
+  },
+  {
+   "name": null,
+   "m": 754.5,
+   "at": [
+    17.24072,
+    5.77595
+   ]
+  },
+  {
+   "name": null,
+   "m": 753.0,
+   "at": [
+    17.22304,
+    5.80499
+   ]
+  },
+  {
+   "name": null,
+   "m": 753.0,
+   "at": [
+    17.15936,
+    5.71412
+   ]
+  },
+  {
+   "name": null,
+   "m": 751.5,
+   "at": [
+    17.21824,
+    5.74879
+   ]
+  },
+  {
+   "name": null,
+   "m": 751.5,
+   "at": [
+    17.23231,
+    5.75529
+   ]
+  },
+  {
+   "name": null,
+   "m": 749.5,
+   "at": [
+    17.17601,
+    5.74162
+   ]
+  },
+  {
+   "name": null,
+   "m": 749.5,
+   "at": [
+    17.22957,
+    5.73086
+   ]
+  },
+  {
+   "name": null,
+   "m": 749.0,
+   "at": [
+    17.22219,
+    5.70251
+   ]
+  }
+ ],
+ "extent_km": [
+  331.7,
+  260.3
+ ],
+ "bounds": [
+  16.6992,
+  5.558,
+  19.0551,
+  8.541
+ ],
+ "neighbors": [
+  [
+   "cf-kemo",
+   "Kémo",
+   "cf"
+  ],
+  [
+   "cf-nanagrebizi",
+   "Nana-Grébizi",
+   "cf"
+  ],
+  [
+   "cf-ombellampoko",
+   "Ombella-M'Poko",
+   "cf"
+  ],
+  [
+   "cf-ouhampende",
+   "Ouham-Pendé",
+   "cf"
+  ],
+  [
+   "td-lr",
+   "Logone Oriental",
+   "td"
+  ],
+  [
+   "td-ma",
+   "Mandoul",
+   "td"
+  ],
+  [
+   "td-mc",
+   "Moyen-Chari",
+   "td"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   17.21635,
+   5.77168
+  ]
+ }
+}

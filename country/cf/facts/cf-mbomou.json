@@ -1,0 +1,170 @@
+{
+ "code": "cf-mbomou",
+ "name": "Mbomou",
+ "wikidata": "Q848582",
+ "capital": [
+  "Bangassou"
+ ],
+ "area_km2": 60207.2,
+ "population": 164009,
+ "population_year": "2003",
+ "density_km2": 2.72,
+ "subdivisions": [
+  [
+   "Sub-Prefectures",
+   [
+    "Bakouma",
+    "Bangassou",
+    "Gambo",
+    "Ouango",
+    "Rafaï"
+   ]
+  ]
+ ],
+ "mean_m": 589.7,
+ "high": {
+  "m": 850.0,
+  "at": [
+   24.78404,
+   6.33261
+  ]
+ },
+ "low": {
+  "m": 389.5
+ },
+ "km": {
+  "roads": 2098.5,
+  "trails": 1767.1,
+  "tracks": 1237.8,
+  "streams": 5000.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 850.0,
+   "at": [
+    24.78404,
+    6.33261
+   ]
+  },
+  {
+   "name": null,
+   "m": 823.0,
+   "at": [
+    24.60774,
+    6.28194
+   ]
+  },
+  {
+   "name": null,
+   "m": 823.0,
+   "at": [
+    24.59865,
+    6.2688
+   ]
+  },
+  {
+   "name": null,
+   "m": 821.0,
+   "at": [
+    24.35849,
+    6.33279
+   ]
+  },
+  {
+   "name": null,
+   "m": 820.0,
+   "at": [
+    24.37291,
+    6.31078
+   ]
+  },
+  {
+   "name": null,
+   "m": 817.5,
+   "at": [
+    24.77838,
+    6.34285
+   ]
+  },
+  {
+   "name": null,
+   "m": 810.5,
+   "at": [
+    24.78765,
+    6.3507
+   ]
+  },
+  {
+   "name": null,
+   "m": 809.5,
+   "at": [
+    24.38836,
+    6.29474
+   ]
+  },
+  {
+   "name": null,
+   "m": 806.5,
+   "at": [
+    24.79005,
+    6.31658
+   ]
+  },
+  {
+   "name": null,
+   "m": 805.5,
+   "at": [
+    24.34424,
+    6.34899
+   ]
+  }
+ ],
+ "extent_km": [
+  292.1,
+  379.2
+ ],
+ "bounds": [
+  21.747,
+  4.1192,
+  25.169,
+  6.7458
+ ],
+ "neighbors": [
+  [
+   "cf-bassekotto",
+   "Basse-Kotto",
+   "cf"
+  ],
+  [
+   "cf-hautmbomou",
+   "Haut-Mbomou",
+   "cf"
+  ],
+  [
+   "cf-hautekotto",
+   "Haute-Kotto",
+   "cf"
+  ],
+  [
+   "cd-bu",
+   "Lower Uele",
+   "cd"
+  ],
+  [
+   "cd-nu",
+   "Nord-Ubangi",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   24.78404,
+   6.33261
+  ]
+ }
+}

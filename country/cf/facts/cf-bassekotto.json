@@ -1,0 +1,166 @@
+{
+ "code": "cf-bassekotto",
+ "name": "Basse-Kotto",
+ "wikidata": "Q810484",
+ "capital": [
+  "Mobaye"
+ ],
+ "area_km2": 16496.0,
+ "population": 249150,
+ "population_year": "2003",
+ "density_km2": 15.1,
+ "subdivisions": [
+  [
+   "Sub-Prefectures",
+   [
+    "Alindao",
+    "Kembé",
+    "Mingala",
+    "Mobaye",
+    "Satéma",
+    "Zangba"
+   ]
+  ]
+ ],
+ "mean_m": 511.0,
+ "high": {
+  "m": 708.0,
+  "at": [
+   20.91067,
+   4.87025
+  ]
+ },
+ "low": {
+  "m": 371.5
+ },
+ "km": {
+  "roads": 1614.6,
+  "trails": 706.9,
+  "tracks": 1005.4,
+  "streams": 1835.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 708.0,
+   "at": [
+    20.91067,
+    4.87025
+   ]
+  },
+  {
+   "name": null,
+   "m": 700.0,
+   "at": [
+    20.922,
+    5.11138
+   ]
+  },
+  {
+   "name": null,
+   "m": 690.5,
+   "at": [
+    21.5853,
+    5.11873
+   ]
+  },
+  {
+   "name": null,
+   "m": 689.0,
+   "at": [
+    21.51887,
+    4.52055
+   ]
+  },
+  {
+   "name": null,
+   "m": 685.0,
+   "at": [
+    21.51029,
+    4.60337
+   ]
+  },
+  {
+   "name": null,
+   "m": 684.5,
+   "at": [
+    20.92303,
+    5.12984
+   ]
+  },
+  {
+   "name": null,
+   "m": 681.5,
+   "at": [
+    20.96766,
+    5.49391
+   ]
+  },
+  {
+   "name": null,
+   "m": 681.5,
+   "at": [
+    20.92252,
+    4.92686
+   ]
+  },
+  {
+   "name": null,
+   "m": 681.5,
+   "at": [
+    21.52471,
+    4.6506
+   ]
+  },
+  {
+   "name": null,
+   "m": 681.5,
+   "at": [
+    21.51372,
+    4.62031
+   ]
+  }
+ ],
+ "extent_km": [
+  161.9,
+  183.6
+ ],
+ "bounds": [
+  20.4674,
+  4.2247,
+  22.1228,
+  5.6809
+ ],
+ "neighbors": [
+  [
+   "cf-hautekotto",
+   "Haute-Kotto",
+   "cf"
+  ],
+  [
+   "cf-mbomou",
+   "Mbomou",
+   "cf"
+  ],
+  [
+   "cf-ouaka",
+   "Ouaka",
+   "cf"
+  ],
+  [
+   "cd-nu",
+   "Nord-Ubangi",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   21.5853,
+   5.11873
+  ]
+ }
+}

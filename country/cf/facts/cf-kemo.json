@@ -1,0 +1,169 @@
+{
+ "code": "cf-kemo",
+ "name": "Kémo",
+ "wikidata": "Q848572",
+ "capital": [
+  "Sibut"
+ ],
+ "area_km2": 16381.9,
+ "population": 118420,
+ "population_year": "2003",
+ "density_km2": 7.23,
+ "subdivisions": [
+  [
+   "Sub-Prefectures",
+   [
+    "Djoukou",
+    "Dékoa",
+    "Mala",
+    "Sibut"
+   ]
+  ]
+ ],
+ "mean_m": 486.5,
+ "high": {
+  "m": 680.5,
+  "at": [
+   19.16041,
+   5.81318
+  ]
+ },
+ "low": {
+  "m": 348.5
+ },
+ "km": {
+  "roads": 645.1,
+  "trails": 500.1,
+  "tracks": 425.0,
+  "streams": 1287.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 680.5,
+   "at": [
+    19.16041,
+    5.81318
+   ]
+  },
+  {
+   "name": null,
+   "m": 674.5,
+   "at": [
+    19.51919,
+    5.56584
+   ]
+  },
+  {
+   "name": null,
+   "m": 671.0,
+   "at": [
+    19.53858,
+    5.56926
+   ]
+  },
+  {
+   "name": null,
+   "m": 668.5,
+   "at": [
+    19.4694,
+    6.49092
+   ]
+  },
+  {
+   "name": null,
+   "m": 665.5,
+   "at": [
+    19.52657,
+    5.58634
+   ]
+  },
+  {
+   "name": null,
+   "m": 664.0,
+   "at": [
+    19.47919,
+    6.49212
+   ]
+  },
+  {
+   "name": null,
+   "m": 661.5,
+   "at": [
+    18.89674,
+    6.20754
+   ]
+  },
+  {
+   "name": null,
+   "m": 661.0,
+   "at": [
+    18.88558,
+    6.21693
+   ]
+  },
+  {
+   "name": null,
+   "m": 661.0,
+   "at": [
+    18.87425,
+    6.2043
+   ]
+  },
+  {
+   "name": null,
+   "m": 659.0,
+   "at": [
+    18.87683,
+    5.96959
+   ]
+  }
+ ],
+ "extent_km": [
+  177.8,
+  154.8
+ ],
+ "bounds": [
+  18.6073,
+  4.9438,
+  20.005,
+  6.5424
+ ],
+ "neighbors": [
+  [
+   "cf-nanagrebizi",
+   "Nana-Grébizi",
+   "cf"
+  ],
+  [
+   "cf-ombellampoko",
+   "Ombella-M'Poko",
+   "cf"
+  ],
+  [
+   "cf-ouaka",
+   "Ouaka",
+   "cf"
+  ],
+  [
+   "cf-ouham",
+   "Ouham",
+   "cf"
+  ],
+  [
+   "cd-nu",
+   "Nord-Ubangi",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   19.16041,
+   5.81318
+  ]
+ }
+}

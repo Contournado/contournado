@@ -1,0 +1,167 @@
+{
+ "code": "cf-vakaga",
+ "name": "Vakaga",
+ "wikidata": "Q848585",
+ "capital": [
+  "Birao"
+ ],
+ "area_km2": 46540.1,
+ "population": 52255,
+ "population_year": "2003",
+ "density_km2": 1.12,
+ "subdivisions": [
+  [
+   "Sub-Prefectures",
+   [
+    "Birao",
+    "Ouanda-Djallé"
+   ]
+  ]
+ ],
+ "mean_m": 529.9,
+ "high": {
+  "m": 1369.5,
+  "at": [
+   23.14605,
+   9.13692
+  ]
+ },
+ "low": {
+  "m": 396.5
+ },
+ "km": {
+  "roads": 2624.8,
+  "trails": 1931.1,
+  "tracks": 4127.9,
+  "streams": 6604.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": null,
+   "m": 1369.5,
+   "at": [
+    23.14605,
+    9.13692
+   ]
+  },
+  {
+   "name": null,
+   "m": 1322.5,
+   "at": [
+    23.48834,
+    9.30112
+   ]
+  },
+  {
+   "name": null,
+   "m": 1295.5,
+   "at": [
+    23.15669,
+    9.15286
+   ]
+  },
+  {
+   "name": "Jebel Tinga",
+   "m": 1283.0,
+   "at": [
+    23.63906,
+    9.35092
+   ]
+  },
+  {
+   "name": null,
+   "m": 1277.0,
+   "at": [
+    23.47066,
+    9.28943
+   ]
+  },
+  {
+   "name": null,
+   "m": 1276.0,
+   "at": [
+    23.4571,
+    9.28367
+   ]
+  },
+  {
+   "name": null,
+   "m": 1272.0,
+   "at": [
+    23.4777,
+    9.25927
+   ]
+  },
+  {
+   "name": null,
+   "m": 1270.0,
+   "at": [
+    23.64146,
+    9.36532
+   ]
+  },
+  {
+   "name": null,
+   "m": 1269.0,
+   "at": [
+    23.33951,
+    9.15608
+   ]
+  },
+  {
+   "name": null,
+   "m": 1266.0,
+   "at": [
+    23.47323,
+    9.2042
+   ]
+  }
+ ],
+ "extent_km": [
+  268.7,
+  322.9
+ ],
+ "bounds": [
+  20.7554,
+  8.5857,
+  23.699,
+  11.0018
+ ],
+ "neighbors": [
+  [
+   "cf-baminguibangoran",
+   "Bamingui-Bangoran",
+   "cf"
+  ],
+  [
+   "cf-hautekotto",
+   "Haute-Kotto",
+   "cf"
+  ],
+  [
+   "td-sa",
+   "Salamat",
+   "td"
+  ],
+  [
+   "td-si",
+   "Sila",
+   "td"
+  ],
+  [
+   "sd-southdarfur",
+   "South Darfur",
+   "sd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   23.14605,
+   9.13692
+  ]
+ }
+}

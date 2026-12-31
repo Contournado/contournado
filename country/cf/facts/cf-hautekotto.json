@@ -1,0 +1,183 @@
+{
+ "code": "cf-hautekotto",
+ "name": "Haute-Kotto",
+ "wikidata": "Q848596",
+ "capital": [
+  "Bria"
+ ],
+ "area_km2": 86468.6,
+ "population": 90316,
+ "population_year": "2003",
+ "density_km2": 1.04,
+ "subdivisions": [
+  [
+   "Sub-Prefectures",
+   [
+    "Bria",
+    "Ouadda",
+    "Yalinga"
+   ]
+  ]
+ ],
+ "mean_m": 721.8,
+ "high": {
+  "m": 1199.5,
+  "at": [
+   23.34157,
+   9.15252
+  ]
+ },
+ "low": {
+  "m": 473.0
+ },
+ "km": {
+  "roads": 2430.1,
+  "trails": 1661.4,
+  "tracks": 1827.9,
+  "streams": 12459.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 1199.5,
+   "at": [
+    23.34157,
+    9.15252
+   ]
+  },
+  {
+   "name": null,
+   "m": 1159.5,
+   "at": [
+    23.43221,
+    8.92908
+   ]
+  },
+  {
+   "name": null,
+   "m": 1158.0,
+   "at": [
+    23.42877,
+    8.94197
+   ]
+  },
+  {
+   "name": null,
+   "m": 1155.0,
+   "at": [
+    23.46929,
+    9.13015
+   ]
+  },
+  {
+   "name": null,
+   "m": 1122.5,
+   "at": [
+    23.46139,
+    9.08286
+   ]
+  },
+  {
+   "name": null,
+   "m": 1122.5,
+   "at": [
+    23.43461,
+    9.01013
+   ]
+  },
+  {
+   "name": null,
+   "m": 1106.5,
+   "at": [
+    23.45521,
+    9.06014
+   ]
+  },
+  {
+   "name": null,
+   "m": 1103.0,
+   "at": [
+    23.45881,
+    9.00013
+   ]
+  },
+  {
+   "name": "Mont Abourassein",
+   "m": 1101.5,
+   "at": [
+    24.22305,
+    8.64051
+   ]
+  },
+  {
+   "name": null,
+   "m": 1096.0,
+   "at": [
+    23.43976,
+    8.95926
+   ]
+  }
+ ],
+ "extent_km": [
+  413.5,
+  384.3
+ ],
+ "bounds": [
+  21.0906,
+  5.4681,
+  24.5716,
+  9.1868
+ ],
+ "neighbors": [
+  [
+   "cf-baminguibangoran",
+   "Bamingui-Bangoran",
+   "cf"
+  ],
+  [
+   "cf-bassekotto",
+   "Basse-Kotto",
+   "cf"
+  ],
+  [
+   "cf-hautmbomou",
+   "Haut-Mbomou",
+   "cf"
+  ],
+  [
+   "cf-mbomou",
+   "Mbomou",
+   "cf"
+  ],
+  [
+   "cf-ouaka",
+   "Ouaka",
+   "cf"
+  ],
+  [
+   "cf-vakaga",
+   "Vakaga",
+   "cf"
+  ],
+  [
+   "sd-southdarfur",
+   "South Darfur",
+   "sd"
+  ],
+  [
+   "ss-bw",
+   "Western Bahr el Ghazal",
+   "ss"
+  ]
+ ],
+ "sample": {
+  "name": "Bria",
+  "at": [
+   21.99194,
+   6.53694
+  ]
+ }
+}
