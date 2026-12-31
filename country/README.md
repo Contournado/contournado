@@ -51,6 +51,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [cl](cl/) | Chile | 17 districts | 8.3 GB | [cl-v1](https://github.com/Contournado/contournado/releases/tag/cl-v1) | https://contournado.com/country/cl/ |
 | [cn](cn/) | China | 33 districts | 101.4 GB | [cn-v1](https://github.com/Contournado/contournado/releases/tag/cn-v1) | https://contournado.com/country/cn/ |
 | [co](co/) | Colombia | 34 districts | 9.1 GB | [co-v1](https://github.com/Contournado/contournado/releases/tag/co-v1) | https://contournado.com/country/co/ |
+| [km](km/) | Comoros | the whole country | 13 MB | [km-v1](https://github.com/Contournado/contournado/releases/tag/km-v1) | https://contournado.com/country/km/ |
 | [ck](ck/) | Cook Islands | the whole country | 1 MB | [ck-v1](https://github.com/Contournado/contournado/releases/tag/ck-v1) | https://contournado.com/country/ck/ |
 | [cr](cr/) | Costa Rica | 7 districts | 918 MB | [cr-v1](https://github.com/Contournado/contournado/releases/tag/cr-v1) | https://contournado.com/country/cr/ |
 | [hr](hr/) | Croatia | 21 districts | 1.3 GB | [hr-v1](https://github.com/Contournado/contournado/releases/tag/hr-v1) | https://contournado.com/country/hr/ |
@@ -58,6 +59,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [cw](cw/) | Curaçao | the whole country | 2 MB | [cw-v1](https://github.com/Contournado/contournado/releases/tag/cw-v1) | https://contournado.com/country/cw/ |
 | [cy](cy/) | Cyprus | 6 districts | 194 MB | [cy-v1](https://github.com/Contournado/contournado/releases/tag/cy-v1) | https://contournado.com/country/cy/ |
 | [cz](cz/) | Czechia | 14 districts | 1.0 GB | [cz-v1](https://github.com/Contournado/contournado/releases/tag/cz-v1) | https://contournado.com/country/cz/ |
+| [ci](ci/) | Côte d'Ivoire | 14 districts | 1.7 GB | [ci-v1](https://github.com/Contournado/contournado/releases/tag/ci-v1) | https://contournado.com/country/ci/ |
 | [dk](dk/) | Denmark | 5 districts | 255 MB | [dk-v1](https://github.com/Contournado/contournado/releases/tag/dk-v1) | https://contournado.com/country/dk/ |
 | [dm](dm/) | Dominica | the whole country | 12 MB | [dm-v1](https://github.com/Contournado/contournado/releases/tag/dm-v1) | https://contournado.com/country/dm/ |
 | [do](do/) | Dominican Republic | 33 districts | 992 MB | [do-v1](https://github.com/Contournado/contournado/releases/tag/do-v1) | https://contournado.com/country/do/ |
