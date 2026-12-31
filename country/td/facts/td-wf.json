@@ -1,0 +1,169 @@
+{
+ "code": "td-wf",
+ "name": "Wadi Fira",
+ "wikidata": "Q860813",
+ "capital": [
+  "Biltine"
+ ],
+ "area_km2": 54112.2,
+ "population": 728200,
+ "population_year": "2019",
+ "density_km2": 13.46,
+ "mean_m": 698.3,
+ "high": {
+  "m": 1319.5,
+  "at": [
+   21.65826,
+   14.34348
+  ],
+  "name": "Hadjer Niéré"
+ },
+ "low": {
+  "m": 393.0
+ },
+ "km": {
+  "roads": 5204.1,
+  "trails": 192.7,
+  "tracks": 497.7,
+  "streams": 9962.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 392,
+ "summits": [
+  {
+   "name": "Hadjer Niéré",
+   "m": 1319.5,
+   "at": [
+    21.65826,
+    14.34348
+   ]
+  },
+  {
+   "name": null,
+   "m": 1298.0,
+   "at": [
+    21.67714,
+    15.11099
+   ]
+  },
+  {
+   "name": null,
+   "m": 1235.0,
+   "at": [
+    21.68847,
+    15.14181
+   ]
+  },
+  {
+   "name": null,
+   "m": 1231.0,
+   "at": [
+    21.79112,
+    14.8805
+   ]
+  },
+  {
+   "name": null,
+   "m": 1231.0,
+   "at": [
+    22.20963,
+    14.27877
+   ]
+  },
+  {
+   "name": null,
+   "m": 1218.5,
+   "at": [
+    22.14303,
+    14.2019
+   ]
+  },
+  {
+   "name": null,
+   "m": 1212.0,
+   "at": [
+    22.15333,
+    14.19724
+   ]
+  },
+  {
+   "name": null,
+   "m": 1211.5,
+   "at": [
+    22.19453,
+    14.3927
+   ]
+  },
+  {
+   "name": null,
+   "m": 1206.5,
+   "at": [
+    22.25049,
+    14.1017
+   ]
+  },
+  {
+   "name": "Hadjer Kamdiri",
+   "m": 1203.5,
+   "at": [
+    22.13256,
+    14.3172
+   ]
+  }
+ ],
+ "extent_km": [
+  229.6,
+  329.9
+ ],
+ "bounds": [
+  20.043,
+  13.9197,
+  23.1107,
+  15.9849
+ ],
+ "neighbors": [
+  [
+   "td-ba",
+   "Batha",
+   "td"
+  ],
+  [
+   "td-bo",
+   "Borkou",
+   "td"
+  ],
+  [
+   "td-ee",
+   "Ennedi-Est",
+   "td"
+  ],
+  [
+   "td-eo",
+   "Ennedi-Ouest",
+   "td"
+  ],
+  [
+   "td-od",
+   "Ouaddaï",
+   "td"
+  ],
+  [
+   "sd-northdarfur",
+   "North Darfur",
+   "sd"
+  ],
+  [
+   "sd-westdarfur",
+   "West Darfur",
+   "sd"
+  ]
+ ],
+ "sample": {
+  "name": "Hadjer Niéré",
+  "at": [
+   21.65826,
+   14.34348
+  ]
+ }
+}

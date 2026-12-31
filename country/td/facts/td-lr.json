@@ -1,0 +1,163 @@
+{
+ "code": "td-lr",
+ "name": "Logone Oriental",
+ "wikidata": "Q167514",
+ "capital": [
+  "Doba"
+ ],
+ "area_km2": 23273.5,
+ "population": 1121000,
+ "population_year": "2019",
+ "density_km2": 48.17,
+ "mean_m": 462.2,
+ "high": {
+  "m": 1149.5,
+  "at": [
+   15.85542,
+   7.57973
+  ]
+ },
+ "low": {
+  "m": 358.5
+ },
+ "km": {
+  "roads": 5044.2,
+  "trails": 2196.6,
+  "tracks": 1861.1,
+  "streams": 3183.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 32,
+ "summits": [
+  {
+   "name": null,
+   "m": 1149.5,
+   "at": [
+    15.85542,
+    7.57973
+   ]
+  },
+  {
+   "name": "Mont Koumbala",
+   "m": 1136.5,
+   "at": [
+    15.87876,
+    7.59368
+   ]
+  },
+  {
+   "name": null,
+   "m": 1117.0,
+   "at": [
+    15.90211,
+    7.6027
+   ]
+  },
+  {
+   "name": null,
+   "m": 1106.5,
+   "at": [
+    15.91104,
+    7.61648
+   ]
+  },
+  {
+   "name": null,
+   "m": 1104.5,
+   "at": [
+    15.86572,
+    7.58501
+   ]
+  },
+  {
+   "name": null,
+   "m": 1092.5,
+   "at": [
+    15.81645,
+    7.4766
+   ]
+  },
+  {
+   "name": "Mont Kolomala",
+   "m": 1071.0,
+   "at": [
+    15.89301,
+    7.51132
+   ]
+  },
+  {
+   "name": null,
+   "m": 1054.5,
+   "at": [
+    15.86795,
+    7.60372
+   ]
+  },
+  {
+   "name": null,
+   "m": 1046.5,
+   "at": [
+    15.87499,
+    7.50077
+   ]
+  },
+  {
+   "name": "Mont Kogan",
+   "m": 1034.5,
+   "at": [
+    15.80684,
+    7.53923
+   ]
+  }
+ ],
+ "extent_km": [
+  190.4,
+  226.8
+ ],
+ "bounds": [
+  15.2226,
+  7.4411,
+  17.282,
+  9.153
+ ],
+ "neighbors": [
+  [
+   "td-lo",
+   "Logone Occidental",
+   "td"
+  ],
+  [
+   "td-ma",
+   "Mandoul",
+   "td"
+  ],
+  [
+   "td-ta",
+   "Tandjilé",
+   "td"
+  ],
+  [
+   "cm-no",
+   "North",
+   "cm"
+  ],
+  [
+   "cf-ouham",
+   "Ouham",
+   "cf"
+  ],
+  [
+   "cf-ouhampende",
+   "Ouham-Pendé",
+   "cf"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   15.85542,
+   7.57973
+  ]
+ }
+}

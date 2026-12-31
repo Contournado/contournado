@@ -1,0 +1,159 @@
+{
+ "code": "td-sa",
+ "name": "Salamat",
+ "wikidata": "Q385584",
+ "capital": [
+  "Am Timan"
+ ],
+ "area_km2": 67908.2,
+ "population": 434900,
+ "population_year": "2019",
+ "density_km2": 6.4,
+ "mean_m": 437.1,
+ "high": {
+  "m": 941.0,
+  "at": [
+   19.17226,
+   11.47304
+  ],
+  "name": "Hadjer Apgouroun"
+ },
+ "low": {
+  "m": 381.0
+ },
+ "km": {
+  "roads": 4243.8,
+  "trails": 392.6,
+  "tracks": 2614.5,
+  "streams": 4447.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 46,
+ "summits": [
+  {
+   "name": "Hadjer Apgouroun",
+   "m": 941.0,
+   "at": [
+    19.17226,
+    11.47304
+   ]
+  },
+  {
+   "name": null,
+   "m": 935.0,
+   "at": [
+    19.18273,
+    11.54974
+   ]
+  },
+  {
+   "name": "Hadjer Aptom",
+   "m": 924.5,
+   "at": [
+    19.20934,
+    11.40742
+   ]
+  },
+  {
+   "name": null,
+   "m": 907.0,
+   "at": [
+    19.20831,
+    11.41937
+   ]
+  },
+  {
+   "name": null,
+   "m": 881.0,
+   "at": [
+    19.15303,
+    11.50669
+   ]
+  },
+  {
+   "name": null,
+   "m": 847.0,
+   "at": [
+    19.16762,
+    11.55664
+   ]
+  },
+  {
+   "name": null,
+   "m": 843.5,
+   "at": [
+    19.17758,
+    11.57985
+   ]
+  },
+  {
+   "name": null,
+   "m": 840.5,
+   "at": [
+    19.13054,
+    11.49743
+   ]
+  },
+  {
+   "name": null,
+   "m": 832.5,
+   "at": [
+    19.12368,
+    11.5373
+   ]
+  },
+  {
+   "name": null,
+   "m": 826.0,
+   "at": [
+    19.21002,
+    11.39581
+   ]
+  }
+ ],
+ "extent_km": [
+  338.0,
+  384.4
+ ],
+ "bounds": [
+  18.874,
+  9.083,
+  22.3872,
+  12.123
+ ],
+ "neighbors": [
+  [
+   "td-gr",
+   "Guéra",
+   "td"
+  ],
+  [
+   "td-mc",
+   "Moyen-Chari",
+   "td"
+  ],
+  [
+   "td-si",
+   "Sila",
+   "td"
+  ],
+  [
+   "cf-baminguibangoran",
+   "Bamingui-Bangoran",
+   "cf"
+  ],
+  [
+   "cf-vakaga",
+   "Vakaga",
+   "cf"
+  ]
+ ],
+ "sample": {
+  "name": "Hadjer Apgouroun",
+  "at": [
+   19.17226,
+   11.47304
+  ]
+ }
+}

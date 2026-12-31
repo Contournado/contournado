@@ -1,0 +1,168 @@
+{
+ "code": "td-ta",
+ "name": "Tandjilé",
+ "wikidata": "Q867856",
+ "capital": [
+  "Laï"
+ ],
+ "area_km2": 17440.3,
+ "population": 960900,
+ "population_year": "2019",
+ "density_km2": 55.1,
+ "mean_m": 360.5,
+ "high": {
+  "m": 559.0,
+  "at": [
+   16.66789,
+   9.12845
+  ]
+ },
+ "low": {
+  "m": 328.0
+ },
+ "km": {
+  "roads": 2807.8,
+  "trails": 81.7,
+  "tracks": 163.0,
+  "streams": 1041.3,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 559.0,
+   "at": [
+    16.66789,
+    9.12845
+   ]
+  },
+  {
+   "name": null,
+   "m": 548.0,
+   "at": [
+    16.65364,
+    9.1232
+   ]
+  },
+  {
+   "name": null,
+   "m": 525.5,
+   "at": [
+    17.13223,
+    9.08421
+   ]
+  },
+  {
+   "name": null,
+   "m": 520.0,
+   "at": [
+    17.11404,
+    9.08099
+   ]
+  },
+  {
+   "name": null,
+   "m": 517.5,
+   "at": [
+    17.08966,
+    9.08523
+   ]
+  },
+  {
+   "name": null,
+   "m": 514.0,
+   "at": [
+    17.05396,
+    9.08116
+   ]
+  },
+  {
+   "name": null,
+   "m": 505.0,
+   "at": [
+    15.55724,
+    9.0776
+   ]
+  },
+  {
+   "name": null,
+   "m": 504.5,
+   "at": [
+    16.93328,
+    9.08438
+   ]
+  },
+  {
+   "name": null,
+   "m": 494.0,
+   "at": [
+    15.59157,
+    9.15557
+   ]
+  },
+  {
+   "name": null,
+   "m": 493.5,
+   "at": [
+    16.97087,
+    9.06743
+   ]
+  }
+ ],
+ "extent_km": [
+  138.1,
+  238.2
+ ],
+ "bounds": [
+  15.421,
+  9.023,
+  17.591,
+  10.265
+ ],
+ "neighbors": [
+  [
+   "td-cb",
+   "Chari-Baguirmi",
+   "td"
+  ],
+  [
+   "td-lo",
+   "Logone Occidental",
+   "td"
+  ],
+  [
+   "td-lr",
+   "Logone Oriental",
+   "td"
+  ],
+  [
+   "td-ma",
+   "Mandoul",
+   "td"
+  ],
+  [
+   "td-me",
+   "Mayo-Kebbi Est",
+   "td"
+  ],
+  [
+   "td-mo",
+   "Mayo-Kebbi Ouest",
+   "td"
+  ],
+  [
+   "td-mc",
+   "Moyen-Chari",
+   "td"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   15.59157,
+   9.15557
+  ]
+ }
+}

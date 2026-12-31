@@ -1,0 +1,168 @@
+{
+ "code": "td-mc",
+ "name": "Moyen-Chari",
+ "wikidata": "Q177799",
+ "capital": [
+  "Sarh"
+ ],
+ "area_km2": 41296.3,
+ "population": 847500,
+ "population_year": "2019",
+ "density_km2": 20.52,
+ "mean_m": 381.3,
+ "high": {
+  "m": 756.0,
+  "at": [
+   17.83278,
+   10.38204
+  ]
+ },
+ "low": {
+  "m": 340.0
+ },
+ "km": {
+  "roads": 7759.0,
+  "trails": 744.7,
+  "tracks": 12792.4,
+  "streams": 3769.8,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": null,
+   "m": 756.0,
+   "at": [
+    17.83278,
+    10.38204
+   ]
+  },
+  {
+   "name": null,
+   "m": 718.5,
+   "at": [
+    17.90935,
+    10.33003
+   ]
+  },
+  {
+   "name": "Dar",
+   "m": 695.0,
+   "at": [
+    17.90797,
+    10.31619
+   ]
+  },
+  {
+   "name": null,
+   "m": 585.5,
+   "at": [
+    17.89235,
+    10.34726
+   ]
+  },
+  {
+   "name": null,
+   "m": 585.5,
+   "at": [
+    18.17267,
+    10.25774
+   ]
+  },
+  {
+   "name": "Timban",
+   "m": 579.0,
+   "at": [
+    17.73494,
+    10.31112
+   ]
+  },
+  {
+   "name": "Sam",
+   "m": 577.5,
+   "at": [
+    18.15568,
+    10.24828
+   ]
+  },
+  {
+   "name": null,
+   "m": 573.5,
+   "at": [
+    18.6638,
+    9.4439
+   ]
+  },
+  {
+   "name": null,
+   "m": 571.0,
+   "at": [
+    18.65968,
+    9.43001
+   ]
+  },
+  {
+   "name": null,
+   "m": 559.5,
+   "at": [
+    18.69727,
+    9.44864
+   ]
+  }
+ ],
+ "extent_km": [
+  285.6,
+  286.8
+ ],
+ "bounds": [
+  17.381,
+  8.0195,
+  19.9921,
+  10.588
+ ],
+ "neighbors": [
+  [
+   "td-cb",
+   "Chari-Baguirmi",
+   "td"
+  ],
+  [
+   "td-gr",
+   "Guéra",
+   "td"
+  ],
+  [
+   "td-ma",
+   "Mandoul",
+   "td"
+  ],
+  [
+   "td-sa",
+   "Salamat",
+   "td"
+  ],
+  [
+   "td-ta",
+   "Tandjilé",
+   "td"
+  ],
+  [
+   "cf-baminguibangoran",
+   "Bamingui-Bangoran",
+   "cf"
+  ],
+  [
+   "cf-ouham",
+   "Ouham",
+   "cf"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   17.90935,
+   10.33003
+  ]
+ }
+}

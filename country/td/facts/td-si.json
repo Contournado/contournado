@@ -1,0 +1,174 @@
+{
+ "code": "td-si",
+ "name": "Sila",
+ "wikidata": "Q1149611",
+ "capital": [
+  "Goz Beïda"
+ ],
+ "area_km2": 36266.8,
+ "population": 544200,
+ "population_year": "2019",
+ "density_km2": 15.01,
+ "mean_m": 539.1,
+ "high": {
+  "m": 1044.5,
+  "at": [
+   22.27023,
+   11.74074
+  ],
+  "name": "Hadjer Méra"
+ },
+ "low": {
+  "m": 421.0
+ },
+ "km": {
+  "roads": 6001.6,
+  "trails": 313.3,
+  "tracks": 1219.2,
+  "streams": 5173.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 122,
+ "summits": [
+  {
+   "name": "Hadjer Méra",
+   "m": 1044.5,
+   "at": [
+    22.27023,
+    11.74074
+   ]
+  },
+  {
+   "name": null,
+   "m": 1042.5,
+   "at": [
+    22.33563,
+    11.82577
+   ]
+  },
+  {
+   "name": null,
+   "m": 1026.0,
+   "at": [
+    22.30765,
+    11.76359
+   ]
+  },
+  {
+   "name": null,
+   "m": 1017.5,
+   "at": [
+    22.26783,
+    12.70088
+   ]
+  },
+  {
+   "name": "Hadjer Ngairé",
+   "m": 1009.0,
+   "at": [
+    22.52137,
+    11.98735
+   ]
+  },
+  {
+   "name": null,
+   "m": 1000.0,
+   "at": [
+    21.54101,
+    12.47571
+   ]
+  },
+  {
+   "name": null,
+   "m": 989.5,
+   "at": [
+    21.51063,
+    12.41973
+   ]
+  },
+  {
+   "name": "Hadjer Kamaran",
+   "m": 984.5,
+   "at": [
+    21.76812,
+    12.68229
+   ]
+  },
+  {
+   "name": null,
+   "m": 982.5,
+   "at": [
+    22.308,
+    12.33941
+   ]
+  },
+  {
+   "name": null,
+   "m": 981.5,
+   "at": [
+    21.39665,
+    12.32818
+   ]
+  }
+ ],
+ "extent_km": [
+  237.9,
+  336.1
+ ],
+ "bounds": [
+  19.889,
+  10.9197,
+  22.9753,
+  13.059
+ ],
+ "neighbors": [
+  [
+   "td-ba",
+   "Batha",
+   "td"
+  ],
+  [
+   "td-gr",
+   "Guéra",
+   "td"
+  ],
+  [
+   "td-od",
+   "Ouaddaï",
+   "td"
+  ],
+  [
+   "td-sa",
+   "Salamat",
+   "td"
+  ],
+  [
+   "sd-centraldarfur",
+   "Central Darfur",
+   "sd"
+  ],
+  [
+   "sd-southdarfur",
+   "South Darfur",
+   "sd"
+  ],
+  [
+   "cf-vakaga",
+   "Vakaga",
+   "cf"
+  ],
+  [
+   "sd-westdarfur",
+   "West Darfur",
+   "sd"
+  ]
+ ],
+ "sample": {
+  "name": "Hadjer Méra",
+  "at": [
+   22.27023,
+   11.74074
+  ]
+ }
+}
