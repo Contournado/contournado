@@ -1,0 +1,67 @@
+{
+ "code": "td-eo",
+ "name": "Ennedi-Ouest",
+ "bounds": [
+  19.19121,
+  15.744,
+  22.35016,
+  21.06791
+ ],
+ "made": "2026-12-31",
+ "files": [
+  {
+   "name": "td-eo-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 52276415,
+   "sha256": "18add15993f6240b68925c270ba89196982f72734893be2b2472a318b62cb37f"
+  },
+  {
+   "name": "td-eo-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 104009169,
+   "sha256": "afe17badcb56e2cb83fef467cb5972186a59f0b575151de2bd4638c6fb12dbf4"
+  },
+  {
+   "name": "td-eo-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 200150737,
+   "sha256": "2b59d26bfa108227a1a668a95cde641083184dff8cbfafe157459564944ddcd1"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}

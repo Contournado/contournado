@@ -1,0 +1,67 @@
+{
+ "code": "td-ma",
+ "name": "Mandoul",
+ "bounds": [
+  17.046,
+  7.80925,
+  18.21544,
+  9.641
+ ],
+ "made": "2026-12-31",
+ "files": [
+  {
+   "name": "td-ma-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 3956380,
+   "sha256": "2f6131c780d46b078f6adea0807d2fd52aac30d154829dd8ca27eb35639b44ad"
+  },
+  {
+   "name": "td-ma-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 11775647,
+   "sha256": "dce2109fb41762bb650c2ed4903369190e9c0ace970bd1b1b867b50337cb5728"
+  },
+  {
+   "name": "td-ma-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 46850334,
+   "sha256": "abee2f0c114745a1ff47f59de3a868b0f4488001cc2f9e6cd57506efe5f4c5c1"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
