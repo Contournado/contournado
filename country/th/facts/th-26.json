@@ -1,0 +1,170 @@
+{
+ "code": "th-26",
+ "name": "Nakhon Nayok Province",
+ "wikidata": "Q466212",
+ "capital": [
+  "Nakhon Nayok"
+ ],
+ "area_km2": 2183.5,
+ "population": 257300,
+ "population_year": "2014",
+ "density_km2": 117.84,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ban Na",
+    "Mueang Nakhon Nayok",
+    "Ongkharak",
+    "Pak Phli"
+   ]
+  ]
+ ],
+ "mean_m": 174.8,
+ "high": {
+  "m": 1351.5,
+  "at": [
+   101.42226,
+   14.38322
+  ],
+  "name": "Khao Rom"
+ },
+ "low": {
+  "m": -6.5
+ },
+ "km": {
+  "roads": 4481.0,
+  "trails": 123.9,
+  "tracks": 234.5,
+  "streams": 1018.7,
+  "rail": 82.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": "Khao Rom",
+   "m": 1351.5,
+   "at": [
+    101.42226,
+    14.38322
+   ]
+  },
+  {
+   "name": null,
+   "m": 1276.5,
+   "at": [
+    101.39497,
+    14.36227
+   ]
+  },
+  {
+   "name": "Khao Khiao",
+   "m": 1273.0,
+   "at": [
+    101.37729,
+    14.35645
+   ]
+  },
+  {
+   "name": null,
+   "m": 1127.0,
+   "at": [
+    101.47204,
+    14.36792
+   ]
+  },
+  {
+   "name": null,
+   "m": 1085.0,
+   "at": [
+    101.26176,
+    14.46501
+   ]
+  },
+  {
+   "name": null,
+   "m": 1081.0,
+   "at": [
+    101.28493,
+    14.46601
+   ]
+  },
+  {
+   "name": null,
+   "m": 1066.0,
+   "at": [
+    101.28631,
+    14.49776
+   ]
+  },
+  {
+   "name": null,
+   "m": 1056.0,
+   "at": [
+    101.26639,
+    14.47648
+   ]
+  },
+  {
+   "name": null,
+   "m": 1047.0,
+   "at": [
+    101.29506,
+    14.48296
+   ]
+  },
+  {
+   "name": null,
+   "m": 1039.5,
+   "at": [
+    101.28219,
+    14.48496
+   ]
+  }
+ ],
+ "extent_km": [
+  60.6,
+  65.0
+ ],
+ "bounds": [
+  100.9136,
+  13.9612,
+  101.5155,
+  14.5061
+ ],
+ "neighbors": [
+  [
+   "th-24",
+   "Chachoengsao Province",
+   "th"
+  ],
+  [
+   "th-30",
+   "Nakhon Ratchasima Province",
+   "th"
+  ],
+  [
+   "th-13",
+   "Pathum Thani Province",
+   "th"
+  ],
+  [
+   "th-25",
+   "Prachin Buri Province",
+   "th"
+  ],
+  [
+   "th-19",
+   "Saraburi Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Nakhon Nayok",
+  "at": [
+   101.215,
+   14.20306
+  ]
+ }
+}

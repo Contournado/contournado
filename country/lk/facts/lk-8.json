@@ -1,0 +1,162 @@
+{
+ "code": "lk-8",
+ "name": "Uva Province",
+ "wikidata": "Q876293",
+ "capital": [
+  "Badulla"
+ ],
+ "area_km2": 8633.3,
+ "population": 1399049,
+ "population_year": "2024",
+ "density_km2": 162.05,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Badulla District",
+    "Monaragala District"
+   ]
+  ]
+ ],
+ "mean_m": 313.1,
+ "high": {
+  "m": 2335.0,
+  "at": [
+   80.81929,
+   6.83227
+  ]
+ },
+ "low": {
+  "m": 18.0
+ },
+ "km": {
+  "roads": 7912.0,
+  "trails": 954.7,
+  "tracks": 2125.4,
+  "streams": 2145.1,
+  "rail": 71.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 55,
+ "summits": [
+  {
+   "name": null,
+   "m": 2335.0,
+   "at": [
+    80.81929,
+    6.83227
+   ]
+  },
+  {
+   "name": null,
+   "m": 2206.5,
+   "at": [
+    80.83474,
+    6.80482
+   ]
+  },
+  {
+   "name": null,
+   "m": 2165.5,
+   "at": [
+    80.77638,
+    6.91271
+   ]
+  },
+  {
+   "name": "Hakgala Peak",
+   "m": 2164.0,
+   "at": [
+    80.8138,
+    6.91714
+   ]
+  },
+  {
+   "name": null,
+   "m": 2152.5,
+   "at": [
+    80.82255,
+    6.79289
+   ]
+  },
+  {
+   "name": null,
+   "m": 2147.0,
+   "at": [
+    80.80985,
+    6.79187
+   ]
+  },
+  {
+   "name": "Udaweriya",
+   "m": 2081.0,
+   "at": [
+    80.86581,
+    6.79477
+   ]
+  },
+  {
+   "name": "Namunukula",
+   "m": 2033.0,
+   "at": [
+    81.11318,
+    6.93265
+   ]
+  },
+  {
+   "name": null,
+   "m": 2007.0,
+   "at": [
+    80.83903,
+    6.84437
+   ]
+  },
+  {
+   "name": null,
+   "m": 2000.5,
+   "at": [
+    80.81071,
+    6.76528
+   ]
+  }
+ ],
+ "extent_km": [
+  147.7,
+  95.2
+ ],
+ "bounds": [
+  80.7759,
+  6.2965,
+  81.6372,
+  7.625
+ ],
+ "neighbors": [
+  [
+   "lk-2",
+   "Central Province",
+   "lk"
+  ],
+  [
+   "lk-5",
+   "Eastern Province",
+   "lk"
+  ],
+  [
+   "lk-9",
+   "Sabaragamuwa Province",
+   "lk"
+  ],
+  [
+   "lk-3",
+   "Southern Province",
+   "lk"
+  ]
+ ],
+ "sample": {
+  "name": "Namunukula",
+  "at": [
+   81.11318,
+   6.93265
+  ]
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "code": "sy-arraqqa",
+ "name": "Ar-Raqqa",
+ "area_km2": 17627.3,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Ar-Raqqa",
+    "Ath-Thawrah",
+    "Tell Abiad"
+   ]
+  ]
+ ],
+ "mean_m": 349.6,
+ "high": {
+  "m": 858.0,
+  "at": [
+   39.22093,
+   35.33396
+  ],
+  "name": "Jabal Tlete Ouate Gharbi"
+ },
+ "low": {
+  "m": 216.0
+ },
+ "km": {
+  "roads": 8234.3,
+  "trails": 61.6,
+  "tracks": 2252.6,
+  "streams": 1552.0,
+  "rail": 175.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 115,
+ "summits": [
+  {
+   "name": "Jabal Tlete Ouate Gharbi",
+   "m": 858.0,
+   "at": [
+    39.22093,
+    35.33396
+   ]
+  },
+  {
+   "name": null,
+   "m": 842.0,
+   "at": [
+    39.25509,
+    35.31533
+   ]
+  },
+  {
+   "name": null,
+   "m": 840.0,
+   "at": [
+    39.21184,
+    35.3215
+   ]
+  },
+  {
+   "name": null,
+   "m": 840.0,
+   "at": [
+    39.20257,
+    35.30272
+   ]
+  },
+  {
+   "name": null,
+   "m": 840.0,
+   "at": [
+    39.20257,
+    35.29039
+   ]
+  },
+  {
+   "name": null,
+   "m": 837.5,
+   "at": [
+    39.25887,
+    35.29908
+   ]
+  },
+  {
+   "name": null,
+   "m": 830.5,
+   "at": [
+    39.22025,
+    35.31239
+   ]
+  },
+  {
+   "name": null,
+   "m": 827.0,
+   "at": [
+    39.27569,
+    35.33872
+   ]
+  },
+  {
+   "name": null,
+   "m": 826.0,
+   "at": [
+    39.23484,
+    35.35454
+   ]
+  },
+  {
+   "name": null,
+   "m": 820.0,
+   "at": [
+    39.27638,
+    35.3292
+   ]
+  }
+ ],
+ "extent_km": [
+  165.9,
+  165.7
+ ],
+ "bounds": [
+  38.0581,
+  35.278,
+  39.8989,
+  36.7698
+ ],
+ "neighbors": [
+  [
+   "sy-alhasakeh",
+   "Al-Hasakeh",
+   "sy"
+  ],
+  [
+   "sy-aleppo",
+   "Aleppo",
+   "sy"
+  ],
+  [
+   "sy-deirezzor",
+   "Deir-ez-Zor",
+   "sy"
+  ],
+  [
+   "sy-hama",
+   "Hama",
+   "sy"
+  ],
+  [
+   "sy-homs",
+   "Homs",
+   "sy"
+  ],
+  [
+   "tr-63",
+   "Şanlıurfa",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Jabal Tlete Ouate Gharbi",
+  "at": [
+   39.22093,
+   35.33396
+  ]
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "code": "th-48",
+ "name": "Nakhon Phanom Province",
+ "wikidata": "Q468547",
+ "capital": [
+  "Nakhon Phanom"
+ ],
+ "area_km2": 5570.6,
+ "population": 713341,
+ "population_year": "2014",
+ "density_km2": 128.06,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ban Phaeng",
+    "Mueang Nakhon Phanom",
+    "Na Kae",
+    "Na Thom",
+    "Na Wa",
+    "Phon Sawan",
+    "Pla Pak",
+    "Renu Nakhon",
+    "Si Songkhram",
+    "Tha Uthen",
+    "That Phanom",
+    "Wang Yang"
+   ]
+  ]
+ ],
+ "mean_m": 166.4,
+ "high": {
+  "m": 640.5,
+  "at": [
+   104.3551,
+   16.90139
+  ]
+ },
+ "low": {
+  "m": 131.0
+ },
+ "km": {
+  "roads": 7309.0,
+  "trails": 16.9,
+  "tracks": 3866.4,
+  "streams": 1939.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 15,
+ "summits": [
+  {
+   "name": null,
+   "m": 640.5,
+   "at": [
+    104.3551,
+    16.90139
+   ]
+  },
+  {
+   "name": "Phu Dan I-Loet",
+   "m": 639.5,
+   "at": [
+    104.38548,
+    16.88299
+   ]
+  },
+  {
+   "name": "Phu Mai Ko",
+   "m": 625.0,
+   "at": [
+    104.37655,
+    16.89252
+   ]
+  },
+  {
+   "name": null,
+   "m": 622.5,
+   "at": [
+    104.38136,
+    16.90106
+   ]
+  },
+  {
+   "name": "Phu Po",
+   "m": 616.0,
+   "at": [
+    104.36694,
+    16.88759
+   ]
+  },
+  {
+   "name": null,
+   "m": 605.5,
+   "at": [
+    104.41072,
+    16.88611
+   ]
+  },
+  {
+   "name": "Phu Tham Thong",
+   "m": 590.0,
+   "at": [
+    104.4011,
+    16.87872
+   ]
+  },
+  {
+   "name": "Phu Sara Moei",
+   "m": 586.5,
+   "at": [
+    104.42582,
+    16.88628
+   ]
+  },
+  {
+   "name": "Phu Tham Si Khun",
+   "m": 582.5,
+   "at": [
+    104.43852,
+    16.87593
+   ]
+  },
+  {
+   "name": null,
+   "m": 554.5,
+   "at": [
+    104.2763,
+    16.90828
+   ]
+  }
+ ],
+ "extent_km": [
+  135.6,
+  87.1
+ ],
+ "bounds": [
+  103.9864,
+  16.8054,
+  104.8066,
+  18.0248
+ ],
+ "neighbors": [
+  [
+   "th-38",
+   "Bueng Kan Province",
+   "th"
+  ],
+  [
+   "th-49",
+   "Mukdahan Province",
+   "th"
+  ],
+  [
+   "th-47",
+   "Sakon Nakhon Province",
+   "th"
+  ],
+  [
+   "la-bl",
+   "Bolikhamsai",
+   "la"
+  ],
+  [
+   "la-kh",
+   "Khammouane",
+   "la"
+  ],
+  [
+   "la-sv",
+   "Savannakhet",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   104.3551,
+   16.90139
+  ]
+ }
+}

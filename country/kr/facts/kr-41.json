@@ -1,0 +1,210 @@
+{
+ "code": "kr-41",
+ "name": "Gyeonggi",
+ "wikidata": "Q20937",
+ "capital": [
+  "Suwon"
+ ],
+ "area_km2": 10209.3,
+ "population": 13103188,
+ "population_year": "2018",
+ "density_km2": 1283.45,
+ "subdivisions": [
+  [
+   "Si, Kun (districts and city districts)",
+   [
+    "Ansan-si",
+    "Anseong-si",
+    "Anyang-si",
+    "Bucheon-si",
+    "Dongducheon-si",
+    "Ganghwa-gun",
+    "Gapyeong-gun",
+    "Gimpo-si",
+    "Goyang-si",
+    "Gunpo-si",
+    "Guri-si",
+    "Gwacheon-si",
+    "Gwangju-si",
+    "Gwangmyeong-si",
+    "Gyeyang-gu",
+    "Hanam-si",
+    "Hwaseong-si",
+    "Icheon-si",
+    "Namyangju-si",
+    "Ongjin-gun",
+    "Osan-si",
+    "Paju-si",
+    "Pocheon-si",
+    "Pyeongtaek-si",
+    "Seongnam-si",
+    "Siheung-si",
+    "Suwon-si",
+    "Uijeongbu-si",
+    "Uiwang-si",
+    "Yangju-si",
+    "Yangpyeong-gun",
+    "Yeoju",
+    "Yeoncheon-gun",
+    "Yongin-si"
+   ]
+  ]
+ ],
+ "mean_m": 139.1,
+ "high": {
+  "m": 1247.0,
+  "at": [
+   127.43222,
+   37.94155
+  ],
+  "name": "명지산"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 34328.3,
+  "trails": 11269.2,
+  "tracks": 8720.4,
+  "streams": 5540.0,
+  "rail": 2026.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1410,
+ "summits": [
+  {
+   "name": "명지산",
+   "m": 1247.0,
+   "at": [
+    127.43222,
+    37.94155
+   ]
+  },
+  {
+   "name": "명지2봉",
+   "m": 1241.0,
+   "at": [
+    127.43085,
+    37.93167
+   ]
+  },
+  {
+   "name": "국망봉",
+   "m": 1157.5,
+   "at": [
+    127.41832,
+    38.01367
+   ]
+  },
+  {
+   "name": "Gaseop-bong Peak",
+   "m": 1146.5,
+   "at": [
+    127.54895,
+    37.56192
+   ]
+  },
+  {
+   "name": "수덕바위봉",
+   "m": 1108.0,
+   "at": [
+    127.45866,
+    38.01624
+   ]
+  },
+  {
+   "name": "돌풍봉",
+   "m": 1104.0,
+   "at": [
+    127.42553,
+    38.02287
+   ]
+  },
+  {
+   "name": "Yeoninsan",
+   "m": 1068.5,
+   "at": [
+    127.41437,
+    37.89889
+   ]
+  },
+  {
+   "name": "귀목봉",
+   "m": 1017.0,
+   "at": [
+    127.3972,
+    37.94426
+   ]
+  },
+  {
+   "name": "민둥산",
+   "m": 1004.5,
+   "at": [
+    127.40544,
+    37.99028
+   ]
+  },
+  {
+   "name": "Munrye-bong Peak",
+   "m": 996.0,
+   "at": [
+    127.56509,
+    37.57703
+   ]
+  }
+ ],
+ "extent_km": [
+  148.4,
+  284.0
+ ],
+ "bounds": [
+  124.6136,
+  36.8789,
+  127.8311,
+  38.213
+ ],
+ "neighbors": [
+  [
+   "kr-42",
+   "Gangwon",
+   "kr"
+  ],
+  [
+   "kr-28",
+   "Incheon",
+   "kr"
+  ],
+  [
+   "kr-43",
+   "North Chungcheong",
+   "kr"
+  ],
+  [
+   "kr-11",
+   "Seoul",
+   "kr"
+  ],
+  [
+   "kr-44",
+   "South Chungcheong",
+   "kr"
+  ],
+  [
+   "kp-kangwon",
+   "Kangwon",
+   "kp"
+  ],
+  [
+   "kp-northhwanghae",
+   "North Hwanghae",
+   "kp"
+  ]
+ ],
+ "sample": {
+  "name": "Yeoninsan",
+  "at": [
+   127.41437,
+   37.89889
+  ]
+ }
+}

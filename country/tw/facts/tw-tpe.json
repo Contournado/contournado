@@ -1,0 +1,158 @@
+{
+ "code": "tw-tpe",
+ "name": "Taipei",
+ "wikidata": "Q1867",
+ "capital": [
+  "Xinyi District"
+ ],
+ "area_km2": 269.3,
+ "population": 2429429,
+ "population_year": "2026",
+ "density_km2": 9019.86,
+ "subdivisions": [
+  [
+   "Townships",
+   [
+    "Beitou",
+    "Da'an District",
+    "Datong District",
+    "Nangang District",
+    "Neihu District",
+    "Shilin District",
+    "Songshan District",
+    "Wanhua District",
+    "Wenshan District",
+    "Xinyi District",
+    "Zhongshan District",
+    "Zhongzheng District"
+   ]
+  ]
+ ],
+ "mean_m": 171.7,
+ "high": {
+  "m": 1113.0,
+  "at": [
+   121.55351,
+   25.17069
+  ],
+  "name": "Qixingshan"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 2042.7,
+  "trails": 1626.2,
+  "tracks": 64.0,
+  "streams": 349.8,
+  "rail": 241.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 263,
+ "summits": [
+  {
+   "name": "Qixingshan",
+   "m": 1113.0,
+   "at": [
+    121.55351,
+    25.17069
+   ]
+  },
+  {
+   "name": "Datunshan",
+   "m": 1092.0,
+   "at": [
+    121.52226,
+    25.17706
+   ]
+  },
+  {
+   "name": "Mt. Xiaoguanyin",
+   "m": 1063.0,
+   "at": [
+    121.54218,
+    25.1887
+   ]
+  },
+  {
+   "name": "Mt. Zhuzi Front Peak",
+   "m": 1037.0,
+   "at": [
+    121.55917,
+    25.21014
+   ]
+  },
+  {
+   "name": "Huoshaoshan",
+   "m": 976.0,
+   "at": [
+    121.5051,
+    25.17426
+   ]
+  },
+  {
+   "name": "Mt. Shiti",
+   "m": 858.0,
+   "at": [
+    121.58732,
+    25.16105
+   ]
+  },
+  {
+   "name": "Zhugaoshan",
+   "m": 825.5,
+   "at": [
+    121.5729,
+    25.15826
+   ]
+  },
+  {
+   "name": "Wuzhishan",
+   "m": 694.0,
+   "at": [
+    121.6081,
+    25.13121
+   ]
+  },
+  {
+   "name": null,
+   "m": 652.5,
+   "at": [
+    121.61805,
+    24.96683
+   ]
+  },
+  {
+   "name": "Mt. Shamao",
+   "m": 642.5,
+   "at": [
+    121.54338,
+    25.14847
+   ]
+  }
+ ],
+ "extent_km": [
+  27.8,
+  21.0
+ ],
+ "bounds": [
+  121.4571,
+  24.9603,
+  121.6659,
+  25.2102
+ ],
+ "neighbors": [
+  [
+   "tw-nwt",
+   "New Taipei",
+   "tw"
+  ]
+ ],
+ "sample": {
+  "name": "Qixingshan",
+  "at": [
+   121.55351,
+   25.17069
+  ]
+ }
+}

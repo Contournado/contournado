@@ -1,0 +1,202 @@
+{
+ "code": "sg-all",
+ "name": "Singapore",
+ "wikidata": "Q334",
+ "capital": [
+  "Singapore"
+ ],
+ "area_km2": 726.8,
+ "population": 5866139,
+ "population_year": "2021",
+ "density_km2": 8071.51,
+ "subdivisions": [
+  [
+   "Divisions",
+   [
+    "ANG MO KIO",
+    "BEDOK",
+    "BISHAN",
+    "BOON LAY",
+    "BUKIT BATOK",
+    "BUKIT MERAH",
+    "BUKIT PANJANG",
+    "BUKIT TIMAH",
+    "CENTRAL WATER CATCHMENT",
+    "CHANGI",
+    "CHOA CHU KANG",
+    "CLEMENTI",
+    "DOWNTOWN CORE",
+    "GEYLANG",
+    "HOUGANG",
+    "JURONG EAST",
+    "JURONG WEST",
+    "KALLANG",
+    "LIM CHU KANG",
+    "MANDAI",
+    "MARINA EAST",
+    "MARINA SOUTH",
+    "MARINE PARADE",
+    "MUSEUM",
+    "NEWTON",
+    "NORTH-EASTERN ISLANDS",
+    "NOVENA",
+    "ORCHARD",
+    "OUTRAM",
+    "PASIR RIS",
+    "PAYA LEBAR",
+    "PIONEER",
+    "PUNGGOL",
+    "QUEENSTOWN",
+    "RIVER VALLEY",
+    "ROCHOR",
+    "SELETAR",
+    "SEMBAWANG",
+    "SENGKANG",
+    "SERANGOON",
+    "SIMPANG",
+    "SINGAPORE RIVER",
+    "SOUTHERN ISLANDS",
+    "STRAITS VIEW",
+    "SUNGEI KADUT",
+    "TAMPINES",
+    "TANGLIN",
+    "TENGAH",
+    "TOA PAYOH",
+    "TUAS",
+    "WESTERN ISLANDS",
+    "WESTERN WATER CATCHMENT",
+    "WOODLANDS",
+    "YISHUN"
+   ]
+  ]
+ ],
+ "mean_m": 16.8,
+ "high": {
+  "m": 186.5,
+  "at": [
+   103.77419,
+   1.35557
+  ],
+  "name": "Bukit Timah Hill"
+ },
+ "low": {
+  "m": 0,
+  "name": "Singapore Strait",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 3905.3,
+  "trails": 5820.3,
+  "tracks": 424.3,
+  "streams": 366.1,
+  "rail": 508.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 64,
+ "summits": [
+  {
+   "name": "Bukit Timah Hill",
+   "m": 186.5,
+   "at": [
+    103.77419,
+    1.35557
+   ]
+  },
+  {
+   "name": "Bukit Gombak",
+   "m": 140.5,
+   "at": [
+    103.75737,
+    1.36449
+   ]
+  },
+  {
+   "name": "Bukit Kallang",
+   "m": 110.5,
+   "at": [
+    103.80956,
+    1.36192
+   ]
+  },
+  {
+   "name": "Mount Faber",
+   "m": 105.5,
+   "at": [
+    103.81797,
+    1.27354
+   ]
+  },
+  {
+   "name": "Mount Serapong",
+   "m": 96.0,
+   "at": [
+    103.83359,
+    1.25054
+   ]
+  },
+  {
+   "name": "Telok Blangah Hill",
+   "m": 95.0,
+   "at": [
+    103.81024,
+    1.27903
+   ]
+  },
+  {
+   "name": null,
+   "m": 94.5,
+   "at": [
+    103.78329,
+    1.42301
+   ]
+  },
+  {
+   "name": "Bukit Tinggi",
+   "m": 93.5,
+   "at": [
+    103.79273,
+    1.34647
+   ]
+  },
+  {
+   "name": "Bukit Peirce",
+   "m": 91.5,
+   "at": [
+    103.79668,
+    1.382
+   ]
+  },
+  {
+   "name": "Granite Hill",
+   "m": 84.0,
+   "at": [
+    103.78364,
+    1.37891
+   ]
+  }
+ ],
+ "extent_km": [
+  34.7,
+  53.8
+ ],
+ "bounds": [
+  103.6053,
+  1.1587,
+  104.0885,
+  1.4709
+ ],
+ "neighbors": [
+  [
+   "my-01",
+   "Johor",
+   "my"
+  ]
+ ],
+ "sample": {
+  "name": "Bukit Timah Hill",
+  "at": [
+   103.77419,
+   1.35557
+  ]
+ }
+}

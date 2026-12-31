@@ -1,0 +1,171 @@
+{
+ "code": "tw-ttt",
+ "name": "Taitung County",
+ "wikidata": "Q249904",
+ "capital": [
+  "Taitung City"
+ ],
+ "area_km2": 3571.5,
+ "population": 208068,
+ "population_year": "2026",
+ "density_km2": 58.26,
+ "subdivisions": [
+  [
+   "Townships",
+   [
+    "Beinan",
+    "Changbin",
+    "Chenggong",
+    "Chishang",
+    "Daren",
+    "Dawu",
+    "Donghe",
+    "Green Island",
+    "Guanshan",
+    "Haiduan",
+    "Jinfeng",
+    "Luye",
+    "Orchid Island",
+    "Taimali",
+    "Taitung City",
+    "Yanping"
+   ]
+  ]
+ ],
+ "mean_m": 951.9,
+ "high": {
+  "m": 3662.5,
+  "at": [
+   120.91166,
+   23.22801
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2342.4,
+  "trails": 867.6,
+  "tracks": 2648.3,
+  "streams": 3762.4,
+  "rail": 135.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 273,
+ "summits": [
+  {
+   "name": null,
+   "m": 3662.5,
+   "at": [
+    120.91166,
+    23.22801
+   ]
+  },
+  {
+   "name": null,
+   "m": 3594.5,
+   "at": [
+    120.99252,
+    23.28416
+   ]
+  },
+  {
+   "name": "Sanchashan",
+   "m": 3493.0,
+   "at": [
+    121.02874,
+    23.29724
+   ]
+  },
+  {
+   "name": null,
+   "m": 3450.0,
+   "at": [
+    121.00848,
+    23.29125
+   ]
+  },
+  {
+   "name": null,
+   "m": 3417.5,
+   "at": [
+    120.92574,
+    23.24395
+   ]
+  },
+  {
+   "name": null,
+   "m": 3273.0,
+   "at": [
+    120.87459,
+    23.05106
+   ]
+  },
+  {
+   "name": "卑南主山北峰",
+   "m": 3248.5,
+   "at": [
+    120.86944,
+    23.05991
+   ]
+  },
+  {
+   "name": "Xiaoguanshanbeifeng",
+   "m": 3240.5,
+   "at": [
+    120.87647,
+    23.15133
+   ]
+  },
+  {
+   "name": null,
+   "m": 3238.0,
+   "at": [
+    120.87527,
+    23.06828
+   ]
+  },
+  {
+   "name": null,
+   "m": 3214.5,
+   "at": [
+    120.89553,
+    23.16159
+   ]
+  }
+ ],
+ "extent_km": [
+  160.4,
+  88.5
+ ],
+ "bounds": [
+  120.7391,
+  22.001,
+  121.6006,
+  23.4438
+ ],
+ "neighbors": [
+  [
+   "tw-hua",
+   "Hualien County",
+   "tw"
+  ],
+  [
+   "tw-khh",
+   "Kaohsiung",
+   "tw"
+  ],
+  [
+   "tw-pif",
+   "Pingtung County",
+   "tw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   120.91166,
+   23.22801
+  ]
+ }
+}

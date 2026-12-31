@@ -1,0 +1,168 @@
+{
+ "code": "sa-07",
+ "name": "Tabuk Region",
+ "wikidata": "Q1315953",
+ "capital": [
+  "Tabuk"
+ ],
+ "area_km2": 137901.0,
+ "population": 527440,
+ "population_year": "2011",
+ "density_km2": 3.82,
+ "subdivisions": [
+  [
+   "Governorate",
+   [
+    "Al Bad",
+    "Al Wajh",
+    "Duba",
+    "Haqil",
+    "Tabuk",
+    "Tayma",
+    "Umluj"
+   ]
+  ]
+ ],
+ "mean_m": 811.4,
+ "high": {
+  "m": 2479.5,
+  "at": [
+   35.30482,
+   28.65436
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "summits": [
+  {
+   "name": null,
+   "m": 2479.5,
+   "at": [
+    35.30482,
+    28.65436
+   ]
+  },
+  {
+   "name": null,
+   "m": 2422.0,
+   "at": [
+    35.32954,
+    28.6512
+   ]
+  },
+  {
+   "name": null,
+   "m": 2390.5,
+   "at": [
+    35.29521,
+    28.6887
+   ]
+  },
+  {
+   "name": null,
+   "m": 2381.0,
+   "at": [
+    35.33435,
+    28.5956
+   ]
+  },
+  {
+   "name": null,
+   "m": 2373.5,
+   "at": [
+    35.3692,
+    28.56514
+   ]
+  },
+  {
+   "name": null,
+   "m": 2369.5,
+   "at": [
+    35.33658,
+    28.7
+   ]
+  },
+  {
+   "name": null,
+   "m": 2325.0,
+   "at": [
+    35.35031,
+    28.66822
+   ]
+  },
+  {
+   "name": null,
+   "m": 2319.0,
+   "at": [
+    35.35048,
+    28.57178
+   ]
+  },
+  {
+   "name": null,
+   "m": 2299.5,
+   "at": [
+    35.28096,
+    28.66159
+   ]
+  },
+  {
+   "name": null,
+   "m": 2298.5,
+   "at": [
+    35.3486,
+    28.58369
+   ]
+  }
+ ],
+ "extent_km": [
+  607.7,
+  546.1
+ ],
+ "bounds": [
+  34.4947,
+  24.5348,
+  40.0132,
+  29.9998
+ ],
+ "neighbors": [
+  [
+   "sa-12",
+   "Al Jawf Region",
+   "sa"
+  ],
+  [
+   "sa-03",
+   "Al Madinah Region",
+   "sa"
+  ],
+  [
+   "sa-06",
+   "Hayel Region",
+   "sa"
+  ],
+  [
+   "jo-aq",
+   "Aqaba",
+   "jo"
+  ],
+  [
+   "jo-mn",
+   "Ma'an",
+   "jo"
+  ],
+  [
+   "eg-js",
+   "South Sinai Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   35.30482,
+   28.65436
+  ]
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "code": "sy-hama",
+ "name": "Hama",
+ "wikidata": "Q232355",
+ "capital": [
+  "Hama"
+ ],
+ "area_km2": 11094.7,
+ "population": 1628000,
+ "population_year": "2011",
+ "density_km2": 146.74,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "As-Salamiyeh",
+    "As-Suqaylabiyah",
+    "Hama",
+    "Masyaf",
+    "Muhradah"
+   ]
+  ]
+ ],
+ "mean_m": 469.0,
+ "high": {
+  "m": 1472.5,
+  "at": [
+   36.22115,
+   35.60463
+  ]
+ },
+ "low": {
+  "m": 160.5
+ },
+ "km": {
+  "roads": 10439.0,
+  "trails": 75.7,
+  "tracks": 1309.2,
+  "streams": 511.9,
+  "rail": 93.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 59,
+ "summits": [
+  {
+   "name": null,
+   "m": 1472.5,
+   "at": [
+    36.22115,
+    35.60463
+   ]
+  },
+  {
+   "name": null,
+   "m": 1456.0,
+   "at": [
+    36.216,
+    35.61997
+   ]
+  },
+  {
+   "name": "Jabal al Akrad",
+   "m": 1419.5,
+   "at": [
+    36.21531,
+    35.65164
+   ]
+  },
+  {
+   "name": null,
+   "m": 1419.5,
+   "at": [
+    36.22922,
+    35.3523
+   ]
+  },
+  {
+   "name": null,
+   "m": 1404.5,
+   "at": [
+    36.23883,
+    35.29572
+   ]
+  },
+  {
+   "name": null,
+   "m": 1398.5,
+   "at": [
+    36.22561,
+    35.59499
+   ]
+  },
+  {
+   "name": null,
+   "m": 1357.5,
+   "at": [
+    36.23059,
+    35.33102
+   ]
+  },
+  {
+   "name": null,
+   "m": 1357.0,
+   "at": [
+    36.25669,
+    35.21063
+   ]
+  },
+  {
+   "name": null,
+   "m": 1347.5,
+   "at": [
+    36.26184,
+    35.17921
+   ]
+  },
+  {
+   "name": null,
+   "m": 1344.0,
+   "at": [
+    36.2536,
+    35.25424
+   ]
+  }
+ ],
+ "extent_km": [
+  100.9,
+  210.1
+ ],
+ "bounds": [
+  36.137,
+  34.8549,
+  38.45,
+  35.7621
+ ],
+ "neighbors": [
+  [
+   "sy-aleppo",
+   "Aleppo",
+   "sy"
+  ],
+  [
+   "sy-arraqqa",
+   "Ar-Raqqa",
+   "sy"
+  ],
+  [
+   "sy-homs",
+   "Homs",
+   "sy"
+  ],
+  [
+   "sy-idleb",
+   "Idleb",
+   "sy"
+  ],
+  [
+   "sy-lattakia",
+   "Lattakia",
+   "sy"
+  ],
+  [
+   "sy-tartous",
+   "Tartous",
+   "sy"
+  ]
+ ],
+ "sample": {
+  "name": "Hama",
+  "at": [
+   36.75,
+   35.135
+  ]
+ }
+}

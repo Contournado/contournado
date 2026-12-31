@@ -1,0 +1,189 @@
+{
+ "code": "th-57",
+ "name": "Chiang Rai Province",
+ "wikidata": "Q236419",
+ "capital": [
+  "Chiang Rai"
+ ],
+ "area_km2": 11403.6,
+ "population": 1207699,
+ "population_year": "2014",
+ "density_km2": 105.9,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Chiang Khong",
+    "Chiang Saen",
+    "Doi Luang",
+    "Khun Tan",
+    "Mae Chan",
+    "Mae Fa Luang",
+    "Mae Lao",
+    "Mae Sai",
+    "Mae Suai",
+    "Mueang Chiang Rai",
+    "Pa Daet",
+    "Phan",
+    "Phaya Mengrai",
+    "Thoeng",
+    "Wiang Chai",
+    "Wiang Chiang Rung",
+    "Wiang Kaen",
+    "Wiang Pa Pao"
+   ]
+  ]
+ ],
+ "mean_m": 600.7,
+ "high": {
+  "m": 2020.5,
+  "at": [
+   99.40541,
+   19.00231
+  ],
+  "name": "Doi Mae Tho"
+ },
+ "low": {
+  "m": 338.0
+ },
+ "km": {
+  "roads": 12974.1,
+  "trails": 881.9,
+  "tracks": 6237.4,
+  "streams": 2287.7,
+  "rail": 32.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 33,
+ "summits": [
+  {
+   "name": "Doi Mae Tho",
+   "m": 2020.5,
+   "at": [
+    99.40541,
+    19.00231
+   ]
+  },
+  {
+   "name": "Doi Mod",
+   "m": 1850.0,
+   "at": [
+    99.34001,
+    19.09707
+   ]
+  },
+  {
+   "name": null,
+   "m": 1838.0,
+   "at": [
+    99.45949,
+    20.38944
+   ]
+  },
+  {
+   "name": null,
+   "m": 1837.5,
+   "at": [
+    99.43683,
+    19.00864
+   ]
+  },
+  {
+   "name": null,
+   "m": 1772.5,
+   "at": [
+    99.57965,
+    19.88079
+   ]
+  },
+  {
+   "name": "Doi Pha Ngom",
+   "m": 1755.0,
+   "at": [
+    99.3982,
+    19.01871
+   ]
+  },
+  {
+   "name": null,
+   "m": 1748.5,
+   "at": [
+    99.28697,
+    19.6058
+   ]
+  },
+  {
+   "name": null,
+   "m": 1747.5,
+   "at": [
+    99.30139,
+    19.59302
+   ]
+  },
+  {
+   "name": "Phu Chi Duen",
+   "m": 1725.5,
+   "at": [
+    100.50096,
+    19.8837
+   ]
+  },
+  {
+   "name": null,
+   "m": 1717.0,
+   "at": [
+    99.26465,
+    19.65253
+   ]
+  }
+ ],
+ "extent_km": [
+  162.9,
+  138.2
+ ],
+ "bounds": [
+  99.2597,
+  19.0,
+  100.5785,
+  20.4648
+ ],
+ "neighbors": [
+  [
+   "th-50",
+   "Chiang Mai Province",
+   "th"
+  ],
+  [
+   "th-52",
+   "Lampang Province",
+   "th"
+  ],
+  [
+   "th-56",
+   "Phayao Province",
+   "th"
+  ],
+  [
+   "la-bk",
+   "Bokeo",
+   "la"
+  ],
+  [
+   "mm-17",
+   "Shan",
+   "mm"
+  ],
+  [
+   "la-xa",
+   "Xaignabouli",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": "Chiang Rai",
+  "at": [
+   99.8275,
+   19.90944
+  ]
+ }
+}

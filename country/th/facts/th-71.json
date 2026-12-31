@@ -1,0 +1,193 @@
+{
+ "code": "th-71",
+ "name": "Kanchanaburi Province",
+ "wikidata": "Q275740",
+ "capital": [
+  "Kanchanaburi"
+ ],
+ "area_km2": 19544.5,
+ "population": 891976,
+ "population_year": "2020",
+ "density_km2": 45.64,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Bo Phloi",
+    "Dan Makham Tia",
+    "Huai Krachao",
+    "Lao Khwan",
+    "Mueang Kanchanaburi",
+    "Nong Prue",
+    "Phanom Thuan",
+    "Sai Yok",
+    "Sangkhla Buri",
+    "Si Sawat",
+    "Tha Maka",
+    "Tha Muang",
+    "Thong Pha Phum"
+   ]
+  ]
+ ],
+ "mean_m": 362.3,
+ "high": {
+  "m": 1812.0,
+  "at": [
+   98.71293,
+   15.26853
+  ]
+ },
+ "low": {
+  "m": 1.0
+ },
+ "km": {
+  "roads": 13060.7,
+  "trails": 135.0,
+  "tracks": 6410.9,
+  "streams": 1762.0,
+  "rail": 119.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 69,
+ "summits": [
+  {
+   "name": null,
+   "m": 1812.0,
+   "at": [
+    98.71293,
+    15.26853
+   ]
+  },
+  {
+   "name": "Khao Du Ngae",
+   "m": 1754.0,
+   "at": [
+    98.7828,
+    15.15274
+   ]
+  },
+  {
+   "name": null,
+   "m": 1746.0,
+   "at": [
+    98.73044,
+    15.14728
+   ]
+  },
+  {
+   "name": null,
+   "m": 1733.0,
+   "at": [
+    98.79035,
+    15.14463
+   ]
+  },
+  {
+   "name": null,
+   "m": 1713.5,
+   "at": [
+    98.76357,
+    15.17859
+   ]
+  },
+  {
+   "name": null,
+   "m": 1685.5,
+   "at": [
+    98.67499,
+    15.09872
+   ]
+  },
+  {
+   "name": null,
+   "m": 1680.0,
+   "at": [
+    98.72375,
+    15.24452
+   ]
+  },
+  {
+   "name": null,
+   "m": 1678.0,
+   "at": [
+    98.70555,
+    15.25429
+   ]
+  },
+  {
+   "name": null,
+   "m": 1677.5,
+   "at": [
+    98.66796,
+    15.2629
+   ]
+  },
+  {
+   "name": "Khao Yai",
+   "m": 1667.5,
+   "at": [
+    98.66349,
+    15.09242
+   ]
+  }
+ ],
+ "extent_km": [
+  215.4,
+  184.2
+ ],
+ "bounds": [
+  98.1817,
+  13.7261,
+  99.8922,
+  15.663
+ ],
+ "neighbors": [
+  [
+   "th-73",
+   "Nakhon Pathom Province",
+   "th"
+  ],
+  [
+   "th-70",
+   "Ratchaburi Province",
+   "th"
+  ],
+  [
+   "th-72",
+   "Suphan Buri Province",
+   "th"
+  ],
+  [
+   "th-63",
+   "Tak Province",
+   "th"
+  ],
+  [
+   "th-61",
+   "Uthai Thani Province",
+   "th"
+  ],
+  [
+   "mm-02",
+   "Bago",
+   "mm"
+  ],
+  [
+   "mm-15",
+   "Mon",
+   "mm"
+  ],
+  [
+   "mm-05",
+   "Tanitharyi",
+   "mm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   98.71293,
+   15.26853
+  ]
+ }
+}

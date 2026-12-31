@@ -1,0 +1,190 @@
+{
+ "code": "tw-nwt",
+ "name": "New Taipei",
+ "wikidata": "Q244898",
+ "capital": [
+  "Banqiao District"
+ ],
+ "area_km2": 2065.9,
+ "population": 4041149,
+ "population_year": "2026",
+ "density_km2": 1956.09,
+ "subdivisions": [
+  [
+   "Townships",
+   [
+    "Bali District",
+    "Banqiao District",
+    "Gongliao District",
+    "Jinshan District",
+    "Linkou District",
+    "Luzhou District",
+    "Pinglin District",
+    "Pingxi District",
+    "Ruifang District",
+    "Sanchong District",
+    "Sanxia District",
+    "Sanzhi District",
+    "Shenkeng District",
+    "Shiding District",
+    "Shimen District",
+    "Shuangxi District",
+    "Shulin District",
+    "Taishan District",
+    "Tamsui District",
+    "Tucheng District",
+    "Wanli District",
+    "Wugu District",
+    "Wulai District",
+    "Xindian District",
+    "Xinzhuang District",
+    "Xizhi District",
+    "Yingge District",
+    "Yonghe District",
+    "Zhonghe District"
+   ]
+  ]
+ ],
+ "mean_m": 366.9,
+ "high": {
+  "m": 2127.0,
+  "at": [
+   121.45051,
+   24.70605
+  ],
+  "name": "Tamanshan"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 5070.4,
+  "trails": 3952.0,
+  "tracks": 732.7,
+  "streams": 3363.2,
+  "rail": 382.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 692,
+ "summits": [
+  {
+   "name": "Tamanshan",
+   "m": 2127.0,
+   "at": [
+    121.45051,
+    24.70605
+   ]
+  },
+  {
+   "name": null,
+   "m": 2091.0,
+   "at": [
+    121.48055,
+    24.67424
+   ]
+  },
+  {
+   "name": "Lala Mountain",
+   "m": 2021.0,
+   "at": [
+    121.4342,
+    24.73022
+   ]
+  },
+  {
+   "name": "Qilanshan",
+   "m": 1918.5,
+   "at": [
+    121.50287,
+    24.68141
+   ]
+  },
+  {
+   "name": null,
+   "m": 1882.5,
+   "at": [
+    121.42339,
+    24.76187
+   ]
+  },
+  {
+   "name": "Meiguiximoshan",
+   "m": 1873.0,
+   "at": [
+    121.47437,
+    24.69654
+   ]
+  },
+  {
+   "name": "Beichatianshan",
+   "m": 1717.5,
+   "at": [
+    121.45257,
+    24.79211
+   ]
+  },
+  {
+   "name": null,
+   "m": 1681.5,
+   "at": [
+    121.44588,
+    24.78167
+   ]
+  },
+  {
+   "name": null,
+   "m": 1648.5,
+   "at": [
+    121.43609,
+    24.77325
+   ]
+  },
+  {
+   "name": "Kabao Mnt",
+   "m": 1575.0,
+   "at": [
+    121.48381,
+    24.81782
+   ]
+  }
+ ],
+ "extent_km": [
+  69.7,
+  73.0
+ ],
+ "bounds": [
+  121.2827,
+  24.6732,
+  122.0064,
+  25.2997
+ ],
+ "neighbors": [
+  [
+   "tw-kee",
+   "Keelung",
+   "tw"
+  ],
+  [
+   "tw-tpe",
+   "Taipei",
+   "tw"
+  ],
+  [
+   "tw-tao",
+   "Taoyuan",
+   "tw"
+  ],
+  [
+   "tw-ila",
+   "Yilan County",
+   "tw"
+  ]
+ ],
+ "sample": {
+  "name": "Tamanshan",
+  "at": [
+   121.45051,
+   24.70605
+  ]
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "code": "th-18",
+ "name": "Chai Nat Province",
+ "wikidata": "Q459759",
+ "capital": [
+  "Chai Nat"
+ ],
+ "area_km2": 2487.1,
+ "population": 332283,
+ "population_year": "2014",
+ "density_km2": 133.6,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Hankha",
+    "Manorom",
+    "Mueang Chai Nat",
+    "Noen Kham",
+    "Nong Mamong",
+    "Sankhaburi",
+    "Sapphaya",
+    "Wat Sing"
+   ]
+  ]
+ ],
+ "mean_m": 30.6,
+ "high": {
+  "m": 352.0,
+  "at": [
+   99.7235,
+   15.25578
+  ]
+ },
+ "low": {
+  "m": 10.5
+ },
+ "km": {
+  "roads": 3744.6,
+  "trails": 32.4,
+  "tracks": 2413.0,
+  "streams": 814.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": null,
+   "m": 352.0,
+   "at": [
+    99.7235,
+    15.25578
+   ]
+  },
+  {
+   "name": null,
+   "m": 345.0,
+   "at": [
+    99.72299,
+    15.26787
+   ]
+  },
+  {
+   "name": null,
+   "m": 302.5,
+   "at": [
+    99.83457,
+    15.06176
+   ]
+  },
+  {
+   "name": null,
+   "m": 300.5,
+   "at": [
+    99.82427,
+    15.07237
+   ]
+  },
+  {
+   "name": null,
+   "m": 299.5,
+   "at": [
+    99.8519,
+    15.04054
+   ]
+  },
+  {
+   "name": null,
+   "m": 298.5,
+   "at": [
+    99.81671,
+    15.08264
+   ]
+  },
+  {
+   "name": null,
+   "m": 285.5,
+   "at": [
+    99.85997,
+    15.03176
+   ]
+  },
+  {
+   "name": null,
+   "m": 283.0,
+   "at": [
+    99.84195,
+    15.05513
+   ]
+  },
+  {
+   "name": null,
+   "m": 281.0,
+   "at": [
+    99.77946,
+    15.12839
+   ]
+  },
+  {
+   "name": null,
+   "m": 275.0,
+   "at": [
+    99.79749,
+    15.10817
+   ]
+  }
+ ],
+ "extent_km": [
+  57.1,
+  63.7
+ ],
+ "bounds": [
+  99.7161,
+  14.9072,
+  100.3091,
+  15.4203
+ ],
+ "neighbors": [
+  [
+   "th-60",
+   "Nakhon Sawan Province",
+   "th"
+  ],
+  [
+   "th-17",
+   "Sing Buri Province",
+   "th"
+  ],
+  [
+   "th-72",
+   "Suphan Buri Province",
+   "th"
+  ],
+  [
+   "th-61",
+   "Uthai Thani Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Chai Nat",
+  "at": [
+   100.12833,
+   15.18722
+  ]
+ }
+}

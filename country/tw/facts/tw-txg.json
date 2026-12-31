@@ -1,0 +1,200 @@
+{
+ "code": "tw-txg",
+ "name": "Taichung",
+ "wikidata": "Q245023",
+ "capital": [
+  "Xitun District"
+ ],
+ "area_km2": 2226.0,
+ "population": 2868452,
+ "population_year": "2026",
+ "density_km2": 1288.62,
+ "subdivisions": [
+  [
+   "Townships",
+   [
+    "Beitun District",
+    "Central District",
+    "Da'an District",
+    "Dadu District",
+    "Dajia District",
+    "Dali District",
+    "Daya District",
+    "Dongshi District",
+    "East District",
+    "Fengyuan District",
+    "Heping District",
+    "Houli District",
+    "Longjing District",
+    "Nantun District",
+    "North District",
+    "Qingshui District",
+    "Shalu District",
+    "Shengang District",
+    "Shigang District",
+    "South District",
+    "Taiping District",
+    "Tanzi District",
+    "Waipu District",
+    "West District",
+    "Wufeng District",
+    "Wuqi District",
+    "Wuri District",
+    "Xinshe District",
+    "Xitun District"
+   ]
+  ]
+ ],
+ "mean_m": 993.9,
+ "high": {
+  "m": 3881.5,
+  "at": [
+   121.23181,
+   24.38329
+  ],
+  "name": "Xueshan"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 7302.9,
+  "trails": 1456.4,
+  "tracks": 1119.3,
+  "streams": 2767.5,
+  "rail": 244.7
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 316,
+ "summits": [
+  {
+   "name": "Xueshan",
+   "m": 3881.5,
+   "at": [
+    121.23181,
+    24.38329
+   ]
+  },
+  {
+   "name": "Nanhudashan",
+   "m": 3735.0,
+   "at": [
+    121.43935,
+    24.36187
+   ]
+  },
+  {
+   "name": "Zhongyangjianshan",
+   "m": 3692.0,
+   "at": [
+    121.41618,
+    24.3101
+   ]
+  },
+  {
+   "name": "GanMuLin Mountain",
+   "m": 3661.5,
+   "at": [
+    121.24211,
+    24.41409
+   ]
+  },
+  {
+   "name": "Nanhudashan East Peak",
+   "m": 3631.5,
+   "at": [
+    121.45085,
+    24.36547
+   ]
+  },
+  {
+   "name": "Sumidashan",
+   "m": 3590.0,
+   "at": [
+    121.25001,
+    24.42487
+   ]
+  },
+  {
+   "name": "Nanhudashanbeifeng",
+   "m": 3587.5,
+   "at": [
+    121.44158,
+    24.37376
+   ]
+  },
+  {
+   "name": "Dajianshan",
+   "m": 3584.5,
+   "at": [
+    121.2004,
+    24.34091
+   ]
+  },
+  {
+   "name": null,
+   "m": 3521.0,
+   "at": [
+    121.12126,
+    24.33059
+   ]
+  },
+  {
+   "name": null,
+   "m": 3512.0,
+   "at": [
+    121.26683,
+    24.42816
+   ]
+  }
+ ],
+ "extent_km": [
+  49.3,
+  100.5
+ ],
+ "bounds": [
+  120.4608,
+  23.9986,
+  121.4509,
+  24.4415
+ ],
+ "neighbors": [
+  [
+   "tw-cha",
+   "Changhua County",
+   "tw"
+  ],
+  [
+   "tw-hsq",
+   "Hsinchu County",
+   "tw"
+  ],
+  [
+   "tw-hua",
+   "Hualien County",
+   "tw"
+  ],
+  [
+   "tw-mia",
+   "Miaoli County",
+   "tw"
+  ],
+  [
+   "tw-nan",
+   "Nantou County",
+   "tw"
+  ],
+  [
+   "tw-ila",
+   "Yilan County",
+   "tw"
+  ]
+ ],
+ "sample": {
+  "name": "Xitun District",
+  "at": [
+   120.626,
+   24.1829
+  ]
+ }
+}

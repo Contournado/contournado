@@ -1,0 +1,184 @@
+{
+ "code": "sy-aleppo",
+ "name": "Aleppo",
+ "wikidata": "Q214064",
+ "capital": [
+  "Aleppo"
+ ],
+ "area_km2": 19890.9,
+ "population": 4868000,
+ "population_year": "2011",
+ "density_km2": 244.73,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "A'zaz",
+    "Afrin",
+    "Ain Al Arab",
+    "Al Bab",
+    "As-Safira",
+    "Jarablus",
+    "Jebel Saman",
+    "Menbij"
+   ]
+  ]
+ ],
+ "mean_m": 416.4,
+ "high": {
+  "m": 1262.5,
+  "at": [
+   36.80823,
+   36.79437
+  ],
+  "name": "Darmıkdağı Tepe"
+ },
+ "low": {
+  "m": 118.5
+ },
+ "km": {
+  "roads": 25466.8,
+  "trails": 439.2,
+  "tracks": 9254.2,
+  "streams": 1873.8,
+  "rail": 235.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 191,
+ "summits": [
+  {
+   "name": "Darmıkdağı Tepe",
+   "m": 1262.5,
+   "at": [
+    36.80823,
+    36.79437
+   ]
+  },
+  {
+   "name": "Kutshuk Dar",
+   "m": 1200.5,
+   "at": [
+    36.77098,
+    36.78859
+   ]
+  },
+  {
+   "name": null,
+   "m": 1131.5,
+   "at": [
+    36.69305,
+    36.7571
+   ]
+  },
+  {
+   "name": null,
+   "m": 1106.5,
+   "at": [
+    36.70524,
+    36.76384
+   ]
+  },
+  {
+   "name": null,
+   "m": 1103.0,
+   "at": [
+    36.71845,
+    36.70097
+   ]
+  },
+  {
+   "name": null,
+   "m": 1096.0,
+   "at": [
+    36.68429,
+    36.74418
+   ]
+  },
+  {
+   "name": null,
+   "m": 1082.5,
+   "at": [
+    36.68138,
+    36.73028
+   ]
+  },
+  {
+   "name": null,
+   "m": 1026.5,
+   "at": [
+    36.72412,
+    36.79657
+   ]
+  },
+  {
+   "name": null,
+   "m": 1014.5,
+   "at": [
+    36.63468,
+    36.61325
+   ]
+  },
+  {
+   "name": null,
+   "m": 993.5,
+   "at": [
+    36.72446,
+    36.77388
+   ]
+  }
+ ],
+ "extent_km": [
+  170.4,
+  194.8
+ ],
+ "bounds": [
+  36.5529,
+  35.3809,
+  38.7202,
+  36.9135
+ ],
+ "neighbors": [
+  [
+   "sy-arraqqa",
+   "Ar-Raqqa",
+   "sy"
+  ],
+  [
+   "sy-hama",
+   "Hama",
+   "sy"
+  ],
+  [
+   "sy-idleb",
+   "Idleb",
+   "sy"
+  ],
+  [
+   "tr-27",
+   "Gaziantep",
+   "tr"
+  ],
+  [
+   "tr-31",
+   "Hatay",
+   "tr"
+  ],
+  [
+   "tr-79",
+   "Kilis",
+   "tr"
+  ],
+  [
+   "tr-63",
+   "Şanlıurfa",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   36.71845,
+   36.70097
+  ]
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "code": "lk-1",
+ "name": "Western Province",
+ "wikidata": "Q856686",
+ "capital": [
+  "Colombo"
+ ],
+ "area_km2": 3713.1,
+ "population": 6113698,
+ "population_year": "2024",
+ "density_km2": 1646.5,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Colombo District",
+    "Gampaha District",
+    "Kalutara District"
+   ]
+  ]
+ ],
+ "mean_m": 47.6,
+ "high": {
+  "m": 721.0,
+  "at": [
+   80.37812,
+   6.43719
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 18976.7,
+  "trails": 655.0,
+  "tracks": 887.9,
+  "streams": 1634.6,
+  "rail": 327.5
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 721.0,
+   "at": [
+    80.37812,
+    6.43719
+   ]
+  },
+  {
+   "name": null,
+   "m": 658.5,
+   "at": [
+    80.2995,
+    6.3321
+   ]
+  },
+  {
+   "name": null,
+   "m": 637.0,
+   "at": [
+    80.3534,
+    6.43139
+   ]
+  },
+  {
+   "name": null,
+   "m": 623.0,
+   "at": [
+    80.36902,
+    6.44845
+   ]
+  },
+  {
+   "name": null,
+   "m": 615.0,
+   "at": [
+    80.34945,
+    6.47693
+   ]
+  },
+  {
+   "name": null,
+   "m": 595.5,
+   "at": [
+    80.33057,
+    6.50474
+   ]
+  },
+  {
+   "name": null,
+   "m": 556.0,
+   "at": [
+    80.33916,
+    6.4916
+   ]
+  },
+  {
+   "name": null,
+   "m": 473.5,
+   "at": [
+    80.3371,
+    6.45698
+   ]
+  },
+  {
+   "name": null,
+   "m": 457.0,
+   "at": [
+    80.29418,
+    6.35633
+   ]
+  },
+  {
+   "name": null,
+   "m": 455.0,
+   "at": [
+    80.17282,
+    6.82783
+   ]
+  }
+ ],
+ "extent_km": [
+  111.8,
+  62.4
+ ],
+ "bounds": [
+  79.8169,
+  6.3249,
+  80.3813,
+  7.3305
+ ],
+ "neighbors": [
+  [
+   "lk-6",
+   "North Western Province",
+   "lk"
+  ],
+  [
+   "lk-9",
+   "Sabaragamuwa Province",
+   "lk"
+  ],
+  [
+   "lk-3",
+   "Southern Province",
+   "lk"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   80.37812,
+   6.43719
+  ]
+ }
+}

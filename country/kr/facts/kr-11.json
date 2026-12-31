@@ -1,0 +1,171 @@
+{
+ "code": "kr-11",
+ "name": "Seoul",
+ "wikidata": "Q8684",
+ "capital": [
+  "Jung District"
+ ],
+ "area_km2": 577.8,
+ "population": 9668465,
+ "population_year": "2020",
+ "density_km2": 16733.54,
+ "subdivisions": [
+  [
+   "Si, Kun (districts and city districts)",
+   [
+    "Dobong-gu",
+    "Dongdaemun-gu",
+    "Dongjak-gu",
+    "Eunpyeong-gu",
+    "Gangbuk-gu",
+    "Gangdong-gu",
+    "Gangnam-gu",
+    "Gangseo-gu",
+    "Geumcheon-gu",
+    "Guro-gu",
+    "Gwanak-gu",
+    "Gwangjin-gu",
+    "Jongno-gu",
+    "Jung-gu [Central District]",
+    "Jungnang-gu",
+    "Mapo-gu",
+    "Nowon-gu",
+    "Seocho-gu",
+    "Seodaemun-gu",
+    "Seongbuk-gu",
+    "Seongdong-gu",
+    "Songpa-gu",
+    "Yangcheon-gu",
+    "Yeongdeungpo-gu",
+    "Yongsan-gu"
+   ]
+  ]
+ ],
+ "mean_m": 61.1,
+ "high": {
+  "m": 617.0,
+  "at": [
+   126.96427,
+   37.44045
+  ],
+  "name": "Gwanaksan Mountain"
+ },
+ "low": {
+  "m": 2.5
+ },
+ "km": {
+  "roads": 7220.0,
+  "trails": 3064.0,
+  "tracks": 42.4,
+  "streams": 246.3,
+  "rail": 1015.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 109,
+ "summits": [
+  {
+   "name": "Gwanaksan Mountain",
+   "m": 617.0,
+   "at": [
+    126.96427,
+    37.44045
+   ]
+  },
+  {
+   "name": null,
+   "m": 553.5,
+   "at": [
+    126.9871,
+    37.63455
+   ]
+  },
+  {
+   "name": "Buramsan",
+   "m": 489.0,
+   "at": [
+    127.09525,
+    37.66364
+   ]
+  },
+  {
+   "name": null,
+   "m": 478.0,
+   "at": [
+    126.97989,
+    37.62735
+   ]
+  },
+  {
+   "name": "Samseongsan",
+   "m": 474.0,
+   "at": [
+    126.93938,
+    37.43595
+   ]
+  },
+  {
+   "name": "장군봉",
+   "m": 410.5,
+   "at": [
+    126.93389,
+    37.44999
+   ]
+  },
+  {
+   "name": "Yongma Mountain",
+   "m": 340.0,
+   "at": [
+    127.09577,
+    37.57118
+   ]
+  },
+  {
+   "name": "북악산",
+   "m": 336.5,
+   "at": [
+    126.97371,
+    37.59294
+   ]
+  },
+  {
+   "name": "구진봉",
+   "m": 332.0,
+   "at": [
+    126.98384,
+    37.603
+   ]
+  },
+  {
+   "name": "인능산",
+   "m": 325.0,
+   "at": [
+    127.08787,
+    37.44508
+   ]
+  }
+ ],
+ "extent_km": [
+  28.3,
+  35.4
+ ],
+ "bounds": [
+  126.7937,
+  37.4283,
+  127.1947,
+  37.6831
+ ],
+ "neighbors": [
+  [
+   "kr-41",
+   "Gyeonggi",
+   "kr"
+  ]
+ ],
+ "sample": {
+  "name": "Gwanaksan Mountain",
+  "at": [
+   126.96427,
+   37.44045
+  ]
+ }
+}

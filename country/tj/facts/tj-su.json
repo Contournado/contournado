@@ -1,0 +1,205 @@
+{
+ "code": "tj-su",
+ "name": "Sughd Region",
+ "wikidata": "Q241582",
+ "capital": [
+  "Khujand"
+ ],
+ "area_km2": 25594.4,
+ "population": 2823900,
+ "population_year": "2022",
+ "density_km2": 110.33,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Asht District",
+    "Ayni District",
+    "Ghafurov District",
+    "Ghonchi District",
+    "Isfara District",
+    "Istaravshan District",
+    "Jabbor Rasulov District",
+    "Konibodom District",
+    "Kuhistoni Mastchoh District",
+    "Mastchoh District",
+    "Panjakent District",
+    "Shahriston District",
+    "Spitamen District",
+    "Zafarobod District"
+   ]
+  ]
+ ],
+ "mean_m": 2034.6,
+ "high": {
+  "m": 5538.0,
+  "at": [
+   70.59806,
+   39.57348
+  ],
+  "name": "Shchurovskogo"
+ },
+ "low": {
+  "m": 288.5
+ },
+ "km": {
+  "roads": 13850.0,
+  "trails": 3620.9,
+  "tracks": 2157.2,
+  "streams": 6778.1,
+  "rail": 247.7
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 205,
+ "summits": [
+  {
+   "name": "Shchurovskogo",
+   "m": 5538.0,
+   "at": [
+    70.59806,
+    39.57348
+   ]
+  },
+  {
+   "name": "Pyramid",
+   "m": 5468.0,
+   "at": [
+    70.21989,
+    39.5654
+   ]
+  },
+  {
+   "name": "Chimtarga",
+   "m": 5455.0,
+   "at": [
+    68.19514,
+    39.19826
+   ]
+  },
+  {
+   "name": null,
+   "m": 5429.0,
+   "at": [
+    70.51892,
+    39.60442
+   ]
+  },
+  {
+   "name": null,
+   "m": 5426.0,
+   "at": [
+    70.4633,
+    39.58313
+   ]
+  },
+  {
+   "name": "Ak-suu",
+   "m": 5310.0,
+   "at": [
+    70.06831,
+    39.56368
+   ]
+  },
+  {
+   "name": "Bolshaya Ganza",
+   "m": 5296.5,
+   "at": [
+    68.31857,
+    39.15023
+   ]
+  },
+  {
+   "name": null,
+   "m": 5295.0,
+   "at": [
+    70.60252,
+    39.55362
+   ]
+  },
+  {
+   "name": null,
+   "m": 5226.5,
+   "at": [
+    70.13955,
+    39.51536
+   ]
+  },
+  {
+   "name": "Topografa Petrova",
+   "m": 5219.5,
+   "at": [
+    70.6396,
+    39.55508
+   ]
+  }
+ ],
+ "extent_km": [
+  238.0,
+  311.6
+ ],
+ "bounds": [
+  67.3309,
+  38.9045,
+  70.9833,
+  41.0451
+ ],
+ "neighbors": [
+  [
+   "tj-ra",
+   "Districts of Republican Subordination",
+   "tj"
+  ],
+  [
+   "kg-b",
+   "Batken Region",
+   "kg"
+  ],
+  [
+   "uz-fa",
+   "Fergana Region",
+   "uz"
+  ],
+  [
+   "uz-ji",
+   "Jizzakh Region",
+   "uz"
+  ],
+  [
+   "uz-ng",
+   "Namangan Region",
+   "uz"
+  ],
+  [
+   "uz-qa",
+   "Qashqadaryo Region",
+   "uz"
+  ],
+  [
+   "uz-sa",
+   "Samarqand Region",
+   "uz"
+  ],
+  [
+   "uz-si",
+   "Sirdaryo Region",
+   "uz"
+  ],
+  [
+   "uz-su",
+   "Surxondaryo Region",
+   "uz"
+  ],
+  [
+   "uz-to",
+   "Tashkent Region",
+   "uz"
+  ]
+ ],
+ "sample": {
+  "name": "Chimtarga",
+  "at": [
+   68.19514,
+   39.19826
+  ]
+ }
+}

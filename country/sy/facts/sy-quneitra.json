@@ -1,0 +1,168 @@
+{
+ "code": "sy-quneitra",
+ "name": "Quneitra",
+ "wikidata": "Q219690",
+ "capital": [
+  "Quneitra"
+ ],
+ "area_km2": 1717.9,
+ "population": 49195,
+ "population_year": "2013",
+ "density_km2": 28.64,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Al Fiq",
+    "Quneitra"
+   ]
+  ]
+ ],
+ "mean_m": 685.2,
+ "high": {
+  "m": 2374.5,
+  "at": [
+   35.79766,
+   33.34092
+  ],
+  "name": "Mount Si'on"
+ },
+ "low": {
+  "m": -210.0
+ },
+ "km": {
+  "roads": 1336.8,
+  "trails": 3.2,
+  "tracks": 131.6,
+  "streams": 195.4,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 23,
+ "summits": [
+  {
+   "name": "Mount Si'on",
+   "m": 2374.5,
+   "at": [
+    35.79766,
+    33.34092
+   ]
+  },
+  {
+   "name": null,
+   "m": 2368.0,
+   "at": [
+    35.80762,
+    33.35326
+   ]
+  },
+  {
+   "name": "2236 Mt. Hermon",
+   "m": 2220.5,
+   "at": [
+    35.8035,
+    33.31783
+   ]
+  },
+  {
+   "name": "מצפה חורן",
+   "m": 2115.5,
+   "at": [
+    35.79766,
+    33.3042
+   ]
+  },
+  {
+   "name": null,
+   "m": 1528.0,
+   "at": [
+    35.712,
+    33.31467
+   ]
+  },
+  {
+   "name": "Tell El-Ahmar",
+   "m": 1462.5,
+   "at": [
+    35.84744,
+    33.29588
+   ]
+  },
+  {
+   "name": null,
+   "m": 1379.0,
+   "at": [
+    35.86719,
+    33.30621
+   ]
+  },
+  {
+   "name": null,
+   "m": 1343.0,
+   "at": [
+    35.70188,
+    33.30033
+   ]
+  },
+  {
+   "name": null,
+   "m": 1230.0,
+   "at": [
+    35.78874,
+    33.21104
+   ]
+  },
+  {
+   "name": null,
+   "m": 1214.0,
+   "at": [
+    35.79337,
+    33.18561
+   ]
+  }
+ ],
+ "extent_km": [
+  75.6,
+  35.8
+ ],
+ "bounds": [
+  35.6139,
+  32.6778,
+  35.9973,
+  33.358
+ ],
+ "neighbors": [
+  [
+   "sy-dara",
+   "Dar'a",
+   "sy"
+  ],
+  [
+   "sy-ruraldamascus",
+   "Rural Damascus",
+   "sy"
+  ],
+  [
+   "jo-ir",
+   "Irbid",
+   "jo"
+  ],
+  [
+   "lb-nabatiye",
+   "Nabatîyé",
+   "lb"
+  ],
+  [
+   "il-z",
+   "Northern District",
+   "il"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   35.78874,
+   33.21104
+  ]
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "code": "th-49",
+ "name": "Mukdahan Province",
+ "wikidata": "Q335119",
+ "capital": [
+  "Mukdahan"
+ ],
+ "area_km2": 4080.8,
+ "population": 350911,
+ "population_year": "2020",
+ "density_km2": 85.99,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Don Tan",
+    "Dong Luang",
+    "Khamcha-I",
+    "Mueang Mukdahan",
+    "Nikhom Kham Soi",
+    "Nong Sung",
+    "Wan Yai"
+   ]
+  ]
+ ],
+ "mean_m": 226.8,
+ "high": {
+  "m": 630.0,
+  "at": [
+   104.23064,
+   16.89235
+  ],
+  "name": "Phu Pa Phang"
+ },
+ "low": {
+  "m": 131.0
+ },
+ "km": {
+  "roads": 3734.9,
+  "trails": 35.0,
+  "tracks": 2707.6,
+  "streams": 401.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 60,
+ "summits": [
+  {
+   "name": "Phu Pa Phang",
+   "m": 630.0,
+   "at": [
+    104.23064,
+    16.89235
+   ]
+  },
+  {
+   "name": "Phu Cho Ko",
+   "m": 628.5,
+   "at": [
+    104.3666,
+    16.86968
+   ]
+  },
+  {
+   "name": "Phu Lan Chang",
+   "m": 625.5,
+   "at": [
+    104.36248,
+    16.86048
+   ]
+  },
+  {
+   "name": "Phu Mae Nang Mon",
+   "m": 623.5,
+   "at": [
+    104.37638,
+    16.65272
+   ]
+  },
+  {
+   "name": null,
+   "m": 587.0,
+   "at": [
+    104.22652,
+    16.87971
+   ]
+  },
+  {
+   "name": "Phu Wai",
+   "m": 587.0,
+   "at": [
+    104.37415,
+    16.669
+   ]
+  },
+  {
+   "name": null,
+   "m": 581.5,
+   "at": [
+    104.39046,
+    16.86968
+   ]
+  },
+  {
+   "name": null,
+   "m": 569.5,
+   "at": [
+    104.41638,
+    16.8664
+   ]
+  },
+  {
+   "name": null,
+   "m": 562.0,
+   "at": [
+    104.16404,
+    16.80659
+   ]
+  },
+  {
+   "name": null,
+   "m": 556.5,
+   "at": [
+    104.43149,
+    16.86344
+   ]
+  }
+ ],
+ "extent_km": [
+  78.9,
+  96.6
+ ],
+ "bounds": [
+  104.0722,
+  16.1897,
+  104.9777,
+  16.8989
+ ],
+ "neighbors": [
+  [
+   "th-37",
+   "Amnat Charoen Province",
+   "th"
+  ],
+  [
+   "th-46",
+   "Kalasin",
+   "th"
+  ],
+  [
+   "th-48",
+   "Nakhon Phanom Province",
+   "th"
+  ],
+  [
+   "th-45",
+   "Roi Et Province",
+   "th"
+  ],
+  [
+   "th-47",
+   "Sakon Nakhon Province",
+   "th"
+  ],
+  [
+   "th-35",
+   "Yasothon Province",
+   "th"
+  ],
+  [
+   "la-sv",
+   "Savannakhet",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": "Phu Mae Nang Mon",
+  "at": [
+   104.37638,
+   16.65272
+  ]
+ }
+}

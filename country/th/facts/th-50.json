@@ -1,0 +1,197 @@
+{
+ "code": "th-50",
+ "name": "Chiang Mai Province",
+ "wikidata": "Q233588",
+ "capital": [
+  "Chiang Mai"
+ ],
+ "area_km2": 22682.1,
+ "population": 1784370,
+ "population_year": "2020",
+ "density_km2": 78.67,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Chai Prakan",
+    "Chiang Dao",
+    "Chom Thong",
+    "Doi Lo",
+    "Doi Saket",
+    "Doi Tao",
+    "Fang",
+    "Galyani Vadhana",
+    "Hang Dong",
+    "Hot",
+    "Mae Ai",
+    "Mae Chaem",
+    "Mae On",
+    "Mae Rim",
+    "Mae Taeng",
+    "Mae Wang",
+    "Mueang Chiang Mai",
+    "Omkoi",
+    "Phrao",
+    "Samoeng",
+    "San Kamphaeng",
+    "San Pa Tong",
+    "San Sai",
+    "Saraphi",
+    "Wiang Haeng"
+   ]
+  ]
+ ],
+ "mean_m": 814.0,
+ "high": {
+  "m": 2565.0,
+  "at": [
+   98.48256,
+   18.58418
+  ],
+  "name": "Doi Inthanon",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 234.0
+ },
+ "km": {
+  "roads": 21165.1,
+  "trails": 2758.2,
+  "tracks": 8964.5,
+  "streams": 6168.2,
+  "rail": 16.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 83,
+ "summits": [
+  {
+   "name": "Doi Inthanon",
+   "m": 2565.0,
+   "at": [
+    98.48256,
+    18.58418
+   ]
+  },
+  {
+   "name": "Doi Pha Hom Pok",
+   "m": 2285.0,
+   "at": [
+    99.14174,
+    20.07068
+   ]
+  },
+  {
+   "name": "Doi Luang Chiang Dao",
+   "m": 2179.5,
+   "at": [
+    98.88991,
+    19.3969
+   ]
+  },
+  {
+   "name": null,
+   "m": 2144.5,
+   "at": [
+    99.13161,
+    20.10583
+   ]
+  },
+  {
+   "name": "Doi Pyramid",
+   "m": 2125.5,
+   "at": [
+    98.87618,
+    19.39965
+   ]
+  },
+  {
+   "name": null,
+   "m": 2103.0,
+   "at": [
+    99.16028,
+    20.13242
+   ]
+  },
+  {
+   "name": null,
+   "m": 2082.0,
+   "at": [
+    98.8585,
+    19.38492
+   ]
+  },
+  {
+   "name": null,
+   "m": 2079.5,
+   "at": [
+    99.14638,
+    20.1242
+   ]
+  },
+  {
+   "name": "Doi Pong Sa Yaen",
+   "m": 2002.0,
+   "at": [
+    98.17065,
+    18.96612
+   ]
+  },
+  {
+   "name": "Doi Pha Khao",
+   "m": 1981.0,
+   "at": [
+    98.47896,
+    18.46862
+   ]
+  }
+ ],
+ "extent_km": [
+  322.4,
+  159.3
+ ],
+ "bounds": [
+  98.0808,
+  17.2483,
+  99.5917,
+  20.1475
+ ],
+ "neighbors": [
+  [
+   "th-57",
+   "Chiang Rai Province",
+   "th"
+  ],
+  [
+   "th-52",
+   "Lampang Province",
+   "th"
+  ],
+  [
+   "th-51",
+   "Lamphun Province",
+   "th"
+  ],
+  [
+   "th-58",
+   "Mae Hong Son Province",
+   "th"
+  ],
+  [
+   "th-63",
+   "Tak Province",
+   "th"
+  ],
+  [
+   "mm-17",
+   "Shan",
+   "mm"
+  ]
+ ],
+ "sample": {
+  "name": "Doi Inthanon",
+  "at": [
+   98.48256,
+   18.58418
+  ]
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "code": "th-62",
+ "name": "Kamphaeng Phet Province",
+ "wikidata": "Q273807",
+ "capital": [
+  "Kamphaeng Phet"
+ ],
+ "area_km2": 8423.5,
+ "population": 729522,
+ "population_year": "2014",
+ "density_km2": 86.61,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Khanu Woralaksaburi",
+    "Khlong Khlung",
+    "Khlong Lan",
+    "Kosamphi Nakhon",
+    "Lan Krabue",
+    "Mueang Kamphaeng Phet",
+    "Pang Sila Thong",
+    "Phran Kratai",
+    "Sai Ngam",
+    "Sai Thong Watthana"
+   ]
+  ]
+ ],
+ "mean_m": 201.7,
+ "high": {
+  "m": 1944.0,
+  "at": [
+   99.05059,
+   16.13941
+  ]
+ },
+ "low": {
+  "m": 42.5
+ },
+ "km": {
+  "roads": 7206.5,
+  "trails": 21.4,
+  "tracks": 5413.9,
+  "streams": 2607.1,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 46,
+ "summits": [
+  {
+   "name": null,
+   "m": 1944.0,
+   "at": [
+    99.05059,
+    16.13941
+   ]
+  },
+  {
+   "name": null,
+   "m": 1938.0,
+   "at": [
+    99.09591,
+    15.92443
+   ]
+  },
+  {
+   "name": null,
+   "m": 1919.0,
+   "at": [
+    99.05248,
+    16.162
+   ]
+  },
+  {
+   "name": null,
+   "m": 1875.5,
+   "at": [
+    99.05316,
+    16.32318
+   ]
+  },
+  {
+   "name": null,
+   "m": 1839.0,
+   "at": [
+    99.03754,
+    16.38199
+   ]
+  },
+  {
+   "name": null,
+   "m": 1837.0,
+   "at": [
+    99.06672,
+    16.16447
+   ]
+  },
+  {
+   "name": null,
+   "m": 1817.0,
+   "at": [
+    99.06363,
+    16.31198
+   ]
+  },
+  {
+   "name": null,
+   "m": 1757.0,
+   "at": [
+    98.9881,
+    16.48111
+   ]
+  },
+  {
+   "name": null,
+   "m": 1742.0,
+   "at": [
+    99.0451,
+    16.33817
+   ]
+  },
+  {
+   "name": null,
+   "m": 1714.5,
+   "at": [
+    99.04304,
+    16.29386
+   ]
+  }
+ ],
+ "extent_km": [
+  123.0,
+  112.0
+ ],
+ "bounds": [
+  98.9844,
+  15.7825,
+  100.0331,
+  16.8889
+ ],
+ "neighbors": [
+  [
+   "th-60",
+   "Nakhon Sawan Province",
+   "th"
+  ],
+  [
+   "th-66",
+   "Phichit Province",
+   "th"
+  ],
+  [
+   "th-65",
+   "Phitsanulok Province",
+   "th"
+  ],
+  [
+   "th-64",
+   "Sukhothai Province",
+   "th"
+  ],
+  [
+   "th-63",
+   "Tak Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Kamphaeng Phet",
+  "at": [
+   99.52222,
+   16.48111
+  ]
+ }
+}

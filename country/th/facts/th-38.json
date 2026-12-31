@@ -1,0 +1,168 @@
+{
+ "code": "th-38",
+ "name": "Bueng Kan Province",
+ "wikidata": "Q1001862",
+ "capital": [
+  "Bueng Kan"
+ ],
+ "area_km2": 4030.6,
+ "population": 418566,
+ "population_year": "2014",
+ "density_km2": 103.85,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Bueng Khong Long",
+    "Bung Khla",
+    "Mueang Bueng Kan",
+    "Pak Khat",
+    "Phon Charoen",
+    "Seka",
+    "Si Wilai",
+    "So Phisai"
+   ]
+  ]
+ ],
+ "mean_m": 171.9,
+ "high": {
+  "m": 556.0,
+  "at": [
+   104.11786,
+   17.97
+  ]
+ },
+ "low": {
+  "m": 141.5
+ },
+ "km": {
+  "roads": 3369.2,
+  "trails": 36.7,
+  "tracks": 2189.3,
+  "streams": 437.7,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 556.0,
+   "at": [
+    104.11786,
+    17.97
+   ]
+  },
+  {
+   "name": null,
+   "m": 553.5,
+   "at": [
+    104.10481,
+    17.95775
+   ]
+  },
+  {
+   "name": null,
+   "m": 542.0,
+   "at": [
+    104.11443,
+    17.98943
+   ]
+  },
+  {
+   "name": null,
+   "m": 516.0,
+   "at": [
+    104.11494,
+    17.95317
+   ]
+  },
+  {
+   "name": null,
+   "m": 461.0,
+   "at": [
+    103.94774,
+    18.25633
+   ]
+  },
+  {
+   "name": null,
+   "m": 448.5,
+   "at": [
+    104.02001,
+    18.16616
+   ]
+  },
+  {
+   "name": "Phu Tok Yai",
+   "m": 434.5,
+   "at": [
+    103.83616,
+    18.196
+   ]
+  },
+  {
+   "name": null,
+   "m": 407.5,
+   "at": [
+    103.82689,
+    18.20611
+   ]
+  },
+  {
+   "name": null,
+   "m": 395.0,
+   "at": [
+    103.96955,
+    18.23057
+   ]
+  },
+  {
+   "name": null,
+   "m": 395.0,
+   "at": [
+    104.0116,
+    18.15229
+   ]
+  }
+ ],
+ "extent_km": [
+  76.0,
+  99.9
+ ],
+ "bounds": [
+  103.2433,
+  17.7653,
+  104.1879,
+  18.4486
+ ],
+ "neighbors": [
+  [
+   "th-48",
+   "Nakhon Phanom Province",
+   "th"
+  ],
+  [
+   "th-43",
+   "Nong Khai Province",
+   "th"
+  ],
+  [
+   "th-47",
+   "Sakon Nakhon Province",
+   "th"
+  ],
+  [
+   "la-bl",
+   "Bolikhamsai",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": "Phu Tok Yai",
+  "at": [
+   103.83616,
+   18.196
+  ]
+ }
+}

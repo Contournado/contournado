@@ -1,0 +1,168 @@
+{
+ "code": "sa-10",
+ "name": "Najran Region",
+ "wikidata": "Q464718",
+ "capital": [
+  "Najran"
+ ],
+ "area_km2": 88399.4,
+ "population": 392638,
+ "population_year": "2014",
+ "density_km2": 4.44,
+ "subdivisions": [
+  [
+   "Governorate",
+   [
+    "Badr Al Janub",
+    "Hubuna",
+    "Khubash",
+    "Najran",
+    "Sharurah",
+    "Thar",
+    "Yadamah"
+   ]
+  ]
+ ],
+ "mean_m": 913.0,
+ "high": {
+  "m": 2328.5,
+  "at": [
+   43.83691,
+   17.58749
+  ]
+ },
+ "low": {
+  "m": 455.0
+ },
+ "summits": [
+  {
+   "name": null,
+   "m": 2328.5,
+   "at": [
+    43.83691,
+    17.58749
+   ]
+  },
+  {
+   "name": null,
+   "m": 2323.0,
+   "at": [
+    43.72224,
+    17.55231
+   ]
+  },
+  {
+   "name": null,
+   "m": 2320.5,
+   "at": [
+    43.80687,
+    17.56393
+   ]
+  },
+  {
+   "name": null,
+   "m": 2310.0,
+   "at": [
+    43.83965,
+    17.37071
+   ]
+  },
+  {
+   "name": null,
+   "m": 2297.5,
+   "at": [
+    43.72035,
+    17.53332
+   ]
+  },
+  {
+   "name": null,
+   "m": 2283.5,
+   "at": [
+    43.68001,
+    17.73323
+   ]
+  },
+  {
+   "name": null,
+   "m": 2283.0,
+   "at": [
+    43.82403,
+    17.57653
+   ]
+  },
+  {
+   "name": null,
+   "m": 2279.5,
+   "at": [
+    43.6728,
+    17.8501
+   ]
+  },
+  {
+   "name": null,
+   "m": 2276.0,
+   "at": [
+    43.69666,
+    18.00297
+   ]
+  },
+  {
+   "name": null,
+   "m": 2274.0,
+   "at": [
+    43.82609,
+    17.66994
+   ]
+  }
+ ],
+ "extent_km": [
+  287.0,
+  436.4
+ ],
+ "bounds": [
+  43.6178,
+  16.95,
+  47.745,
+  19.5311
+ ],
+ "neighbors": [
+  [
+   "sa-14",
+   "'Asir Region",
+   "sa"
+  ],
+  [
+   "sa-04",
+   "Eastern Region",
+   "sa"
+  ],
+  [
+   "sa-01",
+   "Riyadh Region",
+   "sa"
+  ],
+  [
+   "ye-ja",
+   "Al Jawf Governorate",
+   "ye"
+  ],
+  [
+   "ye-hd",
+   "Hadhramaut",
+   "ye"
+  ],
+  [
+   "ye-sd",
+   "Sa'dah Governorate",
+   "ye"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   43.83691,
+   17.58749
+  ]
+ }
+}

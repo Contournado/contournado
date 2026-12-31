@@ -1,0 +1,167 @@
+{
+ "code": "lk-9",
+ "name": "Sabaragamuwa Province",
+ "wikidata": "Q853272",
+ "capital": [
+  "Ratnapura"
+ ],
+ "area_km2": 4956.2,
+ "population": 2015039,
+ "population_year": "2024",
+ "density_km2": 406.57,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Kegalle District",
+    "Ratnapura District"
+   ]
+  ]
+ ],
+ "mean_m": 340.7,
+ "high": {
+  "m": 2202.0,
+  "at": [
+   80.78187,
+   6.77482
+  ]
+ },
+ "low": {
+  "m": 10.5
+ },
+ "km": {
+  "roads": 8491.4,
+  "trails": 384.5,
+  "tracks": 964.9,
+  "streams": 1581.6,
+  "rail": 30.5
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 37,
+ "summits": [
+  {
+   "name": null,
+   "m": 2202.0,
+   "at": [
+    80.78187,
+    6.77482
+   ]
+  },
+  {
+   "name": "Sri Pada Foot Print",
+   "m": 2188.0,
+   "at": [
+    80.49932,
+    6.8096
+   ]
+  },
+  {
+   "name": null,
+   "m": 2168.0,
+   "at": [
+    80.80625,
+    6.78863
+   ]
+  },
+  {
+   "name": null,
+   "m": 2150.5,
+   "at": [
+    80.7635,
+    6.77107
+   ]
+  },
+  {
+   "name": null,
+   "m": 2029.0,
+   "at": [
+    80.58772,
+    6.76272
+   ]
+  },
+  {
+   "name": "Gommolli Kanda",
+   "m": 2015.0,
+   "at": [
+    80.80916,
+    6.76664
+   ]
+  },
+  {
+   "name": null,
+   "m": 2009.0,
+   "at": [
+    80.6593,
+    6.75454
+   ]
+  },
+  {
+   "name": null,
+   "m": 1972.0,
+   "at": [
+    80.49485,
+    6.82903
+   ]
+  },
+  {
+   "name": null,
+   "m": 1937.5,
+   "at": [
+    80.54189,
+    6.77533
+   ]
+  },
+  {
+   "name": null,
+   "m": 1937.0,
+   "at": [
+    80.59665,
+    6.76119
+   ]
+  }
+ ],
+ "extent_km": [
+  129.9,
+  89.3
+ ],
+ "bounds": [
+  80.1454,
+  6.2279,
+  80.9532,
+  7.3965
+ ],
+ "neighbors": [
+  [
+   "lk-2",
+   "Central Province",
+   "lk"
+  ],
+  [
+   "lk-6",
+   "North Western Province",
+   "lk"
+  ],
+  [
+   "lk-3",
+   "Southern Province",
+   "lk"
+  ],
+  [
+   "lk-8",
+   "Uva Province",
+   "lk"
+  ],
+  [
+   "lk-1",
+   "Western Province",
+   "lk"
+  ]
+ ],
+ "sample": {
+  "name": "Ratnapura",
+  "at": [
+   80.40028,
+   6.66667
+  ]
+ }
+}

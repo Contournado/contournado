@@ -1,0 +1,168 @@
+{
+ "code": "th-58",
+ "name": "Mae Hong Son Province",
+ "wikidata": "Q269270",
+ "capital": [
+  "Mae Hong Son"
+ ],
+ "area_km2": 13390.4,
+ "population": 284549,
+ "population_year": "2020",
+ "density_km2": 21.25,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Khun Yuam",
+    "Mae La Noi",
+    "Mae Sariang",
+    "Mueang Mae Hong Son",
+    "Pai",
+    "Pang Mapha",
+    "Sop Moei"
+   ]
+  ]
+ ],
+ "mean_m": 742.1,
+ "high": {
+  "m": 1995.0,
+  "at": [
+   98.55792,
+   19.20394
+  ],
+  "name": "Doi Khun MaeYa (west peak, summit)"
+ },
+ "low": {
+  "m": 59.0
+ },
+ "km": {
+  "roads": 4786.8,
+  "trails": 731.2,
+  "tracks": 1648.0,
+  "streams": 1603.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": "Doi Khun MaeYa (west peak, summit)",
+   "m": 1995.0,
+   "at": [
+    98.55792,
+    19.20394
+   ]
+  },
+  {
+   "name": null,
+   "m": 1984.5,
+   "at": [
+    98.32995,
+    19.37423
+   ]
+  },
+  {
+   "name": null,
+   "m": 1960.0,
+   "at": [
+    98.33407,
+    19.35997
+   ]
+  },
+  {
+   "name": "Doi Chang",
+   "m": 1958.0,
+   "at": [
+    98.59551,
+    19.35366
+   ]
+  },
+  {
+   "name": null,
+   "m": 1940.5,
+   "at": [
+    98.32068,
+    19.41017
+   ]
+  },
+  {
+   "name": null,
+   "m": 1915.0,
+   "at": [
+    98.42591,
+    19.69067
+   ]
+  },
+  {
+   "name": null,
+   "m": 1906.0,
+   "at": [
+    98.32995,
+    19.40613
+   ]
+  },
+  {
+   "name": null,
+   "m": 1889.5,
+   "at": [
+    97.8699,
+    19.56246
+   ]
+  },
+  {
+   "name": null,
+   "m": 1878.5,
+   "at": [
+    97.86183,
+    19.57556
+   ]
+  },
+  {
+   "name": null,
+   "m": 1870.5,
+   "at": [
+    97.89428,
+    19.57588
+   ]
+  }
+ ],
+ "extent_km": [
+  249.9,
+  138.3
+ ],
+ "bounds": [
+  97.3438,
+  17.5668,
+  98.6553,
+  19.8143
+ ],
+ "neighbors": [
+  [
+   "th-50",
+   "Chiang Mai Province",
+   "th"
+  ],
+  [
+   "th-63",
+   "Tak Province",
+   "th"
+  ],
+  [
+   "mm-02",
+   "Bago",
+   "mm"
+  ],
+  [
+   "mm-17",
+   "Shan",
+   "mm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   98.32995,
+   19.37423
+  ]
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "code": "lk-6",
+ "name": "North Western Province",
+ "wikidata": "Q876339",
+ "capital": [
+  "Kurunegala"
+ ],
+ "area_km2": 8057.2,
+ "population": 2578894,
+ "population_year": "2024",
+ "density_km2": 320.07,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Kurunegala District",
+    "Puttalam District"
+   ]
+  ]
+ ],
+ "mean_m": 71.7,
+ "high": {
+  "m": 1192.5,
+  "at": [
+   80.57742,
+   7.60542
+  ]
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 17579.1,
+  "trails": 1529.5,
+  "tracks": 4379.2,
+  "streams": 1923.7,
+  "rail": 271.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 1192.5,
+   "at": [
+    80.57742,
+    7.60542
+   ]
+  },
+  {
+   "name": null,
+   "m": 874.0,
+   "at": [
+    80.57347,
+    7.5816
+   ]
+  },
+  {
+   "name": null,
+   "m": 844.5,
+   "at": [
+    80.5697,
+    7.47456
+   ]
+  },
+  {
+   "name": null,
+   "m": 830.5,
+   "at": [
+    80.57416,
+    7.49107
+   ]
+  },
+  {
+   "name": null,
+   "m": 815.5,
+   "at": [
+    80.49605,
+    7.4909
+   ]
+  },
+  {
+   "name": null,
+   "m": 802.0,
+   "at": [
+    80.49211,
+    7.47592
+   ]
+  },
+  {
+   "name": null,
+   "m": 795.0,
+   "at": [
+    80.54618,
+    7.44494
+   ]
+  },
+  {
+   "name": null,
+   "m": 785.0,
+   "at": [
+    80.41469,
+    7.43201
+   ]
+  },
+  {
+   "name": null,
+   "m": 738.0,
+   "at": [
+    80.5273,
+    7.41294
+   ]
+  },
+  {
+   "name": null,
+   "m": 732.0,
+   "at": [
+    80.51648,
+    7.41771
+   ]
+  }
+ ],
+ "extent_km": [
+  145.6,
+  97.6
+ ],
+ "bounds": [
+  79.6927,
+  7.2579,
+  80.5779,
+  8.5673
+ ],
+ "neighbors": [
+  [
+   "lk-2",
+   "Central Province",
+   "lk"
+  ],
+  [
+   "lk-7",
+   "North Central Province",
+   "lk"
+  ],
+  [
+   "lk-4",
+   "Northern Province",
+   "lk"
+  ],
+  [
+   "lk-9",
+   "Sabaragamuwa Province",
+   "lk"
+  ],
+  [
+   "lk-1",
+   "Western Province",
+   "lk"
+  ]
+ ],
+ "sample": {
+  "name": "Kurunegala",
+  "at": [
+   80.36667,
+   7.48333
+  ]
+ }
+}

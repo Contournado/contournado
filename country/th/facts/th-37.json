@@ -1,0 +1,167 @@
+{
+ "code": "th-37",
+ "name": "Amnat Charoen Province",
+ "wikidata": "Q243791",
+ "capital": [
+  "Amnat Charoen"
+ ],
+ "area_km2": 3258.9,
+ "population": 375380,
+ "population_year": "2014",
+ "density_km2": 115.19,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Chanuman",
+    "Hua Taphan",
+    "Lue Amnat",
+    "Mueang Amnat Charoen",
+    "Pathum Ratchawongsa",
+    "Phana",
+    "Senangkhanikhom"
+   ]
+  ]
+ ],
+ "mean_m": 157.2,
+ "high": {
+  "m": 422.5,
+  "at": [
+   104.81069,
+   16.18673
+  ]
+ },
+ "low": {
+  "m": 116.5
+ },
+ "km": {
+  "roads": 4038.2,
+  "trails": 6.8,
+  "tracks": 2347.6,
+  "streams": 391.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 422.5,
+   "at": [
+    104.81069,
+    16.18673
+   ]
+  },
+  {
+   "name": null,
+   "m": 408.0,
+   "at": [
+    104.82099,
+    16.18986
+   ]
+  },
+  {
+   "name": "Phu Hua Nak",
+   "m": 380.0,
+   "at": [
+    104.83609,
+    16.18755
+   ]
+  },
+  {
+   "name": null,
+   "m": 375.0,
+   "at": [
+    104.78185,
+    16.04821
+   ]
+  },
+  {
+   "name": null,
+   "m": 359.0,
+   "at": [
+    104.69516,
+    16.1315
+   ]
+  },
+  {
+   "name": null,
+   "m": 354.5,
+   "at": [
+    104.75764,
+    16.06833
+   ]
+  },
+  {
+   "name": "Phu Sing",
+   "m": 352.5,
+   "at": [
+    104.79335,
+    15.91453
+   ]
+  },
+  {
+   "name": null,
+   "m": 338.5,
+   "at": [
+    104.71473,
+    16.12144
+   ]
+  },
+  {
+   "name": null,
+   "m": 335.5,
+   "at": [
+    104.76932,
+    15.90495
+   ]
+  },
+  {
+   "name": null,
+   "m": 327.5,
+   "at": [
+    104.85755,
+    15.93582
+   ]
+  }
+ ],
+ "extent_km": [
+  81.1,
+  68.1
+ ],
+ "bounds": [
+  104.4241,
+  15.5502,
+  105.06,
+  16.2793
+ ],
+ "neighbors": [
+  [
+   "th-49",
+   "Mukdahan Province",
+   "th"
+  ],
+  [
+   "th-34",
+   "Ubon Ratchathani Province",
+   "th"
+  ],
+  [
+   "th-35",
+   "Yasothon Province",
+   "th"
+  ],
+  [
+   "la-sv",
+   "Savannakhet",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   104.78185,
+   16.04821
+  ]
+ }
+}

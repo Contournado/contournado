@@ -1,0 +1,168 @@
+{
+ "code": "tw-tao",
+ "name": "Taoyuan",
+ "wikidata": "Q115256",
+ "capital": [
+  "Taoyuan District"
+ ],
+ "area_km2": 1204.7,
+ "population": 2356795,
+ "population_year": "2026",
+ "density_km2": 1956.39,
+ "subdivisions": [
+  [
+   "Townships",
+   [
+    "Bade District",
+    "Daxi District",
+    "Dayuan District",
+    "Fuxing District",
+    "Guanyin District",
+    "Guishan District",
+    "Longtan District",
+    "Luzhu District",
+    "Pingzhen District",
+    "Taoyuan District",
+    "Xinwu District",
+    "Yangmei District",
+    "Zhongli District"
+   ]
+  ]
+ ],
+ "mean_m": 371.5,
+ "high": {
+  "m": 2439.5,
+  "at": [
+   121.37275,
+   24.59403
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5232.7,
+  "trails": 997.3,
+  "tracks": 633.2,
+  "streams": 1631.5,
+  "rail": 217.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 155,
+ "summits": [
+  {
+   "name": null,
+   "m": 2439.5,
+   "at": [
+    121.37275,
+    24.59403
+   ]
+  },
+  {
+   "name": "Xiqiusishan",
+   "m": 2422.5,
+   "at": [
+    121.38597,
+    24.58763
+   ]
+  },
+  {
+   "name": "Yufengshan",
+   "m": 2284.5,
+   "at": [
+    121.35919,
+    24.61604
+   ]
+  },
+  {
+   "name": null,
+   "m": 2156.5,
+   "at": [
+    121.40244,
+    24.59185
+   ]
+  },
+  {
+   "name": "Dilushan",
+   "m": 2152.0,
+   "at": [
+    121.3664,
+    24.6318
+   ]
+  },
+  {
+   "name": null,
+   "m": 2122.5,
+   "at": [
+    121.45,
+    24.70605
+   ]
+  },
+  {
+   "name": null,
+   "m": 2091.0,
+   "at": [
+    121.47952,
+    24.67392
+   ]
+  },
+  {
+   "name": "Tangsuishan",
+   "m": 2078.5,
+   "at": [
+    121.41618,
+    24.60231
+   ]
+  },
+  {
+   "name": null,
+   "m": 2023.0,
+   "at": [
+    121.4342,
+    24.73038
+   ]
+  },
+  {
+   "name": null,
+   "m": 1911.5,
+   "at": [
+    121.433,
+    24.61776
+   ]
+  }
+ ],
+ "extent_km": [
+  59.6,
+  49.9
+ ],
+ "bounds": [
+  120.9858,
+  24.5865,
+  121.4799,
+  25.1221
+ ],
+ "neighbors": [
+  [
+   "tw-hsq",
+   "Hsinchu County",
+   "tw"
+  ],
+  [
+   "tw-nwt",
+   "New Taipei",
+   "tw"
+  ],
+  [
+   "tw-ila",
+   "Yilan County",
+   "tw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   121.37275,
+   24.59403
+  ]
+ }
+}

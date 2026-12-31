@@ -1,0 +1,158 @@
+{
+ "code": "kr-26",
+ "name": "Busan",
+ "wikidata": "Q16520",
+ "capital": [
+  "Yeonje District"
+ ],
+ "area_km2": 282.1,
+ "population": 3224242,
+ "population_year": "2026",
+ "density_km2": 11429.18,
+ "subdivisions": [
+  [
+   "Si, Kun (districts and city districts)",
+   [
+    "Buk-gu [North Distrikt]",
+    "Busanjin-gu",
+    "Dong-gu [East District]",
+    "Dongnae-gu",
+    "Geumjeong-gu",
+    "Haeundae-gu",
+    "Jung-gu [Central District]",
+    "Nam-gu [South District]",
+    "Saha-gu",
+    "Sasang-gu",
+    "Seo-gu [West District]",
+    "Suyeong-gu",
+    "Yeonje-gu"
+   ]
+  ]
+ ],
+ "mean_m": 118.8,
+ "high": {
+  "m": 672.0,
+  "at": [
+   129.06077,
+   35.26923
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2286.9,
+  "trails": 1002.6,
+  "tracks": 82.5,
+  "streams": 52.2,
+  "rail": 296.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 77,
+ "summits": [
+  {
+   "name": null,
+   "m": 672.0,
+   "at": [
+    129.06077,
+    35.26923
+   ]
+  },
+  {
+   "name": "상학봉",
+   "m": 635.5,
+   "at": [
+    129.04635,
+    35.23194
+   ]
+  },
+  {
+   "name": "BAEKYANGSAN",
+   "m": 633.5,
+   "at": [
+    129.02181,
+    35.18342
+   ]
+  },
+  {
+   "name": "JangSan Mountain",
+   "m": 624.5,
+   "at": [
+    129.14489,
+    35.19422
+   ]
+  },
+  {
+   "name": "Gudeoksan Mountain",
+   "m": 547.5,
+   "at": [
+    128.99949,
+    35.12278
+   ]
+  },
+  {
+   "name": "Eomgwangsan",
+   "m": 508.0,
+   "at": [
+    129.01666,
+    35.13513
+   ]
+  },
+  {
+   "name": "SEUNGHAKSAN",
+   "m": 485.5,
+   "at": [
+    128.97992,
+    35.11688
+   ]
+  },
+  {
+   "name": null,
+   "m": 468.0,
+   "at": [
+    129.03537,
+    35.25858
+   ]
+  },
+  {
+   "name": "hwangnyeongsan",
+   "m": 421.0,
+   "at": [
+    129.08189,
+    35.15731
+   ]
+  },
+  {
+   "name": "Geumnyeonsan Mountain",
+   "m": 407.5,
+   "at": [
+    129.09493,
+    35.16167
+   ]
+  }
+ ],
+ "extent_km": [
+  25.3,
+  22.7
+ ],
+ "bounds": [
+  128.9504,
+  35.0436,
+  129.1993,
+  35.2716
+ ],
+ "neighbors": [
+  [
+   "kr-48",
+   "South Gyeongsang",
+   "kr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   129.06077,
+   35.26923
+  ]
+ }
+}

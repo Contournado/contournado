@@ -1,0 +1,186 @@
+{
+ "code": "th-22",
+ "name": "Chanthaburi Province",
+ "wikidata": "Q327730",
+ "capital": [
+  "Chanthaburi"
+ ],
+ "area_km2": 6116.3,
+ "population": 535559,
+ "population_year": "2020",
+ "density_km2": 87.56,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Kaeng Hang Maeo",
+    "Khao Khitchakut",
+    "Khlung",
+    "Laem Sing",
+    "Makham",
+    "Mueang Chanthaburi",
+    "Na Yai Am",
+    "Pong Nam Ron",
+    "Soi Dao",
+    "Tha Mai"
+   ]
+  ]
+ ],
+ "mean_m": 156.1,
+ "high": {
+  "m": 1631.5,
+  "at": [
+   102.20195,
+   12.92852
+  ],
+  "name": "Khao Soi Dao Tai"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 7552.2,
+  "trails": 46.7,
+  "tracks": 1972.6,
+  "streams": 792.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 18,
+ "summits": [
+  {
+   "name": "Khao Soi Dao Tai",
+   "m": 1631.5,
+   "at": [
+    102.20195,
+    12.92852
+   ]
+  },
+  {
+   "name": null,
+   "m": 1583.5,
+   "at": [
+    102.16693,
+    13.03809
+   ]
+  },
+  {
+   "name": null,
+   "m": 1535.5,
+   "at": [
+    102.21173,
+    12.93873
+   ]
+  },
+  {
+   "name": null,
+   "m": 1431.5,
+   "at": [
+    102.21345,
+    13.0605
+   ]
+  },
+  {
+   "name": "Khao Soi Dao Nuea",
+   "m": 1373.0,
+   "at": [
+    102.15491,
+    13.06133
+   ]
+  },
+  {
+   "name": null,
+   "m": 1206.0,
+   "at": [
+    102.17483,
+    13.00982
+   ]
+  },
+  {
+   "name": "Khao Sala Ba",
+   "m": 1161.0,
+   "at": [
+    102.15371,
+    13.07722
+   ]
+  },
+  {
+   "name": null,
+   "m": 1144.0,
+   "at": [
+    102.18032,
+    12.96416
+   ]
+  },
+  {
+   "name": null,
+   "m": 1128.0,
+   "at": [
+    102.20658,
+    12.99812
+   ]
+  },
+  {
+   "name": null,
+   "m": 1120.0,
+   "at": [
+    102.19783,
+    12.97135
+   ]
+  }
+ ],
+ "extent_km": [
+  115.6,
+  92.4
+ ],
+ "bounds": [
+  101.685,
+  12.297,
+  102.5359,
+  13.3362
+ ],
+ "neighbors": [
+  [
+   "th-24",
+   "Chachoengsao Province",
+   "th"
+  ],
+  [
+   "th-20",
+   "Chon Buri Province",
+   "th"
+  ],
+  [
+   "th-21",
+   "Rayong Province",
+   "th"
+  ],
+  [
+   "th-27",
+   "Sa Kaeo Province",
+   "th"
+  ],
+  [
+   "th-23",
+   "Trat Province",
+   "th"
+  ],
+  [
+   "kh-2",
+   "Battambang",
+   "kh"
+  ],
+  [
+   "kh-24",
+   "Pailin",
+   "kh"
+  ]
+ ],
+ "sample": {
+  "name": "Khao Soi Dao Tai",
+  "at": [
+   102.20195,
+   12.92852
+  ]
+ }
+}

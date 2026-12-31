@@ -1,0 +1,104 @@
+{
+ "code": "tw-cyi",
+ "name": "Chiayi",
+ "wikidata": "Q249995",
+ "area_km2": 59.7,
+ "population": 261626,
+ "population_year": "2026",
+ "density_km2": 4384.73,
+ "subdivisions": [
+  [
+   "Townships",
+   [
+    "East District",
+    "West District"
+   ]
+  ]
+ ],
+ "mean_m": 42.0,
+ "high": {
+  "m": 177.0,
+  "at": [
+   120.50878,
+   23.47529
+  ]
+ },
+ "low": {
+  "m": 13.5
+ },
+ "km": {
+  "roads": 536.6,
+  "trails": 76.8,
+  "tracks": 30.7,
+  "streams": 28.9,
+  "rail": 19.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 177.0,
+   "at": [
+    120.50878,
+    23.47529
+   ]
+  },
+  {
+   "name": null,
+   "m": 33.0,
+   "at": [
+    120.45196,
+    23.51638
+   ]
+  },
+  {
+   "name": null,
+   "m": 30.0,
+   "at": [
+    120.43925,
+    23.50961
+   ]
+  },
+  {
+   "name": null,
+   "m": 29.0,
+   "at": [
+    120.4226,
+    23.48899
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.5,
+   "at": [
+    120.39084,
+    23.49434
+   ]
+  }
+ ],
+ "extent_km": [
+  8.8,
+  12.3
+ ],
+ "bounds": [
+  120.3892,
+  23.4396,
+  120.5094,
+  23.5183
+ ],
+ "neighbors": [
+  [
+   "tw-cyq",
+   "Chiayi County",
+   "tw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   120.50878,
+   23.47529
+  ]
+ }
+}

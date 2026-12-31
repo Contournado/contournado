@@ -1,0 +1,146 @@
+{
+ "code": "tw-pen",
+ "name": "Penghu",
+ "wikidata": "Q198525",
+ "capital": [
+  "Magong City"
+ ],
+ "area_km2": 126.1,
+ "population": 106662,
+ "population_year": "2026",
+ "density_km2": 845.58,
+ "subdivisions": [
+  [
+   "Townships",
+   [
+    "Baisha Town",
+    "Huxi Town",
+    "Magong City",
+    "Qimei Town",
+    "Wang'an Town",
+    "Xiyu Town"
+   ]
+  ]
+ ],
+ "mean_m": 16.0,
+ "high": {
+  "m": 64.0,
+  "at": [
+   119.44207,
+   23.20308
+  ],
+  "name": "Dayudingshan"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 414.8,
+  "trails": 63.7,
+  "tracks": 135.3,
+  "streams": 12.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 21,
+ "summits": [
+  {
+   "name": "Dayudingshan",
+   "m": 64.0,
+   "at": [
+    119.44207,
+    23.20308
+   ]
+  },
+  {
+   "name": "外垵山",
+   "m": 59.0,
+   "at": [
+    119.47486,
+    23.56454
+   ]
+  },
+  {
+   "name": null,
+   "m": 57.5,
+   "at": [
+    119.54129,
+    23.4945
+   ]
+  },
+  {
+   "name": null,
+   "m": 57.0,
+   "at": [
+    119.52516,
+    23.49009
+   ]
+  },
+  {
+   "name": null,
+   "m": 56.0,
+   "at": [
+    119.51211,
+    23.48521
+   ]
+  },
+  {
+   "name": "白馬崎",
+   "m": 55.0,
+   "at": [
+    119.48705,
+    23.56643
+   ]
+  },
+  {
+   "name": "Daichengbei",
+   "m": 53.5,
+   "at": [
+    119.61133,
+    23.56218
+   ]
+  },
+  {
+   "name": "羊山",
+   "m": 52.5,
+   "at": [
+    119.51022,
+    23.56643
+   ]
+  },
+  {
+   "name": "天台山",
+   "m": 51.5,
+   "at": [
+    119.49409,
+    23.38062
+   ]
+  },
+  {
+   "name": "Yandunshan",
+   "m": 50.0,
+   "at": [
+    119.325,
+    23.40521
+   ]
+  }
+ ],
+ "extent_km": [
+  63.3,
+  38.8
+ ],
+ "bounds": [
+  119.3146,
+  23.1866,
+  119.6948,
+  23.756
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Dayudingshan",
+  "at": [
+   119.44207,
+   23.20308
+  ]
+ }
+}

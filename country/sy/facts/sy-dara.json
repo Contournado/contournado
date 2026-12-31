@@ -1,0 +1,162 @@
+{
+ "code": "sy-dara",
+ "name": "Dar'a",
+ "area_km2": 3833.5,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "As-Sanamayn",
+    "Dar'a",
+    "Izra'"
+   ]
+  ]
+ ],
+ "mean_m": 622.0,
+ "high": {
+  "m": 1079.5,
+  "at": [
+   35.99198,
+   33.06328
+  ],
+  "name": "Tell al-Hara"
+ },
+ "low": {
+  "m": -59.0
+ },
+ "km": {
+  "roads": 5372.2,
+  "trails": 12.2,
+  "tracks": 229.7,
+  "streams": 552.1,
+  "rail": 127.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 32,
+ "summits": [
+  {
+   "name": "Tell al-Hara",
+   "m": 1079.5,
+   "at": [
+    35.99198,
+    33.06328
+   ]
+  },
+  {
+   "name": "Tall al Mal",
+   "m": 991.5,
+   "at": [
+    35.98907,
+    33.12828
+   ]
+  },
+  {
+   "name": null,
+   "m": 983.5,
+   "at": [
+    36.54302,
+    32.47436
+   ]
+  },
+  {
+   "name": null,
+   "m": 929.5,
+   "at": [
+    36.27076,
+    33.25038
+   ]
+  },
+  {
+   "name": null,
+   "m": 921.0,
+   "at": [
+    36.5195,
+    32.43003
+   ]
+  },
+  {
+   "name": null,
+   "m": 902.0,
+   "at": [
+    36.50834,
+    32.56135
+   ]
+  },
+  {
+   "name": null,
+   "m": 895.5,
+   "at": [
+    36.50868,
+    32.54211
+   ]
+  },
+  {
+   "name": null,
+   "m": 894.5,
+   "at": [
+    36.25033,
+    33.25196
+   ]
+  },
+  {
+   "name": null,
+   "m": 893.0,
+   "at": [
+    35.99027,
+    33.15918
+   ]
+  },
+  {
+   "name": null,
+   "m": 890.0,
+   "at": [
+    35.98477,
+    33.14423
+   ]
+  }
+ ],
+ "extent_km": [
+  104.0,
+  77.2
+ ],
+ "bounds": [
+  35.7469,
+  32.3617,
+  36.5723,
+  33.2967
+ ],
+ "neighbors": [
+  [
+   "sy-assweida",
+   "As-Sweida",
+   "sy"
+  ],
+  [
+   "sy-quneitra",
+   "Quneitra",
+   "sy"
+  ],
+  [
+   "sy-ruraldamascus",
+   "Rural Damascus",
+   "sy"
+  ],
+  [
+   "jo-ir",
+   "Irbid",
+   "jo"
+  ],
+  [
+   "jo-ma",
+   "Mafraq",
+   "jo"
+  ]
+ ],
+ "sample": {
+  "name": "Tell al-Hara",
+  "at": [
+   35.99198,
+   33.06328
+  ]
+ }
+}

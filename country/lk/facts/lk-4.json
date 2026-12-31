@@ -1,0 +1,160 @@
+{
+ "code": "lk-4",
+ "name": "Northern Province",
+ "wikidata": "Q598745",
+ "capital": [
+  "Jaffna"
+ ],
+ "area_km2": 8994.1,
+ "population": 1149240,
+ "population_year": "2024",
+ "density_km2": 127.78,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Jaffna District",
+    "Kilinochchi District",
+    "Mannar District",
+    "Mullaitivu District",
+    "Vavuniya District"
+   ]
+  ]
+ ],
+ "mean_m": 36.7,
+ "high": {
+  "m": 187.0,
+  "at": [
+   80.54618,
+   8.76014
+  ]
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 11514.6,
+  "trails": 592.3,
+  "tracks": 2849.3,
+  "streams": 1252.6,
+  "rail": 275.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 187.0,
+   "at": [
+    80.54618,
+    8.76014
+   ]
+  },
+  {
+   "name": null,
+   "m": 184.5,
+   "at": [
+    80.55562,
+    8.77592
+   ]
+  },
+  {
+   "name": null,
+   "m": 178.5,
+   "at": [
+    80.57296,
+    8.73486
+   ]
+  },
+  {
+   "name": null,
+   "m": 175.0,
+   "at": [
+    80.52609,
+    8.66919
+   ]
+  },
+  {
+   "name": null,
+   "m": 170.5,
+   "at": [
+    80.53451,
+    8.67734
+   ]
+  },
+  {
+   "name": null,
+   "m": 155.5,
+   "at": [
+    80.59545,
+    8.81375
+   ]
+  },
+  {
+   "name": null,
+   "m": 149.0,
+   "at": [
+    80.58223,
+    8.72773
+   ]
+  },
+  {
+   "name": null,
+   "m": 144.0,
+   "at": [
+    80.51906,
+    8.69685
+   ]
+  },
+  {
+   "name": null,
+   "m": 143.5,
+   "at": [
+    80.59459,
+    8.74232
+   ]
+  },
+  {
+   "name": null,
+   "m": 142.5,
+   "at": [
+    80.62085,
+    8.79695
+   ]
+  }
+ ],
+ "extent_km": [
+  146.1,
+  144.4
+ ],
+ "bounds": [
+  79.6507,
+  8.5219,
+  80.9643,
+  9.8358
+ ],
+ "neighbors": [
+  [
+   "lk-5",
+   "Eastern Province",
+   "lk"
+  ],
+  [
+   "lk-7",
+   "North Central Province",
+   "lk"
+  ],
+  [
+   "lk-6",
+   "North Western Province",
+   "lk"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   80.54618,
+   8.76014
+  ]
+ }
+}

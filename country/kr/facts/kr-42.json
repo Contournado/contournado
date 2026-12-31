@@ -1,0 +1,180 @@
+{
+ "code": "kr-42",
+ "name": "Gangwon",
+ "wikidata": "Q41071",
+ "capital": [
+  "Chuncheon"
+ ],
+ "area_km2": 19171.0,
+ "population": 1539274,
+ "population_year": "2024",
+ "density_km2": 80.29,
+ "subdivisions": [
+  [
+   "Si, Kun (districts and city districts)",
+   [
+    "Cheorwon-gun",
+    "Chuncheon-si",
+    "Donghae-si",
+    "Gangneung-si",
+    "Goseong-gun",
+    "Hoengseong-gun",
+    "Hongcheon-gun",
+    "Hwacheon-gun",
+    "Inje-gun",
+    "Jeongseon-gun",
+    "Pyeongchang-gun",
+    "Samcheok-si",
+    "Sokcho-si",
+    "Taebaek-si",
+    "Uljin-gun",
+    "Wonju-si",
+    "Yanggu-gun",
+    "Yangyang-gun",
+    "Yeongwol-gun"
+   ]
+  ]
+ ],
+ "mean_m": 485.5,
+ "high": {
+  "m": 1700.0,
+  "at": [
+   128.46528,
+   38.11909
+  ],
+  "name": "Daecheongbong"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 18911.9,
+  "trails": 6739.9,
+  "tracks": 11005.8,
+  "streams": 8540.6,
+  "rail": 816.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1404,
+ "summits": [
+  {
+   "name": "Daecheongbong",
+   "m": 1700.0,
+   "at": [
+    128.46528,
+    38.11909
+   ]
+  },
+  {
+   "name": "Gyebangsan",
+   "m": 1570.5,
+   "at": [
+    128.46562,
+    37.72829
+   ]
+  },
+  {
+   "name": "Gwiddegicheongbong",
+   "m": 1568.0,
+   "at": [
+    128.39833,
+    38.12071
+   ]
+  },
+  {
+   "name": "Janggunbong, Peak of Taebaek Mountain",
+   "m": 1565.5,
+   "at": [
+    128.91606,
+    37.09893
+   ]
+  },
+  {
+   "name": "hambaeksan",
+   "m": 1563.0,
+   "at": [
+    128.91761,
+    37.16121
+   ]
+  },
+  {
+   "name": "Horyeongbong",
+   "m": 1558.5,
+   "at": [
+    128.53309,
+    37.77987
+   ]
+  },
+  {
+   "name": "가리왕산",
+   "m": 1558.5,
+   "at": [
+    128.56347,
+    37.46143
+   ]
+  },
+  {
+   "name": "Birobong",
+   "m": 1556.0,
+   "at": [
+    128.5427,
+    37.79371
+   ]
+  },
+  {
+   "name": "문수봉",
+   "m": 1510.5,
+   "at": [
+    128.94027,
+    37.09482
+   ]
+  },
+  {
+   "name": "가리봉",
+   "m": 1504.5,
+   "at": [
+    128.34306,
+    38.09315
+   ]
+  }
+ ],
+ "extent_km": [
+  223.8,
+  221.1
+ ],
+ "bounds": [
+  126.9661,
+  36.6117,
+  129.4739,
+  38.6243
+ ],
+ "neighbors": [
+  [
+   "kr-41",
+   "Gyeonggi",
+   "kr"
+  ],
+  [
+   "kr-43",
+   "North Chungcheong",
+   "kr"
+  ],
+  [
+   "kr-47",
+   "North Gyeongsang",
+   "kr"
+  ],
+  [
+   "kp-kangwon",
+   "Kangwon",
+   "kp"
+  ]
+ ],
+ "sample": {
+  "name": "Daecheongbong",
+  "at": [
+   128.46528,
+   38.11909
+  ]
+ }
+}

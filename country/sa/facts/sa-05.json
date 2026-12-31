@@ -1,0 +1,164 @@
+{
+ "code": "sa-05",
+ "name": "Al-Qassim Region",
+ "wikidata": "Q1105411",
+ "capital": [
+  "Burayda"
+ ],
+ "area_km2": 68306.4,
+ "population": 961428,
+ "population_year": "2014",
+ "density_km2": 14.08,
+ "subdivisions": [
+  [
+   "Governorate",
+   [
+    "Al Asyah",
+    "Al Badai",
+    "Al Bukayriyah",
+    "Al Midhnab",
+    "An Nabhaniyah",
+    "Ar Rass",
+    "Ash Shimasiyah",
+    "Buraydah",
+    "Dariyah",
+    "Riyadh Al Khabra",
+    "Unayzah",
+    "Uqlat As Suqur",
+    "Uyun Al Jiwa"
+   ]
+  ]
+ ],
+ "mean_m": 750.9,
+ "high": {
+  "m": 1399.0,
+  "at": [
+   42.6739,
+   24.72741
+  ]
+ },
+ "low": {
+  "m": 455.0
+ },
+ "summits": [
+  {
+   "name": null,
+   "m": 1399.0,
+   "at": [
+    42.6739,
+    24.72741
+   ]
+  },
+  {
+   "name": null,
+   "m": 1397.5,
+   "at": [
+    42.68643,
+    24.7296
+   ]
+  },
+  {
+   "name": null,
+   "m": 1377.0,
+   "at": [
+    42.69588,
+    24.62993
+   ]
+  },
+  {
+   "name": null,
+   "m": 1377.0,
+   "at": [
+    42.94805,
+    24.59278
+   ]
+  },
+  {
+   "name": null,
+   "m": 1369.0,
+   "at": [
+    42.86119,
+    24.61136
+   ]
+  },
+  {
+   "name": null,
+   "m": 1345.0,
+   "at": [
+    42.72969,
+    24.81891
+   ]
+  },
+  {
+   "name": null,
+   "m": 1339.0,
+   "at": [
+    42.62807,
+    24.74909
+   ]
+  },
+  {
+   "name": null,
+   "m": 1339.0,
+   "at": [
+    42.70154,
+    24.64241
+   ]
+  },
+  {
+   "name": null,
+   "m": 1338.0,
+   "at": [
+    42.61777,
+    25.14784
+   ]
+  },
+  {
+   "name": null,
+   "m": 1331.0,
+   "at": [
+    42.69845,
+    24.71697
+   ]
+  }
+ ],
+ "extent_km": [
+  407.8,
+  365.8
+ ],
+ "bounds": [
+  41.2374,
+  24.4424,
+  44.9025,
+  28.1095
+ ],
+ "neighbors": [
+  [
+   "sa-03",
+   "Al Madinah Region",
+   "sa"
+  ],
+  [
+   "sa-06",
+   "Hayel Region",
+   "sa"
+  ],
+  [
+   "sa-08",
+   "Northern Borders Region",
+   "sa"
+  ],
+  [
+   "sa-01",
+   "Riyadh Region",
+   "sa"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   42.6739,
+   24.72741
+  ]
+ }
+}

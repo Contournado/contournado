@@ -1,0 +1,186 @@
+{
+ "code": "kr-48",
+ "name": "South Gyeongsang",
+ "wikidata": "Q41151",
+ "capital": [
+  "Changwon"
+ ],
+ "area_km2": 10131.7,
+ "population": 3350350,
+ "population_year": "2018",
+ "density_km2": 330.68,
+ "subdivisions": [
+  [
+   "Si, Kun (districts and city districts)",
+   [
+    "Changnyeong-gun",
+    "Changwon-si",
+    "Gangseo-gu",
+    "Geochang-gun",
+    "Geoje-si",
+    "Gijang-gun",
+    "Gimhae-si",
+    "Goseong-gun",
+    "Hadong-gun",
+    "Haman-gun",
+    "Hamyang-gun",
+    "Hapcheon-gun",
+    "Jinju-si",
+    "Miryang-si",
+    "Namhae-gun",
+    "Sacheon-si",
+    "Sancheong-gun",
+    "Tongyeong-si",
+    "Uiryeong-gun",
+    "Yangsan-si"
+   ]
+  ]
+ ],
+ "mean_m": 222.3,
+ "high": {
+  "m": 1903.5,
+  "at": [
+   127.73057,
+   35.3369
+  ],
+  "name": "Cheonwangbong"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 21098.0,
+  "trails": 7154.8,
+  "tracks": 11617.9,
+  "streams": 4893.6,
+  "rail": 666.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1384,
+ "summits": [
+  {
+   "name": "Cheonwangbong",
+   "m": 1903.5,
+   "at": [
+    127.73057,
+    35.3369
+   ]
+  },
+  {
+   "name": "하봉",
+   "m": 1743.5,
+   "at": [
+    127.73349,
+    35.35356
+   ]
+  },
+  {
+   "name": "Chotdaebong",
+   "m": 1691.0,
+   "at": [
+    127.70019,
+    35.31547
+   ]
+  },
+  {
+   "name": "Yeongsinbong",
+   "m": 1646.0,
+   "at": [
+    127.68886,
+    35.3194
+   ]
+  },
+  {
+   "name": "Geumwonsan",
+   "m": 1346.0,
+   "at": [
+    127.76113,
+    35.73083
+   ]
+  },
+  {
+   "name": "삼신산",
+   "m": 1340.5,
+   "at": [
+    127.69727,
+    35.26096
+   ]
+  },
+  {
+   "name": "Gibaeksan",
+   "m": 1322.5,
+   "at": [
+    127.78155,
+    35.707
+   ]
+  },
+  {
+   "name": "Saegbong",
+   "m": 1315.5,
+   "at": [
+    127.75289,
+    35.3831
+   ]
+  },
+  {
+   "name": null,
+   "m": 1293.5,
+   "at": [
+    127.68886,
+    35.24695
+   ]
+  },
+  {
+   "name": "Oesamsinbong",
+   "m": 1274.0,
+   "at": [
+    127.71615,
+    35.26026
+   ]
+  }
+ ],
+ "extent_km": [
+  142.0,
+  150.6
+ ],
+ "bounds": [
+  127.6121,
+  34.6105,
+  129.2688,
+  35.8871
+ ],
+ "neighbors": [
+  [
+   "kr-26",
+   "Busan",
+   "kr"
+  ],
+  [
+   "kr-47",
+   "North Gyeongsang",
+   "kr"
+  ],
+  [
+   "kr-45",
+   "North Jeolla",
+   "kr"
+  ],
+  [
+   "kr-46",
+   "South Jeolla",
+   "kr"
+  ],
+  [
+   "kr-31",
+   "Ulsan",
+   "kr"
+  ]
+ ],
+ "sample": {
+  "name": "Oesamsinbong",
+  "at": [
+   127.71615,
+   35.26026
+  ]
+ }
+}

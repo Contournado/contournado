@@ -1,0 +1,163 @@
+{
+ "code": "lk-7",
+ "name": "North Central Province",
+ "wikidata": "Q1057124",
+ "capital": [
+  "Anuradhapura"
+ ],
+ "area_km2": 10642.2,
+ "population": 1406890,
+ "population_year": "2024",
+ "density_km2": 132.2,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Anuradhapura District",
+    "Polonnaruwa District"
+   ]
+  ]
+ ],
+ "mean_m": 91.4,
+ "high": {
+  "m": 754.5,
+  "at": [
+   80.65673,
+   8.10945
+  ],
+  "name": "Ritigala"
+ },
+ "low": {
+  "m": 10.0
+ },
+ "km": {
+  "roads": 11259.9,
+  "trails": 964.2,
+  "tracks": 3737.8,
+  "streams": 1968.0,
+  "rail": 255.7
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": "Ritigala",
+   "m": 754.5,
+   "at": [
+    80.65673,
+    8.10945
+   ]
+  },
+  {
+   "name": null,
+   "m": 739.5,
+   "at": [
+    80.65673,
+    8.12542
+   ]
+  },
+  {
+   "name": null,
+   "m": 531.5,
+   "at": [
+    81.14493,
+    7.85989
+   ]
+  },
+  {
+   "name": null,
+   "m": 530.0,
+   "at": [
+    80.8059,
+    7.83524
+   ]
+  },
+  {
+   "name": null,
+   "m": 513.0,
+   "at": [
+    80.76436,
+    7.77282
+   ]
+  },
+  {
+   "name": null,
+   "m": 504.5,
+   "at": [
+    80.81346,
+    7.88608
+   ]
+  },
+  {
+   "name": null,
+   "m": 502.0,
+   "at": [
+    80.89019,
+    7.73132
+   ]
+  },
+  {
+   "name": null,
+   "m": 450.0,
+   "at": [
+    80.88195,
+    7.69798
+   ]
+  },
+  {
+   "name": null,
+   "m": 446.5,
+   "at": [
+    80.7829,
+    7.67977
+   ]
+  },
+  {
+   "name": null,
+   "m": 432.5,
+   "at": [
+    80.81019,
+    7.86295
+   ]
+  }
+ ],
+ "extent_km": [
+  141.6,
+  152.9
+ ],
+ "bounds": [
+  79.9523,
+  7.647,
+  81.3401,
+  8.9202
+ ],
+ "neighbors": [
+  [
+   "lk-2",
+   "Central Province",
+   "lk"
+  ],
+  [
+   "lk-5",
+   "Eastern Province",
+   "lk"
+  ],
+  [
+   "lk-6",
+   "North Western Province",
+   "lk"
+  ],
+  [
+   "lk-4",
+   "Northern Province",
+   "lk"
+  ]
+ ],
+ "sample": {
+  "name": "Ritigala",
+  "at": [
+   80.65673,
+   8.10945
+  ]
+ }
+}

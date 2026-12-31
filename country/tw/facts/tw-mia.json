@@ -1,0 +1,174 @@
+{
+ "code": "tw-mia",
+ "name": "Miaoli County",
+ "wikidata": "Q63706",
+ "capital": [
+  "Miaoli City"
+ ],
+ "area_km2": 1811.3,
+ "population": 530213,
+ "population_year": "2026",
+ "density_km2": 292.73,
+ "subdivisions": [
+  [
+   "Townships",
+   [
+    "Zhunan Town",
+    "Zhuolan Township",
+    "三灣鄉",
+    "三義鄉",
+    "公館鄉",
+    "南庄鄉",
+    "大湖鄉",
+    "後龍鎮",
+    "泰安鄉",
+    "獅潭鄉",
+    "苑裡鎮",
+    "苗栗市",
+    "西湖鄉",
+    "通霄鎮",
+    "造橋鄉",
+    "銅鑼鄉",
+    "頭份市",
+    "頭屋鄉"
+   ]
+  ]
+ ],
+ "mean_m": 781.0,
+ "high": {
+  "m": 3876.0,
+  "at": [
+   121.23113,
+   24.38751
+  ],
+  "name": "BeiLingJiao Mountain"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 3091.9,
+  "trails": 866.8,
+  "tracks": 2093.5,
+  "streams": 2651.0,
+  "rail": 282.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 347,
+ "summits": [
+  {
+   "name": "BeiLingJiao Mountain",
+   "m": 3876.0,
+   "at": [
+    121.23113,
+    24.38751
+   ]
+  },
+  {
+   "name": "Xueshan North Peak",
+   "m": 3696.5,
+   "at": [
+    121.2404,
+    24.41471
+   ]
+  },
+  {
+   "name": "Mutelaba Shan",
+   "m": 3612.5,
+   "at": [
+    121.24932,
+    24.42503
+   ]
+  },
+  {
+   "name": "Daxueshan",
+   "m": 3522.5,
+   "at": [
+    121.12126,
+    24.33075
+   ]
+  },
+  {
+   "name": "Qijunshan",
+   "m": 3514.5,
+   "at": [
+    121.1374,
+    24.35452
+   ]
+  },
+  {
+   "name": null,
+   "m": 3483.0,
+   "at": [
+    121.25791,
+    24.45769
+   ]
+  },
+  {
+   "name": "Daxueshanbeifeng",
+   "m": 3437.5,
+   "at": [
+    121.12487,
+    24.34216
+   ]
+  },
+  {
+   "name": "Bashalayunshan",
+   "m": 3397.5,
+   "at": [
+    121.25808,
+    24.43894
+   ]
+  },
+  {
+   "name": null,
+   "m": 3365.0,
+   "at": [
+    121.15714,
+    24.35984
+   ]
+  },
+  {
+   "name": "Huoshishan",
+   "m": 3301.0,
+   "at": [
+    121.17517,
+    24.38189
+   ]
+  }
+ ],
+ "extent_km": [
+  50.3,
+  64.9
+ ],
+ "bounds": [
+  120.6219,
+  24.2885,
+  121.2626,
+  24.7411
+ ],
+ "neighbors": [
+  [
+   "tw-hsz",
+   "Hsinchu",
+   "tw"
+  ],
+  [
+   "tw-hsq",
+   "Hsinchu County",
+   "tw"
+  ],
+  [
+   "tw-txg",
+   "Taichung",
+   "tw"
+  ]
+ ],
+ "sample": {
+  "name": "Miaoli City",
+  "at": [
+   120.82,
+   24.57
+  ]
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "code": "th-40",
+ "name": "Khon Kaen Province",
+ "wikidata": "Q327533",
+ "capital": [
+  "Khon Kaen"
+ ],
+ "area_km2": 10737.2,
+ "population": 1790049,
+ "population_year": "2014",
+ "density_km2": 166.71,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ban Fang",
+    "Ban Haet",
+    "Ban Phai",
+    "Chonnabot",
+    "Chum Phae",
+    "Khao Suan Kwang",
+    "Khok Pho Chai",
+    "Kranuan",
+    "Mancha Khiri",
+    "Mueang Khon Kaen",
+    "Nam Phong",
+    "Non Sila",
+    "Nong Na Kham",
+    "Nong Ruea",
+    "Nong Song Hong",
+    "Phon",
+    "Phra Yuen",
+    "Phu Pha Man",
+    "Phu Wiang",
+    "Pueai Noi",
+    "Sam Sung",
+    "Si Chomphu",
+    "Ubolratana",
+    "Waeng Noi",
+    "Waeng Yai",
+    "Wiang Kao"
+   ]
+  ]
+ ],
+ "mean_m": 215.0,
+ "high": {
+  "m": 873.0,
+  "at": [
+   101.79202,
+   16.76583
+  ]
+ },
+ "low": {
+  "m": 146.5
+ },
+ "km": {
+  "roads": 14245.0,
+  "trails": 120.1,
+  "tracks": 9012.6,
+  "streams": 1894.6,
+  "rail": 246.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 873.0,
+   "at": [
+    101.79202,
+    16.76583
+   ]
+  },
+  {
+   "name": null,
+   "m": 872.5,
+   "at": [
+    101.95441,
+    16.84044
+   ]
+  },
+  {
+   "name": null,
+   "m": 852.5,
+   "at": [
+    102.15972,
+    16.62476
+   ]
+  },
+  {
+   "name": null,
+   "m": 824.5,
+   "at": [
+    101.82704,
+    16.77915
+   ]
+  },
+  {
+   "name": null,
+   "m": 815.5,
+   "at": [
+    102.16109,
+    16.60518
+   ]
+  },
+  {
+   "name": null,
+   "m": 793.5,
+   "at": [
+    102.18358,
+    16.61226
+   ]
+  },
+  {
+   "name": null,
+   "m": 792.5,
+   "at": [
+    101.95888,
+    16.8015
+   ]
+  },
+  {
+   "name": null,
+   "m": 763.0,
+   "at": [
+    101.87665,
+    16.73115
+   ]
+  },
+  {
+   "name": null,
+   "m": 760.5,
+   "at": [
+    101.95922,
+    16.8199
+   ]
+  },
+  {
+   "name": null,
+   "m": 755.0,
+   "at": [
+    102.16899,
+    16.64006
+   ]
+  }
+ ],
+ "extent_km": [
+  161.9,
+  154.3
+ ],
+ "bounds": [
+  101.7499,
+  15.6206,
+  103.1947,
+  17.0764
+ ],
+ "neighbors": [
+  [
+   "th-31",
+   "Buri Ram Province",
+   "th"
+  ],
+  [
+   "th-36",
+   "Chaiyaphum Province",
+   "th"
+  ],
+  [
+   "th-46",
+   "Kalasin",
+   "th"
+  ],
+  [
+   "th-42",
+   "Loei Province",
+   "th"
+  ],
+  [
+   "th-44",
+   "Maha Sarakham Province",
+   "th"
+  ],
+  [
+   "th-30",
+   "Nakhon Ratchasima Province",
+   "th"
+  ],
+  [
+   "th-39",
+   "Nong Bua Lam Phu Province",
+   "th"
+  ],
+  [
+   "th-67",
+   "Phetchabun Province",
+   "th"
+  ],
+  [
+   "th-41",
+   "Udon Thani Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   102.15972,
+   16.62476
+  ]
+ }
+}

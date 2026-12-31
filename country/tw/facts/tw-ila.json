@@ -1,0 +1,177 @@
+{
+ "code": "tw-ila",
+ "name": "Yilan County",
+ "wikidata": "Q237258",
+ "capital": [
+  "Yilan City"
+ ],
+ "area_km2": 2192.9,
+ "population": 448763,
+ "population_year": "2026",
+ "density_km2": 204.64,
+ "subdivisions": [
+  [
+   "Townships",
+   [
+    "Datong",
+    "Dongshan",
+    "Jiaoxi Township",
+    "Luodong",
+    "Nan'ao",
+    "Sanxing",
+    "Su'ao Township",
+    "Toucheng Township",
+    "Wujie",
+    "Yilan City",
+    "Yuanshan",
+    "Zhuangwei"
+   ]
+  ]
+ ],
+ "mean_m": 814.8,
+ "high": {
+  "m": 3626.5,
+  "at": [
+   121.45103,
+   24.36547
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 2513.8,
+  "trails": 1394.2,
+  "tracks": 966.7,
+  "streams": 3489.2,
+  "rail": 201.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 224,
+ "summits": [
+  {
+   "name": null,
+   "m": 3626.5,
+   "at": [
+    121.45103,
+    24.36547
+   ]
+  },
+  {
+   "name": null,
+   "m": 3587.5,
+   "at": [
+    121.44176,
+    24.37407
+   ]
+  },
+  {
+   "name": null,
+   "m": 3473.5,
+   "at": [
+    121.4651,
+    24.35577
+   ]
+  },
+  {
+   "name": "Mabishanshan",
+   "m": 3207.5,
+   "at": [
+    121.4857,
+    24.34936
+   ]
+  },
+  {
+   "name": "Kalayeshan",
+   "m": 3131.5,
+   "at": [
+    121.32108,
+    24.44879
+   ]
+  },
+  {
+   "name": "Bianjiyanshan",
+   "m": 2828.5,
+   "at": [
+    121.34288,
+    24.48207
+   ]
+  },
+  {
+   "name": "Duojiatunshan",
+   "m": 2788.0,
+   "at": [
+    121.38116,
+    24.36766
+   ]
+  },
+  {
+   "name": null,
+   "m": 2774.0,
+   "at": [
+    121.32674,
+    24.42003
+   ]
+  },
+  {
+   "name": "束穗山",
+   "m": 2761.5,
+   "at": [
+    121.48639,
+    24.3786
+   ]
+  },
+  {
+   "name": null,
+   "m": 2758.5,
+   "at": [
+    121.32451,
+    24.40533
+   ]
+  }
+ ],
+ "extent_km": [
+  75.5,
+  65.6
+ ],
+ "bounds": [
+  121.3177,
+  24.3095,
+  121.9659,
+  24.9885
+ ],
+ "neighbors": [
+  [
+   "tw-hsq",
+   "Hsinchu County",
+   "tw"
+  ],
+  [
+   "tw-hua",
+   "Hualien County",
+   "tw"
+  ],
+  [
+   "tw-nwt",
+   "New Taipei",
+   "tw"
+  ],
+  [
+   "tw-txg",
+   "Taichung",
+   "tw"
+  ],
+  [
+   "tw-tao",
+   "Taoyuan",
+   "tw"
+  ]
+ ],
+ "sample": {
+  "name": "Yilan City",
+  "at": [
+   121.75,
+   24.75
+  ]
+ }
+}

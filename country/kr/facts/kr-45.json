@@ -1,0 +1,180 @@
+{
+ "code": "kr-45",
+ "name": "North Jeolla",
+ "wikidata": "Q41157",
+ "capital": [
+  "Jeonju"
+ ],
+ "area_km2": 8248.1,
+ "population": 1769607,
+ "population_year": "2022",
+ "density_km2": 214.55,
+ "subdivisions": [
+  [
+   "Si, Kun (districts and city districts)",
+   [
+    "Buan-gun",
+    "Gimje-si",
+    "Gochang-gun",
+    "Gunsan-si",
+    "Iksan-si",
+    "Imsil-gun",
+    "Jangsu-gun",
+    "Jeongeup-si",
+    "Jeonju-si",
+    "Jinan-gun",
+    "Muju-gun",
+    "Namwon-si",
+    "Sunchang-gun",
+    "Wanju-gun"
+   ]
+  ]
+ ],
+ "mean_m": 266.8,
+ "high": {
+  "m": 1727.5,
+  "at": [
+   127.56783,
+   35.31884
+  ],
+  "name": "중봉"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 18825.7,
+  "trails": 3836.8,
+  "tracks": 16275.3,
+  "streams": 4009.1,
+  "rail": 616.5
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 974,
+ "summits": [
+  {
+   "name": "중봉",
+   "m": 1727.5,
+   "at": [
+    127.56783,
+    35.31884
+   ]
+  },
+  {
+   "name": "Deokyusan Hyangjeokbong",
+   "m": 1607.0,
+   "at": [
+    127.74636,
+    35.8599
+   ]
+  },
+  {
+   "name": "Myeongseonbong",
+   "m": 1580.0,
+   "at": [
+    127.61247,
+    35.32822
+   ]
+  },
+  {
+   "name": "Toggibong",
+   "m": 1532.5,
+   "at": [
+    127.59564,
+    35.31379
+   ]
+  },
+  {
+   "name": "Namdeokyusan",
+   "m": 1496.5,
+   "at": [
+    127.67941,
+    35.76761
+   ]
+  },
+  {
+   "name": "Deokyuseobong",
+   "m": 1485.0,
+   "at": [
+    127.66929,
+    35.77165
+   ]
+  },
+  {
+   "name": "MOORYONGSAN",
+   "m": 1481.5,
+   "at": [
+    127.7201,
+    35.8002
+   ]
+  },
+  {
+   "name": "CHILINAMJJOKDAEGIBONG",
+   "m": 1427.0,
+   "at": [
+    127.72988,
+    35.81273
+   ]
+  },
+  {
+   "name": "Manbokdae",
+   "m": 1424.5,
+   "at": [
+    127.51616,
+    35.34782
+   ]
+  },
+  {
+   "name": "Satgatbong",
+   "m": 1404.5,
+   "at": [
+    127.69916,
+    35.78738
+   ]
+  }
+ ],
+ "extent_km": [
+  95.2,
+  150.8
+ ],
+ "bounds": [
+  126.2505,
+  35.2766,
+  127.9185,
+  36.1326
+ ],
+ "neighbors": [
+  [
+   "kr-43",
+   "North Chungcheong",
+   "kr"
+  ],
+  [
+   "kr-47",
+   "North Gyeongsang",
+   "kr"
+  ],
+  [
+   "kr-44",
+   "South Chungcheong",
+   "kr"
+  ],
+  [
+   "kr-48",
+   "South Gyeongsang",
+   "kr"
+  ],
+  [
+   "kr-46",
+   "South Jeolla",
+   "kr"
+  ]
+ ],
+ "sample": {
+  "name": "Deokyusan Hyangjeokbong",
+  "at": [
+   127.74636,
+   35.8599
+  ]
+ }
+}

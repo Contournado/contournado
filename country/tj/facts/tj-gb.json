@@ -1,0 +1,167 @@
+{
+ "code": "tj-gb",
+ "name": "Gorno-Badakhshan Autonomous Region",
+ "wikidata": "Q207319",
+ "capital": [
+  "Khorugh"
+ ],
+ "area_km2": 62765.0,
+ "population": 216900,
+ "population_year": "2016",
+ "density_km2": 3.46,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Darvoz District",
+    "Ishkoshim District",
+    "Murghob District",
+    "Roshtqal'a District",
+    "Rushon District",
+    "Shughnon District",
+    "Vanj District"
+   ]
+  ]
+ ],
+ "mean_m": 4235.1,
+ "high": {
+  "m": 7174.5,
+  "at": [
+   72.02216,
+   38.94545
+  ]
+ },
+ "low": {
+  "m": 902.5
+ },
+ "km": {
+  "roads": 3394.4,
+  "trails": 3702.0,
+  "tracks": 4333.5,
+  "streams": 17509.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 380,
+ "summits": [
+  {
+   "name": null,
+   "m": 7174.5,
+   "at": [
+    72.02216,
+    38.94545
+   ]
+  },
+  {
+   "name": "Lenin Peak",
+   "m": 7125.5,
+   "at": [
+    72.87927,
+    39.34684
+   ]
+  },
+  {
+   "name": "pik Revolyutsii Yuzhnyy",
+   "m": 6919.0,
+   "at": [
+    72.35827,
+    38.50109
+   ]
+  },
+  {
+   "name": "Istiklol",
+   "m": 6905.5,
+   "at": [
+    72.35278,
+    38.51035
+   ]
+  },
+  {
+   "name": "pik Marshala Zhukova",
+   "m": 6804.0,
+   "at": [
+    72.88527,
+    39.31829
+   ]
+  },
+  {
+   "name": "Rossiya",
+   "m": 6787.5,
+   "at": [
+    72.03023,
+    38.89631
+   ]
+  },
+  {
+   "name": "26 Bakinskikh Komissarov",
+   "m": 6760.5,
+   "at": [
+    72.32102,
+    38.50579
+   ]
+  },
+  {
+   "name": null,
+   "m": 6745.0,
+   "at": [
+    72.77524,
+    39.34033
+   ]
+  },
+  {
+   "name": null,
+   "m": 6739.5,
+   "at": [
+    72.97471,
+    39.32573
+   ]
+  },
+  {
+   "name": "pik Izvestiy",
+   "m": 6719.5,
+   "at": [
+    72.05117,
+    38.97348
+   ]
+  }
+ ],
+ "extent_km": [
+  311.7,
+  426.7
+ ],
+ "bounds": [
+  70.2853,
+  36.6711,
+  75.154,
+  39.4745
+ ],
+ "neighbors": [
+  [
+   "tj-ra",
+   "Districts of Republican Subordination",
+   "tj"
+  ],
+  [
+   "tj-kt",
+   "Khatlon Region",
+   "tj"
+  ],
+  [
+   "af-badakhshan",
+   "Badakhshan",
+   "af"
+  ],
+  [
+   "kg-o",
+   "Osh Region",
+   "kg"
+  ]
+ ],
+ "sample": {
+  "name": "pik Revolyutsii Yuzhnyy",
+  "at": [
+   72.35827,
+   38.50109
+  ]
+ }
+}

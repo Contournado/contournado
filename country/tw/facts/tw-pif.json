@@ -1,0 +1,183 @@
+{
+ "code": "tw-pif",
+ "name": "Pingtung County",
+ "wikidata": "Q194989",
+ "capital": [
+  "Pingtung City"
+ ],
+ "area_km2": 2788.3,
+ "population": 780101,
+ "population_year": "2026",
+ "density_km2": 279.78,
+ "subdivisions": [
+  [
+   "Townships",
+   [
+    "Changzhi",
+    "Chaozhou",
+    "Checheng",
+    "Chunri",
+    "Dongang",
+    "Fangliao",
+    "Fangshan",
+    "Gaoshu",
+    "Hengchun",
+    "Jiadong",
+    "Jiuru",
+    "Kanding",
+    "Laiyi",
+    "Ligang",
+    "Linbian",
+    "Linluo",
+    "Majia",
+    "Manzhou",
+    "Mudan",
+    "Nanzhou",
+    "Neipu",
+    "Pingtung City",
+    "Sandimen",
+    "Shizi",
+    "Taiwu",
+    "Wandan",
+    "Wanluan",
+    "Wutai",
+    "Xiaoliuqiu",
+    "Xinpi",
+    "Xinyuan",
+    "Yanpu",
+    "Zhutian"
+   ]
+  ]
+ ],
+ "mean_m": 427.4,
+ "high": {
+  "m": 3072.5,
+  "at": [
+   120.76129,
+   22.62692
+  ]
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 4798.6,
+  "trails": 1023.8,
+  "tracks": 2496.7,
+  "streams": 2553.7,
+  "rail": 108.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 259,
+ "summits": [
+  {
+   "name": null,
+   "m": 3072.5,
+   "at": [
+    120.76129,
+    22.62692
+   ]
+  },
+  {
+   "name": null,
+   "m": 2929.0,
+   "at": [
+    120.75391,
+    22.60886
+   ]
+  },
+  {
+   "name": "Nandawushan",
+   "m": 2830.5,
+   "at": [
+    120.74859,
+    22.57256
+   ]
+  },
+  {
+   "name": "Mt. Wutou",
+   "m": 2733.5,
+   "at": [
+    120.78446,
+    22.69583
+   ]
+  },
+  {
+   "name": "Lunyuanshan",
+   "m": 2437.5,
+   "at": [
+    120.78189,
+    22.83608
+   ]
+  },
+  {
+   "name": "Damumushan",
+   "m": 2416.0,
+   "at": [
+    120.74876,
+    22.82579
+   ]
+  },
+  {
+   "name": "Wangbabianpushan",
+   "m": 2404.0,
+   "at": [
+    120.90085,
+    22.80411
+   ]
+  },
+  {
+   "name": null,
+   "m": 2388.5,
+   "at": [
+    120.79202,
+    22.84731
+   ]
+  },
+  {
+   "name": null,
+   "m": 2380.0,
+   "at": [
+    120.90343,
+    22.77752
+   ]
+  },
+  {
+   "name": null,
+   "m": 2364.5,
+   "at": [
+    120.84111,
+    22.85996
+   ]
+  }
+ ],
+ "extent_km": [
+  109.9,
+  56.7
+ ],
+ "bounds": [
+  120.3529,
+  21.8969,
+  120.9041,
+  22.8851
+ ],
+ "neighbors": [
+  [
+   "tw-khh",
+   "Kaohsiung",
+   "tw"
+  ],
+  [
+   "tw-ttt",
+   "Taitung County",
+   "tw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   120.76129,
+   22.62692
+  ]
+ }
+}

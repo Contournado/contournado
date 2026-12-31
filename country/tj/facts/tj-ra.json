@@ -1,0 +1,191 @@
+{
+ "code": "tj-ra",
+ "name": "Districts of Republican Subordination",
+ "wikidata": "Q633490",
+ "capital": [
+  "Dushanbe"
+ ],
+ "capital_outside": true,
+ "also": "Districts under Central Government Jurisdiction",
+ "area_km2": 28188.6,
+ "population": 2270000,
+ "population_year": "2022",
+ "density_km2": 80.53,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Faizobod District",
+    "Hisor District",
+    "Jirgatol District",
+    "Nurobod District",
+    "Rasht District",
+    "Roghun District",
+    "Rudaki District",
+    "Sharinav District",
+    "Tavildara District",
+    "Tojikobod District",
+    "Tursunzoda District",
+    "Vahdat District",
+    "Varzob District"
+   ]
+  ]
+ ],
+ "mean_m": 2691.9,
+ "high": {
+  "m": 7405.0,
+  "at": [
+   72.01547,
+   38.94305
+  ],
+  "name": "Ismoil Somoni"
+ },
+ "low": {
+  "m": 520.5
+ },
+ "km": {
+  "roads": 9204.7,
+  "trails": 3981.0,
+  "tracks": 2126.2,
+  "streams": 9239.5,
+  "rail": 95.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 239,
+ "summits": [
+  {
+   "name": "Ismoil Somoni",
+   "m": 7405.0,
+   "at": [
+    72.01547,
+    38.94305
+   ]
+  },
+  {
+   "name": "Ozodi Peak",
+   "m": 7131.0,
+   "at": [
+    72.01152,
+    39.05564
+   ]
+  },
+  {
+   "name": "Moskva",
+   "m": 6749.5,
+   "at": [
+    71.83402,
+    38.94879
+   ]
+  },
+  {
+   "name": null,
+   "m": 6630.0,
+   "at": [
+    72.04413,
+    38.97228
+   ]
+  },
+  {
+   "name": "pik Akhmadi Donisha Severnyy",
+   "m": 6538.5,
+   "at": [
+    72.07709,
+    38.99977
+   ]
+  },
+  {
+   "name": null,
+   "m": 6502.5,
+   "at": [
+    72.05735,
+    38.98429
+   ]
+  },
+  {
+   "name": "Leningrad",
+   "m": 6472.0,
+   "at": [
+    71.9056,
+    38.93156
+   ]
+  },
+  {
+   "name": "30-letiya Sovetskogo Gosudarstva",
+   "m": 6414.5,
+   "at": [
+    71.82183,
+    38.96775
+   ]
+  },
+  {
+   "name": "pik Abalakova",
+   "m": 6412.5,
+   "at": [
+    71.88209,
+    38.93023
+   ]
+  },
+  {
+   "name": null,
+   "m": 6408.0,
+   "at": [
+    72.06353,
+    38.80553
+   ]
+  }
+ ],
+ "extent_km": [
+  190.3,
+  362.1
+ ],
+ "bounds": [
+  68.0569,
+  37.9025,
+  72.228,
+  39.6136
+ ],
+ "neighbors": [
+  [
+   "tj-du",
+   "Dushanbe",
+   "tj"
+  ],
+  [
+   "tj-gb",
+   "Gorno-Badakhshan Autonomous Region",
+   "tj"
+  ],
+  [
+   "tj-kt",
+   "Khatlon Region",
+   "tj"
+  ],
+  [
+   "tj-su",
+   "Sughd Region",
+   "tj"
+  ],
+  [
+   "kg-b",
+   "Batken Region",
+   "kg"
+  ],
+  [
+   "kg-o",
+   "Osh Region",
+   "kg"
+  ],
+  [
+   "uz-su",
+   "Surxondaryo Region",
+   "uz"
+  ]
+ ],
+ "sample": {
+  "name": "Ozodi Peak",
+  "at": [
+   72.01152,
+   39.05564
+  ]
+ }
+}

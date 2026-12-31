@@ -1,0 +1,182 @@
+{
+ "code": "kr-44",
+ "name": "South Chungcheong",
+ "wikidata": "Q41070",
+ "capital": [
+  "Hongseong County"
+ ],
+ "area_km2": 7516.4,
+ "population": 2181416,
+ "population_year": "2018",
+ "density_km2": 290.22,
+ "subdivisions": [
+  [
+   "Si, Kun (districts and city districts)",
+   [
+    "Asan-si",
+    "Boryeong-si",
+    "Buyeo-gun",
+    "Cheonan-si",
+    "Cheongyang-gun",
+    "Dangjin-si",
+    "Dong-gu",
+    "Geumsan-gun",
+    "Gongju-si",
+    "Gyeryong-si",
+    "Hongseong-gun",
+    "Nonsan-si",
+    "Seocheon-gun",
+    "Seosan-si",
+    "Taean-gun",
+    "Yesan-gun"
+   ]
+  ]
+ ],
+ "mean_m": 106.2,
+ "high": {
+  "m": 862.5,
+  "at": [
+   127.3203,
+   36.12477
+  ],
+  "name": "마천대"
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 20820.1,
+  "trails": 3386.7,
+  "tracks": 13605.0,
+  "streams": 3599.6,
+  "rail": 652.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 876,
+ "summits": [
+  {
+   "name": "마천대",
+   "m": 862.5,
+   "at": [
+    127.3203,
+    36.12477
+   ]
+  },
+  {
+   "name": "계룡산천황봉",
+   "m": 830.0,
+   "at": [
+    127.20614,
+    36.34243
+   ]
+  },
+  {
+   "name": "오서산",
+   "m": 782.0,
+   "at": [
+    126.65923,
+    36.45836
+   ]
+  },
+  {
+   "name": "Sambulbong",
+   "m": 757.5,
+   "at": [
+    127.20803,
+    36.36068
+   ]
+  },
+  {
+   "name": "물굴봉",
+   "m": 726.5,
+   "at": [
+    127.46346,
+    36.06956
+   ]
+  },
+  {
+   "name": "진악산",
+   "m": 722.0,
+   "at": [
+    127.45849,
+    36.07775
+   ]
+  },
+  {
+   "name": "Gwangdeoksan",
+   "m": 693.5,
+   "at": [
+    127.02796,
+    36.68789
+   ]
+  },
+  {
+   "name": null,
+   "m": 683.0,
+   "at": [
+    127.37523,
+    36.04458
+   ]
+  },
+  {
+   "name": "가야산 가야봉",
+   "m": 667.5,
+   "at": [
+    126.60928,
+    36.70441
+   ]
+  },
+  {
+   "name": "성주산",
+   "m": 665.5,
+   "at": [
+    126.68721,
+    36.36746
+   ]
+  }
+ ],
+ "extent_km": [
+  119.5,
+  133.4
+ ],
+ "bounds": [
+  126.1282,
+  35.9809,
+  127.619,
+  37.0554
+ ],
+ "neighbors": [
+  [
+   "kr-30",
+   "Daejeon",
+   "kr"
+  ],
+  [
+   "kr-41",
+   "Gyeonggi",
+   "kr"
+  ],
+  [
+   "kr-43",
+   "North Chungcheong",
+   "kr"
+  ],
+  [
+   "kr-45",
+   "North Jeolla",
+   "kr"
+  ],
+  [
+   "kr-50",
+   "Sejong",
+   "kr"
+  ]
+ ],
+ "sample": {
+  "name": "계룡산천황봉",
+  "at": [
+   127.20614,
+   36.34243
+  ]
+ }
+}

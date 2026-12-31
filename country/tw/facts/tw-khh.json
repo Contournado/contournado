@@ -1,0 +1,205 @@
+{
+ "code": "tw-khh",
+ "name": "Kaohsiung",
+ "wikidata": "Q181557",
+ "area_km2": 2967.7,
+ "population": 2713032,
+ "population_year": "2026",
+ "density_km2": 914.2,
+ "subdivisions": [
+  [
+   "Townships",
+   [
+    "Alian",
+    "Cianjhen",
+    "Ciaotou",
+    "Daliao",
+    "Dashe",
+    "Dashu",
+    "Fongshan",
+    "Gangshan",
+    "Gushan",
+    "Hunei",
+    "Jiading",
+    "Jiasian",
+    "Lingya",
+    "Linyuan",
+    "Liouguei",
+    "Luzhu",
+    "Maolin",
+    "Meinong",
+    "Mituo",
+    "Namasia",
+    "Nanzi",
+    "Neimen",
+    "Niaosong",
+    "Qianjin",
+    "Qijin",
+    "Qishan",
+    "Renwu",
+    "Sanmin",
+    "Shanlin",
+    "Siaogang",
+    "Taoyuan",
+    "Tianliao",
+    "Xinxing",
+    "Yanchao",
+    "Yancheng",
+    "Yong'an",
+    "Ziguan",
+    "Zuoying"
+   ]
+  ]
+ ],
+ "mean_m": 857.0,
+ "high": {
+  "m": 3929.5,
+  "at": [
+   120.95801,
+   23.46946
+  ]
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 6493.2,
+  "trails": 1388.8,
+  "tracks": 2066.4,
+  "streams": 3089.2,
+  "rail": 296.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 389,
+ "summits": [
+  {
+   "name": null,
+   "m": 3929.5,
+   "at": [
+    120.95801,
+    23.46946
+   ]
+  },
+  {
+   "name": "Yushan South Peak",
+   "m": 3847.0,
+   "at": [
+    120.95887,
+    23.44663
+   ]
+  },
+  {
+   "name": "Guanshan",
+   "m": 3661.5,
+   "at": [
+    120.91166,
+    23.22817
+   ]
+  },
+  {
+   "name": "Xiangyangshan",
+   "m": 3595.0,
+   "at": [
+    120.99252,
+    23.28431
+   ]
+  },
+  {
+   "name": "Yushanxiaonanshan",
+   "m": 3577.0,
+   "at": [
+    120.9369,
+    23.44111
+   ]
+  },
+  {
+   "name": "Yunfeng",
+   "m": 3560.5,
+   "at": [
+    120.97587,
+    23.35383
+   ]
+  },
+  {
+   "name": null,
+   "m": 3489.0,
+   "at": [
+    121.02839,
+    23.29724
+   ]
+  },
+  {
+   "name": "Xiangyangshanbeifeng",
+   "m": 3446.5,
+   "at": [
+    121.00848,
+    23.29141
+   ]
+  },
+  {
+   "name": "關山北峰",
+   "m": 3420.0,
+   "at": [
+    120.92626,
+    23.24458
+   ]
+  },
+  {
+   "name": "Nanyushan",
+   "m": 3372.5,
+   "at": [
+    120.92505,
+    23.4293
+   ]
+  }
+ ],
+ "extent_km": [
+  308.5,
+  447.5
+ ],
+ "bounds": [
+  116.7109,
+  20.6972,
+  121.049,
+  23.4717
+ ],
+ "neighbors": [
+  [
+   "tw-cyq",
+   "Chiayi County",
+   "tw"
+  ],
+  [
+   "tw-hua",
+   "Hualien County",
+   "tw"
+  ],
+  [
+   "tw-nan",
+   "Nantou County",
+   "tw"
+  ],
+  [
+   "tw-pif",
+   "Pingtung County",
+   "tw"
+  ],
+  [
+   "tw-tnn",
+   "Tainan",
+   "tw"
+  ],
+  [
+   "tw-ttt",
+   "Taitung County",
+   "tw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   120.95801,
+   23.46946
+  ]
+ }
+}

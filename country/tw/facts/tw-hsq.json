@@ -1,0 +1,179 @@
+{
+ "code": "tw-hsq",
+ "name": "Hsinchu County",
+ "wikidata": "Q74054",
+ "capital": [
+  "Zhubei City"
+ ],
+ "area_km2": 1407.2,
+ "population": 597286,
+ "population_year": "2026",
+ "density_km2": 424.45,
+ "subdivisions": [
+  [
+   "Townships",
+   [
+    "Baoshan",
+    "Beipu",
+    "Emei",
+    "Guanxi",
+    "Hengshan",
+    "Hukou",
+    "Jianshi",
+    "Qionglin",
+    "Wufeng",
+    "Xinpu",
+    "Zhubei City",
+    "Zhudong",
+    "新豐鄉"
+   ]
+  ]
+ ],
+ "mean_m": 872.2,
+ "high": {
+  "m": 3518.5,
+  "at": [
+   121.26683,
+   24.42831
+  ],
+  "name": "Pintianshan"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 2344.6,
+  "trails": 1118.0,
+  "tracks": 984.2,
+  "streams": 2388.3,
+  "rail": 112.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 284,
+ "summits": [
+  {
+   "name": "Pintianshan",
+   "m": 3518.5,
+   "at": [
+    121.26683,
+    24.42831
+   ]
+  },
+  {
+   "name": "Dabajianshan",
+   "m": 3483.0,
+   "at": [
+    121.25808,
+    24.45769
+   ]
+  },
+  {
+   "name": null,
+   "m": 3316.0,
+   "at": [
+    121.30477,
+    24.43269
+   ]
+  },
+  {
+   "name": null,
+   "m": 3293.5,
+   "at": [
+    121.28812,
+    24.43113
+   ]
+  },
+  {
+   "name": null,
+   "m": 3130.5,
+   "at": [
+    121.32108,
+    24.44973
+   ]
+  },
+  {
+   "name": "Nanmayangshan",
+   "m": 2976.0,
+   "at": [
+    121.27576,
+    24.49331
+   ]
+  },
+  {
+   "name": null,
+   "m": 2909.0,
+   "at": [
+    121.21963,
+    24.50034
+   ]
+  },
+  {
+   "name": null,
+   "m": 2841.0,
+   "at": [
+    121.34099,
+    24.48066
+   ]
+  },
+  {
+   "name": null,
+   "m": 2598.0,
+   "at": [
+    121.07183,
+    24.49894
+   ]
+  },
+  {
+   "name": "Manaoshan",
+   "m": 2575.0,
+   "at": [
+    121.36279,
+    24.49253
+   ]
+  }
+ ],
+ "extent_km": [
+  57.7,
+  48.8
+ ],
+ "bounds": [
+  120.9296,
+  24.4274,
+  121.4123,
+  24.9464
+ ],
+ "neighbors": [
+  [
+   "tw-hsz",
+   "Hsinchu",
+   "tw"
+  ],
+  [
+   "tw-mia",
+   "Miaoli County",
+   "tw"
+  ],
+  [
+   "tw-txg",
+   "Taichung",
+   "tw"
+  ],
+  [
+   "tw-tao",
+   "Taoyuan",
+   "tw"
+  ],
+  [
+   "tw-ila",
+   "Yilan County",
+   "tw"
+  ]
+ ],
+ "sample": {
+  "name": "Pintianshan",
+  "at": [
+   121.26683,
+   24.42831
+  ]
+ }
+}

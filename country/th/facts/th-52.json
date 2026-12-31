@@ -1,0 +1,188 @@
+{
+ "code": "th-52",
+ "name": "Lampang Province",
+ "wikidata": "Q240495",
+ "capital": [
+  "Lampang"
+ ],
+ "area_km2": 12666.5,
+ "population": 753013,
+ "population_year": "2014",
+ "density_km2": 59.45,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Chae Hom",
+    "Hang Chat",
+    "Ko Kha",
+    "Mae Mo",
+    "Mae Phrik",
+    "Mae Tha",
+    "Mueang Lampang",
+    "Mueang Pan",
+    "Ngao",
+    "Soem Ngam",
+    "Sop Prap",
+    "Thoen",
+    "Wang Nuea"
+   ]
+  ]
+ ],
+ "mean_m": 472.6,
+ "high": {
+  "m": 2002.0,
+  "at": [
+   99.4037,
+   18.99972
+  ]
+ },
+ "low": {
+  "m": 83.5
+ },
+ "km": {
+  "roads": 9443.9,
+  "trails": 255.3,
+  "tracks": 5314.2,
+  "streams": 1708.9,
+  "rail": 106.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": null,
+   "m": 2002.0,
+   "at": [
+    99.4037,
+    18.99972
+   ]
+  },
+  {
+   "name": null,
+   "m": 1898.0,
+   "at": [
+    99.39099,
+    18.99436
+   ]
+  },
+  {
+   "name": null,
+   "m": 1843.5,
+   "at": [
+    99.43563,
+    19.00751
+   ]
+  },
+  {
+   "name": null,
+   "m": 1828.5,
+   "at": [
+    99.37932,
+    18.98706
+   ]
+  },
+  {
+   "name": "Mount Kun On (doi saket)",
+   "m": 1827.0,
+   "at": [
+    99.38018,
+    18.86348
+   ]
+  },
+  {
+   "name": "Doi Chai Den",
+   "m": 1784.5,
+   "at": [
+    99.38567,
+    18.94777
+   ]
+  },
+  {
+   "name": null,
+   "m": 1753.0,
+   "at": [
+    99.37657,
+    18.96531
+   ]
+  },
+  {
+   "name": null,
+   "m": 1699.5,
+   "at": [
+    99.3879,
+    18.87469
+   ]
+  },
+  {
+   "name": null,
+   "m": 1699.5,
+   "at": [
+    99.40164,
+    18.85796
+   ]
+  },
+  {
+   "name": null,
+   "m": 1684.0,
+   "at": [
+    99.38275,
+    18.93072
+   ]
+  }
+ ],
+ "extent_km": [
+  256.5,
+  131.7
+ ],
+ "bounds": [
+  98.8795,
+  17.2019,
+  100.1255,
+  19.5089
+ ],
+ "neighbors": [
+  [
+   "th-50",
+   "Chiang Mai Province",
+   "th"
+  ],
+  [
+   "th-57",
+   "Chiang Rai Province",
+   "th"
+  ],
+  [
+   "th-51",
+   "Lamphun Province",
+   "th"
+  ],
+  [
+   "th-56",
+   "Phayao Province",
+   "th"
+  ],
+  [
+   "th-54",
+   "Phrae Province",
+   "th"
+  ],
+  [
+   "th-64",
+   "Sukhothai Province",
+   "th"
+  ],
+  [
+   "th-63",
+   "Tak Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": "Lampang",
+  "at": [
+   99.5,
+   18.3
+  ]
+ }
+}

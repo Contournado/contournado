@@ -1,0 +1,161 @@
+{
+ "code": "th-20",
+ "name": "Chon Buri Province",
+ "wikidata": "Q207068",
+ "capital": [
+  "Chonburi"
+ ],
+ "area_km2": 4453.1,
+ "population": 1421425,
+ "population_year": "2014",
+ "density_km2": 319.2,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ban Bueng",
+    "Bang Lamung",
+    "Bo Thong",
+    "Ko Chan",
+    "Ko Si Chang",
+    "Mueang Chon Buri",
+    "Nong Yai",
+    "Phan Thong",
+    "Phanat Nikhom",
+    "Sattahip",
+    "Si Racha"
+   ]
+  ]
+ ],
+ "mean_m": 76.3,
+ "high": {
+  "m": 799.0,
+  "at": [
+   101.05182,
+   13.26943
+  ]
+ },
+ "low": {
+  "m": -50.0
+ },
+ "km": {
+  "roads": 14647.7,
+  "trails": 421.7,
+  "tracks": 1986.6,
+  "streams": 1704.4,
+  "rail": 190.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 16,
+ "summits": [
+  {
+   "name": null,
+   "m": 799.0,
+   "at": [
+    101.05182,
+    13.26943
+   ]
+  },
+  {
+   "name": null,
+   "m": 734.5,
+   "at": [
+    101.12889,
+    13.17869
+   ]
+  },
+  {
+   "name": null,
+   "m": 710.0,
+   "at": [
+    101.67254,
+    13.2569
+   ]
+  },
+  {
+   "name": null,
+   "m": 694.5,
+   "at": [
+    101.63564,
+    13.28614
+   ]
+  },
+  {
+   "name": null,
+   "m": 659.5,
+   "at": [
+    101.1373,
+    13.16649
+   ]
+  },
+  {
+   "name": null,
+   "m": 650.0,
+   "at": [
+    101.69641,
+    13.15195
+   ]
+  },
+  {
+   "name": null,
+   "m": 645.0,
+   "at": [
+    101.65864,
+    13.27328
+   ]
+  },
+  {
+   "name": null,
+   "m": 639.5,
+   "at": [
+    101.65074,
+    13.28046
+   ]
+  },
+  {
+   "name": null,
+   "m": 623.5,
+   "at": [
+    101.34347,
+    13.0697
+   ]
+  },
+  {
+   "name": null,
+   "m": 619.0,
+   "at": [
+    101.02916,
+    13.29566
+   ]
+  }
+ ],
+ "extent_km": [
+  120.4,
+  114.4
+ ],
+ "bounds": [
+  100.663,
+  12.5082,
+  101.7178,
+  13.5908
+ ],
+ "neighbors": [
+  [
+   "th-24",
+   "Chachoengsao Province",
+   "th"
+  ],
+  [
+   "th-21",
+   "Rayong Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   101.05182,
+   13.26943
+  ]
+ }
+}

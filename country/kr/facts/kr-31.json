@@ -1,0 +1,152 @@
+{
+ "code": "kr-31",
+ "name": "Ulsan",
+ "wikidata": "Q41278",
+ "area_km2": 1035.8,
+ "population": 1127553,
+ "population_year": "2024",
+ "density_km2": 1088.58,
+ "subdivisions": [
+  [
+   "Si, Kun (districts and city districts)",
+   [
+    "Buk-gu",
+    "Dong-gu [East District]",
+    "Jung-gu [Central District]",
+    "Nam-gu [South District]",
+    "Ulju-gun"
+   ]
+  ]
+ ],
+ "mean_m": 176.2,
+ "high": {
+  "m": 1155.0,
+  "at": [
+   129.04807,
+   35.53998
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 3114.9,
+  "trails": 1137.3,
+  "tracks": 709.1,
+  "streams": 467.5,
+  "rail": 172.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 100,
+ "summits": [
+  {
+   "name": null,
+   "m": 1155.0,
+   "at": [
+    129.04807,
+    35.53998
+   ]
+  },
+  {
+   "name": "YOUNGCHOOKSAN",
+   "m": 1073.0,
+   "at": [
+    129.05271,
+    35.51608
+   ]
+  },
+  {
+   "name": "GANWEOLSAN",
+   "m": 1058.5,
+   "at": [
+    129.04017,
+    35.55212
+   ]
+  },
+  {
+   "name": "죽바우등",
+   "m": 1048.0,
+   "at": [
+    129.03314,
+    35.50351
+   ]
+  },
+  {
+   "name": "고헌동봉",
+   "m": 1026.5,
+   "at": [
+    129.08858,
+    35.64173
+   ]
+  },
+  {
+   "name": "NEUNGDONGSAN",
+   "m": 978.0,
+   "at": [
+    129.0182,
+    35.58368
+   ]
+  },
+  {
+   "name": "BAENAEBONG",
+   "m": 959.5,
+   "at": [
+    129.03623,
+    35.57391
+   ]
+  },
+  {
+   "name": "오봉산",
+   "m": 955.0,
+   "at": [
+    129.01786,
+    35.48618
+   ]
+  },
+  {
+   "name": "Odu-san",
+   "m": 817.0,
+   "at": [
+    129.04258,
+    35.5929
+   ]
+  },
+  {
+   "name": null,
+   "m": 811.5,
+   "at": [
+    129.10403,
+    35.6674
+   ]
+  }
+ ],
+ "extent_km": [
+  40.8,
+  43.5
+ ],
+ "bounds": [
+  128.9877,
+  35.3157,
+  129.4673,
+  35.6822
+ ],
+ "neighbors": [
+  [
+   "kr-47",
+   "North Gyeongsang",
+   "kr"
+  ],
+  [
+   "kr-48",
+   "South Gyeongsang",
+   "kr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   129.04807,
+   35.53998
+  ]
+ }
+}

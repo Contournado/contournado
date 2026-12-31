@@ -1,0 +1,180 @@
+{
+ "code": "sa-08",
+ "name": "Northern Borders Region",
+ "wikidata": "Q201781",
+ "capital": [
+  "Arar"
+ ],
+ "area_km2": 115171.9,
+ "population": 245345,
+ "population_year": "2014",
+ "density_km2": 2.13,
+ "subdivisions": [
+  [
+   "Governorate",
+   [
+    "Al Uwayqilah",
+    "Arar",
+    "Rafha",
+    "Turayf"
+   ]
+  ]
+ ],
+ "mean_m": 580.9,
+ "high": {
+  "m": 1116.5,
+  "at": [
+   38.53206,
+   31.22505
+  ]
+ },
+ "low": {
+  "m": 291.5
+ },
+ "summits": [
+  {
+   "name": null,
+   "m": 1116.5,
+   "at": [
+    38.53206,
+    31.22505
+   ]
+  },
+  {
+   "name": null,
+   "m": 1083.0,
+   "at": [
+    39.33251,
+    30.9793
+   ]
+  },
+  {
+   "name": null,
+   "m": 1054.5,
+   "at": [
+    38.32126,
+    31.31983
+   ]
+  },
+  {
+   "name": null,
+   "m": 1014.0,
+   "at": [
+    38.50665,
+    31.23973
+   ]
+  },
+  {
+   "name": null,
+   "m": 1007.0,
+   "at": [
+    38.89392,
+    31.79114
+   ]
+  },
+  {
+   "name": null,
+   "m": 992.0,
+   "at": [
+    39.37989,
+    30.91187
+   ]
+  },
+  {
+   "name": null,
+   "m": 990.0,
+   "at": [
+    38.27027,
+    31.09843
+   ]
+  },
+  {
+   "name": null,
+   "m": 987.0,
+   "at": [
+    38.30958,
+    31.53428
+   ]
+  },
+  {
+   "name": null,
+   "m": 978.5,
+   "at": [
+    38.50562,
+    31.20597
+   ]
+  },
+  {
+   "name": null,
+   "m": 973.5,
+   "at": [
+    38.51626,
+    31.13826
+   ]
+  }
+ ],
+ "extent_km": [
+  514.8,
+  788.1
+ ],
+ "bounds": [
+  37.8892,
+  27.525,
+  46.0512,
+  32.1543
+ ],
+ "neighbors": [
+  [
+   "sa-12",
+   "Al Jawf Region",
+   "sa"
+  ],
+  [
+   "sa-05",
+   "Al-Qassim Region",
+   "sa"
+  ],
+  [
+   "sa-04",
+   "Eastern Region",
+   "sa"
+  ],
+  [
+   "sa-06",
+   "Hayel Region",
+   "sa"
+  ],
+  [
+   "sa-01",
+   "Riyadh Region",
+   "sa"
+  ],
+  [
+   "iq-an",
+   "Al-Anbar",
+   "iq"
+  ],
+  [
+   "iq-mu",
+   "Al-Muthanna",
+   "iq"
+  ],
+  [
+   "iq-na",
+   "An-Najaf",
+   "iq"
+  ],
+  [
+   "jo-ma",
+   "Mafraq",
+   "jo"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   38.53206,
+   31.22505
+  ]
+ }
+}

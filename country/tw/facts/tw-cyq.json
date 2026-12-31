@@ -1,0 +1,183 @@
+{
+ "code": "tw-cyq",
+ "name": "Chiayi County",
+ "wikidata": "Q166977",
+ "capital": [
+  "Taibao City"
+ ],
+ "area_km2": 1946.5,
+ "population": 471253,
+ "population_year": "2026",
+ "density_km2": 242.11,
+ "subdivisions": [
+  [
+   "Townships",
+   [
+    "Alishan",
+    "Budai",
+    "Dalin",
+    "Dapu",
+    "Dongshi",
+    "Fanlu",
+    "Liujiao",
+    "Lucao",
+    "Meishan",
+    "Minxiong",
+    "Puzi City",
+    "Shuishang",
+    "Taibao",
+    "Xikou",
+    "Xingang",
+    "Yizhu",
+    "Zhongpu",
+    "Zhuqi"
+   ]
+  ]
+ ],
+ "mean_m": 548.2,
+ "high": {
+  "m": 3903.5,
+  "at": [
+   120.95716,
+   23.46962
+  ]
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 4000.0,
+  "trails": 628.8,
+  "tracks": 1247.1,
+  "streams": 1976.9,
+  "rail": 162.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 181,
+ "summits": [
+  {
+   "name": null,
+   "m": 3903.5,
+   "at": [
+    120.95716,
+    23.46962
+   ]
+  },
+  {
+   "name": "Yushan West Peak",
+   "m": 3514.5,
+   "at": [
+    120.93381,
+    23.47183
+   ]
+  },
+  {
+   "name": null,
+   "m": 3225.5,
+   "at": [
+    120.91784,
+    23.47545
+   ]
+  },
+  {
+   "name": "Sh'shueshan",
+   "m": 2890.0,
+   "at": [
+    120.87201,
+    23.46096
+   ]
+  },
+  {
+   "name": null,
+   "m": 2855.0,
+   "at": [
+    120.88094,
+    23.46773
+   ]
+  },
+  {
+   "name": null,
+   "m": 2849.0,
+   "at": [
+    120.89381,
+    23.47545
+   ]
+  },
+  {
+   "name": null,
+   "m": 2673.0,
+   "at": [
+    120.85605,
+    23.4734
+   ]
+  },
+  {
+   "name": "Datashan",
+   "m": 2653.0,
+   "at": [
+    120.80832,
+    23.53573
+   ]
+  },
+  {
+   "name": "Dongshuishan",
+   "m": 2608.0,
+   "at": [
+    120.82583,
+    23.47167
+   ]
+  },
+  {
+   "name": "Songshan",
+   "m": 2542.0,
+   "at": [
+    120.82051,
+    23.56265
+   ]
+  }
+ ],
+ "extent_km": [
+  46.8,
+  85.8
+ ],
+ "bounds": [
+  120.1174,
+  23.2148,
+  120.9576,
+  23.6359
+ ],
+ "neighbors": [
+  [
+   "tw-cyi",
+   "Chiayi",
+   "tw"
+  ],
+  [
+   "tw-khh",
+   "Kaohsiung",
+   "tw"
+  ],
+  [
+   "tw-nan",
+   "Nantou County",
+   "tw"
+  ],
+  [
+   "tw-tnn",
+   "Tainan",
+   "tw"
+  ],
+  [
+   "tw-yun",
+   "Yunlin County",
+   "tw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   120.95716,
+   23.46962
+  ]
+ }
+}

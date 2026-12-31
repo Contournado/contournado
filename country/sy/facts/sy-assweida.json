@@ -1,0 +1,152 @@
+{
+ "code": "sy-assweida",
+ "name": "As-Sweida",
+ "area_km2": 6358.0,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "As-Sweida",
+    "Salkhad",
+    "Shahba"
+   ]
+  ]
+ ],
+ "mean_m": 959.7,
+ "high": {
+  "m": 1802.5,
+  "at": [
+   36.72481,
+   32.66864
+  ],
+  "name": "Tall Qieneia"
+ },
+ "low": {
+  "m": 587.0
+ },
+ "km": {
+  "roads": 4458.5,
+  "trails": 6.7,
+  "tracks": 123.5,
+  "streams": 292.0,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 60,
+ "summits": [
+  {
+   "name": "Tall Qieneia",
+   "m": 1802.5,
+   "at": [
+    36.71914,
+    32.66762
+   ]
+  },
+  {
+   "name": null,
+   "m": 1776.5,
+   "at": [
+    36.74111,
+    32.66892
+   ]
+  },
+  {
+   "name": null,
+   "m": 1760.5,
+   "at": [
+    36.73099,
+    32.70808
+   ]
+  },
+  {
+   "name": null,
+   "m": 1757.0,
+   "at": [
+    36.71451,
+    32.68728
+   ]
+  },
+  {
+   "name": null,
+   "m": 1747.0,
+   "at": [
+    36.71674,
+    32.71386
+   ]
+  },
+  {
+   "name": null,
+   "m": 1729.5,
+   "at": [
+    36.69322,
+    32.70663
+   ]
+  },
+  {
+   "name": null,
+   "m": 1729.0,
+   "at": [
+    36.70077,
+    32.6906
+   ]
+  },
+  {
+   "name": null,
+   "m": 1724.5,
+   "at": [
+    36.71828,
+    32.73985
+   ]
+  },
+  {
+   "name": null,
+   "m": 1716.0,
+   "at": [
+    36.70524,
+    32.73595
+   ]
+  },
+  {
+   "name": "Tall Sulayman",
+   "m": 1714.0,
+   "at": [
+    36.72893,
+    32.64421
+   ]
+  }
+ ],
+ "extent_km": [
+  97.6,
+  103.6
+ ],
+ "bounds": [
+  36.358,
+  32.3164,
+  37.4643,
+  33.1941
+ ],
+ "neighbors": [
+  [
+   "sy-dara",
+   "Dar'a",
+   "sy"
+  ],
+  [
+   "sy-ruraldamascus",
+   "Rural Damascus",
+   "sy"
+  ],
+  [
+   "jo-ma",
+   "Mafraq",
+   "jo"
+  ]
+ ],
+ "sample": {
+  "name": "Tall Qieneia",
+  "at": [
+   36.72481,
+   32.66864
+  ]
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "code": "sa-09",
+ "name": "Jazan Region",
+ "wikidata": "Q269973",
+ "capital": [
+  "Jizan"
+ ],
+ "area_km2": 15647.8,
+ "population": 1567547,
+ "population_year": "2017",
+ "density_km2": 100.18,
+ "subdivisions": [
+  [
+   "Governorate",
+   [
+    "Abu Arish",
+    "Ad Dair",
+    "Ad Darb",
+    "Ahad Al Masarihah",
+    "Al Aridah",
+    "Al Aydabi",
+    "Al Harth",
+    "Ar Rayth",
+    "At Tuwal",
+    "Baysh",
+    "Damad",
+    "Farasan",
+    "Fayfa",
+    "Harub",
+    "Jazan",
+    "Sabya",
+    "Samtah"
+   ]
+  ]
+ ],
+ "mean_m": 320.6,
+ "high": {
+  "m": 2610.0,
+  "at": [
+   43.32673,
+   17.32417
+  ]
+ },
+ "low": {
+  "m": -2.0
+ },
+ "summits": [
+  {
+   "name": null,
+   "m": 2610.0,
+   "at": [
+    43.32673,
+    17.32417
+   ]
+  },
+  {
+   "name": null,
+   "m": 2591.5,
+   "at": [
+    43.21326,
+    17.44065
+   ]
+  },
+  {
+   "name": null,
+   "m": 2589.0,
+   "at": [
+    43.22459,
+    17.42918
+   ]
+  },
+  {
+   "name": null,
+   "m": 2476.0,
+   "at": [
+    42.93174,
+    17.54412
+   ]
+  },
+  {
+   "name": null,
+   "m": 2463.0,
+   "at": [
+    43.33634,
+    17.30402
+   ]
+  },
+  {
+   "name": null,
+   "m": 2460.0,
+   "at": [
+    43.01551,
+    17.48044
+   ]
+  },
+  {
+   "name": null,
+   "m": 2398.5,
+   "at": [
+    42.94118,
+    17.53856
+   ]
+  },
+  {
+   "name": null,
+   "m": 2396.5,
+   "at": [
+    42.93225,
+    17.55656
+   ]
+  },
+  {
+   "name": null,
+   "m": 2372.5,
+   "at": [
+    42.87629,
+    17.99791
+   ]
+  },
+  {
+   "name": null,
+   "m": 2348.0,
+   "at": [
+    42.79681,
+    17.95072
+   ]
+  }
+ ],
+ "extent_km": [
+  216.7,
+  188.0
+ ],
+ "bounds": [
+  41.567,
+  16.3796,
+  43.3365,
+  18.3281
+ ],
+ "neighbors": [
+  [
+   "sa-14",
+   "'Asir Region",
+   "sa"
+  ],
+  [
+   "sa-02",
+   "Makkah Region",
+   "sa"
+  ],
+  [
+   "ye-hj",
+   "Hajjah Governorate",
+   "ye"
+  ],
+  [
+   "ye-sd",
+   "Sa'dah Governorate",
+   "ye"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   42.93174,
+   17.54412
+  ]
+ }
+}

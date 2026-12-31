@@ -1,0 +1,153 @@
+{
+ "code": "tw-kee",
+ "name": "Keelung",
+ "wikidata": "Q249996",
+ "capital": [
+  "Zhongzheng District"
+ ],
+ "area_km2": 132.8,
+ "population": 359102,
+ "population_year": "2026",
+ "density_km2": 2704.11,
+ "subdivisions": [
+  [
+   "Townships",
+   [
+    "Anle",
+    "Nuannuan",
+    "Qidu",
+    "Ren'ai",
+    "Xinyi",
+    "Zhongshan",
+    "Zhongzheng"
+   ]
+  ]
+ ],
+ "mean_m": 128.1,
+ "high": {
+  "m": 728.0,
+  "at": [
+   121.77564,
+   25.07012
+  ],
+  "name": "Wufenshanxifeng"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 466.6,
+  "trails": 369.8,
+  "tracks": 31.7,
+  "streams": 139.1,
+  "rail": 38.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 97,
+ "summits": [
+  {
+   "name": "Wufenshanxifeng",
+   "m": 728.0,
+   "at": [
+    121.77564,
+    25.07012
+   ]
+  },
+  {
+   "name": "Jiangziliaoshan",
+   "m": 723.0,
+   "at": [
+    121.72997,
+    25.05333
+   ]
+  },
+  {
+   "name": "Youruishan",
+   "m": 627.0,
+   "at": [
+    121.62698,
+    25.13976
+   ]
+  },
+  {
+   "name": null,
+   "m": 407.5,
+   "at": [
+    121.65685,
+    25.15033
+   ]
+  },
+  {
+   "name": "Jinyanshan",
+   "m": 351.5,
+   "at": [
+    121.64638,
+    25.12204
+   ]
+  },
+  {
+   "name": "Kangzilunshan",
+   "m": 311.5,
+   "at": [
+    121.66354,
+    25.13137
+   ]
+  },
+  {
+   "name": "Xiandonghushan",
+   "m": 293.0,
+   "at": [
+    121.67264,
+    25.11629
+   ]
+  },
+  {
+   "name": "大牛稠嶺",
+   "m": 266.5,
+   "at": [
+    121.67504,
+    25.13743
+   ]
+  },
+  {
+   "name": "Weimaojianshan",
+   "m": 265.5,
+   "at": [
+    121.65221,
+    25.10479
+   ]
+  },
+  {
+   "name": "Dongshizhonggushan",
+   "m": 258.5,
+   "at": [
+    121.68534,
+    25.12577
+   ]
+  }
+ ],
+ "extent_km": [
+  13.8,
+  18.3
+ ],
+ "bounds": [
+  121.6268,
+  25.0527,
+  121.8085,
+  25.1768
+ ],
+ "neighbors": [
+  [
+   "tw-nwt",
+   "New Taipei",
+   "tw"
+  ]
+ ],
+ "sample": {
+  "name": "Wufenshanxifeng",
+  "at": [
+   121.77564,
+   25.07012
+  ]
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "code": "sy-alhasakeh",
+ "name": "Al-Hasakeh",
+ "area_km2": 23168.8,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Al-Hasakeh",
+    "Al-Malikeyyeh",
+    "Quamishli",
+    "Ras Al Ain"
+   ]
+  ]
+ ],
+ "mean_m": 379.0,
+ "high": {
+  "m": 918.5,
+  "at": [
+   40.30292,
+   36.42839
+  ]
+ },
+ "low": {
+  "m": 194.0
+ },
+ "km": {
+  "roads": 18787.8,
+  "trails": 103.1,
+  "tracks": 10785.9,
+  "streams": 4476.5,
+  "rail": 188.7
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 110,
+ "summits": [
+  {
+   "name": null,
+   "m": 918.5,
+   "at": [
+    40.30292,
+    36.42839
+   ]
+  },
+  {
+   "name": null,
+   "m": 896.0,
+   "at": [
+    40.27991,
+    36.42756
+   ]
+  },
+  {
+   "name": "Jabal as Susah",
+   "m": 886.0,
+   "at": [
+    40.35184,
+    36.43101
+   ]
+  },
+  {
+   "name": null,
+   "m": 883.0,
+   "at": [
+    40.32523,
+    36.42604
+   ]
+  },
+  {
+   "name": null,
+   "m": 877.0,
+   "at": [
+    40.33879,
+    36.42742
+   ]
+  },
+  {
+   "name": "`Abd al `Aziz",
+   "m": 834.5,
+   "at": [
+    40.49157,
+    36.44137
+   ]
+  },
+  {
+   "name": null,
+   "m": 810.0,
+   "at": [
+    40.10808,
+    36.40974
+   ]
+  },
+  {
+   "name": null,
+   "m": 778.5,
+   "at": [
+    42.18398,
+    37.05894
+   ]
+  },
+  {
+   "name": null,
+   "m": 773.0,
+   "at": [
+    42.15892,
+    37.06305
+   ]
+  },
+  {
+   "name": null,
+   "m": 765.0,
+   "at": [
+    40.14293,
+    36.4096
+   ]
+  }
+ ],
+ "extent_km": [
+  203.0,
+  258.1
+ ],
+ "bounds": [
+  39.504,
+  35.4939,
+  42.385,
+  37.3191
+ ],
+ "neighbors": [
+  [
+   "sy-arraqqa",
+   "Ar-Raqqa",
+   "sy"
+  ],
+  [
+   "sy-deirezzor",
+   "Deir-ez-Zor",
+   "sy"
+  ],
+  [
+   "tr-47",
+   "Mardin",
+   "tr"
+  ],
+  [
+   "iq-ni",
+   "Ninawa",
+   "iq"
+  ],
+  [
+   "tr-63",
+   "Şanlıurfa",
+   "tr"
+  ],
+  [
+   "tr-73",
+   "Şırnak",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   40.30292,
+   36.42839
+  ]
+ }
+}

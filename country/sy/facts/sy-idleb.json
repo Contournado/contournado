@@ -1,0 +1,158 @@
+{
+ "code": "sy-idleb",
+ "name": "Idleb",
+ "area_km2": 5416.4,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Al Ma'ra",
+    "Ariha",
+    "Harim",
+    "Idleb",
+    "Jisr-Ash-Shugur"
+   ]
+  ]
+ ],
+ "mean_m": 412.4,
+ "high": {
+  "m": 1096.0,
+  "at": [
+   36.2445,
+   35.75076
+  ]
+ },
+ "low": {
+  "m": 86.5
+ },
+ "km": {
+  "roads": 11798.1,
+  "trails": 156.7,
+  "tracks": 1689.0,
+  "streams": 240.5,
+  "rail": 97.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 56,
+ "summits": [
+  {
+   "name": null,
+   "m": 1096.0,
+   "at": [
+    36.2445,
+    35.75076
+   ]
+  },
+  {
+   "name": "Tall an Nabi Ayyub",
+   "m": 938.0,
+   "at": [
+    36.48156,
+    35.73111
+   ]
+  },
+  {
+   "name": null,
+   "m": 926.5,
+   "at": [
+    36.26819,
+    35.77624
+   ]
+  },
+  {
+   "name": null,
+   "m": 892.5,
+   "at": [
+    36.46165,
+    35.71759
+   ]
+  },
+  {
+   "name": null,
+   "m": 890.5,
+   "at": [
+    36.4541,
+    35.70295
+   ]
+  },
+  {
+   "name": null,
+   "m": 876.5,
+   "at": [
+    36.60447,
+    35.78697
+   ]
+  },
+  {
+   "name": null,
+   "m": 874.5,
+   "at": [
+    36.48465,
+    35.70184
+   ]
+  },
+  {
+   "name": null,
+   "m": 858.0,
+   "at": [
+    36.43144,
+    35.6635
+   ]
+  },
+  {
+   "name": "Tall at Tinah",
+   "m": 856.0,
+   "at": [
+    36.43727,
+    35.64941
+   ]
+  },
+  {
+   "name": null,
+   "m": 850.0,
+   "at": [
+    36.48345,
+    35.6508
+   ]
+  }
+ ],
+ "extent_km": [
+  106.9,
+  95.1
+ ],
+ "bounds": [
+  36.1476,
+  35.3774,
+  37.2022,
+  36.3388
+ ],
+ "neighbors": [
+  [
+   "sy-aleppo",
+   "Aleppo",
+   "sy"
+  ],
+  [
+   "sy-hama",
+   "Hama",
+   "sy"
+  ],
+  [
+   "sy-lattakia",
+   "Lattakia",
+   "sy"
+  ],
+  [
+   "tr-31",
+   "Hatay",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Tall an Nabi Ayyub",
+  "at": [
+   36.48156,
+   35.73111
+  ]
+ }
+}

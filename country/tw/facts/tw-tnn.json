@@ -1,0 +1,189 @@
+{
+ "code": "tw-tnn",
+ "name": "Tainan",
+ "wikidata": "Q140631",
+ "capital": [
+  "Anping District",
+  "Sinying District"
+ ],
+ "area_km2": 2239.3,
+ "population": 1849762,
+ "population_year": "2026",
+ "density_km2": 826.04,
+ "subdivisions": [
+  [
+   "Townships",
+   [
+    "Anding",
+    "Annan",
+    "Anping",
+    "Baihe",
+    "Beimen",
+    "Danei",
+    "Dongshan",
+    "Eastern District",
+    "Guanmiao",
+    "Guantian",
+    "Guiren",
+    "Houbi",
+    "Jiali",
+    "Jiangjun",
+    "Liouying",
+    "Liujia",
+    "Longqi",
+    "Madou",
+    "Nanhua",
+    "Nanxi",
+    "North District",
+    "Qigu",
+    "Rende",
+    "Shanhua",
+    "Shanshang",
+    "Siaying",
+    "Sinhua",
+    "South District",
+    "West Central District",
+    "Xiaying",
+    "Xigang",
+    "Xinshi",
+    "Xuejia",
+    "Yanshuei",
+    "Yongkang",
+    "Yujing",
+    "Zuozhen"
+   ]
+  ]
+ ],
+ "mean_m": 78.3,
+ "high": {
+  "m": 1234.5,
+  "at": [
+   120.52251,
+   23.31175
+  ],
+  "name": "Dadongshan"
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 5466.2,
+  "trails": 699.0,
+  "tracks": 2117.0,
+  "streams": 2160.5,
+  "rail": 263.1
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 186,
+ "summits": [
+  {
+   "name": "Dadongshan",
+   "m": 1234.5,
+   "at": [
+    120.52251,
+    23.31175
+   ]
+  },
+  {
+   "name": null,
+   "m": 1205.0,
+   "at": [
+    120.53367,
+    23.322
+   ]
+  },
+  {
+   "name": null,
+   "m": 1172.5,
+   "at": [
+    120.59289,
+    23.23969
+   ]
+  },
+  {
+   "name": "Nanshan",
+   "m": 1125.5,
+   "at": [
+    120.57984,
+    23.20293
+   ]
+  },
+  {
+   "name": "Zhuzijianshan",
+   "m": 1103.5,
+   "at": [
+    120.5656,
+    23.17579
+   ]
+  },
+  {
+   "name": "Maoshan",
+   "m": 1049.0,
+   "at": [
+    120.65143,
+    23.20845
+   ]
+  },
+  {
+   "name": null,
+   "m": 1007.0,
+   "at": [
+    120.65623,
+    23.21792
+   ]
+  },
+  {
+   "name": null,
+   "m": 998.0,
+   "at": [
+    120.62413,
+    23.16553
+   ]
+  },
+  {
+   "name": "大獅嶺",
+   "m": 978.0,
+   "at": [
+    120.52251,
+    23.28305
+   ]
+  },
+  {
+   "name": null,
+   "m": 960.5,
+   "at": [
+    120.64078,
+    23.18305
+   ]
+  }
+ ],
+ "extent_km": [
+  58.5,
+  63.7
+ ],
+ "bounds": [
+  120.0342,
+  22.8875,
+  120.6563,
+  23.4137
+ ],
+ "neighbors": [
+  [
+   "tw-cyq",
+   "Chiayi County",
+   "tw"
+  ],
+  [
+   "tw-khh",
+   "Kaohsiung",
+   "tw"
+  ]
+ ],
+ "sample": {
+  "name": "Dadongshan",
+  "at": [
+   120.52251,
+   23.31175
+  ]
+ }
+}

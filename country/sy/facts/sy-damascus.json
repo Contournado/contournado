@@ -1,0 +1,139 @@
+{
+ "code": "sy-damascus",
+ "name": "Damascus",
+ "wikidata": "Q2007044",
+ "capital": [
+  "Damascus"
+ ],
+ "area_km2": 116.8,
+ "population": 1754000,
+ "population_year": "2011",
+ "density_km2": 15022.6,
+ "mean_m": 774.7,
+ "high": {
+  "m": 1149.5,
+  "at": [
+   36.27351,
+   33.53316
+  ],
+  "name": "Mount Kassioun"
+ },
+ "low": {
+  "m": 665.0
+ },
+ "km": {
+  "roads": 1323.9,
+  "trails": 78.8,
+  "tracks": 42.0,
+  "streams": 42.4,
+  "rail": 11.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": "Mount Kassioun",
+   "m": 1149.5,
+   "at": [
+    36.27351,
+    33.53316
+   ]
+  },
+  {
+   "name": null,
+   "m": 1089.0,
+   "at": [
+    36.21343,
+    33.50011
+   ]
+  },
+  {
+   "name": null,
+   "m": 1087.5,
+   "at": [
+    36.19832,
+    33.51985
+   ]
+  },
+  {
+   "name": null,
+   "m": 1076.0,
+   "at": [
+    36.2869,
+    33.54604
+   ]
+  },
+  {
+   "name": null,
+   "m": 1027.5,
+   "at": [
+    36.30578,
+    33.55934
+   ]
+  },
+  {
+   "name": null,
+   "m": 992.5,
+   "at": [
+    36.31986,
+    33.57108
+   ]
+  },
+  {
+   "name": null,
+   "m": 991.0,
+   "at": [
+    36.22544,
+    33.5097
+   ]
+  },
+  {
+   "name": null,
+   "m": 984.5,
+   "at": [
+    36.28724,
+    33.56178
+   ]
+  },
+  {
+   "name": "Mount Mezzeh",
+   "m": 959.5,
+   "at": [
+    36.23591,
+    33.51971
+   ]
+  },
+  {
+   "name": null,
+   "m": 947.0,
+   "at": [
+    36.22012,
+    33.53058
+   ]
+  }
+ ],
+ "extent_km": [
+  12.6,
+  14.7
+ ],
+ "bounds": [
+  36.1971,
+  33.4586,
+  36.3559,
+  33.5718
+ ],
+ "neighbors": [
+  [
+   "sy-ruraldamascus",
+   "Rural Damascus",
+   "sy"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Kassioun",
+  "at": [
+   36.27351,
+   33.53316
+  ]
+ }
+}

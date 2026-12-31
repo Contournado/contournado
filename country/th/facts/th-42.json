@@ -1,0 +1,200 @@
+{
+ "code": "th-42",
+ "name": "Loei Province",
+ "wikidata": "Q275388",
+ "capital": [
+  "Loei"
+ ],
+ "area_km2": 10443.7,
+ "population": 634513,
+ "population_year": "2014",
+ "density_km2": 60.76,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Chiang Khan",
+    "Dan Sai",
+    "Erawan",
+    "Mueang Loei",
+    "Na Duang",
+    "Na Haeo",
+    "Nong Hin",
+    "Pak Chom",
+    "Pha Khao",
+    "Phu Kradueng",
+    "Phu Luang",
+    "Phu Ruea",
+    "Tha Li",
+    "Wang Saphung"
+   ]
+  ]
+ ],
+ "mean_m": 490.6,
+ "high": {
+  "m": 1806.0,
+  "at": [
+   101.08649,
+   16.90631
+  ],
+  "name": "Phu Thap Boek"
+ },
+ "low": {
+  "m": 176.5
+ },
+ "km": {
+  "roads": 6123.0,
+  "trails": 131.3,
+  "tracks": 3522.9,
+  "streams": 936.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 50,
+ "summits": [
+  {
+   "name": "Phu Thap Boek",
+   "m": 1806.0,
+   "at": [
+    101.08649,
+    16.90631
+   ]
+  },
+  {
+   "name": null,
+   "m": 1750.0,
+   "at": [
+    101.06778,
+    16.90254
+   ]
+  },
+  {
+   "name": null,
+   "m": 1691.0,
+   "at": [
+    101.03517,
+    16.93078
+   ]
+  },
+  {
+   "name": "Phu Lom Lo",
+   "m": 1670.5,
+   "at": [
+    101.07533,
+    16.98628
+   ]
+  },
+  {
+   "name": null,
+   "m": 1654.5,
+   "at": [
+    101.0295,
+    16.94458
+   ]
+  },
+  {
+   "name": null,
+   "m": 1627.0,
+   "at": [
+    101.05062,
+    16.95903
+   ]
+  },
+  {
+   "name": null,
+   "m": 1603.5,
+   "at": [
+    101.53539,
+    17.26894
+   ]
+  },
+  {
+   "name": "ภูหลวง",
+   "m": 1585.0,
+   "at": [
+    101.5335,
+    17.245
+   ]
+  },
+  {
+   "name": null,
+   "m": 1578.5,
+   "at": [
+    101.51359,
+    17.19056
+   ]
+  },
+  {
+   "name": "Phu Yong Phu",
+   "m": 1569.5,
+   "at": [
+    101.54517,
+    17.174
+   ]
+  }
+ ],
+ "extent_km": [
+  163.0,
+  135.1
+ ],
+ "bounds": [
+  100.8817,
+  16.7544,
+  102.1539,
+  18.2203
+ ],
+ "neighbors": [
+  [
+   "th-40",
+   "Khon Kaen Province",
+   "th"
+  ],
+  [
+   "th-39",
+   "Nong Bua Lam Phu Province",
+   "th"
+  ],
+  [
+   "th-43",
+   "Nong Khai Province",
+   "th"
+  ],
+  [
+   "th-67",
+   "Phetchabun Province",
+   "th"
+  ],
+  [
+   "th-65",
+   "Phitsanulok Province",
+   "th"
+  ],
+  [
+   "th-41",
+   "Udon Thani Province",
+   "th"
+  ],
+  [
+   "la-vi",
+   "Vientiane",
+   "la"
+  ],
+  [
+   "la-vt",
+   "Vientiane Capital",
+   "la"
+  ],
+  [
+   "la-xa",
+   "Xaignabouli",
+   "la"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   101.53539,
+   17.26894
+  ]
+ }
+}

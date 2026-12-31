@@ -1,0 +1,183 @@
+{
+ "code": "th-73",
+ "name": "Nakhon Pathom Province",
+ "wikidata": "Q334841",
+ "capital": [
+  "Thanon Khat",
+  "Nakhon Pathom"
+ ],
+ "area_km2": 2089.2,
+ "population": 920729,
+ "population_year": "2020",
+ "density_km2": 440.71,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Bang Len",
+    "Don Tum",
+    "Kamphaeng Saen",
+    "Mueang Nakhon Pathom",
+    "Nakhon Chai Si",
+    "Phutthamonthon",
+    "Sam Phran"
+   ]
+  ]
+ ],
+ "mean_m": 4.9,
+ "high": {
+  "m": 36.5,
+  "at": [
+   99.964,
+   14.05957
+  ]
+ },
+ "low": {
+  "m": -19.5
+ },
+ "km": {
+  "roads": 10063.2,
+  "trails": 205.2,
+  "tracks": 562.8,
+  "streams": 1685.5,
+  "rail": 104.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 36.5,
+   "at": [
+    99.964,
+    14.05957
+   ]
+  },
+  {
+   "name": null,
+   "m": 31.5,
+   "at": [
+    99.87731,
+    14.00412
+   ]
+  },
+  {
+   "name": null,
+   "m": 30.5,
+   "at": [
+    99.96314,
+    13.93731
+   ]
+  },
+  {
+   "name": null,
+   "m": 28.5,
+   "at": [
+    99.9331,
+    14.06124
+   ]
+  },
+  {
+   "name": null,
+   "m": 25.5,
+   "at": [
+    99.92229,
+    13.94398
+   ]
+  },
+  {
+   "name": null,
+   "m": 25.5,
+   "at": [
+    99.96503,
+    13.98929
+   ]
+  },
+  {
+   "name": null,
+   "m": 25.5,
+   "at": [
+    100.27883,
+    14.16695
+   ]
+  },
+  {
+   "name": null,
+   "m": 25.0,
+   "at": [
+    99.81431,
+    14.04525
+   ]
+  },
+  {
+   "name": null,
+   "m": 23.5,
+   "at": [
+    99.84366,
+    14.04492
+   ]
+  },
+  {
+   "name": null,
+   "m": 23.0,
+   "at": [
+    100.0694,
+    13.92865
+   ]
+  }
+ ],
+ "extent_km": [
+  58.8,
+  57.3
+ ],
+ "bounds": [
+  99.8069,
+  13.6491,
+  100.3376,
+  14.1778
+ ],
+ "neighbors": [
+  [
+   "th-10",
+   "Bangkok",
+   "th"
+  ],
+  [
+   "th-71",
+   "Kanchanaburi Province",
+   "th"
+  ],
+  [
+   "th-12",
+   "Nonthaburi Province",
+   "th"
+  ],
+  [
+   "th-14",
+   "Phra Nakhon Si Ayutthaya Province",
+   "th"
+  ],
+  [
+   "th-70",
+   "Ratchaburi Province",
+   "th"
+  ],
+  [
+   "th-74",
+   "Samut Sakhon Province",
+   "th"
+  ],
+  [
+   "th-72",
+   "Suphan Buri Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   99.96503,
+   13.98929
+  ]
+ }
+}

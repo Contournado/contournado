@@ -1,0 +1,194 @@
+{
+ "code": "kr-47",
+ "name": "North Gyeongsang",
+ "wikidata": "Q41154",
+ "capital": [
+  "Andong"
+ ],
+ "area_km2": 18623.2,
+ "population": 2546960,
+ "population_year": "2024",
+ "density_km2": 136.76,
+ "subdivisions": [
+  [
+   "Si, Kun (districts and city districts)",
+   [
+    "Andong-si",
+    "Bonghwa-gun",
+    "Cheongdo-gun",
+    "Cheongsong-gun",
+    "Chilgok-gun",
+    "Dalseong-gun",
+    "Gimcheon-si",
+    "Goryeong-gun",
+    "Gumi-si",
+    "Gunwi-gun",
+    "Gyeongju-si",
+    "Gyeongsan-si",
+    "Mungyeong-si",
+    "Pohang-si",
+    "Sangju-si",
+    "Seongju-gun",
+    "Uiseong-gun",
+    "Ulleung-gun",
+    "Yecheon-gun",
+    "Yeongcheon-si",
+    "Yeongdeok-gun",
+    "Yeongju-si",
+    "Yeongyang-gun"
+   ]
+  ]
+ ],
+ "mean_m": 275.8,
+ "high": {
+  "m": 1414.0,
+  "at": [
+   128.12179,
+   35.82275
+  ],
+  "name": "Gayasan Chilbulbong"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 28453.0,
+  "trails": 9631.6,
+  "tracks": 19254.1,
+  "streams": 7656.9,
+  "rail": 1336.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1752,
+ "summits": [
+  {
+   "name": "Gayasan Chilbulbong",
+   "m": 1414.0,
+   "at": [
+    128.12179,
+    35.82275
+   ]
+  },
+  {
+   "name": "구룡산",
+   "m": 1341.0,
+   "at": [
+    128.84053,
+    37.05948
+   ]
+  },
+  {
+   "name": "Danjibong",
+   "m": 1325.0,
+   "at": [
+    128.01106,
+    35.82915
+   ]
+  },
+  {
+   "name": "신선봉",
+   "m": 1305.5,
+   "at": [
+    127.98171,
+    35.85934
+   ]
+  },
+  {
+   "name": "Dosolbong",
+   "m": 1303.5,
+   "at": [
+    128.44331,
+    36.86842
+   ]
+  },
+  {
+   "name": null,
+   "m": 1294.0,
+   "at": [
+    128.87778,
+    37.05332
+   ]
+  },
+  {
+   "name": null,
+   "m": 1245.0,
+   "at": [
+    128.03132,
+    35.83569
+   ]
+  },
+  {
+   "name": "Okdolbong",
+   "m": 1238.5,
+   "at": [
+    128.78234,
+    37.02263
+   ]
+  },
+  {
+   "name": "시코봉",
+   "m": 1238.0,
+   "at": [
+    127.9733,
+    35.851
+   ]
+  },
+  {
+   "name": "GAJISAN",
+   "m": 1229.5,
+   "at": [
+    129.00292,
+    35.62025
+   ]
+  }
+ ],
+ "extent_km": [
+  224.1,
+  280.1
+ ],
+ "bounds": [
+  127.7887,
+  35.5302,
+  130.9207,
+  37.5458
+ ],
+ "neighbors": [
+  [
+   "kr-27",
+   "Daegu",
+   "kr"
+  ],
+  [
+   "kr-42",
+   "Gangwon",
+   "kr"
+  ],
+  [
+   "kr-43",
+   "North Chungcheong",
+   "kr"
+  ],
+  [
+   "kr-45",
+   "North Jeolla",
+   "kr"
+  ],
+  [
+   "kr-48",
+   "South Gyeongsang",
+   "kr"
+  ],
+  [
+   "kr-31",
+   "Ulsan",
+   "kr"
+  ]
+ ],
+ "sample": {
+  "name": "Andong",
+  "at": [
+   128.725,
+   36.56556
+  ]
+ }
+}

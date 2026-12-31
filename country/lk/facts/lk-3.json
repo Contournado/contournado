@@ -1,0 +1,163 @@
+{
+ "code": "lk-3",
+ "name": "Southern Province",
+ "wikidata": "Q876308",
+ "capital": [
+  "Galle"
+ ],
+ "area_km2": 5541.3,
+ "population": 2605506,
+ "population_year": "2024",
+ "density_km2": 470.2,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Galle District",
+    "Hambantota District",
+    "Matara District"
+   ]
+  ]
+ ],
+ "mean_m": 79.1,
+ "high": {
+  "m": 1223.0,
+  "at": [
+   80.62034,
+   6.38909
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 14682.7,
+  "trails": 608.8,
+  "tracks": 2176.3,
+  "streams": 2677.3,
+  "rail": 131.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 1223.0,
+   "at": [
+    80.62034,
+    6.38909
+   ]
+  },
+  {
+   "name": null,
+   "m": 1221.0,
+   "at": [
+    80.61072,
+    6.38874
+   ]
+  },
+  {
+   "name": null,
+   "m": 1184.0,
+   "at": [
+    80.57656,
+    6.39011
+   ]
+  },
+  {
+   "name": null,
+   "m": 1119.5,
+   "at": [
+    80.59184,
+    6.39267
+   ]
+  },
+  {
+   "name": null,
+   "m": 981.0,
+   "at": [
+    80.5503,
+    6.39335
+   ]
+  },
+  {
+   "name": null,
+   "m": 947.0,
+   "at": [
+    80.53433,
+    6.38857
+   ]
+  },
+  {
+   "name": null,
+   "m": 904.0,
+   "at": [
+    80.63956,
+    6.35172
+   ]
+  },
+  {
+   "name": null,
+   "m": 896.0,
+   "at": [
+    80.65845,
+    6.35343
+   ]
+  },
+  {
+   "name": null,
+   "m": 833.5,
+   "at": [
+    80.48301,
+    6.31743
+   ]
+  },
+  {
+   "name": null,
+   "m": 824.0,
+   "at": [
+    80.63733,
+    6.25157
+   ]
+  }
+ ],
+ "extent_km": [
+  73.5,
+  190.4
+ ],
+ "bounds": [
+  79.9876,
+  5.9189,
+  81.7079,
+  6.58
+ ],
+ "neighbors": [
+  [
+   "lk-5",
+   "Eastern Province",
+   "lk"
+  ],
+  [
+   "lk-9",
+   "Sabaragamuwa Province",
+   "lk"
+  ],
+  [
+   "lk-8",
+   "Uva Province",
+   "lk"
+  ],
+  [
+   "lk-1",
+   "Western Province",
+   "lk"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   80.48301,
+   6.31743
+  ]
+ }
+}

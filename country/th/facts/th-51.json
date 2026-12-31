@@ -1,0 +1,163 @@
+{
+ "code": "th-51",
+ "name": "Lamphun Province",
+ "wikidata": "Q240540",
+ "capital": [
+  "Lamphun"
+ ],
+ "area_km2": 4178.3,
+ "population": 402011,
+ "population_year": "2020",
+ "density_km2": 96.21,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ban Hong",
+    "Ban Thi",
+    "Li",
+    "Mae Tha",
+    "Mueang Lamphun",
+    "Pa Sang",
+    "Thung Hua Chang",
+    "Wiang Nong Long"
+   ]
+  ]
+ ],
+ "mean_m": 522.3,
+ "high": {
+  "m": 1340.0,
+  "at": [
+   99.30276,
+   18.49271
+  ]
+ },
+ "low": {
+  "m": 230.0
+ },
+ "km": {
+  "roads": 5572.4,
+  "trails": 173.0,
+  "tracks": 2034.0,
+  "streams": 781.5,
+  "rail": 53.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 1340.0,
+   "at": [
+    99.30276,
+    18.49271
+   ]
+  },
+  {
+   "name": null,
+   "m": 1290.5,
+   "at": [
+    99.02518,
+    18.26774
+   ]
+  },
+  {
+   "name": null,
+   "m": 1268.0,
+   "at": [
+    99.01677,
+    18.28013
+   ]
+  },
+  {
+   "name": null,
+   "m": 1245.0,
+   "at": [
+    98.80631,
+    18.16289
+   ]
+  },
+  {
+   "name": null,
+   "m": 1222.5,
+   "at": [
+    98.80305,
+    18.18393
+   ]
+  },
+  {
+   "name": null,
+   "m": 1218.0,
+   "at": [
+    98.71379,
+    17.45228
+   ]
+  },
+  {
+   "name": null,
+   "m": 1208.5,
+   "at": [
+    99.03085,
+    18.19388
+   ]
+  },
+  {
+   "name": null,
+   "m": 1186.0,
+   "at": [
+    99.10243,
+    18.26839
+   ]
+  },
+  {
+   "name": null,
+   "m": 1182.0,
+   "at": [
+    99.28611,
+    18.49239
+   ]
+  },
+  {
+   "name": null,
+   "m": 1174.5,
+   "at": [
+    99.01437,
+    18.23742
+   ]
+  }
+ ],
+ "extent_km": [
+  142.7,
+  68.5
+ ],
+ "bounds": [
+  98.6676,
+  17.4238,
+  99.3153,
+  18.7072
+ ],
+ "neighbors": [
+  [
+   "th-50",
+   "Chiang Mai Province",
+   "th"
+  ],
+  [
+   "th-52",
+   "Lampang Province",
+   "th"
+  ],
+  [
+   "th-63",
+   "Tak Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   99.30276,
+   18.49271
+  ]
+ }
+}

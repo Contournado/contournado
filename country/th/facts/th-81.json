@@ -1,0 +1,168 @@
+{
+ "code": "th-81",
+ "name": "Krabi Province",
+ "wikidata": "Q236769",
+ "capital": [
+  "Krabi"
+ ],
+ "area_km2": 4423.3,
+ "population": 477770,
+ "population_year": "2020",
+ "density_km2": 108.01,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ao Luek",
+    "Khao Phanom",
+    "Khlong Thom",
+    "Ko Lanta",
+    "Mueang Krabi",
+    "Nuea Khlong",
+    "Plai Phraya"
+   ]
+  ]
+ ],
+ "mean_m": 72.3,
+ "high": {
+  "m": 1376.0,
+  "at": [
+   98.93386,
+   8.27919
+  ],
+  "name": "Khao Phanom Bencha"
+ },
+ "low": {
+  "m": -1.5
+ },
+ "km": {
+  "roads": 4011.9,
+  "trails": 331.3,
+  "tracks": 2703.5,
+  "streams": 1365.6,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 28,
+ "summits": [
+  {
+   "name": "Khao Phanom Bencha",
+   "m": 1376.0,
+   "at": [
+    98.93386,
+    8.27919
+   ]
+  },
+  {
+   "name": null,
+   "m": 821.5,
+   "at": [
+    98.93849,
+    8.2408
+   ]
+  },
+  {
+   "name": "Khao Chongmaidam",
+   "m": 658.0,
+   "at": [
+    98.86485,
+    8.27001
+   ]
+  },
+  {
+   "name": null,
+   "m": 618.5,
+   "at": [
+    98.91772,
+    8.25863
+   ]
+  },
+  {
+   "name": null,
+   "m": 604.0,
+   "at": [
+    99.30379,
+    7.89985
+   ]
+  },
+  {
+   "name": null,
+   "m": 598.0,
+   "at": [
+    98.90777,
+    8.30314
+   ]
+  },
+  {
+   "name": null,
+   "m": 561.5,
+   "at": [
+    98.88185,
+    8.27613
+   ]
+  },
+  {
+   "name": null,
+   "m": 550.0,
+   "at": [
+    98.92819,
+    8.20444
+   ]
+  },
+  {
+   "name": null,
+   "m": 537.0,
+   "at": [
+    99.33349,
+    7.92944
+   ]
+  },
+  {
+   "name": "Khao Khayam",
+   "m": 520.0,
+   "at": [
+    98.76821,
+    8.15618
+   ]
+  }
+ ],
+ "extent_km": [
+  141.8,
+  79.7
+ ],
+ "bounds": [
+  98.6245,
+  7.3997,
+  99.3475,
+  8.675
+ ],
+ "neighbors": [
+  [
+   "th-80",
+   "Nakhon Si Thammarat Province",
+   "th"
+  ],
+  [
+   "th-82",
+   "Phangnga Province",
+   "th"
+  ],
+  [
+   "th-84",
+   "Surat Thani Province",
+   "th"
+  ],
+  [
+   "th-92",
+   "Trang Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   98.93849,
+   8.2408
+  ]
+ }
+}

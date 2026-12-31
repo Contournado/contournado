@@ -1,0 +1,173 @@
+{
+ "code": "kr-46",
+ "name": "South Jeolla",
+ "area_km2": 11469.8,
+ "subdivisions": [
+  [
+   "Si, Kun (districts and city districts)",
+   [
+    "Boseong-gun",
+    "Damyang-gun",
+    "Dong-gu [East District]",
+    "Gangjin-gun",
+    "Goheung-gun",
+    "Gokseong-gun",
+    "Gurye-gun",
+    "Gwangsan-gu",
+    "Gwangyang-si",
+    "Haenam-gun",
+    "Hampyeong-gun",
+    "Hwasun-gun",
+    "Jangheung-gun",
+    "Jangseong-gun",
+    "Jindo-gun",
+    "Mokpo-si",
+    "Muan-gun",
+    "Naju-si",
+    "Nam-gu [South District]",
+    "Seo-gu [West District]",
+    "Suncheon-si",
+    "Wando-gun",
+    "Yeongam-gun",
+    "Yeosu-si"
+   ]
+  ]
+ ],
+ "mean_m": 141.4,
+ "high": {
+  "m": 1497.0,
+  "at": [
+   127.53213,
+   35.29375
+  ],
+  "name": "Nogodan"
+ },
+ "low": {
+  "m": -3.5
+ },
+ "km": {
+  "roads": 21218.7,
+  "trails": 4554.5,
+  "tracks": 21354.9,
+  "streams": 4707.6,
+  "rail": 796.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 1694,
+ "summits": [
+  {
+   "name": "Nogodan",
+   "m": 1497.0,
+   "at": [
+    127.53213,
+    35.29375
+   ]
+  },
+  {
+   "name": null,
+   "m": 1454.5,
+   "at": [
+    127.56904,
+    35.30847
+   ]
+  },
+  {
+   "name": "Bulmujangdeung",
+   "m": 1440.0,
+   "at": [
+    127.5771,
+    35.29474
+   ]
+  },
+  {
+   "name": "NALRARIBONG",
+   "m": 1437.0,
+   "at": [
+    127.55942,
+    35.31449
+   ]
+  },
+  {
+   "name": "Jongseokdae",
+   "m": 1346.5,
+   "at": [
+    127.51376,
+    35.29614
+   ]
+  },
+  {
+   "name": "Jakeungoribong",
+   "m": 1235.0,
+   "at": [
+    127.51325,
+    35.31968
+   ]
+  },
+  {
+   "name": "왕시리봉",
+   "m": 1234.0,
+   "at": [
+    127.55719,
+    35.24148
+   ]
+  },
+  {
+   "name": "Mt. Baek-un",
+   "m": 1208.5,
+   "at": [
+    127.62156,
+    35.10636
+   ]
+  },
+  {
+   "name": "Munbaudeung",
+   "m": 1181.5,
+   "at": [
+    127.55359,
+    35.26363
+   ]
+  },
+  {
+   "name": "Mudeungsan",
+   "m": 1180.0,
+   "at": [
+    127.00908,
+    35.12446
+   ]
+  }
+ ],
+ "extent_km": [
+  161.9,
+  249.6
+ ],
+ "bounds": [
+  125.0897,
+  34.0058,
+  127.8181,
+  35.462
+ ],
+ "neighbors": [
+  [
+   "kr-29",
+   "Gwangju",
+   "kr"
+  ],
+  [
+   "kr-45",
+   "North Jeolla",
+   "kr"
+  ],
+  [
+   "kr-48",
+   "South Gyeongsang",
+   "kr"
+  ]
+ ],
+ "sample": {
+  "name": "Nogodan",
+  "at": [
+   127.53213,
+   35.29375
+  ]
+ }
+}

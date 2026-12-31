@@ -1,0 +1,178 @@
+{
+ "code": "tw-hua",
+ "name": "Hualien County",
+ "wikidata": "Q249868",
+ "capital": [
+  "Hualien City"
+ ],
+ "area_km2": 4600.8,
+ "population": 311615,
+ "population_year": "2026",
+ "density_km2": 67.73,
+ "subdivisions": [
+  [
+   "Townships",
+   [
+    "Fengbin",
+    "Fenglin",
+    "Fuli",
+    "Guangfu",
+    "Hualien City",
+    "Ji'an",
+    "Ruisui",
+    "Shoufeng",
+    "Wanrong",
+    "Xincheng",
+    "Xiulin",
+    "Yuli",
+    "Zhuoxi"
+   ]
+  ]
+ ],
+ "mean_m": 1221.4,
+ "high": {
+  "m": 3824.5,
+  "at": [
+   121.05826,
+   23.49717
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2929.1,
+  "trails": 1324.7,
+  "tracks": 2917.1,
+  "streams": 5451.9,
+  "rail": 244.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 354,
+ "summits": [
+  {
+   "name": null,
+   "m": 3824.5,
+   "at": [
+    121.05826,
+    23.49717
+   ]
+  },
+  {
+   "name": null,
+   "m": 3737.0,
+   "at": [
+    121.06856,
+    23.51826
+   ]
+  },
+  {
+   "name": null,
+   "m": 3693.0,
+   "at": [
+    121.44107,
+    24.35937
+   ]
+  },
+  {
+   "name": null,
+   "m": 3677.5,
+   "at": [
+    121.41618,
+    24.30979
+   ]
+  },
+  {
+   "name": "大水窟山北峰",
+   "m": 3629.0,
+   "at": [
+    121.04814,
+    23.48206
+   ]
+  },
+  {
+   "name": null,
+   "m": 3624.5,
+   "at": [
+    121.45085,
+    24.36531
+   ]
+  },
+  {
+   "name": null,
+   "m": 3619.0,
+   "at": [
+    121.03938,
+    23.47387
+   ]
+  },
+  {
+   "name": "Qilaishan North Peak",
+   "m": 3599.5,
+   "at": [
+    121.33464,
+    24.11832
+   ]
+  },
+  {
+   "name": "Qilaishan",
+   "m": 3557.5,
+   "at": [
+    121.32331,
+    24.0865
+   ]
+  },
+  {
+   "name": null,
+   "m": 3544.0,
+   "at": [
+    121.11732,
+    23.52157
+   ]
+  }
+ ],
+ "extent_km": [
+  141.5,
+  80.2
+ ],
+ "bounds": [
+  120.9866,
+  23.0978,
+  121.7735,
+  24.3705
+ ],
+ "neighbors": [
+  [
+   "tw-khh",
+   "Kaohsiung",
+   "tw"
+  ],
+  [
+   "tw-nan",
+   "Nantou County",
+   "tw"
+  ],
+  [
+   "tw-txg",
+   "Taichung",
+   "tw"
+  ],
+  [
+   "tw-ttt",
+   "Taitung County",
+   "tw"
+  ],
+  [
+   "tw-ila",
+   "Yilan County",
+   "tw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   121.05826,
+   23.49717
+  ]
+ }
+}

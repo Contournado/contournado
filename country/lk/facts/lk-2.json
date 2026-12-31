@@ -1,0 +1,169 @@
+{
+ "code": "lk-2",
+ "name": "Central Province",
+ "wikidata": "Q190716",
+ "capital": [
+  "Kandy"
+ ],
+ "area_km2": 5728.5,
+ "population": 2712804,
+ "population_year": "2024",
+ "density_km2": 473.56,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Kandy District",
+    "Matale District",
+    "Nuwara Eliya District"
+   ]
+  ]
+ ],
+ "mean_m": 736.7,
+ "high": {
+  "m": 2521.0,
+  "at": [
+   80.77363,
+   7.0008
+  ],
+  "name": "Pidurutalagala"
+ },
+ "low": {
+  "m": 56.5
+ },
+ "km": {
+  "roads": 10703.7,
+  "trails": 708.3,
+  "tracks": 1553.4,
+  "streams": 1760.4,
+  "rail": 163.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 67,
+ "summits": [
+  {
+   "name": "Pidurutalagala",
+   "m": 2521.0,
+   "at": [
+    80.77363,
+    7.0008
+   ]
+  },
+  {
+   "name": "Kirigalpotta",
+   "m": 2379.0,
+   "at": [
+    80.76659,
+    6.79903
+   ]
+  },
+  {
+   "name": null,
+   "m": 2378.0,
+   "at": [
+    80.75887,
+    7.00745
+   ]
+  },
+  {
+   "name": "Thotupola Kanda",
+   "m": 2355.5,
+   "at": [
+    80.81998,
+    6.83312
+   ]
+  },
+  {
+   "name": "Agrabopath",
+   "m": 2306.5,
+   "at": [
+    80.78324,
+    6.813
+   ]
+  },
+  {
+   "name": "Kikiliyamana",
+   "m": 2239.0,
+   "at": [
+    80.74668,
+    6.98496
+   ]
+  },
+  {
+   "name": null,
+   "m": 2217.0,
+   "at": [
+    80.79303,
+    6.80193
+   ]
+  },
+  {
+   "name": null,
+   "m": 2208.0,
+   "at": [
+    80.80195,
+    6.85255
+   ]
+  },
+  {
+   "name": null,
+   "m": 2208.0,
+   "at": [
+    80.76247,
+    6.7767
+   ]
+  },
+  {
+   "name": null,
+   "m": 2203.5,
+   "at": [
+    80.78204,
+    6.77482
+   ]
+  }
+ ],
+ "extent_km": [
+  140.2,
+  65.6
+ ],
+ "bounds": [
+  80.4219,
+  6.7512,
+  81.0165,
+  8.0123
+ ],
+ "neighbors": [
+  [
+   "lk-5",
+   "Eastern Province",
+   "lk"
+  ],
+  [
+   "lk-7",
+   "North Central Province",
+   "lk"
+  ],
+  [
+   "lk-6",
+   "North Western Province",
+   "lk"
+  ],
+  [
+   "lk-9",
+   "Sabaragamuwa Province",
+   "lk"
+  ],
+  [
+   "lk-8",
+   "Uva Province",
+   "lk"
+  ]
+ ],
+ "sample": {
+  "name": "Pidurutalagala",
+  "at": [
+   80.77363,
+   7.0008
+  ]
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "code": "kr-27",
+ "name": "Daegu",
+ "wikidata": "Q20927",
+ "area_km2": 465.5,
+ "population": 2376044,
+ "population_year": "2023",
+ "density_km2": 5103.83,
+ "subdivisions": [
+  [
+   "Si, Kun (districts and city districts)",
+   [
+    "Buk-gu [North Distrikt]",
+    "Dalseo-gu",
+    "Dong-gu",
+    "Jung-gu [Central District]",
+    "Nam-gu [South District]",
+    "Seo-gu [West District]",
+    "Suseong-gu"
+   ]
+  ]
+ ],
+ "mean_m": 170.7,
+ "high": {
+  "m": 940.0,
+  "at": [
+   128.6881,
+   36.00904
+  ],
+  "name": "성인봉"
+ },
+ "low": {
+  "m": 16.0
+ },
+ "km": {
+  "roads": 3012.8,
+  "trails": 1250.7,
+  "tracks": 144.6,
+  "streams": 192.3,
+  "rail": 223.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 113,
+ "summits": [
+  {
+   "name": "성인봉",
+   "m": 940.0,
+   "at": [
+    128.6881,
+    36.00904
+   ]
+  },
+  {
+   "name": null,
+   "m": 919.5,
+   "at": [
+    128.65102,
+    36.0071
+   ]
+  },
+  {
+   "name": null,
+   "m": 909.0,
+   "at": [
+    128.66561,
+    36.00779
+   ]
+  },
+  {
+   "name": "노적봉",
+   "m": 869.5,
+   "at": [
+    128.73153,
+    35.98515
+   ]
+  },
+  {
+   "name": null,
+   "m": 797.0,
+   "at": [
+    128.74063,
+    35.93694
+   ]
+  },
+  {
+   "name": "청룡산",
+   "m": 787.0,
+   "at": [
+    128.57034,
+    35.78557
+   ]
+  },
+  {
+   "name": "용주봉",
+   "m": 747.0,
+   "at": [
+    128.71367,
+    35.9971
+   ]
+  },
+  {
+   "name": "도덕산",
+   "m": 657.0,
+   "at": [
+    128.6033,
+    35.98918
+   ]
+  },
+  {
+   "name": null,
+   "m": 656.5,
+   "at": [
+    128.5554,
+    35.77304
+   ]
+  },
+  {
+   "name": "산성산",
+   "m": 649.5,
+   "at": [
+    128.59076,
+    35.80981
+   ]
+  }
+ ],
+ "extent_km": [
+  26.8,
+  25.9
+ ],
+ "bounds": [
+  128.4753,
+  35.7683,
+  128.7623,
+  36.0093
+ ],
+ "neighbors": [
+  [
+   "kr-47",
+   "North Gyeongsang",
+   "kr"
+  ]
+ ],
+ "sample": {
+  "name": "성인봉",
+  "at": [
+   128.6881,
+   36.00904
+  ]
+ }
+}

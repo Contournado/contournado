@@ -1,0 +1,185 @@
+{
+ "code": "th-16",
+ "name": "Lopburi Province",
+ "wikidata": "Q336122",
+ "capital": [
+  "Lopburi"
+ ],
+ "area_km2": 5999.1,
+ "population": 742928,
+ "population_year": "2020",
+ "density_km2": 123.84,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ban Mi",
+    "Chai Badan",
+    "Khok Charoen",
+    "Khok Samrong",
+    "Mueang Lop Buri",
+    "Nong Muang",
+    "Phatthana Nikhom",
+    "Sa Bot",
+    "Tha Luang",
+    "Tha Wung"
+   ]
+  ]
+ ],
+ "mean_m": 85.2,
+ "high": {
+  "m": 747.0,
+  "at": [
+   101.3845,
+   14.99959
+  ]
+ },
+ "low": {
+  "m": 3.5
+ },
+ "km": {
+  "roads": 6974.2,
+  "trails": 25.5,
+  "tracks": 2850.4,
+  "streams": 713.3,
+  "rail": 224.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 747.0,
+   "at": [
+    101.3845,
+    14.99959
+   ]
+  },
+  {
+   "name": null,
+   "m": 693.5,
+   "at": [
+    101.36287,
+    15.05712
+   ]
+  },
+  {
+   "name": null,
+   "m": 689.0,
+   "at": [
+    101.38707,
+    15.02131
+   ]
+  },
+  {
+   "name": null,
+   "m": 677.5,
+   "at": [
+    101.36836,
+    15.01086
+   ]
+  },
+  {
+   "name": null,
+   "m": 677.0,
+   "at": [
+    101.396,
+    15.01534
+   ]
+  },
+  {
+   "name": null,
+   "m": 671.5,
+   "at": [
+    101.38106,
+    15.04916
+   ]
+  },
+  {
+   "name": null,
+   "m": 642.0,
+   "at": [
+    100.9641,
+    15.19019
+   ]
+  },
+  {
+   "name": null,
+   "m": 640.0,
+   "at": [
+    101.35703,
+    15.00092
+   ]
+  },
+  {
+   "name": "Wong Prachan Mountain",
+   "m": 636.0,
+   "at": [
+    100.71038,
+    14.96178
+   ]
+  },
+  {
+   "name": null,
+   "m": 635.0,
+   "at": [
+    101.36613,
+    15.03988
+   ]
+  }
+ ],
+ "extent_km": [
+  93.6,
+  105.0
+ ],
+ "bounds": [
+  100.4327,
+  14.6558,
+  101.4098,
+  15.4975
+ ],
+ "neighbors": [
+  [
+   "th-15",
+   "Ang Thong Province",
+   "th"
+  ],
+  [
+   "th-30",
+   "Nakhon Ratchasima Province",
+   "th"
+  ],
+  [
+   "th-60",
+   "Nakhon Sawan Province",
+   "th"
+  ],
+  [
+   "th-67",
+   "Phetchabun Province",
+   "th"
+  ],
+  [
+   "th-14",
+   "Phra Nakhon Si Ayutthaya Province",
+   "th"
+  ],
+  [
+   "th-19",
+   "Saraburi Province",
+   "th"
+  ],
+  [
+   "th-17",
+   "Sing Buri Province",
+   "th"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   100.9641,
+   15.19019
+  ]
+ }
+}

@@ -1,0 +1,168 @@
+{
+ "code": "lk-5",
+ "name": "Eastern Province",
+ "wikidata": "Q1046126",
+ "capital": [
+  "Trincomalee"
+ ],
+ "area_km2": 9804.1,
+ "population": 1782050,
+ "population_year": "2024",
+ "density_km2": 181.77,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Ampara District",
+    "Batticaloa District",
+    "Trincomalee District"
+   ]
+  ]
+ ],
+ "mean_m": 44.9,
+ "high": {
+  "m": 861.0,
+  "at": [
+   81.26338,
+   7.31113
+  ]
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 10093.1,
+  "trails": 1231.3,
+  "tracks": 4523.8,
+  "streams": 4894.7,
+  "rail": 103.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": null,
+   "m": 861.0,
+   "at": [
+    81.26338,
+    7.31113
+   ]
+  },
+  {
+   "name": null,
+   "m": 756.0,
+   "at": [
+    81.32192,
+    7.26329
+   ]
+  },
+  {
+   "name": null,
+   "m": 696.5,
+   "at": [
+    81.3178,
+    7.27963
+   ]
+  },
+  {
+   "name": null,
+   "m": 684.5,
+   "at": [
+    81.20879,
+    7.41668
+   ]
+  },
+  {
+   "name": null,
+   "m": 676.5,
+   "at": [
+    81.48705,
+    7.38077
+   ]
+  },
+  {
+   "name": null,
+   "m": 648.0,
+   "at": [
+    81.51555,
+    7.10302
+   ]
+  },
+  {
+   "name": null,
+   "m": 645.5,
+   "at": [
+    81.36638,
+    7.34638
+   ]
+  },
+  {
+   "name": null,
+   "m": 612.0,
+   "at": [
+    81.54954,
+    7.32884
+   ]
+  },
+  {
+   "name": null,
+   "m": 595.0,
+   "at": [
+    81.27849,
+    7.26482
+   ]
+  },
+  {
+   "name": null,
+   "m": 591.0,
+   "at": [
+    81.508,
+    7.44307
+   ]
+  }
+ ],
+ "extent_km": [
+  275.9,
+  124.2
+ ],
+ "bounds": [
+  80.753,
+  6.5107,
+  81.879,
+  8.9921
+ ],
+ "neighbors": [
+  [
+   "lk-2",
+   "Central Province",
+   "lk"
+  ],
+  [
+   "lk-7",
+   "North Central Province",
+   "lk"
+  ],
+  [
+   "lk-4",
+   "Northern Province",
+   "lk"
+  ],
+  [
+   "lk-3",
+   "Southern Province",
+   "lk"
+  ],
+  [
+   "lk-8",
+   "Uva Province",
+   "lk"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   81.26338,
+   7.31113
+  ]
+ }
+}

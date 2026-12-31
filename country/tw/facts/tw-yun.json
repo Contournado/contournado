@@ -1,0 +1,176 @@
+{
+ "code": "tw-yun",
+ "name": "Yunlin County",
+ "wikidata": "Q153221",
+ "capital": [
+  "Douliou City"
+ ],
+ "area_km2": 1322.9,
+ "population": 648459,
+ "population_year": "2026",
+ "density_km2": 490.18,
+ "subdivisions": [
+  [
+   "Townships",
+   [
+    "Baozhong",
+    "Beigang",
+    "Citong",
+    "Dongshi",
+    "Douliu",
+    "Dounan",
+    "Erlun",
+    "Gukeng",
+    "Huwei",
+    "Kouhu",
+    "Linnei",
+    "Lunbei",
+    "Mailiao",
+    "Shuilin",
+    "Sihu",
+    "Taixi",
+    "Tuku",
+    "Xiluo",
+    "Yuanchang",
+    "大埤鄉 (Dapi)"
+   ]
+  ]
+ ],
+ "mean_m": 69.9,
+ "high": {
+  "m": 1784.5,
+  "at": [
+   120.73056,
+   23.61094
+  ],
+  "name": "Jiananyunfeng"
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 4477.8,
+  "trails": 228.7,
+  "tracks": 716.1,
+  "streams": 843.0,
+  "rail": 136.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 29,
+ "summits": [
+  {
+   "name": "Jiananyunfeng",
+   "m": 1784.5,
+   "at": [
+    120.73056,
+    23.61094
+   ]
+  },
+  {
+   "name": "Shibishan",
+   "m": 1746.5,
+   "at": [
+    120.72455,
+    23.60371
+   ]
+  },
+  {
+   "name": null,
+   "m": 1648.0,
+   "at": [
+    120.71237,
+    23.61991
+   ]
+  },
+  {
+   "name": null,
+   "m": 1296.5,
+   "at": [
+    120.6231,
+    23.59002
+   ]
+  },
+  {
+   "name": "青山坪山",
+   "m": 1200.5,
+   "at": [
+    120.68387,
+    23.59206
+   ]
+  },
+  {
+   "name": "Juedashan",
+   "m": 1160.0,
+   "at": [
+    120.66894,
+    23.59081
+   ]
+  },
+  {
+   "name": null,
+   "m": 1025.0,
+   "at": [
+    120.66825,
+    23.60921
+   ]
+  },
+  {
+   "name": "Zhanghushan",
+   "m": 857.5,
+   "at": [
+    120.63529,
+    23.6155
+   ]
+  },
+  {
+   "name": null,
+   "m": 532.5,
+   "at": [
+    120.63563,
+    23.64775
+   ]
+  },
+  {
+   "name": null,
+   "m": 506.0,
+   "at": [
+    120.63804,
+    23.65891
+   ]
+  }
+ ],
+ "extent_km": [
+  36.6,
+  61.5
+ ],
+ "bounds": [
+  120.133,
+  23.5043,
+  120.7361,
+  23.8332
+ ],
+ "neighbors": [
+  [
+   "tw-cha",
+   "Changhua County",
+   "tw"
+  ],
+  [
+   "tw-cyq",
+   "Chiayi County",
+   "tw"
+  ],
+  [
+   "tw-nan",
+   "Nantou County",
+   "tw"
+  ]
+ ],
+ "sample": {
+  "name": "Douliou City",
+  "at": [
+   120.54389,
+   23.7075
+  ]
+ }
+}

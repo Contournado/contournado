@@ -1,0 +1,188 @@
+{
+ "code": "kr-43",
+ "name": "North Chungcheong",
+ "wikidata": "Q41066",
+ "capital": [
+  "Cheongju"
+ ],
+ "area_km2": 7660.6,
+ "population": 1595058,
+ "population_year": "2022",
+ "density_km2": 208.22,
+ "subdivisions": [
+  [
+   "Si, Kun (districts and city districts)",
+   [
+    "Boeun-gun",
+    "Cheongju-si",
+    "Chungju-si",
+    "Danyang-gun",
+    "Eumseong-gun",
+    "Goesan-gun",
+    "Jecheon-si",
+    "Jeungpyeong-gun",
+    "Jincheon-gun",
+    "Okcheon-gun",
+    "Sejong-si",
+    "Yeongdong-gun"
+   ]
+  ]
+ ],
+ "mean_m": 281.6,
+ "high": {
+  "m": 1434.0,
+  "at": [
+   128.48485,
+   36.95764
+  ],
+  "name": "Sobaeksan"
+ },
+ "low": {
+  "m": 14.0
+ },
+ "km": {
+  "roads": 15339.8,
+  "trails": 3714.3,
+  "tracks": 7788.8,
+  "streams": 3526.8,
+  "rail": 852.5
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 912,
+ "summits": [
+  {
+   "name": "Sobaeksan",
+   "m": 1434.0,
+   "at": [
+    128.48485,
+    36.95764
+   ]
+  },
+  {
+   "name": "Gukmangbong",
+   "m": 1413.0,
+   "at": [
+    128.50648,
+    36.97313
+   ]
+  },
+  {
+   "name": "Je 1 Yeonhwabong",
+   "m": 1389.0,
+   "at": [
+    128.46288,
+    36.94749
+   ]
+  },
+  {
+   "name": "sinseonbong",
+   "m": 1374.5,
+   "at": [
+    128.50425,
+    36.99425
+   ]
+  },
+  {
+   "name": "Yeonhwabong",
+   "m": 1374.0,
+   "at": [
+    128.46065,
+    36.93431
+   ]
+  },
+  {
+   "name": "Je 2 yeonhwabong",
+   "m": 1353.0,
+   "at": [
+    128.44176,
+    36.92773
+   ]
+  },
+  {
+   "name": null,
+   "m": 1288.5,
+   "at": [
+    128.42906,
+    36.93006
+   ]
+  },
+  {
+   "name": "삼각점",
+   "m": 1283.0,
+   "at": [
+    128.42357,
+    36.87639
+   ]
+  },
+  {
+   "name": "흰봉산",
+   "m": 1255.5,
+   "at": [
+    128.41395,
+    36.86966
+   ]
+  },
+  {
+   "name": "민주지산",
+   "m": 1230.5,
+   "at": [
+    127.84936,
+    36.03987
+   ]
+  }
+ ],
+ "extent_km": [
+  138.2,
+  128.6
+ ],
+ "bounds": [
+  127.2117,
+  35.9752,
+  128.6503,
+  37.2183
+ ],
+ "neighbors": [
+  [
+   "kr-30",
+   "Daejeon",
+   "kr"
+  ],
+  [
+   "kr-42",
+   "Gangwon",
+   "kr"
+  ],
+  [
+   "kr-41",
+   "Gyeonggi",
+   "kr"
+  ],
+  [
+   "kr-47",
+   "North Gyeongsang",
+   "kr"
+  ],
+  [
+   "kr-45",
+   "North Jeolla",
+   "kr"
+  ],
+  [
+   "kr-50",
+   "Sejong",
+   "kr"
+  ],
+  [
+   "kr-44",
+   "South Chungcheong",
+   "kr"
+  ]
+ ],
+ "sample": {
+  "name": "Cheongju",
+  "at": [
+   127.48972,
+   36.63722
+  ]
+ }
+}
