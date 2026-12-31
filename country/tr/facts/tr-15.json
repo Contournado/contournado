@@ -1,0 +1,176 @@
+{
+ "code": "tr-15",
+ "name": "Burdur",
+ "wikidata": "Q80088",
+ "capital": [
+  "Burdur"
+ ],
+ "area_km2": 7333.0,
+ "population": 257183,
+ "population_year": "2021",
+ "density_km2": 35.07,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Altınyayla",
+    "Ağlasun",
+    "Bucak",
+    "Burdur (merkez)",
+    "Gölhisar",
+    "Karamanlı",
+    "Kemer",
+    "Tefenni",
+    "Yeşilova",
+    "Çavdır",
+    "Çeltikçi"
+   ]
+  ]
+ ],
+ "mean_m": 1177.0,
+ "high": {
+  "m": 2383.5,
+  "at": [
+   29.32826,
+   36.88875
+  ]
+ },
+ "low": {
+  "m": 77.5
+ },
+ "km": {
+  "roads": 4407.7,
+  "trails": 42.7,
+  "tracks": 1364.9,
+  "streams": 448.4,
+  "rail": 17.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 64,
+ "summits": [
+  {
+   "name": null,
+   "m": 2383.5,
+   "at": [
+    29.32826,
+    36.88875
+   ]
+  },
+  {
+   "name": null,
+   "m": 2318.0,
+   "at": [
+    30.32184,
+    37.45585
+   ]
+  },
+  {
+   "name": "Kestel Dağı",
+   "m": 2318.0,
+   "at": [
+    30.32458,
+    37.46797
+   ]
+  },
+  {
+   "name": "Rahat Dağı",
+   "m": 2290.5,
+   "at": [
+    29.8211,
+    37.12425
+   ]
+  },
+  {
+   "name": null,
+   "m": 2266.5,
+   "at": [
+    29.38972,
+    36.87722
+   ]
+  },
+  {
+   "name": "Gelincik Dağı",
+   "m": 2264.0,
+   "at": [
+    30.57469,
+    37.68863
+   ]
+  },
+  {
+   "name": "Eren Tepe",
+   "m": 2260.5,
+   "at": [
+    29.41615,
+    36.9033
+   ]
+  },
+  {
+   "name": null,
+   "m": 2227.0,
+   "at": [
+    30.1052,
+    37.28969
+   ]
+  },
+  {
+   "name": null,
+   "m": 2211.5,
+   "at": [
+    30.04769,
+    37.25868
+   ]
+  },
+  {
+   "name": null,
+   "m": 2188.5,
+   "at": [
+    30.35531,
+    37.46797
+   ]
+  }
+ ],
+ "extent_km": [
+  116.5,
+  140.6
+ ],
+ "bounds": [
+  29.3256,
+  36.7982,
+  30.9138,
+  37.8462
+ ],
+ "neighbors": [
+  [
+   "tr-03",
+   "Afyonkarahisar",
+   "tr"
+  ],
+  [
+   "tr-07",
+   "Antalya",
+   "tr"
+  ],
+  [
+   "tr-20",
+   "Denizli",
+   "tr"
+  ],
+  [
+   "tr-32",
+   "Isparta",
+   "tr"
+  ],
+  [
+   "tr-48",
+   "Muğla",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   30.32184,
+   37.45585
+  ]
+ }
+}

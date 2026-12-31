@@ -1,0 +1,176 @@
+{
+ "code": "tr-23",
+ "name": "Elazığ",
+ "wikidata": "Q483091",
+ "capital": [
+  "Elazığ"
+ ],
+ "area_km2": 9167.9,
+ "population": 541103,
+ "population_year": "2021",
+ "density_km2": 59.02,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Alacakaya",
+    "Arıcak",
+    "Ağın",
+    "Baskil",
+    "Elazığ merkez",
+    "Karakoçan",
+    "Keban",
+    "Kovancılar",
+    "Maden",
+    "Palu",
+    "Sivrice"
+   ]
+  ]
+ ],
+ "mean_m": 1221.7,
+ "high": {
+  "m": 2511.5,
+  "at": [
+   40.0777,
+   38.60392
+  ]
+ },
+ "low": {
+  "m": 683.0
+ },
+ "km": {
+  "roads": 7967.7,
+  "trails": 76.4,
+  "tracks": 2728.1,
+  "streams": 1702.5,
+  "rail": 281.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 44,
+ "summits": [
+  {
+   "name": null,
+   "m": 2511.5,
+   "at": [
+    40.0777,
+    38.60392
+   ]
+  },
+  {
+   "name": null,
+   "m": 2498.0,
+   "at": [
+    40.26326,
+    38.86557
+   ]
+  },
+  {
+   "name": null,
+   "m": 2474.0,
+   "at": [
+    40.08988,
+    38.60298
+   ]
+  },
+  {
+   "name": null,
+   "m": 2440.5,
+   "at": [
+    40.16885,
+    38.67552
+   ]
+  },
+  {
+   "name": "Hazar Dağı",
+   "m": 2345.0,
+   "at": [
+    39.23484,
+    38.36056
+   ]
+  },
+  {
+   "name": null,
+   "m": 2344.0,
+   "at": [
+    40.23631,
+    38.85955
+   ]
+  },
+  {
+   "name": null,
+   "m": 2343.5,
+   "at": [
+    39.33269,
+    38.40941
+   ]
+  },
+  {
+   "name": null,
+   "m": 2336.5,
+   "at": [
+    40.06791,
+    38.63611
+   ]
+  },
+  {
+   "name": null,
+   "m": 2327.5,
+   "at": [
+    39.22265,
+    38.34953
+   ]
+  },
+  {
+   "name": null,
+   "m": 2300.0,
+   "at": [
+    40.24077,
+    38.88121
+   ]
+  }
+ ],
+ "extent_km": [
+  105.8,
+  171.8
+ ],
+ "bounds": [
+  38.3569,
+  38.24,
+  40.3348,
+  39.1914
+ ],
+ "neighbors": [
+  [
+   "tr-12",
+   "Bingöl",
+   "tr"
+  ],
+  [
+   "tr-21",
+   "Diyarbakır",
+   "tr"
+  ],
+  [
+   "tr-24",
+   "Erzincan",
+   "tr"
+  ],
+  [
+   "tr-44",
+   "Malatya",
+   "tr"
+  ],
+  [
+   "tr-62",
+   "Tunceli",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   39.33269,
+   38.40941
+  ]
+ }
+}

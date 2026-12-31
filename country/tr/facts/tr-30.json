@@ -1,0 +1,166 @@
+{
+ "code": "tr-30",
+ "name": "Hakkâri",
+ "wikidata": "Q93209",
+ "capital": [
+  "Hakkâri"
+ ],
+ "area_km2": 7060.1,
+ "population": 247997,
+ "population_year": "2021",
+ "density_km2": 35.13,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Derecik",
+    "Hakkari merkez",
+    "Yüksekova",
+    "Çukurca",
+    "Şemdinli"
+   ]
+  ]
+ ],
+ "mean_m": 2141.1,
+ "high": {
+  "m": 4058.0,
+  "at": [
+   44.00428,
+   37.48582
+  ],
+  "name": "Uludoruk Dağı"
+ },
+ "low": {
+  "m": 600.5
+ },
+ "km": {
+  "roads": 2631.3,
+  "trails": 60.4,
+  "tracks": 1250.2,
+  "streams": 1610.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 76,
+ "summits": [
+  {
+   "name": "Uludoruk Dağı",
+   "m": 4058.0,
+   "at": [
+    44.00428,
+    37.48582
+   ]
+  },
+  {
+   "name": "suppa durek",
+   "m": 4050.0,
+   "at": [
+    43.95965,
+    37.49781
+   ]
+  },
+  {
+   "name": "Poyraz Tepesi",
+   "m": 3874.0,
+   "at": [
+    44.00325,
+    37.50884
+   ]
+  },
+  {
+   "name": "Köşe Direği",
+   "m": 3848.5,
+   "at": [
+    43.9708,
+    37.51197
+   ]
+  },
+  {
+   "name": "Mount Mor",
+   "m": 3798.5,
+   "at": [
+    44.32048,
+    37.75164
+   ]
+  },
+  {
+   "name": "Türkünal Tepesi",
+   "m": 3753.5,
+   "at": [
+    43.86781,
+    37.5023
+   ]
+  },
+  {
+   "name": "samdi dagi",
+   "m": 3733.5,
+   "at": [
+    44.25061,
+    37.30867
+   ]
+  },
+  {
+   "name": "Kara Dağ",
+   "m": 3729.5,
+   "at": [
+    43.68276,
+    37.69977
+   ]
+  },
+  {
+   "name": null,
+   "m": 3700.0,
+   "at": [
+    44.06402,
+    37.49058
+   ]
+  },
+  {
+   "name": "Kisara",
+   "m": 3691.5,
+   "at": [
+    43.86729,
+    37.51701
+   ]
+  }
+ ],
+ "extent_km": [
+  94.3,
+  133.4
+ ],
+ "bounds": [
+  43.3065,
+  36.9629,
+  44.8152,
+  37.8106
+ ],
+ "neighbors": [
+  [
+   "tr-65",
+   "Van",
+   "tr"
+  ],
+  [
+   "tr-73",
+   "Şırnak",
+   "tr"
+  ],
+  [
+   "iq-ar",
+   "Erbil",
+   "iq"
+  ],
+  [
+   "ir-westazerbaijan",
+   "West Azerbaijan",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Uludoruk Dağı",
+  "at": [
+   44.00428,
+   37.48582
+  ]
+ }
+}

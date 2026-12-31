@@ -1,0 +1,194 @@
+{
+ "code": "tr-24",
+ "name": "Erzincan",
+ "wikidata": "Q483173",
+ "capital": [
+  "Erzincan"
+ ],
+ "area_km2": 11701.3,
+ "population": 219866,
+ "population_year": "2021",
+ "density_km2": 18.79,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Erzincan merkez",
+    "Ilıç",
+    "Kemah",
+    "Kemaliye",
+    "Otlukbeli",
+    "Refahiye",
+    "Tercan",
+    "Çayırlı",
+    "Üzümlü"
+   ]
+  ]
+ ],
+ "mean_m": 1817.1,
+ "high": {
+  "m": 3538.5,
+  "at": [
+   39.77042,
+   39.79145
+  ]
+ },
+ "low": {
+  "m": 835.5
+ },
+ "km": {
+  "roads": 5751.9,
+  "trails": 34.0,
+  "tracks": 1846.9,
+  "streams": 2154.3,
+  "rail": 244.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 28,
+ "summits": [
+  {
+   "name": null,
+   "m": 3538.5,
+   "at": [
+    39.77042,
+    39.79145
+   ]
+  },
+  {
+   "name": null,
+   "m": 3514.0,
+   "at": [
+    39.70021,
+    39.78235
+   ]
+  },
+  {
+   "name": null,
+   "m": 3507.0,
+   "at": [
+    39.72579,
+    39.80174
+   ]
+  },
+  {
+   "name": null,
+   "m": 3495.5,
+   "at": [
+    39.75463,
+    39.7838
+   ]
+  },
+  {
+   "name": "Akbaba Tepesi",
+   "m": 3451.5,
+   "at": [
+    39.54057,
+    39.53588
+   ]
+  },
+  {
+   "name": null,
+   "m": 3364.5,
+   "at": [
+    39.06438,
+    39.46289
+   ]
+  },
+  {
+   "name": null,
+   "m": 3348.5,
+   "at": [
+    39.16583,
+    39.49271
+   ]
+  },
+  {
+   "name": "Hel Tepe",
+   "m": 3338.0,
+   "at": [
+    39.68562,
+    39.49483
+   ]
+  },
+  {
+   "name": null,
+   "m": 3335.0,
+   "at": [
+    39.06301,
+    39.4279
+   ]
+  },
+  {
+   "name": null,
+   "m": 3333.0,
+   "at": [
+    39.16257,
+    39.50252
+   ]
+  }
+ ],
+ "extent_km": [
+  119.4,
+  212.8
+ ],
+ "bounds": [
+  38.2773,
+  39.0092,
+  40.7559,
+  40.0831
+ ],
+ "neighbors": [
+  [
+   "tr-69",
+   "Bayburt",
+   "tr"
+  ],
+  [
+   "tr-12",
+   "Bingöl",
+   "tr"
+  ],
+  [
+   "tr-23",
+   "Elazığ",
+   "tr"
+  ],
+  [
+   "tr-25",
+   "Erzurum",
+   "tr"
+  ],
+  [
+   "tr-28",
+   "Giresun",
+   "tr"
+  ],
+  [
+   "tr-29",
+   "Gümüşhane",
+   "tr"
+  ],
+  [
+   "tr-44",
+   "Malatya",
+   "tr"
+  ],
+  [
+   "tr-58",
+   "Sivas",
+   "tr"
+  ],
+  [
+   "tr-62",
+   "Tunceli",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   39.77042,
+   39.79145
+  ]
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "code": "tr-18",
+ "name": "Çankırı",
+ "wikidata": "Q272662",
+ "capital": [
+  "Çankırı"
+ ],
+ "area_km2": 7622.3,
+ "population": 183068,
+ "population_year": "2021",
+ "density_km2": 24.02,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Atkaracalar",
+    "Bayramören",
+    "Eldivan",
+    "Ilgaz",
+    "Korgun",
+    "Kurşunlu",
+    "Kızılırmak",
+    "Orta",
+    "Yapraklı",
+    "Çankırı merkez",
+    "Çerkeş",
+    "Şabanözü"
+   ]
+  ]
+ ],
+ "mean_m": 1165.4,
+ "high": {
+  "m": 2545.5,
+  "at": [
+   33.8124,
+   41.0807
+  ],
+  "name": "Ilgaz Dağı"
+ },
+ "low": {
+  "m": 527.5
+ },
+ "km": {
+  "roads": 4350.9,
+  "trails": 34.8,
+  "tracks": 1671.2,
+  "streams": 1323.6,
+  "rail": 173.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 86,
+ "summits": [
+  {
+   "name": "Ilgaz Dağı",
+   "m": 2545.5,
+   "at": [
+    33.8124,
+    41.0807
+   ]
+  },
+  {
+   "name": null,
+   "m": 2366.0,
+   "at": [
+    33.64692,
+    41.02802
+   ]
+  },
+  {
+   "name": null,
+   "m": 2328.0,
+   "at": [
+    33.55491,
+    41.02439
+   ]
+  },
+  {
+   "name": null,
+   "m": 2287.5,
+   "at": [
+    33.84845,
+    41.04667
+   ]
+  },
+  {
+   "name": null,
+   "m": 2270.0,
+   "at": [
+    33.57139,
+    41.02245
+   ]
+  },
+  {
+   "name": null,
+   "m": 2232.0,
+   "at": [
+    33.85137,
+    41.08161
+   ]
+  },
+  {
+   "name": null,
+   "m": 2221.0,
+   "at": [
+    33.59302,
+    41.0231
+   ]
+  },
+  {
+   "name": null,
+   "m": 2190.5,
+   "at": [
+    33.60812,
+    41.02038
+   ]
+  },
+  {
+   "name": null,
+   "m": 2146.5,
+   "at": [
+    33.52229,
+    41.02569
+   ]
+  },
+  {
+   "name": null,
+   "m": 2136.0,
+   "at": [
+    33.67164,
+    41.04071
+   ]
+  }
+ ],
+ "extent_km": [
+  92.8,
+  134.8
+ ],
+ "bounds": [
+  32.5692,
+  40.2548,
+  34.1657,
+  41.0892
+ ],
+ "neighbors": [
+  [
+   "tr-06",
+   "Ankara",
+   "tr"
+  ],
+  [
+   "tr-14",
+   "Bolu",
+   "tr"
+  ],
+  [
+   "tr-78",
+   "Karabük",
+   "tr"
+  ],
+  [
+   "tr-37",
+   "Kastamonu",
+   "tr"
+  ],
+  [
+   "tr-71",
+   "Kırıkkale",
+   "tr"
+  ],
+  [
+   "tr-19",
+   "Çorum",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Çankırı",
+  "at": [
+   33.51449,
+   40.64745
+  ]
+ }
+}

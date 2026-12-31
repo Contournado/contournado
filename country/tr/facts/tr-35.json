@@ -1,0 +1,186 @@
+{
+ "code": "tr-35",
+ "name": "İzmir",
+ "wikidata": "Q344490",
+ "capital": [
+  "İzmir"
+ ],
+ "area_km2": 11978.1,
+ "population": 4126820,
+ "population_year": "2021",
+ "density_km2": 344.53,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Aliağa",
+    "Balçova",
+    "Bayraklı",
+    "Bayındır",
+    "Bergama",
+    "Beydağ",
+    "Bornova",
+    "Buca",
+    "Dikili",
+    "Foça",
+    "Gaziemir",
+    "Güzelbahçe",
+    "Karabağlar",
+    "Karaburun",
+    "Karşıyaka",
+    "Kemalpaşa",
+    "Kiraz",
+    "Konak",
+    "Kınık",
+    "Menderes",
+    "Menemen",
+    "Narlıdere",
+    "Seferihisar",
+    "Selçuk",
+    "Tire",
+    "Torbalı",
+    "Urla",
+    "Çeşme",
+    "Çiğli",
+    "Ödemiş"
+   ]
+  ]
+ ],
+ "mean_m": 326.8,
+ "high": {
+  "m": 2148.5,
+  "at": [
+   28.10191,
+   38.32381
+  ],
+  "name": "Bozdağ"
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 24626.7,
+  "trails": 1143.0,
+  "tracks": 8731.7,
+  "streams": 1914.5,
+  "rail": 486.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 162,
+ "summits": [
+  {
+   "name": "Bozdağ",
+   "m": 2148.5,
+   "at": [
+    28.10191,
+    38.32381
+   ]
+  },
+  {
+   "name": null,
+   "m": 2133.5,
+   "at": [
+    28.11908,
+    38.31788
+   ]
+  },
+  {
+   "name": null,
+   "m": 2073.0,
+   "at": [
+    28.21057,
+    38.34065
+   ]
+  },
+  {
+   "name": null,
+   "m": 2031.0,
+   "at": [
+    28.14105,
+    38.32987
+   ]
+  },
+  {
+   "name": null,
+   "m": 1967.0,
+   "at": [
+    28.20697,
+    38.32273
+   ]
+  },
+  {
+   "name": null,
+   "m": 1939.5,
+   "at": [
+    28.1577,
+    38.35855
+   ]
+  },
+  {
+   "name": null,
+   "m": 1927.5,
+   "at": [
+    28.16852,
+    38.36514
+   ]
+  },
+  {
+   "name": null,
+   "m": 1927.5,
+   "at": [
+    28.21486,
+    38.31034
+   ]
+  },
+  {
+   "name": null,
+   "m": 1863.5,
+   "at": [
+    28.42223,
+    38.2644
+   ]
+  },
+  {
+   "name": null,
+   "m": 1860.5,
+   "at": [
+    28.11702,
+    38.37483
+   ]
+  }
+ ],
+ "extent_km": [
+  174.6,
+  200.0
+ ],
+ "bounds": [
+  26.1942,
+  37.8152,
+  28.493,
+  39.3855
+ ],
+ "neighbors": [
+  [
+   "tr-09",
+   "Aydın",
+   "tr"
+  ],
+  [
+   "tr-10",
+   "Balıkesir",
+   "tr"
+  ],
+  [
+   "tr-45",
+   "Manisa",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Bozdağ",
+  "at": [
+   28.10191,
+   38.32381
+  ]
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "code": "tr-78",
+ "name": "Karabük",
+ "wikidata": "Q483168",
+ "capital": [
+  "Karabük"
+ ],
+ "area_km2": 4183.3,
+ "population": 234826,
+ "population_year": "2021",
+ "density_km2": 56.13,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Eflani",
+    "Eskipazar",
+    "Merkez",
+    "Ovacık",
+    "Safranbolu",
+    "Yenice"
+   ]
+  ]
+ ],
+ "mean_m": 906.1,
+ "high": {
+  "m": 1998.0,
+  "at": [
+   32.45404,
+   41.08834
+  ],
+  "name": "Kel Tepe"
+ },
+ "low": {
+  "m": 80.0
+ },
+ "km": {
+  "roads": 3567.1,
+  "trails": 36.6,
+  "tracks": 1601.8,
+  "streams": 489.5,
+  "rail": 114.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 18,
+ "summits": [
+  {
+   "name": "Kel Tepe",
+   "m": 1998.0,
+   "at": [
+    32.45404,
+    41.08834
+   ]
+  },
+  {
+   "name": null,
+   "m": 1784.5,
+   "at": [
+    32.42555,
+    41.11564
+   ]
+  },
+  {
+   "name": "Hodulca Tepesi",
+   "m": 1780.5,
+   "at": [
+    32.46623,
+    41.0038
+   ]
+  },
+  {
+   "name": "Bakacak Sivrisi",
+   "m": 1772.5,
+   "at": [
+    32.42572,
+    40.86672
+   ]
+  },
+  {
+   "name": null,
+   "m": 1767.0,
+   "at": [
+    32.58897,
+    41.32017
+   ]
+  },
+  {
+   "name": null,
+   "m": 1730.5,
+   "at": [
+    32.36838,
+    40.86088
+   ]
+  },
+  {
+   "name": null,
+   "m": 1725.0,
+   "at": [
+    32.35517,
+    41.04265
+   ]
+  },
+  {
+   "name": null,
+   "m": 1724.5,
+   "at": [
+    32.41834,
+    41.15312
+   ]
+  },
+  {
+   "name": null,
+   "m": 1715.0,
+   "at": [
+    32.42846,
+    41.071
+   ]
+  },
+  {
+   "name": null,
+   "m": 1711.0,
+   "at": [
+    32.39516,
+    40.86244
+   ]
+  }
+ ],
+ "extent_km": [
+  84.8,
+  97.4
+ ],
+ "bounds": [
+  31.9738,
+  40.8254,
+  33.1373,
+  41.5879
+ ],
+ "neighbors": [
+  [
+   "tr-74",
+   "Bartın",
+   "tr"
+  ],
+  [
+   "tr-14",
+   "Bolu",
+   "tr"
+  ],
+  [
+   "tr-37",
+   "Kastamonu",
+   "tr"
+  ],
+  [
+   "tr-67",
+   "Zonguldak",
+   "tr"
+  ],
+  [
+   "tr-18",
+   "Çankırı",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Kel Tepe",
+  "at": [
+   32.45404,
+   41.08834
+  ]
+ }
+}

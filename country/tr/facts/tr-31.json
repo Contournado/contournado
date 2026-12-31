@@ -1,0 +1,186 @@
+{
+ "code": "tr-31",
+ "name": "Hatay",
+ "wikidata": "Q83274",
+ "capital": [
+  "Antakya"
+ ],
+ "area_km2": 5536.9,
+ "population": 1501571,
+ "population_year": "2021",
+ "density_km2": 271.19,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Altınözü",
+    "Antakya",
+    "Arsuz",
+    "Belen",
+    "Defne",
+    "Dörtyol",
+    "Erzin",
+    "Hassa",
+    "İskenderun",
+    "Kumlu",
+    "Kırıkhan",
+    "Payas",
+    "Reyhanlı",
+    "Samandağ",
+    "Yayladağı"
+   ]
+  ]
+ ],
+ "mean_m": 446.5,
+ "high": {
+  "m": 2230.0,
+  "at": [
+   36.39024,
+   36.80853
+  ],
+  "name": "Bozdağ"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 13213.0,
+  "trails": 95.8,
+  "tracks": 7003.7,
+  "streams": 801.2,
+  "rail": 50.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 38,
+ "summits": [
+  {
+   "name": "Bozdağ",
+   "m": 2230.0,
+   "at": [
+    36.39024,
+    36.80853
+   ]
+  },
+  {
+   "name": "Harmankaya Tepe",
+   "m": 2223.5,
+   "at": [
+    36.37444,
+    36.81402
+   ]
+  },
+  {
+   "name": null,
+   "m": 2207.0,
+   "at": [
+    36.38354,
+    36.79354
+   ]
+  },
+  {
+   "name": null,
+   "m": 2070.0,
+   "at": [
+    36.44225,
+    36.85895
+   ]
+  },
+  {
+   "name": null,
+   "m": 2005.0,
+   "at": [
+    36.35333,
+    36.78887
+   ]
+  },
+  {
+   "name": "Üçkaya Tepe",
+   "m": 1970.0,
+   "at": [
+    36.45598,
+    36.88696
+   ]
+  },
+  {
+   "name": "Akkaya Tepe",
+   "m": 1932.0,
+   "at": [
+    36.3729,
+    36.69643
+   ]
+  },
+  {
+   "name": null,
+   "m": 1923.5,
+   "at": [
+    36.46354,
+    36.90096
+   ]
+  },
+  {
+   "name": null,
+   "m": 1829.5,
+   "at": [
+    36.34749,
+    36.76865
+   ]
+  },
+  {
+   "name": null,
+   "m": 1823.5,
+   "at": [
+    36.33651,
+    36.76384
+   ]
+  }
+ ],
+ "extent_km": [
+  133.5,
+  82.0
+ ],
+ "bounds": [
+  35.7801,
+  35.8077,
+  36.6957,
+  37.0082
+ ],
+ "neighbors": [
+  [
+   "tr-01",
+   "Adana",
+   "tr"
+  ],
+  [
+   "tr-27",
+   "Gaziantep",
+   "tr"
+  ],
+  [
+   "tr-80",
+   "Osmaniye",
+   "tr"
+  ],
+  [
+   "sy-aleppo",
+   "Aleppo",
+   "sy"
+  ],
+  [
+   "sy-idleb",
+   "Idleb",
+   "sy"
+  ],
+  [
+   "sy-lattakia",
+   "Lattakia",
+   "sy"
+  ]
+ ],
+ "sample": {
+  "name": "Bozdağ",
+  "at": [
+   36.39024,
+   36.80853
+  ]
+ }
+}

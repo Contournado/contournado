@@ -1,0 +1,190 @@
+{
+ "code": "tr-34",
+ "name": "İstanbul",
+ "wikidata": "Q534799",
+ "capital": [
+  "Istanbul"
+ ],
+ "area_km2": 5460.5,
+ "population": 15655924,
+ "population_year": "2023",
+ "density_km2": 2867.12,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Arnavutköy",
+    "Ataşehir",
+    "Avcılar",
+    "Bahçelievler",
+    "Bakırköy",
+    "Bayrampaşa",
+    "Bağcılar",
+    "Başakşehir",
+    "Beykoz",
+    "Beylikdüzü",
+    "Beyoğlu",
+    "Beşiktaş",
+    "Büyükçekmece",
+    "Esenler",
+    "Esenyurt",
+    "Eyüpsultan",
+    "Fatih",
+    "Gaziosmanpaşa",
+    "Güngören",
+    "Kadıköy",
+    "Kartal",
+    "Kağıthane",
+    "Küçükçekmece",
+    "Maltepe",
+    "Pendik",
+    "Prince Islands",
+    "Sancaktepe",
+    "Sarıyer",
+    "Silivri",
+    "Sultanbeyli",
+    "Sultangazi",
+    "Tuzla",
+    "Zeytinburnu",
+    "Çatalca",
+    "Çekmeköy",
+    "Ümraniye",
+    "Üsküdar",
+    "Şile",
+    "Şişli"
+   ]
+  ]
+ ],
+ "mean_m": 115.2,
+ "high": {
+  "m": 535.5,
+  "at": [
+   29.2553,
+   40.9316
+  ],
+  "name": "Aydos Dağı"
+ },
+ "low": {
+  "m": -16.5
+ },
+ "km": {
+  "roads": 26053.9,
+  "trails": 3360.9,
+  "tracks": 6440.2,
+  "streams": 2224.5,
+  "rail": 834.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 380,
+ "summits": [
+  {
+   "name": "Aydos Dağı",
+   "m": 535.5,
+   "at": [
+    29.2553,
+    40.9316
+   ]
+  },
+  {
+   "name": null,
+   "m": 498.0,
+   "at": [
+    28.07033,
+    41.49527
+   ]
+  },
+  {
+   "name": null,
+   "m": 484.0,
+   "at": [
+    29.83329,
+    41.01662
+   ]
+  },
+  {
+   "name": null,
+   "m": 482.0,
+   "at": [
+    29.83998,
+    41.02491
+   ]
+  },
+  {
+   "name": "Küçükkara Tepe",
+   "m": 477.0,
+   "at": [
+    28.0844,
+    41.49244
+   ]
+  },
+  {
+   "name": null,
+   "m": 453.0,
+   "at": [
+    28.09625,
+    41.50877
+   ]
+  },
+  {
+   "name": "Alem Dağı",
+   "m": 439.0,
+   "at": [
+    29.20913,
+    41.0666
+   ]
+  },
+  {
+   "name": null,
+   "m": 434.5,
+   "at": [
+    28.1014,
+    41.52316
+   ]
+  },
+  {
+   "name": "Kayış Dağı",
+   "m": 430.5,
+   "at": [
+    29.16381,
+    40.97076
+   ]
+  },
+  {
+   "name": "Semerkaya Tepesi",
+   "m": 410.5,
+   "at": [
+    28.19976,
+    41.47289
+   ]
+  }
+ ],
+ "extent_km": [
+  89.0,
+  166.5
+ ],
+ "bounds": [
+  27.9708,
+  40.7901,
+  29.9588,
+  41.5907
+ ],
+ "neighbors": [
+  [
+   "tr-41",
+   "Kocaeli",
+   "tr"
+  ],
+  [
+   "tr-59",
+   "Tekirdağ",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Aydos Dağı",
+  "at": [
+   29.2553,
+   40.9316
+  ]
+ }
+}

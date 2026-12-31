@@ -1,0 +1,184 @@
+{
+ "code": "tr-16",
+ "name": "Bursa",
+ "wikidata": "Q43690",
+ "capital": [
+  "Bursa"
+ ],
+ "area_km2": 10802.8,
+ "population": 2894954,
+ "population_year": "2021",
+ "density_km2": 267.98,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Büyükorhan",
+    "Gemlik",
+    "Gürsu",
+    "Harmancık",
+    "İnegöl",
+    "İznik",
+    "Karacabey",
+    "Keles",
+    "Kestel",
+    "Mudanya",
+    "Mustafakemalpaşa",
+    "Nilüfer",
+    "Orhaneli",
+    "Orhangazi",
+    "Osmangazi",
+    "Yenişehir",
+    "Yıldırım"
+   ]
+  ]
+ ],
+ "mean_m": 505.7,
+ "high": {
+  "m": 2542.0,
+  "at": [
+   29.21668,
+   40.07301
+  ],
+  "name": "Uludağ",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 14039.2,
+  "trails": 766.2,
+  "tracks": 9787.8,
+  "streams": 1664.0,
+  "rail": 282.6
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 50,
+ "summits": [
+  {
+   "name": "Uludağ",
+   "m": 2542.0,
+   "at": [
+    29.21668,
+    40.07301
+   ]
+  },
+  {
+   "name": null,
+   "m": 2524.0,
+   "at": [
+    29.23711,
+    40.06513
+   ]
+  },
+  {
+   "name": null,
+   "m": 2519.0,
+   "at": [
+    29.26269,
+    40.05527
+   ]
+  },
+  {
+   "name": null,
+   "m": 2483.5,
+   "at": [
+    29.1748,
+    40.08588
+   ]
+  },
+  {
+   "name": null,
+   "m": 2480.5,
+   "at": [
+    29.18733,
+    40.08128
+   ]
+  },
+  {
+   "name": null,
+   "m": 2474.5,
+   "at": [
+    29.28311,
+    40.04003
+   ]
+  },
+  {
+   "name": null,
+   "m": 2444.5,
+   "at": [
+    29.28174,
+    40.06329
+   ]
+  },
+  {
+   "name": null,
+   "m": 2402.5,
+   "at": [
+    29.28929,
+    40.07209
+   ]
+  },
+  {
+   "name": null,
+   "m": 2107.5,
+   "at": [
+    29.30612,
+    40.01374
+   ]
+  },
+  {
+   "name": null,
+   "m": 2077.0,
+   "at": [
+    29.1748,
+    40.12278
+   ]
+  }
+ ],
+ "extent_km": [
+  113.5,
+  153.5
+ ],
+ "bounds": [
+  28.1069,
+  39.5935,
+  29.91,
+  40.6144
+ ],
+ "neighbors": [
+  [
+   "tr-10",
+   "Balıkesir",
+   "tr"
+  ],
+  [
+   "tr-11",
+   "Bilecik",
+   "tr"
+  ],
+  [
+   "tr-41",
+   "Kocaeli",
+   "tr"
+  ],
+  [
+   "tr-43",
+   "Kütahya",
+   "tr"
+  ],
+  [
+   "tr-77",
+   "Yalova",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Uludağ",
+  "at": [
+   29.21668,
+   40.07301
+  ]
+ }
+}

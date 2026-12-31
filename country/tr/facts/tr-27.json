@@ -1,0 +1,184 @@
+{
+ "code": "tr-27",
+ "name": "Gaziantep",
+ "wikidata": "Q483154",
+ "capital": [
+  "Gaziantep"
+ ],
+ "area_km2": 6795.4,
+ "population": 2164134,
+ "population_year": "2023",
+ "density_km2": 318.47,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Araban",
+    "İslahiye",
+    "Karkamış",
+    "Nizip",
+    "Nurdağı",
+    "Oğuzeli",
+    "Yavuzeli",
+    "Şahinbey",
+    "Şehitkamil"
+   ]
+  ]
+ ],
+ "mean_m": 717.4,
+ "high": {
+  "m": 2014.5,
+  "at": [
+   36.4922,
+   36.99398
+  ]
+ },
+ "low": {
+  "m": 326.5
+ },
+ "km": {
+  "roads": 12776.8,
+  "trails": 224.4,
+  "tracks": 9585.8,
+  "streams": 928.1,
+  "rail": 270.3
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 25,
+ "summits": [
+  {
+   "name": null,
+   "m": 2014.5,
+   "at": [
+    36.4922,
+    36.99398
+   ]
+  },
+  {
+   "name": null,
+   "m": 1941.0,
+   "at": [
+    36.49135,
+    36.97876
+   ]
+  },
+  {
+   "name": null,
+   "m": 1887.5,
+   "at": [
+    36.4692,
+    36.95229
+   ]
+  },
+  {
+   "name": null,
+   "m": 1831.5,
+   "at": [
+    36.47075,
+    36.92031
+   ]
+  },
+  {
+   "name": null,
+   "m": 1823.5,
+   "at": [
+    36.47006,
+    36.93253
+   ]
+  },
+  {
+   "name": null,
+   "m": 1802.0,
+   "at": [
+    36.45547,
+    36.93884
+   ]
+  },
+  {
+   "name": null,
+   "m": 1690.5,
+   "at": [
+    36.52173,
+    37.00796
+   ]
+  },
+  {
+   "name": null,
+   "m": 1627.5,
+   "at": [
+    36.62644,
+    37.15382
+   ]
+  },
+  {
+   "name": "Gökçedağ",
+   "m": 1623.5,
+   "at": [
+    36.61906,
+    37.14095
+   ]
+  },
+  {
+   "name": "Şahinlik Tepe",
+   "m": 1615.5,
+   "at": [
+    36.53478,
+    36.97601
+   ]
+  }
+ ],
+ "extent_km": [
+  91.3,
+  145.4
+ ],
+ "bounds": [
+  36.4428,
+  36.7058,
+  38.0811,
+  37.5271
+ ],
+ "neighbors": [
+  [
+   "tr-02",
+   "Adıyaman",
+   "tr"
+  ],
+  [
+   "tr-31",
+   "Hatay",
+   "tr"
+  ],
+  [
+   "tr-46",
+   "Kahramanmaraş",
+   "tr"
+  ],
+  [
+   "tr-79",
+   "Kilis",
+   "tr"
+  ],
+  [
+   "tr-80",
+   "Osmaniye",
+   "tr"
+  ],
+  [
+   "tr-63",
+   "Şanlıurfa",
+   "tr"
+  ],
+  [
+   "sy-aleppo",
+   "Aleppo",
+   "sy"
+  ]
+ ],
+ "sample": {
+  "name": "Gaziantep",
+  "at": [
+   37.37917,
+   37.06278
+  ]
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "code": "tr-29",
+ "name": "Gümüşhane",
+ "wikidata": "Q482788",
+ "capital": [
+  "Gümüşhane"
+ ],
+ "area_km2": 6683.2,
+ "population": 140192,
+ "population_year": "2021",
+ "density_km2": 20.98,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Gümüşhane merkez",
+    "Kelkit",
+    "Köse",
+    "Kürtün",
+    "Torul",
+    "Şiran"
+   ]
+  ]
+ ],
+ "mean_m": 1852.0,
+ "high": {
+  "m": 3320.0,
+  "at": [
+   39.06489,
+   40.39512
+  ],
+  "name": "Gümüşhane Dağları"
+ },
+ "low": {
+  "m": 372.0
+ },
+ "km": {
+  "roads": 4603.4,
+  "trails": 314.2,
+  "tracks": 2338.2,
+  "streams": 2952.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 72,
+ "summits": [
+  {
+   "name": "Gümüşhane Dağları",
+   "m": 3320.0,
+   "at": [
+    39.06489,
+    40.39512
+   ]
+  },
+  {
+   "name": null,
+   "m": 3288.5,
+   "at": [
+    39.07073,
+    40.37905
+   ]
+  },
+  {
+   "name": null,
+   "m": 3265.0,
+   "at": [
+    39.06678,
+    40.40819
+   ]
+  },
+  {
+   "name": null,
+   "m": 3261.5,
+   "at": [
+    39.08086,
+    40.36021
+   ]
+  },
+  {
+   "name": null,
+   "m": 3183.0,
+   "at": [
+    39.09734,
+    40.39016
+   ]
+  },
+  {
+   "name": null,
+   "m": 3135.0,
+   "at": [
+    39.11639,
+    40.35968
+   ]
+  },
+  {
+   "name": "Deveboynu Tepesi",
+   "m": 3073.0,
+   "at": [
+    39.68957,
+    40.55991
+   ]
+  },
+  {
+   "name": null,
+   "m": 3044.5,
+   "at": [
+    39.06455,
+    40.34346
+   ]
+  },
+  {
+   "name": null,
+   "m": 3028.0,
+   "at": [
+    39.67807,
+    40.54478
+   ]
+  },
+  {
+   "name": null,
+   "m": 3023.0,
+   "at": [
+    39.01597,
+    40.40048
+   ]
+  }
+ ],
+ "extent_km": [
+  111.3,
+  114.8
+ ],
+ "bounds": [
+  38.7505,
+  39.8362,
+  40.1033,
+  40.8373
+ ],
+ "neighbors": [
+  [
+   "tr-69",
+   "Bayburt",
+   "tr"
+  ],
+  [
+   "tr-24",
+   "Erzincan",
+   "tr"
+  ],
+  [
+   "tr-28",
+   "Giresun",
+   "tr"
+  ],
+  [
+   "tr-61",
+   "Trabzon",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Deveboynu Tepesi",
+  "at": [
+   39.68957,
+   40.55991
+  ]
+ }
+}

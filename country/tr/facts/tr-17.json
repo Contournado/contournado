@@ -1,0 +1,167 @@
+{
+ "code": "tr-17",
+ "name": "Çanakkale",
+ "wikidata": "Q47813",
+ "capital": [
+  "Çanakkale"
+ ],
+ "area_km2": 9805.6,
+ "population": 524498,
+ "population_year": "2021",
+ "density_km2": 53.49,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Ayvacik",
+    "Bayramiç",
+    "Biga",
+    "Bozcaada",
+    "Eceabat",
+    "Ezine",
+    "Gelibolu",
+    "Imbros",
+    "Lapseki",
+    "Yenice",
+    "Çan",
+    "Çanakkale merkez"
+   ]
+  ]
+ ],
+ "mean_m": 247.8,
+ "high": {
+  "m": 1328.0,
+  "at": [
+   26.97375,
+   39.77286
+  ]
+ },
+ "low": {
+  "m": -34.5
+ },
+ "km": {
+  "roads": 9734.5,
+  "trails": 296.0,
+  "tracks": 6916.2,
+  "streams": 1443.5,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 236,
+ "summits": [
+  {
+   "name": null,
+   "m": 1328.0,
+   "at": [
+    26.97375,
+    39.77286
+   ]
+  },
+  {
+   "name": null,
+   "m": 1155.0,
+   "at": [
+    26.9535,
+    39.7838
+   ]
+  },
+  {
+   "name": null,
+   "m": 1115.5,
+   "at": [
+    26.99401,
+    39.8136
+   ]
+  },
+  {
+   "name": null,
+   "m": 1088.5,
+   "at": [
+    26.88844,
+    39.77523
+   ]
+  },
+  {
+   "name": null,
+   "m": 1059.0,
+   "at": [
+    26.93461,
+    39.78248
+   ]
+  },
+  {
+   "name": null,
+   "m": 1014.0,
+   "at": [
+    27.11503,
+    39.87081
+   ]
+  },
+  {
+   "name": null,
+   "m": 997.5,
+   "at": [
+    26.91951,
+    39.77958
+   ]
+  },
+  {
+   "name": null,
+   "m": 995.5,
+   "at": [
+    27.1473,
+    39.72388
+   ]
+  },
+  {
+   "name": null,
+   "m": 991.5,
+   "at": [
+    26.94646,
+    39.8745
+   ]
+  },
+  {
+   "name": null,
+   "m": 966.0,
+   "at": [
+    27.10233,
+    39.86396
+   ]
+  }
+ ],
+ "extent_km": [
+  145.5,
+  160.3
+ ],
+ "bounds": [
+  25.6654,
+  39.4533,
+  27.5487,
+  40.762
+ ],
+ "neighbors": [
+  [
+   "tr-10",
+   "Balıkesir",
+   "tr"
+  ],
+  [
+   "tr-22",
+   "Edirne",
+   "tr"
+  ],
+  [
+   "tr-59",
+   "Tekirdağ",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   27.11503,
+   39.87081
+  ]
+ }
+}

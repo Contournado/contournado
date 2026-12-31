@@ -1,0 +1,164 @@
+{
+ "code": "tr-81",
+ "name": "Düzce",
+ "wikidata": "Q432391",
+ "capital": [
+  "Düzce"
+ ],
+ "area_km2": 2610.4,
+ "population": 369674,
+ "population_year": "2021",
+ "density_km2": 141.62,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Akçakoca",
+    "Cumayeri",
+    "Düzce merkez",
+    "Gölyaka",
+    "Gümüşova",
+    "Kaynaşlı",
+    "Yığılca",
+    "Çilimli"
+   ]
+  ]
+ ],
+ "mean_m": 618.6,
+ "high": {
+  "m": 1830.5,
+  "at": [
+   30.97604,
+   40.66742
+  ],
+  "name": "Kardüz Zirve"
+ },
+ "low": {
+  "m": 1.0
+ },
+ "km": {
+  "roads": 4239.3,
+  "trails": 64.2,
+  "tracks": 1173.7,
+  "streams": 439.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 14,
+ "summits": [
+  {
+   "name": "Kardüz Zirve",
+   "m": 1830.5,
+   "at": [
+    30.97604,
+    40.66742
+   ]
+  },
+  {
+   "name": null,
+   "m": 1784.5,
+   "at": [
+    31.54407,
+    40.80945
+   ]
+  },
+  {
+   "name": null,
+   "m": 1693.5,
+   "at": [
+    31.19885,
+    40.6346
+   ]
+  },
+  {
+   "name": null,
+   "m": 1686.0,
+   "at": [
+    31.12521,
+    40.65987
+   ]
+  },
+  {
+   "name": null,
+   "m": 1675.5,
+   "at": [
+    31.18598,
+    40.65166
+   ]
+  },
+  {
+   "name": null,
+   "m": 1673.0,
+   "at": [
+    31.23645,
+    40.63747
+   ]
+  },
+  {
+   "name": null,
+   "m": 1670.0,
+   "at": [
+    30.93604,
+    40.66286
+   ]
+  },
+  {
+   "name": "Tüllükırış Tepesi",
+   "m": 1666.5,
+   "at": [
+    31.57908,
+    40.88996
+   ]
+  },
+  {
+   "name": null,
+   "m": 1660.5,
+   "at": [
+    31.14015,
+    40.6652
+   ]
+  },
+  {
+   "name": null,
+   "m": 1659.5,
+   "at": [
+    31.12641,
+    40.66937
+   ]
+  }
+ ],
+ "extent_km": [
+  54.8,
+  86.8
+ ],
+ "bounds": [
+  30.8223,
+  40.6229,
+  31.8536,
+  41.1158
+ ],
+ "neighbors": [
+  [
+   "tr-14",
+   "Bolu",
+   "tr"
+  ],
+  [
+   "tr-54",
+   "Sakarya",
+   "tr"
+  ],
+  [
+   "tr-67",
+   "Zonguldak",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Düzce",
+  "at": [
+   31.15833,
+   40.84167
+  ]
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "code": "tr-25",
+ "name": "Erzurum",
+ "wikidata": "Q376797",
+ "capital": [
+  "Erzurum"
+ ],
+ "area_km2": 24972.8,
+ "population": 683823,
+ "population_year": "2021",
+ "density_km2": 27.38,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Aziziye",
+    "Aşkale",
+    "Horasan",
+    "Hınıs",
+    "İspir",
+    "Karayazı",
+    "Karaçoban",
+    "Köprüköy",
+    "Narman",
+    "Oltu",
+    "Olur",
+    "Palandöken",
+    "Pasinler",
+    "Pazaryolu",
+    "Tekman",
+    "Tortum",
+    "Uzundere",
+    "Yakutiye",
+    "Çat",
+    "Şenkaya"
+   ]
+  ]
+ ],
+ "mean_m": 2079.0,
+ "high": {
+  "m": 3587.5,
+  "at": [
+   41.0184,
+   40.75525
+  ],
+  "name": "Tatos"
+ },
+ "low": {
+  "m": 738.0
+ },
+ "km": {
+  "roads": 9987.5,
+  "trails": 533.0,
+  "tracks": 2365.1,
+  "streams": 5290.4,
+  "rail": 203.5
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 394,
+ "summits": [
+  {
+   "name": "Tatos",
+   "m": 3587.5,
+   "at": [
+    41.0184,
+    40.75525
+   ]
+  },
+  {
+   "name": null,
+   "m": 3575.0,
+   "at": [
+    41.13805,
+    40.82335
+   ]
+  },
+  {
+   "name": "Kocataş",
+   "m": 3535.5,
+   "at": [
+    40.98063,
+    40.73847
+   ]
+  },
+  {
+   "name": "Dilek Dağı",
+   "m": 3531.0,
+   "at": [
+    41.0378,
+    40.75421
+   ]
+  },
+  {
+   "name": "Soğanlı Dağı",
+   "m": 3521.0,
+   "at": [
+    41.1662,
+    40.80646
+   ]
+  },
+  {
+   "name": null,
+   "m": 3496.5,
+   "at": [
+    41.00055,
+    40.73392
+   ]
+  },
+  {
+   "name": "Çatalkaya",
+   "m": 3491.5,
+   "at": [
+    40.93961,
+    40.69384
+   ]
+  },
+  {
+   "name": "Verçenik Dağı",
+   "m": 3477.5,
+   "at": [
+    40.92708,
+    40.71805
+   ]
+  },
+  {
+   "name": null,
+   "m": 3466.0,
+   "at": [
+    41.05239,
+    40.75447
+   ]
+  },
+  {
+   "name": "Leşkaya",
+   "m": 3464.5,
+   "at": [
+    40.91163,
+    40.69775
+   ]
+  }
+ ],
+ "extent_km": [
+  204.5,
+  202.2
+ ],
+ "bounds": [
+  40.246,
+  39.1521,
+  42.6202,
+  40.9908
+ ],
+ "neighbors": [
+  [
+   "tr-75",
+   "Ardahan",
+   "tr"
+  ],
+  [
+   "tr-08",
+   "Artvin",
+   "tr"
+  ],
+  [
+   "tr-04",
+   "Ağrı",
+   "tr"
+  ],
+  [
+   "tr-69",
+   "Bayburt",
+   "tr"
+  ],
+  [
+   "tr-12",
+   "Bingöl",
+   "tr"
+  ],
+  [
+   "tr-24",
+   "Erzincan",
+   "tr"
+  ],
+  [
+   "tr-36",
+   "Kars",
+   "tr"
+  ],
+  [
+   "tr-49",
+   "Muş",
+   "tr"
+  ],
+  [
+   "tr-53",
+   "Rize",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Erzurum",
+  "at": [
+   41.27556,
+   39.90972
+  ]
+ }
+}

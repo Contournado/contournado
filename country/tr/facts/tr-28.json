@@ -1,0 +1,181 @@
+{
+ "code": "tr-28",
+ "name": "Giresun",
+ "wikidata": "Q482779",
+ "capital": [
+  "Giresun"
+ ],
+ "area_km2": 6968.5,
+ "population": 424106,
+ "population_year": "2021",
+ "density_km2": 60.86,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Alucra",
+    "Bulancak",
+    "Dereli",
+    "Doğankent",
+    "Espiye",
+    "Eynesil",
+    "Giresun District",
+    "Görele",
+    "Güce",
+    "Keşap",
+    "Piraziz",
+    "Tirebolu",
+    "Yağlıdere",
+    "Çamoluk",
+    "Çanakçı",
+    "Şebinkarahisar"
+   ]
+  ]
+ ],
+ "mean_m": 1313.3,
+ "high": {
+  "m": 3235.0,
+  "at": [
+   39.06953,
+   40.37852
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 11149.9,
+  "trails": 34.2,
+  "tracks": 2813.8,
+  "streams": 1531.2,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 20,
+ "summits": [
+  {
+   "name": null,
+   "m": 3235.0,
+   "at": [
+    39.06953,
+    40.37852
+   ]
+  },
+  {
+   "name": "Karagöl Dağı",
+   "m": 3101.0,
+   "at": [
+    38.15372,
+    40.52221
+   ]
+  },
+  {
+   "name": null,
+   "m": 3101.0,
+   "at": [
+    39.07382,
+    40.36426
+   ]
+  },
+  {
+   "name": null,
+   "m": 3034.5,
+   "at": [
+    38.19938,
+    40.51634
+   ]
+  },
+  {
+   "name": null,
+   "m": 3032.5,
+   "at": [
+    38.15869,
+    40.53121
+   ]
+  },
+  {
+   "name": null,
+   "m": 3032.0,
+   "at": [
+    39.0158,
+    40.39996
+   ]
+  },
+  {
+   "name": null,
+   "m": 3005.0,
+   "at": [
+    39.03382,
+    40.33993
+   ]
+  },
+  {
+   "name": null,
+   "m": 2993.5,
+   "at": [
+    38.17861,
+    40.51295
+   ]
+  },
+  {
+   "name": null,
+   "m": 2985.5,
+   "at": [
+    39.02781,
+    40.38519
+   ]
+  },
+  {
+   "name": null,
+   "m": 2954.5,
+   "at": [
+    38.1877,
+    40.49075
+   ]
+  }
+ ],
+ "extent_km": [
+  114.9,
+  103.4
+ ],
+ "bounds": [
+  37.9604,
+  40.0458,
+  39.1825,
+  41.0793
+ ],
+ "neighbors": [
+  [
+   "tr-24",
+   "Erzincan",
+   "tr"
+  ],
+  [
+   "tr-29",
+   "Gümüşhane",
+   "tr"
+  ],
+  [
+   "tr-52",
+   "Ordu",
+   "tr"
+  ],
+  [
+   "tr-58",
+   "Sivas",
+   "tr"
+  ],
+  [
+   "tr-61",
+   "Trabzon",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   39.06953,
+   40.37852
+  ]
+ }
+}

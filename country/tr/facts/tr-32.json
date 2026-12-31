@@ -1,0 +1,174 @@
+{
+ "code": "tr-32",
+ "name": "Isparta",
+ "wikidata": "Q268043",
+ "capital": [
+  "Isparta"
+ ],
+ "area_km2": 8678.6,
+ "population": 416157,
+ "population_year": "2021",
+ "density_km2": 47.95,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Aksu",
+    "Atabey",
+    "Eğirdir",
+    "Gelendost",
+    "Gönen",
+    "Isparta merkez",
+    "Keçiborlu",
+    "Senirkent",
+    "Sütçüler",
+    "Uluborlu",
+    "Yalvaç",
+    "Yenişarbademli",
+    "Şarkîkaraağaç"
+   ]
+  ]
+ ],
+ "mean_m": 1310.4,
+ "high": {
+  "m": 2986.0,
+  "at": [
+   31.29292,
+   37.65617
+  ],
+  "name": "Dedegöl Dağı"
+ },
+ "low": {
+  "m": 255.0
+ },
+ "km": {
+  "roads": 4753.8,
+  "trails": 770.5,
+  "tracks": 3520.6,
+  "streams": 1176.8,
+  "rail": 56.4
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 39,
+ "summits": [
+  {
+   "name": "Dedegöl Dağı",
+   "m": 2986.0,
+   "at": [
+    31.29292,
+    37.65617
+   ]
+  },
+  {
+   "name": null,
+   "m": 2984.0,
+   "at": [
+    31.30099,
+    37.66568
+   ]
+  },
+  {
+   "name": null,
+   "m": 2920.5,
+   "at": [
+    31.2725,
+    37.63428
+   ]
+  },
+  {
+   "name": null,
+   "m": 2882.0,
+   "at": [
+    31.26872,
+    37.65141
+   ]
+  },
+  {
+   "name": "Barla Dağı",
+   "m": 2786.5,
+   "at": [
+    30.70189,
+    38.05316
+   ]
+  },
+  {
+   "name": null,
+   "m": 2714.0,
+   "at": [
+    30.69486,
+    38.06587
+   ]
+  },
+  {
+   "name": null,
+   "m": 2691.5,
+   "at": [
+    31.29052,
+    37.6132
+   ]
+  },
+  {
+   "name": null,
+   "m": 2655.0,
+   "at": [
+    30.68576,
+    38.05356
+   ]
+  },
+  {
+   "name": "Mount Davraz",
+   "m": 2630.0,
+   "at": [
+    30.72541,
+    37.75449
+   ]
+  },
+  {
+   "name": "Gelincikana Tepesi",
+   "m": 2600.5,
+   "at": [
+    31.09809,
+    38.50444
+   ]
+  }
+ ],
+ "extent_km": [
+  129.7,
+  127.1
+ ],
+ "bounds": [
+  30.0926,
+  37.3425,
+  31.5397,
+  38.5091
+ ],
+ "neighbors": [
+  [
+   "tr-03",
+   "Afyonkarahisar",
+   "tr"
+  ],
+  [
+   "tr-07",
+   "Antalya",
+   "tr"
+  ],
+  [
+   "tr-15",
+   "Burdur",
+   "tr"
+  ],
+  [
+   "tr-42",
+   "Konya",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Barla Dağı",
+  "at": [
+   30.70189,
+   38.05316
+  ]
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "code": "tr-46",
+ "name": "Kahramanmaraş",
+ "wikidata": "Q482834",
+ "capital": [
+  "Kahramanmaraş"
+ ],
+ "area_km2": 14271.0,
+ "population": 1056425,
+ "population_year": "2021",
+ "density_km2": 74.03,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Afşin",
+    "Andırın",
+    "Dulkadiroğlu",
+    "Ekinözü",
+    "Elbistan",
+    "Göksun",
+    "Nurhak",
+    "Onikişubat",
+    "Pazarcık",
+    "Türkoğlu",
+    "Çağlayancerit"
+   ]
+  ]
+ ],
+ "mean_m": 1322.4,
+ "high": {
+  "m": 3077.5,
+  "at": [
+   37.48441,
+   38.0276
+  ],
+  "name": "Nurhak Dağı"
+ },
+ "low": {
+  "m": 137.0
+ },
+ "km": {
+  "roads": 15407.4,
+  "trails": 350.8,
+  "tracks": 9128.3,
+  "streams": 2169.4,
+  "rail": 142.9
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 136,
+ "summits": [
+  {
+   "name": "Nurhak Dağı",
+   "m": 3077.5,
+   "at": [
+    37.48441,
+    38.0276
+   ]
+  },
+  {
+   "name": null,
+   "m": 3058.5,
+   "at": [
+    37.48544,
+    38.04274
+   ]
+  },
+  {
+   "name": null,
+   "m": 3029.0,
+   "at": [
+    37.44269,
+    38.03666
+   ]
+  },
+  {
+   "name": "Karagölyatağı Tepesi",
+   "m": 3017.0,
+   "at": [
+    36.85561,
+    38.00218
+   ]
+  },
+  {
+   "name": null,
+   "m": 2998.5,
+   "at": [
+    37.4051,
+    38.01692
+   ]
+  },
+  {
+   "name": null,
+   "m": 2987.5,
+   "at": [
+    37.45368,
+    38.04247
+   ]
+  },
+  {
+   "name": "Berit Dağı",
+   "m": 2985.5,
+   "at": [
+    36.87741,
+    38.01922
+   ]
+  },
+  {
+   "name": null,
+   "m": 2967.5,
+   "at": [
+    37.41574,
+    38.00975
+   ]
+  },
+  {
+   "name": null,
+   "m": 2967.0,
+   "at": [
+    37.47119,
+    38.05775
+   ]
+  },
+  {
+   "name": "Binboğa Mountains",
+   "m": 2952.5,
+   "at": [
+    36.51864,
+    38.24727
+   ]
+  }
+ ],
+ "extent_km": [
+  156.2,
+  136.2
+ ],
+ "bounds": [
+  36.2013,
+  37.181,
+  37.7519,
+  38.5861
+ ],
+ "neighbors": [
+  [
+   "tr-01",
+   "Adana",
+   "tr"
+  ],
+  [
+   "tr-02",
+   "Adıyaman",
+   "tr"
+  ],
+  [
+   "tr-27",
+   "Gaziantep",
+   "tr"
+  ],
+  [
+   "tr-38",
+   "Kayseri",
+   "tr"
+  ],
+  [
+   "tr-44",
+   "Malatya",
+   "tr"
+  ],
+  [
+   "tr-80",
+   "Osmaniye",
+   "tr"
+  ],
+  [
+   "tr-58",
+   "Sivas",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Nurhak Dağı",
+  "at": [
+   37.48441,
+   38.0276
+  ]
+ }
+}

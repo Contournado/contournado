@@ -1,0 +1,179 @@
+{
+ "code": "tr-22",
+ "name": "Edirne",
+ "wikidata": "Q83102",
+ "capital": [
+  "Edirne"
+ ],
+ "area_km2": 6221.3,
+ "population": 389114,
+ "population_year": "2021",
+ "density_km2": 62.55,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Edirne merkez",
+    "Enez",
+    "Havsa",
+    "İpsala",
+    "Keşan",
+    "Lalapaşa",
+    "Meriç",
+    "Süloğlu",
+    "Uzunköprü"
+   ]
+  ]
+ ],
+ "mean_m": 103.6,
+ "high": {
+  "m": 589.5,
+  "at": [
+   26.8402,
+   41.92009
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 6397.1,
+  "trails": 192.4,
+  "tracks": 8185.3,
+  "streams": 1841.2,
+  "rail": 187.8
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 90,
+ "summits": [
+  {
+   "name": null,
+   "m": 589.5,
+   "at": [
+    26.8402,
+    41.92009
+   ]
+  },
+  {
+   "name": null,
+   "m": 586.0,
+   "at": [
+    26.85805,
+    41.95649
+   ]
+  },
+  {
+   "name": null,
+   "m": 553.5,
+   "at": [
+    26.74321,
+    41.96083
+   ]
+  },
+  {
+   "name": null,
+   "m": 552.5,
+   "at": [
+    26.75677,
+    41.94946
+   ]
+  },
+  {
+   "name": null,
+   "m": 547.0,
+   "at": [
+    26.84741,
+    41.97015
+   ]
+  },
+  {
+   "name": null,
+   "m": 537.0,
+   "at": [
+    26.78733,
+    41.98954
+   ]
+  },
+  {
+   "name": null,
+   "m": 513.5,
+   "at": [
+    26.85222,
+    41.98367
+   ]
+  },
+  {
+   "name": null,
+   "m": 508.5,
+   "at": [
+    26.6682,
+    41.95929
+   ]
+  },
+  {
+   "name": null,
+   "m": 508.0,
+   "at": [
+    26.67901,
+    41.96798
+   ]
+  },
+  {
+   "name": null,
+   "m": 506.0,
+   "at": [
+    26.96637,
+    41.99617
+   ]
+  }
+ ],
+ "extent_km": [
+  157.2,
+  82.8
+ ],
+ "bounds": [
+  26.0363,
+  40.5895,
+  27.0263,
+  42.0028
+ ],
+ "neighbors": [
+  [
+   "tr-39",
+   "Kırklareli",
+   "tr"
+  ],
+  [
+   "tr-59",
+   "Tekirdağ",
+   "tr"
+  ],
+  [
+   "tr-17",
+   "Çanakkale",
+   "tr"
+  ],
+  [
+   "bg-26",
+   "Haskovo",
+   "bg"
+  ],
+  [
+   "gr-mh",
+   "Macedonia-Thrace",
+   "gr"
+  ],
+  [
+   "bg-28",
+   "Yambol",
+   "bg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   26.8402,
+   41.92009
+  ]
+ }
+}

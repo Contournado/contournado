@@ -1,0 +1,175 @@
+{
+ "code": "tr-76",
+ "name": "Iğdır",
+ "wikidata": "Q125506",
+ "capital": [
+  "Iğdır"
+ ],
+ "area_km2": 3580.2,
+ "population": 180544,
+ "population_year": "2021",
+ "density_km2": 50.43,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Aralık",
+    "Iğdır (merkez)",
+    "Karakoyunlu",
+    "Tuzluca"
+   ]
+  ]
+ ],
+ "mean_m": 1501.5,
+ "high": {
+  "m": 5116.5,
+  "at": [
+   44.29851,
+   39.70197
+  ],
+  "name": "Mount Ararat"
+ },
+ "low": {
+  "m": 794.0
+ },
+ "km": {
+  "roads": 2381.9,
+  "trails": 24.2,
+  "tracks": 868.6,
+  "streams": 505.9,
+  "rail": 0.0
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": "Mount Ararat",
+   "m": 5116.5,
+   "at": [
+    44.29851,
+    39.70197
+   ]
+  },
+  {
+   "name": null,
+   "m": 3226.0,
+   "at": [
+    43.41857,
+    39.93718
+   ]
+  },
+  {
+   "name": null,
+   "m": 3181.0,
+   "at": [
+    43.42647,
+    39.93007
+   ]
+  },
+  {
+   "name": null,
+   "m": 3136.0,
+   "at": [
+    43.43505,
+    39.89347
+   ]
+  },
+  {
+   "name": null,
+   "m": 3114.0,
+   "at": [
+    43.44209,
+    39.93981
+   ]
+  },
+  {
+   "name": null,
+   "m": 3109.0,
+   "at": [
+    43.41462,
+    39.9073
+   ]
+  },
+  {
+   "name": null,
+   "m": 3075.5,
+   "at": [
+    44.41541,
+    39.6614
+   ]
+  },
+  {
+   "name": null,
+   "m": 3023.5,
+   "at": [
+    43.39711,
+    39.92704
+   ]
+  },
+  {
+   "name": null,
+   "m": 2992.0,
+   "at": [
+    43.44518,
+    39.91072
+   ]
+  },
+  {
+   "name": null,
+   "m": 2853.5,
+   "at": [
+    43.69889,
+    39.7813
+   ]
+  }
+ ],
+ "extent_km": [
+  56.1,
+  131.0
+ ],
+ "bounds": [
+  43.2843,
+  39.6273,
+  44.8177,
+  40.1316
+ ],
+ "neighbors": [
+  [
+   "tr-04",
+   "Ağrı",
+   "tr"
+  ],
+  [
+   "tr-36",
+   "Kars",
+   "tr"
+  ],
+  [
+   "am-ar",
+   "Ararat",
+   "am"
+  ],
+  [
+   "am-av",
+   "Armavir",
+   "am"
+  ],
+  [
+   "az-nakhchivanrepublic",
+   "Nakhchivan Autonomous Republic",
+   "az"
+  ],
+  [
+   "ir-westazerbaijan",
+   "West Azerbaijan",
+   "ir"
+  ]
+ ],
+ "sample": {
+  "name": "Iğdır",
+  "at": [
+   44.045,
+   39.92371
+  ]
+ }
+}

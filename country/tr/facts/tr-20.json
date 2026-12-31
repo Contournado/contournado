@@ -1,0 +1,190 @@
+{
+ "code": "tr-20",
+ "name": "Denizli",
+ "wikidata": "Q82096",
+ "capital": [
+  "Denizli"
+ ],
+ "area_km2": 11949.3,
+ "population": 975566,
+ "population_year": "2021",
+ "density_km2": 81.64,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Acıpayam",
+    "Babadağ",
+    "Baklan",
+    "Bekilli",
+    "Beyağaç",
+    "Bozkurt",
+    "Buldan",
+    "Güney",
+    "Honaz",
+    "Kale",
+    "Merkezefendi",
+    "Pamukkale",
+    "Sarayköy",
+    "Serinhisar",
+    "Tavas",
+    "Çal",
+    "Çameli",
+    "Çardak",
+    "Çivril"
+   ]
+  ]
+ ],
+ "mean_m": 979.6,
+ "high": {
+  "m": 2522.0,
+  "at": [
+   29.28466,
+   37.67858
+  ],
+  "name": "Mount Honaz"
+ },
+ "low": {
+  "m": 128.0
+ },
+ "km": {
+  "roads": 11269.7,
+  "trails": 194.5,
+  "tracks": 5531.0,
+  "streams": 1468.0,
+  "rail": 102.5
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 145,
+ "summits": [
+  {
+   "name": "Mount Honaz",
+   "m": 2522.0,
+   "at": [
+    29.28466,
+    37.67858
+   ]
+  },
+  {
+   "name": "Akdağ",
+   "m": 2441.0,
+   "at": [
+    29.9574,
+    38.30091
+   ]
+  },
+  {
+   "name": "Bozdağ",
+   "m": 2413.5,
+   "at": [
+    29.20072,
+    37.30116
+   ]
+  },
+  {
+   "name": "Eren Tepe",
+   "m": 2411.5,
+   "at": [
+    29.13772,
+    37.24665
+   ]
+  },
+  {
+   "name": "Kocataş Tepesi",
+   "m": 2404.5,
+   "at": [
+    29.12862,
+    37.27302
+   ]
+  },
+  {
+   "name": null,
+   "m": 2386.5,
+   "at": [
+    29.18921,
+    37.29788
+   ]
+  },
+  {
+   "name": "Asma Tepesi",
+   "m": 2359.5,
+   "at": [
+    29.1808,
+    37.28805
+   ]
+  },
+  {
+   "name": "Yünlükkaya Tepesi",
+   "m": 2356.0,
+   "at": [
+    29.14802,
+    37.2845
+   ]
+  },
+  {
+   "name": "Akkıraç Tepe",
+   "m": 2338.0,
+   "at": [
+    30.03911,
+    38.26723
+   ]
+  },
+  {
+   "name": null,
+   "m": 2322.5,
+   "at": [
+    29.95156,
+    38.31128
+   ]
+  }
+ ],
+ "extent_km": [
+  177.1,
+  134.3
+ ],
+ "bounds": [
+  28.569,
+  36.8815,
+  30.093,
+  38.4741
+ ],
+ "neighbors": [
+  [
+   "tr-03",
+   "Afyonkarahisar",
+   "tr"
+  ],
+  [
+   "tr-09",
+   "Aydın",
+   "tr"
+  ],
+  [
+   "tr-15",
+   "Burdur",
+   "tr"
+  ],
+  [
+   "tr-45",
+   "Manisa",
+   "tr"
+  ],
+  [
+   "tr-48",
+   "Muğla",
+   "tr"
+  ],
+  [
+   "tr-64",
+   "Uşak",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Honaz",
+  "at": [
+   29.28466,
+   37.67858
+  ]
+ }
+}

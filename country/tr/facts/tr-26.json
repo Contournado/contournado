@@ -1,0 +1,185 @@
+{
+ "code": "tr-26",
+ "name": "Eskişehir",
+ "wikidata": "Q483053",
+ "capital": [
+  "Eskişehir"
+ ],
+ "area_km2": 13977.6,
+ "population": 915418,
+ "population_year": "2023",
+ "density_km2": 65.49,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Alpu",
+    "Beylikova",
+    "Günyüzü",
+    "Han",
+    "İnönü",
+    "Mahmudiye",
+    "Mihalgazi",
+    "Mihalıççık",
+    "Odunpazarı",
+    "Sarıcakaya",
+    "Seyitgazi",
+    "Sivrihisar",
+    "Tepebaşı",
+    "Çifteler"
+   ]
+  ]
+ ],
+ "mean_m": 979.0,
+ "high": {
+  "m": 1823.0,
+  "at": [
+   30.38672,
+   39.43109
+  ],
+  "name": "Türkmendağı"
+ },
+ "low": {
+  "m": 182.5
+ },
+ "km": {
+  "roads": 8336.3,
+  "trails": 237.6,
+  "tracks": 5492.5,
+  "streams": 1186.5,
+  "rail": 576.2
+ },
+ "osm_date": "2026-12-31",
+ "named_peaks": 91,
+ "summits": [
+  {
+   "name": "Türkmendağı",
+   "m": 1823.0,
+   "at": [
+    30.38672,
+    39.43109
+   ]
+  },
+  {
+   "name": "Eryiğit Dağı",
+   "m": 1817.5,
+   "at": [
+    31.75057,
+    39.30302
+   ]
+  },
+  {
+   "name": null,
+   "m": 1816.0,
+   "at": [
+    31.25241,
+    40.00651
+   ]
+  },
+  {
+   "name": "Uzunyatak Tepesi",
+   "m": 1784.0,
+   "at": [
+    31.26288,
+    39.93915
+   ]
+  },
+  {
+   "name": null,
+   "m": 1776.0,
+   "at": [
+    30.76919,
+    39.13598
+   ]
+  },
+  {
+   "name": "Somdöken Tepesi",
+   "m": 1767.0,
+   "at": [
+    31.11783,
+    39.96758
+   ]
+  },
+  {
+   "name": null,
+   "m": 1735.0,
+   "at": [
+    31.24314,
+    39.95547
+   ]
+  },
+  {
+   "name": null,
+   "m": 1726.5,
+   "at": [
+    30.36269,
+    39.44262
+   ]
+  },
+  {
+   "name": null,
+   "m": 1726.0,
+   "at": [
+    31.29533,
+    39.92494
+   ]
+  },
+  {
+   "name": null,
+   "m": 1724.5,
+   "at": [
+    31.72637,
+    39.31085
+   ]
+  }
+ ],
+ "extent_km": [
+  127.6,
+  173.5
+ ],
+ "bounds": [
+  29.9884,
+  39.0403,
+  32.0115,
+  40.1873
+ ],
+ "neighbors": [
+  [
+   "tr-03",
+   "Afyonkarahisar",
+   "tr"
+  ],
+  [
+   "tr-06",
+   "Ankara",
+   "tr"
+  ],
+  [
+   "tr-11",
+   "Bilecik",
+   "tr"
+  ],
+  [
+   "tr-14",
+   "Bolu",
+   "tr"
+  ],
+  [
+   "tr-42",
+   "Konya",
+   "tr"
+  ],
+  [
+   "tr-43",
+   "Kütahya",
+   "tr"
+  ]
+ ],
+ "sample": {
+  "name": "Eryiğit Dağı",
+  "at": [
+   31.75057,
+   39.30302
+  ]
+ }
+}
