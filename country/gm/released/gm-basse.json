@@ -1,0 +1,67 @@
+{
+ "code": "gm-basse",
+ "name": "Basse",
+ "bounds": [
+  -14.54614,
+  13.21689,
+  -13.79112,
+  13.57949
+ ],
+ "made": "2026-12-31",
+ "files": [
+  {
+   "name": "gm-basse-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 740245,
+   "sha256": "3267ca2a33abe4ac6953e172f811029a43348c226899303f623e4100c844a60b"
+  },
+  {
+   "name": "gm-basse-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 900508,
+   "sha256": "575215a558d75a9b24edc486d2c959de44bdd51c54ebab81bb11be0d07021b07"
+  },
+  {
+   "name": "gm-basse-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 15173323,
+   "sha256": "3619667038e0784328895e28b3e2347245b223a59a23f67cd23df996a7f8525c"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Knippenberg, Erwin, & Moritz, Meyer. \u201cThe Hidden Potential of Mobile Phone Data: Insights on COVID-19 in the Gambia.\u201d Data Blog, The World Bank Data Catalog, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GMB/ADM1/geoBoundaries-GMB-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
