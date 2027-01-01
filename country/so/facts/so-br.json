@@ -1,0 +1,169 @@
+{
+ "code": "so-br",
+ "name": "Bari",
+ "wikidata": "Q729170",
+ "capital": [
+  "Bosaso"
+ ],
+ "area_km2": 68225.8,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "ALULA",
+    "BARGAAL",
+    "BENDER BAYLA",
+    "BOSSASO",
+    "DANGOROYO",
+    "GARDO",
+    "HAFUN",
+    "ISKUSHUBAN",
+    "QANDALA",
+    "RAKO",
+    "UFEYN",
+    "WACIYA"
+   ]
+  ]
+ ],
+ "mean_m": 517.6,
+ "high": {
+  "m": 2106.5,
+  "at": [
+   49.74841,
+   11.3263
+  ]
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 5605.9,
+  "trails": 104.4,
+  "tracks": 6859.0,
+  "streams": 5582.0,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 111,
+ "summits": [
+  {
+   "name": null,
+   "m": 2106.5,
+   "at": [
+    49.74841,
+    11.3263
+   ]
+  },
+  {
+   "name": null,
+   "m": 2093.0,
+   "at": [
+    49.74137,
+    11.33741
+   ]
+  },
+  {
+   "name": null,
+   "m": 2088.5,
+   "at": [
+    49.76197,
+    11.3088
+   ]
+  },
+  {
+   "name": "Karkoor",
+   "m": 2074.0,
+   "at": [
+    49.72867,
+    11.34819
+   ]
+  },
+  {
+   "name": null,
+   "m": 2046.5,
+   "at": [
+    49.77056,
+    11.29634
+   ]
+  },
+  {
+   "name": null,
+   "m": 1994.0,
+   "at": [
+    49.72301,
+    11.3364
+   ]
+  },
+  {
+   "name": null,
+   "m": 1985.0,
+   "at": [
+    49.78171,
+    11.26183
+   ]
+  },
+  {
+   "name": null,
+   "m": 1972.0,
+   "at": [
+    49.76592,
+    11.26402
+   ]
+  },
+  {
+   "name": null,
+   "m": 1962.0,
+   "at": [
+    49.72695,
+    11.2551
+   ]
+  },
+  {
+   "name": null,
+   "m": 1941.5,
+   "at": [
+    49.74481,
+    11.25965
+   ]
+  }
+ ],
+ "extent_km": [
+  407.1,
+  273.7
+ ],
+ "bounds": [
+  48.9175,
+  8.3275,
+  51.4155,
+  11.9884
+ ],
+ "neighbors": [
+  [
+   "so-nu",
+   "Nugaal",
+   "so"
+  ],
+  [
+   "so-sa",
+   "Sanaag",
+   "so"
+  ],
+  [
+   "so-so",
+   "Sool",
+   "so"
+  ],
+  [
+   "xs-all",
+   "Somaliland",
+   "xs"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   49.74841,
+   11.3263
+  ]
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "code": "sl-e",
+ "name": "Eastern",
+ "wikidata": "Q1050497",
+ "capital": [
+  "Kenema"
+ ],
+ "area_km2": 15683.7,
+ "population": 1943610,
+ "population_year": "",
+ "density_km2": 123.93,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Kailahun",
+    "Kenema",
+    "Kono"
+   ]
+  ]
+ ],
+ "mean_m": 302.0,
+ "high": {
+  "m": 1701.5,
+  "at": [
+   -10.8096,
+   8.93349
+  ]
+ },
+ "low": {
+  "m": 58.0
+ },
+ "km": {
+  "roads": 7092.7,
+  "trails": 5932.1,
+  "tracks": 1878.7,
+  "streams": 1833.6,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": null,
+   "m": 1701.5,
+   "at": [
+    -10.8096,
+    8.93349
+   ]
+  },
+  {
+   "name": null,
+   "m": 1538.5,
+   "at": [
+    -10.78609,
+    8.91365
+   ]
+  },
+  {
+   "name": null,
+   "m": 1522.0,
+   "at": [
+    -10.78488,
+    8.90228
+   ]
+  },
+  {
+   "name": null,
+   "m": 1489.0,
+   "at": [
+    -10.79965,
+    8.89516
+   ]
+  },
+  {
+   "name": null,
+   "m": 1440.0,
+   "at": [
+    -10.77149,
+    8.90127
+   ]
+  },
+  {
+   "name": null,
+   "m": 1342.5,
+   "at": [
+    -10.80085,
+    8.85853
+   ]
+  },
+  {
+   "name": null,
+   "m": 1267.5,
+   "at": [
+    -10.82042,
+    8.89126
+   ]
+  },
+  {
+   "name": null,
+   "m": 1258.5,
+   "at": [
+    -10.81939,
+    8.87769
+   ]
+  },
+  {
+   "name": "Kerekonko",
+   "m": 1152.5,
+   "at": [
+    -10.77682,
+    8.56328
+   ]
+  },
+  {
+   "name": null,
+   "m": 1033.0,
+   "at": [
+    -10.75536,
+    8.92467
+   ]
+  }
+ ],
+ "extent_km": [
+  193.1,
+  145.6
+ ],
+ "bounds": [
+  -11.5923,
+  7.3409,
+  -10.2706,
+  9.0778
+ ],
+ "neighbors": [
+  [
+   "sl-n",
+   "Northern",
+   "sl"
+  ],
+  [
+   "sl-s",
+   "Southern",
+   "sl"
+  ],
+  [
+   "lr-gp",
+   "Gbarpolu",
+   "lr"
+  ],
+  [
+   "lr-cm",
+   "Grand Cape Mount",
+   "lr"
+  ],
+  [
+   "lr-lo",
+   "Lofa",
+   "lr"
+  ],
+  [
+   "gn-n",
+   "Nzerekore",
+   "gn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -10.80085,
+   8.85853
+  ]
+ }
+}

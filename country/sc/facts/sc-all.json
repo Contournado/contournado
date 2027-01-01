@@ -1,0 +1,151 @@
+{
+ "code": "sc-all",
+ "name": "Seychelles",
+ "wikidata": "Q1042",
+ "capital": [
+  "Victoria"
+ ],
+ "area_km2": 447.6,
+ "population": 119773,
+ "population_year": "2023",
+ "density_km2": 267.59,
+ "subdivisions": [
+  [
+   "Regions",
+   [
+    "Central 1 Mahe",
+    "Central 2 Mahe",
+    "East Mahe",
+    "La Digue",
+    "North Mahe",
+    "Other Islands",
+    "Praslin",
+    "West Mahe"
+   ]
+  ]
+ ],
+ "mean_m": 84.4,
+ "high": {
+  "m": 905.0,
+  "at": [
+   55.43899,
+   -4.64495
+  ],
+  "name": "Morne Seychellois",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Indian Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 574.0,
+  "trails": 176.0,
+  "tracks": 57.6,
+  "streams": 115.0,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 46,
+ "summits": [
+  {
+   "name": "Morne Seychellois",
+   "m": 905.0,
+   "at": [
+    55.43899,
+    -4.64495
+   ]
+  },
+  {
+   "name": "Mont Harrison",
+   "m": 680.0,
+   "at": [
+    55.47984,
+    -4.68242
+   ]
+  },
+  {
+   "name": "Bernard",
+   "m": 658.0,
+   "at": [
+    55.41289,
+    -4.63178
+   ]
+  },
+  {
+   "name": "Morne Blanc",
+   "m": 656.0,
+   "at": [
+    55.43384,
+    -4.6571
+   ]
+  },
+  {
+   "name": null,
+   "m": 651.0,
+   "at": [
+    55.49907,
+    -4.69132
+   ]
+  },
+  {
+   "name": null,
+   "m": 594.0,
+   "at": [
+    55.46113,
+    -4.66189
+   ]
+  },
+  {
+   "name": "Montagne Brulée",
+   "m": 501.0,
+   "at": [
+    55.50662,
+    -4.71869
+   ]
+  },
+  {
+   "name": "Montagne Glacis",
+   "m": 451.5,
+   "at": [
+    55.44448,
+    -4.57634
+   ]
+  },
+  {
+   "name": "Mont Signal",
+   "m": 435.5,
+   "at": [
+    55.44568,
+    -4.60491
+   ]
+  },
+  {
+   "name": "Mont Parnel",
+   "m": 374.5,
+   "at": [
+    55.51023,
+    -4.76899
+   ]
+  }
+ ],
+ "extent_km": [
+  721.9,
+  1115.0
+ ],
+ "bounds": [
+  46.2036,
+  -10.2062,
+  56.2943,
+  -3.7143
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Morne Seychellois",
+  "at": [
+   55.43899,
+   -4.64495
+  ]
+ }
+}

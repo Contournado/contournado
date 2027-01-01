@@ -1,0 +1,152 @@
+{
+ "code": "sl-w",
+ "name": "Western Area",
+ "wikidata": "Q1050475",
+ "capital": [
+  "Freetown"
+ ],
+ "area_km2": 687.0,
+ "population": 1271330,
+ "population_year": "",
+ "density_km2": 1850.6,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Western Area Rural",
+    "Western Area Urban"
+   ]
+  ]
+ ],
+ "mean_m": 134.8,
+ "high": {
+  "m": 906.0,
+  "at": [
+   -13.12102,
+   8.26458
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2108.0,
+  "trails": 345.1,
+  "tracks": 147.1,
+  "streams": 359.6,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 906.0,
+   "at": [
+    -13.12102,
+    8.26458
+   ]
+  },
+  {
+   "name": null,
+   "m": 875.5,
+   "at": [
+    -13.11999,
+    8.27749
+   ]
+  },
+  {
+   "name": null,
+   "m": 807.0,
+   "at": [
+    -13.1181,
+    8.24895
+   ]
+  },
+  {
+   "name": null,
+   "m": 783.0,
+   "at": [
+    -13.20737,
+    8.39927
+   ]
+  },
+  {
+   "name": "Sugar Loaf",
+   "m": 746.5,
+   "at": [
+    -13.23071,
+    8.4222
+   ]
+  },
+  {
+   "name": null,
+   "m": 737.5,
+   "at": [
+    -13.19724,
+    8.39333
+   ]
+  },
+  {
+   "name": null,
+   "m": 731.5,
+   "at": [
+    -13.13184,
+    8.33881
+   ]
+  },
+  {
+   "name": null,
+   "m": 703.5,
+   "at": [
+    -13.1478,
+    8.3242
+   ]
+  },
+  {
+   "name": null,
+   "m": 700.0,
+   "at": [
+    -13.15776,
+    8.35274
+   ]
+  },
+  {
+   "name": null,
+   "m": 696.0,
+   "at": [
+    -13.15261,
+    8.34407
+   ]
+  }
+ ],
+ "extent_km": [
+  45.1,
+  42.5
+ ],
+ "bounds": [
+  -13.2989,
+  8.0943,
+  -12.9133,
+  8.4998
+ ],
+ "neighbors": [
+  [
+   "sl-n",
+   "Northern",
+   "sl"
+  ],
+  [
+   "sl-s",
+   "Southern",
+   "sl"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -13.12102,
+   8.26458
+  ]
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "code": "sl-n",
+ "name": "Northern",
+ "wikidata": "Q912359",
+ "capital": [
+  "Makeni"
+ ],
+ "area_km2": 36061.2,
+ "population": 1316831,
+ "population_year": "",
+ "density_km2": 36.52,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bombali",
+    "Kambia",
+    "Koinadugu",
+    "Port Loko",
+    "Tonkolili"
+   ]
+  ]
+ ],
+ "mean_m": 230.5,
+ "high": {
+  "m": 1930.0,
+  "at": [
+   -11.11516,
+   9.22759
+  ],
+  "name": "Loma Mansa"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 17470.9,
+  "trails": 9007.0,
+  "tracks": 6618.3,
+  "streams": 7556.8,
+  "rail": 209.6
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 41,
+ "summits": [
+  {
+   "name": "Loma Mansa",
+   "m": 1930.0,
+   "at": [
+    -11.11516,
+    9.22759
+   ]
+  },
+  {
+   "name": null,
+   "m": 1714.0,
+   "at": [
+    -11.10074,
+    9.22894
+   ]
+  },
+  {
+   "name": null,
+   "m": 1665.5,
+   "at": [
+    -11.12821,
+    9.22149
+   ]
+  },
+  {
+   "name": null,
+   "m": 1645.5,
+   "at": [
+    -10.80909,
+    8.93434
+   ]
+  },
+  {
+   "name": null,
+   "m": 1546.5,
+   "at": [
+    -11.10761,
+    9.19082
+   ]
+  },
+  {
+   "name": null,
+   "m": 1543.0,
+   "at": [
+    -11.13713,
+    9.13218
+   ]
+  },
+  {
+   "name": null,
+   "m": 1539.5,
+   "at": [
+    -11.10126,
+    9.17353
+   ]
+  },
+  {
+   "name": null,
+   "m": 1522.0,
+   "at": [
+    -11.13147,
+    9.23674
+   ]
+  },
+  {
+   "name": null,
+   "m": 1451.0,
+   "at": [
+    -11.13181,
+    9.1432
+   ]
+  },
+  {
+   "name": null,
+   "m": 1338.0,
+   "at": [
+    -10.77373,
+    8.95774
+   ]
+  }
+ ],
+ "extent_km": [
+  196.0,
+  300.1
+ ],
+ "bounds": [
+  -13.309,
+  8.2365,
+  -10.5786,
+  9.9993
+ ],
+ "neighbors": [
+  [
+   "sl-e",
+   "Eastern",
+   "sl"
+  ],
+  [
+   "sl-s",
+   "Southern",
+   "sl"
+  ],
+  [
+   "sl-w",
+   "Western Area",
+   "sl"
+  ],
+  [
+   "gn-f",
+   "Faranah",
+   "gn"
+  ],
+  [
+   "gn-d",
+   "Kindia",
+   "gn"
+  ],
+  [
+   "gn-m",
+   "Mamou",
+   "gn"
+  ]
+ ],
+ "sample": {
+  "name": "Loma Mansa",
+  "at": [
+   -11.11516,
+   9.22759
+  ]
+ }
+}

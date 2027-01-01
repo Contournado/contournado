@@ -1,0 +1,164 @@
+{
+ "code": "so-sa",
+ "name": "Sanaag",
+ "wikidata": "Q751387",
+ "capital": [
+  "Erigavo"
+ ],
+ "area_km2": 53898.9,
+ "population": 531145,
+ "population_year": "2007",
+ "density_km2": 9.85,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "BADHAN",
+    "EL AFWEYN",
+    "ERIGAVO"
+   ]
+  ]
+ ],
+ "mean_m": 949.4,
+ "high": {
+  "m": 2444.5,
+  "at": [
+   47.24404,
+   10.73626
+  ],
+  "name": "Shimbiris"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 10731.7,
+  "trails": 6358.8,
+  "tracks": 6712.4,
+  "streams": 15444.8,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 145,
+ "summits": [
+  {
+   "name": "Shimbiris",
+   "m": 2444.5,
+   "at": [
+    47.24404,
+    10.73626
+   ]
+  },
+  {
+   "name": null,
+   "m": 2393.5,
+   "at": [
+    47.27511,
+    10.73052
+   ]
+  },
+  {
+   "name": null,
+   "m": 2390.0,
+   "at": [
+    47.20782,
+    10.74452
+   ]
+  },
+  {
+   "name": null,
+   "m": 2389.0,
+   "at": [
+    47.21778,
+    10.73035
+   ]
+  },
+  {
+   "name": null,
+   "m": 2386.5,
+   "at": [
+    47.28129,
+    10.72023
+   ]
+  },
+  {
+   "name": "Waraq",
+   "m": 2386.0,
+   "at": [
+    47.18963,
+    10.74925
+   ]
+  },
+  {
+   "name": "Surud Cad",
+   "m": 2385.0,
+   "at": [
+    47.20147,
+    10.72732
+   ]
+  },
+  {
+   "name": null,
+   "m": 2371.0,
+   "at": [
+    47.24593,
+    10.71905
+   ]
+  },
+  {
+   "name": null,
+   "m": 2357.0,
+   "at": [
+    47.2643,
+    10.71534
+   ]
+  },
+  {
+   "name": null,
+   "m": 2352.5,
+   "at": [
+    47.22997,
+    10.72125
+   ]
+  }
+ ],
+ "extent_km": [
+  211.9,
+  334.0
+ ],
+ "bounds": [
+  46.01,
+  9.42,
+  49.06,
+  11.3253
+ ],
+ "neighbors": [
+  [
+   "so-br",
+   "Bari",
+   "so"
+  ],
+  [
+   "so-so",
+   "Sool",
+   "so"
+  ],
+  [
+   "so-to",
+   "Togdheer",
+   "so"
+  ],
+  [
+   "so-wo",
+   "Woqooyi Galbeed",
+   "so"
+  ]
+ ],
+ "sample": {
+  "name": "Shimbiris",
+  "at": [
+   47.24404,
+   10.73626
+  ]
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "code": "so-sh",
+ "name": "Lower Shebelle",
+ "wikidata": "Q877028",
+ "capital": [
+  "Merca"
+ ],
+ "area_km2": 25656.2,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "AFGOI",
+    "AWDHEEGLE",
+    "BRAVA",
+    "DANYILE",
+    "DHARKENLY",
+    "HODAN",
+    "KAHDA",
+    "KURTUNWAAREY",
+    "MADINA",
+    "MARKA",
+    "QORYOLEY",
+    "SABLALE",
+    "WANLEWEYNE",
+    "YAQSHID"
+   ]
+  ]
+ ],
+ "mean_m": 75.6,
+ "high": {
+  "m": 295.5,
+  "at": [
+   44.66157,
+   3.24618
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 13682.4,
+  "trails": 5339.1,
+  "tracks": 26900.0,
+  "streams": 3222.8,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 295.5,
+   "at": [
+    44.66157,
+    3.24618
+   ]
+  },
+  {
+   "name": null,
+   "m": 293.5,
+   "at": [
+    44.66826,
+    3.22836
+   ]
+  },
+  {
+   "name": null,
+   "m": 289.5,
+   "at": [
+    44.68131,
+    3.25355
+   ]
+  },
+  {
+   "name": null,
+   "m": 250.5,
+   "at": [
+    44.77195,
+    3.20556
+   ]
+  },
+  {
+   "name": null,
+   "m": 244.5,
+   "at": [
+    44.7359,
+    3.16443
+   ]
+  },
+  {
+   "name": null,
+   "m": 240.5,
+   "at": [
+    44.83495,
+    3.26418
+   ]
+  },
+  {
+   "name": null,
+   "m": 200.5,
+   "at": [
+    43.98917,
+    1.10792
+   ]
+  },
+  {
+   "name": null,
+   "m": 185.5,
+   "at": [
+    45.14668,
+    2.01926
+   ]
+  },
+  {
+   "name": null,
+   "m": 181.5,
+   "at": [
+    44.01698,
+    1.128
+   ]
+  },
+  {
+   "name": null,
+   "m": 179.5,
+   "at": [
+    45.23715,
+    2.09252
+   ]
+  }
+ ],
+ "extent_km": [
+  288.5,
+  268.1
+ ],
+ "bounds": [
+  42.98,
+  0.676,
+  45.39,
+  3.27
+ ],
+ "neighbors": [
+  [
+   "so-bk",
+   "Bakool",
+   "so"
+  ],
+  [
+   "so-bn",
+   "Banadir",
+   "so"
+  ],
+  [
+   "so-by",
+   "Bay",
+   "so"
+  ],
+  [
+   "so-hi",
+   "Hiiraan",
+   "so"
+  ],
+  [
+   "so-jd",
+   "Middle Juba",
+   "so"
+  ],
+  [
+   "so-sd",
+   "Middle Shebelle",
+   "so"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   44.77195,
+   3.20556
+  ]
+ }
+}

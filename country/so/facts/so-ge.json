@@ -1,0 +1,181 @@
+{
+ "code": "so-ge",
+ "name": "Gedo",
+ "wikidata": "Q856719",
+ "capital": [
+  "Garbahaareey"
+ ],
+ "area_km2": 45283.3,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "BARDERA",
+    "BELET HAWA",
+    "BERDALE",
+    "BURDUBO",
+    "DOLO",
+    "EL WAK",
+    "GARBAHAREY",
+    "GEDWEIN",
+    "LUUQ"
+   ]
+  ]
+ ],
+ "mean_m": 277.9,
+ "high": {
+  "m": 910.0,
+  "at": [
+   41.83036,
+   2.7403
+  ]
+ },
+ "low": {
+  "m": 69.5
+ },
+ "km": {
+  "roads": 8594.4,
+  "trails": 4918.7,
+  "tracks": 21301.3,
+  "streams": 15864.6,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 47,
+ "summits": [
+  {
+   "name": null,
+   "m": 910.0,
+   "at": [
+    41.83036,
+    2.7403
+   ]
+  },
+  {
+   "name": "Lafa Gari",
+   "m": 900.5,
+   "at": [
+    41.87053,
+    2.76825
+   ]
+  },
+  {
+   "name": null,
+   "m": 872.5,
+   "at": [
+    41.84409,
+    2.75042
+   ]
+  },
+  {
+   "name": null,
+   "m": 871.5,
+   "at": [
+    41.81851,
+    2.73876
+   ]
+  },
+  {
+   "name": null,
+   "m": 821.5,
+   "at": [
+    41.79225,
+    2.72984
+   ]
+  },
+  {
+   "name": null,
+   "m": 808.0,
+   "at": [
+    41.89336,
+    2.77871
+   ]
+  },
+  {
+   "name": null,
+   "m": 792.0,
+   "at": [
+    41.62265,
+    3.52002
+   ]
+  },
+  {
+   "name": null,
+   "m": 781.5,
+   "at": [
+    41.55536,
+    3.4669
+   ]
+  },
+  {
+   "name": null,
+   "m": 777.0,
+   "at": [
+    41.53029,
+    3.45268
+   ]
+  },
+  {
+   "name": null,
+   "m": 763.0,
+   "at": [
+    41.77354,
+    2.71492
+   ]
+  }
+ ],
+ "extent_km": [
+  342.1,
+  239.1
+ ],
+ "bounds": [
+  40.9892,
+  1.2308,
+  43.14,
+  4.307
+ ],
+ "neighbors": [
+  [
+   "so-bk",
+   "Bakool",
+   "so"
+  ],
+  [
+   "so-by",
+   "Bay",
+   "so"
+  ],
+  [
+   "so-jh",
+   "Lower Juba",
+   "so"
+  ],
+  [
+   "so-jd",
+   "Middle Juba",
+   "so"
+  ],
+  [
+   "ke-24",
+   "Mandera",
+   "ke"
+  ],
+  [
+   "et-or",
+   "Oromia",
+   "et"
+  ],
+  [
+   "ke-46",
+   "Wajir",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   41.83036,
+   2.7403
+  ]
+ }
+}

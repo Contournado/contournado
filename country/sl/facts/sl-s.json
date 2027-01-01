@@ -1,0 +1,165 @@
+{
+ "code": "sl-s",
+ "name": "Southern",
+ "wikidata": "Q772185",
+ "capital": [
+  "Bo"
+ ],
+ "area_km2": 20180.6,
+ "population": 1830881,
+ "population_year": "2021",
+ "density_km2": 90.72,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bo",
+    "Bonthe",
+    "Moyamba",
+    "Pujehun"
+   ]
+  ]
+ ],
+ "mean_m": 58.7,
+ "high": {
+  "m": 837.5,
+  "at": [
+   -11.62843,
+   8.46481
+  ],
+  "name": "Kangari"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 8645.6,
+  "trails": 2280.7,
+  "tracks": 1016.0,
+  "streams": 2812.4,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 24,
+ "summits": [
+  {
+   "name": "Kangari",
+   "m": 837.5,
+   "at": [
+    -11.62843,
+    8.46481
+   ]
+  },
+  {
+   "name": null,
+   "m": 706.5,
+   "at": [
+    -11.65624,
+    8.46142
+   ]
+  },
+  {
+   "name": null,
+   "m": 694.0,
+   "at": [
+    -11.61727,
+    8.45259
+   ]
+  },
+  {
+   "name": null,
+   "m": 683.0,
+   "at": [
+    -11.64577,
+    8.46651
+   ]
+  },
+  {
+   "name": null,
+   "m": 666.0,
+   "at": [
+    -11.60783,
+    8.43595
+   ]
+  },
+  {
+   "name": null,
+   "m": 651.0,
+   "at": [
+    -11.60336,
+    8.4261
+   ]
+  },
+  {
+   "name": null,
+   "m": 632.0,
+   "at": [
+    -11.65847,
+    8.43884
+   ]
+  },
+  {
+   "name": null,
+   "m": 630.0,
+   "at": [
+    -11.59547,
+    8.41744
+   ]
+  },
+  {
+   "name": null,
+   "m": 613.0,
+   "at": [
+    -11.58912,
+    8.42542
+   ]
+  },
+  {
+   "name": null,
+   "m": 604.0,
+   "at": [
+    -11.58362,
+    8.38857
+   ]
+  }
+ ],
+ "extent_km": [
+  174.1,
+  214.4
+ ],
+ "bounds": [
+  -13.086,
+  6.9234,
+  -11.1428,
+  8.4888
+ ],
+ "neighbors": [
+  [
+   "sl-e",
+   "Eastern",
+   "sl"
+  ],
+  [
+   "sl-n",
+   "Northern",
+   "sl"
+  ],
+  [
+   "sl-w",
+   "Western Area",
+   "sl"
+  ],
+  [
+   "lr-cm",
+   "Grand Cape Mount",
+   "lr"
+  ]
+ ],
+ "sample": {
+  "name": "Bo",
+  "at": [
+   -11.74,
+   7.95639
+  ]
+ }
+}

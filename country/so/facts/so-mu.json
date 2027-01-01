@@ -1,0 +1,159 @@
+{
+ "code": "so-mu",
+ "name": "Mudug",
+ "wikidata": "Q877034",
+ "capital": [
+  "Galkayo"
+ ],
+ "area_km2": 58928.4,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "GALINSOOR",
+    "GALKAYU NORTH",
+    "GALKAYU SOUTH",
+    "GOLDOGOB",
+    "HARADHERE",
+    "HOBYO",
+    "JARIBAN"
+   ]
+  ]
+ ],
+ "mean_m": 200.1,
+ "high": {
+  "m": 530.0,
+  "at": [
+   47.90219,
+   7.47677
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 8360.5,
+  "trails": 2075.6,
+  "tracks": 16323.1,
+  "streams": 4222.8,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 530.0,
+   "at": [
+    47.90219,
+    7.47677
+   ]
+  },
+  {
+   "name": null,
+   "m": 519.0,
+   "at": [
+    48.00811,
+    7.47388
+   ]
+  },
+  {
+   "name": null,
+   "m": 516.5,
+   "at": [
+    47.53861,
+    7.54536
+   ]
+  },
+  {
+   "name": null,
+   "m": 516.5,
+   "at": [
+    47.91799,
+    7.48715
+   ]
+  },
+  {
+   "name": null,
+   "m": 512.5,
+   "at": [
+    47.55887,
+    7.53259
+   ]
+  },
+  {
+   "name": null,
+   "m": 512.5,
+   "at": [
+    47.99094,
+    7.45379
+   ]
+  },
+  {
+   "name": null,
+   "m": 511.0,
+   "at": [
+    47.59938,
+    7.55404
+   ]
+  },
+  {
+   "name": null,
+   "m": 510.5,
+   "at": [
+    47.9494,
+    7.44852
+   ]
+  },
+  {
+   "name": null,
+   "m": 510.0,
+   "at": [
+    47.5884,
+    7.55523
+   ]
+  },
+  {
+   "name": null,
+   "m": 508.5,
+   "at": [
+    47.94322,
+    7.45856
+   ]
+  }
+ ],
+ "extent_km": [
+  375.3,
+  345.9
+ ],
+ "bounds": [
+  46.5215,
+  4.3349,
+  49.6458,
+  7.71
+ ],
+ "neighbors": [
+  [
+   "so-ga",
+   "Galgaduud",
+   "so"
+  ],
+  [
+   "so-nu",
+   "Nugaal",
+   "so"
+  ],
+  [
+   "et-or",
+   "Oromia",
+   "et"
+  ]
+ ],
+ "sample": {
+  "name": "Galkayo",
+  "at": [
+   47.43083,
+   6.76972
+  ]
+ }
+}

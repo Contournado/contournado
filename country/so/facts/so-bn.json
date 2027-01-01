@@ -1,0 +1,157 @@
+{
+ "code": "so-bn",
+ "name": "Banadir",
+ "capital": [
+  "Mogadishu"
+ ],
+ "area_km2": 208.7,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "ABDUL AZIZ",
+    "BONDERE",
+    "HAMAR JABJAB",
+    "HAMAR WEYN",
+    "HAWAL WADAG",
+    "HELIWA",
+    "KARAN",
+    "SHANGANI",
+    "SHIBIS",
+    "WABERI",
+    "WARDEGLY"
+   ]
+  ]
+ ],
+ "mean_m": 37.4,
+ "high": {
+  "m": 90.0,
+  "at": [
+   45.3683,
+   2.12116
+  ]
+ },
+ "low": {
+  "m": 0.5
+ },
+ "km": {
+  "roads": 1970.9,
+  "trails": 14.2,
+  "tracks": 170.6,
+  "streams": 0.0,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 90.0,
+   "at": [
+    45.3683,
+    2.12116
+   ]
+  },
+  {
+   "name": null,
+   "m": 86.5,
+   "at": [
+    45.36384,
+    2.10675
+   ]
+  },
+  {
+   "name": null,
+   "m": 84.0,
+   "at": [
+    45.40606,
+    2.14141
+   ]
+  },
+  {
+   "name": null,
+   "m": 82.5,
+   "at": [
+    45.34204,
+    2.08411
+   ]
+  },
+  {
+   "name": null,
+   "m": 82.0,
+   "at": [
+    45.35131,
+    2.09509
+   ]
+  },
+  {
+   "name": null,
+   "m": 81.0,
+   "at": [
+    45.38392,
+    2.13249
+   ]
+  },
+  {
+   "name": null,
+   "m": 80.5,
+   "at": [
+    45.38907,
+    2.14878
+   ]
+  },
+  {
+   "name": null,
+   "m": 79.5,
+   "at": [
+    45.56743,
+    2.17949
+   ]
+  },
+  {
+   "name": null,
+   "m": 78.0,
+   "at": [
+    45.33465,
+    2.07708
+   ]
+  },
+  {
+   "name": null,
+   "m": 77.5,
+   "at": [
+    45.33671,
+    2.06541
+   ]
+  }
+ ],
+ "extent_km": [
+  21.2,
+  37.2
+ ],
+ "bounds": [
+  45.2693,
+  1.9921,
+  45.604,
+  2.1831
+ ],
+ "neighbors": [
+  [
+   "so-sh",
+   "Lower Shebelle",
+   "so"
+  ],
+  [
+   "so-sd",
+   "Middle Shebelle",
+   "so"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   45.3683,
+   2.12116
+  ]
+ }
+}

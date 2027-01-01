@@ -1,0 +1,167 @@
+{
+ "code": "so-jh",
+ "name": "Lower Juba",
+ "wikidata": "Q877042",
+ "capital": [
+  "Kismayo"
+ ],
+ "area_km2": 47963.9,
+ "population": 643,
+ "population_year": "2008",
+ "density_km2": 0.01,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "AFMADOW",
+    "BADHADHE",
+    "HAGAR",
+    "JAMAAME EAST",
+    "JAMAAME WEST",
+    "JILIB WEST",
+    "KISMAYO"
+   ]
+  ]
+ ],
+ "mean_m": 39.9,
+ "high": {
+  "m": 117.0,
+  "at": [
+   40.9942,
+   1.2308
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 9934.3,
+  "trails": 5585.2,
+  "tracks": 22541.6,
+  "streams": 2399.5,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 117.0,
+   "at": [
+    40.9942,
+    1.2308
+   ]
+  },
+  {
+   "name": null,
+   "m": 110.0,
+   "at": [
+    41.09633,
+    1.23647
+   ]
+  },
+  {
+   "name": null,
+   "m": 108.0,
+   "at": [
+    41.13153,
+    1.24007
+   ]
+  },
+  {
+   "name": null,
+   "m": 102.5,
+   "at": [
+    41.13582,
+    1.18755
+   ]
+  },
+  {
+   "name": null,
+   "m": 101.5,
+   "at": [
+    41.00192,
+    1.07943
+   ]
+  },
+  {
+   "name": null,
+   "m": 101.0,
+   "at": [
+    40.99608,
+    1.09316
+   ]
+  },
+  {
+   "name": null,
+   "m": 100.5,
+   "at": [
+    40.99574,
+    1.01524
+   ]
+  },
+  {
+   "name": null,
+   "m": 99.0,
+   "at": [
+    40.9978,
+    0.96083
+   ]
+  },
+  {
+   "name": null,
+   "m": 98.5,
+   "at": [
+    40.99711,
+    0.99258
+   ]
+  },
+  {
+   "name": null,
+   "m": 98.5,
+   "at": [
+    41.47468,
+    -0.96255
+   ]
+  }
+ ],
+ "extent_km": [
+  331.6,
+  244.4
+ ],
+ "bounds": [
+  40.9933,
+  -1.6621,
+  43.1889,
+  1.32
+ ],
+ "neighbors": [
+  [
+   "so-ge",
+   "Gedo",
+   "so"
+  ],
+  [
+   "so-jd",
+   "Middle Juba",
+   "so"
+  ],
+  [
+   "ke-07",
+   "Garissa",
+   "ke"
+  ],
+  [
+   "ke-46",
+   "Wajir",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   41.13582,
+   1.18755
+  ]
+ }
+}

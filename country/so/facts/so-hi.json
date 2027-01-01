@@ -1,0 +1,168 @@
+{
+ "code": "so-hi",
+ "name": "Hiiraan",
+ "wikidata": "Q660040",
+ "capital": [
+  "Beledweyne"
+ ],
+ "also": "Hiran",
+ "area_km2": 34568.6,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "BELET WEYNE",
+    "BULO BURTI",
+    "JALALAQSI",
+    "MAHAS",
+    "MATABAN"
+   ]
+  ]
+ ],
+ "mean_m": 252.7,
+ "high": {
+  "m": 519.5,
+  "at": [
+   45.27869,
+   5.34677
+  ]
+ },
+ "low": {
+  "m": 116.5
+ },
+ "km": {
+  "roads": 13127.1,
+  "trails": 7165.1,
+  "tracks": 29032.1,
+  "streams": 6825.1,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 519.5,
+   "at": [
+    45.27869,
+    5.34677
+   ]
+  },
+  {
+   "name": null,
+   "m": 519.5,
+   "at": [
+    45.26427,
+    5.31378
+   ]
+  },
+  {
+   "name": null,
+   "m": 519.0,
+   "at": [
+    45.28556,
+    5.35685
+   ]
+  },
+  {
+   "name": null,
+   "m": 518.0,
+   "at": [
+    45.26719,
+    5.28096
+   ]
+  },
+  {
+   "name": null,
+   "m": 511.5,
+   "at": [
+    45.2986,
+    5.29088
+   ]
+  },
+  {
+   "name": null,
+   "m": 509.5,
+   "at": [
+    45.3041,
+    5.32181
+   ]
+  },
+  {
+   "name": null,
+   "m": 504.5,
+   "at": [
+    45.32212,
+    5.196
+   ]
+  },
+  {
+   "name": null,
+   "m": 504.0,
+   "at": [
+    45.30942,
+    5.25977
+   ]
+  },
+  {
+   "name": null,
+   "m": 501.5,
+   "at": [
+    45.34272,
+    5.19771
+   ]
+  },
+  {
+   "name": null,
+   "m": 501.0,
+   "at": [
+    45.34804,
+    5.2066
+   ]
+  }
+ ],
+ "extent_km": [
+  259.8,
+  201.0
+ ],
+ "bounds": [
+  44.5896,
+  3.2,
+  46.4,
+  5.5364
+ ],
+ "neighbors": [
+  [
+   "so-bk",
+   "Bakool",
+   "so"
+  ],
+  [
+   "so-ga",
+   "Galgaduud",
+   "so"
+  ],
+  [
+   "so-sh",
+   "Lower Shebelle",
+   "so"
+  ],
+  [
+   "so-sd",
+   "Middle Shebelle",
+   "so"
+  ],
+  [
+   "et-or",
+   "Oromia",
+   "et"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   45.32212,
+   5.196
+  ]
+ }
+}
