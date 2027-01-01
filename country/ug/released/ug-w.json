@@ -1,0 +1,67 @@
+{
+ "code": "ug-w",
+ "name": "Western Region",
+ "bounds": [
+  29.57343,
+  -1.48232,
+  32.36291,
+  2.3719
+ ],
+ "made": "2027-01-01",
+ "files": [
+  {
+   "name": "ug-w-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 70450730,
+   "sha256": "c740adcf324590b54d47260684fb7a4dbc47aba187ea01a0d2fe3b5bb386b845"
+  },
+  {
+   "name": "ug-w-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 156844629,
+   "sha256": "4c3c2296af14b153c9cae38db602b17682b60675d86ed2ff909e26fa74c4098b"
+  },
+  {
+   "name": "ug-w-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 145121004,
+   "sha256": "22afd28b76bcbe7e4e7e27806e500b6322aa6fc8a94b2659ec84047a6c3e75a3"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/UGA/ADM1/geoBoundaries-UGA-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}

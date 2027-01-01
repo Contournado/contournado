@@ -230,6 +230,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [tm](tm/) | Turkmenistan | 6 districts | 2.3 GB | [tm-v1](https://github.com/Contournado/contournado/releases/tag/tm-v1) | https://contournado.com/country/tm/ |
 | [tc](tc/) | Turks and Caicos Islands | the whole country | 2 MB | [tc-v1](https://github.com/Contournado/contournado/releases/tag/tc-v1) | https://contournado.com/country/tc/ |
 | [tv](tv/) | Tuvalu | the whole country | 1 MB | [tv-v1](https://github.com/Contournado/contournado/releases/tag/tv-v1) | https://contournado.com/country/tv/ |
+| [ug](ug/) | Uganda | 4 districts | 1.0 GB | [ug-v1](https://github.com/Contournado/contournado/releases/tag/ug-v1) | https://contournado.com/country/ug/ |
 | [ua](ua/) | Ukraine | 27 districts | 4.1 GB | [ua-v1](https://github.com/Contournado/contournado/releases/tag/ua-v1) | https://contournado.com/country/ua/ |
 | [ae](ae/) | United Arab Emirates | 8 districts | 528 MB | [ae-v1](https://github.com/Contournado/contournado/releases/tag/ae-v1) | https://contournado.com/country/ae/ |
 | [gb](gb/) | United Kingdom | 4 districts | 1.7 GB | [gb-v1](https://github.com/Contournado/contournado/releases/tag/gb-v1) | https://contournado.com/country/gb/ |
@@ -244,6 +245,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [wf](wf/) | Wallis and Futuna Islands | the whole country | 1 MB | [wf-v1](https://github.com/Contournado/contournado/releases/tag/wf-v1) | https://contournado.com/country/wf/ |
 | [eh](eh/) | Western Sahara | the whole country | 408 MB | [eh-v1](https://github.com/Contournado/contournado/releases/tag/eh-v1) | https://contournado.com/country/eh/ |
 | [ye](ye/) | Yemen | 22 districts | 4.6 GB | [ye-v1](https://github.com/Contournado/contournado/releases/tag/ye-v1) | https://contournado.com/country/ye/ |
+| [zm](zm/) | Zambia | 9 districts | 2.4 GB | [zm-v1](https://github.com/Contournado/contournado/releases/tag/zm-v1) | https://contournado.com/country/zm/ |
 
 For programs: the catalog [countries.json](https://github.com/Contournado/contournado/releases/download/catalog/countries.json) lists every
 country and where its own list is. This file is made by `tools/site.py`.
