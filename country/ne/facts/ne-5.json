@@ -1,0 +1,188 @@
+{
+ "code": "ne-5",
+ "name": "Tillaberi",
+ "wikidata": "Q861914",
+ "capital": [
+  "Tillabéri"
+ ],
+ "area_km2": 90945.6,
+ "population": 2722482,
+ "population_year": "2012",
+ "density_km2": 29.94,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Abala",
+    "Ayérou",
+    "Balléyara",
+    "Banibangou",
+    "Bankilaré",
+    "Filingué",
+    "Gothèye",
+    "Kollo",
+    "Ouallam",
+    "Say",
+    "Tillabéri",
+    "Torodi",
+    "Téra"
+   ]
+  ]
+ ],
+ "mean_m": 255.9,
+ "high": {
+  "m": 390.5,
+  "at": [
+   0.40761,
+   14.86839
+  ]
+ },
+ "low": {
+  "m": 162.0
+ },
+ "km": {
+  "roads": 45962.6,
+  "trails": 979.1,
+  "tracks": 8398.1,
+  "streams": 10718.4,
+  "rail": 35.4
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": null,
+   "m": 390.5,
+   "at": [
+    0.40761,
+    14.86839
+   ]
+  },
+  {
+   "name": null,
+   "m": 369.5,
+   "at": [
+    0.45585,
+    14.24034
+   ]
+  },
+  {
+   "name": null,
+   "m": 368.5,
+   "at": [
+    0.38873,
+    14.1563
+   ]
+  },
+  {
+   "name": null,
+   "m": 368.0,
+   "at": [
+    0.39817,
+    14.85778
+   ]
+  },
+  {
+   "name": null,
+   "m": 366.0,
+   "at": [
+    0.83282,
+    13.66759
+   ]
+  },
+  {
+   "name": null,
+   "m": 364.5,
+   "at": [
+    0.90182,
+    13.71695
+   ]
+  },
+  {
+   "name": null,
+   "m": 364.0,
+   "at": [
+    0.89513,
+    13.70778
+   ]
+  },
+  {
+   "name": null,
+   "m": 363.5,
+   "at": [
+    0.33534,
+    14.91534
+   ]
+  },
+  {
+   "name": null,
+   "m": 361.5,
+   "at": [
+    0.45808,
+    14.25398
+   ]
+  },
+  {
+   "name": null,
+   "m": 360.0,
+   "at": [
+    0.9238,
+    13.78398
+   ]
+  }
+ ],
+ "extent_km": [
+  424.8,
+  441.8
+ ],
+ "bounds": [
+  0.1667,
+  11.8949,
+  4.2537,
+  15.7153
+ ],
+ "neighbors": [
+  [
+   "ne-3",
+   "Dossa",
+   "ne"
+  ],
+  [
+   "ne-6",
+   "Niamey",
+   "ne"
+  ],
+  [
+   "ne-1",
+   "Tahoua/Agadez",
+   "ne"
+  ],
+  [
+   "bj-alibori",
+   "Alibori",
+   "bj"
+  ],
+  [
+   "bf-08",
+   "Est",
+   "bf"
+  ],
+  [
+   "ml-7",
+   "Gao",
+   "ml"
+  ],
+  [
+   "bf-12",
+   "Sahel",
+   "bf"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   0.40761,
+   14.86839
+  ]
+ }
+}

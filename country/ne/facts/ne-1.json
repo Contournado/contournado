@@ -1,0 +1,211 @@
+{
+ "code": "ne-1",
+ "name": "Tahoua/Agadez",
+ "wikidata": "Q389944",
+ "capital": [
+  "Agadez"
+ ],
+ "also": "Agadez Region",
+ "area_km2": 723748.3,
+ "population": 487620,
+ "population_year": "2012",
+ "density_km2": 0.67,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Abalak",
+    "Aderbissinat",
+    "Arlit",
+    "Bagaroua",
+    "Bilma",
+    "Birni-N'Konni",
+    "Bouza",
+    "Iférouane",
+    "Illéla",
+    "Ingall",
+    "Keita",
+    "Madaoua",
+    "Malbaza",
+    "Tahoua",
+    "Tahoua Ville",
+    "Tassara",
+    "Tchintabaraden",
+    "Tchirozérine",
+    "Tillia"
+   ]
+  ]
+ ],
+ "mean_m": 518.3,
+ "high": {
+  "m": 1997.5,
+  "at": [
+   8.72048,
+   17.83899
+  ],
+  "name": "Idoûkâl-n-Taghès"
+ },
+ "low": {
+  "m": 233.0
+ },
+ "km": {
+  "roads": 48918.3,
+  "trails": 4203.9,
+  "tracks": 16161.7,
+  "streams": 18815.2,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 382,
+ "summits": [
+  {
+   "name": "Idoûkâl-n-Taghès",
+   "m": 1997.5,
+   "at": [
+    8.72048,
+    17.83899
+   ]
+  },
+  {
+   "name": "Mont Tamgak",
+   "m": 1981.0,
+   "at": [
+    8.60118,
+    19.01351
+   ]
+  },
+  {
+   "name": "Mont Gréboun",
+   "m": 1946.0,
+   "at": [
+    8.58951,
+    19.99117
+   ]
+  },
+  {
+   "name": null,
+   "m": 1940.5,
+   "at": [
+    8.74057,
+    17.84814
+   ]
+  },
+  {
+   "name": null,
+   "m": 1906.5,
+   "at": [
+    8.67345,
+    19.20345
+   ]
+  },
+  {
+   "name": null,
+   "m": 1905.5,
+   "at": [
+    8.67139,
+    19.04532
+   ]
+  },
+  {
+   "name": null,
+   "m": 1905.0,
+   "at": [
+    8.64598,
+    19.01367
+   ]
+  },
+  {
+   "name": null,
+   "m": 1903.5,
+   "at": [
+    8.64959,
+    19.02325
+   ]
+  },
+  {
+   "name": null,
+   "m": 1896.0,
+   "at": [
+    8.66143,
+    19.04435
+   ]
+  },
+  {
+   "name": null,
+   "m": 1895.0,
+   "at": [
+    8.63826,
+    19.0424
+   ]
+  }
+ ],
+ "extent_km": [
+  1092.3,
+  1278.1
+ ],
+ "bounds": [
+  3.8859,
+  13.6772,
+  15.999,
+  23.5
+ ],
+ "neighbors": [
+  [
+   "ne-3",
+   "Dossa",
+   "ne"
+  ],
+  [
+   "ne-4",
+   "Maradi",
+   "ne"
+  ],
+  [
+   "ne-5",
+   "Tillaberi",
+   "ne"
+  ],
+  [
+   "ne-2",
+   "Zinder/Diffa",
+   "ne"
+  ],
+  [
+   "ml-7",
+   "Gao",
+   "ml"
+  ],
+  [
+   "dz-33",
+   "Illizi",
+   "dz"
+  ],
+  [
+   "ly-mq",
+   "Murzuq",
+   "ly"
+  ],
+  [
+   "ng-so",
+   "Sokoto",
+   "ng"
+  ],
+  [
+   "dz-11",
+   "Tamanrasset",
+   "dz"
+  ],
+  [
+   "td-ti",
+   "Tibesti",
+   "td"
+  ]
+ ],
+ "sample": {
+  "name": "Idoûkâl-n-Taghès",
+  "at": [
+   8.72048,
+   17.83899
+  ]
+ }
+}

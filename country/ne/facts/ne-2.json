@@ -1,0 +1,208 @@
+{
+ "code": "ne-2",
+ "name": "Zinder/Diffa",
+ "wikidata": "Q1053302",
+ "capital": [
+  "Diffa"
+ ],
+ "also": "Diffa Region",
+ "area_km2": 293978.3,
+ "population": 593821,
+ "population_year": "2012",
+ "density_km2": 2.02,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Belbédji",
+    "Bosso",
+    "Damagaram Takaya",
+    "Diffa",
+    "Dungass",
+    "Goudoumaria",
+    "Gouré",
+    "Kantché",
+    "Magaria",
+    "Maïné-Soroa",
+    "Mirriah",
+    "N'Gourti",
+    "N'Guigmi",
+    "Takeita",
+    "Tanout",
+    "Tesker",
+    "Zinder"
+   ]
+  ]
+ ],
+ "mean_m": 400.0,
+ "high": {
+  "m": 695.5,
+  "at": [
+   11.38501,
+   16.06618
+  ]
+ },
+ "low": {
+  "m": 260.0
+ },
+ "km": {
+  "roads": 48468.6,
+  "trails": 1402.4,
+  "tracks": 7782.5,
+  "streams": 2886.8,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 695.5,
+   "at": [
+    11.38501,
+    16.06618
+   ]
+  },
+  {
+   "name": null,
+   "m": 686.5,
+   "at": [
+    11.29815,
+    16.01504
+   ]
+  },
+  {
+   "name": null,
+   "m": 680.5,
+   "at": [
+    11.2815,
+    16.07344
+   ]
+  },
+  {
+   "name": null,
+   "m": 659.0,
+   "at": [
+    11.3663,
+    16.17667
+   ]
+  },
+  {
+   "name": null,
+   "m": 656.5,
+   "at": [
+    11.28476,
+    16.00712
+   ]
+  },
+  {
+   "name": null,
+   "m": 654.5,
+   "at": [
+    9.39185,
+    13.82083
+   ]
+  },
+  {
+   "name": null,
+   "m": 653.5,
+   "at": [
+    11.37557,
+    16.11154
+   ]
+  },
+  {
+   "name": null,
+   "m": 651.5,
+   "at": [
+    11.40475,
+    16.10494
+   ]
+  },
+  {
+   "name": null,
+   "m": 651.0,
+   "at": [
+    9.42773,
+    13.72929
+   ]
+  },
+  {
+   "name": null,
+   "m": 642.0,
+   "at": [
+    11.37729,
+    16.13496
+   ]
+  }
+ ],
+ "extent_km": [
+  577.7,
+  884.8
+ ],
+ "bounds": [
+  7.3244,
+  12.8074,
+  15.569,
+  18.0028
+ ],
+ "neighbors": [
+  [
+   "ne-4",
+   "Maradi",
+   "ne"
+  ],
+  [
+   "ne-1",
+   "Tahoua/Agadez",
+   "ne"
+  ],
+  [
+   "td-bo",
+   "Borkou",
+   "td"
+  ],
+  [
+   "ng-bo",
+   "Borno",
+   "ng"
+  ],
+  [
+   "ng-ji",
+   "Jigawa",
+   "ng"
+  ],
+  [
+   "td-ka",
+   "Kanem",
+   "td"
+  ],
+  [
+   "ng-kt",
+   "Katsina",
+   "ng"
+  ],
+  [
+   "td-lc",
+   "Lac",
+   "td"
+  ],
+  [
+   "td-ti",
+   "Tibesti",
+   "td"
+  ],
+  [
+   "ng-yo",
+   "Yobe",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   11.38501,
+   16.06618
+  ]
+ }
+}

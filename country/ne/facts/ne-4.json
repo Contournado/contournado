@@ -1,0 +1,174 @@
+{
+ "code": "ne-4",
+ "name": "Maradi",
+ "wikidata": "Q850036",
+ "capital": [
+  "Maradi"
+ ],
+ "area_km2": 39394.3,
+ "population": 3402094,
+ "population_year": "2012",
+ "density_km2": 86.36,
+ "subdivisions": [
+  [
+   "Department",
+   [
+    "Aguié",
+    "Bérmo",
+    "Dakoro",
+    "Gazaoua",
+    "Guidan-Roumdji",
+    "Madarounfa",
+    "Maradi",
+    "Mayahi",
+    "Tessaoua"
+   ]
+  ]
+ ],
+ "mean_m": 409.1,
+ "high": {
+  "m": 521.0,
+  "at": [
+   6.99494,
+   13.01869
+  ]
+ },
+ "low": {
+  "m": 290.5
+ },
+ "km": {
+  "roads": 33929.2,
+  "trails": 177.5,
+  "tracks": 4505.9,
+  "streams": 1905.8,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 521.0,
+   "at": [
+    6.99494,
+    13.01869
+   ]
+  },
+  {
+   "name": null,
+   "m": 518.5,
+   "at": [
+    8.27691,
+    13.46918
+   ]
+  },
+  {
+   "name": null,
+   "m": 518.0,
+   "at": [
+    8.24395,
+    13.4852
+   ]
+  },
+  {
+   "name": null,
+   "m": 518.0,
+   "at": [
+    8.22181,
+    13.47252
+   ]
+  },
+  {
+   "name": null,
+   "m": 517.5,
+   "at": [
+    8.19657,
+    13.50907
+   ]
+  },
+  {
+   "name": null,
+   "m": 517.0,
+   "at": [
+    8.26026,
+    13.48854
+   ]
+  },
+  {
+   "name": null,
+   "m": 517.0,
+   "at": [
+    8.28532,
+    13.44163
+   ]
+  },
+  {
+   "name": null,
+   "m": 516.5,
+   "at": [
+    8.29717,
+    13.45949
+   ]
+  },
+  {
+   "name": null,
+   "m": 515.5,
+   "at": [
+    8.21185,
+    13.4842
+   ]
+  },
+  {
+   "name": null,
+   "m": 515.5,
+   "at": [
+    8.25116,
+    13.46934
+   ]
+  }
+ ],
+ "extent_km": [
+  272.3,
+  264.4
+ ],
+ "bounds": [
+  6.091,
+  12.9998,
+  8.5417,
+  15.4489
+ ],
+ "neighbors": [
+  [
+   "ne-1",
+   "Tahoua/Agadez",
+   "ne"
+  ],
+  [
+   "ne-2",
+   "Zinder/Diffa",
+   "ne"
+  ],
+  [
+   "ng-kt",
+   "Katsina",
+   "ng"
+  ],
+  [
+   "ng-so",
+   "Sokoto",
+   "ng"
+  ],
+  [
+   "ng-za",
+   "Zamfara",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   8.22181,
+   13.47252
+  ]
+ }
+}
