@@ -1,0 +1,176 @@
+{
+ "code": "ma-01",
+ "name": "Tangier-Tetouan-Al Hoceima",
+ "wikidata": "Q19951300",
+ "capital": [
+  "Tangier"
+ ],
+ "area_km2": 16165.7,
+ "population": 4030222,
+ "population_year": "2024",
+ "density_km2": 249.31,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Al Hoceima Province",
+    "Chefchaouen Province",
+    "Fahs-Anjra Province",
+    "Larache Province",
+    "Prefecture of Tangier - Assilah",
+    "Province d'Ouezzane إقليم وزان",
+    "Préfecture de M'diq-Fnideq عمالة المضيق الفنيدق",
+    "Tetouan Province"
+   ]
+  ]
+ ],
+ "mean_m": 521.4,
+ "high": {
+  "m": 2447.5,
+  "at": [
+   -4.5098,
+   34.84346
+  ],
+  "name": "Jebel Tidirhine"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 15514.3,
+  "trails": 928.3,
+  "tracks": 13335.1,
+  "streams": 2967.7,
+  "rail": 348.6
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 36,
+ "summits": [
+  {
+   "name": "Jebel Tidirhine",
+   "m": 2447.5,
+   "at": [
+    -4.5098,
+    34.84346
+   ]
+  },
+  {
+   "name": null,
+   "m": 2324.5,
+   "at": [
+    -4.49504,
+    34.80288
+   ]
+  },
+  {
+   "name": null,
+   "m": 2168.0,
+   "at": [
+    -4.45092,
+    34.80894
+   ]
+  },
+  {
+   "name": "Jebel Lakraa",
+   "m": 2151.0,
+   "at": [
+    -5.14684,
+    35.13219
+   ]
+  },
+  {
+   "name": null,
+   "m": 2148.5,
+   "at": [
+    -4.54551,
+    34.80386
+   ]
+  },
+  {
+   "name": null,
+   "m": 2140.0,
+   "at": [
+    -4.54963,
+    34.84078
+   ]
+  },
+  {
+   "name": "Jebel Tisouka",
+   "m": 2109.5,
+   "at": [
+    -5.2167,
+    35.1611
+   ]
+  },
+  {
+   "name": null,
+   "m": 2107.0,
+   "at": [
+    -4.92042,
+    35.0146
+   ]
+  },
+  {
+   "name": null,
+   "m": 2107.0,
+   "at": [
+    -4.60731,
+    34.91162
+   ]
+  },
+  {
+   "name": null,
+   "m": 2052.0,
+   "at": [
+    -4.32012,
+    34.85135
+   ]
+  }
+ ],
+ "extent_km": [
+  156.5,
+  222.0
+ ],
+ "bounds": [
+  -6.2434,
+  34.5148,
+  -3.8027,
+  35.9224
+ ],
+ "neighbors": [
+  [
+   "ma-03",
+   "Fez-Meknes",
+   "ma"
+  ],
+  [
+   "ma-02",
+   "Oriental",
+   "ma"
+  ],
+  [
+   "ma-04",
+   "Rabat-Salé-Kenitra",
+   "ma"
+  ],
+  [
+   "es-ciudadceuta",
+   "Ciudad Autónoma de Ceuta",
+   "es"
+  ],
+  [
+   "es-ciudadmelilla",
+   "Ciudad Autónoma de Melilla",
+   "es"
+  ]
+ ],
+ "sample": {
+  "name": "Jebel Tidirhine",
+  "at": [
+   -4.5098,
+   34.84346
+  ]
+ }
+}

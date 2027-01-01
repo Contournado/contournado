@@ -1,0 +1,169 @@
+{
+ "code": "ma-04",
+ "name": "Rabat-Salé-Kenitra",
+ "wikidata": "Q19951239",
+ "capital": [
+  "Rabat"
+ ],
+ "area_km2": 17631.8,
+ "population": 5132639,
+ "population_year": "2024",
+ "density_km2": 291.1,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Prefecture of Rabat",
+    "Prefecture of Salé",
+    "Province de Kenitra إقليم القنيطرة",
+    "Province de Khémisset إقليم الخميسات",
+    "Province de Sidi Kacem إقليم سيدي قاسم",
+    "Province de Sidi Slimane إقليم سيدي سليمان",
+    "Préfecture de Skhirate-Témara عمالة الصخيرات-تمارة"
+   ]
+  ]
+ ],
+ "mean_m": 253.1,
+ "high": {
+  "m": 1313.0,
+  "at": [
+   -5.85237,
+   33.34508
+  ]
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 17269.4,
+  "trails": 882.2,
+  "tracks": 14016.6,
+  "streams": 2673.0,
+  "rail": 715.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1313.0,
+   "at": [
+    -5.85237,
+    33.34508
+   ]
+  },
+  {
+   "name": null,
+   "m": 1308.5,
+   "at": [
+    -5.81838,
+    33.41345
+   ]
+  },
+  {
+   "name": null,
+   "m": 1308.0,
+   "at": [
+    -5.97562,
+    33.43466
+   ]
+  },
+  {
+   "name": null,
+   "m": 1303.5,
+   "at": [
+    -5.97339,
+    33.49094
+   ]
+  },
+  {
+   "name": null,
+   "m": 1301.0,
+   "at": [
+    -5.78919,
+    33.32701
+   ]
+  },
+  {
+   "name": null,
+   "m": 1289.0,
+   "at": [
+    -5.77872,
+    33.33203
+   ]
+  },
+  {
+   "name": null,
+   "m": 1288.5,
+   "at": [
+    -5.83125,
+    33.35813
+   ]
+  },
+  {
+   "name": null,
+   "m": 1278.0,
+   "at": [
+    -5.81752,
+    33.38594
+   ]
+  },
+  {
+   "name": null,
+   "m": 1277.5,
+   "at": [
+    -5.97528,
+    33.44641
+   ]
+  },
+  {
+   "name": null,
+   "m": 1274.0,
+   "at": [
+    -5.82181,
+    33.36702
+   ]
+  }
+ ],
+ "extent_km": [
+  207.6,
+  167.0
+ ],
+ "bounds": [
+  -7.126,
+  33.1488,
+  -5.3152,
+  35.0155
+ ],
+ "neighbors": [
+  [
+   "ma-05",
+   "Béni Mellal-Khénifra",
+   "ma"
+  ],
+  [
+   "ma-06",
+   "Casablanca-Settat",
+   "ma"
+  ],
+  [
+   "ma-03",
+   "Fez-Meknes",
+   "ma"
+  ],
+  [
+   "ma-01",
+   "Tangier-Tetouan-Al Hoceima",
+   "ma"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -5.97562,
+   33.43466
+  ]
+ }
+}

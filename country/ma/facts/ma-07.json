@@ -1,0 +1,173 @@
+{
+ "code": "ma-07",
+ "name": "Marrakech-Safi",
+ "wikidata": "Q19951125",
+ "capital": [
+  "Marrakech"
+ ],
+ "also": "Marrakesh-Safi",
+ "area_km2": 38994.3,
+ "population": 4892393,
+ "population_year": "2024",
+ "density_km2": 125.46,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Al Haouz Province",
+    "Chichaoua Province",
+    "Essaouira Province",
+    "Province d'El Kelâat Es-Sraghna إقليم قلعة السراغنة",
+    "Province de Safi إقليم أسفي",
+    "Province de Youssoufia إقليم اليوسفية",
+    "Préfecture de Marrakech عمالة مراكش",
+    "Rhamna Province"
+   ]
+  ]
+ ],
+ "mean_m": 673.1,
+ "high": {
+  "m": 4167.0,
+  "at": [
+   -7.91505,
+   31.06006
+  ],
+  "name": "Toubkal",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 33150.7,
+  "trails": 3243.7,
+  "tracks": 31032.5,
+  "streams": 8199.0,
+  "rail": 390.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 43,
+ "summits": [
+  {
+   "name": "Toubkal",
+   "m": 4167.0,
+   "at": [
+    -7.91505,
+    31.06006
+   ]
+  },
+  {
+   "name": "Timesguida",
+   "m": 4087.0,
+   "at": [
+    -7.94732,
+    31.03668
+   ]
+  },
+  {
+   "name": "Afella",
+   "m": 4022.5,
+   "at": [
+    -7.9523,
+    31.05345
+   ]
+  },
+  {
+   "name": "Biiguinoussenne",
+   "m": 3948.5,
+   "at": [
+    -7.95024,
+    31.06565
+   ]
+  },
+  {
+   "name": null,
+   "m": 3839.5,
+   "at": [
+    -7.86733,
+    31.1196
+   ]
+  },
+  {
+   "name": null,
+   "m": 3799.0,
+   "at": [
+    -7.81016,
+    31.14516
+   ]
+  },
+  {
+   "name": "Arjout",
+   "m": 3744.0,
+   "at": [
+    -7.66923,
+    31.18659
+   ]
+  },
+  {
+   "name": null,
+   "m": 3668.0,
+   "at": [
+    -7.79351,
+    31.15442
+   ]
+  },
+  {
+   "name": null,
+   "m": 3659.5,
+   "at": [
+    -7.71352,
+    31.13958
+   ]
+  },
+  {
+   "name": "Igdat",
+   "m": 3607.0,
+   "at": [
+    -8.44359,
+    30.96458
+   ]
+  }
+ ],
+ "extent_km": [
+  225.5,
+  268.7
+ ],
+ "bounds": [
+  -9.8425,
+  30.7859,
+  -7.0021,
+  32.8142
+ ],
+ "neighbors": [
+  [
+   "ma-05",
+   "Béni Mellal-Khénifra",
+   "ma"
+  ],
+  [
+   "ma-06",
+   "Casablanca-Settat",
+   "ma"
+  ],
+  [
+   "ma-08",
+   "Drâa-Tafilalet",
+   "ma"
+  ],
+  [
+   "ma-09",
+   "Souss-Massa",
+   "ma"
+  ]
+ ],
+ "sample": {
+  "name": "Igdat",
+  "at": [
+   -8.44359,
+   30.96458
+  ]
+ }
+}

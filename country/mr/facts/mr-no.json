@@ -1,0 +1,154 @@
+{
+ "code": "mr-no",
+ "name": "Nouakchott",
+ "wikidata": "Q3688",
+ "capital": [
+  "Nouakchott"
+ ],
+ "area_km2": 1497.3,
+ "population": 1446761,
+ "population_year": "2023",
+ "density_km2": 966.22,
+ "subdivisions": [
+  [
+   "Mauritania",
+   [
+    "Arafat",
+    "Dar Naim",
+    "El Mina",
+    "Ksar",
+    "Riyadh",
+    "Sebkha",
+    "Tevragh Zein",
+    "Teyarett",
+    "Toujounine"
+   ]
+  ]
+ ],
+ "mean_m": 3.5,
+ "high": {
+  "m": 26.5,
+  "at": [
+   -15.81782,
+   18.15441
+  ]
+ },
+ "low": {
+  "m": -4.5
+ },
+ "km": {
+  "roads": 4603.8,
+  "trails": 61.1,
+  "tracks": 246.0,
+  "streams": 21.6,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 26.5,
+   "at": [
+    -15.81782,
+    18.15441
+   ]
+  },
+  {
+   "name": null,
+   "m": 26.5,
+   "at": [
+    -15.82641,
+    17.89536
+   ]
+  },
+  {
+   "name": null,
+   "m": 26.0,
+   "at": [
+    -15.78692,
+    18.21149
+   ]
+  },
+  {
+   "name": null,
+   "m": 26.0,
+   "at": [
+    -15.79225,
+    18.1885
+   ]
+  },
+  {
+   "name": null,
+   "m": 25.0,
+   "at": [
+    -15.85731,
+    17.92051
+   ]
+  },
+  {
+   "name": null,
+   "m": 24.0,
+   "at": [
+    -15.78109,
+    18.21965
+   ]
+  },
+  {
+   "name": null,
+   "m": 24.0,
+   "at": [
+    -15.8204,
+    17.96052
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.5,
+   "at": [
+    -15.81645,
+    17.91071
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.0,
+   "at": [
+    -15.84752,
+    18.14756
+   ]
+  },
+  {
+   "name": null,
+   "m": 22.0,
+   "at": [
+    -15.86074,
+    18.06011
+   ]
+  }
+ ],
+ "extent_km": [
+  56.3,
+  28.6
+ ],
+ "bounds": [
+  -16.0504,
+  17.8865,
+  -15.78,
+  18.3931
+ ],
+ "neighbors": [
+  [
+   "mr-tr",
+   "Trarza",
+   "mr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -15.84752,
+   18.14756
+  ]
+ }
+}

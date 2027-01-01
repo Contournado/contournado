@@ -1,0 +1,184 @@
+{
+ "code": "mr-tz",
+ "name": "Tiris Zemmour",
+ "wikidata": "Q859567",
+ "capital": [
+  "Zouérat"
+ ],
+ "area_km2": 261543.3,
+ "population": 79129,
+ "population_year": "2023",
+ "density_km2": 0.3,
+ "subdivisions": [
+  [
+   "Mauritania",
+   [
+    "Bir Moghrein",
+    "F'Derick",
+    "Zoueratt"
+   ]
+  ]
+ ],
+ "mean_m": 323.5,
+ "high": {
+  "m": 911.0,
+  "at": [
+   -12.57583,
+   22.66399
+  ],
+  "name": "Kediet ej Jill"
+ },
+ "low": {
+  "m": 192.0
+ },
+ "km": {
+  "roads": 6733.0,
+  "trails": 38.0,
+  "tracks": 4655.2,
+  "streams": 2673.2,
+  "rail": 247.2
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 199,
+ "summits": [
+  {
+   "name": "Kediet ej Jill",
+   "m": 911.0,
+   "at": [
+    -12.57583,
+    22.66399
+   ]
+  },
+  {
+   "name": null,
+   "m": 911.0,
+   "at": [
+    -12.57445,
+    22.65116
+   ]
+  },
+  {
+   "name": null,
+   "m": 889.5,
+   "at": [
+    -12.59282,
+    22.64672
+   ]
+  },
+  {
+   "name": null,
+   "m": 874.5,
+   "at": [
+    -12.51557,
+    22.68079
+   ]
+  },
+  {
+   "name": null,
+   "m": 865.5,
+   "at": [
+    -12.54304,
+    22.67619
+   ]
+  },
+  {
+   "name": null,
+   "m": 865.0,
+   "at": [
+    -12.56089,
+    22.65401
+   ]
+  },
+  {
+   "name": null,
+   "m": 864.5,
+   "at": [
+    -12.58201,
+    22.63896
+   ]
+  },
+  {
+   "name": null,
+   "m": 863.5,
+   "at": [
+    -12.53016,
+    22.67667
+   ]
+  },
+  {
+   "name": null,
+   "m": 855.0,
+   "at": [
+    -12.60158,
+    22.66304
+   ]
+  },
+  {
+   "name": null,
+   "m": 852.5,
+   "at": [
+    -12.61685,
+    22.68142
+   ]
+  }
+ ],
+ "extent_km": [
+  661.2,
+  843.8
+ ],
+ "bounds": [
+  -13.1457,
+  21.3517,
+  -4.8277,
+  27.2981
+ ],
+ "neighbors": [
+  [
+   "mr-ad",
+   "Adrar",
+   "mr"
+  ],
+  [
+   "dz-01",
+   "Adrar",
+   "dz"
+  ],
+  [
+   "ma-12",
+   "Dakhla-Oued Ed-Dahab",
+   "ma"
+  ],
+  [
+   "ma-10",
+   "Guelmim-Oued Noun",
+   "ma"
+  ],
+  [
+   "ma-11",
+   "Laâyoune-Sakia El Hamra",
+   "ma"
+  ],
+  [
+   "dz-37",
+   "Tindouf",
+   "dz"
+  ],
+  [
+   "ml-6",
+   "Tombouctou",
+   "ml"
+  ],
+  [
+   "eh-all",
+   "Western Sahara",
+   "eh"
+  ]
+ ],
+ "sample": {
+  "name": "Kediet ej Jill",
+  "at": [
+   -12.57583,
+   22.66399
+  ]
+ }
+}

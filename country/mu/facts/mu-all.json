@@ -1,0 +1,136 @@
+{
+ "code": "mu-all",
+ "name": "Mauritius",
+ "wikidata": "Q1027",
+ "capital": [
+  "Port Louis"
+ ],
+ "area_km2": 2012.4,
+ "population": 1264613,
+ "population_year": "2017",
+ "density_km2": 628.41,
+ "mean_m": 206.0,
+ "high": {
+  "m": 828.0,
+  "at": [
+   57.40949,
+   -20.40457
+  ],
+  "name": "Piton de la Petite Rivière Noire",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Indian Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 6354.0,
+  "trails": 567.8,
+  "tracks": 3480.2,
+  "streams": 965.0,
+  "rail": 57.2
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 73,
+ "summits": [
+  {
+   "name": "Piton de la Petite Rivière Noire",
+   "m": 828.0,
+   "at": [
+    57.40949,
+    -20.40457
+   ]
+  },
+  {
+   "name": "Mount Cocotte",
+   "m": 770.5,
+   "at": [
+    57.46734,
+    -20.43947
+   ]
+  },
+  {
+   "name": "Le Pouce",
+   "m": 763.0,
+   "at": [
+    57.52896,
+    -20.19833
+   ]
+  },
+  {
+   "name": null,
+   "m": 744.0,
+   "at": [
+    57.44605,
+    -20.42017
+   ]
+  },
+  {
+   "name": null,
+   "m": 740.0,
+   "at": [
+    57.47832,
+    -20.43159
+   ]
+  },
+  {
+   "name": "Pieter Both",
+   "m": 732.5,
+   "at": [
+    57.55471,
+    -20.19269
+   ]
+  },
+  {
+   "name": "Corps de Garde",
+   "m": 696.0,
+   "at": [
+    57.45189,
+    -20.2597
+   ]
+  },
+  {
+   "name": null,
+   "m": 693.0,
+   "at": [
+    57.49686,
+    -20.45492
+   ]
+  },
+  {
+   "name": null,
+   "m": 691.5,
+   "at": [
+    57.4912,
+    -20.41985
+   ]
+  },
+  {
+   "name": null,
+   "m": 685.5,
+   "at": [
+    57.46511,
+    -20.40666
+   ]
+  }
+ ],
+ "extent_km": [
+  1134.4,
+  748.8
+ ],
+ "bounds": [
+  56.5242,
+  -20.5254,
+  63.502,
+  -10.3239
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Mount Cocotte",
+  "at": [
+   57.46734,
+   -20.43947
+  ]
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "code": "ma-03",
+ "name": "Fez-Meknes",
+ "wikidata": "Q19951027",
+ "capital": [
+  "Fez"
+ ],
+ "also": "Fès-Meknès",
+ "area_km2": 38860.1,
+ "population": 4467911,
+ "population_year": "2024",
+ "density_km2": 114.97,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Prefecture de Meknès عمالة مكناس",
+    "Province d'El Hajeb إقليم الحاجب",
+    "Province d'Ifrane ⵜⴰⵙⴳⴰ ⵏ ⵉⴼⵔⴰⵏ إقليم إفران",
+    "Province de Boulemane إقليم بولمان",
+    "Province de Moulay Yacoub إقليم مولاي يعقوب",
+    "Province de Sefrou إقليم صفرو",
+    "Province de Taounate إقليم تاونات",
+    "Province de Taza اقليم تازة",
+    "Préfecture de Fès عمالة فاس"
+   ]
+  ]
+ ],
+ "mean_m": 1035.3,
+ "high": {
+  "m": 3326.5,
+  "at": [
+   -3.8901,
+   33.56678
+  ],
+  "name": "Jbel Bou Naceur"
+ },
+ "low": {
+  "m": 33.5
+ },
+ "km": {
+  "roads": 20824.5,
+  "trails": 2893.9,
+  "tracks": 18608.8,
+  "streams": 8779.5,
+  "rail": 333.4
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 34,
+ "summits": [
+  {
+   "name": "Jbel Bou Naceur",
+   "m": 3326.5,
+   "at": [
+    -3.8901,
+    33.56678
+   ]
+  },
+  {
+   "name": null,
+   "m": 3161.5,
+   "at": [
+    -3.91706,
+    33.54761
+   ]
+  },
+  {
+   "name": null,
+   "m": 3124.5,
+   "at": [
+    -3.80891,
+    33.62212
+   ]
+  },
+  {
+   "name": null,
+   "m": 3083.0,
+   "at": [
+    -4.06365,
+    33.69842
+   ]
+  },
+  {
+   "name": null,
+   "m": 3055.5,
+   "at": [
+    -4.09026,
+    33.66542
+   ]
+  },
+  {
+   "name": null,
+   "m": 3017.5,
+   "at": [
+    -3.94315,
+    33.51699
+   ]
+  },
+  {
+   "name": null,
+   "m": 3002.5,
+   "at": [
+    -3.83157,
+    33.61969
+   ]
+  },
+  {
+   "name": null,
+   "m": 2903.5,
+   "at": [
+    -4.01387,
+    33.71813
+   ]
+  },
+  {
+   "name": null,
+   "m": 2876.5,
+   "at": [
+    -3.99276,
+    33.7207
+   ]
+  },
+  {
+   "name": null,
+   "m": 2819.5,
+   "at": [
+    -3.97319,
+    33.51313
+   ]
+  }
+ ],
+ "extent_km": [
+  254.3,
+  276.2
+ ],
+ "bounds": [
+  -5.8831,
+  32.6006,
+  -2.899,
+  34.8875
+ ],
+ "neighbors": [
+  [
+   "ma-05",
+   "Béni Mellal-Khénifra",
+   "ma"
+  ],
+  [
+   "ma-08",
+   "Drâa-Tafilalet",
+   "ma"
+  ],
+  [
+   "ma-02",
+   "Oriental",
+   "ma"
+  ],
+  [
+   "ma-04",
+   "Rabat-Salé-Kenitra",
+   "ma"
+  ],
+  [
+   "ma-01",
+   "Tangier-Tetouan-Al Hoceima",
+   "ma"
+  ]
+ ],
+ "sample": {
+  "name": "Fez",
+  "at": [
+   -5.00333,
+   34.04333
+  ]
+ }
+}

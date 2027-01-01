@@ -1,0 +1,181 @@
+{
+ "code": "ma-08",
+ "name": "Drâa-Tafilalet",
+ "wikidata": "Q19950954",
+ "capital": [
+  "Errachidia"
+ ],
+ "area_km2": 86104.4,
+ "population": 1655623,
+ "population_year": "2024",
+ "density_km2": 19.23,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Ouarzazate Province",
+    "Province d'Errachidia إقليم الرشيدية",
+    "Province de Midelt إقليم ميدلت",
+    "Province de Tinghir إقليم تنغير",
+    "Zagora Province"
+   ]
+  ]
+ ],
+ "mean_m": 1286.7,
+ "high": {
+  "m": 4062.0,
+  "at": [
+   -6.44408,
+   31.50897
+  ],
+  "name": "Jebel M'Goun جبل مكون"
+ },
+ "low": {
+  "m": 459.5
+ },
+ "km": {
+  "roads": 14129.7,
+  "trails": 10407.4,
+  "tracks": 22100.4,
+  "streams": 36679.3,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 112,
+ "summits": [
+  {
+   "name": "Jebel M'Goun جبل مكون",
+   "m": 4062.0,
+   "at": [
+    -6.44408,
+    31.50897
+   ]
+  },
+  {
+   "name": null,
+   "m": 3999.0,
+   "at": [
+    -6.4573,
+    31.4955
+   ]
+  },
+  {
+   "name": null,
+   "m": 3995.0,
+   "at": [
+    -6.42571,
+    31.5176
+   ]
+  },
+  {
+   "name": null,
+   "m": 3987.0,
+   "at": [
+    -6.40168,
+    31.52301
+   ]
+  },
+  {
+   "name": null,
+   "m": 3973.0,
+   "at": [
+    -6.47532,
+    31.49872
+   ]
+  },
+  {
+   "name": null,
+   "m": 3944.5,
+   "at": [
+    -6.41301,
+    31.51936
+   ]
+  },
+  {
+   "name": "Taska N'Zat",
+   "m": 3899.5,
+   "at": [
+    -7.64794,
+    31.16382
+   ]
+  },
+  {
+   "name": "Oumassine",
+   "m": 3899.5,
+   "at": [
+    -6.50468,
+    31.4958
+   ]
+  },
+  {
+   "name": "Aslad",
+   "m": 3869.5,
+   "at": [
+    -6.5318,
+    31.47676
+   ]
+  },
+  {
+   "name": "Borj-n-Oufraou",
+   "m": 3863.5,
+   "at": [
+    -7.67627,
+    31.15706
+   ]
+  }
+ ],
+ "extent_km": [
+  402.7,
+  441.4
+ ],
+ "bounds": [
+  -7.7524,
+  29.4766,
+  -3.1127,
+  33.0979
+ ],
+ "neighbors": [
+  [
+   "ma-05",
+   "Béni Mellal-Khénifra",
+   "ma"
+  ],
+  [
+   "ma-03",
+   "Fez-Meknes",
+   "ma"
+  ],
+  [
+   "ma-07",
+   "Marrakech-Safi",
+   "ma"
+  ],
+  [
+   "ma-02",
+   "Oriental",
+   "ma"
+  ],
+  [
+   "ma-09",
+   "Souss-Massa",
+   "ma"
+  ],
+  [
+   "dz-08",
+   "Béchar",
+   "dz"
+  ],
+  [
+   "dz-37",
+   "Tindouf",
+   "dz"
+  ]
+ ],
+ "sample": {
+  "name": "Errachidia",
+  "at": [
+   -4.42444,
+   31.93194
+  ]
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "code": "ma-09",
+ "name": "Souss-Massa",
+ "wikidata": "Q20652586",
+ "capital": [
+  "Agadir"
+ ],
+ "area_km2": 53638.6,
+ "population": 3020431,
+ "population_year": "2024",
+ "density_km2": 56.31,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Agadir Ida-Outanane Prefecture",
+    "Chtouka-Ait Baha Province",
+    "Inezgane-Ait Melloul Prefecture",
+    "Taroudant Province",
+    "Tata Province",
+    "Tiznit Province"
+   ]
+  ]
+ ],
+ "mean_m": 848.0,
+ "high": {
+  "m": 3995.0,
+  "at": [
+   -7.76296,
+   31.0827
+  ],
+  "name": "Iferouane"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 20527.3,
+  "trails": 10346.8,
+  "tracks": 21769.2,
+  "streams": 31560.9,
+  "rail": 1.2
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 56,
+ "summits": [
+  {
+   "name": "Iferouane",
+   "m": 3995.0,
+   "at": [
+    -7.76296,
+    31.0827
+   ]
+  },
+  {
+   "name": "Aksoual",
+   "m": 3891.0,
+   "at": [
+    -7.85874,
+    31.11842
+   ]
+  },
+  {
+   "name": null,
+   "m": 3891.0,
+   "at": [
+    -7.91007,
+    31.05742
+   ]
+  },
+  {
+   "name": "Jbel Angmer",
+   "m": 3866.5,
+   "at": [
+    -7.79609,
+    31.15236
+   ]
+  },
+  {
+   "name": "Bou Iguenouane",
+   "m": 3864.5,
+   "at": [
+    -7.8124,
+    31.13576
+   ]
+  },
+  {
+   "name": null,
+   "m": 3858.0,
+   "at": [
+    -7.77137,
+    31.0633
+   ]
+  },
+  {
+   "name": "Tichki",
+   "m": 3756.5,
+   "at": [
+    -7.87814,
+    31.11078
+   ]
+  },
+  {
+   "name": null,
+   "m": 3756.0,
+   "at": [
+    -7.88827,
+    31.08858
+   ]
+  },
+  {
+   "name": "Afekhoi",
+   "m": 3729.5,
+   "at": [
+    -7.90389,
+    31.07535
+   ]
+  },
+  {
+   "name": null,
+   "m": 3706.5,
+   "at": [
+    -7.7451,
+    31.07182
+   ]
+  }
+ ],
+ "extent_km": [
+  317.5,
+  353.5
+ ],
+ "bounds": [
+  -10.0104,
+  28.3111,
+  -6.3537,
+  31.1666
+ ],
+ "neighbors": [
+  [
+   "ma-08",
+   "Drâa-Tafilalet",
+   "ma"
+  ],
+  [
+   "ma-10",
+   "Guelmim-Oued Noun",
+   "ma"
+  ],
+  [
+   "ma-07",
+   "Marrakech-Safi",
+   "ma"
+  ],
+  [
+   "dz-37",
+   "Tindouf",
+   "dz"
+  ]
+ ],
+ "sample": {
+  "name": "Iferouane",
+  "at": [
+   -7.76296,
+   31.0827
+  ]
+ }
+}

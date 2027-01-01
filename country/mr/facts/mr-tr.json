@@ -1,0 +1,172 @@
+{
+ "code": "mr-tr",
+ "name": "Trarza",
+ "wikidata": "Q859581",
+ "capital": [
+  "Rosso"
+ ],
+ "area_km2": 68756.4,
+ "population": 323903,
+ "population_year": "2023",
+ "density_km2": 4.71,
+ "subdivisions": [
+  [
+   "Mauritania",
+   [
+    "Boutilimitt",
+    "Keur Macene",
+    "Mederdra",
+    "Ouad Naga",
+    "R'Kiz",
+    "Rosso"
+   ]
+  ]
+ ],
+ "mean_m": 36.4,
+ "high": {
+  "m": 143.5,
+  "at": [
+   -13.25046,
+   18.99712
+  ],
+  "name": "Touijinine"
+ },
+ "low": {
+  "m": -6.0
+ },
+ "km": {
+  "roads": 5888.1,
+  "trails": 134.9,
+  "tracks": 1946.0,
+  "streams": 2761.8,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": "Touijinine",
+   "m": 143.5,
+   "at": [
+    -13.25046,
+    18.99712
+   ]
+  },
+  {
+   "name": null,
+   "m": 142.0,
+   "at": [
+    -13.03502,
+    18.30393
+   ]
+  },
+  {
+   "name": null,
+   "m": 141.5,
+   "at": [
+    -13.21664,
+    18.81085
+   ]
+  },
+  {
+   "name": null,
+   "m": 141.0,
+   "at": [
+    -13.03004,
+    18.31468
+   ]
+  },
+  {
+   "name": null,
+   "m": 140.5,
+   "at": [
+    -13.15896,
+    18.74129
+   ]
+  },
+  {
+   "name": null,
+   "m": 139.5,
+   "at": [
+    -13.22608,
+    18.92926
+   ]
+  },
+  {
+   "name": null,
+   "m": 139.0,
+   "at": [
+    -13.24393,
+    18.93121
+   ]
+  },
+  {
+   "name": null,
+   "m": 139.0,
+   "at": [
+    -13.2647,
+    18.76258
+   ]
+  },
+  {
+   "name": null,
+   "m": 138.5,
+   "at": [
+    -13.11913,
+    18.77916
+   ]
+  },
+  {
+   "name": null,
+   "m": 138.0,
+   "at": [
+    -13.22316,
+    18.76355
+   ]
+  }
+ ],
+ "extent_km": [
+  326.8,
+  408.9
+ ],
+ "bounds": [
+  -16.5207,
+  16.0617,
+  -12.669,
+  19.0006
+ ],
+ "neighbors": [
+  [
+   "mr-ad",
+   "Adrar",
+   "mr"
+  ],
+  [
+   "mr-br",
+   "Brakna",
+   "mr"
+  ],
+  [
+   "mr-in",
+   "Inchiri",
+   "mr"
+  ],
+  [
+   "mr-no",
+   "Nouakchott",
+   "mr"
+  ],
+  [
+   "sn-sl",
+   "Saint Louis",
+   "sn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -13.21664,
+   18.81085
+  ]
+ }
+}

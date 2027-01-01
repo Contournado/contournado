@@ -1,0 +1,164 @@
+{
+ "code": "ma-12",
+ "name": "Dakhla-Oued Ed-Dahab",
+ "wikidata": "Q21235104",
+ "capital": [
+  "Dakhla"
+ ],
+ "area_km2": 128505.9,
+ "population": 219965,
+ "population_year": "2024",
+ "density_km2": 1.71,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Oued Ed-Dahab Province",
+    "Province d'Aousserd إقليم أوسرد"
+   ]
+  ]
+ ],
+ "mean_m": 218.3,
+ "high": {
+  "m": 711.5,
+  "at": [
+   -14.2818,
+   22.56464
+  ]
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 2963.1,
+  "trails": 78.2,
+  "tracks": 5788.1,
+  "streams": 1679.9,
+  "rail": 5.9
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 711.5,
+   "at": [
+    -14.2818,
+    22.56464
+   ]
+  },
+  {
+   "name": null,
+   "m": 611.0,
+   "at": [
+    -14.323,
+    22.60284
+   ]
+  },
+  {
+   "name": null,
+   "m": 585.5,
+   "at": [
+    -14.5592,
+    22.62312
+   ]
+  },
+  {
+   "name": null,
+   "m": 581.0,
+   "at": [
+    -12.80757,
+    23.50001
+   ]
+  },
+  {
+   "name": null,
+   "m": 578.5,
+   "at": [
+    -14.30308,
+    22.55227
+   ]
+  },
+  {
+   "name": null,
+   "m": 578.5,
+   "at": [
+    -14.27133,
+    22.54149
+   ]
+  },
+  {
+   "name": null,
+   "m": 572.5,
+   "at": [
+    -12.81753,
+    23.52031
+   ]
+  },
+  {
+   "name": null,
+   "m": 564.5,
+   "at": [
+    -12.83452,
+    23.503
+   ]
+  },
+  {
+   "name": null,
+   "m": 554.5,
+   "at": [
+    -14.28472,
+    22.62312
+   ]
+  },
+  {
+   "name": null,
+   "m": 546.0,
+   "at": [
+    -13.05339,
+    24.00185
+   ]
+  }
+ ],
+ "extent_km": [
+  435.2,
+  524.1
+ ],
+ "bounds": [
+  -17.1048,
+  20.7698,
+  -12.0,
+  24.6832
+ ],
+ "neighbors": [
+  [
+   "ma-11",
+   "Laâyoune-Sakia El Hamra",
+   "ma"
+  ],
+  [
+   "mr-ad",
+   "Adrar",
+   "mr"
+  ],
+  [
+   "mr-dn",
+   "Dakhlet Nouadhibou",
+   "mr"
+  ],
+  [
+   "mr-tz",
+   "Tiris Zemmour",
+   "mr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -14.2818,
+   22.56464
+  ]
+ }
+}

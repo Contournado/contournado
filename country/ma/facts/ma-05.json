@@ -1,0 +1,171 @@
+{
+ "code": "ma-05",
+ "name": "Béni Mellal-Khénifra",
+ "wikidata": "Q19953016",
+ "capital": [
+  "Beni Mellal"
+ ],
+ "area_km2": 27655.3,
+ "population": 2525801,
+ "population_year": "2024",
+ "density_km2": 91.33,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Province d'Azilal إقليم أزيلال",
+    "Province de Beni Mellal إقليم بني ملال",
+    "Province de Fquih Ben Saleh إقليم الفقيه بن صالح",
+    "Province de Khouribga إقليم خريبكة",
+    "Province de Khénifra إقليم خنيفرة"
+   ]
+  ]
+ ],
+ "mean_m": 1209.0,
+ "high": {
+  "m": 3819.0,
+  "at": [
+   -6.71685,
+   31.49799
+  ],
+  "name": "Jbel Tignousti"
+ },
+ "low": {
+  "m": 315.0
+ },
+ "km": {
+  "roads": 15837.3,
+  "trails": 5040.6,
+  "tracks": 15465.6,
+  "streams": 8092.8,
+  "rail": 59.4
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 36,
+ "summits": [
+  {
+   "name": "Jbel Tignousti",
+   "m": 3819.0,
+   "at": [
+    -6.71685,
+    31.49799
+   ]
+  },
+  {
+   "name": "Jbel Rat",
+   "m": 3781.0,
+   "at": [
+    -6.74226,
+    31.5214
+   ]
+  },
+  {
+   "name": "Tagafayt",
+   "m": 3749.0,
+   "at": [
+    -6.25543,
+    31.65462
+   ]
+  },
+  {
+   "name": null,
+   "m": 3712.5,
+   "at": [
+    -6.2271,
+    31.66383
+   ]
+  },
+  {
+   "name": "Jebel Azourki",
+   "m": 3683.5,
+   "at": [
+    -6.26092,
+    31.74707
+   ]
+  },
+  {
+   "name": null,
+   "m": 3633.0,
+   "at": [
+    -6.20582,
+    31.66675
+   ]
+  },
+  {
+   "name": null,
+   "m": 3587.5,
+   "at": [
+    -6.76938,
+    31.5435
+   ]
+  },
+  {
+   "name": null,
+   "m": 3557.5,
+   "at": [
+    -6.52631,
+    31.54013
+   ]
+  },
+  {
+   "name": null,
+   "m": 3553.0,
+   "at": [
+    -6.51687,
+    31.5454
+   ]
+  },
+  {
+   "name": null,
+   "m": 3518.0,
+   "at": [
+    -6.42983,
+    31.58606
+   ]
+  }
+ ],
+ "extent_km": [
+  238.4,
+  195.5
+ ],
+ "bounds": [
+  -7.3211,
+  31.339,
+  -5.2412,
+  33.4826
+ ],
+ "neighbors": [
+  [
+   "ma-06",
+   "Casablanca-Settat",
+   "ma"
+  ],
+  [
+   "ma-08",
+   "Drâa-Tafilalet",
+   "ma"
+  ],
+  [
+   "ma-03",
+   "Fez-Meknes",
+   "ma"
+  ],
+  [
+   "ma-07",
+   "Marrakech-Safi",
+   "ma"
+  ],
+  [
+   "ma-04",
+   "Rabat-Salé-Kenitra",
+   "ma"
+  ]
+ ],
+ "sample": {
+  "name": "Jbel Rat",
+  "at": [
+   -6.74226,
+   31.5214
+  ]
+ }
+}

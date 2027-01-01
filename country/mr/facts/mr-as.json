@@ -1,0 +1,175 @@
+{
+ "code": "mr-as",
+ "name": "Assaba",
+ "wikidata": "Q738546",
+ "capital": [
+  "Kiffa"
+ ],
+ "area_km2": 35877.9,
+ "population": 451804,
+ "population_year": "2023",
+ "density_km2": 12.59,
+ "subdivisions": [
+  [
+   "Mauritania",
+   [
+    "Barkeol",
+    "Boumdeid",
+    "Guerrou",
+    "Kankossa",
+    "Kiffa"
+   ]
+  ]
+ ],
+ "mean_m": 175.2,
+ "high": {
+  "m": 631.5,
+  "at": [
+   -11.74327,
+   16.97151
+  ]
+ },
+ "low": {
+  "m": 23.5
+ },
+ "km": {
+  "roads": 2466.9,
+  "trails": 142.6,
+  "tracks": 1977.9,
+  "streams": 3039.8,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 82,
+ "summits": [
+  {
+   "name": null,
+   "m": 631.5,
+   "at": [
+    -11.74327,
+    16.97151
+   ]
+  },
+  {
+   "name": null,
+   "m": 623.5,
+   "at": [
+    -11.69726,
+    16.90303
+   ]
+  },
+  {
+   "name": null,
+   "m": 607.0,
+   "at": [
+    -11.44132,
+    17.83065
+   ]
+  },
+  {
+   "name": null,
+   "m": 602.5,
+   "at": [
+    -11.46106,
+    17.84324
+   ]
+  },
+  {
+   "name": null,
+   "m": 600.0,
+   "at": [
+    -11.53625,
+    17.14481
+   ]
+  },
+  {
+   "name": null,
+   "m": 593.5,
+   "at": [
+    -11.34725,
+    18.06256
+   ]
+  },
+  {
+   "name": null,
+   "m": 587.5,
+   "at": [
+    -11.71168,
+    16.89203
+   ]
+  },
+  {
+   "name": null,
+   "m": 583.5,
+   "at": [
+    -11.55049,
+    17.14235
+   ]
+  },
+  {
+   "name": null,
+   "m": 579.5,
+   "at": [
+    -11.38656,
+    18.073
+   ]
+  },
+  {
+   "name": null,
+   "m": 577.5,
+   "at": [
+    -11.41986,
+    17.81954
+   ]
+  }
+ ],
+ "extent_km": [
+  356.7,
+  240.4
+ ],
+ "bounds": [
+  -12.839,
+  15.1036,
+  -10.5846,
+  18.311
+ ],
+ "neighbors": [
+  [
+   "mr-br",
+   "Brakna",
+   "mr"
+  ],
+  [
+   "mr-go",
+   "Gorgol",
+   "mr"
+  ],
+  [
+   "mr-gd",
+   "Guidimaka",
+   "mr"
+  ],
+  [
+   "mr-hg",
+   "Hodh el Gharbi",
+   "mr"
+  ],
+  [
+   "mr-tg",
+   "Tagant",
+   "mr"
+  ],
+  [
+   "ml-1",
+   "Kayes",
+   "ml"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -11.74327,
+   16.97151
+  ]
+ }
+}

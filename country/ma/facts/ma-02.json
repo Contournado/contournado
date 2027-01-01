@@ -1,0 +1,185 @@
+{
+ "code": "ma-02",
+ "name": "Oriental",
+ "wikidata": "Q23048167",
+ "capital": [
+  "Oujda"
+ ],
+ "area_km2": 66099.6,
+ "population": 2294665,
+ "population_year": "2024",
+ "density_km2": 34.72,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Province de Berkane إقليم بركان",
+    "Province de Driouch إقليم الدريوش",
+    "Province de Figuig إقليم الناظور",
+    "Province de Guercif إقليم جرسيف",
+    "Province de Jerada إقليم جرادة",
+    "Province de Nador إقليم الناظور",
+    "Province de Taourirt إقليم تاوريرت",
+    "Préfecture d'Oujda-Angad عمالة وجدة - أنجاد"
+   ]
+  ]
+ ],
+ "mean_m": 1026.7,
+ "high": {
+  "m": 3313.0,
+  "at": [
+   -3.8877,
+   33.57093
+  ]
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 20604.9,
+  "trails": 1457.4,
+  "tracks": 19370.7,
+  "streams": 12166.8,
+  "rail": 680.7
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 139,
+ "summits": [
+  {
+   "name": null,
+   "m": 3313.0,
+   "at": [
+    -3.8877,
+    33.57093
+   ]
+  },
+  {
+   "name": "Jbel Bou M'khalled",
+   "m": 3243.5,
+   "at": [
+    -3.91791,
+    33.55233
+   ]
+  },
+  {
+   "name": "Moussa ou Salah",
+   "m": 3166.0,
+   "at": [
+    -4.06228,
+    33.69184
+   ]
+  },
+  {
+   "name": "Jbel Bouiblane",
+   "m": 3075.0,
+   "at": [
+    -4.07722,
+    33.67913
+   ]
+  },
+  {
+   "name": "Jabal Waouchist 3047",
+   "m": 3056.5,
+   "at": [
+    -3.94933,
+    33.52257
+   ]
+  },
+  {
+   "name": null,
+   "m": 3015.5,
+   "at": [
+    -3.93474,
+    33.5323
+   ]
+  },
+  {
+   "name": null,
+   "m": 2994.0,
+   "at": [
+    -4.09404,
+    33.66356
+   ]
+  },
+  {
+   "name": null,
+   "m": 2967.5,
+   "at": [
+    -4.01027,
+    33.71613
+   ]
+  },
+  {
+   "name": null,
+   "m": 2927.5,
+   "at": [
+    -3.835,
+    33.6194
+   ]
+  },
+  {
+   "name": null,
+   "m": 2919.0,
+   "at": [
+    -4.0379,
+    33.70627
+   ]
+  }
+ ],
+ "extent_km": [
+  414.3,
+  289.8
+ ],
+ "bounds": [
+  -4.1231,
+  31.7136,
+  -0.9984,
+  35.4398
+ ],
+ "neighbors": [
+  [
+   "ma-08",
+   "Drâa-Tafilalet",
+   "ma"
+  ],
+  [
+   "ma-03",
+   "Fez-Meknes",
+   "ma"
+  ],
+  [
+   "ma-01",
+   "Tangier-Tetouan-Al Hoceima",
+   "ma"
+  ],
+  [
+   "dz-08",
+   "Béchar",
+   "dz"
+  ],
+  [
+   "es-ciudadmelilla",
+   "Ciudad Autónoma de Melilla",
+   "es"
+  ],
+  [
+   "dz-45",
+   "Naâma",
+   "dz"
+  ],
+  [
+   "dz-13",
+   "Tlemcen",
+   "dz"
+  ]
+ ],
+ "sample": {
+  "name": "Oujda",
+  "at": [
+   -1.91139,
+   34.68667
+  ]
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "code": "ma-10",
+ "name": "Guelmim-Oued Noun",
+ "wikidata": "Q19951051",
+ "capital": [
+  "Guelmim"
+ ],
+ "area_km2": 44651.1,
+ "population": 448685,
+ "population_year": "2024",
+ "density_km2": 10.05,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Assa-Zag Province",
+    "Guelmim Province",
+    "Province de Tan-Tan إقليم طانطان",
+    "Sidi Ifni Province"
+   ]
+  ]
+ ],
+ "mean_m": 417.7,
+ "high": {
+  "m": 1465.0,
+  "at": [
+   -9.24405,
+   29.3827
+  ]
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 5388.7,
+  "trails": 3188.9,
+  "tracks": 9592.4,
+  "streams": 13859.0,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": null,
+   "m": 1465.0,
+   "at": [
+    -9.24405,
+    29.3827
+   ]
+  },
+  {
+   "name": null,
+   "m": 1460.0,
+   "at": [
+    -9.24062,
+    29.39511
+   ]
+  },
+  {
+   "name": null,
+   "m": 1458.0,
+   "at": [
+    -9.26465,
+    29.38808
+   ]
+  },
+  {
+   "name": null,
+   "m": 1452.5,
+   "at": [
+    -9.25881,
+    29.40528
+   ]
+  },
+  {
+   "name": null,
+   "m": 1451.5,
+   "at": [
+    -9.22585,
+    29.39227
+   ]
+  },
+  {
+   "name": null,
+   "m": 1451.0,
+   "at": [
+    -9.28508,
+    29.39556
+   ]
+  },
+  {
+   "name": null,
+   "m": 1447.5,
+   "at": [
+    -9.29555,
+    29.39631
+   ]
+  },
+  {
+   "name": null,
+   "m": 1442.0,
+   "at": [
+    -9.31306,
+    29.40363
+   ]
+  },
+  {
+   "name": null,
+   "m": 1439.5,
+   "at": [
+    -9.30362,
+    29.3812
+   ]
+  },
+  {
+   "name": null,
+   "m": 1437.5,
+   "at": [
+    -9.32113,
+    29.39167
+   ]
+  }
+ ],
+ "extent_km": [
+  277.4,
+  305.0
+ ],
+ "bounds": [
+  -11.7819,
+  27.1361,
+  -8.6675,
+  29.6306
+ ],
+ "neighbors": [
+  [
+   "ma-11",
+   "Laâyoune-Sakia El Hamra",
+   "ma"
+  ],
+  [
+   "ma-09",
+   "Souss-Massa",
+   "ma"
+  ],
+  [
+   "dz-37",
+   "Tindouf",
+   "dz"
+  ],
+  [
+   "mr-tz",
+   "Tiris Zemmour",
+   "mr"
+  ],
+  [
+   "eh-all",
+   "Western Sahara",
+   "eh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -9.28508,
+   29.39556
+  ]
+ }
+}
