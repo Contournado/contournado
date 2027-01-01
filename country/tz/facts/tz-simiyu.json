@@ -1,0 +1,170 @@
+{
+ "code": "tz-simiyu",
+ "name": "Simiyu",
+ "wikidata": "Q2787568",
+ "capital": [
+  "Bariadi"
+ ],
+ "area_km2": 24186.0,
+ "population": 2140497,
+ "population_year": "2022",
+ "density_km2": 88.5,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bariadi",
+    "Busega",
+    "Itilima",
+    "Maswa",
+    "Meatu"
+   ]
+  ]
+ ],
+ "mean_m": 1356.2,
+ "high": {
+  "m": 2017.5,
+  "at": [
+   34.65903,
+   -2.78248
+  ]
+ },
+ "low": {
+  "m": 1025.5
+ },
+ "km": {
+  "roads": 24088.0,
+  "trails": 11988.9,
+  "tracks": 6125.1,
+  "streams": 7744.5,
+  "rail": 33.9
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 2017.5,
+   "at": [
+    34.65903,
+    -2.78248
+   ]
+  },
+  {
+   "name": null,
+   "m": 2007.5,
+   "at": [
+    34.72632,
+    -2.66245
+   ]
+  },
+  {
+   "name": null,
+   "m": 1932.5,
+   "at": [
+    34.69817,
+    -2.82089
+   ]
+  },
+  {
+   "name": null,
+   "m": 1920.0,
+   "at": [
+    34.61663,
+    -2.75607
+   ]
+  },
+  {
+   "name": null,
+   "m": 1887.0,
+   "at": [
+    34.68118,
+    -2.81043
+   ]
+  },
+  {
+   "name": null,
+   "m": 1879.5,
+   "at": [
+    34.67242,
+    -2.80237
+   ]
+  },
+  {
+   "name": null,
+   "m": 1878.5,
+   "at": [
+    34.7095,
+    -2.64273
+   ]
+  },
+  {
+   "name": null,
+   "m": 1865.0,
+   "at": [
+    34.5823,
+    -2.6141
+   ]
+  },
+  {
+   "name": null,
+   "m": 1863.0,
+   "at": [
+    34.60702,
+    -2.575
+   ]
+  },
+  {
+   "name": null,
+   "m": 1855.5,
+   "at": [
+    34.75928,
+    -2.5918
+   ]
+  }
+ ],
+ "extent_km": [
+  211.9,
+  200.1
+ ],
+ "bounds": [
+  33.4238,
+  -4.087,
+  35.2242,
+  -2.1812
+ ],
+ "neighbors": [
+  [
+   "tz-arusha",
+   "Arusha",
+   "tz"
+  ],
+  [
+   "tz-mara",
+   "Mara",
+   "tz"
+  ],
+  [
+   "tz-mtwara",
+   "Mtwara",
+   "tz"
+  ],
+  [
+   "tz-shinyanga",
+   "Shinyanga",
+   "tz"
+  ],
+  [
+   "tz-singida",
+   "Singida",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   34.65903,
+   -2.78248
+  ]
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "code": "tz-morogoro",
+ "name": "Morogoro",
+ "wikidata": "Q458388",
+ "capital": [
+  "Morogoro"
+ ],
+ "area_km2": 70126.2,
+ "population": 3197104,
+ "population_year": "2022",
+ "density_km2": 45.59,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Gairo",
+    "Kilombero",
+    "Kilosa",
+    "Morogoro",
+    "Morogoro Urban",
+    "Mvomero",
+    "Ulanga"
+   ]
+  ]
+ ],
+ "mean_m": 521.7,
+ "high": {
+  "m": 2642.5,
+  "at": [
+   37.62088,
+   -7.09093
+  ],
+  "name": "Lukwangule peak"
+ },
+ "low": {
+  "m": 46.5
+ },
+ "km": {
+  "roads": 15966.8,
+  "trails": 5912.4,
+  "tracks": 8415.2,
+  "streams": 8492.8,
+  "rail": 839.9
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": "Lukwangule peak",
+   "m": 2642.5,
+   "at": [
+    37.62088,
+    -7.09093
+   ]
+  },
+  {
+   "name": null,
+   "m": 2641.0,
+   "at": [
+    37.66963,
+    -7.16996
+   ]
+  },
+  {
+   "name": "Kimandu Hill",
+   "m": 2635.0,
+   "at": [
+    37.66877,
+    -7.15889
+   ]
+  },
+  {
+   "name": null,
+   "m": 2628.0,
+   "at": [
+    37.60869,
+    -7.14254
+   ]
+  },
+  {
+   "name": null,
+   "m": 2572.5,
+   "at": [
+    37.62019,
+    -7.10251
+   ]
+  },
+  {
+   "name": null,
+   "m": 2550.0,
+   "at": [
+    37.61521,
+    -7.11443
+   ]
+  },
+  {
+   "name": null,
+   "m": 2541.5,
+   "at": [
+    37.6262,
+    -7.11869
+   ]
+  },
+  {
+   "name": null,
+   "m": 2494.0,
+   "at": [
+    37.63719,
+    -7.1548
+   ]
+  },
+  {
+   "name": null,
+   "m": 2492.5,
+   "at": [
+    37.63976,
+    -7.14475
+   ]
+  },
+  {
+   "name": null,
+   "m": 2430.5,
+   "at": [
+    37.71546,
+    -7.16025
+   ]
+  }
+ ],
+ "extent_km": [
+  458.3,
+  352.1
+ ],
+ "bounds": [
+  35.3241,
+  -9.9235,
+  38.5166,
+  -5.8023
+ ],
+ "neighbors": [
+  [
+   "tz-dodoma",
+   "Dodoma",
+   "tz"
+  ],
+  [
+   "tz-iringa",
+   "Iringa",
+   "tz"
+  ],
+  [
+   "tz-lindi",
+   "Lindi",
+   "tz"
+  ],
+  [
+   "tz-manyara",
+   "Manyara",
+   "tz"
+  ],
+  [
+   "tz-njombe",
+   "Njombe",
+   "tz"
+  ],
+  [
+   "tz-pwani",
+   "Pwani",
+   "tz"
+  ],
+  [
+   "tz-ruvuma",
+   "Ruvuma",
+   "tz"
+  ],
+  [
+   "tz-tanga",
+   "Tanga",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": "Lukwangule peak",
+  "at": [
+   37.62088,
+   -7.09093
+  ]
+ }
+}

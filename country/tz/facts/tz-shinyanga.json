@@ -1,0 +1,165 @@
+{
+ "code": "tz-shinyanga",
+ "name": "Shinyanga",
+ "wikidata": "Q153339",
+ "capital": [
+  "Shinyanga"
+ ],
+ "area_km2": 16422.4,
+ "population": 2241299,
+ "population_year": "2022",
+ "density_km2": 136.48,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Kahama",
+    "Kahama Township Authority",
+    "Kishapu",
+    "Shinyanga",
+    "Shinyanga Urban"
+   ]
+  ]
+ ],
+ "mean_m": 1169.7,
+ "high": {
+  "m": 1481.5,
+  "at": [
+   32.49438,
+   -3.54812
+  ]
+ },
+ "low": {
+  "m": 1040.0
+ },
+ "km": {
+  "roads": 22515.8,
+  "trails": 7403.0,
+  "tracks": 7866.5,
+  "streams": 1120.3,
+  "rail": 117.1
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1481.5,
+   "at": [
+    32.49438,
+    -3.54812
+   ]
+  },
+  {
+   "name": null,
+   "m": 1481.5,
+   "at": [
+    32.4767,
+    -3.55171
+   ]
+  },
+  {
+   "name": null,
+   "m": 1478.5,
+   "at": [
+    32.53678,
+    -3.5219
+   ]
+  },
+  {
+   "name": null,
+   "m": 1476.5,
+   "at": [
+    33.27922,
+    -3.80542
+   ]
+  },
+  {
+   "name": null,
+   "m": 1475.5,
+   "at": [
+    32.52374,
+    -3.5291
+   ]
+  },
+  {
+   "name": null,
+   "m": 1469.5,
+   "at": [
+    32.3368,
+    -3.6247
+   ]
+  },
+  {
+   "name": null,
+   "m": 1469.5,
+   "at": [
+    32.52357,
+    -3.51693
+   ]
+  },
+  {
+   "name": null,
+   "m": 1466.5,
+   "at": [
+    32.50983,
+    -3.50425
+   ]
+  },
+  {
+   "name": null,
+   "m": 1450.5,
+   "at": [
+    32.56923,
+    -3.50237
+   ]
+  },
+  {
+   "name": null,
+   "m": 1432.5,
+   "at": [
+    32.68424,
+    -3.33564
+   ]
+  }
+ ],
+ "extent_km": [
+  125.5,
+  283.4
+ ],
+ "bounds": [
+  31.683,
+  -4.3266,
+  34.2343,
+  -3.1978
+ ],
+ "neighbors": [
+  [
+   "tz-dodoma",
+   "Dodoma",
+   "tz"
+  ],
+  [
+   "tz-mtwara",
+   "Mtwara",
+   "tz"
+  ],
+  [
+   "tz-simiyu",
+   "Simiyu",
+   "tz"
+  ],
+  [
+   "tz-tabora",
+   "Tabora",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   32.49438,
+   -3.54812
+  ]
+ }
+}

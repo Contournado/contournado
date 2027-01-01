@@ -1,0 +1,171 @@
+{
+ "code": "tz-ruvuma",
+ "name": "Ruvuma",
+ "wikidata": "Q115318",
+ "capital": [
+  "Songea"
+ ],
+ "area_km2": 62700.3,
+ "population": 1848794,
+ "population_year": "2022",
+ "density_km2": 29.49,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Mbinga",
+    "Namtumbo",
+    "Nyasa",
+    "Songea",
+    "Songea Urban",
+    "Tunduru"
+   ]
+  ]
+ ],
+ "mean_m": 756.0,
+ "high": {
+  "m": 2111.5,
+  "at": [
+   34.90932,
+   -11.01104
+  ]
+ },
+ "low": {
+  "m": 216.0
+ },
+ "km": {
+  "roads": 12646.8,
+  "trails": 2239.9,
+  "tracks": 2840.0,
+  "streams": 4935.6,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 2111.5,
+   "at": [
+    34.90932,
+    -11.01104
+   ]
+  },
+  {
+   "name": null,
+   "m": 2059.5,
+   "at": [
+    34.82074,
+    -10.94178
+   ]
+  },
+  {
+   "name": null,
+   "m": 2048.5,
+   "at": [
+    34.80426,
+    -10.97346
+   ]
+  },
+  {
+   "name": null,
+   "m": 2034.0,
+   "at": [
+    34.82211,
+    -10.99588
+   ]
+  },
+  {
+   "name": null,
+   "m": 2029.0,
+   "at": [
+    34.89335,
+    -11.14109
+   ]
+  },
+  {
+   "name": null,
+   "m": 2013.5,
+   "at": [
+    34.82984,
+    -11.01408
+   ]
+  },
+  {
+   "name": null,
+   "m": 2012.0,
+   "at": [
+    34.83447,
+    -11.0316
+   ]
+  },
+  {
+   "name": null,
+   "m": 1996.0,
+   "at": [
+    34.84649,
+    -11.03952
+   ]
+  },
+  {
+   "name": null,
+   "m": 1986.5,
+   "at": [
+    34.91584,
+    -10.98998
+   ]
+  },
+  {
+   "name": null,
+   "m": 1986.0,
+   "at": [
+    34.83533,
+    -10.91717
+   ]
+  }
+ ],
+ "extent_km": [
+  279.5,
+  388.0
+ ],
+ "bounds": [
+  34.5694,
+  -11.764,
+  38.1138,
+  -9.2504
+ ],
+ "neighbors": [
+  [
+   "tz-lindi",
+   "Lindi",
+   "tz"
+  ],
+  [
+   "tz-morogoro",
+   "Morogoro",
+   "tz"
+  ],
+  [
+   "tz-mtwara",
+   "Mtwara",
+   "tz"
+  ],
+  [
+   "tz-njombe",
+   "Njombe",
+   "tz"
+  ],
+  [
+   "mz-a",
+   "Niassa",
+   "mz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   34.90932,
+   -11.01104
+  ]
+ }
+}

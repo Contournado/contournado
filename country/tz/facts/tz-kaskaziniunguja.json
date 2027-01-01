@@ -1,0 +1,145 @@
+{
+ "code": "tz-kaskaziniunguja",
+ "name": "Kaskazini Unguja",
+ "area_km2": 463.9,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Kaskazini A",
+    "Kaskazini B"
+   ]
+  ]
+ ],
+ "mean_m": 36.4,
+ "high": {
+  "m": 109.5,
+  "at": [
+   39.29166,
+   -5.99623
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1338.0,
+  "trails": 397.8,
+  "tracks": 1049.4,
+  "streams": 3.5,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 109.5,
+   "at": [
+    39.25115,
+    -5.93835
+   ]
+  },
+  {
+   "name": null,
+   "m": 109.5,
+   "at": [
+    39.29166,
+    -5.99623
+   ]
+  },
+  {
+   "name": null,
+   "m": 105.5,
+   "at": [
+    39.29767,
+    -6.02627
+   ]
+  },
+  {
+   "name": null,
+   "m": 104.5,
+   "at": [
+    39.28428,
+    -5.94637
+   ]
+  },
+  {
+   "name": null,
+   "m": 103.5,
+   "at": [
+    39.28702,
+    -5.95867
+   ]
+  },
+  {
+   "name": null,
+   "m": 102.5,
+   "at": [
+    39.30041,
+    -6.01723
+   ]
+  },
+  {
+   "name": null,
+   "m": 97.5,
+   "at": [
+    39.28805,
+    -5.97779
+   ]
+  },
+  {
+   "name": null,
+   "m": 91.5,
+   "at": [
+    39.28702,
+    -5.91854
+   ]
+  },
+  {
+   "name": null,
+   "m": 86.5,
+   "at": [
+    39.2884,
+    -5.85161
+   ]
+  },
+  {
+   "name": null,
+   "m": 86.5,
+   "at": [
+    39.26797,
+    -5.94211
+   ]
+  }
+ ],
+ "extent_km": [
+  35.4,
+  24.3
+ ],
+ "bounds": [
+  39.1823,
+  -6.0422,
+  39.4021,
+  -5.7241
+ ],
+ "neighbors": [
+  [
+   "tz-kusiniunguja",
+   "Kusini Unguja",
+   "tz"
+  ],
+  [
+   "tz-mjinimagharibi",
+   "Mjini Magharibi",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   39.28702,
+   -5.95867
+  ]
+ }
+}

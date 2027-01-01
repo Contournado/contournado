@@ -1,0 +1,177 @@
+{
+ "code": "tz-manyara",
+ "name": "Manyara",
+ "wikidata": "Q331117",
+ "capital": [
+  "Babati"
+ ],
+ "area_km2": 46680.7,
+ "population": 1892502,
+ "population_year": "2022",
+ "density_km2": 40.54,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Babati",
+    "Babati UrbanBabati Urban",
+    "Hanang",
+    "Kiteto",
+    "Mbulu",
+    "Simanjiro"
+   ]
+  ]
+ ],
+ "mean_m": 1259.3,
+ "high": {
+  "m": 3392.0,
+  "at": [
+   35.40147,
+   -4.43379
+  ],
+  "name": "Mt Hanang"
+ },
+ "low": {
+  "m": 529.0
+ },
+ "km": {
+  "roads": 29669.2,
+  "trails": 11091.9,
+  "tracks": 10124.2,
+  "streams": 4140.6,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 21,
+ "summits": [
+  {
+   "name": "Mt Hanang",
+   "m": 3392.0,
+   "at": [
+    35.40147,
+    -4.43379
+   ]
+  },
+  {
+   "name": null,
+   "m": 3286.5,
+   "at": [
+    35.38962,
+    -4.44354
+   ]
+  },
+  {
+   "name": null,
+   "m": 2426.0,
+   "at": [
+    35.47751,
+    -4.10083
+   ]
+  },
+  {
+   "name": null,
+   "m": 2416.5,
+   "at": [
+    35.80092,
+    -4.22941
+   ]
+  },
+  {
+   "name": null,
+   "m": 2416.0,
+   "at": [
+    35.4849,
+    -4.07652
+   ]
+  },
+  {
+   "name": null,
+   "m": 2416.0,
+   "at": [
+    35.48558,
+    -4.09364
+   ]
+  },
+  {
+   "name": null,
+   "m": 2404.0,
+   "at": [
+    35.47048,
+    -4.11641
+   ]
+  },
+  {
+   "name": null,
+   "m": 2391.0,
+   "at": [
+    35.49142,
+    -4.06059
+   ]
+  },
+  {
+   "name": null,
+   "m": 2388.5,
+   "at": [
+    35.48575,
+    -4.04929
+   ]
+  },
+  {
+   "name": null,
+   "m": 2382.0,
+   "at": [
+    35.49434,
+    -4.04261
+   ]
+  }
+ ],
+ "extent_km": [
+  278.3,
+  347.9
+ ],
+ "bounds": [
+  34.8652,
+  -5.9535,
+  38.0009,
+  -3.4509
+ ],
+ "neighbors": [
+  [
+   "tz-arusha",
+   "Arusha",
+   "tz"
+  ],
+  [
+   "tz-dodoma",
+   "Dodoma",
+   "tz"
+  ],
+  [
+   "tz-kilimanjaro",
+   "Kilimanjaro",
+   "tz"
+  ],
+  [
+   "tz-morogoro",
+   "Morogoro",
+   "tz"
+  ],
+  [
+   "tz-singida",
+   "Singida",
+   "tz"
+  ],
+  [
+   "tz-tanga",
+   "Tanga",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": "Mt Hanang",
+  "at": [
+   35.40147,
+   -4.43379
+  ]
+ }
+}

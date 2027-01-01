@@ -1,0 +1,183 @@
+{
+ "code": "tz-kagera",
+ "name": "Kagera",
+ "wikidata": "Q309190",
+ "capital": [
+  "Bukoba"
+ ],
+ "area_km2": 26435.3,
+ "population": 2989299,
+ "population_year": "2022",
+ "density_km2": 113.08,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Biharamulo",
+    "Bukoba",
+    "Bukoba Urban",
+    "Karagwe",
+    "Kyerwa",
+    "Missenyi",
+    "Muleba",
+    "Ngara"
+   ]
+  ]
+ ],
+ "mean_m": 1327.8,
+ "high": {
+  "m": 1911.0,
+  "at": [
+   30.6988,
+   -1.17897
+  ]
+ },
+ "low": {
+  "m": 1129.5
+ },
+ "km": {
+  "roads": 27782.6,
+  "trails": 12134.7,
+  "tracks": 3773.2,
+  "streams": 1775.5,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 1911.0,
+   "at": [
+    30.6988,
+    -1.17897
+   ]
+  },
+  {
+   "name": null,
+   "m": 1853.0,
+   "at": [
+    30.86446,
+    -1.29224
+   ]
+  },
+  {
+   "name": null,
+   "m": 1848.5,
+   "at": [
+    30.71683,
+    -1.21519
+   ]
+  },
+  {
+   "name": null,
+   "m": 1845.5,
+   "at": [
+    30.72078,
+    -2.40436
+   ]
+  },
+  {
+   "name": null,
+   "m": 1844.5,
+   "at": [
+    30.68816,
+    -1.18464
+   ]
+  },
+  {
+   "name": null,
+   "m": 1844.0,
+   "at": [
+    30.66791,
+    -2.5004
+   ]
+  },
+  {
+   "name": null,
+   "m": 1840.5,
+   "at": [
+    30.67134,
+    -2.4745
+   ]
+  },
+  {
+   "name": null,
+   "m": 1837.0,
+   "at": [
+    30.67924,
+    -2.49165
+   ]
+  },
+  {
+   "name": null,
+   "m": 1836.0,
+   "at": [
+    30.65761,
+    -2.51017
+   ]
+  },
+  {
+   "name": null,
+   "m": 1834.5,
+   "at": [
+    30.69142,
+    -1.19768
+   ]
+  }
+ ],
+ "extent_km": [
+  264.3,
+  245.5
+ ],
+ "bounds": [
+  30.4114,
+  -3.3627,
+  32.6185,
+  -0.9858
+ ],
+ "neighbors": [
+  [
+   "tz-dodoma",
+   "Dodoma",
+   "tz"
+  ],
+  [
+   "tz-kigoma",
+   "Kigoma",
+   "tz"
+  ],
+  [
+   "bi-ca",
+   "Cankuzo",
+   "bi"
+  ],
+  [
+   "ug-c",
+   "Central Region",
+   "ug"
+  ],
+  [
+   "rw-02",
+   "Eastern Province",
+   "rw"
+  ],
+  [
+   "bi-my",
+   "Muyinga",
+   "bi"
+  ],
+  [
+   "ug-w",
+   "Western Region",
+   "ug"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   30.6988,
+   -1.17897
+  ]
+ }
+}

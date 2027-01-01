@@ -1,0 +1,170 @@
+{
+ "code": "tz-iringa",
+ "name": "Iringa",
+ "wikidata": "Q309352",
+ "capital": [
+  "Iringa"
+ ],
+ "area_km2": 36481.8,
+ "population": 1192728,
+ "population_year": "2022",
+ "density_km2": 32.69,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Iringa",
+    "Iringa Urban",
+    "Kilolo",
+    "Mafinga Township Authority",
+    "Mufindi"
+   ]
+  ]
+ ],
+ "mean_m": 1293.3,
+ "high": {
+  "m": 2570.5,
+  "at": [
+   36.60464,
+   -7.782
+  ]
+ },
+ "low": {
+  "m": 294.0
+ },
+ "km": {
+  "roads": 16377.4,
+  "trails": 9393.3,
+  "tracks": 13107.0,
+  "streams": 2415.2,
+  "rail": 36.2
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 2570.5,
+   "at": [
+    36.60464,
+    -7.782
+   ]
+  },
+  {
+   "name": null,
+   "m": 2477.5,
+   "at": [
+    36.49409,
+    -7.7422
+   ]
+  },
+  {
+   "name": null,
+   "m": 2453.0,
+   "at": [
+    36.15541,
+    -7.49039
+   ]
+  },
+  {
+   "name": null,
+   "m": 2427.5,
+   "at": [
+    36.56156,
+    -7.72213
+   ]
+  },
+  {
+   "name": null,
+   "m": 2425.5,
+   "at": [
+    36.16261,
+    -7.52068
+   ]
+  },
+  {
+   "name": null,
+   "m": 2416.0,
+   "at": [
+    36.62765,
+    -7.80139
+   ]
+  },
+  {
+   "name": null,
+   "m": 2401.5,
+   "at": [
+    36.16193,
+    -7.44648
+   ]
+  },
+  {
+   "name": null,
+   "m": 2400.0,
+   "at": [
+    36.16158,
+    -7.50672
+   ]
+  },
+  {
+   "name": null,
+   "m": 2381.5,
+   "at": [
+    35.96126,
+    -7.7468
+   ]
+  },
+  {
+   "name": null,
+   "m": 2349.0,
+   "at": [
+    36.15558,
+    -7.47558
+   ]
+  }
+ ],
+ "extent_km": [
+  239.5,
+  292.3
+ ],
+ "bounds": [
+  34.1941,
+  -9.0426,
+  36.8456,
+  -6.8887
+ ],
+ "neighbors": [
+  [
+   "tz-dodoma",
+   "Dodoma",
+   "tz"
+  ],
+  [
+   "tz-mbeya",
+   "Mbeya",
+   "tz"
+  ],
+  [
+   "tz-morogoro",
+   "Morogoro",
+   "tz"
+  ],
+  [
+   "tz-njombe",
+   "Njombe",
+   "tz"
+  ],
+  [
+   "tz-singida",
+   "Singida",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   36.60464,
+   -7.782
+  ]
+ }
+}

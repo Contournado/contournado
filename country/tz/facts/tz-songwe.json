@@ -1,0 +1,180 @@
+{
+ "code": "tz-songwe",
+ "name": "Songwe",
+ "wikidata": "Q25618976",
+ "capital": [
+  "Vwawa"
+ ],
+ "area_km2": 26856.3,
+ "population": 1344687,
+ "population_year": "2022",
+ "density_km2": 50.07,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Ileje",
+    "Mbozi",
+    "Momba",
+    "Songwe",
+    "Tunduma"
+   ]
+  ]
+ ],
+ "mean_m": 1174.6,
+ "high": {
+  "m": 2418.5,
+  "at": [
+   33.44058,
+   -9.41223
+  ]
+ },
+ "low": {
+  "m": 559.0
+ },
+ "km": {
+  "roads": 14683.4,
+  "trails": 8831.5,
+  "tracks": 9161.9,
+  "streams": 2572.6,
+  "rail": 92.8
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 2418.5,
+   "at": [
+    33.44058,
+    -9.41223
+   ]
+  },
+  {
+   "name": null,
+   "m": 2398.5,
+   "at": [
+    33.42462,
+    -9.3394
+   ]
+  },
+  {
+   "name": null,
+   "m": 2385.5,
+   "at": [
+    33.41294,
+    -9.33296
+   ]
+  },
+  {
+   "name": null,
+   "m": 2376.0,
+   "at": [
+    33.37157,
+    -9.28773
+   ]
+  },
+  {
+   "name": null,
+   "m": 2375.0,
+   "at": [
+    33.25759,
+    -9.18099
+   ]
+  },
+  {
+   "name": null,
+   "m": 2366.5,
+   "at": [
+    33.43886,
+    -9.43272
+   ]
+  },
+  {
+   "name": null,
+   "m": 2355.5,
+   "at": [
+    33.26634,
+    -9.17387
+   ]
+  },
+  {
+   "name": null,
+   "m": 2342.0,
+   "at": [
+    33.37432,
+    -9.30569
+   ]
+  },
+  {
+   "name": null,
+   "m": 2336.0,
+   "at": [
+    33.45414,
+    -9.40935
+   ]
+  },
+  {
+   "name": null,
+   "m": 2330.0,
+   "at": [
+    33.24111,
+    -9.14947
+   ]
+  }
+ ],
+ "extent_km": [
+  300.0,
+  233.5
+ ],
+ "bounds": [
+  31.5712,
+  -9.6258,
+  33.6909,
+  -6.9277
+ ],
+ "neighbors": [
+  [
+   "tz-katavi",
+   "Katavi",
+   "tz"
+  ],
+  [
+   "tz-mbeya",
+   "Mbeya",
+   "tz"
+  ],
+  [
+   "tz-rukwa",
+   "Rukwa",
+   "tz"
+  ],
+  [
+   "tz-tabora",
+   "Tabora",
+   "tz"
+  ],
+  [
+   "zm-10",
+   "Muchinga",
+   "zm"
+  ],
+  [
+   "zm-05",
+   "Northern",
+   "zm"
+  ],
+  [
+   "mw-n",
+   "Northern Region",
+   "mw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   33.44058,
+   -9.41223
+  ]
+ }
+}

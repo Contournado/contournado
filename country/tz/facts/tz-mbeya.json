@@ -1,0 +1,176 @@
+{
+ "code": "tz-mbeya",
+ "name": "Mbeya",
+ "wikidata": "Q458382",
+ "capital": [
+  "Mbeya"
+ ],
+ "area_km2": 37918.6,
+ "population": 2343754,
+ "population_year": "2022",
+ "density_km2": 61.81,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Chunya",
+    "Kyela",
+    "Mbarali",
+    "Mbeya",
+    "Mbeya Urban",
+    "Rungwe"
+   ]
+  ]
+ ],
+ "mean_m": 1311.0,
+ "high": {
+  "m": 2954.0,
+  "at": [
+   33.6682,
+   -9.13489
+  ]
+ },
+ "low": {
+  "m": 474.5
+ },
+ "km": {
+  "roads": 12726.7,
+  "trails": 5673.5,
+  "tracks": 7217.3,
+  "streams": 3058.1,
+  "rail": 184.3
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": null,
+   "m": 2954.0,
+   "at": [
+    33.6682,
+    -9.13489
+   ]
+  },
+  {
+   "name": "Rungwe",
+   "m": 2878.5,
+   "at": [
+    33.66391,
+    -9.11727
+   ]
+  },
+  {
+   "name": null,
+   "m": 2850.0,
+   "at": [
+    33.80124,
+    -9.01776
+   ]
+  },
+  {
+   "name": null,
+   "m": 2823.0,
+   "at": [
+    33.8251,
+    -9.0459
+   ]
+  },
+  {
+   "name": "Mount Mbeya",
+   "m": 2815.5,
+   "at": [
+    33.36831,
+    -8.83987
+   ]
+  },
+  {
+   "name": null,
+   "m": 2809.0,
+   "at": [
+    33.77515,
+    -9.01454
+   ]
+  },
+  {
+   "name": null,
+   "m": 2792.0,
+   "at": [
+    33.80982,
+    -9.00097
+   ]
+  },
+  {
+   "name": null,
+   "m": 2774.5,
+   "at": [
+    33.66305,
+    -9.10133
+   ]
+  },
+  {
+   "name": null,
+   "m": 2765.0,
+   "at": [
+    33.63782,
+    -9.10455
+   ]
+  },
+  {
+   "name": null,
+   "m": 2762.0,
+   "at": [
+    33.7403,
+    -9.00793
+   ]
+  }
+ ],
+ "extent_km": [
+  317.3,
+  228.5
+ ],
+ "bounds": [
+  32.8945,
+  -9.7206,
+  34.9689,
+  -6.8672
+ ],
+ "neighbors": [
+  [
+   "tz-iringa",
+   "Iringa",
+   "tz"
+  ],
+  [
+   "tz-njombe",
+   "Njombe",
+   "tz"
+  ],
+  [
+   "tz-singida",
+   "Singida",
+   "tz"
+  ],
+  [
+   "tz-songwe",
+   "Songwe",
+   "tz"
+  ],
+  [
+   "tz-tabora",
+   "Tabora",
+   "tz"
+  ],
+  [
+   "mw-n",
+   "Northern Region",
+   "mw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   33.6682,
+   -9.13489
+  ]
+ }
+}

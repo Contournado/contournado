@@ -1,0 +1,165 @@
+{
+ "code": "tz-kilimanjaro",
+ "name": "Kilimanjaro",
+ "wikidata": "Q328922",
+ "capital": [
+  "Moshi"
+ ],
+ "area_km2": 13186.3,
+ "population": 1861934,
+ "population_year": "2022",
+ "density_km2": 141.2,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Hai",
+    "Moshi",
+    "Moshi Urban",
+    "Mwanga",
+    "Rombo",
+    "Same",
+    "Siha"
+   ]
+  ]
+ ],
+ "mean_m": 1171.0,
+ "high": {
+  "m": 5884.5,
+  "at": [
+   37.35377,
+   -3.07649
+  ],
+  "name": "Uhuru Peak"
+ },
+ "low": {
+  "m": 460.5
+ },
+ "km": {
+  "roads": 13318.6,
+  "trails": 2821.1,
+  "tracks": 2913.5,
+  "streams": 2745.7,
+  "rail": 224.5
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 17,
+ "summits": [
+  {
+   "name": "Uhuru Peak",
+   "m": 5884.5,
+   "at": [
+    37.35377,
+    -3.07649
+   ]
+  },
+  {
+   "name": null,
+   "m": 5837.5,
+   "at": [
+    37.35515,
+    -3.06707
+   ]
+  },
+  {
+   "name": "Mawenzi",
+   "m": 5072.0,
+   "at": [
+    37.45625,
+    -3.09261
+   ]
+  },
+  {
+   "name": null,
+   "m": 3931.5,
+   "at": [
+    37.21335,
+    -3.02764
+   ]
+  },
+  {
+   "name": null,
+   "m": 3860.5,
+   "at": [
+    37.22863,
+    -3.04855
+   ]
+  },
+  {
+   "name": "Cathedral Point",
+   "m": 3817.5,
+   "at": [
+    37.24322,
+    -3.05747
+   ]
+  },
+  {
+   "name": null,
+   "m": 3630.0,
+   "at": [
+    37.25249,
+    -2.99696
+   ]
+  },
+  {
+   "name": null,
+   "m": 3469.0,
+   "at": [
+    37.2331,
+    -2.98238
+   ]
+  },
+  {
+   "name": null,
+   "m": 3260.5,
+   "at": [
+    37.21387,
+    -2.97587
+   ]
+  }
+ ],
+ "extent_km": [
+  196.2,
+  168.2
+ ],
+ "bounds": [
+  36.8904,
+  -4.616,
+  38.4045,
+  -2.852
+ ],
+ "neighbors": [
+  [
+   "tz-arusha",
+   "Arusha",
+   "tz"
+  ],
+  [
+   "tz-manyara",
+   "Manyara",
+   "tz"
+  ],
+  [
+   "tz-tanga",
+   "Tanga",
+   "tz"
+  ],
+  [
+   "ke-10",
+   "Kajiado",
+   "ke"
+  ],
+  [
+   "ke-39",
+   "Taita Taveta",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": "Uhuru Peak",
+  "at": [
+   37.35377,
+   -3.07649
+  ]
+ }
+}

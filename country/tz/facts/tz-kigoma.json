@@ -1,0 +1,188 @@
+{
+ "code": "tz-kigoma",
+ "name": "Kigoma",
+ "wikidata": "Q747943",
+ "capital": [
+  "Kigoma"
+ ],
+ "area_km2": 36340.9,
+ "population": 2470967,
+ "population_year": "2022",
+ "density_km2": 67.99,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Buhigwe",
+    "Kakonko",
+    "Kasulu",
+    "Kasulu Township Authority",
+    "Kibondo",
+    "Kigoma",
+    "Kigoma  Urban",
+    "Uvinza"
+   ]
+  ]
+ ],
+ "mean_m": 1175.4,
+ "high": {
+  "m": 2495.5,
+  "at": [
+   29.78196,
+   -6.1106
+  ]
+ },
+ "low": {
+  "m": 770.0
+ },
+ "km": {
+  "roads": 18026.6,
+  "trails": 10172.7,
+  "tracks": 4222.6,
+  "streams": 4348.5,
+  "rail": 213.9
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 2495.5,
+   "at": [
+    29.78196,
+    -6.1106
+   ]
+  },
+  {
+   "name": null,
+   "m": 2479.5,
+   "at": [
+    29.79827,
+    -6.1391
+   ]
+  },
+  {
+   "name": null,
+   "m": 2455.5,
+   "at": [
+    29.81544,
+    -6.14542
+   ]
+  },
+  {
+   "name": null,
+   "m": 2363.0,
+   "at": [
+    29.79209,
+    -6.12152
+   ]
+  },
+  {
+   "name": null,
+   "m": 2347.5,
+   "at": [
+    29.84719,
+    -6.18348
+   ]
+  },
+  {
+   "name": null,
+   "m": 2343.0,
+   "at": [
+    29.82007,
+    -6.156
+   ]
+  },
+  {
+   "name": null,
+   "m": 2340.5,
+   "at": [
+    29.86007,
+    -6.20583
+   ]
+  },
+  {
+   "name": null,
+   "m": 2328.5,
+   "at": [
+    29.85526,
+    -6.1915
+   ]
+  },
+  {
+   "name": null,
+   "m": 2309.0,
+   "at": [
+    29.88582,
+    -6.22409
+   ]
+  },
+  {
+   "name": null,
+   "m": 2213.5,
+   "at": [
+    29.9174,
+    -6.27665
+   ]
+  }
+ ],
+ "extent_km": [
+  416.2,
+  211.1
+ ],
+ "bounds": [
+  29.5902,
+  -6.5728,
+  31.4933,
+  -2.8305
+ ],
+ "neighbors": [
+  [
+   "tz-dodoma",
+   "Dodoma",
+   "tz"
+  ],
+  [
+   "tz-kagera",
+   "Kagera",
+   "tz"
+  ],
+  [
+   "tz-katavi",
+   "Katavi",
+   "tz"
+  ],
+  [
+   "tz-tabora",
+   "Tabora",
+   "tz"
+  ],
+  [
+   "bi-ca",
+   "Cankuzo",
+   "bi"
+  ],
+  [
+   "bi-ma",
+   "Makamba",
+   "bi"
+  ],
+  [
+   "bi-rt",
+   "Rutana",
+   "bi"
+  ],
+  [
+   "bi-ry",
+   "Ruyigi",
+   "bi"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   29.81544,
+   -6.14542
+  ]
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "code": "tz-pwani",
+ "name": "Pwani",
+ "wikidata": "Q458412",
+ "capital": [
+  "Kibaha"
+ ],
+ "area_km2": 31907.1,
+ "population": 2024947,
+ "population_year": "2022",
+ "density_km2": 63.46,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bagamoyo",
+    "Kibaha",
+    "Kibaha Urban",
+    "Kisarawe",
+    "Mafia",
+    "Mkuranga",
+    "Rufiji"
+   ]
+  ]
+ ],
+ "mean_m": 140.3,
+ "high": {
+  "m": 875.5,
+  "at": [
+   38.22993,
+   -6.29849
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 17215.7,
+  "trails": 8471.9,
+  "tracks": 13222.6,
+  "streams": 2175.2,
+  "rail": 415.5
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 875.5,
+   "at": [
+    38.22993,
+    -6.29849
+   ]
+  },
+  {
+   "name": null,
+   "m": 742.0,
+   "at": [
+    38.89529,
+    -8.38331
+   ]
+  },
+  {
+   "name": null,
+   "m": 734.5,
+   "at": [
+    38.89735,
+    -8.37227
+   ]
+  },
+  {
+   "name": null,
+   "m": 721.5,
+   "at": [
+    38.01604,
+    -6.11401
+   ]
+  },
+  {
+   "name": null,
+   "m": 698.0,
+   "at": [
+    38.91692,
+    -8.37668
+   ]
+  },
+  {
+   "name": null,
+   "m": 681.5,
+   "at": [
+    38.91006,
+    -8.35545
+   ]
+  },
+  {
+   "name": null,
+   "m": 668.0,
+   "at": [
+    38.91538,
+    -8.34645
+   ]
+  },
+  {
+   "name": null,
+   "m": 663.0,
+   "at": [
+    37.86052,
+    -7.69202
+   ]
+  },
+  {
+   "name": null,
+   "m": 654.0,
+   "at": [
+    37.93794,
+    -5.86117
+   ]
+  },
+  {
+   "name": null,
+   "m": 651.5,
+   "at": [
+    38.93117,
+    -8.3332
+   ]
+  }
+ ],
+ "extent_km": [
+  297.0,
+  233.5
+ ],
+ "bounds": [
+  37.795,
+  -8.5145,
+  39.9093,
+  -5.8435
+ ],
+ "neighbors": [
+  [
+   "tz-daressalaam",
+   "Dar-es-salaam",
+   "tz"
+  ],
+  [
+   "tz-lindi",
+   "Lindi",
+   "tz"
+  ],
+  [
+   "tz-morogoro",
+   "Morogoro",
+   "tz"
+  ],
+  [
+   "tz-tanga",
+   "Tanga",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   38.22993,
+   -6.29849
+  ]
+ }
+}

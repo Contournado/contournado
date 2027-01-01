@@ -1,0 +1,183 @@
+{
+ "code": "tz-arusha",
+ "name": "Arusha",
+ "wikidata": "Q329261",
+ "capital": [
+  "Arusha"
+ ],
+ "area_km2": 37943.6,
+ "population": 2356255,
+ "population_year": "2022",
+ "density_km2": 62.1,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Arusha",
+    "Arusha Urban",
+    "Karatu",
+    "Longido",
+    "Meru",
+    "Monduli",
+    "Ngorongoro"
+   ]
+  ]
+ ],
+ "mean_m": 1443.2,
+ "high": {
+  "m": 4528.5,
+  "at": [
+   36.74918,
+   -3.24327
+  ],
+  "name": "Mount Meru"
+ },
+ "low": {
+  "m": 600.0
+ },
+ "km": {
+  "roads": 17673.0,
+  "trails": 4915.0,
+  "tracks": 5925.3,
+  "streams": 8656.5,
+  "rail": 48.9
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 33,
+ "summits": [
+  {
+   "name": "Mount Meru",
+   "m": 4528.5,
+   "at": [
+    36.74918,
+    -3.24327
+   ]
+  },
+  {
+   "name": "Little Meru",
+   "m": 3799.0,
+   "at": [
+    36.77407,
+    -3.21259
+   ]
+  },
+  {
+   "name": "Loolmalasin",
+   "m": 3654.5,
+   "at": [
+    35.82067,
+    -3.04872
+   ]
+  },
+  {
+   "name": null,
+   "m": 3574.5,
+   "at": [
+    35.83955,
+    -3.04392
+   ]
+  },
+  {
+   "name": null,
+   "m": 3327.5,
+   "at": [
+    35.76556,
+    -3.05507
+   ]
+  },
+  {
+   "name": null,
+   "m": 3250.0,
+   "at": [
+    35.79097,
+    -2.90284
+   ]
+  },
+  {
+   "name": null,
+   "m": 3246.0,
+   "at": [
+    35.78118,
+    -2.87592
+   ]
+  },
+  {
+   "name": null,
+   "m": 3236.5,
+   "at": [
+    35.81243,
+    -2.88432
+   ]
+  },
+  {
+   "name": null,
+   "m": 3235.5,
+   "at": [
+    35.79904,
+    -2.89667
+   ]
+  },
+  {
+   "name": null,
+   "m": 3216.5,
+   "at": [
+    35.43889,
+    -3.27532
+   ]
+  }
+ ],
+ "extent_km": [
+  273.7,
+  298.0
+ ],
+ "bounds": [
+  34.75,
+  -4.1505,
+  37.4302,
+  -1.6895
+ ],
+ "neighbors": [
+  [
+   "tz-kilimanjaro",
+   "Kilimanjaro",
+   "tz"
+  ],
+  [
+   "tz-manyara",
+   "Manyara",
+   "tz"
+  ],
+  [
+   "tz-mara",
+   "Mara",
+   "tz"
+  ],
+  [
+   "tz-simiyu",
+   "Simiyu",
+   "tz"
+  ],
+  [
+   "tz-singida",
+   "Singida",
+   "tz"
+  ],
+  [
+   "ke-10",
+   "Kajiado",
+   "ke"
+  ],
+  [
+   "ke-33",
+   "Narok",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Meru",
+  "at": [
+   36.74918,
+   -3.24327
+  ]
+ }
+}

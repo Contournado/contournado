@@ -1,0 +1,159 @@
+{
+ "code": "tz-rukwa",
+ "name": "Rukwa",
+ "wikidata": "Q153329",
+ "capital": [
+  "Sumbawanga"
+ ],
+ "area_km2": 21916.4,
+ "population": 1540519,
+ "population_year": "2022",
+ "density_km2": 70.29,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Kalambo",
+    "Nkasi",
+    "Sumbawanga",
+    "Sumbawanga Urban"
+   ]
+  ]
+ ],
+ "mean_m": 1478.4,
+ "high": {
+  "m": 2450.5,
+  "at": [
+   31.65805,
+   -7.86619
+  ]
+ },
+ "low": {
+  "m": 770.0
+ },
+ "km": {
+  "roads": 7898.7,
+  "trails": 1768.4,
+  "tracks": 4175.8,
+  "streams": 1079.8,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 2450.5,
+   "at": [
+    31.65805,
+    -7.86619
+   ]
+  },
+  {
+   "name": null,
+   "m": 2422.0,
+   "at": [
+    31.66766,
+    -7.88761
+   ]
+  },
+  {
+   "name": null,
+   "m": 2418.5,
+   "at": [
+    31.65771,
+    -7.84323
+   ]
+  },
+  {
+   "name": null,
+   "m": 2411.5,
+   "at": [
+    31.71882,
+    -8.02464
+   ]
+  },
+  {
+   "name": null,
+   "m": 2383.0,
+   "at": [
+    31.67693,
+    -7.8769
+   ]
+  },
+  {
+   "name": null,
+   "m": 2369.5,
+   "at": [
+    31.56638,
+    -8.11183
+   ]
+  },
+  {
+   "name": null,
+   "m": 2361.5,
+   "at": [
+    31.7183,
+    -8.01087
+   ]
+  },
+  {
+   "name": null,
+   "m": 2346.5,
+   "at": [
+    31.27662,
+    -7.56237
+   ]
+  },
+  {
+   "name": null,
+   "m": 2335.5,
+   "at": [
+    31.6929,
+    -7.91091
+   ]
+  },
+  {
+   "name": null,
+   "m": 2334.5,
+   "at": [
+    31.66371,
+    -7.90325
+   ]
+  }
+ ],
+ "extent_km": [
+  243.3,
+  215.5
+ ],
+ "bounds": [
+  30.5001,
+  -9.0753,
+  32.4545,
+  -6.8869
+ ],
+ "neighbors": [
+  [
+   "tz-katavi",
+   "Katavi",
+   "tz"
+  ],
+  [
+   "tz-songwe",
+   "Songwe",
+   "tz"
+  ],
+  [
+   "zm-05",
+   "Northern",
+   "zm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   31.65805,
+   -7.86619
+  ]
+ }
+}

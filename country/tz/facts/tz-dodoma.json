@@ -1,0 +1,206 @@
+{
+ "code": "tz-dodoma",
+ "name": "Dodoma",
+ "wikidata": "Q213268",
+ "capital": [
+  "Dodoma"
+ ],
+ "area_km2": 60551.4,
+ "population": 3085625,
+ "population_year": "2022",
+ "density_km2": 50.96,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bahi",
+    "Bukombe",
+    "Chamwino",
+    "Chato",
+    "Chemba",
+    "Dodoma Urban",
+    "Kondoa",
+    "Kongwa",
+    "Mbogwe",
+    "Mpwapwa",
+    "Nyang'hwale"
+   ]
+  ]
+ ],
+ "mean_m": 1149.9,
+ "high": {
+  "m": 2347.0,
+  "at": [
+   36.31797,
+   -6.78624
+  ]
+ },
+ "low": {
+  "m": 529.0
+ },
+ "km": {
+  "roads": 42209.2,
+  "trails": 21101.7,
+  "tracks": 18375.6,
+  "streams": 4503.3,
+  "rail": 339.2
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 2347.0,
+   "at": [
+    36.31797,
+    -6.78624
+   ]
+  },
+  {
+   "name": null,
+   "m": 2289.0,
+   "at": [
+    36.44019,
+    -7.11443
+   ]
+  },
+  {
+   "name": null,
+   "m": 2225.0,
+   "at": [
+    36.56207,
+    -6.94253
+   ]
+  },
+  {
+   "name": null,
+   "m": 2210.5,
+   "at": [
+    36.46251,
+    -7.13044
+   ]
+  },
+  {
+   "name": null,
+   "m": 2187.0,
+   "at": [
+    36.40466,
+    -7.20726
+   ]
+  },
+  {
+   "name": null,
+   "m": 2186.0,
+   "at": [
+    36.48293,
+    -6.84079
+   ]
+  },
+  {
+   "name": null,
+   "m": 2184.5,
+   "at": [
+    36.02426,
+    -4.77207
+   ]
+  },
+  {
+   "name": null,
+   "m": 2178.0,
+   "at": [
+    36.41376,
+    -7.19891
+   ]
+  },
+  {
+   "name": null,
+   "m": 2175.0,
+   "at": [
+    36.54628,
+    -6.90453
+   ]
+  },
+  {
+   "name": null,
+   "m": 2172.5,
+   "at": [
+    36.55726,
+    -6.83857
+   ]
+  }
+ ],
+ "extent_km": [
+  571.5,
+  645.0
+ ],
+ "bounds": [
+  31.1504,
+  -7.3794,
+  36.9648,
+  -2.2404
+ ],
+ "neighbors": [
+  [
+   "tz-geita",
+   "Geita",
+   "tz"
+  ],
+  [
+   "tz-iringa",
+   "Iringa",
+   "tz"
+  ],
+  [
+   "tz-kagera",
+   "Kagera",
+   "tz"
+  ],
+  [
+   "tz-kigoma",
+   "Kigoma",
+   "tz"
+  ],
+  [
+   "tz-manyara",
+   "Manyara",
+   "tz"
+  ],
+  [
+   "tz-morogoro",
+   "Morogoro",
+   "tz"
+  ],
+  [
+   "tz-mtwara",
+   "Mtwara",
+   "tz"
+  ],
+  [
+   "tz-mwanza",
+   "Mwanza",
+   "tz"
+  ],
+  [
+   "tz-shinyanga",
+   "Shinyanga",
+   "tz"
+  ],
+  [
+   "tz-singida",
+   "Singida",
+   "tz"
+  ],
+  [
+   "tz-tabora",
+   "Tabora",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   36.31797,
+   -6.78624
+  ]
+ }
+}

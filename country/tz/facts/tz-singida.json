@@ -1,0 +1,181 @@
+{
+ "code": "tz-singida",
+ "name": "Singida",
+ "wikidata": "Q153326",
+ "capital": [
+  "Singida"
+ ],
+ "area_km2": 48553.0,
+ "population": 2008058,
+ "population_year": "2022",
+ "density_km2": 41.36,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Ikungi",
+    "Iramba",
+    "Manyoni",
+    "Mkalama",
+    "Singida",
+    "Singida Urban"
+   ]
+  ]
+ ],
+ "mean_m": 1276.8,
+ "high": {
+  "m": 1875.5,
+  "at": [
+   34.30095,
+   -6.80636
+  ]
+ },
+ "low": {
+  "m": 820.0
+ },
+ "km": {
+  "roads": 18239.3,
+  "trails": 8266.0,
+  "tracks": 3316.7,
+  "streams": 3329.1,
+  "rail": 259.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 1875.5,
+   "at": [
+    34.30095,
+    -6.80636
+   ]
+  },
+  {
+   "name": null,
+   "m": 1806.5,
+   "at": [
+    35.01746,
+    -4.71356
+   ]
+  },
+  {
+   "name": null,
+   "m": 1798.0,
+   "at": [
+    35.03531,
+    -4.70261
+   ]
+  },
+  {
+   "name": null,
+   "m": 1795.5,
+   "at": [
+    34.94897,
+    -4.20647
+   ]
+  },
+  {
+   "name": null,
+   "m": 1791.5,
+   "at": [
+    34.48686,
+    -4.22359
+   ]
+  },
+  {
+   "name": null,
+   "m": 1790.5,
+   "at": [
+    34.88872,
+    -4.83963
+   ]
+  },
+  {
+   "name": null,
+   "m": 1784.5,
+   "at": [
+    34.49149,
+    -4.23574
+   ]
+  },
+  {
+   "name": null,
+   "m": 1784.0,
+   "at": [
+    34.87086,
+    -4.85298
+   ]
+  },
+  {
+   "name": null,
+   "m": 1783.5,
+   "at": [
+    34.8803,
+    -4.82681
+   ]
+  },
+  {
+   "name": null,
+   "m": 1777.5,
+   "at": [
+    34.96528,
+    -4.16093
+   ]
+  }
+ ],
+ "extent_km": [
+  415.2,
+  207.1
+ ],
+ "bounds": [
+  33.4873,
+  -7.5368,
+  35.3572,
+  -3.8032
+ ],
+ "neighbors": [
+  [
+   "tz-arusha",
+   "Arusha",
+   "tz"
+  ],
+  [
+   "tz-dodoma",
+   "Dodoma",
+   "tz"
+  ],
+  [
+   "tz-iringa",
+   "Iringa",
+   "tz"
+  ],
+  [
+   "tz-manyara",
+   "Manyara",
+   "tz"
+  ],
+  [
+   "tz-mbeya",
+   "Mbeya",
+   "tz"
+  ],
+  [
+   "tz-simiyu",
+   "Simiyu",
+   "tz"
+  ],
+  [
+   "tz-tabora",
+   "Tabora",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   34.30095,
+   -6.80636
+  ]
+ }
+}

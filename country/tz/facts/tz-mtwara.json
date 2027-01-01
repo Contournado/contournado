@@ -1,0 +1,187 @@
+{
+ "code": "tz-mtwara",
+ "name": "Mtwara",
+ "wikidata": "Q499465",
+ "capital": [
+  "Mtwara"
+ ],
+ "area_km2": 25611.5,
+ "population": 1634947,
+ "population_year": "2022",
+ "density_km2": 63.84,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Ilemela",
+    "Kwimba",
+    "Magu",
+    "Masasi",
+    "Masasi  Township Authority",
+    "Misungwi",
+    "Mtwara",
+    "Mtwara Urban",
+    "Nanyumbu",
+    "Newala",
+    "Nyamagana",
+    "Tandahimba"
+   ]
+  ]
+ ],
+ "mean_m": 572.2,
+ "high": {
+  "m": 1473.5,
+  "at": [
+   32.82294,
+   -3.06587
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 28823.7,
+  "trails": 15401.2,
+  "tracks": 3622.1,
+  "streams": 2248.1,
+  "rail": 101.8
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1473.5,
+   "at": [
+    32.82294,
+    -3.06587
+   ]
+  },
+  {
+   "name": null,
+   "m": 1448.5,
+   "at": [
+    32.83856,
+    -3.08592
+   ]
+  },
+  {
+   "name": null,
+   "m": 1433.5,
+   "at": [
+    32.81882,
+    -3.15174
+   ]
+  },
+  {
+   "name": null,
+   "m": 1416.5,
+   "at": [
+    32.82466,
+    -3.11832
+   ]
+  },
+  {
+   "name": null,
+   "m": 1412.0,
+   "at": [
+    32.89762,
+    -3.17488
+   ]
+  },
+  {
+   "name": null,
+   "m": 1395.5,
+   "at": [
+    32.80131,
+    -3.01204
+   ]
+  },
+  {
+   "name": null,
+   "m": 1392.0,
+   "at": [
+    32.82157,
+    -3.04992
+   ]
+  },
+  {
+   "name": null,
+   "m": 1392.0,
+   "at": [
+    32.8365,
+    -3.13409
+   ]
+  },
+  {
+   "name": null,
+   "m": 1389.0,
+   "at": [
+    32.96405,
+    -3.21087
+   ]
+  },
+  {
+   "name": null,
+   "m": 1387.5,
+   "at": [
+    32.84148,
+    -3.12535
+   ]
+  }
+ ],
+ "extent_km": [
+  1018.8,
+  848.8
+ ],
+ "bounds": [
+  32.7658,
+  -11.4194,
+  40.4456,
+  -2.258
+ ],
+ "neighbors": [
+  [
+   "tz-dodoma",
+   "Dodoma",
+   "tz"
+  ],
+  [
+   "tz-lindi",
+   "Lindi",
+   "tz"
+  ],
+  [
+   "tz-ruvuma",
+   "Ruvuma",
+   "tz"
+  ],
+  [
+   "tz-shinyanga",
+   "Shinyanga",
+   "tz"
+  ],
+  [
+   "tz-simiyu",
+   "Simiyu",
+   "tz"
+  ],
+  [
+   "mz-p",
+   "Cabo Delgado",
+   "mz"
+  ],
+  [
+   "mz-a",
+   "Niassa",
+   "mz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   32.89762,
+   -3.17488
+  ]
+ }
+}

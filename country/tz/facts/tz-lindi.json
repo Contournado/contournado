@@ -1,0 +1,166 @@
+{
+ "code": "tz-lindi",
+ "name": "Lindi",
+ "wikidata": "Q309339",
+ "capital": [
+  "Lindi"
+ ],
+ "area_km2": 64836.8,
+ "population": 1194028,
+ "population_year": "2022",
+ "density_km2": 18.42,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Kilwa",
+    "Lindi",
+    "Lindi Urban",
+    "Liwale",
+    "Nachingwea",
+    "Ruangwa"
+   ]
+  ]
+ ],
+ "mean_m": 361.3,
+ "high": {
+  "m": 1023.5,
+  "at": [
+   37.4911,
+   -10.04501
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 6520.6,
+  "trails": 730.7,
+  "tracks": 2786.0,
+  "streams": 2418.4,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1023.5,
+   "at": [
+    37.4911,
+    -10.04501
+   ]
+  },
+  {
+   "name": null,
+   "m": 1021.5,
+   "at": [
+    37.49076,
+    -10.03216
+   ]
+  },
+  {
+   "name": null,
+   "m": 998.5,
+   "at": [
+    37.51977,
+    -9.99531
+   ]
+  },
+  {
+   "name": null,
+   "m": 998.0,
+   "at": [
+    37.51359,
+    -9.98077
+   ]
+  },
+  {
+   "name": null,
+   "m": 995.5,
+   "at": [
+    37.49419,
+    -10.05819
+   ]
+  },
+  {
+   "name": null,
+   "m": 987.0,
+   "at": [
+    37.50655,
+    -9.96724
+   ]
+  },
+  {
+   "name": null,
+   "m": 986.5,
+   "at": [
+    37.50484,
+    -9.95287
+   ]
+  },
+  {
+   "name": null,
+   "m": 986.0,
+   "at": [
+    37.51393,
+    -9.95422
+   ]
+  },
+  {
+   "name": null,
+   "m": 985.5,
+   "at": [
+    37.50724,
+    -10.00579
+   ]
+  },
+  {
+   "name": null,
+   "m": 985.5,
+   "at": [
+    37.50072,
+    -10.01728
+   ]
+  }
+ ],
+ "extent_km": [
+  311.7,
+  341.8
+ ],
+ "bounds": [
+  36.869,
+  -10.7376,
+  39.9808,
+  -7.9345
+ ],
+ "neighbors": [
+  [
+   "tz-morogoro",
+   "Morogoro",
+   "tz"
+  ],
+  [
+   "tz-mtwara",
+   "Mtwara",
+   "tz"
+  ],
+  [
+   "tz-pwani",
+   "Pwani",
+   "tz"
+  ],
+  [
+   "tz-ruvuma",
+   "Ruvuma",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   37.4911,
+   -10.04501
+  ]
+ }
+}

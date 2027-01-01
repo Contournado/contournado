@@ -1,0 +1,182 @@
+{
+ "code": "tz-tabora",
+ "name": "Tabora",
+ "wikidata": "Q153335",
+ "capital": [
+  "Tabora"
+ ],
+ "area_km2": 75382.6,
+ "population": 3391679,
+ "population_year": "2022",
+ "density_km2": 44.99,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Igunga",
+    "Kaliua",
+    "Nzega",
+    "Sikonge",
+    "Tabora Urban",
+    "Urambo",
+    "Uyui"
+   ]
+  ]
+ ],
+ "mean_m": 1169.1,
+ "high": {
+  "m": 1628.5,
+  "at": [
+   33.90149,
+   -6.25088
+  ]
+ },
+ "low": {
+  "m": 1038.0
+ },
+ "km": {
+  "roads": 46510.2,
+  "trails": 27069.0,
+  "tracks": 17359.8,
+  "streams": 2173.8,
+  "rail": 600.7
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1628.5,
+   "at": [
+    33.90149,
+    -6.25088
+   ]
+  },
+  {
+   "name": null,
+   "m": 1627.5,
+   "at": [
+    33.90698,
+    -6.20174
+   ]
+  },
+  {
+   "name": null,
+   "m": 1624.5,
+   "at": [
+    33.8857,
+    -6.22836
+   ]
+  },
+  {
+   "name": null,
+   "m": 1611.0,
+   "at": [
+    33.89737,
+    -6.2031
+   ]
+  },
+  {
+   "name": null,
+   "m": 1606.5,
+   "at": [
+    33.9487,
+    -6.13569
+   ]
+  },
+  {
+   "name": null,
+   "m": 1603.5,
+   "at": [
+    33.9008,
+    -6.19099
+   ]
+  },
+  {
+   "name": null,
+   "m": 1602.5,
+   "at": [
+    33.90338,
+    -6.23792
+   ]
+  },
+  {
+   "name": null,
+   "m": 1601.5,
+   "at": [
+    33.89857,
+    -6.16419
+   ]
+  },
+  {
+   "name": null,
+   "m": 1599.0,
+   "at": [
+    33.90338,
+    -6.22017
+   ]
+  },
+  {
+   "name": null,
+   "m": 1598.5,
+   "at": [
+    33.91849,
+    -6.15771
+   ]
+  }
+ ],
+ "extent_km": [
+  344.7,
+  355.1
+ ],
+ "bounds": [
+  31.0387,
+  -6.9788,
+  34.2428,
+  -3.8791
+ ],
+ "neighbors": [
+  [
+   "tz-dodoma",
+   "Dodoma",
+   "tz"
+  ],
+  [
+   "tz-katavi",
+   "Katavi",
+   "tz"
+  ],
+  [
+   "tz-kigoma",
+   "Kigoma",
+   "tz"
+  ],
+  [
+   "tz-mbeya",
+   "Mbeya",
+   "tz"
+  ],
+  [
+   "tz-shinyanga",
+   "Shinyanga",
+   "tz"
+  ],
+  [
+   "tz-singida",
+   "Singida",
+   "tz"
+  ],
+  [
+   "tz-songwe",
+   "Songwe",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": "Tabora",
+  "at": [
+   32.8,
+   -5.01667
+  ]
+ }
+}
