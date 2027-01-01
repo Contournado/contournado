@@ -149,6 +149,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [ma](ma/) | Morocco | 12 districts | 3.9 GB | [ma-v1](https://github.com/Contournado/contournado/releases/tag/ma-v1) | https://contournado.com/country/ma/ |
 | [mz](mz/) | Mozambique | 10 districts | 3.2 GB | [mz-v1](https://github.com/Contournado/contournado/releases/tag/mz-v1) | https://contournado.com/country/mz/ |
 | [mm](mm/) | Myanmar | 13 districts | 7.2 GB | [mm-v1](https://github.com/Contournado/contournado/releases/tag/mm-v1) | https://contournado.com/country/mm/ |
+| [na](na/) | Namibia | 14 districts | 2.6 GB | [na-v1](https://github.com/Contournado/contournado/releases/tag/na-v1) | https://contournado.com/country/na/ |
 | [nr](nr/) | Nauru | the whole country | 1 MB | [nr-v1](https://github.com/Contournado/contournado/releases/tag/nr-v1) | https://contournado.com/country/nr/ |
 | [np](np/) | Nepal | 8 districts | 2.7 GB | [np-v1](https://github.com/Contournado/contournado/releases/tag/np-v1) | https://contournado.com/country/np/ |
 | [nl](nl/) | Netherlands | 12 districts | 266 MB | [nl-v1](https://github.com/Contournado/contournado/releases/tag/nl-v1) | https://contournado.com/country/nl/ |
