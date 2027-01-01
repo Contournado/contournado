@@ -1,0 +1,184 @@
+{
+ "code": "ke-22",
+ "name": "Machakos",
+ "wikidata": "Q1882639",
+ "capital": [
+  "Machakos"
+ ],
+ "area_km2": 6220.9,
+ "population": 1421932,
+ "population_year": "2019",
+ "density_km2": 228.57,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Kangundo",
+    "Kathiani",
+    "Machakos Town",
+    "Masinga",
+    "Matungulu",
+    "Mavoko",
+    "Mwala",
+    "Yatta"
+   ]
+  ]
+ ],
+ "mean_m": 1355.5,
+ "high": {
+  "m": 2146.5,
+  "at": [
+   37.25747,
+   -1.13984
+  ],
+  "name": "Ol Donyo Sabuk"
+ },
+ "low": {
+  "m": 738.0
+ },
+ "km": {
+  "roads": 15811.0,
+  "trails": 594.9,
+  "tracks": 1258.1,
+  "streams": 1737.7,
+  "rail": 105.7
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": "Ol Donyo Sabuk",
+   "m": 2146.5,
+   "at": [
+    37.25747,
+    -1.13984
+   ]
+  },
+  {
+   "name": null,
+   "m": 2139.5,
+   "at": [
+    37.29095,
+    -1.48239
+   ]
+  },
+  {
+   "name": null,
+   "m": 2103.0,
+   "at": [
+    37.28786,
+    -1.4702
+   ]
+  },
+  {
+   "name": null,
+   "m": 2098.5,
+   "at": [
+    37.19069,
+    -1.47226
+   ]
+  },
+  {
+   "name": null,
+   "m": 2089.5,
+   "at": [
+    37.27601,
+    -1.45081
+   ]
+  },
+  {
+   "name": null,
+   "m": 2087.5,
+   "at": [
+    37.20752,
+    -1.43777
+   ]
+  },
+  {
+   "name": null,
+   "m": 2085.5,
+   "at": [
+    37.1749,
+    -1.48633
+   ]
+  },
+  {
+   "name": null,
+   "m": 2074.0,
+   "at": [
+    37.18108,
+    -1.46282
+   ]
+  },
+  {
+   "name": null,
+   "m": 2073.5,
+   "at": [
+    37.20065,
+    -1.45785
+   ]
+  },
+  {
+   "name": null,
+   "m": 2073.5,
+   "at": [
+    37.35532,
+    -1.63065
+   ]
+  }
+ ],
+ "extent_km": [
+  112.0,
+  110.4
+ ],
+ "bounds": [
+  36.876,
+  -1.7802,
+  37.8682,
+  -0.7734
+ ],
+ "neighbors": [
+  [
+   "ke-06",
+   "Embu",
+   "ke"
+  ],
+  [
+   "ke-10",
+   "Kajiado",
+   "ke"
+  ],
+  [
+   "ke-13",
+   "Kiambu",
+   "ke"
+  ],
+  [
+   "ke-18",
+   "Kitui",
+   "ke"
+  ],
+  [
+   "ke-23",
+   "Makueni",
+   "ke"
+  ],
+  [
+   "ke-29",
+   "Murang'a",
+   "ke"
+  ],
+  [
+   "ke-30",
+   "Nairobi",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": "Ol Donyo Sabuk",
+  "at": [
+   37.25747,
+   -1.13984
+  ]
+ }
+}

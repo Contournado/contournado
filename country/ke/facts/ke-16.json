@@ -1,0 +1,169 @@
+{
+ "code": "ke-16",
+ "name": "Kisii",
+ "wikidata": "Q1743730",
+ "capital": [
+  "Kisii"
+ ],
+ "area_km2": 1305.2,
+ "population": 1266860,
+ "population_year": "2019",
+ "density_km2": 970.62,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Bobasi",
+    "Bomachoge Borabu",
+    "Bomachoge Chache",
+    "Bonchari",
+    "Kitutu Chache North",
+    "Kitutu Chache South",
+    "Nyaribari Chache",
+    "Nyaribari Masaba",
+    "South Mugirango"
+   ]
+  ]
+ ],
+ "mean_m": 1746.4,
+ "high": {
+  "m": 2185.5,
+  "at": [
+   34.95841,
+   -0.81614
+  ]
+ },
+ "low": {
+  "m": 1398.0
+ },
+ "km": {
+  "roads": 4074.6,
+  "trails": 270.7,
+  "tracks": 292.6,
+  "streams": 217.4,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 2185.5,
+   "at": [
+    34.95841,
+    -0.81614
+   ]
+  },
+  {
+   "name": null,
+   "m": 2163.5,
+   "at": [
+    34.94416,
+    -0.78936
+   ]
+  },
+  {
+   "name": null,
+   "m": 2157.0,
+   "at": [
+    35.01163,
+    -0.88977
+   ]
+  },
+  {
+   "name": null,
+   "m": 2156.5,
+   "at": [
+    34.92734,
+    -0.81888
+   ]
+  },
+  {
+   "name": null,
+   "m": 2135.0,
+   "at": [
+    34.97592,
+    -0.88188
+   ]
+  },
+  {
+   "name": null,
+   "m": 2123.5,
+   "at": [
+    34.92253,
+    -0.8436
+   ]
+  },
+  {
+   "name": null,
+   "m": 2112.0,
+   "at": [
+    34.93386,
+    -0.76602
+   ]
+  },
+  {
+   "name": null,
+   "m": 2109.0,
+   "at": [
+    34.95687,
+    -0.87518
+   ]
+  },
+  {
+   "name": null,
+   "m": 2105.5,
+   "at": [
+    34.99497,
+    -0.89389
+   ]
+  },
+  {
+   "name": null,
+   "m": 2104.5,
+   "at": [
+    34.91635,
+    -0.75932
+   ]
+  }
+ ],
+ "extent_km": [
+  52.5,
+  43.9
+ ],
+ "bounds": [
+  34.6185,
+  -0.9732,
+  35.013,
+  -0.5013
+ ],
+ "neighbors": [
+  [
+   "ke-08",
+   "Homa Bay",
+   "ke"
+  ],
+  [
+   "ke-27",
+   "Migori",
+   "ke"
+  ],
+  [
+   "ke-33",
+   "Narok",
+   "ke"
+  ],
+  [
+   "ke-34",
+   "Nyamira",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   34.95841,
+   -0.81614
+  ]
+ }
+}

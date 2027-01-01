@@ -1,0 +1,185 @@
+{
+ "code": "ke-39",
+ "name": "Taita Taveta",
+ "wikidata": "Q7193788",
+ "capital": [
+  "Mwatate"
+ ],
+ "area_km2": 17151.5,
+ "population": 340671,
+ "population_year": "2019",
+ "density_km2": 19.86,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Mwatate",
+    "Taveta",
+    "Voi",
+    "Wundanyi"
+   ]
+  ]
+ ],
+ "mean_m": 687.7,
+ "high": {
+  "m": 2205.0,
+  "at": [
+   38.29225,
+   -3.41515
+  ],
+  "name": "Vuria"
+ },
+ "low": {
+  "m": 164.5
+ },
+ "km": {
+  "roads": 6599.3,
+  "trails": 1049.0,
+  "tracks": 3665.0,
+  "streams": 1825.1,
+  "rail": 219.4
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 60,
+ "summits": [
+  {
+   "name": "Vuria",
+   "m": 2205.0,
+   "at": [
+    38.29225,
+    -3.41515
+   ]
+  },
+  {
+   "name": null,
+   "m": 2041.5,
+   "at": [
+    38.32812,
+    -3.40436
+   ]
+  },
+  {
+   "name": null,
+   "m": 1958.5,
+   "at": [
+    38.34014,
+    -3.3634
+   ]
+  },
+  {
+   "name": null,
+   "m": 1932.5,
+   "at": [
+    38.31954,
+    -3.39853
+   ]
+  },
+  {
+   "name": null,
+   "m": 1931.0,
+   "at": [
+    38.26718,
+    -3.40693
+   ]
+  },
+  {
+   "name": null,
+   "m": 1849.0,
+   "at": [
+    38.33362,
+    -3.45148
+   ]
+  },
+  {
+   "name": null,
+   "m": 1811.5,
+   "at": [
+    38.15286,
+    -3.0057
+   ]
+  },
+  {
+   "name": null,
+   "m": 1796.5,
+   "at": [
+    37.97416,
+    -2.79671
+   ]
+  },
+  {
+   "name": "Mbololo",
+   "m": 1780.0,
+   "at": [
+    38.45498,
+    -3.32124
+   ]
+  },
+  {
+   "name": null,
+   "m": 1764.0,
+   "at": [
+    37.96214,
+    -2.78711
+   ]
+  }
+ ],
+ "extent_km": [
+  162.1,
+  181.5
+ ],
+ "bounds": [
+  37.5848,
+  -4.1372,
+  39.2177,
+  -2.6799
+ ],
+ "neighbors": [
+  [
+   "ke-10",
+   "Kajiado",
+   "ke"
+  ],
+  [
+   "ke-14",
+   "Kilifi",
+   "ke"
+  ],
+  [
+   "ke-18",
+   "Kitui",
+   "ke"
+  ],
+  [
+   "ke-19",
+   "Kwale",
+   "ke"
+  ],
+  [
+   "ke-23",
+   "Makueni",
+   "ke"
+  ],
+  [
+   "ke-40",
+   "Tana River",
+   "ke"
+  ],
+  [
+   "tz-kilimanjaro",
+   "Kilimanjaro",
+   "tz"
+  ],
+  [
+   "tz-tanga",
+   "Tanga",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": "Vuria",
+  "at": [
+   38.29225,
+   -3.41515
+  ]
+ }
+}

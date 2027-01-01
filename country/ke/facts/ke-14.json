@@ -1,0 +1,167 @@
+{
+ "code": "ke-14",
+ "name": "Kilifi",
+ "wikidata": "Q1741307",
+ "capital": [
+  "Kilifi"
+ ],
+ "area_km2": 12498.5,
+ "population": 1453787,
+ "population_year": "2019",
+ "density_km2": 116.32,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Ganze",
+    "Kaloleni",
+    "Kilifi North",
+    "Kilifi South",
+    "Magarini",
+    "Malindi",
+    "Rabai"
+   ]
+  ]
+ ],
+ "mean_m": 147.9,
+ "high": {
+  "m": 520.5,
+  "at": [
+   39.72116,
+   -3.25595
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5914.8,
+  "trails": 474.4,
+  "tracks": 856.6,
+  "streams": 641.7,
+  "rail": 12.8
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 520.5,
+   "at": [
+    39.72116,
+    -3.25595
+   ]
+  },
+  {
+   "name": null,
+   "m": 439.5,
+   "at": [
+    39.17184,
+    -3.2808
+   ]
+  },
+  {
+   "name": null,
+   "m": 431.0,
+   "at": [
+    39.18077,
+    -3.30274
+   ]
+  },
+  {
+   "name": null,
+   "m": 424.0,
+   "at": [
+    39.73197,
+    -3.29211
+   ]
+  },
+  {
+   "name": null,
+   "m": 419.5,
+   "at": [
+    39.27106,
+    -3.01461
+   ]
+  },
+  {
+   "name": null,
+   "m": 413.5,
+   "at": [
+    39.21201,
+    -3.24824
+   ]
+  },
+  {
+   "name": null,
+   "m": 376.0,
+   "at": [
+    39.17974,
+    -3.4998
+   ]
+  },
+  {
+   "name": null,
+   "m": 371.5,
+   "at": [
+    39.09356,
+    -3.56216
+   ]
+  },
+  {
+   "name": null,
+   "m": 368.5,
+   "at": [
+    39.18986,
+    -3.37557
+   ]
+  },
+  {
+   "name": null,
+   "m": 368.0,
+   "at": [
+    39.10026,
+    -3.53612
+   ]
+  }
+ ],
+ "extent_km": [
+  187.1,
+  127.7
+ ],
+ "bounds": [
+  39.0923,
+  -3.9929,
+  40.2411,
+  -2.3101
+ ],
+ "neighbors": [
+  [
+   "ke-19",
+   "Kwale",
+   "ke"
+  ],
+  [
+   "ke-28",
+   "Mombasa",
+   "ke"
+  ],
+  [
+   "ke-39",
+   "Taita Taveta",
+   "ke"
+  ],
+  [
+   "ke-40",
+   "Tana River",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   39.72116,
+   -3.25595
+  ]
+ }
+}

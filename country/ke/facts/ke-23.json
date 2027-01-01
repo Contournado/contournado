@@ -1,0 +1,166 @@
+{
+ "code": "ke-23",
+ "name": "Makueni",
+ "wikidata": "Q473717",
+ "capital": [
+  "Wote"
+ ],
+ "area_km2": 7986.4,
+ "population": 987653,
+ "population_year": "2019",
+ "density_km2": 123.67,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Kaiti",
+    "Kibwezi East",
+    "Kibwezi West",
+    "Kilome",
+    "Makueni",
+    "Mbooni"
+   ]
+  ]
+ ],
+ "mean_m": 1046.4,
+ "high": {
+  "m": 2175.0,
+  "at": [
+   37.89382,
+   -2.68114
+  ]
+ },
+ "low": {
+  "m": 405.0
+ },
+ "km": {
+  "roads": 13412.8,
+  "trails": 963.1,
+  "tracks": 495.2,
+  "streams": 1073.9,
+  "rail": 290.3
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 2175.0,
+   "at": [
+    37.89382,
+    -2.68114
+   ]
+  },
+  {
+   "name": null,
+   "m": 2125.0,
+   "at": [
+    37.87992,
+    -2.66005
+   ]
+  },
+  {
+   "name": null,
+   "m": 2082.5,
+   "at": [
+    37.85125,
+    -2.60724
+   ]
+  },
+  {
+   "name": null,
+   "m": 2077.0,
+   "at": [
+    37.87116,
+    -2.64582
+   ]
+  },
+  {
+   "name": null,
+   "m": 2055.5,
+   "at": [
+    37.90172,
+    -2.70241
+   ]
+  },
+  {
+   "name": null,
+   "m": 2044.5,
+   "at": [
+    37.92403,
+    -2.70927
+   ]
+  },
+  {
+   "name": null,
+   "m": 2024.5,
+   "at": [
+    37.36081,
+    -1.79057
+   ]
+  },
+  {
+   "name": "Kilima Kiu Hill",
+   "m": 2019.0,
+   "at": [
+    37.24872,
+    -1.77615
+   ]
+  },
+  {
+   "name": null,
+   "m": 2015.0,
+   "at": [
+    37.34897,
+    -1.80721
+   ]
+  },
+  {
+   "name": null,
+   "m": 2009.0,
+   "at": [
+    37.24803,
+    -1.78731
+   ]
+  }
+ ],
+ "extent_km": [
+  163.9,
+  153.3
+ ],
+ "bounds": [
+  37.1413,
+  -2.991,
+  38.5191,
+  -1.517
+ ],
+ "neighbors": [
+  [
+   "ke-10",
+   "Kajiado",
+   "ke"
+  ],
+  [
+   "ke-18",
+   "Kitui",
+   "ke"
+  ],
+  [
+   "ke-22",
+   "Machakos",
+   "ke"
+  ],
+  [
+   "ke-39",
+   "Taita Taveta",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   37.34897,
+   -1.80721
+  ]
+ }
+}

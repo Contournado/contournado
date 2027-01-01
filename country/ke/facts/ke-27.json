@@ -1,0 +1,168 @@
+{
+ "code": "ke-27",
+ "name": "Migori",
+ "wikidata": "Q429955",
+ "capital": [
+  "Migori"
+ ],
+ "area_km2": 3164.5,
+ "population": 1116436,
+ "population_year": "2019",
+ "density_km2": 352.8,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Awendo",
+    "Kuria East",
+    "Kuria West",
+    "Nyatike",
+    "Rongo",
+    "Suna East",
+    "Suna West",
+    "Uriri"
+   ]
+  ]
+ ],
+ "mean_m": 1341.9,
+ "high": {
+  "m": 1881.0,
+  "at": [
+   34.72907,
+   -1.38268
+  ]
+ },
+ "low": {
+  "m": 1133.0
+ },
+ "km": {
+  "roads": 6736.3,
+  "trails": 3312.2,
+  "tracks": 2769.2,
+  "streams": 733.7,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1881.0,
+   "at": [
+    34.72907,
+    -1.38268
+   ]
+  },
+  {
+   "name": null,
+   "m": 1819.0,
+   "at": [
+    34.6889,
+    -1.34424
+   ]
+  },
+  {
+   "name": null,
+   "m": 1813.0,
+   "at": [
+    34.6247,
+    -1.31678
+   ]
+  },
+  {
+   "name": null,
+   "m": 1810.0,
+   "at": [
+    34.68564,
+    -1.32863
+   ]
+  },
+  {
+   "name": null,
+   "m": 1804.5,
+   "at": [
+    34.68959,
+    -1.36587
+   ]
+  },
+  {
+   "name": null,
+   "m": 1798.5,
+   "at": [
+    34.70246,
+    -1.3324
+   ]
+  },
+  {
+   "name": null,
+   "m": 1785.5,
+   "at": [
+    34.65508,
+    -1.33635
+   ]
+  },
+  {
+   "name": null,
+   "m": 1784.0,
+   "at": [
+    34.65869,
+    -1.34647
+   ]
+  },
+  {
+   "name": null,
+   "m": 1767.0,
+   "at": [
+    34.61062,
+    -1.28727
+   ]
+  },
+  {
+   "name": null,
+   "m": 1761.0,
+   "at": [
+    34.57646,
+    -1.3022
+   ]
+  }
+ ],
+ "extent_km": [
+  82.0,
+  89.3
+ ],
+ "bounds": [
+  33.9282,
+  -1.389,
+  34.7306,
+  -0.6517
+ ],
+ "neighbors": [
+  [
+   "ke-08",
+   "Homa Bay",
+   "ke"
+  ],
+  [
+   "ke-16",
+   "Kisii",
+   "ke"
+  ],
+  [
+   "ke-33",
+   "Narok",
+   "ke"
+  ],
+  [
+   "tz-mara",
+   "Mara",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": "Migori",
+  "at": [
+   34.46667,
+   -1.06667
+  ]
+ }
+}

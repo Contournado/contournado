@@ -1,0 +1,187 @@
+{
+ "code": "ke-11",
+ "name": "Kakamega",
+ "wikidata": "Q1721867",
+ "capital": [
+  "Kakamega"
+ ],
+ "area_km2": 2989.0,
+ "population": 1867579,
+ "population_year": "2019",
+ "density_km2": 624.81,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Butere",
+    "Ikolomani",
+    "Khwisero",
+    "Likuyani",
+    "Lugari",
+    "Lurambi",
+    "Malava",
+    "Matungu",
+    "Mumias East",
+    "Mumias West",
+    "Navakholo",
+    "Shinyalu"
+   ]
+  ]
+ ],
+ "mean_m": 1515.9,
+ "high": {
+  "m": 2029.5,
+  "at": [
+   34.97609,
+   0.24573
+  ]
+ },
+ "low": {
+  "m": 1214.0
+ },
+ "km": {
+  "roads": 9697.7,
+  "trails": 893.7,
+  "tracks": 739.4,
+  "streams": 1264.9,
+  "rail": 56.5
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": null,
+   "m": 2029.5,
+   "at": [
+    34.97609,
+    0.24573
+   ]
+  },
+  {
+   "name": null,
+   "m": 1972.0,
+   "at": [
+    35.15153,
+    0.6989
+   ]
+  },
+  {
+   "name": null,
+   "m": 1968.0,
+   "at": [
+    34.88889,
+    0.51781
+   ]
+  },
+  {
+   "name": null,
+   "m": 1955.5,
+   "at": [
+    34.95549,
+    0.41602
+   ]
+  },
+  {
+   "name": null,
+   "m": 1949.0,
+   "at": [
+    35.15273,
+    0.71727
+   ]
+  },
+  {
+   "name": null,
+   "m": 1942.0,
+   "at": [
+    35.11891,
+    0.70474
+   ]
+  },
+  {
+   "name": null,
+   "m": 1936.0,
+   "at": [
+    35.13522,
+    0.74559
+   ]
+  },
+  {
+   "name": null,
+   "m": 1933.0,
+   "at": [
+    35.10209,
+    0.68963
+   ]
+  },
+  {
+   "name": null,
+   "m": 1926.5,
+   "at": [
+    35.1069,
+    0.67264
+   ]
+  },
+  {
+   "name": null,
+   "m": 1920.5,
+   "at": [
+    35.09677,
+    0.66526
+   ]
+  }
+ ],
+ "extent_km": [
+  89.7,
+  90.3
+ ],
+ "bounds": [
+  34.3433,
+  0.0939,
+  35.1541,
+  0.9007
+ ],
+ "neighbors": [
+  [
+   "ke-03",
+   "Bungoma",
+   "ke"
+  ],
+  [
+   "ke-04",
+   "Busia",
+   "ke"
+  ],
+  [
+   "ke-32",
+   "Nandi",
+   "ke"
+  ],
+  [
+   "ke-38",
+   "Siaya",
+   "ke"
+  ],
+  [
+   "ke-42",
+   "Trans Nzoia",
+   "ke"
+  ],
+  [
+   "ke-44",
+   "Uasin Gishu",
+   "ke"
+  ],
+  [
+   "ke-45",
+   "Vihiga",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": "Kakamega",
+  "at": [
+   34.75,
+   0.28333
+  ]
+ }
+}

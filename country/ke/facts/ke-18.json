@@ -1,0 +1,183 @@
+{
+ "code": "ke-18",
+ "name": "Kitui",
+ "wikidata": "Q1722597",
+ "capital": [
+  "Kitui"
+ ],
+ "area_km2": 30557.2,
+ "population": 1136187,
+ "population_year": "2019",
+ "density_km2": 37.18,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Kitui Central",
+    "Kitui East",
+    "Kitui Rural",
+    "Kitui South",
+    "Kitui West",
+    "Mwingi East",
+    "Mwingi North",
+    "Mwingi West"
+   ]
+  ]
+ ],
+ "mean_m": 634.7,
+ "high": {
+  "m": 1755.5,
+  "at": [
+   38.00694,
+   -0.52227
+  ]
+ },
+ "low": {
+  "m": 195.5
+ },
+ "km": {
+  "roads": 15731.1,
+  "trails": 640.2,
+  "tracks": 1433.6,
+  "streams": 4523.2,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 1755.5,
+   "at": [
+    38.00694,
+    -0.52227
+   ]
+  },
+  {
+   "name": null,
+   "m": 1688.0,
+   "at": [
+    37.9769,
+    -0.51403
+   ]
+  },
+  {
+   "name": null,
+   "m": 1655.5,
+   "at": [
+    37.9987,
+    -0.58922
+   ]
+  },
+  {
+   "name": null,
+   "m": 1642.0,
+   "at": [
+    38.0296,
+    -1.1994
+   ]
+  },
+  {
+   "name": null,
+   "m": 1627.0,
+   "at": [
+    37.95442,
+    -0.55695
+   ]
+  },
+  {
+   "name": null,
+   "m": 1621.0,
+   "at": [
+    38.15989,
+    -1.26427
+   ]
+  },
+  {
+   "name": null,
+   "m": 1598.5,
+   "at": [
+    38.03338,
+    -1.21553
+   ]
+  },
+  {
+   "name": null,
+   "m": 1569.5,
+   "at": [
+    38.15509,
+    -1.23801
+   ]
+  },
+  {
+   "name": null,
+   "m": 1569.0,
+   "at": [
+    37.96317,
+    -0.54751
+   ]
+  },
+  {
+   "name": null,
+   "m": 1559.5,
+   "at": [
+    37.96798,
+    -0.53755
+   ]
+  }
+ ],
+ "extent_km": [
+  335.5,
+  164.8
+ ],
+ "bounds": [
+  37.594,
+  -3.0686,
+  39.0751,
+  -0.0512
+ ],
+ "neighbors": [
+  [
+   "ke-06",
+   "Embu",
+   "ke"
+  ],
+  [
+   "ke-22",
+   "Machakos",
+   "ke"
+  ],
+  [
+   "ke-23",
+   "Makueni",
+   "ke"
+  ],
+  [
+   "ke-26",
+   "Meru",
+   "ke"
+  ],
+  [
+   "ke-39",
+   "Taita Taveta",
+   "ke"
+  ],
+  [
+   "ke-40",
+   "Tana River",
+   "ke"
+  ],
+  [
+   "ke-41",
+   "Tharaka",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   38.00694,
+   -0.52227
+  ]
+ }
+}

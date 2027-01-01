@@ -1,0 +1,176 @@
+{
+ "code": "ke-42",
+ "name": "Trans Nzoia",
+ "wikidata": "Q1278653",
+ "capital": [
+  "Kitale"
+ ],
+ "area_km2": 2485.8,
+ "population": 990341,
+ "population_year": "2019",
+ "density_km2": 398.4,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Cherangany",
+    "Endebess",
+    "Kiminini",
+    "Kwanza",
+    "Saboti"
+   ]
+  ]
+ ],
+ "mean_m": 2019.4,
+ "high": {
+  "m": 4204.5,
+  "at": [
+   34.60221,
+   1.1244
+  ],
+  "name": "Koitoboss"
+ },
+ "low": {
+  "m": 1651.5
+ },
+ "km": {
+  "roads": 4715.1,
+  "trails": 254.6,
+  "tracks": 185.8,
+  "streams": 415.6,
+  "rail": 21.4
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": "Koitoboss",
+   "m": 4204.5,
+   "at": [
+    34.60221,
+    1.1244
+   ]
+  },
+  {
+   "name": null,
+   "m": 3917.5,
+   "at": [
+    34.61354,
+    1.11101
+   ]
+  },
+  {
+   "name": null,
+   "m": 3749.5,
+   "at": [
+    34.58385,
+    1.15134
+   ]
+  },
+  {
+   "name": null,
+   "m": 3456.5,
+   "at": [
+    34.64667,
+    1.15477
+   ]
+  },
+  {
+   "name": null,
+   "m": 3300.0,
+   "at": [
+    34.67946,
+    1.12817
+   ]
+  },
+  {
+   "name": null,
+   "m": 3243.0,
+   "at": [
+    34.67603,
+    1.10586
+   ]
+  },
+  {
+   "name": null,
+   "m": 3179.5,
+   "at": [
+    34.66023,
+    1.0518
+   ]
+  },
+  {
+   "name": null,
+   "m": 3175.0,
+   "at": [
+    34.65663,
+    1.06587
+   ]
+  },
+  {
+   "name": null,
+   "m": 3123.5,
+   "at": [
+    34.67465,
+    1.07205
+   ]
+  },
+  {
+   "name": null,
+   "m": 3096.0,
+   "at": [
+    34.67362,
+    1.05317
+   ]
+  }
+ ],
+ "extent_km": [
+  53.4,
+  86.7
+ ],
+ "bounds": [
+  34.5808,
+  0.8043,
+  35.3596,
+  1.2842
+ ],
+ "neighbors": [
+  [
+   "ke-03",
+   "Bungoma",
+   "ke"
+  ],
+  [
+   "ke-05",
+   "Elgeyo-Marakwet",
+   "ke"
+  ],
+  [
+   "ke-11",
+   "Kakamega",
+   "ke"
+  ],
+  [
+   "ke-44",
+   "Uasin Gishu",
+   "ke"
+  ],
+  [
+   "ke-47",
+   "West Pokot",
+   "ke"
+  ],
+  [
+   "ug-e",
+   "Eastern Region",
+   "ug"
+  ]
+ ],
+ "sample": {
+  "name": "Kitale",
+  "at": [
+   35.0,
+   1.01667
+  ]
+ }
+}

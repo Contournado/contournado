@@ -1,0 +1,172 @@
+{
+ "code": "ke-30",
+ "name": "Nairobi",
+ "wikidata": "Q3335223",
+ "capital": [
+  "Nairobi"
+ ],
+ "area_km2": 704.8,
+ "population": 4397073,
+ "population_year": "2019",
+ "density_km2": 6238.88,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Dagoretti",
+    "Embakasi Central",
+    "Embakasi East",
+    "Embakasi North",
+    "Embakasi South",
+    "Embakasi West",
+    "Kamukunji",
+    "Kasarani",
+    "Kibra",
+    "Kilimani",
+    "Langata",
+    "Makadara",
+    "Mathare",
+    "Roysambu",
+    "Ruaraka",
+    "Starehe",
+    "Westlands"
+   ]
+  ]
+ ],
+ "mean_m": 1655.7,
+ "high": {
+  "m": 1953.5,
+  "at": [
+   36.6812,
+   -1.28933
+  ]
+ },
+ "low": {
+  "m": 1463.0
+ },
+ "km": {
+  "roads": 4989.7,
+  "trails": 488.1,
+  "tracks": 430.0,
+  "streams": 381.5,
+  "rail": 93.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1953.5,
+   "at": [
+    36.6812,
+    -1.28933
+   ]
+  },
+  {
+   "name": null,
+   "m": 1941.5,
+   "at": [
+    36.6982,
+    -1.25895
+   ]
+  },
+  {
+   "name": null,
+   "m": 1917.5,
+   "at": [
+    36.66833,
+    -1.30769
+   ]
+  },
+  {
+   "name": null,
+   "m": 1908.5,
+   "at": [
+    36.66387,
+    -1.32159
+   ]
+  },
+  {
+   "name": null,
+   "m": 1908.0,
+   "at": [
+    36.67949,
+    -1.32039
+   ]
+  },
+  {
+   "name": null,
+   "m": 1897.5,
+   "at": [
+    36.70386,
+    -1.32777
+   ]
+  },
+  {
+   "name": null,
+   "m": 1894.0,
+   "at": [
+    36.70283,
+    -1.29396
+   ]
+  },
+  {
+   "name": null,
+   "m": 1880.0,
+   "at": [
+    36.70764,
+    -1.34785
+   ]
+  },
+  {
+   "name": null,
+   "m": 1875.0,
+   "at": [
+    36.71622,
+    -1.28126
+   ]
+  },
+  {
+   "name": null,
+   "m": 1817.0,
+   "at": [
+    36.74867,
+    -1.22874
+   ]
+  }
+ ],
+ "extent_km": [
+  31.6,
+  49.5
+ ],
+ "bounds": [
+  36.6599,
+  -1.4441,
+  37.1045,
+  -1.1601
+ ],
+ "neighbors": [
+  [
+   "ke-10",
+   "Kajiado",
+   "ke"
+  ],
+  [
+   "ke-13",
+   "Kiambu",
+   "ke"
+  ],
+  [
+   "ke-22",
+   "Machakos",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": "Nairobi",
+  "at": [
+   36.81722,
+   -1.28639
+  ]
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "code": "ke-36",
+ "name": "Nyeri",
+ "wikidata": "Q749665",
+ "capital": [
+  "Nyeri"
+ ],
+ "area_km2": 3333.9,
+ "population": 693558,
+ "population_year": "2020",
+ "density_km2": 208.03,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Kieni",
+    "Mathira",
+    "Mukurweni",
+    "Nyeri Town",
+    "Othaya",
+    "Tetu"
+   ]
+  ]
+ ],
+ "mean_m": 2284.4,
+ "high": {
+  "m": 4989.0,
+  "at": [
+   37.3076,
+   -0.15098
+  ],
+  "name": "Point Slade"
+ },
+ "low": {
+  "m": 1215.5
+ },
+ "km": {
+  "roads": 7084.2,
+  "trails": 340.9,
+  "tracks": 590.7,
+  "streams": 1362.2,
+  "rail": 82.3
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 16,
+ "summits": [
+  {
+   "name": "Point Slade",
+   "m": 4989.0,
+   "at": [
+    37.3076,
+    -0.15098
+   ]
+  },
+  {
+   "name": null,
+   "m": 4613.0,
+   "at": [
+    37.29781,
+    -0.17673
+   ]
+  },
+  {
+   "name": null,
+   "m": 4310.0,
+   "at": [
+    37.28168,
+    -0.1345
+   ]
+  },
+  {
+   "name": null,
+   "m": 4198.0,
+   "at": [
+    37.2755,
+    -0.19269
+   ]
+  },
+  {
+   "name": "Mount Satima",
+   "m": 3999.0,
+   "at": [
+    36.61614,
+    -0.31096
+   ]
+  },
+  {
+   "name": null,
+   "m": 3907.5,
+   "at": [
+    36.61117,
+    -0.33637
+   ]
+  },
+  {
+   "name": null,
+   "m": 3899.5,
+   "at": [
+    36.63039,
+    -0.30925
+   ]
+  },
+  {
+   "name": "Mountain gate",
+   "m": 3884.5,
+   "at": [
+    36.62816,
+    -0.38306
+   ]
+  },
+  {
+   "name": "Rhino Hill",
+   "m": 3874.0,
+   "at": [
+    36.6134,
+    -0.34701
+   ]
+  },
+  {
+   "name": null,
+   "m": 3871.5,
+   "at": [
+    36.61202,
+    -0.37688
+   ]
+  }
+ ],
+ "extent_km": [
+  72.7,
+  78.7
+ ],
+ "bounds": [
+  36.6012,
+  -0.6436,
+  37.3078,
+  0.0098
+ ],
+ "neighbors": [
+  [
+   "ke-15",
+   "Kirinyaga",
+   "ke"
+  ],
+  [
+   "ke-20",
+   "Laikipia",
+   "ke"
+  ],
+  [
+   "ke-26",
+   "Meru",
+   "ke"
+  ],
+  [
+   "ke-29",
+   "Murang'a",
+   "ke"
+  ],
+  [
+   "ke-35",
+   "Nyandarua",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": "Nyeri",
+  "at": [
+   36.95,
+   -0.41667
+  ]
+ }
+}

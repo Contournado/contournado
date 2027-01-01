@@ -1,0 +1,170 @@
+{
+ "code": "ke-25",
+ "name": "Marsabit",
+ "wikidata": "Q1323683",
+ "capital": [
+  "Marsabit"
+ ],
+ "area_km2": 75925.5,
+ "population": 459785,
+ "population_year": "2019",
+ "density_km2": 6.06,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Laisamis",
+    "Moyale",
+    "North Horr",
+    "Saku"
+   ]
+  ]
+ ],
+ "mean_m": 579.3,
+ "high": {
+  "m": 2277.5,
+  "at": [
+   36.92771,
+   2.73036
+  ],
+  "name": "Mount Kulal"
+ },
+ "low": {
+  "m": 326.0
+ },
+ "km": {
+  "roads": 6665.3,
+  "trails": 491.5,
+  "tracks": 4932.1,
+  "streams": 7243.5,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 76,
+ "summits": [
+  {
+   "name": "Mount Kulal",
+   "m": 2277.5,
+   "at": [
+    36.92771,
+    2.73036
+   ]
+  },
+  {
+   "name": null,
+   "m": 2236.0,
+   "at": [
+    36.93955,
+    2.74081
+   ]
+  },
+  {
+   "name": null,
+   "m": 2166.0,
+   "at": [
+    36.94213,
+    2.69503
+   ]
+  },
+  {
+   "name": null,
+   "m": 2163.0,
+   "at": [
+    36.94144,
+    2.68474
+   ]
+  },
+  {
+   "name": null,
+   "m": 2078.0,
+   "at": [
+    36.93303,
+    2.76791
+   ]
+  },
+  {
+   "name": null,
+   "m": 2053.5,
+   "at": [
+    36.92977,
+    2.71732
+   ]
+  },
+  {
+   "name": null,
+   "m": 2053.5,
+   "at": [
+    36.955,
+    2.19201
+   ]
+  },
+  {
+   "name": null,
+   "m": 1951.0,
+   "at": [
+    36.94556,
+    2.16491
+   ]
+  },
+  {
+   "name": null,
+   "m": 1940.0,
+   "at": [
+    36.93303,
+    2.66245
+   ]
+  },
+  {
+   "name": null,
+   "m": 1880.5,
+   "at": [
+    36.94917,
+    2.14209
+   ]
+  }
+ ],
+ "extent_km": [
+  355.2,
+  366.6
+ ],
+ "bounds": [
+  36.0498,
+  1.2629,
+  39.3468,
+  4.4575
+ ],
+ "neighbors": [
+  [
+   "ke-09",
+   "Isiolo",
+   "ke"
+  ],
+  [
+   "ke-37",
+   "Samburu",
+   "ke"
+  ],
+  [
+   "ke-43",
+   "Turkana",
+   "ke"
+  ],
+  [
+   "ke-46",
+   "Wajir",
+   "ke"
+  ],
+  [
+   "et-or",
+   "Oromia",
+   "et"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Kulal",
+  "at": [
+   36.92771,
+   2.73036
+  ]
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "code": "ke-24",
+ "name": "Mandera",
+ "wikidata": "Q1477874",
+ "capital": [
+  "Mandera"
+ ],
+ "area_km2": 26013.9,
+ "population": 867457,
+ "population_year": "2019",
+ "density_km2": 33.35,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Banissa",
+    "Lafey",
+    "Mandera East",
+    "Mandera North",
+    "Mandera South",
+    "Mandera West"
+   ]
+  ]
+ ],
+ "mean_m": 563.7,
+ "high": {
+  "m": 1234.5,
+  "at": [
+   39.86209,
+   3.44394
+  ]
+ },
+ "low": {
+  "m": 194.5
+ },
+ "km": {
+  "roads": 5841.5,
+  "trails": 172.2,
+  "tracks": 1402.2,
+  "streams": 884.0,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1234.5,
+   "at": [
+    39.86209,
+    3.44394
+   ]
+  },
+  {
+   "name": null,
+   "m": 1233.0,
+   "at": [
+    39.78004,
+    3.64834
+   ]
+  },
+  {
+   "name": null,
+   "m": 1215.5,
+   "at": [
+    39.77643,
+    3.67044
+   ]
+  },
+  {
+   "name": null,
+   "m": 1094.0,
+   "at": [
+    39.79411,
+    3.35655
+   ]
+  },
+  {
+   "name": null,
+   "m": 1076.5,
+   "at": [
+    39.79136,
+    3.34609
+   ]
+  },
+  {
+   "name": null,
+   "m": 1060.0,
+   "at": [
+    39.86999,
+    3.86862
+   ]
+  },
+  {
+   "name": null,
+   "m": 1043.0,
+   "at": [
+    39.8911,
+    3.86331
+   ]
+  },
+  {
+   "name": null,
+   "m": 1036.5,
+   "at": [
+    40.22052,
+    4.04809
+   ]
+  },
+  {
+   "name": null,
+   "m": 1036.0,
+   "at": [
+    39.97418,
+    3.91983
+   ]
+  },
+  {
+   "name": null,
+   "m": 1031.5,
+   "at": [
+    40.1958,
+    4.04741
+   ]
+  }
+ ],
+ "extent_km": [
+  234.3,
+  236.8
+ ],
+ "bounds": [
+  39.7753,
+  2.1763,
+  41.9063,
+  4.283
+ ],
+ "neighbors": [
+  [
+   "ke-46",
+   "Wajir",
+   "ke"
+  ],
+  [
+   "so-ge",
+   "Gedo",
+   "so"
+  ],
+  [
+   "et-or",
+   "Oromia",
+   "et"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   39.86209,
+   3.44394
+  ]
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "code": "ke-47",
+ "name": "West Pokot",
+ "wikidata": "Q590860",
+ "capital": [
+  "Kapenguria"
+ ],
+ "area_km2": 9110.6,
+ "population": 621241,
+ "population_year": "2019",
+ "density_km2": 68.19,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Kacheliba",
+    "Kapenguria",
+    "Pokot South",
+    "Sigor"
+   ]
+  ]
+ ],
+ "mean_m": 1467.0,
+ "high": {
+  "m": 3527.5,
+  "at": [
+   35.49949,
+   1.26719
+  ]
+ },
+ "low": {
+  "m": 736.5
+ },
+ "km": {
+  "roads": 2985.3,
+  "trails": 807.6,
+  "tracks": 339.5,
+  "streams": 2299.3,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 3527.5,
+   "at": [
+    35.49949,
+    1.26719
+   ]
+  },
+  {
+   "name": null,
+   "m": 3524.0,
+   "at": [
+    35.51854,
+    1.27148
+   ]
+  },
+  {
+   "name": null,
+   "m": 3483.0,
+   "at": [
+    35.50052,
+    1.25002
+   ]
+  },
+  {
+   "name": null,
+   "m": 3474.0,
+   "at": [
+    35.52318,
+    1.2828
+   ]
+  },
+  {
+   "name": "Cherangani Hills",
+   "m": 3381.0,
+   "at": [
+    35.4358,
+    1.27766
+   ]
+  },
+  {
+   "name": null,
+   "m": 3365.5,
+   "at": [
+    35.4219,
+    1.25843
+   ]
+  },
+  {
+   "name": null,
+   "m": 3362.0,
+   "at": [
+    35.43048,
+    1.2423
+   ]
+  },
+  {
+   "name": null,
+   "m": 3351.5,
+   "at": [
+    35.43511,
+    1.25311
+   ]
+  },
+  {
+   "name": null,
+   "m": 3351.5,
+   "at": [
+    35.4576,
+    1.21501
+   ]
+  },
+  {
+   "name": null,
+   "m": 3344.5,
+   "at": [
+    35.44524,
+    1.22102
+   ]
+  }
+ ],
+ "extent_km": [
+  170.7,
+  111.8
+ ],
+ "bounds": [
+  34.7885,
+  1.1164,
+  35.7932,
+  2.6516
+ ],
+ "neighbors": [
+  [
+   "ke-01",
+   "Baringo",
+   "ke"
+  ],
+  [
+   "ke-05",
+   "Elgeyo-Marakwet",
+   "ke"
+  ],
+  [
+   "ke-42",
+   "Trans Nzoia",
+   "ke"
+  ],
+  [
+   "ke-43",
+   "Turkana",
+   "ke"
+  ],
+  [
+   "ug-e",
+   "Eastern Region",
+   "ug"
+  ],
+  [
+   "ug-n",
+   "Northern Region",
+   "ug"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   35.49949,
+   1.26719
+  ]
+ }
+}

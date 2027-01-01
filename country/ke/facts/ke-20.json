@@ -1,0 +1,178 @@
+{
+ "code": "ke-20",
+ "name": "Laikipia",
+ "wikidata": "Q1800699",
+ "capital": [
+  "Rumuruti"
+ ],
+ "area_km2": 9683.9,
+ "population": 518560,
+ "population_year": "2019",
+ "density_km2": 53.55,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Laikipia East",
+    "Laikipia North",
+    "Laikipia West"
+   ]
+  ]
+ ],
+ "mean_m": 1867.3,
+ "high": {
+  "m": 2604.0,
+  "at": [
+   36.2802,
+   0.17587
+  ]
+ },
+ "low": {
+  "m": 971.5
+ },
+ "km": {
+  "roads": 8937.0,
+  "trails": 546.5,
+  "tracks": 1998.2,
+  "streams": 2201.2,
+  "rail": 2.2
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 2604.0,
+   "at": [
+    36.2802,
+    0.17587
+   ]
+  },
+  {
+   "name": null,
+   "m": 2598.0,
+   "at": [
+    36.26733,
+    -0.02103
+   ]
+  },
+  {
+   "name": null,
+   "m": 2555.5,
+   "at": [
+    36.29771,
+    0.14995
+   ]
+  },
+  {
+   "name": null,
+   "m": 2547.5,
+   "at": [
+    36.2778,
+    0.003
+   ]
+  },
+  {
+   "name": null,
+   "m": 2543.0,
+   "at": [
+    36.32724,
+    0.10171
+   ]
+  },
+  {
+   "name": null,
+   "m": 2534.5,
+   "at": [
+    36.29153,
+    0.19509
+   ]
+  },
+  {
+   "name": null,
+   "m": 2526.0,
+   "at": [
+    36.34715,
+    0.08849
+   ]
+  },
+  {
+   "name": null,
+   "m": 2524.5,
+   "at": [
+    36.35299,
+    0.10034
+   ]
+  },
+  {
+   "name": null,
+   "m": 2522.5,
+   "at": [
+    36.28638,
+    0.16282
+   ]
+  },
+  {
+   "name": null,
+   "m": 2506.0,
+   "at": [
+    36.31505,
+    0.12145
+   ]
+  }
+ ],
+ "extent_km": [
+  129.6,
+  134.9
+ ],
+ "bounds": [
+  36.1838,
+  -0.2962,
+  37.3955,
+  0.8694
+ ],
+ "neighbors": [
+  [
+   "ke-01",
+   "Baringo",
+   "ke"
+  ],
+  [
+   "ke-09",
+   "Isiolo",
+   "ke"
+  ],
+  [
+   "ke-26",
+   "Meru",
+   "ke"
+  ],
+  [
+   "ke-31",
+   "Nakuru",
+   "ke"
+  ],
+  [
+   "ke-35",
+   "Nyandarua",
+   "ke"
+  ],
+  [
+   "ke-36",
+   "Nyeri",
+   "ke"
+  ],
+  [
+   "ke-37",
+   "Samburu",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": "Rumuruti",
+  "at": [
+   36.53333,
+   0.26667
+  ]
+ }
+}

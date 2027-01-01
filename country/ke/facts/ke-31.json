@@ -1,0 +1,191 @@
+{
+ "code": "ke-31",
+ "name": "Nakuru",
+ "wikidata": "Q1852202",
+ "capital": [
+  "Nakuru"
+ ],
+ "area_km2": 7446.0,
+ "population": 2162202,
+ "population_year": "2019",
+ "density_km2": 290.38,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Bahati",
+    "Gilgil",
+    "Kuresoi North",
+    "Kuresoi South",
+    "Molo",
+    "Naivasha",
+    "Nakuru Town East",
+    "Nakuru Town West",
+    "Njoro",
+    "Rongai",
+    "Subukia"
+   ]
+  ]
+ ],
+ "mean_m": 2136.4,
+ "high": {
+  "m": 3081.0,
+  "at": [
+   35.87028,
+   -0.4706
+  ]
+ },
+ "low": {
+  "m": 1481.5
+ },
+ "km": {
+  "roads": 17977.8,
+  "trails": 634.0,
+  "tracks": 2554.3,
+  "streams": 2367.6,
+  "rail": 307.5
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": null,
+   "m": 3081.0,
+   "at": [
+    35.87028,
+    -0.4706
+   ]
+  },
+  {
+   "name": null,
+   "m": 3070.0,
+   "at": [
+    35.86272,
+    -0.46219
+   ]
+  },
+  {
+   "name": null,
+   "m": 3055.5,
+   "at": [
+    35.85259,
+    -0.45104
+   ]
+  },
+  {
+   "name": null,
+   "m": 3053.0,
+   "at": [
+    35.89688,
+    -0.51815
+   ]
+  },
+  {
+   "name": null,
+   "m": 3036.0,
+   "at": [
+    35.87131,
+    -0.50339
+   ]
+  },
+  {
+   "name": null,
+   "m": 3032.5,
+   "at": [
+    35.901,
+    -0.5312
+   ]
+  },
+  {
+   "name": null,
+   "m": 3007.0,
+   "at": [
+    35.84487,
+    -0.48451
+   ]
+  },
+  {
+   "name": null,
+   "m": 3006.5,
+   "at": [
+    36.02992,
+    -0.67796
+   ]
+  },
+  {
+   "name": null,
+   "m": 3001.0,
+   "at": [
+    35.90375,
+    -0.54562
+   ]
+  },
+  {
+   "name": null,
+   "m": 2999.0,
+   "at": [
+    35.82753,
+    -0.43833
+   ]
+  }
+ ],
+ "extent_km": [
+  154.6,
+  131.7
+ ],
+ "bounds": [
+  35.4125,
+  -1.1559,
+  36.5954,
+  0.2347
+ ],
+ "neighbors": [
+  [
+   "ke-01",
+   "Baringo",
+   "ke"
+  ],
+  [
+   "ke-02",
+   "Bomet",
+   "ke"
+  ],
+  [
+   "ke-10",
+   "Kajiado",
+   "ke"
+  ],
+  [
+   "ke-12",
+   "Kericho",
+   "ke"
+  ],
+  [
+   "ke-13",
+   "Kiambu",
+   "ke"
+  ],
+  [
+   "ke-20",
+   "Laikipia",
+   "ke"
+  ],
+  [
+   "ke-33",
+   "Narok",
+   "ke"
+  ],
+  [
+   "ke-35",
+   "Nyandarua",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": "Nakuru",
+  "at": [
+   36.06667,
+   -0.28333
+  ]
+ }
+}

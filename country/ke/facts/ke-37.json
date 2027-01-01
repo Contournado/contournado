@@ -1,0 +1,168 @@
+{
+ "code": "ke-37",
+ "name": "Samburu",
+ "wikidata": "Q2096419",
+ "capital": [
+  "Maralal"
+ ],
+ "area_km2": 21079.8,
+ "population": 310327,
+ "population_year": "2019",
+ "density_km2": 14.72,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Samburu East",
+    "Samburu North",
+    "Samburu West"
+   ]
+  ]
+ ],
+ "mean_m": 1185.1,
+ "high": {
+  "m": 2840.5,
+  "at": [
+   36.81476,
+   2.19098
+  ]
+ },
+ "low": {
+  "m": 308.5
+ },
+ "km": {
+  "roads": 3479.9,
+  "trails": 269.9,
+  "tracks": 1924.4,
+  "streams": 4262.4,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 35,
+ "summits": [
+  {
+   "name": null,
+   "m": 2840.5,
+   "at": [
+    36.81476,
+    2.19098
+   ]
+  },
+  {
+   "name": null,
+   "m": 2814.0,
+   "at": [
+    36.82385,
+    2.17846
+   ]
+  },
+  {
+   "name": null,
+   "m": 2777.5,
+   "at": [
+    36.85012,
+    2.13077
+   ]
+  },
+  {
+   "name": null,
+   "m": 2670.0,
+   "at": [
+    37.39858,
+    0.95087
+   ]
+  },
+  {
+   "name": null,
+   "m": 2666.0,
+   "at": [
+    36.8333,
+    2.12099
+   ]
+  },
+  {
+   "name": null,
+   "m": 2626.5,
+   "at": [
+    36.66764,
+    1.24539
+   ]
+  },
+  {
+   "name": null,
+   "m": 2616.5,
+   "at": [
+    36.85115,
+    2.16439
+   ]
+  },
+  {
+   "name": "Poror Peak",
+   "m": 2607.5,
+   "at": [
+    36.68395,
+    1.23887
+   ]
+  },
+  {
+   "name": null,
+   "m": 2606.0,
+   "at": [
+    36.82403,
+    2.09732
+   ]
+  },
+  {
+   "name": null,
+   "m": 2601.5,
+   "at": [
+    37.16151,
+    1.75694
+   ]
+  }
+ ],
+ "extent_km": [
+  217.0,
+  199.7
+ ],
+ "bounds": [
+  36.2863,
+  0.5654,
+  38.0809,
+  2.5166
+ ],
+ "neighbors": [
+  [
+   "ke-01",
+   "Baringo",
+   "ke"
+  ],
+  [
+   "ke-09",
+   "Isiolo",
+   "ke"
+  ],
+  [
+   "ke-20",
+   "Laikipia",
+   "ke"
+  ],
+  [
+   "ke-25",
+   "Marsabit",
+   "ke"
+  ],
+  [
+   "ke-43",
+   "Turkana",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   37.39858,
+   0.95087
+  ]
+ }
+}

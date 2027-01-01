@@ -1,0 +1,175 @@
+{
+ "code": "ke-26",
+ "name": "Meru",
+ "wikidata": "Q15045704",
+ "capital": [
+  "Meru"
+ ],
+ "area_km2": 6899.7,
+ "population": 1545714,
+ "population_year": "2019",
+ "density_km2": 224.03,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Buuri",
+    "Cental Imenti",
+    "Igembe Central",
+    "Igembe North",
+    "Igembe South",
+    "North Imenti",
+    "South Imenti",
+    "Tigania East",
+    "Tigania West"
+   ]
+  ]
+ ],
+ "mean_m": 1517.4,
+ "high": {
+  "m": 5111.5,
+  "at": [
+   37.30863,
+   -0.15115
+  ],
+  "name": "Point Dutton"
+ },
+ "low": {
+  "m": 334.0
+ },
+ "km": {
+  "roads": 8613.8,
+  "trails": 227.9,
+  "tracks": 1051.1,
+  "streams": 1845.4,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": "Point Dutton",
+   "m": 5111.5,
+   "at": [
+    37.30863,
+    -0.15115
+   ]
+  },
+  {
+   "name": null,
+   "m": 4688.0,
+   "at": [
+    37.31635,
+    -0.12609
+   ]
+  },
+  {
+   "name": null,
+   "m": 4594.5,
+   "at": [
+    37.34244,
+    -0.15578
+   ]
+  },
+  {
+   "name": null,
+   "m": 4421.5,
+   "at": [
+    37.30382,
+    -0.11939
+   ]
+  },
+  {
+   "name": null,
+   "m": 4412.0,
+   "at": [
+    37.31772,
+    -0.11287
+   ]
+  },
+  {
+   "name": null,
+   "m": 4364.0,
+   "at": [
+    37.29936,
+    -0.10961
+   ]
+  },
+  {
+   "name": null,
+   "m": 4257.0,
+   "at": [
+    37.31944,
+    -0.09896
+   ]
+  },
+  {
+   "name": null,
+   "m": 4197.5,
+   "at": [
+    37.33935,
+    -0.09141
+   ]
+  },
+  {
+   "name": null,
+   "m": 3946.0,
+   "at": [
+    37.33455,
+    -0.05862
+   ]
+  },
+  {
+   "name": null,
+   "m": 3896.0,
+   "at": [
+    37.33832,
+    -0.03613
+   ]
+  }
+ ],
+ "extent_km": [
+  98.3,
+  148.3
+ ],
+ "bounds": [
+  37.0881,
+  -0.2165,
+  38.4207,
+  0.6674
+ ],
+ "neighbors": [
+  [
+   "ke-09",
+   "Isiolo",
+   "ke"
+  ],
+  [
+   "ke-18",
+   "Kitui",
+   "ke"
+  ],
+  [
+   "ke-20",
+   "Laikipia",
+   "ke"
+  ],
+  [
+   "ke-36",
+   "Nyeri",
+   "ke"
+  ],
+  [
+   "ke-41",
+   "Tharaka",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   37.33455,
+   -0.05862
+  ]
+ }
+}

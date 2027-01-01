@@ -1,0 +1,165 @@
+{
+ "code": "ke-05",
+ "name": "Elgeyo-Marakwet",
+ "wikidata": "Q15216433",
+ "capital": [
+  "Iten"
+ ],
+ "capital_outside": true,
+ "area_km2": 3018.0,
+ "population": 454480,
+ "population_year": "2019",
+ "density_km2": 150.59,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Keiyo North",
+    "Keiyo South",
+    "Marakwet East",
+    "Marakwet West"
+   ]
+  ]
+ ],
+ "mean_m": 2101.4,
+ "high": {
+  "m": 3490.0,
+  "at": [
+   35.50069,
+   1.24968
+  ]
+ },
+ "low": {
+  "m": 915.5
+ },
+ "km": {
+  "roads": 3696.4,
+  "trails": 732.0,
+  "tracks": 278.6,
+  "streams": 1138.0,
+  "rail": 25.7
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 3490.0,
+   "at": [
+    35.50069,
+    1.24968
+   ]
+  },
+  {
+   "name": null,
+   "m": 3457.0,
+   "at": [
+    35.52077,
+    1.26478
+   ]
+  },
+  {
+   "name": null,
+   "m": 3398.0,
+   "at": [
+    35.52524,
+    1.24711
+   ]
+  },
+  {
+   "name": null,
+   "m": 3374.0,
+   "at": [
+    35.46309,
+    1.21021
+   ]
+  },
+  {
+   "name": null,
+   "m": 3354.5,
+   "at": [
+    35.54515,
+    1.28418
+   ]
+  },
+  {
+   "name": null,
+   "m": 3353.0,
+   "at": [
+    35.54515,
+    1.27319
+   ]
+  },
+  {
+   "name": null,
+   "m": 3342.0,
+   "at": [
+    35.43752,
+    1.19682
+   ]
+  },
+  {
+   "name": null,
+   "m": 3339.5,
+   "at": [
+    35.54927,
+    1.26066
+   ]
+  },
+  {
+   "name": null,
+   "m": 3339.0,
+   "at": [
+    35.50035,
+    1.20163
+   ]
+  },
+  {
+   "name": null,
+   "m": 3338.5,
+   "at": [
+    35.53554,
+    1.27834
+   ]
+  }
+ ],
+ "extent_km": [
+  127.8,
+  63.4
+ ],
+ "bounds": [
+  35.1521,
+  0.1695,
+  35.7217,
+  1.319
+ ],
+ "neighbors": [
+  [
+   "ke-01",
+   "Baringo",
+   "ke"
+  ],
+  [
+   "ke-42",
+   "Trans Nzoia",
+   "ke"
+  ],
+  [
+   "ke-44",
+   "Uasin Gishu",
+   "ke"
+  ],
+  [
+   "ke-47",
+   "West Pokot",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   35.50069,
+   1.24968
+  ]
+ }
+}

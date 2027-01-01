@@ -1,0 +1,176 @@
+{
+ "code": "ke-44",
+ "name": "Uasin Gishu",
+ "wikidata": "Q1121429",
+ "capital": [
+  "Eldoret"
+ ],
+ "area_km2": 3346.5,
+ "population": 1163186,
+ "population_year": "2019",
+ "density_km2": 347.58,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Ainabkoi",
+    "Kapseret",
+    "Kesses",
+    "Moiben",
+    "Soy",
+    "Turbo"
+   ]
+  ]
+ ],
+ "mean_m": 2152.3,
+ "high": {
+  "m": 2877.5,
+  "at": [
+   35.52026,
+   0.01571
+  ]
+ },
+ "low": {
+  "m": 1592.0
+ },
+ "km": {
+  "roads": 8799.8,
+  "trails": 137.6,
+  "tracks": 244.0,
+  "streams": 755.0,
+  "rail": 137.4
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 2877.5,
+   "at": [
+    35.52026,
+    0.01571
+   ]
+  },
+  {
+   "name": null,
+   "m": 2853.0,
+   "at": [
+    35.52609,
+    0.04386
+   ]
+  },
+  {
+   "name": null,
+   "m": 2834.0,
+   "at": [
+    35.53828,
+    0.09004
+   ]
+  },
+  {
+   "name": null,
+   "m": 2818.0,
+   "at": [
+    35.4988,
+    0.01502
+   ]
+  },
+  {
+   "name": null,
+   "m": 2810.5,
+   "at": [
+    35.54206,
+    0.09931
+   ]
+  },
+  {
+   "name": null,
+   "m": 2798.5,
+   "at": [
+    35.51665,
+    0.07888
+   ]
+  },
+  {
+   "name": null,
+   "m": 2787.5,
+   "at": [
+    35.48163,
+    0.01536
+   ]
+  },
+  {
+   "name": null,
+   "m": 2780.0,
+   "at": [
+    35.47357,
+    0.02978
+   ]
+  },
+  {
+   "name": null,
+   "m": 2772.5,
+   "at": [
+    35.48953,
+    0.12351
+   ]
+  },
+  {
+   "name": null,
+   "m": 2761.5,
+   "at": [
+    35.57158,
+    0.07115
+   ]
+  }
+ ],
+ "extent_km": [
+  104.1,
+  82.3
+ ],
+ "bounds": [
+  34.8503,
+  0.0085,
+  35.5896,
+  0.9444
+ ],
+ "neighbors": [
+  [
+   "ke-01",
+   "Baringo",
+   "ke"
+  ],
+  [
+   "ke-05",
+   "Elgeyo-Marakwet",
+   "ke"
+  ],
+  [
+   "ke-11",
+   "Kakamega",
+   "ke"
+  ],
+  [
+   "ke-12",
+   "Kericho",
+   "ke"
+  ],
+  [
+   "ke-32",
+   "Nandi",
+   "ke"
+  ],
+  [
+   "ke-42",
+   "Trans Nzoia",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": "Eldoret",
+  "at": [
+   35.28333,
+   0.51667
+  ]
+ }
+}

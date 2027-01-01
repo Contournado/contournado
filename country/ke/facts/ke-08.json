@@ -1,0 +1,173 @@
+{
+ "code": "ke-08",
+ "name": "Homa Bay",
+ "wikidata": "Q1625834",
+ "capital": [
+  "Homa Bay"
+ ],
+ "area_km2": 4755.2,
+ "population": 1131950,
+ "population_year": "2019",
+ "density_km2": 238.05,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Homa Bay",
+    "Kabondo Kasipul",
+    "Karachuonyo",
+    "Kasipul",
+    "Ndhiwa",
+    "Rangwe",
+    "Suba North",
+    "Suba South"
+   ]
+  ]
+ ],
+ "mean_m": 1254.3,
+ "high": {
+  "m": 2269.0,
+  "at": [
+   34.1413,
+   -0.61479
+  ]
+ },
+ "low": {
+  "m": 1133.0
+ },
+ "km": {
+  "roads": 6365.5,
+  "trails": 420.3,
+  "tracks": 244.2,
+  "streams": 413.6,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 2269.0,
+   "at": [
+    34.1413,
+    -0.61479
+   ]
+  },
+  {
+   "name": null,
+   "m": 2182.0,
+   "at": [
+    34.15847,
+    -0.61685
+   ]
+  },
+  {
+   "name": null,
+   "m": 2179.5,
+   "at": [
+    34.12328,
+    -0.62921
+   ]
+  },
+  {
+   "name": null,
+   "m": 2055.0,
+   "at": [
+    34.19211,
+    -0.61823
+   ]
+  },
+  {
+   "name": null,
+   "m": 1968.0,
+   "at": [
+    34.17855,
+    -0.61291
+   ]
+  },
+  {
+   "name": null,
+   "m": 1921.0,
+   "at": [
+    34.20671,
+    -0.60947
+   ]
+  },
+  {
+   "name": null,
+   "m": 1892.5,
+   "at": [
+    34.20979,
+    -0.50906
+   ]
+  },
+  {
+   "name": null,
+   "m": 1840.5,
+   "at": [
+    34.21563,
+    -0.58973
+   ]
+  },
+  {
+   "name": null,
+   "m": 1832.5,
+   "at": [
+    34.21718,
+    -0.5197
+   ]
+  },
+  {
+   "name": null,
+   "m": 1797.5,
+   "at": [
+    34.22027,
+    -0.57737
+   ]
+  }
+ ],
+ "extent_km": [
+  67.5,
+  122.6
+ ],
+ "bounds": [
+  33.92,
+  -0.8654,
+  35.0214,
+  -0.2581
+ ],
+ "neighbors": [
+  [
+   "ke-16",
+   "Kisii",
+   "ke"
+  ],
+  [
+   "ke-17",
+   "Kisumu",
+   "ke"
+  ],
+  [
+   "ke-27",
+   "Migori",
+   "ke"
+  ],
+  [
+   "ke-34",
+   "Nyamira",
+   "ke"
+  ],
+  [
+   "ke-38",
+   "Siaya",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   34.1413,
+   -0.61479
+  ]
+ }
+}

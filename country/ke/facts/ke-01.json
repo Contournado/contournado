@@ -1,0 +1,186 @@
+{
+ "code": "ke-01",
+ "name": "Baringo",
+ "wikidata": "Q808201",
+ "capital": [
+  "Kabarnet"
+ ],
+ "area_km2": 10796.1,
+ "population": 666763,
+ "population_year": "2019",
+ "density_km2": 61.76,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Baringo Central",
+    "Baringo North",
+    "Baringo South",
+    "Eldama Ravine",
+    "Mogotio",
+    "Tiaty"
+   ]
+  ]
+ ],
+ "mean_m": 1356.9,
+ "high": {
+  "m": 3009.5,
+  "at": [
+   35.7278,
+   -0.11235
+  ]
+ },
+ "low": {
+  "m": 729.0
+ },
+ "km": {
+  "roads": 5342.7,
+  "trails": 1104.2,
+  "tracks": 760.0,
+  "streams": 2605.7,
+  "rail": 74.4
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 3009.5,
+   "at": [
+    35.7278,
+    -0.11235
+   ]
+  },
+  {
+   "name": null,
+   "m": 2902.5,
+   "at": [
+    35.52798,
+    0.04455
+   ]
+  },
+  {
+   "name": null,
+   "m": 2889.5,
+   "at": [
+    35.52403,
+    0.01399
+   ]
+  },
+  {
+   "name": null,
+   "m": 2831.0,
+   "at": [
+    35.54309,
+    0.04952
+   ]
+  },
+  {
+   "name": null,
+   "m": 2800.5,
+   "at": [
+    35.54051,
+    0.03459
+   ]
+  },
+  {
+   "name": null,
+   "m": 2794.0,
+   "at": [
+    35.54017,
+    0.08918
+   ]
+  },
+  {
+   "name": null,
+   "m": 2792.5,
+   "at": [
+    35.69604,
+    0.1757
+   ]
+  },
+  {
+   "name": null,
+   "m": 2783.0,
+   "at": [
+    35.64214,
+    0.16849
+   ]
+  },
+  {
+   "name": null,
+   "m": 2779.0,
+   "at": [
+    35.56626,
+    0.0454
+   ]
+  },
+  {
+   "name": null,
+   "m": 2777.5,
+   "at": [
+    35.5915,
+    0.05193
+   ]
+  }
+ ],
+ "extent_km": [
+  210.2,
+  107.5
+ ],
+ "bounds": [
+  35.5228,
+  -0.2264,
+  36.4887,
+  1.6636
+ ],
+ "neighbors": [
+  [
+   "ke-05",
+   "Elgeyo-Marakwet",
+   "ke"
+  ],
+  [
+   "ke-12",
+   "Kericho",
+   "ke"
+  ],
+  [
+   "ke-20",
+   "Laikipia",
+   "ke"
+  ],
+  [
+   "ke-31",
+   "Nakuru",
+   "ke"
+  ],
+  [
+   "ke-37",
+   "Samburu",
+   "ke"
+  ],
+  [
+   "ke-43",
+   "Turkana",
+   "ke"
+  ],
+  [
+   "ke-44",
+   "Uasin Gishu",
+   "ke"
+  ],
+  [
+   "ke-47",
+   "West Pokot",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": "Kabarnet",
+  "at": [
+   35.75,
+   0.5
+  ]
+ }
+}

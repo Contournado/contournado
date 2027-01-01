@@ -1,0 +1,180 @@
+{
+ "code": "gw-oi",
+ "name": "Oio",
+ "wikidata": "Q853991",
+ "capital": [
+  "Farim"
+ ],
+ "area_km2": 5675.5,
+ "population": 224644,
+ "population_year": "2009",
+ "density_km2": 39.58,
+ "subdivisions": [
+  [
+   "Sector",
+   [
+    "Bissora",
+    "Farim",
+    "Mansaba",
+    "Mansoa",
+    "Nhacra"
+   ]
+  ]
+ ],
+ "mean_m": 23.7,
+ "high": {
+  "m": 71.0,
+  "at": [
+   -14.88004,
+   12.4965
+  ]
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 2691.7,
+  "trails": 935.7,
+  "tracks": 623.8,
+  "streams": 835.9,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 71.0,
+   "at": [
+    -14.88004,
+    12.4965
+   ]
+  },
+  {
+   "name": null,
+   "m": 67.0,
+   "at": [
+    -15.04912,
+    12.68011
+   ]
+  },
+  {
+   "name": null,
+   "m": 67.0,
+   "at": [
+    -15.05788,
+    12.67576
+   ]
+  },
+  {
+   "name": null,
+   "m": 66.5,
+   "at": [
+    -14.8924,
+    12.65215
+   ]
+  },
+  {
+   "name": null,
+   "m": 66.5,
+   "at": [
+    -14.91471,
+    12.64779
+   ]
+  },
+  {
+   "name": null,
+   "m": 66.5,
+   "at": [
+    -14.90184,
+    12.64226
+   ]
+  },
+  {
+   "name": null,
+   "m": 66.5,
+   "at": [
+    -14.8706,
+    12.64277
+   ]
+  },
+  {
+   "name": null,
+   "m": 66.5,
+   "at": [
+    -14.85429,
+    12.61881
+   ]
+  },
+  {
+   "name": null,
+   "m": 66.5,
+   "at": [
+    -14.84794,
+    12.60574
+   ]
+  },
+  {
+   "name": null,
+   "m": 66.5,
+   "at": [
+    -15.07127,
+    12.49918
+   ]
+  }
+ ],
+ "extent_km": [
+  94.8,
+  99.1
+ ],
+ "bounds": [
+  -15.7571,
+  11.8341,
+  -14.8462,
+  12.6862
+ ],
+ "neighbors": [
+  [
+   "gw-ba",
+   "Bafatá",
+   "gw"
+  ],
+  [
+   "gw-bm",
+   "Biombo",
+   "gw"
+  ],
+  [
+   "gw-bs",
+   "Bissau",
+   "gw"
+  ],
+  [
+   "gw-ca",
+   "Cacheu",
+   "gw"
+  ],
+  [
+   "gw-qu",
+   "Quinara",
+   "gw"
+  ],
+  [
+   "sn-kd",
+   "Kolda",
+   "sn"
+  ],
+  [
+   "sn-se",
+   "Sedhiou",
+   "sn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -15.07127,
+   12.49918
+  ]
+ }
+}

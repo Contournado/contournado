@@ -1,0 +1,182 @@
+{
+ "code": "ke-13",
+ "name": "Kiambu",
+ "wikidata": "Q2575594",
+ "capital": [
+  "Kiambu"
+ ],
+ "area_km2": 2573.8,
+ "population": 2417735,
+ "population_year": "2019",
+ "density_km2": 939.36,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Gatundu North",
+    "Gatundu South",
+    "Githunguri",
+    "Juja",
+    "Kabete",
+    "Kiambaa",
+    "Kiambu",
+    "Kikuyu",
+    "Lari",
+    "Limuru",
+    "Ruiru",
+    "Thika Town"
+   ]
+  ]
+ ],
+ "mean_m": 1889.8,
+ "high": {
+  "m": 2722.5,
+  "at": [
+   36.57529,
+   -0.89629
+  ]
+ },
+ "low": {
+  "m": 1290.5
+ },
+ "km": {
+  "roads": 10485.4,
+  "trails": 398.2,
+  "tracks": 1010.8,
+  "streams": 723.0,
+  "rail": 112.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 2722.5,
+   "at": [
+    36.57529,
+    -0.89629
+   ]
+  },
+  {
+   "name": null,
+   "m": 2699.0,
+   "at": [
+    36.59211,
+    -0.84429
+   ]
+  },
+  {
+   "name": null,
+   "m": 2699.0,
+   "at": [
+    36.58885,
+    -0.89029
+   ]
+  },
+  {
+   "name": null,
+   "m": 2678.0,
+   "at": [
+    36.59846,
+    -0.9011
+   ]
+  },
+  {
+   "name": null,
+   "m": 2664.5,
+   "at": [
+    36.63829,
+    -0.87209
+   ]
+  },
+  {
+   "name": null,
+   "m": 2660.5,
+   "at": [
+    36.62438,
+    -0.85373
+   ]
+  },
+  {
+   "name": null,
+   "m": 2658.5,
+   "at": [
+    36.62593,
+    -0.83931
+   ]
+  },
+  {
+   "name": null,
+   "m": 2654.5,
+   "at": [
+    36.64224,
+    -0.9344
+   ]
+  },
+  {
+   "name": null,
+   "m": 2652.5,
+   "at": [
+    36.64121,
+    -0.86214
+   ]
+  },
+  {
+   "name": null,
+   "m": 2648.5,
+   "at": [
+    36.64447,
+    -0.90385
+   ]
+  }
+ ],
+ "extent_km": [
+  61.9,
+  97.3
+ ],
+ "bounds": [
+  36.4882,
+  -1.3152,
+  37.3628,
+  -0.7585
+ ],
+ "neighbors": [
+  [
+   "ke-10",
+   "Kajiado",
+   "ke"
+  ],
+  [
+   "ke-22",
+   "Machakos",
+   "ke"
+  ],
+  [
+   "ke-29",
+   "Murang'a",
+   "ke"
+  ],
+  [
+   "ke-30",
+   "Nairobi",
+   "ke"
+  ],
+  [
+   "ke-31",
+   "Nakuru",
+   "ke"
+  ],
+  [
+   "ke-35",
+   "Nyandarua",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   36.57529,
+   -0.89629
+  ]
+ }
+}

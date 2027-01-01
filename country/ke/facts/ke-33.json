@@ -1,0 +1,181 @@
+{
+ "code": "ke-33",
+ "name": "Narok",
+ "wikidata": "Q1852220",
+ "capital": [
+  "Narok"
+ ],
+ "area_km2": 17893.5,
+ "population": 1157873,
+ "population_year": "2019",
+ "density_km2": 64.71,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Emurua Dikirr",
+    "Kilgoris",
+    "Narok East",
+    "Narok North",
+    "Narok South",
+    "Narok West"
+   ]
+  ]
+ ],
+ "mean_m": 1932.9,
+ "high": {
+  "m": 3085.5,
+  "at": [
+   36.09532,
+   -0.76052
+  ]
+ },
+ "low": {
+  "m": 602.0
+ },
+ "km": {
+  "roads": 11819.4,
+  "trails": 8852.7,
+  "tracks": 9292.6,
+  "streams": 7902.5,
+  "rail": 21.7
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 3085.5,
+   "at": [
+    36.09532,
+    -0.76052
+   ]
+  },
+  {
+   "name": null,
+   "m": 3084.0,
+   "at": [
+    36.09241,
+    -0.73838
+   ]
+  },
+  {
+   "name": null,
+   "m": 3075.5,
+   "at": [
+    36.09378,
+    -0.79434
+   ]
+  },
+  {
+   "name": null,
+   "m": 3074.5,
+   "at": [
+    36.07884,
+    -0.70302
+   ]
+  },
+  {
+   "name": null,
+   "m": 3067.0,
+   "at": [
+    36.10082,
+    -0.82952
+   ]
+  },
+  {
+   "name": null,
+   "m": 3056.5,
+   "at": [
+    36.09447,
+    -0.81219
+   ]
+  },
+  {
+   "name": null,
+   "m": 3053.0,
+   "at": [
+    36.07318,
+    -0.7231
+   ]
+  },
+  {
+   "name": null,
+   "m": 3047.5,
+   "at": [
+    36.06957,
+    -0.6941
+   ]
+  },
+  {
+   "name": null,
+   "m": 3040.5,
+   "at": [
+    36.07369,
+    -0.73546
+   ]
+  },
+  {
+   "name": null,
+   "m": 3038.5,
+   "at": [
+    36.04091,
+    -0.70302
+   ]
+  }
+ ],
+ "extent_km": [
+  183.3,
+  195.4
+ ],
+ "bounds": [
+  34.5903,
+  -2.1044,
+  36.3462,
+  -0.456
+ ],
+ "neighbors": [
+  [
+   "ke-02",
+   "Bomet",
+   "ke"
+  ],
+  [
+   "ke-10",
+   "Kajiado",
+   "ke"
+  ],
+  [
+   "ke-16",
+   "Kisii",
+   "ke"
+  ],
+  [
+   "ke-27",
+   "Migori",
+   "ke"
+  ],
+  [
+   "ke-31",
+   "Nakuru",
+   "ke"
+  ],
+  [
+   "tz-arusha",
+   "Arusha",
+   "tz"
+  ],
+  [
+   "tz-mara",
+   "Mara",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   36.09378,
+   -0.79434
+  ]
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "code": "gw-ca",
+ "name": "Cacheu",
+ "wikidata": "Q780838",
+ "capital": [
+  "Cacheu"
+ ],
+ "area_km2": 5183.7,
+ "population": 192508,
+ "population_year": "2009",
+ "density_km2": 37.14,
+ "subdivisions": [
+  [
+   "Sector",
+   [
+    "Bigene",
+    "Bula",
+    "Cacheu/calequisse",
+    "Caio",
+    "Canchungo",
+    "Sao Domingos"
+   ]
+  ]
+ ],
+ "mean_m": 10.6,
+ "high": {
+  "m": 53.0,
+  "at": [
+   -15.67843,
+   12.41889
+  ]
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 1938.0,
+  "trails": 200.8,
+  "tracks": 306.2,
+  "streams": 1019.9,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 53.0,
+   "at": [
+    -15.67843,
+    12.41889
+   ]
+  },
+  {
+   "name": null,
+   "m": 52.5,
+   "at": [
+    -15.71946,
+    12.37983
+   ]
+  },
+  {
+   "name": null,
+   "m": 52.0,
+   "at": [
+    -15.6508,
+    12.39475
+   ]
+  },
+  {
+   "name": null,
+   "m": 51.5,
+   "at": [
+    -15.66195,
+    12.42643
+   ]
+  },
+  {
+   "name": null,
+   "m": 50.5,
+   "at": [
+    -15.74229,
+    12.38352
+   ]
+  },
+  {
+   "name": null,
+   "m": 50.5,
+   "at": [
+    -15.70642,
+    12.42274
+   ]
+  },
+  {
+   "name": null,
+   "m": 50.5,
+   "at": [
+    -15.50334,
+    12.48409
+   ]
+  },
+  {
+   "name": null,
+   "m": 50.5,
+   "at": [
+    -15.53132,
+    12.47471
+   ]
+  },
+  {
+   "name": null,
+   "m": 49.5,
+   "at": [
+    -15.56136,
+    12.47404
+   ]
+  },
+  {
+   "name": null,
+   "m": 49.5,
+   "at": [
+    -15.56617,
+    12.46365
+   ]
+  }
+ ],
+ "extent_km": [
+  85.3,
+  134.7
+ ],
+ "bounds": [
+  -16.7173,
+  11.748,
+  -15.48,
+  12.5153
+ ],
+ "neighbors": [
+  [
+   "gw-bm",
+   "Biombo",
+   "gw"
+  ],
+  [
+   "gw-oi",
+   "Oio",
+   "gw"
+  ],
+  [
+   "sn-se",
+   "Sedhiou",
+   "sn"
+  ],
+  [
+   "sn-zg",
+   "Ziguinchor",
+   "sn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -15.71946,
+   12.37983
+  ]
+ }
+}

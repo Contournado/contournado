@@ -1,0 +1,181 @@
+{
+ "code": "ke-43",
+ "name": "Turkana",
+ "wikidata": "Q1633078",
+ "capital": [
+  "Lodwar"
+ ],
+ "area_km2": 69745.9,
+ "population": 926976,
+ "population_year": "2019",
+ "density_km2": 13.29,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Loima",
+    "Turkana Central",
+    "Turkana East",
+    "Turkana North",
+    "Turkana South",
+    "Turkana West"
+   ]
+  ]
+ ],
+ "mean_m": 650.8,
+ "high": {
+  "m": 2283.5,
+  "at": [
+   35.02038,
+   3.09569
+  ]
+ },
+ "low": {
+  "m": 276.0
+ },
+ "km": {
+  "roads": 9859.7,
+  "trails": 2886.1,
+  "tracks": 1781.2,
+  "streams": 28294.4,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 23,
+ "summits": [
+  {
+   "name": null,
+   "m": 2283.5,
+   "at": [
+    35.02038,
+    3.09569
+   ]
+  },
+  {
+   "name": null,
+   "m": 2278.0,
+   "at": [
+    35.01334,
+    3.10923
+   ]
+  },
+  {
+   "name": null,
+   "m": 2265.0,
+   "at": [
+    35.05042,
+    3.15483
+   ]
+  },
+  {
+   "name": null,
+   "m": 2209.0,
+   "at": [
+    35.00905,
+    3.13066
+   ]
+  },
+  {
+   "name": null,
+   "m": 2207.0,
+   "at": [
+    35.04167,
+    3.14009
+   ]
+  },
+  {
+   "name": null,
+   "m": 2201.0,
+   "at": [
+    35.02896,
+    3.11678
+   ]
+  },
+  {
+   "name": null,
+   "m": 2182.5,
+   "at": [
+    35.04184,
+    3.12038
+   ]
+  },
+  {
+   "name": null,
+   "m": 2153.0,
+   "at": [
+    35.0269,
+    3.13135
+   ]
+  },
+  {
+   "name": null,
+   "m": 2102.0,
+   "at": [
+    35.02433,
+    3.17145
+   ]
+  },
+  {
+   "name": null,
+   "m": 2079.5,
+   "at": [
+    35.77535,
+    1.87841
+   ]
+  }
+ ],
+ "extent_km": [
+  501.7,
+  303.5
+ ],
+ "bounds": [
+  33.9928,
+  0.9188,
+  36.7237,
+  5.4306
+ ],
+ "neighbors": [
+  [
+   "ke-01",
+   "Baringo",
+   "ke"
+  ],
+  [
+   "ke-25",
+   "Marsabit",
+   "ke"
+  ],
+  [
+   "ke-37",
+   "Samburu",
+   "ke"
+  ],
+  [
+   "ke-47",
+   "West Pokot",
+   "ke"
+  ],
+  [
+   "ss-ee",
+   "Eastern Equatoria",
+   "ss"
+  ],
+  [
+   "ug-n",
+   "Northern Region",
+   "ug"
+  ],
+  [
+   "et-or",
+   "Oromia",
+   "et"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   35.02038,
+   3.09569
+  ]
+ }
+}

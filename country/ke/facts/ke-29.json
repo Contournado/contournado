@@ -1,0 +1,173 @@
+{
+ "code": "ke-29",
+ "name": "Murang'a",
+ "wikidata": "Q1781723",
+ "capital": [
+  "Murang'a"
+ ],
+ "area_km2": 2541.1,
+ "population": 1056640,
+ "population_year": "2019",
+ "density_km2": 415.81,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Gatanga",
+    "Kandara",
+    "Kangema",
+    "Kigumo",
+    "Kiharu",
+    "Maragwa",
+    "Mathioya"
+   ]
+  ]
+ ],
+ "mean_m": 1712.4,
+ "high": {
+  "m": 3868.0,
+  "at": [
+   36.70781,
+   -0.62664
+  ],
+  "name": "Mount Kinangop"
+ },
+ "low": {
+  "m": 1065.5
+ },
+ "km": {
+  "roads": 7903.5,
+  "trails": 151.4,
+  "tracks": 232.3,
+  "streams": 823.5,
+  "rail": 70.2
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": "Mount Kinangop",
+   "m": 3868.0,
+   "at": [
+    36.70781,
+    -0.62664
+   ]
+  },
+  {
+   "name": null,
+   "m": 3677.5,
+   "at": [
+    36.72343,
+    -0.62629
+   ]
+  },
+  {
+   "name": "Elephant Hill Summit (3658mt)",
+   "m": 3640.5,
+   "at": [
+    36.71245,
+    -0.66577
+   ]
+  },
+  {
+   "name": null,
+   "m": 3130.0,
+   "at": [
+    36.72206,
+    -0.57686
+   ]
+  },
+  {
+   "name": null,
+   "m": 3112.5,
+   "at": [
+    36.74867,
+    -0.57102
+   ]
+  },
+  {
+   "name": null,
+   "m": 3048.5,
+   "at": [
+    36.76188,
+    -0.5681
+   ]
+  },
+  {
+   "name": null,
+   "m": 3038.5,
+   "at": [
+    36.71794,
+    -0.71401
+   ]
+  },
+  {
+   "name": null,
+   "m": 2991.5,
+   "at": [
+    36.74214,
+    -0.65805
+   ]
+  },
+  {
+   "name": null,
+   "m": 2914.0,
+   "at": [
+    36.74764,
+    -0.67762
+   ]
+  },
+  {
+   "name": null,
+   "m": 2908.5,
+   "at": [
+    36.76206,
+    -0.68534
+   ]
+  }
+ ],
+ "extent_km": [
+  58.7,
+  80.0
+ ],
+ "bounds": [
+  36.7017,
+  -1.0947,
+  37.42,
+  -0.5664
+ ],
+ "neighbors": [
+  [
+   "ke-13",
+   "Kiambu",
+   "ke"
+  ],
+  [
+   "ke-15",
+   "Kirinyaga",
+   "ke"
+  ],
+  [
+   "ke-22",
+   "Machakos",
+   "ke"
+  ],
+  [
+   "ke-35",
+   "Nyandarua",
+   "ke"
+  ],
+  [
+   "ke-36",
+   "Nyeri",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Kinangop",
+  "at": [
+   36.70781,
+   -0.62664
+  ]
+ }
+}

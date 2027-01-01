@@ -1,0 +1,180 @@
+{
+ "code": "ke-12",
+ "name": "Kericho",
+ "wikidata": "Q1739252",
+ "capital": [
+  "Kericho"
+ ],
+ "area_km2": 2101.4,
+ "population": 901777,
+ "population_year": "2019",
+ "density_km2": 429.13,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Ainamoi",
+    "Belgut",
+    "Kipkelion East",
+    "Kipkelion West",
+    "Sigowet/Soin"
+   ]
+  ]
+ ],
+ "mean_m": 1980.8,
+ "high": {
+  "m": 2895.5,
+  "at": [
+   35.523,
+   0.0133
+  ]
+ },
+ "low": {
+  "m": 1232.5
+ },
+ "km": {
+  "roads": 4446.7,
+  "trails": 39.0,
+  "tracks": 571.7,
+  "streams": 319.1,
+  "rail": 70.6
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 2895.5,
+   "at": [
+    35.523,
+    0.0133
+   ]
+  },
+  {
+   "name": null,
+   "m": 2809.0,
+   "at": [
+    35.59613,
+    -0.26959
+   ]
+  },
+  {
+   "name": null,
+   "m": 2800.0,
+   "at": [
+    35.49434,
+    0.01382
+   ]
+  },
+  {
+   "name": null,
+   "m": 2799.5,
+   "at": [
+    35.58463,
+    -0.26565
+   ]
+  },
+  {
+   "name": null,
+   "m": 2789.0,
+   "at": [
+    35.48181,
+    0.01468
+   ]
+  },
+  {
+   "name": null,
+   "m": 2775.5,
+   "at": [
+    35.46533,
+    0.02481
+   ]
+  },
+  {
+   "name": null,
+   "m": 2775.5,
+   "at": [
+    35.6109,
+    -0.28161
+   ]
+  },
+  {
+   "name": null,
+   "m": 2772.5,
+   "at": [
+    35.45159,
+    0.02446
+   ]
+  },
+  {
+   "name": null,
+   "m": 2733.5,
+   "at": [
+    35.62669,
+    -0.28796
+   ]
+  },
+  {
+   "name": null,
+   "m": 2702.5,
+   "at": [
+    35.51803,
+    -0.02051
+   ]
+  }
+ ],
+ "extent_km": [
+  58.6,
+  74.1
+ ],
+ "bounds": [
+  35.0072,
+  -0.4996,
+  35.6725,
+  0.0273
+ ],
+ "neighbors": [
+  [
+   "ke-01",
+   "Baringo",
+   "ke"
+  ],
+  [
+   "ke-02",
+   "Bomet",
+   "ke"
+  ],
+  [
+   "ke-17",
+   "Kisumu",
+   "ke"
+  ],
+  [
+   "ke-31",
+   "Nakuru",
+   "ke"
+  ],
+  [
+   "ke-32",
+   "Nandi",
+   "ke"
+  ],
+  [
+   "ke-34",
+   "Nyamira",
+   "ke"
+  ],
+  [
+   "ke-44",
+   "Uasin Gishu",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   35.523,
+   0.0133
+  ]
+ }
+}

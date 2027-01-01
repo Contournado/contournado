@@ -1,0 +1,191 @@
+{
+ "code": "ke-10",
+ "name": "Kajiado",
+ "wikidata": "Q285072",
+ "capital": [
+  "Kajiado"
+ ],
+ "area_km2": 21820.9,
+ "population": 1117840,
+ "population_year": "2019",
+ "density_km2": 51.23,
+ "subdivisions": [
+  [
+   "Sub-Counties",
+   [
+    "Kajiado Central",
+    "Kajiado East",
+    "Kajiado North",
+    "Kajiado South",
+    "Kajiado West"
+   ]
+  ]
+ ],
+ "mean_m": 1287.4,
+ "high": {
+  "m": 2549.0,
+  "at": [
+   36.75056,
+   -2.49319
+  ],
+  "name": "Ol Doinyo Orok"
+ },
+ "low": {
+  "m": 599.5
+ },
+ "km": {
+  "roads": 8857.3,
+  "trails": 2533.9,
+  "tracks": 4239.0,
+  "streams": 7526.6,
+  "rail": 348.4
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 36,
+ "summits": [
+  {
+   "name": "Ol Doinyo Orok",
+   "m": 2549.0,
+   "at": [
+    36.75056,
+    -2.49319
+   ]
+  },
+  {
+   "name": null,
+   "m": 2455.0,
+   "at": [
+    36.6388,
+    -1.42009
+   ]
+  },
+  {
+   "name": "Mount Suswa",
+   "m": 2346.5,
+   "at": [
+    36.34852,
+    -1.17503
+   ]
+  },
+  {
+   "name": null,
+   "m": 2320.5,
+   "at": [
+    36.76137,
+    -2.4474
+   ]
+  },
+  {
+   "name": null,
+   "m": 2310.0,
+   "at": [
+    36.75553,
+    -2.46387
+   ]
+  },
+  {
+   "name": null,
+   "m": 2183.5,
+   "at": [
+    36.78163,
+    -2.47725
+   ]
+  },
+  {
+   "name": "Chyulu Hills",
+   "m": 2161.0,
+   "at": [
+    37.89348,
+    -2.68131
+   ]
+  },
+  {
+   "name": null,
+   "m": 2160.0,
+   "at": [
+    36.75107,
+    -1.98564
+   ]
+  },
+  {
+   "name": null,
+   "m": 2158.5,
+   "at": [
+    36.7739,
+    -2.42802
+   ]
+  },
+  {
+   "name": null,
+   "m": 2131.5,
+   "at": [
+    37.88009,
+    -2.66245
+   ]
+  }
+ ],
+ "extent_km": [
+  237.6,
+  215.7
+ ],
+ "bounds": [
+  36.0002,
+  -3.1857,
+  37.9394,
+  -1.0494
+ ],
+ "neighbors": [
+  [
+   "ke-13",
+   "Kiambu",
+   "ke"
+  ],
+  [
+   "ke-22",
+   "Machakos",
+   "ke"
+  ],
+  [
+   "ke-23",
+   "Makueni",
+   "ke"
+  ],
+  [
+   "ke-30",
+   "Nairobi",
+   "ke"
+  ],
+  [
+   "ke-31",
+   "Nakuru",
+   "ke"
+  ],
+  [
+   "ke-33",
+   "Narok",
+   "ke"
+  ],
+  [
+   "ke-39",
+   "Taita Taveta",
+   "ke"
+  ],
+  [
+   "tz-arusha",
+   "Arusha",
+   "tz"
+  ],
+  [
+   "tz-kilimanjaro",
+   "Kilimanjaro",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   36.6388,
+   -1.42009
+  ]
+ }
+}
