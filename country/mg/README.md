@@ -7,7 +7,7 @@ over 100 MB in a repository.
 - The web page: https://contournado.com/country/mg/
 - For programs: [mg.json](https://github.com/Contournado/contournado/releases/download/mg-v1/mg.json), every area and file with its size and SHA-256
 
-19 districts, 5.1 GB in all, updated 2027-01-01, in alphabetical order (large ones come in pieces):
+22 districts, 6.2 GB in all, updated 2027-01-01, in alphabetical order (large ones come in pieces):
 
 | Area | Vector tiles | GeoPackage | Elevation | Made |
 |---|---|---|---|---|
@@ -30,6 +30,9 @@ over 100 MB in a repository.
 | Melaky (`mg-melaky`) | [mg-melaky-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/mg-v1/mg-melaky-contours.pmtiles) (43 MB) | [mg-melaky-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/mg-v1/mg-melaky-contours.gpkg.zip) (91 MB) | [mg-melaky-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/mg-v1/mg-melaky-elevation.pmtiles) (104 MB) | 2027-01-01 |
 | Menabe (`mg-menabe`) | [mg-menabe-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/mg-v1/mg-menabe-contours.pmtiles) (48 MB) | [mg-menabe-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/mg-v1/mg-menabe-contours.gpkg.zip) (127 MB) | [mg-menabe-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/mg-v1/mg-menabe-elevation.pmtiles) (139 MB) | 2027-01-01 |
 | Sava (`mg-sava`) | [mg-sava-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/mg-v1/mg-sava-contours.pmtiles) (72 MB) | [mg-sava-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/mg-v1/mg-sava-contours.gpkg.zip) (161 MB) | [mg-sava-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/mg-v1/mg-sava-elevation.pmtiles) (86 MB) | 2027-01-01 |
+| Sofia (`mg-sofia`) | [mg-sofia-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/mg-v1/mg-sofia-contours.pmtiles) (101 MB) | [mg-sofia-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/mg-v1/mg-sofia-contours.gpkg.zip) (258 MB) | [mg-sofia-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/mg-v1/mg-sofia-elevation.pmtiles) (167 MB) | 2027-01-01 |
+| Vakinankaratra (`mg-vakinankaratra`) | [mg-vakinankaratra-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/mg-v1/mg-vakinankaratra-contours.pmtiles) (41 MB) | [mg-vakinankaratra-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/mg-v1/mg-vakinankaratra-contours.gpkg.zip) (112 MB) | [mg-vakinankaratra-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/mg-v1/mg-vakinankaratra-elevation.pmtiles) (90 MB) | 2027-01-01 |
+| Vatovavy-Fitovinany (`mg-vatovavyfitovinany`) | [mg-vatovavyfitovinany-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/mg-v1/mg-vatovavyfitovinany-contours.pmtiles) (59 MB) | [mg-vatovavyfitovinany-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/mg-v1/mg-vatovavyfitovinany-contours.gpkg.zip) (155 MB) | [mg-vatovavyfitovinany-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/mg-v1/mg-vatovavyfitovinany-elevation.pmtiles) (93 MB) | 2027-01-01 |
 
 Contour lines: CC BY 4.0, with credit: *Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data*. The elevation files keep their sources' terms,
 listed in each area's description (`.json`) and in [DATA-LICENSE.md](../../DATA-LICENSE.md).
