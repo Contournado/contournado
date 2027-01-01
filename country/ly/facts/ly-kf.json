@@ -1,0 +1,178 @@
+{
+ "code": "ly-kf",
+ "name": "Kufra",
+ "wikidata": "Q48200",
+ "capital": [
+  "Al Jawf"
+ ],
+ "area_km2": 419401.2,
+ "population": 50104,
+ "population_year": "2006",
+ "density_km2": 0.12,
+ "mean_m": 474.1,
+ "high": {
+  "m": 2257.5,
+  "at": [
+   19.24058,
+   22.08587
+  ]
+ },
+ "low": {
+  "m": 143.5
+ },
+ "km": {
+  "roads": 6080.7,
+  "trails": 168.6,
+  "tracks": 2245.3,
+  "streams": 1154.2,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": null,
+   "m": 2257.5,
+   "at": [
+    19.24058,
+    22.08587
+   ]
+  },
+  {
+   "name": "Bikku Bitti",
+   "m": 2248.5,
+   "at": [
+    19.20642,
+    22.00361
+   ]
+  },
+  {
+   "name": null,
+   "m": 2221.5,
+   "at": [
+    19.24882,
+    22.00616
+   ]
+  },
+  {
+   "name": null,
+   "m": 2193.0,
+   "at": [
+    19.23371,
+    22.0749
+   ]
+  },
+  {
+   "name": null,
+   "m": 2189.5,
+   "at": [
+    19.26032,
+    22.02399
+   ]
+  },
+  {
+   "name": null,
+   "m": 2185.5,
+   "at": [
+    19.23234,
+    22.00712
+   ]
+  },
+  {
+   "name": null,
+   "m": 2158.0,
+   "at": [
+    19.25603,
+    22.07156
+   ]
+  },
+  {
+   "name": null,
+   "m": 2150.5,
+   "at": [
+    19.18788,
+    22.02653
+   ]
+  },
+  {
+   "name": null,
+   "m": 2120.5,
+   "at": [
+    19.20024,
+    22.02717
+   ]
+  },
+  {
+   "name": null,
+   "m": 2116.0,
+   "at": [
+    19.18548,
+    22.06042
+   ]
+  }
+ ],
+ "extent_km": [
+  839.5,
+  596.5
+ ],
+ "bounds": [
+  19.1681,
+  19.5,
+  25.0017,
+  27.0497
+ ],
+ "neighbors": [
+  [
+   "ly-wa",
+   "Al Wahat",
+   "ly"
+  ],
+  [
+   "ly-ju",
+   "Al-Jufra",
+   "ly"
+  ],
+  [
+   "ly-mq",
+   "Murzuq",
+   "ly"
+  ],
+  [
+   "td-ee",
+   "Ennedi-Est",
+   "td"
+  ],
+  [
+   "td-eo",
+   "Ennedi-Ouest",
+   "td"
+  ],
+  [
+   "eg-wad",
+   "New Valley Governorate",
+   "eg"
+  ],
+  [
+   "sd-northdarfur",
+   "North Darfur",
+   "sd"
+  ],
+  [
+   "sd-northern",
+   "Northern",
+   "sd"
+  ],
+  [
+   "td-ti",
+   "Tibesti",
+   "td"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   19.25603,
+   22.07156
+  ]
+ }
+}

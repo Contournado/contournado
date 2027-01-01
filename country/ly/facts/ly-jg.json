@@ -1,0 +1,179 @@
+{
+ "code": "ly-jg",
+ "name": "Nafusa Mountains",
+ "wikidata": "Q25632",
+ "capital": [
+  "Gharyan"
+ ],
+ "also": "Jabal al Gharbi District",
+ "area_km2": 76385.6,
+ "population": 304159,
+ "population_year": "2006",
+ "density_km2": 3.98,
+ "mean_m": 549.2,
+ "high": {
+  "m": 962.5,
+  "at": [
+   13.2805,
+   31.98179
+  ]
+ },
+ "low": {
+  "m": 98.0
+ },
+ "km": {
+  "roads": 7742.9,
+  "trails": 50.1,
+  "tracks": 2474.3,
+  "streams": 1562.7,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 962.5,
+   "at": [
+    13.2805,
+    31.98179
+   ]
+  },
+  {
+   "name": null,
+   "m": 960.5,
+   "at": [
+    13.30161,
+    31.9582
+   ]
+  },
+  {
+   "name": null,
+   "m": 952.5,
+   "at": [
+    13.24805,
+    31.98601
+   ]
+  },
+  {
+   "name": null,
+   "m": 952.5,
+   "at": [
+    13.31449,
+    31.97509
+   ]
+  },
+  {
+   "name": null,
+   "m": 940.5,
+   "at": [
+    13.23466,
+    31.99679
+   ]
+  },
+  {
+   "name": null,
+   "m": 940.0,
+   "at": [
+    13.29715,
+    31.97043
+   ]
+  },
+  {
+   "name": null,
+   "m": 927.0,
+   "at": [
+    13.29835,
+    31.99853
+   ]
+  },
+  {
+   "name": null,
+   "m": 918.0,
+   "at": [
+    13.2635,
+    32.01164
+   ]
+  },
+  {
+   "name": null,
+   "m": 913.0,
+   "at": [
+    12.87297,
+    31.96505
+   ]
+  },
+  {
+   "name": null,
+   "m": 906.0,
+   "at": [
+    13.27586,
+    32.02823
+   ]
+  }
+ ],
+ "extent_km": [
+  383.4,
+  290.6
+ ],
+ "bounds": [
+  11.7055,
+  28.9652,
+  14.7413,
+  32.4133
+ ],
+ "neighbors": [
+  [
+   "ly-ju",
+   "Al-Jufra",
+   "ly"
+  ],
+  [
+   "ly-za",
+   "Az Zawiya",
+   "ly"
+  ],
+  [
+   "ly-ji",
+   "Jafara",
+   "ly"
+  ],
+  [
+   "ly-mi",
+   "Misrata",
+   "ly"
+  ],
+  [
+   "ly-nl",
+   "Nalut",
+   "ly"
+  ],
+  [
+   "ly-nq",
+   "Nuqat al Khams",
+   "ly"
+  ],
+  [
+   "ly-sr",
+   "Sirte",
+   "ly"
+  ],
+  [
+   "ly-su",
+   "Surman",
+   "ly"
+  ],
+  [
+   "ly-ws",
+   "Wadi al Shatii",
+   "ly"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   13.23466,
+   31.99679
+  ]
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "code": "ly-wa",
+ "name": "Al Wahat",
+ "wikidata": "Q26000",
+ "capital": [
+  "Ajdabiya"
+ ],
+ "area_km2": 197449.0,
+ "mean_m": 114.7,
+ "high": {
+  "m": 329.0,
+  "at": [
+   18.5057,
+   28.65903
+  ]
+ },
+ "low": {
+  "m": -54.5
+ },
+ "km": {
+  "roads": 6731.6,
+  "trails": 362.5,
+  "tracks": 3175.6,
+  "streams": 220.1,
+  "rail": 1.5
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 329.0,
+   "at": [
+    18.5057,
+    28.65903
+   ]
+  },
+  {
+   "name": null,
+   "m": 326.5,
+   "at": [
+    19.28435,
+    28.90096
+   ]
+  },
+  {
+   "name": null,
+   "m": 324.0,
+   "at": [
+    19.39319,
+    28.77601
+   ]
+  },
+  {
+   "name": null,
+   "m": 319.5,
+   "at": [
+    18.5378,
+    28.67741
+   ]
+  },
+  {
+   "name": null,
+   "m": 319.0,
+   "at": [
+    18.50415,
+    28.73161
+   ]
+  },
+  {
+   "name": null,
+   "m": 319.0,
+   "at": [
+    18.50278,
+    28.7167
+   ]
+  },
+  {
+   "name": null,
+   "m": 319.0,
+   "at": [
+    19.43524,
+    28.75012
+   ]
+  },
+  {
+   "name": null,
+   "m": 314.5,
+   "at": [
+    18.51754,
+    28.67138
+   ]
+  },
+  {
+   "name": null,
+   "m": 314.5,
+   "at": [
+    19.41464,
+    28.78533
+   ]
+  },
+  {
+   "name": null,
+   "m": 314.0,
+   "at": [
+    19.45636,
+    28.72528
+   ]
+  }
+ ],
+ "extent_km": [
+  473.2,
+  632.3
+ ],
+ "bounds": [
+  18.4993,
+  27.0077,
+  25.0025,
+  31.2629
+ ],
+ "neighbors": [
+  [
+   "ly-ju",
+   "Al-Jufra",
+   "ly"
+  ],
+  [
+   "ly-ba",
+   "Benghazi",
+   "ly"
+  ],
+  [
+   "ly-bu",
+   "Butnan",
+   "ly"
+  ],
+  [
+   "ly-dr",
+   "Derna",
+   "ly"
+  ],
+  [
+   "ly-ja",
+   "Jabal al Akhdar",
+   "ly"
+  ],
+  [
+   "ly-kf",
+   "Kufra",
+   "ly"
+  ],
+  [
+   "ly-mj",
+   "Marj",
+   "ly"
+  ],
+  [
+   "ly-sr",
+   "Sirte",
+   "ly"
+  ],
+  [
+   "eg-mt",
+   "Matrouh Governorate",
+   "eg"
+  ],
+  [
+   "eg-wad",
+   "New Valley Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   19.28435,
+   28.90096
+  ]
+ }
+}
