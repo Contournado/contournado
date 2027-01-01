@@ -132,6 +132,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [mw](mw/) | Malawi | 3 districts | 696 MB | [mw-v1](https://github.com/Contournado/contournado/releases/tag/mw-v1) | https://contournado.com/country/mw/ |
 | [my](my/) | Malaysia | 17 districts | 3.7 GB | [my-v1](https://github.com/Contournado/contournado/releases/tag/my-v1) | https://contournado.com/country/my/ |
 | [mv](mv/) | Maldives | 22 districts | 18 MB | [mv-v1](https://github.com/Contournado/contournado/releases/tag/mv-v1) | https://contournado.com/country/mv/ |
+| [ml](ml/) | Mali | 9 districts | 2.5 GB | [ml-v1](https://github.com/Contournado/contournado/releases/tag/ml-v1) | https://contournado.com/country/ml/ |
 | [mt](mt/) | Malta | the whole country | 2 MB | [mt-v1](https://github.com/Contournado/contournado/releases/tag/mt-v1) | https://contournado.com/country/mt/ |
 | [mh](mh/) | Marshall Islands | the whole country | 1 MB | [mh-v1](https://github.com/Contournado/contournado/releases/tag/mh-v1) | https://contournado.com/country/mh/ |
 | [mq](mq/) | Martinique | the whole country | 12 MB | [mq-v1](https://github.com/Contournado/contournado/releases/tag/mq-v1) | https://contournado.com/country/mq/ |

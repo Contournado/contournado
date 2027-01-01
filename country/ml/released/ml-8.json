@@ -1,0 +1,67 @@
+{
+ "code": "ml-8",
+ "name": "Kidal",
+ "bounds": [
+  -2.05646,
+  17.69959,
+  4.24284,
+  21.90676
+ ],
+ "made": "2027-01-01",
+ "files": [
+  {
+   "name": "ml-8-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 32687303,
+   "sha256": "f13acd14f85af8caaa858b6845b331b885499d852f0deed549e0ad978e51e766"
+  },
+  {
+   "name": "ml-8-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 47112839,
+   "sha256": "9b804de9ec9287e1f06cc38e043fb07a26572bdd11511e23325dd5f1b0c5c77f"
+  },
+  {
+   "name": "ml-8-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 194019348,
+   "sha256": "b60f5bfa14363352088f66e6ca22550fe2e46f28741929e4acadfe053a3ca835"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "DNCT - Direction Nationale des Collectivit\u00e9s Territoriales, United Nations Office for the Coordination of Humanitarian Affairs, Mali, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MLI/ADM1/geoBoundaries-MLI-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
