@@ -176,6 +176,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [pl](pl/) | Poland | 17 districts | 2.2 GB | [pl-v1](https://github.com/Contournado/contournado/releases/tag/pl-v1) | https://contournado.com/country/pl/ |
 | [pt](pt/) | Portugal | 20 districts | 1.7 GB | [pt-v1](https://github.com/Contournado/contournado/releases/tag/pt-v1) | https://contournado.com/country/pt/ |
 | [qa](qa/) | Qatar | 8 districts | 73 MB | [qa-v1](https://github.com/Contournado/contournado/releases/tag/qa-v1) | https://contournado.com/country/qa/ |
+| [cg](cg/) | Republic of the Congo | 12 districts | 2.2 GB | [cg-v1](https://github.com/Contournado/contournado/releases/tag/cg-v1) | https://contournado.com/country/cg/ |
 | [ro](ro/) | Romania | 42 districts | 3.2 GB | [ro-v1](https://github.com/Contournado/contournado/releases/tag/ro-v1) | https://contournado.com/country/ro/ |
 | [ru](ru/) | Russia | 84 districts | 171.9 GB | [ru-v1](https://github.com/Contournado/contournado/releases/tag/ru-v1) | https://contournado.com/country/ru/ |
 | [bl](bl/) | Saint Barthélemy | the whole country | 1 MB | [bl-v1](https://github.com/Contournado/contournado/releases/tag/bl-v1) | https://contournado.com/country/bl/ |
