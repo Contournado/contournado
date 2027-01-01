@@ -1,0 +1,170 @@
+{
+ "code": "ls-j",
+ "name": "Mokhotlong District",
+ "wikidata": "Q817340",
+ "capital": [
+  "Mokhotlong"
+ ],
+ "area_km2": 4194.7,
+ "population": 100442,
+ "population_year": "2016",
+ "density_km2": 23.95,
+ "subdivisions": [
+  [
+   "Constituencies",
+   [
+    "Bobatsi",
+    "Malingoaneng",
+    "Mokhotlong",
+    "Senqu"
+   ]
+  ]
+ ],
+ "mean_m": 2726.7,
+ "high": {
+  "m": 3477.0,
+  "at": [
+   29.26921,
+   -29.46822
+  ],
+  "name": "Thabana Ntlenyana"
+ },
+ "low": {
+  "m": 1832.5
+ },
+ "km": {
+  "roads": 770.2,
+  "trails": 3127.0,
+  "tracks": 861.3,
+  "streams": 7976.2,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 152,
+ "summits": [
+  {
+   "name": "Thabana Ntlenyana",
+   "m": 3477.0,
+   "at": [
+    29.26921,
+    -29.46822
+   ]
+  },
+  {
+   "name": null,
+   "m": 3464.5,
+   "at": [
+    29.27281,
+    -29.47763
+   ]
+  },
+  {
+   "name": "Makheka",
+   "m": 3460.5,
+   "at": [
+    29.28861,
+    -29.23241
+   ]
+  },
+  {
+   "name": "Thaba Putsoa",
+   "m": 3458.5,
+   "at": [
+    29.27968,
+    -29.44415
+   ]
+  },
+  {
+   "name": null,
+   "m": 3448.5,
+   "at": [
+    29.29753,
+    -29.22222
+   ]
+  },
+  {
+   "name": null,
+   "m": 3448.5,
+   "at": [
+    29.35693,
+    -29.20244
+   ]
+  },
+  {
+   "name": null,
+   "m": 3448.0,
+   "at": [
+    29.3329,
+    -29.20589
+   ]
+  },
+  {
+   "name": "Khubetsoana",
+   "m": 3430.5,
+   "at": [
+    29.2632,
+    -29.21203
+   ]
+  },
+  {
+   "name": null,
+   "m": 3394.0,
+   "at": [
+    29.285,
+    -29.51364
+   ]
+  },
+  {
+   "name": null,
+   "m": 3393.5,
+   "at": [
+    29.28432,
+    -29.21488
+   ]
+  }
+ ],
+ "extent_km": [
+  89.0,
+  87.4
+ ],
+ "bounds": [
+  28.5562,
+  -29.5567,
+  29.4557,
+  -28.756
+ ],
+ "neighbors": [
+  [
+   "ls-b",
+   "Butha-Buthe District",
+   "ls"
+  ],
+  [
+   "ls-c",
+   "Leribe District",
+   "ls"
+  ],
+  [
+   "ls-k",
+   "Thaba-Tseka District",
+   "ls"
+  ],
+  [
+   "za-free",
+   "Free State",
+   "za"
+  ],
+  [
+   "za-kwazulunatal",
+   "KwaZulu-Natal",
+   "za"
+  ]
+ ],
+ "sample": {
+  "name": "Khubetsoana",
+  "at": [
+   29.2632,
+   -29.21203
+  ]
+ }
+}

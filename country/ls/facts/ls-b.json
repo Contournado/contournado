@@ -1,0 +1,161 @@
+{
+ "code": "ls-b",
+ "name": "Butha-Buthe District",
+ "wikidata": "Q535632",
+ "capital": [
+  "Butha-Buthe"
+ ],
+ "area_km2": 1787.5,
+ "population": 118242,
+ "population_year": "2016",
+ "density_km2": 66.15,
+ "subdivisions": [
+  [
+   "Constituencies",
+   [
+    "Butha-Buthe",
+    "Hololo",
+    "Mechechane",
+    "Motete",
+    "Qalo"
+   ]
+  ]
+ ],
+ "mean_m": 2466.8,
+ "high": {
+  "m": 3358.0,
+  "at": [
+   28.80538,
+   -28.85798
+  ],
+  "name": "Baneising"
+ },
+ "low": {
+  "m": 1595.5
+ },
+ "km": {
+  "roads": 915.2,
+  "trails": 1538.9,
+  "tracks": 902.1,
+  "streams": 4139.5,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 110,
+ "summits": [
+  {
+   "name": "Baneising",
+   "m": 3358.0,
+   "at": [
+    28.80538,
+    -28.85798
+   ]
+  },
+  {
+   "name": "Tsepeng",
+   "m": 3344.5,
+   "at": [
+    28.74324,
+    -28.87902
+   ]
+  },
+  {
+   "name": "Liramong",
+   "m": 3329.5,
+   "at": [
+    28.75508,
+    -28.88729
+   ]
+  },
+  {
+   "name": "Mahlasela",
+   "m": 3320.0,
+   "at": [
+    28.73054,
+    -28.80744
+   ]
+  },
+  {
+   "name": "Matseng",
+   "m": 3320.0,
+   "at": [
+    28.78684,
+    -28.81993
+   ]
+  },
+  {
+   "name": "Ts'epong",
+   "m": 3316.5,
+   "at": [
+    28.73311,
+    -28.8697
+   ]
+  },
+  {
+   "name": "Tri-Kolo",
+   "m": 3316.5,
+   "at": [
+    28.75817,
+    -28.90232
+   ]
+  },
+  {
+   "name": "Matsoku",
+   "m": 3312.0,
+   "at": [
+    28.78255,
+    -28.90562
+   ]
+  },
+  {
+   "name": null,
+   "m": 3306.5,
+   "at": [
+    28.79766,
+    -28.83873
+   ]
+  },
+  {
+   "name": "Konkonyane",
+   "m": 3306.5,
+   "at": [
+    28.74444,
+    -28.91404
+   ]
+  }
+ ],
+ "extent_km": [
+  57.3,
+  57.9
+ ],
+ "bounds": [
+  28.2233,
+  -29.086,
+  28.8173,
+  -28.5706
+ ],
+ "neighbors": [
+  [
+   "ls-c",
+   "Leribe District",
+   "ls"
+  ],
+  [
+   "ls-j",
+   "Mokhotlong District",
+   "ls"
+  ],
+  [
+   "za-free",
+   "Free State",
+   "za"
+  ]
+ ],
+ "sample": {
+  "name": "Mahlasela",
+  "at": [
+   28.73054,
+   -28.80744
+  ]
+ }
+}

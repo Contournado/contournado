@@ -1,0 +1,160 @@
+{
+ "code": "ls-g",
+ "name": "Quthing District",
+ "wikidata": "Q839060",
+ "capital": [
+  "Quthing"
+ ],
+ "area_km2": 2962.6,
+ "population": 115469,
+ "population_year": "2016",
+ "density_km2": 38.98,
+ "subdivisions": [
+  [
+   "Constituencies",
+   [
+    "Mount Moorosi",
+    "Moyeni",
+    "Qhoali",
+    "Sebapala",
+    "Tele"
+   ]
+  ]
+ ],
+ "mean_m": 2129.3,
+ "high": {
+  "m": 3035.0,
+  "at": [
+   28.10792,
+   -30.43024
+  ]
+ },
+ "low": {
+  "m": 1401.5
+ },
+ "km": {
+  "roads": 1040.4,
+  "trails": 3963.8,
+  "tracks": 699.3,
+  "streams": 8488.9,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 64,
+ "summits": [
+  {
+   "name": null,
+   "m": 3035.0,
+   "at": [
+    28.10792,
+    -30.43024
+   ]
+  },
+  {
+   "name": null,
+   "m": 3030.0,
+   "at": [
+    28.1117,
+    -30.44416
+   ]
+  },
+  {
+   "name": "Thaba-Ntšo",
+   "m": 3019.0,
+   "at": [
+    27.91549,
+    -30.54296
+   ]
+  },
+  {
+   "name": "Kwaduma",
+   "m": 3018.5,
+   "at": [
+    28.15598,
+    -30.46665
+   ]
+  },
+  {
+   "name": null,
+   "m": 2991.5,
+   "at": [
+    27.91034,
+    -30.58583
+   ]
+  },
+  {
+   "name": null,
+   "m": 2987.0,
+   "at": [
+    27.93729,
+    -30.54489
+   ]
+  },
+  {
+   "name": null,
+   "m": 2982.5,
+   "at": [
+    27.90261,
+    -30.57977
+   ]
+  },
+  {
+   "name": null,
+   "m": 2979.5,
+   "at": [
+    28.13024,
+    -30.44608
+   ]
+  },
+  {
+   "name": null,
+   "m": 2973.0,
+   "at": [
+    27.94055,
+    -30.64433
+   ]
+  },
+  {
+   "name": null,
+   "m": 2958.5,
+   "at": [
+    28.10243,
+    -30.57785
+   ]
+  }
+ ],
+ "extent_km": [
+  72.6,
+  77.9
+ ],
+ "bounds": [
+  27.5595,
+  -30.6756,
+  28.3705,
+  -30.0229
+ ],
+ "neighbors": [
+  [
+   "ls-f",
+   "Mohale's Hoek District",
+   "ls"
+  ],
+  [
+   "ls-h",
+   "Qacha's Nek District",
+   "ls"
+  ],
+  [
+   "za-easterncape",
+   "Eastern Cape",
+   "za"
+  ]
+ ],
+ "sample": {
+  "name": "Thaba-Ntšo",
+  "at": [
+   27.91549,
+   -30.54296
+  ]
+ }
+}

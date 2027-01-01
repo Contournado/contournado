@@ -1,0 +1,180 @@
+{
+ "code": "ls-k",
+ "name": "Thaba-Tseka District",
+ "wikidata": "Q817327",
+ "capital": [
+  "Thaba-Tseka"
+ ],
+ "area_km2": 4814.6,
+ "population": 135347,
+ "population_year": "2016",
+ "density_km2": 28.11,
+ "subdivisions": [
+  [
+   "Constituencies",
+   [
+    "Mants'onyane",
+    "Mashai",
+    "Semena",
+    "Thaba-Moea",
+    "Thaba-Tseka"
+   ]
+  ]
+ ],
+ "mean_m": 2448.9,
+ "high": {
+  "m": 3422.5,
+  "at": [
+   29.11386,
+   -29.73464
+  ]
+ },
+ "low": {
+  "m": 1606.5
+ },
+ "km": {
+  "roads": 1033.0,
+  "trails": 3315.9,
+  "tracks": 899.3,
+  "streams": 12196.1,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 140,
+ "summits": [
+  {
+   "name": null,
+   "m": 3422.5,
+   "at": [
+    29.11386,
+    -29.73464
+   ]
+  },
+  {
+   "name": null,
+   "m": 3404.0,
+   "at": [
+    29.09738,
+    -29.7169
+   ]
+  },
+  {
+   "name": null,
+   "m": 3403.5,
+   "at": [
+    29.0809,
+    -29.71645
+   ]
+  },
+  {
+   "name": null,
+   "m": 3399.5,
+   "at": [
+    28.97653,
+    -29.74701
+   ]
+  },
+  {
+   "name": "Makheka",
+   "m": 3392.0,
+   "at": [
+    29.12192,
+    -29.53471
+   ]
+  },
+  {
+   "name": null,
+   "m": 3365.5,
+   "at": [
+    29.08055,
+    -29.69737
+   ]
+  },
+  {
+   "name": null,
+   "m": 3358.0,
+   "at": [
+    29.00039,
+    -29.74373
+   ]
+  },
+  {
+   "name": null,
+   "m": 3357.0,
+   "at": [
+    28.98288,
+    -29.77741
+   ]
+  },
+  {
+   "name": "Macacacaneng",
+   "m": 3353.5,
+   "at": [
+    29.03077,
+    -29.7087
+   ]
+  },
+  {
+   "name": null,
+   "m": 3345.5,
+   "at": [
+    29.06699,
+    -29.6923
+   ]
+  }
+ ],
+ "extent_km": [
+  86.6,
+  119.4
+ ],
+ "bounds": [
+  28.0927,
+  -29.8974,
+  29.325,
+  -29.1189
+ ],
+ "neighbors": [
+  [
+   "ls-d",
+   "Berea District",
+   "ls"
+  ],
+  [
+   "ls-c",
+   "Leribe District",
+   "ls"
+  ],
+  [
+   "ls-a",
+   "Maseru District",
+   "ls"
+  ],
+  [
+   "ls-f",
+   "Mohale's Hoek District",
+   "ls"
+  ],
+  [
+   "ls-j",
+   "Mokhotlong District",
+   "ls"
+  ],
+  [
+   "ls-h",
+   "Qacha's Nek District",
+   "ls"
+  ],
+  [
+   "za-kwazulunatal",
+   "KwaZulu-Natal",
+   "za"
+  ]
+ ],
+ "sample": {
+  "name": "Thaba-Tseka",
+  "at": [
+   28.6084,
+   -29.52204
+  ]
+ }
+}

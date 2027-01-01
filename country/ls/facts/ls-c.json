@@ -1,0 +1,178 @@
+{
+ "code": "ls-c",
+ "name": "Leribe District",
+ "wikidata": "Q819987",
+ "capital": [
+  "Hlotse"
+ ],
+ "area_km2": 2820.6,
+ "population": 337521,
+ "population_year": "2016",
+ "density_km2": 119.66,
+ "subdivisions": [
+  [
+   "Constituencies",
+   [
+    "Hlotse",
+    "Kolonyama",
+    "Likhetlane",
+    "Mahobong",
+    "Maliba-Mats'o",
+    "Maputsoe",
+    "Matlakeng",
+    "Mohobollo",
+    "Mphosong",
+    "Peka",
+    "Pela-Ts'oeu",
+    "Thaba-Phats'oa",
+    "Tsikoane"
+   ]
+  ]
+ ],
+ "mean_m": 2106.1,
+ "high": {
+  "m": 3305.0,
+  "at": [
+   28.78203,
+   -28.90668
+  ]
+ },
+ "low": {
+  "m": 1501.5
+ },
+ "km": {
+  "roads": 2810.2,
+  "trails": 2776.7,
+  "tracks": 1693.0,
+  "streams": 6120.4,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 97,
+ "summits": [
+  {
+   "name": null,
+   "m": 3305.0,
+   "at": [
+    28.78203,
+    -28.90668
+   ]
+  },
+  {
+   "name": null,
+   "m": 3296.0,
+   "at": [
+    28.76504,
+    -28.90547
+   ]
+  },
+  {
+   "name": null,
+   "m": 3289.0,
+   "at": [
+    28.75028,
+    -28.90908
+   ]
+  },
+  {
+   "name": null,
+   "m": 3288.5,
+   "at": [
+    28.73466,
+    -28.93658
+   ]
+  },
+  {
+   "name": "Ntsupe",
+   "m": 3278.5,
+   "at": [
+    28.72212,
+    -28.95835
+   ]
+  },
+  {
+   "name": "'Matsaile",
+   "m": 3249.5,
+   "at": [
+    28.67526,
+    -29.04543
+   ]
+  },
+  {
+   "name": null,
+   "m": 3249.0,
+   "at": [
+    28.71406,
+    -28.96601
+   ]
+  },
+  {
+   "name": "Thaba-Putsoa",
+   "m": 3241.0,
+   "at": [
+    28.70856,
+    -28.97788
+   ]
+  },
+  {
+   "name": null,
+   "m": 3210.0,
+   "at": [
+    28.65792,
+    -29.05159
+   ]
+  },
+  {
+   "name": null,
+   "m": 3207.0,
+   "at": [
+    28.63715,
+    -29.06194
+   ]
+  }
+ ],
+ "extent_km": [
+  75.3,
+  112.3
+ ],
+ "bounds": [
+  27.6389,
+  -29.3708,
+  28.7925,
+  -28.6937
+ ],
+ "neighbors": [
+  [
+   "ls-d",
+   "Berea District",
+   "ls"
+  ],
+  [
+   "ls-b",
+   "Butha-Buthe District",
+   "ls"
+  ],
+  [
+   "ls-j",
+   "Mokhotlong District",
+   "ls"
+  ],
+  [
+   "ls-k",
+   "Thaba-Tseka District",
+   "ls"
+  ],
+  [
+   "za-free",
+   "Free State",
+   "za"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   28.78203,
+   -28.90668
+  ]
+ }
+}

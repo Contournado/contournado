@@ -1,0 +1,164 @@
+{
+ "code": "ls-e",
+ "name": "Mafeteng District",
+ "wikidata": "Q817342",
+ "capital": [
+  "Mafeteng"
+ ],
+ "area_km2": 2382.3,
+ "population": 178222,
+ "population_year": "2016",
+ "density_km2": 74.81,
+ "subdivisions": [
+  [
+   "Constituencies",
+   [
+    "Kolo",
+    "Likhoele",
+    "Mafeteng",
+    "Maliepetsane",
+    "Matelile",
+    "Qalabane",
+    "Thaba-Pechela",
+    "Thaba-Ts'oeu",
+    "Thabana-Morena"
+   ]
+  ]
+ ],
+ "mean_m": 1780.8,
+ "high": {
+  "m": 2955.0,
+  "at": [
+   27.8324,
+   -29.8145
+  ]
+ },
+ "low": {
+  "m": 1423.0
+ },
+ "km": {
+  "roads": 1848.5,
+  "trails": 1395.9,
+  "tracks": 2048.1,
+  "streams": 6450.7,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 55,
+ "summits": [
+  {
+   "name": null,
+   "m": 2955.0,
+   "at": [
+    27.8324,
+    -29.8145
+   ]
+  },
+  {
+   "name": "Thaba-Putsoa",
+   "m": 2949.0,
+   "at": [
+    27.8209,
+    -29.82106
+   ]
+  },
+  {
+   "name": "Thaba-ea-'Maephole",
+   "m": 2894.5,
+   "at": [
+    27.80082,
+    -29.9608
+   ]
+  },
+  {
+   "name": null,
+   "m": 2883.5,
+   "at": [
+    27.7119,
+    -29.97463
+   ]
+  },
+  {
+   "name": "'Mamanong",
+   "m": 2847.0,
+   "at": [
+    27.85798,
+    -29.82493
+   ]
+  },
+  {
+   "name": "Rooivel",
+   "m": 2846.0,
+   "at": [
+    27.77884,
+    -29.84652
+   ]
+  },
+  {
+   "name": "'Mamokhorong",
+   "m": 2837.5,
+   "at": [
+    27.69233,
+    -29.98534
+   ]
+  },
+  {
+   "name": null,
+   "m": 2833.5,
+   "at": [
+    27.80717,
+    -29.84503
+   ]
+  },
+  {
+   "name": null,
+   "m": 2830.0,
+   "at": [
+    27.82159,
+    -29.84295
+   ]
+  },
+  {
+   "name": "Maleboli",
+   "m": 2812.5,
+   "at": [
+    27.75756,
+    -29.93254
+   ]
+  }
+ ],
+ "extent_km": [
+  59.2,
+  101.8
+ ],
+ "bounds": [
+  27.0115,
+  -30.0583,
+  28.0656,
+  -29.5263
+ ],
+ "neighbors": [
+  [
+   "ls-a",
+   "Maseru District",
+   "ls"
+  ],
+  [
+   "ls-f",
+   "Mohale's Hoek District",
+   "ls"
+  ],
+  [
+   "za-free",
+   "Free State",
+   "za"
+  ]
+ ],
+ "sample": {
+  "name": "Mafeteng",
+  "at": [
+   27.2375,
+   -29.82306
+  ]
+ }
+}

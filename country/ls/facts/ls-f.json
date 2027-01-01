@@ -1,0 +1,182 @@
+{
+ "code": "ls-f",
+ "name": "Mohale's Hoek District",
+ "wikidata": "Q839074",
+ "capital": [
+  "Mohale's Hoek"
+ ],
+ "area_km2": 3423.7,
+ "population": 165590,
+ "population_year": "2016",
+ "density_km2": 48.37,
+ "subdivisions": [
+  [
+   "Constituencies",
+   [
+    "Ketane",
+    "Mekaling",
+    "Mohale's Hoek",
+    "Mpharane",
+    "Qaqatu",
+    "Qhalasi",
+    "Taung"
+   ]
+  ]
+ ],
+ "mean_m": 1923.2,
+ "high": {
+  "m": 3162.5,
+  "at": [
+   28.53776,
+   -29.79305
+  ]
+ },
+ "low": {
+  "m": 1385.0
+ },
+ "km": {
+  "roads": 1314.1,
+  "trails": 3863.0,
+  "tracks": 1373.8,
+  "streams": 11354.2,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 78,
+ "summits": [
+  {
+   "name": null,
+   "m": 3162.5,
+   "at": [
+    28.53776,
+    -29.79305
+   ]
+  },
+  {
+   "name": null,
+   "m": 3110.0,
+   "at": [
+    28.56797,
+    -29.79648
+   ]
+  },
+  {
+   "name": null,
+   "m": 3094.0,
+   "at": [
+    28.57741,
+    -29.83565
+   ]
+  },
+  {
+   "name": null,
+   "m": 3078.5,
+   "at": [
+    28.58239,
+    -29.91455
+   ]
+  },
+  {
+   "name": null,
+   "m": 3069.0,
+   "at": [
+    28.49587,
+    -29.80825
+   ]
+  },
+  {
+   "name": null,
+   "m": 3067.5,
+   "at": [
+    28.57896,
+    -29.80169
+   ]
+  },
+  {
+   "name": null,
+   "m": 3067.0,
+   "at": [
+    28.48266,
+    -29.80646
+   ]
+  },
+  {
+   "name": null,
+   "m": 3063.5,
+   "at": [
+    28.59029,
+    -29.8069
+   ]
+  },
+  {
+   "name": null,
+   "m": 3062.5,
+   "at": [
+    28.5745,
+    -29.93299
+   ]
+  },
+  {
+   "name": null,
+   "m": 3061.5,
+   "at": [
+    28.56317,
+    -29.93745
+   ]
+  }
+ ],
+ "extent_km": [
+  69.8,
+  136.3
+ ],
+ "bounds": [
+  27.1766,
+  -30.4148,
+  28.5918,
+  -29.787
+ ],
+ "neighbors": [
+  [
+   "ls-e",
+   "Mafeteng District",
+   "ls"
+  ],
+  [
+   "ls-a",
+   "Maseru District",
+   "ls"
+  ],
+  [
+   "ls-h",
+   "Qacha's Nek District",
+   "ls"
+  ],
+  [
+   "ls-g",
+   "Quthing District",
+   "ls"
+  ],
+  [
+   "ls-k",
+   "Thaba-Tseka District",
+   "ls"
+  ],
+  [
+   "za-easterncape",
+   "Eastern Cape",
+   "za"
+  ],
+  [
+   "za-free",
+   "Free State",
+   "za"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   28.53776,
+   -29.79305
+  ]
+ }
+}

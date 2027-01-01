@@ -1,0 +1,184 @@
+{
+ "code": "ls-a",
+ "name": "Maseru District",
+ "wikidata": "Q844921",
+ "capital": [
+  "Maseru"
+ ],
+ "area_km2": 4043.8,
+ "population": 519186,
+ "population_year": "2016",
+ "density_km2": 128.39,
+ "subdivisions": [
+  [
+   "Constituencies",
+   [
+    "Abia",
+    "Hloahloeng",
+    "Koro-Koro",
+    "Lithabaneng",
+    "Lithoteng",
+    "Maama",
+    "Machache",
+    "Makhaleng",
+    "Maletsunyane",
+    "Maseru",
+    "Matsieng",
+    "Motimposo",
+    "Qeme",
+    "Qoaling",
+    "Rothe",
+    "Stadium Area",
+    "Thaba-Bosiu",
+    "Thaba-Putsoa"
+   ]
+  ]
+ ],
+ "mean_m": 2048.7,
+ "high": {
+  "m": 3089.5,
+  "at": [
+   27.92596,
+   -29.73151
+  ],
+  "name": "Thaba Putsoa"
+ },
+ "low": {
+  "m": 1452.0
+ },
+ "km": {
+  "roads": 3235.7,
+  "trails": 4997.3,
+  "tracks": 3079.0,
+  "streams": 10473.4,
+  "rail": 3.6
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 99,
+ "summits": [
+  {
+   "name": "Thaba Putsoa",
+   "m": 3089.5,
+   "at": [
+    27.92596,
+    -29.73151
+   ]
+  },
+  {
+   "name": null,
+   "m": 3030.5,
+   "at": [
+    27.90347,
+    -29.75476
+   ]
+  },
+  {
+   "name": "Ntlholohetsane",
+   "m": 3013.0,
+   "at": [
+    28.01574,
+    -29.6744
+   ]
+  },
+  {
+   "name": null,
+   "m": 3012.0,
+   "at": [
+    27.84013,
+    -29.7865
+   ]
+  },
+  {
+   "name": null,
+   "m": 2993.0,
+   "at": [
+    27.99342,
+    -29.66829
+   ]
+  },
+  {
+   "name": null,
+   "m": 2977.5,
+   "at": [
+    27.91308,
+    -29.75104
+   ]
+  },
+  {
+   "name": null,
+   "m": 2953.5,
+   "at": [
+    27.8688,
+    -29.77384
+   ]
+  },
+  {
+   "name": null,
+   "m": 2952.5,
+   "at": [
+    27.82073,
+    -29.82091
+   ]
+  },
+  {
+   "name": null,
+   "m": 2945.5,
+   "at": [
+    27.86021,
+    -29.78084
+   ]
+  },
+  {
+   "name": null,
+   "m": 2944.5,
+   "at": [
+    27.89025,
+    -29.75402
+   ]
+  }
+ ],
+ "extent_km": [
+  75.8,
+  98.7
+ ],
+ "bounds": [
+  27.2947,
+  -29.9636,
+  28.3147,
+  -29.282
+ ],
+ "neighbors": [
+  [
+   "ls-d",
+   "Berea District",
+   "ls"
+  ],
+  [
+   "ls-e",
+   "Mafeteng District",
+   "ls"
+  ],
+  [
+   "ls-f",
+   "Mohale's Hoek District",
+   "ls"
+  ],
+  [
+   "ls-k",
+   "Thaba-Tseka District",
+   "ls"
+  ],
+  [
+   "za-free",
+   "Free State",
+   "za"
+  ]
+ ],
+ "sample": {
+  "name": "Thaba Putsoa",
+  "at": [
+   27.92596,
+   -29.73151
+  ]
+ }
+}

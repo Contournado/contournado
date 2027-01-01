@@ -1,0 +1,172 @@
+{
+ "code": "ls-d",
+ "name": "Berea District",
+ "wikidata": "Q737086",
+ "capital": [
+  "Teyateyaneng"
+ ],
+ "area_km2": 1988.5,
+ "population": 262616,
+ "population_year": "2016",
+ "density_km2": 132.07,
+ "subdivisions": [
+  [
+   "Constituencies",
+   [
+    "Bela-Bela",
+    "Berea",
+    "Khafung",
+    "Mabote",
+    "Mahlatsa",
+    "Mosalemane",
+    "Nokong",
+    "Pulane",
+    "Seqonoka",
+    "Teya-Teyaneng",
+    "Thupa-Kubu"
+   ]
+  ]
+ ],
+ "mean_m": 1908.1,
+ "high": {
+  "m": 3114.5,
+  "at": [
+   28.25864,
+   -29.13424
+  ],
+  "name": "Phatla-Khomo"
+ },
+ "low": {
+  "m": 1484.5
+ },
+ "km": {
+  "roads": 2352.7,
+  "trails": 1764.3,
+  "tracks": 1665.6,
+  "streams": 4782.3,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 51,
+ "summits": [
+  {
+   "name": "Phatla-Khomo",
+   "m": 3114.5,
+   "at": [
+    28.25864,
+    -29.13424
+   ]
+  },
+  {
+   "name": "Motlamisi",
+   "m": 3092.5,
+   "at": [
+    28.22688,
+    -29.14354
+   ]
+  },
+  {
+   "name": "Liotloaneng",
+   "m": 3064.5,
+   "at": [
+    28.21967,
+    -29.22507
+   ]
+  },
+  {
+   "name": null,
+   "m": 3048.0,
+   "at": [
+    28.24216,
+    -29.13604
+   ]
+  },
+  {
+   "name": null,
+   "m": 3048.0,
+   "at": [
+    28.21023,
+    -29.15988
+   ]
+  },
+  {
+   "name": null,
+   "m": 3042.0,
+   "at": [
+    28.22413,
+    -29.12614
+   ]
+  },
+  {
+   "name": "'Malehloane",
+   "m": 3034.0,
+   "at": [
+    28.2207,
+    -29.21428
+   ]
+  },
+  {
+   "name": "Thaba-Khubelu",
+   "m": 3032.5,
+   "at": [
+    28.21864,
+    -29.17202
+   ]
+  },
+  {
+   "name": null,
+   "m": 3023.0,
+   "at": [
+    28.18757,
+    -29.24289
+   ]
+  },
+  {
+   "name": null,
+   "m": 3015.5,
+   "at": [
+    28.21744,
+    -29.19135
+   ]
+  }
+ ],
+ "extent_km": [
+  50.0,
+  76.1
+ ],
+ "bounds": [
+  27.5109,
+  -29.3964,
+  28.2935,
+  -28.9465
+ ],
+ "neighbors": [
+  [
+   "ls-c",
+   "Leribe District",
+   "ls"
+  ],
+  [
+   "ls-a",
+   "Maseru District",
+   "ls"
+  ],
+  [
+   "ls-k",
+   "Thaba-Tseka District",
+   "ls"
+  ],
+  [
+   "za-free",
+   "Free State",
+   "za"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   28.18757,
+   -29.24289
+  ]
+ }
+}

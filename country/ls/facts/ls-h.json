@@ -1,0 +1,169 @@
+{
+ "code": "ls-h",
+ "name": "Qacha's Nek District",
+ "wikidata": "Q850423",
+ "capital": [
+  "Qacha's Nek"
+ ],
+ "area_km2": 2131.1,
+ "population": 74566,
+ "population_year": "2016",
+ "density_km2": 34.99,
+ "subdivisions": [
+  [
+   "Constituencies",
+   [
+    "Lebakeng",
+    "Qacha's Nek",
+    "Tsoelike"
+   ]
+  ]
+ ],
+ "mean_m": 2258.7,
+ "high": {
+  "m": 3424.0,
+  "at": [
+   29.11386,
+   -29.73479
+  ],
+  "name": "Tsepeng"
+ },
+ "low": {
+  "m": 1529.5
+ },
+ "km": {
+  "roads": 678.8,
+  "trails": 2117.7,
+  "tracks": 565.5,
+  "streams": 6800.9,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 76,
+ "summits": [
+  {
+   "name": "Tsepeng",
+   "m": 3424.0,
+   "at": [
+    29.11386,
+    -29.73479
+   ]
+  },
+  {
+   "name": "Makoaneng",
+   "m": 3415.0,
+   "at": [
+    28.98597,
+    -29.78158
+   ]
+  },
+  {
+   "name": null,
+   "m": 3404.0,
+   "at": [
+    29.08107,
+    -29.71645
+   ]
+  },
+  {
+   "name": null,
+   "m": 3360.0,
+   "at": [
+    29.00073,
+    -29.74373
+   ]
+  },
+  {
+   "name": null,
+   "m": 3357.0,
+   "at": [
+    28.98494,
+    -29.75566
+   ]
+  },
+  {
+   "name": null,
+   "m": 3343.0,
+   "at": [
+    29.03335,
+    -29.71034
+   ]
+  },
+  {
+   "name": "Moroke",
+   "m": 3336.0,
+   "at": [
+    29.08364,
+    -29.7649
+   ]
+  },
+  {
+   "name": "Kepiseng",
+   "m": 3325.5,
+   "at": [
+    29.02184,
+    -29.71645
+   ]
+  },
+  {
+   "name": null,
+   "m": 3318.0,
+   "at": [
+    28.96554,
+    -29.79529
+   ]
+  },
+  {
+   "name": "Thamathu",
+   "m": 3317.0,
+   "at": [
+    29.11437,
+    -29.76743
+   ]
+  }
+ ],
+ "extent_km": [
+  51.2,
+  91.1
+ ],
+ "bounds": [
+  28.2256,
+  -30.1697,
+  29.1697,
+  -29.7095
+ ],
+ "neighbors": [
+  [
+   "ls-f",
+   "Mohale's Hoek District",
+   "ls"
+  ],
+  [
+   "ls-g",
+   "Quthing District",
+   "ls"
+  ],
+  [
+   "ls-k",
+   "Thaba-Tseka District",
+   "ls"
+  ],
+  [
+   "za-easterncape",
+   "Eastern Cape",
+   "za"
+  ],
+  [
+   "za-kwazulunatal",
+   "KwaZulu-Natal",
+   "za"
+  ]
+ ],
+ "sample": {
+  "name": "Tsepeng",
+  "at": [
+   29.11386,
+   -29.73479
+  ]
+ }
+}
