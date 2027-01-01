@@ -1,0 +1,194 @@
+{
+ "code": "za-mpumalanga",
+ "name": "Mpumalanga",
+ "wikidata": "Q132410",
+ "capital": [
+  "Mbombela"
+ ],
+ "area_km2": 76494.0,
+ "population": 5143324,
+ "population_year": "2022",
+ "density_km2": 67.24,
+ "subdivisions": [
+  [
+   "District municipality",
+   [
+    "Ehlanzeni",
+    "Gert Sibande",
+    "Nkangala"
+   ]
+  ]
+ ],
+ "mean_m": 1233.7,
+ "high": {
+  "m": 2327.5,
+  "at": [
+   30.14983,
+   -25.20952
+  ],
+  "name": "Die Berg"
+ },
+ "low": {
+  "m": 109.0
+ },
+ "km": {
+  "roads": 62766.1,
+  "trails": 879.3,
+  "tracks": 16657.2,
+  "streams": 14691.7,
+  "rail": 2857.4
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 77,
+ "summits": [
+  {
+   "name": "Die Berg",
+   "m": 2327.5,
+   "at": [
+    30.14983,
+    -25.20952
+   ]
+  },
+  {
+   "name": null,
+   "m": 2318.5,
+   "at": [
+    30.15859,
+    -25.22443
+   ]
+  },
+  {
+   "name": null,
+   "m": 2283.5,
+   "at": [
+    30.04615,
+    -27.38678
+   ]
+  },
+  {
+   "name": "Mount Anderson",
+   "m": 2277.5,
+   "at": [
+    30.64988,
+    -25.08272
+   ]
+  },
+  {
+   "name": null,
+   "m": 2273.0,
+   "at": [
+    30.0925,
+    -25.33851
+   ]
+  },
+  {
+   "name": "Madlangampisiberg",
+   "m": 2263.5,
+   "at": [
+    30.44801,
+    -27.20754
+   ]
+  },
+  {
+   "name": null,
+   "m": 2256.5,
+   "at": [
+    30.07945,
+    -25.32983
+   ]
+  },
+  {
+   "name": null,
+   "m": 2254.0,
+   "at": [
+    30.1028,
+    -25.27395
+   ]
+  },
+  {
+   "name": null,
+   "m": 2251.5,
+   "at": [
+    29.75759,
+    -27.44133
+   ]
+  },
+  {
+   "name": "Spitskop",
+   "m": 2245.0,
+   "at": [
+    30.06761,
+    -27.33174
+   ]
+  }
+ ],
+ "extent_km": [
+  392.0,
+  380.0
+ ],
+ "bounds": [
+  28.2435,
+  -27.5061,
+  32.0336,
+  -23.9812
+ ],
+ "neighbors": [
+  [
+   "za-free",
+   "Free State",
+   "za"
+  ],
+  [
+   "za-gauteng",
+   "Gauteng",
+   "za"
+  ],
+  [
+   "za-kwazulunatal",
+   "KwaZulu-Natal",
+   "za"
+  ],
+  [
+   "za-limpopo",
+   "Limpopo",
+   "za"
+  ],
+  [
+   "mz-g",
+   "Gaza",
+   "mz"
+  ],
+  [
+   "sz-hh",
+   "Hhohho",
+   "sz"
+  ],
+  [
+   "sz-lu",
+   "Lubombo",
+   "sz"
+  ],
+  [
+   "sz-ma",
+   "Manzini",
+   "sz"
+  ],
+  [
+   "mz-l",
+   "Maputo",
+   "mz"
+  ],
+  [
+   "sz-sh",
+   "Shiselweni",
+   "sz"
+  ]
+ ],
+ "sample": {
+  "name": "Die Berg",
+  "at": [
+   30.14983,
+   -25.20952
+  ]
+ }
+}

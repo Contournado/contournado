@@ -1,0 +1,165 @@
+{
+ "code": "za-gauteng",
+ "name": "Gauteng",
+ "wikidata": "Q133083",
+ "capital": [
+  "Johannesburg"
+ ],
+ "area_km2": 18178.5,
+ "population": 15099422,
+ "population_year": "2022",
+ "density_km2": 830.62,
+ "subdivisions": [
+  [
+   "District municipality",
+   [
+    "City of Johannesburg",
+    "City of Tshwane",
+    "Ekurhuleni",
+    "Sedibeng",
+    "West Rand"
+   ]
+  ]
+ ],
+ "mean_m": 1480.5,
+ "high": {
+  "m": 1912.0,
+  "at": [
+   28.22963,
+   -26.51106
+  ]
+ },
+ "low": {
+  "m": 949.0
+ },
+ "km": {
+  "roads": 60052.1,
+  "trails": 2857.8,
+  "tracks": 3635.2,
+  "streams": 3067.3,
+  "rail": 2552.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 15,
+ "summits": [
+  {
+   "name": null,
+   "m": 1912.0,
+   "at": [
+    28.22963,
+    -26.51106
+   ]
+  },
+  {
+   "name": null,
+   "m": 1901.5,
+   "at": [
+    28.25761,
+    -26.5106
+   ]
+  },
+  {
+   "name": null,
+   "m": 1899.0,
+   "at": [
+    28.21143,
+    -26.50015
+   ]
+  },
+  {
+   "name": null,
+   "m": 1882.0,
+   "at": [
+    28.21229,
+    -26.52887
+   ]
+  },
+  {
+   "name": null,
+   "m": 1870.0,
+   "at": [
+    28.18809,
+    -26.53102
+   ]
+  },
+  {
+   "name": "Nooitgedacht West",
+   "m": 1854.5,
+   "at": [
+    27.53114,
+    -25.86053
+   ]
+  },
+  {
+   "name": null,
+   "m": 1846.0,
+   "at": [
+    28.29091,
+    -26.47925
+   ]
+  },
+  {
+   "name": "Bakenkop",
+   "m": 1842.0,
+   "at": [
+    28.53793,
+    -26.49308
+   ]
+  },
+  {
+   "name": "Platberg",
+   "m": 1839.5,
+   "at": [
+    28.00115,
+    -26.38963
+   ]
+  },
+  {
+   "name": null,
+   "m": 1838.5,
+   "at": [
+    27.76597,
+    -26.11344
+   ]
+  }
+ ],
+ "extent_km": [
+  201.7,
+  194.3
+ ],
+ "bounds": [
+  27.1563,
+  -26.9237,
+  29.0984,
+  -25.1096
+ ],
+ "neighbors": [
+  [
+   "za-free",
+   "Free State",
+   "za"
+  ],
+  [
+   "za-limpopo",
+   "Limpopo",
+   "za"
+  ],
+  [
+   "za-mpumalanga",
+   "Mpumalanga",
+   "za"
+  ],
+  [
+   "za-northwest",
+   "North West",
+   "za"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   28.22963,
+   -26.51106
+  ]
+ }
+}

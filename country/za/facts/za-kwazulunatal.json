@@ -1,0 +1,200 @@
+{
+ "code": "za-kwazulunatal",
+ "name": "KwaZulu-Natal",
+ "wikidata": "Q81725",
+ "capital": [
+  "Pietermaritzburg"
+ ],
+ "area_km2": 94362.1,
+ "population": 12423907,
+ "population_year": "2022",
+ "density_km2": 131.66,
+ "subdivisions": [
+  [
+   "District municipality",
+   [
+    "Amajuba",
+    "eThekwini",
+    "iLembe",
+    "Sisonke",
+    "Ugu",
+    "Umgungundlovu",
+    "Umkhanyakude",
+    "Umzinyathi",
+    "Uthukela",
+    "Uthungulu",
+    "Zululand"
+   ]
+  ]
+ ],
+ "mean_m": 848.6,
+ "high": {
+  "m": 3450.0,
+  "at": [
+   29.35847,
+   -29.20304
+  ],
+  "name": "Mafadi",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Indian Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 97725.7,
+  "trails": 4238.1,
+  "tracks": 35411.0,
+  "streams": 33421.8,
+  "rail": 2980.8
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 396,
+ "summits": [
+  {
+   "name": "Mafadi",
+   "m": 3450.0,
+   "at": [
+    29.35847,
+    -29.20304
+   ]
+  },
+  {
+   "name": "Champagne Castle",
+   "m": 3375.0,
+   "at": [
+    29.33101,
+    -29.0936
+   ]
+  },
+  {
+   "name": null,
+   "m": 3367.5,
+   "at": [
+    29.29341,
+    -29.51693
+   ]
+  },
+  {
+   "name": "Yodlers Peak I",
+   "m": 3334.5,
+   "at": [
+    29.25239,
+    -29.0816
+   ]
+  },
+  {
+   "name": "Pampiring",
+   "m": 3334.0,
+   "at": [
+    29.27814,
+    -29.07575
+   ]
+  },
+  {
+   "name": "kaNtuba Buttress",
+   "m": 3329.5,
+   "at": [
+    29.3044,
+    -29.51723
+   ]
+  },
+  {
+   "name": "iNkosazana Peak",
+   "m": 3315.5,
+   "at": [
+    29.31281,
+    -29.07935
+   ]
+  },
+  {
+   "name": null,
+   "m": 3313.5,
+   "at": [
+    29.40705,
+    -29.22882
+   ]
+  },
+  {
+   "name": null,
+   "m": 3311.0,
+   "at": [
+    29.29959,
+    -29.4987
+   ]
+  },
+  {
+   "name": null,
+   "m": 3310.5,
+   "at": [
+    29.2965,
+    -29.48675
+   ]
+  }
+ ],
+ "extent_km": [
+  475.7,
+  396.6
+ ],
+ "bounds": [
+  28.8735,
+  -31.0826,
+  32.945,
+  -26.8044
+ ],
+ "neighbors": [
+  [
+   "za-easterncape",
+   "Eastern Cape",
+   "za"
+  ],
+  [
+   "za-free",
+   "Free State",
+   "za"
+  ],
+  [
+   "za-mpumalanga",
+   "Mpumalanga",
+   "za"
+  ],
+  [
+   "sz-lu",
+   "Lubombo",
+   "sz"
+  ],
+  [
+   "mz-l",
+   "Maputo",
+   "mz"
+  ],
+  [
+   "ls-j",
+   "Mokhotlong District",
+   "ls"
+  ],
+  [
+   "ls-h",
+   "Qacha's Nek District",
+   "ls"
+  ],
+  [
+   "sz-sh",
+   "Shiselweni",
+   "sz"
+  ],
+  [
+   "ls-k",
+   "Thaba-Tseka District",
+   "ls"
+  ]
+ ],
+ "sample": {
+  "name": "Pietermaritzburg",
+  "at": [
+   30.3796,
+   -29.6009
+  ]
+ }
+}

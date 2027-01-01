@@ -1,0 +1,187 @@
+{
+ "code": "za-easterncape",
+ "name": "Eastern Cape",
+ "wikidata": "Q130840",
+ "capital": [
+  "Bhisho"
+ ],
+ "area_km2": 168965.9,
+ "population": 7230204,
+ "population_year": "2022",
+ "density_km2": 42.79,
+ "subdivisions": [
+  [
+   "District municipality",
+   [
+    "Alfred Nzo",
+    "Amathole",
+    "Buffalo City",
+    "Cacadu",
+    "Chris Hani",
+    "Joe Gqabi",
+    "Nelson Mandela Bay",
+    "O.R.Tambo"
+   ]
+  ]
+ ],
+ "mean_m": 976.4,
+ "high": {
+  "m": 3019.0,
+  "at": [
+   28.15598,
+   -30.46679
+  ],
+  "name": "KwaDuma",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Indian Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 86648.0,
+  "trails": 3505.7,
+  "tracks": 38087.3,
+  "streams": 33661.8,
+  "rail": 1740.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 363,
+ "summits": [
+  {
+   "name": "KwaDuma",
+   "m": 3019.0,
+   "at": [
+    28.15598,
+    -30.46679
+   ]
+  },
+  {
+   "name": "Ben Macdhui",
+   "m": 2998.5,
+   "at": [
+    27.93523,
+    -30.64802
+   ]
+  },
+  {
+   "name": null,
+   "m": 2962.5,
+   "at": [
+    28.16491,
+    -30.47552
+   ]
+  },
+  {
+   "name": null,
+   "m": 2942.5,
+   "at": [
+    28.17555,
+    -30.48691
+   ]
+  },
+  {
+   "name": null,
+   "m": 2937.5,
+   "at": [
+    27.92699,
+    -30.62439
+   ]
+  },
+  {
+   "name": null,
+   "m": 2932.5,
+   "at": [
+    27.9033,
+    -30.64344
+   ]
+  },
+  {
+   "name": "Sekibinyana",
+   "m": 2928.0,
+   "at": [
+    28.11255,
+    -30.61154
+   ]
+  },
+  {
+   "name": null,
+   "m": 2900.5,
+   "at": [
+    27.90484,
+    -30.65703
+   ]
+  },
+  {
+   "name": null,
+   "m": 2898.5,
+   "at": [
+    27.88459,
+    -30.6433
+   ]
+  },
+  {
+   "name": null,
+   "m": 2893.5,
+   "at": [
+    28.25692,
+    -30.34643
+   ]
+  }
+ ],
+ "extent_km": [
+  468.4,
+  703.3
+ ],
+ "bounds": [
+  22.7357,
+  -34.2139,
+  30.1947,
+  -30.0018
+ ],
+ "neighbors": [
+  [
+   "za-free",
+   "Free State",
+   "za"
+  ],
+  [
+   "za-kwazulunatal",
+   "KwaZulu-Natal",
+   "za"
+  ],
+  [
+   "za-notherncape",
+   "Nothern Cape",
+   "za"
+  ],
+  [
+   "za-westerncape",
+   "Western Cape",
+   "za"
+  ],
+  [
+   "ls-f",
+   "Mohale's Hoek District",
+   "ls"
+  ],
+  [
+   "ls-h",
+   "Qacha's Nek District",
+   "ls"
+  ],
+  [
+   "ls-g",
+   "Quthing District",
+   "ls"
+  ]
+ ],
+ "sample": {
+  "name": "Bhisho",
+  "at": [
+   27.43806,
+   -32.84944
+  ]
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "code": "za-limpopo",
+ "name": "Limpopo",
+ "wikidata": "Q134907",
+ "capital": [
+  "Polokwane"
+ ],
+ "area_km2": 125754.8,
+ "population": 6572720,
+ "population_year": "2022",
+ "density_km2": 52.27,
+ "subdivisions": [
+  [
+   "District municipality",
+   [
+    "Capricorn",
+    "Mopani",
+    "Sekhukhune",
+    "Vhembe",
+    "Waterberg"
+   ]
+  ]
+ ],
+ "mean_m": 898.6,
+ "high": {
+  "m": 2121.5,
+  "at": [
+   29.94641,
+   -23.99918
+  ],
+  "name": "Iron Crown Peak"
+ },
+ "low": {
+  "m": -127.5
+ },
+ "km": {
+  "roads": 91928.8,
+  "trails": 1687.6,
+  "tracks": 20244.3,
+  "streams": 17357.3,
+  "rail": 1212.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 207,
+ "summits": [
+  {
+   "name": "Iron Crown Peak",
+   "m": 2121.5,
+   "at": [
+    29.94641,
+    -23.99918
+   ]
+  },
+  {
+   "name": null,
+   "m": 2096.0,
+   "at": [
+    30.09027,
+    -25.10821
+   ]
+  },
+  {
+   "name": null,
+   "m": 2083.0,
+   "at": [
+    27.58933,
+    -24.4705
+   ]
+  },
+  {
+   "name": null,
+   "m": 2069.0,
+   "at": [
+    27.60804,
+    -24.47222
+   ]
+  },
+  {
+   "name": null,
+   "m": 2068.5,
+   "at": [
+    30.087,
+    -25.09578
+   ]
+  },
+  {
+   "name": "Ribbokkop",
+   "m": 2056.0,
+   "at": [
+    29.85354,
+    -24.12224
+   ]
+  },
+  {
+   "name": "Serala Peak",
+   "m": 2044.0,
+   "at": [
+    30.07413,
+    -24.01189
+   ]
+  },
+  {
+   "name": null,
+   "m": 2039.0,
+   "at": [
+    30.0846,
+    -25.08288
+   ]
+  },
+  {
+   "name": null,
+   "m": 2034.5,
+   "at": [
+    30.09095,
+    -25.12546
+   ]
+  },
+  {
+   "name": null,
+   "m": 2030.0,
+   "at": [
+    29.81097,
+    -24.05986
+   ]
+  }
+ ],
+ "extent_km": [
+  366.7,
+  557.9
+ ],
+ "bounds": [
+  26.4075,
+  -25.4228,
+  31.8838,
+  -22.125
+ ],
+ "neighbors": [
+  [
+   "za-gauteng",
+   "Gauteng",
+   "za"
+  ],
+  [
+   "za-mpumalanga",
+   "Mpumalanga",
+   "za"
+  ],
+  [
+   "za-northwest",
+   "North West",
+   "za"
+  ],
+  [
+   "bw-ce",
+   "Central District",
+   "bw"
+  ],
+  [
+   "mz-g",
+   "Gaza",
+   "mz"
+  ],
+  [
+   "bw-kl",
+   "Kgatleng District",
+   "bw"
+  ],
+  [
+   "zw-masvingo",
+   "Masvingo",
+   "zw"
+  ],
+  [
+   "zw-matabelelandsouth",
+   "Matabeleland South",
+   "zw"
+  ]
+ ],
+ "sample": {
+  "name": "Iron Crown Peak",
+  "at": [
+   29.94641,
+   -23.99918
+  ]
+ }
+}

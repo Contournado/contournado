@@ -1,0 +1,185 @@
+{
+ "code": "za-northwest",
+ "name": "North West",
+ "wikidata": "Q165956",
+ "capital": [
+  "Mahikeng"
+ ],
+ "area_km2": 104881.3,
+ "population": 3804548,
+ "population_year": "2022",
+ "density_km2": 36.27,
+ "subdivisions": [
+  [
+   "District municipality",
+   [
+    "Bojanala",
+    "Dr Kenneth Kaunda",
+    "Dr Ruth Segomotsi Mompati",
+    "Ngaka Modiri Molema"
+   ]
+  ]
+ ],
+ "mean_m": 1261.6,
+ "high": {
+  "m": 1816.5,
+  "at": [
+   27.54504,
+   -25.84941
+  ],
+  "name": "Nooitgedacht East"
+ },
+ "low": {
+  "m": 916.0
+ },
+ "km": {
+  "roads": 56851.5,
+  "trails": 1189.5,
+  "tracks": 9017.6,
+  "streams": 5137.7,
+  "rail": 1454.1
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 29,
+ "summits": [
+  {
+   "name": "Nooitgedacht East",
+   "m": 1816.5,
+   "at": [
+    27.54504,
+    -25.84941
+   ]
+  },
+  {
+   "name": null,
+   "m": 1806.0,
+   "at": [
+    27.51483,
+    -25.85945
+   ]
+  },
+  {
+   "name": null,
+   "m": 1792.0,
+   "at": [
+    27.56152,
+    -25.84199
+   ]
+  },
+  {
+   "name": "Mountain Viewpoint",
+   "m": 1785.0,
+   "at": [
+    27.43243,
+    -25.86764
+   ]
+  },
+  {
+   "name": null,
+   "m": 1782.5,
+   "at": [
+    27.46161,
+    -25.86764
+   ]
+  },
+  {
+   "name": null,
+   "m": 1774.5,
+   "at": [
+    27.30781,
+    -25.83149
+   ]
+  },
+  {
+   "name": null,
+   "m": 1757.0,
+   "at": [
+    27.48342,
+    -25.86316
+   ]
+  },
+  {
+   "name": null,
+   "m": 1753.5,
+   "at": [
+    27.4096,
+    -25.86733
+   ]
+  },
+  {
+   "name": null,
+   "m": 1752.5,
+   "at": [
+    27.30214,
+    -25.82144
+   ]
+  },
+  {
+   "name": null,
+   "m": 1743.0,
+   "at": [
+    27.33768,
+    -25.83875
+   ]
+  }
+ ],
+ "extent_km": [
+  386.6,
+  565.4
+ ],
+ "bounds": [
+  22.6291,
+  -28.1132,
+  28.2982,
+  -24.6366
+ ],
+ "neighbors": [
+  [
+   "za-free",
+   "Free State",
+   "za"
+  ],
+  [
+   "za-gauteng",
+   "Gauteng",
+   "za"
+  ],
+  [
+   "za-limpopo",
+   "Limpopo",
+   "za"
+  ],
+  [
+   "za-notherncape",
+   "Nothern Cape",
+   "za"
+  ],
+  [
+   "bw-kg",
+   "Kgalagadi District",
+   "bw"
+  ],
+  [
+   "bw-kl",
+   "Kgatleng District",
+   "bw"
+  ],
+  [
+   "bw-se",
+   "South-East District",
+   "bw"
+  ],
+  [
+   "bw-so",
+   "Southern District",
+   "bw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   27.30781,
+   -25.83149
+  ]
+ }
+}

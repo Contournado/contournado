@@ -1,0 +1,173 @@
+{
+ "code": "za-notherncape",
+ "name": "Nothern Cape",
+ "area_km2": 372888.7,
+ "subdivisions": [
+  [
+   "District municipality",
+   [
+    "Frances Baard",
+    "John Taolo Gaetsewe",
+    "Namakwa",
+    "Pixley ka Seme",
+    "Z F Mgcawu"
+   ]
+  ]
+ ],
+ "mean_m": 1021.1,
+ "high": {
+  "m": 2153.0,
+  "at": [
+   24.51333,
+   -31.69318
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 48058.8,
+  "trails": 564.7,
+  "tracks": 36540.6,
+  "streams": 22022.5,
+  "rail": 2834.2
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 283,
+ "summits": [
+  {
+   "name": null,
+   "m": 2153.0,
+   "at": [
+    24.51333,
+    -31.69318
+   ]
+  },
+  {
+   "name": null,
+   "m": 2124.5,
+   "at": [
+    24.44415,
+    -31.70604
+   ]
+  },
+  {
+   "name": null,
+   "m": 2121.0,
+   "at": [
+    24.46939,
+    -31.70633
+   ]
+  },
+  {
+   "name": "Oppermanskop",
+   "m": 2092.0,
+   "at": [
+    25.13354,
+    -31.06991
+   ]
+  },
+  {
+   "name": null,
+   "m": 2085.0,
+   "at": [
+    24.47883,
+    -31.68384
+   ]
+  },
+  {
+   "name": null,
+   "m": 2072.0,
+   "at": [
+    24.50406,
+    -31.70589
+   ]
+  },
+  {
+   "name": null,
+   "m": 2071.5,
+   "at": [
+    24.31403,
+    -31.75115
+   ]
+  },
+  {
+   "name": null,
+   "m": 2063.0,
+   "at": [
+    24.41669,
+    -31.69129
+   ]
+  },
+  {
+   "name": null,
+   "m": 2056.0,
+   "at": [
+    24.51247,
+    -31.66894
+   ]
+  },
+  {
+   "name": null,
+   "m": 2049.0,
+   "at": [
+    24.50973,
+    -31.6267
+   ]
+  }
+ ],
+ "extent_km": [
+  909.5,
+  887.0
+ ],
+ "bounds": [
+  16.4519,
+  -32.945,
+  25.5493,
+  -24.7659
+ ],
+ "neighbors": [
+  [
+   "za-easterncape",
+   "Eastern Cape",
+   "za"
+  ],
+  [
+   "za-free",
+   "Free State",
+   "za"
+  ],
+  [
+   "za-northwest",
+   "North West",
+   "za"
+  ],
+  [
+   "za-westerncape",
+   "Western Cape",
+   "za"
+  ],
+  [
+   "na-ha",
+   "Hardap",
+   "na"
+  ],
+  [
+   "na-ka",
+   "Karas",
+   "na"
+  ],
+  [
+   "bw-kg",
+   "Kgalagadi District",
+   "bw"
+  ]
+ ],
+ "sample": {
+  "name": "Oppermanskop",
+  "at": [
+   25.13354,
+   -31.06991
+  ]
+ }
+}

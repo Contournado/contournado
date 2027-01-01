@@ -1,0 +1,212 @@
+{
+ "code": "za-free",
+ "name": "Free State",
+ "wikidata": "Q160284",
+ "capital": [
+  "Bloemfontein"
+ ],
+ "area_km2": 129826.2,
+ "population": 2964412,
+ "population_year": "2022",
+ "density_km2": 22.83,
+ "subdivisions": [
+  [
+   "District municipality",
+   [
+    "Fezile Dabi",
+    "Lejweleputswa",
+    "Mangaung",
+    "Thabo Mofutsanyane",
+    "Xhariep"
+   ]
+  ]
+ ],
+ "mean_m": 1454.8,
+ "high": {
+  "m": 3274.0,
+  "at": [
+   28.80778,
+   -28.77059
+  ],
+  "name": "Namahadi Peak",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 1070.5
+ },
+ "km": {
+  "roads": 51961.2,
+  "trails": 761.8,
+  "tracks": 16379.0,
+  "streams": 21688.5,
+  "rail": 2527.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 152,
+ "summits": [
+  {
+   "name": "Namahadi Peak",
+   "m": 3274.0,
+   "at": [
+    28.80778,
+    -28.77059
+   ]
+  },
+  {
+   "name": null,
+   "m": 3273.0,
+   "at": [
+    28.82255,
+    -28.7724
+   ]
+  },
+  {
+   "name": null,
+   "m": 3264.5,
+   "at": [
+    28.80401,
+    -28.7593
+   ]
+  },
+  {
+   "name": null,
+   "m": 3240.5,
+   "at": [
+    28.83319,
+    -28.76232
+   ]
+  },
+  {
+   "name": null,
+   "m": 3239.5,
+   "at": [
+    28.87319,
+    -28.76969
+   ]
+  },
+  {
+   "name": null,
+   "m": 3215.5,
+   "at": [
+    28.8495,
+    -28.75946
+   ]
+  },
+  {
+   "name": null,
+   "m": 3167.0,
+   "at": [
+    28.72178,
+    -28.68057
+   ]
+  },
+  {
+   "name": "Sentinel",
+   "m": 3138.5,
+   "at": [
+    28.89052,
+    -28.74154
+   ]
+  },
+  {
+   "name": null,
+   "m": 3128.0,
+   "at": [
+    28.75302,
+    -28.68328
+   ]
+  },
+  {
+   "name": null,
+   "m": 3106.5,
+   "at": [
+    28.80366,
+    -28.73116
+   ]
+  }
+ ],
+ "extent_km": [
+  447.6,
+  531.1
+ ],
+ "bounds": [
+  24.3466,
+  -30.6941,
+  29.7851,
+  -26.6687
+ ],
+ "neighbors": [
+  [
+   "za-easterncape",
+   "Eastern Cape",
+   "za"
+  ],
+  [
+   "za-gauteng",
+   "Gauteng",
+   "za"
+  ],
+  [
+   "za-kwazulunatal",
+   "KwaZulu-Natal",
+   "za"
+  ],
+  [
+   "za-mpumalanga",
+   "Mpumalanga",
+   "za"
+  ],
+  [
+   "za-northwest",
+   "North West",
+   "za"
+  ],
+  [
+   "za-notherncape",
+   "Nothern Cape",
+   "za"
+  ],
+  [
+   "ls-d",
+   "Berea District",
+   "ls"
+  ],
+  [
+   "ls-b",
+   "Butha-Buthe District",
+   "ls"
+  ],
+  [
+   "ls-c",
+   "Leribe District",
+   "ls"
+  ],
+  [
+   "ls-e",
+   "Mafeteng District",
+   "ls"
+  ],
+  [
+   "ls-a",
+   "Maseru District",
+   "ls"
+  ],
+  [
+   "ls-f",
+   "Mohale's Hoek District",
+   "ls"
+  ],
+  [
+   "ls-j",
+   "Mokhotlong District",
+   "ls"
+  ]
+ ],
+ "sample": {
+  "name": "Bloemfontein",
+  "at": [
+   26.21667,
+   -29.1
+  ]
+ }
+}

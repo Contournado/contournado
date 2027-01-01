@@ -1,0 +1,158 @@
+{
+ "code": "za-westerncape",
+ "name": "Western Cape",
+ "wikidata": "Q127167",
+ "capital": [
+  "Cape Town"
+ ],
+ "area_km2": 129462.3,
+ "population": 7113776,
+ "population_year": "2021",
+ "density_km2": 54.95,
+ "subdivisions": [
+  [
+   "District municipality",
+   [
+    "Cape Winelands",
+    "Central Karoo",
+    "City of Cape Town",
+    "Eden",
+    "Overberg",
+    "West Coast"
+   ]
+  ]
+ ],
+ "mean_m": 594.1,
+ "high": {
+  "m": 2325.0,
+  "at": [
+   21.36781,
+   -33.39812
+  ],
+  "name": "Seweweekspoortpiek",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": -10.0
+ },
+ "km": {
+  "roads": 51180.7,
+  "trails": 10907.4,
+  "tracks": 58351.3,
+  "streams": 27315.0,
+  "rail": 2988.9
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 931,
+ "summits": [
+  {
+   "name": "Seweweekspoortpiek",
+   "m": 2325.0,
+   "at": [
+    21.36781,
+    -33.39812
+   ]
+  },
+  {
+   "name": "Toorberg",
+   "m": 2269.5,
+   "at": [
+    24.07611,
+    -32.13048
+   ]
+  },
+  {
+   "name": "Matroosberg",
+   "m": 2238.0,
+   "at": [
+    19.66905,
+    -33.38192
+   ]
+  },
+  {
+   "name": "Meelberg",
+   "m": 2228.5,
+   "at": [
+    23.97431,
+    -32.18454
+   ]
+  },
+  {
+   "name": "Peak Wood",
+   "m": 2224.5,
+   "at": [
+    21.30155,
+    -33.40815
+   ]
+  },
+  {
+   "name": null,
+   "m": 2216.0,
+   "at": [
+    23.96848,
+    -32.16696
+   ]
+  },
+  {
+   "name": "Steenslang peak",
+   "m": 2206.5,
+   "at": [
+    21.33845,
+    -33.40328
+   ]
+  },
+  {
+   "name": "Rooiberg",
+   "m": 2202.0,
+   "at": [
+    19.63506,
+    -33.37877
+   ]
+  },
+  {
+   "name": null,
+   "m": 2184.5,
+   "at": [
+    24.03028,
+    -32.18614
+   ]
+  },
+  {
+   "name": null,
+   "m": 2155.5,
+   "at": [
+    24.00264,
+    -32.16478
+   ]
+  }
+ ],
+ "extent_km": [
+  489.7,
+  606.1
+ ],
+ "bounds": [
+  17.7574,
+  -34.8342,
+  24.2224,
+  -30.4303
+ ],
+ "neighbors": [
+  [
+   "za-easterncape",
+   "Eastern Cape",
+   "za"
+  ],
+  [
+   "za-notherncape",
+   "Nothern Cape",
+   "za"
+  ]
+ ],
+ "sample": {
+  "name": "Seweweekspoortpiek",
+  "at": [
+   21.36781,
+   -33.39812
+  ]
+ }
+}
