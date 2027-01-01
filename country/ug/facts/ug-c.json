@@ -1,0 +1,184 @@
+{
+ "code": "ug-c",
+ "name": "Central Region",
+ "wikidata": "Q429685",
+ "capital": [
+  "Kampala"
+ ],
+ "area_km2": 40581.5,
+ "population": 12969646,
+ "population_year": "2024",
+ "density_km2": 319.6,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Buikwe",
+    "Bukomansimbi",
+    "Butambala",
+    "Gomba",
+    "Kalungu",
+    "Kampala",
+    "Kassanda",
+    "Kayunga",
+    "Kiboga",
+    "Kyankwanzi",
+    "Kyotera",
+    "Luwero",
+    "Lwengo",
+    "Lyantonde",
+    "Masaka",
+    "Mityana",
+    "Mpigi",
+    "Mubende",
+    "Mukono",
+    "Nakaseke",
+    "Nakasongola",
+    "Rakai",
+    "Ssembabule",
+    "Wakiso"
+   ]
+  ]
+ ],
+ "mean_m": 1169.7,
+ "high": {
+  "m": 1608.5,
+  "at": [
+   31.9073,
+   0.77082
+  ]
+ },
+ "low": {
+  "m": 1030.0
+ },
+ "km": {
+  "roads": 58377.9,
+  "trails": 12365.6,
+  "tracks": 13331.5,
+  "streams": 2662.8,
+  "rail": 106.6
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 83,
+ "summits": [
+  {
+   "name": null,
+   "m": 1608.5,
+   "at": [
+    31.9073,
+    0.77082
+   ]
+  },
+  {
+   "name": null,
+   "m": 1574.0,
+   "at": [
+    31.94301,
+    0.73855
+   ]
+  },
+  {
+   "name": "Mubende Hill",
+   "m": 1573.0,
+   "at": [
+    31.37721,
+    0.57394
+   ]
+  },
+  {
+   "name": null,
+   "m": 1571.5,
+   "at": [
+    31.36914,
+    0.56639
+   ]
+  },
+  {
+   "name": null,
+   "m": 1567.5,
+   "at": [
+    31.9418,
+    0.75709
+   ]
+  },
+  {
+   "name": null,
+   "m": 1548.5,
+   "at": [
+    31.16641,
+    -0.64243
+   ]
+  },
+  {
+   "name": null,
+   "m": 1544.5,
+   "at": [
+    31.32829,
+    0.54167
+   ]
+  },
+  {
+   "name": null,
+   "m": 1541.5,
+   "at": [
+    31.6117,
+    0.71658
+   ]
+  },
+  {
+   "name": null,
+   "m": 1540.5,
+   "at": [
+    31.29413,
+    -0.90127
+   ]
+  },
+  {
+   "name": null,
+   "m": 1540.0,
+   "at": [
+    31.28675,
+    -0.90899
+   ]
+  }
+ ],
+ "extent_km": [
+  300.9,
+  267.5
+ ],
+ "bounds": [
+  31.0124,
+  -1.0281,
+  33.4156,
+  1.678
+ ],
+ "neighbors": [
+  [
+   "ug-e",
+   "Eastern Region",
+   "ug"
+  ],
+  [
+   "ug-n",
+   "Northern Region",
+   "ug"
+  ],
+  [
+   "ug-w",
+   "Western Region",
+   "ug"
+  ],
+  [
+   "tz-kagera",
+   "Kagera",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   31.9073,
+   0.77082
+  ]
+ }
+}

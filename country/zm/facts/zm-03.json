@@ -1,0 +1,181 @@
+{
+ "code": "zm-03",
+ "name": "Eastern",
+ "wikidata": "Q823810",
+ "capital": [
+  "Chipata"
+ ],
+ "area_km2": 51649.2,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Chadiza",
+    "Chasefu",
+    "Chipangali",
+    "Chipata",
+    "Kasenengwa",
+    "Katete",
+    "Lumezi",
+    "Lundazi",
+    "Lusangazi",
+    "Mambwe",
+    "Nyimba",
+    "Petauke",
+    "Sinda",
+    "Vubwi"
+   ]
+  ]
+ ],
+ "mean_m": 857.9,
+ "high": {
+  "m": 1669.0,
+  "at": [
+   32.78089,
+   -13.76098
+  ]
+ },
+ "low": {
+  "m": 365.0
+ },
+ "km": {
+  "roads": 10934.3,
+  "trails": 130.3,
+  "tracks": 13098.1,
+  "streams": 12886.1,
+  "rail": 24.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 21,
+ "summits": [
+  {
+   "name": null,
+   "m": 1669.0,
+   "at": [
+    32.78089,
+    -13.76098
+   ]
+  },
+  {
+   "name": null,
+   "m": 1668.5,
+   "at": [
+    32.71737,
+    -13.57833
+   ]
+  },
+  {
+   "name": null,
+   "m": 1667.5,
+   "at": [
+    32.72887,
+    -13.581
+   ]
+  },
+  {
+   "name": null,
+   "m": 1656.0,
+   "at": [
+    32.10814,
+    -14.01527
+   ]
+  },
+  {
+   "name": null,
+   "m": 1639.5,
+   "at": [
+    32.68853,
+    -13.77465
+   ]
+  },
+  {
+   "name": null,
+   "m": 1637.5,
+   "at": [
+    32.74158,
+    -13.58434
+   ]
+  },
+  {
+   "name": null,
+   "m": 1637.0,
+   "at": [
+    32.75908,
+    -13.56214
+   ]
+  },
+  {
+   "name": null,
+   "m": 1636.5,
+   "at": [
+    32.77093,
+    -13.75614
+   ]
+  },
+  {
+   "name": null,
+   "m": 1622.5,
+   "at": [
+    32.69111,
+    -13.62738
+   ]
+  },
+  {
+   "name": null,
+   "m": 1620.5,
+   "at": [
+    32.09527,
+    -14.02127
+   ]
+  }
+ ],
+ "extent_km": [
+  380.6,
+  386.9
+ ],
+ "bounds": [
+  29.9783,
+  -14.9979,
+  33.5496,
+  -11.5752
+ ],
+ "neighbors": [
+  [
+   "zm-02",
+   "Central",
+   "zm"
+  ],
+  [
+   "zm-09",
+   "Lusaka",
+   "zm"
+  ],
+  [
+   "zm-10",
+   "Muchinga",
+   "zm"
+  ],
+  [
+   "mw-c",
+   "Central Region",
+   "mw"
+  ],
+  [
+   "mw-n",
+   "Northern Region",
+   "mw"
+  ],
+  [
+   "mz-t",
+   "Tete",
+   "mz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   32.10814,
+   -14.01527
+  ]
+ }
+}

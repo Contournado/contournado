@@ -1,0 +1,190 @@
+{
+ "code": "zm-02",
+ "name": "Central",
+ "wikidata": "Q190718",
+ "capital": [
+  "Kabwe"
+ ],
+ "area_km2": 110300.5,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Chibombo",
+    "Chisamba",
+    "Chitambo",
+    "Itezhi-Tezhi",
+    "Kabwe",
+    "Kapiri Mposhi",
+    "Luano",
+    "Mkushi",
+    "Mumbwa",
+    "Ngabwe",
+    "Serenje",
+    "Shibuyunji"
+   ]
+  ]
+ ],
+ "mean_m": 1129.2,
+ "high": {
+  "m": 1887.0,
+  "at": [
+   29.6103,
+   -13.34377
+  ],
+  "name": "Mount Mumpu"
+ },
+ "low": {
+  "m": 408.0
+ },
+ "km": {
+  "roads": 19065.9,
+  "trails": 7325.5,
+  "tracks": 84228.9,
+  "streams": 36786.3,
+  "rail": 472.3
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 24,
+ "summits": [
+  {
+   "name": "Mount Mumpu",
+   "m": 1887.0,
+   "at": [
+    29.6103,
+    -13.34377
+   ]
+  },
+  {
+   "name": null,
+   "m": 1800.5,
+   "at": [
+    29.6309,
+    -13.35814
+   ]
+  },
+  {
+   "name": null,
+   "m": 1794.5,
+   "at": [
+    29.6103,
+    -13.35613
+   ]
+  },
+  {
+   "name": null,
+   "m": 1784.5,
+   "at": [
+    29.68463,
+    -13.43679
+   ]
+  },
+  {
+   "name": null,
+   "m": 1777.5,
+   "at": [
+    29.61236,
+    -13.39571
+   ]
+  },
+  {
+   "name": null,
+   "m": 1770.5,
+   "at": [
+    29.67107,
+    -13.42377
+   ]
+  },
+  {
+   "name": "Chimbwingombe",
+   "m": 1756.0,
+   "at": [
+    31.1889,
+    -13.02839
+   ]
+  },
+  {
+   "name": null,
+   "m": 1753.0,
+   "at": [
+    31.20126,
+    -13.05515
+   ]
+  },
+  {
+   "name": null,
+   "m": 1746.5,
+   "at": [
+    29.57786,
+    -13.44013
+   ]
+  },
+  {
+   "name": null,
+   "m": 1746.0,
+   "at": [
+    31.20109,
+    -13.0702
+   ]
+  }
+ ],
+ "extent_km": [
+  507.3,
+  670.8
+ ],
+ "bounds": [
+  25.2181,
+  -16.5645,
+  31.4365,
+  -12.0024
+ ],
+ "neighbors": [
+  [
+   "zm-08",
+   "Copperbelt",
+   "zm"
+  ],
+  [
+   "zm-03",
+   "Eastern",
+   "zm"
+  ],
+  [
+   "zm-09",
+   "Lusaka",
+   "zm"
+  ],
+  [
+   "zm-10",
+   "Muchinga",
+   "zm"
+  ],
+  [
+   "zm-06",
+   "North-Western",
+   "zm"
+  ],
+  [
+   "zm-07",
+   "Southern",
+   "zm"
+  ],
+  [
+   "zm-01",
+   "Western",
+   "zm"
+  ],
+  [
+   "cd-hk",
+   "Haut-Katanga",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": "Kabwe",
+  "at": [
+   28.45,
+   -14.43333
+  ]
+ }
+}

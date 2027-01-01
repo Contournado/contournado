@@ -1,0 +1,162 @@
+{
+ "code": "zm-08",
+ "name": "Copperbelt",
+ "wikidata": "Q1131523",
+ "capital": [
+  "Ndola"
+ ],
+ "area_km2": 31106.5,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Chililabombwe",
+    "Chingola",
+    "Kalulushi",
+    "Kitwe",
+    "Luanshya",
+    "Lufwanyama",
+    "Masaiti",
+    "Mpongwe",
+    "Mufulira",
+    "Ndola"
+   ]
+  ]
+ ],
+ "mean_m": 1240.1,
+ "high": {
+  "m": 1589.5,
+  "at": [
+   29.03403,
+   -13.40841
+  ]
+ },
+ "low": {
+  "m": 1047.0
+ },
+ "km": {
+  "roads": 14390.7,
+  "trails": 1423.9,
+  "tracks": 8813.8,
+  "streams": 5072.6,
+  "rail": 312.7
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1589.5,
+   "at": [
+    29.03403,
+    -13.40841
+   ]
+  },
+  {
+   "name": null,
+   "m": 1549.0,
+   "at": [
+    29.0191,
+    -13.41792
+   ]
+  },
+  {
+   "name": null,
+   "m": 1533.0,
+   "at": [
+    28.98288,
+    -13.44614
+   ]
+  },
+  {
+   "name": null,
+   "m": 1532.5,
+   "at": [
+    28.96983,
+    -13.45615
+   ]
+  },
+  {
+   "name": null,
+   "m": 1524.5,
+   "at": [
+    28.81139,
+    -13.12554
+   ]
+  },
+  {
+   "name": null,
+   "m": 1510.0,
+   "at": [
+    28.84332,
+    -13.15747
+   ]
+  },
+  {
+   "name": null,
+   "m": 1505.5,
+   "at": [
+    28.9779,
+    -13.40273
+   ]
+  },
+  {
+   "name": null,
+   "m": 1503.5,
+   "at": [
+    28.83851,
+    -13.07438
+   ]
+  },
+  {
+   "name": null,
+   "m": 1502.0,
+   "at": [
+    28.96485,
+    -13.40907
+   ]
+  },
+  {
+   "name": null,
+   "m": 1499.0,
+   "at": [
+    28.83233,
+    -13.12537
+   ]
+  }
+ ],
+ "extent_km": [
+  190.7,
+  248.7
+ ],
+ "bounds": [
+  26.7795,
+  -13.9364,
+  29.0726,
+  -12.2217
+ ],
+ "neighbors": [
+  [
+   "zm-02",
+   "Central",
+   "zm"
+  ],
+  [
+   "zm-06",
+   "North-Western",
+   "zm"
+  ],
+  [
+   "cd-hk",
+   "Haut-Katanga",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": "Ndola",
+  "at": [
+   28.6325,
+   -12.96889
+  ]
+ }
+}

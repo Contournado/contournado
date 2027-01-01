@@ -1,0 +1,177 @@
+{
+ "code": "zm-10",
+ "name": "Muchinga",
+ "wikidata": "Q6714242",
+ "capital": [
+  "Chinsali"
+ ],
+ "area_km2": 86399.2,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Chama",
+    "Chinsali",
+    "Isoka",
+    "Kanchibiya",
+    "Lavushimanda",
+    "Mafinga",
+    "Mpika",
+    "Nakonde",
+    "Shiwang'Andu"
+   ]
+  ]
+ ],
+ "mean_m": 1120.0,
+ "high": {
+  "m": 2321.0,
+  "at": [
+   33.34565,
+   -9.9806
+  ],
+  "name": "Mafinga South"
+ },
+ "low": {
+  "m": 496.0
+ },
+ "km": {
+  "roads": 11426.1,
+  "trails": 3223.9,
+  "tracks": 17778.5,
+  "streams": 19403.0,
+  "rail": 329.5
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 15,
+ "summits": [
+  {
+   "name": "Mafinga South",
+   "m": 2321.0,
+   "at": [
+    33.34565,
+    -9.9806
+   ]
+  },
+  {
+   "name": null,
+   "m": 2312.5,
+   "at": [
+    33.35132,
+    -9.95253
+   ]
+  },
+  {
+   "name": "Mafinga North",
+   "m": 2296.0,
+   "at": [
+    33.35887,
+    -9.92852
+   ]
+  },
+  {
+   "name": null,
+   "m": 2296.0,
+   "at": [
+    33.28094,
+    -10.01238
+   ]
+  },
+  {
+   "name": null,
+   "m": 2283.0,
+   "at": [
+    33.33055,
+    -10.00984
+   ]
+  },
+  {
+   "name": null,
+   "m": 2271.5,
+   "at": [
+    33.3048,
+    -10.02066
+   ]
+  },
+  {
+   "name": null,
+   "m": 2247.0,
+   "at": [
+    33.3254,
+    -9.96809
+   ]
+  },
+  {
+   "name": null,
+   "m": 2247.0,
+   "at": [
+    33.29965,
+    -10.00376
+   ]
+  },
+  {
+   "name": null,
+   "m": 2247.0,
+   "at": [
+    33.70889,
+    -10.56705
+   ]
+  },
+  {
+   "name": null,
+   "m": 2245.0,
+   "at": [
+    33.34394,
+    -9.9385
+   ]
+  }
+ ],
+ "extent_km": [
+  486.9,
+  429.0
+ ],
+ "bounds": [
+  29.7802,
+  -13.435,
+  33.7097,
+  -9.0561
+ ],
+ "neighbors": [
+  [
+   "zm-02",
+   "Central",
+   "zm"
+  ],
+  [
+   "zm-03",
+   "Eastern",
+   "zm"
+  ],
+  [
+   "zm-04",
+   "Luapula",
+   "zm"
+  ],
+  [
+   "zm-05",
+   "Northern",
+   "zm"
+  ],
+  [
+   "mw-n",
+   "Northern Region",
+   "mw"
+  ],
+  [
+   "tz-songwe",
+   "Songwe",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": "Chinsali",
+  "at": [
+   32.05,
+   -10.53333
+  ]
+ }
+}

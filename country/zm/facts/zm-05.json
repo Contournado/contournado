@@ -1,0 +1,180 @@
+{
+ "code": "zm-05",
+ "name": "Northern",
+ "wikidata": "Q778738",
+ "capital": [
+  "Kasama"
+ ],
+ "area_km2": 77575.3,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Chilubi",
+    "Kaputa",
+    "Kasama",
+    "Lunte",
+    "Lupososhi",
+    "Luwingu",
+    "Mbala",
+    "Mporokoso",
+    "Mpulungu",
+    "Mungwi",
+    "Nsama",
+    "Senga Hill"
+   ]
+  ]
+ ],
+ "mean_m": 1280.9,
+ "high": {
+  "m": 2064.0,
+  "at": [
+   31.5087,
+   -9.04726
+  ],
+  "name": "Mount Sunzu"
+ },
+ "low": {
+  "m": 770.0
+ },
+ "km": {
+  "roads": 9754.4,
+  "trails": 712.6,
+  "tracks": 7590.2,
+  "streams": 10593.9,
+  "rail": 264.8
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": "Mount Sunzu",
+   "m": 2064.0,
+   "at": [
+    31.5087,
+    -9.04726
+   ]
+  },
+  {
+   "name": null,
+   "m": 1954.5,
+   "at": [
+    31.51076,
+    -9.03454
+   ]
+  },
+  {
+   "name": null,
+   "m": 1906.0,
+   "at": [
+    31.57102,
+    -8.87023
+   ]
+  },
+  {
+   "name": null,
+   "m": 1895.5,
+   "at": [
+    31.55076,
+    -8.85853
+   ]
+  },
+  {
+   "name": null,
+   "m": 1891.5,
+   "at": [
+    31.56192,
+    -8.8514
+   ]
+  },
+  {
+   "name": null,
+   "m": 1889.5,
+   "at": [
+    31.57084,
+    -8.71059
+   ]
+  },
+  {
+   "name": null,
+   "m": 1887.0,
+   "at": [
+    31.56432,
+    -8.89533
+   ]
+  },
+  {
+   "name": "Chonya",
+   "m": 1885.5,
+   "at": [
+    31.49686,
+    -9.10591
+   ]
+  },
+  {
+   "name": null,
+   "m": 1883.5,
+   "at": [
+    31.55677,
+    -8.83648
+   ]
+  },
+  {
+   "name": null,
+   "m": 1882.5,
+   "at": [
+    31.50304,
+    -9.11794
+   ]
+  }
+ ],
+ "extent_km": [
+  359.6,
+  359.3
+ ],
+ "bounds": [
+  29.08,
+  -11.5062,
+  32.3564,
+  -8.272
+ ],
+ "neighbors": [
+  [
+   "zm-04",
+   "Luapula",
+   "zm"
+  ],
+  [
+   "zm-10",
+   "Muchinga",
+   "zm"
+  ],
+  [
+   "cd-hk",
+   "Haut-Katanga",
+   "cd"
+  ],
+  [
+   "tz-rukwa",
+   "Rukwa",
+   "tz"
+  ],
+  [
+   "tz-songwe",
+   "Songwe",
+   "tz"
+  ],
+  [
+   "cd-ta",
+   "Tanganyika",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Sunzu",
+  "at": [
+   31.5087,
+   -9.04726
+  ]
+ }
+}

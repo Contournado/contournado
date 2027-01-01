@@ -1,0 +1,180 @@
+{
+ "code": "zm-07",
+ "name": "Southern",
+ "wikidata": "Q738382",
+ "capital": [
+  "Livingstone"
+ ],
+ "area_km2": 68188.9,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Chikankanta",
+    "Choma",
+    "Gwembe",
+    "Kalomo",
+    "Kazungula",
+    "Livingstone",
+    "Mazabuka",
+    "Monze",
+    "Namwala",
+    "Pemba",
+    "Siavonga",
+    "Sinazongwe",
+    "Zimba"
+   ]
+  ]
+ ],
+ "mean_m": 1015.4,
+ "high": {
+  "m": 1547.5,
+  "at": [
+   28.12354,
+   -16.28282
+  ]
+ },
+ "low": {
+  "m": 375.5
+ },
+ "km": {
+  "roads": 10652.3,
+  "trails": 2016.8,
+  "tracks": 18793.6,
+  "streams": 21202.8,
+  "rail": 635.3
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": null,
+   "m": 1547.5,
+   "at": [
+    28.12354,
+    -16.28282
+   ]
+  },
+  {
+   "name": null,
+   "m": 1518.0,
+   "at": [
+    28.09419,
+    -16.27375
+   ]
+  },
+  {
+   "name": null,
+   "m": 1517.5,
+   "at": [
+    28.1014,
+    -16.26782
+   ]
+  },
+  {
+   "name": null,
+   "m": 1501.0,
+   "at": [
+    28.1038,
+    -16.28727
+   ]
+  },
+  {
+   "name": null,
+   "m": 1482.5,
+   "at": [
+    28.08543,
+    -16.28727
+   ]
+  },
+  {
+   "name": null,
+   "m": 1479.0,
+   "at": [
+    28.05402,
+    -16.24557
+   ]
+  },
+  {
+   "name": null,
+   "m": 1459.0,
+   "at": [
+    28.07187,
+    -16.24788
+   ]
+  },
+  {
+   "name": null,
+   "m": 1447.0,
+   "at": [
+    28.02724,
+    -16.23882
+   ]
+  },
+  {
+   "name": null,
+   "m": 1444.0,
+   "at": [
+    28.07221,
+    -16.27804
+   ]
+  },
+  {
+   "name": null,
+   "m": 1442.5,
+   "at": [
+    28.01831,
+    -16.23569
+   ]
+  }
+ ],
+ "extent_km": [
+  290.0,
+  414.1
+ ],
+ "bounds": [
+  24.9716,
+  -18.0774,
+  28.8569,
+  -15.4698
+ ],
+ "neighbors": [
+  [
+   "zm-02",
+   "Central",
+   "zm"
+  ],
+  [
+   "zm-09",
+   "Lusaka",
+   "zm"
+  ],
+  [
+   "zm-01",
+   "Western",
+   "zm"
+  ],
+  [
+   "na-ca",
+   "Caprivi",
+   "na"
+  ],
+  [
+   "zw-mashonalandwest",
+   "Mashonaland West",
+   "zw"
+  ],
+  [
+   "zw-matabelelandnorth",
+   "Matabeleland North",
+   "zw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   28.12354,
+   -16.28282
+  ]
+ }
+}

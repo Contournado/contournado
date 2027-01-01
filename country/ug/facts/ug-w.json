@@ -1,0 +1,210 @@
+{
+ "code": "ug-w",
+ "name": "Western Region",
+ "wikidata": "Q2559188",
+ "capital": [
+  "Mbarara City"
+ ],
+ "area_km2": 51354.1,
+ "population": 11576559,
+ "population_year": "2024",
+ "density_km2": 225.43,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Buhweju",
+    "Bundibugyo",
+    "Bunyangabu",
+    "Bushenyi",
+    "Hoima",
+    "Ibanda",
+    "Isingiro",
+    "Kabale",
+    "Kabarole",
+    "Kagadi",
+    "Kakumiro",
+    "Kamwenge",
+    "Kanungu",
+    "Kasese",
+    "Kazo",
+    "Kibaale",
+    "Kikuube",
+    "Kiruhura",
+    "Kiryandongo",
+    "Kisoro",
+    "Kitagwenda",
+    "Kyegegwa",
+    "Kyenjojo",
+    "Masindi",
+    "Mbarara",
+    "Mitooma",
+    "Ntoroko",
+    "Ntungamo",
+    "Rubanda",
+    "Rubirizi",
+    "Rukiga",
+    "Rukungiri",
+    "Rwampara",
+    "Sheema"
+   ]
+  ]
+ ],
+ "mean_m": 1296.5,
+ "high": {
+  "m": 5022.0,
+  "at": [
+   29.8726,
+   0.38546
+  ],
+  "name": "Margherita Peak (Mount Stanley)"
+ },
+ "low": {
+  "m": 620.0
+ },
+ "km": {
+  "roads": 53538.4,
+  "trails": 14963.1,
+  "tracks": 13485.4,
+  "streams": 10059.3,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 85,
+ "summits": [
+  {
+   "name": "Margherita Peak (Mount Stanley)",
+   "m": 5022.0,
+   "at": [
+    29.8726,
+    0.38546
+   ]
+  },
+  {
+   "name": "Savoia",
+   "m": 4882.0,
+   "at": [
+    29.87741,
+    0.37156
+   ]
+  },
+  {
+   "name": "Vittorio Emanuele",
+   "m": 4870.5,
+   "at": [
+    29.89251,
+    0.39834
+   ]
+  },
+  {
+   "name": "Semper",
+   "m": 4749.5,
+   "at": [
+    29.89234,
+    0.36486
+   ]
+  },
+  {
+   "name": null,
+   "m": 4656.0,
+   "at": [
+    29.91757,
+    0.42426
+   ]
+  },
+  {
+   "name": "Weismann",
+   "m": 4614.5,
+   "at": [
+    29.8877,
+    0.32967
+   ]
+  },
+  {
+   "name": "Okuhandika",
+   "m": 4568.5,
+   "at": [
+    29.87294,
+    0.31131
+   ]
+  },
+  {
+   "name": null,
+   "m": 4551.0,
+   "at": [
+    29.90161,
+    0.33877
+   ]
+  },
+  {
+   "name": null,
+   "m": 4532.0,
+   "at": [
+    29.90521,
+    0.42924
+   ]
+  },
+  {
+   "name": null,
+   "m": 4421.5,
+   "at": [
+    29.86573,
+    0.29363
+   ]
+  }
+ ],
+ "extent_km": [
+  428.6,
+  310.5
+ ],
+ "bounds": [
+  29.5734,
+  -1.4823,
+  32.3629,
+  2.3719
+ ],
+ "neighbors": [
+  [
+   "ug-c",
+   "Central Region",
+   "ug"
+  ],
+  [
+   "ug-n",
+   "Northern Region",
+   "ug"
+  ],
+  [
+   "rw-02",
+   "Eastern Province",
+   "rw"
+  ],
+  [
+   "cd-it",
+   "Ituri",
+   "cd"
+  ],
+  [
+   "tz-kagera",
+   "Kagera",
+   "tz"
+  ],
+  [
+   "cd-nk",
+   "North Kivu",
+   "cd"
+  ],
+  [
+   "rw-03",
+   "Northern Province",
+   "rw"
+  ]
+ ],
+ "sample": {
+  "name": "Mbarara City",
+  "at": [
+   30.65833,
+   -0.61333
+  ]
+ }
+}

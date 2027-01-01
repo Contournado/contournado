@@ -1,0 +1,203 @@
+{
+ "code": "ug-e",
+ "name": "Eastern Region",
+ "wikidata": "Q2559220",
+ "area_km2": 31815.1,
+ "population": 11403222,
+ "population_year": "2024",
+ "density_km2": 358.42,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Amuria",
+    "Budaka",
+    "Bududa",
+    "Bugiri",
+    "Bugweri",
+    "Bukedea",
+    "Bukwo",
+    "Bulambuli",
+    "Busia",
+    "Butaleja",
+    "Butebo",
+    "Buyende",
+    "Iganga",
+    "Jinja",
+    "Kaberamaido",
+    "Kalaki",
+    "Kaliro",
+    "Kamuli",
+    "Kapchorwa",
+    "Kapelebyong",
+    "Katakwi",
+    "Kibuku",
+    "Kumi",
+    "Kween",
+    "Luuka",
+    "Manafwa",
+    "Mbale",
+    "Namisindwa",
+    "Namutumba",
+    "Ngora",
+    "Pallisa",
+    "Serere",
+    "Sironko",
+    "Soroti",
+    "Tororo"
+   ]
+  ]
+ ],
+ "mean_m": 1176.0,
+ "high": {
+  "m": 4314.5,
+  "at": [
+   34.52651,
+   1.1189
+  ],
+  "name": "Wagagai"
+ },
+ "low": {
+  "m": 1030.0
+ },
+ "km": {
+  "roads": 38369.1,
+  "trails": 8871.1,
+  "tracks": 5039.9,
+  "streams": 3241.6,
+  "rail": 546.8
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 12,
+ "summits": [
+  {
+   "name": "Wagagai",
+   "m": 4314.5,
+   "at": [
+    34.52651,
+    1.1189
+   ]
+  },
+  {
+   "name": null,
+   "m": 4314.0,
+   "at": [
+    34.5744,
+    1.09934
+   ]
+  },
+  {
+   "name": null,
+   "m": 4293.0,
+   "at": [
+    34.55981,
+    1.1014
+   ]
+  },
+  {
+   "name": null,
+   "m": 4267.0,
+   "at": [
+    34.54831,
+    1.10414
+   ]
+  },
+  {
+   "name": null,
+   "m": 4201.5,
+   "at": [
+    34.5308,
+    1.17022
+   ]
+  },
+  {
+   "name": "Mubiyi",
+   "m": 4117.5,
+   "at": [
+    34.54625,
+    1.18052
+   ]
+  },
+  {
+   "name": null,
+   "m": 4090.5,
+   "at": [
+    34.56204,
+    1.17983
+   ]
+  },
+  {
+   "name": null,
+   "m": 3979.0,
+   "at": [
+    34.58488,
+    1.15735
+   ]
+  },
+  {
+   "name": null,
+   "m": 3920.5,
+   "at": [
+    34.59878,
+    1.16507
+   ]
+  },
+  {
+   "name": null,
+   "m": 3884.0,
+   "at": [
+    34.55878,
+    1.13641
+   ]
+  }
+ ],
+ "extent_km": [
+  287.2,
+  223.9
+ ],
+ "bounds": [
+  32.8195,
+  -0.1639,
+  34.8315,
+  2.4189
+ ],
+ "neighbors": [
+  [
+   "ug-c",
+   "Central Region",
+   "ug"
+  ],
+  [
+   "ug-n",
+   "Northern Region",
+   "ug"
+  ],
+  [
+   "ke-03",
+   "Bungoma",
+   "ke"
+  ],
+  [
+   "ke-04",
+   "Busia",
+   "ke"
+  ],
+  [
+   "ke-42",
+   "Trans Nzoia",
+   "ke"
+  ],
+  [
+   "ke-47",
+   "West Pokot",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": "Wagagai",
+  "at": [
+   34.52651,
+   1.1189
+  ]
+ }
+}

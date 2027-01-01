@@ -1,0 +1,218 @@
+{
+ "code": "ug-n",
+ "name": "Northern Region",
+ "wikidata": "Q2559686",
+ "capital": [
+  "Gulu City"
+ ],
+ "area_km2": 85255.3,
+ "population": 9955990,
+ "population_year": "2024",
+ "density_km2": 116.78,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Abim",
+    "Adjumani",
+    "Agago",
+    "Alebtong",
+    "Amolatar",
+    "Amudat",
+    "Amuru",
+    "Apac",
+    "Arua",
+    "Dokolo",
+    "Gulu",
+    "Kaabong",
+    "Karenga",
+    "Kitgum",
+    "Koboko",
+    "Kole",
+    "Kotido",
+    "Kwania",
+    "Lamwo",
+    "Lira",
+    "Madi Okollo",
+    "Maracha",
+    "Moroto",
+    "Moyo",
+    "Nabilatuk",
+    "Nakapiripirit",
+    "Napak",
+    "Nebbi",
+    "Nwoya",
+    "Obongi",
+    "Omoro",
+    "Otuke",
+    "Oyam",
+    "Pader",
+    "Pakwach",
+    "Yumbe",
+    "Zombo"
+   ]
+  ]
+ ],
+ "mean_m": 1080.3,
+ "high": {
+  "m": 3072.5,
+  "at": [
+   34.77216,
+   2.52526
+  ],
+  "name": "Mount Moroto"
+ },
+ "low": {
+  "m": 613.0
+ },
+ "km": {
+  "roads": 50234.1,
+  "trails": 37948.6,
+  "tracks": 14689.5,
+  "streams": 12277.9,
+  "rail": 294.7
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 75,
+ "summits": [
+  {
+   "name": "Mount Moroto",
+   "m": 3072.5,
+   "at": [
+    34.77216,
+    2.52526
+   ]
+  },
+  {
+   "name": "Mount Kadam",
+   "m": 3023.5,
+   "at": [
+    34.70761,
+    1.76088
+   ]
+  },
+  {
+   "name": null,
+   "m": 2997.0,
+   "at": [
+    34.78538,
+    2.52218
+   ]
+  },
+  {
+   "name": null,
+   "m": 2957.0,
+   "at": [
+    34.78297,
+    1.81476
+   ]
+  },
+  {
+   "name": null,
+   "m": 2949.5,
+   "at": [
+    34.78486,
+    2.53898
+   ]
+  },
+  {
+   "name": null,
+   "m": 2948.0,
+   "at": [
+    34.78469,
+    2.55082
+   ]
+  },
+  {
+   "name": null,
+   "m": 2929.5,
+   "at": [
+    34.74383,
+    2.50451
+   ]
+  },
+  {
+   "name": null,
+   "m": 2893.0,
+   "at": [
+    34.76117,
+    2.51738
+   ]
+  },
+  {
+   "name": null,
+   "m": 2881.0,
+   "at": [
+    34.71654,
+    1.77581
+   ]
+  },
+  {
+   "name": null,
+   "m": 2834.0,
+   "at": [
+    34.72152,
+    1.74475
+   ]
+  }
+ ],
+ "extent_km": [
+  319.0,
+  473.7
+ ],
+ "bounds": [
+  30.7401,
+  1.3652,
+  35.0003,
+  4.2341
+ ],
+ "neighbors": [
+  [
+   "ug-c",
+   "Central Region",
+   "ug"
+  ],
+  [
+   "ug-e",
+   "Eastern Region",
+   "ug"
+  ],
+  [
+   "ug-w",
+   "Western Region",
+   "ug"
+  ],
+  [
+   "ss-ec",
+   "Central Equatoria",
+   "ss"
+  ],
+  [
+   "ss-ee",
+   "Eastern Equatoria",
+   "ss"
+  ],
+  [
+   "cd-it",
+   "Ituri",
+   "cd"
+  ],
+  [
+   "ke-43",
+   "Turkana",
+   "ke"
+  ],
+  [
+   "ke-47",
+   "West Pokot",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Moroto",
+  "at": [
+   34.77216,
+   2.52526
+  ]
+ }
+}

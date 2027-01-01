@@ -1,0 +1,183 @@
+{
+ "code": "zm-01",
+ "name": "Western",
+ "wikidata": "Q748486",
+ "capital": [
+  "Mongu"
+ ],
+ "area_km2": 127393.3,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Kalabo",
+    "Kaoma",
+    "Limulunga",
+    "Luampa",
+    "Lukulu",
+    "Mitete",
+    "Mongu",
+    "Mulobezi",
+    "Mwandi",
+    "Nalolo",
+    "Nkeyema",
+    "Senanga",
+    "Sesheke",
+    "Shangombo",
+    "Sikongo",
+    "Sioma"
+   ]
+  ]
+ ],
+ "mean_m": 1068.7,
+ "high": {
+  "m": 1243.5,
+  "at": [
+   24.89871,
+   -14.37158
+  ]
+ },
+ "low": {
+  "m": 928.0
+ },
+ "km": {
+  "roads": 8420.2,
+  "trails": 2290.6,
+  "tracks": 12306.9,
+  "streams": 14028.0,
+  "rail": 20.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1243.5,
+   "at": [
+    24.89871,
+    -14.37158
+   ]
+  },
+  {
+   "name": null,
+   "m": 1242.0,
+   "at": [
+    24.794,
+    -14.36875
+   ]
+  },
+  {
+   "name": null,
+   "m": 1241.5,
+   "at": [
+    24.93407,
+    -14.31054
+   ]
+  },
+  {
+   "name": null,
+   "m": 1241.5,
+   "at": [
+    24.79039,
+    -14.3789
+   ]
+  },
+  {
+   "name": null,
+   "m": 1240.5,
+   "at": [
+    24.82953,
+    -14.41564
+   ]
+  },
+  {
+   "name": null,
+   "m": 1240.5,
+   "at": [
+    24.9224,
+    -14.40217
+   ]
+  },
+  {
+   "name": null,
+   "m": 1240.0,
+   "at": [
+    24.87588,
+    -14.38338
+   ]
+  },
+  {
+   "name": null,
+   "m": 1239.5,
+   "at": [
+    24.84275,
+    -14.39037
+   ]
+  },
+  {
+   "name": null,
+   "m": 1239.5,
+   "at": [
+    24.85253,
+    -14.38954
+   ]
+  },
+  {
+   "name": null,
+   "m": 1238.5,
+   "at": [
+    24.75469,
+    -14.34381
+   ]
+  }
+ ],
+ "extent_km": [
+  436.4,
+  385.8
+ ],
+ "bounds": [
+  21.9978,
+  -17.6381,
+  25.5969,
+  -13.714
+ ],
+ "neighbors": [
+  [
+   "zm-02",
+   "Central",
+   "zm"
+  ],
+  [
+   "zm-06",
+   "North-Western",
+   "zm"
+  ],
+  [
+   "zm-07",
+   "Southern",
+   "zm"
+  ],
+  [
+   "na-ca",
+   "Caprivi",
+   "na"
+  ],
+  [
+   "ao-ccu",
+   "Cuando Cubango",
+   "ao"
+  ],
+  [
+   "ao-mox",
+   "Moxico",
+   "ao"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   24.89871,
+   -14.37158
+  ]
+ }
+}

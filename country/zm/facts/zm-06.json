@@ -1,0 +1,179 @@
+{
+ "code": "zm-06",
+ "name": "North-Western",
+ "wikidata": "Q846320",
+ "capital": [
+  "Solwezi"
+ ],
+ "area_km2": 125234.4,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Chavuma",
+    "Ikelenge",
+    "Kabompo",
+    "Kalumbila",
+    "Kasempa",
+    "Manyinga",
+    "Mufumbwe",
+    "Mushindano",
+    "Mwinilunga",
+    "Solwezi",
+    "Zambezi"
+   ]
+  ]
+ ],
+ "mean_m": 1222.1,
+ "high": {
+  "m": 1683.5,
+  "at": [
+   26.43216,
+   -12.01422
+  ],
+  "name": "Chafukuma"
+ },
+ "low": {
+  "m": 1025.0
+ },
+ "km": {
+  "roads": 10204.4,
+  "trails": 2142.3,
+  "tracks": 7350.2,
+  "streams": 23445.8,
+  "rail": 8.8
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 18,
+ "summits": [
+  {
+   "name": "Chafukuma",
+   "m": 1683.5,
+   "at": [
+    26.43216,
+    -12.01422
+   ]
+  },
+  {
+   "name": "Kifubwa Hill",
+   "m": 1575.0,
+   "at": [
+    26.67747,
+    -12.03218
+   ]
+  },
+  {
+   "name": null,
+   "m": 1571.5,
+   "at": [
+    25.78414,
+    -11.86676
+   ]
+  },
+  {
+   "name": null,
+   "m": 1570.5,
+   "at": [
+    25.91701,
+    -12.07214
+   ]
+  },
+  {
+   "name": null,
+   "m": 1567.5,
+   "at": [
+    25.33061,
+    -11.49491
+   ]
+  },
+  {
+   "name": null,
+   "m": 1561.0,
+   "at": [
+    25.32048,
+    -11.5748
+   ]
+  },
+  {
+   "name": null,
+   "m": 1559.5,
+   "at": [
+    25.30847,
+    -11.5304
+   ]
+  },
+  {
+   "name": null,
+   "m": 1559.0,
+   "at": [
+    25.3095,
+    -11.55344
+   ]
+  },
+  {
+   "name": null,
+   "m": 1556.0,
+   "at": [
+    25.29851,
+    -11.57211
+   ]
+  },
+  {
+   "name": null,
+   "m": 1555.0,
+   "at": [
+    26.34479,
+    -11.94957
+   ]
+  }
+ ],
+ "extent_km": [
+  427.6,
+  611.4
+ ],
+ "bounds": [
+  21.9962,
+  -14.7334,
+  27.6289,
+  -10.8879
+ ],
+ "neighbors": [
+  [
+   "zm-02",
+   "Central",
+   "zm"
+  ],
+  [
+   "zm-08",
+   "Copperbelt",
+   "zm"
+  ],
+  [
+   "zm-01",
+   "Western",
+   "zm"
+  ],
+  [
+   "cd-hk",
+   "Haut-Katanga",
+   "cd"
+  ],
+  [
+   "cd-lu",
+   "Lualaba",
+   "cd"
+  ],
+  [
+   "ao-mox",
+   "Moxico",
+   "ao"
+  ]
+ ],
+ "sample": {
+  "name": "Chafukuma",
+  "at": [
+   26.43216,
+   -12.01422
+  ]
+ }
+}
