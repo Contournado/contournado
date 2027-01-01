@@ -1,0 +1,67 @@
+{
+ "code": "ma-03",
+ "name": "Fez-Meknes",
+ "bounds": [
+  -5.88311,
+  32.60056,
+  -2.899,
+  34.88753
+ ],
+ "made": "2027-01-01",
+ "files": [
+  {
+   "name": "ma-03-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 83274613,
+   "sha256": "086c7ea671337bc7571301da1e682d52ad4715e9921f82edbf7251e1891b1181"
+  },
+  {
+   "name": "ma-03-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 180231871,
+   "sha256": "680582d8be0048b96593fc998ffc8c1e127e5b9e20c91430b53af15d2ec8f978"
+  },
+  {
+   "name": "ma-03-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 155006440,
+   "sha256": "32c6b2b039602f97b733fe43195c8fa4f76c5f1e32532a590dc817a09e151ab6"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MAR/ADM1/geoBoundaries-MAR-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}

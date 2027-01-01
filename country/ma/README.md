@@ -1,0 +1,31 @@
+# Contour lines: Morocco
+
+The data files are downloads from this country's GitHub release, not files in this folder: GitHub does not keep files
+over 100 MB in a repository.
+
+- All the files: release [ma-v1](https://github.com/Contournado/contournado/releases/tag/ma-v1)
+- The web page: https://contournado.com/country/ma/
+- For programs: [ma.json](https://github.com/Contournado/contournado/releases/download/ma-v1/ma.json), every area and file with its size and SHA-256
+
+12 districts, 3.9 GB in all, updated 2027-01-01, in alphabetical order (large ones come in pieces):
+
+| Area | Vector tiles | GeoPackage | Elevation | Made |
+|---|---|---|---|---|
+| Béni Mellal-Khénifra (`ma-05`) | [ma-05-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-05-contours.pmtiles) (67 MB) | [ma-05-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-05-contours.gpkg.zip) (155 MB) | [ma-05-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-05-elevation.pmtiles) (125 MB) | 2027-01-01 |
+| Casablanca-Settat (`ma-06`) | [ma-06-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-06-contours.pmtiles) (13 MB) | [ma-06-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-06-contours.gpkg.zip) (30 MB) | [ma-06-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-06-elevation.pmtiles) (53 MB) | 2027-01-01 |
+| Dakhla-Oued Ed-Dahab (`ma-12`) | [ma-12-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-12-contours.pmtiles) (24 MB) | [ma-12-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-12-contours.gpkg.zip) (38 MB) | [ma-12-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-12-elevation.pmtiles) (130 MB) | 2027-01-01 |
+| Drâa-Tafilalet (`ma-08`) | [ma-08-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-08-contours.pmtiles) (154 MB) | [ma-08-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-08-contours.gpkg.zip) (309 MB) | [ma-08-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-08-elevation.pmtiles) (256 MB) | 2027-01-01 |
+| Fez-Meknes (`ma-03`) | [ma-03-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-03-contours.pmtiles) (83 MB) | [ma-03-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-03-contours.gpkg.zip) (180 MB) | [ma-03-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-03-elevation.pmtiles) (155 MB) | 2027-01-01 |
+| Guelmim-Oued Noun (`ma-10`) | [ma-10-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-10-contours.pmtiles) (44 MB) | [ma-10-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-10-contours.gpkg.zip) (80 MB) | [ma-10-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-10-elevation.pmtiles) (97 MB) | 2027-01-01 |
+| Laâyoune-Sakia El Hamra (`ma-11`) | [ma-11-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-11-contours.pmtiles) (38 MB) | [ma-11-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-11-contours.gpkg.zip) (65 MB) | [ma-11-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-11-elevation.pmtiles) (173 MB) | 2027-01-01 |
+| Marrakech-Safi (`ma-07`) | [ma-07-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-07-contours.pmtiles) (61 MB) | [ma-07-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-07-contours.gpkg.zip) (125 MB) | [ma-07-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-07-elevation.pmtiles) (109 MB) | 2027-01-01 |
+| Oriental (`ma-02`) | [ma-02-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-02-contours.pmtiles) (79 MB) | [ma-02-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-02-contours.gpkg.zip) (168 MB) | [ma-02-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-02-elevation.pmtiles) (183 MB) | 2027-01-01 |
+| Rabat-Salé-Kenitra (`ma-04`) | [ma-04-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-04-contours.pmtiles) (25 MB) | [ma-04-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-04-contours.gpkg.zip) (61 MB) | [ma-04-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-04-elevation.pmtiles) (67 MB) | 2027-01-01 |
+| Souss-Massa (`ma-09`) | [ma-09-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-09-contours.pmtiles) (116 MB) | [ma-09-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-09-contours.gpkg.zip) (246 MB) | [ma-09-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-09-elevation.pmtiles) (177 MB) | 2027-01-01 |
+| Tangier-Tetouan-Al Hoceima (`ma-01`) | [ma-01-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-01-contours.pmtiles) (49 MB) | [ma-01-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-01-contours.gpkg.zip) (100 MB) | [ma-01-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/ma-v1/ma-01-elevation.pmtiles) (69 MB) | 2027-01-01 |
+
+Contour lines: CC BY 4.0, with credit: *Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data*. The elevation files keep their sources' terms,
+listed in each area's description (`.json`) and in [DATA-LICENSE.md](../../DATA-LICENSE.md).
+
+In this folder: `country.json` (where the outlines come from, how large areas are cut, the order they are built in, and
+the release) and `released/` (the description of every area in the release). This file is made by `tools/site.py`.
