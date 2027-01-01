@@ -1,0 +1,20 @@
+# Contour lines: Mayotte
+
+The data files are downloads from this country's GitHub release, not files in this folder: GitHub does not keep files
+over 100 MB in a repository.
+
+- All the files: release [yt-v1](https://github.com/Contournado/contournado/releases/tag/yt-v1)
+- The web page: https://contournado.com/country/yt/
+- For programs: [yt.json](https://github.com/Contournado/contournado/releases/download/yt-v1/yt.json), every area and file with its size and SHA-256
+
+The whole country, 5 MB in all, updated 2027-01-01, in alphabetical order (large ones come in pieces):
+
+| Area | Vector tiles | GeoPackage | Elevation | Made |
+|---|---|---|---|---|
+| Mayotte (`yt-all`) | [yt-all-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/yt-v1/yt-all-contours.pmtiles) (1 MB) | [yt-all-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/yt-v1/yt-all-contours.gpkg.zip) (2 MB) | [yt-all-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/yt-v1/yt-all-elevation.pmtiles) (2 MB) | 2027-01-01 |
+
+Contour lines: CC BY 4.0, with credit: *Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data*. The elevation files keep their sources' terms,
+listed in each area's description (`.json`) and in [DATA-LICENSE.md](../../DATA-LICENSE.md).
+
+In this folder: `country.json` (where the outlines come from, how large areas are cut, the order they are built in, and
+the release) and `released/` (the description of every area in the release). This file is made by `tools/site.py`.
