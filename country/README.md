@@ -128,6 +128,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [li](li/) | Liechtenstein | the whole country | 37 MB | [li-v1](https://github.com/Contournado/contournado/releases/tag/li-v1) | https://contournado.com/country/li/ |
 | [lt](lt/) | Lithuania | 10 districts | 840 MB | [lt-v1](https://github.com/Contournado/contournado/releases/tag/lt-v1) | https://contournado.com/country/lt/ |
 | [lu](lu/) | Luxembourg | the whole country | 50 MB | [lu-v1](https://github.com/Contournado/contournado/releases/tag/lu-v1) | https://contournado.com/country/lu/ |
+| [mg](mg/) | Madagascar | 19 districts | 5.1 GB | [mg-v1](https://github.com/Contournado/contournado/releases/tag/mg-v1) | https://contournado.com/country/mg/ |
 | [my](my/) | Malaysia | 17 districts | 3.7 GB | [my-v1](https://github.com/Contournado/contournado/releases/tag/my-v1) | https://contournado.com/country/my/ |
 | [mv](mv/) | Maldives | 22 districts | 18 MB | [mv-v1](https://github.com/Contournado/contournado/releases/tag/mv-v1) | https://contournado.com/country/mv/ |
 | [mt](mt/) | Malta | the whole country | 2 MB | [mt-v1](https://github.com/Contournado/contournado/releases/tag/mt-v1) | https://contournado.com/country/mt/ |

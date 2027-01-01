@@ -1,0 +1,67 @@
+{
+ "code": "mg-matsiatraambony",
+ "name": "Matsiatra Ambony",
+ "bounds": [
+  45.50344,
+  -22.23832,
+  47.45812,
+  -20.70259
+ ],
+ "made": "2027-01-01",
+ "files": [
+  {
+   "name": "mg-matsiatraambony-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 46163814,
+   "sha256": "cfcb8d422f394147bc6e2bd43b9da747a40e669797f8968f360d4143ae5907f8"
+  },
+  {
+   "name": "mg-matsiatraambony-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 109540988,
+   "sha256": "e6cf910f237b934b3699092ccfae4cf1ba5315b980503b16d69a73ca736cf201"
+  },
+  {
+   "name": "mg-matsiatraambony-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 91505018,
+   "sha256": "c99e0b2017375117b5fd9669b94ed87639677ef190d53bf79f00680fadd00d7b"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MDG/ADM1/geoBoundaries-MDG-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
