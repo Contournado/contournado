@@ -1,0 +1,67 @@
+{
+ "code": "so-wo",
+ "name": "Woqooyi Galbeed",
+ "bounds": [
+  43.28387,
+  8.77253,
+  46.03039,
+  10.86867
+ ],
+ "made": "2027-01-01",
+ "files": [
+  {
+   "name": "so-wo-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 24639937,
+   "sha256": "549f48a46050de3febe42a942e08da4a3f4e47dcd6045c3f9dda3d8329d78eda"
+  },
+  {
+   "name": "so-wo-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 56868365,
+   "sha256": "434454af060f26f864065f94e2cca6b3d95003ca043e878b271c3dcab57af3c1"
+  },
+  {
+   "name": "so-wo-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 64354368,
+   "sha256": "a7138334b2fd1489da0eef64b8d3a989926ddf37b4c7ef9439c9ab8ad6733c3f"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SOM/ADM1/geoBoundaries-SOM-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
