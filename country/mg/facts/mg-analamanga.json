@@ -1,0 +1,171 @@
+{
+ "code": "mg-analamanga",
+ "name": "Analamanga",
+ "area_km2": 16979.3,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "1er Arrondissement",
+    "2e Arrondissement",
+    "3e Arrondissement",
+    "4e Arrondissement",
+    "5e Arrondissement",
+    "6e Arrondissement",
+    "Ambohidratrimo",
+    "Andramasina",
+    "Anjozorobe",
+    "Ankazobe",
+    "Antananarivo Atsimondrano",
+    "Antananarivo Avaradrano",
+    "Manjakandriana"
+   ]
+  ]
+ ],
+ "mean_m": 1225.4,
+ "high": {
+  "m": 1805.0,
+  "at": [
+   47.71457,
+   -19.10535
+  ]
+ },
+ "low": {
+  "m": 552.0
+ },
+ "km": {
+  "roads": 18198.6,
+  "trails": 53425.8,
+  "tracks": 12744.1,
+  "streams": 21763.7,
+  "rail": 104.2
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 30,
+ "summits": [
+  {
+   "name": null,
+   "m": 1805.0,
+   "at": [
+    47.71457,
+    -19.10535
+   ]
+  },
+  {
+   "name": "Angavokely",
+   "m": 1784.5,
+   "at": [
+    47.73774,
+    -18.92764
+   ]
+  },
+  {
+   "name": "Vatobe",
+   "m": 1779.5,
+   "at": [
+    47.28438,
+    -18.41178
+   ]
+  },
+  {
+   "name": null,
+   "m": 1771.0,
+   "at": [
+    47.70392,
+    -19.12854
+   ]
+  },
+  {
+   "name": null,
+   "m": 1770.5,
+   "at": [
+    47.78649,
+    -19.45388
+   ]
+  },
+  {
+   "name": null,
+   "m": 1760.5,
+   "at": [
+    47.7374,
+    -19.11281
+   ]
+  },
+  {
+   "name": null,
+   "m": 1757.5,
+   "at": [
+    47.77516,
+    -19.45016
+   ]
+  },
+  {
+   "name": null,
+   "m": 1756.5,
+   "at": [
+    47.81997,
+    -19.43575
+   ]
+  },
+  {
+   "name": null,
+   "m": 1755.5,
+   "at": [
+    47.71903,
+    -19.09318
+   ]
+  },
+  {
+   "name": null,
+   "m": 1753.0,
+   "at": [
+    47.68641,
+    -19.14298
+   ]
+  }
+ ],
+ "extent_km": [
+  203.2,
+  159.0
+ ],
+ "bounds": [
+  46.5387,
+  -19.5172,
+  48.0455,
+  -17.6901
+ ],
+ "neighbors": [
+  [
+   "mg-alaotramangoro",
+   "Alaotra-Mangoro",
+   "mg"
+  ],
+  [
+   "mg-betsiboka",
+   "Betsiboka",
+   "mg"
+  ],
+  [
+   "mg-bongolava",
+   "Bongolava",
+   "mg"
+  ],
+  [
+   "mg-itasy",
+   "Itasy",
+   "mg"
+  ],
+  [
+   "mg-vakinankaratra",
+   "Vakinankaratra",
+   "mg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   47.71457,
+   -19.10535
+  ]
+ }
+}

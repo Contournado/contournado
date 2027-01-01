@@ -1,0 +1,156 @@
+{
+ "code": "mg-anosy",
+ "name": "Anosy",
+ "area_km2": 29874.3,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Amboasary-Atsimo",
+    "Betroka",
+    "Taolagnaro"
+   ]
+  ]
+ ],
+ "mean_m": 597.0,
+ "high": {
+  "m": 1969.5,
+  "at": [
+   47.03994,
+   -24.1379
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4233.5,
+  "trails": 1191.9,
+  "tracks": 2037.3,
+  "streams": 11598.9,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 31,
+ "summits": [
+  {
+   "name": null,
+   "m": 1969.5,
+   "at": [
+    47.03994,
+    -24.1379
+   ]
+  },
+  {
+   "name": null,
+   "m": 1969.5,
+   "at": [
+    46.70485,
+    -24.61635
+   ]
+  },
+  {
+   "name": null,
+   "m": 1958.5,
+   "at": [
+    46.704,
+    -24.60153
+   ]
+  },
+  {
+   "name": "Trafonaomby",
+   "m": 1936.5,
+   "at": [
+    46.72305,
+    -24.56281
+   ]
+  },
+  {
+   "name": null,
+   "m": 1924.0,
+   "at": [
+    46.70056,
+    -24.63835
+   ]
+  },
+  {
+   "name": null,
+   "m": 1909.5,
+   "at": [
+    46.98895,
+    -24.27051
+   ]
+  },
+  {
+   "name": null,
+   "m": 1894.0,
+   "at": [
+    46.70537,
+    -24.65473
+   ]
+  },
+  {
+   "name": null,
+   "m": 1880.5,
+   "at": [
+    46.72391,
+    -24.54938
+   ]
+  },
+  {
+   "name": null,
+   "m": 1872.0,
+   "at": [
+    46.70983,
+    -24.50925
+   ]
+  },
+  {
+   "name": null,
+   "m": 1852.5,
+   "at": [
+    47.04165,
+    -24.16625
+   ]
+  }
+ ],
+ "extent_km": [
+  282.5,
+  225.5
+ ],
+ "bounds": [
+  45.2009,
+  -25.2075,
+  47.4171,
+  -22.667
+ ],
+ "neighbors": [
+  [
+   "mg-androy",
+   "Androy",
+   "mg"
+  ],
+  [
+   "mg-atsimoandrefana",
+   "Atsimo-Andrefana",
+   "mg"
+  ],
+  [
+   "mg-atsimoatsinanana",
+   "Atsimo-Atsinanana",
+   "mg"
+  ],
+  [
+   "mg-ihorombe",
+   "Ihorombe",
+   "mg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   46.70485,
+   -24.61635
+  ]
+ }
+}

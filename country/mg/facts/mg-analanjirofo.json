@@ -1,0 +1,159 @@
+{
+ "code": "mg-analanjirofo",
+ "name": "Analanjirofo",
+ "area_km2": 21816.0,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Fenerive Est",
+    "Mananara-Avaratra",
+    "Maroantsetra",
+    "Sainte Marie",
+    "Soanierana Ivongo",
+    "Vavatenina"
+   ]
+  ]
+ ],
+ "mean_m": 521.7,
+ "high": {
+  "m": 1524.5,
+  "at": [
+   48.73853,
+   -17.57915
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3540.8,
+  "trails": 1584.0,
+  "tracks": 1593.4,
+  "streams": 6673.3,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": null,
+   "m": 1524.5,
+   "at": [
+    48.73853,
+    -17.57915
+   ]
+  },
+  {
+   "name": null,
+   "m": 1510.0,
+   "at": [
+    48.75758,
+    -17.5636
+   ]
+  },
+  {
+   "name": null,
+   "m": 1506.0,
+   "at": [
+    48.6896,
+    -17.61825
+   ]
+  },
+  {
+   "name": null,
+   "m": 1502.5,
+   "at": [
+    48.70677,
+    -17.60925
+   ]
+  },
+  {
+   "name": null,
+   "m": 1500.0,
+   "at": [
+    48.70008,
+    -17.61629
+   ]
+  },
+  {
+   "name": null,
+   "m": 1497.5,
+   "at": [
+    48.6939,
+    -17.62774
+   ]
+  },
+  {
+   "name": null,
+   "m": 1476.0,
+   "at": [
+    48.74642,
+    -17.54674
+   ]
+  },
+  {
+   "name": null,
+   "m": 1470.5,
+   "at": [
+    48.70763,
+    -17.62611
+   ]
+  },
+  {
+   "name": null,
+   "m": 1469.0,
+   "at": [
+    48.72102,
+    -17.56131
+   ]
+  },
+  {
+   "name": null,
+   "m": 1460.5,
+   "at": [
+    49.52525,
+    -14.9835
+   ]
+  }
+ ],
+ "extent_km": [
+  319.3,
+  144.9
+ ],
+ "bounds": [
+  48.6895,
+  -17.7519,
+  50.0461,
+  -14.8807
+ ],
+ "neighbors": [
+  [
+   "mg-alaotramangoro",
+   "Alaotra-Mangoro",
+   "mg"
+  ],
+  [
+   "mg-atsinanana",
+   "Atsinanana",
+   "mg"
+  ],
+  [
+   "mg-sava",
+   "Sava",
+   "mg"
+  ],
+  [
+   "mg-sofia",
+   "Sofia",
+   "mg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   48.73853,
+   -17.57915
+  ]
+ }
+}

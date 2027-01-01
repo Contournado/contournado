@@ -1,0 +1,165 @@
+{
+ "code": "mg-bongolava",
+ "name": "Bongolava",
+ "area_km2": 18484.1,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Fenoarivobe",
+    "Tsiroanomandidy"
+   ]
+  ]
+ ],
+ "mean_m": 928.0,
+ "high": {
+  "m": 1707.0,
+  "at": [
+   46.87497,
+   -18.69755
+  ]
+ },
+ "low": {
+  "m": 385.5
+ },
+ "km": {
+  "roads": 6645.8,
+  "trails": 1367.7,
+  "tracks": 2672.4,
+  "streams": 7668.2,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": null,
+   "m": 1707.0,
+   "at": [
+    46.87497,
+    -18.69755
+   ]
+  },
+  {
+   "name": "Ambohiby Massif",
+   "m": 1628.5,
+   "at": [
+    46.20549,
+    -18.88298
+   ]
+  },
+  {
+   "name": "Tsitondroina",
+   "m": 1624.5,
+   "at": [
+    46.75944,
+    -18.40478
+   ]
+  },
+  {
+   "name": null,
+   "m": 1607.5,
+   "at": [
+    46.81661,
+    -18.45836
+   ]
+  },
+  {
+   "name": null,
+   "m": 1606.5,
+   "at": [
+    46.79721,
+    -18.48734
+   ]
+  },
+  {
+   "name": null,
+   "m": 1598.0,
+   "at": [
+    46.79687,
+    -18.4279
+   ]
+  },
+  {
+   "name": null,
+   "m": 1595.5,
+   "at": [
+    46.83188,
+    -18.44842
+   ]
+  },
+  {
+   "name": null,
+   "m": 1592.0,
+   "at": [
+    46.85351,
+    -18.47904
+   ]
+  },
+  {
+   "name": "Ambatomainty",
+   "m": 1590.0,
+   "at": [
+    46.75876,
+    -18.48604
+   ]
+  },
+  {
+   "name": null,
+   "m": 1588.5,
+   "at": [
+    46.85386,
+    -18.45754
+   ]
+  }
+ ],
+ "extent_km": [
+  194.9,
+  174.7
+ ],
+ "bounds": [
+  45.4754,
+  -19.468,
+  47.1314,
+  -17.7154
+ ],
+ "neighbors": [
+  [
+   "mg-analamanga",
+   "Analamanga",
+   "mg"
+  ],
+  [
+   "mg-betsiboka",
+   "Betsiboka",
+   "mg"
+  ],
+  [
+   "mg-itasy",
+   "Itasy",
+   "mg"
+  ],
+  [
+   "mg-melaky",
+   "Melaky",
+   "mg"
+  ],
+  [
+   "mg-menabe",
+   "Menabe",
+   "mg"
+  ],
+  [
+   "mg-vakinankaratra",
+   "Vakinankaratra",
+   "mg"
+  ]
+ ],
+ "sample": {
+  "name": "Ambohiby Massif",
+  "at": [
+   46.20549,
+   -18.88298
+  ]
+ }
+}

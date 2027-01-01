@@ -1,0 +1,168 @@
+{
+ "code": "mg-amoronimania",
+ "name": "Amoron'i Mania",
+ "area_km2": 16223.6,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ambatofinandrahana",
+    "Ambositra",
+    "Fandriana",
+    "Manandriana"
+   ]
+  ]
+ ],
+ "mean_m": 1187.0,
+ "high": {
+  "m": 2141.0,
+  "at": [
+   47.17435,
+   -20.18463
+  ],
+  "name": "Vorondolo"
+ },
+ "low": {
+  "m": 228.5
+ },
+ "km": {
+  "roads": 4782.0,
+  "trails": 3118.7,
+  "tracks": 1007.4,
+  "streams": 4490.8,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": "Vorondolo",
+   "m": 2141.0,
+   "at": [
+    47.17435,
+    -20.18463
+   ]
+  },
+  {
+   "name": null,
+   "m": 2112.5,
+   "at": [
+    47.1783,
+    -20.20187
+   ]
+  },
+  {
+   "name": null,
+   "m": 2039.5,
+   "at": [
+    47.19546,
+    -20.2729
+   ]
+  },
+  {
+   "name": null,
+   "m": 2030.5,
+   "at": [
+    47.51853,
+    -20.08487
+   ]
+  },
+  {
+   "name": null,
+   "m": 2028.5,
+   "at": [
+    47.13796,
+    -20.2386
+   ]
+  },
+  {
+   "name": null,
+   "m": 2027.5,
+   "at": [
+    46.78794,
+    -20.32056
+   ]
+  },
+  {
+   "name": null,
+   "m": 2024.5,
+   "at": [
+    47.18482,
+    -20.16353
+   ]
+  },
+  {
+   "name": null,
+   "m": 2021.5,
+   "at": [
+    47.18637,
+    -20.13984
+   ]
+  },
+  {
+   "name": null,
+   "m": 2016.5,
+   "at": [
+    47.4509,
+    -20.09035
+   ]
+  },
+  {
+   "name": null,
+   "m": 2010.5,
+   "at": [
+    46.98329,
+    -20.65133
+   ]
+  }
+ ],
+ "extent_km": [
+  129.0,
+  209.8
+ ],
+ "bounds": [
+  45.75,
+  -21.0392,
+  47.7614,
+  -19.8791
+ ],
+ "neighbors": [
+  [
+   "mg-atsimoandrefana",
+   "Atsimo-Andrefana",
+   "mg"
+  ],
+  [
+   "mg-atsinanana",
+   "Atsinanana",
+   "mg"
+  ],
+  [
+   "mg-matsiatraambony",
+   "Matsiatra Ambony",
+   "mg"
+  ],
+  [
+   "mg-menabe",
+   "Menabe",
+   "mg"
+  ],
+  [
+   "mg-vakinankaratra",
+   "Vakinankaratra",
+   "mg"
+  ],
+  [
+   "mg-vatovavyfitovinany",
+   "Vatovavy-Fitovinany",
+   "mg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   47.19546,
+   -20.2729
+  ]
+ }
+}

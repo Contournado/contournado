@@ -1,0 +1,158 @@
+{
+ "code": "mg-melaky",
+ "name": "Melaky",
+ "area_km2": 40972.4,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ambatomainty",
+    "Antsalova",
+    "Besalampy",
+    "Maintirano",
+    "Morafenobe"
+   ]
+  ]
+ ],
+ "mean_m": 235.0,
+ "high": {
+  "m": 1273.5,
+  "at": [
+   45.54803,
+   -18.27263
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2442.4,
+  "trails": 430.9,
+  "tracks": 789.0,
+  "streams": 7786.3,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 1273.5,
+   "at": [
+    45.54803,
+    -18.27263
+   ]
+  },
+  {
+   "name": null,
+   "m": 1250.5,
+   "at": [
+    45.56039,
+    -18.25877
+   ]
+  },
+  {
+   "name": null,
+   "m": 1222.5,
+   "at": [
+    45.54288,
+    -18.23237
+   ]
+  },
+  {
+   "name": null,
+   "m": 1214.0,
+   "at": [
+    45.52554,
+    -18.27084
+   ]
+  },
+  {
+   "name": null,
+   "m": 1202.5,
+   "at": [
+    45.53447,
+    -18.22699
+   ]
+  },
+  {
+   "name": null,
+   "m": 1186.5,
+   "at": [
+    45.49739,
+    -18.30344
+   ]
+  },
+  {
+   "name": null,
+   "m": 1182.5,
+   "at": [
+    45.60948,
+    -18.22943
+   ]
+  },
+  {
+   "name": null,
+   "m": 1179.5,
+   "at": [
+    45.57515,
+    -18.19176
+   ]
+  },
+  {
+   "name": null,
+   "m": 1169.5,
+   "at": [
+    45.51473,
+    -18.20562
+   ]
+  },
+  {
+   "name": null,
+   "m": 1122.5,
+   "at": [
+    45.4852,
+    -18.28339
+   ]
+  }
+ ],
+ "extent_km": [
+  349.6,
+  215.2
+ ],
+ "bounds": [
+  43.9281,
+  -19.3276,
+  45.9583,
+  -16.1834
+ ],
+ "neighbors": [
+  [
+   "mg-betsiboka",
+   "Betsiboka",
+   "mg"
+  ],
+  [
+   "mg-boeny",
+   "Boeny",
+   "mg"
+  ],
+  [
+   "mg-bongolava",
+   "Bongolava",
+   "mg"
+  ],
+  [
+   "mg-menabe",
+   "Menabe",
+   "mg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   45.54803,
+   -18.27263
+  ]
+ }
+}

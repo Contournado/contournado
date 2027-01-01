@@ -1,0 +1,156 @@
+{
+ "code": "mg-ihorombe",
+ "name": "Ihorombe",
+ "area_km2": 25343.8,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Iakora",
+    "Ihosy",
+    "Ivohibe"
+   ]
+  ]
+ ],
+ "mean_m": 821.9,
+ "high": {
+  "m": 2608.0,
+  "at": [
+   46.90347,
+   -22.21974
+  ]
+ },
+ "low": {
+  "m": 189.0
+ },
+ "km": {
+  "roads": 2266.2,
+  "trails": 1246.8,
+  "tracks": 1018.5,
+  "streams": 7775.2,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 19,
+ "summits": [
+  {
+   "name": null,
+   "m": 2608.0,
+   "at": [
+    46.90347,
+    -22.21974
+   ]
+  },
+  {
+   "name": null,
+   "m": 2591.0,
+   "at": [
+    46.9184,
+    -22.22117
+   ]
+  },
+  {
+   "name": null,
+   "m": 2581.5,
+   "at": [
+    46.89385,
+    -22.22785
+   ]
+  },
+  {
+   "name": null,
+   "m": 2528.5,
+   "at": [
+    46.88252,
+    -22.19877
+   ]
+  },
+  {
+   "name": null,
+   "m": 2426.0,
+   "at": [
+    46.86913,
+    -22.22165
+   ]
+  },
+  {
+   "name": null,
+   "m": 2399.5,
+   "at": [
+    46.91669,
+    -22.26805
+   ]
+  },
+  {
+   "name": null,
+   "m": 2377.5,
+   "at": [
+    46.91514,
+    -22.28742
+   ]
+  },
+  {
+   "name": null,
+   "m": 2205.0,
+   "at": [
+    46.89197,
+    -22.26455
+   ]
+  },
+  {
+   "name": null,
+   "m": 2204.5,
+   "at": [
+    46.92492,
+    -22.32887
+   ]
+  },
+  {
+   "name": null,
+   "m": 2123.0,
+   "at": [
+    46.82038,
+    -22.22244
+   ]
+  }
+ ],
+ "extent_km": [
+  224.5,
+  227.7
+ ],
+ "bounds": [
+  44.9771,
+  -23.6434,
+  47.1935,
+  -21.6242
+ ],
+ "neighbors": [
+  [
+   "mg-anosy",
+   "Anosy",
+   "mg"
+  ],
+  [
+   "mg-atsimoandrefana",
+   "Atsimo-Andrefana",
+   "mg"
+  ],
+  [
+   "mg-atsimoatsinanana",
+   "Atsimo-Atsinanana",
+   "mg"
+  ],
+  [
+   "mg-matsiatraambony",
+   "Matsiatra Ambony",
+   "mg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   46.91514,
+   -22.28742
+  ]
+ }
+}

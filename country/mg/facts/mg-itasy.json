@@ -1,0 +1,151 @@
+{
+ "code": "mg-itasy",
+ "name": "Itasy",
+ "area_km2": 6680.7,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Arivonimamo",
+    "Miarinarivo",
+    "Soavinandriana"
+   ]
+  ]
+ ],
+ "mean_m": 1290.5,
+ "high": {
+  "m": 2596.0,
+  "at": [
+   47.24559,
+   -19.32029
+  ]
+ },
+ "low": {
+  "m": 693.0
+ },
+ "km": {
+  "roads": 6473.6,
+  "trails": 4655.1,
+  "tracks": 2833.0,
+  "streams": 3034.8,
+  "rail": 3.6
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 2596.0,
+   "at": [
+    47.24559,
+    -19.32029
+   ]
+  },
+  {
+   "name": null,
+   "m": 2524.0,
+   "at": [
+    47.25709,
+    -19.33309
+   ]
+  },
+  {
+   "name": null,
+   "m": 2450.5,
+   "at": [
+    47.25778,
+    -19.29777
+   ]
+  },
+  {
+   "name": null,
+   "m": 2377.5,
+   "at": [
+    47.26825,
+    -19.27298
+   ]
+  },
+  {
+   "name": null,
+   "m": 2280.0,
+   "at": [
+    47.28593,
+    -19.29016
+   ]
+  },
+  {
+   "name": null,
+   "m": 2221.5,
+   "at": [
+    47.2449,
+    -19.25807
+   ]
+  },
+  {
+   "name": null,
+   "m": 2216.0,
+   "at": [
+    47.24696,
+    -19.24884
+   ]
+  },
+  {
+   "name": null,
+   "m": 2212.0,
+   "at": [
+    47.25108,
+    -19.23879
+   ]
+  },
+  {
+   "name": null,
+   "m": 2207.0,
+   "at": [
+    47.20645,
+    -19.30879
+   ]
+  },
+  {
+   "name": null,
+   "m": 2201.5,
+   "at": [
+    47.23477,
+    -19.27444
+   ]
+  }
+ ],
+ "extent_km": [
+  85.6,
+  140.2
+ ],
+ "bounds": [
+  46.1664,
+  -19.4411,
+  47.4992,
+  -18.6715
+ ],
+ "neighbors": [
+  [
+   "mg-analamanga",
+   "Analamanga",
+   "mg"
+  ],
+  [
+   "mg-bongolava",
+   "Bongolava",
+   "mg"
+  ],
+  [
+   "mg-vakinankaratra",
+   "Vakinankaratra",
+   "mg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   47.2449,
+   -19.25807
+  ]
+ }
+}

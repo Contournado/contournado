@@ -1,0 +1,159 @@
+{
+ "code": "mg-atsimoatsinanana",
+ "name": "Atsimo-Atsinanana",
+ "area_km2": 18320.4,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Befotaka",
+    "Farafangana",
+    "Midongy-Atsimo",
+    "Vangaindrano",
+    "Vohipeno",
+    "Vondrozo"
+   ]
+  ]
+ ],
+ "mean_m": 398.3,
+ "high": {
+  "m": 1946.0,
+  "at": [
+   47.01367,
+   -24.14839
+  ]
+ },
+ "low": {
+  "m": -2.5
+ },
+ "km": {
+  "roads": 2752.6,
+  "trails": 79863.7,
+  "tracks": 229.3,
+  "streams": 11639.6,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 1946.0,
+   "at": [
+    47.01367,
+    -24.14839
+   ]
+  },
+  {
+   "name": null,
+   "m": 1944.5,
+   "at": [
+    47.01161,
+    -24.12929
+   ]
+  },
+  {
+   "name": null,
+   "m": 1938.5,
+   "at": [
+    47.03959,
+    -24.05908
+   ]
+  },
+  {
+   "name": null,
+   "m": 1934.0,
+   "at": [
+    47.04183,
+    -24.03682
+   ]
+  },
+  {
+   "name": null,
+   "m": 1908.5,
+   "at": [
+    47.02432,
+    -24.15168
+   ]
+  },
+  {
+   "name": null,
+   "m": 1885.0,
+   "at": [
+    47.03067,
+    -24.1603
+   ]
+  },
+  {
+   "name": null,
+   "m": 1878.5,
+   "at": [
+    46.89454,
+    -24.18802
+   ]
+  },
+  {
+   "name": null,
+   "m": 1871.0,
+   "at": [
+    47.05401,
+    -24.06049
+   ]
+  },
+  {
+   "name": null,
+   "m": 1865.5,
+   "at": [
+    46.99616,
+    -24.14072
+   ]
+  },
+  {
+   "name": null,
+   "m": 1864.0,
+   "at": [
+    47.06826,
+    -24.03792
+   ]
+  }
+ ],
+ "extent_km": [
+  239.2,
+  161.9
+ ],
+ "bounds": [
+  46.385,
+  -24.2993,
+  47.9674,
+  -22.1482
+ ],
+ "neighbors": [
+  [
+   "mg-anosy",
+   "Anosy",
+   "mg"
+  ],
+  [
+   "mg-ihorombe",
+   "Ihorombe",
+   "mg"
+  ],
+  [
+   "mg-matsiatraambony",
+   "Matsiatra Ambony",
+   "mg"
+  ],
+  [
+   "mg-vatovavyfitovinany",
+   "Vatovavy-Fitovinany",
+   "mg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   47.01367,
+   -24.14839
+  ]
+ }
+}

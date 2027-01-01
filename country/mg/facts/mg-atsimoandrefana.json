@@ -1,0 +1,173 @@
+{
+ "code": "mg-atsimoandrefana",
+ "name": "Atsimo-Andrefana",
+ "area_km2": 66107.0,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ampanihy Ouest",
+    "Ankazoabo",
+    "Benenitra",
+    "Beroroha",
+    "Betioky Atsimo",
+    "Morombe",
+    "Sakaraha",
+    "Toliary-I",
+    "Toliary-II"
+   ]
+  ]
+ ],
+ "mean_m": 325.3,
+ "high": {
+  "m": 1348.5,
+  "at": [
+   44.16753,
+   -22.63231
+  ],
+  "name": "Mitsinjoriaka"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 16858.7,
+  "trails": 11141.2,
+  "tracks": 9864.7,
+  "streams": 15141.9,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 15,
+ "summits": [
+  {
+   "name": "Mitsinjoriaka",
+   "m": 1348.5,
+   "at": [
+    44.16753,
+    -22.63231
+   ]
+  },
+  {
+   "name": null,
+   "m": 1319.0,
+   "at": [
+    44.19173,
+    -22.60727
+   ]
+  },
+  {
+   "name": null,
+   "m": 1304.0,
+   "at": [
+    44.17869,
+    -22.61583
+   ]
+  },
+  {
+   "name": null,
+   "m": 1280.0,
+   "at": [
+    44.14521,
+    -22.65655
+   ]
+  },
+  {
+   "name": null,
+   "m": 1220.5,
+   "at": [
+    44.16324,
+    -22.52278
+   ]
+  },
+  {
+   "name": null,
+   "m": 1201.0,
+   "at": [
+    44.17731,
+    -22.52009
+   ]
+  },
+  {
+   "name": null,
+   "m": 1186.5,
+   "at": [
+    44.11397,
+    -22.58207
+   ]
+  },
+  {
+   "name": null,
+   "m": 1175.5,
+   "at": [
+    44.16101,
+    -22.54466
+   ]
+  },
+  {
+   "name": null,
+   "m": 1174.5,
+   "at": [
+    44.14727,
+    -22.55195
+   ]
+  },
+  {
+   "name": null,
+   "m": 1173.0,
+   "at": [
+    44.1907,
+    -22.51501
+   ]
+  }
+ ],
+ "extent_km": [
+  488.9,
+  261.8
+ ],
+ "bounds": [
+  43.2202,
+  -25.2891,
+  45.7772,
+  -20.8924
+ ],
+ "neighbors": [
+  [
+   "mg-amoronimania",
+   "Amoron'i Mania",
+   "mg"
+  ],
+  [
+   "mg-androy",
+   "Androy",
+   "mg"
+  ],
+  [
+   "mg-anosy",
+   "Anosy",
+   "mg"
+  ],
+  [
+   "mg-ihorombe",
+   "Ihorombe",
+   "mg"
+  ],
+  [
+   "mg-matsiatraambony",
+   "Matsiatra Ambony",
+   "mg"
+  ],
+  [
+   "mg-menabe",
+   "Menabe",
+   "mg"
+  ]
+ ],
+ "sample": {
+  "name": "Mitsinjoriaka",
+  "at": [
+   44.16753,
+   -22.63231
+  ]
+ }
+}

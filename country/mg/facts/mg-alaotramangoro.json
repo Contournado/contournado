@@ -1,0 +1,168 @@
+{
+ "code": "mg-alaotramangoro",
+ "name": "Alaotra-Mangoro",
+ "area_km2": 27256.1,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ambatondrazaka",
+    "Amparafaravola",
+    "Andilamena",
+    "Anosibe-An'ala",
+    "Moramanga"
+   ]
+  ]
+ ],
+ "mean_m": 909.2,
+ "high": {
+  "m": 1680.0,
+  "at": [
+   47.86906,
+   -19.67273
+  ]
+ },
+ "low": {
+  "m": 234.5
+ },
+ "km": {
+  "roads": 5849.9,
+  "trails": 2795.0,
+  "tracks": 1897.3,
+  "streams": 6758.4,
+  "rail": 281.9
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 19,
+ "summits": [
+  {
+   "name": null,
+   "m": 1680.0,
+   "at": [
+    47.86906,
+    -19.67273
+   ]
+  },
+  {
+   "name": null,
+   "m": 1645.0,
+   "at": [
+    47.89618,
+    -19.44951
+   ]
+  },
+  {
+   "name": null,
+   "m": 1637.5,
+   "at": [
+    47.84863,
+    -19.65786
+   ]
+  },
+  {
+   "name": null,
+   "m": 1636.0,
+   "at": [
+    47.89447,
+    -19.67483
+   ]
+  },
+  {
+   "name": null,
+   "m": 1633.0,
+   "at": [
+    47.84743,
+    -19.67758
+   ]
+  },
+  {
+   "name": null,
+   "m": 1631.5,
+   "at": [
+    47.86735,
+    -19.70781
+   ]
+  },
+  {
+   "name": null,
+   "m": 1630.0,
+   "at": [
+    47.88898,
+    -19.47606
+   ]
+  },
+  {
+   "name": null,
+   "m": 1625.5,
+   "at": [
+    47.89035,
+    -19.69633
+   ]
+  },
+  {
+   "name": null,
+   "m": 1623.5,
+   "at": [
+    47.86666,
+    -19.52492
+   ]
+  },
+  {
+   "name": null,
+   "m": 1621.5,
+   "at": [
+    47.86975,
+    -19.69649
+   ]
+  }
+ ],
+ "extent_km": [
+  397.7,
+  114.9
+ ],
+ "bounds": [
+  47.8192,
+  -19.7975,
+  48.9043,
+  -16.2214
+ ],
+ "neighbors": [
+  [
+   "mg-analamanga",
+   "Analamanga",
+   "mg"
+  ],
+  [
+   "mg-analanjirofo",
+   "Analanjirofo",
+   "mg"
+  ],
+  [
+   "mg-atsinanana",
+   "Atsinanana",
+   "mg"
+  ],
+  [
+   "mg-betsiboka",
+   "Betsiboka",
+   "mg"
+  ],
+  [
+   "mg-sofia",
+   "Sofia",
+   "mg"
+  ],
+  [
+   "mg-vakinankaratra",
+   "Vakinankaratra",
+   "mg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   47.86906,
+   -19.67273
+  ]
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "code": "mg-betsiboka",
+ "name": "Betsiboka",
+ "area_km2": 29490.6,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Kandreho",
+    "Maevatanana",
+    "Tsaratanana"
+   ]
+  ]
+ ],
+ "mean_m": 559.8,
+ "high": {
+  "m": 1541.5,
+  "at": [
+   47.60247,
+   -17.7965
+  ]
+ },
+ "low": {
+  "m": 12.5
+ },
+ "km": {
+  "roads": 2135.8,
+  "trails": 449.4,
+  "tracks": 1109.8,
+  "streams": 7581.5,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 6,
+ "summits": [
+  {
+   "name": null,
+   "m": 1541.5,
+   "at": [
+    47.60247,
+    -17.7965
+   ]
+  },
+  {
+   "name": null,
+   "m": 1536.5,
+   "at": [
+    47.59131,
+    -17.78097
+   ]
+  },
+  {
+   "name": null,
+   "m": 1521.0,
+   "at": [
+    47.60007,
+    -17.77345
+   ]
+  },
+  {
+   "name": null,
+   "m": 1508.5,
+   "at": [
+    47.90202,
+    -17.78702
+   ]
+  },
+  {
+   "name": null,
+   "m": 1498.5,
+   "at": [
+    47.90992,
+    -17.7723
+   ]
+  },
+  {
+   "name": null,
+   "m": 1495.5,
+   "at": [
+    47.57277,
+    -17.83931
+   ]
+  },
+  {
+   "name": null,
+   "m": 1494.0,
+   "at": [
+    47.90545,
+    -17.75449
+   ]
+  },
+  {
+   "name": null,
+   "m": 1491.5,
+   "at": [
+    47.02621,
+    -17.85043
+   ]
+  },
+  {
+   "name": null,
+   "m": 1489.5,
+   "at": [
+    47.03067,
+    -17.86562
+   ]
+  },
+  {
+   "name": null,
+   "m": 1485.5,
+   "at": [
+    47.61466,
+    -17.75481
+   ]
+  }
+ ],
+ "extent_km": [
+  177.1,
+  287.6
+ ],
+ "bounds": [
+  45.4944,
+  -17.8911,
+  48.197,
+  -16.2985
+ ],
+ "neighbors": [
+  [
+   "mg-alaotramangoro",
+   "Alaotra-Mangoro",
+   "mg"
+  ],
+  [
+   "mg-analamanga",
+   "Analamanga",
+   "mg"
+  ],
+  [
+   "mg-boeny",
+   "Boeny",
+   "mg"
+  ],
+  [
+   "mg-bongolava",
+   "Bongolava",
+   "mg"
+  ],
+  [
+   "mg-melaky",
+   "Melaky",
+   "mg"
+  ],
+  [
+   "mg-sofia",
+   "Sofia",
+   "mg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   47.59131,
+   -17.78097
+  ]
+ }
+}

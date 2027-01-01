@@ -1,0 +1,166 @@
+{
+ "code": "mg-matsiatraambony",
+ "name": "Matsiatra Ambony",
+ "area_km2": 21166.0,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ambalavao",
+    "Ambohimahasoa",
+    "Fianarantsoa I",
+    "Ikalamavony",
+    "Isandra",
+    "Lalangina",
+    "Vohibato"
+   ]
+  ]
+ ],
+ "mean_m": 998.0,
+ "high": {
+  "m": 2642.5,
+  "at": [
+   46.88527,
+   -22.19464
+  ],
+  "name": "Imarivolanitra"
+ },
+ "low": {
+  "m": 230.0
+ },
+ "km": {
+  "roads": 5169.4,
+  "trails": 5535.1,
+  "tracks": 2152.3,
+  "streams": 7861.1,
+  "rail": 40.1
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 27,
+ "summits": [
+  {
+   "name": "Imarivolanitra",
+   "m": 2642.5,
+   "at": [
+    46.88527,
+    -22.19464
+   ]
+  },
+  {
+   "name": null,
+   "m": 2619.0,
+   "at": [
+    46.92012,
+    -22.21227
+   ]
+  },
+  {
+   "name": null,
+   "m": 2617.5,
+   "at": [
+    46.90518,
+    -22.20592
+   ]
+  },
+  {
+   "name": "Andringitra",
+   "m": 2556.5,
+   "at": [
+    46.87411,
+    -22.18271
+   ]
+  },
+  {
+   "name": null,
+   "m": 2548.0,
+   "at": [
+    46.87549,
+    -22.15696
+   ]
+  },
+  {
+   "name": null,
+   "m": 2534.0,
+   "at": [
+    46.88939,
+    -22.17794
+   ]
+  },
+  {
+   "name": null,
+   "m": 2459.0,
+   "at": [
+    46.94758,
+    -22.19734
+   ]
+  },
+  {
+   "name": null,
+   "m": 2334.5,
+   "at": [
+    46.87137,
+    -22.13184
+   ]
+  },
+  {
+   "name": null,
+   "m": 2256.5,
+   "at": [
+    46.86433,
+    -22.11276
+   ]
+  },
+  {
+   "name": null,
+   "m": 2254.5,
+   "at": [
+    46.84373,
+    -22.16332
+   ]
+  }
+ ],
+ "extent_km": [
+  170.8,
+  202.5
+ ],
+ "bounds": [
+  45.5034,
+  -22.2383,
+  47.4581,
+  -20.7026
+ ],
+ "neighbors": [
+  [
+   "mg-amoronimania",
+   "Amoron'i Mania",
+   "mg"
+  ],
+  [
+   "mg-atsimoandrefana",
+   "Atsimo-Andrefana",
+   "mg"
+  ],
+  [
+   "mg-atsimoatsinanana",
+   "Atsimo-Atsinanana",
+   "mg"
+  ],
+  [
+   "mg-ihorombe",
+   "Ihorombe",
+   "mg"
+  ],
+  [
+   "mg-vatovavyfitovinany",
+   "Vatovavy-Fitovinany",
+   "mg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   46.86433,
+   -22.11276
+  ]
+ }
+}

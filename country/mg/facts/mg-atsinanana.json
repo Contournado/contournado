@@ -1,0 +1,165 @@
+{
+ "code": "mg-atsinanana",
+ "name": "Atsinanana",
+ "area_km2": 22717.3,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Antanambao Manampontsy",
+    "Brickaville",
+    "Mahanoro",
+    "Marolambo",
+    "Toamasina I",
+    "Toamasina II",
+    "Vatomandry"
+   ]
+  ]
+ ],
+ "mean_m": 406.5,
+ "high": {
+  "m": 1914.5,
+  "at": [
+   47.68178,
+   -20.06359
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5739.8,
+  "trails": 14622.6,
+  "tracks": 1008.1,
+  "streams": 11597.5,
+  "rail": 185.5
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 1914.5,
+   "at": [
+    47.68178,
+    -20.06359
+   ]
+  },
+  {
+   "name": null,
+   "m": 1869.0,
+   "at": [
+    47.65517,
+    -19.93841
+   ]
+  },
+  {
+   "name": null,
+   "m": 1848.0,
+   "at": [
+    47.66049,
+    -19.97278
+   ]
+  },
+  {
+   "name": null,
+   "m": 1835.0,
+   "at": [
+    47.66152,
+    -19.94906
+   ]
+  },
+  {
+   "name": null,
+   "m": 1832.0,
+   "at": [
+    47.71972,
+    -20.02682
+   ]
+  },
+  {
+   "name": null,
+   "m": 1831.0,
+   "at": [
+    47.655,
+    -19.95584
+   ]
+  },
+  {
+   "name": null,
+   "m": 1798.5,
+   "at": [
+    47.695,
+    -20.07213
+   ]
+  },
+  {
+   "name": null,
+   "m": 1777.5,
+   "at": [
+    47.70839,
+    -20.06149
+   ]
+  },
+  {
+   "name": null,
+   "m": 1776.0,
+   "at": [
+    47.72487,
+    -19.91114
+   ]
+  },
+  {
+   "name": null,
+   "m": 1774.5,
+   "at": [
+    47.70684,
+    -20.01779
+   ]
+  }
+ ],
+ "extent_km": [
+  332.0,
+  197.1
+ ],
+ "bounds": [
+  47.6477,
+  -20.4702,
+  49.5201,
+  -17.4842
+ ],
+ "neighbors": [
+  [
+   "mg-alaotramangoro",
+   "Alaotra-Mangoro",
+   "mg"
+  ],
+  [
+   "mg-amoronimania",
+   "Amoron'i Mania",
+   "mg"
+  ],
+  [
+   "mg-analanjirofo",
+   "Analanjirofo",
+   "mg"
+  ],
+  [
+   "mg-vakinankaratra",
+   "Vakinankaratra",
+   "mg"
+  ],
+  [
+   "mg-vatovavyfitovinany",
+   "Vatovavy-Fitovinany",
+   "mg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   47.68178,
+   -20.06359
+  ]
+ }
+}

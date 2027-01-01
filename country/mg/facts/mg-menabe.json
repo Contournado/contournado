@@ -1,0 +1,163 @@
+{
+ "code": "mg-menabe",
+ "name": "Menabe",
+ "area_km2": 48514.5,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Belo Sur Tsiribihina",
+    "Mahabo",
+    "Manja",
+    "Miandrivazo",
+    "Morondava"
+   ]
+  ]
+ ],
+ "mean_m": 246.9,
+ "high": {
+  "m": 1302.0,
+  "at": [
+   45.67609,
+   -19.19389
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3152.5,
+  "trails": 880.1,
+  "tracks": 3971.8,
+  "streams": 9485.6,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": null,
+   "m": 1302.0,
+   "at": [
+    45.67609,
+    -19.19389
+   ]
+  },
+  {
+   "name": null,
+   "m": 1301.5,
+   "at": [
+    45.56193,
+    -18.30116
+   ]
+  },
+  {
+   "name": null,
+   "m": 1294.5,
+   "at": [
+    45.56708,
+    -18.29154
+   ]
+  },
+  {
+   "name": null,
+   "m": 1285.5,
+   "at": [
+    45.54992,
+    -18.27915
+   ]
+  },
+  {
+   "name": null,
+   "m": 1262.5,
+   "at": [
+    45.67214,
+    -19.20767
+   ]
+  },
+  {
+   "name": null,
+   "m": 1262.5,
+   "at": [
+    45.67918,
+    -19.22242
+   ]
+  },
+  {
+   "name": null,
+   "m": 1219.5,
+   "at": [
+    45.71025,
+    -19.24738
+   ]
+  },
+  {
+   "name": null,
+   "m": 1216.0,
+   "at": [
+    45.52674,
+    -18.28371
+   ]
+  },
+  {
+   "name": null,
+   "m": 1215.5,
+   "at": [
+    45.62888,
+    -19.15984
+   ]
+  },
+  {
+   "name": null,
+   "m": 1214.5,
+   "at": [
+    45.65206,
+    -19.20264
+   ]
+  }
+ ],
+ "extent_km": [
+  416.0,
+  241.1
+ ],
+ "bounds": [
+  43.5479,
+  -21.9062,
+  45.8534,
+  -18.1651
+ ],
+ "neighbors": [
+  [
+   "mg-amoronimania",
+   "Amoron'i Mania",
+   "mg"
+  ],
+  [
+   "mg-atsimoandrefana",
+   "Atsimo-Andrefana",
+   "mg"
+  ],
+  [
+   "mg-bongolava",
+   "Bongolava",
+   "mg"
+  ],
+  [
+   "mg-melaky",
+   "Melaky",
+   "mg"
+  ],
+  [
+   "mg-vakinankaratra",
+   "Vakinankaratra",
+   "mg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   45.67609,
+   -19.19389
+  ]
+ }
+}
