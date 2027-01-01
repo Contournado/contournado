@@ -1,0 +1,29 @@
+# Contour lines: South Africa
+
+The data files are downloads from this country's GitHub release, not files in this folder: GitHub does not keep files
+over 100 MB in a repository.
+
+- All the files: release [za-v1](https://github.com/Contournado/contournado/releases/tag/za-v1)
+- The web page: https://contournado.com/country/za/
+- For programs: [za.json](https://github.com/Contournado/contournado/releases/download/za-v1/za.json), every area and file with its size and SHA-256
+
+10 districts, 5.0 GB in all, updated 2027-01-01, in alphabetical order (large ones come in pieces):
+
+| Area | Vector tiles | GeoPackage | Elevation | Made |
+|---|---|---|---|---|
+| Eastern Cape (`za-easterncape`) | [za-easterncape-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-easterncape-contours.pmtiles) (269 MB) | [za-easterncape-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/za-v1/za-easterncape-contours.gpkg.zip) (385 MB) | [za-easterncape-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-easterncape-elevation.pmtiles) (366 MB) | 2027-01-01 |
+| Free State (`za-free`) | [za-free-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-free-contours.pmtiles) (63 MB) | [za-free-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/za-v1/za-free-contours.gpkg.zip) (79 MB) | [za-free-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-free-elevation.pmtiles) (233 MB) | 2027-01-01 |
+| Gauteng (`za-gauteng`) | [za-gauteng-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-gauteng-contours.pmtiles) (10 MB) | [za-gauteng-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/za-v1/za-gauteng-contours.gpkg.zip) (12 MB) | [za-gauteng-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-gauteng-elevation.pmtiles) (60 MB) | 2027-01-01 |
+| KwaZulu-Natal (`za-kwazulunatal`) | [za-kwazulunatal-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-kwazulunatal-contours.pmtiles) (153 MB) | [za-kwazulunatal-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/za-v1/za-kwazulunatal-contours.gpkg.zip) (225 MB) | [za-kwazulunatal-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-kwazulunatal-elevation.pmtiles) (228 MB) | 2027-01-01 |
+| Limpopo (`za-limpopo`) | [za-limpopo-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-limpopo-contours.pmtiles) (90 MB) | [za-limpopo-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/za-v1/za-limpopo-contours.gpkg.zip) (126 MB) | [za-limpopo-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-limpopo-elevation.pmtiles) (225 MB) | 2027-01-01 |
+| Mpumalanga (`za-mpumalanga`) | [za-mpumalanga-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-mpumalanga-contours.pmtiles) (74 MB) | [za-mpumalanga-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/za-v1/za-mpumalanga-contours.gpkg.zip) (102 MB) | [za-mpumalanga-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-mpumalanga-elevation.pmtiles) (198 MB) | 2027-01-01 |
+| North West (`za-northwest`) | [za-northwest-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-northwest-contours.pmtiles) (29 MB) | [za-northwest-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/za-v1/za-northwest-contours.gpkg.zip) (36 MB) | [za-northwest-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-northwest-elevation.pmtiles) (165 MB) | 2027-01-01 |
+| Nothern Cape (`za-notherncape`) | [za-notherncape-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-notherncape-contours.pmtiles) (209 MB) | [za-notherncape-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/za-v1/za-notherncape-contours.gpkg.zip) (290 MB) | [za-notherncape-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-notherncape-elevation.pmtiles) (607 MB) | 2027-01-01 |
+| Other parts of South Africa (`za-rest`) | [za-rest-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-rest-contours.pmtiles) (1 MB) | [za-rest-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/za-v1/za-rest-contours.gpkg.zip) (1 MB) | [za-rest-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-rest-elevation.pmtiles) (1 MB) | 2027-01-01 |
+| Western Cape (`za-westerncape`) | [za-westerncape-contours.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-westerncape-contours.pmtiles) (195 MB) | [za-westerncape-contours.gpkg.zip](https://github.com/Contournado/contournado/releases/download/za-v1/za-westerncape-contours.gpkg.zip) (278 MB) | [za-westerncape-elevation.pmtiles](https://github.com/Contournado/contournado/releases/download/za-v1/za-westerncape-elevation.pmtiles) (297 MB) | 2027-01-01 |
+
+Contour lines: CC BY 4.0, with credit: *Contour lines: Contournado (contournado.com), CC BY 4.0, from Mapterhorn elevation data*. The elevation files keep their sources' terms,
+listed in each area's description (`.json`) and in [DATA-LICENSE.md](../../DATA-LICENSE.md).
+
+In this folder: `country.json` (where the outlines come from, how large areas are cut, the order they are built in, and
+the release) and `released/` (the description of every area in the release). This file is made by `tools/site.py`.
