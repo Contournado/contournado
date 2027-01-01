@@ -1,0 +1,196 @@
+{
+ "code": "sd-southdarfur",
+ "name": "South Darfur",
+ "wikidata": "Q838778",
+ "capital": [
+  "Nyala"
+ ],
+ "area_km2": 85824.8,
+ "population": 3765800,
+ "population_year": "2018",
+ "density_km2": 43.88,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Al Radoum",
+    "Al Wihda",
+    "As Salam - SD",
+    "As Sunta",
+    "Beliel",
+    "Buram",
+    "Damso",
+    "Ed Al Fursan",
+    "Gereida",
+    "Kas",
+    "Kateila",
+    "Kubum",
+    "Mershing",
+    "Nitega",
+    "Nyala Janoub",
+    "Nyala Shimal",
+    "Rehaid Albirdi",
+    "Sharg Aj Jabal",
+    "Shattaya",
+    "Tulus",
+    "Um Dafoug"
+   ]
+  ]
+ ],
+ "mean_m": 642.7,
+ "high": {
+  "m": 3006.0,
+  "at": [
+   24.2294,
+   12.93404
+  ]
+ },
+ "low": {
+  "m": 440.0
+ },
+ "km": {
+  "roads": 23113.4,
+  "trails": 1649.0,
+  "tracks": 2722.0,
+  "streams": 14760.6,
+  "rail": 50.8
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 255,
+ "summits": [
+  {
+   "name": null,
+   "m": 3006.0,
+   "at": [
+    24.2294,
+    12.93404
+   ]
+  },
+  {
+   "name": null,
+   "m": 2954.5,
+   "at": [
+    24.37428,
+    13.02822
+   ]
+  },
+  {
+   "name": "Jabal Naserri",
+   "m": 2794.0,
+   "at": [
+    24.39094,
+    13.05398
+   ]
+  },
+  {
+   "name": null,
+   "m": 2787.0,
+   "at": [
+    24.376,
+    13.04327
+   ]
+  },
+  {
+   "name": null,
+   "m": 2782.0,
+   "at": [
+    24.38029,
+    13.01032
+   ]
+  },
+  {
+   "name": "Kirsin Tonga",
+   "m": 2782.0,
+   "at": [
+    24.34287,
+    12.95596
+   ]
+  },
+  {
+   "name": null,
+   "m": 2746.5,
+   "at": [
+    24.38527,
+    12.99494
+   ]
+  },
+  {
+   "name": null,
+   "m": 2745.5,
+   "at": [
+    24.40467,
+    13.06602
+   ]
+  },
+  {
+   "name": null,
+   "m": 2723.5,
+   "at": [
+    24.34442,
+    12.97922
+   ]
+  },
+  {
+   "name": null,
+   "m": 2721.0,
+   "at": [
+    24.35763,
+    12.98223
+   ]
+  }
+ ],
+ "extent_km": [
+  499.2,
+  338.5
+ ],
+ "bounds": [
+  22.8744,
+  8.6413,
+  25.9709,
+  13.1307
+ ],
+ "neighbors": [
+  [
+   "sd-centraldarfur",
+   "Central Darfur",
+   "sd"
+  ],
+  [
+   "sd-eastdarfur",
+   "East Darfur",
+   "sd"
+  ],
+  [
+   "sd-northdarfur",
+   "North Darfur",
+   "sd"
+  ],
+  [
+   "cf-hautekotto",
+   "Haute-Kotto",
+   "cf"
+  ],
+  [
+   "td-si",
+   "Sila",
+   "td"
+  ],
+  [
+   "cf-vakaga",
+   "Vakaga",
+   "cf"
+  ],
+  [
+   "ss-bw",
+   "Western Bahr el Ghazal",
+   "ss"
+  ]
+ ],
+ "sample": {
+  "name": "Nyala",
+  "at": [
+   24.88333,
+   12.05
+  ]
+ }
+}

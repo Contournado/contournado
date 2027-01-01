@@ -1,0 +1,182 @@
+{
+ "code": "sd-sennar",
+ "name": "Sennar",
+ "wikidata": "Q865534",
+ "capital": [
+  "Singa"
+ ],
+ "area_km2": 39257.1,
+ "population": 1918700,
+ "population_year": "2018",
+ "density_km2": 48.88,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Abu Hujar",
+    "Ad Dali",
+    "Ad Dinder",
+    "As Suki",
+    "Sennar",
+    "Sharg Sennar",
+    "Sinja"
+   ]
+  ]
+ ],
+ "mean_m": 454.0,
+ "high": {
+  "m": 857.0,
+  "at": [
+   35.66171,
+   12.6369
+  ]
+ },
+ "low": {
+  "m": 396.0
+ },
+ "km": {
+  "roads": 9060.0,
+  "trails": 1701.8,
+  "tracks": 3931.2,
+  "streams": 2851.6,
+  "rail": 190.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 51,
+ "summits": [
+  {
+   "name": null,
+   "m": 857.0,
+   "at": [
+    35.66171,
+    12.6369
+   ]
+  },
+  {
+   "name": null,
+   "m": 800.0,
+   "at": [
+    33.32145,
+    12.4209
+   ]
+  },
+  {
+   "name": null,
+   "m": 690.0,
+   "at": [
+    33.30033,
+    13.48253
+   ]
+  },
+  {
+   "name": null,
+   "m": 683.5,
+   "at": [
+    33.30977,
+    13.47969
+   ]
+  },
+  {
+   "name": null,
+   "m": 680.5,
+   "at": [
+    34.94536,
+    11.91295
+   ]
+  },
+  {
+   "name": null,
+   "m": 676.5,
+   "at": [
+    33.30033,
+    13.45782
+   ]
+  },
+  {
+   "name": null,
+   "m": 669.5,
+   "at": [
+    35.41263,
+    12.21495
+   ]
+  },
+  {
+   "name": null,
+   "m": 666.0,
+   "at": [
+    33.40865,
+    12.86243
+   ]
+  },
+  {
+   "name": "Jabal Saqadi",
+   "m": 651.5,
+   "at": [
+    33.15064,
+    13.56582
+   ]
+  },
+  {
+   "name": "Jabal Al Mazmum",
+   "m": 648.5,
+   "at": [
+    33.54032,
+    12.2626
+   ]
+  }
+ ],
+ "extent_km": [
+  262.8,
+  302.5
+ ],
+ "bounds": [
+  32.9115,
+  11.7395,
+  35.6998,
+  14.1031
+ ],
+ "neighbors": [
+  [
+   "sd-bluenile",
+   "Blue Nile",
+   "sd"
+  ],
+  [
+   "sd-gedaref",
+   "Gedaref",
+   "sd"
+  ],
+  [
+   "sd-gezira",
+   "Gezira",
+   "sd"
+  ],
+  [
+   "sd-whitenile",
+   "White Nile",
+   "sd"
+  ],
+  [
+   "et-am",
+   "Amhara",
+   "et"
+  ],
+  [
+   "et-be",
+   "Beneshangul Gumu",
+   "et"
+  ],
+  [
+   "ss-nu",
+   "Upper Nile",
+   "ss"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   33.32145,
+   12.4209
+  ]
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "code": "sd-khartoum",
+ "name": "Khartoum",
+ "wikidata": "Q310385",
+ "capital": [
+  "Khartoum"
+ ],
+ "area_km2": 21218.7,
+ "population": 7993900,
+ "population_year": "2017",
+ "density_km2": 376.74,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Bahri",
+    "Jebel Awlia",
+    "Karrari",
+    "Khartoum",
+    "Sharg An Neel",
+    "Um Bada",
+    "Um Durman"
+   ]
+  ]
+ ],
+ "mean_m": 435.0,
+ "high": {
+  "m": 594.5,
+  "at": [
+   33.56503,
+   15.88052
+  ],
+  "name": "Al Gonna al Oeddameja"
+ },
+ "low": {
+  "m": 323.5
+ },
+ "km": {
+  "roads": 33472.5,
+  "trails": 149.6,
+  "tracks": 501.9,
+  "streams": 3046.5,
+  "rail": 126.1
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 243,
+ "summits": [
+  {
+   "name": "Al Gonna al Oeddameja",
+   "m": 594.5,
+   "at": [
+    33.45328,
+    15.9449
+   ]
+  },
+  {
+   "name": null,
+   "m": 594.5,
+   "at": [
+    33.56503,
+    15.88052
+   ]
+  },
+  {
+   "name": null,
+   "m": 593.5,
+   "at": [
+    33.56074,
+    15.86781
+   ]
+  },
+  {
+   "name": null,
+   "m": 592.0,
+   "at": [
+    33.49998,
+    15.88861
+   ]
+  },
+  {
+   "name": "Jabal Umm Jaza'ir",
+   "m": 592.0,
+   "at": [
+    33.63627,
+    15.84799
+   ]
+  },
+  {
+   "name": null,
+   "m": 584.5,
+   "at": [
+    33.44127,
+    15.92658
+   ]
+  },
+  {
+   "name": null,
+   "m": 584.0,
+   "at": [
+    33.50375,
+    15.90017
+   ]
+  },
+  {
+   "name": null,
+   "m": 579.5,
+   "at": [
+    33.52281,
+    15.86698
+   ]
+  },
+  {
+   "name": null,
+   "m": 579.5,
+   "at": [
+    33.62048,
+    15.8475
+   ]
+  },
+  {
+   "name": null,
+   "m": 578.5,
+   "at": [
+    33.5683,
+    15.94292
+   ]
+  }
+ ],
+ "extent_km": [
+  161.0,
+  287.2
+ ],
+ "bounds": [
+  31.6979,
+  15.1827,
+  34.3807,
+  16.6301
+ ],
+ "neighbors": [
+  [
+   "sd-gedaref",
+   "Gedaref",
+   "sd"
+  ],
+  [
+   "sd-gezira",
+   "Gezira",
+   "sd"
+  ],
+  [
+   "sd-kassala",
+   "Kassala",
+   "sd"
+  ],
+  [
+   "sd-northkordofan",
+   "North Kordofan",
+   "sd"
+  ],
+  [
+   "sd-northern",
+   "Northern",
+   "sd"
+  ],
+  [
+   "sd-rivernile",
+   "River Nile",
+   "sd"
+  ],
+  [
+   "sd-whitenile",
+   "White Nile",
+   "sd"
+  ]
+ ],
+ "sample": {
+  "name": "Al Gonna al Oeddameja",
+  "at": [
+   33.56503,
+   15.88052
+  ]
+ }
+}

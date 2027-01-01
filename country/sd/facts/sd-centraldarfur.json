@@ -1,0 +1,169 @@
+{
+ "code": "sd-centraldarfur",
+ "name": "Central Darfur",
+ "wikidata": "Q4116493",
+ "capital": [
+  "Zalingei"
+ ],
+ "area_km2": 30960.8,
+ "population": 751400,
+ "population_year": "2018",
+ "density_km2": 24.27,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Azum",
+    "Bendasi",
+    "Gharb Jabal Marrah",
+    "Mukjar",
+    "Shamal Jabal Marrah",
+    "Um Dukhun",
+    "Wadi Salih",
+    "Wasat Jabal Marrah",
+    "Zalingi"
+   ]
+  ]
+ ],
+ "mean_m": 885.3,
+ "high": {
+  "m": 3005.5,
+  "at": [
+   24.23438,
+   12.94341
+  ]
+ },
+ "low": {
+  "m": 517.5
+ },
+ "km": {
+  "roads": 8382.7,
+  "trails": 237.8,
+  "tracks": 454.9,
+  "streams": 8173.5,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 466,
+ "summits": [
+  {
+   "name": null,
+   "m": 3005.5,
+   "at": [
+    24.23438,
+    12.94341
+   ]
+  },
+  {
+   "name": "Jabal Uwo",
+   "m": 3005.0,
+   "at": [
+    24.36793,
+    13.04361
+   ]
+  },
+  {
+   "name": "Jabal Korong Tong",
+   "m": 2982.0,
+   "at": [
+    24.37257,
+    13.02855
+   ]
+  },
+  {
+   "name": "Jebel Kertum",
+   "m": 2980.5,
+   "at": [
+    24.31918,
+    12.99159
+   ]
+  },
+  {
+   "name": null,
+   "m": 2945.5,
+   "at": [
+    24.33,
+    12.98842
+   ]
+  },
+  {
+   "name": "Jabal Abau",
+   "m": 2941.0,
+   "at": [
+    24.34905,
+    13.02069
+   ]
+  },
+  {
+   "name": "Sudamo",
+   "m": 2936.5,
+   "at": [
+    24.34321,
+    12.99979
+   ]
+  },
+  {
+   "name": "Jabal Kerru",
+   "m": 2889.0,
+   "at": [
+    24.31609,
+    13.01852
+   ]
+  },
+  {
+   "name": null,
+   "m": 2825.0,
+   "at": [
+    24.24296,
+    12.97068
+   ]
+  },
+  {
+   "name": null,
+   "m": 2784.0,
+   "at": [
+    24.37978,
+    13.01066
+   ]
+  }
+ ],
+ "extent_km": [
+  281.7,
+  235.1
+ ],
+ "bounds": [
+  22.5532,
+  11.0259,
+  24.7151,
+  13.5593
+ ],
+ "neighbors": [
+  [
+   "sd-northdarfur",
+   "North Darfur",
+   "sd"
+  ],
+  [
+   "sd-southdarfur",
+   "South Darfur",
+   "sd"
+  ],
+  [
+   "sd-westdarfur",
+   "West Darfur",
+   "sd"
+  ],
+  [
+   "td-si",
+   "Sila",
+   "td"
+  ]
+ ],
+ "sample": {
+  "name": "Zalingei",
+  "at": [
+   23.48333,
+   12.9
+  ]
+ }
+}

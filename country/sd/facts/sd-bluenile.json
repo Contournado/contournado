@@ -1,0 +1,162 @@
+{
+ "code": "sd-bluenile",
+ "name": "Blue Nile",
+ "wikidata": "Q309489",
+ "capital": [
+  "Ad-Damazin"
+ ],
+ "area_km2": 38165.0,
+ "population": 1108400,
+ "population_year": "2018",
+ "density_km2": 29.04,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Al Kurmuk",
+    "Ar Rusayris",
+    "At Tadamon - BN",
+    "Baw",
+    "Ed Damazine",
+    "Geisan",
+    "Wad Al Mahi"
+   ]
+  ]
+ ],
+ "mean_m": 557.1,
+ "high": {
+  "m": 1680.5,
+  "at": [
+   34.10233,
+   9.55564
+  ]
+ },
+ "low": {
+  "m": 409.0
+ },
+ "km": {
+  "roads": 8743.7,
+  "trails": 3473.0,
+  "tracks": 5437.8,
+  "streams": 7782.0,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 145,
+ "summits": [
+  {
+   "name": null,
+   "m": 1680.5,
+   "at": [
+    34.10233,
+    9.55564
+   ]
+  },
+  {
+   "name": null,
+   "m": 1557.0,
+   "at": [
+    34.07041,
+    9.579
+   ]
+  },
+  {
+   "name": null,
+   "m": 1534.0,
+   "at": [
+    34.04277,
+    9.58441
+   ]
+  },
+  {
+   "name": null,
+   "m": 1485.5,
+   "at": [
+    34.8985,
+    11.01728
+   ]
+  },
+  {
+   "name": null,
+   "m": 1447.5,
+   "at": [
+    34.08895,
+    9.49892
+   ]
+  },
+  {
+   "name": null,
+   "m": 1432.0,
+   "at": [
+    34.10491,
+    9.5294
+   ]
+  },
+  {
+   "name": null,
+   "m": 1415.0,
+   "at": [
+    34.89163,
+    10.86997
+   ]
+  },
+  {
+   "name": null,
+   "m": 1405.5,
+   "at": [
+    34.09375,
+    9.52144
+   ]
+  },
+  {
+   "name": null,
+   "m": 1386.5,
+   "at": [
+    34.89215,
+    10.85783
+   ]
+  },
+  {
+   "name": null,
+   "m": 1386.0,
+   "at": [
+    34.25202,
+    10.19068
+   ]
+  }
+ ],
+ "extent_km": [
+  340.7,
+  213.1
+ ],
+ "bounds": [
+  33.1405,
+  9.4986,
+  35.0905,
+  12.5623
+ ],
+ "neighbors": [
+  [
+   "sd-sennar",
+   "Sennar",
+   "sd"
+  ],
+  [
+   "et-be",
+   "Beneshangul Gumu",
+   "et"
+  ],
+  [
+   "ss-nu",
+   "Upper Nile",
+   "ss"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   34.04277,
+   9.58441
+  ]
+ }
+}

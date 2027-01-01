@@ -1,0 +1,175 @@
+{
+ "code": "sd-gedaref",
+ "name": "Gedaref",
+ "area_km2": 59542.5,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Al Butanah",
+    "Al Fao",
+    "Al Fashaga",
+    "Al Galabat Al Gharbyah - Kassab",
+    "Al Mafaza",
+    "Al Qureisha",
+    "Ar Rahad",
+    "Basundah",
+    "Gala'a Al Nahal",
+    "Galabat Ash-Shargiah",
+    "Madeinat Al Gedaref",
+    "Wasat Al Gedaref"
+   ]
+  ]
+ ],
+ "mean_m": 519.7,
+ "high": {
+  "m": 1230.0,
+  "at": [
+   36.25669,
+   13.29383
+  ]
+ },
+ "low": {
+  "m": 410.0
+ },
+ "km": {
+  "roads": 19202.1,
+  "trails": 26.5,
+  "tracks": 1188.0,
+  "streams": 4340.0,
+  "rail": 250.1
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 131,
+ "summits": [
+  {
+   "name": null,
+   "m": 1230.0,
+   "at": [
+    36.25669,
+    13.29383
+   ]
+  },
+  {
+   "name": null,
+   "m": 1156.5,
+   "at": [
+    36.16004,
+    12.70574
+   ]
+  },
+  {
+   "name": null,
+   "m": 1049.0,
+   "at": [
+    36.24433,
+    13.27695
+   ]
+  },
+  {
+   "name": null,
+   "m": 1012.5,
+   "at": [
+    36.26424,
+    13.33242
+   ]
+  },
+  {
+   "name": null,
+   "m": 1011.0,
+   "at": [
+    36.22596,
+    13.25774
+   ]
+  },
+  {
+   "name": null,
+   "m": 1000.5,
+   "at": [
+    36.26372,
+    13.31087
+   ]
+  },
+  {
+   "name": null,
+   "m": 997.5,
+   "at": [
+    36.22682,
+    13.18337
+   ]
+  },
+  {
+   "name": null,
+   "m": 997.0,
+   "at": [
+    36.27505,
+    13.37667
+   ]
+  },
+  {
+   "name": null,
+   "m": 995.5,
+   "at": [
+    36.24793,
+    13.32457
+   ]
+  },
+  {
+   "name": null,
+   "m": 987.0,
+   "at": [
+    36.20587,
+    13.24938
+   ]
+  }
+ ],
+ "extent_km": [
+  345.3,
+  321.4
+ ],
+ "bounds": [
+  33.5687,
+  12.6579,
+  36.547,
+  15.7629
+ ],
+ "neighbors": [
+  [
+   "sd-gezira",
+   "Gezira",
+   "sd"
+  ],
+  [
+   "sd-kassala",
+   "Kassala",
+   "sd"
+  ],
+  [
+   "sd-khartoum",
+   "Khartoum",
+   "sd"
+  ],
+  [
+   "sd-sennar",
+   "Sennar",
+   "sd"
+  ],
+  [
+   "et-am",
+   "Amhara",
+   "et"
+  ],
+  [
+   "et-ti",
+   "Tigray",
+   "et"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   36.25669,
+   13.29383
+  ]
+ }
+}

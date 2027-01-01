@@ -1,0 +1,170 @@
+{
+ "code": "sd-westdarfur",
+ "name": "West Darfur",
+ "wikidata": "Q846331",
+ "capital": [
+  "Geneina"
+ ],
+ "area_km2": 22257.0,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Ag Geneina",
+    "Beida",
+    "Foro Baranga",
+    "Habila - WD",
+    "Jebel Moon",
+    "Kereneik",
+    "Kulbus",
+    "Sirba"
+   ]
+  ]
+ ],
+ "mean_m": 835.4,
+ "high": {
+  "m": 1242.0,
+  "at": [
+   22.7126,
+   14.16296
+  ]
+ },
+ "low": {
+  "m": 561.5
+ },
+ "km": {
+  "roads": 11770.7,
+  "trails": 1046.2,
+  "tracks": 3880.8,
+  "streams": 16933.3,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 425,
+ "summits": [
+  {
+   "name": null,
+   "m": 1242.0,
+   "at": [
+    22.7126,
+    14.16296
+   ]
+  },
+  {
+   "name": null,
+   "m": 1205.0,
+   "at": [
+    22.72719,
+    14.16429
+   ]
+  },
+  {
+   "name": null,
+   "m": 1189.5,
+   "at": [
+    22.37288,
+    14.02427
+   ]
+  },
+  {
+   "name": null,
+   "m": 1182.5,
+   "at": [
+    22.72582,
+    14.10786
+   ]
+  },
+  {
+   "name": null,
+   "m": 1175.5,
+   "at": [
+    22.71621,
+    14.1503
+   ]
+  },
+  {
+   "name": null,
+   "m": 1162.5,
+   "at": [
+    22.70865,
+    14.12284
+   ]
+  },
+  {
+   "name": null,
+   "m": 1161.5,
+   "at": [
+    22.33804,
+    14.01178
+   ]
+  },
+  {
+   "name": null,
+   "m": 1157.5,
+   "at": [
+    22.3243,
+    14.00428
+   ]
+  },
+  {
+   "name": null,
+   "m": 1157.0,
+   "at": [
+    22.35126,
+    14.01594
+   ]
+  },
+  {
+   "name": null,
+   "m": 1156.5,
+   "at": [
+    22.40619,
+    14.04375
+   ]
+  }
+ ],
+ "extent_km": [
+  329.5,
+  155.1
+ ],
+ "bounds": [
+  21.8137,
+  12.0205,
+  23.2468,
+  14.9836
+ ],
+ "neighbors": [
+  [
+   "sd-centraldarfur",
+   "Central Darfur",
+   "sd"
+  ],
+  [
+   "sd-northdarfur",
+   "North Darfur",
+   "sd"
+  ],
+  [
+   "td-od",
+   "Ouaddaï",
+   "td"
+  ],
+  [
+   "td-si",
+   "Sila",
+   "td"
+  ],
+  [
+   "td-wf",
+   "Wadi Fira",
+   "td"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   22.7126,
+   14.16296
+  ]
+ }
+}

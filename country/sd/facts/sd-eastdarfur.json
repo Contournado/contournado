@@ -1,0 +1,172 @@
+{
+ "code": "sd-eastdarfur",
+ "name": "East Darfur",
+ "wikidata": "Q3545641",
+ "capital": [
+  "Ed Daein"
+ ],
+ "area_km2": 50775.7,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Abu Jabrah",
+    "Abu Karinka",
+    "Ad Du'ayn",
+    "Adila",
+    "Al Firdous",
+    "Assalaya",
+    "Bahr Al Arab",
+    "Shia'ria",
+    "Yassin"
+   ]
+  ]
+ ],
+ "mean_m": 463.4,
+ "high": {
+  "m": 837.0,
+  "at": [
+   25.52115,
+   12.85975
+  ],
+  "name": "Jebel Abu Taqiya"
+ },
+ "low": {
+  "m": 409.5
+ },
+ "km": {
+  "roads": 11113.5,
+  "trails": 130.5,
+  "tracks": 1657.9,
+  "streams": 3855.9,
+  "rail": 225.7
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 36,
+ "summits": [
+  {
+   "name": "Jebel Abu Taqiya",
+   "m": 837.0,
+   "at": [
+    25.52115,
+    12.85975
+   ]
+  },
+  {
+   "name": null,
+   "m": 779.5,
+   "at": [
+    25.44099,
+    12.25387
+   ]
+  },
+  {
+   "name": null,
+   "m": 778.5,
+   "at": [
+    25.46725,
+    12.27031
+   ]
+  },
+  {
+   "name": "Jebel Abu Goda",
+   "m": 774.0,
+   "at": [
+    25.70415,
+    12.73923
+   ]
+  },
+  {
+   "name": null,
+   "m": 773.5,
+   "at": [
+    25.64715,
+    12.70708
+   ]
+  },
+  {
+   "name": "Jebel Kurkado",
+   "m": 764.5,
+   "at": [
+    25.64441,
+    12.69418
+   ]
+  },
+  {
+   "name": null,
+   "m": 760.0,
+   "at": [
+    25.45232,
+    12.26243
+   ]
+  },
+  {
+   "name": null,
+   "m": 755.5,
+   "at": [
+    25.5215,
+    12.81038
+   ]
+  },
+  {
+   "name": null,
+   "m": 749.5,
+   "at": [
+    25.42073,
+    12.59167
+   ]
+  },
+  {
+   "name": null,
+   "m": 745.5,
+   "at": [
+    25.73316,
+    12.76116
+   ]
+  }
+ ],
+ "extent_km": [
+  387.6,
+  250.8
+ ],
+ "bounds": [
+  25.286,
+  9.4868,
+  27.5831,
+  12.9726
+ ],
+ "neighbors": [
+  [
+   "sd-northdarfur",
+   "North Darfur",
+   "sd"
+  ],
+  [
+   "sd-southdarfur",
+   "South Darfur",
+   "sd"
+  ],
+  [
+   "sd-westkordofan",
+   "West Kordofan",
+   "sd"
+  ],
+  [
+   "ss-bn",
+   "Northern Bahr el Ghazal",
+   "ss"
+  ],
+  [
+   "ss-bw",
+   "Western Bahr el Ghazal",
+   "ss"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   25.64715,
+   12.70708
+  ]
+ }
+}

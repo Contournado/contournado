@@ -1,0 +1,172 @@
+{
+ "code": "sd-rivernile",
+ "name": "River Nile",
+ "wikidata": "Q849297",
+ "capital": [
+  "Ad-Damir"
+ ],
+ "area_km2": 130406.5,
+ "population": 1472257,
+ "population_year": "2017",
+ "density_km2": 11.29,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Abu Hamad",
+    "Ad Damar",
+    "Al Buhaira",
+    "Al Matama",
+    "Atbara",
+    "Barbar",
+    "Shendi"
+   ]
+  ]
+ ],
+ "mean_m": 400.1,
+ "high": {
+  "m": 952.0,
+  "at": [
+   32.74037,
+   18.33652
+  ]
+ },
+ "low": {
+  "m": 233.0
+ },
+ "km": {
+  "roads": 12445.8,
+  "trails": 27.3,
+  "tracks": 1361.1,
+  "streams": 9865.8,
+  "rail": 907.4
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 710,
+ "summits": [
+  {
+   "name": null,
+   "m": 952.0,
+   "at": [
+    32.74037,
+    18.33652
+   ]
+  },
+  {
+   "name": null,
+   "m": 912.0,
+   "at": [
+    32.75788,
+    18.31273
+   ]
+  },
+  {
+   "name": null,
+   "m": 906.5,
+   "at": [
+    32.65523,
+    18.37318
+   ]
+  },
+  {
+   "name": null,
+   "m": 868.5,
+   "at": [
+    33.05949,
+    20.62435
+   ]
+  },
+  {
+   "name": null,
+   "m": 853.5,
+   "at": [
+    33.04765,
+    18.56726
+   ]
+  },
+  {
+   "name": null,
+   "m": 847.0,
+   "at": [
+    32.76029,
+    18.33016
+   ]
+  },
+  {
+   "name": null,
+   "m": 844.0,
+   "at": [
+    32.7196,
+    18.33098
+   ]
+  },
+  {
+   "name": "Harbah",
+   "m": 832.0,
+   "at": [
+    32.70003,
+    18.34743
+   ]
+  },
+  {
+   "name": null,
+   "m": 826.5,
+   "at": [
+    33.06533,
+    20.60057
+   ]
+  },
+  {
+   "name": null,
+   "m": 823.0,
+   "at": [
+    32.60631,
+    18.40967
+   ]
+  }
+ ],
+ "extent_km": [
+  690.8,
+  398.7
+ ],
+ "bounds": [
+  31.8857,
+  15.7871,
+  35.6711,
+  21.9997
+ ],
+ "neighbors": [
+  [
+   "sd-kassala",
+   "Kassala",
+   "sd"
+  ],
+  [
+   "sd-khartoum",
+   "Khartoum",
+   "sd"
+  ],
+  [
+   "sd-northern",
+   "Northern",
+   "sd"
+  ],
+  [
+   "sd-redsea",
+   "Red Sea",
+   "sd"
+  ],
+  [
+   "eg-asn",
+   "Aswan Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   32.74037,
+   18.33652
+  ]
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "code": "sd-whitenile",
+ "name": "White Nile",
+ "wikidata": "Q311371",
+ "capital": [
+  "Rabak"
+ ],
+ "area_km2": 37994.1,
+ "population": 2493900,
+ "population_year": "2018",
+ "density_km2": 65.64,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Ad Diwaim",
+    "Aj Jabalain",
+    "Al Gitaina",
+    "As Salam / Ar Rawat",
+    "Guli",
+    "Kosti",
+    "Rabak",
+    "Tendalti",
+    "Um Rimta"
+   ]
+  ]
+ ],
+ "mean_m": 398.4,
+ "high": {
+  "m": 656.0,
+  "at": [
+   31.65479,
+   14.35645
+  ]
+ },
+ "low": {
+  "m": 371.5
+ },
+ "km": {
+  "roads": 16017.5,
+  "trails": 1364.6,
+  "tracks": 4970.9,
+  "streams": 3190.7,
+  "rail": 143.2
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 37,
+ "summits": [
+  {
+   "name": null,
+   "m": 656.0,
+   "at": [
+    31.65479,
+    14.35645
+   ]
+  },
+  {
+   "name": null,
+   "m": 614.0,
+   "at": [
+    31.64174,
+    14.33882
+   ]
+  },
+  {
+   "name": null,
+   "m": 598.5,
+   "at": [
+    31.63745,
+    14.32734
+   ]
+  },
+  {
+   "name": null,
+   "m": 586.0,
+   "at": [
+    32.82964,
+    12.60809
+   ]
+  },
+  {
+   "name": null,
+   "m": 558.0,
+   "at": [
+    32.84148,
+    12.6096
+   ]
+  },
+  {
+   "name": "Jabal al `Arashkol",
+   "m": 549.0,
+   "at": [
+    32.10952,
+    14.16812
+   ]
+  },
+  {
+   "name": null,
+   "m": 513.5,
+   "at": [
+    32.10317,
+    14.16112
+   ]
+  },
+  {
+   "name": null,
+   "m": 507.0,
+   "at": [
+    32.89161,
+    13.41776
+   ]
+  },
+  {
+   "name": null,
+   "m": 499.5,
+   "at": [
+    32.81796,
+    12.58748
+   ]
+  },
+  {
+   "name": null,
+   "m": 496.0,
+   "at": [
+    32.10248,
+    13.84216
+   ]
+  }
+ ],
+ "extent_km": [
+  365.2,
+  186.7
+ ],
+ "bounds": [
+  31.5295,
+  11.9451,
+  33.2551,
+  15.2295
+ ],
+ "neighbors": [
+  [
+   "sd-gezira",
+   "Gezira",
+   "sd"
+  ],
+  [
+   "sd-khartoum",
+   "Khartoum",
+   "sd"
+  ],
+  [
+   "sd-northkordofan",
+   "North Kordofan",
+   "sd"
+  ],
+  [
+   "sd-sennar",
+   "Sennar",
+   "sd"
+  ],
+  [
+   "sd-southkordofan",
+   "South Kordofan",
+   "sd"
+  ],
+  [
+   "ss-nu",
+   "Upper Nile",
+   "ss"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   31.65479,
+   14.35645
+  ]
+ }
+}

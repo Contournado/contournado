@@ -1,0 +1,179 @@
+{
+ "code": "sd-northkordofan",
+ "name": "North Kordofan",
+ "wikidata": "Q864093",
+ "capital": [
+  "El-Obeid"
+ ],
+ "area_km2": 186148.1,
+ "population": 2216200,
+ "population_year": "2018",
+ "density_km2": 11.91,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Ar Rahad",
+    "Bara",
+    "Gebrat Al Sheikh",
+    "Gharb Bara",
+    "Sheikan",
+    "Soudari",
+    "Um Dam Haj Ahmed",
+    "Um Rawaba"
+   ]
+  ]
+ ],
+ "mean_m": 525.4,
+ "high": {
+  "m": 1412.0,
+  "at": [
+   30.70275,
+   12.47588
+  ],
+  "name": "Orgul"
+ },
+ "low": {
+  "m": 334.5
+ },
+ "km": {
+  "roads": 44201.3,
+  "trails": 2.0,
+  "tracks": 225.6,
+  "streams": 12757.9,
+  "rail": 275.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 784,
+ "summits": [
+  {
+   "name": "Orgul",
+   "m": 1412.0,
+   "at": [
+    30.70275,
+    12.47588
+   ]
+  },
+  {
+   "name": null,
+   "m": 1388.5,
+   "at": [
+    30.68421,
+    12.46415
+   ]
+  },
+  {
+   "name": null,
+   "m": 1387.0,
+   "at": [
+    30.71563,
+    12.48761
+   ]
+  },
+  {
+   "name": null,
+   "m": 1384.5,
+   "at": [
+    30.70327,
+    12.44387
+   ]
+  },
+  {
+   "name": null,
+   "m": 1384.0,
+   "at": [
+    30.72438,
+    12.47437
+   ]
+  },
+  {
+   "name": null,
+   "m": 1381.5,
+   "at": [
+    30.71065,
+    12.46532
+   ]
+  },
+  {
+   "name": null,
+   "m": 1379.0,
+   "at": [
+    30.66894,
+    12.42794
+   ]
+  },
+  {
+   "name": null,
+   "m": 1365.0,
+   "at": [
+    30.7194,
+    12.45845
+   ]
+  },
+  {
+   "name": null,
+   "m": 1340.5,
+   "at": [
+    30.72558,
+    12.44387
+   ]
+  },
+  {
+   "name": null,
+   "m": 1317.0,
+   "at": [
+    30.65331,
+    12.41905
+   ]
+  }
+ ],
+ "extent_km": [
+  475.4,
+  583.9
+ ],
+ "bounds": [
+  26.941,
+  12.2539,
+  32.3557,
+  16.5295
+ ],
+ "neighbors": [
+  [
+   "sd-khartoum",
+   "Khartoum",
+   "sd"
+  ],
+  [
+   "sd-northdarfur",
+   "North Darfur",
+   "sd"
+  ],
+  [
+   "sd-northern",
+   "Northern",
+   "sd"
+  ],
+  [
+   "sd-southkordofan",
+   "South Kordofan",
+   "sd"
+  ],
+  [
+   "sd-westkordofan",
+   "West Kordofan",
+   "sd"
+  ],
+  [
+   "sd-whitenile",
+   "White Nile",
+   "sd"
+  ]
+ ],
+ "sample": {
+  "name": "Orgul",
+  "at": [
+   30.70275,
+   12.47588
+  ]
+ }
+}

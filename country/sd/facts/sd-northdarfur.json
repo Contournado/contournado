@@ -1,0 +1,208 @@
+{
+ "code": "sd-northdarfur",
+ "name": "North Darfur",
+ "wikidata": "Q688306",
+ "capital": [
+  "Al-Fashir"
+ ],
+ "area_km2": 317220.3,
+ "population": 1583179,
+ "population_year": "",
+ "density_km2": 4.99,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Al Fasher",
+    "Al Koma",
+    "Al Lait",
+    "Al Malha",
+    "As Serief",
+    "At Tawisha",
+    "At Tina",
+    "Dar As Salam",
+    "Kebkabiya",
+    "Kelemando",
+    "Kernoi",
+    "Kutum",
+    "Melit",
+    "Saraf Omra",
+    "Tawila",
+    "Um Baru",
+    "Um Kadadah"
+   ]
+  ]
+ ],
+ "mean_m": 729.7,
+ "high": {
+  "m": 2336.0,
+  "at": [
+   24.31403,
+   13.832
+  ],
+  "name": "Jabal Gurgei"
+ },
+ "low": {
+  "m": 452.5
+ },
+ "km": {
+  "roads": 49955.3,
+  "trails": 522.0,
+  "tracks": 5310.8,
+  "streams": 18775.2,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1119,
+ "summits": [
+  {
+   "name": "Jabal Gurgei",
+   "m": 2336.0,
+   "at": [
+    24.31403,
+    13.832
+   ]
+  },
+  {
+   "name": null,
+   "m": 2198.0,
+   "at": [
+    24.33961,
+    13.83416
+   ]
+  },
+  {
+   "name": "Jebel Tarbir",
+   "m": 2007.5,
+   "at": [
+    26.54958,
+    15.3086
+   ]
+  },
+  {
+   "name": "Jabal Nogei",
+   "m": 1997.0,
+   "at": [
+    24.39076,
+    13.42677
+   ]
+  },
+  {
+   "name": "Jabal Ubbor",
+   "m": 1983.0,
+   "at": [
+    26.50392,
+    15.31953
+   ]
+  },
+  {
+   "name": null,
+   "m": 1950.5,
+   "at": [
+    26.55147,
+    15.32466
+   ]
+  },
+  {
+   "name": "Jebel Bulgi",
+   "m": 1947.5,
+   "at": [
+    24.43213,
+    13.78482
+   ]
+  },
+  {
+   "name": null,
+   "m": 1935.5,
+   "at": [
+    24.27815,
+    13.85499
+   ]
+  },
+  {
+   "name": null,
+   "m": 1931.5,
+   "at": [
+    24.44106,
+    13.76664
+   ]
+  },
+  {
+   "name": null,
+   "m": 1913.5,
+   "at": [
+    24.27953,
+    13.8365
+   ]
+  }
+ ],
+ "extent_km": [
+  919.9,
+  510.0
+ ],
+ "bounds": [
+  22.7825,
+  11.7481,
+  27.5456,
+  20.0205
+ ],
+ "neighbors": [
+  [
+   "sd-centraldarfur",
+   "Central Darfur",
+   "sd"
+  ],
+  [
+   "sd-eastdarfur",
+   "East Darfur",
+   "sd"
+  ],
+  [
+   "sd-northkordofan",
+   "North Kordofan",
+   "sd"
+  ],
+  [
+   "sd-northern",
+   "Northern",
+   "sd"
+  ],
+  [
+   "sd-southdarfur",
+   "South Darfur",
+   "sd"
+  ],
+  [
+   "sd-westdarfur",
+   "West Darfur",
+   "sd"
+  ],
+  [
+   "sd-westkordofan",
+   "West Kordofan",
+   "sd"
+  ],
+  [
+   "td-ee",
+   "Ennedi-Est",
+   "td"
+  ],
+  [
+   "ly-kf",
+   "Kufra",
+   "ly"
+  ],
+  [
+   "td-wf",
+   "Wadi Fira",
+   "td"
+  ]
+ ],
+ "sample": {
+  "name": "Jabal Gurgei",
+  "at": [
+   24.31403,
+   13.832
+  ]
+ }
+}

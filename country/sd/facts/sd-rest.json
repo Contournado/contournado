@@ -1,0 +1,61 @@
+{
+ "code": "sd-rest",
+ "name": "Other parts of Sudan",
+ "area_km2": 33.3,
+ "mean_m": 19.1,
+ "high": {
+  "m": 89.5,
+  "at": [
+   37.26365,
+   20.78556
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 0.0,
+  "trails": 0.0,
+  "tracks": 0.0,
+  "streams": 0.0,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 89.5,
+   "at": [
+    37.26365,
+    20.78556
+   ]
+  },
+  {
+   "name": null,
+   "m": 88.0,
+   "at": [
+    37.26914,
+    20.81862
+   ]
+  }
+ ],
+ "extent_km": [
+  11.7,
+  4.2
+ ],
+ "bounds": [
+  37.2434,
+  20.7498,
+  37.2835,
+  20.855
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": null,
+  "at": [
+   37.26365,
+   20.78556
+  ]
+ }
+}

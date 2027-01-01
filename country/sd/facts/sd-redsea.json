@@ -1,0 +1,175 @@
+{
+ "code": "sd-redsea",
+ "name": "Red Sea",
+ "wikidata": "Q310120",
+ "capital": [
+  "Port Sudan"
+ ],
+ "area_km2": 215609.2,
+ "population": 1482100,
+ "population_year": "2018",
+ "density_km2": 6.87,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Agig",
+    "Al Ganab",
+    "Dordieb",
+    "Hala'ib",
+    "Haya",
+    "Jubayt Elma'aadin",
+    "Port Sudan",
+    "Sawakin",
+    "Sinkat",
+    "Tawkar"
+   ]
+  ]
+ ],
+ "mean_m": 499.6,
+ "high": {
+  "m": 2754.5,
+  "at": [
+   38.00557,
+   17.56229
+  ]
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 8586.3,
+  "trails": 33.7,
+  "tracks": 2690.6,
+  "streams": 11290.1,
+  "rail": 390.2
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1772,
+ "summits": [
+  {
+   "name": null,
+   "m": 2754.5,
+   "at": [
+    38.00557,
+    17.56229
+   ]
+  },
+  {
+   "name": null,
+   "m": 2726.5,
+   "at": [
+    38.05793,
+    17.56851
+   ]
+  },
+  {
+   "name": null,
+   "m": 2684.0,
+   "at": [
+    38.01707,
+    17.5528
+   ]
+  },
+  {
+   "name": null,
+   "m": 2581.5,
+   "at": [
+    38.07097,
+    17.50582
+   ]
+  },
+  {
+   "name": null,
+   "m": 2576.5,
+   "at": [
+    38.07115,
+    17.48568
+   ]
+  },
+  {
+   "name": null,
+   "m": 2538.0,
+   "at": [
+    38.07715,
+    17.53512
+   ]
+  },
+  {
+   "name": null,
+   "m": 2517.5,
+   "at": [
+    38.05226,
+    17.60729
+   ]
+  },
+  {
+   "name": null,
+   "m": 2517.5,
+   "at": [
+    38.04076,
+    17.5654
+   ]
+  },
+  {
+   "name": null,
+   "m": 2409.0,
+   "at": [
+    38.19474,
+    17.54756
+   ]
+  },
+  {
+   "name": null,
+   "m": 2392.5,
+   "at": [
+    37.96798,
+    17.66438
+   ]
+  }
+ ],
+ "extent_km": [
+  682.9,
+  556.7
+ ],
+ "bounds": [
+  33.2585,
+  17.0015,
+  38.5824,
+  23.1429
+ ],
+ "neighbors": [
+  [
+   "sd-kassala",
+   "Kassala",
+   "sd"
+  ],
+  [
+   "sd-rivernile",
+   "River Nile",
+   "sd"
+  ],
+  [
+   "er-an",
+   "Anseba Region",
+   "er"
+  ],
+  [
+   "er-sk",
+   "Northen Red Sea Region",
+   "er"
+  ],
+  [
+   "eg-ba",
+   "Red Sea Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   37.96798,
+   17.66438
+  ]
+ }
+}

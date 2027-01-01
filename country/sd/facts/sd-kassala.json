@@ -1,0 +1,186 @@
+{
+ "code": "sd-kassala",
+ "name": "Kassala",
+ "wikidata": "Q954963",
+ "capital": [
+  "Kassala"
+ ],
+ "area_km2": 48697.5,
+ "population": 2519100,
+ "population_year": "2018",
+ "density_km2": 51.73,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Halfa Aj Jadeedah",
+    "Madeinat Kassala",
+    "Reifi Aroma",
+    "Reifi Gharb Kassala",
+    "Reifi Hamashkureib",
+    "Reifi Kassla",
+    "Reifi Khashm Elgirba",
+    "Reifi Nahr Atbara",
+    "Reifi Shamal Ad Delta",
+    "Reifi Telkok",
+    "Reifi Wad Elhilaiw"
+   ]
+  ]
+ ],
+ "mean_m": 460.6,
+ "high": {
+  "m": 1563.0,
+  "at": [
+   37.03088,
+   16.79936
+  ]
+ },
+ "low": {
+  "m": 360.5
+ },
+ "km": {
+  "roads": 7933.1,
+  "trails": 137.1,
+  "tracks": 1589.4,
+  "streams": 2940.1,
+  "rail": 13.3
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 169,
+ "summits": [
+  {
+   "name": null,
+   "m": 1563.0,
+   "at": [
+    37.03088,
+    16.79936
+   ]
+  },
+  {
+   "name": null,
+   "m": 1371.5,
+   "at": [
+    36.98075,
+    16.72014
+   ]
+  },
+  {
+   "name": null,
+   "m": 1369.0,
+   "at": [
+    37.01131,
+    16.78654
+   ]
+  },
+  {
+   "name": null,
+   "m": 1338.5,
+   "at": [
+    36.99225,
+    16.73855
+   ]
+  },
+  {
+   "name": null,
+   "m": 1335.5,
+   "at": [
+    36.98796,
+    16.99219
+   ]
+  },
+  {
+   "name": null,
+   "m": 1296.5,
+   "at": [
+    36.96633,
+    16.43254
+   ]
+  },
+  {
+   "name": null,
+   "m": 1230.5,
+   "at": [
+    37.00118,
+    17.0045
+   ]
+  },
+  {
+   "name": null,
+   "m": 1208.0,
+   "at": [
+    36.60172,
+    15.54276
+   ]
+  },
+  {
+   "name": null,
+   "m": 1196.5,
+   "at": [
+    36.96204,
+    16.4169
+   ]
+  },
+  {
+   "name": null,
+   "m": 1195.5,
+   "at": [
+    36.42594,
+    15.41156
+   ]
+  }
+ ],
+ "extent_km": [
+  333.7,
+  301.7
+ ],
+ "bounds": [
+  34.2156,
+  14.2063,
+  37.031,
+  17.2073
+ ],
+ "neighbors": [
+  [
+   "sd-gedaref",
+   "Gedaref",
+   "sd"
+  ],
+  [
+   "sd-khartoum",
+   "Khartoum",
+   "sd"
+  ],
+  [
+   "sd-redsea",
+   "Red Sea",
+   "sd"
+  ],
+  [
+   "sd-rivernile",
+   "River Nile",
+   "sd"
+  ],
+  [
+   "er-an",
+   "Anseba Region",
+   "er"
+  ],
+  [
+   "er-gb",
+   "Gash-Barka Region",
+   "er"
+  ],
+  [
+   "et-ti",
+   "Tigray",
+   "et"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   36.42594,
+   15.41156
+  ]
+ }
+}

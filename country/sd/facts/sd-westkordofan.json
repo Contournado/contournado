@@ -1,0 +1,189 @@
+{
+ "code": "sd-westkordofan",
+ "name": "West Kordofan",
+ "wikidata": "Q536396",
+ "capital": [
+  "Al-Fulah"
+ ],
+ "area_km2": 106309.6,
+ "population": 1800000,
+ "population_year": "2023",
+ "density_km2": 16.93,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Abu Zabad",
+    "Abyei",
+    "Al Dibab",
+    "Al Idia",
+    "Al Khiwai",
+    "Al Lagowa",
+    "Al Meiram",
+    "An Nuhud",
+    "As Salam - WK",
+    "As Sunut",
+    "Babanusa",
+    "Ghubaish",
+    "Keilak",
+    "Wad Bandah"
+   ]
+  ]
+ ],
+ "mean_m": 518.1,
+ "high": {
+  "m": 968.5,
+  "at": [
+   29.25084,
+   11.54419
+  ]
+ },
+ "low": {
+  "m": 391.5
+ },
+ "km": {
+  "roads": 29970.3,
+  "trails": 946.2,
+  "tracks": 2635.1,
+  "streams": 7568.9,
+  "rail": 300.8
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 154,
+ "summits": [
+  {
+   "name": null,
+   "m": 968.5,
+   "at": [
+    29.25084,
+    11.54419
+   ]
+  },
+  {
+   "name": null,
+   "m": 956.5,
+   "at": [
+    29.26526,
+    11.5526
+   ]
+  },
+  {
+   "name": null,
+   "m": 945.0,
+   "at": [
+    29.25685,
+    11.57177
+   ]
+  },
+  {
+   "name": null,
+   "m": 936.0,
+   "at": [
+    29.2517,
+    11.56
+   ]
+  },
+  {
+   "name": null,
+   "m": 935.5,
+   "at": [
+    29.11901,
+    11.61382
+   ]
+  },
+  {
+   "name": null,
+   "m": 924.5,
+   "at": [
+    29.2347,
+    11.56353
+   ]
+  },
+  {
+   "name": null,
+   "m": 910.0,
+   "at": [
+    29.28878,
+    11.37023
+   ]
+  },
+  {
+   "name": null,
+   "m": 906.5,
+   "at": [
+    29.21685,
+    11.56538
+   ]
+  },
+  {
+   "name": null,
+   "m": 904.5,
+   "at": [
+    29.23779,
+    11.54201
+   ]
+  },
+  {
+   "name": null,
+   "m": 901.5,
+   "at": [
+    27.78262,
+    13.93515
+   ]
+  }
+ ],
+ "extent_km": [
+  502.6,
+  317.9
+ ],
+ "bounds": [
+  27.0642,
+  9.6034,
+  29.9819,
+  14.1231
+ ],
+ "neighbors": [
+  [
+   "sd-abyeipca",
+   "Abyei PCA",
+   "sd"
+  ],
+  [
+   "sd-eastdarfur",
+   "East Darfur",
+   "sd"
+  ],
+  [
+   "sd-northdarfur",
+   "North Darfur",
+   "sd"
+  ],
+  [
+   "sd-northkordofan",
+   "North Kordofan",
+   "sd"
+  ],
+  [
+   "sd-southkordofan",
+   "South Kordofan",
+   "sd"
+  ],
+  [
+   "ss-bn",
+   "Northern Bahr el Ghazal",
+   "ss"
+  ],
+  [
+   "ss-uy",
+   "Unity",
+   "ss"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   29.25084,
+   11.54419
+  ]
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "code": "sd-gezira",
+ "name": "Gezira",
+ "wikidata": "Q309469",
+ "capital": [
+  "Wad Madani"
+ ],
+ "area_km2": 27153.8,
+ "population": 4926555,
+ "population_year": "2017",
+ "density_km2": 181.43,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Al Hasahisa",
+    "Al Kamlin",
+    "Al Manaqil",
+    "Al Qurashi",
+    "Janub Al Jazirah",
+    "Medani Al Kubra",
+    "Sharg Al Jazirah",
+    "Um Algura"
+   ]
+  ]
+ ],
+ "mean_m": 410.2,
+ "high": {
+  "m": 564.5,
+  "at": [
+   33.74356,
+   14.82226
+  ],
+  "name": "Jabal al Lebaitor"
+ },
+ "low": {
+  "m": 374.5
+ },
+ "km": {
+  "roads": 17614.7,
+  "trails": 118.8,
+  "tracks": 697.6,
+  "streams": 4650.2,
+  "rail": 240.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": "Jabal al Lebaitor",
+   "m": 564.5,
+   "at": [
+    33.74356,
+    14.82226
+   ]
+  },
+  {
+   "name": null,
+   "m": 477.0,
+   "at": [
+    33.46084,
+    15.34933
+   ]
+  },
+  {
+   "name": null,
+   "m": 475.5,
+   "at": [
+    34.26129,
+    14.68249
+   ]
+  },
+  {
+   "name": null,
+   "m": 475.0,
+   "at": [
+    33.45019,
+    15.34552
+   ]
+  },
+  {
+   "name": null,
+   "m": 475.0,
+   "at": [
+    34.27142,
+    14.6986
+   ]
+  },
+  {
+   "name": null,
+   "m": 474.0,
+   "at": [
+    34.28,
+    14.71935
+   ]
+  },
+  {
+   "name": null,
+   "m": 473.0,
+   "at": [
+    33.38719,
+    15.33791
+   ]
+  },
+  {
+   "name": null,
+   "m": 473.0,
+   "at": [
+    34.28378,
+    14.73512
+   ]
+  },
+  {
+   "name": null,
+   "m": 472.5,
+   "at": [
+    34.27915,
+    14.74292
+   ]
+  },
+  {
+   "name": null,
+   "m": 470.0,
+   "at": [
+    33.42959,
+    15.35695
+   ]
+  }
+ ],
+ "extent_km": [
+  212.7,
+  208.6
+ ],
+ "bounds": [
+  32.3495,
+  13.5549,
+  34.2855,
+  15.4679
+ ],
+ "neighbors": [
+  [
+   "sd-gedaref",
+   "Gedaref",
+   "sd"
+  ],
+  [
+   "sd-khartoum",
+   "Khartoum",
+   "sd"
+  ],
+  [
+   "sd-sennar",
+   "Sennar",
+   "sd"
+  ],
+  [
+   "sd-whitenile",
+   "White Nile",
+   "sd"
+  ]
+ ],
+ "sample": {
+  "name": "Jabal al Lebaitor",
+  "at": [
+   33.74356,
+   14.82226
+  ]
+ }
+}

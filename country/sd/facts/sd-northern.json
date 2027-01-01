@@ -1,0 +1,182 @@
+{
+ "code": "sd-northern",
+ "name": "Northern",
+ "wikidata": "Q310118",
+ "capital": [
+  "Dongola"
+ ],
+ "area_km2": 364119.7,
+ "population": 936300,
+ "population_year": "2018",
+ "density_km2": 2.57,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Ad Dabbah",
+    "Al Burgaig",
+    "Al Golid",
+    "Delgo",
+    "Dongola",
+    "Halfa",
+    "Merwoe"
+   ]
+  ]
+ ],
+ "mean_m": 398.3,
+ "high": {
+  "m": 1890.5,
+  "at": [
+   24.99982,
+   21.91605
+  ]
+ },
+ "low": {
+  "m": 171.0
+ },
+ "km": {
+  "roads": 17448.7,
+  "trails": 67.2,
+  "tracks": 2616.4,
+  "streams": 10608.2,
+  "rail": 272.8
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 566,
+ "summits": [
+  {
+   "name": null,
+   "m": 1890.5,
+   "at": [
+    24.99982,
+    21.91605
+   ]
+  },
+  {
+   "name": null,
+   "m": 1694.5,
+   "at": [
+    25.01664,
+    21.93341
+   ]
+  },
+  {
+   "name": "Jabal Kissu",
+   "m": 1638.5,
+   "at": [
+    25.14195,
+    21.58282
+   ]
+  },
+  {
+   "name": null,
+   "m": 1588.5,
+   "at": [
+    25.00497,
+    21.95522
+   ]
+  },
+  {
+   "name": null,
+   "m": 1563.5,
+   "at": [
+    25.01698,
+    21.96191
+   ]
+  },
+  {
+   "name": "Hasanain Peak",
+   "m": 1552.0,
+   "at": [
+    25.05115,
+    21.91223
+   ]
+  },
+  {
+   "name": null,
+   "m": 1548.5,
+   "at": [
+    25.06419,
+    21.89773
+   ]
+  },
+  {
+   "name": null,
+   "m": 1520.0,
+   "at": [
+    24.99948,
+    21.93946
+   ]
+  },
+  {
+   "name": null,
+   "m": 1428.0,
+   "at": [
+    25.15105,
+    21.55983
+   ]
+  },
+  {
+   "name": null,
+   "m": 1371.0,
+   "at": [
+    25.00772,
+    21.99359
+   ]
+  }
+ ],
+ "extent_km": [
+  633.9,
+  804.0
+ ],
+ "bounds": [
+  24.9978,
+  16.5247,
+  32.6537,
+  22.2254
+ ],
+ "neighbors": [
+  [
+   "sd-khartoum",
+   "Khartoum",
+   "sd"
+  ],
+  [
+   "sd-northdarfur",
+   "North Darfur",
+   "sd"
+  ],
+  [
+   "sd-northkordofan",
+   "North Kordofan",
+   "sd"
+  ],
+  [
+   "sd-rivernile",
+   "River Nile",
+   "sd"
+  ],
+  [
+   "eg-asn",
+   "Aswan Governorate",
+   "eg"
+  ],
+  [
+   "ly-kf",
+   "Kufra",
+   "ly"
+  ],
+  [
+   "eg-wad",
+   "New Valley Governorate",
+   "eg"
+  ]
+ ],
+ "sample": {
+  "name": "Jabal Kissu",
+  "at": [
+   25.14195,
+   21.58282
+  ]
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "code": "sd-southkordofan",
+ "name": "South Kordofan",
+ "wikidata": "Q465490",
+ "capital": [
+  "Kaduqli"
+ ],
+ "area_km2": 79330.7,
+ "population": 1300700,
+ "population_year": "2018",
+ "density_km2": 16.4,
+ "subdivisions": [
+  [
+   "District",
+   [
+    "Abassiya",
+    "Abu Jubayhah",
+    "Abu Kershola",
+    "Al Buram",
+    "Al Leri",
+    "Al Quoz",
+    "Ar Rashad",
+    "Ar Reif Ash Shargi",
+    "At Tadamon - SK",
+    "Delami",
+    "Dilling",
+    "Ghadeer",
+    "Habila - SK",
+    "Heiban",
+    "Kadugli",
+    "Talawdi",
+    "Um Durein"
+   ]
+  ]
+ ],
+ "mean_m": 550.7,
+ "high": {
+  "m": 1456.5,
+  "at": [
+   31.07028,
+   11.98299
+  ],
+  "name": "Jabal Temading"
+ },
+ "low": {
+  "m": 383.5
+ },
+ "km": {
+  "roads": 14035.1,
+  "trails": 74.8,
+  "tracks": 592.8,
+  "streams": 8984.4,
+  "rail": 47.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 561,
+ "summits": [
+  {
+   "name": "Jabal Temading",
+   "m": 1456.5,
+   "at": [
+    31.07028,
+    11.98299
+   ]
+  },
+  {
+   "name": null,
+   "m": 1419.0,
+   "at": [
+    31.06891,
+    12.00851
+   ]
+  },
+  {
+   "name": null,
+   "m": 1365.0,
+   "at": [
+    31.07835,
+    12.00011
+   ]
+  },
+  {
+   "name": "Jabal Tibron",
+   "m": 1364.0,
+   "at": [
+    31.06753,
+    11.94974
+   ]
+  },
+  {
+   "name": null,
+   "m": 1363.0,
+   "at": [
+    31.08899,
+    12.03051
+   ]
+  },
+  {
+   "name": null,
+   "m": 1355.5,
+   "at": [
+    30.48715,
+    11.25089
+   ]
+  },
+  {
+   "name": null,
+   "m": 1340.0,
+   "at": [
+    31.08539,
+    12.01203
+   ]
+  },
+  {
+   "name": "Jabal Torai",
+   "m": 1332.0,
+   "at": [
+    31.06444,
+    11.99558
+   ]
+  },
+  {
+   "name": null,
+   "m": 1330.5,
+   "at": [
+    31.04985,
+    11.9274
+   ]
+  },
+  {
+   "name": null,
+   "m": 1326.5,
+   "at": [
+    31.118,
+    12.0488
+   ]
+  }
+ ],
+ "extent_km": [
+  336.6,
+  353.3
+ ],
+ "bounds": [
+  29.2238,
+  9.7189,
+  32.4599,
+  12.7457
+ ],
+ "neighbors": [
+  [
+   "sd-northkordofan",
+   "North Kordofan",
+   "sd"
+  ],
+  [
+   "sd-westkordofan",
+   "West Kordofan",
+   "sd"
+  ],
+  [
+   "sd-whitenile",
+   "White Nile",
+   "sd"
+  ],
+  [
+   "ss-uy",
+   "Unity",
+   "ss"
+  ],
+  [
+   "ss-nu",
+   "Upper Nile",
+   "ss"
+  ]
+ ],
+ "sample": {
+  "name": "Jabal Temading",
+  "at": [
+   31.07028,
+   11.98299
+  ]
+ }
+}
