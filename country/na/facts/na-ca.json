@@ -1,0 +1,178 @@
+{
+ "code": "na-ca",
+ "name": "Caprivi",
+ "wikidata": "Q473190",
+ "capital": [
+  "Katima Mulilo"
+ ],
+ "also": "Zambezi Region",
+ "area_km2": 20017.6,
+ "population": 90596,
+ "population_year": "2011",
+ "density_km2": 4.53,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Arandis",
+    "Kabe",
+    "Katima Muliro Rural",
+    "Katima Muliro Urban",
+    "Kongola",
+    "Linyandi",
+    "Sibinda"
+   ]
+  ]
+ ],
+ "mean_m": 980.7,
+ "high": {
+  "m": 1099.0,
+  "at": [
+   21.17023,
+   -18.16045
+  ]
+ },
+ "low": {
+  "m": 921.0
+ },
+ "km": {
+  "roads": 1932.6,
+  "trails": 275.7,
+  "tracks": 3399.4,
+  "streams": 1056.7,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1099.0,
+   "at": [
+    21.17023,
+    -18.16045
+   ]
+  },
+  {
+   "name": null,
+   "m": 1098.0,
+   "at": [
+    21.07547,
+    -18.0033
+   ]
+  },
+  {
+   "name": null,
+   "m": 1096.5,
+   "at": [
+    21.0801,
+    -18.05848
+   ]
+  },
+  {
+   "name": null,
+   "m": 1095.5,
+   "at": [
+    21.05058,
+    -18.08981
+   ]
+  },
+  {
+   "name": null,
+   "m": 1095.0,
+   "at": [
+    21.01453,
+    -18.06957
+   ]
+  },
+  {
+   "name": null,
+   "m": 1094.5,
+   "at": [
+    21.06963,
+    -18.04999
+   ]
+  },
+  {
+   "name": null,
+   "m": 1093.0,
+   "at": [
+    21.20713,
+    -18.29121
+   ]
+  },
+  {
+   "name": null,
+   "m": 1092.0,
+   "at": [
+    21.00474,
+    -18.15637
+   ]
+  },
+  {
+   "name": null,
+   "m": 1091.5,
+   "at": [
+    21.17126,
+    -18.22438
+   ]
+  },
+  {
+   "name": null,
+   "m": 1091.0,
+   "at": [
+    20.99427,
+    -18.15604
+   ]
+  }
+ ],
+ "extent_km": [
+  112.0,
+  452.5
+ ],
+ "bounds": [
+  20.9865,
+  -18.4782,
+  25.2598,
+  -17.4713
+ ],
+ "neighbors": [
+  [
+   "na-ok",
+   "Kavango",
+   "na"
+  ],
+  [
+   "bw-ch",
+   "Chobe District",
+   "bw"
+  ],
+  [
+   "ao-ccu",
+   "Cuando Cubango",
+   "ao"
+  ],
+  [
+   "bw-nw",
+   "North-West District",
+   "bw"
+  ],
+  [
+   "zm-07",
+   "Southern",
+   "zm"
+  ],
+  [
+   "zm-01",
+   "Western",
+   "zm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   21.17023,
+   -18.16045
+  ]
+ }
+}
