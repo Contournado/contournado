@@ -1,0 +1,67 @@
+{
+ "code": "ly-sb",
+ "name": "Sabha",
+ "bounds": [
+  13.93238,
+  26.24692,
+  16.28072,
+  27.74119
+ ],
+ "made": "2027-01-01",
+ "files": [
+  {
+   "name": "ly-sb-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 3995102,
+   "sha256": "6a55000d342f0571503125ba6d6c44f700b71efe19b0442102c88acdc39cf808"
+  },
+  {
+   "name": "ly-sb-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 11861232,
+   "sha256": "0bcfd443d4f2ea7902ad533c5a3fa7b9b6cb55961bfb3e76945ff4c23bb7ca42"
+  },
+  {
+   "name": "ly-sb-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 48774308,
+   "sha256": "db7d3b808b13e66061ca9be55642f4dc36bc42aa360ed3888b83ed436a2aca7b"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap contributors",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
