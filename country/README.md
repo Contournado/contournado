@@ -123,6 +123,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [lv](lv/) | Latvia | 43 districts | 925 MB | [lv-v1](https://github.com/Contournado/contournado/releases/tag/lv-v1) | https://contournado.com/country/lv/ |
 | [lb](lb/) | Lebanon | 9 districts | 235 MB | [lb-v1](https://github.com/Contournado/contournado/releases/tag/lb-v1) | https://contournado.com/country/lb/ |
 | [ls](ls/) | Lesotho | 10 districts | 943 MB | [ls-v1](https://github.com/Contournado/contournado/releases/tag/ls-v1) | https://contournado.com/country/ls/ |
+| [lr](lr/) | Liberia | 15 districts | 1.1 GB | [lr-v1](https://github.com/Contournado/contournado/releases/tag/lr-v1) | https://contournado.com/country/lr/ |
 | [li](li/) | Liechtenstein | the whole country | 37 MB | [li-v1](https://github.com/Contournado/contournado/releases/tag/li-v1) | https://contournado.com/country/li/ |
 | [lt](lt/) | Lithuania | 10 districts | 840 MB | [lt-v1](https://github.com/Contournado/contournado/releases/tag/lt-v1) | https://contournado.com/country/lt/ |
 | [lu](lu/) | Luxembourg | the whole country | 50 MB | [lu-v1](https://github.com/Contournado/contournado/releases/tag/lu-v1) | https://contournado.com/country/lu/ |
