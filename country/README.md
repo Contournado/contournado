@@ -136,6 +136,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [mt](mt/) | Malta | the whole country | 2 MB | [mt-v1](https://github.com/Contournado/contournado/releases/tag/mt-v1) | https://contournado.com/country/mt/ |
 | [mh](mh/) | Marshall Islands | the whole country | 1 MB | [mh-v1](https://github.com/Contournado/contournado/releases/tag/mh-v1) | https://contournado.com/country/mh/ |
 | [mq](mq/) | Martinique | the whole country | 12 MB | [mq-v1](https://github.com/Contournado/contournado/releases/tag/mq-v1) | https://contournado.com/country/mq/ |
+| [mr](mr/) | Mauritania | 13 districts | 2.5 GB | [mr-v1](https://github.com/Contournado/contournado/releases/tag/mr-v1) | https://contournado.com/country/mr/ |
 | [mx](mx/) | Mexico | 33 districts | 14.8 GB | [mx-v1](https://github.com/Contournado/contournado/releases/tag/mx-v1) | https://contournado.com/country/mx/ |
 | [fm](fm/) | Micronesia | the whole country | 5 MB | [fm-v1](https://github.com/Contournado/contournado/releases/tag/fm-v1) | https://contournado.com/country/fm/ |
 | [md](md/) | Moldova | the whole country | 217 MB | [md-v1](https://github.com/Contournado/contournado/releases/tag/md-v1) | https://contournado.com/country/md/ |

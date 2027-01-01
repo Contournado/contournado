@@ -1,0 +1,67 @@
+{
+ "code": "mr-as",
+ "name": "Assaba",
+ "bounds": [
+  -12.83903,
+  15.10362,
+  -10.58464,
+  18.31099
+ ],
+ "made": "2027-01-01",
+ "files": [
+  {
+   "name": "mr-as-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 15356785,
+   "sha256": "967b1f82f045da0a7079826c031d4458ad7f591eeabac6e3bed5aaa65ee1356f"
+  },
+  {
+   "name": "mr-as-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 32610926,
+   "sha256": "9677a54ec59d24d57ed3ed76e5fdd286fd5f08a38a1e374e680c808b2a5e98e5"
+  },
+  {
+   "name": "mr-as-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 83751803,
+   "sha256": "1b284241e8a8881ed6e4261ed4132399e190cf87b61c2700548379ba3b2dd1b8"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Princeton University Library, through geoBoundaries",
+   "license": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/MRT/ADM1/geoBoundaries-MRT-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
