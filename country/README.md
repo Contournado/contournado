@@ -194,10 +194,13 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [sa](sa/) | Saudi Arabia | 14 districts | 7.7 GB | [sa-v1](https://github.com/Contournado/contournado/releases/tag/sa-v1) | https://contournado.com/country/sa/ |
 | [sn](sn/) | Senegal | 13 districts | 613 MB | [sn-v1](https://github.com/Contournado/contournado/releases/tag/sn-v1) | https://contournado.com/country/sn/ |
 | [rs](rs/) | Serbia | 25 districts | 1.8 GB | [rs-v1](https://github.com/Contournado/contournado/releases/tag/rs-v1) | https://contournado.com/country/rs/ |
+| [sc](sc/) | Seychelles | the whole country | 3 MB | [sc-v1](https://github.com/Contournado/contournado/releases/tag/sc-v1) | https://contournado.com/country/sc/ |
+| [sl](sl/) | Sierra Leone | 4 districts | 488 MB | [sl-v1](https://github.com/Contournado/contournado/releases/tag/sl-v1) | https://contournado.com/country/sl/ |
 | [sg](sg/) | Singapore | the whole country | 22 MB | [sg-v1](https://github.com/Contournado/contournado/releases/tag/sg-v1) | https://contournado.com/country/sg/ |
 | [sk](sk/) | Slovakia | 8 districts | 1.0 GB | [sk-v1](https://github.com/Contournado/contournado/releases/tag/sk-v1) | https://contournado.com/country/sk/ |
 | [si](si/) | Slovenia | 2 districts | 524 MB | [si-v1](https://github.com/Contournado/contournado/releases/tag/si-v1) | https://contournado.com/country/si/ |
 | [sb](sb/) | Solomon Islands | 11 districts | 297 MB | [sb-v1](https://github.com/Contournado/contournado/releases/tag/sb-v1) | https://contournado.com/country/sb/ |
+| [so](so/) | Somalia | 19 districts | 1.7 GB | [so-v1](https://github.com/Contournado/contournado/releases/tag/so-v1) | https://contournado.com/country/so/ |
 | [gs](gs/) | South Georgia and the South Sandwich Islands | the whole country | 54 MB | [gs-v1](https://github.com/Contournado/contournado/releases/tag/gs-v1) | https://contournado.com/country/gs/ |
 | [kr](kr/) | South Korea | 18 districts | 1.8 GB | [kr-v1](https://github.com/Contournado/contournado/releases/tag/kr-v1) | https://contournado.com/country/kr/ |
 | [xo](xo/) | South Ossetia | the whole country | 117 MB | [xo-v1](https://github.com/Contournado/contournado/releases/tag/xo-v1) | https://contournado.com/country/xo/ |
