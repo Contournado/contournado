@@ -1,0 +1,73 @@
+{
+ "code": "rw-04",
+ "name": "Western Province",
+ "bounds": [
+  28.86171,
+  -2.74395,
+  29.67517,
+  -1.50608
+ ],
+ "made": "2027-01-01",
+ "files": [
+  {
+   "name": "rw-04-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 21610610,
+   "sha256": "09379f12ad895309feea84bf6ed1e96a2e7ce8544f924145ab08d86cdc093f0d"
+  },
+  {
+   "name": "rw-04-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 31459080,
+   "sha256": "d20a2289d197d738196b779e713765397f245914c271eaad99599a042a4b3f5a"
+  },
+  {
+   "name": "rw-04-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 52323288,
+   "sha256": "3b5fa77b5b5dfc02d3a34f7032ec7500bdbc5570bf12c604c0617ea5d52e1f46"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "the National Land Authority (NLA), Water and Sanitation Corporation (WASAC) Ltd., Rwanda through UNDP, EMD, and windPRO, Rwanda 10m Digital Elevation Model",
+   "license": "Creative Commons Namensnennung 4.0 International (CC BY 4.0)",
+   "url": "https://github.com/WASAC/rwanda-dem",
+   "note": "10 m elevation where Mapterhorn has it"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "The Rwanda Geo Portal, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/RWA/ADM1/geoBoundaries-RWA-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
