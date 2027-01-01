@@ -1,0 +1,67 @@
+{
+ "code": "ne-3",
+ "name": "Dossa",
+ "bounds": [
+  2.47445,
+  11.69376,
+  4.65617,
+  14.65782
+ ],
+ "made": "2027-01-01",
+ "files": [
+  {
+   "name": "ne-3-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 6602695,
+   "sha256": "9e1528bee46de7c81f8568c699dbb4f6d253b9b8fedb5a0c61a8670dd46f19c1"
+  },
+  {
+   "name": "ne-3-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 15161438,
+   "sha256": "fa5831785510694cd24e0e4551068b418aaf4a4d07941538149c96c2015b5e2a"
+  },
+  {
+   "name": "ne-3-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 67846440,
+   "sha256": "31882b9ff8655fdb32f9d3ef0fdeaee383830ec3c11562fc6dc8bca8b3df4127"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Ipums Dhs, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/NER/ADM1/geoBoundaries-NER-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
