@@ -1,0 +1,187 @@
+{
+ "code": "ml-3",
+ "name": "Sikasso",
+ "wikidata": "Q461298",
+ "capital": [
+  "Sikasso"
+ ],
+ "area_km2": 71720.3,
+ "population": 2625919,
+ "population_year": "2009",
+ "density_km2": 36.61,
+ "subdivisions": [
+  [
+   "Cercle",
+   [
+    "Bougouni",
+    "Kadiolo",
+    "Kolondieba",
+    "Koutiala",
+    "Sikasso",
+    "Yanfolila",
+    "Yorosso"
+   ]
+  ]
+ ],
+ "mean_m": 359.0,
+ "high": {
+  "m": 749.0,
+  "at": [
+   -5.83228,
+   11.09663
+  ]
+ },
+ "low": {
+  "m": 232.0
+ },
+ "km": {
+  "roads": 44171.0,
+  "trails": 788.1,
+  "tracks": 3236.5,
+  "streams": 10350.0,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": null,
+   "m": 749.0,
+   "at": [
+    -5.83228,
+    11.09663
+   ]
+  },
+  {
+   "name": null,
+   "m": 742.5,
+   "at": [
+    -5.82644,
+    11.11499
+   ]
+  },
+  {
+   "name": null,
+   "m": 735.5,
+   "at": [
+    -5.81031,
+    11.06748
+   ]
+  },
+  {
+   "name": null,
+   "m": 722.0,
+   "at": [
+    -5.84378,
+    11.0968
+   ]
+  },
+  {
+   "name": null,
+   "m": 719.0,
+   "at": [
+    -5.80052,
+    11.05569
+   ]
+  },
+  {
+   "name": null,
+   "m": 703.5,
+   "at": [
+    -5.78885,
+    11.01104
+   ]
+  },
+  {
+   "name": null,
+   "m": 692.5,
+   "at": [
+    -7.054,
+    10.18358
+   ]
+  },
+  {
+   "name": null,
+   "m": 692.5,
+   "at": [
+    -5.92515,
+    11.1672
+   ]
+  },
+  {
+   "name": "Fonto Kourou",
+   "m": 689.0,
+   "at": [
+    -7.06361,
+    10.14979
+   ]
+  },
+  {
+   "name": null,
+   "m": 688.5,
+   "at": [
+    -5.9509,
+    11.1667
+   ]
+  }
+ ],
+ "extent_km": [
+  297.2,
+  470.4
+ ],
+ "bounds": [
+  -8.6795,
+  10.1414,
+  -4.3674,
+  12.8144
+ ],
+ "neighbors": [
+  [
+   "ml-2",
+   "Koulikouro",
+   "ml"
+  ],
+  [
+   "ml-4",
+   "Segou",
+   "ml"
+  ],
+  [
+   "bf-01",
+   "Boucle du Mouhoun",
+   "bf"
+  ],
+  [
+   "bf-02",
+   "Cascades",
+   "bf"
+  ],
+  [
+   "ci-denguele",
+   "Denguele",
+   "ci"
+  ],
+  [
+   "bf-09",
+   "Hauts-Bassins",
+   "bf"
+  ],
+  [
+   "gn-k",
+   "Kankan",
+   "gn"
+  ],
+  [
+   "ci-savanes",
+   "Savanes",
+   "ci"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -5.83228,
+   11.09663
+  ]
+ }
+}

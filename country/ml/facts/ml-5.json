@@ -1,0 +1,174 @@
+{
+ "code": "ml-5",
+ "name": "Mopti",
+ "wikidata": "Q214155",
+ "capital": [
+  "Mopti"
+ ],
+ "area_km2": 79222.1,
+ "population": 2037330,
+ "population_year": "2009",
+ "density_km2": 25.72,
+ "subdivisions": [
+  [
+   "Cercle",
+   [
+    "Bandiagara",
+    "Bankass",
+    "Djenne",
+    "Douentza",
+    "Koro",
+    "Mopti",
+    "Tenenkou",
+    "Youwarou"
+   ]
+  ]
+ ],
+ "mean_m": 297.0,
+ "high": {
+  "m": 1148.0,
+  "at": [
+   -1.66451,
+   15.26058
+  ],
+  "name": "Hombori Tondo"
+ },
+ "low": {
+  "m": 250.0
+ },
+ "km": {
+  "roads": 39581.1,
+  "trails": 5322.1,
+  "tracks": 19658.0,
+  "streams": 13682.2,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": "Hombori Tondo",
+   "m": 1148.0,
+   "at": [
+    -1.66451,
+    15.26058
+   ]
+  },
+  {
+   "name": "Kavorou",
+   "m": 1049.5,
+   "at": [
+    -2.53964,
+    15.17329
+   ]
+  },
+  {
+   "name": null,
+   "m": 1011.5,
+   "at": [
+    -1.74159,
+    15.25263
+   ]
+  },
+  {
+   "name": null,
+   "m": 1009.5,
+   "at": [
+    -2.49845,
+    15.16385
+   ]
+  },
+  {
+   "name": null,
+   "m": 993.5,
+   "at": [
+    -1.72992,
+    15.25147
+   ]
+  },
+  {
+   "name": null,
+   "m": 985.0,
+   "at": [
+    -2.51698,
+    15.17263
+   ]
+  },
+  {
+   "name": null,
+   "m": 982.0,
+   "at": [
+    -2.55458,
+    15.16998
+   ]
+  },
+  {
+   "name": null,
+   "m": 971.0,
+   "at": [
+    -2.89292,
+    15.11613
+   ]
+  },
+  {
+   "name": null,
+   "m": 969.0,
+   "at": [
+    -2.56574,
+    15.20063
+   ]
+  },
+  {
+   "name": null,
+   "m": 963.0,
+   "at": [
+    -2.90048,
+    15.10502
+   ]
+  }
+ ],
+ "extent_km": [
+  305.3,
+  530.6
+ ],
+ "bounds": [
+  -5.6656,
+  13.1527,
+  -0.742,
+  15.8979
+ ],
+ "neighbors": [
+  [
+   "ml-4",
+   "Segou",
+   "ml"
+  ],
+  [
+   "ml-6",
+   "Tombouctou",
+   "ml"
+  ],
+  [
+   "bf-01",
+   "Boucle du Mouhoun",
+   "bf"
+  ],
+  [
+   "bf-10",
+   "Nord",
+   "bf"
+  ],
+  [
+   "bf-12",
+   "Sahel",
+   "bf"
+  ]
+ ],
+ "sample": {
+  "name": "Hombori Tondo",
+  "at": [
+   -1.66451,
+   15.26058
+  ]
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "code": "mw-n",
+ "name": "Northern Region",
+ "wikidata": "Q868827",
+ "capital": [
+  "Mzuzu"
+ ],
+ "area_km2": 27188.6,
+ "population": 1698502,
+ "population_year": "2008",
+ "density_km2": 62.47,
+ "subdivisions": [
+  [
+   "district",
+   [
+    "Chitipa",
+    "Karonga",
+    "Likoma",
+    "Mzimba",
+    "Nkhata Bay",
+    "Rumphi"
+   ]
+  ]
+ ],
+ "mean_m": 1247.7,
+ "high": {
+  "m": 2604.0,
+  "at": [
+   33.86458,
+   -10.44755
+  ]
+ },
+ "low": {
+  "m": 474.5
+ },
+ "km": {
+  "roads": 27719.1,
+  "trails": 10576.2,
+  "tracks": 9787.3,
+  "streams": 6961.2,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 21,
+ "summits": [
+  {
+   "name": null,
+   "m": 2604.0,
+   "at": [
+    33.86458,
+    -10.44755
+   ]
+  },
+  {
+   "name": null,
+   "m": 2549.5,
+   "at": [
+    33.97994,
+    -10.69493
+   ]
+  },
+  {
+   "name": null,
+   "m": 2536.0,
+   "at": [
+    33.95402,
+    -10.69274
+   ]
+  },
+  {
+   "name": null,
+   "m": 2522.0,
+   "at": [
+    33.95522,
+    -10.7651
+   ]
+  },
+  {
+   "name": null,
+   "m": 2513.0,
+   "at": [
+    33.9511,
+    -10.73255
+   ]
+  },
+  {
+   "name": "Nganda Peak",
+   "m": 2508.5,
+   "at": [
+    33.8742,
+    -10.46021
+   ]
+  },
+  {
+   "name": null,
+   "m": 2497.0,
+   "at": [
+    33.92844,
+    -10.60754
+   ]
+  },
+  {
+   "name": null,
+   "m": 2496.0,
+   "at": [
+    33.95574,
+    -10.71787
+   ]
+  },
+  {
+   "name": null,
+   "m": 2491.0,
+   "at": [
+    33.95385,
+    -10.63775
+   ]
+  },
+  {
+   "name": null,
+   "m": 2487.0,
+   "at": [
+    33.87162,
+    -10.53583
+   ]
+  }
+ ],
+ "extent_km": [
+  373.8,
+  201.7
+ ],
+ "bounds": [
+  32.9481,
+  -12.7302,
+  34.7944,
+  -9.3683
+ ],
+ "neighbors": [
+  [
+   "mw-c",
+   "Central Region",
+   "mw"
+  ],
+  [
+   "zm-03",
+   "Eastern",
+   "zm"
+  ],
+  [
+   "tz-mbeya",
+   "Mbeya",
+   "tz"
+  ],
+  [
+   "zm-10",
+   "Muchinga",
+   "zm"
+  ],
+  [
+   "mz-a",
+   "Niassa",
+   "mz"
+  ],
+  [
+   "tz-songwe",
+   "Songwe",
+   "tz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   33.86458,
+   -10.44755
+  ]
+ }
+}

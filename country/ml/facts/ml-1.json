@@ -1,0 +1,189 @@
+{
+ "code": "ml-1",
+ "name": "Kayes",
+ "wikidata": "Q332113",
+ "capital": [
+  "Kayes"
+ ],
+ "area_km2": 122567.8,
+ "subdivisions": [
+  [
+   "Cercle",
+   [
+    "Bafoulabe",
+    "Diema",
+    "Kayes",
+    "Kenieba",
+    "Kita",
+    "Nioro",
+    "Yelimane"
+   ]
+  ]
+ ],
+ "mean_m": 250.0,
+ "high": {
+  "m": 845.0,
+  "at": [
+   -10.77733,
+   12.03185
+  ]
+ },
+ "low": {
+  "m": -10.5
+ },
+ "km": {
+  "roads": 53048.8,
+  "trails": 2330.4,
+  "tracks": 9988.1,
+  "streams": 13928.6,
+  "rail": 504.8
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 21,
+ "summits": [
+  {
+   "name": null,
+   "m": 845.0,
+   "at": [
+    -10.77733,
+    12.03185
+   ]
+  },
+  {
+   "name": null,
+   "m": 841.0,
+   "at": [
+    -10.74712,
+    11.95662
+   ]
+  },
+  {
+   "name": null,
+   "m": 819.0,
+   "at": [
+    -10.766,
+    12.00196
+   ]
+  },
+  {
+   "name": null,
+   "m": 799.0,
+   "at": [
+    -10.74471,
+    12.08137
+   ]
+  },
+  {
+   "name": null,
+   "m": 787.0,
+   "at": [
+    -10.77424,
+    11.98416
+   ]
+  },
+  {
+   "name": null,
+   "m": 785.5,
+   "at": [
+    -9.81517,
+    12.1428
+   ]
+  },
+  {
+   "name": null,
+   "m": 783.5,
+   "at": [
+    -9.79474,
+    12.16612
+   ]
+  },
+  {
+   "name": null,
+   "m": 781.0,
+   "at": [
+    -9.80676,
+    12.15337
+   ]
+  },
+  {
+   "name": null,
+   "m": 777.0,
+   "at": [
+    -9.79835,
+    12.14364
+   ]
+  },
+  {
+   "name": null,
+   "m": 772.0,
+   "at": [
+    -10.77939,
+    11.99407
+   ]
+  }
+ ],
+ "extent_km": [
+  423.2,
+  444.0
+ ],
+ "bounds": [
+  -12.2392,
+  11.8935,
+  -8.1323,
+  15.6988
+ ],
+ "neighbors": [
+  [
+   "ml-2",
+   "Koulikouro",
+   "ml"
+  ],
+  [
+   "mr-as",
+   "Assaba",
+   "mr"
+  ],
+  [
+   "gn-f",
+   "Faranah",
+   "gn"
+  ],
+  [
+   "mr-gd",
+   "Guidimaka",
+   "mr"
+  ],
+  [
+   "mr-hg",
+   "Hodh el Gharbi",
+   "mr"
+  ],
+  [
+   "gn-k",
+   "Kankan",
+   "gn"
+  ],
+  [
+   "sn-ke",
+   "Kedougou",
+   "sn"
+  ],
+  [
+   "gn-l",
+   "Labe",
+   "gn"
+  ],
+  [
+   "sn-tc",
+   "Tambacounda",
+   "sn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -9.81517,
+   12.1428
+  ]
+ }
+}

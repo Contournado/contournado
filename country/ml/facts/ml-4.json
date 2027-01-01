@@ -1,0 +1,177 @@
+{
+ "code": "ml-4",
+ "name": "Segou",
+ "wikidata": "Q656845",
+ "capital": [
+  "Ségou"
+ ],
+ "area_km2": 61996.1,
+ "population": 2336255,
+ "population_year": "2009",
+ "density_km2": 37.68,
+ "subdivisions": [
+  [
+   "Cercle",
+   [
+    "Baroueli",
+    "Bla",
+    "Macina",
+    "Niono",
+    "San",
+    "Segou",
+    "Tominian"
+   ]
+  ]
+ ],
+ "mean_m": 291.3,
+ "high": {
+  "m": 476.0,
+  "at": [
+   -3.9622,
+   13.60219
+  ]
+ },
+ "low": {
+  "m": 257.5
+ },
+ "km": {
+  "roads": 44281.2,
+  "trails": 1216.3,
+  "tracks": 7350.3,
+  "streams": 7597.6,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 476.0,
+   "at": [
+    -3.9622,
+    13.60219
+   ]
+  },
+  {
+   "name": null,
+   "m": 475.0,
+   "at": [
+    -3.97182,
+    13.58384
+   ]
+  },
+  {
+   "name": null,
+   "m": 471.0,
+   "at": [
+    -4.30158,
+    12.86494
+   ]
+  },
+  {
+   "name": null,
+   "m": 469.5,
+   "at": [
+    -4.34518,
+    12.76752
+   ]
+  },
+  {
+   "name": null,
+   "m": 469.5,
+   "at": [
+    -3.96667,
+    13.52009
+   ]
+  },
+  {
+   "name": null,
+   "m": 466.0,
+   "at": [
+    -3.98108,
+    13.50106
+   ]
+  },
+  {
+   "name": null,
+   "m": 465.5,
+   "at": [
+    -4.3814,
+    12.73571
+   ]
+  },
+  {
+   "name": null,
+   "m": 464.5,
+   "at": [
+    -3.96667,
+    13.46868
+   ]
+  },
+  {
+   "name": null,
+   "m": 463.5,
+   "at": [
+    -4.01164,
+    13.49606
+   ]
+  },
+  {
+   "name": null,
+   "m": 463.5,
+   "at": [
+    -4.12889,
+    13.30903
+   ]
+  }
+ ],
+ "extent_km": [
+  334.2,
+  337.2
+ ],
+ "bounds": [
+  -7.0813,
+  12.5459,
+  -3.9584,
+  15.5513
+ ],
+ "neighbors": [
+  [
+   "ml-2",
+   "Koulikouro",
+   "ml"
+  ],
+  [
+   "ml-5",
+   "Mopti",
+   "ml"
+  ],
+  [
+   "ml-3",
+   "Sikasso",
+   "ml"
+  ],
+  [
+   "ml-6",
+   "Tombouctou",
+   "ml"
+  ],
+  [
+   "bf-01",
+   "Boucle du Mouhoun",
+   "bf"
+  ],
+  [
+   "mr-hc",
+   "Hodh ech Chargui",
+   "mr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -4.30158,
+   12.86494
+  ]
+ }
+}

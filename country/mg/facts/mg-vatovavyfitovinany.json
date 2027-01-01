@@ -1,0 +1,159 @@
+{
+ "code": "mg-vatovavyfitovinany",
+ "name": "Vatovavy-Fitovinany",
+ "area_km2": 19842.4,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ifanadiana",
+    "Ikongo",
+    "Manakara Atsimo",
+    "Mananjary",
+    "Nosy-Varika"
+   ]
+  ]
+ ],
+ "mean_m": 326.6,
+ "high": {
+  "m": 1932.0,
+  "at": [
+   47.26499,
+   -21.87735
+  ],
+  "name": "Ambondrombe"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3403.4,
+  "trails": 131990.3,
+  "tracks": 283.5,
+  "streams": 18065.4,
+  "rail": 123.6
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": "Ambondrombe",
+   "m": 1932.0,
+   "at": [
+    47.26499,
+    -21.87735
+   ]
+  },
+  {
+   "name": null,
+   "m": 1606.0,
+   "at": [
+    47.07032,
+    -22.1533
+   ]
+  },
+  {
+   "name": null,
+   "m": 1569.5,
+   "at": [
+    47.24336,
+    -21.90347
+   ]
+  },
+  {
+   "name": null,
+   "m": 1520.0,
+   "at": [
+    47.07616,
+    -22.14138
+   ]
+  },
+  {
+   "name": null,
+   "m": 1492.0,
+   "at": [
+    47.10603,
+    -22.12102
+   ]
+  },
+  {
+   "name": null,
+   "m": 1489.5,
+   "at": [
+    47.10122,
+    -22.12929
+   ]
+  },
+  {
+   "name": null,
+   "m": 1406.0,
+   "at": [
+    47.41055,
+    -21.36109
+   ]
+  },
+  {
+   "name": null,
+   "m": 1402.0,
+   "at": [
+    47.39682,
+    -21.68367
+   ]
+  },
+  {
+   "name": null,
+   "m": 1396.5,
+   "at": [
+    47.38669,
+    -21.69579
+   ]
+  },
+  {
+   "name": null,
+   "m": 1388.5,
+   "at": [
+    47.46978,
+    -20.76357
+   ]
+  }
+ ],
+ "extent_km": [
+  229.8,
+  159.3
+ ],
+ "bounds": [
+  47.064,
+  -22.3205,
+  48.6001,
+  -20.2538
+ ],
+ "neighbors": [
+  [
+   "mg-amoronimania",
+   "Amoron'i Mania",
+   "mg"
+  ],
+  [
+   "mg-atsimoatsinanana",
+   "Atsimo-Atsinanana",
+   "mg"
+  ],
+  [
+   "mg-atsinanana",
+   "Atsinanana",
+   "mg"
+  ],
+  [
+   "mg-matsiatraambony",
+   "Matsiatra Ambony",
+   "mg"
+  ]
+ ],
+ "sample": {
+  "name": "Ambondrombe",
+  "at": [
+   47.26499,
+   -21.87735
+  ]
+ }
+}

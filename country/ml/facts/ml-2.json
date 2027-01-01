@@ -1,0 +1,180 @@
+{
+ "code": "ml-2",
+ "name": "Koulikouro",
+ "wikidata": "Q287789",
+ "capital": [
+  "Koulikoro"
+ ],
+ "also": "Koulikoro Region",
+ "area_km2": 90532.4,
+ "subdivisions": [
+  [
+   "Cercle",
+   [
+    "Banamba",
+    "Dioila",
+    "Kangaba",
+    "Kati",
+    "Kolokani",
+    "Koulikoro",
+    "Nara"
+   ]
+  ]
+ ],
+ "mean_m": 334.1,
+ "high": {
+  "m": 797.0,
+  "at": [
+   -8.75533,
+   12.23391
+  ]
+ },
+ "low": {
+  "m": 220.5
+ },
+ "km": {
+  "roads": 82768.9,
+  "trails": 6227.8,
+  "tracks": 18354.2,
+  "streams": 8759.0,
+  "rail": 74.5
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 27,
+ "summits": [
+  {
+   "name": null,
+   "m": 797.0,
+   "at": [
+    -8.75533,
+    12.23391
+   ]
+  },
+  {
+   "name": null,
+   "m": 795.5,
+   "at": [
+    -8.76529,
+    12.23223
+   ]
+  },
+  {
+   "name": null,
+   "m": 775.0,
+   "at": [
+    -8.79636,
+    12.24582
+   ]
+  },
+  {
+   "name": null,
+   "m": 748.5,
+   "at": [
+    -8.8264,
+    12.27467
+   ]
+  },
+  {
+   "name": null,
+   "m": 744.5,
+   "at": [
+    -8.79207,
+    12.27367
+   ]
+  },
+  {
+   "name": null,
+   "m": 733.0,
+   "at": [
+    -8.78263,
+    12.25354
+   ]
+  },
+  {
+   "name": null,
+   "m": 730.0,
+   "at": [
+    -8.78177,
+    12.26679
+   ]
+  },
+  {
+   "name": null,
+   "m": 723.5,
+   "at": [
+    -8.84082,
+    12.33824
+   ]
+  },
+  {
+   "name": null,
+   "m": 717.0,
+   "at": [
+    -8.8197,
+    12.2891
+   ]
+  },
+  {
+   "name": null,
+   "m": 716.0,
+   "at": [
+    -8.74194,
+    12.26377
+   ]
+  }
+ ],
+ "extent_km": [
+  449.4,
+  343.4
+ ],
+ "bounds": [
+  -9.1361,
+  11.4558,
+  -5.9643,
+  15.4975
+ ],
+ "neighbors": [
+  [
+   "ml-bko",
+   "Bamako",
+   "ml"
+  ],
+  [
+   "ml-1",
+   "Kayes",
+   "ml"
+  ],
+  [
+   "ml-4",
+   "Segou",
+   "ml"
+  ],
+  [
+   "ml-3",
+   "Sikasso",
+   "ml"
+  ],
+  [
+   "mr-hc",
+   "Hodh ech Chargui",
+   "mr"
+  ],
+  [
+   "mr-hg",
+   "Hodh el Gharbi",
+   "mr"
+  ],
+  [
+   "gn-k",
+   "Kankan",
+   "gn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -8.75533,
+   12.23391
+  ]
+ }
+}

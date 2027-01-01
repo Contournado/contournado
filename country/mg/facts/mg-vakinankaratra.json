@@ -1,0 +1,176 @@
+{
+ "code": "mg-vakinankaratra",
+ "name": "Vakinankaratra",
+ "area_km2": 17312.4,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Ambatolampy",
+    "Antanifotsy",
+    "Antsirabe I",
+    "Antsirabe II",
+    "Betafo",
+    "Faratsiho",
+    "Mandoto"
+   ]
+  ]
+ ],
+ "mean_m": 1401.6,
+ "high": {
+  "m": 2634.5,
+  "at": [
+   47.24336,
+   -19.34945
+  ],
+  "name": "Ambatondrangahy"
+ },
+ "low": {
+  "m": 259.5
+ },
+ "km": {
+  "roads": 18764.0,
+  "trails": 7217.5,
+  "tracks": 8623.5,
+  "streams": 6282.1,
+  "rail": 123.2
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 18,
+ "summits": [
+  {
+   "name": "Ambatondrangahy",
+   "m": 2634.5,
+   "at": [
+    47.24336,
+    -19.34945
+   ]
+  },
+  {
+   "name": null,
+   "m": 2589.5,
+   "at": [
+    47.23323,
+    -19.33487
+   ]
+  },
+  {
+   "name": null,
+   "m": 2578.5,
+   "at": [
+    47.24319,
+    -19.32629
+   ]
+  },
+  {
+   "name": null,
+   "m": 2464.0,
+   "at": [
+    47.21881,
+    -19.38848
+   ]
+  },
+  {
+   "name": null,
+   "m": 2462.5,
+   "at": [
+    47.21297,
+    -19.37601
+   ]
+  },
+  {
+   "name": null,
+   "m": 2455.0,
+   "at": [
+    47.22001,
+    -19.40321
+   ]
+  },
+  {
+   "name": null,
+   "m": 2443.0,
+   "at": [
+    47.23529,
+    -19.40629
+   ]
+  },
+  {
+   "name": null,
+   "m": 2432.5,
+   "at": [
+    47.2152,
+    -19.41568
+   ]
+  },
+  {
+   "name": "Tangorombohitr’ Ankaratra",
+   "m": 2424.5,
+   "at": [
+    47.20147,
+    -19.42232
+   ]
+  },
+  {
+   "name": null,
+   "m": 2405.0,
+   "at": [
+    47.27271,
+    -19.33762
+   ]
+  }
+ ],
+ "extent_km": [
+  127.6,
+  218.3
+ ],
+ "bounds": [
+  45.7723,
+  -20.2832,
+  47.8556,
+  -19.1358
+ ],
+ "neighbors": [
+  [
+   "mg-alaotramangoro",
+   "Alaotra-Mangoro",
+   "mg"
+  ],
+  [
+   "mg-amoronimania",
+   "Amoron'i Mania",
+   "mg"
+  ],
+  [
+   "mg-analamanga",
+   "Analamanga",
+   "mg"
+  ],
+  [
+   "mg-atsinanana",
+   "Atsinanana",
+   "mg"
+  ],
+  [
+   "mg-bongolava",
+   "Bongolava",
+   "mg"
+  ],
+  [
+   "mg-itasy",
+   "Itasy",
+   "mg"
+  ],
+  [
+   "mg-menabe",
+   "Menabe",
+   "mg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   47.22001,
+   -19.40321
+  ]
+ }
+}

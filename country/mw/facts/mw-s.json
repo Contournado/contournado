@@ -1,0 +1,171 @@
+{
+ "code": "mw-s",
+ "name": "Southern Region",
+ "wikidata": "Q868784",
+ "capital": [
+  "Blantyre"
+ ],
+ "area_km2": 32955.6,
+ "subdivisions": [
+  [
+   "district",
+   [
+    "Balaka",
+    "Blantyre",
+    "Chikwawa",
+    "Chiradzulu",
+    "Machinga",
+    "Mangochi",
+    "Mulanje",
+    "Mwanza",
+    "Neno",
+    "Nsanje",
+    "Phalombe",
+    "Thyolo",
+    "Zomba"
+   ]
+  ]
+ ],
+ "mean_m": 605.3,
+ "high": {
+  "m": 2985.5,
+  "at": [
+   35.59287,
+   -15.94936
+  ],
+  "name": "Sapitwa"
+ },
+ "low": {
+  "m": 32.0
+ },
+ "km": {
+  "roads": 42992.6,
+  "trails": 20721.6,
+  "tracks": 10768.1,
+  "streams": 15240.7,
+  "rail": 506.2
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 124,
+ "summits": [
+  {
+   "name": "Sapitwa",
+   "m": 2985.5,
+   "at": [
+    35.59287,
+    -15.94936
+   ]
+  },
+  {
+   "name": "Nakodzwe Peak",
+   "m": 2933.0,
+   "at": [
+    35.60506,
+    -15.94639
+   ]
+  },
+  {
+   "name": "Khuto Peak",
+   "m": 2733.5,
+   "at": [
+    35.6236,
+    -15.91189
+   ]
+  },
+  {
+   "name": "Namasile",
+   "m": 2666.0,
+   "at": [
+    35.68402,
+    -15.88894
+   ]
+  },
+  {
+   "name": "Chinzama Peak",
+   "m": 2653.5,
+   "at": [
+    35.66291,
+    -15.90743
+   ]
+  },
+  {
+   "name": null,
+   "m": 2641.5,
+   "at": [
+    35.64986,
+    -15.87904
+   ]
+  },
+  {
+   "name": "South Peak",
+   "m": 2630.5,
+   "at": [
+    35.59373,
+    -15.97214
+   ]
+  },
+  {
+   "name": "Matambale Peak",
+   "m": 2616.5,
+   "at": [
+    35.70703,
+    -15.90165
+   ]
+  },
+  {
+   "name": "Savani Peak",
+   "m": 2614.0,
+   "at": [
+    35.61776,
+    -15.93087
+   ]
+  },
+  {
+   "name": "Manene",
+   "m": 2612.0,
+   "at": [
+    35.72076,
+    -15.97808
+   ]
+  }
+ ],
+ "extent_km": [
+  405.5,
+  179.2
+ ],
+ "bounds": [
+  34.2491,
+  -17.1295,
+  35.9186,
+  -13.4831
+ ],
+ "neighbors": [
+  [
+   "mw-c",
+   "Central Region",
+   "mw"
+  ],
+  [
+   "mz-a",
+   "Niassa",
+   "mz"
+  ],
+  [
+   "mz-t",
+   "Tete",
+   "mz"
+  ],
+  [
+   "mz-q",
+   "Zambézia",
+   "mz"
+  ]
+ ],
+ "sample": {
+  "name": "Sapitwa",
+  "at": [
+   35.59287,
+   -15.94936
+  ]
+ }
+}

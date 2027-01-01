@@ -1,0 +1,170 @@
+{
+ "code": "mg-sofia",
+ "name": "Sofia",
+ "area_km2": 49898.3,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Analalava",
+    "Antsohihy",
+    "Bealanana",
+    "Befandriana Nord",
+    "Mampikony",
+    "Mandritsara",
+    "Port-Berge (Boriziny-Vaovao)"
+   ]
+  ]
+ ],
+ "mean_m": 482.7,
+ "high": {
+  "m": 2462.5,
+  "at": [
+   48.9725,
+   -14.14614
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 9420.8,
+  "trails": 4823.1,
+  "tracks": 3070.1,
+  "streams": 12767.7,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 16,
+ "summits": [
+  {
+   "name": null,
+   "m": 2462.5,
+   "at": [
+    48.9725,
+    -14.14614
+   ]
+  },
+  {
+   "name": null,
+   "m": 2411.5,
+   "at": [
+    48.99533,
+    -14.16479
+   ]
+  },
+  {
+   "name": null,
+   "m": 2260.5,
+   "at": [
+    48.81492,
+    -14.26413
+   ]
+  },
+  {
+   "name": null,
+   "m": 2240.0,
+   "at": [
+    49.0422,
+    -14.19142
+   ]
+  },
+  {
+   "name": null,
+   "m": 2217.5,
+   "at": [
+    49.29351,
+    -14.45753
+   ]
+  },
+  {
+   "name": null,
+   "m": 2216.5,
+   "at": [
+    49.3093,
+    -14.44756
+   ]
+  },
+  {
+   "name": null,
+   "m": 2212.5,
+   "at": [
+    49.30896,
+    -14.45853
+   ]
+  },
+  {
+   "name": null,
+   "m": 2209.5,
+   "at": [
+    49.05267,
+    -14.18759
+   ]
+  },
+  {
+   "name": null,
+   "m": 2197.0,
+   "at": [
+    49.27892,
+    -14.42562
+   ]
+  },
+  {
+   "name": null,
+   "m": 2191.0,
+   "at": [
+    49.04082,
+    -14.22786
+   ]
+  }
+ ],
+ "extent_km": [
+  313.1,
+  258.5
+ ],
+ "bounds": [
+  47.0408,
+  -16.6891,
+  49.4477,
+  -13.8739
+ ],
+ "neighbors": [
+  [
+   "mg-alaotramangoro",
+   "Alaotra-Mangoro",
+   "mg"
+  ],
+  [
+   "mg-analanjirofo",
+   "Analanjirofo",
+   "mg"
+  ],
+  [
+   "mg-betsiboka",
+   "Betsiboka",
+   "mg"
+  ],
+  [
+   "mg-boeny",
+   "Boeny",
+   "mg"
+  ],
+  [
+   "mg-diana",
+   "Diana",
+   "mg"
+  ],
+  [
+   "mg-sava",
+   "Sava",
+   "mg"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   48.9725,
+   -14.14614
+  ]
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "code": "mw-c",
+ "name": "Central Region",
+ "wikidata": "Q860758",
+ "capital": [
+  "Lilongwe"
+ ],
+ "area_km2": 35676.3,
+ "subdivisions": [
+  [
+   "district",
+   [
+    "Dedza",
+    "Dowa",
+    "Kasungu",
+    "Lilongwe",
+    "Mchinji",
+    "Nkhotakota",
+    "Ntcheu",
+    "Ntchisi",
+    "Salima"
+   ]
+  ]
+ ],
+ "mean_m": 1027.5,
+ "high": {
+  "m": 2188.0,
+  "at": [
+   34.33288,
+   -14.33882
+  ],
+  "name": "Dedza Mountain"
+ },
+ "low": {
+  "m": 424.5
+ },
+ "km": {
+  "roads": 59569.7,
+  "trails": 9405.1,
+  "tracks": 7103.0,
+  "streams": 7883.5,
+  "rail": 372.5
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 46,
+ "summits": [
+  {
+   "name": "Dedza Mountain",
+   "m": 2188.0,
+   "at": [
+    34.33288,
+    -14.33882
+   ]
+  },
+  {
+   "name": null,
+   "m": 2078.5,
+   "at": [
+    34.20241,
+    -14.2044
+   ]
+  },
+  {
+   "name": null,
+   "m": 2074.0,
+   "at": [
+    34.33854,
+    -14.32052
+   ]
+  },
+  {
+   "name": null,
+   "m": 2038.0,
+   "at": [
+    34.39502,
+    -14.22536
+   ]
+  },
+  {
+   "name": null,
+   "m": 2031.5,
+   "at": [
+    34.20379,
+    -14.21571
+   ]
+  },
+  {
+   "name": null,
+   "m": 1984.5,
+   "at": [
+    34.53149,
+    -14.55708
+   ]
+  },
+  {
+   "name": null,
+   "m": 1966.0,
+   "at": [
+    34.2031,
+    -14.19308
+   ]
+  },
+  {
+   "name": null,
+   "m": 1890.0,
+   "at": [
+    34.38128,
+    -14.21455
+   ]
+  },
+  {
+   "name": null,
+   "m": 1881.0,
+   "at": [
+    34.58865,
+    -14.86043
+   ]
+  },
+  {
+   "name": "Mount Mvai",
+   "m": 1875.0,
+   "at": [
+    34.60359,
+    -14.8606
+   ]
+  }
+ ],
+ "extent_km": [
+  352.6,
+  249.1
+ ],
+ "bounds": [
+  32.6704,
+  -15.3296,
+  34.9744,
+  -12.1587
+ ],
+ "neighbors": [
+  [
+   "mw-n",
+   "Northern Region",
+   "mw"
+  ],
+  [
+   "mw-s",
+   "Southern Region",
+   "mw"
+  ],
+  [
+   "zm-03",
+   "Eastern",
+   "zm"
+  ],
+  [
+   "mz-t",
+   "Tete",
+   "mz"
+  ]
+ ],
+ "sample": {
+  "name": "Dedza Mountain",
+  "at": [
+   34.33288,
+   -14.33882
+  ]
+ }
+}
