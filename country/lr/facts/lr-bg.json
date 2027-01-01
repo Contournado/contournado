@@ -1,0 +1,187 @@
+{
+ "code": "lr-bg",
+ "name": "Bong",
+ "wikidata": "Q877578",
+ "capital": [
+  "Gbarnga"
+ ],
+ "area_km2": 8704.8,
+ "population": 333481,
+ "population_year": "2008",
+ "density_km2": 38.31,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Boinsen",
+    "Fuamah",
+    "Jorquelleh",
+    "Kokoyah",
+    "Kpaai",
+    "Panta",
+    "Salala",
+    "Sanoyeah",
+    "Suakoko",
+    "Tukpahblee",
+    "Yeallequelleh",
+    "Zota"
+   ]
+  ]
+ ],
+ "mean_m": 246.8,
+ "high": {
+  "m": 599.5,
+  "at": [
+   -10.0773,
+   6.89464
+  ]
+ },
+ "low": {
+  "m": 91.0
+ },
+ "km": {
+  "roads": 2760.0,
+  "trails": 1311.2,
+  "tracks": 479.5,
+  "streams": 694.2,
+  "rail": 75.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 599.5,
+   "at": [
+    -10.0773,
+    6.89464
+   ]
+  },
+  {
+   "name": "Gar",
+   "m": 574.5,
+   "at": [
+    -9.16732,
+    7.24524
+   ]
+  },
+  {
+   "name": null,
+   "m": 567.5,
+   "at": [
+    -9.28748,
+    7.34536
+   ]
+  },
+  {
+   "name": null,
+   "m": 557.0,
+   "at": [
+    -9.2825,
+    7.33088
+   ]
+  },
+  {
+   "name": null,
+   "m": 548.0,
+   "at": [
+    -9.50326,
+    7.13147
+   ]
+  },
+  {
+   "name": null,
+   "m": 539.0,
+   "at": [
+    -10.08176,
+    6.90759
+   ]
+  },
+  {
+   "name": null,
+   "m": 534.5,
+   "at": [
+    -9.21556,
+    7.36323
+   ]
+  },
+  {
+   "name": "Domunya",
+   "m": 531.5,
+   "at": [
+    -9.24594,
+    7.34127
+   ]
+  },
+  {
+   "name": null,
+   "m": 531.5,
+   "at": [
+    -9.26911,
+    7.2953
+   ]
+  },
+  {
+   "name": null,
+   "m": 529.5,
+   "at": [
+    -10.07815,
+    6.88016
+   ]
+  }
+ ],
+ "extent_km": [
+  114.8,
+  155.7
+ ],
+ "bounds": [
+  -10.5105,
+  6.4029,
+  -9.1014,
+  7.4351
+ ],
+ "neighbors": [
+  [
+   "lr-gp",
+   "Gbarpolu",
+   "lr"
+  ],
+  [
+   "lr-gb",
+   "Grand Bassa",
+   "lr"
+  ],
+  [
+   "lr-lo",
+   "Lofa",
+   "lr"
+  ],
+  [
+   "lr-mg",
+   "Margibi",
+   "lr"
+  ],
+  [
+   "lr-mo",
+   "Montserrado",
+   "lr"
+  ],
+  [
+   "lr-ni",
+   "Nimba",
+   "lr"
+  ],
+  [
+   "gn-n",
+   "Nzerekore",
+   "gn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -9.50326,
+   7.13147
+  ]
+ }
+}

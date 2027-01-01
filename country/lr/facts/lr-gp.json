@@ -1,0 +1,171 @@
+{
+ "code": "lr-gp",
+ "name": "Gbarpolu",
+ "wikidata": "Q592251",
+ "capital": [
+  "Bopolu"
+ ],
+ "area_km2": 9839.2,
+ "population": 95995,
+ "population_year": "2022",
+ "density_km2": 9.76,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Belleh",
+    "Bokomu",
+    "Bopolu",
+    "Gbarma",
+    "Gounwolaila",
+    "Kongba"
+   ]
+  ]
+ ],
+ "mean_m": 310.6,
+ "high": {
+  "m": 759.5,
+  "at": [
+   -10.24003,
+   7.26516
+  ]
+ },
+ "low": {
+  "m": 57.5
+ },
+ "km": {
+  "roads": 1262.4,
+  "trails": 164.4,
+  "tracks": 272.9,
+  "streams": 571.4,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 759.5,
+   "at": [
+    -10.24003,
+    7.26516
+   ]
+  },
+  {
+   "name": null,
+   "m": 745.5,
+   "at": [
+    -10.15145,
+    7.31931
+   ]
+  },
+  {
+   "name": null,
+   "m": 740.0,
+   "at": [
+    -10.25926,
+    7.25647
+   ]
+  },
+  {
+   "name": null,
+   "m": 738.5,
+   "at": [
+    -9.91799,
+    7.65596
+   ]
+  },
+  {
+   "name": null,
+   "m": 712.0,
+   "at": [
+    -10.30286,
+    7.9206
+   ]
+  },
+  {
+   "name": null,
+   "m": 706.0,
+   "at": [
+    -10.05206,
+    7.60457
+   ]
+  },
+  {
+   "name": null,
+   "m": 706.0,
+   "at": [
+    -10.06614,
+    7.37736
+   ]
+  },
+  {
+   "name": null,
+   "m": 703.5,
+   "at": [
+    -10.21565,
+    7.73115
+   ]
+  },
+  {
+   "name": null,
+   "m": 700.0,
+   "at": [
+    -10.05567,
+    7.38468
+   ]
+  },
+  {
+   "name": null,
+   "m": 699.5,
+   "at": [
+    -10.14098,
+    7.32475
+   ]
+  }
+ ],
+ "extent_km": [
+  130.2,
+  145.5
+ ],
+ "bounds": [
+  -10.9548,
+  6.843,
+  -9.6363,
+  8.0135
+ ],
+ "neighbors": [
+  [
+   "lr-bm",
+   "Bomi",
+   "lr"
+  ],
+  [
+   "lr-bg",
+   "Bong",
+   "lr"
+  ],
+  [
+   "lr-cm",
+   "Grand Cape Mount",
+   "lr"
+  ],
+  [
+   "lr-lo",
+   "Lofa",
+   "lr"
+  ],
+  [
+   "sl-e",
+   "Eastern",
+   "sl"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -10.24003,
+   7.26516
+  ]
+ }
+}

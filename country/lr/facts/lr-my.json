@@ -1,0 +1,162 @@
+{
+ "code": "lr-my",
+ "name": "Maryland",
+ "wikidata": "Q870138",
+ "capital": [
+  "Harper"
+ ],
+ "area_km2": 2271.7,
+ "population": 172587,
+ "population_year": "2022",
+ "density_km2": 75.97,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Gwelekpoken",
+    "Harper",
+    "Karluway #1",
+    "Karluway #2",
+    "Nyorken",
+    "Pleebo/Sodoken",
+    "Whojah"
+   ]
+  ]
+ ],
+ "mean_m": 83.2,
+ "high": {
+  "m": 408.5,
+  "at": [
+   -7.88123,
+   5.01665
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 563.9,
+  "trails": 113.5,
+  "tracks": 158.4,
+  "streams": 130.9,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 408.5,
+   "at": [
+    -7.88123,
+    5.01665
+   ]
+  },
+  {
+   "name": null,
+   "m": 356.0,
+   "at": [
+    -7.902,
+    5.03631
+   ]
+  },
+  {
+   "name": null,
+   "m": 353.5,
+   "at": [
+    -7.74802,
+    4.78404
+   ]
+  },
+  {
+   "name": null,
+   "m": 351.0,
+   "at": [
+    -7.70511,
+    4.7967
+   ]
+  },
+  {
+   "name": null,
+   "m": 350.5,
+   "at": [
+    -7.91162,
+    5.02178
+   ]
+  },
+  {
+   "name": null,
+   "m": 347.5,
+   "at": [
+    -7.95728,
+    4.96107
+   ]
+  },
+  {
+   "name": null,
+   "m": 339.5,
+   "at": [
+    -7.96414,
+    4.92977
+   ]
+  },
+  {
+   "name": null,
+   "m": 338.5,
+   "at": [
+    -7.88913,
+    5.02691
+   ]
+  },
+  {
+   "name": null,
+   "m": 336.0,
+   "at": [
+    -7.72193,
+    4.7878
+   ]
+  },
+  {
+   "name": null,
+   "m": 330.0,
+   "at": [
+    -8.00637,
+    5.03221
+   ]
+  }
+ ],
+ "extent_km": [
+  87.7,
+  62.4
+ ],
+ "bounds": [
+  -8.0877,
+  4.354,
+  -7.5249,
+  5.1424
+ ],
+ "neighbors": [
+  [
+   "lr-gk",
+   "Grand Kru",
+   "lr"
+  ],
+  [
+   "lr-ri",
+   "River Gee",
+   "lr"
+  ],
+  [
+   "ci-bassassandra",
+   "Bas-Sassandra",
+   "ci"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -7.70511,
+   4.7967
+  ]
+ }
+}

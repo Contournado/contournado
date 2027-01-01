@@ -1,0 +1,163 @@
+{
+ "code": "lr-rg",
+ "name": "Rivercess",
+ "wikidata": "Q955095",
+ "capital": [
+  "River Cess"
+ ],
+ "area_km2": 5532.6,
+ "population": 90819,
+ "population_year": "2022",
+ "density_km2": 16.42,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Beawor",
+    "Central Rivercess",
+    "Doedain",
+    "Fen River",
+    "Jo River",
+    "Norwein",
+    "Sam Gbalor",
+    "Zarflahn"
+   ]
+  ]
+ ],
+ "mean_m": 130.0,
+ "high": {
+  "m": 524.0,
+  "at": [
+   -9.12286,
+   6.36503
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1354.6,
+  "trails": 282.5,
+  "tracks": 391.4,
+  "streams": 477.1,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 524.0,
+   "at": [
+    -9.12286,
+    6.36503
+   ]
+  },
+  {
+   "name": null,
+   "m": 506.5,
+   "at": [
+    -9.09453,
+    6.35121
+   ]
+  },
+  {
+   "name": null,
+   "m": 489.0,
+   "at": [
+    -9.33692,
+    6.26453
+   ]
+  },
+  {
+   "name": null,
+   "m": 476.5,
+   "at": [
+    -9.08149,
+    6.36213
+   ]
+  },
+  {
+   "name": null,
+   "m": 465.0,
+   "at": [
+    -9.29727,
+    6.34695
+   ]
+  },
+  {
+   "name": null,
+   "m": 455.5,
+   "at": [
+    -9.29967,
+    6.3321
+   ]
+  },
+  {
+   "name": null,
+   "m": 444.5,
+   "at": [
+    -9.25607,
+    6.00681
+   ]
+  },
+  {
+   "name": null,
+   "m": 440.5,
+   "at": [
+    -9.27718,
+    6.35087
+   ]
+  },
+  {
+   "name": null,
+   "m": 440.5,
+   "at": [
+    -9.23924,
+    6.01023
+   ]
+  },
+  {
+   "name": null,
+   "m": 440.0,
+   "at": [
+    -9.25538,
+    5.68867
+   ]
+  }
+ ],
+ "extent_km": [
+  136.7,
+  73.7
+ ],
+ "bounds": [
+  -9.7335,
+  5.2702,
+  -9.0676,
+  6.4992
+ ],
+ "neighbors": [
+  [
+   "lr-gb",
+   "Grand Bassa",
+   "lr"
+  ],
+  [
+   "lr-ni",
+   "Nimba",
+   "lr"
+  ],
+  [
+   "lr-si",
+   "Sinoe",
+   "lr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -9.25607,
+   6.00681
+  ]
+ }
+}

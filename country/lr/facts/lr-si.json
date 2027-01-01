@@ -1,0 +1,177 @@
+{
+ "code": "lr-si",
+ "name": "Sinoe",
+ "wikidata": "Q1043644",
+ "capital": [
+  "Greenville"
+ ],
+ "area_km2": 9661.5,
+ "population": 151149,
+ "population_year": "2022",
+ "density_km2": 15.64,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Bodae",
+    "Bokon",
+    "Butaw",
+    "Dugbe River",
+    "Greenville",
+    "Jaedae",
+    "Jeadepo",
+    "Juarzon",
+    "Kpayan",
+    "Kulu Shaw Boe",
+    "Plahn Nyarn",
+    "Pynes Town",
+    "Sanquin Dist #1",
+    "Sanquin Dist #2",
+    "Sanquin Dist #3",
+    "Seekon",
+    "Wedjah"
+   ]
+  ]
+ ],
+ "mean_m": 119.0,
+ "high": {
+  "m": 496.5,
+  "at": [
+   -8.42505,
+   5.76946
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1099.2,
+  "trails": 46.1,
+  "tracks": 632.1,
+  "streams": 978.5,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 496.5,
+   "at": [
+    -8.42505,
+    5.76946
+   ]
+  },
+  {
+   "name": null,
+   "m": 480.0,
+   "at": [
+    -8.31622,
+    5.46469
+   ]
+  },
+  {
+   "name": null,
+   "m": 452.5,
+   "at": [
+    -8.45407,
+    5.76519
+   ]
+  },
+  {
+   "name": null,
+   "m": 431.5,
+   "at": [
+    -8.39313,
+    5.79081
+   ]
+  },
+  {
+   "name": null,
+   "m": 424.5,
+   "at": [
+    -8.44205,
+    5.76485
+   ]
+  },
+  {
+   "name": null,
+   "m": 421.5,
+   "at": [
+    -8.47604,
+    5.76792
+   ]
+  },
+  {
+   "name": null,
+   "m": 417.5,
+   "at": [
+    -8.46282,
+    5.37514
+   ]
+  },
+  {
+   "name": null,
+   "m": 400.0,
+   "at": [
+    -8.46728,
+    5.49528
+   ]
+  },
+  {
+   "name": null,
+   "m": 394.0,
+   "at": [
+    -8.15658,
+    5.36386
+   ]
+  },
+  {
+   "name": null,
+   "m": 392.0,
+   "at": [
+    -8.24618,
+    5.47511
+   ]
+  }
+ ],
+ "extent_km": [
+  117.2,
+  150.3
+ ],
+ "bounds": [
+  -9.4271,
+  4.8075,
+  -8.0714,
+  5.8614
+ ],
+ "neighbors": [
+  [
+   "lr-gg",
+   "Grand Gedeh",
+   "lr"
+  ],
+  [
+   "lr-gk",
+   "Grand Kru",
+   "lr"
+  ],
+  [
+   "lr-ri",
+   "River Gee",
+   "lr"
+  ],
+  [
+   "lr-rg",
+   "Rivercess",
+   "lr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -8.45407,
+   5.76519
+  ]
+ }
+}

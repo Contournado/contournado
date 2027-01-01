@@ -1,0 +1,168 @@
+{
+ "code": "lr-gb",
+ "name": "Grand Bassa",
+ "wikidata": "Q1047895",
+ "capital": [
+  "Buchanan"
+ ],
+ "area_km2": 7848.9,
+ "population": 293689,
+ "population_year": "2022",
+ "density_km2": 37.42,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Commonwealth 2",
+    "District #1",
+    "District #2",
+    "District #3",
+    "District #4",
+    "Neekreen",
+    "Owensgrove",
+    "St. John River City"
+   ]
+  ]
+ ],
+ "mean_m": 124.6,
+ "high": {
+  "m": 598.5,
+  "at": [
+   -9.2916,
+   6.41894
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2120.4,
+  "trails": 2440.1,
+  "tracks": 1179.5,
+  "streams": 947.2,
+  "rail": 91.1
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 598.5,
+   "at": [
+    -9.2916,
+    6.41894
+   ]
+  },
+  {
+   "name": null,
+   "m": 493.0,
+   "at": [
+    -9.33589,
+    6.59359
+   ]
+  },
+  {
+   "name": null,
+   "m": 486.0,
+   "at": [
+    -9.27684,
+    6.39983
+   ]
+  },
+  {
+   "name": null,
+   "m": 481.0,
+   "at": [
+    -9.27495,
+    6.38857
+   ]
+  },
+  {
+   "name": null,
+   "m": 468.5,
+   "at": [
+    -9.16783,
+    6.54993
+   ]
+  },
+  {
+   "name": null,
+   "m": 455.0,
+   "at": [
+    -9.17573,
+    6.5356
+   ]
+  },
+  {
+   "name": null,
+   "m": 455.0,
+   "at": [
+    -9.30516,
+    6.35957
+   ]
+  },
+  {
+   "name": null,
+   "m": 449.0,
+   "at": [
+    -9.18689,
+    6.53578
+   ]
+  },
+  {
+   "name": null,
+   "m": 447.0,
+   "at": [
+    -9.15856,
+    6.52571
+   ]
+  },
+  {
+   "name": null,
+   "m": 445.5,
+   "at": [
+    -9.39923,
+    6.40495
+   ]
+  }
+ ],
+ "extent_km": [
+  130.9,
+  135.5
+ ],
+ "bounds": [
+  -10.3822,
+  5.5686,
+  -9.1583,
+  6.7458
+ ],
+ "neighbors": [
+  [
+   "lr-bg",
+   "Bong",
+   "lr"
+  ],
+  [
+   "lr-mg",
+   "Margibi",
+   "lr"
+  ],
+  [
+   "lr-ni",
+   "Nimba",
+   "lr"
+  ],
+  [
+   "lr-rg",
+   "Rivercess",
+   "lr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -9.2916,
+   6.41894
+  ]
+ }
+}

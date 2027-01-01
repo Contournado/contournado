@@ -1,0 +1,168 @@
+{
+ "code": "lr-lo",
+ "name": "Lofa",
+ "wikidata": "Q870130",
+ "capital": [
+  "Voinjama"
+ ],
+ "area_km2": 9872.4,
+ "population": 270114,
+ "population_year": "2008",
+ "density_km2": 27.36,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Foya",
+    "Kolahun",
+    "Quardu Boundi",
+    "Salayea",
+    "Vahun",
+    "Voinjama",
+    "Zorzor"
+   ]
+  ]
+ ],
+ "mean_m": 455.4,
+ "high": {
+  "m": 1445.0,
+  "at": [
+   -9.92658,
+   8.14548
+  ],
+  "name": "Mount Wuteve"
+ },
+ "low": {
+  "m": 195.0
+ },
+ "km": {
+  "roads": 2268.1,
+  "trails": 528.0,
+  "tracks": 488.8,
+  "streams": 1187.9,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": "Mount Wuteve",
+   "m": 1445.0,
+   "at": [
+    -9.92658,
+    8.14548
+   ]
+  },
+  {
+   "name": null,
+   "m": 1230.5,
+   "at": [
+    -9.91954,
+    8.16655
+   ]
+  },
+  {
+   "name": null,
+   "m": 1222.5,
+   "at": [
+    -9.90666,
+    8.17266
+   ]
+  },
+  {
+   "name": null,
+   "m": 1148.0,
+   "at": [
+    -9.56265,
+    8.02532
+   ]
+  },
+  {
+   "name": null,
+   "m": 1132.0,
+   "at": [
+    -9.93619,
+    8.12135
+   ]
+  },
+  {
+   "name": null,
+   "m": 1116.0,
+   "at": [
+    -9.90443,
+    8.12576
+   ]
+  },
+  {
+   "name": null,
+   "m": 1083.0,
+   "at": [
+    -9.92726,
+    8.06798
+   ]
+  },
+  {
+   "name": null,
+   "m": 1074.0,
+   "at": [
+    -9.91199,
+    8.14276
+   ]
+  },
+  {
+   "name": null,
+   "m": 1066.0,
+   "at": [
+    -9.93447,
+    8.03144
+   ]
+  },
+  {
+   "name": null,
+   "m": 1058.5,
+   "at": [
+    -9.93688,
+    8.04589
+   ]
+  }
+ ],
+ "extent_km": [
+  153.1,
+  139.0
+ ],
+ "bounds": [
+  -10.6071,
+  7.1761,
+  -9.347,
+  8.5525
+ ],
+ "neighbors": [
+  [
+   "lr-bg",
+   "Bong",
+   "lr"
+  ],
+  [
+   "lr-gp",
+   "Gbarpolu",
+   "lr"
+  ],
+  [
+   "sl-e",
+   "Eastern",
+   "sl"
+  ],
+  [
+   "gn-n",
+   "Nzerekore",
+   "gn"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Wuteve",
+  "at": [
+   -9.92658,
+   8.14548
+  ]
+ }
+}

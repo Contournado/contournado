@@ -1,0 +1,187 @@
+{
+ "code": "lr-ni",
+ "name": "Nimba",
+ "wikidata": "Q868497",
+ "capital": [
+  "Sanniquellie"
+ ],
+ "area_km2": 11426.6,
+ "population": 621841,
+ "population_year": "2022",
+ "density_km2": 54.42,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Boe & Quilla",
+    "Buu-Yao",
+    "Doe",
+    "Garr-Bain",
+    "Gbehlay-Geh",
+    "Gbi & Doru",
+    "Gbor",
+    "Kparblee",
+    "Leewehpea-Mahn",
+    "Meinpea-Mahn",
+    "Sanniquellie Mahn",
+    "Twan River",
+    "Wee-Gbehyi-Mahn",
+    "Yarmein",
+    "Yarpea Mahn",
+    "Yarwein Mehnsonnoh",
+    "Zoe-Gbao"
+   ]
+  ]
+ ],
+ "mean_m": 290.7,
+ "high": {
+  "m": 1362.0,
+  "at": [
+   -8.52857,
+   7.51506
+  ]
+ },
+ "low": {
+  "m": 76.5
+ },
+ "km": {
+  "roads": 3275.9,
+  "trails": 1462.6,
+  "tracks": 658.2,
+  "streams": 893.5,
+  "rail": 87.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 25,
+ "summits": [
+  {
+   "name": null,
+   "m": 1362.0,
+   "at": [
+    -8.52857,
+    7.51506
+   ]
+  },
+  {
+   "name": null,
+   "m": 1349.5,
+   "at": [
+    -8.51861,
+    7.51898
+   ]
+  },
+  {
+   "name": null,
+   "m": 1043.0,
+   "at": [
+    -8.55672,
+    7.44426
+   ]
+  },
+  {
+   "name": "Yulitohn",
+   "m": 1042.0,
+   "at": [
+    -8.62882,
+    7.5702
+   ]
+  },
+  {
+   "name": null,
+   "m": 1021.0,
+   "at": [
+    -8.55174,
+    7.47115
+   ]
+  },
+  {
+   "name": "Gleton",
+   "m": 1007.5,
+   "at": [
+    -8.66212,
+    7.52068
+   ]
+  },
+  {
+   "name": "Gangra",
+   "m": 995.0,
+   "at": [
+    -8.63585,
+    7.54485
+   ]
+  },
+  {
+   "name": null,
+   "m": 993.5,
+   "at": [
+    -8.65628,
+    7.5314
+   ]
+  },
+  {
+   "name": "Tokadeh",
+   "m": 936.0,
+   "at": [
+    -8.67345,
+    7.45005
+   ]
+  },
+  {
+   "name": "Bili",
+   "m": 923.0,
+   "at": [
+    -8.60616,
+    7.39932
+   ]
+  }
+ ],
+ "extent_km": [
+  209.4,
+  104.4
+ ],
+ "bounds": [
+  -9.2203,
+  5.8193,
+  -8.2755,
+  7.7023
+ ],
+ "neighbors": [
+  [
+   "lr-bg",
+   "Bong",
+   "lr"
+  ],
+  [
+   "lr-gb",
+   "Grand Bassa",
+   "lr"
+  ],
+  [
+   "lr-gg",
+   "Grand Gedeh",
+   "lr"
+  ],
+  [
+   "lr-rg",
+   "Rivercess",
+   "lr"
+  ],
+  [
+   "ci-montagnes",
+   "Montagnes",
+   "ci"
+  ],
+  [
+   "gn-n",
+   "Nzerekore",
+   "gn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -8.55672,
+   7.44426
+  ]
+ }
+}

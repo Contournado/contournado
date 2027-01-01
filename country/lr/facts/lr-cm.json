@@ -1,0 +1,165 @@
+{
+ "code": "lr-cm",
+ "name": "Grand Cape Mount",
+ "wikidata": "Q1047921",
+ "capital": [
+  "Robertsport"
+ ],
+ "area_km2": 4725.1,
+ "population": 178867,
+ "population_year": "2022",
+ "density_km2": 37.85,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Commonwealth",
+    "Garwula",
+    "Golakonneh",
+    "Porkpa",
+    "Tewor"
+   ]
+  ]
+ ],
+ "mean_m": 104.9,
+ "high": {
+  "m": 615.0,
+  "at": [
+   -11.00667,
+   7.13555
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 1532.2,
+  "trails": 265.4,
+  "tracks": 565.9,
+  "streams": 573.4,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 615.0,
+   "at": [
+    -11.00667,
+    7.13555
+   ]
+  },
+  {
+   "name": null,
+   "m": 527.5,
+   "at": [
+    -10.69047,
+    7.36459
+   ]
+  },
+  {
+   "name": null,
+   "m": 527.0,
+   "at": [
+    -11.09233,
+    7.33633
+   ]
+  },
+  {
+   "name": null,
+   "m": 513.0,
+   "at": [
+    -10.98779,
+    7.13828
+   ]
+  },
+  {
+   "name": null,
+   "m": 496.0,
+   "at": [
+    -11.09096,
+    7.35302
+   ]
+  },
+  {
+   "name": null,
+   "m": 484.5,
+   "at": [
+    -10.67811,
+    7.376
+   ]
+  },
+  {
+   "name": null,
+   "m": 484.0,
+   "at": [
+    -11.11224,
+    7.35353
+   ]
+  },
+  {
+   "name": null,
+   "m": 482.5,
+   "at": [
+    -11.10246,
+    7.34519
+   ]
+  },
+  {
+   "name": null,
+   "m": 481.5,
+   "at": [
+    -10.663,
+    7.38145
+   ]
+  },
+  {
+   "name": null,
+   "m": 475.5,
+   "at": [
+    -10.63176,
+    7.3222
+   ]
+  }
+ ],
+ "extent_km": [
+  106.7,
+  108.8
+ ],
+ "bounds": [
+  -11.5004,
+  6.5729,
+  -10.5154,
+  7.532
+ ],
+ "neighbors": [
+  [
+   "lr-bm",
+   "Bomi",
+   "lr"
+  ],
+  [
+   "lr-gp",
+   "Gbarpolu",
+   "lr"
+  ],
+  [
+   "sl-e",
+   "Eastern",
+   "sl"
+  ],
+  [
+   "sl-s",
+   "Southern",
+   "sl"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -11.00667,
+   7.13555
+  ]
+ }
+}

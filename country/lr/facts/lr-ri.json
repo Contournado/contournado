@@ -1,0 +1,175 @@
+{
+ "code": "lr-ri",
+ "name": "River Gee",
+ "wikidata": "Q1047875",
+ "capital": [
+  "Fish Town"
+ ],
+ "area_km2": 5054.4,
+ "population": 124653,
+ "population_year": "2022",
+ "density_km2": 24.66,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Chedepo",
+    "Gbeapo",
+    "Glaro",
+    "Karforh",
+    "Nanee",
+    "Nyenawliken",
+    "Nyenebo",
+    "Potupo",
+    "Sarbo",
+    "Tuobo"
+   ]
+  ]
+ ],
+ "mean_m": 181.0,
+ "high": {
+  "m": 499.0,
+  "at": [
+   -7.94938,
+   5.21891
+  ]
+ },
+ "low": {
+  "m": 9.0
+ },
+ "km": {
+  "roads": 366.0,
+  "trails": 23.7,
+  "tracks": 76.0,
+  "streams": 258.2,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 499.0,
+   "at": [
+    -7.94938,
+    5.21891
+   ]
+  },
+  {
+   "name": null,
+   "m": 496.0,
+   "at": [
+    -7.85153,
+    5.39804
+   ]
+  },
+  {
+   "name": null,
+   "m": 417.0,
+   "at": [
+    -7.99624,
+    5.43957
+   ]
+  },
+  {
+   "name": null,
+   "m": 411.5,
+   "at": [
+    -8.16447,
+    5.53475
+   ]
+  },
+  {
+   "name": null,
+   "m": 409.0,
+   "at": [
+    -7.97067,
+    5.45802
+   ]
+  },
+  {
+   "name": null,
+   "m": 407.0,
+   "at": [
+    -7.98697,
+    5.39445
+   ]
+  },
+  {
+   "name": null,
+   "m": 403.0,
+   "at": [
+    -7.90252,
+    5.39531
+   ]
+  },
+  {
+   "name": null,
+   "m": 400.0,
+   "at": [
+    -7.85789,
+    5.33087
+   ]
+  },
+  {
+   "name": null,
+   "m": 399.5,
+   "at": [
+    -7.71609,
+    5.11257
+   ]
+  },
+  {
+   "name": null,
+   "m": 398.5,
+   "at": [
+    -7.90492,
+    5.25567
+   ]
+  }
+ ],
+ "extent_km": [
+  87.3,
+  98.0
+ ],
+ "bounds": [
+  -8.2528,
+  4.8208,
+  -7.3686,
+  5.6058
+ ],
+ "neighbors": [
+  [
+   "lr-gg",
+   "Grand Gedeh",
+   "lr"
+  ],
+  [
+   "lr-gk",
+   "Grand Kru",
+   "lr"
+  ],
+  [
+   "lr-my",
+   "Maryland",
+   "lr"
+  ],
+  [
+   "lr-si",
+   "Sinoe",
+   "lr"
+  ],
+  [
+   "ci-bassassandra",
+   "Bas-Sassandra",
+   "ci"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -7.94938,
+   5.21891
+  ]
+ }
+}

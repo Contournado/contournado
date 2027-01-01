@@ -1,0 +1,173 @@
+{
+ "code": "lr-gk",
+ "name": "Grand Kru",
+ "wikidata": "Q574952",
+ "capital": [
+  "Barclayville"
+ ],
+ "area_km2": 3852.2,
+ "population": 109342,
+ "population_year": "2022",
+ "density_km2": 28.38,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Barclayville",
+    "Bleebo",
+    "Bolloh",
+    "Buah",
+    "Dorbor",
+    "Dweh",
+    "Felo-Jekwi",
+    "Fenetoe",
+    "Forpoh",
+    "Garraway",
+    "Gee",
+    "Grand Cess Wedabo",
+    "Kpi",
+    "Lower Jloh",
+    "Nrokwia-Wesldow",
+    "Trenbo",
+    "Upper Jloh",
+    "Wlogba"
+   ]
+  ]
+ ],
+ "mean_m": 65.0,
+ "high": {
+  "m": 382.0,
+  "at": [
+   -8.17666,
+   5.1307
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 511.0,
+  "trails": 25.7,
+  "tracks": 253.9,
+  "streams": 375.7,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 382.0,
+   "at": [
+    -8.17666,
+    5.1307
+   ]
+  },
+  {
+   "name": null,
+   "m": 363.5,
+   "at": [
+    -8.24138,
+    5.16574
+   ]
+  },
+  {
+   "name": null,
+   "m": 336.0,
+   "at": [
+    -8.24138,
+    5.15087
+   ]
+  },
+  {
+   "name": null,
+   "m": 335.5,
+   "at": [
+    -8.25477,
+    5.15378
+   ]
+  },
+  {
+   "name": null,
+   "m": 334.5,
+   "at": [
+    -8.06886,
+    5.09633
+   ]
+  },
+  {
+   "name": null,
+   "m": 328.0,
+   "at": [
+    -8.25185,
+    5.16403
+   ]
+  },
+  {
+   "name": null,
+   "m": 320.0,
+   "at": [
+    -8.194,
+    5.12693
+   ]
+  },
+  {
+   "name": null,
+   "m": 310.5,
+   "at": [
+    -8.2194,
+    5.14916
+   ]
+  },
+  {
+   "name": null,
+   "m": 294.0,
+   "at": [
+    -8.14216,
+    5.09838
+   ]
+  },
+  {
+   "name": null,
+   "m": 293.5,
+   "at": [
+    -8.14147,
+    5.08829
+   ]
+  }
+ ],
+ "extent_km": [
+  80.3,
+  101.2
+ ],
+ "bounds": [
+  -8.7092,
+  4.4486,
+  -7.797,
+  5.1706
+ ],
+ "neighbors": [
+  [
+   "lr-my",
+   "Maryland",
+   "lr"
+  ],
+  [
+   "lr-ri",
+   "River Gee",
+   "lr"
+  ],
+  [
+   "lr-si",
+   "Sinoe",
+   "lr"
+  ]
+ ],
+ "sample": {
+  "name": "Barclayville",
+  "at": [
+   -8.23389,
+   4.67972
+  ]
+ }
+}

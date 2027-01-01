@@ -1,0 +1,159 @@
+{
+ "code": "lr-bm",
+ "name": "Bomi",
+ "wikidata": "Q844127",
+ "capital": [
+  "Tubmanburg"
+ ],
+ "area_km2": 1908.8,
+ "population": 133705,
+ "population_year": "2022",
+ "density_km2": 70.05,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Dowein",
+    "Klay",
+    "Senjeh",
+    "Suehn Mecca"
+   ]
+  ]
+ ],
+ "mean_m": 57.8,
+ "high": {
+  "m": 255.5,
+  "at": [
+   -10.83587,
+   6.9427
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 892.4,
+  "trails": 168.5,
+  "tracks": 504.3,
+  "streams": 271.5,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 255.5,
+   "at": [
+    -10.83587,
+    6.9427
+   ]
+  },
+  {
+   "name": null,
+   "m": 234.5,
+   "at": [
+    -10.88359,
+    6.94832
+   ]
+  },
+  {
+   "name": null,
+   "m": 226.0,
+   "at": [
+    -10.53065,
+    6.8626
+   ]
+  },
+  {
+   "name": null,
+   "m": 206.0,
+   "at": [
+    -10.90522,
+    6.9749
+   ]
+  },
+  {
+   "name": null,
+   "m": 206.0,
+   "at": [
+    -10.86917,
+    6.94474
+   ]
+  },
+  {
+   "name": null,
+   "m": 202.0,
+   "at": [
+    -10.68069,
+    6.80806
+   ]
+  },
+  {
+   "name": null,
+   "m": 201.0,
+   "at": [
+    -10.59382,
+    6.83772
+   ]
+  },
+  {
+   "name": null,
+   "m": 198.0,
+   "at": [
+    -10.56464,
+    6.87607
+   ]
+  },
+  {
+   "name": null,
+   "m": 196.0,
+   "at": [
+    -10.81441,
+    6.95446
+   ]
+  },
+  {
+   "name": null,
+   "m": 190.5,
+   "at": [
+    -10.5437,
+    6.86635
+   ]
+  }
+ ],
+ "extent_km": [
+  56.8,
+  64.6
+ ],
+ "bounds": [
+  -11.0885,
+  6.4742,
+  -10.5042,
+  6.9849
+ ],
+ "neighbors": [
+  [
+   "lr-gp",
+   "Gbarpolu",
+   "lr"
+  ],
+  [
+   "lr-cm",
+   "Grand Cape Mount",
+   "lr"
+  ],
+  [
+   "lr-mo",
+   "Montserrado",
+   "lr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -10.83587,
+   6.9427
+  ]
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "code": "lr-gg",
+ "name": "Grand Gedeh",
+ "wikidata": "Q950841",
+ "capital": [
+  "Zwedru"
+ ],
+ "area_km2": 10734.0,
+ "population": 216692,
+ "population_year": "2022",
+ "density_km2": 20.19,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "B'hai",
+    "Cavala",
+    "Gbao",
+    "Gboe-Ploe",
+    "Glio-Twarbo",
+    "Konobo",
+    "Putu",
+    "Tchien"
+   ]
+  ]
+ ],
+ "mean_m": 223.1,
+ "high": {
+  "m": 779.0,
+  "at": [
+   -8.18542,
+   5.63913
+  ]
+ },
+ "low": {
+  "m": 75.5
+ },
+ "km": {
+  "roads": 1077.8,
+  "trails": 194.9,
+  "tracks": 343.3,
+  "streams": 655.7,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 779.0,
+   "at": [
+    -8.18542,
+    5.63913
+   ]
+  },
+  {
+   "name": null,
+   "m": 623.5,
+   "at": [
+    -8.16705,
+    5.67125
+   ]
+  },
+  {
+   "name": null,
+   "m": 540.0,
+   "at": [
+    -8.2055,
+    5.68235
+   ]
+  },
+  {
+   "name": null,
+   "m": 530.0,
+   "at": [
+    -8.19674,
+    5.61522
+   ]
+  },
+  {
+   "name": null,
+   "m": 519.5,
+   "at": [
+    -8.20172,
+    5.60548
+   ]
+  },
+  {
+   "name": null,
+   "m": 496.5,
+   "at": [
+    -8.75705,
+    6.10223
+   ]
+  },
+  {
+   "name": null,
+   "m": 496.5,
+   "at": [
+    -8.88579,
+    5.94945
+   ]
+  },
+  {
+   "name": null,
+   "m": 492.0,
+   "at": [
+    -8.22061,
+    5.63896
+   ]
+  },
+  {
+   "name": null,
+   "m": 489.5,
+   "at": [
+    -8.62418,
+    6.1816
+   ]
+  },
+  {
+   "name": null,
+   "m": 489.5,
+   "at": [
+    -8.21666,
+    5.64887
+   ]
+  }
+ ],
+ "extent_km": [
+  112.4,
+  189.5
+ ],
+ "bounds": [
+  -9.0959,
+  5.4938,
+  -7.3845,
+  6.5044
+ ],
+ "neighbors": [
+  [
+   "lr-ni",
+   "Nimba",
+   "lr"
+  ],
+  [
+   "lr-ri",
+   "River Gee",
+   "lr"
+  ],
+  [
+   "lr-si",
+   "Sinoe",
+   "lr"
+  ],
+  [
+   "ci-bassassandra",
+   "Bas-Sassandra",
+   "ci"
+  ],
+  [
+   "ci-montagnes",
+   "Montagnes",
+   "ci"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -8.18542,
+   5.63913
+  ]
+ }
+}

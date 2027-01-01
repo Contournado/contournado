@@ -1,0 +1,159 @@
+{
+ "code": "lr-mg",
+ "name": "Margibi",
+ "wikidata": "Q1052737",
+ "capital": [
+  "Kakata"
+ ],
+ "area_km2": 2555.8,
+ "population": 304946,
+ "population_year": "2022",
+ "density_km2": 119.32,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Firestone",
+    "Gibi",
+    "Kakata",
+    "Mambah Kaba"
+   ]
+  ]
+ ],
+ "mean_m": 96.3,
+ "high": {
+  "m": 628.0,
+  "at": [
+   -10.07232,
+   6.58489
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2150.3,
+  "trails": 888.4,
+  "tracks": 968.1,
+  "streams": 399.3,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 628.0,
+   "at": [
+    -10.07232,
+    6.58489
+   ]
+  },
+  {
+   "name": null,
+   "m": 609.0,
+   "at": [
+    -9.90014,
+    6.60314
+   ]
+  },
+  {
+   "name": null,
+   "m": 578.5,
+   "at": [
+    -9.8895,
+    6.5987
+   ]
+  },
+  {
+   "name": null,
+   "m": 566.5,
+   "at": [
+    -9.90666,
+    6.61627
+   ]
+  },
+  {
+   "name": null,
+   "m": 438.5,
+   "at": [
+    -10.15351,
+    6.88118
+   ]
+  },
+  {
+   "name": null,
+   "m": 432.5,
+   "at": [
+    -10.25754,
+    6.8205
+   ]
+  },
+  {
+   "name": null,
+   "m": 431.5,
+   "at": [
+    -10.2299,
+    6.84045
+   ]
+  },
+  {
+   "name": null,
+   "m": 430.0,
+   "at": [
+    -10.21445,
+    6.84335
+   ]
+  },
+  {
+   "name": null,
+   "m": 422.5,
+   "at": [
+    -10.25119,
+    6.82818
+   ]
+  },
+  {
+   "name": null,
+   "m": 411.5,
+   "at": [
+    -10.08416,
+    6.56306
+   ]
+  }
+ ],
+ "extent_km": [
+  85.9,
+  86.9
+ ],
+ "bounds": [
+  -10.6591,
+  6.1244,
+  -9.8732,
+  6.897
+ ],
+ "neighbors": [
+  [
+   "lr-bg",
+   "Bong",
+   "lr"
+  ],
+  [
+   "lr-gb",
+   "Grand Bassa",
+   "lr"
+  ],
+  [
+   "lr-mo",
+   "Montserrado",
+   "lr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -10.07232,
+   6.58489
+  ]
+ }
+}

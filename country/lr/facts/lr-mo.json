@@ -1,0 +1,160 @@
+{
+ "code": "lr-mo",
+ "name": "Montserrado",
+ "wikidata": "Q862608",
+ "capital": [
+  "Bensonville"
+ ],
+ "area_km2": 1856.9,
+ "population": 1920965,
+ "population_year": "2022",
+ "density_km2": 1034.48,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Careysburg",
+    "Commonwealth 1",
+    "Greater Monrovia",
+    "St. Paul River",
+    "Todee"
+   ]
+  ]
+ ],
+ "mean_m": 56.9,
+ "high": {
+  "m": 235.0,
+  "at": [
+   -10.50714,
+   6.80227
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 3233.8,
+  "trails": 523.5,
+  "tracks": 437.9,
+  "streams": 392.8,
+  "rail": 70.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 235.0,
+   "at": [
+    -10.50714,
+    6.80227
+   ]
+  },
+  {
+   "name": null,
+   "m": 232.5,
+   "at": [
+    -10.51847,
+    6.80397
+   ]
+  },
+  {
+   "name": null,
+   "m": 224.0,
+   "at": [
+    -10.47023,
+    6.78761
+   ]
+  },
+  {
+   "name": null,
+   "m": 216.0,
+   "at": [
+    -10.41083,
+    6.36947
+   ]
+  },
+  {
+   "name": null,
+   "m": 214.0,
+   "at": [
+    -10.54748,
+    6.71209
+   ]
+  },
+  {
+   "name": null,
+   "m": 210.5,
+   "at": [
+    -10.49186,
+    6.79016
+   ]
+  },
+  {
+   "name": null,
+   "m": 208.5,
+   "at": [
+    -10.41839,
+    6.75249
+   ]
+  },
+  {
+   "name": null,
+   "m": 206.0,
+   "at": [
+    -10.44208,
+    6.69453
+   ]
+  },
+  {
+   "name": null,
+   "m": 203.5,
+   "at": [
+    -10.58009,
+    6.71328
+   ]
+  },
+  {
+   "name": null,
+   "m": 203.5,
+   "at": [
+    -10.4371,
+    6.71209
+   ]
+  }
+ ],
+ "extent_km": [
+  68.0,
+  65.3
+ ],
+ "bounds": [
+  -10.9585,
+  6.2176,
+  -10.3679,
+  6.8295
+ ],
+ "neighbors": [
+  [
+   "lr-bm",
+   "Bomi",
+   "lr"
+  ],
+  [
+   "lr-bg",
+   "Bong",
+   "lr"
+  ],
+  [
+   "lr-mg",
+   "Margibi",
+   "lr"
+  ]
+ ],
+ "sample": {
+  "name": "Bensonville",
+  "at": [
+   -10.60972,
+   6.44556
+  ]
+ }
+}
