@@ -1,0 +1,169 @@
+{
+ "code": "cg-15",
+ "name": "Cuvette-Ouest",
+ "wikidata": "Q125711",
+ "capital": [
+  "Ewo"
+ ],
+ "area_km2": 29040.9,
+ "population": 119328,
+ "population_year": "2023",
+ "density_km2": 4.11,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Boundji",
+    "Kakamoeka",
+    "Loudima",
+    "Madingou"
+   ]
+  ]
+ ],
+ "mean_m": 474.9,
+ "high": {
+  "m": 828.5,
+  "at": [
+   14.45071,
+   1.36638
+  ]
+ },
+ "low": {
+  "m": 329.5
+ },
+ "km": {
+  "roads": 1793.4,
+  "trails": 13.2,
+  "tracks": 656.5,
+  "streams": 1108.5,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 828.5,
+   "at": [
+    14.45071,
+    1.36638
+   ]
+  },
+  {
+   "name": null,
+   "m": 820.0,
+   "at": [
+    14.48968,
+    1.37805
+   ]
+  },
+  {
+   "name": null,
+   "m": 817.0,
+   "at": [
+    14.49964,
+    1.37599
+   ]
+  },
+  {
+   "name": null,
+   "m": 815.5,
+   "at": [
+    14.50959,
+    1.36964
+   ]
+  },
+  {
+   "name": null,
+   "m": 809.0,
+   "at": [
+    14.4835,
+    1.36158
+   ]
+  },
+  {
+   "name": null,
+   "m": 806.5,
+   "at": [
+    14.44196,
+    1.34785
+   ]
+  },
+  {
+   "name": null,
+   "m": 805.5,
+   "at": [
+    14.51097,
+    1.34459
+   ]
+  },
+  {
+   "name": null,
+   "m": 799.5,
+   "at": [
+    14.51886,
+    1.32416
+   ]
+  },
+  {
+   "name": null,
+   "m": 795.5,
+   "at": [
+    14.50582,
+    1.32382
+   ]
+  },
+  {
+   "name": null,
+   "m": 791.5,
+   "at": [
+    14.46324,
+    1.31438
+   ]
+  }
+ ],
+ "extent_km": [
+  380.2,
+  159.8
+ ],
+ "bounds": [
+  13.8285,
+  -2.039,
+  15.264,
+  1.3803
+ ],
+ "neighbors": [
+  [
+   "cg-8",
+   "Cuvette",
+   "cg"
+  ],
+  [
+   "cg-14",
+   "Plateaux",
+   "cg"
+  ],
+  [
+   "cg-13",
+   "Sangha",
+   "cg"
+  ],
+  [
+   "ga-2",
+   "Haut-Ogooué",
+   "ga"
+  ],
+  [
+   "ga-6",
+   "Ogooué-Ivindo",
+   "ga"
+  ]
+ ],
+ "sample": {
+  "name": "Ewo",
+  "at": [
+   14.81667,
+   -0.87417
+  ]
+ }
+}

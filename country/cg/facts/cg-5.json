@@ -1,0 +1,164 @@
+{
+ "code": "cg-5",
+ "name": "Kouilou",
+ "wikidata": "Q855327",
+ "capital": [
+  "Loango, Republic of Congo"
+ ],
+ "area_km2": 12342.4,
+ "population": 97362,
+ "population_year": "2023",
+ "density_km2": 7.89,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Djambala",
+    "Gamboma",
+    "Lekana",
+    "Mfouati"
+   ]
+  ]
+ ],
+ "mean_m": 165.0,
+ "high": {
+  "m": 858.0,
+  "at": [
+   12.47403,
+   -4.14295
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 2578.4,
+  "trails": 485.3,
+  "tracks": 527.9,
+  "streams": 1271.4,
+  "rail": 194.3
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 858.0,
+   "at": [
+    12.47403,
+    -4.14295
+   ]
+  },
+  {
+   "name": null,
+   "m": 840.0,
+   "at": [
+    12.35524,
+    -4.17223
+   ]
+  },
+  {
+   "name": null,
+   "m": 836.0,
+   "at": [
+    11.49659,
+    -3.50168
+   ]
+  },
+  {
+   "name": null,
+   "m": 825.5,
+   "at": [
+    11.48801,
+    -3.49689
+   ]
+  },
+  {
+   "name": null,
+   "m": 817.0,
+   "at": [
+    11.48543,
+    -3.50905
+   ]
+  },
+  {
+   "name": null,
+   "m": 815.5,
+   "at": [
+    12.33172,
+    -4.17497
+   ]
+  },
+  {
+   "name": null,
+   "m": 812.0,
+   "at": [
+    11.50432,
+    -3.51625
+   ]
+  },
+  {
+   "name": null,
+   "m": 811.5,
+   "at": [
+    12.47558,
+    -4.11316
+   ]
+  },
+  {
+   "name": null,
+   "m": 809.5,
+   "at": [
+    11.51341,
+    -3.52499
+   ]
+  },
+  {
+   "name": null,
+   "m": 808.0,
+   "at": [
+    12.72843,
+    -4.47572
+   ]
+  }
+ ],
+ "extent_km": [
+  146.1,
+  176.2
+ ],
+ "bounds": [
+  11.1842,
+  -4.7998,
+  12.7711,
+  -3.486
+ ],
+ "neighbors": [
+  [
+   "cg-9",
+   "Niari",
+   "cg"
+  ],
+  [
+   "cg-16",
+   "Pointe-Noire",
+   "cg"
+  ],
+  [
+   "ao-cab",
+   "Cabinda",
+   "ao"
+  ],
+  [
+   "ga-5",
+   "Nyanga",
+   "ga"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   12.35524,
+   -4.17223
+  ]
+ }
+}

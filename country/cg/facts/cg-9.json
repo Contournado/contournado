@@ -1,0 +1,191 @@
+{
+ "code": "cg-9",
+ "name": "Niari",
+ "wikidata": "Q969317",
+ "capital": [
+  "Dolisie"
+ ],
+ "area_km2": 27553.7,
+ "population": 334863,
+ "population_year": "2023",
+ "density_km2": 12.15,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Abala",
+    "Boko",
+    "Kindamba",
+    "Kinkala",
+    "Mossendjo",
+    "Ouesso"
+   ]
+  ]
+ ],
+ "mean_m": 373.1,
+ "high": {
+  "m": 926.0,
+  "at": [
+   12.48038,
+   -1.9237
+  ]
+ },
+ "low": {
+  "m": 31.0
+ },
+ "km": {
+  "roads": 3696.3,
+  "trails": 104.6,
+  "tracks": 4983.4,
+  "streams": 1715.0,
+  "rail": 291.6
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 19,
+ "summits": [
+  {
+   "name": null,
+   "m": 926.0,
+   "at": [
+    12.48038,
+    -1.9237
+   ]
+  },
+  {
+   "name": null,
+   "m": 924.5,
+   "at": [
+    12.47437,
+    -1.91135
+   ]
+  },
+  {
+   "name": null,
+   "m": 924.0,
+   "at": [
+    12.5039,
+    -1.96076
+   ]
+  },
+  {
+   "name": null,
+   "m": 922.5,
+   "at": [
+    12.47764,
+    -1.93743
+   ]
+  },
+  {
+   "name": null,
+   "m": 920.0,
+   "at": [
+    12.48073,
+    -1.9014
+   ]
+  },
+  {
+   "name": null,
+   "m": 919.0,
+   "at": [
+    12.51884,
+    -1.96625
+   ]
+  },
+  {
+   "name": null,
+   "m": 918.0,
+   "at": [
+    12.4912,
+    -1.92782
+   ]
+  },
+  {
+   "name": null,
+   "m": 918.0,
+   "at": [
+    12.48982,
+    -1.93812
+   ]
+  },
+  {
+   "name": null,
+   "m": 917.5,
+   "at": [
+    12.52141,
+    -1.93846
+   ]
+  },
+  {
+   "name": null,
+   "m": 916.5,
+   "at": [
+    12.50167,
+    -1.97826
+   ]
+  }
+ ],
+ "extent_km": [
+  345.4,
+  222.1
+ ],
+ "bounds": [
+  11.5585,
+  -4.924,
+  13.5571,
+  -1.8178
+ ],
+ "neighbors": [
+  [
+   "cg-11",
+   "Bouenza",
+   "cg"
+  ],
+  [
+   "cg-5",
+   "Kouilou",
+   "cg"
+  ],
+  [
+   "cg-2",
+   "Lékoumou",
+   "cg"
+  ],
+  [
+   "ao-cab",
+   "Cabinda",
+   "ao"
+  ],
+  [
+   "ga-2",
+   "Haut-Ogooué",
+   "ga"
+  ],
+  [
+   "cd-bc",
+   "Kongo-Central",
+   "cd"
+  ],
+  [
+   "ga-4",
+   "Ngounié",
+   "ga"
+  ],
+  [
+   "ga-5",
+   "Nyanga",
+   "ga"
+  ],
+  [
+   "ga-7",
+   "Ogooué-Lolo",
+   "ga"
+  ]
+ ],
+ "sample": {
+  "name": "Dolisie",
+  "at": [
+   12.67917,
+   -4.20056
+  ]
+ }
+}

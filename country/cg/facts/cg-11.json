@@ -1,0 +1,166 @@
+{
+ "code": "cg-11",
+ "name": "Bouenza",
+ "wikidata": "Q827015",
+ "capital": [
+  "Madingou"
+ ],
+ "area_km2": 12149.7,
+ "population": 363850,
+ "population_year": "2023",
+ "density_km2": 29.95,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Impfondo",
+    "Kimongo",
+    "Louvakou (Loubomo)",
+    "Mayoko",
+    "Sembe",
+    "Souanke"
+   ]
+  ]
+ ],
+ "mean_m": 325.2,
+ "high": {
+  "m": 839.0,
+  "at": [
+   13.69351,
+   -4.45569
+  ]
+ },
+ "low": {
+  "m": 73.5
+ },
+ "km": {
+  "roads": 3071.0,
+  "trails": 68.7,
+  "tracks": 225.3,
+  "streams": 870.3,
+  "rail": 205.9
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 839.0,
+   "at": [
+    13.69351,
+    -4.45569
+   ]
+  },
+  {
+   "name": null,
+   "m": 835.0,
+   "at": [
+    13.7009,
+    -4.46511
+   ]
+  },
+  {
+   "name": null,
+   "m": 828.0,
+   "at": [
+    13.69592,
+    -4.48581
+   ]
+  },
+  {
+   "name": null,
+   "m": 817.5,
+   "at": [
+    13.8063,
+    -4.42814
+   ]
+  },
+  {
+   "name": null,
+   "m": 812.0,
+   "at": [
+    13.77196,
+    -4.43207
+   ]
+  },
+  {
+   "name": null,
+   "m": 811.0,
+   "at": [
+    13.78312,
+    -4.423
+   ]
+  },
+  {
+   "name": null,
+   "m": 806.0,
+   "at": [
+    13.58691,
+    -4.36156
+   ]
+  },
+  {
+   "name": null,
+   "m": 806.0,
+   "at": [
+    13.74879,
+    -4.44371
+   ]
+  },
+  {
+   "name": null,
+   "m": 805.0,
+   "at": [
+    13.67274,
+    -4.45689
+   ]
+  },
+  {
+   "name": null,
+   "m": 797.0,
+   "at": [
+    13.65678,
+    -4.48017
+   ]
+  }
+ ],
+ "extent_km": [
+  141.2,
+  193.5
+ ],
+ "bounds": [
+  12.6156,
+  -4.7685,
+  14.3581,
+  -3.4986
+ ],
+ "neighbors": [
+  [
+   "cg-2",
+   "Lékoumou",
+   "cg"
+  ],
+  [
+   "cg-9",
+   "Niari",
+   "cg"
+  ],
+  [
+   "cg-12",
+   "Pool",
+   "cg"
+  ],
+  [
+   "cd-bc",
+   "Kongo-Central",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   13.58691,
+   -4.36156
+  ]
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "code": "cg-7",
+ "name": "Likouala",
+ "wikidata": "Q863554",
+ "capital": [
+  "Impfondo"
+ ],
+ "area_km2": 62211.0,
+ "population": 355570,
+ "population_year": "2023",
+ "density_km2": 5.72,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Loukela",
+    "Ngabe",
+    "Owando"
+   ]
+  ]
+ ],
+ "mean_m": 379.3,
+ "high": {
+  "m": 658.0,
+  "at": [
+   16.59236,
+   3.46484
+  ]
+ },
+ "low": {
+  "m": 293.5
+ },
+ "km": {
+  "roads": 1946.7,
+  "trails": 94.1,
+  "tracks": 3933.3,
+  "streams": 2075.5,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 658.0,
+   "at": [
+    16.59236,
+    3.46484
+   ]
+  },
+  {
+   "name": null,
+   "m": 656.0,
+   "at": [
+    16.6085,
+    3.4316
+   ]
+  },
+  {
+   "name": null,
+   "m": 651.5,
+   "at": [
+    16.59167,
+    3.34815
+   ]
+  },
+  {
+   "name": null,
+   "m": 650.5,
+   "at": [
+    16.61897,
+    3.34198
+   ]
+  },
+  {
+   "name": null,
+   "m": 644.5,
+   "at": [
+    16.57811,
+    3.31388
+   ]
+  },
+  {
+   "name": null,
+   "m": 644.0,
+   "at": [
+    16.61656,
+    3.48541
+   ]
+  },
+  {
+   "name": null,
+   "m": 644.0,
+   "at": [
+    16.58584,
+    3.3341
+   ]
+  },
+  {
+   "name": null,
+   "m": 636.5,
+   "at": [
+    16.68454,
+    3.52858
+   ]
+  },
+  {
+   "name": null,
+   "m": 636.0,
+   "at": [
+    16.64248,
+    3.33838
+   ]
+  },
+  {
+   "name": null,
+   "m": 634.5,
+   "at": [
+    16.69913,
+    3.51933
+   ]
+  }
+ ],
+ "extent_km": [
+  496.2,
+  242.0
+ ],
+ "bounds": [
+  16.4666,
+  -0.7774,
+  18.6416,
+  3.6844
+ ],
+ "neighbors": [
+  [
+   "cg-8",
+   "Cuvette",
+   "cg"
+  ],
+  [
+   "cg-13",
+   "Sangha",
+   "cg"
+  ],
+  [
+   "cf-lobaye",
+   "Lobaye",
+   "cf"
+  ],
+  [
+   "cf-sanghambaere",
+   "Sangha-Mbaéré",
+   "cf"
+  ],
+  [
+   "cd-su",
+   "Sud-Ubangi",
+   "cd"
+  ],
+  [
+   "cd-eq",
+   "Équateur",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   16.59236,
+   3.46484
+  ]
+ }
+}

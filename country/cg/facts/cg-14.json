@@ -1,0 +1,179 @@
+{
+ "code": "cg-14",
+ "name": "Plateaux",
+ "wikidata": "Q765370",
+ "capital": [
+  "Djambala"
+ ],
+ "area_km2": 39162.4,
+ "population": 283421,
+ "population_year": "2023",
+ "density_km2": 7.24,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Ewo",
+    "Kelle",
+    "Okoyo",
+    "Sibiti"
+   ]
+  ]
+ ],
+ "mean_m": 497.9,
+ "high": {
+  "m": 876.5,
+  "at": [
+   14.38153,
+   -2.4083
+  ]
+ },
+ "low": {
+  "m": 274.5
+ },
+ "km": {
+  "roads": 3035.3,
+  "trails": 43.7,
+  "tracks": 768.5,
+  "streams": 2148.4,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 876.5,
+   "at": [
+    14.38153,
+    -2.4083
+   ]
+  },
+  {
+   "name": null,
+   "m": 876.5,
+   "at": [
+    14.37501,
+    -2.41842
+   ]
+  },
+  {
+   "name": null,
+   "m": 874.5,
+   "at": [
+    14.39818,
+    -2.40418
+   ]
+  },
+  {
+   "name": null,
+   "m": 872.5,
+   "at": [
+    14.42016,
+    -2.44672
+   ]
+  },
+  {
+   "name": null,
+   "m": 870.5,
+   "at": [
+    14.40969,
+    -2.40607
+   ]
+  },
+  {
+   "name": null,
+   "m": 867.0,
+   "at": [
+    14.38943,
+    -2.42219
+   ]
+  },
+  {
+   "name": null,
+   "m": 865.0,
+   "at": [
+    14.40934,
+    -2.39183
+   ]
+  },
+  {
+   "name": null,
+   "m": 865.0,
+   "at": [
+    14.40471,
+    -2.43523
+   ]
+  },
+  {
+   "name": null,
+   "m": 865.0,
+   "at": [
+    14.41106,
+    -2.45941
+   ]
+  },
+  {
+   "name": null,
+   "m": 863.5,
+   "at": [
+    14.41621,
+    -2.37949
+   ]
+  }
+ ],
+ "extent_km": [
+  238.0,
+  280.7
+ ],
+ "bounds": [
+  14.0863,
+  -3.0937,
+  16.6098,
+  -0.9537
+ ],
+ "neighbors": [
+  [
+   "cg-8",
+   "Cuvette",
+   "cg"
+  ],
+  [
+   "cg-15",
+   "Cuvette-Ouest",
+   "cg"
+  ],
+  [
+   "cg-2",
+   "Lékoumou",
+   "cg"
+  ],
+  [
+   "cg-12",
+   "Pool",
+   "cg"
+  ],
+  [
+   "ga-2",
+   "Haut-Ogooué",
+   "ga"
+  ],
+  [
+   "cd-mn",
+   "Mai-Ndombe",
+   "cd"
+  ],
+  [
+   "cd-eq",
+   "Équateur",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   14.38153,
+   -2.4083
+  ]
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "code": "cg-12",
+ "name": "Pool",
+ "wikidata": "Q864647",
+ "capital": [
+  "Kinkala"
+ ],
+ "area_km2": 34090.2,
+ "population": 394532,
+ "population_year": "2023",
+ "density_km2": 11.57,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Bambama",
+    "Dongou",
+    "Epena",
+    "Kibangou",
+    "Madingo-Kayes",
+    "Mvouti",
+    "Zanaga"
+   ]
+  ]
+ ],
+ "mean_m": 525.3,
+ "high": {
+  "m": 806.5,
+  "at": [
+   14.83626,
+   -3.16905
+  ]
+ },
+ "low": {
+  "m": 171.0
+ },
+ "km": {
+  "roads": 5226.0,
+  "trails": 205.2,
+  "tracks": 587.7,
+  "streams": 1900.7,
+  "rail": 160.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 806.5,
+   "at": [
+    14.83626,
+    -3.16905
+   ]
+  },
+  {
+   "name": null,
+   "m": 805.5,
+   "at": [
+    14.68795,
+    -3.09192
+   ]
+  },
+  {
+   "name": null,
+   "m": 803.5,
+   "at": [
+    14.70855,
+    -3.18277
+   ]
+  },
+  {
+   "name": null,
+   "m": 799.5,
+   "at": [
+    14.83489,
+    -3.14831
+   ]
+  },
+  {
+   "name": null,
+   "m": 797.5,
+   "at": [
+    14.71026,
+    -3.09621
+   ]
+  },
+  {
+   "name": null,
+   "m": 796.0,
+   "at": [
+    14.72537,
+    -3.10083
+   ]
+  },
+  {
+   "name": null,
+   "m": 793.5,
+   "at": [
+    14.87111,
+    -3.28046
+   ]
+  },
+  {
+   "name": null,
+   "m": 792.5,
+   "at": [
+    14.82802,
+    -3.16186
+   ]
+  },
+  {
+   "name": null,
+   "m": 789.0,
+   "at": [
+    14.85326,
+    -3.23658
+   ]
+  },
+  {
+   "name": null,
+   "m": 788.0,
+   "at": [
+    14.96037,
+    -3.27103
+   ]
+  }
+ ],
+ "extent_km": [
+  243.7,
+  256.6
+ ],
+ "bounds": [
+  13.8706,
+  -4.9193,
+  16.1805,
+  -2.7278
+ ],
+ "neighbors": [
+  [
+   "cg-11",
+   "Bouenza",
+   "cg"
+  ],
+  [
+   "cg-bzv",
+   "Brazzaville",
+   "cg"
+  ],
+  [
+   "cg-2",
+   "Lékoumou",
+   "cg"
+  ],
+  [
+   "cg-14",
+   "Plateaux",
+   "cg"
+  ],
+  [
+   "cd-kn",
+   "Kinshasa",
+   "cd"
+  ],
+  [
+   "cd-bc",
+   "Kongo-Central",
+   "cd"
+  ],
+  [
+   "cd-mn",
+   "Mai-Ndombe",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   14.83626,
+   -3.16905
+  ]
+ }
+}

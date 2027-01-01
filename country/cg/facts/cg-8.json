@@ -1,0 +1,170 @@
+{
+ "code": "cg-8",
+ "name": "Cuvette",
+ "wikidata": "Q780884",
+ "capital": [
+  "Owando"
+ ],
+ "area_km2": 43603.8,
+ "population": 316599,
+ "population_year": "2023",
+ "density_km2": 7.26,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Loandjili (Pointe Noire)",
+    "Makoua",
+    "Mbomo",
+    "Mossaka",
+    "Ngamaba (Brazzaville)"
+   ]
+  ]
+ ],
+ "mean_m": 333.1,
+ "high": {
+  "m": 528.0,
+  "at": [
+   15.1904,
+   0.2926
+  ]
+ },
+ "low": {
+  "m": 285.0
+ },
+ "km": {
+  "roads": 2254.7,
+  "trails": 76.9,
+  "tracks": 299.6,
+  "streams": 2142.8,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 528.0,
+   "at": [
+    15.1904,
+    0.2926
+   ]
+  },
+  {
+   "name": null,
+   "m": 524.5,
+   "at": [
+    15.27726,
+    0.23732
+   ]
+  },
+  {
+   "name": null,
+   "m": 505.5,
+   "at": [
+    15.26181,
+    0.21655
+   ]
+  },
+  {
+   "name": null,
+   "m": 504.5,
+   "at": [
+    15.09959,
+    -0.22633
+   ]
+  },
+  {
+   "name": null,
+   "m": 501.0,
+   "at": [
+    15.12414,
+    0.34615
+   ]
+  },
+  {
+   "name": null,
+   "m": 500.5,
+   "at": [
+    15.22645,
+    0.26118
+   ]
+  },
+  {
+   "name": null,
+   "m": 500.0,
+   "at": [
+    15.07951,
+    -1.05592
+   ]
+  },
+  {
+   "name": null,
+   "m": 494.0,
+   "at": [
+    15.08843,
+    -1.0959
+   ]
+  },
+  {
+   "name": null,
+   "m": 491.0,
+   "at": [
+    15.26078,
+    0.20677
+   ]
+  },
+  {
+   "name": null,
+   "m": 490.5,
+   "at": [
+    15.11161,
+    0.33105
+   ]
+  }
+ ],
+ "extent_km": [
+  234.1,
+  287.8
+ ],
+ "bounds": [
+  14.9474,
+  -1.6498,
+  17.5327,
+  0.4555
+ ],
+ "neighbors": [
+  [
+   "cg-15",
+   "Cuvette-Ouest",
+   "cg"
+  ],
+  [
+   "cg-7",
+   "Likouala",
+   "cg"
+  ],
+  [
+   "cg-14",
+   "Plateaux",
+   "cg"
+  ],
+  [
+   "cg-13",
+   "Sangha",
+   "cg"
+  ],
+  [
+   "cd-eq",
+   "Équateur",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": "Owando",
+  "at": [
+   15.8975,
+   -0.48333
+  ]
+ }
+}

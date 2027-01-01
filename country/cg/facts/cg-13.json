@@ -1,0 +1,179 @@
+{
+ "code": "cg-13",
+ "name": "Sangha",
+ "wikidata": "Q775410",
+ "capital": [
+  "Ouésso"
+ ],
+ "area_km2": 57307.9,
+ "population": 209701,
+ "population_year": "2023",
+ "density_km2": 3.66,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Boko-Songho",
+    "Mayama",
+    "Mindouli"
+   ]
+  ]
+ ],
+ "mean_m": 446.2,
+ "high": {
+  "m": 1019.5,
+  "at": [
+   13.99049,
+   1.84393
+  ],
+  "name": "Mont Nabemba"
+ },
+ "low": {
+  "m": 305.5
+ },
+ "km": {
+  "roads": 1789.6,
+  "trails": 131.0,
+  "tracks": 4611.2,
+  "streams": 2648.2,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": "Mont Nabemba",
+   "m": 1019.5,
+   "at": [
+    13.99049,
+    1.84393
+   ]
+  },
+  {
+   "name": null,
+   "m": 964.5,
+   "at": [
+    13.98517,
+    1.82591
+   ]
+  },
+  {
+   "name": "Mont Badondo",
+   "m": 946.0,
+   "at": [
+    13.23535,
+    1.54485
+   ]
+  },
+  {
+   "name": null,
+   "m": 945.0,
+   "at": [
+    13.22522,
+    1.91204
+   ]
+  },
+  {
+   "name": null,
+   "m": 919.0,
+   "at": [
+    13.26882,
+    1.90603
+   ]
+  },
+  {
+   "name": null,
+   "m": 914.0,
+   "at": [
+    13.36719,
+    1.89625
+   ]
+  },
+  {
+   "name": null,
+   "m": 912.5,
+   "at": [
+    13.32049,
+    1.9014
+   ]
+  },
+  {
+   "name": null,
+   "m": 911.0,
+   "at": [
+    13.24702,
+    1.50676
+   ]
+  },
+  {
+   "name": null,
+   "m": 908.0,
+   "at": [
+    13.35088,
+    1.89711
+   ]
+  },
+  {
+   "name": null,
+   "m": 885.0,
+   "at": [
+    13.25011,
+    1.90895
+   ]
+  }
+ ],
+ "extent_km": [
+  296.8,
+  423.9
+ ],
+ "bounds": [
+  13.1606,
+  0.02,
+  16.97,
+  2.6892
+ ],
+ "neighbors": [
+  [
+   "cg-8",
+   "Cuvette",
+   "cg"
+  ],
+  [
+   "cg-15",
+   "Cuvette-Ouest",
+   "cg"
+  ],
+  [
+   "cg-7",
+   "Likouala",
+   "cg"
+  ],
+  [
+   "cm-es",
+   "East",
+   "cm"
+  ],
+  [
+   "ga-6",
+   "Ogooué-Ivindo",
+   "ga"
+  ],
+  [
+   "cf-sanghambaere",
+   "Sangha-Mbaéré",
+   "cf"
+  ],
+  [
+   "cm-su",
+   "South",
+   "cm"
+  ]
+ ],
+ "sample": {
+  "name": "Mont Nabemba",
+  "at": [
+   13.99049,
+   1.84393
+  ]
+ }
+}
