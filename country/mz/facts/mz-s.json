@@ -1,0 +1,173 @@
+{
+ "code": "mz-s",
+ "name": "Sofala",
+ "wikidata": "Q622801",
+ "capital": [
+  "Beira"
+ ],
+ "area_km2": 68196.1,
+ "population": 2221803,
+ "population_year": "2017",
+ "density_km2": 32.58,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Buzi",
+    "Caia",
+    "Chemba",
+    "Cheringoma",
+    "Chibabava",
+    "Cidade Da Beira",
+    "Dondo",
+    "Gorongosa",
+    "Machanga",
+    "Maringue",
+    "Marromeu",
+    "Muanza",
+    "Nhamatanda"
+   ]
+  ]
+ ],
+ "mean_m": 118.3,
+ "high": {
+  "m": 1845.5,
+  "at": [
+   34.04397,
+   -18.44435
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 21241.0,
+  "trails": 30831.3,
+  "tracks": 10008.8,
+  "streams": 17217.8,
+  "rail": 501.1
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1845.5,
+   "at": [
+    34.04397,
+    -18.44435
+   ]
+  },
+  {
+   "name": null,
+   "m": 1841.0,
+   "at": [
+    34.03848,
+    -18.4297
+   ]
+  },
+  {
+   "name": null,
+   "m": 1839.5,
+   "at": [
+    34.06096,
+    -18.36682
+   ]
+  },
+  {
+   "name": null,
+   "m": 1762.5,
+   "at": [
+    34.10783,
+    -18.32707
+   ]
+  },
+  {
+   "name": null,
+   "m": 1759.5,
+   "at": [
+    34.04981,
+    -18.38898
+   ]
+  },
+  {
+   "name": null,
+   "m": 1725.0,
+   "at": [
+    34.09942,
+    -18.33896
+   ]
+  },
+  {
+   "name": null,
+   "m": 1715.0,
+   "at": [
+    34.03607,
+    -18.40625
+   ]
+  },
+  {
+   "name": null,
+   "m": 1713.5,
+   "at": [
+    34.07779,
+    -18.38914
+   ]
+  },
+  {
+   "name": null,
+   "m": 1706.0,
+   "at": [
+    34.07916,
+    -18.37986
+   ]
+  },
+  {
+   "name": null,
+   "m": 1637.0,
+   "at": [
+    34.08071,
+    -18.40315
+   ]
+  }
+ ],
+ "extent_km": [
+  500.6,
+  320.6
+ ],
+ "bounds": [
+  33.4398,
+  -21.3261,
+  36.4872,
+  -16.8242
+ ],
+ "neighbors": [
+  [
+   "mz-i",
+   "Inhambane",
+   "mz"
+  ],
+  [
+   "mz-b",
+   "Manica",
+   "mz"
+  ],
+  [
+   "mz-t",
+   "Tete",
+   "mz"
+  ],
+  [
+   "mz-q",
+   "Zambézia",
+   "mz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   34.04397,
+   -18.44435
+  ]
+ }
+}

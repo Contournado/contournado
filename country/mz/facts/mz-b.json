@@ -1,0 +1,178 @@
+{
+ "code": "mz-b",
+ "name": "Manica",
+ "wikidata": "Q622792",
+ "capital": [
+  "Chimoio"
+ ],
+ "area_km2": 62876.6,
+ "population": 1911237,
+ "population_year": "2017",
+ "density_km2": 30.4,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Barue",
+    "Cidade De Chimoio",
+    "Gondola",
+    "Guro",
+    "Macate",
+    "Machaze",
+    "Macossa",
+    "Manica",
+    "Mossurize",
+    "Sussundenga",
+    "Tambara",
+    "Vanduzi"
+   ]
+  ]
+ ],
+ "mean_m": 445.0,
+ "high": {
+  "m": 2429.5,
+  "at": [
+   33.06224,
+   -19.77631
+  ],
+  "name": "Monte Binga"
+ },
+ "low": {
+  "m": 26.5
+ },
+ "km": {
+  "roads": 13193.8,
+  "trails": 7013.6,
+  "tracks": 2723.8,
+  "streams": 9783.7,
+  "rail": 190.7
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 10,
+ "summits": [
+  {
+   "name": "Monte Binga",
+   "m": 2429.5,
+   "at": [
+    33.06224,
+    -19.77631
+   ]
+  },
+  {
+   "name": null,
+   "m": 2357.0,
+   "at": [
+    33.05984,
+    -19.79311
+   ]
+  },
+  {
+   "name": null,
+   "m": 2273.0,
+   "at": [
+    32.79256,
+    -19.38913
+   ]
+  },
+  {
+   "name": null,
+   "m": 2257.5,
+   "at": [
+    33.05881,
+    -19.82832
+   ]
+  },
+  {
+   "name": null,
+   "m": 2206.5,
+   "at": [
+    33.05074,
+    -19.81104
+   ]
+  },
+  {
+   "name": "Peza",
+   "m": 2175.5,
+   "at": [
+    33.00714,
+    -19.75192
+   ]
+  },
+  {
+   "name": null,
+   "m": 2167.5,
+   "at": [
+    33.08129,
+    -19.73802
+   ]
+  },
+  {
+   "name": null,
+   "m": 2142.0,
+   "at": [
+    32.85213,
+    -19.68502
+   ]
+  },
+  {
+   "name": null,
+   "m": 2115.0,
+   "at": [
+    33.10206,
+    -19.73043
+   ]
+  },
+  {
+   "name": null,
+   "m": 2111.0,
+   "at": [
+    33.11374,
+    -19.73495
+   ]
+  }
+ ],
+ "extent_km": [
+  576.2,
+  232.2
+ ],
+ "bounds": [
+  32.3667,
+  -21.5917,
+  34.5732,
+  -16.4101
+ ],
+ "neighbors": [
+  [
+   "mz-g",
+   "Gaza",
+   "mz"
+  ],
+  [
+   "mz-i",
+   "Inhambane",
+   "mz"
+  ],
+  [
+   "mz-s",
+   "Sofala",
+   "mz"
+  ],
+  [
+   "mz-t",
+   "Tete",
+   "mz"
+  ],
+  [
+   "zw-manicaland",
+   "Manicaland",
+   "zw"
+  ]
+ ],
+ "sample": {
+  "name": "Chimoio",
+  "at": [
+   33.45,
+   -19.11667
+  ]
+ }
+}

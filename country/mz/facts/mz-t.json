@@ -1,0 +1,205 @@
+{
+ "code": "mz-t",
+ "name": "Tete",
+ "wikidata": "Q605787",
+ "capital": [
+  "Tete"
+ ],
+ "area_km2": 100703.7,
+ "population": 2551826,
+ "population_year": "2017",
+ "density_km2": 25.34,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Angonia",
+    "Cahora Bassa",
+    "Changara",
+    "Chifunde",
+    "Chiuta",
+    "Cidade De Tete",
+    "Doa",
+    "Macanga",
+    "Magoe",
+    "Marara",
+    "Maravia",
+    "Moatize",
+    "Mutarara",
+    "Tsangano",
+    "Zumbu"
+   ]
+  ]
+ ],
+ "mean_m": 610.9,
+ "high": {
+  "m": 2072.0,
+  "at": [
+   34.22215,
+   -14.47582
+  ]
+ },
+ "low": {
+  "m": 27.0
+ },
+ "km": {
+  "roads": 33944.7,
+  "trails": 7716.1,
+  "tracks": 4486.6,
+  "streams": 20655.0,
+  "rail": 359.1
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 2072.0,
+   "at": [
+    34.22215,
+    -14.47582
+   ]
+  },
+  {
+   "name": null,
+   "m": 1871.0,
+   "at": [
+    34.23795,
+    -14.47183
+   ]
+  },
+  {
+   "name": null,
+   "m": 1823.5,
+   "at": [
+    34.47982,
+    -15.19533
+   ]
+  },
+  {
+   "name": null,
+   "m": 1796.0,
+   "at": [
+    34.18731,
+    -14.46568
+   ]
+  },
+  {
+   "name": null,
+   "m": 1796.0,
+   "at": [
+    34.5902,
+    -15.10005
+   ]
+  },
+  {
+   "name": null,
+   "m": 1795.5,
+   "at": [
+    34.44446,
+    -15.16103
+   ]
+  },
+  {
+   "name": null,
+   "m": 1775.0,
+   "at": [
+    34.50179,
+    -15.19268
+   ]
+  },
+  {
+   "name": null,
+   "m": 1774.0,
+   "at": [
+    34.53166,
+    -15.10104
+   ]
+  },
+  {
+   "name": null,
+   "m": 1771.0,
+   "at": [
+    34.43931,
+    -15.14429
+   ]
+  },
+  {
+   "name": null,
+   "m": 1759.5,
+   "at": [
+    34.5593,
+    -14.80749
+   ]
+  }
+ ],
+ "extent_km": [
+  411.8,
+  550.0
+ ],
+ "bounds": [
+  30.2132,
+  -17.7015,
+  35.3494,
+  -13.9983
+ ],
+ "neighbors": [
+  [
+   "mz-b",
+   "Manica",
+   "mz"
+  ],
+  [
+   "mz-s",
+   "Sofala",
+   "mz"
+  ],
+  [
+   "mz-q",
+   "Zambézia",
+   "mz"
+  ],
+  [
+   "mw-c",
+   "Central Region",
+   "mw"
+  ],
+  [
+   "zm-03",
+   "Eastern",
+   "zm"
+  ],
+  [
+   "zm-09",
+   "Lusaka",
+   "zm"
+  ],
+  [
+   "zw-manicaland",
+   "Manicaland",
+   "zw"
+  ],
+  [
+   "zw-mashonalandcentral",
+   "Mashonaland Central",
+   "zw"
+  ],
+  [
+   "zw-mashonalandeast",
+   "Mashonaland East",
+   "zw"
+  ],
+  [
+   "mw-s",
+   "Southern Region",
+   "mw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   34.47982,
+   -15.19533
+  ]
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "code": "mz-q",
+ "name": "Zambézia",
+ "wikidata": "Q622803",
+ "capital": [
+  "Quelimane"
+ ],
+ "area_km2": 102102.0,
+ "population": 5110787,
+ "population_year": "2017",
+ "density_km2": 50.06,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Alto Molocue",
+    "Chinde",
+    "Cidade De Quelimane",
+    "Derre",
+    "Gile",
+    "Gurue",
+    "Ile",
+    "Inhassunge",
+    "Luabo",
+    "Lugela",
+    "Maganja Da Costa",
+    "Maquival",
+    "Milange",
+    "Mocuba",
+    "Mocubela",
+    "Molumbo",
+    "Mopeia",
+    "Morrumbala",
+    "Mulevala",
+    "Namacurra",
+    "Namarroi",
+    "Nicoadala",
+    "Pebane"
+   ]
+  ]
+ ],
+ "mean_m": 297.1,
+ "high": {
+  "m": 2430.5,
+  "at": [
+   37.05903,
+   -15.35645
+  ],
+  "name": "Mount Namuli"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 36030.9,
+  "trails": 8984.4,
+  "tracks": 12633.1,
+  "streams": 14472.2,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": "Mount Namuli",
+   "m": 2430.5,
+   "at": [
+    37.05903,
+    -15.35645
+   ]
+  },
+  {
+   "name": null,
+   "m": 2344.0,
+   "at": [
+    37.02847,
+    -15.37532
+   ]
+  },
+  {
+   "name": null,
+   "m": 2141.5,
+   "at": [
+    37.02178,
+    -15.38724
+   ]
+  },
+  {
+   "name": null,
+   "m": 2114.5,
+   "at": [
+    36.97852,
+    -15.34056
+   ]
+  },
+  {
+   "name": null,
+   "m": 2098.0,
+   "at": [
+    37.00994,
+    -15.37946
+   ]
+  },
+  {
+   "name": null,
+   "m": 2088.0,
+   "at": [
+    37.04787,
+    -15.37367
+   ]
+  },
+  {
+   "name": null,
+   "m": 2063.0,
+   "at": [
+    36.98848,
+    -15.18638
+   ]
+  },
+  {
+   "name": null,
+   "m": 2051.5,
+   "at": [
+    37.01663,
+    -15.36473
+   ]
+  },
+  {
+   "name": "Serra Chiperone",
+   "m": 2047.0,
+   "at": [
+    35.71235,
+    -16.47913
+   ]
+  },
+  {
+   "name": null,
+   "m": 2008.0,
+   "at": [
+    36.97852,
+    -15.19069
+   ]
+  }
+ ],
+ "extent_km": [
+  403.2,
+  426.8
+ ],
+ "bounds": [
+  35.1435,
+  -18.6224,
+  39.149,
+  -14.9966
+ ],
+ "neighbors": [
+  [
+   "mz-n",
+   "Nampula",
+   "mz"
+  ],
+  [
+   "mz-a",
+   "Niassa",
+   "mz"
+  ],
+  [
+   "mz-s",
+   "Sofala",
+   "mz"
+  ],
+  [
+   "mz-t",
+   "Tete",
+   "mz"
+  ],
+  [
+   "mw-s",
+   "Southern Region",
+   "mw"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Namuli",
+  "at": [
+   37.05903,
+   -15.35645
+  ]
+ }
+}

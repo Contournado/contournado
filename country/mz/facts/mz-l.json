@@ -1,0 +1,169 @@
+{
+ "code": "mz-l",
+ "name": "Maputo",
+ "wikidata": "Q379658",
+ "capital": [
+  "Matola"
+ ],
+ "area_km2": 23397.1,
+ "population": 2507098,
+ "population_year": "2017",
+ "density_km2": 107.15,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Boane",
+    "Cidade Da Matola",
+    "Cidade De Maputo",
+    "Magude",
+    "Manhiça",
+    "Marracuene",
+    "Matutuine",
+    "Moamba",
+    "Namaacha"
+   ]
+  ]
+ ],
+ "mean_m": 86.9,
+ "high": {
+  "m": 800.0,
+  "at": [
+   31.97768,
+   -25.94793
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 23538.1,
+  "trails": 579.7,
+  "tracks": 3862.9,
+  "streams": 2265.7,
+  "rail": 414.9
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 800.0,
+   "at": [
+    31.97768,
+    -25.94793
+   ]
+  },
+  {
+   "name": null,
+   "m": 769.5,
+   "at": [
+    31.97734,
+    -25.92848
+   ]
+  },
+  {
+   "name": null,
+   "m": 683.5,
+   "at": [
+    31.95983,
+    -25.91412
+   ]
+  },
+  {
+   "name": null,
+   "m": 639.0,
+   "at": [
+    31.9612,
+    -25.8925
+   ]
+  },
+  {
+   "name": null,
+   "m": 630.5,
+   "at": [
+    32.00583,
+    -25.91705
+   ]
+  },
+  {
+   "name": null,
+   "m": 613.0,
+   "at": [
+    32.00189,
+    -25.99315
+   ]
+  },
+  {
+   "name": null,
+   "m": 608.5,
+   "at": [
+    31.99279,
+    -25.87753
+   ]
+  },
+  {
+   "name": null,
+   "m": 592.5,
+   "at": [
+    31.93082,
+    -25.84014
+   ]
+  },
+  {
+   "name": null,
+   "m": 574.0,
+   "at": [
+    31.93992,
+    -25.81897
+   ]
+  },
+  {
+   "name": null,
+   "m": 567.5,
+   "at": [
+    32.01665,
+    -25.87799
+   ]
+  }
+ ],
+ "extent_km": [
+  295.8,
+  121.5
+ ],
+ "bounds": [
+  31.9306,
+  -26.8681,
+  33.1402,
+  -24.2085
+ ],
+ "neighbors": [
+  [
+   "mz-g",
+   "Gaza",
+   "mz"
+  ],
+  [
+   "za-kwazulunatal",
+   "KwaZulu-Natal",
+   "za"
+  ],
+  [
+   "sz-lu",
+   "Lubombo",
+   "sz"
+  ],
+  [
+   "za-mpumalanga",
+   "Mpumalanga",
+   "za"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   31.97768,
+   -25.94793
+  ]
+ }
+}

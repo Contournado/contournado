@@ -1,0 +1,184 @@
+{
+ "code": "mz-g",
+ "name": "Gaza",
+ "wikidata": "Q466526",
+ "capital": [
+  "Xai-Xai"
+ ],
+ "area_km2": 75631.2,
+ "population": 1446654,
+ "population_year": "2017",
+ "density_km2": 19.13,
+ "subdivisions": [
+  [
+   "districts",
+   [
+    "Bilene",
+    "Chibuto",
+    "Chicualacuala",
+    "Chigubo",
+    "Chokwe",
+    "Chongoene",
+    "Cidade De Xai-Xai",
+    "Guija",
+    "Limpopo",
+    "Mabalane",
+    "Mandlakaze",
+    "Mapai",
+    "Massangena",
+    "Massingir"
+   ]
+  ]
+ ],
+ "mean_m": 134.7,
+ "high": {
+  "m": 525.5,
+  "at": [
+   31.4021,
+   -22.69203
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 21276.9,
+  "trails": 366.0,
+  "tracks": 2999.1,
+  "streams": 3908.3,
+  "rail": 359.4
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 525.5,
+   "at": [
+    31.4021,
+    -22.69203
+   ]
+  },
+  {
+   "name": null,
+   "m": 491.5,
+   "at": [
+    31.72723,
+    -22.02447
+   ]
+  },
+  {
+   "name": null,
+   "m": 491.0,
+   "at": [
+    31.72019,
+    -22.03163
+   ]
+  },
+  {
+   "name": null,
+   "m": 485.5,
+   "at": [
+    31.51368,
+    -22.85458
+   ]
+  },
+  {
+   "name": null,
+   "m": 485.0,
+   "at": [
+    31.7662,
+    -21.98499
+   ]
+  },
+  {
+   "name": null,
+   "m": 485.0,
+   "at": [
+    31.49497,
+    -22.83845
+   ]
+  },
+  {
+   "name": null,
+   "m": 476.0,
+   "at": [
+    31.53617,
+    -22.83655
+   ]
+  },
+  {
+   "name": null,
+   "m": 476.0,
+   "at": [
+    31.54441,
+    -22.90314
+   ]
+  },
+  {
+   "name": null,
+   "m": 473.0,
+   "at": [
+    31.56209,
+    -22.92085
+   ]
+  },
+  {
+   "name": null,
+   "m": 472.0,
+   "at": [
+    31.47334,
+    -22.79889
+   ]
+  }
+ ],
+ "extent_km": [
+  452.4,
+  324.8
+ ],
+ "bounds": [
+  31.3074,
+  -25.3796,
+  34.4849,
+  -21.3109
+ ],
+ "neighbors": [
+  [
+   "mz-i",
+   "Inhambane",
+   "mz"
+  ],
+  [
+   "mz-b",
+   "Manica",
+   "mz"
+  ],
+  [
+   "mz-l",
+   "Maputo",
+   "mz"
+  ],
+  [
+   "za-limpopo",
+   "Limpopo",
+   "za"
+  ],
+  [
+   "zw-masvingo",
+   "Masvingo",
+   "zw"
+  ],
+  [
+   "za-mpumalanga",
+   "Mpumalanga",
+   "za"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   31.53617,
+   -22.83655
+  ]
+ }
+}
