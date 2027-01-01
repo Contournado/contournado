@@ -147,6 +147,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [me](me/) | Montenegro | the whole country | 266 MB | [me-v1](https://github.com/Contournado/contournado/releases/tag/me-v1) | https://contournado.com/country/me/ |
 | [ms](ms/) | Montserrat | the whole country | 2 MB | [ms-v1](https://github.com/Contournado/contournado/releases/tag/ms-v1) | https://contournado.com/country/ms/ |
 | [ma](ma/) | Morocco | 12 districts | 3.9 GB | [ma-v1](https://github.com/Contournado/contournado/releases/tag/ma-v1) | https://contournado.com/country/ma/ |
+| [mz](mz/) | Mozambique | 10 districts | 3.2 GB | [mz-v1](https://github.com/Contournado/contournado/releases/tag/mz-v1) | https://contournado.com/country/mz/ |
 | [mm](mm/) | Myanmar | 13 districts | 7.2 GB | [mm-v1](https://github.com/Contournado/contournado/releases/tag/mm-v1) | https://contournado.com/country/mm/ |
 | [nr](nr/) | Nauru | the whole country | 1 MB | [nr-v1](https://github.com/Contournado/contournado/releases/tag/nr-v1) | https://contournado.com/country/nr/ |
 | [np](np/) | Nepal | 8 districts | 2.7 GB | [np-v1](https://github.com/Contournado/contournado/releases/tag/np-v1) | https://contournado.com/country/np/ |
@@ -222,6 +223,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [ve](ve/) | Venezuela | 26 districts | 5.7 GB | [ve-v1](https://github.com/Contournado/contournado/releases/tag/ve-v1) | https://contournado.com/country/ve/ |
 | [vn](vn/) | Vietnam | 65 districts | 5.0 GB | [vn-v1](https://github.com/Contournado/contournado/releases/tag/vn-v1) | https://contournado.com/country/vn/ |
 | [wf](wf/) | Wallis and Futuna Islands | the whole country | 1 MB | [wf-v1](https://github.com/Contournado/contournado/releases/tag/wf-v1) | https://contournado.com/country/wf/ |
+| [eh](eh/) | Western Sahara | the whole country | 408 MB | [eh-v1](https://github.com/Contournado/contournado/releases/tag/eh-v1) | https://contournado.com/country/eh/ |
 | [ye](ye/) | Yemen | 22 districts | 4.6 GB | [ye-v1](https://github.com/Contournado/contournado/releases/tag/ye-v1) | https://contournado.com/country/ye/ |
 
 For programs: the catalog [countries.json](https://github.com/Contournado/contournado/releases/download/catalog/countries.json) lists every
