@@ -1,0 +1,175 @@
+{
+ "code": "tg-c",
+ "name": "Centrale Region",
+ "wikidata": "Q316220",
+ "capital": [
+  "Sokodé"
+ ],
+ "area_km2": 13233.2,
+ "population": 795529,
+ "population_year": "2022",
+ "density_km2": 60.12,
+ "subdivisions": [
+  [
+   "Préfectures",
+   [
+    "Blitta",
+    "Mo",
+    "Sotouboua",
+    "Tchamba",
+    "Tchaoudjo"
+   ]
+  ]
+ ],
+ "mean_m": 364.7,
+ "high": {
+  "m": 863.0,
+  "at": [
+   0.59197,
+   8.1278
+  ]
+ },
+ "low": {
+  "m": 101.0
+ },
+ "km": {
+  "roads": 5033.8,
+  "trails": 1723.8,
+  "tracks": 1046.9,
+  "streams": 4382.4,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 863.0,
+   "at": [
+    0.59197,
+    8.1278
+   ]
+  },
+  {
+   "name": null,
+   "m": 860.0,
+   "at": [
+    0.59215,
+    8.10809
+   ]
+  },
+  {
+   "name": null,
+   "m": 853.5,
+   "at": [
+    0.75162,
+    8.70092
+   ]
+  },
+  {
+   "name": null,
+   "m": 849.0,
+   "at": [
+    0.59421,
+    8.08464
+   ]
+  },
+  {
+   "name": null,
+   "m": 846.0,
+   "at": [
+    0.63712,
+    8.25541
+   ]
+  },
+  {
+   "name": null,
+   "m": 841.5,
+   "at": [
+    0.62219,
+    8.08379
+   ]
+  },
+  {
+   "name": null,
+   "m": 836.0,
+   "at": [
+    0.62081,
+    8.07036
+   ]
+  },
+  {
+   "name": null,
+   "m": 831.5,
+   "at": [
+    0.62081,
+    8.10197
+   ]
+  },
+  {
+   "name": null,
+   "m": 828.0,
+   "at": [
+    0.70064,
+    8.88583
+   ]
+  },
+  {
+   "name": null,
+   "m": 827.0,
+   "at": [
+    0.59232,
+    8.13919
+   ]
+  }
+ ],
+ "extent_km": [
+  154.9,
+  141.7
+ ],
+ "bounds": [
+  0.3738,
+  7.9053,
+  1.6608,
+  9.2981
+ ],
+ "neighbors": [
+  [
+   "tg-k",
+   "Kara Region",
+   "tg"
+  ],
+  [
+   "tg-p",
+   "Plateaux Region",
+   "tg"
+  ],
+  [
+   "bj-collines",
+   "Collines",
+   "bj"
+  ],
+  [
+   "bj-donga",
+   "Donga",
+   "bj"
+  ],
+  [
+   "gh-np",
+   "Northern Region",
+   "gh"
+  ],
+  [
+   "gh-ot",
+   "Oti Region",
+   "gh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   0.75162,
+   8.70092
+  ]
+ }
+}

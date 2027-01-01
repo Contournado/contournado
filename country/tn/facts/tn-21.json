@@ -1,0 +1,172 @@
+{
+ "code": "tn-21",
+ "name": "Nabeul",
+ "wikidata": "Q328145",
+ "capital": [
+  "Nabeul"
+ ],
+ "area_km2": 2827.8,
+ "population": 787920,
+ "population_year": "2014",
+ "density_km2": 278.64,
+ "subdivisions": [
+  [
+   "Delegation",
+   [
+    "Beni Khalled",
+    "Beni Khiar",
+    "Bou Argoub",
+    "Dar Châabane El Fehri",
+    "El Haouaria",
+    "El Mida",
+    "Grombalia",
+    "Hammam El Guezaz",
+    "Hammamet",
+    "Kelibia",
+    "Korba",
+    "Menzel Bouzelfa",
+    "Menzel Temime",
+    "Nabeul",
+    "Soliman",
+    "Takelsa"
+   ]
+  ]
+ ],
+ "mean_m": 95.2,
+ "high": {
+  "m": 661.5,
+  "at": [
+   10.35075,
+   36.48845
+  ],
+  "name": "Kef et Tihala"
+ },
+ "low": {
+  "m": -1.0
+ },
+ "km": {
+  "roads": 7003.1,
+  "trails": 94.7,
+  "tracks": 1756.8,
+  "streams": 514.0,
+  "rail": 110.3
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 23,
+ "summits": [
+  {
+   "name": "Kef et Tihala",
+   "m": 661.5,
+   "at": [
+    10.35075,
+    36.48845
+   ]
+  },
+  {
+   "name": null,
+   "m": 640.0,
+   "at": [
+    10.37307,
+    36.48831
+   ]
+  },
+  {
+   "name": null,
+   "m": 635.0,
+   "at": [
+    10.40088,
+    36.54639
+   ]
+  },
+  {
+   "name": null,
+   "m": 634.5,
+   "at": [
+    10.77012,
+    36.82433
+   ]
+  },
+  {
+   "name": null,
+   "m": 632.0,
+   "at": [
+    10.39779,
+    36.52626
+   ]
+  },
+  {
+   "name": null,
+   "m": 598.0,
+   "at": [
+    10.76531,
+    36.79189
+   ]
+  },
+  {
+   "name": "Djebel es Sraï",
+   "m": 594.0,
+   "at": [
+    10.40843,
+    36.57493
+   ]
+  },
+  {
+   "name": null,
+   "m": 581.0,
+   "at": [
+    10.40036,
+    36.56859
+   ]
+  },
+  {
+   "name": "Djebel el Behil",
+   "m": 553.5,
+   "at": [
+    10.48362,
+    36.51067
+   ]
+  },
+  {
+   "name": "Djebel Bou Choucha",
+   "m": 544.0,
+   "at": [
+    10.45787,
+    36.50197
+   ]
+  }
+ ],
+ "extent_km": [
+  87.9,
+  71.8
+ ],
+ "bounds": [
+  10.3323,
+  36.3528,
+  11.1367,
+  37.1431
+ ],
+ "neighbors": [
+  [
+   "tn-13",
+   "Ben Arous",
+   "tn"
+  ],
+  [
+   "tn-51",
+   "Sousse",
+   "tn"
+  ],
+  [
+   "tn-22",
+   "Zaghouan",
+   "tn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   10.77012,
+   36.82433
+  ]
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "code": "tn-41",
+ "name": "Kairouan",
+ "wikidata": "Q276574",
+ "capital": [
+  "Kairouan"
+ ],
+ "area_km2": 6533.6,
+ "population": 570559,
+ "population_year": "2014",
+ "density_km2": 87.33,
+ "subdivisions": [
+  [
+   "Delegation",
+   [
+    "Ain Jloula",
+    "Bouhajla",
+    "Echebika",
+    "Echrarda",
+    "El Alâa",
+    "El Ouslatia",
+    "Haffouz",
+    "Hajeb El Ayoun",
+    "Kairouan Nord",
+    "Kairouan Sud",
+    "Menzel M’hiri",
+    "Nasrallah",
+    "Sbikha"
+   ]
+  ]
+ ],
+ "mean_m": 234.7,
+ "high": {
+  "m": 1352.5,
+  "at": [
+   9.52798,
+   35.9229
+  ]
+ },
+ "low": {
+  "m": 25.0
+ },
+ "km": {
+  "roads": 10069.3,
+  "trails": 36.8,
+  "tracks": 900.6,
+  "streams": 996.1,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 36,
+ "summits": [
+  {
+   "name": null,
+   "m": 1352.5,
+   "at": [
+    9.52798,
+    35.9229
+   ]
+  },
+  {
+   "name": null,
+   "m": 1347.0,
+   "at": [
+    9.54961,
+    35.93583
+   ]
+  },
+  {
+   "name": null,
+   "m": 1068.0,
+   "at": [
+    9.64179,
+    36.01321
+   ]
+  },
+  {
+   "name": null,
+   "m": 995.5,
+   "at": [
+    9.5927,
+    35.56288
+   ]
+  },
+  {
+   "name": null,
+   "m": 923.5,
+   "at": [
+    9.60883,
+    35.57754
+   ]
+  },
+  {
+   "name": null,
+   "m": 912.5,
+   "at": [
+    9.29246,
+    35.70825
+   ]
+  },
+  {
+   "name": null,
+   "m": 895.5,
+   "at": [
+    9.28353,
+    35.72149
+   ]
+  },
+  {
+   "name": "Khoumet Oum Saad",
+   "m": 886.0,
+   "at": [
+    9.68522,
+    35.75605
+   ]
+  },
+  {
+   "name": "Djebel Tahourit",
+   "m": 880.0,
+   "at": [
+    9.69398,
+    35.77694
+   ]
+  },
+  {
+   "name": null,
+   "m": 879.0,
+   "at": [
+    9.27152,
+    35.70072
+   ]
+  }
+ ],
+ "extent_km": [
+  124.3,
+  94.0
+ ],
+ "bounds": [
+  9.2694,
+  35.0202,
+  10.3073,
+  36.1383
+ ],
+ "neighbors": [
+  [
+   "tn-53",
+   "Mahdia",
+   "tn"
+  ],
+  [
+   "tn-61",
+   "Sfax",
+   "tn"
+  ],
+  [
+   "tn-43",
+   "Sidi Bouzid",
+   "tn"
+  ],
+  [
+   "tn-34",
+   "Siliana",
+   "tn"
+  ],
+  [
+   "tn-51",
+   "Sousse",
+   "tn"
+  ],
+  [
+   "tn-22",
+   "Zaghouan",
+   "tn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   9.5927,
+   35.56288
+  ]
+ }
+}

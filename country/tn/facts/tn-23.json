@@ -1,0 +1,169 @@
+{
+ "code": "tn-23",
+ "name": "Bizerte",
+ "wikidata": "Q241129",
+ "capital": [
+  "Bizerte"
+ ],
+ "area_km2": 3597.4,
+ "population": 568219,
+ "population_year": "2014",
+ "density_km2": 157.95,
+ "subdivisions": [
+  [
+   "Delegation",
+   [
+    "Bizerte Nord",
+    "Bizerte Sud",
+    "Djoumine",
+    "El Alia",
+    "Ghar El Meleh",
+    "Ghezala",
+    "Mateur",
+    "Menzel Bourguiba",
+    "Menzel Djemil",
+    "Ras Djebel",
+    "Sedjnane",
+    "Tinja",
+    "Utique",
+    "Zarzouna"
+   ]
+  ]
+ ],
+ "mean_m": 143.8,
+ "high": {
+  "m": 615.0,
+  "at": [
+   9.34121,
+   37.00495
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 5326.1,
+  "trails": 60.9,
+  "tracks": 762.3,
+  "streams": 432.0,
+  "rail": 118.3
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 615.0,
+   "at": [
+    9.34104,
+    37.00481
+   ]
+  },
+  {
+   "name": null,
+   "m": 609.5,
+   "at": [
+    9.4346,
+    36.94969
+   ]
+  },
+  {
+   "name": null,
+   "m": 606.0,
+   "at": [
+    9.49502,
+    36.9022
+   ]
+  },
+  {
+   "name": null,
+   "m": 600.5,
+   "at": [
+    9.37125,
+    37.00947
+   ]
+  },
+  {
+   "name": null,
+   "m": 589.5,
+   "at": [
+    9.39048,
+    37.00879
+   ]
+  },
+  {
+   "name": null,
+   "m": 584.5,
+   "at": [
+    9.42206,
+    36.93816
+   ]
+  },
+  {
+   "name": null,
+   "m": 580.5,
+   "at": [
+    9.42395,
+    37.01592
+   ]
+  },
+  {
+   "name": null,
+   "m": 580.0,
+   "at": [
+    9.41794,
+    37.00412
+   ]
+  },
+  {
+   "name": null,
+   "m": 579.5,
+   "at": [
+    9.39288,
+    36.91675
+   ]
+  },
+  {
+   "name": null,
+   "m": 572.5,
+   "at": [
+    9.44558,
+    36.85551
+   ]
+  }
+ ],
+ "extent_km": [
+  91.1,
+  122.7
+ ],
+ "bounds": [
+  8.8986,
+  36.7234,
+  10.2815,
+  37.5423
+ ],
+ "neighbors": [
+  [
+   "tn-12",
+   "Ariana",
+   "tn"
+  ],
+  [
+   "tn-31",
+   "Béja",
+   "tn"
+  ],
+  [
+   "tn-14",
+   "Manouba",
+   "tn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   9.34121,
+   37.00495
+  ]
+ }
+}

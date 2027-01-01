@@ -1,0 +1,187 @@
+{
+ "code": "tg-p",
+ "name": "Plateaux Region",
+ "wikidata": "Q316306",
+ "capital": [
+  "Atakpamé"
+ ],
+ "area_km2": 17190.2,
+ "population": 1635946,
+ "population_year": "2022",
+ "density_km2": 95.17,
+ "subdivisions": [
+  [
+   "Préfectures",
+   [
+    "Agou",
+    "Akébou",
+    "Amou",
+    "Anié",
+    "Danyi",
+    "Est-Mono",
+    "Haho",
+    "Kloto",
+    "Kpélé",
+    "Moyen-Mono",
+    "Ogou",
+    "Wawa"
+   ]
+  ]
+ ],
+ "mean_m": 270.1,
+ "high": {
+  "m": 994.0,
+  "at": [
+   0.66253,
+   7.08582
+  ]
+ },
+ "low": {
+  "m": 61.5
+ },
+ "km": {
+  "roads": 9572.7,
+  "trails": 4663.5,
+  "tracks": 4606.7,
+  "streams": 4011.3,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 994.0,
+   "at": [
+    0.66253,
+    7.08582
+   ]
+  },
+  {
+   "name": "Mont Agou",
+   "m": 992.5,
+   "at": [
+    0.74939,
+    6.87317
+   ]
+  },
+  {
+   "name": "Mont Atilakutsè",
+   "m": 989.5,
+   "at": [
+    0.70905,
+    7.32901
+   ]
+  },
+  {
+   "name": null,
+   "m": 962.0,
+   "at": [
+    0.69669,
+    7.32748
+   ]
+  },
+  {
+   "name": null,
+   "m": 961.5,
+   "at": [
+    0.82046,
+    7.43796
+   ]
+  },
+  {
+   "name": null,
+   "m": 953.5,
+   "at": [
+    0.72484,
+    7.35421
+   ]
+  },
+  {
+   "name": null,
+   "m": 948.0,
+   "at": [
+    0.66287,
+    7.47592
+   ]
+  },
+  {
+   "name": null,
+   "m": 946.0,
+   "at": [
+    0.65171,
+    7.06197
+   ]
+  },
+  {
+   "name": null,
+   "m": 943.0,
+   "at": [
+    0.68622,
+    7.34246
+   ]
+  },
+  {
+   "name": null,
+   "m": 941.0,
+   "at": [
+    0.67866,
+    7.32118
+   ]
+  }
+ ],
+ "extent_km": [
+  204.2,
+  125.6
+ ],
+ "bounds": [
+  0.5181,
+  6.5466,
+  1.6558,
+  8.3833
+ ],
+ "neighbors": [
+  [
+   "tg-c",
+   "Centrale Region",
+   "tg"
+  ],
+  [
+   "tg-m",
+   "Maritime Region",
+   "tg"
+  ],
+  [
+   "bj-collines",
+   "Collines",
+   "bj"
+  ],
+  [
+   "bj-kouffo",
+   "Kouffo",
+   "bj"
+  ],
+  [
+   "gh-ot",
+   "Oti Region",
+   "gh"
+  ],
+  [
+   "gh-tv",
+   "Volta Region",
+   "gh"
+  ],
+  [
+   "bj-zou",
+   "Zou",
+   "bj"
+  ]
+ ],
+ "sample": {
+  "name": "Mont Agou",
+  "at": [
+   0.74939,
+   6.87317
+  ]
+ }
+}

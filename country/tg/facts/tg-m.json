@@ -1,0 +1,168 @@
+{
+ "code": "tg-m",
+ "name": "Maritime Region",
+ "wikidata": "Q316291",
+ "capital": [
+  "Lomé"
+ ],
+ "area_km2": 6318.8,
+ "population": 3534991,
+ "population_year": "2022",
+ "density_km2": 559.44,
+ "subdivisions": [
+  [
+   "Préfectures",
+   [
+    "Agoè-Nyivé",
+    "Avé",
+    "Bas-Mono",
+    "Golfe",
+    "Lacs",
+    "Vo",
+    "Yoto",
+    "Zio"
+   ]
+  ]
+ ],
+ "mean_m": 65.2,
+ "high": {
+  "m": 182.0,
+  "at": [
+   1.50384,
+   6.79579
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 11659.4,
+  "trails": 1784.2,
+  "tracks": 1360.1,
+  "streams": 726.9,
+  "rail": 129.3
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 182.0,
+   "at": [
+    1.50384,
+    6.79579
+   ]
+  },
+  {
+   "name": null,
+   "m": 176.5,
+   "at": [
+    1.41183,
+    6.70101
+   ]
+  },
+  {
+   "name": null,
+   "m": 175.0,
+   "at": [
+    1.4199,
+    6.71277
+   ]
+  },
+  {
+   "name": null,
+   "m": 173.5,
+   "at": [
+    1.40616,
+    6.69129
+   ]
+  },
+  {
+   "name": null,
+   "m": 161.5,
+   "at": [
+    1.04962,
+    6.82596
+   ]
+  },
+  {
+   "name": null,
+   "m": 161.5,
+   "at": [
+    1.05786,
+    6.77925
+   ]
+  },
+  {
+   "name": null,
+   "m": 159.5,
+   "at": [
+    1.0498,
+    6.75727
+   ]
+  },
+  {
+   "name": null,
+   "m": 159.0,
+   "at": [
+    1.03967,
+    6.79528
+   ]
+  },
+  {
+   "name": null,
+   "m": 159.0,
+   "at": [
+    1.12121,
+    6.70237
+   ]
+  },
+  {
+   "name": null,
+   "m": 159.0,
+   "at": [
+    1.39775,
+    6.63963
+   ]
+  }
+ ],
+ "extent_km": [
+  90.1,
+  120.6
+ ],
+ "bounds": [
+  0.7124,
+  6.1124,
+  1.8025,
+  6.9223
+ ],
+ "neighbors": [
+  [
+   "tg-p",
+   "Plateaux Region",
+   "tg"
+  ],
+  [
+   "bj-kouffo",
+   "Kouffo",
+   "bj"
+  ],
+  [
+   "bj-mono",
+   "Mono",
+   "bj"
+  ],
+  [
+   "gh-tv",
+   "Volta Region",
+   "gh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   1.50384,
+   6.79579
+  ]
+ }
+}

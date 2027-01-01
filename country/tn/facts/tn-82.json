@@ -1,0 +1,174 @@
+{
+ "code": "tn-82",
+ "name": "Médenine",
+ "wikidata": "Q327087",
+ "capital": [
+  "Medenine"
+ ],
+ "area_km2": 9295.4,
+ "population": 479520,
+ "population_year": "2014",
+ "density_km2": 51.59,
+ "subdivisions": [
+  [
+   "Delegation",
+   [
+    "Ben Guerdane",
+    "Beni Khedech",
+    "Djerba Ajim",
+    "Djerba Houmet Souk",
+    "Djerba Midoun",
+    "Medenine Nord",
+    "Medenine Sud",
+    "Sidi Makhloulf",
+    "Zarzis"
+   ]
+  ]
+ ],
+ "mean_m": 94.6,
+ "high": {
+  "m": 675.5,
+  "at": [
+   10.14836,
+   33.38809
+  ]
+ },
+ "low": {
+  "m": -3.5
+ },
+ "km": {
+  "roads": 7767.9,
+  "trails": 416.8,
+  "tracks": 5798.8,
+  "streams": 1173.0,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 675.5,
+   "at": [
+    10.14836,
+    33.38809
+   ]
+  },
+  {
+   "name": null,
+   "m": 674.0,
+   "at": [
+    10.15111,
+    33.40357
+   ]
+  },
+  {
+   "name": null,
+   "m": 667.5,
+   "at": [
+    10.1566,
+    33.35526
+   ]
+  },
+  {
+   "name": "Kef Mzenzen",
+   "m": 665.5,
+   "at": [
+    10.20501,
+    33.26933
+   ]
+  },
+  {
+   "name": null,
+   "m": 647.0,
+   "at": [
+    10.18973,
+    33.25713
+   ]
+  },
+  {
+   "name": null,
+   "m": 646.0,
+   "at": [
+    10.16913,
+    33.32428
+   ]
+  },
+  {
+   "name": null,
+   "m": 625.5,
+   "at": [
+    10.17514,
+    33.27522
+   ]
+  },
+  {
+   "name": null,
+   "m": 619.5,
+   "at": [
+    10.22338,
+    33.15573
+   ]
+  },
+  {
+   "name": null,
+   "m": 600.5,
+   "at": [
+    10.21274,
+    33.15242
+   ]
+  },
+  {
+   "name": null,
+   "m": 592.0,
+   "at": [
+    10.16776,
+    33.23861
+   ]
+  }
+ ],
+ "extent_km": [
+  185.2,
+  176.3
+ ],
+ "bounds": [
+  9.7096,
+  32.2499,
+  11.5999,
+  33.9151
+ ],
+ "neighbors": [
+  [
+   "tn-81",
+   "Gabès",
+   "tn"
+  ],
+  [
+   "tn-73",
+   "Kébili",
+   "tn"
+  ],
+  [
+   "tn-83",
+   "Tataouine",
+   "tn"
+  ],
+  [
+   "ly-nl",
+   "Nalut",
+   "ly"
+  ],
+  [
+   "ly-nq",
+   "Nuqat al Khams",
+   "ly"
+  ]
+ ],
+ "sample": {
+  "name": "Kef Mzenzen",
+  "at": [
+   10.20501,
+   33.26933
+  ]
+ }
+}

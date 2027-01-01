@@ -1,0 +1,182 @@
+{
+ "code": "tn-51",
+ "name": "Sousse",
+ "wikidata": "Q276565",
+ "capital": [
+  "Sousse"
+ ],
+ "area_km2": 2612.2,
+ "population": 674971,
+ "population_year": "2014",
+ "density_km2": 258.39,
+ "subdivisions": [
+  [
+   "Delegation",
+   [
+    "Akouda",
+    "Bouficha",
+    "Enfidha",
+    "Hammam Sousse",
+    "Hergla",
+    "Kalaâ Kebira",
+    "Kalaâ Seghira",
+    "Kondar",
+    "M'saken",
+    "Ouled Chamekh",
+    "Sidi Bou Ali",
+    "Sidi El Héni",
+    "Sousse Jawhara",
+    "Sousse Medina",
+    "Sousse Riadh",
+    "Sousse Sidi Abdelhamid",
+    "Zaouia-Khsiba-Thrayate"
+   ]
+  ]
+ ],
+ "mean_m": 47.7,
+ "high": {
+  "m": 497.0,
+  "at": [
+   10.26132,
+   36.21706
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 5612.8,
+  "trails": 61.3,
+  "tracks": 734.4,
+  "streams": 361.5,
+  "rail": 214.2
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 497.0,
+   "at": [
+    10.26132,
+    36.21706
+   ]
+  },
+  {
+   "name": null,
+   "m": 339.5,
+   "at": [
+    10.25805,
+    36.1615
+   ]
+  },
+  {
+   "name": null,
+   "m": 327.0,
+   "at": [
+    10.34097,
+    36.22897
+   ]
+  },
+  {
+   "name": null,
+   "m": 308.0,
+   "at": [
+    10.20724,
+    36.10688
+   ]
+  },
+  {
+   "name": null,
+   "m": 302.5,
+   "at": [
+    10.26595,
+    36.17356
+   ]
+  },
+  {
+   "name": null,
+   "m": 301.5,
+   "at": [
+    10.36002,
+    36.23049
+   ]
+  },
+  {
+   "name": null,
+   "m": 251.0,
+   "at": [
+    10.38062,
+    36.24213
+   ]
+  },
+  {
+   "name": null,
+   "m": 249.5,
+   "at": [
+    10.2632,
+    36.1834
+   ]
+  },
+  {
+   "name": null,
+   "m": 229.0,
+   "at": [
+    10.36912,
+    36.36317
+   ]
+  },
+  {
+   "name": null,
+   "m": 228.5,
+   "at": [
+    10.30921,
+    36.1834
+   ]
+  }
+ ],
+ "extent_km": [
+  110.7,
+  47.6
+ ],
+ "bounds": [
+  10.1585,
+  35.3961,
+  10.6867,
+  36.3918
+ ],
+ "neighbors": [
+  [
+   "tn-41",
+   "Kairouan",
+   "tn"
+  ],
+  [
+   "tn-53",
+   "Mahdia",
+   "tn"
+  ],
+  [
+   "tn-52",
+   "Monastir",
+   "tn"
+  ],
+  [
+   "tn-21",
+   "Nabeul",
+   "tn"
+  ],
+  [
+   "tn-22",
+   "Zaghouan",
+   "tn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   10.26132,
+   36.21706
+  ]
+ }
+}

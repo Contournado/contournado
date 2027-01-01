@@ -1,0 +1,176 @@
+{
+ "code": "tn-61",
+ "name": "Sfax",
+ "wikidata": "Q241145",
+ "capital": [
+  "Sfax"
+ ],
+ "area_km2": 7016.3,
+ "population": 955421,
+ "population_year": "2014",
+ "density_km2": 136.17,
+ "subdivisions": [
+  [
+   "Delegation",
+   [
+    "Agareb",
+    "Bir ali Ben Kelifa",
+    "Djebeniana",
+    "El Amra",
+    "El Hencha",
+    "Ghraiba",
+    "Kerkenah",
+    "Mahres",
+    "Menzel Chaker",
+    "Sakiet Eddaïer",
+    "Sakiet Ezzit",
+    "Sfax Ouest",
+    "Sfax Sud",
+    "Sfax Ville",
+    "Skhira",
+    "Tina"
+   ]
+  ]
+ ],
+ "mean_m": 91.2,
+ "high": {
+  "m": 269.5,
+  "at": [
+   10.09618,
+   34.80584
+  ]
+ },
+ "low": {
+  "m": -2.0
+ },
+ "km": {
+  "roads": 12272.0,
+  "trails": 69.4,
+  "tracks": 3886.8,
+  "streams": 585.1,
+  "rail": 204.1
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 269.5,
+   "at": [
+    10.09618,
+    34.80584
+   ]
+  },
+  {
+   "name": null,
+   "m": 261.0,
+   "at": [
+    10.07747,
+    34.78497
+   ]
+  },
+  {
+   "name": null,
+   "m": 255.5,
+   "at": [
+    10.16587,
+    34.83148
+   ]
+  },
+  {
+   "name": null,
+   "m": 253.5,
+   "at": [
+    10.07249,
+    34.76861
+   ]
+  },
+  {
+   "name": null,
+   "m": 244.0,
+   "at": [
+    10.10819,
+    34.8181
+   ]
+  },
+  {
+   "name": null,
+   "m": 240.5,
+   "at": [
+    10.11558,
+    34.83543
+   ]
+  },
+  {
+   "name": null,
+   "m": 238.5,
+   "at": [
+    10.19866,
+    34.83134
+   ]
+  },
+  {
+   "name": null,
+   "m": 238.0,
+   "at": [
+    10.28157,
+    35.13022
+   ]
+  },
+  {
+   "name": null,
+   "m": 237.0,
+   "at": [
+    10.26732,
+    34.81895
+   ]
+  },
+  {
+   "name": null,
+   "m": 236.0,
+   "at": [
+    10.06545,
+    34.75592
+   ]
+  }
+ ],
+ "extent_km": [
+  123.5,
+  149.3
+ ],
+ "bounds": [
+  9.7111,
+  34.168,
+  11.3431,
+  35.2785
+ ],
+ "neighbors": [
+  [
+   "tn-81",
+   "Gabès",
+   "tn"
+  ],
+  [
+   "tn-41",
+   "Kairouan",
+   "tn"
+  ],
+  [
+   "tn-53",
+   "Mahdia",
+   "tn"
+  ],
+  [
+   "tn-43",
+   "Sidi Bouzid",
+   "tn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   10.09618,
+   34.80584
+  ]
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "code": "tg-s",
+ "name": "Savanes Region",
+ "wikidata": "Q279945",
+ "capital": [
+  "Durum Town"
+ ],
+ "area_km2": 8659.4,
+ "population": 1143520,
+ "population_year": "2022",
+ "density_km2": 132.06,
+ "subdivisions": [
+  [
+   "Préfectures",
+   [
+    "Cinkassé",
+    "Kpendjal",
+    "Kpendjal-Ouest",
+    "Oti",
+    "Oti-Sud",
+    "Tandjouaré",
+    "Tône"
+   ]
+  ]
+ ],
+ "mean_m": 190.2,
+ "high": {
+  "m": 513.5,
+  "at": [
+   -0.05742,
+   10.68144
+  ]
+ },
+ "low": {
+  "m": 107.5
+ },
+ "km": {
+  "roads": 6502.1,
+  "trails": 1740.8,
+  "tracks": 1436.6,
+  "streams": 2797.8,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 513.5,
+   "at": [
+    -0.05742,
+    10.68144
+   ]
+  },
+  {
+   "name": null,
+   "m": 511.0,
+   "at": [
+    0.0018,
+    10.69628
+   ]
+  },
+  {
+   "name": null,
+   "m": 507.5,
+   "at": [
+    0.23286,
+    10.75599
+   ]
+  },
+  {
+   "name": null,
+   "m": 507.0,
+   "at": [
+    -0.06772,
+    10.68717
+   ]
+  },
+  {
+   "name": null,
+   "m": 502.0,
+   "at": [
+    0.01639,
+    10.67149
+   ]
+  },
+  {
+   "name": null,
+   "m": 494.0,
+   "at": [
+    -0.05931,
+    10.66221
+   ]
+  },
+  {
+   "name": null,
+   "m": 493.5,
+   "at": [
+    -0.00815,
+    10.68093
+   ]
+  },
+  {
+   "name": null,
+   "m": 487.0,
+   "at": [
+    0.03287,
+    10.67823
+   ]
+  },
+  {
+   "name": null,
+   "m": 487.0,
+   "at": [
+    0.04455,
+    10.66204
+   ]
+  },
+  {
+   "name": null,
+   "m": 481.5,
+   "at": [
+    -0.02481,
+    10.66137
+   ]
+  }
+ ],
+ "extent_km": [
+  139.6,
+  125.2
+ ],
+ "bounds": [
+  -0.144,
+  9.8841,
+  1.0003,
+  11.1395
+ ],
+ "neighbors": [
+  [
+   "tg-k",
+   "Kara Region",
+   "tg"
+  ],
+  [
+   "bj-atakora",
+   "Atakora",
+   "bj"
+  ],
+  [
+   "bf-04",
+   "Centre-Est",
+   "bf"
+  ],
+  [
+   "bf-08",
+   "Est",
+   "bf"
+  ],
+  [
+   "gh-ne",
+   "North East Region",
+   "gh"
+  ],
+  [
+   "gh-ue",
+   "Upper East Region",
+   "gh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   0.0018,
+   10.69628
+  ]
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "code": "tn-71",
+ "name": "Gafsa",
+ "wikidata": "Q269968",
+ "capital": [
+  "Gafsa"
+ ],
+ "area_km2": 7550.8,
+ "population": 337331,
+ "population_year": "2014",
+ "density_km2": 44.68,
+ "subdivisions": [
+  [
+   "Delegation",
+   [
+    "Belkhir",
+    "El Guetar",
+    "El Ksar",
+    "Gafsa Nord",
+    "Gafsa Sud",
+    "Mdhila",
+    "Metlaoui",
+    "Oum El Araies",
+    "Redeyef",
+    "Sidi Aïch",
+    "Sidi Boubaker",
+    "Sned",
+    "Zannouch"
+   ]
+  ]
+ ],
+ "mean_m": 363.9,
+ "high": {
+  "m": 1162.5,
+  "at": [
+   9.05608,
+   34.38814
+  ]
+ },
+ "low": {
+  "m": 28.5
+ },
+ "km": {
+  "roads": 4941.3,
+  "trails": 31.8,
+  "tracks": 1043.8,
+  "streams": 587.8,
+  "rail": 283.6
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 1162.5,
+   "at": [
+    9.05608,
+    34.38814
+   ]
+  },
+  {
+   "name": null,
+   "m": 1150.5,
+   "at": [
+    9.0772,
+    34.37936
+   ]
+  },
+  {
+   "name": null,
+   "m": 1150.0,
+   "at": [
+    8.54316,
+    34.52402
+   ]
+  },
+  {
+   "name": "Djebel Biadha",
+   "m": 1147.5,
+   "at": [
+    9.22912,
+    34.43176
+   ]
+  },
+  {
+   "name": null,
+   "m": 1137.0,
+   "at": [
+    8.56067,
+    34.51624
+   ]
+  },
+  {
+   "name": null,
+   "m": 1134.5,
+   "at": [
+    8.94673,
+    34.37369
+   ]
+  },
+  {
+   "name": null,
+   "m": 1113.0,
+   "at": [
+    8.24721,
+    34.6659
+   ]
+  },
+  {
+   "name": null,
+   "m": 1089.0,
+   "at": [
+    8.956,
+    34.36348
+   ]
+  },
+  {
+   "name": null,
+   "m": 1080.5,
+   "at": [
+    9.0257,
+    34.37794
+   ]
+  },
+  {
+   "name": null,
+   "m": 1070.5,
+   "at": [
+    9.16629,
+    34.39494
+   ]
+  }
+ ],
+ "extent_km": [
+  84.2,
+  139.5
+ ],
+ "bounds": [
+  8.0417,
+  34.0526,
+  9.5607,
+  34.8102
+ ],
+ "neighbors": [
+  [
+   "tn-81",
+   "Gabès",
+   "tn"
+  ],
+  [
+   "tn-42",
+   "Kasserine",
+   "tn"
+  ],
+  [
+   "tn-73",
+   "Kébili",
+   "tn"
+  ],
+  [
+   "tn-43",
+   "Sidi Bouzid",
+   "tn"
+  ],
+  [
+   "tn-72",
+   "Tozeur",
+   "tn"
+  ],
+  [
+   "dz-12",
+   "Tébessa",
+   "dz"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   9.05608,
+   34.38814
+  ]
+ }
+}

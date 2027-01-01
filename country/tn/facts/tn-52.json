@@ -1,0 +1,163 @@
+{
+ "code": "tn-52",
+ "name": "Monastir",
+ "wikidata": "Q318102",
+ "capital": [
+  "Monastir"
+ ],
+ "area_km2": 1082.5,
+ "population": 548828,
+ "population_year": "2014",
+ "density_km2": 507.02,
+ "subdivisions": [
+  [
+   "Delegation",
+   [
+    "Bekalta",
+    "Bembla",
+    "Beni Hassen",
+    "Jammel",
+    "Ksar Helal",
+    "Ksibet El Mediouni",
+    "Moknine",
+    "Monastir",
+    "Ouerdanine",
+    "Sahline",
+    "Sayada-Lamta Bou-Hajar",
+    "Teboulba",
+    "Zermadine"
+   ]
+  ]
+ ],
+ "mean_m": 46.9,
+ "high": {
+  "m": 177.5,
+  "at": [
+   10.73064,
+   35.5288
+  ]
+ },
+ "low": {
+  "m": -10.5
+ },
+ "km": {
+  "roads": 4292.8,
+  "trails": 53.6,
+  "tracks": 502.2,
+  "streams": 67.3,
+  "rail": 111.3
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 177.5,
+   "at": [
+    10.73064,
+    35.5288
+   ]
+  },
+  {
+   "name": null,
+   "m": 175.5,
+   "at": [
+    10.72206,
+    35.5376
+   ]
+  },
+  {
+   "name": null,
+   "m": 171.0,
+   "at": [
+    10.73956,
+    35.53523
+   ]
+  },
+  {
+   "name": null,
+   "m": 152.0,
+   "at": [
+    10.68583,
+    35.53844
+   ]
+  },
+  {
+   "name": null,
+   "m": 145.0,
+   "at": [
+    10.73819,
+    35.51427
+   ]
+  },
+  {
+   "name": null,
+   "m": 142.0,
+   "at": [
+    10.77029,
+    35.52768
+   ]
+  },
+  {
+   "name": null,
+   "m": 134.5,
+   "at": [
+    10.70334,
+    35.5172
+   ]
+  },
+  {
+   "name": null,
+   "m": 127.0,
+   "at": [
+    10.61151,
+    35.54277
+   ]
+  },
+  {
+   "name": null,
+   "m": 126.0,
+   "at": [
+    10.58885,
+    35.54095
+   ]
+  },
+  {
+   "name": null,
+   "m": 123.5,
+   "at": [
+    10.53683,
+    35.53439
+   ]
+  }
+ ],
+ "extent_km": [
+  42.6,
+  50.4
+ ],
+ "bounds": [
+  10.4932,
+  35.4227,
+  11.0499,
+  35.8056
+ ],
+ "neighbors": [
+  [
+   "tn-53",
+   "Mahdia",
+   "tn"
+  ],
+  [
+   "tn-51",
+   "Sousse",
+   "tn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   10.72206,
+   35.5376
+  ]
+ }
+}

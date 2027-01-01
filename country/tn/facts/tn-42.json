@@ -1,0 +1,179 @@
+{
+ "code": "tn-42",
+ "name": "Kasserine",
+ "wikidata": "Q388047",
+ "capital": [
+  "Kasserine"
+ ],
+ "area_km2": 8206.0,
+ "population": 439243,
+ "population_year": "2014",
+ "density_km2": 53.53,
+ "subdivisions": [
+  [
+   "Delegation",
+   [
+    "Djedeliane",
+    "El Ayoun",
+    "Ezzouhour",
+    "Feriana",
+    "Foussana",
+    "Hassi Ferid",
+    "Hidra",
+    "Kasserine Nord",
+    "Kasserine Sud",
+    "Majel Bel Abbès",
+    "Sbeitla",
+    "Sbiba",
+    "Thala"
+   ]
+  ]
+ ],
+ "mean_m": 787.4,
+ "high": {
+  "m": 1538.0,
+  "at": [
+   8.68186,
+   35.20656
+  ],
+  "name": "جبل الشعانبي"
+ },
+ "low": {
+  "m": 370.0
+ },
+ "km": {
+  "roads": 7937.5,
+  "trails": 47.2,
+  "tracks": 1101.5,
+  "streams": 1272.6,
+  "rail": 196.5
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": "جبل الشعانبي",
+   "m": 1538.0,
+   "at": [
+    8.68186,
+    35.20656
+   ]
+  },
+  {
+   "name": null,
+   "m": 1467.0,
+   "at": [
+    8.71551,
+    35.21217
+   ]
+  },
+  {
+   "name": null,
+   "m": 1428.5,
+   "at": [
+    8.60873,
+    35.16124
+   ]
+  },
+  {
+   "name": null,
+   "m": 1416.0,
+   "at": [
+    8.63139,
+    35.45249
+   ]
+  },
+  {
+   "name": null,
+   "m": 1403.5,
+   "at": [
+    8.62779,
+    35.1757
+   ]
+  },
+  {
+   "name": null,
+   "m": 1391.0,
+   "at": [
+    8.6168,
+    35.16854
+   ]
+  },
+  {
+   "name": null,
+   "m": 1387.5,
+   "at": [
+    8.6362,
+    35.18229
+   ]
+  },
+  {
+   "name": null,
+   "m": 1380.5,
+   "at": [
+    8.55432,
+    35.46591
+   ]
+  },
+  {
+   "name": null,
+   "m": 1380.5,
+   "at": [
+    9.25075,
+    35.42955
+   ]
+  },
+  {
+   "name": null,
+   "m": 1380.0,
+   "at": [
+    8.64598,
+    35.19001
+   ]
+  }
+ ],
+ "extent_km": [
+  129.4,
+  99.5
+ ],
+ "bounds": [
+  8.2452,
+  34.6274,
+  9.3394,
+  35.7909
+ ],
+ "neighbors": [
+  [
+   "tn-33",
+   "El Kef",
+   "tn"
+  ],
+  [
+   "tn-71",
+   "Gafsa",
+   "tn"
+  ],
+  [
+   "tn-43",
+   "Sidi Bouzid",
+   "tn"
+  ],
+  [
+   "tn-34",
+   "Siliana",
+   "tn"
+  ],
+  [
+   "dz-12",
+   "Tébessa",
+   "dz"
+  ]
+ ],
+ "sample": {
+  "name": "جبل الشعانبي",
+  "at": [
+   8.68186,
+   35.20656
+  ]
+ }
+}

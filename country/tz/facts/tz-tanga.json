@@ -1,0 +1,176 @@
+{
+ "code": "tz-tanga",
+ "name": "Tanga",
+ "wikidata": "Q389737",
+ "capital": [
+  "Tanga"
+ ],
+ "area_km2": 27886.8,
+ "population": 2615597,
+ "population_year": "2022",
+ "density_km2": 93.79,
+ "subdivisions": [
+  [
+   "Districts",
+   [
+    "Handeni",
+    "Handeni Mji",
+    "Kilindi",
+    "Korogwe",
+    "Korogwe Township Authority",
+    "Lushoto",
+    "Mkinga",
+    "Muheza",
+    "Pangani",
+    "Tanga Urban"
+   ]
+  ]
+ ],
+ "mean_m": 565.5,
+ "high": {
+  "m": 2299.5,
+  "at": [
+   38.23319,
+   -4.73084
+  ],
+  "name": "Sungwi"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 16238.5,
+  "trails": 6538.7,
+  "tracks": 7130.7,
+  "streams": 2999.2,
+  "rail": 283.4
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": "Sungwi",
+   "m": 2299.5,
+   "at": [
+    38.23319,
+    -4.73084
+   ]
+  },
+  {
+   "name": null,
+   "m": 2297.0,
+   "at": [
+    38.24401,
+    -4.62972
+   ]
+  },
+  {
+   "name": null,
+   "m": 2295.5,
+   "at": [
+    38.25791,
+    -4.62938
+   ]
+  },
+  {
+   "name": null,
+   "m": 2294.5,
+   "at": [
+    38.25173,
+    -4.69645
+   ]
+  },
+  {
+   "name": null,
+   "m": 2265.0,
+   "at": [
+    38.25585,
+    -4.70979
+   ]
+  },
+  {
+   "name": null,
+   "m": 2260.0,
+   "at": [
+    38.26632,
+    -4.70774
+   ]
+  },
+  {
+   "name": null,
+   "m": 2259.5,
+   "at": [
+    38.24882,
+    -4.75513
+   ]
+  },
+  {
+   "name": null,
+   "m": 2248.0,
+   "at": [
+    38.27044,
+    -4.62716
+   ]
+  },
+  {
+   "name": null,
+   "m": 2248.0,
+   "at": [
+    38.33997,
+    -4.63725
+   ]
+  },
+  {
+   "name": null,
+   "m": 2230.0,
+   "at": [
+    38.30426,
+    -4.71356
+   ]
+  }
+ ],
+ "extent_km": [
+  212.5,
+  244.1
+ ],
+ "bounds": [
+  37.0198,
+  -6.0219,
+  39.2209,
+  -4.111
+ ],
+ "neighbors": [
+  [
+   "tz-kilimanjaro",
+   "Kilimanjaro",
+   "tz"
+  ],
+  [
+   "tz-manyara",
+   "Manyara",
+   "tz"
+  ],
+  [
+   "tz-morogoro",
+   "Morogoro",
+   "tz"
+  ],
+  [
+   "tz-pwani",
+   "Pwani",
+   "tz"
+  ],
+  [
+   "ke-19",
+   "Kwale",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": "Sungwi",
+  "at": [
+   38.23319,
+   -4.73084
+  ]
+ }
+}

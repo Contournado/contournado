@@ -1,0 +1,179 @@
+{
+ "code": "tn-22",
+ "name": "Zaghouan",
+ "wikidata": "Q27916",
+ "capital": [
+  "Zaghouan"
+ ],
+ "area_km2": 2840.0,
+ "population": 176945,
+ "population_year": "2014",
+ "density_km2": 62.3,
+ "subdivisions": [
+  [
+   "Delegation",
+   [
+    "Bir Mchergua",
+    "El Fahs",
+    "En-Nadhour"
+   ]
+  ]
+ ],
+ "mean_m": 244.5,
+ "high": {
+  "m": 1236.5,
+  "at": [
+   10.11094,
+   36.35211
+  ],
+  "name": "Djebel Zaghouan"
+ },
+ "low": {
+  "m": 29.5
+ },
+ "km": {
+  "roads": 3139.8,
+  "trails": 38.4,
+  "tracks": 1058.8,
+  "streams": 429.7,
+  "rail": 46.8
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": "Djebel Zaghouan",
+   "m": 1236.5,
+   "at": [
+    10.11094,
+    36.35211
+   ]
+  },
+  {
+   "name": null,
+   "m": 1097.5,
+   "at": [
+    10.11987,
+    36.36123
+   ]
+  },
+  {
+   "name": null,
+   "m": 980.5,
+   "at": [
+    9.96091,
+    36.20819
+   ]
+  },
+  {
+   "name": null,
+   "m": 943.0,
+   "at": [
+    10.13103,
+    36.37229
+   ]
+  },
+  {
+   "name": null,
+   "m": 808.0,
+   "at": [
+    9.97739,
+    36.23492
+   ]
+  },
+  {
+   "name": null,
+   "m": 803.0,
+   "at": [
+    10.08622,
+    36.36027
+   ]
+  },
+  {
+   "name": null,
+   "m": 799.5,
+   "at": [
+    9.98408,
+    36.24739
+   ]
+  },
+  {
+   "name": null,
+   "m": 753.0,
+   "at": [
+    9.73294,
+    36.16192
+   ]
+  },
+  {
+   "name": "جبل سيدي زيد",
+   "m": 750.0,
+   "at": [
+    10.32466,
+    36.47478
+   ]
+  },
+  {
+   "name": null,
+   "m": 733.0,
+   "at": [
+    9.85414,
+    36.20611
+   ]
+  }
+ ],
+ "extent_km": [
+  73.6,
+  71.4
+ ],
+ "bounds": [
+  9.5945,
+  36.0006,
+  10.3909,
+  36.6628
+ ],
+ "neighbors": [
+  [
+   "tn-13",
+   "Ben Arous",
+   "tn"
+  ],
+  [
+   "tn-31",
+   "Béja",
+   "tn"
+  ],
+  [
+   "tn-41",
+   "Kairouan",
+   "tn"
+  ],
+  [
+   "tn-14",
+   "Manouba",
+   "tn"
+  ],
+  [
+   "tn-21",
+   "Nabeul",
+   "tn"
+  ],
+  [
+   "tn-34",
+   "Siliana",
+   "tn"
+  ],
+  [
+   "tn-51",
+   "Sousse",
+   "tn"
+  ]
+ ],
+ "sample": {
+  "name": "Djebel Zaghouan",
+  "at": [
+   10.11094,
+   36.35211
+  ]
+ }
+}

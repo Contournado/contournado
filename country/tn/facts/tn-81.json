@@ -1,0 +1,179 @@
+{
+ "code": "tn-81",
+ "name": "Gabès",
+ "wikidata": "Q242263",
+ "capital": [
+  "Gabès"
+ ],
+ "area_km2": 7487.5,
+ "population": 374300,
+ "population_year": "2014",
+ "density_km2": 49.99,
+ "subdivisions": [
+  [
+   "Delegation",
+   [
+    "Dkhilet Toujen",
+    "El Hamma",
+    "El Hamma Ouest",
+    "El Metouia",
+    "Gabes Medina",
+    "Gabes Ouest",
+    "Gabes Sud",
+    "Ghanouch",
+    "Mareth",
+    "Matmata",
+    "Menzel El Habib",
+    "Nouvelle Matmata",
+    "Ouedhref"
+   ]
+  ]
+ ],
+ "mean_m": 146.6,
+ "high": {
+  "m": 707.0,
+  "at": [
+   10.15677,
+   33.41087
+  ],
+  "name": "Kef Ennsoura"
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 4402.0,
+  "trails": 190.1,
+  "tracks": 3573.8,
+  "streams": 1393.0,
+  "rail": 122.7
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": "Kef Ennsoura",
+   "m": 707.0,
+   "at": [
+    10.15677,
+    33.41087
+   ]
+  },
+  {
+   "name": null,
+   "m": 644.5,
+   "at": [
+    10.136,
+    33.38422
+   ]
+  },
+  {
+   "name": null,
+   "m": 629.0,
+   "at": [
+    10.14562,
+    33.45686
+   ]
+  },
+  {
+   "name": null,
+   "m": 606.5,
+   "at": [
+    10.01979,
+    33.44025
+   ]
+  },
+  {
+   "name": null,
+   "m": 588.5,
+   "at": [
+    9.32834,
+    34.1069
+   ]
+  },
+  {
+   "name": null,
+   "m": 585.5,
+   "at": [
+    10.12605,
+    33.47333
+   ]
+  },
+  {
+   "name": null,
+   "m": 576.5,
+   "at": [
+    10.07678,
+    33.43452
+   ]
+  },
+  {
+   "name": null,
+   "m": 571.5,
+   "at": [
+    9.47425,
+    34.10363
+   ]
+  },
+  {
+   "name": null,
+   "m": 566.0,
+   "at": [
+    10.03678,
+    33.43022
+   ]
+  },
+  {
+   "name": null,
+   "m": 562.0,
+   "at": [
+    9.98752,
+    33.45815
+   ]
+  }
+ ],
+ "extent_km": [
+  112.6,
+  114.1
+ ],
+ "bounds": [
+  9.2474,
+  33.2699,
+  10.4805,
+  34.2826
+ ],
+ "neighbors": [
+  [
+   "tn-71",
+   "Gafsa",
+   "tn"
+  ],
+  [
+   "tn-73",
+   "Kébili",
+   "tn"
+  ],
+  [
+   "tn-82",
+   "Médenine",
+   "tn"
+  ],
+  [
+   "tn-61",
+   "Sfax",
+   "tn"
+  ],
+  [
+   "tn-43",
+   "Sidi Bouzid",
+   "tn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   10.01979,
+   33.44025
+  ]
+ }
+}

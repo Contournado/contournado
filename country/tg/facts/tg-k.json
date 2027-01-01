@@ -1,0 +1,177 @@
+{
+ "code": "tg-k",
+ "name": "Kara Region",
+ "wikidata": "Q316216",
+ "capital": [
+  "Kara"
+ ],
+ "area_km2": 11496.9,
+ "population": 985512,
+ "population_year": "2022",
+ "density_km2": 85.72,
+ "subdivisions": [
+  [
+   "Préfectures",
+   [
+    "Assoli",
+    "Bassar",
+    "Binah",
+    "Dankpen",
+    "Doufelgou",
+    "Kozah",
+    "Kéran"
+   ]
+  ]
+ ],
+ "mean_m": 276.8,
+ "high": {
+  "m": 855.0,
+  "at": [
+   1.20584,
+   9.24402
+  ]
+ },
+ "low": {
+  "m": 88.5
+ },
+ "km": {
+  "roads": 9037.7,
+  "trails": 3638.8,
+  "tracks": 1791.8,
+  "streams": 4739.7,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 855.0,
+   "at": [
+    1.20584,
+    9.24402
+   ]
+  },
+  {
+   "name": null,
+   "m": 848.0,
+   "at": [
+    1.24789,
+    9.28875
+   ]
+  },
+  {
+   "name": null,
+   "m": 818.0,
+   "at": [
+    1.28909,
+    9.31535
+   ]
+  },
+  {
+   "name": null,
+   "m": 816.5,
+   "at": [
+    1.26969,
+    9.31094
+   ]
+  },
+  {
+   "name": null,
+   "m": 813.5,
+   "at": [
+    1.22025,
+    9.26283
+   ]
+  },
+  {
+   "name": null,
+   "m": 805.5,
+   "at": [
+    1.22455,
+    9.64027
+   ]
+  },
+  {
+   "name": null,
+   "m": 798.5,
+   "at": [
+    1.20858,
+    9.28079
+   ]
+  },
+  {
+   "name": null,
+   "m": 797.0,
+   "at": [
+    1.26506,
+    9.25809
+   ]
+  },
+  {
+   "name": null,
+   "m": 795.0,
+   "at": [
+    1.2309,
+    9.27266
+   ]
+  },
+  {
+   "name": null,
+   "m": 788.5,
+   "at": [
+    1.04722,
+    9.29722
+   ]
+  }
+ ],
+ "extent_km": [
+  151.1,
+  132.6
+ ],
+ "bounds": [
+  0.2271,
+  8.861,
+  1.435,
+  10.2194
+ ],
+ "neighbors": [
+  [
+   "tg-c",
+   "Centrale Region",
+   "tg"
+  ],
+  [
+   "tg-s",
+   "Savanes Region",
+   "tg"
+  ],
+  [
+   "bj-atakora",
+   "Atakora",
+   "bj"
+  ],
+  [
+   "bj-donga",
+   "Donga",
+   "bj"
+  ],
+  [
+   "gh-ne",
+   "North East Region",
+   "gh"
+  ],
+  [
+   "gh-np",
+   "Northern Region",
+   "gh"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   1.28909,
+   9.31535
+  ]
+ }
+}

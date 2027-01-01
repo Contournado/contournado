@@ -1,0 +1,177 @@
+{
+ "code": "tn-73",
+ "name": "Kébili",
+ "wikidata": "Q286063",
+ "capital": [
+  "Kebili"
+ ],
+ "area_km2": 22251.0,
+ "population": 180,
+ "population_year": "2019",
+ "density_km2": 0.01,
+ "subdivisions": [
+  [
+   "Delegation",
+   [
+    "Douz Nord",
+    "Douz Sud",
+    "Faouar",
+    "Kebili Nord",
+    "Kebili Sud",
+    "R’gim Maàtoug",
+    "Souk El Ahed"
+   ]
+  ]
+ ],
+ "mean_m": 108.1,
+ "high": {
+  "m": 630.5,
+  "at": [
+   8.77198,
+   34.09553
+  ]
+ },
+ "low": {
+  "m": 12.0
+ },
+ "km": {
+  "roads": 2266.2,
+  "trails": 42.9,
+  "tracks": 3083.0,
+  "streams": 144.5,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": null,
+   "m": 630.5,
+   "at": [
+    8.77198,
+    34.09553
+   ]
+  },
+  {
+   "name": null,
+   "m": 614.0,
+   "at": [
+    8.87223,
+    34.09283
+   ]
+  },
+  {
+   "name": null,
+   "m": 607.0,
+   "at": [
+    8.92922,
+    34.09126
+   ]
+  },
+  {
+   "name": null,
+   "m": 602.0,
+   "at": [
+    8.79121,
+    34.09325
+   ]
+  },
+  {
+   "name": null,
+   "m": 590.5,
+   "at": [
+    8.75087,
+    34.09624
+   ]
+  },
+  {
+   "name": null,
+   "m": 589.0,
+   "at": [
+    8.82863,
+    34.09467
+   ]
+  },
+  {
+   "name": null,
+   "m": 587.5,
+   "at": [
+    8.84562,
+    34.09538
+   ]
+  },
+  {
+   "name": null,
+   "m": 587.5,
+   "at": [
+    9.32834,
+    34.10704
+   ]
+  },
+  {
+   "name": null,
+   "m": 580.5,
+   "at": [
+    8.66555,
+    34.0833
+   ]
+  },
+  {
+   "name": null,
+   "m": 568.5,
+   "at": [
+    8.99394,
+    34.08131
+   ]
+  }
+ ],
+ "extent_km": [
+  187.1,
+  211.9
+ ],
+ "bounds": [
+  7.7326,
+  32.5026,
+  10.0117,
+  34.1854
+ ],
+ "neighbors": [
+  [
+   "tn-81",
+   "Gabès",
+   "tn"
+  ],
+  [
+   "tn-71",
+   "Gafsa",
+   "tn"
+  ],
+  [
+   "tn-82",
+   "Médenine",
+   "tn"
+  ],
+  [
+   "tn-83",
+   "Tataouine",
+   "tn"
+  ],
+  [
+   "tn-72",
+   "Tozeur",
+   "tn"
+  ],
+  [
+   "dz-39",
+   "El Oued",
+   "dz"
+  ]
+ ],
+ "sample": {
+  "name": "Kebili",
+  "at": [
+   8.965,
+   33.705
+  ]
+ }
+}
