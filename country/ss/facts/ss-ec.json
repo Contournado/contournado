@@ -1,0 +1,181 @@
+{
+ "code": "ss-ec",
+ "name": "Central Equatoria",
+ "wikidata": "Q487709",
+ "capital": [
+  "Juba"
+ ],
+ "area_km2": 43078.9,
+ "population": 1103592,
+ "population_year": "2008",
+ "density_km2": 25.62,
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Juba",
+    "Kajo-keji",
+    "Lainya",
+    "Morobo",
+    "Terekeka",
+    "Yei"
+   ]
+  ]
+ ],
+ "mean_m": 658.0,
+ "high": {
+  "m": 1683.5,
+  "at": [
+   30.95132,
+   4.30268
+  ]
+ },
+ "low": {
+  "m": 426.0
+ },
+ "km": {
+  "roads": 10717.9,
+  "trails": 5113.8,
+  "tracks": 2020.0,
+  "streams": 8465.9,
+  "rail": 1.5
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 1683.5,
+   "at": [
+    30.95132,
+    4.30268
+   ]
+  },
+  {
+   "name": null,
+   "m": 1593.5,
+   "at": [
+    30.89416,
+    3.96042
+   ]
+  },
+  {
+   "name": null,
+   "m": 1590.5,
+   "at": [
+    30.87699,
+    3.95665
+   ]
+  },
+  {
+   "name": null,
+   "m": 1476.0,
+   "at": [
+    30.9678,
+    4.30285
+   ]
+  },
+  {
+   "name": null,
+   "m": 1460.0,
+   "at": [
+    30.88746,
+    3.97377
+   ]
+  },
+  {
+   "name": null,
+   "m": 1432.0,
+   "at": [
+    30.84231,
+    3.94637
+   ]
+  },
+  {
+   "name": null,
+   "m": 1367.0,
+   "at": [
+    30.86549,
+    3.60106
+   ]
+  },
+  {
+   "name": null,
+   "m": 1366.0,
+   "at": [
+    30.85244,
+    3.51145
+   ]
+  },
+  {
+   "name": null,
+   "m": 1361.0,
+   "at": [
+    30.8775,
+    3.87718
+   ]
+  },
+  {
+   "name": null,
+   "m": 1361.0,
+   "at": [
+    30.85862,
+    3.57313
+   ]
+  }
+ ],
+ "extent_km": [
+  308.1,
+  263.6
+ ],
+ "bounds": [
+  29.7966,
+  3.4803,
+  32.1732,
+  6.2511
+ ],
+ "neighbors": [
+  [
+   "ss-ee",
+   "Eastern Equatoria",
+   "ss"
+  ],
+  [
+   "ss-jg",
+   "Jonglei",
+   "ss"
+  ],
+  [
+   "ss-lk",
+   "Lakes",
+   "ss"
+  ],
+  [
+   "ss-ew",
+   "Western Equatoria",
+   "ss"
+  ],
+  [
+   "cd-it",
+   "Ituri",
+   "cd"
+  ],
+  [
+   "ug-n",
+   "Northern Region",
+   "ug"
+  ],
+  [
+   "cd-hu",
+   "Upper Uele",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   30.95132,
+   4.30268
+  ]
+ }
+}

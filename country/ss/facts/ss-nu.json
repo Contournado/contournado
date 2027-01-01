@@ -1,0 +1,192 @@
+{
+ "code": "ss-nu",
+ "name": "Upper Nile",
+ "wikidata": "Q487702",
+ "capital": [
+  "Malakal"
+ ],
+ "area_km2": 77144.3,
+ "population": 1385478,
+ "population_year": "2017",
+ "density_km2": 17.96,
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Baliet",
+    "Fashoda",
+    "Longochuk",
+    "Luakpiny/Nasir",
+    "Maban",
+    "Maiwut",
+    "Malakal",
+    "Manyo",
+    "Melut",
+    "Panyikang",
+    "Renk",
+    "Ulang"
+   ]
+  ]
+ ],
+ "mean_m": 407.7,
+ "high": {
+  "m": 2004.5,
+  "at": [
+   34.14577,
+   9.03319
+  ]
+ },
+ "low": {
+  "m": 377.5
+ },
+ "km": {
+  "roads": 7219.2,
+  "trails": 7567.2,
+  "tracks": 9759.7,
+  "streams": 9066.2,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 2004.5,
+   "at": [
+    34.14577,
+    9.03319
+   ]
+  },
+  {
+   "name": null,
+   "m": 1938.5,
+   "at": [
+    34.12826,
+    9.01946
+   ]
+  },
+  {
+   "name": null,
+   "m": 1526.0,
+   "at": [
+    34.14302,
+    9.05522
+   ]
+  },
+  {
+   "name": null,
+   "m": 1485.0,
+   "at": [
+    34.0668,
+    9.48453
+   ]
+  },
+  {
+   "name": null,
+   "m": 1452.0,
+   "at": [
+    34.08431,
+    9.48758
+   ]
+  },
+  {
+   "name": null,
+   "m": 1445.5,
+   "at": [
+    34.08895,
+    9.49875
+   ]
+  },
+  {
+   "name": null,
+   "m": 1406.5,
+   "at": [
+    34.09015,
+    9.47133
+   ]
+  },
+  {
+   "name": null,
+   "m": 1351.0,
+   "at": [
+    34.07573,
+    9.49859
+   ]
+  },
+  {
+   "name": null,
+   "m": 1256.5,
+   "at": [
+    34.1092,
+    8.98724
+   ]
+  },
+  {
+   "name": null,
+   "m": 1215.0,
+   "at": [
+    34.04912,
+    9.45287
+   ]
+  }
+ ],
+ "extent_km": [
+  472.4,
+  371.8
+ ],
+ "bounds": [
+  30.756,
+  7.988,
+  34.1483,
+  12.2364
+ ],
+ "neighbors": [
+  [
+   "ss-jg",
+   "Jonglei",
+   "ss"
+  ],
+  [
+   "ss-uy",
+   "Unity",
+   "ss"
+  ],
+  [
+   "et-be",
+   "Beneshangul Gumu",
+   "et"
+  ],
+  [
+   "sd-bluenile",
+   "Blue Nile",
+   "sd"
+  ],
+  [
+   "et-or",
+   "Oromia",
+   "et"
+  ],
+  [
+   "sd-sennar",
+   "Sennar",
+   "sd"
+  ],
+  [
+   "sd-southkordofan",
+   "South Kordofan",
+   "sd"
+  ],
+  [
+   "sd-whitenile",
+   "White Nile",
+   "sd"
+  ]
+ ],
+ "sample": {
+  "name": "Malakal",
+  "at": [
+   31.65,
+   9.53333
+  ]
+ }
+}

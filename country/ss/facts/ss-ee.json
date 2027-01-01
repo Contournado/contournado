@@ -1,0 +1,174 @@
+{
+ "code": "ss-ee",
+ "name": "Eastern Equatoria",
+ "wikidata": "Q488519",
+ "capital": [
+  "Torit"
+ ],
+ "area_km2": 73101.7,
+ "population": 906126,
+ "population_year": "2008",
+ "density_km2": 12.4,
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Budi",
+    "Ikotos",
+    "Kapoeta East",
+    "Kapoeta North",
+    "Kapoeta South",
+    "Lafon",
+    "Magwi",
+    "Torit"
+   ]
+  ]
+ ],
+ "mean_m": 656.0,
+ "high": {
+  "m": 3178.0,
+  "at": [
+   32.91032,
+   3.94603
+  ],
+  "name": "Mount Kinyeti"
+ },
+ "low": {
+  "m": 366.0
+ },
+ "km": {
+  "roads": 4388.8,
+  "trails": 1991.3,
+  "tracks": 877.0,
+  "streams": 10771.6,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 106,
+ "summits": [
+  {
+   "name": "Mount Kinyeti",
+   "m": 3178.0,
+   "at": [
+    32.91032,
+    3.94603
+   ]
+  },
+  {
+   "name": null,
+   "m": 3017.5,
+   "at": [
+    32.93744,
+    3.97395
+   ]
+  },
+  {
+   "name": null,
+   "m": 3017.0,
+   "at": [
+    32.91942,
+    3.93096
+   ]
+  },
+  {
+   "name": null,
+   "m": 3010.0,
+   "at": [
+    33.02619,
+    3.90322
+   ]
+  },
+  {
+   "name": null,
+   "m": 2941.5,
+   "at": [
+    32.92903,
+    3.95631
+   ]
+  },
+  {
+   "name": null,
+   "m": 2941.0,
+   "at": [
+    32.94465,
+    3.90339
+   ]
+  },
+  {
+   "name": null,
+   "m": 2928.0,
+   "at": [
+    32.93916,
+    3.92634
+   ]
+  },
+  {
+   "name": null,
+   "m": 2844.0,
+   "at": [
+    32.91959,
+    3.98902
+   ]
+  },
+  {
+   "name": null,
+   "m": 2832.5,
+   "at": [
+    32.96834,
+    3.94415
+   ]
+  },
+  {
+   "name": "Modole",
+   "m": 2832.5,
+   "at": [
+    33.02859,
+    3.89071
+   ]
+  }
+ ],
+ "extent_km": [
+  278.3,
+  469.0
+ ],
+ "bounds": [
+  31.7243,
+  3.5056,
+  35.9519,
+  6.0082
+ ],
+ "neighbors": [
+  [
+   "ss-ec",
+   "Central Equatoria",
+   "ss"
+  ],
+  [
+   "ss-jg",
+   "Jonglei",
+   "ss"
+  ],
+  [
+   "ug-n",
+   "Northern Region",
+   "ug"
+  ],
+  [
+   "et-or",
+   "Oromia",
+   "et"
+  ],
+  [
+   "ke-43",
+   "Turkana",
+   "ke"
+  ]
+ ],
+ "sample": {
+  "name": "Mount Kinyeti",
+  "at": [
+   32.91032,
+   3.94603
+  ]
+ }
+}

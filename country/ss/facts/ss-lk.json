@@ -1,0 +1,173 @@
+{
+ "code": "ss-lk",
+ "name": "Lakes",
+ "wikidata": "Q491096",
+ "capital": [
+  "Rumbek"
+ ],
+ "area_km2": 43208.8,
+ "population": 695730,
+ "population_year": "2008",
+ "density_km2": 16.1,
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Awerial",
+    "Cueibet",
+    "Rumbek Centre",
+    "Rumbek East",
+    "Rumbek North",
+    "Wulu",
+    "Yirol East",
+    "Yirol West"
+   ]
+  ]
+ ],
+ "mean_m": 450.7,
+ "high": {
+  "m": 691.5,
+  "at": [
+   28.92863,
+   5.76963
+  ]
+ },
+ "low": {
+  "m": 396.0
+ },
+ "km": {
+  "roads": 3770.3,
+  "trails": 2721.8,
+  "tracks": 717.9,
+  "streams": 3541.7,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 691.5,
+   "at": [
+    28.92863,
+    5.76963
+   ]
+  },
+  {
+   "name": null,
+   "m": 655.0,
+   "at": [
+    29.13188,
+    5.87347
+   ]
+  },
+  {
+   "name": null,
+   "m": 652.5,
+   "at": [
+    28.78203,
+    6.04505
+   ]
+  },
+  {
+   "name": null,
+   "m": 651.5,
+   "at": [
+    28.64402,
+    6.14934
+   ]
+  },
+  {
+   "name": null,
+   "m": 651.5,
+   "at": [
+    28.77809,
+    6.05632
+   ]
+  },
+  {
+   "name": null,
+   "m": 650.0,
+   "at": [
+    29.00004,
+    5.92076
+   ]
+  },
+  {
+   "name": null,
+   "m": 650.0,
+   "at": [
+    29.05395,
+    5.79747
+   ]
+  },
+  {
+   "name": null,
+   "m": 650.0,
+   "at": [
+    29.40843,
+    5.69363
+   ]
+  },
+  {
+   "name": null,
+   "m": 636.5,
+   "at": [
+    28.75199,
+    6.04369
+   ]
+  },
+  {
+   "name": null,
+   "m": 636.5,
+   "at": [
+    29.04399,
+    5.72949
+   ]
+  }
+ ],
+ "extent_km": [
+  239.9,
+  357.5
+ ],
+ "bounds": [
+  28.463,
+  5.6755,
+  31.6973,
+  7.8326
+ ],
+ "neighbors": [
+  [
+   "ss-ec",
+   "Central Equatoria",
+   "ss"
+  ],
+  [
+   "ss-jg",
+   "Jonglei",
+   "ss"
+  ],
+  [
+   "ss-uy",
+   "Unity",
+   "ss"
+  ],
+  [
+   "ss-wr",
+   "Warrap",
+   "ss"
+  ],
+  [
+   "ss-ew",
+   "Western Equatoria",
+   "ss"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   29.13188,
+   5.87347
+  ]
+ }
+}

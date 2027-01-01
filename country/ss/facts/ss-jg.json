@@ -1,0 +1,181 @@
+{
+ "code": "ss-jg",
+ "name": "Jonglei",
+ "wikidata": "Q488904",
+ "capital": [
+  "Bor"
+ ],
+ "area_km2": 121974.2,
+ "population": 1358602,
+ "population_year": "2008",
+ "density_km2": 11.14,
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Akobo",
+    "Ayod",
+    "Bor South",
+    "Canal/Pigi",
+    "Duk",
+    "Fangak",
+    "Nyirol",
+    "Pibor",
+    "Pochalla",
+    "Twic East",
+    "Uror"
+   ]
+  ]
+ ],
+ "mean_m": 429.1,
+ "high": {
+  "m": 1696.5,
+  "at": [
+   34.51552,
+   6.08551
+  ]
+ },
+ "low": {
+  "m": 386.0
+ },
+ "km": {
+  "roads": 5324.8,
+  "trails": 7669.9,
+  "tracks": 1734.0,
+  "streams": 14100.2,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1696.5,
+   "at": [
+    34.51552,
+    6.08551
+   ]
+  },
+  {
+   "name": null,
+   "m": 1633.0,
+   "at": [
+    34.43948,
+    6.12664
+   ]
+  },
+  {
+   "name": null,
+   "m": 1546.5,
+   "at": [
+    34.50608,
+    6.10053
+   ]
+  },
+  {
+   "name": null,
+   "m": 1502.5,
+   "at": [
+    34.44171,
+    6.10736
+   ]
+  },
+  {
+   "name": null,
+   "m": 1386.5,
+   "at": [
+    34.49149,
+    6.11231
+   ]
+  },
+  {
+   "name": null,
+   "m": 1384.5,
+   "at": [
+    34.67465,
+    6.21914
+   ]
+  },
+  {
+   "name": null,
+   "m": 1374.0,
+   "at": [
+    34.67156,
+    6.18331
+   ]
+  },
+  {
+   "name": null,
+   "m": 1362.5,
+   "at": [
+    34.52256,
+    6.11691
+   ]
+  },
+  {
+   "name": null,
+   "m": 1338.0,
+   "at": [
+    34.67088,
+    6.20003
+   ]
+  },
+  {
+   "name": null,
+   "m": 1291.0,
+   "at": [
+    34.44549,
+    6.18484
+   ]
+  }
+ ],
+ "extent_km": [
+  422.2,
+  530.9
+ ],
+ "bounds": [
+  30.2099,
+  5.7209,
+  35.0213,
+  9.5174
+ ],
+ "neighbors": [
+  [
+   "ss-ec",
+   "Central Equatoria",
+   "ss"
+  ],
+  [
+   "ss-ee",
+   "Eastern Equatoria",
+   "ss"
+  ],
+  [
+   "ss-lk",
+   "Lakes",
+   "ss"
+  ],
+  [
+   "ss-uy",
+   "Unity",
+   "ss"
+  ],
+  [
+   "ss-nu",
+   "Upper Nile",
+   "ss"
+  ],
+  [
+   "et-or",
+   "Oromia",
+   "et"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   34.51552,
+   6.08551
+  ]
+ }
+}

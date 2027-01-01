@@ -1,0 +1,170 @@
+{
+ "code": "ss-bn",
+ "name": "Northern Bahr el Ghazal",
+ "wikidata": "Q491111",
+ "capital": [
+  "Aweil"
+ ],
+ "area_km2": 30852.1,
+ "population": 720898,
+ "population_year": "2008",
+ "density_km2": 23.37,
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Aweil Centre",
+    "Aweil East",
+    "Aweil North",
+    "Aweil South",
+    "Aweil West"
+   ]
+  ]
+ ],
+ "mean_m": 465.7,
+ "high": {
+  "m": 708.5,
+  "at": [
+   26.17501,
+   8.93451
+  ]
+ },
+ "low": {
+  "m": 405.5
+ },
+ "km": {
+  "roads": 4417.9,
+  "trails": 5331.9,
+  "tracks": 2168.1,
+  "streams": 1832.6,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 708.5,
+   "at": [
+    26.17501,
+    8.93451
+   ]
+  },
+  {
+   "name": null,
+   "m": 696.0,
+   "at": [
+    26.16282,
+    8.93756
+   ]
+  },
+  {
+   "name": null,
+   "m": 687.5,
+   "at": [
+    26.18823,
+    9.25436
+   ]
+  },
+  {
+   "name": null,
+   "m": 681.0,
+   "at": [
+    26.80055,
+    7.90376
+   ]
+  },
+  {
+   "name": null,
+   "m": 670.0,
+   "at": [
+    26.78252,
+    7.96412
+   ]
+  },
+  {
+   "name": null,
+   "m": 669.0,
+   "at": [
+    26.82767,
+    7.95358
+   ]
+  },
+  {
+   "name": null,
+   "m": 662.0,
+   "at": [
+    26.81239,
+    7.94916
+   ]
+  },
+  {
+   "name": null,
+   "m": 661.0,
+   "at": [
+    26.85084,
+    7.92519
+   ]
+  },
+  {
+   "name": null,
+   "m": 658.5,
+   "at": [
+    26.6845,
+    8.18999
+   ]
+  },
+  {
+   "name": null,
+   "m": 653.5,
+   "at": [
+    26.77583,
+    7.98486
+   ]
+  }
+ ],
+ "extent_km": [
+  222.8,
+  208.9
+ ],
+ "bounds": [
+  26.1363,
+  7.8924,
+  28.0361,
+  9.8958
+ ],
+ "neighbors": [
+  [
+   "ss-wr",
+   "Warrap",
+   "ss"
+  ],
+  [
+   "ss-bw",
+   "Western Bahr el Ghazal",
+   "ss"
+  ],
+  [
+   "sd-abyeipca",
+   "Abyei PCA",
+   "sd"
+  ],
+  [
+   "sd-eastdarfur",
+   "East Darfur",
+   "sd"
+  ],
+  [
+   "sd-westkordofan",
+   "West Kordofan",
+   "sd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   26.6845,
+   8.18999
+  ]
+ }
+}

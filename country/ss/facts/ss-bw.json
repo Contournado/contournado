@@ -1,0 +1,178 @@
+{
+ "code": "ss-bw",
+ "name": "Western Bahr el Ghazal",
+ "wikidata": "Q332095",
+ "capital": [
+  "Wau"
+ ],
+ "area_km2": 91279.6,
+ "population": 333431,
+ "population_year": "2008",
+ "density_km2": 3.65,
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Jur River",
+    "Raga",
+    "Wau"
+   ]
+  ]
+ ],
+ "mean_m": 584.7,
+ "high": {
+  "m": 1187.0,
+  "at": [
+   24.44604,
+   8.65782
+  ]
+ },
+ "low": {
+  "m": 415.5
+ },
+ "km": {
+  "roads": 3677.8,
+  "trails": 2456.7,
+  "tracks": 1633.3,
+  "streams": 7896.8,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 1187.0,
+   "at": [
+    24.44604,
+    8.65782
+   ]
+  },
+  {
+   "name": null,
+   "m": 1172.5,
+   "at": [
+    24.46647,
+    8.68056
+   ]
+  },
+  {
+   "name": null,
+   "m": 1153.0,
+   "at": [
+    24.47986,
+    8.67479
+   ]
+  },
+  {
+   "name": null,
+   "m": 1148.0,
+   "at": [
+    24.45222,
+    8.79356
+   ]
+  },
+  {
+   "name": null,
+   "m": 1142.0,
+   "at": [
+    24.49565,
+    8.67717
+   ]
+  },
+  {
+   "name": null,
+   "m": 1141.5,
+   "at": [
+    24.51402,
+    8.84004
+   ]
+  },
+  {
+   "name": null,
+   "m": 1136.0,
+   "at": [
+    24.54406,
+    8.71602
+   ]
+  },
+  {
+   "name": null,
+   "m": 1127.0,
+   "at": [
+    24.40827,
+    8.79203
+   ]
+  },
+  {
+   "name": null,
+   "m": 1125.0,
+   "at": [
+    24.49187,
+    8.68836
+   ]
+  },
+  {
+   "name": null,
+   "m": 1121.0,
+   "at": [
+    24.59453,
+    8.70839
+   ]
+  }
+ ],
+ "extent_km": [
+  421.3,
+  482.8
+ ],
+ "bounds": [
+  24.1507,
+  6.6498,
+  28.5362,
+  10.4387
+ ],
+ "neighbors": [
+  [
+   "ss-bn",
+   "Northern Bahr el Ghazal",
+   "ss"
+  ],
+  [
+   "ss-wr",
+   "Warrap",
+   "ss"
+  ],
+  [
+   "ss-ew",
+   "Western Equatoria",
+   "ss"
+  ],
+  [
+   "sd-eastdarfur",
+   "East Darfur",
+   "sd"
+  ],
+  [
+   "cf-hautmbomou",
+   "Haut-Mbomou",
+   "cf"
+  ],
+  [
+   "cf-hautekotto",
+   "Haute-Kotto",
+   "cf"
+  ],
+  [
+   "sd-southdarfur",
+   "South Darfur",
+   "sd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   24.44604,
+   8.65782
+  ]
+ }
+}

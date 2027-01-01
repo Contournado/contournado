@@ -1,0 +1,180 @@
+{
+ "code": "ss-ew",
+ "name": "Western Equatoria",
+ "wikidata": "Q319979",
+ "capital": [
+  "Yambio"
+ ],
+ "area_km2": 78913.1,
+ "population": 619029,
+ "population_year": "2008",
+ "density_km2": 7.84,
+ "subdivisions": [
+  [
+   "counties",
+   [
+    "Ezo",
+    "Ibba",
+    "Maridi",
+    "Mundri East",
+    "Mundri West",
+    "Mvolo",
+    "Nagero",
+    "Nzara",
+    "Tambura",
+    "Yambio"
+   ]
+  ]
+ ],
+ "mean_m": 612.8,
+ "high": {
+  "m": 1134.5,
+  "at": [
+   29.99568,
+   4.92755
+  ]
+ },
+ "low": {
+  "m": 445.5
+ },
+ "km": {
+  "roads": 8060.2,
+  "trails": 6586.9,
+  "tracks": 1459.6,
+  "streams": 7246.0,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 1134.5,
+   "at": [
+    29.99568,
+    4.92755
+   ]
+  },
+  {
+   "name": null,
+   "m": 1117.5,
+   "at": [
+    30.10331,
+    4.84117
+   ]
+  },
+  {
+   "name": null,
+   "m": 1108.0,
+   "at": [
+    30.03345,
+    4.9373
+   ]
+  },
+  {
+   "name": null,
+   "m": 1091.5,
+   "at": [
+    30.15447,
+    4.79071
+   ]
+  },
+  {
+   "name": null,
+   "m": 1071.0,
+   "at": [
+    30.15635,
+    4.80765
+   ]
+  },
+  {
+   "name": null,
+   "m": 1046.5,
+   "at": [
+    30.15481,
+    4.77378
+   ]
+  },
+  {
+   "name": null,
+   "m": 1042.0,
+   "at": [
+    30.03293,
+    4.78678
+   ]
+  },
+  {
+   "name": null,
+   "m": 1026.0,
+   "at": [
+    29.52104,
+    4.66856
+   ]
+  },
+  {
+   "name": null,
+   "m": 1025.5,
+   "at": [
+    29.98864,
+    4.95765
+   ]
+  },
+  {
+   "name": null,
+   "m": 1014.0,
+   "at": [
+    29.98263,
+    4.90754
+   ]
+  }
+ ],
+ "extent_km": [
+  280.0,
+  524.0
+ ],
+ "bounds": [
+  26.2888,
+  4.2801,
+  31.0185,
+  6.7977
+ ],
+ "neighbors": [
+  [
+   "ss-ec",
+   "Central Equatoria",
+   "ss"
+  ],
+  [
+   "ss-lk",
+   "Lakes",
+   "ss"
+  ],
+  [
+   "ss-wr",
+   "Warrap",
+   "ss"
+  ],
+  [
+   "ss-bw",
+   "Western Bahr el Ghazal",
+   "ss"
+  ],
+  [
+   "cf-hautmbomou",
+   "Haut-Mbomou",
+   "cf"
+  ],
+  [
+   "cd-hu",
+   "Upper Uele",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   29.99568,
+   4.92755
+  ]
+ }
+}
