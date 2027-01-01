@@ -1,0 +1,67 @@
+{
+ "code": "sn-zg",
+ "name": "Ziguinchor",
+ "bounds": [
+  -16.794,
+  12.33797,
+  -15.88845,
+  13.17045
+ ],
+ "made": "2027-01-01",
+ "files": [
+  {
+   "name": "sn-zg-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 1507309,
+   "sha256": "41fce84e3c4b24e128a3808fc189bda0f4ef2a6ac2e979a235a6ea32be2e6629"
+  },
+  {
+   "name": "sn-zg-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 2603655,
+   "sha256": "df9b405e115a5d2b8da10d0779c471cd2772f110f8a6f7f140f53be7d5ab4e20"
+  },
+  {
+   "name": "sn-zg-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 17395872,
+   "sha256": "30332666d7571453a7ec44e072d056368655949218a3df2b6d4cd28b124dd395"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Government of Senegal, OCHA ROWCA, through geoBoundaries",
+   "license": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SEN/ADM1/geoBoundaries-SEN-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
