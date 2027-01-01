@@ -1,0 +1,67 @@
+{
+ "code": "tg-m",
+ "name": "Maritime Region",
+ "bounds": [
+  0.71242,
+  6.11243,
+  1.8025,
+  6.92232
+ ],
+ "made": "2027-01-01",
+ "files": [
+  {
+   "name": "tg-m-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 2053692,
+   "sha256": "ff7007af1613cc12cf56687048f8542211aa5ce5f0703cc2c94830a464dc3fe2"
+  },
+  {
+   "name": "tg-m-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 6446793,
+   "sha256": "1c373040174a5f313eec6468e4c9b67bd016d298f346d16186a1fc37814fb42e"
+  },
+  {
+   "name": "tg-m-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 23182370,
+   "sha256": "93475657ae003af0af66749f458f1090bbc6376bbe2790db1ba11dc9f057f1b5"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines of every zoom-10 tile touching the area, whole"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "OpenStreetMap, Wambacher, through geoBoundaries",
+   "license": "Open Data Commons Open Database License 1.0",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TGO/ADM1/geoBoundaries-TGO-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
