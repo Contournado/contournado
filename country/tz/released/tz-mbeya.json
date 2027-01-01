@@ -1,0 +1,67 @@
+{
+ "code": "tz-mbeya",
+ "name": "Mbeya",
+ "bounds": [
+  32.89446,
+  -9.72057,
+  34.96885,
+  -6.86722
+ ],
+ "made": "2027-01-01",
+ "files": [
+  {
+   "name": "tz-mbeya-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 34171608,
+   "sha256": "cb1c8a2557f26096a8f66d44cc1945d9cd779618b5c3b2c22ff85575907b34c5"
+  },
+  {
+   "name": "tz-mbeya-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 46332673,
+   "sha256": "011132ce75248c9e82053c490854e416ee2b440ac8385b995778384597064d5c"
+  },
+  {
+   "name": "tz-mbeya-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 106794530,
+   "sha256": "070b4eff08f6e193d96205ddd12d4dc12db646258c01805ea121248c0c2aa15b"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Tanzania National Bureau of Statistics, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TZA/ADM1/geoBoundaries-TZA-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}

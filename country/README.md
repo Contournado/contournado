@@ -217,6 +217,7 @@ from the release (GitHub does not keep files over 100 MB in a repository); each 
 | [sy](sy/) | Syria | 14 districts | 924 MB | [sy-v1](https://github.com/Contournado/contournado/releases/tag/sy-v1) | https://contournado.com/country/sy/ |
 | [tw](tw/) | Taiwan | 22 districts | 1.3 GB | [tw-v1](https://github.com/Contournado/contournado/releases/tag/tw-v1) | https://contournado.com/country/tw/ |
 | [tj](tj/) | Tajikistan | 5 districts | 3.2 GB | [tj-v1](https://github.com/Contournado/contournado/releases/tag/tj-v1) | https://contournado.com/country/tj/ |
+| [tz](tz/) | Tanzania | 30 districts | 4.0 GB | [tz-v1](https://github.com/Contournado/contournado/releases/tag/tz-v1) | https://contournado.com/country/tz/ |
 | [th](th/) | Thailand | 78 districts | 7.2 GB | [th-v1](https://github.com/Contournado/contournado/releases/tag/th-v1) | https://contournado.com/country/th/ |
 | [tl](tl/) | Timor-Leste | 13 districts | 416 MB | [tl-v1](https://github.com/Contournado/contournado/releases/tag/tl-v1) | https://contournado.com/country/tl/ |
 | [tk](tk/) | Tokelau | the whole country | 1 MB | [tk-v1](https://github.com/Contournado/contournado/releases/tag/tk-v1) | https://contournado.com/country/tk/ |
