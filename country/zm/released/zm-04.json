@@ -1,0 +1,67 @@
+{
+ "code": "zm-04",
+ "name": "Luapula",
+ "bounds": [
+  28.38001,
+  -12.46023,
+  30.46914,
+  -8.37827
+ ],
+ "made": "2027-01-01",
+ "files": [
+  {
+   "name": "zm-04-contours.pmtiles",
+   "what": "contour lines, vector tiles",
+   "bytes": 17958154,
+   "sha256": "36416b24aa1e3c3ff07a73dbd8bf5e3d6e31224d14dd0163422a2e1141c7f105"
+  },
+  {
+   "name": "zm-04-contours.gpkg.zip",
+   "what": "contour lines, GeoPackage (zipped)",
+   "bytes": 25832869,
+   "sha256": "beeaf70eb92b0d5297ba7db1defd041cbf63fd5ae0f728d5f0e35e9c8fcd9fe0"
+  },
+  {
+   "name": "zm-04-elevation.pmtiles",
+   "what": "elevation, Terrarium",
+   "bytes": 116300074,
+   "sha256": "685d564e76ecf0c7bc912bbb2e84e0b708ff1344b598919a9609e24130c2313f"
+  }
+ ],
+ "contours": {
+  "interval_m": 10,
+  "index_every_m": 50,
+  "layer": "contours",
+  "fields": {
+   "ele": "feet",
+   "ele_m": "meters",
+   "idx": "true on every fifth line (multiples of 50 m)"
+  },
+  "zooms": {
+   "250 m lines": 9,
+   "50 m lines": 11,
+   "10 m lines": 13,
+   "max": 14
+  },
+  "cut": "vector tiles: every tile touching the area (tiles on its edge are also in the neighbour's file, the same); GeoPackage: the lines clipped to the area"
+ },
+ "sources": [
+  {
+   "name": "Mapterhorn",
+   "url": "https://mapterhorn.com/",
+   "note": "elevation tiles, https://download.mapterhorn.com/planet.pmtiles; every source: https://mapterhorn.com/attribution/"
+  },
+  {
+   "name": "Copernicus GLO-30",
+   "license": "Copernicus full, free and open license",
+   "note": "30 m elevation elsewhere: produced using Copernicus WorldDEM-30 (c) DLR e.V. 2010-2014 and (c) Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA"
+  },
+  {
+   "name": "Zambia Data Hub, through geoBoundaries",
+   "license": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ZMB/ADM1/geoBoundaries-ZMB-ADM1.geojson",
+   "note": "the outline"
+  }
+ ],
+ "license": "Contour lines: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), credit: Contournado (contournado.com). Credit also the elevation sources listed. Elevation: as its sources."
+}
