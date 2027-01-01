@@ -1,0 +1,159 @@
+{
+ "code": "rw-01",
+ "name": "City of Kigali",
+ "wikidata": "Q3859",
+ "capital": [
+  "Kigali"
+ ],
+ "area_km2": 729.4,
+ "population": 1745555,
+ "population_year": "2022",
+ "density_km2": 2393.22,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Gasabo",
+    "Kicukiro",
+    "Nyarugenge"
+   ]
+  ]
+ ],
+ "mean_m": 1514.5,
+ "high": {
+  "m": 2071.0,
+  "at": [
+   30.01525,
+   -1.88287
+  ],
+  "name": "Mount Jali"
+ },
+ "low": {
+  "m": 1336.5
+ },
+ "km": {
+  "roads": 4173.0,
+  "trails": 1188.3,
+  "tracks": 55.1,
+  "streams": 467.0,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": "Mount Jali",
+   "m": 2071.0,
+   "at": [
+    30.01525,
+    -1.88287
+   ]
+  },
+  {
+   "name": null,
+   "m": 2012.0,
+   "at": [
+    30.00976,
+    -1.86486
+   ]
+  },
+  {
+   "name": null,
+   "m": 1923.0,
+   "at": [
+    29.98315,
+    -1.87361
+   ]
+  },
+  {
+   "name": null,
+   "m": 1891.0,
+   "at": [
+    30.21901,
+    -1.88424
+   ]
+  },
+  {
+   "name": "Mount Kigali",
+   "m": 1864.5,
+   "at": [
+    30.03739,
+    -1.96917
+   ]
+  },
+  {
+   "name": null,
+   "m": 1843.5,
+   "at": [
+    30.15,
+    -1.8839
+   ]
+  },
+  {
+   "name": null,
+   "m": 1827.0,
+   "at": [
+    30.01456,
+    -1.92851
+   ]
+  },
+  {
+   "name": null,
+   "m": 1816.5,
+   "at": [
+    30.25077,
+    -1.9014
+   ]
+  },
+  {
+   "name": null,
+   "m": 1814.0,
+   "at": [
+    30.06297,
+    -1.835
+   ]
+  },
+  {
+   "name": null,
+   "m": 1810.5,
+   "at": [
+    30.06503,
+    -2.00966
+   ]
+  }
+ ],
+ "extent_km": [
+  33.4,
+  33.4
+ ],
+ "bounds": [
+  29.9773,
+  -2.0799,
+  30.2771,
+  -1.7796
+ ],
+ "neighbors": [
+  [
+   "rw-02",
+   "Eastern Province",
+   "rw"
+  ],
+  [
+   "rw-03",
+   "Northern Province",
+   "rw"
+  ],
+  [
+   "rw-05",
+   "Southern Province",
+   "rw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   30.15,
+   -1.8839
+  ]
+ }
+}

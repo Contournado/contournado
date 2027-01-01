@@ -1,0 +1,136 @@
+{
+ "code": "sh-all",
+ "name": "Saint Helena",
+ "wikidata": "Q192184",
+ "capital": [
+  "Jamestown"
+ ],
+ "area_km2": 394.0,
+ "population": 5633,
+ "population_year": "2016",
+ "density_km2": 14.3,
+ "mean_m": 408.3,
+ "high": {
+  "m": 2062.0,
+  "at": [
+   -12.28881,
+   -37.11166
+  ],
+  "name": "Queen Mary's Peak",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 229.3,
+  "trails": 137.2,
+  "tracks": 153.4,
+  "streams": 410.0,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 70,
+ "summits": [
+  {
+   "name": "Queen Mary's Peak",
+   "m": 2062.0,
+   "at": [
+    -12.28881,
+    -37.11166
+   ]
+  },
+  {
+   "name": "Expedition Peak",
+   "m": 904.5,
+   "at": [
+    -9.96331,
+    -40.30211
+   ]
+  },
+  {
+   "name": "Edinburgh Peak",
+   "m": 898.5,
+   "at": [
+    -9.94632,
+    -40.30931
+   ]
+  },
+  {
+   "name": "Green Mountain",
+   "m": 840.0,
+   "at": [
+    -14.34308,
+    -7.95171
+   ]
+  },
+  {
+   "name": "West Rowett",
+   "m": 819.0,
+   "at": [
+    -9.92555,
+    -40.3326
+   ]
+  },
+  {
+   "name": "Diana's Peak",
+   "m": 805.0,
+   "at": [
+    -5.70027,
+    -15.97263
+   ]
+  },
+  {
+   "name": "High Peak",
+   "m": 775.5,
+   "at": [
+    -5.73443,
+    -15.97923
+   ]
+  },
+  {
+   "name": "South Peak",
+   "m": 746.0,
+   "at": [
+    -9.90838,
+    -40.33849
+   ]
+  },
+  {
+   "name": null,
+   "m": 739.5,
+   "at": [
+    -5.72173,
+    -15.97032
+   ]
+  },
+  {
+   "name": "High Hill",
+   "m": 695.0,
+   "at": [
+    -5.75881,
+    -15.98022
+   ]
+  }
+ ],
+ "extent_km": [
+  3611.9,
+  892.6
+ ],
+ "bounds": [
+  -14.4203,
+  -40.3707,
+  -5.6344,
+  -7.8897
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Queen Mary's Peak",
+  "at": [
+   -12.28881,
+   -37.11166
+  ]
+ }
+}

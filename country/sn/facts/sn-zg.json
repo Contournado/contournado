@@ -1,0 +1,158 @@
+{
+ "code": "sn-zg",
+ "name": "Ziguinchor",
+ "wikidata": "Q822692",
+ "capital": [
+  "Ziguinchor"
+ ],
+ "area_km2": 7355.2,
+ "population": 612343,
+ "population_year": "2023",
+ "density_km2": 83.25,
+ "subdivisions": [
+  [
+   "department",
+   [
+    "Bignona",
+    "Oussouye",
+    "Ziguinchor"
+   ]
+  ]
+ ],
+ "mean_m": 13.5,
+ "high": {
+  "m": 51.0,
+  "at": [
+   -16.06999,
+   12.98557
+  ]
+ },
+ "low": {
+  "m": -3.5
+ },
+ "km": {
+  "roads": 4346.5,
+  "trails": 396.9,
+  "tracks": 1021.1,
+  "streams": 2081.6,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 51.0,
+   "at": [
+    -16.06999,
+    12.98557
+   ]
+  },
+  {
+   "name": null,
+   "m": 50.5,
+   "at": [
+    -16.22483,
+    12.87297
+   ]
+  },
+  {
+   "name": null,
+   "m": 50.0,
+   "at": [
+    -16.06587,
+    13.02855
+   ]
+  },
+  {
+   "name": null,
+   "m": 50.0,
+   "at": [
+    -15.98657,
+    13.03357
+   ]
+  },
+  {
+   "name": null,
+   "m": 49.5,
+   "at": [
+    -16.08562,
+    13.01334
+   ]
+  },
+  {
+   "name": null,
+   "m": 49.5,
+   "at": [
+    -16.00339,
+    13.04729
+   ]
+  },
+  {
+   "name": null,
+   "m": 49.5,
+   "at": [
+    -16.00305,
+    13.02755
+   ]
+  },
+  {
+   "name": null,
+   "m": 49.5,
+   "at": [
+    -16.03086,
+    13.02186
+   ]
+  },
+  {
+   "name": null,
+   "m": 49.5,
+   "at": [
+    -16.07549,
+    12.99611
+   ]
+  },
+  {
+   "name": null,
+   "m": 49.5,
+   "at": [
+    -15.99292,
+    13.0411
+   ]
+  }
+ ],
+ "extent_km": [
+  92.6,
+  98.3
+ ],
+ "bounds": [
+  -16.794,
+  12.338,
+  -15.8884,
+  13.1704
+ ],
+ "neighbors": [
+  [
+   "sn-se",
+   "Sedhiou",
+   "sn"
+  ],
+  [
+   "gm-brikama",
+   "Brikama",
+   "gm"
+  ],
+  [
+   "gw-ca",
+   "Cacheu",
+   "gw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -16.06999,
+   12.98557
+  ]
+ }
+}

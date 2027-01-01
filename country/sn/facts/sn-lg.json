@@ -1,0 +1,168 @@
+{
+ "code": "sn-lg",
+ "name": "Louga",
+ "wikidata": "Q738061",
+ "capital": [
+  "Nguer Malal"
+ ],
+ "area_km2": 25658.0,
+ "population": 1127119,
+ "population_year": "2023",
+ "density_km2": 43.93,
+ "subdivisions": [
+  [
+   "department",
+   [
+    "Kebemer",
+    "Linguere",
+    "Louga"
+   ]
+  ]
+ ],
+ "mean_m": 39.3,
+ "high": {
+  "m": 68.0,
+  "at": [
+   -14.64538,
+   15.80191
+  ]
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 10635.7,
+  "trails": 717.6,
+  "tracks": 11663.0,
+  "streams": 973.8,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 68.0,
+   "at": [
+    -14.64538,
+    15.80191
+   ]
+  },
+  {
+   "name": null,
+   "m": 66.0,
+   "at": [
+    -14.62821,
+    15.81397
+   ]
+  },
+  {
+   "name": null,
+   "m": 65.5,
+   "at": [
+    -14.74528,
+    15.78028
+   ]
+  },
+  {
+   "name": null,
+   "m": 65.0,
+   "at": [
+    -14.6725,
+    15.793
+   ]
+  },
+  {
+   "name": null,
+   "m": 64.0,
+   "at": [
+    -15.09925,
+    15.65072
+   ]
+  },
+  {
+   "name": null,
+   "m": 64.0,
+   "at": [
+    -14.7228,
+    15.77747
+   ]
+  },
+  {
+   "name": null,
+   "m": 63.5,
+   "at": [
+    -14.77309,
+    15.755
+   ]
+  },
+  {
+   "name": null,
+   "m": 63.5,
+   "at": [
+    -14.76296,
+    15.7697
+   ]
+  },
+  {
+   "name": null,
+   "m": 63.5,
+   "at": [
+    -15.58299,
+    15.18008
+   ]
+  },
+  {
+   "name": null,
+   "m": 63.0,
+   "at": [
+    -15.75328,
+    15.42149
+   ]
+  }
+ ],
+ "extent_km": [
+  175.1,
+  248.3
+ ],
+ "bounds": [
+  -16.8101,
+  14.6125,
+  -14.4964,
+  16.1874
+ ],
+ "neighbors": [
+  [
+   "sn-db",
+   "Diourbel",
+   "sn"
+  ],
+  [
+   "sn-ka",
+   "Kaffrine",
+   "sn"
+  ],
+  [
+   "sn-mt",
+   "Matam",
+   "sn"
+  ],
+  [
+   "sn-sl",
+   "Saint Louis",
+   "sn"
+  ],
+  [
+   "sn-th",
+   "Thies",
+   "sn"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -14.74528,
+   15.78028
+  ]
+ }
+}

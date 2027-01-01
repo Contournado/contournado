@@ -1,0 +1,179 @@
+{
+ "code": "sn-ka",
+ "name": "Kaffrine",
+ "wikidata": "Q1059694",
+ "capital": [
+  "Kaffrine"
+ ],
+ "area_km2": 11047.5,
+ "population": 821287,
+ "population_year": "2023",
+ "density_km2": 74.34,
+ "subdivisions": [
+  [
+   "department",
+   [
+    "Birkelane",
+    "Kaffrine",
+    "Koungheul",
+    "Malem Hodar"
+   ]
+  ]
+ ],
+ "mean_m": 37.0,
+ "high": {
+  "m": 57.5,
+  "at": [
+   -15.36447,
+   13.82416
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 6138.8,
+  "trails": 43.8,
+  "tracks": 3441.5,
+  "streams": 865.1,
+  "rail": 144.3
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 57.5,
+   "at": [
+    -15.36447,
+    13.82416
+   ]
+  },
+  {
+   "name": null,
+   "m": 57.0,
+   "at": [
+    -14.68469,
+    14.50025
+   ]
+  },
+  {
+   "name": null,
+   "m": 56.5,
+   "at": [
+    -15.35468,
+    13.79332
+   ]
+  },
+  {
+   "name": null,
+   "m": 56.5,
+   "at": [
+    -15.22851,
+    13.84883
+   ]
+  },
+  {
+   "name": null,
+   "m": 56.0,
+   "at": [
+    -15.25975,
+    14.65276
+   ]
+  },
+  {
+   "name": null,
+   "m": 56.0,
+   "at": [
+    -15.25237,
+    14.63167
+   ]
+  },
+  {
+   "name": null,
+   "m": 56.0,
+   "at": [
+    -14.67387,
+    14.52302
+   ]
+  },
+  {
+   "name": null,
+   "m": 56.0,
+   "at": [
+    -14.66168,
+    14.51887
+   ]
+  },
+  {
+   "name": null,
+   "m": 55.5,
+   "at": [
+    -15.50952,
+    14.36992
+   ]
+  },
+  {
+   "name": null,
+   "m": 55.5,
+   "at": [
+    -15.125,
+    14.0281
+   ]
+  }
+ ],
+ "extent_km": [
+  109.0,
+  138.1
+ ],
+ "bounds": [
+  -15.8629,
+  13.7432,
+  -14.5826,
+  14.7232
+ ],
+ "neighbors": [
+  [
+   "sn-db",
+   "Diourbel",
+   "sn"
+  ],
+  [
+   "sn-fk",
+   "Fatick",
+   "sn"
+  ],
+  [
+   "sn-kl",
+   "Kaolack",
+   "sn"
+  ],
+  [
+   "sn-lg",
+   "Louga",
+   "sn"
+  ],
+  [
+   "sn-mt",
+   "Matam",
+   "sn"
+  ],
+  [
+   "sn-tc",
+   "Tambacounda",
+   "sn"
+  ],
+  [
+   "gm-kuntaur",
+   "Kuntaur",
+   "gm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -15.22851,
+   13.84883
+  ]
+ }
+}

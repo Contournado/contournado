@@ -1,0 +1,182 @@
+{
+ "code": "rw-02",
+ "name": "Eastern Province",
+ "wikidata": "Q853152",
+ "capital": [
+  "Rwamagana"
+ ],
+ "area_km2": 9466.4,
+ "population": 3563145,
+ "population_year": "2022",
+ "density_km2": 376.4,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Bugesera",
+    "Gatsibo",
+    "Kayonza",
+    "Kirehe",
+    "Ngoma",
+    "Nyagatare",
+    "Rwamagana"
+   ]
+  ]
+ ],
+ "mean_m": 1440.1,
+ "high": {
+  "m": 2261.0,
+  "at": [
+   30.08597,
+   -1.37307
+  ]
+ },
+ "low": {
+  "m": 1273.0
+ },
+ "km": {
+  "roads": 17760.8,
+  "trails": 6565.8,
+  "tracks": 1235.0,
+  "streams": 4093.6,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 2261.0,
+   "at": [
+    30.08597,
+    -1.37307
+   ]
+  },
+  {
+   "name": null,
+   "m": 2195.0,
+   "at": [
+    30.10245,
+    -1.3729
+   ]
+  },
+  {
+   "name": null,
+   "m": 2168.0,
+   "at": [
+    30.13438,
+    -1.49371
+   ]
+  },
+  {
+   "name": null,
+   "m": 2151.0,
+   "at": [
+    30.07052,
+    -1.39092
+   ]
+  },
+  {
+   "name": null,
+   "m": 2141.0,
+   "at": [
+    30.08288,
+    -1.40276
+   ]
+  },
+  {
+   "name": null,
+   "m": 2139.5,
+   "at": [
+    30.12614,
+    -1.4793
+   ]
+  },
+  {
+   "name": null,
+   "m": 2121.0,
+   "at": [
+    30.12769,
+    -1.36758
+   ]
+  },
+  {
+   "name": null,
+   "m": 2101.0,
+   "at": [
+    30.09404,
+    -1.42318
+   ]
+  },
+  {
+   "name": null,
+   "m": 2063.5,
+   "at": [
+    30.14159,
+    -1.47261
+   ]
+  },
+  {
+   "name": null,
+   "m": 2051.5,
+   "at": [
+    30.12288,
+    -1.46917
+   ]
+  }
+ ],
+ "extent_km": [
+  154.6,
+  104.6
+ ],
+ "bounds": [
+  29.9592,
+  -2.4379,
+  30.899,
+  -1.0476
+ ],
+ "neighbors": [
+  [
+   "rw-01",
+   "City of Kigali",
+   "rw"
+  ],
+  [
+   "rw-03",
+   "Northern Province",
+   "rw"
+  ],
+  [
+   "rw-05",
+   "Southern Province",
+   "rw"
+  ],
+  [
+   "tz-kagera",
+   "Kagera",
+   "tz"
+  ],
+  [
+   "bi-ki",
+   "Kirundo",
+   "bi"
+  ],
+  [
+   "bi-my",
+   "Muyinga",
+   "bi"
+  ],
+  [
+   "ug-w",
+   "Western Region",
+   "ug"
+  ]
+ ],
+ "sample": {
+  "name": "Rwamagana",
+  "at": [
+   30.43778,
+   -1.9525
+  ]
+ }
+}

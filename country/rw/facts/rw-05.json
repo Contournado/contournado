@@ -1,0 +1,188 @@
+{
+ "code": "rw-05",
+ "name": "Southern Province",
+ "wikidata": "Q853162",
+ "capital": [
+  "Nyanza"
+ ],
+ "area_km2": 5957.3,
+ "population": 3002699,
+ "population_year": "2022",
+ "density_km2": 504.04,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Gisagara",
+    "Huye",
+    "Kamonyi",
+    "Muhanga",
+    "Nyamagabe",
+    "Nyanza",
+    "Nyaruguru",
+    "Ruhango"
+   ]
+  ]
+ ],
+ "mean_m": 1772.8,
+ "high": {
+  "m": 2923.5,
+  "at": [
+   29.29719,
+   -2.44054
+  ]
+ },
+ "low": {
+  "m": 1345.0
+ },
+ "km": {
+  "roads": 12982.1,
+  "trails": 8261.9,
+  "tracks": 244.1,
+  "streams": 5809.9,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 2923.5,
+   "at": [
+    29.29719,
+    -2.44054
+   ]
+  },
+  {
+   "name": null,
+   "m": 2889.0,
+   "at": [
+    29.31556,
+    -2.43214
+   ]
+  },
+  {
+   "name": null,
+   "m": 2865.0,
+   "at": [
+    29.32603,
+    -2.44723
+   ]
+  },
+  {
+   "name": null,
+   "m": 2770.5,
+   "at": [
+    29.38371,
+    -2.53658
+   ]
+  },
+  {
+   "name": null,
+   "m": 2700.5,
+   "at": [
+    29.33513,
+    -2.34758
+   ]
+  },
+  {
+   "name": null,
+   "m": 2675.0,
+   "at": [
+    29.33084,
+    -2.37983
+   ]
+  },
+  {
+   "name": null,
+   "m": 2664.0,
+   "at": [
+    29.36208,
+    -2.70241
+   ]
+  },
+  {
+   "name": null,
+   "m": 2655.5,
+   "at": [
+    29.35899,
+    -2.31877
+   ]
+  },
+  {
+   "name": null,
+   "m": 2650.5,
+   "at": [
+    29.37718,
+    -2.33592
+   ]
+  },
+  {
+   "name": null,
+   "m": 2650.0,
+   "at": [
+    29.3674,
+    -2.33095
+   ]
+  }
+ ],
+ "extent_km": [
+  123.3,
+  84.1
+ ],
+ "bounds": [
+  29.2647,
+  -2.84,
+  30.0208,
+  -1.7312
+ ],
+ "neighbors": [
+  [
+   "rw-01",
+   "City of Kigali",
+   "rw"
+  ],
+  [
+   "rw-02",
+   "Eastern Province",
+   "rw"
+  ],
+  [
+   "rw-03",
+   "Northern Province",
+   "rw"
+  ],
+  [
+   "rw-04",
+   "Western Province",
+   "rw"
+  ],
+  [
+   "bi-ci",
+   "Cibitoke",
+   "bi"
+  ],
+  [
+   "bi-ky",
+   "Kayanza",
+   "bi"
+  ],
+  [
+   "bi-ki",
+   "Kirundo",
+   "bi"
+  ],
+  [
+   "bi-ng",
+   "Ngozi",
+   "bi"
+  ]
+ ],
+ "sample": {
+  "name": "Nyanza",
+  "at": [
+   29.75083,
+   -2.35167
+  ]
+ }
+}

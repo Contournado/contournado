@@ -1,0 +1,168 @@
+{
+ "code": "sn-fk",
+ "name": "Fatick",
+ "wikidata": "Q856282",
+ "capital": [
+  "Fatick"
+ ],
+ "area_km2": 7048.5,
+ "population": 908858,
+ "population_year": "2023",
+ "density_km2": 128.94,
+ "subdivisions": [
+  [
+   "department",
+   [
+    "Fatick",
+    "Foundiougne",
+    "Gossas"
+   ]
+  ]
+ ],
+ "mean_m": 12.8,
+ "high": {
+  "m": 51.5,
+  "at": [
+   -16.35598,
+   13.72312
+  ]
+ },
+ "low": {
+  "m": -3.5
+ },
+ "km": {
+  "roads": 4878.1,
+  "trails": 359.6,
+  "tracks": 2554.9,
+  "streams": 3106.8,
+  "rail": 21.7
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 5,
+ "summits": [
+  {
+   "name": null,
+   "m": 51.5,
+   "at": [
+    -16.35598,
+    13.72312
+   ]
+  },
+  {
+   "name": null,
+   "m": 49.0,
+   "at": [
+    -16.36474,
+    13.72979
+   ]
+  },
+  {
+   "name": null,
+   "m": 48.5,
+   "at": [
+    -16.38482,
+    13.7323
+   ]
+  },
+  {
+   "name": null,
+   "m": 48.0,
+   "at": [
+    -15.50282,
+    14.57502
+   ]
+  },
+  {
+   "name": null,
+   "m": 48.0,
+   "at": [
+    -16.2135,
+    13.59702
+   ]
+  },
+  {
+   "name": null,
+   "m": 47.0,
+   "at": [
+    -15.59861,
+    14.6692
+   ]
+  },
+  {
+   "name": null,
+   "m": 47.0,
+   "at": [
+    -15.51948,
+    14.59214
+   ]
+  },
+  {
+   "name": null,
+   "m": 47.0,
+   "at": [
+    -15.46489,
+    14.61058
+   ]
+  },
+  {
+   "name": null,
+   "m": 47.0,
+   "at": [
+    -16.40079,
+    13.75364
+   ]
+  },
+  {
+   "name": null,
+   "m": 47.0,
+   "at": [
+    -16.39564,
+    13.69627
+   ]
+  }
+ ],
+ "extent_km": [
+  128.9,
+  143.6
+ ],
+ "bounds": [
+  -16.7931,
+  13.5933,
+  -15.4622,
+  14.7524
+ ],
+ "neighbors": [
+  [
+   "sn-db",
+   "Diourbel",
+   "sn"
+  ],
+  [
+   "sn-ka",
+   "Kaffrine",
+   "sn"
+  ],
+  [
+   "sn-kl",
+   "Kaolack",
+   "sn"
+  ],
+  [
+   "sn-th",
+   "Thies",
+   "sn"
+  ],
+  [
+   "gm-kerewan",
+   "Kerewan",
+   "gm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -16.35598,
+   13.72312
+  ]
+ }
+}

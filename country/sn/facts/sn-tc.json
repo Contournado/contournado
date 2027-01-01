@@ -1,0 +1,189 @@
+{
+ "code": "sn-tc",
+ "name": "Tambacounda",
+ "wikidata": "Q848554",
+ "capital": [
+  "Tambacounda"
+ ],
+ "area_km2": 42624.6,
+ "population": 988193,
+ "population_year": "2023",
+ "density_km2": 23.18,
+ "subdivisions": [
+  [
+   "department",
+   [
+    "Bakel",
+    "Goudiry",
+    "Koumpentoum",
+    "Tambacounda"
+   ]
+  ]
+ ],
+ "mean_m": 62.1,
+ "high": {
+  "m": 327.0,
+  "at": [
+   -12.03715,
+   13.52426
+  ]
+ },
+ "low": {
+  "m": 1.0
+ },
+ "km": {
+  "roads": 10925.7,
+  "trails": 302.9,
+  "tracks": 12811.1,
+  "streams": 13928.8,
+  "rail": 129.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 327.0,
+   "at": [
+    -12.03715,
+    13.52426
+   ]
+  },
+  {
+   "name": null,
+   "m": 320.5,
+   "at": [
+    -12.10393,
+    13.50056
+   ]
+  },
+  {
+   "name": null,
+   "m": 316.5,
+   "at": [
+    -12.10616,
+    13.51091
+   ]
+  },
+  {
+   "name": null,
+   "m": 315.0,
+   "at": [
+    -12.09002,
+    13.51508
+   ]
+  },
+  {
+   "name": null,
+   "m": 310.5,
+   "at": [
+    -12.0926,
+    13.52409
+   ]
+  },
+  {
+   "name": null,
+   "m": 300.5,
+   "at": [
+    -12.03218,
+    13.49906
+   ]
+  },
+  {
+   "name": null,
+   "m": 289.0,
+   "at": [
+    -12.0217,
+    13.54813
+   ]
+  },
+  {
+   "name": null,
+   "m": 270.0,
+   "at": [
+    -12.03063,
+    13.47001
+   ]
+  },
+  {
+   "name": null,
+   "m": 266.5,
+   "at": [
+    -12.03389,
+    13.45832
+   ]
+  },
+  {
+   "name": null,
+   "m": 261.5,
+   "at": [
+    -12.02102,
+    13.4802
+   ]
+  }
+ ],
+ "extent_km": [
+  275.9,
+  320.9
+ ],
+ "bounds": [
+  -14.8336,
+  12.6299,
+  -11.8642,
+  15.1112
+ ],
+ "neighbors": [
+  [
+   "sn-ka",
+   "Kaffrine",
+   "sn"
+  ],
+  [
+   "sn-ke",
+   "Kedougou",
+   "sn"
+  ],
+  [
+   "sn-kd",
+   "Kolda",
+   "sn"
+  ],
+  [
+   "sn-mt",
+   "Matam",
+   "sn"
+  ],
+  [
+   "gm-basse",
+   "Basse",
+   "gm"
+  ],
+  [
+   "gn-b",
+   "Boke",
+   "gn"
+  ],
+  [
+   "mr-gd",
+   "Guidimaka",
+   "mr"
+  ],
+  [
+   "ml-1",
+   "Kayes",
+   "ml"
+  ],
+  [
+   "gm-kuntaur",
+   "Kuntaur",
+   "gm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -12.10393,
+   13.50056
+  ]
+ }
+}

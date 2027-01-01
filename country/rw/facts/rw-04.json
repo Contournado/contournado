@@ -1,0 +1,173 @@
+{
+ "code": "rw-04",
+ "name": "Western Province",
+ "wikidata": "Q737354",
+ "capital": [
+  "Kibuye"
+ ],
+ "area_km2": 5879.0,
+ "population": 2896484,
+ "population_year": "2022",
+ "density_km2": 492.68,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Karongi",
+    "Ngororero",
+    "Nyabihu",
+    "Nyamasheke",
+    "Rubavu",
+    "Rusizi",
+    "Rutsiro"
+   ]
+  ]
+ ],
+ "mean_m": 1894.6,
+ "high": {
+  "m": 4504.0,
+  "at": [
+   29.45014,
+   -1.50624
+  ],
+  "name": "Mount Karisimbi"
+ },
+ "low": {
+  "m": 926.0
+ },
+ "km": {
+  "roads": 9492.6,
+  "trails": 7231.9,
+  "tracks": 1302.8,
+  "streams": 4656.9,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": "Mount Karisimbi",
+   "m": 4504.0,
+   "at": [
+    29.45014,
+    -1.50624
+   ]
+  },
+  {
+   "name": null,
+   "m": 3002.0,
+   "at": [
+    29.43692,
+    -1.66531
+   ]
+  },
+  {
+   "name": null,
+   "m": 2989.5,
+   "at": [
+    29.43709,
+    -1.68213
+   ]
+  },
+  {
+   "name": "Mount Bigugu",
+   "m": 2953.0,
+   "at": [
+    29.2505,
+    -2.44106
+   ]
+  },
+  {
+   "name": null,
+   "m": 2948.0,
+   "at": [
+    29.44516,
+    -1.69877
+   ]
+  },
+  {
+   "name": null,
+   "m": 2923.0,
+   "at": [
+    29.29719,
+    -2.44037
+   ]
+  },
+  {
+   "name": null,
+   "m": 2919.5,
+   "at": [
+    29.43709,
+    -1.70443
+   ]
+  },
+  {
+   "name": null,
+   "m": 2912.0,
+   "at": [
+    29.38302,
+    -1.67784
+   ]
+  },
+  {
+   "name": null,
+   "m": 2911.0,
+   "at": [
+    29.42782,
+    -1.69774
+   ]
+  },
+  {
+   "name": null,
+   "m": 2902.0,
+   "at": [
+    29.47864,
+    -1.69997
+   ]
+  }
+ ],
+ "extent_km": [
+  137.7,
+  90.5
+ ],
+ "bounds": [
+  28.8617,
+  -2.744,
+  29.6752,
+  -1.5061
+ ],
+ "neighbors": [
+  [
+   "rw-03",
+   "Northern Province",
+   "rw"
+  ],
+  [
+   "rw-05",
+   "Southern Province",
+   "rw"
+  ],
+  [
+   "bi-ci",
+   "Cibitoke",
+   "bi"
+  ],
+  [
+   "cd-nk",
+   "North Kivu",
+   "cd"
+  ],
+  [
+   "cd-sk",
+   "South Kivu",
+   "cd"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   29.43692,
+   -1.66531
+  ]
+ }
+}

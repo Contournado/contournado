@@ -1,0 +1,173 @@
+{
+ "code": "sn-se",
+ "name": "Sedhiou",
+ "wikidata": "Q589848",
+ "capital": [
+  "Sédhiou"
+ ],
+ "area_km2": 7347.0,
+ "population": 590784,
+ "population_year": "2023",
+ "density_km2": 80.41,
+ "subdivisions": [
+  [
+   "department",
+   [
+    "Bounkiling",
+    "Goudomp",
+    "Sedhiou"
+   ]
+  ]
+ ],
+ "mean_m": 28.3,
+ "high": {
+  "m": 62.0,
+  "at": [
+   -15.23572,
+   12.74358
+  ]
+ },
+ "low": {
+  "m": -3.0
+ },
+ "km": {
+  "roads": 7351.5,
+  "trails": 13334.8,
+  "tracks": 3859.0,
+  "streams": 1225.8,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 62.0,
+   "at": [
+    -15.23572,
+    12.74358
+   ]
+  },
+  {
+   "name": null,
+   "m": 61.0,
+   "at": [
+    -15.3164,
+    12.99745
+   ]
+  },
+  {
+   "name": null,
+   "m": 60.5,
+   "at": [
+    -15.12689,
+    12.9123
+   ]
+  },
+  {
+   "name": null,
+   "m": 60.5,
+   "at": [
+    -15.39725,
+    12.75095
+   ]
+  },
+  {
+   "name": null,
+   "m": 60.0,
+   "at": [
+    -15.32344,
+    12.97503
+   ]
+  },
+  {
+   "name": null,
+   "m": 60.0,
+   "at": [
+    -15.35005,
+    12.9491
+   ]
+  },
+  {
+   "name": null,
+   "m": 60.0,
+   "at": [
+    -15.27314,
+    12.73136
+   ]
+  },
+  {
+   "name": null,
+   "m": 60.0,
+   "at": [
+    -15.2007,
+    12.68296
+   ]
+  },
+  {
+   "name": null,
+   "m": 59.5,
+   "at": [
+    -15.33288,
+    12.98591
+   ]
+  },
+  {
+   "name": null,
+   "m": 59.5,
+   "at": [
+    -15.33528,
+    12.97219
+   ]
+  }
+ ],
+ "extent_km": [
+  107.9,
+  98.9
+ ],
+ "bounds": [
+  -16.0235,
+  12.4249,
+  -15.1123,
+  13.3953
+ ],
+ "neighbors": [
+  [
+   "sn-kd",
+   "Kolda",
+   "sn"
+  ],
+  [
+   "sn-zg",
+   "Ziguinchor",
+   "sn"
+  ],
+  [
+   "gm-brikama",
+   "Brikama",
+   "gm"
+  ],
+  [
+   "gw-ca",
+   "Cacheu",
+   "gw"
+  ],
+  [
+   "gm-mansakonko",
+   "Mansakonko",
+   "gm"
+  ],
+  [
+   "gw-oi",
+   "Oio",
+   "gw"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -15.23572,
+   12.74358
+  ]
+ }
+}

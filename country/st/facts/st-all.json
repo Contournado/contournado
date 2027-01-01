@@ -1,0 +1,149 @@
+{
+ "code": "st-all",
+ "name": "Sao Tome and Principe",
+ "wikidata": "Q1039",
+ "capital": [
+  "São Tomé"
+ ],
+ "area_km2": 990.3,
+ "population": 204327,
+ "population_year": "2017",
+ "density_km2": 206.33,
+ "subdivisions": [
+  [
+   "Distrito",
+   [
+    "Cantagalo",
+    "Caué",
+    "Lembá",
+    "Lobata",
+    "Mé-Zóchi",
+    "Pagué",
+    "Água Grande"
+   ]
+  ]
+ ],
+ "mean_m": 324.0,
+ "high": {
+  "m": 1973.0,
+  "at": [
+   6.54159,
+   0.26908
+  ],
+  "name": "Pico de São Tomé"
+ },
+ "low": {
+  "m": 0.0,
+  "name": "Atlantic Ocean",
+  "from": "wikidata"
+ },
+ "km": {
+  "roads": 766.9,
+  "trails": 204.6,
+  "tracks": 251.3,
+  "streams": 701.3,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 83,
+ "summits": [
+  {
+   "name": "Pico de São Tomé",
+   "m": 1973.0,
+   "at": [
+    6.54159,
+    0.26908
+   ]
+  },
+  {
+   "name": "Cálvario Norte",
+   "m": 1598.0,
+   "at": [
+    6.57626,
+    0.26976
+   ]
+  },
+  {
+   "name": "Pico de Ana Chavez",
+   "m": 1538.0,
+   "at": [
+    6.57317,
+    0.24487
+   ]
+  },
+  {
+   "name": null,
+   "m": 1483.5,
+   "at": [
+    6.59017,
+    0.28041
+   ]
+  },
+  {
+   "name": "Pico Cabumbê",
+   "m": 1401.0,
+   "at": [
+    6.55326,
+    0.19629
+   ]
+  },
+  {
+   "name": "Pico Minho",
+   "m": 1165.5,
+   "at": [
+    6.61952,
+    0.29431
+   ]
+  },
+  {
+   "name": "Chamico",
+   "m": 1113.0,
+   "at": [
+    6.58879,
+    0.30976
+   ]
+  },
+  {
+   "name": "Monte Castro",
+   "m": 1074.5,
+   "at": [
+    6.54571,
+    0.30358
+   ]
+  },
+  {
+   "name": "Morro Lemba",
+   "m": 1044.5,
+   "at": [
+    6.52219,
+    0.24384
+   ]
+  },
+  {
+   "name": "Pico Mario Pires",
+   "m": 1016.5,
+   "at": [
+    6.55309,
+    0.22445
+   ]
+  }
+ ],
+ "extent_km": [
+  189.9,
+  111.5
+ ],
+ "bounds": [
+  6.4602,
+  -0.0139,
+  7.4619,
+  1.6942
+ ],
+ "neighbors": [],
+ "sample": {
+  "name": "Cálvario Norte",
+  "at": [
+   6.57626,
+   0.26976
+  ]
+ }
+}

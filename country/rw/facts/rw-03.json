@@ -1,0 +1,177 @@
+{
+ "code": "rw-03",
+ "name": "Northern Province",
+ "wikidata": "Q845807",
+ "capital": [
+  "Byumba"
+ ],
+ "area_km2": 3272.2,
+ "population": 2038511,
+ "population_year": "2022",
+ "density_km2": 622.97,
+ "subdivisions": [
+  [
+   "subdivisions",
+   [
+    "Burera",
+    "Gakenke",
+    "Gicumbi",
+    "Musanze",
+    "Rulindo"
+   ]
+  ]
+ ],
+ "mean_m": 1954.4,
+ "high": {
+  "m": 4507.0,
+  "at": [
+   29.45014,
+   -1.50607
+  ],
+  "name": "Mount Karisimbi",
+  "from": "wikidata"
+ },
+ "low": {
+  "m": 1360.0
+ },
+ "km": {
+  "roads": 7942.6,
+  "trails": 5997.3,
+  "tracks": 246.2,
+  "streams": 3164.8,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": "Mount Karisimbi",
+   "m": 4507.0,
+   "at": [
+    29.45014,
+    -1.50607
+   ]
+  },
+  {
+   "name": "Mount Muhabura",
+   "m": 4127.5,
+   "at": [
+    29.67811,
+    -1.38303
+   ]
+  },
+  {
+   "name": null,
+   "m": 3942.5,
+   "at": [
+    29.47864,
+    -1.51945
+   ]
+  },
+  {
+   "name": "Mount Bisoke",
+   "m": 3706.5,
+   "at": [
+    29.48533,
+    -1.45802
+   ]
+  },
+  {
+   "name": "Mount Sabinyo",
+   "m": 3587.5,
+   "at": [
+    29.59107,
+    -1.38869
+   ]
+  },
+  {
+   "name": null,
+   "m": 3471.0,
+   "at": [
+    29.64652,
+    -1.38663
+   ]
+  },
+  {
+   "name": null,
+   "m": 2997.0,
+   "at": [
+    29.56241,
+    -1.39006
+   ]
+  },
+  {
+   "name": null,
+   "m": 2832.0,
+   "at": [
+    29.50507,
+    -1.43502
+   ]
+  },
+  {
+   "name": null,
+   "m": 2778.0,
+   "at": [
+    29.52584,
+    -1.40963
+   ]
+  },
+  {
+   "name": null,
+   "m": 2759.0,
+   "at": [
+    29.52155,
+    -1.42662
+   ]
+  }
+ ],
+ "extent_km": [
+  67.2,
+  91.9
+ ],
+ "bounds": [
+  29.45,
+  -1.913,
+  30.2756,
+  -1.3088
+ ],
+ "neighbors": [
+  [
+   "rw-01",
+   "City of Kigali",
+   "rw"
+  ],
+  [
+   "rw-02",
+   "Eastern Province",
+   "rw"
+  ],
+  [
+   "rw-05",
+   "Southern Province",
+   "rw"
+  ],
+  [
+   "rw-04",
+   "Western Province",
+   "rw"
+  ],
+  [
+   "cd-nk",
+   "North Kivu",
+   "cd"
+  ],
+  [
+   "ug-w",
+   "Western Region",
+   "ug"
+  ]
+ ],
+ "sample": {
+  "name": "Byumba",
+  "at": [
+   30.06944,
+   -1.57944
+  ]
+ }
+}

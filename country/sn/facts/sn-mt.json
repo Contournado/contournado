@@ -1,0 +1,173 @@
+{
+ "code": "sn-mt",
+ "name": "Matam",
+ "wikidata": "Q856275",
+ "capital": [
+  "Matam"
+ ],
+ "area_km2": 28856.7,
+ "population": 833657,
+ "population_year": "2023",
+ "density_km2": 28.89,
+ "subdivisions": [
+  [
+   "department",
+   [
+    "Kanel",
+    "Matam",
+    "Ranerou"
+   ]
+  ]
+ ],
+ "mean_m": 54.0,
+ "high": {
+  "m": 106.5,
+  "at": [
+   -12.62492,
+   14.82641
+  ]
+ },
+ "low": {
+  "m": 5.0
+ },
+ "km": {
+  "roads": 7491.2,
+  "trails": 461.1,
+  "tracks": 7669.5,
+  "streams": 6032.5,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 106.5,
+   "at": [
+    -12.62492,
+    14.82641
+   ]
+  },
+  {
+   "name": null,
+   "m": 106.0,
+   "at": [
+    -12.65222,
+    14.81513
+   ]
+  },
+  {
+   "name": null,
+   "m": 99.5,
+   "at": [
+    -12.69925,
+    14.79571
+   ]
+  },
+  {
+   "name": null,
+   "m": 99.5,
+   "at": [
+    -12.63865,
+    14.85645
+   ]
+  },
+  {
+   "name": null,
+   "m": 99.5,
+   "at": [
+    -12.63745,
+    14.75803
+   ]
+  },
+  {
+   "name": null,
+   "m": 99.0,
+   "at": [
+    -12.69084,
+    14.80152
+   ]
+  },
+  {
+   "name": null,
+   "m": 98.5,
+   "at": [
+    -12.70028,
+    14.78608
+   ]
+  },
+  {
+   "name": null,
+   "m": 98.5,
+   "at": [
+    -12.7111,
+    14.77513
+   ]
+  },
+  {
+   "name": null,
+   "m": 98.0,
+   "at": [
+    -12.71264,
+    14.7899
+   ]
+  },
+  {
+   "name": null,
+   "m": 98.0,
+   "at": [
+    -12.72363,
+    14.78061
+   ]
+  }
+ ],
+ "extent_km": [
+  193.7,
+  242.9
+ ],
+ "bounds": [
+  -14.8493,
+  14.4064,
+  -12.587,
+  16.1481
+ ],
+ "neighbors": [
+  [
+   "sn-ka",
+   "Kaffrine",
+   "sn"
+  ],
+  [
+   "sn-lg",
+   "Louga",
+   "sn"
+  ],
+  [
+   "sn-sl",
+   "Saint Louis",
+   "sn"
+  ],
+  [
+   "sn-tc",
+   "Tambacounda",
+   "sn"
+  ],
+  [
+   "mr-go",
+   "Gorgol",
+   "mr"
+  ],
+  [
+   "mr-gd",
+   "Guidimaka",
+   "mr"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   -12.69925,
+   14.79571
+  ]
+ }
+}
