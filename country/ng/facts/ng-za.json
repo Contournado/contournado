@@ -1,0 +1,184 @@
+{
+ "code": "ng-za",
+ "name": "Zamfara",
+ "wikidata": "Q145793",
+ "capital": [
+  "Gusau"
+ ],
+ "area_km2": 34283.9,
+ "population": 5482423,
+ "population_year": "2020",
+ "density_km2": 159.91,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Anka",
+    "Bakura",
+    "Birnin Magaji-Kiyaw",
+    "Bukkuyum",
+    "Bungudu",
+    "Gummi",
+    "Gusau",
+    "Kaura Namoda",
+    "Maradun",
+    "Maru",
+    "Shinkafi",
+    "Talata Mafara",
+    "Tsafe",
+    "Zurmi"
+   ]
+  ]
+ ],
+ "mean_m": 410.2,
+ "high": {
+  "m": 847.0,
+  "at": [
+   6.77917,
+   11.69317
+  ]
+ },
+ "low": {
+  "m": 208.5
+ },
+ "km": {
+  "roads": 14563.6,
+  "trails": 894.2,
+  "tracks": 1405.4,
+  "streams": 5227.9,
+  "rail": 109.7
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 847.0,
+   "at": [
+    6.77917,
+    11.69317
+   ]
+  },
+  {
+   "name": null,
+   "m": 845.5,
+   "at": [
+    6.78655,
+    11.57396
+   ]
+  },
+  {
+   "name": null,
+   "m": 818.0,
+   "at": [
+    6.7323,
+    11.58859
+   ]
+  },
+  {
+   "name": null,
+   "m": 816.5,
+   "at": [
+    7.00765,
+    11.95226
+   ]
+  },
+  {
+   "name": null,
+   "m": 797.0,
+   "at": [
+    6.71977,
+    11.56067
+   ]
+  },
+  {
+   "name": null,
+   "m": 793.0,
+   "at": [
+    6.92044,
+    11.94218
+   ]
+  },
+  {
+   "name": null,
+   "m": 783.5,
+   "at": [
+    7.01606,
+    11.96619
+   ]
+  },
+  {
+   "name": null,
+   "m": 782.0,
+   "at": [
+    6.71685,
+    11.64442
+   ]
+  },
+  {
+   "name": null,
+   "m": 779.0,
+   "at": [
+    6.86826,
+    11.50938
+   ]
+  },
+  {
+   "name": null,
+   "m": 775.0,
+   "at": [
+    6.79582,
+    11.54117
+   ]
+  }
+ ],
+ "extent_km": [
+  246.8,
+  259.7
+ ],
+ "bounds": [
+  4.8607,
+  10.9635,
+  7.2466,
+  13.1825
+ ],
+ "neighbors": [
+  [
+   "ng-kd",
+   "Kaduna",
+   "ng"
+  ],
+  [
+   "ng-kt",
+   "Katsina",
+   "ng"
+  ],
+  [
+   "ng-ke",
+   "Kebbi",
+   "ng"
+  ],
+  [
+   "ng-ni",
+   "Niger",
+   "ng"
+  ],
+  [
+   "ng-so",
+   "Sokoto",
+   "ng"
+  ],
+  [
+   "ne-4",
+   "Maradi",
+   "ne"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   6.77917,
+   11.69317
+  ]
+ }
+}

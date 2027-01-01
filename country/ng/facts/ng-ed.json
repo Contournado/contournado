@@ -1,0 +1,178 @@
+{
+ "code": "ng-ed",
+ "name": "Edo",
+ "wikidata": "Q682704",
+ "capital": [
+  "Benin City"
+ ],
+ "area_km2": 19558.8,
+ "population": 4235595,
+ "population_year": "2016",
+ "density_km2": 216.56,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Akoko-Edo",
+    "Egor",
+    "Esan Central",
+    "Esan North-East",
+    "Esan South-East",
+    "Esan West",
+    "Etsako Central",
+    "Etsako East",
+    "Etsako West",
+    "Iguegben",
+    "Ikpoba-Okha",
+    "Oredo",
+    "Orhionmwon",
+    "Ovia North-East",
+    "Ovia South-West",
+    "Owan East",
+    "Owan West",
+    "Uhunmwonde"
+   ]
+  ]
+ ],
+ "mean_m": 132.1,
+ "high": {
+  "m": 713.0,
+  "at": [
+   5.97751,
+   7.472
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 20632.5,
+  "trails": 669.8,
+  "tracks": 2972.9,
+  "streams": 1516.1,
+  "rail": 185.4
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 713.0,
+   "at": [
+    5.97751,
+    7.472
+   ]
+  },
+  {
+   "name": null,
+   "m": 669.0,
+   "at": [
+    5.98111,
+    7.4812
+   ]
+  },
+  {
+   "name": null,
+   "m": 667.5,
+   "at": [
+    6.02042,
+    7.29802
+   ]
+  },
+  {
+   "name": null,
+   "m": 658.0,
+   "at": [
+    6.2362,
+    7.41515
+   ]
+  },
+  {
+   "name": null,
+   "m": 655.0,
+   "at": [
+    6.23963,
+    7.45175
+   ]
+  },
+  {
+   "name": null,
+   "m": 639.0,
+   "at": [
+    6.1296,
+    7.31232
+   ]
+  },
+  {
+   "name": null,
+   "m": 638.0,
+   "at": [
+    6.24839,
+    7.42979
+   ]
+  },
+  {
+   "name": null,
+   "m": 624.0,
+   "at": [
+    6.27362,
+    7.31232
+   ]
+  },
+  {
+   "name": null,
+   "m": 616.5,
+   "at": [
+    6.28753,
+    7.31845
+   ]
+  },
+  {
+   "name": null,
+   "m": 610.5,
+   "at": [
+    6.02695,
+    7.31675
+   ]
+  }
+ ],
+ "extent_km": [
+  205.2,
+  188.3
+ ],
+ "bounds": [
+  5.0129,
+  5.7464,
+  6.7158,
+  7.5914
+ ],
+ "neighbors": [
+  [
+   "ng-an",
+   "Anambra",
+   "ng"
+  ],
+  [
+   "ng-de",
+   "Delta",
+   "ng"
+  ],
+  [
+   "ng-ko",
+   "Kogi",
+   "ng"
+  ],
+  [
+   "ng-on",
+   "Ondo",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   6.02042,
+   7.29802
+  ]
+ }
+}

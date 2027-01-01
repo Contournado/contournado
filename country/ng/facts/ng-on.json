@@ -1,0 +1,189 @@
+{
+ "code": "ng-on",
+ "name": "Ondo",
+ "wikidata": "Q836654",
+ "capital": [
+  "Akure"
+ ],
+ "area_km2": 15049.0,
+ "population": 4671695,
+ "population_year": "2016",
+ "density_km2": 310.43,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Akoko North East",
+    "Akoko North West",
+    "Akoko South East",
+    "Akoko South West",
+    "Akure North",
+    "Akure South",
+    "Ese Odo",
+    "Idanre",
+    "Ifedore",
+    "Ilaje",
+    "Ile Oluji/Okeigbo",
+    "Irele",
+    "Odigbo",
+    "Okitipupa",
+    "Ondo East",
+    "Ondo West",
+    "Ose",
+    "Owo"
+   ]
+  ]
+ ],
+ "mean_m": 180.2,
+ "high": {
+  "m": 913.0,
+  "at": [
+   5.08246,
+   7.09961
+  ],
+  "name": "Idanre Hill"
+ },
+ "low": {
+  "m": -0.5
+ },
+ "km": {
+  "roads": 12819.4,
+  "trails": 215.9,
+  "tracks": 387.6,
+  "streams": 1613.1,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": "Idanre Hill",
+   "m": 913.0,
+   "at": [
+    5.08246,
+    7.09961
+   ]
+  },
+  {
+   "name": null,
+   "m": 866.5,
+   "at": [
+    5.09654,
+    7.0543
+   ]
+  },
+  {
+   "name": null,
+   "m": 824.5,
+   "at": [
+    5.0744,
+    7.09059
+   ]
+  },
+  {
+   "name": null,
+   "m": 790.5,
+   "at": [
+    5.74542,
+    7.66718
+   ]
+  },
+  {
+   "name": null,
+   "m": 790.0,
+   "at": [
+    5.06307,
+    7.09604
+   ]
+  },
+  {
+   "name": null,
+   "m": 749.0,
+   "at": [
+    5.72019,
+    7.66565
+   ]
+  },
+  {
+   "name": null,
+   "m": 746.5,
+   "at": [
+    5.7801,
+    7.69457
+   ]
+  },
+  {
+   "name": null,
+   "m": 724.0,
+   "at": [
+    5.75177,
+    7.62669
+   ]
+  },
+  {
+   "name": null,
+   "m": 718.0,
+   "at": [
+    5.7298,
+    7.61904
+   ]
+  },
+  {
+   "name": null,
+   "m": 705.0,
+   "at": [
+    5.74817,
+    7.57888
+   ]
+  }
+ ],
+ "extent_km": [
+  207.1,
+  179.9
+ ],
+ "bounds": [
+  4.3761,
+  5.8877,
+  6.0041,
+  7.7502
+ ],
+ "neighbors": [
+  [
+   "ng-de",
+   "Delta",
+   "ng"
+  ],
+  [
+   "ng-ed",
+   "Edo",
+   "ng"
+  ],
+  [
+   "ng-ek",
+   "Ekiti",
+   "ng"
+  ],
+  [
+   "ng-ko",
+   "Kogi",
+   "ng"
+  ],
+  [
+   "ng-og",
+   "Ogun",
+   "ng"
+  ],
+  [
+   "ng-os",
+   "Osun",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": "Idanre Hill",
+  "at": [
+   5.08246,
+   7.09961
+  ]
+ }
+}

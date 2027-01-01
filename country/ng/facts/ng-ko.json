@@ -1,0 +1,211 @@
+{
+ "code": "ng-ko",
+ "name": "Kogi",
+ "wikidata": "Q387745",
+ "capital": [
+  "Lokoja"
+ ],
+ "area_km2": 28870.1,
+ "population": 3314043,
+ "population_year": "2006",
+ "density_km2": 114.79,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Adavi",
+    "Ajaokuta",
+    "Ankpa",
+    "Bassa",
+    "Dekina",
+    "Ibaji",
+    "Idah",
+    "Igalamela-Odolu",
+    "Ijumu",
+    "Kabba/Bunu",
+    "Kogi",
+    "Lokoja",
+    "Mopa-Muro",
+    "Ofu",
+    "Ogori/Magongo",
+    "Okehi",
+    "Okene",
+    "Olamaboro",
+    "Omala",
+    "Yagba East",
+    "Yagba West"
+   ]
+  ]
+ ],
+ "mean_m": 230.7,
+ "high": {
+  "m": 693.5,
+  "at": [
+   5.98592,
+   7.76976
+  ]
+ },
+ "low": {
+  "m": 17.0
+ },
+ "km": {
+  "roads": 12789.5,
+  "trails": 2096.8,
+  "tracks": 2452.3,
+  "streams": 3528.3,
+  "rail": 81.9
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": null,
+   "m": 693.5,
+   "at": [
+    5.98592,
+    7.76976
+   ]
+  },
+  {
+   "name": null,
+   "m": 683.0,
+   "at": [
+    5.98969,
+    8.12882
+   ]
+  },
+  {
+   "name": null,
+   "m": 675.0,
+   "at": [
+    5.9097,
+    7.85445
+   ]
+  },
+  {
+   "name": null,
+   "m": 672.0,
+   "at": [
+    5.98626,
+    8.05388
+   ]
+  },
+  {
+   "name": null,
+   "m": 671.5,
+   "at": [
+    6.16342,
+    7.47762
+   ]
+  },
+  {
+   "name": null,
+   "m": 666.5,
+   "at": [
+    6.09578,
+    8.10503
+   ]
+  },
+  {
+   "name": null,
+   "m": 665.5,
+   "at": [
+    5.98386,
+    8.04079
+   ]
+  },
+  {
+   "name": null,
+   "m": 661.0,
+   "at": [
+    6.46811,
+    7.55131
+   ]
+  },
+  {
+   "name": null,
+   "m": 660.5,
+   "at": [
+    5.87674,
+    7.8587
+   ]
+  },
+  {
+   "name": null,
+   "m": 660.5,
+   "at": [
+    6.18075,
+    7.57326
+   ]
+  }
+ ],
+ "extent_km": [
+  242.5,
+  273.7
+ ],
+ "bounds": [
+  5.3215,
+  6.5579,
+  7.8026,
+  8.7388
+ ],
+ "neighbors": [
+  [
+   "ng-fc",
+   "Abuja Federal Capital Territory",
+   "ng"
+  ],
+  [
+   "ng-an",
+   "Anambra",
+   "ng"
+  ],
+  [
+   "ng-be",
+   "Benue",
+   "ng"
+  ],
+  [
+   "ng-ed",
+   "Edo",
+   "ng"
+  ],
+  [
+   "ng-ek",
+   "Ekiti",
+   "ng"
+  ],
+  [
+   "ng-en",
+   "Enugu",
+   "ng"
+  ],
+  [
+   "ng-kw",
+   "Kwara",
+   "ng"
+  ],
+  [
+   "ng-na",
+   "Nasarawa",
+   "ng"
+  ],
+  [
+   "ng-ni",
+   "Niger",
+   "ng"
+  ],
+  [
+   "ng-on",
+   "Ondo",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   5.98969,
+   8.12882
+  ]
+ }
+}

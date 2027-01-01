@@ -1,0 +1,191 @@
+{
+ "code": "ng-kw",
+ "name": "Kwara",
+ "wikidata": "Q464953",
+ "capital": [
+  "Ilorin"
+ ],
+ "area_km2": 33403.4,
+ "population": 3192893,
+ "population_year": "2016",
+ "density_km2": 95.59,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Asa",
+    "Baruten",
+    "Edu",
+    "Ekiti",
+    "Ifelodun",
+    "Ilorin East",
+    "Ilorin South",
+    "Ilorin West",
+    "Irepodun",
+    "Isin",
+    "Kaiama",
+    "Moro",
+    "Offa",
+    "Oke Ero",
+    "Oyun",
+    "Pategi"
+   ]
+  ]
+ ],
+ "mean_m": 297.5,
+ "high": {
+  "m": 651.5,
+  "at": [
+   5.0114,
+   8.09653
+  ]
+ },
+ "low": {
+  "m": 51.0
+ },
+ "km": {
+  "roads": 19109.1,
+  "trails": 361.4,
+  "tracks": 1079.9,
+  "streams": 1966.6,
+  "rail": 155.8
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 651.5,
+   "at": [
+    5.0114,
+    8.09653
+   ]
+  },
+  {
+   "name": null,
+   "m": 651.5,
+   "at": [
+    4.99921,
+    8.03076
+   ]
+  },
+  {
+   "name": null,
+   "m": 650.5,
+   "at": [
+    5.01861,
+    8.12338
+   ]
+  },
+  {
+   "name": null,
+   "m": 650.5,
+   "at": [
+    5.01431,
+    8.10928
+   ]
+  },
+  {
+   "name": null,
+   "m": 650.5,
+   "at": [
+    5.00401,
+    8.04521
+   ]
+  },
+  {
+   "name": null,
+   "m": 645.0,
+   "at": [
+    5.02307,
+    8.13494
+   ]
+  },
+  {
+   "name": null,
+   "m": 637.0,
+   "at": [
+    5.0011,
+    8.07104
+   ]
+  },
+  {
+   "name": null,
+   "m": 637.0,
+   "at": [
+    5.27387,
+    8.11642
+   ]
+  },
+  {
+   "name": null,
+   "m": 636.0,
+   "at": [
+    5.09843,
+    8.25405
+   ]
+  },
+  {
+   "name": null,
+   "m": 636.0,
+   "at": [
+    5.02685,
+    8.10707
+   ]
+  }
+ ],
+ "extent_km": [
+  239.0,
+  381.0
+ ],
+ "bounds": [
+  2.743,
+  8.0077,
+  6.2085,
+  10.1567
+ ],
+ "neighbors": [
+  [
+   "ng-ek",
+   "Ekiti",
+   "ng"
+  ],
+  [
+   "ng-ko",
+   "Kogi",
+   "ng"
+  ],
+  [
+   "ng-ni",
+   "Niger",
+   "ng"
+  ],
+  [
+   "ng-os",
+   "Osun",
+   "ng"
+  ],
+  [
+   "ng-oy",
+   "Oyo",
+   "ng"
+  ],
+  [
+   "bj-borgou",
+   "Borgou",
+   "bj"
+  ],
+  [
+   "bj-collines",
+   "Collines",
+   "bj"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   5.01861,
+   8.12338
+  ]
+ }
+}

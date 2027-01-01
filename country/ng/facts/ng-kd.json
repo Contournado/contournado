@@ -1,0 +1,203 @@
+{
+ "code": "ng-kd",
+ "name": "Kaduna",
+ "wikidata": "Q878284",
+ "capital": [
+  "Kaduna"
+ ],
+ "area_km2": 45060.6,
+ "population": 8252366,
+ "population_year": "2016",
+ "density_km2": 183.14,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Birnin Gwari",
+    "Chikun",
+    "Giwa",
+    "Igabi",
+    "Ikara",
+    "Jaba",
+    "Jema'A",
+    "Kachia",
+    "Kaduna North",
+    "Kaduna South",
+    "Kagarko",
+    "Kajuru",
+    "Kaura",
+    "Kauru",
+    "Kubau",
+    "Kudan",
+    "Lere",
+    "Makarfi",
+    "Sabon Gari",
+    "Sanga",
+    "Soba",
+    "Zangon Kataf",
+    "Zaria"
+   ]
+  ]
+ ],
+ "mean_m": 641.3,
+ "high": {
+  "m": 1364.5,
+  "at": [
+   8.67087,
+   9.25504
+  ]
+ },
+ "low": {
+  "m": 260.0
+ },
+ "km": {
+  "roads": 30892.6,
+  "trails": 388.6,
+  "tracks": 2249.2,
+  "streams": 4201.3,
+  "rail": 699.9
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 8,
+ "summits": [
+  {
+   "name": null,
+   "m": 1364.5,
+   "at": [
+    8.67087,
+    9.25504
+   ]
+  },
+  {
+   "name": null,
+   "m": 1356.5,
+   "at": [
+    8.49732,
+    9.56292
+   ]
+  },
+  {
+   "name": null,
+   "m": 1324.5,
+   "at": [
+    8.53629,
+    9.55818
+   ]
+  },
+  {
+   "name": null,
+   "m": 1308.5,
+   "at": [
+    8.47192,
+    9.57781
+   ]
+  },
+  {
+   "name": null,
+   "m": 1307.0,
+   "at": [
+    8.51861,
+    9.59338
+   ]
+  },
+  {
+   "name": null,
+   "m": 1307.0,
+   "at": [
+    8.52599,
+    9.58035
+   ]
+  },
+  {
+   "name": null,
+   "m": 1305.5,
+   "at": [
+    8.65989,
+    9.21471
+   ]
+  },
+  {
+   "name": null,
+   "m": 1305.0,
+   "at": [
+    8.49166,
+    9.57087
+   ]
+  },
+  {
+   "name": null,
+   "m": 1303.0,
+   "at": [
+    8.54041,
+    9.56647
+   ]
+  },
+  {
+   "name": null,
+   "m": 1297.5,
+   "at": [
+    8.50968,
+    9.56529
+   ]
+  }
+ ],
+ "extent_km": [
+  280.6,
+  298.6
+ ],
+ "bounds": [
+  6.0922,
+  9.0006,
+  8.8183,
+  11.524
+ ],
+ "neighbors": [
+  [
+   "ng-fc",
+   "Abuja Federal Capital Territory",
+   "ng"
+  ],
+  [
+   "ng-ba",
+   "Bauchi",
+   "ng"
+  ],
+  [
+   "ng-kn",
+   "Kano",
+   "ng"
+  ],
+  [
+   "ng-kt",
+   "Katsina",
+   "ng"
+  ],
+  [
+   "ng-na",
+   "Nasarawa",
+   "ng"
+  ],
+  [
+   "ng-ni",
+   "Niger",
+   "ng"
+  ],
+  [
+   "ng-pl",
+   "Plateau",
+   "ng"
+  ],
+  [
+   "ng-za",
+   "Zamfara",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   8.47192,
+   9.57781
+  ]
+ }
+}

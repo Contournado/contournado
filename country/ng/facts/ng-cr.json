@@ -1,0 +1,183 @@
+{
+ "code": "ng-cr",
+ "name": "Cross River",
+ "wikidata": "Q739676",
+ "capital": [
+  "Calabar"
+ ],
+ "area_km2": 20996.2,
+ "population": 3866269,
+ "population_year": "2016",
+ "density_km2": 184.14,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Abi",
+    "Akamkpa",
+    "Akpabuyo",
+    "Bakassi",
+    "Bekwarra",
+    "Biase",
+    "Boki",
+    "Calabar Municipal",
+    "Calabar South",
+    "Etung",
+    "Ikom",
+    "Obanliku",
+    "Obubra",
+    "Obudu",
+    "Odukpani",
+    "Ogoja",
+    "Yakurr",
+    "Yala"
+   ]
+  ]
+ ],
+ "mean_m": 145.1,
+ "high": {
+  "m": 1890.5,
+  "at": [
+   9.30671,
+   6.53526
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 9100.5,
+  "trails": 504.6,
+  "tracks": 1477.7,
+  "streams": 3110.4,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 1890.5,
+   "at": [
+    9.30671,
+    6.53526
+   ]
+  },
+  {
+   "name": null,
+   "m": 1805.5,
+   "at": [
+    9.32181,
+    6.55726
+   ]
+  },
+  {
+   "name": null,
+   "m": 1788.5,
+   "at": [
+    9.33864,
+    6.42389
+   ]
+  },
+  {
+   "name": null,
+   "m": 1776.0,
+   "at": [
+    9.35323,
+    6.43804
+   ]
+  },
+  {
+   "name": null,
+   "m": 1755.5,
+   "at": [
+    9.34619,
+    6.39199
+   ]
+  },
+  {
+   "name": null,
+   "m": 1727.0,
+   "at": [
+    9.29658,
+    6.52077
+   ]
+  },
+  {
+   "name": null,
+   "m": 1708.5,
+   "at": [
+    9.35426,
+    6.42337
+   ]
+  },
+  {
+   "name": null,
+   "m": 1656.5,
+   "at": [
+    9.36696,
+    6.41092
+   ]
+  },
+  {
+   "name": null,
+   "m": 1656.5,
+   "at": [
+    9.37554,
+    6.39062
+   ]
+  },
+  {
+   "name": null,
+   "m": 1651.5,
+   "at": [
+    9.34087,
+    6.58131
+   ]
+  }
+ ],
+ "extent_km": [
+  245.5,
+  180.9
+ ],
+ "bounds": [
+  7.8409,
+  4.6887,
+  9.4744,
+  6.8964
+ ],
+ "neighbors": [
+  [
+   "ng-ab",
+   "Abia",
+   "ng"
+  ],
+  [
+   "ng-ak",
+   "Akwa Ibom",
+   "ng"
+  ],
+  [
+   "ng-be",
+   "Benue",
+   "ng"
+  ],
+  [
+   "ng-eb",
+   "Ebonyi",
+   "ng"
+  ],
+  [
+   "cm-sw",
+   "South-West",
+   "cm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   9.30671,
+   6.53526
+  ]
+ }
+}

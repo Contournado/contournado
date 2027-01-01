@@ -1,0 +1,198 @@
+{
+ "code": "ng-be",
+ "name": "Benue",
+ "wikidata": "Q429908",
+ "capital": [
+  "Makurdi"
+ ],
+ "area_km2": 30881.0,
+ "population": 5741815,
+ "population_year": "2016",
+ "density_km2": 185.93,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Ado",
+    "Agatu",
+    "Apa",
+    "Buruku",
+    "Gboko",
+    "Guma",
+    "Gwer East",
+    "Gwer West",
+    "Katsina-Ala",
+    "Konshisha",
+    "Kwande",
+    "Logo",
+    "Makurdi",
+    "Obi",
+    "Ogbadibo",
+    "Ohimini",
+    "Oju",
+    "Okpokwu",
+    "Oturkpo",
+    "Tarka",
+    "Ukum",
+    "Ushongo",
+    "Vandeikya"
+   ]
+  ]
+ ],
+ "mean_m": 152.4,
+ "high": {
+  "m": 1128.0,
+  "at": [
+   9.63458,
+   6.72317
+  ]
+ },
+ "low": {
+  "m": 43.5
+ },
+ "km": {
+  "roads": 21347.9,
+  "trails": 3044.7,
+  "tracks": 1676.5,
+  "streams": 3993.4,
+  "rail": 209.9
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 9,
+ "summits": [
+  {
+   "name": null,
+   "m": 1128.0,
+   "at": [
+    9.63458,
+    6.72317
+   ]
+  },
+  {
+   "name": null,
+   "m": 1115.5,
+   "at": [
+    9.58016,
+    7.01239
+   ]
+  },
+  {
+   "name": null,
+   "m": 1091.5,
+   "at": [
+    9.64282,
+    6.76119
+   ]
+  },
+  {
+   "name": null,
+   "m": 1049.5,
+   "at": [
+    9.58137,
+    7.02346
+   ]
+  },
+  {
+   "name": null,
+   "m": 1030.0,
+   "at": [
+    9.57192,
+    7.00353
+   ]
+  },
+  {
+   "name": null,
+   "m": 1009.5,
+   "at": [
+    9.52094,
+    6.68669
+   ]
+  },
+  {
+   "name": null,
+   "m": 997.5,
+   "at": [
+    9.61381,
+    6.6889
+   ]
+  },
+  {
+   "name": null,
+   "m": 991.5,
+   "at": [
+    9.60952,
+    6.69743
+   ]
+  },
+  {
+   "name": null,
+   "m": 985.5,
+   "at": [
+    9.62428,
+    6.69027
+   ]
+  },
+  {
+   "name": null,
+   "m": 982.0,
+   "at": [
+    9.59184,
+    6.59393
+   ]
+  }
+ ],
+ "extent_km": [
+  195.4,
+  260.4
+ ],
+ "bounds": [
+  7.5305,
+  6.4013,
+  9.8886,
+  8.1582
+ ],
+ "neighbors": [
+  [
+   "ng-cr",
+   "Cross River",
+   "ng"
+  ],
+  [
+   "ng-eb",
+   "Ebonyi",
+   "ng"
+  ],
+  [
+   "ng-en",
+   "Enugu",
+   "ng"
+  ],
+  [
+   "ng-ko",
+   "Kogi",
+   "ng"
+  ],
+  [
+   "ng-na",
+   "Nasarawa",
+   "ng"
+  ],
+  [
+   "ng-ta",
+   "Taraba",
+   "ng"
+  ],
+  [
+   "cm-sw",
+   "South-West",
+   "cm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   9.58016,
+   7.01239
+  ]
+ }
+}

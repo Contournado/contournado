@@ -1,0 +1,205 @@
+{
+ "code": "ng-ni",
+ "name": "Niger",
+ "wikidata": "Q503932",
+ "capital": [
+  "Minna"
+ ],
+ "area_km2": 70955.0,
+ "population": 5556247,
+ "population_year": "2016",
+ "density_km2": 78.31,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Agaie",
+    "Agwara",
+    "Bida",
+    "Borgu",
+    "Bosso",
+    "Chanchaga",
+    "Edati",
+    "Gbako",
+    "Gurara",
+    "Katcha",
+    "Kontagora",
+    "Lapai",
+    "Lavun",
+    "Magama",
+    "Mariga",
+    "Mashegu",
+    "Mokwa",
+    "Munya",
+    "Paikoro",
+    "Rafi",
+    "Rijau",
+    "Shiroro",
+    "Suleja",
+    "Tafa",
+    "Wushishi"
+   ]
+  ]
+ ],
+ "mean_m": 250.8,
+ "high": {
+  "m": 752.5,
+  "at": [
+   7.17502,
+   9.87932
+  ]
+ },
+ "low": {
+  "m": 41.5
+ },
+ "km": {
+  "roads": 65158.9,
+  "trails": 4137.0,
+  "tracks": 13167.7,
+  "streams": 9942.8,
+  "rail": 354.4
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 3,
+ "summits": [
+  {
+   "name": null,
+   "m": 752.5,
+   "at": [
+    7.17502,
+    9.87932
+   ]
+  },
+  {
+   "name": null,
+   "m": 748.5,
+   "at": [
+    7.28127,
+    9.20759
+   ]
+  },
+  {
+   "name": null,
+   "m": 744.5,
+   "at": [
+    7.15047,
+    9.86562
+   ]
+  },
+  {
+   "name": null,
+   "m": 732.0,
+   "at": [
+    6.77882,
+    10.28173
+   ]
+  },
+  {
+   "name": null,
+   "m": 716.0,
+   "at": [
+    7.13828,
+    9.87898
+   ]
+  },
+  {
+   "name": null,
+   "m": 713.5,
+   "at": [
+    6.82345,
+    10.29001
+   ]
+  },
+  {
+   "name": null,
+   "m": 710.0,
+   "at": [
+    7.1927,
+    9.91398
+   ]
+  },
+  {
+   "name": null,
+   "m": 710.0,
+   "at": [
+    7.16197,
+    9.87746
+   ]
+  },
+  {
+   "name": null,
+   "m": 708.5,
+   "at": [
+    6.84783,
+    10.28021
+   ]
+  },
+  {
+   "name": null,
+   "m": 708.0,
+   "at": [
+    7.26514,
+    9.20166
+   ]
+  }
+ ],
+ "extent_km": [
+  356.7,
+  416.5
+ ],
+ "bounds": [
+  3.5819,
+  8.183,
+  7.3786,
+  11.3906
+ ],
+ "neighbors": [
+  [
+   "ng-fc",
+   "Abuja Federal Capital Territory",
+   "ng"
+  ],
+  [
+   "ng-kd",
+   "Kaduna",
+   "ng"
+  ],
+  [
+   "ng-ke",
+   "Kebbi",
+   "ng"
+  ],
+  [
+   "ng-ko",
+   "Kogi",
+   "ng"
+  ],
+  [
+   "ng-kw",
+   "Kwara",
+   "ng"
+  ],
+  [
+   "ng-za",
+   "Zamfara",
+   "ng"
+  ],
+  [
+   "bj-alibori",
+   "Alibori",
+   "bj"
+  ],
+  [
+   "bj-borgou",
+   "Borgou",
+   "bj"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   7.17502,
+   9.87932
+  ]
+ }
+}

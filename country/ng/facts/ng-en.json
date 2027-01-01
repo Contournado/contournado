@@ -1,0 +1,182 @@
+{
+ "code": "ng-en",
+ "name": "Enugu",
+ "wikidata": "Q3817714",
+ "capital": [
+  "Enugu"
+ ],
+ "area_km2": 7625.5,
+ "population": 4411119,
+ "population_year": "2016",
+ "density_km2": 578.47,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Aninri",
+    "Awgu",
+    "Enugu East",
+    "Enugu North",
+    "Enugu South",
+    "Ezeagu",
+    "Igbo-Etiti",
+    "Igbo-Eze North",
+    "Igbo-Eze-South",
+    "Isi-Uzo",
+    "Nkanu East",
+    "Nkanu West",
+    "Nsukka",
+    "Oji-River",
+    "Udenu",
+    "Udi",
+    "Uzo-Uwani"
+   ]
+  ]
+ ],
+ "mean_m": 199.6,
+ "high": {
+  "m": 592.5,
+  "at": [
+   7.40762,
+   6.58984
+  ]
+ },
+ "low": {
+  "m": 22.5
+ },
+ "km": {
+  "roads": 14331.8,
+  "trails": 357.1,
+  "tracks": 330.6,
+  "streams": 371.2,
+  "rail": 117.9
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 592.5,
+   "at": [
+    7.40745,
+    6.58967
+   ]
+  },
+  {
+   "name": null,
+   "m": 589.5,
+   "at": [
+    7.39869,
+    6.64236
+   ]
+  },
+  {
+   "name": null,
+   "m": 581.0,
+   "at": [
+    7.43834,
+    6.80465
+   ]
+  },
+  {
+   "name": null,
+   "m": 580.5,
+   "at": [
+    7.40556,
+    6.57619
+   ]
+  },
+  {
+   "name": null,
+   "m": 578.5,
+   "at": [
+    7.41895,
+    6.56102
+   ]
+  },
+  {
+   "name": null,
+   "m": 573.5,
+   "at": [
+    7.43285,
+    6.76528
+   ]
+  },
+  {
+   "name": null,
+   "m": 564.5,
+   "at": [
+    7.43903,
+    6.81369
+   ]
+  },
+  {
+   "name": null,
+   "m": 562.5,
+   "at": [
+    7.40127,
+    6.68924
+   ]
+  },
+  {
+   "name": null,
+   "m": 562.0,
+   "at": [
+    7.43182,
+    6.71635
+   ]
+  },
+  {
+   "name": null,
+   "m": 559.5,
+   "at": [
+    7.4035,
+    6.51684
+   ]
+  }
+ ],
+ "extent_km": [
+  130.9,
+  115.3
+ ],
+ "bounds": [
+  6.861,
+  5.9246,
+  7.9034,
+  7.1016
+ ],
+ "neighbors": [
+  [
+   "ng-ab",
+   "Abia",
+   "ng"
+  ],
+  [
+   "ng-an",
+   "Anambra",
+   "ng"
+  ],
+  [
+   "ng-be",
+   "Benue",
+   "ng"
+  ],
+  [
+   "ng-eb",
+   "Ebonyi",
+   "ng"
+  ],
+  [
+   "ng-ko",
+   "Kogi",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   7.40762,
+   6.58984
+  ]
+ }
+}

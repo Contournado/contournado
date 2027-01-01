@@ -1,0 +1,177 @@
+{
+ "code": "ng-pl",
+ "name": "Plateau",
+ "wikidata": "Q503928",
+ "capital": [
+  "Jos"
+ ],
+ "area_km2": 26025.9,
+ "population": 4200442,
+ "population_year": "2016",
+ "density_km2": 161.39,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Barkin Ladi",
+    "Bassa",
+    "Bokkos",
+    "Jos East",
+    "Jos North",
+    "Jos South",
+    "Kanam",
+    "Kanke",
+    "Langtang North",
+    "Langtang South",
+    "Mangu",
+    "Mikang",
+    "Pankshin",
+    "Qua'An Pan",
+    "Riyom",
+    "Shendam",
+    "Wase"
+   ]
+  ]
+ ],
+ "mean_m": 580.1,
+ "high": {
+  "m": 1764.0,
+  "at": [
+   9.03445,
+   9.93393
+  ]
+ },
+ "low": {
+  "m": 100.0
+ },
+ "km": {
+  "roads": 12133.6,
+  "trails": 262.7,
+  "tracks": 549.0,
+  "streams": 2970.7,
+  "rail": 81.9
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 7,
+ "summits": [
+  {
+   "name": null,
+   "m": 1764.0,
+   "at": [
+    9.03445,
+    9.93393
+   ]
+  },
+  {
+   "name": null,
+   "m": 1756.5,
+   "at": [
+    9.05917,
+    9.92396
+   ]
+  },
+  {
+   "name": null,
+   "m": 1716.0,
+   "at": [
+    9.17058,
+    9.93731
+   ]
+  },
+  {
+   "name": null,
+   "m": 1713.5,
+   "at": [
+    9.03188,
+    9.90282
+   ]
+  },
+  {
+   "name": null,
+   "m": 1690.5,
+   "at": [
+    9.38979,
+    9.50671
+   ]
+  },
+  {
+   "name": null,
+   "m": 1689.5,
+   "at": [
+    9.15393,
+    9.90755
+   ]
+  },
+  {
+   "name": null,
+   "m": 1684.5,
+   "at": [
+    9.05591,
+    9.95439
+   ]
+  },
+  {
+   "name": null,
+   "m": 1673.5,
+   "at": [
+    9.04492,
+    9.94459
+   ]
+  },
+  {
+   "name": null,
+   "m": 1666.5,
+   "at": [
+    9.04492,
+    9.95828
+   ]
+  },
+  {
+   "name": null,
+   "m": 1647.0,
+   "at": [
+    9.16268,
+    9.91973
+   ]
+  }
+ ],
+ "extent_km": [
+  223.9,
+  229.2
+ ],
+ "bounds": [
+  8.5536,
+  8.3669,
+  10.64,
+  10.3804
+ ],
+ "neighbors": [
+  [
+   "ng-ba",
+   "Bauchi",
+   "ng"
+  ],
+  [
+   "ng-kd",
+   "Kaduna",
+   "ng"
+  ],
+  [
+   "ng-na",
+   "Nasarawa",
+   "ng"
+  ],
+  [
+   "ng-ta",
+   "Taraba",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   9.03445,
+   9.93393
+  ]
+ }
+}

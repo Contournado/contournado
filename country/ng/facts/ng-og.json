@@ -1,0 +1,195 @@
+{
+ "code": "ng-og",
+ "name": "Ogun",
+ "wikidata": "Q836657",
+ "capital": [
+  "Abeokuta"
+ ],
+ "area_km2": 16734.8,
+ "population": 5217716,
+ "population_year": "2016",
+ "density_km2": 311.79,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Abeokuta North",
+    "Abeokuta South",
+    "Ado Odo/Ota",
+    "Ewekoro",
+    "Ifo",
+    "Ijebu East",
+    "Ijebu North",
+    "Ijebu North East",
+    "Ijebu Ode",
+    "Ikenne",
+    "Imeko Afon",
+    "Ipokia",
+    "Obafemi Owode",
+    "Odeda",
+    "Odogbolu",
+    "Ogun Waterside",
+    "Remo North",
+    "Shagamu",
+    "Yewa North",
+    "Yewa South"
+   ]
+  ]
+ ],
+ "mean_m": 82.0,
+ "high": {
+  "m": 339.0,
+  "at": [
+   4.13386,
+   7.08956
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 30438.2,
+  "trails": 310.4,
+  "tracks": 868.2,
+  "streams": 2516.0,
+  "rail": 226.4
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 339.0,
+   "at": [
+    4.13386,
+    7.08956
+   ]
+  },
+  {
+   "name": null,
+   "m": 272.5,
+   "at": [
+    2.72933,
+    7.49515
+   ]
+  },
+  {
+   "name": null,
+   "m": 272.0,
+   "at": [
+    2.88434,
+    7.9223
+   ]
+  },
+  {
+   "name": null,
+   "m": 271.0,
+   "at": [
+    2.89601,
+    7.51847
+   ]
+  },
+  {
+   "name": null,
+   "m": 270.0,
+   "at": [
+    2.87885,
+    7.91006
+   ]
+  },
+  {
+   "name": null,
+   "m": 270.0,
+   "at": [
+    3.52275,
+    7.41226
+   ]
+  },
+  {
+   "name": null,
+   "m": 263.0,
+   "at": [
+    2.88674,
+    7.50298
+   ]
+  },
+  {
+   "name": null,
+   "m": 262.0,
+   "at": [
+    2.73448,
+    7.69049
+   ]
+  },
+  {
+   "name": null,
+   "m": 262.0,
+   "at": [
+    2.86117,
+    7.90563
+   ]
+  },
+  {
+   "name": null,
+   "m": 261.5,
+   "at": [
+    2.86323,
+    7.92349
+   ]
+  }
+ ],
+ "extent_km": [
+  184.0,
+  210.9
+ ],
+ "bounds": [
+  2.7003,
+  6.2973,
+  4.6096,
+  7.9523
+ ],
+ "neighbors": [
+  [
+   "ng-la",
+   "Lagos",
+   "ng"
+  ],
+  [
+   "ng-on",
+   "Ondo",
+   "ng"
+  ],
+  [
+   "ng-os",
+   "Osun",
+   "ng"
+  ],
+  [
+   "ng-oy",
+   "Oyo",
+   "ng"
+  ],
+  [
+   "bj-collines",
+   "Collines",
+   "bj"
+  ],
+  [
+   "bj-oueme",
+   "Oueme",
+   "bj"
+  ],
+  [
+   "bj-plateau",
+   "Plateau",
+   "bj"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   2.89601,
+   7.51847
+  ]
+ }
+}

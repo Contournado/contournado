@@ -1,0 +1,193 @@
+{
+ "code": "ng-ri",
+ "name": "Rivers",
+ "wikidata": "Q503923",
+ "capital": [
+  "Port Harcourt"
+ ],
+ "area_km2": 10166.2,
+ "population": 7000924,
+ "population_year": "2016",
+ "density_km2": 688.64,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Abua/Odual",
+    "Ahoada East",
+    "Ahoada West",
+    "Akuku Toru",
+    "Andoni",
+    "Asari-Toru",
+    "Bonny",
+    "Degema",
+    "Eleme",
+    "Emuoha",
+    "Etche",
+    "Gokana",
+    "Ikwerre",
+    "Khana",
+    "Obio/Akpor",
+    "Ogba/Egbema/Ndoni",
+    "Ogu Bolo",
+    "Okrika",
+    "Omumma",
+    "Opobo/Nkoro",
+    "Oyigbo",
+    "Port-Harcourt",
+    "Tai"
+   ]
+  ]
+ ],
+ "mean_m": 14.9,
+ "high": {
+  "m": 80.5,
+  "at": [
+   7.27235,
+   5.20712
+  ]
+ },
+ "low": {
+  "m": 0.0
+ },
+ "km": {
+  "roads": 11116.9,
+  "trails": 258.4,
+  "tracks": 2316.5,
+  "streams": 5538.7,
+  "rail": 27.7
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 80.5,
+   "at": [
+    7.27235,
+    5.20712
+   ]
+  },
+  {
+   "name": null,
+   "m": 78.5,
+   "at": [
+    7.28368,
+    5.19618
+   ]
+  },
+  {
+   "name": null,
+   "m": 76.0,
+   "at": [
+    7.2823,
+    5.18284
+   ]
+  },
+  {
+   "name": null,
+   "m": 74.5,
+   "at": [
+    7.28866,
+    5.17122
+   ]
+  },
+  {
+   "name": null,
+   "m": 70.0,
+   "at": [
+    7.20609,
+    5.19224
+   ]
+  },
+  {
+   "name": null,
+   "m": 69.5,
+   "at": [
+    7.26119,
+    5.15703
+   ]
+  },
+  {
+   "name": null,
+   "m": 69.0,
+   "at": [
+    7.28162,
+    5.15036
+   ]
+  },
+  {
+   "name": null,
+   "m": 69.0,
+   "at": [
+    7.27286,
+    5.14215
+   ]
+  },
+  {
+   "name": null,
+   "m": 69.0,
+   "at": [
+    7.25673,
+    5.13121
+   ]
+  },
+  {
+   "name": null,
+   "m": 68.5,
+   "at": [
+    7.18978,
+    5.19361
+   ]
+  }
+ ],
+ "extent_km": [
+  153.2,
+  132.2
+ ],
+ "bounds": [
+  6.3984,
+  4.3119,
+  7.5906,
+  5.6899
+ ],
+ "neighbors": [
+  [
+   "ng-ab",
+   "Abia",
+   "ng"
+  ],
+  [
+   "ng-ak",
+   "Akwa Ibom",
+   "ng"
+  ],
+  [
+   "ng-an",
+   "Anambra",
+   "ng"
+  ],
+  [
+   "ng-by",
+   "Bayelsa",
+   "ng"
+  ],
+  [
+   "ng-de",
+   "Delta",
+   "ng"
+  ],
+  [
+   "ng-im",
+   "Imo",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": "Port Harcourt",
+  "at": [
+   7.01632,
+   4.76547
+  ]
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "code": "ng-ta",
+ "name": "Taraba",
+ "wikidata": "Q463959",
+ "capital": [
+  "Jalingo"
+ ],
+ "area_km2": 58795.0,
+ "population": 3066834,
+ "population_year": "2016",
+ "density_km2": 52.16,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Ardo-Kola",
+    "Bali",
+    "Donga",
+    "Gashaka",
+    "Gassol",
+    "Ibi",
+    "Jalingo",
+    "Karim Lamido",
+    "Kurmi",
+    "Lau",
+    "Sardauna",
+    "Takum",
+    "Ussa",
+    "Wukari",
+    "Yorro",
+    "Zing"
+   ]
+  ]
+ ],
+ "mean_m": 400.5,
+ "high": {
+  "m": 2422.0,
+  "at": [
+   11.71597,
+   7.03675
+  ]
+ },
+ "low": {
+  "m": 71.5
+ },
+ "km": {
+  "roads": 19158.2,
+  "trails": 1122.6,
+  "tracks": 2587.5,
+  "streams": 5747.7,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 11,
+ "summits": [
+  {
+   "name": null,
+   "m": 2422.0,
+   "at": [
+    11.71597,
+    7.03675
+   ]
+  },
+  {
+   "name": null,
+   "m": 2421.5,
+   "at": [
+    11.72267,
+    7.04663
+   ]
+  },
+  {
+   "name": null,
+   "m": 2335.5,
+   "at": [
+    11.71271,
+    7.06963
+   ]
+  },
+  {
+   "name": null,
+   "m": 2225.5,
+   "at": [
+    11.80335,
+    7.0853
+   ]
+  },
+  {
+   "name": null,
+   "m": 2222.0,
+   "at": [
+    11.78,
+    7.05123
+   ]
+  },
+  {
+   "name": null,
+   "m": 2214.0,
+   "at": [
+    11.78601,
+    7.06725
+   ]
+  },
+  {
+   "name": null,
+   "m": 2168.5,
+   "at": [
+    11.7582,
+    7.04493
+   ]
+  },
+  {
+   "name": null,
+   "m": 2033.0,
+   "at": [
+    11.70962,
+    7.33633
+   ]
+  },
+  {
+   "name": null,
+   "m": 2006.0,
+   "at": [
+    11.71374,
+    7.34484
+   ]
+  },
+  {
+   "name": null,
+   "m": 1997.0,
+   "at": [
+    11.86463,
+    7.12619
+   ]
+  }
+ ],
+ "extent_km": [
+  353.9,
+  305.0
+ ],
+ "bounds": [
+  9.1157,
+  6.4331,
+  11.8825,
+  9.6154
+ ],
+ "neighbors": [
+  [
+   "ng-ad",
+   "Adamawa",
+   "ng"
+  ],
+  [
+   "ng-ba",
+   "Bauchi",
+   "ng"
+  ],
+  [
+   "ng-be",
+   "Benue",
+   "ng"
+  ],
+  [
+   "ng-go",
+   "Gombe",
+   "ng"
+  ],
+  [
+   "ng-na",
+   "Nasarawa",
+   "ng"
+  ],
+  [
+   "ng-pl",
+   "Plateau",
+   "ng"
+  ],
+  [
+   "cm-ad",
+   "Adamaoua",
+   "cm"
+  ],
+  [
+   "cm-nw",
+   "North-West",
+   "cm"
+  ],
+  [
+   "cm-sw",
+   "South-West",
+   "cm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   11.71271,
+   7.06963
+  ]
+ }
+}

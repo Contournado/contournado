@@ -1,0 +1,183 @@
+{
+ "code": "ng-na",
+ "name": "Nasarawa",
+ "wikidata": "Q836645",
+ "capital": [
+  "Lafia"
+ ],
+ "area_km2": 26255.8,
+ "population": 2523395,
+ "population_year": "2016",
+ "density_km2": 96.11,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Akwanga",
+    "Awe",
+    "Doma",
+    "Karu",
+    "Keana",
+    "Keffi",
+    "Kokona",
+    "Lafia",
+    "Nasarawa",
+    "Nasarawa Egon",
+    "Obi",
+    "Toto",
+    "Wamba"
+   ]
+  ]
+ ],
+ "mean_m": 224.0,
+ "high": {
+  "m": 1330.0,
+  "at": [
+   8.73439,
+   9.17811
+  ]
+ },
+ "low": {
+  "m": 40.5
+ },
+ "km": {
+  "roads": 12226.2,
+  "trails": 441.5,
+  "tracks": 789.2,
+  "streams": 2368.1,
+  "rail": 137.6
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 1,
+ "summits": [
+  {
+   "name": null,
+   "m": 1330.0,
+   "at": [
+    8.73439,
+    9.17811
+   ]
+  },
+  {
+   "name": null,
+   "m": 1327.0,
+   "at": [
+    8.6992,
+    9.18692
+   ]
+  },
+  {
+   "name": null,
+   "m": 1323.5,
+   "at": [
+    8.68495,
+    9.18489
+   ]
+  },
+  {
+   "name": null,
+   "m": 1315.5,
+   "at": [
+    8.69233,
+    9.17811
+   ]
+  },
+  {
+   "name": null,
+   "m": 1295.5,
+   "at": [
+    8.72117,
+    9.16743
+   ]
+  },
+  {
+   "name": null,
+   "m": 1290.5,
+   "at": [
+    8.75224,
+    9.17302
+   ]
+  },
+  {
+   "name": null,
+   "m": 1290.5,
+   "at": [
+    8.70692,
+    9.16591
+   ]
+  },
+  {
+   "name": null,
+   "m": 1256.0,
+   "at": [
+    8.72289,
+    9.18421
+   ]
+  },
+  {
+   "name": null,
+   "m": 1253.5,
+   "at": [
+    8.77439,
+    9.09201
+   ]
+  },
+  {
+   "name": null,
+   "m": 1220.5,
+   "at": [
+    8.66658,
+    9.18302
+   ]
+  }
+ ],
+ "extent_km": [
+  173.8,
+  295.3
+ ],
+ "bounds": [
+  6.9346,
+  7.7662,
+  9.6175,
+  9.3293
+ ],
+ "neighbors": [
+  [
+   "ng-fc",
+   "Abuja Federal Capital Territory",
+   "ng"
+  ],
+  [
+   "ng-be",
+   "Benue",
+   "ng"
+  ],
+  [
+   "ng-kd",
+   "Kaduna",
+   "ng"
+  ],
+  [
+   "ng-ko",
+   "Kogi",
+   "ng"
+  ],
+  [
+   "ng-pl",
+   "Plateau",
+   "ng"
+  ],
+  [
+   "ng-ta",
+   "Taraba",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": "Lafia",
+  "at": [
+   8.51667,
+   8.5
+  ]
+ }
+}

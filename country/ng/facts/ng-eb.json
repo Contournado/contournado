@@ -1,0 +1,173 @@
+{
+ "code": "ng-eb",
+ "name": "Ebonyi",
+ "wikidata": "Q506808",
+ "capital": [
+  "Abakaliki"
+ ],
+ "area_km2": 6487.0,
+ "population": 3490383,
+ "population_year": "2016",
+ "density_km2": 538.06,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Abakaliki",
+    "Afikpo North",
+    "Afikpo South",
+    "Ebonyi",
+    "Ezza North",
+    "Ezza South",
+    "Ikwo",
+    "Ishielu",
+    "Ivo",
+    "Izzi",
+    "Ohaozara",
+    "Ohaukwu",
+    "Onicha"
+   ]
+  ]
+ ],
+ "mean_m": 61.7,
+ "high": {
+  "m": 285.5,
+  "at": [
+   7.85205,
+   5.78945
+  ]
+ },
+ "low": {
+  "m": 10.0
+ },
+ "km": {
+  "roads": 14748.2,
+  "trails": 678.3,
+  "tracks": 390.6,
+  "streams": 578.5,
+  "rail": 29.2
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 285.5,
+   "at": [
+    7.85205,
+    5.78945
+   ]
+  },
+  {
+   "name": null,
+   "m": 279.5,
+   "at": [
+    7.83608,
+    5.77715
+   ]
+  },
+  {
+   "name": null,
+   "m": 260.5,
+   "at": [
+    7.82098,
+    5.76587
+   ]
+  },
+  {
+   "name": null,
+   "m": 238.5,
+   "at": [
+    7.82252,
+    5.74043
+   ]
+  },
+  {
+   "name": null,
+   "m": 229.0,
+   "at": [
+    7.85377,
+    5.76331
+   ]
+  },
+  {
+   "name": null,
+   "m": 228.0,
+   "at": [
+    7.87282,
+    5.73479
+   ]
+  },
+  {
+   "name": null,
+   "m": 212.0,
+   "at": [
+    7.80948,
+    5.75614
+   ]
+  },
+  {
+   "name": null,
+   "m": 179.5,
+   "at": [
+    7.98079,
+    6.65327
+   ]
+  },
+  {
+   "name": null,
+   "m": 169.5,
+   "at": [
+    7.87265,
+    5.75136
+   ]
+  },
+  {
+   "name": null,
+   "m": 169.0,
+   "at": [
+    7.96912,
+    5.90164
+   ]
+  }
+ ],
+ "extent_km": [
+  124.0,
+  105.5
+ ],
+ "bounds": [
+  7.5035,
+  5.6848,
+  8.4568,
+  6.8001
+ ],
+ "neighbors": [
+  [
+   "ng-ab",
+   "Abia",
+   "ng"
+  ],
+  [
+   "ng-be",
+   "Benue",
+   "ng"
+  ],
+  [
+   "ng-cr",
+   "Cross River",
+   "ng"
+  ],
+  [
+   "ng-en",
+   "Enugu",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": "Abakaliki",
+  "at": [
+   8.1,
+   6.33333
+  ]
+ }
+}

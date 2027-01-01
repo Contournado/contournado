@@ -1,0 +1,177 @@
+{
+ "code": "ng-go",
+ "name": "Gombe",
+ "wikidata": "Q376241",
+ "capital": [
+  "Gombe"
+ ],
+ "area_km2": 16639.1,
+ "population": 3256962,
+ "population_year": "2016",
+ "density_km2": 195.74,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Akko",
+    "Balanga",
+    "Billiri",
+    "Dukku",
+    "Funakaye",
+    "Gombe",
+    "Kaltungo",
+    "Kwami",
+    "Nafada",
+    "Shomgom",
+    "Yamaltu/Deba"
+   ]
+  ]
+ ],
+ "mean_m": 412.5,
+ "high": {
+  "m": 1146.5,
+  "at": [
+   11.29798,
+   9.74365
+  ],
+  "name": "Tangale Peak"
+ },
+ "low": {
+  "m": 195.5
+ },
+ "km": {
+  "roads": 12180.8,
+  "trails": 107.1,
+  "tracks": 582.5,
+  "streams": 1654.7,
+  "rail": 127.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 4,
+ "summits": [
+  {
+   "name": "Tangale Peak",
+   "m": 1146.5,
+   "at": [
+    11.29798,
+    9.74365
+   ]
+  },
+  {
+   "name": null,
+   "m": 1066.0,
+   "at": [
+    11.12992,
+    9.56122
+   ]
+  },
+  {
+   "name": null,
+   "m": 1039.5,
+   "at": [
+    11.21541,
+    9.58949
+   ]
+  },
+  {
+   "name": null,
+   "m": 1035.5,
+   "at": [
+    11.11001,
+    9.55987
+   ]
+  },
+  {
+   "name": null,
+   "m": 991.5,
+   "at": [
+    11.24288,
+    9.59965
+   ]
+  },
+  {
+   "name": null,
+   "m": 981.0,
+   "at": [
+    11.25558,
+    9.60422
+   ]
+  },
+  {
+   "name": null,
+   "m": 979.0,
+   "at": [
+    11.13198,
+    9.5382
+   ]
+  },
+  {
+   "name": null,
+   "m": 972.0,
+   "at": [
+    11.14606,
+    9.56529
+   ]
+  },
+  {
+   "name": null,
+   "m": 967.0,
+   "at": [
+    11.29472,
+    9.60523
+   ]
+  },
+  {
+   "name": null,
+   "m": 963.0,
+   "at": [
+    11.2312,
+    9.59694
+   ]
+  }
+ ],
+ "extent_km": [
+  195.8,
+  148.9
+ ],
+ "bounds": [
+  10.4943,
+  9.5256,
+  11.8545,
+  11.2867
+ ],
+ "neighbors": [
+  [
+   "ng-ad",
+   "Adamawa",
+   "ng"
+  ],
+  [
+   "ng-ba",
+   "Bauchi",
+   "ng"
+  ],
+  [
+   "ng-bo",
+   "Borno",
+   "ng"
+  ],
+  [
+   "ng-ta",
+   "Taraba",
+   "ng"
+  ],
+  [
+   "ng-yo",
+   "Yobe",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": "Tangale Peak",
+  "at": [
+   11.29798,
+   9.74365
+  ]
+ }
+}

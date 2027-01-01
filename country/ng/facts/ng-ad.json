@@ -1,0 +1,191 @@
+{
+ "code": "ng-ad",
+ "name": "Adamawa",
+ "wikidata": "Q337514",
+ "capital": [
+  "Yola"
+ ],
+ "area_km2": 39940.3,
+ "population": 4248436,
+ "population_year": "2016",
+ "density_km2": 106.37,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Demsa",
+    "Fufore",
+    "Ganye",
+    "Girei",
+    "Gombi",
+    "Guyuk",
+    "Hong",
+    "Jada",
+    "Lamurde",
+    "Madagali",
+    "Maiha",
+    "Mayo-Belwa",
+    "Michika",
+    "Mubi North",
+    "Mubi South",
+    "Numan",
+    "Shelleng",
+    "Song",
+    "Toungo",
+    "Yola North",
+    "Yola South"
+   ]
+  ]
+ ],
+ "mean_m": 441.0,
+ "high": {
+  "m": 1839.5,
+  "at": [
+   12.59162,
+   8.57126
+  ]
+ },
+ "low": {
+  "m": 124.5
+ },
+ "km": {
+  "roads": 24592.6,
+  "trails": 1493.0,
+  "tracks": 3639.4,
+  "streams": 5935.2,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 39,
+ "summits": [
+  {
+   "name": null,
+   "m": 1839.5,
+   "at": [
+    12.59162,
+    8.57126
+   ]
+  },
+  {
+   "name": null,
+   "m": 1743.5,
+   "at": [
+    12.70423,
+    8.69498
+   ]
+  },
+  {
+   "name": null,
+   "m": 1740.0,
+   "at": [
+    11.91974,
+    7.48749
+   ]
+  },
+  {
+   "name": null,
+   "m": 1724.5,
+   "at": [
+    11.95905,
+    7.49226
+   ]
+  },
+  {
+   "name": null,
+   "m": 1719.0,
+   "at": [
+    12.61136,
+    8.59944
+   ]
+  },
+  {
+   "name": null,
+   "m": 1707.5,
+   "at": [
+    12.62097,
+    8.60504
+   ]
+  },
+  {
+   "name": null,
+   "m": 1700.0,
+   "at": [
+    12.69874,
+    8.66902
+   ]
+  },
+  {
+   "name": null,
+   "m": 1694.5,
+   "at": [
+    12.5669,
+    8.63474
+   ]
+  },
+  {
+   "name": null,
+   "m": 1694.0,
+   "at": [
+    12.71024,
+    8.70431
+   ]
+  },
+  {
+   "name": null,
+   "m": 1690.0,
+   "at": [
+    12.70234,
+    8.68514
+   ]
+  }
+ ],
+ "extent_km": [
+  395.7,
+  264.8
+ ],
+ "bounds": [
+  11.3415,
+  7.3912,
+  13.7507,
+  10.9495
+ ],
+ "neighbors": [
+  [
+   "ng-bo",
+   "Borno",
+   "ng"
+  ],
+  [
+   "ng-go",
+   "Gombe",
+   "ng"
+  ],
+  [
+   "ng-ta",
+   "Taraba",
+   "ng"
+  ],
+  [
+   "cm-ad",
+   "Adamaoua",
+   "cm"
+  ],
+  [
+   "cm-en",
+   "Far North",
+   "cm"
+  ],
+  [
+   "cm-no",
+   "North",
+   "cm"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   12.59162,
+   8.57126
+  ]
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "code": "ng-yo",
+ "name": "Yobe",
+ "wikidata": "Q682777",
+ "capital": [
+  "Damaturu"
+ ],
+ "area_km2": 45750.0,
+ "population": 3649600,
+ "population_year": "2022",
+ "density_km2": 79.77,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Bade",
+    "Bursari",
+    "Damaturu",
+    "Fika",
+    "Fune",
+    "Geidam",
+    "Gujba",
+    "Gulani",
+    "Jakusko",
+    "Karasuwa",
+    "Machina",
+    "Nangere",
+    "Nguru",
+    "Potiskum",
+    "Tarmuwa",
+    "Yunusari",
+    "Yusufari"
+   ]
+  ]
+ ],
+ "mean_m": 357.7,
+ "high": {
+  "m": 679.0,
+  "at": [
+   11.96025,
+   10.98357
+  ]
+ },
+ "low": {
+  "m": 239.0
+ },
+ "km": {
+  "roads": 19261.2,
+  "trails": 2150.6,
+  "tracks": 3999.8,
+  "streams": 1664.1,
+  "rail": 119.1
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 0,
+ "summits": [
+  {
+   "name": null,
+   "m": 679.0,
+   "at": [
+    11.96025,
+    10.98357
+   ]
+  },
+  {
+   "name": null,
+   "m": 642.0,
+   "at": [
+    11.94961,
+    10.99099
+   ]
+  },
+  {
+   "name": null,
+   "m": 630.5,
+   "at": [
+    11.87631,
+    10.98728
+   ]
+  },
+  {
+   "name": null,
+   "m": 626.5,
+   "at": [
+    11.90669,
+    11.02166
+   ]
+  },
+  {
+   "name": null,
+   "m": 616.5,
+   "at": [
+    11.83717,
+    11.02216
+   ]
+  },
+  {
+   "name": null,
+   "m": 611.0,
+   "at": [
+    11.93107,
+    10.99419
+   ]
+  },
+  {
+   "name": null,
+   "m": 602.5,
+   "at": [
+    11.95407,
+    10.95796
+   ]
+  },
+  {
+   "name": null,
+   "m": 593.5,
+   "at": [
+    11.93175,
+    10.94599
+   ]
+  },
+  {
+   "name": null,
+   "m": 591.0,
+   "at": [
+    11.9206,
+    10.95206
+   ]
+  },
+  {
+   "name": null,
+   "m": 587.0,
+   "at": [
+    11.28236,
+    11.31823
+   ]
+  }
+ ],
+ "extent_km": [
+  313.7,
+  309.5
+ ],
+ "bounds": [
+  9.662,
+  10.5676,
+  12.5039,
+  13.3891
+ ],
+ "neighbors": [
+  [
+   "ng-ba",
+   "Bauchi",
+   "ng"
+  ],
+  [
+   "ng-bo",
+   "Borno",
+   "ng"
+  ],
+  [
+   "ng-go",
+   "Gombe",
+   "ng"
+  ],
+  [
+   "ng-ji",
+   "Jigawa",
+   "ng"
+  ],
+  [
+   "ne-2",
+   "Zinder/Diffa",
+   "ne"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   11.90669,
+   11.02166
+  ]
+ }
+}

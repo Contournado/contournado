@@ -1,0 +1,167 @@
+{
+ "code": "ng-fc",
+ "name": "Abuja Federal Capital Territory",
+ "wikidata": "Q509300",
+ "capital": [
+  "Abuja"
+ ],
+ "also": "Federal Capital Territory",
+ "area_km2": 7619.4,
+ "population": 3564126,
+ "population_year": "2016",
+ "density_km2": 467.77,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Abaji",
+    "Bwari",
+    "Gwagwalada",
+    "Kuje",
+    "Kwali",
+    "Municipal Area Council"
+   ]
+  ]
+ ],
+ "mean_m": 338.5,
+ "high": {
+  "m": 934.5,
+  "at": [
+   7.50289,
+   8.75607
+  ]
+ },
+ "low": {
+  "m": 57.0
+ },
+ "km": {
+  "roads": 14758.0,
+  "trails": 200.6,
+  "tracks": 321.1,
+  "streams": 980.8,
+  "rail": 123.5
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 2,
+ "summits": [
+  {
+   "name": null,
+   "m": 934.5,
+   "at": [
+    7.50289,
+    8.75607
+   ]
+  },
+  {
+   "name": "Aso Rock",
+   "m": 930.5,
+   "at": [
+    7.53636,
+    9.08269
+   ]
+  },
+  {
+   "name": null,
+   "m": 901.5,
+   "at": [
+    7.45671,
+    8.77083
+   ]
+  },
+  {
+   "name": null,
+   "m": 883.0,
+   "at": [
+    7.49379,
+    8.78372
+   ]
+  },
+  {
+   "name": null,
+   "m": 882.5,
+   "at": [
+    7.54512,
+    9.18743
+   ]
+  },
+  {
+   "name": null,
+   "m": 871.0,
+   "at": [
+    7.50495,
+    8.79441
+   ]
+  },
+  {
+   "name": null,
+   "m": 863.0,
+   "at": [
+    7.46839,
+    8.78525
+   ]
+  },
+  {
+   "name": null,
+   "m": 858.0,
+   "at": [
+    7.55233,
+    9.08099
+   ]
+  },
+  {
+   "name": null,
+   "m": 841.0,
+   "at": [
+    7.54529,
+    9.24131
+   ]
+  },
+  {
+   "name": null,
+   "m": 840.0,
+   "at": [
+    7.45774,
+    9.14997
+   ]
+  }
+ ],
+ "extent_km": [
+  110.0,
+  103.8
+ ],
+ "bounds": [
+  6.78,
+  8.4193,
+  7.7241,
+  9.4087
+ ],
+ "neighbors": [
+  [
+   "ng-kd",
+   "Kaduna",
+   "ng"
+  ],
+  [
+   "ng-ko",
+   "Kogi",
+   "ng"
+  ],
+  [
+   "ng-na",
+   "Nasarawa",
+   "ng"
+  ],
+  [
+   "ng-ni",
+   "Niger",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   7.45671,
+   8.77083
+  ]
+ }
+}

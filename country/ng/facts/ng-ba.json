@@ -1,0 +1,195 @@
+{
+ "code": "ng-ba",
+ "name": "Bauchi",
+ "wikidata": "Q503936",
+ "capital": [
+  "Bauchi"
+ ],
+ "area_km2": 49595.4,
+ "population": 6834314,
+ "population_year": "2016",
+ "density_km2": 137.8,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Alkaleri",
+    "Bauchi",
+    "Bogoro",
+    "Dambam",
+    "Darazo",
+    "Dass",
+    "Gamawa",
+    "Ganjuwa",
+    "Giade",
+    "Itas/Gadau",
+    "Jama'Are",
+    "Katagum",
+    "Kirfi",
+    "Misau",
+    "Ningi",
+    "Shira",
+    "Tafawa-Balewa",
+    "Toro",
+    "Warji",
+    "Zaki"
+   ]
+  ]
+ ],
+ "mean_m": 512.6,
+ "high": {
+  "m": 1708.5,
+  "at": [
+   9.36971,
+   9.60185
+  ]
+ },
+ "low": {
+  "m": 186.0
+ },
+ "km": {
+  "roads": 39320.2,
+  "trails": 1202.0,
+  "tracks": 3340.5,
+  "streams": 3914.2,
+  "rail": 241.5
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 20,
+ "summits": [
+  {
+   "name": null,
+   "m": 1708.5,
+   "at": [
+    9.36971,
+    9.60185
+   ]
+  },
+  {
+   "name": null,
+   "m": 1677.0,
+   "at": [
+    9.40661,
+    9.60642
+   ]
+  },
+  {
+   "name": null,
+   "m": 1665.5,
+   "at": [
+    9.40541,
+    9.59355
+   ]
+  },
+  {
+   "name": null,
+   "m": 1628.0,
+   "at": [
+    9.35374,
+    9.55259
+   ]
+  },
+  {
+   "name": null,
+   "m": 1588.0,
+   "at": [
+    8.9627,
+    10.40383
+   ]
+  },
+  {
+   "name": null,
+   "m": 1549.5,
+   "at": [
+    8.94107,
+    10.39825
+   ]
+  },
+  {
+   "name": null,
+   "m": 1538.5,
+   "at": [
+    9.36164,
+    9.59389
+   ]
+  },
+  {
+   "name": null,
+   "m": 1535.5,
+   "at": [
+    8.95137,
+    10.39268
+   ]
+  },
+  {
+   "name": null,
+   "m": 1521.0,
+   "at": [
+    9.35941,
+    9.5685
+   ]
+  },
+  {
+   "name": null,
+   "m": 1512.0,
+   "at": [
+    9.38619,
+    9.61099
+   ]
+  }
+ ],
+ "extent_km": [
+  343.1,
+  247.3
+ ],
+ "bounds": [
+  8.7451,
+  9.4473,
+  11.0085,
+  12.5325
+ ],
+ "neighbors": [
+  [
+   "ng-go",
+   "Gombe",
+   "ng"
+  ],
+  [
+   "ng-ji",
+   "Jigawa",
+   "ng"
+  ],
+  [
+   "ng-kd",
+   "Kaduna",
+   "ng"
+  ],
+  [
+   "ng-kn",
+   "Kano",
+   "ng"
+  ],
+  [
+   "ng-pl",
+   "Plateau",
+   "ng"
+  ],
+  [
+   "ng-ta",
+   "Taraba",
+   "ng"
+  ],
+  [
+   "ng-yo",
+   "Yobe",
+   "ng"
+  ]
+ ],
+ "sample": {
+  "name": null,
+  "at": [
+   9.40661,
+   9.60642
+  ]
+ }
+}

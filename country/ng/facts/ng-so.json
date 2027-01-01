@@ -1,0 +1,188 @@
+{
+ "code": "ng-so",
+ "name": "Sokoto",
+ "wikidata": "Q503941",
+ "capital": [
+  "Sokoto"
+ ],
+ "area_km2": 31040.7,
+ "population": 4998090,
+ "population_year": "2016",
+ "density_km2": 161.02,
+ "subdivisions": [
+  [
+   "Local Government Areas",
+   [
+    "Binji",
+    "Bodinga",
+    "Dange Shuni",
+    "Gada",
+    "Goronyo",
+    "Gudu",
+    "Gwadabawa",
+    "Illela",
+    "Isa",
+    "Kebbe",
+    "Kware",
+    "Rabah",
+    "Sabon Birni",
+    "Shagari",
+    "Silame",
+    "Sokoto North",
+    "Sokoto South",
+    "Tambuwal",
+    "Tangaza",
+    "Tureta",
+    "Wamakko",
+    "Wurno",
+    "Yabo"
+   ]
+  ]
+ ],
+ "mean_m": 287.2,
+ "high": {
+  "m": 434.5,
+  "at": [
+   6.6221,
+   13.09026
+  ]
+ },
+ "low": {
+  "m": 170.0
+ },
+ "km": {
+  "roads": 24943.1,
+  "trails": 2077.8,
+  "tracks": 2767.1,
+  "streams": 1898.8,
+  "rail": 0.0
+ },
+ "osm_date": "2027-01-01",
+ "named_peaks": 13,
+ "summits": [
+  {
+   "name": null,
+   "m": 434.5,
+   "at": [
+    6.6221,
+    13.09026
+   ]
+  },
+  {
+   "name": null,
+   "m": 427.0,
+   "at": [
+    6.63566,
+    13.10731
+   ]
+  },
+  {
+   "name": null,
+   "m": 420.5,
+   "at": [
+    6.64166,
+    13.12236
+   ]
+  },
+  {
+   "name": null,
+   "m": 419.5,
+   "at": [
+    6.74003,
+    13.16532
+   ]
+  },
+  {
+   "name": null,
+   "m": 418.5,
+   "at": [
+    5.79726,
+    13.72346
+   ]
+  },
+  {
+   "name": null,
+   "m": 414.5,
+   "at": [
+    6.699,
+    13.14911
+   ]
+  },
+  {
+   "name": null,
+   "m": 414.0,
+   "at": [
+    6.76852,
+    13.14928
+   ]
+  },
+  {
+   "name": null,
+   "m": 413.5,
+   "at": [
+    6.64664,
+    13.08458
+   ]
+  },
+  {
+   "name": null,
+   "m": 413.5,
+   "at": [
+    6.77728,
+    13.1359
+   ]
+  },
+  {
+   "name": null,
+   "m": 412.5,
+   "at": [
+    6.75136,
+    13.18705
+   ]
+  }
+ ],
+ "extent_km": [
+  261.9,
+  289.7
+ ],
+ "bounds": [
+  4.1249,
+  11.5303,
+  6.7928,
+  13.8857
+ ],
+ "neighbors": [
+  [
+   "ng-ke",
+   "Kebbi",
+   "ng"
+  ],
+  [
+   "ng-za",
+   "Zamfara",
+   "ng"
+  ],
+  [
+   "ne-3",
+   "Dossa",
+   "ne"
+  ],
+  [
+   "ne-4",
+   "Maradi",
+   "ne"
+  ],
+  [
+   "ne-1",
+   "Tahoua/Agadez",
+   "ne"
+  ]
+ ],
+ "sample": {
+  "name": "Sokoto",
+  "at": [
+   5.23389,
+   13.06222
+  ]
+ }
+}
